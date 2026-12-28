@@ -1,10 +1,12 @@
 // Starts everything. Settings: FAL_KEY switches on the studio, PORT, HOST, DATA_DIR, PUBLIC_URL, MARKUP, DAILY_LIMIT_USD.
-// ZERNIO_API_KEY switches on the ad accounts, MAIL_PASSWORD signing up (with MAIL_USER and MAIL_HOST), STRIPE_SECRET_KEY paying.
+// ZERNIO_API_KEY switches on the ad accounts, STRIPE_SECRET_KEY paying.
+// CLARITIA_API_KEY opens sign-up, and CLARITIA_WEBHOOK_SECRET hears about bounces. Without them MAIL_PASSWORD does it (with MAIL_USER and MAIL_HOST).
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createAds } from './ads.mjs';
 import { createApp } from './app.mjs';
 import { createBilling } from './billing.mjs';
+import { createClaritia, createReports } from './claritia.mjs';
 import { createEntry } from './entry.mjs';
 import { createFal } from './fal.mjs';
 import { createMail } from './mail.mjs';
@@ -14,7 +16,7 @@ import { createStripe } from './stripe.mjs';
 import { createStudio } from './studio.mjs';
 import { createZernio } from './zernio.mjs';
 
-const { FAL_KEY, ZERNIO_API_KEY, STRIPE_SECRET_KEY, MAIL_PASSWORD, MAIL_USER = 'login@punchymango.com', MAIL_HOST = 'smtp.purelymail.com', PORT = '8787', HOST = '127.0.0.1' } = process.env;
+const { FAL_KEY, ZERNIO_API_KEY, STRIPE_SECRET_KEY, CLARITIA_API_KEY, CLARITIA_WEBHOOK_SECRET, CLARITIA_URL, MAIL_PASSWORD, MAIL_USER = 'login@punchymango.com', MAIL_HOST = 'smtp.purelymail.com', PORT = '8787', HOST = '127.0.0.1' } = process.env;
 if (!FAL_KEY) console.log('The studio is off. Set FAL_KEY to switch it on: https://fal.ai/dashboard/keys');
 const site = join(import.meta.dirname, '..');
 const data = process.env.DATA_DIR ?? join(site, 'data');
@@ -29,11 +31,13 @@ if (ads) for (const [wait, again] of [[60_000, setTimeout], [6 * 60 * 60_000, se
 if (!ads) console.log('Ad accounts are off. Set ZERNIO_API_KEY to switch them on.');
 // On your own computer the codes show up in the terminal, so nothing has to be set up to try it.
 const here = new URL(publicUrl).hostname === 'localhost' ? async ({ subject }) => console.log(subject) : null;
-const entry = createEntry({ store, publicUrl, mail: MAIL_PASSWORD ? createMail({ host: MAIL_HOST, user: MAIL_USER, password: MAIL_PASSWORD }) : here });
-if (!entry.open) console.log('Sign-up is closed. Set MAIL_PASSWORD so codes can be sent.');
+const mail = CLARITIA_API_KEY ? createClaritia({ key: CLARITIA_API_KEY, url: CLARITIA_URL || undefined }) : MAIL_PASSWORD ? createMail({ host: MAIL_HOST, user: MAIL_USER, password: MAIL_PASSWORD }) : here;
+const entry = createEntry({ store, publicUrl, mail });
+if (CLARITIA_API_KEY) console.log('Emails go through Claritia.');
+if (!entry.open) console.log('Sign-up is closed. Set CLARITIA_API_KEY so codes can be sent.');
 const billing = STRIPE_SECRET_KEY ? createBilling({ store, stripe: createStripe(STRIPE_SECRET_KEY), publicUrl }) : null;
 if (billing) {
   billing.ready().then(() => console.log('Payments are on.'), (error) => console.error('Payments aren’t ready:', error.code ?? error.name, error.message));
   for (const [wait, again] of [[20_000, setTimeout], [60 * 60_000, setInterval]]) again(() => billing.refresh(), wait);
 } else console.log('Payments are off. Set STRIPE_SECRET_KEY to switch them on.');
-createApp({ studio, ads, entry, billing, store, site, folder, publicUrl }).listen(Number(PORT), HOST, () => console.log(`Punchy Mango is on http://localhost:${PORT}. The studio is at /studio.`));
+createApp({ studio, ads, entry, billing, reports: createReports({ secret: CLARITIA_WEBHOOK_SECRET }), store, site, folder, publicUrl }).listen(Number(PORT), HOST, () => console.log(`Punchy Mango is on http://localhost:${PORT}. The studio is at /studio.`));

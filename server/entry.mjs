@@ -97,7 +97,7 @@ export const createEntry = ({ store, publicUrl, mail = null, read = readJson, no
       if (!count(`email:${email}`, 6, HOUR_MS) || !count(`from:${from}`, 40, HOUR_MS) || !count('all', 1000, DAY_MS)) throw no('That’s a lot of codes. Try again in an hour.', 'slow', 429);
       const code = String(randomInt(1_000_000)).padStart(6, '0');
       store.setCode(email, code, now() + CODE_MS);
-      try { await mail({ to: email, ...letter(code) }); } catch (error) { console.error('A code wasn’t sent:', error.message); throw no('We couldn’t send the email. Try again in a minute.', 'mail', 502); }
+      try { await mail({ to: email, ...letter(code) }); } catch (error) { console.error('A code wasn’t sent:', error.message); if (error.blocked) throw no('Emails to that address came back before, so we can’t send one. Use another address, or write to support@punchymango.com.', 'blocked', 422); throw no('We couldn’t send the email. Try again in a minute.', 'mail', 502); }
       return { email };
     },
     // Answers the word that keeps this browser signed in.
