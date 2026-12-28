@@ -1,6 +1,6 @@
-// Talks to Zernio's API v2: connects social accounts and publishes posts. Docs: https://docs.zernio.com/quickstart.mdx
+// Talks to Zernio's API v2, which holds the connections to every ad platform. Docs: https://docs.zernio.com
 // The key only ever goes to Zernio, in a header, and errors never repeat it.
-import { createHash } from 'node:crypto';
+import { randomUUID } from 'node:crypto';
 
 const API = 'https://api.zernio.com/v2';
 const ASK_MS = 60_000;
@@ -9,34 +9,39 @@ export class ZernioError extends Error {
   constructor(status, code, message) { super(message); this.status = status; this.code = code; }
 }
 
-// The same post always gets the same key, so sending it again after a lost answer can't publish it twice.
-const sameKey = (body) => createHash('sha256').update(JSON.stringify(body)).digest('hex');
-
 export const createZernio = (key, fetchImpl = fetch) => {
-  const send = async (method, path, body, idempotencyKey) => {
+  const send = async (method, path, { query, body } = {}) => {
+    const search = new URLSearchParams(Object.entries(query ?? {}).filter(([, v]) => v !== undefined && v !== null).map(([k, v]) => [k, String(v)])).toString();
     let response;
     try {
-      response = await fetchImpl(API + path, { method, headers: { Authorization: `Bearer ${key}`, ...(body ? { 'Content-Type': 'application/json' } : {}), ...(idempotencyKey ? { 'Idempotency-Key': idempotencyKey } : {}) }, body: body && JSON.stringify(body), signal: AbortSignal.timeout(ASK_MS) });
-    } catch { throw new ZernioError(0, 'no_answer', 'Zernio did not answer.'); }
+      response = await fetchImpl(`${API}${path}${search ? `?${search}` : ''}`, {
+        method, body: body && JSON.stringify(body), signal: AbortSignal.timeout(ASK_MS),
+        headers: { Authorization: `Bearer ${key}`, ...(body ? { 'Content-Type': 'application/json' } : {}), ...(method === 'GET' ? {} : { 'Idempotency-Key': randomUUID() }) },
+      });
+    } catch { throw new ZernioError(0, 'no_answer', 'The ad platform connection did not answer.'); }
     const answer = await response.json().catch(() => null);
-    if (!response.ok) { const why = answer?.error ?? answer; throw new ZernioError(response.status, why?.code ?? 'unknown', typeof why?.message === 'string' ? why.message : `Zernio answered ${response.status}.`); }
-    return answer;
-  };
-  const part = encodeURIComponent;
-  const imagePost = ({ platform, accountId, image, words }) => {
-    if (!URL.canParse(image) || new URL(image).protocol !== 'https:') throw new ZernioError(0, 'bad_image', 'The picture needs to be an https link.');
-    return { content: words, mediaItems: [{ type: 'image', url: image }], platforms: [{ platform, accountId }], publishNow: true };
+    if (response.ok) return answer;
+    const why = answer?.error;
+    throw new ZernioError(response.status, why?.code ?? 'unknown', typeof why?.message === 'string' ? why.message : `The ad platform connection answered ${response.status}.`);
   };
   return {
-    profiles: async () => (await send('GET', '/profiles?limit=100')).data,
-    accounts: async () => (await send('GET', '/accounts?limit=100')).data,
-    // Answers an `authUrl` for the person to open. It works for 3 hours.
-    connect: (platform, profileId) => send('POST', '/connections', { platform, profileId }),
-    connection: (id) => send('GET', `/connections/${part(id)}`),
-    // For a login that offers a choice, such as which Page to use.
-    choose: (id, optionIds) => send('POST', `/connections/${part(id)}/complete`, { optionIds }),
-    // Goes live straight away. Only call it after the person has said yes to the words and the picture.
-    publish: (post) => { const body = imagePost(post); return send('POST', '/posts', body, sameKey(body)); },
-    post: (id) => send('GET', `/posts/${part(id)}`),
+    get: (path, query) => send('GET', path, { query }),
+    post: (path, body) => send('POST', path, { body }),
+    remove: (path) => send('DELETE', path),
+    // Checks a write and holds it. Nothing reaches the ad platform until it is confirmed.
+    stage: (method, path, body) => send(method, path, { query: { stage: 'true' }, body }),
+    // Every row of a list, up to `most`.
+    async all(path, query = {}, most = 500) {
+      const rows = []; let cursor;
+      do { const page = await send('GET', path, { query: { limit: 100, ...query, cursor } }); rows.push(...page.data); cursor = page.pagination?.nextCursor; } while (cursor && rows.length < most);
+      return rows;
+    },
+    // Puts a file where the ad platforms can fetch it, and answers its address.
+    async upload(name, type, bytes) {
+      const { id, uploadUrl } = await send('POST', '/media/uploads', { body: { filename: name, contentType: type, size: bytes.length } });
+      const put = await fetchImpl(uploadUrl, { method: 'PUT', headers: { 'Content-Type': type }, body: bytes, signal: AbortSignal.timeout(5 * ASK_MS) }).catch(() => null);
+      if (!put?.ok) throw new ZernioError(put?.status ?? 0, 'upload_failed', 'The picture or video didn’t upload.');
+      return (await send('POST', `/media/uploads/${encodeURIComponent(id)}/complete`)).url;
+    },
   };
 };

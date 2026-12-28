@@ -92,6 +92,8 @@ export const createStudio = ({ store, fal, folder, markup = MARKUP, dailyUsd = 5
     },
     get: (account, id) => shown(store.get(account, id)),
     list: (account) => store.list(account).map(shown),
+    // The finished file itself, for putting it in an ad.
+    async fileOf(account, id) { const row = store.get(account, id); return row?.file ? { name: `ad.${row.file.split('.').pop()}`, type: row.mime, bytes: await readFile(join(folder, basename(row.file))) } : null; },
     // Waits a while for one to finish, for callers that can't ask again soon.
     async waitFor(account, id, ms) { if (store.get(account, id) && running.has(id)) await Promise.race([running.get(id), wait(ms)]); return shown(store.get(account, id)); },
     async remove(account, id) { const row = store.remove(account, id); if (row?.file) await rm(join(folder, basename(row.file)), { force: true }); return Boolean(row); },

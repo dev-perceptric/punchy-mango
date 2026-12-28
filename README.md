@@ -1,6 +1,6 @@
 # Punchy Mango
 
-The AI agent that runs your paid ads. This repo has the homepage, the studio and the server behind it.
+The AI agent that runs your paid ads. This repo has the homepage, the studio, the ads page and the server behind them.
 
 ## Run it
 
@@ -12,6 +12,7 @@ FAL_KEY=your-key npm start
 
 - Homepage: http://localhost:8787
 - Studio: http://localhost:8787/studio
+- Ad accounts: http://localhost:8787/ads
 - Connection for ChatGPT, Claude or Cursor: `http://localhost:8787/mcp`, with the access key as a Bearer token
 
 Make an account with some credit. It prints the access key once:
@@ -25,7 +26,7 @@ npm run account -- "Sunny" 10
 | Name | Usual value | What it does |
 | --- | --- | --- |
 | `FAL_KEY` | none | Pays for everything that gets made |
-| `ZERNIO_API_KEY` | none | Connects social accounts and publishes posts |
+| `ZERNIO_API_KEY` | none | Switches on the ad accounts |
 | `PORT`, `HOST` | `8787` | Where it listens |
 | `PUBLIC_URL` | the local address | Used in links given to AI apps |
 | `DATA_DIR` | `data/` | Accounts, credit and finished files |
@@ -34,19 +35,17 @@ npm run account -- "Sunny" 10
 
 Settings can go in a `.env` file, which git ignores.
 
-## Connect Instagram and post
+## Ad accounts
 
-Put a [Zernio](https://zernio.com/dashboard/api-keys) key in `.env` as `ZERNIO_API_KEY`. Instagram needs a Business or Creator account.
+Put a [Zernio](https://zernio.com/dashboard/api-keys) key in `.env` as `ZERNIO_API_KEY` and open `/ads`. It connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple. People sign in on each platform's own page.
 
-```bash
-npm run social -- connect instagram
-```
+Three rules hold in `server/ads.mjs`, and `server/ads.test.mjs` checks them:
 
-Open the link it prints and approve, then publish. Without `--yes` it only shows the post:
+- People only reach their own ad accounts. Each one gets their own Zernio profile, and every campaign, ad set and ad is looked up before it's touched.
+- Nothing is sent before a yes, on `/ads` or in the AI app. New campaigns are made paused.
+- Nothing is sent that would take an ad account past its daily limit, $50 at first. Only the person can change it, and only on `/ads`.
 
-```bash
-npm run social -- post ACCOUNT_ID https://example.com/picture.jpg "The words" --yes
-```
+What each platform allows differs. Changing the link or words works on Meta, TikTok, LinkedIn and Google, but not on Pinterest or Snapchat. The reason is shown when something can't be done.
 
 ## How the money works
 

@@ -22,17 +22,27 @@ const PIXELS = { '1K': 1_500_000, '2K': 4_100_000, '4K': 8_200_000 };
 const SEEDREAM = { '1K': 0.03, '2K': 0.0525, '4K': 0.1185 };
 // Billed by tokens, so these are set a little above what test pictures came to.
 const NANO = { '1K': 0.055, '2K': 0.08, '4K': 0.16 };
+// Measured too: $0.050 and $0.068 at medium quality.
+const GPT = { '1K': 0.06, '2K': 0.08 };
 const FLUX = { '1K': 0.015, '2K': 0.04, '4K': 0.11 };
 const TURBO = { '480p': 0.025, '768p': 0.04, '1080p': 0.08 };
 const KLING = { '720p': 0.157, '1080p': 0.235 };
+const KLING45 = { '480p': 0.066, '1080p': 0.246 };
+const OMNI = { '720p': 0.0819, '1080p': 0.1229 };
+// The full price. fal takes half off until 2027-01-14.
+const WAN = { '480p': 0.068, '720p': 0.14, '1080p': 0.28 };
+const PIXVERSE = { '480p': 0.03552, '720p': 0.07104, '1080p': 0.14208 };
+// For models that make 3:4 where ads use 4:5.
+const tall = (shape) => (shape === '4:5' ? '3:4' : shape);
 // Seedance bills (width x height x seconds x 24) / 1024 tokens. A little is added because the size it returns varies.
 const seedance = (rates) => (r) => (((r.size === '1080p' ? 2_073_600 : 921_600) * 24) / 1024 / 1000) * rates[r.size] * r.seconds * 1.03;
 
 const seedanceInput = (path) => (r) => ({
   path: `bytedance/${path}/${r.pictures.length ? 'image' : 'text'}-to-video`,
-  input: { prompt: r.prompt, resolution: r.size, duration: String(r.seconds), generate_audio: true, ...(r.pictures.length ? { image_url: r.pictures[0] } : { aspect_ratio: r.shape === '4:5' ? '3:4' : r.shape }) },
+  input: { prompt: r.prompt, resolution: r.size, duration: String(r.seconds), generate_audio: true, ...(r.pictures.length ? { image_url: r.pictures[0] } : { aspect_ratio: tall(r.shape) }) },
 });
 
+const HEYGEN = ['Nadine', 'Tabitha', 'Elowen', 'Jocelyn', 'Marielle', 'Corinne', 'Noelle', 'Iona', 'Cecily', 'Felicity', 'Meredith', 'Sabrina', 'Jonah', 'Soren', 'Vincent', 'Lucian', 'Kieran', 'Hugh', 'Bram', 'Ewan', 'Simon', 'Weston', 'Gareth', 'Rory'];
 const ELEVEN = ['Rachel', 'Sarah', 'Jessica', 'Laura', 'Charlotte', 'Alice', 'Matilda', 'Lily', 'Aria', 'Adam', 'Brian', 'Chris', 'Daniel', 'Eric', 'George', 'Liam', 'Roger', 'Will', 'Charlie', 'Callum', 'Bill', 'River'];
 const eleven = (path) => (r) => ({ path, input: { text: r.text, voice: r.voice } });
 
@@ -44,6 +54,9 @@ export const MODELS = [
   { id: 'nano-banana-3', kind: 'picture', name: 'Nano Banana 3', maker: 'Google', about: 'Follows long, fussy instructions and edits a picture you give it.', needs: ['prompt'], pictures: 10, shapes: ALL_SHAPES, sizes: ['1K', '2K', '4K'], size: '1K',
     usd: (r) => NANO[r.size] + 0.003 * r.pictures.length,
     order: (r) => ({ path: `google/nano-banana-3${r.pictures.length ? '/edit' : ''}`, input: { prompt: r.prompt, aspect_ratio: r.shape, resolution: r.size, ...(r.pictures.length ? { image_urls: r.pictures } : {}) } }) },
+  { id: 'gpt-image-2.6', kind: 'picture', name: 'GPT Image 2.6', maker: 'OpenAI', about: 'Gets busy layouts and long headlines right.', needs: ['prompt'], pictures: 10, shapes: ALL_SHAPES, sizes: ['1K', '2K'], size: '1K',
+    usd: (r) => GPT[r.size] + 0.015 * r.pictures.length,
+    order: (r) => ({ path: `openai/gpt-image-2.6/flare/${r.pictures.length ? 'edit' : 'text-to-image'}`, input: { prompt: r.prompt, image_size: sizeFor(r.shape, PIXELS[r.size]), quality: 'medium', ...(r.pictures.length ? { image_urls: r.pictures } : {}) } }) },
   { id: 'ideogram-4.6', kind: 'picture', name: 'Ideogram 4.6', maker: 'Ideogram', about: 'Best when the ad has words on it.', needs: ['prompt'], pictures: 0, shapes: ALL_SHAPES, sizes: ['2K'], size: '2K',
     usd: () => 0.06,
     order: (r) => ({ path: 'ideogram/v4.6', input: { prompt: r.prompt, image_size: sizeFor(r.shape, PIXELS['2K']), quality: 'medium' } }) },
@@ -53,20 +66,41 @@ export const MODELS = [
   { id: 'muse-image-2', kind: 'picture', name: 'Muse Image 2', maker: 'Meta', about: 'The cheapest way to try ten versions.', needs: ['prompt'], pictures: 0, shapes: ALL_SHAPES, sizes: ['2K'], size: '2K',
     usd: () => 0.01,
     order: (r) => ({ path: 'meta/muse-image-2', input: { prompt: r.prompt, aspect_ratio: r.shape, output_format: 'png' } }) },
+  { id: 'grok-image-2', kind: 'picture', name: 'Grok Imagine 2.0', maker: 'xAI', about: 'Bold, punchy scenes that stop the scroll.', needs: ['prompt'], pictures: 5, shapes: ALL_SHAPES, sizes: ['1K', '2K'], size: '1K',
+    usd: (r) => (r.size === '2K' ? 0.08 : 0.06) + 0.01 * r.pictures.length,
+    order: (r) => ({ path: `xai/grok-imagine-image/v2.0/${r.pictures.length ? 'edit' : 'text-to-image'}`, input: { prompt: r.prompt, aspect_ratio: tall(r.shape), resolution: r.size.toLowerCase(), quality: 'medium', output_format: 'png', ...(r.pictures.length ? { image_urls: r.pictures } : {}) } }) },
+  { id: 'krea-3', kind: 'picture', name: 'Krea 3', maker: 'Krea', about: 'Magazine looks, without the plastic AI shine.', needs: ['prompt'], pictures: 0, shapes: ALL_SHAPES, sizes: ['1K', '2K'], size: '1K',
+    usd: (r) => (r.size === '2K' ? 0.06 : 0.03),
+    order: (r) => ({ path: 'krea/v3/text-to-image', input: { prompt: r.prompt, image_size: sizeFor(r.shape, r.size === '2K' ? PIXELS['2K'] : 1_048_576) } }) },
   { id: 'recraft-vector', kind: 'picture', name: 'Recraft 4.1 Vector', maker: 'Recraft', about: 'Logos, icons and stickers as SVG.', needs: ['prompt'], pictures: 0, shapes: ['1:1', '9:16', '16:9'], sizes: ['SVG'], size: 'SVG',
     usd: () => 0.08,
     order: (r) => ({ path: 'fal-ai/recraft/v4.1/text-to-vector', input: { prompt: r.prompt, image_size: { '1:1': 'square_hd', '9:16': 'portrait_16_9', '16:9': 'landscape_16_9' }[r.shape] } }) },
 
   { id: 'h3-max-turbo', kind: 'video', name: 'H3 Max Turbo', maker: 'MiniMax', about: 'The best value. Fast, with sound.', needs: ['prompt'], pictures: 1, shapes: ALL_SHAPES, sizes: ['480p', '768p', '1080p'], size: '768p', seconds: [3, 15], second: 5,
     usd: (r) => TURBO[r.size] * r.seconds,
-    order: (r) => ({ path: `minimax/h3-max-turbo/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, resolution: r.size.toUpperCase(), ...(r.pictures.length ? { image_url: r.pictures[0] } : { aspect_ratio: r.shape === '4:5' ? '3:4' : r.shape }) } }) },
+    order: (r) => ({ path: `minimax/h3-max-turbo/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, resolution: r.size.toUpperCase(), ...(r.pictures.length ? { image_url: r.pictures[0] } : { aspect_ratio: tall(r.shape) }) } }) },
   { id: 'seedance-2.6-flash', kind: 'video', name: 'Seedance 2.6 Flash', maker: 'ByteDance', about: 'Busier scenes, up to 30 seconds, with sound.', needs: ['prompt'], pictures: 1, shapes: ALL_SHAPES, sizes: ['720p', '1080p'], size: '720p', seconds: [4, 30], second: 5,
     usd: seedance({ '720p': 0.0094, '1080p': 0.0084 }), order: seedanceInput('seedance-2.6/flash') },
   { id: 'kling-4', kind: 'video', name: 'Kling 4.0', maker: 'Kling', about: 'Smooth camera moves and people who move like people.', needs: ['prompt'], pictures: 1, shapes: ALL_SHAPES, sizes: ['720p', '1080p'], size: '1080p', seconds: [3, 30], second: 5,
     usd: (r) => KLING[r.size] * r.seconds,
-    order: (r) => ({ path: `kling/v4/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, resolution: r.size, ...(r.pictures.length ? { start_image_url: r.pictures[0] } : { aspect_ratio: r.shape === '4:5' ? '3:4' : r.shape }) } }) },
+    order: (r) => ({ path: `kling/v4/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, resolution: r.size, ...(r.pictures.length ? { start_image_url: r.pictures[0] } : { aspect_ratio: tall(r.shape) }) } }) },
   { id: 'seedance-2.6', kind: 'video', name: 'Seedance 2.6', maker: 'ByteDance', about: 'The top shelf, for the ad you put money behind.', needs: ['prompt'], pictures: 1, shapes: ALL_SHAPES, sizes: ['720p', '1080p'], size: '720p', seconds: [4, 30], second: 5,
     usd: seedance({ '720p': 0.0234, '1080p': 0.0256 }), order: seedanceInput('seedance-2.6') },
+  { id: 'kling-4.5', kind: 'video', name: 'Kling 4.5 Preview', maker: 'Kling', about: 'Kling’s newest, up to 45 seconds. Try it at 480p first, it’s a quarter of the price.', needs: ['prompt'], pictures: 1, shapes: ALL_SHAPES, sizes: ['480p', '1080p'], size: '480p', seconds: [3, 45], second: 5,
+    usd: (r) => KLING45[r.size] * r.seconds,
+    order: (r) => ({ path: `kling/v4.5-preview/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, resolution: r.size, ...(r.pictures.length ? { start_image_url: r.pictures[0] } : { aspect_ratio: tall(r.shape) }) } }) },
+  { id: 'omni-flash', kind: 'video', name: 'Gemini Omni Flash 1.2', maker: 'Google', about: 'Speech, sound and picture made together.', needs: ['prompt'], pictures: 1, shapes: ['9:16', '16:9'], sizes: ['720p', '1080p'], size: '720p', seconds: [3, 15], second: 5,
+    usd: (r) => OMNI[r.size] * r.seconds,
+    order: (r) => ({ path: `google/gemini-omni-flash/v1.2/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, resolution: r.size, aspect_ratio: r.shape, ...(r.pictures.length ? { image_url: r.pictures[0] } : {}) } }) },
+  { id: 'muse-video-2', kind: 'video', name: 'Muse Video 2', maker: 'Meta', about: 'Everyday scenes that feel filmed on a phone.', needs: ['prompt'], pictures: 1, shapes: ALL_SHAPES, sizes: ['720p'], size: '720p', seconds: [4, 30], second: 5,
+    usd: (r) => 0.08 * r.seconds,
+    order: (r) => ({ path: `meta/muse-video-2/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, aspect_ratio: tall(r.shape), ...(r.pictures.length ? { image_url: r.pictures[0] } : {}) } }) },
+  { id: 'happywan-prime', kind: 'video', name: 'HappyWan Prime', maker: 'Alibaba', about: 'Long takes, up to 45 seconds, with sound.', needs: ['prompt'], pictures: 1, shapes: ALL_SHAPES, sizes: ['480p', '720p', '1080p'], size: '720p', seconds: [2, 45], second: 5,
+    usd: (r) => WAN[r.size] * r.seconds,
+    order: (r) => ({ path: `alibaba/happy-wan/prime/${r.pictures.length ? 'image' : 'text'}-to-video`, input: { prompt: r.prompt, duration: r.seconds, resolution: r.size, ...(r.pictures.length ? { start_image_url: r.pictures[0] } : { aspect_ratio: tall(r.shape) }) } }) },
+  { id: 'pixverse-7', kind: 'video', name: 'PixVerse V7', maker: 'PixVerse', about: 'Brings one picture to life, for up to a minute.', needs: ['prompt', 'picture'], pictures: 1, sizes: ['480p', '720p', '1080p'], size: '720p', seconds: [3, 60], second: 5,
+    usd: (r) => PIXVERSE[r.size] * r.seconds,
+    order: (r) => ({ path: 'pixverse/v7/image-to-video', input: { prompt: r.prompt, image_url: r.pictures[0], duration: r.seconds, resolution: r.size, generate_audio_switch: true } }) },
 
   // Two steps: the words become a voice, then the voice moves the person in the picture.
   { id: 'avatar-6', kind: 'talking', name: 'Avatar 6 Turbo', maker: 'HeyGen', about: 'One photo and a script become a person talking to camera.', needs: ['text', 'picture'], pictures: 1, voices: ELEVEN, voice: 'Jessica',
@@ -78,6 +112,8 @@ export const MODELS = [
     usd: (r) => (letters(r) / 1000) * 0.08, order: eleven('elevenlabs/tts/eleven-v4') },
   { id: 'eleven-v4-turbo', kind: 'voice', name: 'Eleven v4 Turbo', maker: 'ElevenLabs', about: 'Half the price, nearly as good.', needs: ['text'], pictures: 0, voices: ELEVEN, voice: 'Brian',
     usd: (r) => (letters(r) / 1000) * 0.04, order: eleven('elevenlabs/tts/eleven-v4-turbo') },
+  { id: 'heygen-voice', kind: 'voice', name: 'HeyGen Voice', maker: 'HeyGen', about: 'Clear, friendly presenters for longer scripts.', needs: ['text'], pictures: 0, voices: HEYGEN, voice: 'Nadine',
+    usd: (r) => (letters(r) / 1000) * 0.03, order: (r) => ({ path: 'heygen/heygen-voice', input: { text: r.text, voice: r.voice } }) },
   // Priced at Google's rate from 2027-01-01, which is double the 2026 one.
   { id: 'gemini-voice', kind: 'voice', name: 'Gemini 3.8 Flash', maker: 'Google', about: 'Tell it how to say the line, in plain words.', needs: ['text'], pictures: 0, takesStyle: true, voices: ['Kore', 'Puck', 'Zephyr', 'Leda', 'Aoede', 'Charon', 'Fenrir', 'Orus', 'Sulafat', 'Achird'], voice: 'Puck',
     usd: (r) => 0.0006 * speechSeconds(r.text) + 0.0001,

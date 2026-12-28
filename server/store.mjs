@@ -9,7 +9,11 @@ create table if not exists entries (account text not null references accounts, k
 create table if not exists creations (
   id text primary key, account text not null references accounts, kind text not null, model text not null, status text not null default 'working', cents integer not null, usd real not null,
   refunded integer not null default 0, job text, file text, mime text, problem text, created_at integer not null);
-create index if not exists creations_by_account on creations (account, created_at desc);`;
+create index if not exists creations_by_account on creations (account, created_at desc);
+create table if not exists ads (account text primary key references accounts, profile text not null unique, daily_limit real not null);
+create table if not exists changes (
+  id text primary key, account text not null references accounts, ad_account text not null, text text not null, plan text not null, status text not null default 'waiting', problem text, at integer not null);
+create index if not exists changes_by_account on changes (account, at desc);`;
 
 const hash = (key) => createHash('sha256').update(key).digest('hex');
 const DAY_MS = 24 * 60 * 60_000;
@@ -68,6 +72,17 @@ export const openStore = (path) => {
       run(`update creations set status = 'removed', usd = case status when 'failed' then 0 else usd end, file = null where id = ?`, id);
       return row;
     },
+    // Where an account's ad platforms are connected, and the most it may spend in a day.
+    adsOf: (account) => one('select profile, daily_limit as dailyLimit from ads where account = ?', account) ?? null,
+    startAds: (account, profile, dailyLimit) => { run('insert or ignore into ads values (?, ?, ?)', account, profile, dailyLimit); },
+    setDailyLimit: (account, dailyLimit) => run('update ads set daily_limit = ? where account = ?', dailyLimit, account),
+    addChange: ({ id, account, adAccount, text, plan }) => run('insert into changes (id, account, ad_account, text, plan, at) values (?, ?, ?, ?, ?, ?)', id, account, adAccount, text, JSON.stringify(plan), Date.now()),
+    change: (account, id) => one('select * from changes where id = ? and account = ?', id, account) ?? null,
+    changes: (account, limit = 50) => db.prepare('select * from changes where account = ? order by at desc, rowid desc limit ?').all(account, limit),
+    // Takes a waiting change for sending. Only one caller gets it.
+    takeChange: (account, id) => run(`update changes set status = 'sending' where id = ? and account = ? and status = 'waiting'`, id, account) === 1,
+    endChange: (id, status, problem = null) => run('update changes set status = ?, problem = ?, at = case ? when \'waiting\' then at else ? end where id = ?', status, problem, status, Date.now(), id),
+    doneSince: (account, adAccount, since) => db.prepare(`select plan from changes where account = ? and ad_account = ? and status in ('done', 'sending', 'unknown') and at > ? order by at, rowid`).all(account, adAccount, since).map((row) => JSON.parse(row.plan)),
     close: () => db.close(),
   };
 };

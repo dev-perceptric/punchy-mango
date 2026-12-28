@@ -7,7 +7,7 @@ import { createMcp } from './mcp.mjs';
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
 // Only these parts of the repo are on the web.
-const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html' };
+const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html', '/ads': 'ads.html', '/ads.html': 'ads.html' };
 const FOLDERS = /^\/(fonts|vendor|logo|media)\/[\w./-]+$/;
 const MADE = /^\/files\/([0-9a-f]{36}\.(png|jpg|webp|svg|mp4|mp3|wav))$/;
 const BIGGEST = 30 * 1024 * 1024;
@@ -37,8 +37,8 @@ const read = async (req) => {
   try { return JSON.parse(Buffer.concat(parts).toString() || '{}'); } catch { throw Object.assign(new Error('json'), { problem: 'That didn’t come through right.', status: 400 }); }
 };
 
-export const createApp = ({ studio, store, site, folder, publicUrl }) => {
-  const mcp = createMcp({ studio, store, publicUrl });
+export const createApp = ({ studio, ads = null, store, site, folder, publicUrl }) => {
+  const mcp = createMcp({ studio, ads, store, publicUrl });
   const wrong = new Map();
   const accountOf = (req) => {
     const from = req.socket.remoteAddress; const now = Date.now(); const misses = wrong.get(from);
@@ -58,6 +58,21 @@ export const createApp = ({ studio, store, site, folder, publicUrl }) => {
     if (req.method === 'POST' && path === '/api/price') return json(res, 200, { cents: studio.price(await read(req)) });
     if (req.method === 'POST' && path === '/api/make') return json(res, 200, await studio.make(account.id, await read(req)));
     if (req.method === 'DELETE' && one) return (await studio.remove(account.id, one)) ? json(res, 200, {}) : json(res, 404, { problem: 'That one can’t be removed.' });
+    if (path === '/api/ads' || path.startsWith('/api/ads/')) return adsApi(req, res, path, account);
+    return json(res, 404, { problem: 'Not found.' });
+  };
+  const adsApi = async (req, res, path, account) => {
+    if (!ads) return json(res, 503, { problem: 'Ad accounts aren’t switched on yet.' });
+    const login = /^\/api\/ads\/logins\/([\w-]+)$/.exec(path)?.[1];
+    if (req.method === 'GET' && path === '/api/ads') return json(res, 200, { name: account.name, ...await ads.overview(account.id) });
+    if (req.method === 'DELETE' && login) { await ads.disconnect(account.id, login); return json(res, 200, {}); }
+    if (req.method !== 'POST') return json(res, 404, { problem: 'Not found.' });
+    const body = await read(req);
+    if (path === '/api/ads/connect') return json(res, 200, await ads.connect(account.id, body.platform));
+    // Only here, never from the AI app, so the agent can't raise its own limit.
+    if (path === '/api/ads/limit') return json(res, 200, { dailyLimit: await ads.setLimit(account.id, body.amount) });
+    if (path === '/api/ads/approve') return json(res, 200, { changes: await ads.approve(account.id, body.ids) });
+    if (path === '/api/ads/drop') return json(res, 200, { changes: await ads.drop(account.id, body.ids) });
     return json(res, 404, { problem: 'Not found.' });
   };
   return createServer(async (req, res) => {
