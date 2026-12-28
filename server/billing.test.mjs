@@ -161,6 +161,11 @@ test('two clicks can’t open two payments, and other people’s payments do not
   const sam = s.store.addAccount('sam@shop.example').id; const paid = await s.pay(); await s.billing.check(sam, paid.id); assert.equal(s.store.planOf(sam).id, 'free'); assert.equal(s.plan().id, 'plus');
 });
 
+test('moving from a test key to a real one starts clean', async (t) => {
+  const s = setUp(t); await s.buy('plus'); for (const kind of Object.values(s.db)) for (const key of Object.keys(kind)) delete kind[key];
+  const real = s.make(); await real.start(s.maya, { plan: 'pro' }); await s.pay(); assert.equal(s.plan().id, 'pro'); assert.equal(Object.keys(s.db.hooks).length, 1);
+});
+
 test('only Stripe’s own fresh messages count', async (t) => {
   const s = setUp(t); await s.billing.ready(); const raw = Buffer.from('{"type":"invoice.paid","data":{"object":{}}}'); const now = () => s.at.now; const sign = (secret, time) => `t=${time},v1=${createHmac('sha256', secret).update(`${time}.${raw}`).digest('hex')}`; const at = Math.floor(s.at.now / 1000);
   assert.ok(readEvent(raw, sign('whsec_test', at), 'whsec_test', now)); for (const bad of [sign('other', at), sign('whsec_test', at - 900), '', undefined, `t=${at},v1=zz`]) assert.equal(await s.billing.hear(raw, bad), false);

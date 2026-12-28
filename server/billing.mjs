@@ -113,6 +113,9 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
       if (old?.status === 'open') await stripe.post(`/checkout/sessions/${last}/expire`).catch(() => {});
       if (old?.status === 'complete') await settle(last);
     }
+    // A plan from another Stripe account, such as a test one, isn't there any more and doesn't count.
+    const { sub } = store.billingOf(account);
+    if (sub) await getSub(sub).catch((error) => { if (error.status !== 404) throw error; store.endBilling(account, sub); });
     if (values.mode === 'subscription' && store.billingOf(account).sub) throw no('You already have a plan. Change it on your account page.', 'has_plan');
     const session = await stripe.post('/checkout/sessions', { customer, client_reference_id: account, success_url: `${publicUrl}/account?paid={CHECKOUT_SESSION_ID}`, cancel_url: `${publicUrl}/account`, integration_identifier: TAG, customer_update: { name: 'auto', address: 'auto' }, ...values });
     store.setCheckout(account, session.id);
