@@ -14,6 +14,7 @@ FAL_KEY=your-key npm start
 - Studio: http://localhost:8787/studio
 - Ad accounts: http://localhost:8787/ads
 - Your account: http://localhost:8787/account
+- Terms, privacy and refunds: `/terms`, `/privacy`, `/refunds`
 - Connection for ChatGPT, Claude or Cursor: `http://localhost:8787/mcp`
 
 Sign in with any email address. On your own computer the code shows up in the terminal.
@@ -81,6 +82,8 @@ Make a Stripe key and set it as `STRIPE_SECRET_KEY`. On its first start the serv
 - **Read:** Charges, PaymentIntents, Disputes
 
 Cards are only typed on Stripe's pages. `server/billing.mjs` always reads back from Stripe what was paid, so a message that comes twice or late changes nothing. A bigger plan starts now and a smaller one when the paid time is over. When a card fails the plan goes on for three days.
+
+To refund a plan, refund it at Stripe and cancel the subscription there too. Refunded credit is taken back by itself.
 
 Changing a price in `server/plans.mjs` makes a new price at Stripe. People who already pay keep their old one. Tax isn't collected until Stripe Tax is set up.
 

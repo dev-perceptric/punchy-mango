@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Service | Punchy Mango</title>
+<meta name="description" content="The rules for using Punchy Mango, in plain words.">
+<link rel="canonical" href="https://punchymango.com/terms">
+<link rel="icon" href="/logo/favicon.svg">
+<style>
+@font-face{font-family:Com;src:url(/fonts/commissioner-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Hank;src:url(/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--mango:#ffc414;--deep:#ffab00;--paper:#fffefb;--off:#fff9e4;--panel:#fff0b8;--line:#f0e7cd;--ink:#130f0c;--mute:#6b6253;--bad:#b3321a;--serif:Com,"Commissioner",system-ui,sans-serif;--sans:Hank,"Hanken Grotesk",system-ui,sans-serif;--out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.45 var(--sans);-webkit-font-smoothing:antialiased;min-height:100dvh}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;touch-action:manipulation}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.05em;line-height:1.1}
+h2{font-weight:500;letter-spacing:-.04em}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);height:64px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{height:30px;display:block}
+header a:first-child{margin-right:auto}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
+nav a[aria-current]{background:var(--panel)}
+@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important}header img{height:22px!important}}
+.credit{font-weight:500;font-variant-numeric:tabular-nums;background:var(--off);border-radius:99px;padding:8px 14px}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
+nav a[aria-current]{background:var(--panel)}
+.btn{min-height:46px;padding:0 20px;border-radius:12px;background:var(--mango);font-weight:600;font-size:15px;white-space:nowrap;transition:background-color .15s,transform .16s var(--out)}
+.btn:active{transform:scale(.98)}
+.btn.q{background:var(--off);font-weight:500}
+.btn:disabled{background:var(--panel);color:var(--mute);cursor:default}
+.lk{text-decoration:underline;text-underline-offset:3px;padding:8px 0;font-size:15px}
+.lk:disabled{color:var(--mute);cursor:default}
+.say{min-height:1.4em;color:var(--bad);font-size:15px}
+input[type=email],input.code{width:100%;height:54px;border:1px solid #e2d6b4;border-radius:14px;background:#fff;padding:0 16px;font-size:17px}
+@media(hover:hover){.btn:hover:not(:disabled){background:var(--deep)}.btn.q:hover:not(:disabled){background:var(--panel)}nav a:hover:not([aria-current]){background:var(--off)}}
+@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important;padding:0 14px!important}header img{height:20px!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+main{max-width:720px;margin:0 auto;padding:64px 24px 96px}
+h1{font-size:clamp(40px,6vw,60px)}.when{color:var(--mute);margin-top:12px;font-size:15px}
+.short{background:var(--off);border-radius:20px;padding:24px 26px;margin:36px 0 12px}.short h2{margin:0 0 12px;font-size:23px}
+h2{font-size:28px;margin:48px 0 12px;text-wrap:balance}
+main p,main li{font-size:17px;line-height:1.62;text-wrap:pretty}main p+p,main ul+p,.tb+p{margin-top:16px}
+main ul{padding-left:20px;margin:0;display:grid;gap:8px}main p+ul{margin-top:12px}main li::marker{color:var(--deep)}
+main b{font-weight:600}main a{text-decoration:underline;text-underline-offset:3px}
+.tb{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:16px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.5}th,td{text-align:left;vertical-align:top;padding:14px 18px;border-top:1px solid var(--line)}tr:first-child th{border-top:0;font-weight:600;background:var(--off)}td:first-child{font-weight:600;white-space:nowrap}
+footer{border-top:1px solid var(--line);max-width:720px;margin:0 auto;padding:24px 24px 56px;color:var(--mute);font-size:15px;line-height:1.55}
+@media(max-width:480px){nav a{padding:10px 6px}main{padding:40px 18px 64px}.short{padding:20px 18px}footer{padding:24px 18px 48px}th,td{padding:12px 14px}td:first-child{white-space:normal}}
+</style>
+</head>
+<body>
+<header><a href="/" aria-label="Punchy Mango home" style="margin-right:auto"><img src="/logo/wordmark.svg" alt="Punchy Mango"></a><nav aria-label="Main"><a href="/terms" aria-current="page">Terms</a><a href="/privacy">Privacy</a><a href="/refunds">Refunds</a></nav></header>
+<main>
+<h1>Terms of Service</h1>
+<p class="when">From December 28, 2026</p>
+<section class="short"><h2>The short version</h2><ul><li>Punchy Mango helps you run ads. Nothing is sent to your ad accounts until you say yes.</li><li>You pay the ad platforms for your ads. That money never goes through us.</li><li>Paid plans renew until you cancel. You can cancel any time and keep the plan until the paid time ends.</li><li>AI makes mistakes. Check things before you say yes, because the ads are yours.</li><li>We can’t promise sales or results.</li></ul></section>
+<h2>Who we are</h2>
+<p>Punchy Mango is a product of Perceptric LLC, 16192 Coastal Highway, Lewes, Delaware 19958, United States (“we”, “us”). These terms are the agreement between us and you. By making an account or using Punchy Mango, you agree to them. If you don’t agree, please don’t use it.</p><p>If you use it for a company or a client, you confirm that you’re allowed to agree for them.</p>
+<h2>Your account</h2>
+<p>You need to be at least 18. You sign in with a code we send to your email, so keep that inbox safe. What happens in your account is up to you, including what the AI apps you connect do with it. Tell us right away if you think someone else got in.</p>
+<h2>What Punchy Mango does</h2>
+<p>It connects your ad accounts to AI apps such as ChatGPT and Claude, and to our own pages. You can look at results, suggest changes, send them, and make pictures, video and sound for ads. Some features are marked “Soon”. Those don’t exist yet, so please don’t buy a plan just for them.</p><p>Ad platforms don’t all allow the same things. They also change their rules, so a feature can change or stop.</p>
+<h2>Your ads and your money</h2>
+<ul><li><b>You say yes.</b> We send a change to an ad platform only after you, or an AI app acting on your yes, approve it. Once approved, it’s your decision.</li><li><b>Ad spend is yours.</b> The platforms charge you directly. We don’t hold, pay or refund that money.</li><li><b>There’s a daily limit.</b> We stop changes that would set an ad account above your daily limit. It’s a safety net and not a promise: a platform can spend more than a daily budget on some days, and changes made outside Punchy Mango aren’t covered.</li><li><b>You follow the platforms’ rules.</b> They can reject ads or close accounts, and we can’t undo that.</li><li><b>Only connect accounts you’re allowed to use.</b> For a client’s account, you need the client’s permission.</li></ul>
+<h2>AI and what it makes</h2>
+<p>AI can be wrong about numbers, facts and what will work. It can also make things that look like someone else’s work. Look at everything before you use it.</p><p>Between you and us, what you make is yours, as far as the law and the AI model’s own terms allow. Other people may get something similar. You’re responsible for having the rights to anything you upload, and for telling people an ad was made with AI where the law or the platform asks for it.</p>
+<h2>What’s not allowed</h2>
+<p>Please don’t use Punchy Mango to:</p><ul><li>break the law, or advertise scams, fake goods or anything a platform bans</li><li>copy a real person’s face or voice, or pretend to be a person or company, without permission</li><li>make sexual content, content that harms children, or content that attacks people</li><li>use work that belongs to someone else without the right to</li><li>get around limits, break in, overload the service, or resell it as your own</li></ul><p>We may stop an account that does this. If it’s serious, we may do it without a warning.</p>
+<h2>Plans and payment</h2>
+<ul><li>Prices are on our <a href="/#pricing">homepage</a>, in US dollars. Taxes may be added where the law asks for them.</li><li>Stripe takes the payments. We never see your full card number.</li><li>Paid plans <b>renew by themselves</b> each month or each year, at the price you agreed to, until you cancel.</li><li>You can cancel on your <a href="/account">account page</a> under “Card and bills”. You keep the plan until the paid time ends.</li><li>A bigger plan starts now, and you pay the difference for the time that’s left. A smaller plan starts when the paid time ends.</li><li>If a payment fails, your plan goes on for three days while we try again. After that you’re on Free until it’s paid.</li><li>If the price of your plan ever changes, we’ll email you at least 30 days before. You can cancel before it starts.</li></ul>
+<h2>AI credit</h2>
+<ul><li>AI credit pays for pictures, video and sound. You see the price before you make something. If it fails, the credit comes back.</li><li>Credit that comes with a plan is for that month. What’s left at the end of the month goes away.</li><li>Credit you buy stays until you use it or your account is closed.</li><li>Credit isn’t money. It can’t be moved to someone else or paid out, except as our <a href="/refunds">refund rules</a> say.</li></ul>
+<h2>Refunds</h2>
+<p>If you change your mind within 14 days of your first plan payment, you can get it back. The details are on the <a href="/refunds">refunds page</a>, which is part of these terms.</p>
+<h2>The Free plan</h2>
+<p>Free has limits on ad accounts and tasks. If nobody uses a Free account for 14 days, we disconnect its ad logins. You can connect them again when you’re back. We may change or end the Free plan, and we’ll tell you before we do.</p>
+<h2>Other companies</h2>
+<p>Punchy Mango works with ad platforms, AI apps, AI models and payment companies. Their own terms apply when you use them. We don’t run them, and we aren’t responsible for what they do. Their names and logos belong to them, and they don’t endorse us.</p>
+<h2>What stays ours</h2>
+<p>The Punchy Mango name, logo, design and software are ours. You may use the service while you follow these terms. If you send us an idea, we may use it without paying for it.</p>
+<h2>Ending it</h2>
+<p>You can stop any time. To close your account, email <a href="mailto:support@punchymango.com">support@punchymango.com</a>. We may stop or close an account that breaks these terms, puts others at risk, or doesn’t pay. If we close the service, or close your account when you did nothing wrong, we’ll give back what you paid for time you can’t use and for bought credit you haven’t used.</p><p>Closing your account doesn’t stop ads that are already running. Pause those on the ad platform.</p>
+<h2>No promises about results</h2>
+<p>We work hard to keep Punchy Mango useful and running, but we provide it “as is” and “as available”. As far as the law allows, we make no warranties of any kind, including that it fits a certain purpose, breaks no one’s rights, has no errors or is always there. We don’t promise clicks, sales or savings.</p>
+<h2>Limits on what we owe</h2>
+<p>As far as the law allows, we aren’t liable for indirect losses, such as lost profit, sales, data or ad spend. The most we can owe you for all claims together is what you paid us in the 12 months before the problem, or $100 if that’s more.</p><p>Nothing here limits what can’t be limited by law, such as for fraud. If you’re a consumer, you keep the rights your country gives you.</p>
+<h2>If someone makes a claim because of you</h2>
+<p>If someone makes a claim against us because of your ads, what you uploaded, or because you broke these terms or the law, you’ll cover the costs and losses that come from it, as far as the law allows.</p>
+<h2>Law and disputes</h2>
+<p>Please write to <a href="mailto:support@punchymango.com">support@punchymango.com</a> first. Most things can be fixed that way. These terms follow the law of the State of Delaware, United States, without its conflict of law rules. Disputes go to the courts of New Castle County, Delaware. If you’re a consumer and your country’s law lets you use its own law and courts, you still can.</p>
+<h2>Changes to these terms</h2>
+<p>We may update these terms. If a change matters to you, we’ll email you at least 14 days before it starts. If you go on using Punchy Mango after that, the new terms apply. If a part of these terms turns out not to be valid, the rest still is.</p>
+</main>
+<footer>Punchy Mango is a product of Perceptric LLC, 16192 Coastal Highway, Lewes, Delaware 19958, United States. Questions? <a href="mailto:support@punchymango.com">support@punchymango.com</a></footer>
+</body>
+</html>

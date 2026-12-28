@@ -8,7 +8,7 @@ import { createMcp } from './mcp.mjs';
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
 // Only these parts of the repo are on the web.
-const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html', '/ads': 'ads.html', '/ads.html': 'ads.html', '/start': 'start.html', '/connect': 'start.html', '/account': 'account.html' };
+const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html', '/ads': 'ads.html', '/ads.html': 'ads.html', '/start': 'start.html', '/connect': 'start.html', '/account': 'account.html', '/terms': 'terms.html', '/privacy': 'privacy.html', '/refunds': 'refunds.html' };
 const FOLDERS = /^\/(fonts|vendor|logo|media)\/[\w./-]+$/;
 const MADE = /^\/files\/([0-9a-f]{36}\.(png|jpg|webp|svg|mp4|mp3|wav))$/;
 const BIGGEST = 30 * 1024 * 1024;

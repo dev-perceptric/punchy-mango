@@ -41,7 +41,7 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
     }
     const kept = async (name, path, make) => { const id = store.setting(name); if (id && await stripe.get(`${path}/${id}`).catch((error) => { if (error.status === 404) return null; throw error; })) return; await make(); };
     await kept('stripe.portal', '/billing_portal/configurations', async () => {
-      const made = await stripe.post('/billing_portal/configurations', { business_profile: { headline: 'Punchy Mango' }, default_return_url: `${publicUrl}/account`, features: { invoice_history: { enabled: true }, payment_method_update: { enabled: true }, customer_update: { enabled: true, allowed_updates: ['address', 'name', 'tax_id'] }, subscription_cancel: { enabled: true, mode: 'at_period_end' } } });
+      const made = await stripe.post('/billing_portal/configurations', { business_profile: { headline: 'Punchy Mango', privacy_policy_url: `${publicUrl}/privacy`, terms_of_service_url: `${publicUrl}/terms` }, default_return_url: `${publicUrl}/account`, features: { invoice_history: { enabled: true }, payment_method_update: { enabled: true }, customer_update: { enabled: true, allowed_updates: ['address', 'name', 'tax_id'] }, subscription_cancel: { enabled: true, mode: 'at_period_end' } } });
       store.setSetting('stripe.portal', made.id);
     });
     if (publicUrl.startsWith('https://')) await kept('stripe.hook', '/webhook_endpoints', async () => {
