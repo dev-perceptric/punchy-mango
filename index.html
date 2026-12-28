@@ -4,298 +4,440 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Punchy Mango homepage</title>
-<meta name="claude:search" content="Homepage demo for Punchy Mango, an AI agent that runs paid ads from inside ChatGPT, Claude or Slack. A friendly cartoon mango waves above a sample chat where visitors can approve a campaign. Below are feature cards, app setup steps, ad platforms, how it works, a question to ask your AI, pricing with a monthly and yearly switch, and a large wordmark footer. Bright mango yellow with a light serif.">
-<meta name="description" content="Punchy Mango plans, builds, checks and improves your ad campaigns from inside the AI app you already use.">
+<meta name="claude:search" content="Homepage demo for Punchy Mango, an AI agent that runs paid ads from inside ChatGPT, Claude or Cursor. A fine-lined page with a living field of mango-yellow plus marks, wire diagrams that draw themselves, sample jobs, platform cards, a plan picker with monthly and yearly prices, common questions, and a giant halftone mango and name in the footer.">
+<meta name="description" content="Punchy Mango plans, builds, watches and improves your ad campaigns from inside the AI app you already use. You approve everything that goes live.">
 <style>
-@font-face{font-family:Hedvig;src:url(fonts/hedvig-letters-serif-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:News;src:url(fonts/newsreader-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:InterV;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
-/* One fixed palette in both themes: the page is mango yellow by brand. */
-:root{color-scheme:light;--mango:#ffc414;--pale:#fff5d3;--ink:#1b1306;--soft:#5e533f;--line:#1b13061f;--serif:Hedvig,"Newsreader",Georgia,serif;--sans:InterV,Inter,system-ui,sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 var(--sans);letter-spacing:-.006em;overflow-x:clip}
-h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.022em;text-wrap:balance}
-h1{font-size:clamp(42px,6.4vw,80px);line-height:1.03}
-h2{font-size:clamp(32px,4.2vw,52px);line-height:1.08}
-h3{font-size:25px;line-height:1.2}
-p{margin:0;text-wrap:pretty}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
-.soft{color:var(--soft)}
-.in{width:min(1080px,100% - 36px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:500 16px var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.alt{background:#fff;color:var(--ink);border-color:#1b130633}
-.btn.sm{min-height:44px;padding:0 20px;font-size:15px}
-.dots{background-image:radial-gradient(#1b130622 1px,transparent 1.2px);background-size:12px 12px}
-section{padding-block:clamp(56px,8vw,104px)}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
+/* One fixed light palette in both themes: near-white paper, mango as the only accent. */
+:root{color-scheme:light;--mango:#ffc414;--deep:#ffab00;--paper:#fffefb;--off:#fff9e4;--panel:#fff0b8;--line:#f3ecd8;--wire:#e9dfc2;--ink:#130f0c;--mute:#6b6253;--ok:#1d7a3c;--serif:News,"Newsreader",Georgia,serif;--sans:InterV,Inter,system-ui,sans-serif;--mono:Plex,"IBM Plex Mono",ui-monospace,monospace;--gut:clamp(18px,2.3vw,32px)}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:140px;background:var(--mango)}
+body{margin:0;color:var(--ink);font:15px/1.5 var(--sans);letter-spacing:-.006em;background:var(--paper);overflow-x:clip}
+h1,h2,h3,.sf{font-family:var(--serif);font-weight:350;font-variation-settings:"opsz" 44;margin:0;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(42px,4.5vw,62px);line-height:1.07}
+h2{font-size:clamp(34px,3.1vw,43px);line-height:1.3}
+h3{font-size:23px;line-height:1.25}
+p{margin:0;text-wrap:pretty}a{color:inherit;text-decoration:none}ul,ol{list-style:none;margin:0;padding:0}
+button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.mute{color:var(--mute)}
+svg text{font-family:var(--sans);letter-spacing:-.01em}
 
-header{position:sticky;top:0;z-index:9;background:var(--mango)}
-header .in{display:flex;align-items:center;gap:8px;padding:13px 0}
-.logo{display:flex;align-items:center;gap:8px;font:400 24px/1 var(--serif);letter-spacing:-.02em;text-decoration:none;white-space:nowrap;margin-right:auto}
-.logo svg{width:36px;height:36px;flex:none}
-header .nav{text-decoration:none;font-size:16px;padding:10px 14px}
+/* frame: hairlines across, rails down, a plus where they meet */
+.s{border-top:1px solid var(--line);position:relative}
+.r{width:min(1104px,100% - 20px);margin-inline:auto;border-inline:1px solid var(--line);position:relative}
+.s>.r::before,.s>.r::after{content:"";position:absolute;top:-6px;width:11px;height:11px;z-index:2;background:linear-gradient(var(--ink),var(--ink)) 50%/11px 1px no-repeat,linear-gradient(var(--ink),var(--ink)) 50%/1px 11px no-repeat}
+.s>.r::before{left:-6px}.s>.r::after{right:-6px}
+.p{padding-inline:var(--gut)}
+.off{background:var(--off)}
 
-.hero{background-color:var(--mango);text-align:center;padding:clamp(36px,5vw,60px) 0 0;overflow:clip}
-.hero p.lead{font-size:clamp(17px,1.7vw,20px);max-width:33em;margin:20px auto 26px}
-.fine{font-size:15px;margin-top:13px}
-.hop{animation:hop .55s ease}
-@keyframes hop{0%,100%{transform:none}35%{transform:translateY(-26px) rotate(-3deg)}70%{transform:translateY(0) scale(1.04,.95)}}
-.wave{transform-origin:262px 196px;animation:wave 1.1s ease-in-out 4}
-@keyframes wave{0%,100%{transform:none}50%{transform:rotate(-17deg)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:38px;padding:0 20px;border-radius:99px;border:1px solid #130f0c1f;background:var(--paper);box-shadow:0 1px 2px #130f0c14;font-size:15px;white-space:nowrap;cursor:pointer}
+.btn.k{background:var(--ink);border-color:var(--ink);color:#fffefb}
+.roll{display:block;overflow:hidden;height:1.5em}.roll span{display:block;transition:transform .32s cubic-bezier(.6,0,.2,1)}
+.btn:hover .roll span{transform:translateY(-100%)}
 
-/* bento, one tall card and three around it */
-.in.wide{width:min(1240px,100% - 36px)}
-.bento{display:grid;grid-template-columns:1.8fr 1fr 1.34fr;grid-template-rows:auto auto;gap:22px}
-.bento article{background:#fff;border-radius:30px;box-shadow:0 0 0 1px #1b13060d,0 4px 14px #7a4a0017;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;overflow:hidden}
-.bento h3{font-size:clamp(27px,2.7vw,36px);line-height:1.12}
-.bento article>div>p,.cap p{color:var(--soft);margin-top:10px}
-.bento .b1{grid-row:1/3;padding-top:8px;background:linear-gradient(#fff0,#fff 72%),linear-gradient(100deg,#ffd447,#ffe9a6 50%,#ffb87a)}
-.b2{grid-column:2/4;min-height:330px}
-.phone{width:min(350px,100%);margin:0 auto;background:#fff;border-radius:44px 44px 0 0;flex:1;min-height:500px;box-shadow:0 18px 50px #7a4a0026;-webkit-mask:linear-gradient(#000 74%,#0000);mask:linear-gradient(#000 74%,#0000)}
-.ph{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;padding:26px 0 13px;border-bottom:1px solid var(--line);position:relative}
-.ph::before{content:"";position:absolute;top:11px;width:46px;height:5px;border-radius:9px;background:#1b130626}.ph svg{width:27px;height:27px}
-.msgs{padding:18px;display:grid;gap:12px;font-size:16px;line-height:1.4}
-.msgs .u{justify-self:end;max-width:86%;background:var(--mango);border-radius:18px 18px 5px 18px;padding:11px 15px}
-.msgs .tool{color:#a34700;font-weight:600}.msgs .tool::before{content:"›";margin-right:8px}
-.route{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px;padding-bottom:22px}
-.icons{display:flex;gap:10px}
-.route i{width:54px;height:54px;border:1px solid var(--line);border-radius:15px;display:grid;place-items:center;background:#fff}.route i svg{width:28px;height:28px}
-.trail{display:flex;gap:9px}.trail u{width:8px;height:8px;border-radius:50%;background:#ff7a00;animation:go 1.2s infinite}.trail u:nth-child(2){animation-delay:.2s}.trail u:nth-child(3){animation-delay:.4s}
-@keyframes go{0%,60%,100%{opacity:.25}30%{opacity:1}}
-.dest{display:flex;align-items:center;gap:12px;font-weight:600}.dest i{width:74px;height:74px;border-radius:20px;background:var(--mango);border:0}.dest i svg{width:58px;height:58px}
-.panel{border:1px solid var(--line);border-radius:20px;padding:16px;font-size:14px;display:grid;gap:12px}
-.panel>svg{width:100%;height:auto;display:block}
-.ptop{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:500}.ptop em{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2f9e4f;margin-right:8px}
-.chip{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-weight:500;white-space:nowrap}.chip.ok{justify-self:center}
-.mem{gap:9px}.who{display:flex;gap:10px;align-items:center;margin-bottom:3px}.who svg{width:36px;height:36px}
-.mem small{display:block;color:var(--soft);font-size:13px}.mem b{font-weight:600}
-.r{background:#faf7ee;border-radius:11px;padding:10px 13px;display:flex;justify-content:space-between;gap:8px}.r.note{background:var(--pale);box-shadow:inset 0 0 0 1px #ffc414}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.eg{text-align:center;font-size:14px;margin-top:18px}
+.top{position:sticky;top:0;z-index:20;background:var(--mango)}
+.ban{height:48px;display:flex;align-items:center;justify-content:center;gap:16px;font-weight:500;position:relative;padding-inline:44px}
+.ban a{background:var(--paper);border-radius:99px;padding:5px 13px;font-weight:400;white-space:nowrap}
+.ban button{position:absolute;right:8px;top:4px;width:40px;height:40px;display:grid;place-items:center}
+.top header{background:var(--paper);border-radius:20px 20px 0 0;border-bottom:1px solid var(--line)}
+.top .r{height:82px;display:flex;align-items:center;padding-inline:var(--gut)}
+.top .r::before,.top .r::after{content:"";position:absolute;bottom:-6px;width:11px;height:11px;background:linear-gradient(var(--ink),var(--ink)) 50%/11px 1px no-repeat,linear-gradient(var(--ink),var(--ink)) 50%/1px 11px no-repeat}
+.top .r::before{left:-6px}.top .r::after{right:-6px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:22px;letter-spacing:-.04em;white-space:nowrap}
+.logo svg{width:32px;height:34px;flex:none}
+nav{display:flex;margin-left:30px}nav a{padding:10px 14px}nav a:hover{color:var(--mute)}
+.cta{margin-left:auto;display:flex;gap:12px}
 
-.mid{text-align:center;max-width:36em;margin-inline:auto}.mid p{margin-top:14px;color:var(--soft)}
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
-.plan{background:#fff;border-radius:28px;padding:28px;display:flex;flex-direction:column}
-.plan.hot{background:var(--mango)}
-.plan h3{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.plan h3 small{font:500 13px var(--sans);letter-spacing:0;background:var(--ink);color:#fff;border-radius:99px;padding:6px 11px;white-space:nowrap}
-.plan .n{font:400 58px/1 var(--serif);letter-spacing:-.04em;margin-top:20px}.plan .n small{font:16px var(--sans);letter-spacing:0;margin-left:5px}
-.plan .per{font-size:15px;margin-top:8px}
-.plan ul{list-style:none;margin:22px 0 28px;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:9px;font-size:16px}
-.plan li{padding-left:25px;position:relative}
-.plan li::before{content:"";position:absolute;left:3px;top:.34em;width:6px;height:11px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(42deg)}
-.plan .btn{margin-top:auto}
+canvas{display:block}.f{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero{position:relative;border-top:0;overflow:clip}
+.hero .r{min-height:752px}.hero .r::before,.hero .r::after{content:none}
+.lead{display:grid;grid-template-columns:1.36fr 1fr;gap:40px;padding-top:122px;position:relative;z-index:2}
+.lead p{font-size:16px;max-width:27em}
+.cmd{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:0 1px 3px #130f0c12;height:44px;margin-top:20px}
+.cmd select{appearance:none;font:inherit;letter-spacing:inherit;border:0;background:none;color:inherit;height:100%;padding:0 26px 0 14px;cursor:pointer;background:linear-gradient(45deg,#0000 50%,var(--mute) 50%) right 14px top 19px/5px 5px no-repeat,linear-gradient(-45deg,#0000 50%,var(--mute) 50%) right 9px top 19px/5px 5px no-repeat}
+.cmd output{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-left:1px solid var(--line);padding-left:14px}
+.cp{width:44px;height:42px;display:grid;place-items:center;flex:none;color:var(--mute)}.cp svg{width:16px;height:16px}
+.flow{z-index:1;position:absolute;left:0;right:0;bottom:10px;height:440px;overflow:hidden}
+.flow svg.w{position:absolute;left:0;top:0;width:1760px;height:440px;transition:transform 1.4s cubic-bezier(.65,0,.2,1)}
+.flow svg.n{display:none}
 
-.end{background-color:var(--mango);text-align:center;padding-bottom:0;overflow:clip}
-.end p{margin:16px 0 26px;font-size:19px}
-.end svg{display:block;width:76%;margin:30px auto -56px;max-width:330px;height:auto}
-footer{background:var(--ink);color:#fff;font-size:15px;position:relative}
-footer .in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:26px 0}
-footer a:not(.logo){text-decoration:none;padding:10px 0}
-dialog{border:0;border-radius:26px;padding:30px;max-width:400px;width:calc(100% - 36px);color:var(--ink);background:#fff}
-dialog::backdrop{background:#1b1306a6}dialog p{margin:10px 0 22px}
+/* wires: grey underneath, mango draws over the top */
+.b{fill:none;stroke:var(--wire);stroke-width:1.6}
+.a{fill:none;stroke:var(--deep);stroke-width:2.2;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s cubic-bezier(.6,0,.2,1);transition-delay:calc(var(--d,0)*1s)}
+.k{fill:none;stroke:var(--ink);stroke-width:1.4}
+.box{fill:#fff;stroke:var(--line);stroke-width:1.4;transition:stroke .5s;transition-delay:calc(var(--d,0)*1s)}
+.on .a,.a.on{stroke-dashoffset:0}.box.on,.on .box.h{stroke:var(--deep)}
+.q{opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s;transition-delay:calc(var(--d,0)*1s)}
+.on .q{opacity:1;transform:none}
+.rst,.rst *{transition:none!important}
+.m{font-family:var(--mono)!important;font-size:13px;letter-spacing:-.02em}
 
-@media(max-width:1000px){.bento{grid-template-columns:1fr 1fr}.bento .b1{grid-row:auto;grid-column:1/3}.b2{grid-column:1/3;min-height:0}}
-@media(max-width:640px){.bento{grid-template-columns:minmax(0,1fr)}.bento article,.bento .b1{grid-column:1;grid-row:auto;padding-inline:22px}.trail{transform:rotate(90deg);margin:8px 40%}}
-/* ---- v4: sections in the reference order ---- */
-.in{width:min(1240px,100% - 36px)}
-h2{font-size:clamp(34px,4.3vw,54px)}
-h2 em,h1 em{font-style:normal;color:#b84300}
-section{padding-block:clamp(60px,8.5vw,120px)}
-.tint{background:#fff9e6}
-.pill{display:inline-block;background:var(--mango);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:16px}
-.mid{max-width:44em}.mid p{font-size:18px}
-.ic{width:20px;height:20px;flex:none;display:block}
-.hbtns{display:flex;gap:8px;margin-left:12px}
-.hero{background:radial-gradient(circle at 16% 60%,#ffe27a,#ffe27a00 38%),radial-gradient(circle at 84% 22%,#ff9d2e,#ff9d2e00 36%),var(--mango);padding-bottom:0}
-.hero .pill{background:#fff}
-.stage{position:relative;width:min(800px,100%);margin:52px auto 0}
-.seg{display:inline-flex;gap:3px;background:#ffffffa8;border-radius:99px;padding:5px}
-.seg button{border:0;background:none;color:inherit;font:500 15px var(--sans);min-height:44px;padding:0 17px;border-radius:99px;display:flex;align-items:center;gap:8px;cursor:pointer}
-.seg [aria-pressed=true]{background:var(--ink);color:#fff}.seg [aria-pressed=true] .ic{color:#fff!important}
-#pal{position:absolute;right:-34px;top:-158px;width:226px;border:0;background:none;padding:0;cursor:pointer;z-index:2}
-#pal svg{display:block;width:100%;height:auto;overflow:visible}
-.win{margin-top:18px;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 24px 70px #7a3a0038;text-align:left;overflow:hidden}
-.bar{display:flex;align-items:center;gap:7px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--soft)}
-.bar u{width:11px;height:11px;border-radius:50%;background:#1b130624}.bar span{margin-left:8px}
-.chat{padding:24px clamp(18px,4vw,40px) 30px;display:grid;gap:14px;min-height:390px;align-content:start}
-.chat .u{justify-self:end;max-width:80%;background:var(--pale);border-radius:18px 18px 5px 18px;padding:12px 17px}
-.chat .tool{color:#a34700;font-weight:600}.chat ul{margin:0;padding-left:20px;color:var(--soft)}
-.chat .act{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;align-items:end;margin-bottom:44px}.split p{color:var(--soft);font-size:18px}
-.quick{width:min(800px,100%);margin:20px auto 0;background:#fff;border-radius:24px;box-shadow:0 0 0 1px var(--line),0 24px 60px #7a4a001f;padding:clamp(22px,3.4vw,36px)}
-.quick ol{list-style:none;padding:0;margin:14px 0 20px;counter-reset:q}
-.quick li{counter-increment:q;display:grid;grid-template-columns:34px 1fr;gap:3px 14px;padding:17px 0;border-bottom:1px solid var(--line)}
-.quick li::before{content:counter(q);grid-row:1/3;width:34px;height:34px;border-radius:50%;background:var(--mango);display:grid;place-items:center;font-weight:600;font-size:15px}
-.quick li b{font-weight:600}.quick li span{color:var(--soft)}
-.try{background:var(--pale);border-radius:14px;padding:13px 17px}.try b{font-weight:600;margin-right:8px}
-.center{text-align:center}.segwrap{margin-top:34px;text-align:center}.segwrap .seg{background:var(--pale)}
-.plats{display:flex;flex-wrap:wrap;justify-content:space-around;gap:22px 34px;margin-top:44px}
-.plats div{display:flex;align-items:center;gap:12px;font-weight:600;font-size:20px}.plats .ic{width:30px;height:30px}.plats small{font-weight:400;font-size:14px;color:var(--soft);display:block}
-.row{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,7vw,100px);align-items:center;margin-top:clamp(48px,6vw,80px)}
-.row:nth-of-type(odd) .art{order:-1}
-.row p{color:var(--soft);font-size:18px;margin:12px 0 22px;max-width:27em}.row h3{font-size:clamp(30px,3.4vw,42px)}
-.art{border-radius:28px;background:radial-gradient(circle at 0 0,#ffb01f,#ffb01f00 60%),radial-gradient(circle at 100% 100%,#ff9a4d,#ff9a4d00 50%),#ffe9a3;padding:clamp(18px,3.4vw,40px);min-height:380px;display:grid;align-content:center;gap:11px;font-size:15px}
-.card{background:#fff;border-radius:15px;padding:13px 16px;box-shadow:0 6px 18px #7a4a0021;display:flex;align-items:center;gap:11px}
-.card b{font-weight:600}.card small{display:block;color:var(--soft);font-size:14px}.card>.end-r{margin-left:auto}
-.ok::after{content:"";margin:0 5px 3px auto;width:6px;height:11px;border:solid #1d7a3c;border-width:0 2.5px 2.5px 0;transform:rotate(42deg);flex:none}
-.link{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1.35fr);gap:10px;align-items:center}.link>div{display:grid;gap:11px}.link .trail{justify-content:center;transform:none;margin:0}
-.stack{flex-direction:column;align-items:stretch;gap:9px}.stack>div:first-child{display:flex;gap:10px;align-items:center}.face{width:42px;height:42px;flex:none}
-.count{justify-self:center;background:#fff;border-radius:99px;padding:7px 16px;font-weight:500}.duo{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.meter{flex:1;height:9px;border-radius:9px;background:#1b130614}.meter::before{content:"";display:block;width:68%;height:100%;border-radius:9px;background:#ff8a1f}
-.mins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
-.mins .art{min-height:290px;padding:24px}.mins h3{margin:9px 0 6px}.mins>div>p{color:var(--soft)}
-.no{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--mango);font-weight:600;margin-top:20px}
-.orbit{position:relative;width:210px;height:190px;margin:auto}.orbit::before{content:"";position:absolute;inset:22px 16px;border:1.5px solid #b8430045;border-radius:50%}
-.orbit i{position:absolute;width:54px;height:54px;border-radius:15px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 18px #7a4a0026}.orbit .ic{width:27px;height:27px}
-.orbit i:nth-child(1){left:0;top:12px}.orbit i:nth-child(2){right:0;top:12px}.orbit i:nth-child(3){left:78px;bottom:-8px}.orbit i:nth-child(4){width:78px;height:78px;left:66px;top:50px}
-.ask{background:radial-gradient(circle at 90% 0,#ff9d2e,#ff9d2e00 55%),var(--mango);border-radius:32px;padding:clamp(26px,4.4vw,54px);display:grid;grid-template-columns:1fr 1fr;gap:30px 60px;align-items:center}
-.ask p{margin:12px 0 22px}.ask div>a{margin:0 5px 8px 0}.ask blockquote{margin:0;background:#ffffffb8;border-radius:20px;padding:22px 24px}.ask blockquote b{display:block;font-weight:600;margin-bottom:7px}
-.plans{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px}.plan{padding:26px 24px}
-.plan .per{min-height:1.5em;color:var(--soft)}.plan.hot .per{color:inherit}.plan .btn{margin:20px 0 0;padding-inline:12px}.plan ul{margin:22px 0 0}
-.agency{background:#fff;border-radius:28px;padding:clamp(24px,3.4vw,40px);margin-top:16px;display:grid;grid-template-columns:1fr 1.5fr;gap:26px 60px;align-items:center}
-.agency .big{font:400 clamp(36px,4vw,50px)/1.1 var(--serif);margin:5px 0 10px}.agency p.soft{margin-bottom:20px}
-.agency ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}.agency li{padding-left:25px;position:relative}
-.agency li::before{content:"";position:absolute;left:3px;top:.34em;width:6px;height:11px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(42deg)}
-.end{padding-bottom:0}.end .pill{background:#fff}.end .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-footer{background:#fff9e6;color:var(--ink);overflow:clip;padding-top:56px}
-footer .in{display:block;padding:0}
-.ftop{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid var(--line)}.ftop h2{font-size:clamp(30px,3.4vw,42px)}
-.cols{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:28px;padding-top:36px}.cols .logo{align-self:start}
-.cols b{font-weight:600;display:block;margin-bottom:5px}.cols a:not(.logo){display:block;padding:8px 0;color:var(--soft)}
-.word{font:400 16.4vw/.95 var(--serif);letter-spacing:-.045em;text-align:center;white-space:nowrap;margin:34px 0 -.12em;background:linear-gradient(90deg,#ffc414,#ff8a1f 55%,#ff5a3c);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.16em}
-@media(max-width:1000px){.plans{grid-template-columns:1fr 1fr}header .nav{display:none}#pal{right:0;width:180px;top:-126px}}
-@media(max-width:820px){
- .split,.row,.ask,.agency{grid-template-columns:minmax(0,1fr)}.row:nth-of-type(odd) .art{order:0}.art{min-height:0;padding-block:34px}
- .mins{grid-template-columns:minmax(0,1fr);gap:38px}.split{margin-bottom:30px}.cols{grid-template-columns:1fr 1fr 1fr}.cols .logo{grid-column:1/-1}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;padding-block:34px 52px}
+.how button{padding-top:20px;position:relative;display:block;color:var(--mute);width:100%}
+.how button b{font:350 20px/1.3 var(--serif);display:block;margin-bottom:8px}.how button:hover b,.how [aria-pressed=true] b{color:var(--ink)}
+.how button::before,.how button i{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--line)}
+.how button i{background:var(--deep);transform:scaleX(0);transform-origin:0 50%}.how [aria-pressed=true] i{transform:none}
+.auto .how [aria-pressed=true] i,.auto.tabs [aria-selected=true] i{animation:bar var(--t,7s) linear}
+@keyframes bar{from{transform:scaleX(0)}}
+
+.how .now{display:none}.how b u{text-decoration:none}
+.apps{padding-block:42px;text-align:center}
+.apps div{display:flex;flex-wrap:wrap;justify-content:space-around;gap:20px 34px;margin-top:26px}
+.apps span{display:flex;gap:10px;align-items:center;font-weight:600;font-size:19px;letter-spacing:-.03em;color:#3a332a}.apps svg{width:23px;height:23px;fill:currentColor}
+.hd{display:grid;grid-template-columns:1.36fr 1fr;gap:20px 40px;align-items:center;padding-block:62px}.hd p{font-size:16px;max-width:29em}
+
+.tabs{display:grid;grid-template-columns:456fr 646fr}
+.tabs button{display:flex;flex-direction:column;justify-content:center;width:100%;min-height:214px;padding:30px 60px 30px var(--gut);border-bottom:1px solid var(--line);position:relative;color:var(--mute)}
+.tabs button:last-child{border-bottom:0}.tabs h3{color:var(--ink);margin-bottom:9px}
+.tabs button i{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 50%}.tabs [aria-selected=true] i{transform:none}
+.tabs button:focus-visible,summary:focus-visible{outline-offset:-4px}.tabs button:not([aria-selected=true]){opacity:.86}.tabs button:hover{opacity:1}
+.view{background:var(--panel);position:relative;overflow:hidden;min-height:560px}
+.sc{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;visibility:hidden}.sc.on{visibility:visible}
+.cd{background:#fff;border-radius:16px;box-shadow:0 0 0 1px #130f0c0a,0 18px 44px #7a52001f;width:340px;padding:20px;position:relative}
+.cd .dots3{display:flex;gap:5px;margin-bottom:16px}.dots3 u{width:7px;height:7px;border-radius:50%;background:var(--wire)}
+.cd h4{font:350 24px/1.2 var(--serif);margin:0 0 14px}
+.ln{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.ln b{font-weight:500}
+.node{position:absolute;width:88px;height:88px;border-radius:20px;background:#fff;border:1.5px solid var(--deep);display:grid;place-items:center;box-shadow:0 14px 26px #ffb80052;right:-44px;top:-34px}.node svg{width:58px}
+.pl{background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 17px;box-shadow:0 4px 12px #7a520012;margin-top:20px}
+.pl i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--deep);margin-right:9px}
+
+.alt{display:grid;grid-template-columns:459fr 455fr;gap:clamp(30px,10.4vw,114px);align-items:center;padding-block:30px}
+.alt.fl{grid-template-columns:455fr 459fr}.alt.fl .demo{order:2}
+.alt h2{margin-bottom:8px}.alt p{margin-bottom:26px;max-width:29em}
+.demo{position:relative}.demo svg{display:block;width:100%;height:auto;position:relative}
+.demo.t{background:var(--panel);border-radius:14px;overflow:hidden}
+.re{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:#ffe28a;display:grid;place-items:center;color:var(--mute);z-index:1}.demo .re svg{width:15px;height:15px}.re:hover{color:var(--ink)}
+
+.use{display:grid;grid-template-columns:380fr 658fr}
+.use h2{position:sticky;top:190px;padding-right:20px}.use>div:first-child{padding-block:58px}
+.use ul{border-left:1px solid var(--line)}.use li{padding:48px 0 48px 60px;border-top:1px solid var(--line)}.use li:first-child{border:0}
+.use .demo{margin-top:24px;background:var(--off);border-radius:12px;overflow:hidden}
+
+.code{display:grid;grid-template-columns:441fr 479fr;gap:60px;padding:66px 60px 70px}
+.code h2{margin-bottom:12px}.code .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ed{background:#fff;border-radius:12px;box-shadow:0 0 0 1px var(--line),0 6px 20px #7a520012;padding:12px;position:relative;align-self:start;margin-bottom:60px}
+.ed .tb{display:flex;gap:4px;margin:0 -12px;padding:0 12px 12px;border-bottom:1px solid var(--line)}
+.ed .tb button{padding:0 15px;height:34px;border-radius:99px;color:var(--mute)}.ed .tb [aria-pressed=true]{background:var(--ink);color:#fffefb}
+.ed .ask{display:flex;align-items:center;background:var(--off);border-radius:7px;margin:12px 0;padding-left:12px;gap:10px}.ed .ask svg.mk{width:22px;flex:none}.ed .ask span{flex:1;padding:9px 0}
+.ed pre{margin:0;background:var(--off);border-radius:7px;font:13.5px/22px var(--mono);display:grid;grid-template-columns:36px 1fr;overflow:hidden;min-height:262px}
+.ed pre>span{background:#fff0b8;color:#7a6638;text-align:center;padding:13px 0;white-space:pre}.ed code{font:inherit;padding:13px 14px;white-space:pre;overflow-x:auto}
+.ed code b{font-weight:400;color:#b03a00}.ed code i{font-style:normal;color:var(--ok)}
+.done{position:absolute;right:14px;bottom:-62px;background:#ffeeb0f5;border-radius:12px;padding:17px 34px 17px 18px;display:grid;gap:7px;box-shadow:0 8px 24px #7a520016}
+.done li{display:flex;gap:10px;align-items:center}.done li::before{content:"";width:16px;height:16px;border-radius:4px;flex:none;background:var(--mango) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.300l2.700 2.700L12 5.500' fill='none' stroke='%23130f0c' stroke-width='1.800'/%3E%3C/svg%3E")}
+.done li.w::before{background:#fff;box-shadow:inset 0 0 0 1.5px var(--deep)}
+
+.car{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x proximity;padding-inline:var(--gut);scroll-padding-inline:var(--gut);scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.car li{flex:0 0 315px;scroll-snap-align:start}
+.art{position:relative;height:268px;overflow:hidden;margin-bottom:20px}.art canvas{width:100%;height:100%}
+.art span{position:absolute;left:18px;bottom:17px;display:flex;align-items:center;gap:9px;font-weight:600;font-size:19px;letter-spacing:-.03em}.art svg{width:24px;height:24px;fill:currentColor}
+.car p{margin-top:3px}
+.ar{display:flex;justify-content:flex-end;gap:14px;padding-block:32px 60px}.ar button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;box-shadow:0 1px 3px #130f0c12;font-size:17px;text-align:center}.ar button:disabled{opacity:.35;cursor:default}
+
+.tri{display:grid;grid-template-columns:repeat(3,1fr)}
+.tri li{border-left:1px solid var(--ink);padding:0 24px 40px 32px}.tri h3{font-size:33px;margin-bottom:12px}.tri p{min-height:4.6em}.tri .btn{margin-top:20px}
+.rule{height:44px;margin:0 0 82px;background:repeating-linear-gradient(90deg,var(--ink) 0 1px,#0000 1px 11.1px);-webkit-mask:linear-gradient(90deg,#000 45%,#0000);mask:linear-gradient(90deg,#000 45%,#0000)}
+
+.c{text-align:center;padding-block:52px}.sw{display:inline-flex;gap:3px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:4px;margin-top:20px}.sw button{height:36px;border-radius:99px;padding:0 17px;color:var(--mute)}.sw [aria-pressed=true]{background:var(--ink);color:#fffefb}
+.pay{display:grid;grid-template-columns:1fr 1fr}
+.pay>div:first-child{padding:46px var(--gut) 34px;display:flex;flex-direction:column}
+.big{font-size:52px;line-height:1.1;margin:8px 0 2px}.tick{display:grid;gap:14px;margin:26px 0 30px}
+.tick li{display:flex;gap:12px;align-items:center}.tick li::before{content:"";width:7px;height:11px;border:solid var(--ink);border-width:0 1.6px 1.6px 0;transform:rotate(42deg) translate(-1px,-1px);margin:0 4px;flex:none}
+.pay .btn{width:100%;height:46px;margin-top:auto}
+.lst{border-left:1px solid var(--line);display:grid}.lst button{display:grid;grid-template-columns:18px 1fr auto;gap:3px 14px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line)}.lst button:last-child{border:0}
+.lst button::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid #b9ad92;grid-row:1/3}.lst [aria-pressed=true]{background:var(--off)}.lst [aria-pressed=true]::before{border:5px solid var(--ink);background:var(--mango)}
+.lst b{font:350 22px/1.2 var(--serif)}.lst span{grid-column:2;color:var(--mute)}.lst em{font-style:normal;grid-row:1/3;grid-column:3;font-variant-numeric:tabular-nums;font-size:17px}
+.ent{background:var(--off);position:relative;display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:36px var(--gut);overflow:hidden;border-top:1px solid var(--line);min-height:206px}
+.ent canvas{position:absolute;right:0;top:0;width:330px;height:100%}.ent h3{font-size:33px;margin:4px 0 8px}.ent .tick{margin:2px 0 0;align-content:start}.ent .btn{position:absolute;right:var(--gut);top:36px}
+.ent>div{position:relative}
+
+.faq{display:grid;grid-template-columns:300fr 693fr;gap:44px;padding-block:56px}
+.faq details{border-bottom:1px solid var(--line)}.faq summary{list-style:none;cursor:pointer;padding:21px 0;display:flex;justify-content:space-between;gap:16px;font-size:16px}.faq summary::-webkit-details-marker{display:none}
+.faq details:first-child summary{padding-top:8px}.faq summary::after{content:"";width:9px;height:9px;border:solid var(--ink);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:5px 5px 0 0;flex:none;transition:transform .2s}.faq [open] summary::after{transform:rotate(225deg);margin-top:9px}
+.faq p{color:var(--mute);padding:0 40px 22px 0;max-width:62ch}
+.fin{display:flex;align-items:center;justify-content:space-between;gap:20px;height:188px}.fin .sf{font-size:34px;line-height:1.2}.fin .btn{height:46px;padding:0 24px}
+
+footer{position:relative;border-top:1px solid var(--line);overflow:clip}
+footer .g{width:min(1104px,100% - 20px);margin:auto;padding:64px var(--gut) 0;display:grid;grid-template-columns:1.7fr repeat(4,1fr);gap:34px;position:relative}
+footer h2{font:600 13px/1.4 var(--sans);letter-spacing:.02em;margin-bottom:12px}footer li a{display:block;padding:6px 0}footer li a:hover{color:var(--mute)}
+footer .logo{font-size:27px}footer .logo svg{width:40px;height:42px}footer .g p{margin-top:12px;max-width:17em}
+.wm{display:block;width:100%;height:clamp(330px,34vw,560px)}
+dialog{border:0;border-radius:18px;padding:30px;max-width:400px;width:calc(100% - 36px);color:var(--ink);background:var(--paper)}dialog::backdrop{background:#130f0c8a}dialog p{margin:10px 0 22px}
+
+@media(max-width:960px){
+ nav{display:none}.lead{grid-template-columns:1fr;padding-top:70px;gap:22px}.lead h1{max-width:12em}.hero .r{min-height:820px}
+ .how,.tri{gap:26px}.hd,.pay,.faq,.code,.tabs{grid-template-columns:minmax(0,1fr)}.hd{padding-block:46px}.code{padding:48px var(--gut)}.view{min-height:520px;order:-1}
+ .tabs button{min-height:0}.lst{border-left:0;border-top:1px solid var(--line)}.faq{gap:20px}.use{grid-template-columns:minmax(0,1fr)}.use h2{position:static}.use>div:first-child{padding-block:46px 10px}.use ul{border:0}.use li{padding-left:0}
+ footer .g{grid-template-columns:repeat(4,1fr)}footer .g>div:first-child{grid-column:1/-1}
 }
-@media(max-width:640px){
- .hbtns .alt{display:none}.stage{margin-top:14px}#pal{position:static;display:block;margin:0 auto 8px;width:210px}.seg button{padding:0 13px}
- .plans,.agency ul{grid-template-columns:minmax(0,1fr)}.link{grid-template-columns:minmax(0,1fr)}.link .trail{transform:rotate(90deg);margin:10px auto}.duo{grid-template-columns:minmax(0,1fr)}
+@media(max-width:700px){
+ .btn{height:44px}.top .btn{padding:0 16px}.cmd output{padding-left:11px}.cta .btn:first-child{display:none}.top .r{height:74px}
+ .hero .r{min-height:0;padding-bottom:300px}.lead{text-align:center;padding-top:50px}.lead p{margin-inline:auto}.cmd{text-align:left}
+ .flow{height:270px;bottom:10px}.flow svg.w{display:none}.flow svg.n{display:block;width:min(420px,100%);height:270px;margin:auto}
+ .how{grid-template-columns:repeat(3,1fr);gap:0;padding-block:0 30px}.how button{padding-top:18px;text-align:center}.how button span{display:none}.how button b{font-size:21px}.how .now{display:block!important;grid-column:1/-1;padding:4px 0 0;font-size:16px;min-height:6em}
+ .alt,.alt.fl{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:24px 44px}.alt.fl .demo{order:0}
+ .use .demo svg.sv{width:110%;margin-left:-5%}.re{width:30px;height:30px;right:6px;bottom:6px}.how b u{display:none}.node{right:-4px;top:-58px}.cd{width:min(340px,78vw)}.ban{font-size:14px}.ban a{font-size:14px}
+ .tri{grid-template-columns:1fr;gap:34px}.tri li{padding-bottom:4px}.tri p{min-height:0}.rule{margin-top:34px;margin-bottom:56px}
+ .ent{grid-template-columns:1fr;padding-bottom:230px}.ent canvas{height:220px;top:auto;bottom:0;right:50%;transform:translateX(50%)}.ent .btn{position:static;margin-top:4px;width:max-content}
+ .ed .tb button{padding:0 11px}.done{position:static;margin-top:12px;box-shadow:none}.ed{margin-bottom:0}.fin{flex-direction:column;justify-content:center;align-items:flex-start}
+ footer .g{grid-template-columns:1fr 1fr}.ban{justify-content:flex-start;padding-left:18px;gap:12px}.tabs button{padding-right:var(--gut)}
 }
-.in{width:min(1200px,100% - clamp(36px,7vw,120px))}
-.hero em,.end em{color:#9a3200}
-.tag{flex:none;font:400 17px/1 var(--serif);color:#fff;border-radius:50%;width:84px;height:36px;display:grid;place-items:center;transform:rotate(-4deg)}
-.chip.ok::after{content:none}
-.word{font-size:15.2vw}
-.plats span{text-align:left}
-.chat .u{max-width:min(82%,322px)}
-@media(min-width:641px){#pal{top:-150px}}
-@media(min-width:641px) and (max-width:1000px){#pal{top:-107px;right:-6px}}
-@media(max-width:640px){.plats{display:grid;grid-template-columns:auto auto;justify-content:space-between}.plats div{font-size:18px}.word{margin-inline:-8px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wave,.hop,.trail u{animation:none}.btn{transition:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="skin" x1=".85" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#ff5a3c"/><stop offset=".42" stop-color="#ff8a1f"/><stop offset="1" stop-color="#ffa62b"/></linearGradient>
-<clipPath id="cut"><path d="M196 66c58-5 98 38 95 98-4 76-62 132-134 131C94 294 49 257 52 206c3-44 42-64 68-96 20-25 40-41 76-44z"/></clipPath>
-<!-- body, face and leaf, shared by every mango on the page -->
-<g id="body"><path d="M196 66c58-5 98 38 95 98-4 76-62 132-134 131C94 294 49 257 52 206c3-44 42-64 68-96 20-25 40-41 76-44z" fill="url(#skin)"/>
-<g clip-path="url(#cut)"><path d="M300 120c4 92-52 156-140 158-50 1-92-20-112-56 0 60 46 92 112 92 92 0 160-60 160-150z" fill="#e8480c" opacity=".38"/><ellipse cx="132" cy="138" rx="30" ry="13" transform="rotate(-44 132 138)" fill="#fff" opacity=".5"/></g>
-<path d="M200 70c0-16-5-27-16-37" fill="none" stroke="#5b3a12" stroke-width="10" stroke-linecap="round"/>
-<path d="M201 56c10-33 46-47 88-33-15 33-52 48-88 33z" fill="#2f9e4f"/><path d="M212 52c20-13 40-21 62-26" fill="none" stroke="#1d7a3c" stroke-width="4" stroke-linecap="round"/></g>
-<g id="smile"><path d="M150 214c9 27 53 27 61-3z" fill="#7a1d08" stroke="#1b1306" stroke-width="5" stroke-linejoin="round"/><path d="M165 229c8-6 25-7 33-1-8 9-25 10-33 1z" fill="#ff8f7a"/>
-<ellipse cx="116" cy="206" rx="17" ry="11" fill="#ff5a4a" opacity=".55"/><ellipse cx="246" cy="201" rx="17" ry="11" fill="#ff4a3a" opacity=".5"/></g>
-<g id="eyes"><ellipse cx="146" cy="176" rx="12" ry="15" fill="#1b1306"/><ellipse cx="213" cy="173" rx="12" ry="15" fill="#1b1306"/><circle cx="150" cy="170" r="4.600" fill="#fff"/><circle cx="217" cy="167" r="4.600" fill="#fff"/></g>
-<g id="legs" fill="none" stroke="#1b1306" stroke-width="9" stroke-linecap="round"><path d="M138 290v34h-15M192 287v37h15"/></g>
-</defs>
-<symbol id="face" viewBox="40 10 262 292"><use href="#body"/><use href="#smile"/><use href="#eyes"/></symbol><symbol id="i-openai" viewBox="0 0 24 24"><path fill="currentColor" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></symbol><symbol id="i-claude" viewBox="0 0 24 24"><path fill="currentColor" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></symbol><symbol id="i-slack" viewBox="0 0 24 24"><path fill="currentColor" d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></symbol><symbol id="i-cursor" viewBox="0 0 24 24"><path fill="currentColor" d="M11.503.131 1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23"/></symbol><symbol id="i-meta" viewBox="0 0 24 24"><path fill="currentColor" d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></symbol><symbol id="i-googleads" viewBox="0 0 24 24"><path fill="currentColor" d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></symbol><symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol></svg>
-
-<header><div class="in"><a class="logo" href="#top"><svg aria-hidden="true"><use href="#face"/></svg>Punchy Mango</a><a class="nav" href="#work">What it does</a><a class="nav" href="#connect">AI apps</a><a class="nav" href="#platforms">Ad platforms</a><a class="nav" href="#pricing">Pricing</a><div class="hbtns"><button class="btn sm alt" data-join>Talk to us</button><button class="btn sm" data-join>Start free</button></div></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x2="0" y2="1"><stop stop-color="#ffc414" stop-opacity=".5"/><stop offset="1" stop-color="#ffc414" stop-opacity="0"/></linearGradient><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l5 3-5 3" fill="none" stroke="#130f0c"/></marker></defs><symbol id="m" viewBox="40 10 262 292"><path d="M196 66c58-5 98 38 95 98-4 76-62 132-134 131C94 294 49 257 52 206c3-44 42-64 68-96 20-25 40-41 76-44z" fill="#ffb300"/><path d="M291 160c0 78-60 136-134 135-52-1-92-28-103-68 26 26 58 36 96 34 74-4 130-46 141-101z" fill="#ff8a00"/><path d="M200 70c0-16-5-27-16-37" fill="none" stroke="#130f0c" stroke-width="11" stroke-linecap="round"/><path d="M201 56c10-33 46-47 88-33-15 33-52 48-88 33z" fill="#2f9e4f"/><ellipse cx="143" cy="172" rx="12" ry="15" fill="#130f0c"/><ellipse cx="212" cy="169" rx="12" ry="15" fill="#130f0c"/><path d="M147 209c10 27 53 27 62-3" fill="none" stroke="#130f0c" stroke-width="11" stroke-linecap="round"/></symbol><symbol id="i-openai" viewBox="0 0 24 24"><path fill="currentColor" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></symbol><symbol id="i-claude" viewBox="0 0 24 24"><path fill="currentColor" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></symbol><symbol id="i-slack" viewBox="0 0 24 24"><path fill="currentColor" d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></symbol><symbol id="i-cursor" viewBox="0 0 24 24"><path fill="currentColor" d="M11.503.131 1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23"/></symbol><symbol id="i-meta" viewBox="0 0 24 24"><path fill="currentColor" d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></symbol><symbol id="i-googleads" viewBox="0 0 24 24"><path fill="currentColor" d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></symbol><symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol><symbol id="i-gmail" viewBox="0 0 24 24"><path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></symbol></svg>
+<div class="top"><div class="ban" id="ban"><span>Starting with Meta ads</span><a href="#platforms">See platforms &nbsp;→</a><button aria-label="Close this notice" id="bx"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+<header><div class="r"><a class="logo" href="#top"><svg aria-hidden="true" viewBox="0 0 262 292"><use href="#m"/></svg>Punchy Mango</a><nav aria-label="Main"><a href="#work">Product</a><a href="#jobs">What it does</a><a href="#platforms">Platforms</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav><div class="cta"><button class="btn" data-join>Talk to Sales</button><button class="btn k" data-join>Get Started</button></div></div></header></div>
 
 <main id="top">
-<div class="hero"><div class="in">
- <span class="pill">Meta ads first. More platforms soon.</span>
- <h1>The AI mango that runs <em>your paid ads.</em></h1>
- <p class="lead">Punchy Mango plans, builds, watches and improves your campaigns. Nothing goes live until you say so.</p>
- <button class="btn" data-join>Get started for free</button>
- <div class="stage">
-  <button id="pal" aria-label="Say hi to the mango"><svg viewBox="20 12 330 318" aria-hidden="true"><use href="#legs"/><path d="M66 214c-24 4-36 20-31 42" fill="none" stroke="#1b1306" stroke-width="9" stroke-linecap="round"/><g class="wave"><path d="M284 190c26-6 38-26 40-54" fill="none" stroke="#1b1306" stroke-width="9" stroke-linecap="round"/><path d="M324 138l-13-13M324 138l1-19M324 138l14-12" fill="none" stroke="#1b1306" stroke-width="7" stroke-linecap="round"/></g><use href="#body"/><use href="#smile"/><use href="#eyes" id="look"/></svg></button>
-  <div class="seg" id="apps" role="group" aria-label="See it in"><button aria-pressed="true"><svg class="ic" style="color:#d97757" aria-hidden="true"><use href="#i-claude"/></svg>Claude</button><button aria-pressed="false"><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-openai"/></svg>ChatGPT</button><button aria-pressed="false"><svg class="ic" style="color:#4a154b" aria-hidden="true"><use href="#i-slack"/></svg>Slack</button></div>
-  <div class="win"><div class="bar"><u></u><u></u><u></u><span id="where">Punchy Mango in Claude</span></div><div class="chat" id="chat" aria-live="polite"></div></div>
- </div>
-</div></div>
+<section class="s hero" id="hero"><canvas class="f" data-f="hero"></canvas>
+ <div class="flow"><svg class="w" viewBox="0 0 1760 440" role="img" aria-label="You ask in your AI app, Punchy Mango builds the campaign on your ad platforms, you approve it and it goes live">
+<path class="b" d="M262 215H790M790 215C870 215 840 103 930 103M790 215H930M790 215C870 215 840 327 930 327M1235 103C1325 103 1295 215 1375 215M1235 215H1375M1235 327C1325 327 1295 215 1375 215M1375 215H1600"/>
+<path class="a" data-s="0" pathLength="1" d="M262 215H592"/><path class="a" data-s="1" pathLength="1" d="M592 215H790C870 215 840 103 930 103"/><path class="a" data-s="2" pathLength="1" d="M1235 103C1325 103 1295 215 1375 215H1600"/>
+<g><rect class="box" x="30" y="96" width="232" height="232" rx="18"/><g fill="#e6deca"><circle cx="52" cy="118" r="3.500"/><circle cx="64" cy="118" r="3.500"/><circle cx="76" cy="118" r="3.500"/></g><text x="50" y="158" style="font-family:var(--serif);font-size:23px">Your AI app</text><rect x="50" y="178" width="130" height="8" rx="4" fill="#f1ebdc"/><rect x="50" y="196" width="90" height="8" rx="4" fill="#f1ebdc"/><rect x="50" y="226" width="192" height="76" rx="10" fill="#ffc414"/><text x="64" y="258" font-size="14">Launch ads for our</text><text x="64" y="279" font-size="14">new hot sauce.</text></g>
+<g><rect class="box" x="312" y="195" width="76" height="40" rx="20"/><text x="350" y="220" font-size="15" text-anchor="middle">Ask</text></g>
+<rect x="440" y="268" width="103" height="54" fill="url(#gl)"/><rect class="box" data-s="0" x="440" y="164" width="103" height="103" rx="20"/><svg x="460" y="178" width="64" height="72" viewBox="0 0 262 292"><use href="#m"/></svg>
+<path class="k" d="M592 208l8 7-8 7" style="stroke:var(--deep);stroke-width:2.200"/>
+<g><rect class="box" x="612" y="195" width="142" height="40" rx="20"/><text x="683" y="220" font-size="15" text-anchor="middle">Build campaign</text></g>
+<g id="hc"><rect class="box" data-s=1 x="930" y="62" width="305" height="82" rx="13"/><rect class="box" x="935" y="67" width="72" height="72" rx="9"/><svg x="954" y="86" width="34" height="34" viewBox="0 0 24 24"><use href="#i-meta"/></svg><text x="1022" y="99" style="font-family:var(--serif);font-size:21px">Meta Ads</text><text class="m" x="1022" y="122" fill="#6b6253">First at launch</text><rect class="box" x="930" y="174" width="305" height="82" rx="13"/><rect class="box" x="935" y="179" width="72" height="72" rx="9"/><svg x="954" y="198" width="34" height="34" viewBox="0 0 24 24"><use href="#i-googleads"/></svg><text x="1022" y="211" style="font-family:var(--serif);font-size:21px">Google Ads</text><text class="m" x="1022" y="234" fill="#6b6253">Coming soon</text><rect class="box" x="930" y="286" width="305" height="82" rx="13"/><rect class="box" x="935" y="291" width="72" height="72" rx="9"/><svg x="954" y="310" width="34" height="34" viewBox="0 0 24 24"><use href="#i-tiktok"/></svg><text x="1022" y="323" style="font-family:var(--serif);font-size:21px">TikTok Ads</text><text class="m" x="1022" y="346" fill="#6b6253">Coming soon</text></g>
+<g><rect class="box" data-s="2" x="1390" y="195" width="122" height="40" rx="20"/><text x="1451" y="220" font-size="15" text-anchor="middle">You approve</text></g>
+<clipPath id="ec"><circle cx="1640" cy="215" r="56"/></clipPath><image class="ef" x="1584" y="159" width="112" height="112" clip-path="url(#ec)"/><rect class="box" x="1608" y="254" width="64" height="38" rx="19"/><text x="1640" y="278" font-size="15" text-anchor="middle">Live</text>
+</svg>
+<svg class="n" viewBox="0 0 340 220" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Your AI app connects through Punchy Mango to your ad platforms, then live ads">
+<path class="b" d="M74 108H140C176 108 150 40 186 40M140 108H186M140 108C176 108 150 176 186 176M214 40C250 40 226 108 262 108M214 108H262M214 176C250 176 226 108 262 108H290"/><path class="a" data-s="0" pathLength="1" d="M74 108H100"/><path class="a" data-s="1" pathLength="1" d="M130 108H140C176 108 150 40 186 40"/><path class="a" data-s="2" pathLength="1" d="M214 40C250 40 226 108 262 108H290"/>
+<rect class="box" x="6" y="70" width="68" height="76" rx="9"/><text x="14" y="92" style="font-family:var(--serif);font-size:13px">Your AI</text><rect x="14" y="102" width="50" height="5" rx="2.500" fill="#f1ebdc"/><rect x="14" y="114" width="50" height="22" rx="4" fill="#ffc414"/>
+<rect class="box" data-s="0" x="92" y="85" width="46" height="46" rx="11"/><svg x="101" y="92" width="28" height="31" viewBox="0 0 262 292"><use href="#m"/></svg>
+<rect class="box" data-s=1 x="180" y="20" width="40" height="40" rx="9"/><svg x="190" y="30" width="20" height="20" viewBox="0 0 24 24"><use href="#i-meta"/></svg><rect class="box" x="180" y="88" width="40" height="40" rx="9"/><svg x="190" y="98" width="20" height="20" viewBox="0 0 24 24"><use href="#i-googleads"/></svg><rect class="box" x="180" y="156" width="40" height="40" rx="9"/><svg x="190" y="166" width="20" height="20" viewBox="0 0 24 24"><use href="#i-tiktok"/></svg>
+<clipPath id="es"><circle cx="304" cy="108" r="28"/></clipPath><image class="ef" x="276" y="80" width="56" height="56" clip-path="url(#es)"/><rect class="box" x="284" y="128" width="40" height="22" rx="11"/><text x="304" y="143" font-size="11" text-anchor="middle">Live</text></svg>
+</div>
+ <div class="r"><div class="p lead"><h1>The AI agent that<br>runs your paid ads.</h1><div><p>Punchy Mango plans, builds, watches and improves your campaigns. You approve everything that goes live.</p>
+  <div class="cmd"><select id="app" aria-label="Your AI app"><option>ChatGPT</option><option>Claude</option><option>Cursor</option></select><output id="cmd">@mango check my ads</output><button class="cp" data-copy="cmd" aria-label="Copy this prompt"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.500 5.500h8v8h-8zM10.500 5.500v-3h-8v8h3" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linejoin="round"/></svg></button></div></div></div></div>
+</section>
 
-<section id="work"><div class="in"><div class="split"><div><span class="pill">What it does</span><h2>Fewer tips. <em>More done.</em></h2></div><p>It builds campaigns, finds wasted money and lines up the next fix. Big changes always wait for your yes.</p></div>
-<div class="bento">
- <article class="b1"><div class="phone" aria-label="Sample chat"><div class="ph"><svg aria-hidden="true"><use href="#face"/></svg>Punchy Mango</div>
-  <div class="msgs"><p class="u">Launch the hot sauce ads. Keep them paused.</p><p class="tool">Build Meta campaign</p><p><b>Campaign built.</b></p><p class="soft">3 audiences · 9 ads · <b>PAUSED</b></p><p class="u">Looks good. Go live.</p><p><b>You’re live!</b></p><p class="soft">I’ll keep an eye on spend and cost per sale.</p></div></div>
-  <div class="cap"><h3>Builds campaigns</h3><p>Send one message. Get a full campaign, paused and ready for you to check.</p></div></article>
- <article class="b2"><div><h3>Works where you work</h3><p>Ask in ChatGPT, Claude, Slack or email. No new dashboard.</p></div>
-  <div class="route"><div class="icons" role="img" aria-label="ChatGPT, Claude, Slack and Gmail"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1b1306" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#d97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4a154b" d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ea4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></i></div><span class="trail" aria-hidden="true"><u></u><u></u><u></u></span><div class="dest"><i><svg aria-hidden="true"><use href="#face"/></svg></i><b>Punchy Mango</b></div></div></article>
- <article class="b3"><div class="panel"><div class="ptop"><span><em></em>Watching spend</span><span class="chip">24/7</span></div>
-  <svg viewBox="0 0 300 100" role="img" aria-label="Spend is steady, spikes once, then returns to normal"><path d="M0 24H300M0 62H300" stroke="#1b130618"/><path d="M0 78L35 74 70 79 105 73 140 77 175 71 215 24 236 75 270 71 296 75V100H0Z" fill="#ffc41433"/><path d="M215 6V100" stroke="#ff7a00" stroke-dasharray="3 4"/><path d="M0 78L35 74 70 79 105 73 140 77 175 71 215 24 236 75 270 71 296 75" fill="none" stroke="#ff7a00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="215" cy="24" r="7" fill="#c42b12" stroke="#fff" stroke-width="3"/></svg>
-  <span class="chip ok">Fix ready. Approve?</span></div>
-  <div><h3>Checks every account</h3><p>Finds overspending, broken tracking and tired ads early.</p></div></article>
- <article class="b4"><div><h3>Remembers the brief</h3><p>Your goals, limits and brand rules carry over to every job.</p></div>
-  <div class="panel mem"><div class="who"><svg aria-hidden="true"><use href="#face"/></svg><div><b>Brand memory</b><small>Learns it once</small></div></div>
-  <div class="r"><span>Voice</span><b>Cheeky</b></div><div class="two"><div class="r"><span>Margin</span><b>42%</b></div><div class="r"><span>Max a day</span><b>$100</b></div></div>
-  <div class="r note"><div><b>Remembers your history</b><small>“Skip free shipping. It loses money.”</small></div></div></div></article>
-</div><p class="soft eg">Sample chats and numbers</p></div></section>
+<section class="s"><div class="r p"><ol class="how" id="how">
+ <li><button aria-pressed="true"><i></i><b><u>01 — </u>Connect</b><span>Link your ad accounts once and add Punchy Mango to the AI app you already use. We never see your passwords.</span></button></li>
+ <li><button aria-pressed="false"><i></i><b><u>02 — </u>Brief</b><span>Ask in plain words. It plans the campaign, writes the ads, sets the budget and checks the tracking.</span></button></li>
+ <li><button aria-pressed="false"><i></i><b><u>03 — </u>Approve</b><span>Every new campaign starts paused. You see what it built and why, then say yes. Nothing spends before that.</span></button></li>
+ <li class="now" id="now"></li></ol></div></section>
 
-<section id="connect" style="padding-top:0"><div class="in"><div class="mid"><span class="pill">Your AI app</span><h2>Hire your mango <em>today.</em></h2><p>Pick the AI app you use. Three steps and it’s working.</p></div>
- <div class="segwrap"><div class="seg" id="qs" role="group" aria-label="Choose your AI app"><button aria-pressed="true"><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-openai"/></svg>ChatGPT</button><button aria-pressed="false"><svg class="ic" style="color:#d97757" aria-hidden="true"><use href="#i-claude"/></svg>Claude</button><button aria-pressed="false"><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-cursor"/></svg>Cursor</button></div></div>
- <div class="quick" id="quick" aria-live="polite"></div></div></section>
+<section class="s"><div class="r p apps"><p class="mute">Made to work <span style="all:unset;color:var(--ink)">inside the apps</span> you already have open</p><div><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-openai"/></svg>ChatGPT</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-claude"/></svg>Claude</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cursor"/></svg>Cursor</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-slack"/></svg>Slack</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gmail"/></svg>Gmail</span></div></div></section>
 
-<section class="tint" id="platforms"><div class="in center"><h2>Four platforms. One mango.</h2><div class="plats"><div><svg class="ic" style="color:#0467df" aria-hidden="true"><use href="#i-meta"/></svg><span>Meta Ads<small>First at launch</small></span></div><div><svg class="ic" style="color:#4285f4" aria-hidden="true"><use href="#i-googleads"/></svg><span>Google Ads<small>Coming soon</small></span></div><div><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-tiktok"/></svg><span>TikTok Ads<small>Coming soon</small></span></div><div><svg class="ic" style="color:#0a66c2" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn Ads<small>Coming soon</small></span></div></div></div></section>
+<section class="s" id="work"><div class="r p hd"><h2>Less advice.<br>More ads actually fixed.</h2><p>Most ad tools hand you a list of tips. Punchy Mango does the work behind every campaign, so you can get on with the business.</p></div></section>
 
-<section class="tint" id="how" style="padding-top:0"><div class="in"><div class="mid" style="display:block"><span class="pill">How it works</span><h2>You ask. It works. <em>You approve.</em></h2></div>
- <div class="row"><div><span class="pill">Step 1: Connect</span><h3>Plug in your ads</h3><p>Sign in to your ad account. We never see your password.</p><button class="btn" data-join>Get started for free</button></div>
-  <div class="art"><div class="link"><div><div class="card"><svg class="ic" style="color:#0467df" aria-hidden="true"><use href="#i-meta"/></svg><b>Meta</b></div><div class="card"><svg class="ic" style="color:#4285f4" aria-hidden="true"><use href="#i-googleads"/></svg><b>Google</b></div><div class="card"><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-tiktok"/></svg><b>TikTok</b></div></div><span class="trail" aria-hidden="true"><u></u><u></u><u></u></span><div class="card stack"><div><svg class="face" aria-hidden="true"><use href="#face"/></svg><span><b>Your mango</b><small>Ready to work</small></span></div><div class="r ok">Brand voice</div><div class="r ok">Goals</div><div class="r ok">Spending limit</div></div></div></div></div>
- <div class="row"><div><span class="pill">Step 2: Ask</span><h3>Give it a job</h3><p>A new campaign, a check-up or a weekly report. Just say it in plain words.</p><a class="btn" href="#top">See it work</a></div>
-  <div class="art"><div class="card"><svg class="face" aria-hidden="true"><use href="#face"/></svg><span><b>You asked</b><small>“Stop wasting my money, please.”</small></span></div><span class="count">6 fixes ready</span><div class="duo"><div class="card ok">Pause 2 tired ads</div><div class="card ok">Fix 1 broken link</div><div class="card ok">Move $60 a day</div><div class="card ok">Write 2 new ads</div></div></div></div>
- <div class="row"><div><span class="pill">Step 3: Approve</span><h3>Say yes or no</h3><p>See what changed and why. New campaigns stay paused until you’re happy.</p><button class="btn" data-join>Talk to us</button></div>
-  <div class="art"><div class="card"><span><b>Hot sauce launch</b><small>Paused. Nothing spent yet.</small></span><span class="tag end-r" style="background:#1d7a3c">Ripe</span></div><div class="card"><span><b>$3,000</b><small>Monthly limit</small></span><div class="meter" role="img" aria-label="68% of the limit used"></div></div><div class="card ok"><span><b>Campaign built</b><small>9:14 am</small></span></div><div class="card"><span><b>Waiting for your yes</b><small>Now</small></span></div></div></div>
- <p class="soft eg">Sample numbers</p>
-</div></section>
-
-<section id="setup"><div class="in"><div class="mid"><span class="pill">Setup</span><h2>Live in <em>minutes.</em></h2><p>No long setup. No new dashboard.</p></div>
- <div class="mins">
-  <div><div class="art"><div class="card ok"><svg class="ic" style="color:#0467df" aria-hidden="true"><use href="#i-meta"/></svg><b>Meta</b></div><div class="card"><svg class="ic" style="color:#4285f4" aria-hidden="true"><use href="#i-googleads"/></svg><b>Google</b><small class="end-r">Soon</small></div><div class="card"><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-tiktok"/></svg><b>TikTok</b><small class="end-r">Soon</small></div></div><span class="no">1</span><h3>Link your ads</h3><p>One sign-in, and your ad account is connected.</p></div>
-  <div><div class="art"><div class="orbit" role="img" aria-label="ChatGPT, Claude and Cursor around the mango"><i><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-openai"/></svg></i><i><svg class="ic" style="color:#d97757" aria-hidden="true"><use href="#i-claude"/></svg></i><i><svg class="ic" style="color:#1b1306" aria-hidden="true"><use href="#i-cursor"/></svg></i><i><svg style="width:60px;height:60px"><use href="#face"/></svg></i></div></div><span class="no">2</span><h3>Add your AI</h3><p>Switch on Punchy Mango in ChatGPT, Claude or Cursor.</p></div>
-  <div><div class="art"><div class="card" style="background:var(--ink);color:#fff;justify-self:end">Make ads for our summer sale.</div><div class="card"><span><b>Done! Want a look?</b><small>Ads written, budget set, still paused.</small></span></div></div><span class="no">3</span><h3>Give it a job</h3><p>Just type. It does the work and waits for your yes.</p></div>
+<section class="s"><div class="r tabs auto" id="tabs"><div role="tablist" aria-label="What Punchy Mango does" aria-orientation="vertical">
+ <button role="tab" aria-selected="true" aria-controls="view"><h3>Builds the whole campaign</h3><span>Tell it what you’re selling. It sets up the audience, budget, ads and tracking, then leaves everything paused for you to check.</span><i></i></button>
+ <button role="tab" aria-selected="false" aria-controls="view"><h3>Checks every account</h3><span>It watches spend, tracking and tired ads. When something slips, it finds the cause and gets a fix ready for you.</span><i></i></button>
+ <button role="tab" aria-selected="false" aria-controls="view"><h3>Remembers the brief</h3><span>Your goals, limits, brand voice and past decisions carry into the next job. You never explain yourself twice.</span><i></i></button></div>
+ <div class="view" id="view" role="tabpanel" aria-label="Sample of the selected feature"><canvas class="f" data-f="panel"></canvas>
+  <div class="sc on"><div class="cd"><div class="node q" style="--d:.5"><svg aria-hidden="true" viewBox="0 0 262 292"><use href="#m"/></svg></div><div class="dots3"><u></u><u></u><u></u></div><h4>Hot sauce launch</h4><div class="ln q" style="--d:.9"><span class="mute">Audience</span><b>Hot sauce fans, US</b></div><div class="ln q" style="--d:1.2"><span class="mute">Budget</span><b>$40 a day</b></div><div class="ln q" style="--d:1.5"><span class="mute">Ads written</span><b>9</b></div><div class="ln q" style="--d:1.8"><span class="mute">Tracking</span><b>Working</b></div></div><div class="pl q" style="--d:2.3"><i></i>Paused until you say go</div></div>
+  <div class="sc"><div class="cd" style="width:400px;max-width:86vw"><div class="ln" style="border:0;padding-top:0"><b>Spend this week</b><span class="mute">Watching</span></div><svg viewBox="0 0 360 170" role="img" aria-label="Spend jumps once, then returns to normal after the fix"><path class="b" d="M0 40H360M0 85H360M0 130H360" style="stroke:var(--line)"/><path class="a" pathLength="1" style="--d:.3" d="M0 128L45 122 90 130 135 119 180 124 222 40 262 116 310 122 360 117"/><g class="q" style="--d:1.1"><circle cx="222" cy="40" r="7" fill="#130f0c" stroke="#fff" stroke-width="3"/><rect x="238" y="24" width="112" height="30" rx="15" fill="#130f0c"/><text x="294" y="44" text-anchor="middle" fill="#fffefb" font-size="13">Spend up 38%</text></g></svg><div class="ln q" style="--d:1.6"><span class="mute">Cause</span><b>Summer reel is worn out</b></div><div class="ln q" style="--d:1.9"><span class="mute">Fix</span><b>Pause it, move $60 a day</b></div></div><div class="pl q" style="--d:2.4"><i></i>Fix ready for your yes</div></div>
+  <div class="sc"><div class="cd"><div class="node q" style="--d:.3"><svg aria-hidden="true" viewBox="0 0 262 292"><use href="#m"/></svg></div><h4>Brand memory</h4><div class="ln q" style="--d:.7"><span class="mute">Voice</span><b>Cheeky, never pushy</b></div><div class="ln q" style="--d:1"><span class="mute">Most to spend</span><b>$100 a day</b></div><div class="ln q" style="--d:1.3"><span class="mute">Goal</span><b>Under $20 per sale</b></div><div class="ln q" style="--d:1.6"><span class="mute">Last month</span><b>Free shipping lost money</b></div></div><div class="pl q" style="--d:2.1"><i></i>Used in every new job</div></div>
  </div></div></section>
 
-<section style="padding-top:0"><div class="in"><div class="ask"><div><h2>Ask your AI about us.</h2><p>Get a second opinion before you try it.</p><div id="asks"></div></div><blockquote><b>Suggested question</b><span id="q">I’m looking at Punchy Mango, an AI agent that runs Meta ads from inside ChatGPT and Claude. Who is a tool like this good for, and what should I check before I connect my ad account?</span></blockquote></div></div></section>
+<div class="off">
+<section class="s"><div class="r p alt"><div class="demo" data-demo="a"></div><div><h2>Know which ads<br>are worth the money.</h2><p>Punchy Mango checks spend, cost per sale and tracking on every ad, then moves your budget to the ones that sell.</p><button class="btn" data-join>Check My Ads</button></div></div></section>
+<section class="s"><div class="r p alt fl"><div class="demo t" data-demo="b"></div><div><h2>Brief it once.<br>Built right everywhere.</h2><p>Write one message. Punchy Mango turns it into the right setup, sizes and copy for each ad platform as we add them.</p><a class="btn" href="#platforms">See the Platforms</a></div></div></section>
+<section class="s"><div class="r p alt"><div class="demo" data-demo="c"></div><div><h2>Nothing goes live<br>without your yes.</h2><p>New campaigns start paused and big changes wait for you. Say no, and it tries another way. You can see every step it took.</p><a class="btn" href="#faq">See How It Works</a></div></div></section>
+</div>
 
-<section class="tint" id="pricing"><div class="in"><div class="mid"><span class="pill">Pricing</span><h2>Pay for the work, <em>not your ad spend.</em></h2><p>Start free. No card needed.</p></div>
- <div class="segwrap"><div class="seg" id="bill" role="group" aria-label="Billing"><button aria-pressed="false">Monthly</button><button aria-pressed="true">Yearly, save about 17%</button></div></div>
- <div class="plans" id="plans"></div>
- <div class="agency"><div><h3>Agencies and big teams</h3><p class="big">Let’s talk</p><p class="soft">A mango for every client, set up around how your team works.</p><button class="btn" data-join>Talk to us</button></div><ul><li>Everything in Max</li><li>Works in your Slack</li><li>Rules for each client</li><li>Reports made for you</li><li>More tasks as you grow</li><li>Help getting set up</li></ul></div>
-</div></section>
+<section class="s" id="jobs"><div class="r p use"><div><h2>One mango. Every ad job that matters.</h2></div><ul>
+ <li><p class="mute">Launch new campaigns</p><p>New products, seasonal sales, retargeting and quick tests.</p><div class="demo" data-demo="u1"></div></li>
+ <li><p class="mute">Stop wasted spend</p><p>Worn-out ads, broken links, rising costs and audiences that never buy.</p><div class="demo" data-demo="u2"></div></li>
+ <li><p class="mute">Keep budgets on track</p><p>Daily limits, monthly targets and an early warning when spend drifts.</p><div class="demo" data-demo="u3"></div></li>
+ <li><p class="mute">Report in plain words</p><p>What changed, what it cost and what to do next, for every account.</p><div class="demo" data-demo="u4"></div></li></ul></div></section>
 
-<section class="end dots"><div class="in"><span class="pill">Start free</span><h2>Put a mango on <em>your first ad account.</em></h2><p>Connect it, give it a real job, and check the work.</p><div class="btns"><button class="btn" data-join>Get started for free</button><button class="btn alt" data-join>Talk to us</button></div>
- <svg viewBox="20 12 330 318" aria-hidden="true"><path d="M66 214c-28-8-38-28-36-56M284 190c26-6 38-26 40-54" fill="none" stroke="#1b1306" stroke-width="9" stroke-linecap="round"/><use href="#body"/><use href="#smile"/><path d="M133 180c5-15 22-15 27 0M200 177c5-15 22-15 27 0" fill="none" stroke="#1b1306" stroke-width="8" stroke-linecap="round"/></svg></div></section>
+<section class="s"><div class="r off code"><div><h2>The hard part of<br>ads stays off<br>your plate.</h2><p class="mute">No ad manager to learn and no settings to hunt for. Ask for the job, read the plan and approve it. Punchy Mango handles setup, checks and follow-up behind one simple chat.</p><div class="btns"><button class="btn k" data-join>Get Started</button><a class="btn" href="#pricing">See pricing &nbsp;→</a></div></div>
+ <div class="ed"><div class="tb" id="jobt" role="group" aria-label="Sample jobs"><button aria-pressed="true">Launch</button><button aria-pressed="false">Audit</button><button aria-pressed="false">Fix</button><button aria-pressed="false">Report</button></div><div class="ask"><svg class="mk" aria-hidden="true" viewBox="0 0 262 292"><use href="#m"/></svg><span id="ask"></span><button class="cp" data-copy="ask" aria-label="Copy this prompt"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.500 5.500h8v8h-8zM10.500 5.500v-3h-8v8h3" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linejoin="round"/></svg></button></div><pre><span id="no" aria-hidden="true"></span><code id="code" tabindex="0"></code></pre><ul class="done" id="done"></ul></div></div></section>
+
+<section class="s" id="platforms"><div class="r"><div class="p hd"><h2>Runs on your ad accounts.<br>Lives inside your AI.</h2><p>Punchy Mango sits between the places you advertise and the AI app you already talk to. Meta comes first, then the rest.</p></div>
+ <ul class="car" id="car" tabindex="0" aria-label="Ad platforms and AI apps"></ul><div class="p ar"><button id="pv" aria-label="Back">←</button><button id="nx" aria-label="Next">→</button></div></div></section>
+
+<section class="s"><div class="r"><div class="p hd"><h2>Three kinds of teams.<br>One very busy mango.</h2><p>Whether you run your own ads or everyone else’s, it’s the same agent, the same checks and the same approvals.</p></div>
+ <div class="p"><ul class="tri"><li><h3>Founders</h3><p class="mute">Get real campaigns running without hiring an agency or learning an ad manager first.</p><button class="btn" data-join>Start Free</button></li><li><h3>Marketers</h3><p class="mute">Hand over the setup, checks and reports, and keep your time for the ideas.</p><button class="btn" data-join>Start Pro</button></li><li><h3>Agencies</h3><p class="mute">Look after more clients with the same team, with separate rules for each one.</p><button class="btn" data-join>Talk to Sales</button></li></ul></div><div class="rule" aria-hidden="true"></div></div></section>
+
+<section class="s" id="pricing"><div class="r p c"><h2>Priced for the work,<br>not your ad spend.</h2><div class="sw" id="bill" role="group" aria-label="Billing"><button aria-pressed="false">Monthly</button><button aria-pressed="true">Yearly, about 17% off</button></div></div></section>
+<section class="s"><div class="r"><div class="pay"><div id="plan" aria-live="polite"></div><div class="lst" id="lst" role="group" aria-label="Choose a plan"></div></div>
+ <div class="ent"><canvas data-f="ent"></canvas><div><p style="font-weight:500">Custom</p><h3>Agencies</h3><p>For teams that run ads for lots of brands or clients.</p></div><ul class="tick"><li>Rules for each client</li><li>Works in your Slack</li><li>Help getting set up</li></ul><button class="btn k" data-join>Contact Sales</button></div></div></section>
+
+<section class="s" id="faq"><div class="r p faq"><h2>Frequently asked questions</h2><div>
+ <details><summary>What is Punchy Mango?</summary><p>An AI agent that runs paid ads. You talk to it inside an AI app like ChatGPT or Claude, and it does the work in your ad accounts: building campaigns, checking them and fixing what isn’t working.</p></details>
+ <details><summary>Can it spend money without asking me?</summary><p>No. New campaigns are created paused, and big changes wait for your yes. You can also set a daily limit it can’t go past.</p></details>
+ <details><summary>Which ad platforms does it work with?</summary><p>Meta comes first. Google, TikTok and LinkedIn are next.</p></details>
+ <details><summary>Do I need to know how ads work?</summary><p>No. Ask in your own words, like “Which ads are wasting my money?” It explains what it found and what it wants to do.</p></details>
+ <details><summary>How does pricing work?</summary><p>You pay for tasks, never a share of your ad spend. A task is one job you ask for, like building a campaign or checking an account. You can start with 15 free tasks a month.</p></details></div></div></section>
+
+<section class="s"><div class="r p fin"><p class="sf">Your ads. Handled.</p><button class="btn k" data-join>Get Started</button></div></section>
 </main>
-<footer><div class="in"><div class="ftop"><div><h2>Your ads, sorted.</h2><p class="soft">The friendly mango that looks after your ads.</p></div><button class="btn" data-join>Get started for free</button></div>
- <div class="cols"><a class="logo" href="#top"><svg aria-hidden="true"><use href="#face"/></svg>Punchy Mango</a><div><b>Product</b><a href="#work">What it does</a><a href="#how">How it works</a><a href="#setup">Setup</a><a href="#pricing">Pricing</a></div><div><b>AI apps</b><a href="#connect">ChatGPT</a><a href="#connect">Claude</a><a href="#connect">Cursor</a></div><div><b>Ad platforms</b><a href="#platforms">Meta</a><a href="#platforms">Google</a><a href="#platforms">TikTok</a><a href="#platforms">LinkedIn</a></div></div></div>
- <div class="word" aria-hidden="true">Punchy Mango</div></footer>
-<dialog id="dlg" aria-labelledby="dt"><h3 id="dt">Almost ripe!</h3><p>This is a homepage demo, so sign-up isn’t open yet.</p><form method="dialog"><button class="btn">Got it</button></form></dialog>
+<footer><canvas class="f" data-f="foot"></canvas><div class="g"><div><a class="logo" href="#top"><svg aria-hidden="true" viewBox="0 0 262 292"><use href="#m"/></svg>Punchy Mango</a><p>The friendly agent that runs your paid ads.</p><p class="mute" style="font-size:13px">Names and numbers in the samples are made up.</p></div>
+ <div><h2>PRODUCT</h2><ul><li><a href="#work">Overview</a></li><li><a href="#jobs">What it does</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+ <div><h2>AD PLATFORMS</h2><ul><li><a href="#platforms">Meta</a></li><li><a href="#platforms">Google</a></li><li><a href="#platforms">TikTok</a></li><li><a href="#platforms">LinkedIn</a></li></ul></div>
+ <div><h2>AI APPS</h2><ul><li><a href="#platforms">ChatGPT</a></li><li><a href="#platforms">Claude</a></li><li><a href="#platforms">Cursor</a></li></ul></div>
+ <div><h2>BUSINESS</h2><ul><li><a href="#pricing">Agencies</a></li><li><button data-join style="padding:6px 0">Talk to Sales</button></li></ul></div></div>
+ <div class="wm" id="wm" role="img" aria-label="Punchy Mango"></div></footer>
+<dialog id="dlg" aria-labelledby="dt"><h3 id="dt">Almost ripe!</h3><p>This is a homepage demo, so sign-up isn’t open yet.</p><form method="dialog"><button class="btn k">Got it</button></form></dialog>
 <script>
 {
-const $=i=>document.getElementById(i);
-const pick=(id,fn)=>$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $(id).children)x.setAttribute('aria-pressed',x===b);fn(b.textContent.trim())};
-const pal=$('pal'),hop=()=>{pal.classList.remove('hop');void pal.offsetWidth;pal.classList.add('hop')};
-const chat=live=>$('chat').innerHTML='<p class="u">Launch ads for our new hot sauce. $40 a day, and keep them paused.</p><p class="tool">Build Meta campaign</p><p><b>All built and checked.</b> 3 audiences, 9 ads, still paused.</p><ul><li>Budget is set to $40 a day</li><li>Ads match your brand voice</li><li>Tracking works</li></ul>'+(live?'<p class="u">Looks good. Go live.</p><p><b>You’re live!</b> I’ll watch the spend and tell you if anything looks off.</p><div class="act"><button class="btn sm alt" data-live="">Undo</button><small class="soft">Sample chat</small></div>':'<div class="act"><button class="btn sm" data-live="1">Looks good, go live</button><small class="soft">Sample chat</small></div>');
-chat(false);
-$('chat').onclick=e=>{const b=e.target.closest('[data-live]');if(b){chat(!!b.dataset.live);$('chat').querySelector('button').focus({preventScroll:true});if(b.dataset.live)hop()}};
-pal.onclick=hop;
-pick('apps',n=>$('where').textContent='Punchy Mango in '+n);
+const $=i=>document.getElementById(i), all=(s,r=document)=>[...r.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const css=getComputedStyle(document.documentElement);
 
-const Q={ChatGPT:['Find it in Apps','Open Apps in ChatGPT and search for Punchy Mango.'],Claude:['Find it in Connectors','Open Connectors in Claude and search for Punchy Mango.'],Cursor:['Add it to Cursor','Open the MCP settings in Cursor and add Punchy Mango.']};
-const quick=n=>$('quick').innerHTML=`<h3>Add Punchy Mango to ${n}</h3><ol><li><b>${Q[n][0]}</b><span>${Q[n][1]}</span></li><li><b>Connect your ads</b><span>Sign in and choose which ad accounts it can use.</span></li><li><b>Say hello</b><span>Ask it to list your ad accounts, so you know it’s working.</span></li></ol><p class="try"><b>Try asking</b>“Which of my ads are wasting money?”</p>`;
-quick('ChatGPT');pick('qs',quick);
+/* ---------- mango silhouette, shared by every halftone ---------- */
+const BODY='M196 66c58-5 98 38 95 98-4 76-62 132-134 131C94 294 49 257 52 206c3-44 42-64 68-96 20-25 40-41 76-44z', LEAF='M201 56c10-33 46-47 88-33-15 33-52 48-88 33z';
+const mango=(g,x,y,s,face=true)=>{g.save();g.translate(x,y);g.scale(s,s);g.translate(-46,-16);g.fillStyle='#000';g.fill(new Path2D(BODY));g.fill(new Path2D(LEAF));
+ g.lineWidth=11;g.lineCap='round';g.strokeStyle='#000';g.stroke(new Path2D('M200 70c0-16-5-27-16-37'));
+ if(face){g.globalCompositeOperation='destination-out';for(const [a,b] of [[140,176],[212,173]]){g.beginPath();g.ellipse(a,b,14,18,0,0,7);g.fill()}g.lineWidth=13;g.stroke(new Path2D('M144 216c11 30 57 30 68-3'))}g.restore()};
 
-const P=[['Free forever',0,0,'Start free',['15 tasks a month','Works in ChatGPT and Claude','No card needed']],['Plus',49,40,'Start Plus',['150 tasks a month','Builds full campaigns','Reports in your chat']],['Pro',99,83,'Start Pro',['600 tasks a month','Fixes many ads at once','Deep account check-ups']],['Max',199,167,'Start Max',['3,000 tasks a month','5 ad accounts per platform','Faster support']]];
-const plans=y=>$('plans').innerHTML=P.map(([n,m,a,c,f],i)=>`<div class="plan${i==2?' hot':''}"><h3>${n}${i==2?' <small>Most popular</small>':''}</h3><div class="n">$${y?a:m}</div><p class="per">a month${i&&y?', billed yearly':''}</p><button class="btn${i==2?'':' alt'}" data-join>${c}</button><ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
-plans(true);pick('bill',n=>plans(n!=='Monthly'));
+/* ---------- living dot field: tiny dots, plus marks where the noise is high ---------- */
+const hash=(x,y)=>{const n=Math.sin(x*127.1+y*311.7)*43758.5453;return n-Math.floor(n)};
+const mouse={x:-1e4,y:-1e4};addEventListener('pointermove',e=>{mouse.x=e.clientX;mouse.y=e.clientY},{passive:true});
+const fields=all('canvas[data-f]').map(c=>({c,k:c.dataset.f,on:false}));
+const size=f=>{const r=f.c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);f.w=r.width;f.h=r.height;f.c.width=r.width*d;f.c.height=r.height*d;f.g=f.c.getContext('2d');f.g.scale(d,d);f.q=f.k=='foot'&&f.w<700?5:f.k=='ent'?6.5:f.k=='foot'?Math.max(6.5,f.w/190):8;f.m=null;
+ if(f.k=='ent'||f.k=='foot'){const W=Math.ceil(f.w/f.q),H=Math.ceil(f.h/f.q),S=4,o=new OffscreenCanvas(W*S,H*S),g=o.getContext('2d');g.scale(S/f.q,S/f.q);
+  if(f.k=='ent')mango(g,f.w*.5-92,26,.72);
+  else{const top=$('wm').offsetTop,h=$('wm').offsetHeight;g.fillStyle='#000';g.textBaseline='middle';
+   if(f.w<700){const s=f.w/375;g.font=`600 ${88*s}px InterV,Inter,sans-serif`;g.letterSpacing='-3px';mango(g,f.w*.5-46*s,top+24,.36*s);g.fillText('Punchy',26*s,top+182*s);g.fillText('Mango',26*s,top+264*s)}
+   else{const s=f.w/1440;g.font=`600 ${184*s}px InterV,Inter,sans-serif`;g.letterSpacing=-6*s+'px';mango(g,40*s,top+h*.5-136*s,.93*s);g.fillText('Punchy Mango',310*s,top+h*.5+22*s,1100*s)}}
+  const p=g.getImageData(0,0,W*S,H*S).data;f.m=new Float32Array(W*H);f.W=W;for(let y=0;y<H;y++)for(let x=0;x<W;x++){let a=0;for(let j=0;j<S;j++)for(let i=0;i<S;i++)a+=p[((y*S+j)*W*S+x*S+i)*4+3];f.m[y*W+x]=a/(255*S*S)}}};
+const draw=(f,t)=>{const {g,w,h,q}=f;if(!w)return;g.clearRect(0,0,w,h);const r=f.c.getBoundingClientRect(),mx=mouse.x-r.left,my=mouse.y-r.top;
+ const dots=[],pl=[[],[],[]],top=f.k=='foot'?$('wm').offsetTop:0;
+ for(let j=0,y=q/2;y<h;y+=q,j++)for(let i=0,x=q/2;x<w;x+=q,i++){
+  const n=hash(i,j),tw=.5+.5*Math.sin(t*.0011*(.5+n)+n*40);let p=0;
+  if(f.k=='hero')p=Math.pow(Math.max(0,(y/h-.66)/.34),1.7)*.62;
+  else if(f.k=='panel'||f.k=='use')p=Math.pow(Math.max(0,(y/h-.86)/.14),2)*.4;
+  else if(f.k=='foot')p=Math.pow(Math.max(0,(y-top-(h-top)*.35)/((h-top)*.65)),1.6)*.55;
+  const v=f.m?f.m[j*f.W+i]:0;if(v>.5)p=.9;
+  const md=Math.hypot(x-mx,y-my);if(md<90)p+=(1-md/90)*.35;
+  if(n*.82+tw*.18<p)pl[v>.5?2:p>.4?1:0].push(x,y);
+  else if(hash(j+9,i)>(f.k=='foot'&&y<top?.7:.38))dots.push(x,y)}
+ g.fillStyle=f.k=='panel'?'#eebd3a':f.k=='foot'||f.k=='ent'?'#eddcae':'#ecd9a4';for(let i=0;i<dots.length;i+=2)g.fillRect(dots[i]-.5,dots[i+1]-.5,1,1);
+ const a=Math.max(2,q*.32);['#ffcf47','#ffb813','#ffab00'].forEach((c,k)=>{g.fillStyle=c;const L=pl[k],b=k==2?1.7:1.2;for(let i=0;i<L.length;i+=2){g.fillRect(L[i]-a,L[i+1]-b/2,a*2,b);g.fillRect(L[i]-b/2,L[i+1]-a,b,a*2)}})};
+const seen=new IntersectionObserver(es=>es.forEach(e=>{const f=fields.find(f=>f.c==e.target);if(f)f.on=e.isIntersecting}),{rootMargin:'80px'});
+let last=0;const loop=t=>{if(t-last>90){last=t;for(const f of fields)if(f.on)draw(f,t)}requestAnimationFrame(loop)};
+const boot=()=>fields.forEach(f=>{size(f);draw(f,0)});
 
-const q=encodeURIComponent($('q').textContent);
-$('asks').innerHTML=[['ChatGPT','https://chatgpt.com/?q='],['Claude','https://claude.ai/new?q='],['Perplexity','https://www.perplexity.ai/search?q=']].map(([n,u])=>`<a class="btn sm" target="_blank" rel="noopener" href="${u+q}">Ask ${n}</a>`).join('');
-addEventListener('pointermove',e=>{const r=pal.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2,d=Math.hypot(x,y)||1,k=Math.min(1,d/200)*7;$('look').setAttribute('transform',`translate(${x/d*k} ${y/d*k})`)},{passive:true});
+/* ---------- dithered mango portrait, used where a diagram ends ---------- */
+const portrait=()=>{const n=44,s=4,c=document.createElement('canvas');c.width=c.height=n*s;const g=c.getContext('2d'),o=new OffscreenCanvas(n,n),k=o.getContext('2d'),B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+ k.fillStyle='#fff';k.fillRect(0,0,n,n);k.save();k.translate(-1.300,1.200);k.scale(.137,.137);const gr=k.createLinearGradient(90,60,250,300);gr.addColorStop(0,'#d8d8d8');gr.addColorStop(.55,'#9a9a9a');gr.addColorStop(1,'#4c4c4c');k.fillStyle=gr;k.fill(new Path2D(BODY));k.fillStyle='#555';k.fill(new Path2D(LEAF));k.restore();
+ const d=k.getImageData(0,0,n,n).data;g.fillStyle='#ffc414';g.fillRect(0,0,n*s,n*s);
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){const v=d[(y*n+x)*4]/255;if(v>.97){if((x+y)%2==0){g.fillStyle='#ffe08a';g.fillRect(x*s,y*s,s-1,s-1)}}else if(v<(B[(y%4)*4+x%4]+.5)/16){g.fillStyle='#e87400';g.fillRect(x*s,y*s,s-.6,s-.6)}else{g.fillStyle='#ff9d0a';g.fillRect(x*s,y*s,s,s)}}
+ g.save();g.scale(s,s);g.translate(-1.300,1.200);g.scale(.137,.137);g.fillStyle='#130f0c';for(const [a,b] of [[146,176],[213,173]]){g.beginPath();g.ellipse(a,b,13,17,0,0,7);g.fill()}g.strokeStyle='#130f0c';g.lineWidth=11;g.lineCap='round';g.stroke(new Path2D('M150 216c10 26 52 26 61-3'));g.restore();return c.toDataURL()};
+const FACE=portrait();
+
+/* ---------- diagram parts ---------- */
+const G={x:'M5 5l8 8M13 5l-8 8',ok:'M4.500 9.500l3 3 6-7',up:'M4 13l4-5 3 2 4-6',cash:'M9 3.500v11M12 6c-1-1.300-5.500-1.500-5.500.8s5.500 1.500 5.500 4-4.800 2.200-6 .6',link:'M7.500 10.500l3-3M6 8L4.500 9.500a2.500 2.500 0 003.500 3.500L9.500 11.500M8.500 6.500L10 5a2.500 2.500 0 013.500 3.500L12 10',pause:'M6.500 5v8M11.500 5v8',star:'M9 4v10M4 9h10M5.500 5.500l7 7M12.500 5.500l-7 7'};
+const tag=(x,y,i,t,d=0,w=t.length*7.7+44)=>`<g class="q" style="--d:${d}"><rect x="${x}" y="${y}" width="${w}" height="30" rx="3" fill="#ffe795"/><rect x="${x+4}" y="${y+4}" width="22" height="22" rx="2" fill="#130f0c"/><path d="${G[i]}" transform="translate(${x+6} ${y+6})" fill="none" stroke="#fffefb" stroke-width="1.500"/><text class="m" x="${x+34}" y="${y+20}">${t}</text></g>`;
+const icon=(n,x,y,s,c='#130f0c')=>`<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 24 24" style="color:${c}"><use href="#i-${n}"/></svg>`;
+const tile=(n,x,y,s,hot,d=0,o=1)=>`<rect class="box${hot?' h':''}" style="--d:${d}" x="${x}" y="${y}" width="${s}" height="${s}" rx="${s*.22}"/><g opacity="${o}">${icon(n,x+s*.29,y+s*.29,s*.42)}</g>`;
+const home=(x,y,s)=>`<rect class="box h" x="${x}" y="${y}" width="${s}" height="${s}" rx="${s*.2}"/><svg x="${x+s*.18}" y="${y+s*.14}" width="${s*.64}" height="${s*.7}" viewBox="0 0 262 292"><use href="#m"/></svg>`;
+const face=(x,y,s,l,d=0)=>`<g class="q" style="--d:${d}"><clipPath id="c${x}${y}"><rect x="${x}" y="${y}" width="${s}" height="${s}" rx="${s*.18}"/></clipPath><image href="${FACE}" x="${x}" y="${y}" width="${s}" height="${s}" clip-path="url(#c${x}${y})"/>${l?`<rect x="${x+s/2-l.length*4-10}" y="${y+s-5}" width="${l.length*8+20}" height="24" rx="12" fill="#fff" stroke="#f1ebdc"/><text class="m" x="${x+s/2}" y="${y+s+11}" text-anchor="middle">${l}</text>`:''}</g>`;
+const wire=(p,d,c='a')=>`<path class="b" d="${p}"/>${d==null?'':`<path class="${c}" pathLength="1" style="--d:${d}" d="${p}"/>`}`;
+const grid=(w,h,s=66)=>{let p='';for(let x=.5;x<=w;x+=s)p+=`M${x} 0V${h}`;for(let y=.5;y<=h;y+=s)p+=`M0 ${y}H${w}`;return `<path d="${p}" fill="none" stroke="#f5e8bd"/>`};
+const phone=(x,y,w,b)=>`<path d="M${x} 240V${y+26}a26 26 0 0126-26h${w-52}a26 26 0 0126 26V240" fill="#fffefb" stroke="#ffe9a6" stroke-width="7"/><svg x="${x+18}" y="${y+18}" width="19" height="21" viewBox="0 0 262 292"><use href="#m"/></svg>${b}`;
+const bub=(x,y,w,ls,d)=>`<g class="q" style="--d:${d}"><rect x="${x}" y="${y}" width="${w}" height="${ls.length*18+14}" rx="8" fill="#ffc414"/>${ls.map((l,i)=>`<text x="${x+11}" y="${y+21+i*18}" font-size="13">${l}</text>`).join('')}</g>`;
+const arr=(p,d)=>`<g class="q" style="--d:${d}"><path class="k" d="${p}" marker-end="url(#ar)"/></g>`;
+
+const DEMO={
+a:[460,472,'Punchy Mango checks an ad’s spend, cost per sale and tracking, then picks it as the best ad',()=>grid(459,472)+wire('M330 67H226Q198 67 198 95V133')+wire('M132 200V133')+wire('M103 67H124Q132 67 132 75V125Q132 133 140 133H322Q330 133 330 141V176',.2)+wire('M330 302V370',1.9)+home(17,24,86)+`<rect class="box" x="303" y="40" width="54" height="54" rx="13"/><circle cx="330" cy="67" r="8" fill="#ffe28a"/><rect class="box" x="105" y="173" width="54" height="54" rx="13"/><circle cx="132" cy="200" r="8" fill="#ffe28a"/><rect x="212" y="166" width="236" height="136" rx="6" fill="#ffe28a"/>`+[['cash','Spend is steady'],['up','$14 per sale'],['ok','Tracking works']].map(([i,t],k)=>`<rect x="222" y="${176+k*40}" width="216" height="36" fill="#fffefb"/>`+tag(226,179+k*40,i,t,.9+k*.3,208).replace('fill="#ffe795"','fill="none"')).join('')+face(287,356,86,'Best ad',2.4)],
+b:[459,472,'One brief becomes a finished Meta campaign, with Google and TikTok next',()=>`<rect x="22" y="22" width="415" height="112" rx="10" fill="#fff"/><text x="40" y="52" font-size="15">Launch <tspan fill="#a84300" font-weight="600">{{Product}}</tspan> at <tspan fill="#a84300" font-weight="600">{{Budget}}</tspan> a day.</text><text x="40" y="78" font-size="15">Reach <tspan fill="#a84300" font-weight="600">{{Audience}}</tspan> and keep it paused.</text><g class="q" style="--d:.3"><text x="418" y="117" font-size="13" fill="#6b6253" text-anchor="end">Brief received ✓</text></g>`+wire('M229 134V168Q229 196 201 196H146Q118 196 118 224V238',.6)+wire('M118 318V332Q118 352 138 352H209Q229 352 229 366',1.5)+tile('meta',78,238,80,1,1.1)+tile('googleads',190,238,80,0,0,.3)+tile('tiktok',302,238,80,0,0,.3)+face(189,366,80,'',2)+`<g class="q" style="--d:2.3"><rect x="282" y="390" width="128" height="32" rx="16" fill="#fff"/><text x="346" y="411" font-size="13" text-anchor="middle">9 ads, paused</text></g>`],
+c:[460,472,'A change you turn down is replaced by another, which goes live only after you say yes',()=>grid(459,472)+wire('M198 67V133H132V170')+wire('M264 133V210H198V250')+wire('M103 67H256Q264 67 264 75V125Q264 133 272 133H322Q330 133 330 141V230',.2)+wire('M330 262V372',1.5)+home(17,24,86)+tag(66,170,'x','You said no',.7)+tag(132,250,'x','Too pricey',1)+tag(264,231,'ok','You said yes',1.3)+face(287,358,86,'Live',2)],
+u1:[520,214,'A new product becomes a Meta campaign, ready for approval in your chat',()=>wire('M150 107C186 107 180 47 214 47',.2)+wire('M260 47C296 47 290 107 322 107',.9)+`<path d="M150 107C186 107 180 167 214 167" fill="none" stroke="#a2967c" stroke-width="1.500" stroke-dasharray="2 4"/>`+tag(28,92,'star','New product',0)+tile('meta',214,24,46,1,.6)+tile('googleads',214,84,46,0,0,.3)+tile('tiktok',214,144,46,0,0,.3)+`<rect x="158" y="124" width="46" height="22" rx="11" fill="#fff"/><text x="181" y="139" font-size="12" fill="#6b6253" text-anchor="middle">next</text>`+phone(322,14,176,bub(338,68,146,['Your campaign is','ready. Go live?'],1.5))],
+u2:[520,214,'Three problems become three fixes in your chat',()=>tag(52,28,'cash','Costs up',0)+tag(82,88,'up','Tired video',.3)+tag(52,148,'link','Broken link',.6)+arr('M160 43H210Q228 43 228 61Q228 79 246 79H292',.9)+arr('M214 103H236Q252 103 252 111Q252 119 262 119H292',1.2)+arr('M184 163H292',1.5)+phone(306,14,192,bub(320,60,166,['Paused Summer reel'],1.3)+bub(320,100,148,['Made a new cut'],1.6)+bub(320,140,134,['Fixed the link'],1.9))],
+u3:[520,214,'Punchy Mango compares spend with your monthly limit and tells you it’s on track',()=>tag(30,32,'cash','$1,200 limit',0)+tag(48,92,'pause','$768 spent',.4)+`<path class="k" d="M100 62V90"/>`+arr('M100 122V146Q100 164 118 164H186',.8)+`<g class="q" style="--d:1.1"><rect x="196" y="146" width="92" height="36" rx="18" fill="#fff" stroke="#f1ebdc"/><text x="242" y="169" font-size="13" text-anchor="middle">64% used</text></g>`+phone(306,14,192,bub(320,68,166,['Right on track. You’ll','finish at $1,190.'],1.5))],
+u4:[520,214,'Results from two accounts are combined into one short report',()=>face(26,26,56,'',0)+face(26,122,56,'',.2)+wire('M82 54H120Q140 54 140 74V90Q140 107 160 107H186',.5)+wire('M82 150H120Q140 150 140 130V124Q140 107 160 107',.5)+`<rect x="186" y="24" width="300" height="172" rx="14" fill="#fff" stroke="#f1ebdc"/><text x="206" y="52" font-size="14" font-weight="600">This week, in short</text>`+[38,52,44,66,60,78,86].map((v,i)=>`<rect class="q" style="--d:${.8+i*.1}" x="${208+i*22}" y="${166-v}" width="14" height="${v}" rx="2" fill="${i>4?'#ffc414':'#ffe9a6'}"/>`).join('')+`<g class="q" style="--d:1.7"><text x="376" y="92" font-size="13" fill="#6b6253">Cost per sale</text><text x="376" y="117" font-size="22" font-weight="500">$14</text><text x="376" y="150" font-size="13" fill="#6b6253">Sales</text><text x="376" y="174" font-size="22" font-weight="500">212</text></g>`]};
+const RE='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.500 6.500A5 5 0 118 13M3.500 2.800v3.700h3.700" fill="none" stroke="currentColor" stroke-width="1.500"/></svg>';
+all('[data-demo]').forEach(el=>{const k=el.dataset.demo,[w,h,l,fn]=DEMO[k];if(k=='b'||k[0]=='u'){const c=document.createElement('canvas');c.className='f';c.dataset.f=k=='b'?'panel':'use';el.append(c);fields.push({c,k:c.dataset.f,on:false})}
+ el.insertAdjacentHTML('beforeend',`<svg class="sv" viewBox="0 0 ${w} ${h}" role="img" aria-label="${l}">${fn()}</svg><button class="re" aria-label="Play again">${RE}</button>`);
+ el.lastElementChild.onclick=()=>replay(el)});
+const replay=el=>{el.classList.add('rst');el.classList.remove('on');void el.offsetWidth;el.classList.remove('rst');void el.offsetWidth;el.classList.add('on')};
+const play=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');play.unobserve(e.target)}}),{threshold:.35});
+all('[data-demo]').forEach(e=>play.observe(e));
+
+/* ---------- hero flow ---------- */
+all('.ef').forEach(i=>i.setAttribute('href',FACE));
+const how=all('#how button'),svg=all('.flow svg.w')[0],text=b=>b.querySelector('span').textContent;
+let step=0;const pan=()=>{const v=innerWidth,w=1760;svg.style.transform=`translateX(${v>=w?(v-w)/2:Math.min(0,Math.max(v-w,v*.5-[380,930,1420][step]))}px)`};
+const go=n=>{step=n;how.forEach((b,i)=>b.setAttribute('aria-pressed',i==n));all('.flow [data-s]').forEach(e=>e.classList.toggle('on',e.dataset.s<=n));$('now').textContent=text(how[n]);pan()};
+/* one timer per rotating group: runs only on screen, stops for good once someone picks */
+const rotate=(root,count,ms,fn)=>{let i=0,t=0,vis=false,live=!calm;root.style.setProperty('--t',ms+'ms');const tick=()=>{clearTimeout(t);root.classList.toggle('auto',live&&vis);if(live&&vis)t=setTimeout(()=>{i=(i+1)%count;fn(i);tick()},ms)};
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;tick()},{threshold:.2}).observe(root);tick();return n=>{i=n;live=false;fn(n);tick()}};
+const hr=$('how').parentElement,pickHow=rotate(hr,3,7000,go);how.forEach((b,i)=>b.onclick=()=>pickHow(i));go(0);
+
+const tabs=all('#tabs [role=tab]'),scs=all('.sc');const show=n=>{tabs.forEach((b,i)=>{b.setAttribute('aria-selected',i==n);b.tabIndex=i==n?0:-1});scs.forEach((s,i)=>i==n?replay(s):s.classList.remove('on'))};
+const pickTab=rotate($('tabs'),3,6500,show);tabs.forEach((b,i)=>{b.onclick=()=>pickTab(i);b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=(i+d+3)%3;pickTab(n);tabs[n].focus()}}});show(0);
+
+/* ---------- sample jobs ---------- */
+const J={Launch:['Launch ads for our new hot sauce, $40 a day',`campaign "Hot sauce launch" {
+  platform   "Meta"
+  audience   "Hot sauce fans, US"
+  budget     "$40 a day"
+  ads        9
+  voice      "Cheeky, never pushy"
+  limit      "$100 a day"
+
+  status     "Paused"
+}`,['Brief received','Campaign built','Tracking checked','Waiting for your yes']],
+Audit:['Which ads are wasting my money?',`audit "Last 30 days" {
+  ads_checked   42
+  spend         "$3,180"
+
+  waste {
+    "Summer reel"   "$58 per sale"
+    "Old banner"    "0 sales"
+  }
+
+  could_save    "$60 a day"
+}`,['42 ads checked','2 problems found','Fix ready','Waiting for your yes']],
+Fix:['Fix the two worst ads',`fix "Two worst ads" {
+  pause       "Summer reel"
+  pause       "Old banner"
+  move        "$60 a day"
+  to          "Taste test"
+
+  reason      "$14 per sale, not $58"
+  undo        "Any time"
+}`,['Ads found','Budget worked out','Undo saved','Waiting for your yes']],
+Report:['Tell me how this week went',`report "This week" {
+  spend          "$1,240"
+  sales          88
+  cost_per_sale  "$14"
+
+  best_ad        "Taste test"
+  worst_ad       "Summer reel"
+
+  next           "Make 2 new videos"
+}`,['Numbers pulled','Compared to last week','Report written','Sent to your chat']]};
+const esc=s=>s.replace(/"[^"]*"/g,m=>`<i>${m}</i>`).replace(/^(\s*)([a-z_]+)/gm,'$1<b>$2</b>');
+const job=k=>{const [a,c,d]=J[k];$('ask').textContent=a;$('code').innerHTML=esc(c);$('no').textContent=Array.from({length:c.split('\n').length},(_,i)=>i+1).join('\n');$('done').innerHTML=d.map(x=>`<li${x.startsWith('Waiting')?' class="w"':''}>${x}</li>`).join('')};
+const seg=(id,fn)=>all('#'+id+' button').forEach((b,i,l)=>b.addEventListener('click',()=>{l.forEach(x=>x.setAttribute('aria-pressed',x==b));fn(b,i)}));
+job('Launch');seg('jobt',b=>job(b.textContent));
+
+/* ---------- platform cards with halftone art ---------- */
+const C=[['meta','Meta','First at launch','Facebook and Instagram campaigns, from the first setup to the daily checks.',0,'#ffc414','#ff8a00','#130f0c'],['googleads','Google Ads','Coming soon','Search and shopping campaigns, built from the same simple brief.',1,'#ff9d0a','#ffd75e','#130f0c'],['tiktok','TikTok Ads','Coming soon','Short video ads, with a nudge when one starts to wear out.',2,'#130f0c','#ffc414','#fffefb'],['linkedin','LinkedIn Ads','Coming soon','Reach people by job and company, with the same approvals.',3,'#ffe9a6','#ffab00','#130f0c'],['openai','ChatGPT','AI app','Ask for a campaign in the same chat where you had the idea.',4,'#ffc414','#fff0bd','#130f0c'],['claude','Claude','AI app','Brief it, question the plan and approve it in one conversation.',5,'#ff8a00','#ffc414','#130f0c'],['cursor','Cursor','AI app','Run your ads from the same place you build the product.',6,'#130f0c','#ff8a00','#fffefb'],['slack','Slack','For agencies','Your team asks, your team approves, all in one channel.',7,'#fff3cf','#ff9d0a','#130f0c']];
+$('car').innerHTML=C.map(([i,n,k,t,,b,,f])=>`<li><div class="art" style="background:${b};color:${f}"><canvas width="630" height="536"></canvas><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${i}"/></svg>${n}</span></div><p class="mute">${k}</p><p>${t}</p></li>`).join('');
+all('#car canvas').forEach((c,n)=>{const g=c.getContext('2d'),[,,,,k,,fg]=C[n];g.fillStyle=fg;const s=11;for(let y=s/2;y<536;y+=s)for(let x=s/2;x<630;x+=s){const u=x/630-.5,v=y/536-.5,r=Math.hypot(u-.12,v+.12);
+ let a=[.5+.5*Math.sin(u*9+Math.sin(v*7)*1.8),1-r*1.7,.5+.5*Math.sin(r*34),(u+v+1)/1.6-.1,.5+.5*Math.sin(v*22+u*5),1-Math.abs(Math.sin(Math.atan2(v+.12,u-.12)*5))*1.2+r*.2,.5+.5*Math.cos(u*24)*Math.cos(v*20),.5+.5*Math.sin((u-v)*17)][k];a=Math.max(0,Math.min(1,a))*(1-Math.max(0,v-.12)*1.9);const z=s*a*.98;if(z>1.4)g.fillRect(x-z/2,y-z/2,z,z)}});
+const car=$('car'),ends=()=>{$('pv').disabled=car.scrollLeft<8;$('nx').disabled=car.scrollLeft+car.clientWidth>car.scrollWidth-8};
+$('pv').onclick=()=>car.scrollBy({left:-343*2,behavior:calm?'auto':'smooth'});$('nx').onclick=()=>car.scrollBy({left:343*2,behavior:calm?'auto':'smooth'});car.addEventListener('scroll',ends,{passive:true});ends();
+
+/* ---------- pricing ---------- */
+const P=[['Free forever',0,0,15,'Start Free',['Works in ChatGPT and Claude','Builds and checks campaigns','No card needed']],['Plus',49,40,150,'Start Plus',['Everything in Free','Full campaign builds','Reports in your chat']],['Pro',99,83,600,'Start Pro',['Everything in Plus','Fixes many ads at once','Deep account check-ups']],['Max',199,167,3000,'Start Max',['Everything in Pro','5 ad accounts per platform','Faster support']]];
+let year=true,sel=2;const N=n=>n.toLocaleString('en-US');
+const pay=()=>{const [n,m,y,t,c,f]=P[sel],v=year?y:m;$('plan').innerHTML=`<p style="font-weight:500">${n}${sel==2?', most popular':''}</p><p class="sf big">$${v}</p><p class="mute">a month${sel&&year?', billed yearly':''}</p><ul class="tick"><li>${N(t)} tasks a month</li>${f.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn k" data-join>${c}</button>`;all('#lst button').forEach((b,i)=>{b.setAttribute('aria-pressed',i==sel);b.querySelector('em').textContent='$'+(year?P[i][2]:P[i][1])})};
+$('lst').innerHTML=P.map(p=>`<button><b>${p[0]}</b><em></em><span>${N(p[3])} tasks a month</span></button>`).join('');all('#lst button').forEach((b,i)=>b.onclick=()=>{sel=i;pay()});
+seg('bill',(b,i)=>{year=i==1;pay()});pay();
+
+/* ---------- small things ---------- */
+$('app').onchange=e=>$('cmd').textContent={ChatGPT:'@mango check my ads',Claude:'Mango, check my ads',Cursor:'@mango check my ads'}[e.target.value];
+all('[data-copy]').forEach(b=>b.onclick=async()=>{const h=b.innerHTML;try{await navigator.clipboard.writeText($(b.dataset.copy).textContent);b.innerHTML='<svg viewBox="0 0 16 16"><path d="M3 8.500l3.200 3.200L13 4.800" fill="none" stroke="currentColor" stroke-width="1.700"/></svg>'}catch{getSelection().selectAllChildren($(b.dataset.copy))}setTimeout(()=>b.innerHTML=h,1400)});
+$('bx').onclick=()=>$('ban').remove();
+all('.btn').forEach(b=>{if(b.closest('dialog'))return;const t=b.innerHTML;b.innerHTML=`<span class="roll"><span>${t}</span><span aria-hidden="true">${t}</span></span>`});
 document.addEventListener('click',e=>{if(e.target.closest('[data-join]'))$('dlg').showModal()});
+
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{boot();pan()},120)});
+document.fonts.ready.then(()=>{boot();fields.forEach(f=>seen.observe(f.c));if(!calm)requestAnimationFrame(loop)});
 }
 </script>
 </body>
