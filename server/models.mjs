@@ -1,8 +1,8 @@
 // Every model the studio can use, with what it takes and what fal charges for it.
 // Settings and prices come from https://fal.ai/models/<endpoint>/llms.txt, read 2026-12-28. Read them again when a model changes.
 
-// What a person pays: fal's price times this, rounded up to a whole cent. Same rule as Libertino.
-export const MARKUP = 1.8;
+// What a person pays: fal's price times this, rounded up to a whole cent.
+export const MARKUP = 1.5;
 export const centsFor = (usd, markup = MARKUP) => Math.max(1, Math.ceil(usd * markup * 100 - 1e-9));
 
 const ALL_SHAPES = ['1:1', '4:5', '9:16', '16:9'];

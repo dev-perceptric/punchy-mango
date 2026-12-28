@@ -28,7 +28,7 @@ npm run account -- "Sunny" 10
 | `PORT`, `HOST` | `8787` | Where it listens |
 | `PUBLIC_URL` | the local address | Used in links given to AI apps |
 | `DATA_DIR` | `data/` | Accounts, credit and finished files |
-| `MARKUP` | `1.8` | What people pay, times fal's price |
+| `MARKUP` | `1.5` | What people pay, times fal's price |
 | `DAILY_LIMIT_USD` | `50` | The most fal can be asked to spend in a day, over all accounts |
 
 ## How the money works

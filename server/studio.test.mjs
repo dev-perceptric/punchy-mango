@@ -41,12 +41,12 @@ test('every model has a price and a request for its usual settings', () => {
   }
 });
 
-test('prices match fal’s own examples, times 1.8', () => {
+test('prices match fal’s own examples, times 1.5', () => {
   const price = (body) => { const { model, ask } = readAsk(body); return centsFor(model.usd(ask)); };
-  assert.equal(price({ model: 'h3-max-turbo', prompt: 'x', seconds: 5, size: '768p' }), 36);
-  assert.equal(price({ model: 'kling-4', prompt: 'x', seconds: 5, size: '1080p' }), 212);
-  assert.equal(price({ model: 'seedream-5.5', prompt: 'x', size: '2K', pictures: ['https://a/1', 'https://a/2'] }), 14);
-  assert.equal(price({ model: 'eleven-music', prompt: 'x', seconds: 61 }), 216);
+  assert.equal(price({ model: 'h3-max-turbo', prompt: 'x', seconds: 5, size: '768p' }), 30);
+  assert.equal(price({ model: 'kling-4', prompt: 'x', seconds: 5, size: '1080p' }), 177);
+  assert.equal(price({ model: 'seedream-5.5', prompt: 'x', size: '2K', pictures: ['https://a/1', 'https://a/2'] }), 12);
+  assert.equal(price({ model: 'eleven-music', prompt: 'x', seconds: 61 }), 180);
 });
 
 test('making a picture charges once, keeps the file and sends fal the privacy headers', async (t) => {
