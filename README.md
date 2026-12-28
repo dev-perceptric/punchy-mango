@@ -25,11 +25,28 @@ npm run account -- "Sunny" 10
 | Name | Usual value | What it does |
 | --- | --- | --- |
 | `FAL_KEY` | none | Pays for everything that gets made |
+| `ZERNIO_API_KEY` | none | Connects social accounts and publishes posts |
 | `PORT`, `HOST` | `8787` | Where it listens |
 | `PUBLIC_URL` | the local address | Used in links given to AI apps |
 | `DATA_DIR` | `data/` | Accounts, credit and finished files |
 | `MARKUP` | `1.5` | What people pay, times fal's price |
 | `DAILY_LIMIT_USD` | `50` | The most fal can be asked to spend in a day, over all accounts |
+
+Settings can go in a `.env` file, which git ignores.
+
+## Connect Instagram and post
+
+Put a [Zernio](https://zernio.com/dashboard/api-keys) key in `.env` as `ZERNIO_API_KEY`. Instagram needs a Business or Creator account.
+
+```bash
+npm run social -- connect instagram
+```
+
+Open the link it prints and approve, then publish. Without `--yes` it only shows the post:
+
+```bash
+npm run social -- post ACCOUNT_ID https://example.com/picture.jpg "The words" --yes
+```
 
 ## How the money works
 

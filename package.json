@@ -4,8 +4,9 @@
   "type": "module",
   "engines": { "node": ">=22.13" },
   "scripts": {
-    "start": "node server/index.mjs",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
     "account": "node server/account.mjs",
+    "social": "node --env-file-if-exists=.env server/social.mjs",
     "test": "node --test \"server/*.test.mjs\""
   }
 }
