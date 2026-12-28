@@ -48,7 +48,7 @@ const read = async (req, most = BIGGEST) => {
 const fromOf = (req) => { const near = req.socket.remoteAddress ?? ''; const told = String(req.headers['x-forwarded-for'] ?? '').split(',').at(-1).trim(); return told && !isPublic(near.replace(/^::ffff:/, '')) ? told : near; };
 const cookieOf = (req) => new RegExp(`(?:^|; )${COOKIE}=([\\w-]+)`).exec(req.headers.cookie ?? '')?.[1];
 
-export const createApp = ({ studio, ads = null, entry = null, billing = null, store, site, folder, publicUrl }) => {
+export const createApp = ({ studio, ads = null, entry = null, billing = null, reports = () => false, store, site, folder, publicUrl }) => {
   const mcp = createMcp({ studio, ads, store, publicUrl });
   const secure = publicUrl.startsWith('https://');
   const cookie = (value, seconds) => `${COOKIE}=${value}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${seconds}${secure ? '; Secure' : ''}`;
@@ -126,6 +126,7 @@ export const createApp = ({ studio, ads = null, entry = null, billing = null, st
     try {
       const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
       if (path === '/stripe' && req.method === 'POST' && billing) return (await billing.hear(await readRaw(req, 1024 * 1024), req.headers['stripe-signature'])) ? json(res, 200, {}) : json(res, 400, { problem: 'Not signed.' });
+      if (path === '/claritia' && req.method === 'POST') return reports(await readRaw(req, SMALL), req.headers['claritia-signature']) ? json(res, 200, {}) : json(res, 401, { problem: 'Not signed.' });
       if (entry) { await entryApi(req, res, path); if (res.headersSent) return undefined; }
       if (path === '/mcp' || path.startsWith('/api/')) return await api(req, res, path);
       if (!['GET', 'HEAD'].includes(req.method)) return json(res, 405, { problem: 'Not found.' });

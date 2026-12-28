@@ -37,7 +37,9 @@ npm run account -- "Sunny" 0 --plan pro --months 1 --extra 2
 | --- | --- | --- |
 | `FAL_KEY` | none | Switches on the studio and pays for everything that gets made |
 | `ZERNIO_API_KEY` | none | Switches on the ad accounts |
-| `MAIL_PASSWORD` | none | Opens sign-up: the password of the mailbox that sends the codes |
+| `CLARITIA_API_KEY` | none | Opens sign-up: sends the codes through Claritia |
+| `CLARITIA_WEBHOOK_SECRET` | none | Checks Claritia's reports at `/claritia` about emails that bounced |
+| `MAIL_PASSWORD` | none | The password of a mailbox that sends the codes when there's no Claritia key |
 | `MAIL_USER`, `MAIL_HOST` | `login@punchymango.com`, `smtp.purelymail.com` | That mailbox and its server |
 | `STRIPE_SECRET_KEY` | none | Switches on payments |
 | `PORT`, `HOST` | `8787` | Where it listens |
