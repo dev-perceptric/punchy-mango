@@ -9,6 +9,7 @@ const DAY_MS = 24 * 60 * 60_000;
 const GRACE_MS = 3 * DAY_MS;
 // A new bill is paid about an hour after the month starts, so it isn't late before this.
 const LATE_MS = DAY_MS / 2;
+const LOOK_MS = DAY_MS / 4;
 const QUOTE_MS = 15 * 60_000;
 export const LEAST_CREDIT = 10; const MOST_CREDIT = 500; const MOST_EXTRA = 100;
 const PAID = Object.keys(PLANS).filter((p) => PLANS[p].month > 0);
@@ -196,7 +197,12 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
       }
       return true;
     },
-    // Looks at every running plan again, for messages that never came.
-    async refresh() { for (const sub of store.running()) await sync(sub).catch((error) => console.error('Couldn’t look at one plan again:', error.code ?? error.name)); },
+    // Looks at every running plan again, for messages that never came. The host stops a quiet server, so when it last
+    // happened is kept, and it's asked for each time the server starts.
+    async refresh() {
+      if (now() - Number(store.setting('stripe.looked') ?? 0) < LOOK_MS) return;
+      store.setSetting('stripe.looked', String(now()));
+      for (const sub of store.running()) await sync(sub).catch((error) => console.error('Couldn’t look at one plan again:', error.code ?? error.name));
+    },
   };
 };

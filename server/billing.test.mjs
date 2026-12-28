@@ -161,6 +161,11 @@ test('two clicks can’t open two payments, and other people’s payments do not
   const sam = s.store.addAccount('sam@shop.example').id; const paid = await s.pay(); await s.billing.check(sam, paid.id); assert.equal(s.store.planOf(sam).id, 'free'); assert.equal(s.plan().id, 'plus');
 });
 
+test('a message that never came is caught up with later, not on every start', async (t) => {
+  const s = setUp(t); await s.buy('plus'); await s.billing.refresh(); s.at.now += 31 * DAY; for (const i of s.sub().items.data) i.current_period_end = Math.floor(s.at.now / 1000) + 30 * 86400;
+  await s.billing.refresh(); assert.equal(s.plan().monthlyLeft, 500); const before = s.asked.length; await s.billing.refresh(); assert.equal(s.asked.length, before);
+});
+
 test('moving from a test key to a real one starts clean', async (t) => {
   const s = setUp(t); await s.buy('plus'); for (const kind of Object.values(s.db)) for (const key of Object.keys(kind)) delete kind[key];
   const real = s.make(); await real.start(s.maya, { plan: 'pro' }); await s.pay(); assert.equal(s.plan().id, 'pro'); assert.equal(Object.keys(s.db.hooks).length, 1);

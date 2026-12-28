@@ -34,6 +34,6 @@ if (!entry.open) console.log('Sign-up is closed. Set MAIL_PASSWORD so codes can 
 const billing = STRIPE_SECRET_KEY ? createBilling({ store, stripe: createStripe(STRIPE_SECRET_KEY), publicUrl }) : null;
 if (billing) {
   billing.ready().then(() => console.log('Payments are on.'), (error) => console.error('Payments aren’t ready:', error.code ?? error.name, error.message));
-  setInterval(() => billing.refresh(), 6 * 60 * 60_000);
+  for (const [wait, again] of [[20_000, setTimeout], [60 * 60_000, setInterval]]) again(() => billing.refresh(), wait);
 } else console.log('Payments are off. Set STRIPE_SECRET_KEY to switch them on.');
 createApp({ studio, ads, entry, billing, store, site, folder, publicUrl }).listen(Number(PORT), HOST, () => console.log(`Punchy Mango is on http://localhost:${PORT}. The studio is at /studio.`));
