@@ -83,6 +83,7 @@ export const createStudio = ({ store, fal, folder, markup = MARKUP, dailyUsd = 5
     models: () => listed(markup),
     price: (body) => { const { model, ask } = readAsk(body); return centsFor(model.usd(ask), markup); },
     async make(account, body) {
+      if (!fal) throw no('off', 'The studio isn’t switched on yet.');
       const { model, ask } = readAsk(await withOwnPictures(account, body));
       const usd = model.usd(ask);
       const started = store.start({ account, kind: model.kind, model: model.id, cents: centsFor(usd, markup), usd }, { mostWorking: MOST_WORKING, dailyUsd });

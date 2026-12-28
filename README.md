@@ -25,7 +25,7 @@ npm run account -- "Sunny" 10
 
 | Name | Usual value | What it does |
 | --- | --- | --- |
-| `FAL_KEY` | none | Pays for everything that gets made |
+| `FAL_KEY` | none | Switches on the studio and pays for everything that gets made |
 | `ZERNIO_API_KEY` | none | Switches on the ad accounts |
 | `PORT`, `HOST` | `8787` | Where it listens |
 | `PUBLIC_URL` | the local address | Used in links given to AI apps |

@@ -1,4 +1,4 @@
-// Starts everything. Settings: FAL_KEY (needed), PORT, HOST, DATA_DIR, PUBLIC_URL, MARKUP, DAILY_LIMIT_USD.
+// Starts everything. Settings: FAL_KEY switches on the studio, PORT, HOST, DATA_DIR, PUBLIC_URL, MARKUP, DAILY_LIMIT_USD.
 // ZERNIO_API_KEY switches on the ad accounts.
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -11,14 +11,14 @@ import { createStudio } from './studio.mjs';
 import { createZernio } from './zernio.mjs';
 
 const { FAL_KEY, ZERNIO_API_KEY, PORT = '8787', HOST = '127.0.0.1' } = process.env;
-if (!FAL_KEY) { console.error('Set FAL_KEY first. Get one at https://fal.ai/dashboard/keys'); process.exit(1); }
+if (!FAL_KEY) console.log('The studio is off. Set FAL_KEY to switch it on: https://fal.ai/dashboard/keys');
 const site = join(import.meta.dirname, '..');
 const data = process.env.DATA_DIR ?? join(site, 'data');
 mkdirSync(data, { recursive: true });
 const store = openStore(join(data, 'punchy.db'));
 const folder = join(data, 'files');
-const studio = createStudio({ store, folder, fal: createFal(FAL_KEY), markup: Number(process.env.MARKUP ?? MARKUP), dailyUsd: Number(process.env.DAILY_LIMIT_USD ?? 50) });
-studio.resume();
+const studio = createStudio({ store, folder, fal: FAL_KEY ? createFal(FAL_KEY) : null, markup: Number(process.env.MARKUP ?? MARKUP), dailyUsd: Number(process.env.DAILY_LIMIT_USD ?? 50) });
+if (FAL_KEY) studio.resume();
 const publicUrl = process.env.PUBLIC_URL ?? `http://localhost:${PORT}`;
 const ads = ZERNIO_API_KEY ? createAds({ store, zernio: createZernio(ZERNIO_API_KEY), publicUrl, fileFor: studio.fileOf }) : null;
 if (!ads) console.log('Ad accounts are off. Set ZERNIO_API_KEY to switch them on.');
