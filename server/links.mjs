@@ -46,3 +46,16 @@ export const checkLink = async (link, lookup = realLookup, open = knock) => {
     return error.code === 'ENOTFOUND' ? { ok: false, why: 'the website doesn’t exist' } : { ok: null, why: 'the site didn’t answer our check' };
   }
 };
+
+// Reads a small JSON page from a public address, for apps that describe themselves on the web. It never follows a redirect.
+export const readJson = (address, lookup = realLookup) => new Promise((done, fail) => {
+  const at = new URL(address); const host = at.hostname.replace(/^\[|\]$/g, '');
+  if (at.protocol !== 'https:' || at.username || (at.port && at.port !== '443') || (isIP(host) && !isPublic(host))) { fail(new Error('address')); return; }
+  const asked = request(at, { lookup: safeLookup(lookup), timeout: 6000, signal: AbortSignal.timeout(8000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; LinkCheck/1.0)', Accept: 'application/json' } }, (response) => {
+    if (response.statusCode !== 200) { response.destroy(); fail(new Error('status')); return; }
+    let text = ''; response.setEncoding('utf8');
+    response.on('data', (part) => { text += part; if (text.length > 20_000) { response.destroy(); fail(new Error('big')); } });
+    response.on('end', () => { try { done(JSON.parse(text)); } catch (error) { fail(error); } }); response.on('error', fail);
+  });
+  asked.on('timeout', () => asked.destroy(new Error('slow'))); asked.on('error', fail); asked.end();
+});

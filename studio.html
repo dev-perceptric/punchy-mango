@@ -107,13 +107,10 @@ select{width:100%;height:46px;border:1px solid #e2d6b4;border-radius:12px;backgr
 .start button{text-align:left;background:var(--off);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .start img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .start span{padding:12px 14px 14px;font-weight:500}
-.gate{max-width:400px;margin:14vh auto 0;padding:24px;display:grid;gap:20px}
-.gate h1{font-size:46px}
-.gate img{width:72px}
-.gate input{height:52px;border:1px solid #e2d6b4;border-radius:14px;padding:0 14px;font-size:16px;width:100%;background:#fff}
 @media(hover:hover){.kinds button:hover:not([aria-pressed=true]),.ib:hover,.pick li button:hover:not([aria-pressed=true]){background:var(--off)}.c .ib:hover{background:var(--panel)}.seg button:hover:not([aria-pressed=true]),.add:hover{background:var(--panel)}.btn:hover:not([aria-disabled=true]),.next button:hover{background:var(--deep)}.start button:hover{background:var(--panel)}}
 @media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}#desk{border:0;border-bottom:1px solid var(--line);min-height:0;padding:16px}#wall{padding:20px 16px}header{padding:0 16px}.go{margin-bottom:-16px}.wall{columns:2 150px;column-gap:10px}.c{margin-bottom:10px}.wall:has(.c.au){columns:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:480px){nav a{padding:10px 8px!important}header{gap:6px!important;padding:0 14px!important}header img{height:20px!important}}
 </style>
 </head>
 <body>
@@ -130,14 +127,8 @@ select{width:100%;height:46px;border:1px solid #e2d6b4;border-radius:12px;backgr
 <symbol id="pl" viewBox="0 0 20 20"><path d="M7 4.500l9 5.500-9 5.500z"/></symbol><symbol id="pa" viewBox="0 0 20 20"><path d="M6 4.500h3v11H6zM11 4.500h3v11h-3z"/></symbol>
 </defs></svg>
 
-<div id="gate" class="gate" hidden>
-  <img src="/logo/mark.svg" alt="">
-  <h1>Come on in.</h1>
-  <form class="f" id="enter"><label for="key">Access key</label><input id="key" type="password" autocomplete="current-password" placeholder="pm_…" required><p class="say" role="alert" id="gsay"></p><button class="btn">Open the studio</button></form>
-</div>
-
 <div id="in" hidden>
-<header><a href="/" aria-label="Punchy Mango home"><img src="/logo/wordmark.svg" alt="Punchy Mango"></a><nav aria-label="Main"><a href="/studio" aria-current="page">Studio</a><a href="/ads">Ads</a></nav><span class="credit" id="credit"></span></header>
+<header><a href="/" aria-label="Punchy Mango home"><img src="/logo/wordmark.svg" alt="Punchy Mango"></a><nav aria-label="Main"><a href="/studio" aria-current="page">Studio</a><a href="/ads">Ads</a><a href="/account">Account</a></nav><span class="credit" id="credit"></span></header>
 <main>
 <form id="desk" aria-label="Make something">
   <div class="kinds" id="kinds" role="group" aria-label="What to make"></div>
@@ -159,14 +150,13 @@ select{width:100%;height:46px;border:1px solid #e2d6b4;border-radius:12px;backgr
 const $=id=>document.getElementById(id),money=c=>'$'+(c/100).toFixed(2),ic=n=>`<svg class="i" aria-hidden="true"><use href="#${n}"/></svg>`,esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const KIND={picture:['Picture','What should it show?','A bottle of mango hot sauce on a red table, hard summer light, a hand reaching in'],video:['Video','What happens?','The camera pushes in slowly while sauce drips onto a taco'],talking:['Talking ad','What do they say?','Okay, I put this on everything now. Sweet first, then it bites back.'],voice:['Voice','What should it say?','Sweet first. Then it bites back. Sunny’s mango hot sauce.'],music:['Music','What should it sound like?','Sunny surf guitar with handclaps, no singing, 20 seconds'],sound:['Sound','What’s the sound?','Hot pan sizzle, close up'],fix:['Fix','','']};
 const START=[['picture','A studio shot of a mango hot sauce bottle in the middle of a swirl of flying sauce, mango cubes and chilli rings, deep green background','splash.jpg','A product shot with a splash'],['picture','Square ad. A hot sauce bottle on bright yellow with the words “SWEET. THEN HEAT.” in huge red letters','headline.jpg','An ad with words on it'],['video','A hand pours hot sauce over a taco in slow motion, hard sunlight, red background','taco-video.jpg','A slow pour, on video'],['talking','Okay, I put this on everything now. Sweet first, then it bites back.','talk.jpg','Someone talking about it']];
-let key='',S={cents:0,models:[],creations:[]},kind='picture',model,pics=[],shape='1:1',size,sec,voice,timer,cost=null,sending=false;
+let S={cents:0,models:[],creations:[]},kind='picture',model,pics=[],shape='1:1',size,sec,voice,timer,cost=null,sending=false;
 const mem={get:(k,d)=>{try{return JSON.parse(localStorage.getItem('pm.'+k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem('pm.'+k,JSON.stringify(v))}catch{}}};
 // The server never keeps what was asked for, so the words live in this browser only.
 let said=mem.get('said',{}),draft=mem.get('draft',{});
-const call=async(path,body,method)=>{let r;try{r=await fetch(path,{method:method??(body?'POST':'GET'),headers:{Authorization:'Bearer '+key,...(body?{'Content-Type':'application/json'}:{})},body:body&&JSON.stringify(body)})}catch{throw Error('No connection. Try again.')}const j=await r.json().catch(()=>({}));if(r.status===401){out();throw Error(j.problem)}if(!r.ok)throw Error(j.problem??'Something broke. Try again.');return j};
-const out=()=>{clearTimeout(timer);mem.set('key','');$('in').hidden=true;$('gate').hidden=false};
-const open=async k=>{key=k;S=await call('/api/studio');mem.set('key',k);$('gate').hidden=true;$('in').hidden=false;setKind(mem.get('kind','picture'));wall();again()};
-$('enter').onsubmit=async e=>{e.preventDefault();$('gsay').textContent='';try{await open($('key').value.trim())}catch(x){$('gsay').textContent=x.message}};
+const call=async(path,body,method)=>{let r;try{r=await fetch(path,{method:method??(body?'POST':'GET'),headers:body?{'Content-Type':'application/json'}:{},body:body&&JSON.stringify(body)})}catch{throw Error('No connection. Try again.')}const j=await r.json().catch(()=>({}));if(r.status===401){out();throw Error(j.problem)}if(!r.ok)throw Error(j.problem??'Something broke. Try again.');return j};
+const out=()=>{clearTimeout(timer);location.replace('/start?next=/studio')};
+const open=async()=>{S=await call('/api/studio');$('in').hidden=false;setKind(mem.get('kind','picture'));wall();again()};
 
 const group=(el,list,now,pick)=>{el.innerHTML=list.map(([v,t])=>`<button type="button" aria-pressed="${v===now}">${t}</button>`).join('');[...el.children].forEach((b,i)=>b.onclick=()=>{pick(list[i][0]);[...el.children].forEach(x=>x.setAttribute('aria-pressed',x===b));price()})};
 function setKind(k,keep){if(!KIND[k])k='picture';draft[kind]=$('w').value;kind=k;mem.set('kind',k);
@@ -221,7 +211,7 @@ function card(c){const d=document.createElement('article');d.className='c';const
  const del=d.querySelector('.del');if(del)del.onclick=()=>{const bar=del.parentElement,old=bar.innerHTML;bar.innerHTML=`<div class="t">Delete it for good?</div><div class="next" style="padding:0"><button type="button">Delete</button><button type="button">Keep</button></div>`;const[y,n]=bar.querySelectorAll('button');n.focus();const back=()=>{const el=card(c);d.replaceWith(el);seen.set(c.id,{el,status:c.status})};n.onclick=back;y.onclick=async()=>{try{await call('/api/creations/'+c.id,null,'DELETE');S.creations=S.creations.filter(z=>z.id!==c.id);delete said[c.id];mem.set('said',said);wall()}catch(x){tell(x.message);back()}}};
  if(au&&c.file){const a=new Audio(c.file);a.preload='metadata';const b=d.querySelector('.play button'),r=d.querySelector('.play input'),o=d.querySelector('output'),t=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'';const up=()=>{if(a.duration)r.value=a.currentTime/a.duration*1000;o.textContent=t(a.paused&&!a.currentTime?a.duration:a.currentTime);b.innerHTML=ic(a.paused?'pl':'pa');b.setAttribute('aria-label',a.paused?'Play':'Pause')};b.onclick=()=>{if(a.paused){document.dispatchEvent(new CustomEvent('hush',{detail:a}));a.play()}else a.pause()};document.addEventListener('hush',e=>{if(e.detail!==a)a.pause()});r.oninput=()=>{if(a.duration)a.currentTime=r.value/1000*a.duration};for(const e of['timeupdate','loadedmetadata','play','pause','ended'])a.addEventListener(e,up)}
  return d}
-key=mem.get('key','');key?open(key).catch(x=>{$('gate').hidden=false;$('gsay').textContent=x.message}):out();
+open().catch(x=>{$('in').hidden=false;tell(x.message)});
 </script>
 </body>
 </html>

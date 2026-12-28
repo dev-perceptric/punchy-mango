@@ -3,16 +3,19 @@ import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
+import { isPublic } from './links.mjs';
 import { createMcp } from './mcp.mjs';
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
 // Only these parts of the repo are on the web.
-const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html', '/ads': 'ads.html', '/ads.html': 'ads.html' };
+const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html', '/ads': 'ads.html', '/ads.html': 'ads.html', '/start': 'start.html', '/connect': 'start.html', '/account': 'account.html' };
 const FOLDERS = /^\/(fonts|vendor|logo|media)\/[\w./-]+$/;
 const MADE = /^\/files\/([0-9a-f]{36}\.(png|jpg|webp|svg|mp4|mp3|wav))$/;
 const BIGGEST = 30 * 1024 * 1024;
-const WRONG_KEYS = 20;
-const WRONG_KEYS_MS = 10 * 60_000;
+const SMALL = 64 * 1024;
+const COOKIE = 'pm_session';
+// Nobody can put our pages inside theirs and trick people into clicking.
+const PAGE = { 'Cache-Control': 'no-cache', 'X-Frame-Options': 'DENY', 'Content-Security-Policy': `frame-ancestors 'none'`, 'Referrer-Policy': 'strict-origin-when-cross-origin' };
 
 const sendFile = async (req, res, path, extra = {}) => {
   const info = await stat(path).catch(() => null);
@@ -31,26 +34,68 @@ const sendFile = async (req, res, path, extra = {}) => {
   return req.method === 'HEAD' ? res.end() : createReadStream(path).pipe(res);
 };
 const json = (res, status, body) => { res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }); res.end(body === null ? '' : JSON.stringify(body)); };
-const read = async (req) => {
+const readRaw = async (req, most) => {
   let size = 0; const parts = [];
-  for await (const part of req) { size += part.length; if (size > BIGGEST) throw Object.assign(new Error('big'), { problem: 'Those pictures are too big. Keep them under 20 MB together.', status: 413 }); parts.push(part); }
-  try { return JSON.parse(Buffer.concat(parts).toString() || '{}'); } catch { throw Object.assign(new Error('json'), { problem: 'That didn’t come through right.', status: 400 }); }
+  for await (const part of req) { size += part.length; if (size > most) throw Object.assign(new Error('big'), { problem: 'Those pictures are too big. Keep them under 20 MB together.', status: 413 }); parts.push(part); }
+  return Buffer.concat(parts);
+};
+const read = async (req, most = BIGGEST) => {
+  const raw = await readRaw(req, most);
+  try { return Object(JSON.parse(raw.toString() || '{}')); } catch { throw Object.assign(new Error('json'), { problem: 'That didn’t come through right.', status: 400 }); }
 };
 
-export const createApp = ({ studio, ads = null, store, site, folder, publicUrl }) => {
+// Where a request came from. The host's own server passes it on, and adds the real address last.
+const fromOf = (req) => { const near = req.socket.remoteAddress ?? ''; const told = String(req.headers['x-forwarded-for'] ?? '').split(',').at(-1).trim(); return told && !isPublic(near.replace(/^::ffff:/, '')) ? told : near; };
+const cookieOf = (req) => new RegExp(`(?:^|; )${COOKIE}=([\\w-]+)`).exec(req.headers.cookie ?? '')?.[1];
+
+export const createApp = ({ studio, ads = null, entry = null, billing = null, store, site, folder, publicUrl }) => {
   const mcp = createMcp({ studio, ads, store, publicUrl });
-  const wrong = new Map();
-  const accountOf = (req) => {
-    const from = req.socket.remoteAddress; const now = Date.now(); const misses = wrong.get(from);
-    if (misses && misses.until < now) wrong.delete(from);
-    else if (misses?.n >= WRONG_KEYS) return null;
-    const account = store.accountFor(/^Bearer (\S+)$/.exec(req.headers.authorization ?? '')?.[1]);
-    if (!account && req.headers.authorization) wrong.set(from, { n: (wrong.get(from)?.n ?? 0) + 1, until: now + WRONG_KEYS_MS });
-    return account;
+  const secure = publicUrl.startsWith('https://');
+  const cookie = (value, seconds) => `${COOKIE}=${value}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${seconds}${secure ? '; Secure' : ''}`;
+  const foreign = ({ headers: { origin, host } }) => Boolean(origin) && !(URL.canParse(origin) && [host, new URL(publicUrl).host].includes(new URL(origin).host));
+  // Pages use the cookie, AI apps a key or a pass. A cookie never opens /mcp, and only works for changes asked from our own pages.
+  const accountOf = (req, path) => {
+    const key = /^Bearer (\S+)$/i.exec(req.headers.authorization ?? '')?.[1];
+    if (key || path === '/mcp') return store.accountFor(key);
+    if (req.method !== 'GET' && foreign(req)) return null;
+    return store.accountIn(cookieOf(req));
+  };
+  // Everything that has to work before someone is signed in.
+  const entryApi = async (req, res, path) => {
+    if (path === '/.well-known/oauth-protected-resource' || path === '/.well-known/oauth-protected-resource/mcp') return json(res, 200, entry.about.resource);
+    if (['/.well-known/oauth-authorization-server', '/.well-known/oauth-authorization-server/mcp', '/.well-known/openid-configuration'].includes(path)) return json(res, 200, entry.about.server);
+    if (req.method === 'POST' && path === '/oauth/register') { const { status, body } = entry.register(await read(req, SMALL), fromOf(req)); return json(res, status, body); }
+    if (req.method === 'POST' && path === '/oauth/token') { const { status, body } = entry.token(Object.fromEntries(new URLSearchParams((await readRaw(req, SMALL)).toString()))); return json(res, status, body); }
+    if (['/api/code', '/api/enter', '/api/leave'].includes(path) && foreign(req)) return json(res, 403, { problem: 'That only works on our own pages.' });
+    if (req.method === 'POST' && path === '/api/code') return json(res, 200, await entry.sendCode((await read(req, SMALL)).email, fromOf(req)));
+    if (req.method === 'POST' && path === '/api/enter') { const body = await read(req, SMALL); const { session, seconds } = entry.checkCode(body.email, body.code); res.setHeader('Set-Cookie', cookie(session, seconds)); return json(res, 200, {}); }
+    if (req.method === 'POST' && path === '/api/leave') { store.signOut(cookieOf(req) ?? ''); res.setHeader('Set-Cookie', cookie('', 0)); return json(res, 200, {}); }
+    if (req.method === 'GET' && path === '/api/entry') { const account = store.accountIn(cookieOf(req)); return json(res, 200, { open: entry.open, email: account ? account.email ?? account.name : null }); }
+  };
+  const accountApi = async (req, res, path, account) => {
+    if (req.method === 'GET' && path === '/api/account') return json(res, 200, { email: account.email ?? account.name, plan: store.planOf(account.id), billing: billing?.show(account.id) ?? null, connections: store.connections(account.id), link: `${publicUrl}/mcp` });
+    if (req.method !== 'POST') return json(res, 404, { problem: 'Not found.' });
+    const body = await read(req, SMALL);
+    if (path === '/api/account/unlink') { store.endConnection(account.id, String(body.id)); return json(res, 200, {}); }
+    if (entry && path === '/api/connect/ask') return json(res, 200, await entry.ask(body));
+    if (entry && path === '/api/connect/answer') return json(res, 200, { url: await entry.allow(account.id, body, body.yes === true) });
+    if (!path.startsWith('/api/billing/')) return json(res, 404, { problem: 'Not found.' });
+    if (!billing) return json(res, 503, { problem: 'Paid plans aren’t open yet. You can use Free for now.' });
+    if (path === '/api/billing/start') return json(res, 200, await billing.start(account.id, body));
+    if (path === '/api/billing/credit') return json(res, 200, await billing.credit(account.id, body.dollars));
+    if (path === '/api/billing/change') return json(res, 200, await billing.change(account.id, body));
+    if (path === '/api/billing/manage') return json(res, 200, await billing.manage(account.id));
+    if (path === '/api/billing/check') { await billing.check(account.id, body.session); return json(res, 200, {}); }
+    return json(res, 404, { problem: 'Not found.' });
   };
   const api = async (req, res, path) => {
-    const account = accountOf(req);
-    if (!account) { res.setHeader('WWW-Authenticate', 'Bearer'); return json(res, 401, { problem: 'That access key isn’t right.' }); }
+    const account = accountOf(req, path);
+    if (!account) {
+      res.setHeader('WWW-Authenticate', entry && path === '/mcp' ? `Bearer resource_metadata="${publicUrl}/.well-known/oauth-protected-resource/mcp"` : 'Bearer');
+      return json(res, 401, { problem: 'Sign in first.' });
+    }
+    // An AI app may only use /mcp, so it can't pay, raise a limit or sign other apps in.
+    if (path !== '/mcp' && /^Bearer pma_/i.test(req.headers.authorization ?? '')) return json(res, 403, { problem: 'That only works on our own pages.' });
     const one = /^\/api\/creations\/([0-9a-f-]{36})$/.exec(path)?.[1];
     if (path === '/mcp') { if (req.method !== 'POST') return json(res, 405, { problem: 'Post only.' }); const answer = await mcp(account.id, await read(req)); return answer ? json(res, 200, answer) : json(res, 202, null); }
     if (req.method === 'GET' && path === '/api/studio') return json(res, 200, { name: account.name, cents: account.cents, models: studio.models(), creations: studio.list(account.id) });
@@ -59,6 +104,7 @@ export const createApp = ({ studio, ads = null, store, site, folder, publicUrl }
     if (req.method === 'POST' && path === '/api/make') return json(res, 200, await studio.make(account.id, await read(req)));
     if (req.method === 'DELETE' && one) return (await studio.remove(account.id, one)) ? json(res, 200, {}) : json(res, 404, { problem: 'That one can’t be removed.' });
     if (path === '/api/ads' || path.startsWith('/api/ads/')) return adsApi(req, res, path, account);
+    if (/^\/api\/(account|connect|billing)(\/|$)/.test(path)) return accountApi(req, res, path, account);
     return json(res, 404, { problem: 'Not found.' });
   };
   const adsApi = async (req, res, path, account) => {
@@ -79,13 +125,15 @@ export const createApp = ({ studio, ads = null, store, site, folder, publicUrl }
   return createServer(async (req, res) => {
     try {
       const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+      if (path === '/stripe' && req.method === 'POST' && billing) return (await billing.hear(await readRaw(req, 1024 * 1024), req.headers['stripe-signature'])) ? json(res, 200, {}) : json(res, 400, { problem: 'Not signed.' });
+      if (entry) { await entryApi(req, res, path); if (res.headersSent) return undefined; }
       if (path === '/mcp' || path.startsWith('/api/')) return await api(req, res, path);
       if (!['GET', 'HEAD'].includes(req.method)) return json(res, 405, { problem: 'Not found.' });
       const made = MADE.exec(path)?.[1];
       // A made SVG could carry a script, so it opens in a box where nothing runs.
       if (made) return await sendFile(req, res, join(folder, made), { 'Cache-Control': 'private, max-age=31536000, immutable', 'Content-Security-Policy': `default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox` });
       const page = PAGES[path] ?? (FOLDERS.test(path) && !path.includes('..') ? normalize(path) : null);
-      return page ? await sendFile(req, res, join(site, page), { 'Cache-Control': 'no-cache' }) : json(res, 404, { problem: 'Not found.' });
+      return page ? await sendFile(req, res, join(site, page), page.endsWith('.html') && page !== 'index.html' ? PAGE : { 'Cache-Control': 'no-cache' }) : json(res, 404, { problem: 'Not found.' });
     } catch (error) {
       if (error.problem) return json(res, error.status ?? (error.code === 'not_enough' ? 402 : 400), { problem: error.problem, code: error.code });
       console.error(req.method, 'failed:', error.name);

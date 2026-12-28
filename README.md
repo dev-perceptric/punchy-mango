@@ -1,6 +1,6 @@
 # Punchy Mango
 
-The AI agent that runs your paid ads. This repo has the homepage, the studio, the ads page and the server behind them.
+The AI agent that runs your paid ads. This repo has the homepage, sign-up, payments, the studio, the ads page and the server behind them.
 
 ## Run it
 
@@ -13,15 +13,18 @@ FAL_KEY=your-key npm start
 - Homepage: http://localhost:8787
 - Studio: http://localhost:8787/studio
 - Ad accounts: http://localhost:8787/ads
-- Connection for ChatGPT, Claude or Cursor: `http://localhost:8787/mcp`, with the access key as a Bearer token
+- Your account: http://localhost:8787/account
+- Connection for ChatGPT, Claude or Cursor: `http://localhost:8787/mcp`
 
-Make an account with some credit. It prints the access key once:
+Sign in with any email address. On your own computer the code shows up in the terminal.
+
+You can also make an account by hand, with some credit. It prints an access key once, which works on `/mcp` as a Bearer token:
 
 ```bash
 npm run account -- "Sunny" 10
 ```
 
-Sign-up and payments aren't built yet, so this is also how someone gets on a paid plan. This puts Sunny on Pro for a month, with two more ad accounts:
+This gives Sunny a month of Pro for free, with two more ad accounts:
 
 ```bash
 npm run account -- "Sunny" 0 --plan pro --months 1 --extra 2
@@ -33,6 +36,9 @@ npm run account -- "Sunny" 0 --plan pro --months 1 --extra 2
 | --- | --- | --- |
 | `FAL_KEY` | none | Switches on the studio and pays for everything that gets made |
 | `ZERNIO_API_KEY` | none | Switches on the ad accounts |
+| `MAIL_PASSWORD` | none | Opens sign-up: the password of the mailbox that sends the codes |
+| `MAIL_USER`, `MAIL_HOST` | `login@punchymango.com`, `smtp.purelymail.com` | That mailbox and its server |
+| `STRIPE_SECRET_KEY` | none | Switches on payments |
 | `PORT`, `HOST` | `8787` | Where it listens |
 | `PUBLIC_URL` | the local address | Used in links given to AI apps |
 | `DATA_DIR` | `data/` | Accounts, credit and finished files |
@@ -62,6 +68,21 @@ The plans are in `server/plans.mjs`, and the homepage is built from the same lis
 - **Tasks:** one look at the ads or one set of suggestions is one task. Only Free has a limit. A task that fails isn't counted.
 - **Free:** the first ad account brings $1 of credit. After 14 days without a visit the logins are disconnected.
 - **Not built yet:** teammates, rules for each client, and a limit on how many ads run at once.
+
+## Signing in
+
+People type their email and get a six-number code. There are no passwords. `server/entry.mjs` also runs the sign-in for AI apps (OAuth 2.1): the app sends the person to `/connect`, they say yes, and the app gets its own pass, which only works on `/mcp`. Apps can be disconnected on `/account`.
+
+## Payments
+
+Make a Stripe key and set it as `STRIPE_SECRET_KEY`. On its first start the server makes the products, prices, the page for cards and bills, and the webhook, so there is nothing else to set up. The key needs these permissions:
+
+- **Write:** Products, Prices, Customers, Checkout Sessions, Subscriptions, Invoices, Customer portal, Webhook Endpoints
+- **Read:** Charges, PaymentIntents, Disputes
+
+Cards are only typed on Stripe's pages. `server/billing.mjs` always reads back from Stripe what was paid, so a message that comes twice or late changes nothing. A bigger plan starts now and a smaller one when the paid time is over. When a card fails the plan goes on for three days.
+
+Changing a price in `server/plans.mjs` makes a new price at Stripe. People who already pay keep their old one. Tax isn't collected until Stripe Tax is set up.
 
 ## How the money works
 

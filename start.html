@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in to Punchy Mango</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/logo/favicon.svg">
+<style>
+@font-face{font-family:Com;src:url(/fonts/commissioner-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Hank;src:url(/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--mango:#ffc414;--deep:#ffab00;--paper:#fffefb;--off:#fff9e4;--panel:#fff0b8;--line:#f0e7cd;--ink:#130f0c;--mute:#6b6253;--bad:#b3321a;--serif:Com,"Commissioner",system-ui,sans-serif;--sans:Hank,"Hanken Grotesk",system-ui,sans-serif;--out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.45 var(--sans);-webkit-font-smoothing:antialiased;min-height:100dvh}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;touch-action:manipulation}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.05em;line-height:1.1}
+h2{font-weight:500;letter-spacing:-.04em}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);height:64px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{height:30px;display:block}
+header a:first-child{margin-right:auto}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
+nav a[aria-current]{background:var(--panel)}
+@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important}header img{height:22px!important}}
+.credit{font-weight:500;font-variant-numeric:tabular-nums;background:var(--off);border-radius:99px;padding:8px 14px}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
+nav a[aria-current]{background:var(--panel)}
+.btn{min-height:46px;padding:0 20px;border-radius:12px;background:var(--mango);font-weight:600;font-size:15px;white-space:nowrap;transition:background-color .15s,transform .16s var(--out)}
+.btn:active{transform:scale(.98)}
+.btn.q{background:var(--off);font-weight:500}
+.btn:disabled{background:var(--panel);color:var(--mute);cursor:default}
+.lk{text-decoration:underline;text-underline-offset:3px;padding:8px 0;font-size:15px}
+.lk:disabled{color:var(--mute);cursor:default}
+.say{min-height:1.4em;color:var(--bad);font-size:15px}
+input[type=email],input.code{width:100%;height:54px;border:1px solid #e2d6b4;border-radius:14px;background:#fff;padding:0 16px;font-size:17px}
+@media(hover:hover){.btn:hover:not(:disabled){background:var(--deep)}.btn.q:hover:not(:disabled){background:var(--panel)}nav a:hover:not([aria-current]){background:var(--off)}}
+@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important;padding:0 14px!important}header img{height:20px!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{min-height:100dvh;display:grid;place-items:center;padding:24px 18px}
+.card{width:min(420px,100%);display:grid;gap:14px}
+.card>a{justify-self:start}.card>a img{height:30px;display:block;margin-bottom:22px}
+h1{font-size:clamp(36px,9vw,46px)}
+.card p{color:var(--mute);text-wrap:pretty}.card .say{color:var(--bad)}
+label{font-weight:500}
+.card .btn{width:100%;height:54px;font-size:16px;border-radius:14px}
+input.code{font-size:28px;font-weight:600;letter-spacing:.34em;text-align:center;padding-left:.34em;font-variant-numeric:tabular-nums}
+form{display:grid;gap:12px}.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.asks{list-style:none;padding:18px;margin:4px 0;background:var(--off);border-radius:16px;display:grid;gap:12px}.asks li{display:flex;gap:12px;line-height:1.4}
+.asks li::before{content:"";width:7px;height:11px;border:solid var(--ink);border-width:0 1.6px 1.6px 0;transform:rotate(42deg);margin:3px 4px 0;flex:none}.asks .not::before{width:12px;height:0;border-width:0 0 1.6px;transform:none;margin:10px 2px 0}
+b{font-weight:600;color:var(--ink)}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="card">
+<a href="/" aria-label="Punchy Mango home"><img src="/logo/wordmark.svg" alt="Punchy Mango"></a>
+<form id="s1" hidden><h1>Come on in.</h1><p id="why">New here or coming back, it’s the same: we email you a code.</p><label for="em">Your email</label><input id="em" type="email" autocomplete="email" placeholder="you@yourshop.com" required><button class="btn">Send me a code</button></form>
+<form id="s2" hidden><h1>Check your email.</h1><p>We sent 6 numbers to <b id="to"></b></p><label for="co">Your code</label><input id="co" class="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]*" maxlength="7" required><button class="btn">Sign in</button><div class="row"><button type="button" class="lk" id="more">Send a new code</button><button type="button" class="lk" id="other">Use another email</button></div></form>
+<section id="s3" style="display:grid;gap:14px" hidden><h1>Connect <span id="an"></span>?</h1><p>You’re signed in as <b id="me"></b>. <button type="button" class="lk" id="swap" style="padding:0">Not you?</button></p><ul class="asks"><li>See your ad accounts, campaigns and results</li><li>Suggest changes, and send the ones you say yes to</li><li>Spend your AI credit on pictures, videos and sound</li><li class="not">It can’t change your plan or your daily limit</li></ul><p>You’ll go back to <b id="wh"></b>. Only say yes if you started this yourself.</p><button class="btn" id="yes">Connect</button><button class="btn q" id="no">No, go back</button></section>
+<section id="s4" hidden><h1 id="ot"></h1><p id="ox" style="margin-top:12px"></p></section>
+<p class="say" id="say" role="alert"></p>
+</main>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const call=async(path,body)=>{let r;try{r=await fetch(path,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body&&JSON.stringify(body)})}catch{throw Error('No connection. Try again.')}const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(Error(j.problem??'Something broke. Try again.'),{status:r.status,code:j.code});return j};
+const q=new URLSearchParams(location.search),joining=location.pathname==='/connect',asked=Object.fromEntries(q);
+const show=n=>{for(const i of['s1','s2','s3','s4'])$(i).hidden=i!==n;$('say').textContent=''};
+const stop=(t,x)=>{show('s4');$('ot').textContent=t;$('ox').textContent=x};
+let email='',busy=false;
+const run=async work=>{if(busy)return;busy=true;$('say').textContent='';const bs=[...document.querySelectorAll('.btn')];bs.forEach(b=>b.disabled=true);try{await work()}catch(e){$('say').textContent=e.message}busy=false;bs.forEach(b=>b.disabled=false)};
+const NEXT=['/ads','/studio','/account'];
+const go=async me=>{
+ if(joining){let a;try{a=await call('/api/connect/ask',asked)}catch(e){stop('That didn’t work.',e.message);return}
+  $('an').textContent=a.app;$('wh').textContent=a.to;$('me').textContent=me;show('s3');return}
+ const plan=q.get('plan');location.replace(plan&&/^\w+$/.test(plan)&&plan!=='free'?'/account?plan='+plan+(q.get('yearly')==='1'?'&yearly=1':''):NEXT.includes(q.get('next'))?q.get('next'):'/account')};
+const send=async()=>{const r=await call('/api/code',{email:$('em').value});email=r.email;$('to').textContent=email;$('co').value='';show('s2');$('co').focus();wait()};
+let left,tick;const wait=()=>{left=30;clearInterval(tick);const b=$('more');b.disabled=true;const f=()=>{b.textContent=left>0?`Send a new code in ${left}`:'Send a new code';if(left--<=0){b.disabled=false;clearInterval(tick)}};f();tick=setInterval(f,1000)};
+$('s1').onsubmit=e=>{e.preventDefault();run(send)};$('more').onclick=()=>run(send);$('other').onclick=()=>{show('s1');$('em').select()};
+const enter=()=>run(async()=>{try{await call('/api/enter',{email,code:$('co').value})}catch(e){$('co').select();throw e}await go(email)});
+$('s2').onsubmit=e=>{e.preventDefault();enter()};$('co').oninput=()=>{if($('co').value.replace(/\D/g,'').length===6)enter()};
+const answer=yes=>run(async()=>{const r=await call('/api/connect/answer',{...asked,yes});location.assign(r.url);if(yes)setTimeout(()=>stop('Connected.','You can close this page and go back to your AI app.'),1500)});
+$('yes').onclick=()=>answer(true);$('no').onclick=()=>answer(false);$('swap').onclick=()=>run(async()=>{await call('/api/leave',{});show('s1');$('em').focus()});
+if(joining)$('why').textContent='Sign in to connect your AI app. New here? This makes your account too.';
+call('/api/entry').then(r=>{if(r.email)return go(r.email);if(!r.open)return stop('Almost ripe!','Sign-up isn’t open yet. Come back soon.');show('s1');$('em').focus()}).catch(e=>stop('That didn’t work.',e.message));
+</script>
+</body>
+</html>

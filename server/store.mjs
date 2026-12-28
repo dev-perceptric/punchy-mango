@@ -3,6 +3,7 @@
 // Credit only ever changes together with a line in `entries`. The words behind a creation are never stored.
 import { createHash, randomBytes, randomUUID } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
+import { addressOf } from './mail.mjs';
 import { addMonths, monthOf, PLANS, WELCOME } from './plans.mjs';
 
 const TABLES = `
@@ -16,10 +17,17 @@ create table if not exists ads (account text primary key references accounts, pr
 create table if not exists changes (
   id text primary key, account text not null references accounts, ad_account text not null, text text not null, plan text not null, status text not null default 'waiting', problem text, at integer not null);
 create index if not exists changes_by_account on changes (account, at desc);
-create table if not exists picks (account text not null references accounts, ad_account text not null, used integer not null default 1, worked_at integer, at integer not null, primary key (account, ad_account));`;
+create table if not exists picks (account text not null references accounts, ad_account text not null, used integer not null default 1, worked_at integer, at integer not null, primary key (account, ad_account));
+create table if not exists codes (email text primary key, hash text not null, tries integer not null default 0, until integer not null);
+create table if not exists sessions (hash text primary key, account text not null references accounts, until integer not null);
+create table if not exists apps (id text primary key, name text not null, returns text not null, at integer not null);
+create table if not exists passes (hash text primary key, kind text not null, account text not null references accounts, app text not null, app_name text not null, connection text not null, until integer not null, more text);
+create index if not exists passes_by_account on passes (account);
+create table if not exists settings (key text primary key, value text not null);`;
 // Added after the first version, so an older file gets them too.
 const LATER = {
-  accounts: { plan: `text not null default 'free'`, plan_from: 'integer', plan_until: 'integer', extra: 'integer not null default 0', plan_cents: 'integer not null default 0 check (plan_cents >= 0)', month: 'integer not null default -1', tasks: 'integer not null default 0', seen_at: 'integer' },
+  accounts: { plan: `text not null default 'free'`, plan_from: 'integer', plan_until: 'integer', extra: 'integer not null default 0', plan_cents: 'integer not null default 0 check (plan_cents >= 0)', month: 'integer not null default -1', tasks: 'integer not null default 0', seen_at: 'integer',
+    email: 'text', month_credit: 'integer not null default 0', paid_until: 'integer', customer: 'text', sub: 'text', checkout: 'text', yearly: 'integer not null default 0', leaving: 'integer not null default 0', later: 'text' },
   creations: { plan_cents: 'integer not null default 0' },
   ads: { asleep: 'integer not null default 0' },
 };
@@ -36,6 +44,7 @@ export const openStore = (path, { now = Date.now } = {}) => {
     const known = db.prepare(`pragma table_info(${table})`).all().map((c) => c.name);
     for (const [name, type] of Object.entries(columns)) if (!known.includes(name)) db.exec(`alter table ${table} add column ${name} ${type}`);
   }
+  db.exec('create unique index if not exists accounts_by_email on accounts (email); create unique index if not exists accounts_by_customer on accounts (customer);');
   const one = (sql, ...values) => db.prepare(sql).get(...values);
   const run = (sql, ...values) => db.prepare(sql).run(...values).changes;
   const together = (work) => { db.exec('begin immediate'); try { const out = work(); db.exec('commit'); return out; } catch (error) { db.exec('rollback'); throw error; } };
@@ -45,39 +54,50 @@ export const openStore = (path, { now = Date.now } = {}) => {
     run(`update accounts set ${pot} = ${pot} + ? where id = ?`, cents, account);
     return true;
   };
+  // What's left of a month's credit goes.
+  const endCredit = (a) => { if (a.plan_cents > 0) move(a.id, 'ended', randomUUID(), -a.plan_cents, 'plan_cents'); };
   // Brings an account up to date: a plan that ran out goes back to Free, and a new month brings new credit and tasks.
-  // What's left of last month's credit goes. Call it inside `together`.
+  // A month's credit only comes once that month is paid for, and a bigger plan in the same month brings just the difference.
+  // Call it inside `together`.
   const upToDate = (id) => {
     let a = one('select * from accounts where id = ?', id);
     if (!a) return null;
     if (a.plan !== 'free' && a.plan_until !== null && a.plan_until <= now()) {
-      move(id, 'ended', `${id}:${a.plan_from}:${a.month}`, -a.plan_cents, 'plan_cents');
-      run(`update accounts set plan = 'free', plan_from = plan_until, plan_until = null, extra = 0, month = -1 where id = ?`, id);
+      endCredit(a);
+      run(`update accounts set plan = 'free', plan_from = plan_until, plan_until = null, paid_until = null, extra = 0, later = null, month = -1, month_credit = 0 where id = ?`, id);
       a = one('select * from accounts where id = ?', id);
     }
     const from = a.plan_from ?? a.created_at; const { n, next } = monthOf(from, now());
-    if (n !== a.month) {
-      if (a.plan_cents > 0) move(id, 'ended', `${id}:${from}:${a.month}`, -a.plan_cents, 'plan_cents');
-      if (PLANS[a.plan].credit > 0) move(id, 'plan', `${id}:${from}:${n}`, PLANS[a.plan].credit, 'plan_cents');
-      run('update accounts set month = ?, tasks = 0 where id = ?', n, id);
+    if (n !== a.month) { endCredit(a); run('update accounts set month = ?, tasks = 0, month_credit = 0 where id = ?', n, id); a = one('select * from accounts where id = ?', id); }
+    const { credit } = PLANS[a.plan];
+    if (credit > a.month_credit && addMonths(from, n) < (a.paid_until ?? Infinity)) {
+      move(id, 'plan', `${id}:${from}:${n}:${credit}`, credit - a.month_credit, 'plan_cents');
+      run('update accounts set month_credit = ? where id = ?', credit, id);
       a = one('select * from accounts where id = ?', id);
     }
     return { ...a, next };
   };
   const current = (id) => together(() => upToDate(id));
+  const here = (id) => {
+    if (now() - (one('select seen_at from accounts where id = ?', id).seen_at ?? 0) > HOUR_MS) run('update accounts set seen_at = ? where id = ?', now(), id);
+    const a = current(id);
+    return { id: a.id, name: a.name, email: a.email, cents: a.cents + a.plan_cents };
+  };
   return {
     addAccount(name, cents = 0) {
       const id = randomUUID(); const key = `pm_${randomBytes(24).toString('hex')}`;
-      together(() => { run('insert into accounts (id, name, key_hash, created_at, seen_at) values (?, ?, ?, ?, ?)', id, name, hash(key), now(), now()); if (cents > 0) move(id, 'topup', randomUUID(), cents); });
+      together(() => { run('insert into accounts (id, name, email, key_hash, created_at, seen_at) values (?, ?, ?, ?, ?, ?)', id, name, addressOf(name), hash(key), now(), now()); if (cents > 0) move(id, 'topup', randomUUID(), cents); });
       return { id, key };
     },
-    // Whose key it is. This is also how we know someone is still around.
+    // Whose key or pass it is. This is also how we know someone is still around.
     accountFor(key) {
-      const found = typeof key === 'string' && key.startsWith('pm_') ? one('select id, seen_at from accounts where key_hash = ?', hash(key)) : null;
-      if (!found) return null;
-      if (now() - (found.seen_at ?? 0) > HOUR_MS) run('update accounts set seen_at = ? where id = ?', now(), found.id);
-      const a = current(found.id);
-      return { id: a.id, name: a.name, cents: a.cents + a.plan_cents };
+      if (typeof key !== 'string') return null;
+      const found = key.startsWith('pm_') ? one('select id from accounts where key_hash = ?', hash(key)) : key.startsWith('pma_') ? one(`select account as id from passes where hash = ? and kind = 'access' and until > ?`, hash(key), now()) : null;
+      return found ? here(found.id) : null;
+    },
+    accountIn(session) {
+      const found = typeof session === 'string' && session ? one('select account from sessions where hash = ? and until > ?', hash(session), now()) : null;
+      return found ? here(found.account) : null;
     },
     accountNamed: (name) => one('select id, name, cents from accounts where name = ?', name) ?? null,
     balance: (account) => { const a = current(account); return a ? a.cents + a.plan_cents : 0; },
@@ -90,12 +110,67 @@ export const openStore = (path, { now = Date.now } = {}) => {
     setPlan: (account, plan, { months = 1, extra } = {}) => together(() => {
       const a = upToDate(account);
       if (!PLANS[plan]) throw new Error('No such plan');
-      if (plan === a.plan && plan !== 'free') { run('update accounts set plan_until = ?, extra = ? where id = ?', addMonths(a.plan_until, months), extra ?? a.extra, account); return; }
-      if (a.plan_cents > 0) move(account, 'ended', `${account}:${a.plan_from ?? a.created_at}:${a.month}`, -a.plan_cents, 'plan_cents');
-      const from = Math.max(now(), (a.plan_from ?? 0) + 1);
-      run('update accounts set plan = ?, plan_from = ?, plan_until = ?, extra = ?, month = -1 where id = ?', plan, from, plan === 'free' ? null : addMonths(from, months), plan === 'free' ? 0 : extra ?? 0, account);
+      if (plan === a.plan && plan !== 'free') { const until = addMonths(a.plan_until, months); run('update accounts set plan_until = ?, paid_until = ?, extra = ? where id = ?', until, until, extra ?? a.extra, account); return; }
+      endCredit(a);
+      const from = Math.max(now(), (a.plan_from ?? 0) + 1); const until = plan === 'free' ? null : addMonths(from, months);
+      run('update accounts set plan = ?, plan_from = ?, plan_until = ?, paid_until = ?, extra = ?, month = -1, month_credit = 0 where id = ?', plan, from, until, until, plan === 'free' ? 0 : extra ?? 0, account);
       upToDate(account);
     }),
+    // What someone pays for, as Stripe says it is. `from` is the day its months are counted from, `paidUntil` the last day that's
+    // paid for, `until` when it stops without more money, and `later` a smaller plan that starts after the paid time.
+    setBilling: (account, { sub, plan, extra, yearly, leaving, from, paidUntil, until, later }) => together(() => {
+      const a = upToDate(account);
+      if (a.plan === 'free' || a.plan_from !== from) { endCredit(a); run('update accounts set month = -1, month_credit = 0 where id = ?', account); }
+      run('update accounts set sub = ?, plan = ?, extra = ?, yearly = ?, leaving = ?, plan_from = ?, paid_until = ?, plan_until = ?, later = ? where id = ?', sub, plan, extra, yearly ? 1 : 0, leaving ? 1 : 0, from, paidUntil, until, later ? JSON.stringify(later) : null, account);
+      upToDate(account);
+    }),
+    endBilling: (account, sub) => together(() => {
+      if (one('select sub from accounts where id = ?', account)?.sub !== sub) return;
+      run(`update accounts set sub = null, later = null, leaving = 0, plan_until = case plan when 'free' then null else ? end where id = ?`, now(), account); upToDate(account);
+    }),
+    billingOf(account) { const a = current(account); return { email: a.email, plan: a.plan, extra: a.extra, customer: a.customer, sub: a.sub, checkout: a.checkout, yearly: a.yearly === 1, leaving: a.leaving === 1, from: a.plan_from, paidUntil: a.paid_until, until: a.plan_until, later: a.later ? JSON.parse(a.later) : null }; },
+    setCustomer: (account, customer) => run('update accounts set customer = ?, checkout = null where id = ?', customer, account),
+    setCheckout: (account, checkout) => run('update accounts set checkout = ? where id = ?', checkout, account),
+    setLater: (account, later) => run('update accounts set later = ? where id = ?', later ? JSON.stringify(later) : null, account),
+    accountOfCustomer: (customer) => (typeof customer === 'string' ? one('select id from accounts where customer = ?', customer)?.id ?? null : null),
+    running: () => db.prepare('select sub from accounts where sub is not null').all().map((a) => a.sub),
+    // Takes back credit whose payment was refunded or disputed. `total` is everything taken back for that payment so far,
+    // and it never takes more than is left.
+    takeBack: (account, payment, total) => together(() => {
+      if (!one(`select 1 from entries where kind = 'topup' and ref = ? and account = ?`, payment, account)) return false;
+      const taken = -one(`select coalesce(sum(cents), 0) as n from entries where kind = 'taken' and substr(ref, 1, ?) = ?`, payment.length + 1, `${payment}:`).n;
+      const cents = Math.min(total - taken, one('select cents from accounts where id = ?', account).cents);
+      if (cents > 0) move(account, 'taken', `${payment}:${total}`, -cents);
+      return true;
+    }),
+    setting: (key) => one('select value from settings where key = ?', key)?.value ?? null,
+    setSetting: (key, value) => run('insert into settings values (?, ?) on conflict do update set value = excluded.value', key, value),
+
+    // Signing in. Codes, sessions and passes are only kept as hashes.
+    setCode: (email, code, until) => run('insert into codes (email, hash, until) values (?, ?, ?) on conflict do update set hash = excluded.hash, tries = 0, until = excluded.until', email, hash(`${email}:${code}`), until),
+    // Each wrong try is counted, and a right one uses the code up.
+    useCode: (email, code, most) => together(() => {
+      if (run('update codes set tries = tries + 1 where email = ? and until > ? and tries < ?', email, now(), most) === 0) return false;
+      return run('delete from codes where email = ? and hash = ?', email, hash(`${email}:${code}`)) === 1;
+    }),
+    signIn(email, session, until) {
+      const id = one('select id from accounts where email = ?', email)?.id ?? this.addAccount(email).id;
+      run('delete from sessions where until <= ?', now()); run('insert into sessions values (?, ?, ?)', hash(session), id, until);
+      return id;
+    },
+    signOut: (session) => run('delete from sessions where hash = ?', hash(session)),
+    addApp: ({ id, name, returns }) => run('insert into apps values (?, ?, ?, ?)', id, name, JSON.stringify(returns), now()),
+    app(id) { const a = one('select id, name, returns from apps where id = ?', id); return a ? { ...a, returns: JSON.parse(a.returns) } : null; },
+    addPass: ({ pass, kind, account, app, appName, connection, until, more = null }) => { run('delete from passes where until <= ?', now()); run('insert into passes values (?, ?, ?, ?, ?, ?, ?, ?)', hash(pass), kind, account, app, appName, connection, until, more && JSON.stringify(more)); },
+    // Takes a pass out of use. A used refresh pass still works for `grace`, because apps sometimes ask twice at once.
+    usePass: (pass, kind, grace = 0) => together(() => {
+      const p = one('select account, app, app_name as appName, connection, more from passes where hash = ? and kind = ? and until > ?', hash(pass), kind, now());
+      if (!p) return null;
+      if (grace) run('update passes set until = min(until, ?) where hash = ?', now() + grace, hash(pass)); else run('delete from passes where hash = ?', hash(pass));
+      return { ...p, more: p.more ? JSON.parse(p.more) : null };
+    }),
+    connections: (account) => db.prepare(`select connection as id, max(app_name) as name from passes where account = ? and kind = 'refresh' and until > ? group by connection order by name`).all(account, now()),
+    endConnection: (account, connection) => run('delete from passes where account = ? and connection = ?', account, connection),
     // Counts one task. Answers false when this month's are used up.
     takeTask: (account) => together(() => { const a = upToDate(account); const most = PLANS[a.plan].tasks; if (most !== null && a.tasks >= most) return false; run('update accounts set tasks = tasks + 1 where id = ?', account); return true; }),
     giveTask: (account) => run('update accounts set tasks = max(0, tasks - 1) where id = ?', account),
