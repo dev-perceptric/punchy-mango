@@ -69,7 +69,8 @@ export const createApp = ({ studio, ads = null, store, site, folder, publicUrl }
     if (req.method !== 'POST') return json(res, 404, { problem: 'Not found.' });
     const body = await read(req);
     if (path === '/api/ads/connect') return json(res, 200, await ads.connect(account.id, body.platform));
-    // Only here, never from the AI app, so the agent can't raise its own limit.
+    // These two are only here, never in the AI app, so the agent can't raise its own limit or swap ad accounts.
+    if (path === '/api/ads/use') { await ads.choose(account.id, body.id, body.used === true); return json(res, 200, {}); }
     if (path === '/api/ads/limit') return json(res, 200, { dailyLimit: await ads.setLimit(account.id, body.amount) });
     if (path === '/api/ads/approve') return json(res, 200, { changes: await ads.approve(account.id, body.ids) });
     if (path === '/api/ads/drop') return json(res, 200, { changes: await ads.drop(account.id, body.ids) });

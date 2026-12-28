@@ -28,7 +28,7 @@ const MAKERS = [
 const TOOLS = [
   { name: 'list_models', title: 'See models and prices', description: 'Lists what can be made, with prices and settings.', inputSchema: { type: 'object', properties: { kind: { type: 'string', enum: KINDS } } }, annotations: { readOnlyHint: true } },
   { name: 'check', title: 'Check on something', description: 'Waits up to 45 seconds for something being made, then gives its link or says it is still going.', inputSchema: { type: 'object', properties: { id: string('The id from when it was started') }, required: ['id'] }, annotations: { readOnlyHint: true } },
-  { name: 'credit', title: 'See credit left', description: 'Says how much credit is left.', inputSchema: { type: 'object', properties: {} }, annotations: { readOnlyHint: true } },
+  { name: 'credit', title: 'See credit left', description: 'Says which plan the person is on, how much credit is left and how many tasks.', inputSchema: { type: 'object', properties: {} }, annotations: { readOnlyHint: true } },
   ...MAKERS.map(({ usual: _usual, ...tool }) => tool),
 ];
 
@@ -51,8 +51,10 @@ const AD_TOOLS = [
 const spent = (m, currency) => { const sales = m?.conversions ?? 0; return `spent ${money(m?.spend ?? 0, currency)}, ${sales} result${sales === 1 ? '' : 's'}${sales > 0 ? ` at ${money((m.spend ?? 0) / sales, currency)} each` : ''}${m?.roas > 0 ? `, ${m.roas.toFixed(1)} times its cost back` : ''}, ${m?.clicks ?? 0} clicks`; };
 const CHANGE = { waiting: 'waiting for a yes', sending: 'being sent', done: 'done', failed: 'didn’t work', dropped: 'dropped', unknown: 'not sure it worked', old: 'too old, suggest it again' };
 const changeLine = (c) => `${c.id}: ${c.text} (${CHANGE[c.status]})${c.problem ? `. ${c.problem}` : ''}`;
+const day = (at) => new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' }).format(at);
+const planLine = (p) => [`${p.name} plan: up to ${p.adAccounts} ad account${p.adAccounts === 1 ? '' : 's'}, ${p.tasks === null ? 'no task limit' : `${Math.max(0, p.tasks - p.tasksUsed)} of ${p.tasks} tasks left until ${day(p.next)}`}.`, `Credit left: ${dollars(p.monthlyLeft + p.own)}${p.monthlyLeft > 0 ? `. ${dollars(p.monthlyLeft)} of it came with the plan and is used first, until ${day(p.next)}` : ''}.`].join('\n');
 const adText = {
-  ad_accounts: (o, url) => [o.adAccounts.length ? o.adAccounts.map((a) => `${a.id}: ${a.platform}, ${a.name}${a.currency ? `, in ${a.currency}` : ''}`).join('\n') : 'No ad accounts connected yet. Use connect_ads.', `Daily limit for each ad account: ${o.dailyLimit}. The person can change it at ${url}/ads.`, ...o.changes.filter((c) => c.status === 'waiting').map(changeLine)].join('\n'),
+  ad_accounts: (o, url) => [o.asleep && !o.adAccounts.length && 'The ad accounts were disconnected because nobody used them for two weeks. Use connect_ads to bring them back.', o.adAccounts.length ? o.adAccounts.map((a) => `${a.id}: ${a.platform}, ${a.name}${a.currency ? `, in ${a.currency}` : ''}${a.used ? '' : ' (not in use on this plan)'}`).join('\n') : 'No ad accounts connected yet. Use connect_ads.', `Daily limit for each ad account: ${o.dailyLimit}. The person can change it, and which ad accounts are in use, at ${url}/ads.`, planLine(o.plan), ...o.changes.filter((c) => c.status === 'waiting').map(changeLine)].filter(Boolean).join('\n'),
   ad_results: (r) => [`${r.home.name ?? 'Ad account'}, last ${r.days} days`, ...r.campaigns.flatMap((c) => [`campaign ${c.id} (platform id ${c.platformCampaignId}): ${c.campaignName}, ${c.status}, ${spent(c.metrics, c.currency ?? r.home.currency)}`, ...(c.adSets ?? []).slice(0, 10).map((s) => `  ad set ${s.id ?? s.platformAdSetId}: ${s.adSetName}, ${s.status}, ${spent(s.metrics, c.currency ?? r.home.currency)}`)]), !r.campaigns.length && 'No campaigns here. New ad accounts can take a few minutes to show up.', r.more && 'There are more. These spent the most.'].filter(Boolean).join('\n'),
   list_ads: (r) => [`${r.home.name ?? 'Ad account'}, last ${r.days} days`, ...r.ads.map((a) => `ad ${a.id}: ${a.name}, ${a.status}, in ${a.campaignName ?? 'no campaign'}, ${spent(a.metrics, a.currency ?? r.home.currency)}${a.links.length ? `, goes to ${a.links.join(' and ')}` : ''}${a.rejectionReason ? `, rejected: ${a.rejectionReason}` : ''}`), !r.ads.length && 'No ads here.', r.more && 'There are more. These spent the most.'].filter(Boolean).join('\n'),
   find_problems: (p) => {
@@ -86,7 +88,7 @@ export const createMcp = ({ studio, ads = null, store, publicUrl }) => {
   };
   const call = async (account, name, args = {}) => {
     if (name === 'list_models') return text(studio.models().filter((m) => !args.kind || m.kind === args.kind).map(line).join('\n'));
-    if (name === 'credit') return text(`${dollars(store.balance(account))} left.`);
+    if (name === 'credit') return text(planLine(store.planOf(account)));
     if (name === 'check') return told(await studio.waitFor(account, String(args.id), WAIT_MS), account);
     if (ads && AD_TOOLS.some((t) => t.name === name)) { try { return await adCall(account, name, args ?? {}); } catch (error) { if (error.problem) return text(error.problem, true); throw error; } }
     const maker = MAKERS.find((m) => m.name === name);

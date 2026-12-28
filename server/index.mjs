@@ -21,5 +21,6 @@ const studio = createStudio({ store, folder, fal: FAL_KEY ? createFal(FAL_KEY) :
 if (FAL_KEY) studio.resume();
 const publicUrl = process.env.PUBLIC_URL ?? `http://localhost:${PORT}`;
 const ads = ZERNIO_API_KEY ? createAds({ store, zernio: createZernio(ZERNIO_API_KEY), publicUrl, fileFor: studio.fileOf }) : null;
+if (ads) for (const [wait, again] of [[60_000, setTimeout], [6 * 60 * 60_000, setInterval]]) again(() => ads.tidy().catch((error) => console.error('Tidying up failed:', error.name)), wait);
 if (!ads) console.log('Ad accounts are off. Set ZERNIO_API_KEY to switch them on.');
 createApp({ studio, ads, store, site, folder, publicUrl }).listen(Number(PORT), HOST, () => console.log(`Punchy Mango is on http://localhost:${PORT}. The studio is at /studio.`));

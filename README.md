@@ -21,6 +21,12 @@ Make an account with some credit. It prints the access key once:
 npm run account -- "Sunny" 10
 ```
 
+Sign-up and payments aren't built yet, so this is also how someone gets on a paid plan. This puts Sunny on Pro for a month, with two more ad accounts:
+
+```bash
+npm run account -- "Sunny" 0 --plan pro --months 1 --extra 2
+```
+
 ## Settings
 
 | Name | Usual value | What it does |
@@ -47,9 +53,19 @@ Three rules hold in `server/ads.mjs`, and `server/ads.test.mjs` checks them:
 
 What each platform allows differs. Changing the link or words works on Meta, TikTok, LinkedIn and Google, but not on Pinterest or Snapchat. The reason is shown when something can't be done.
 
+## Plans
+
+The plans are in `server/plans.mjs`, and the homepage is built from the same list.
+
+- **Ad accounts:** new ones take the free places by themselves, and people choose which to use on `/ads`. One that was worked on keeps its place for a week, so many can't pass through one place.
+- **Logins:** nobody can have more than their plan has ad accounts, because each login costs us money every day.
+- **Tasks:** one look at the ads or one set of suggestions is one task. Only Free has a limit. A task that fails isn't counted.
+- **Free:** the first ad account brings $1 of credit. After 14 days without a visit the logins are disconnected.
+- **Not built yet:** teammates, rules for each client, and a limit on how many ads run at once.
+
 ## How the money works
 
-One credit is one cent. The price is shown first, taken when something starts and given back if it fails. What people ask for is never stored on the server.
+One credit is one cent. The credit in a plan is used first and starts fresh each month. Credit people buy stays. The price is shown first, taken when something starts and given back if it fails. What people ask for is never stored on the server.
 
 Models, settings and prices are in `server/models.mjs`. Check fal's page for a model before changing its line.
 

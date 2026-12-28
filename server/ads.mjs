@@ -1,7 +1,9 @@
 // Everything Punchy Mango does in people's ad accounts, through Zernio.
 // Three rules hold everywhere here: people only reach their own ad accounts, no change is sent before someone says yes to it,
 // and nothing is sent that would take an ad account past its daily limit.
+// Their plan says how many ad accounts it works on and, on Free, how many tasks it does in a month.
 import { checkLink } from './links.mjs';
+import { QUIET_MS, STAYS_MS } from './plans.mjs';
 import { ZernioError } from './zernio.mjs';
 
 // `login` is what Zernio needs to know for each one. Pinterest and Amazon share every ad account of the login.
@@ -25,6 +27,8 @@ const DAY_MS = 24 * 60 * 60_000;
 const WAITS_MS = 7 * DAY_MS;
 const BEHIND_MS = 15 * 60_000;
 
+const many = (n, what) => `${n} ${what}${n === 1 ? '' : 's'}`;
+const dayOf = (at) => new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' }).format(at);
 const no = (problem, code = 'bad') => Object.assign(new Error(problem), { problem, code });
 const part = encodeURIComponent;
 const words = (value, most = 3000) => (typeof value === 'string' && value.trim() ? value.trim().slice(0, most) : undefined);
@@ -67,7 +71,7 @@ export const linksIn = (value, found = new Set()) => {
 
 const inGroups = async (list, size, work) => { const out = []; for (let i = 0; i < list.length; i += size) out.push(...await Promise.all(list.slice(i, i + size).map(work))); return out; };
 
-export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink, pollMs = 2000 }) => {
+export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink, pollMs = 2000, now = Date.now }) => {
   const wait = (ms) => new Promise((done) => { setTimeout(done, ms); });
   // Zernio's reasons are about the request, so they're worth passing on. The rest stay plain.
   const ask = async (work) => {
@@ -89,11 +93,35 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     })().finally(() => starting.delete(account)));
     return starting.get(account);
   };
+  // Which of these ad accounts have a place in the plan. One that was worked on lately keeps its place even when it's
+  // disconnected, so nobody can pass many ad accounts through one place.
+  const places = (account, list) => {
+    const most = store.planOf(account).adAccounts; const here = new Set(list.map((a) => a.id));
+    const lines = store.picks(account); const holding = lines.filter((p) => p.used && (here.has(p.id) || p.workedAt > now() - STAYS_MS)).slice(0, most);
+    return { most, lines, used: new Set(holding.map((p) => p.id)), stays: new Map(holding.filter((p) => p.workedAt > now() - STAYS_MS).map((p) => [p.id, p.workedAt + STAYS_MS])) };
+  };
+  // New ad accounts take the free places by themselves, in the order the platform lists them.
   const adAccountsOf = async (account) => {
     const held = store.adsOf(account);
-    return held ? zernio.all('/ad-accounts', { profileId: held.profile }) : [];
+    if (!held) return [];
+    const list = await zernio.all('/ad-accounts', { profileId: held.profile });
+    const { most, lines, used } = places(account, list); const known = new Set(lines.map((p) => p.id));
+    for (const a of list) if (used.size < most && !known.has(a.id)) { store.pick(account, a.id, true); used.add(a.id); store.welcome(account, `${a.platform}:${a.platformAdAccountId}`); }
+    return list.map((a) => ({ ...a, used: used.has(a.id) }));
   };
-  const adAccount = async (account, id) => (await adAccountsOf(account)).find((a) => a.id === id || a.platformAdAccountId === id) ?? (() => { throw no('No connected ad account has that id. List the ad accounts first.'); })();
+  // Only ad accounts with a place in the plan can be worked on.
+  const placed = (account, home) => {
+    if (!home.used) { const plan = store.planOf(account); throw no(`${home.name ?? 'That ad account'} isn’t one of the ${many(plan.adAccounts, 'ad account')} in use on your ${plan.name} plan. Choose which ones to use at ${publicUrl}/ads.`, 'plan'); }
+    store.workedOn(account, home.id);
+    return home;
+  };
+  const adAccount = async (account, id) => placed(account, (await adAccountsOf(account)).find((a) => a.id === id || a.platformAdAccountId === id) ?? (() => { throw no('No connected ad account has that id. List the ad accounts first.'); })());
+  // One look at the ads, or one set of suggestions, is one task. One that didn't work isn't counted.
+  const task = async (account, work) => {
+    if (!store.takeTask(account)) { const plan = store.planOf(account); throw no(`You’ve used all ${plan.tasks} tasks on the ${plan.name} plan this month. You get new ones on ${dayOf(plan.next)}. Paid plans have no task limit: ${publicUrl}/#pricing`, 'plan'); }
+    try { return await ask(work); } catch (error) { store.giveTask(account); throw error; }
+  };
+  const loginsOf = (profile) => zernio.all('/accounts', { profileId: profile, category: 'ads' });
 
   // Reads one campaign, ad set or ad, and makes sure it's in this person's own ad account.
   const PLACES = { campaign: 'campaigns', ad_set: 'ad-sets', ad: 'ads' };
@@ -102,7 +130,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     const [row, own] = await Promise.all([zernio.get(`/${PLACES[type]}/${part(id)}`, type === 'ad' ? { include: 'details' } : {}).catch((error) => { if ([400, 404].includes(error.status)) return null; throw error; }), adAccountsOf(account)]);
     const home = row && own.find((a) => a.platformAdAccountId === row.platformAdAccountId && nameOf(a.platform) === nameOf(row.platform));
     if (!home) throw no(`No ${type.replace('_', ' ')} of yours has that id.`);
-    return { row, home };
+    return { row, home: placed(account, home) };
   };
 
   // What can spend in an ad account right now.
@@ -180,7 +208,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     if (!row) return { id, text: '', status: 'failed', problem: 'No change of yours has that id.' };
     if (row.status !== 'waiting' || shown(row).status === 'old') return shown(row);
     const plan = JSON.parse(row.plan);
-    try { if (plan.costs) await ask(async () => checkLimit(account, await adAccount(account, row.ad_account), [plan])); } catch (error) { if (error.problem) return { ...shown(row), problem: error.problem }; throw error; }
+    try { await ask(async () => checkLimit(account, await adAccount(account, row.ad_account), [plan])); } catch (error) { if (error.problem) return { ...shown(row), problem: error.problem }; throw error; }
     if (!store.takeChange(account, id)) return shown(store.change(account, id));
     try {
       const answer = await zernio.post(`/ads/changes/${part(id)}/confirm`);
@@ -203,43 +231,81 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   return {
     async overview(account) {
       const held = store.adsOf(account);
-      const [logins, adAccounts] = held ? await ask(() => Promise.all([zernio.all('/accounts', { profileId: held.profile, category: 'ads' }), adAccountsOf(account)])) : [[], []];
+      const [logins, adAccounts] = held ? await ask(() => Promise.all([loginsOf(held.profile), adAccountsOf(account)])) : [[], []];
       return {
         platforms: PLATFORMS.map((p) => ({ id: p.id, name: p.name, also: p.also ?? null, logins: logins.filter((l) => l.platform === p.id).map((l) => ({ id: l.id, name: l.displayName ?? l.username, ok: l.status === 'connected' && !l.needsReconnection })) })),
-        adAccounts: adAccounts.map((a) => ({ id: a.id, platform: nameOf(a.platform), name: a.name ?? a.platformAdAccountId, currency: a.currency })),
+        adAccounts: adAccounts.map((a) => ({ id: a.id, platform: nameOf(a.platform), name: a.name ?? a.platformAdAccountId, currency: a.currency, used: a.used })),
+        plan: store.planOf(account), asleep: held?.asleep === 1,
         dailyLimit: held?.dailyLimit ?? FIRST_DAILY_LIMIT, changes: store.changes(account).map(shown),
       };
     },
     // Answers a page to open. The person signs in there and picks which ad accounts to share.
     async connect(account, id) {
       const platform = PLATFORMS.find((p) => p.id === id || p.name.toLowerCase() === String(id).toLowerCase()) ?? (() => { throw no(`Pick one of: ${PLATFORMS.map((p) => p.name).join(', ')}.`); })();
-      const { authUrl } = await ask(async () => zernio.post('/connections', { platform: platform.id, profileId: (await mine(account)).profile, redirectUrl: `${publicUrl}/ads`, ...platform.login }));
+      const { profile } = await ask(() => mine(account));
+      const [logins, list] = await ask(() => Promise.all([loginsOf(profile), adAccountsOf(account)]));
+      const mended = logins.some((l) => l.platform === platform.id && (l.status !== 'connected' || l.needsReconnection));
+      const { most, used } = places(account, list);
+      // Every login is paid for by the day, so there's never more of them than ad accounts in the plan.
+      if (!mended && Math.max(used.size, logins.length) >= most) { const plan = store.planOf(account); throw no(`Your ${plan.name} plan has room for ${many(most, 'ad account')}, and ${most === 1 ? 'it’s' : 'they’re'} taken. Disconnect one first, or see the bigger plans at ${publicUrl}/#pricing`, 'plan'); }
+      store.setAsleep(account, 0);
+      const { authUrl } = await ask(async () => zernio.post('/connections', { platform: platform.id, profileId: profile, redirectUrl: `${publicUrl}/ads`, ...platform.login }));
       if (!authUrl) throw no('The ad platform didn’t give us a sign-in page. Try again in a minute.');
       return { platform: platform.name, url: authUrl };
     },
     async disconnect(account, id) {
       const held = store.adsOf(account);
-      const own = held ? await ask(() => zernio.all('/accounts', { profileId: held.profile, category: 'ads' })) : [];
+      const own = held ? await ask(() => loginsOf(held.profile)) : [];
       if (!own.some((l) => l.id === id)) throw no('That isn’t connected.');
       await ask(() => zernio.remove(`/accounts/${part(id)}`));
+    },
+    // Gives an ad account a place in the plan, or takes it back.
+    async choose(account, id, used) {
+      const list = await ask(() => adAccountsOf(account)); const home = list.find((a) => a.id === id);
+      if (!home) throw no('That ad account isn’t connected.');
+      if (home.used === Boolean(used)) return;
+      const { most, used: taken, stays } = places(account, list);
+      if (used && taken.size >= most) {
+        const gone = [...stays].filter(([key]) => !list.some((a) => a.id === key)).map(([, until]) => until);
+        throw no(gone.length ? `An ad account you disconnected keeps its place until ${dayOf(Math.min(...gone))}.` : `Your plan has room for ${many(most, 'ad account')}. Stop using one first.`, 'plan');
+      }
+      if (!used && stays.has(id)) throw no(`${home.name ?? 'This ad account'} was worked on this week, so it keeps its place until ${dayOf(stays.get(id))}.`, 'plan');
+      store.pick(account, id, Boolean(used));
+    },
+    // Disconnects logins nobody needs, because each one costs money every day: all of them when a Free account has been quiet
+    // for two weeks, and the ones without a used ad account when there are more than the plan has room for.
+    async tidy() {
+      for (const { id, seen, profile } of store.awake()) {
+        try {
+          const plan = store.planOf(id); const quiet = plan.id === 'free' && seen < now() - QUIET_MS;
+          const logins = await loginsOf(profile);
+          if (quiet) {
+            for (const l of logins) await zernio.remove(`/accounts/${part(l.id)}`);
+            store.setAsleep(id, logins.length ? 1 : 2);
+          } else if (logins.length > plan.adAccounts) {
+            const used = new Set((await adAccountsOf(id)).filter((a) => a.used).map((a) => a.id));
+            for (const l of logins) if (!(await zernio.all('/ad-accounts', { profileId: profile, connectionId: l.id })).some((a) => used.has(a.id))) await zernio.remove(`/accounts/${part(l.id)}`);
+          }
+        } catch (error) { if (!(error instanceof ZernioError)) throw error; console.error('Couldn’t tidy one account:', error.code); }
+      }
     },
     async setLimit(account, amount) {
       const limit = Math.round(Number(amount) * 100) / 100;
       if (!(limit >= 0) || limit > MOST_DAILY_LIMIT) throw no('Pick a limit from 0 to 100,000.');
       await ask(() => mine(account)); store.setDailyLimit(account, limit); return limit;
     },
-    results: (account, { ad_account: id, days = 7 }) => ask(async () => {
+    results: (account, { ad_account: id, days = 7 }) => task(account, async () => {
       const home = await adAccount(account, id); const { profile } = await mine(account);
       const back = Math.min(90, Math.max(1, Math.round(Number(days)) || 7)); const day = (n) => new Date(Date.now() - n * DAY_MS).toISOString().slice(0, 10);
       const { data, pagination } = await zernio.get(`/ad-accounts/${part(home.id)}/campaigns`, { profileId: profile, fromDate: day(back - 1), toDate: day(0), sort: 'spend-desc', status: 'not_deleted', include: 'adSets', limit: 25 });
       return { home, days: back, campaigns: data, more: Boolean(pagination?.hasMore) };
     }),
-    list: (account, { ad_account: id, campaign, days = 7 }) => ask(async () => {
+    list: (account, { ad_account: id, campaign, days = 7 }) => task(account, async () => {
       const home = await adAccount(account, id); const { profile } = await mine(account); const back = Math.min(90, Math.max(1, Math.round(Number(days)) || 7));
       const { data, pagination } = await zernio.get(`/ad-accounts/${part(home.id)}/ads`, { profileId: profile, campaignId: words(campaign), fromDate: new Date(Date.now() - (back - 1) * DAY_MS).toISOString().slice(0, 10), sort: 'spend-desc', status: 'not_deleted', include: 'metrics,details', limit: 25 });
       return { home, days: back, ads: data.map((a) => ({ ...a, links: linksIn(a.details) })), more: Boolean(pagination?.hasMore) };
     }),
-    problems: (account, { ad_account: id }) => ask(async () => {
+    problems: (account, { ad_account: id }) => task(account, async () => {
       const home = await adAccount(account, id); const { profile } = await mine(account); const at = part(home.id); const quiet = (work) => work.catch((error) => { if (error.status === 429 || error.status === 0) throw error; return { data: null }; });
       const [alerts, tags, ads] = await Promise.all([zernio.get(`/ad-accounts/${at}/alerts`), quiet(zernio.get('/tracking/tags', { adAccountId: home.id })), zernio.get(`/ad-accounts/${at}/ads`, { profileId: profile, status: 'active', include: 'details', limit: 50 })]);
       const health = home.platform === 'facebook' ? await inGroups((tags.data ?? []).slice(0, 5), 5, async (t) => ({ tag: t.name, checks: (await quiet(zernio.get(`/tracking/tags/${part(t.id)}/diagnostics`, { adAccountId: home.id }))).data ?? [] })) : [];
@@ -248,7 +314,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       return { home, alerts: alerts.data, tags: tags.data, health, links: checked };
     }),
     // Every change is checked and held together, so a list that would break the limit holds nothing.
-    change: (account, asked) => ask(async () => {
+    change: (account, asked) => task(account, async () => {
       const list = [asked].flat().filter(Boolean);
       if (!list.length) throw no('Say what to change.'); if (list.length > MOST_CHANGES) throw no(`${MOST_CHANGES} changes at a time at most.`);
       const ready = await inGroups(list, 5, (one) => prepare(account, one));
@@ -258,7 +324,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       return held;
     }),
     // A new campaign with one ad. It's always made paused, so it needs a second yes before it spends anything.
-    launch: (account, asked) => ask(async () => {
+    launch: (account, asked) => task(account, async () => {
       const home = await adAccount(account, asked.ad_account); const { dailyLimit } = await mine(account);
       const name = words(asked.name, 120) ?? 'New campaign'; const link = words(asked.link); const budget = Math.round(Number(asked.daily_budget) * 100) / 100;
       const joins = words(asked.ad_set);

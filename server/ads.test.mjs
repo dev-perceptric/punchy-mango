@@ -10,9 +10,10 @@ import { openStore } from './store.mjs';
 import { createZernio } from './zernio.mjs';
 
 // A stand-in for Zernio with two customers' ad accounts in it. `sent` is what reached an ad platform.
-const setUp = (t, { confirm, ad = {} } = {}) => {
+const setUp = (t, { confirm, ad = {}, plan = 'pro', more = [], logins: signedIn = ['metaads'], at = {} } = {}) => {
   const asked = []; const sent = []; const held = new Map(); const profiles = []; let n = 0;
-  const homes = [{ id: 'home1', platform: 'facebook', platformAdAccountId: 'act_1', name: 'Hot sauce', currency: 'USD', owner: 0 }, { id: 'home2', platform: 'facebook', platformAdAccountId: 'act_2', name: 'Not yours', currency: 'USD', owner: 1 }];
+  const homes = [{ id: 'home1', platform: 'facebook', platformAdAccountId: 'act_1', name: 'Hot sauce', currency: 'USD', owner: 0 }, { id: 'home2', platform: 'facebook', platformAdAccountId: 'act_2', name: 'Not yours', currency: 'USD', owner: 1 }, ...more];
+  const signs = new Map(); const signsOf = (profile) => { if (!signs.has(profile)) signs.set(profile, signedIn.map((platform) => ({ id: `login-${platform}-${profile}`, platform, username: 'sunny', status: 'connected', needsReconnection: false }))); return signs.get(profile); };
   const campaigns = {
     c1: { id: 'c1', name: 'Taco night', platform: 'facebook', platformCampaignId: '101', platformAdAccountId: 'act_1', status: 'active', budget: { amount: 30, type: 'daily' } },
     c2: { id: 'c2', name: 'Summer', platform: 'facebook', platformCampaignId: '102', platformAdAccountId: 'act_1', status: 'paused', budget: { amount: 15, type: 'daily' } },
@@ -29,8 +30,9 @@ const setUp = (t, { confirm, ad = {} } = {}) => {
     if (path === '/profiles' && init.method === 'GET') return list(profiles.filter((p) => p.externalId === q.externalId));
     if (path === '/profiles') { profiles.push({ id: `p${profiles.length}`, ...body }); return answer(profiles.at(-1), 201); }
     if (path === '/connections') return answer({ id: 'k', authUrl: 'https://login.example' }, 201);
-    if (path === '/accounts') return list([{ id: `login-${q.profileId}`, platform: 'metaads', username: 'sunny', status: 'connected', needsReconnection: false }]);
-    if (path === '/ad-accounts') return list(homes.filter((h) => `p${h.owner}` === q.profileId));
+    if (path === '/accounts') return list(signsOf(q.profileId));
+    if (path.startsWith('/accounts/')) { const id = path.split('/')[2]; for (const [k, v] of signs) signs.set(k, v.filter((l) => l.id !== id)); return answer(null, 204); }
+    if (path === '/ad-accounts') return list(homes.filter((h) => `p${h.owner}` === q.profileId && signsOf(q.profileId).some((l) => l.platform === (h.platform === 'facebook' ? 'metaads' : `${h.platform}ads`) && (!q.connectionId || q.connectionId === l.id))));
     if (path.endsWith('/campaigns')) return list(Object.values(campaigns).filter((c) => c.platformAdAccountId === homes.find((h) => path.includes(h.id)).platformAdAccountId && (!q.status || q.status === 'not_deleted' || c.status === q.status) && (!q.campaignId || c.platformCampaignId === q.campaignId)).map((c) => ({ ...c, campaignName: c.name, metrics: { spend: 20, conversions: 2, clicks: 9 } })));
     if (path.endsWith('/ad-sets')) return list([]);
     if (path.endsWith('/targeting/search')) return answer({ results: q.q === 'tacos' ? [{ id: '6003', name: 'Tacos (food)', type: 'interest' }] : [] });
@@ -43,9 +45,9 @@ const setUp = (t, { confirm, ad = {} } = {}) => {
     const row = path.startsWith('/campaigns/') ? campaigns[path.split('/')[2]] : path.startsWith('/ads/') ? ads[path.split('/')[2]] : null;
     return row ? answer(row) : answer({ error: { code: 'not_found', message: 'Not found.' } }, 404);
   };
-  const store = openStore(join(mkdtempSync(join(tmpdir(), 'punchy-')), 'p.db')); t.after(() => store.close());
-  const maya = store.addAccount('Maya'); const sam = store.addAccount('Sam');
-  const service = createAds({ store, zernio: createZernio('sk_secret', fetchImpl), publicUrl: 'https://p.example', pollMs: 1, fileFor: async (_a, id) => (id === 'pic' ? { name: 'ad.png', type: 'image/png', bytes: Buffer.from('x') } : null), check: async (l) => (l.includes('gone') ? { ok: false, why: 'the page answers 404' } : { ok: true }) });
+  const store = openStore(join(mkdtempSync(join(tmpdir(), 'punchy-')), 'p.db'), { now: () => at.now ?? Date.now() }); t.after(() => store.close());
+  const maya = store.addAccount('Maya'); const sam = store.addAccount('Sam'); for (const { id } of [maya, sam]) store.setPlan(id, plan);
+  const service = createAds({ store, zernio: createZernio('sk_secret', fetchImpl), publicUrl: 'https://p.example', pollMs: 1, now: () => at.now ?? Date.now(), fileFor: async (_a, id) => (id === 'pic' ? { name: 'ad.png', type: 'image/png', bytes: Buffer.from('x') } : null), check: async (l) => (l.includes('gone') ? { ok: false, why: 'the page answers 404' } : { ok: true }) });
   return { asked, sent, store, ads: service, maya, sam, both: async () => { await service.connect(maya.id, 'Meta'); await service.connect(sam.id, 'metaads'); } };
 };
 
@@ -152,4 +154,62 @@ test('over the web and in the AI app: the tools work, and the limit can only be 
   assert.equal((await tell('suggest_changes', { changes: [{ action: 'pause', type: 'campaign', id: 'x1' }] })).isError, true);
   assert.equal((await (await ask('/api/ads/limit', { amount: 80 })).json()).dailyLimit, 80); assert.equal((await ask('/api/ads/limit', { amount: -1 })).status, 400);
   const page = await (await ask('/api/ads')).json(); assert.equal(page.platforms.length, 10); assert.equal(page.platforms[0].logins[0].name, 'sunny'); assert.ok(!JSON.stringify(page).includes('sk_secret'));
+});
+
+const DAY = 24 * 60 * 60_000;
+const own = (n, platform = 'facebook') => ({ id: `more${n}`, platform, platformAdAccountId: `act_more${n}`, name: `More ${n}`, currency: 'USD', owner: 0 });
+
+test('a plan works on as many ad accounts as it has room for, and one keeps its place for a week', async (t) => {
+  const at = { now: Date.now() }; const s = setUp(t, { plan: 'free', at, more: [own(1)] });
+  s.store.setPlan(s.maya.id, 'free'); s.store.startAds(s.maya.id, 'p0', 50);
+  const using = async () => (await s.ads.overview(s.maya.id)).adAccounts.filter((a) => a.used).map((a) => a.id);
+  assert.deepEqual(await using(), ['home1']);
+  await assert.rejects(s.ads.results(s.maya.id, { ad_account: 'more1' }), { code: 'plan' });
+  await assert.rejects(s.ads.choose(s.maya.id, 'more1', true), { code: 'plan' });
+  await s.ads.choose(s.maya.id, 'home1', false); await s.ads.choose(s.maya.id, 'more1', true); assert.deepEqual(await using(), ['more1']);
+  await s.ads.results(s.maya.id, { ad_account: 'more1' });
+  await assert.rejects(s.ads.choose(s.maya.id, 'more1', false), { code: 'plan' });
+  at.now += 8 * DAY; await s.ads.choose(s.maya.id, 'more1', false); await s.ads.choose(s.maya.id, 'home1', true); assert.deepEqual(await using(), ['home1']);
+  await assert.rejects(s.ads.choose(s.maya.id, 'home2', true), { code: 'bad' });
+});
+
+test('a waiting change isn’t sent once its ad account is out of the plan', async (t) => {
+  const at = { now: Date.now() }; const s = setUp(t, { plan: 'plus', at, more: [own(1)] }); s.store.startAds(s.maya.id, 'p0', 50);
+  const [held] = await s.ads.change(s.maya.id, [{ action: 'pause', type: 'campaign', id: 'c1' }]);
+  at.now += 7.5 * DAY; await s.ads.choose(s.maya.id, 'home1', false); at.now -= DAY;
+  const [said] = await s.ads.approve(s.maya.id, [held.id]); assert.match(said.problem, /Choose which ones/); assert.equal(s.sent.length, 0);
+});
+
+test('nobody connects more logins than their plan has room for', async (t) => {
+  const s = setUp(t, { plan: 'free' }); s.store.startAds(s.maya.id, 'p0', 50);
+  await assert.rejects(s.ads.connect(s.maya.id, 'Google'), { code: 'plan' });
+  s.store.setPlan(s.maya.id, 'plus'); assert.equal((await s.ads.connect(s.maya.id, 'Google')).platform, 'Google');
+});
+
+test('Free has 15 tasks a month, one that fails isn’t counted, and paid plans have no limit', async (t) => {
+  const s = setUp(t, { plan: 'free' }); s.store.startAds(s.maya.id, 'p0', 50); const look = () => s.ads.results(s.maya.id, { ad_account: 'home1' });
+  await assert.rejects(s.ads.results(s.maya.id, { ad_account: 'nope' })); assert.equal(s.store.planOf(s.maya.id).tasksUsed, 0);
+  for (let i = 0; i < 15; i += 1) await look();
+  await assert.rejects(look(), (e) => e.code === 'plan' && /all 15 tasks/.test(e.problem));
+  s.store.setPlan(s.maya.id, 'plus'); for (let i = 0; i < 20; i += 1) await look();
+});
+
+test('the first ad account on Free brings $1, once for each ad account and person', async (t) => {
+  const s = setUp(t, { plan: 'free', more: [own(1)] }); s.store.startAds(s.maya.id, 'p0', 50);
+  assert.equal(s.store.balance(s.maya.id), 0); await s.ads.overview(s.maya.id); assert.equal(s.store.balance(s.maya.id), 100);
+  await s.ads.choose(s.maya.id, 'home1', false); await s.ads.choose(s.maya.id, 'more1', true); await s.ads.overview(s.maya.id); assert.equal(s.store.balance(s.maya.id), 100);
+  assert.equal(s.store.welcome(s.sam.id, 'facebook:act_1'), false); assert.equal(s.store.balance(s.sam.id), 0);
+});
+
+test('logins are disconnected when a Free account goes quiet, or when a smaller plan has no room for them', async (t) => {
+  const at = { now: Date.now() }; const s = setUp(t, { plan: 'free', at }); s.store.startAds(s.maya.id, 'p0', 50); s.store.startAds(s.sam.id, 'p1', 50); s.store.setPlan(s.sam.id, 'plus', { months: 6 });
+  const left = async (id) => (await s.ads.overview(id)).platforms.flatMap((p) => p.logins).length; const gone = () => s.asked.filter((r) => r.method === 'DELETE').length;
+  await s.ads.tidy(); assert.equal(gone(), 0);
+  at.now += 15 * DAY; await s.ads.tidy(); assert.equal(gone(), 1); assert.equal(await left(s.maya.id), 0); assert.equal(await left(s.sam.id), 1);
+  assert.equal((await s.ads.overview(s.maya.id)).asleep, true); await s.ads.tidy(); assert.equal(gone(), 1);
+  await s.ads.connect(s.maya.id, 'Meta'); assert.equal((await s.ads.overview(s.maya.id)).asleep, false);
+  const small = setUp(t, { plan: 'plus', more: [own(1, 'google'), own(2, 'tiktok')], logins: ['metaads', 'googleads', 'tiktokads'] }); small.store.startAds(small.maya.id, 'p0', 50);
+  await small.ads.overview(small.maya.id); await small.ads.tidy(); assert.equal(small.asked.filter((r) => r.method === 'DELETE').length, 0);
+  small.store.setPlan(small.maya.id, 'free'); await small.ads.tidy();
+  assert.deepEqual((await small.ads.overview(small.maya.id)).platforms.flatMap((p) => p.logins).map((l) => l.id), ['login-metaads-p0']);
 });

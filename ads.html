@@ -51,6 +51,7 @@ h1{font-size:clamp(38px,5vw,56px)}h2{font-size:32px}
 .f{display:grid;gap:8px}
 .say{color:var(--bad);font-size:14px}
 .say:empty{display:none}
+.plan{color:var(--mute);font-size:15px}.plan b{color:var(--ink);font-weight:600}
 .gate{max-width:400px;margin:14vh auto 0;padding:24px;display:grid;gap:20px}
 .gate h1{font-size:46px}
 .gate img{width:72px}
@@ -72,7 +73,8 @@ h1{font-size:clamp(38px,5vw,56px)}h2{font-size:32px}
 <main>
 <p class="note" id="note" role="status" hidden></p>
 <section id="waiting" hidden><div class="top"><h1>Waiting for your yes</h1><button class="btn" id="all">Approve all</button></div><ul class="list wait"></ul></section>
-<section><h2 id="ch"></h2><ul class="list" id="plats"></ul></section>
+<section><div class="top"><h2 id="ch"></h2><p class="plan" id="plan"></p></div><ul class="list" id="plats"></ul></section>
+<section id="uses" hidden><div><h2>Ad accounts in use</h2><p style="color:var(--mute);margin-top:8px;max-width:46ch" id="room"></p></div><ul class="list"></ul></section>
 <section><div class="top"><div><h2>Daily limit</h2><p style="color:var(--mute);margin-top:8px;max-width:46ch">The most each ad account can be set to spend in a day. Only you can change it, and only here.</p></div>
 <form class="lim" id="lim"><label for="amt" class="sr" style="position:absolute;clip-path:inset(50%)">Daily limit, in the ad account’s currency</label><input id="amt" inputmode="decimal" type="number" min="0" max="100000" step="0.01" required><button class="btn q">Save</button></form></div><p class="say" role="alert" id="lsay"></p></section>
 <section id="past" hidden><h2>What it changed</h2><ul class="list"></ul></section>
@@ -83,7 +85,7 @@ const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c
 const mem={get:(k,d)=>{try{return JSON.parse(localStorage.getItem('pm.'+k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem('pm.'+k,JSON.stringify(v))}catch{}}};
 let key='',S,timer,looks=0;
 const call=async(path,body,method)=>{let r;try{r=await fetch(path,{method:method??(body?'POST':'GET'),headers:{Authorization:'Bearer '+key,...(body?{'Content-Type':'application/json'}:{})},body:body&&JSON.stringify(body)})}catch{throw Error('No connection. Try again.')}const j=await r.json().catch(()=>({}));if(r.status===401){mem.set('key','');$('in').hidden=true;$('gate').hidden=false;throw Error(j.problem)}if(!r.ok)throw Error(j.problem??'Something broke. Try again.');return j};
-const note=t=>{$('note').hidden=!t;$('note').textContent=t};
+const note=t=>{$('note').hidden=!t;$('note').textContent=t;if(t)$('note').scrollIntoView({block:'center'})};
 const busy=async(b,work)=>{const all=b.closest('main').querySelectorAll('button');all.forEach(x=>x.disabled=true);note('');try{await work()}catch(e){note(e.message)}all.forEach(x=>x.disabled=false)};
 const load=async()=>{S=await call('/api/ads');show();clearTimeout(timer);
  // A new ad account takes up to a minute to come through.
@@ -93,6 +95,11 @@ function show(){
  const w=S.changes.filter(c=>c.status==='waiting'),past=S.changes.filter(c=>c.status!=='waiting').slice(0,12);
  $('waiting').hidden=!w.length;$('all').hidden=w.length<2;
  $('waiting').lastElementChild.innerHTML=w.map(c=>`<li><div class="t"><b>${esc(c.text)}</b>${c.problem?`<span class="bad">${esc(c.problem)}</span>`:''}</div><div class="ax"><button class="btn q" data-no="${esc(c.id)}">No</button><button class="btn" data-yes="${esc(c.id)}">Approve</button></div></li>`).join('');
+ const pl=S.plan,cr=pl.monthlyLeft+pl.own,un=S.adAccounts.filter(a=>a.used).length;
+ $('plan').innerHTML=`<b>${esc(pl.name)} plan</b>, ${pl.tasks===null?'':Math.max(0,pl.tasks-pl.tasksUsed)+' of '+pl.tasks+' tasks left, '}$${(cr/100).toFixed(2)} of AI credit`;
+ $('uses').hidden=un===S.adAccounts.length;$('room').textContent=`Your plan has room for ${pl.adAccounts}, and you’re using ${un}. One that was worked on keeps its place for a week.`;
+ $('uses').lastElementChild.innerHTML=S.adAccounts.map(a=>`<li><div class="t"><b>${esc(a.name)}</b><span>${esc(a.platform)}</span></div><div class="ax"><button class="btn q" data-use="${esc(a.id)}" data-to="${a.used?'':1}">${a.used?'Stop using':'Use'}</button></div></li>`).join('');
+ if(S.asleep&&!S.adAccounts.length&&$('note').hidden)note('We disconnected your ad accounts because nobody used them for two weeks. Your ads kept running. Connect them again below.');
  $('ch').textContent=S.platforms.some(p=>p.logins.length)?'Your ad platforms':'Connect your ads';
  $('plats').innerHTML=S.platforms.map(p=>{const mine=S.adAccounts.filter(a=>a.platform===p.name),bad=p.logins.some(l=>!l.ok),on=p.logins.length;
   return`<li><svg class="logo" aria-hidden="true"><use href="#i-${p.id}"/></svg><div class="t"><b>${esc(p.name)}</b>${bad?'<span class="bad">The sign-in ran out. Connect it again.</span>':mine.length?`<span>${mine.map(a=>esc(a.name)).join(', ')}</span>`:on?'<span>Connected. Looking for your ad accounts…</span>':p.also?`<span>${esc(p.also)}</span>`:''}</div><div class="ax">${on&&!bad?`<button class="btn q" data-off="${esc(p.logins.map(l=>l.id).join(','))}" data-n="${esc(p.name)}">Disconnect</button>`:''}${!on||bad?`<button class="btn" data-on="${p.id}" aria-label="${on?'Reconnect':'Connect'} ${esc(p.name)}">${on?'Reconnect':'Connect'}</button>`:''}</div></li>`}).join('');
@@ -104,6 +111,7 @@ $('plats').onclick=e=>{const b=e.target.closest('button');if(!b)return;busy(b,as
  if(b.dataset.on){const r=await call('/api/ads/connect',{platform:b.dataset.on});if(!/^https:\/\//.test(r.url))throw Error('That sign-in page didn’t open. Try again.');location.assign(r.url);return}
  if(!confirm(`Disconnect ${b.dataset.n}? Your ads keep running, but Punchy Mango can’t look after them.`))return;
  for(const id of b.dataset.off.split(','))await call('/api/ads/logins/'+encodeURIComponent(id),null,'DELETE');await load()})};
+$('uses').onclick=e=>{const b=e.target.closest('button');if(b)busy(b,async()=>{await call('/api/ads/use',{id:b.dataset.use,used:!!b.dataset.to});await load()})};
 $('lim').onsubmit=async e=>{e.preventDefault();$('lsay').textContent='';const b=e.submitter??$('lim').querySelector('button');try{const r=await call('/api/ads/limit',{amount:+$('amt').value});S.dailyLimit=r.dailyLimit;$('amt').value=r.dailyLimit;b.textContent='Saved';setTimeout(()=>b.textContent='Save',1600)}catch(x){$('lsay').textContent=x.message}};
 const open=async k=>{key=k;await load();mem.set('key',k);$('gate').hidden=true;$('in').hidden=false};
 $('enter').onsubmit=async e=>{e.preventDefault();$('gsay').textContent='';try{await open($('key').value.trim())}catch(x){$('gsay').textContent=x.message}};
