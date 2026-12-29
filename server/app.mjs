@@ -6,10 +6,11 @@ import { extname, join, normalize } from 'node:path';
 import { isPublic } from './links.mjs';
 import { createMcp } from './mcp.mjs';
 
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8' };
 // Only these parts of the repo are on the web.
-const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html', '/ads': 'ads.html', '/ads.html': 'ads.html', '/start': 'start.html', '/connect': 'start.html', '/account': 'account.html', '/terms': 'terms.html', '/privacy': 'privacy.html', '/refunds': 'refunds.html' };
-const FOLDERS = /^\/(fonts|vendor|logo|media)\/[\w./-]+$/;
+const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/studio': 'studio.html', '/studio.html': 'studio.html', '/ads': 'ads.html', '/ads.html': 'ads.html', '/start': 'start.html', '/connect': 'start.html', '/account': 'account.html', '/terms': 'terms.html', '/privacy': 'privacy.html', '/refunds': 'refunds.html', '/blog': 'blog/index.html', '/blog/': 'blog/index.html', '/sitemap.xml': 'blog/sitemap.xml', '/robots.txt': 'robots.txt' };
+const FOLDERS = /^\/(?:(?:fonts|vendor|logo|media|blog\/img)\/[\w./-]+|blog\/blog\.(?:css|js))$/;
+const POST = /^\/blog\/([a-z0-9-]+)$/;
 const MADE = /^\/files\/([0-9a-f]{36}\.(png|jpg|webp|svg|mp4|mp3|wav))$/;
 const BIGGEST = 30 * 1024 * 1024;
 const SMALL = 64 * 1024;
@@ -133,7 +134,8 @@ export const createApp = ({ studio, ads = null, entry = null, billing = null, re
       const made = MADE.exec(path)?.[1];
       // A made SVG could carry a script, so it opens in a box where nothing runs.
       if (made) return await sendFile(req, res, join(folder, made), { 'Cache-Control': 'private, max-age=31536000, immutable', 'Content-Security-Policy': `default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox` });
-      const page = PAGES[path] ?? (FOLDERS.test(path) && !path.includes('..') ? normalize(path) : null);
+      const post = POST.exec(path)?.[1];
+      const page = PAGES[path] ?? (post ? `blog/${post}.html` : null) ?? (FOLDERS.test(path) && !path.includes('..') ? normalize(path) : null);
       return page ? await sendFile(req, res, join(site, page), page.endsWith('.html') && page !== 'index.html' ? PAGE : { 'Cache-Control': 'no-cache' }) : json(res, 404, { problem: 'Not found.' });
     } catch (error) {
       if (error.problem) return json(res, error.status ?? (error.code === 'not_enough' ? 402 : 400), { problem: error.problem, code: error.code });
