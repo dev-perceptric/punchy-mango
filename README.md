@@ -15,7 +15,7 @@ FAL_KEY=your-key npm start
 - Ad accounts: http://localhost:8787/ads
 - Your account: http://localhost:8787/account
 - Terms, privacy and refunds: `/terms`, `/privacy`, `/refunds`
-- Blog: `/blog`. Posts are in `blog/posts`, tool facts and prices in `blog/tools.mjs`. Run `npm run blog` after a change and commit the pages it writes. A post with a `live` time stays hidden until then. `blog/make` makes the pictures
+- Blog: `/blog`. Posts are in `blog/posts`, tool facts and prices in `blog/tools.mjs`. Run `npm run blog` after a change and commit the pages it writes. A post with a `live` time stays hidden until then. `blog/make` picks the times and makes the pictures
 - Connection for ChatGPT, Claude or Cursor: `http://localhost:8787/mcp`
 
 Sign in with any email address. On your own computer the code shows up in the terminal.
