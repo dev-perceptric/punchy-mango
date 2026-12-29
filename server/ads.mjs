@@ -2,6 +2,7 @@
 // Three rules hold everywhere here: people only reach their own ad accounts, no change is sent before someone says yes to it,
 // and nothing is sent that would take an ad account past its daily limit.
 // Their plan says how many ad accounts it works on and, on Free, how many tasks it does in a month.
+import { aimOf, campaignBody, formBody } from './campaigns.mjs';
 import { checkLink } from './links.mjs';
 import { QUIET_MS, STAYS_MS } from './plans.mjs';
 import { ZernioError } from './zernio.mjs';
@@ -22,6 +23,8 @@ export const PLATFORMS = [
 export const FIRST_DAILY_LIMIT = 50;
 const MOST_DAILY_LIMIT = 100_000;
 const MOST_CHANGES = 20;
+const MOST_FORMS = 10;
+const MOST_LEADS = 100;
 const JOB_MS = 50_000;
 const DAY_MS = 24 * 60 * 60_000;
 const WAITS_MS = 7 * DAY_MS;
@@ -122,6 +125,28 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     try { return await ask(work); } catch (error) { store.giveTask(account); throw error; }
   };
   const loginsOf = (profile) => zernio.all('/accounts', { profileId: profile, category: 'ads' });
+
+  // The login an ad account came in through. Lead forms belong to the login, not to the ad account.
+  const loginOf = async (account, home) => {
+    const { profile } = await mine(account); const kind = PLATFORMS.find((p) => p.answers.includes(home.platform)).id;
+    const logins = (await loginsOf(profile)).filter((l) => l.platform === kind);
+    if (logins.length > 1) for (const l of logins) if ((await zernio.all('/ad-accounts', { profileId: profile, connectionId: l.id })).some((a) => a.id === home.id)) return l.id;
+    return logins[0]?.id ?? (() => { throw no('That ad account isn’t letting us in. Connect it again.', 'reconnect'); })();
+  };
+  const needsForms = (home) => { if (!['Meta', 'LinkedIn', 'TikTok'].includes(nameOf(home.platform))) throw no(`${nameOf(home.platform)} has no lead forms here. Meta, LinkedIn and TikTok do.`); };
+  const formsAt = (home, page) => (nameOf(home.platform) === 'Meta' ? { pageId: page } : { adAccountId: home.platformAdAccountId });
+  // Asks Zernio not to keep what people type into lead forms, so it's read from the platform each time.
+  const keepNoLeads = async (account) => { const { profile } = await mine(account); await zernio.patch(`/profiles/${part(profile)}`, { contentRetention: 'none' }).catch((error) => { console.error('Couldn’t switch off keeping leads:', error.code); }); };
+  // The tracking tag a sales campaign counts with. With several, the person picks.
+  const pixelFor = async (home, wanted, code) => {
+    const tags = await zernio.all('/tracking/tags', { adAccountId: home.id }); const live = tags.filter((t) => t.status !== 'inactive'); const names = (some) => some.map((t) => `${t.name} (${t.id})`).join(', ');
+    const pixel = wanted ? tags.find((t) => t.id === wanted || t.siteTagId === wanted) : live.length === 1 ? live[0] : tags.length === 1 ? tags[0] : null;
+    if (!tags.length) throw no(`This ad account has no tracking tag, so ${nameOf(home.platform)} can’t tell when someone buys or signs up. Put its tag on your site first, or pick the goal traffic.`);
+    if (!pixel) throw no(`${wanted ? 'No tracking tag has that id.' : 'There’s more than one tracking tag.'} Say which one to count with: ${names(tags)}.`);
+    const counted = home.platform === 'tiktok' && Array.isArray(pixel.events) ? pixel.events.filter((e) => e.optimizationEvent && e.custom !== true) : null;
+    if (counted && !counted.some((e) => e.optimizationEvent === code)) throw no(`The TikTok tag “${pixel.name}” doesn’t count that yet. ${counted.length ? `It counts: ${counted.map((e) => e.name).join(', ')}.` : 'It isn’t counting anything yet.'} Set it up in TikTok first, or pick another event.`);
+    return pixel;
+  };
 
   // Reads one campaign, ad set or ad, and makes sure it's in this person's own ad account.
   const PLACES = { campaign: 'campaigns', ad_set: 'ad-sets', ad: 'ads' };
@@ -325,7 +350,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     }),
     // A new campaign with one ad. It's always made paused, so it needs a second yes before it spends anything.
     launch: (account, asked) => task(account, async () => {
-      const home = await adAccount(account, asked.ad_account); const { dailyLimit } = await mine(account);
+      const home = await adAccount(account, asked.ad_account); const { dailyLimit } = await mine(account); const aim = aimOf(home, nameOf(home.platform), asked);
       const name = words(asked.name, 120) ?? 'New campaign'; const link = words(asked.link); const budget = Math.round(Number(asked.daily_budget) * 100) / 100;
       const joins = words(asked.ad_set);
       if (link && (!URL.canParse(link) || new URL(link).protocol !== 'https:')) throw no('The link needs to start with https://');
@@ -348,15 +373,33 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
         return found ? { id: found.id, name: found.name } : (() => { throw no(`${nameOf(home.platform)} has no interest called “${word}”. Try another word.`); })();
       });
       const people = [interests.length && `people into ${interests.map((i) => i.name).join(', ')}`, (ages[0] || ages[1]) && `ages ${ages[0] ?? 18} to ${ages[1] ?? 65}`].filter(Boolean).join(', ');
-      const list = (v) => (Array.isArray(v) ? v.map((x) => words(x, 100)).filter(Boolean) : undefined);
-      const media = home.platform === 'tiktok' ? { imageUrl: video } : { imageUrl: video ? undefined : picture, video: video && { url: video } };
-      const body = {
-        name, status: 'PAUSED', goal: words(asked.goal, 40) ?? 'traffic', headline: words(asked.headline, 300), body: words(asked.body), linkUrl: link, callToAction: words(asked.button, 40), ...media,
-        ...(joins ? { adSetId: set.platformAdSetId } : { budgetAmount: budget, budgetType: 'daily', countries: list(asked.countries) ?? ['US'], ...(interests.length ? { interests } : {}), ageMin: ages[0], ageMax: ages[1] }),
-        ...(home.platform === 'google' ? { campaignType: 'search', headlines: list(asked.headlines), descriptions: list(asked.descriptions), keywords: list(asked.keywords) } : {}),
-      };
-      return hold(account, home, { method: 'POST', path: `/ad-accounts/${part(home.id)}/ads`, body: JSON.parse(JSON.stringify(body)), plan: { on: {} },
-        text: joins ? `Add the ad “${name}”, paused, to “${set.name}”` : `Make the campaign “${name}”, paused, at ${money(budget, home.currency)} a day in ${body.countries.join(', ')}${people ? `, for ${people}` : ''}${link ? `, sending people to ${link}` : ''}` });
+      const platform = nameOf(home.platform); const pixel = aim.picks ? await pixelFor(home, words(asked.pixel), aim.code) : words(asked.pixel) && { id: words(asked.pixel) };
+      const { body, countries, extra } = campaignBody({ platformName: platform, aim, asked, name, link, budget, picture, video, interests, ages, pixel, set });
+      const path = `/ad-accounts/${part(home.id)}/ads`;
+      // Google and Meta say what they think of it without making anything. Meta can't look at a new video this way.
+      if (home.platform === 'google' || (nameOf(home.platform) === 'Meta' && !video)) await zernio.post(`${path}/validations`, body).catch((error) => { if ([400, 422].includes(error.status) && !['feature_not_available', 'platform_not_supported'].includes(error.code) && !/image|picture/i.test(error.message)) throw error; });
+      const does = joins ? `Add the ad “${name}”, paused, to “${set.name}”` : `Make the campaign “${name}”, paused, at ${money(budget, home.currency)} a day${countries ? ` in ${countries.join(', ')}` : ''}${people ? `, for ${people}` : ''}`;
+      return hold(account, home, { method: 'POST', path, body, plan: { on: {} }, text: [`${does}${body.linkUrl ? `, sending people to ${link}` : ''}`, ...extra].join('. ') });
+    }),
+    // The forms people fill in without leaving the platform.
+    forms: (account, { ad_account: id, page }) => task(account, async () => {
+      const home = await adAccount(account, id); needsForms(home); const login = await loginOf(account, home);
+      const { data, pagination } = await zernio.get(`/accounts/${part(login)}/lead-forms`, { ...formsAt(home, words(page)), limit: 50 });
+      return { home, forms: data, more: Boolean(pagination?.hasMore) };
+    }),
+    newForm: (account, asked) => task(account, async () => {
+      const home = await adAccount(account, asked.ad_account); const { body, shown: text } = formBody({ home, asked }); const login = await loginOf(account, home);
+      await keepNoLeads(account); return hold(account, home, { method: 'POST', path: `/accounts/${part(login)}/lead-forms`, body, plan: { on: {} }, text });
+    }),
+    // Who filled in a form. These are other people's names and addresses, so they're only passed on, never kept here.
+    leads: (account, { ad_account: id, form, page, days = 7 }) => task(account, async () => {
+      const home = await adAccount(account, id); needsForms(home); if (home.platform === 'tiktok') throw no('TikTok’s leads can’t be read from here. See them in TikTok Ads Manager.');
+      const login = await loginOf(account, home); const back = Math.min(90, Math.max(1, Math.round(Number(days)) || 7)); await keepNoLeads(account);
+      const own = await zernio.all(`/accounts/${part(login)}/lead-forms`, formsAt(home, words(page)), 200); const wanted = words(form);
+      if (wanted && !own.some((f) => String(f.id) === wanted)) throw no('No lead form of yours has that id. List the lead forms first.');
+      const which = (wanted ? own.filter((f) => String(f.id) === wanted) : own).slice(0, MOST_FORMS);
+      const found = (await inGroups(which, 5, async (f) => (await zernio.all('/leads', { accountId: login, formId: String(f.id), ...formsAt(home, words(page)), since: Math.floor(now() / 1000) - back * 24 * 60 * 60 }, MOST_LEADS)).map((lead) => ({ at: lead.createdTime, form: f.name ?? lead.formName ?? f.id, answers: lead.fields ?? {} })))).flat();
+      return { home, days: back, forms: which.length, skipped: wanted ? 0 : own.length - which.length, leads: found.sort((x, y) => Date.parse(y.at) - Date.parse(x.at)).slice(0, MOST_LEADS), more: found.length > MOST_LEADS };
     }),
     waiting: (account) => store.changes(account).map(shown).filter((c) => c.status === 'waiting'),
     // One after the other, so each is checked against the limit with the ones before it already counted.

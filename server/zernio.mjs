@@ -27,6 +27,7 @@ export const createZernio = (key, fetchImpl = fetch) => {
   return {
     get: (path, query) => send('GET', path, { query }),
     post: (path, body) => send('POST', path, { body }),
+    patch: (path, body) => send('PATCH', path, { body }),
     remove: (path) => send('DELETE', path),
     // Checks a write and holds it. Nothing reaches the ad platform until it is confirmed.
     stage: (method, path, body) => send(method, path, { query: { stage: 'true' }, body }),
