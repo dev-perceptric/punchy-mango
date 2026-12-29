@@ -1,4 +1,5 @@
 // Turns blog/posts/*.md into the blog's pages, plus sitemap.xml. Run `npm run blog` after changing a post.
+// A post with `live: 2026-12-30T14:23:00Z` instead of a date stays hidden until then: server/app.mjs reads the marks this leaves.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { TOOLS } from './tools.mjs';
@@ -63,11 +64,15 @@ const posts = readdirSync(join(HERE, 'posts')).filter((f) => f.endsWith('.md')).
   const [, head, body] = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(readFileSync(join(HERE, 'posts', file), 'utf8'));
   const meta = Object.fromEntries(head.split('\n').map((l) => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 2)]));
   const made = render(body); const words = plain(body).split(/\s+/).length;
-  return { ...meta, ...made, slug: file.replace(/^\d+-|\.md$/g, ''), minutes: Math.max(1, Math.round(words / 230)), url: `/blog/${file.replace(/^\d+-|\.md$/g, '')}` };
+  if (meta.live && !/^\d{4}-\d\d-\d\dT\d\d:\d\d:00Z$/.test(meta.live)) throw new Error(`${file}: live has to look like 2026-12-30T14:23:00Z`);
+  return { ...meta, live: meta.live ?? `${meta.date}T00:00:00Z`, date: meta.live?.slice(0, 10) ?? meta.date, timed: Boolean(meta.live), ...made, slug: file.replace(/^\d+-|\.md$/g, ''), minutes: Math.max(1, Math.round(words / 230)), url: `/blog/${file.replace(/^\d+-|\.md$/g, '')}` };
 });
-for (const p of posts) if (p.html.match(/href="\/blog\/([\w-]+)"/g)?.some((h) => !posts.some((o) => h === `href="${o.url}"`))) throw new Error(`${p.slug} links to a post that isn't there`);
+for (const p of posts) for (const [, slug] of p.html.matchAll(/href="\/blog\/([\w-]+)"/g)) {
+  const to = posts.find((o) => o.slug === slug); if (!to || to.live > p.live) throw new Error(`${p.slug} links to ${slug}, which isn't there yet`);
+}
+const later = (p, html) => (p.timed ? `<!--live ${p.live}-->${html}<!--/live-->` : html);
 
-const page = ({ title, desc, path, image, type = 'website', data = [], main }) => `<!doctype html>
+const page = ({ title, desc, path, image, type = 'website', live, data = [], main }) => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -75,7 +80,7 @@ const page = ({ title, desc, path, image, type = 'website', data = [], main }) =
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${path}">
-<meta property="og:type" content="${type}">
+<meta property="og:type" content="${type}">${live ? `\n<meta property="article:published_time" content="${live}">` : ''}
 <meta property="og:site_name" content="Punchy Mango">
 <meta property="og:url" content="${SITE}${path}">
 <meta property="og:title" content="${esc(title)}">
@@ -100,16 +105,17 @@ ${main}
 </html>
 `;
 const cover = (p, lazy = true) => `<img src="/blog/img/covers/${p.slug}.webp" width="1600" height="840" alt=""${lazy ? ' loading="lazy" decoding="async"' : ' fetchpriority="high"'}>`;
-const card = (p, first) => `<li${first ? ' class="top"' : ''}><a href="${p.url}">${cover(p, !first)}<div><small>${first ? '<b class="new">Latest</b>' : ''}<time datetime="${p.date}">${dayOf(p.date, 'short')}</time> · ${p.minutes} min read</small><h2>${esc(p.title)}</h2><p>${esc(p.desc)}</p><span class="tag">${p.tools.length} tools</span></div></a></li>`;
+const card = (p, front) => `<li><a href="${p.url}">${cover(p)}<div><small>${front ? '<b class="new">Latest</b>' : ''}<time datetime="${p.date}">${dayOf(p.date, 'short')}</time> · ${p.minutes} min read</small><h2>${esc(p.title)}</h2><p>${esc(p.desc)}</p><span class="tag">${p.tools.length} tools</span></div></a></li>`;
 
 for (const p of posts) {
-  const more = [...posts.filter((o) => o !== p && o.kind === p.kind), ...posts.filter((o) => o !== p && o.kind !== p.kind)];
+  // Only posts that are out when this one is, so a related link never leads nowhere.
+  const out = posts.filter((o) => o !== p && o.live <= p.live); const more = [...out.filter((o) => o.kind === p.kind), ...out.filter((o) => o.kind !== p.kind)];
   const at = posts.indexOf(p); const next = [0, 1, 2].map((k) => more[(at + k) % more.length]);
   const jump = [...p.jump, { id: 'related', text: 'Related posts' }];
   writeFileSync(join(HERE, `${p.slug}.html`), page({
-    title: p.title, desc: p.desc, path: p.url, type: 'article', image: `/blog/img/covers/${p.slug}.jpg`,
+    title: p.title, desc: p.desc, path: p.url, type: 'article', live: p.timed && p.live, image: `/blog/img/covers/${p.slug}.jpg`,
     data: [
-      { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.desc, datePublished: p.date, dateModified: p.date, image: `${SITE}/blog/img/covers/${p.slug}.jpg`, mainEntityOfPage: SITE + p.url, author: { '@type': 'Organization', name: 'Punchy Mango', url: SITE }, publisher: { '@type': 'Organization', name: 'Punchy Mango', url: SITE } },
+      { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.desc, datePublished: p.timed ? p.live : p.date, dateModified: p.timed ? p.live : p.date, image: `${SITE}/blog/img/covers/${p.slug}.jpg`, mainEntityOfPage: SITE + p.url, author: { '@type': 'Organization', name: 'Punchy Mango', url: SITE }, publisher: { '@type': 'Organization', name: 'Punchy Mango', url: SITE } },
     ],
     main: `<section class="hero"><div class="r"><div class="lead"><div><nav class="crumb" aria-label="Breadcrumb"><a href="/blog">Blog</a> / <span>${p.kind}</span></nav><h1>${esc(p.title)}</h1></div>
 <div class="by"><p>By the Punchy Mango team</p><p><time datetime="${p.date}">${dayOf(p.date)}</time> · ${p.minutes} min read</p><p class="try">Your ads, run from ChatGPT or Claude. <a class="btn" href="/start">Start free</a></p></div></div>${cover(p, false).replace('<img', '<img class="cover"')}</div></section>
@@ -122,11 +128,11 @@ ${p.html}
   }));
 }
 
-const newest = [...posts].sort((a, b) => b.date.localeCompare(a.date));
+const newest = [...posts].sort((a, b) => b.live.localeCompare(a.live));
 writeFileSync(join(HERE, 'index.html'), page({
-  title: 'The Punchy Mango blog: guides to running ads with AI', desc: 'Plain guides to running Google, Meta, TikTok and other ads with AI, with real prices and honest limits.', path: '/blog', image: `/blog/img/covers/${newest[0].slug}.jpg`,
+  title: 'The Punchy Mango blog: guides to running ads with AI', desc: 'Plain guides to running Google, Meta, TikTok and other ads with AI, with real prices and honest limits.', path: '/blog', image: `/blog/img/covers/${posts[0].slug}.jpg`,
   main: `<section class="hero index"><div class="r"><div class="lead"><div><span class="chip">Blog</span><h1>The Punchy Mango blog.<br>Better ads, less fuss.</h1></div><p>How to run ads with AI, which tools are worth your money, and what they can’t do.</p></div></div></section>
-<div class="r list"><div class="tools"><span id="count" aria-live="polite">${posts.length} guides</span><label><span class="sr">Search guides</span><input type="search" id="find" placeholder="Search guides"></label></div><ul class="cards" id="cards">${newest.map((p, k) => card(p, !k)).join('')}</ul><p id="none" hidden>Nothing here with those words. Try “Google” or “Claude”.</p></div>`,
+<div class="r list"><div class="tools"><span id="count" aria-live="polite">${posts.length} guides</span><label><span class="sr">Search guides</span><input type="search" id="find" placeholder="Search guides"></label></div><ul class="cards" id="cards">${newest.map((p) => later(p, card(p, true))).join('')}</ul><p id="none" hidden>Nothing here with those words. Try “Google” or “Claude”.</p></div>`,
 }));
-writeFileSync(join(HERE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', '/terms', '/privacy', '/refunds'].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n<url><loc>${SITE}/blog</loc><lastmod>${newest[0].date}</lastmod></url>\n${posts.map((p) => `<url><loc>${SITE}${p.url}</loc><lastmod>${p.date}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+writeFileSync(join(HERE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', '/terms', '/privacy', '/refunds'].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n<url><loc>${SITE}/blog</loc></url>\n${posts.map((p) => later(p, `<url><loc>${SITE}${p.url}</loc><lastmod>${p.date}</lastmod></url>`)).join('\n')}\n</urlset>\n`);
 for (const p of posts) console.log(`${p.slug}: ${p.tools.length} tools, ${p.minutes} min`);

@@ -1,6 +1,6 @@
 // The website, the studio's API and the MCP connection, on plain Node.
 import { createReadStream } from 'node:fs';
-import { stat } from 'node:fs/promises';
+import { readFile, stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
 import { isPublic } from './links.mjs';
@@ -49,7 +49,16 @@ const read = async (req, most = BIGGEST) => {
 const fromOf = (req) => { const near = req.socket.remoteAddress ?? ''; const told = String(req.headers['x-forwarded-for'] ?? '').split(',').at(-1).trim(); return told && !isPublic(near.replace(/^::ffff:/, '')) ? told : near; };
 const cookieOf = (req) => new RegExp(`(?:^|; )${COOKIE}=([\\w-]+)`).exec(req.headers.cookie ?? '')?.[1];
 
-export const createApp = ({ studio, ads = null, entry = null, billing = null, reports = () => false, store, site, folder, publicUrl }) => {
+// A blog post can be on the server before its time. Until then its own page isn't there, and the list and the sitemap leave it out.
+const sendBlog = async (req, res, path, now) => {
+  const text = await readFile(path, 'utf8').catch(() => null); const live = /<meta property="article:published_time" content="([^"]+)">/.exec(text ?? '')?.[1];
+  if (text === null || Date.parse(live) > now) return json(res, 404, { problem: 'Not found.' });
+  const shown = text.replace(/<!--live (\S+)-->([\s\S]*?)<!--\/live-->/g, (_, at, part) => (Date.parse(at) > now ? '' : part));
+  const body = Buffer.from(shown.replace(/(<span id="count"[^>]*>)\d+/, (_, open) => open + shown.match(/<li><a href="\/blog\//g).length));
+  res.writeHead(200, { 'Content-Type': TYPES[extname(path)], 'X-Content-Type-Options': 'nosniff', ...PAGE, 'Content-Length': body.length });
+  return req.method === 'HEAD' ? res.end() : res.end(body);
+};
+export const createApp = ({ studio, ads = null, entry = null, billing = null, reports = () => false, store, site, folder, publicUrl, clock = Date.now }) => {
   const mcp = createMcp({ studio, ads, store, publicUrl });
   const secure = publicUrl.startsWith('https://');
   const cookie = (value, seconds) => `${COOKIE}=${value}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${seconds}${secure ? '; Secure' : ''}`;
@@ -136,6 +145,7 @@ export const createApp = ({ studio, ads = null, entry = null, billing = null, re
       if (made) return await sendFile(req, res, join(folder, made), { 'Cache-Control': 'private, max-age=31536000, immutable', 'Content-Security-Policy': `default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox` });
       const post = POST.exec(path)?.[1];
       const page = PAGES[path] ?? (post ? `blog/${post}.html` : null) ?? (FOLDERS.test(path) && !path.includes('..') ? normalize(path) : null);
+      if (post || /^blog\/(index\.html|sitemap\.xml)$/.test(page)) return await sendBlog(req, res, join(site, page), clock());
       return page ? await sendFile(req, res, join(site, page), page.endsWith('.html') && page !== 'index.html' ? PAGE : { 'Cache-Control': 'no-cache' }) : json(res, 404, { problem: 'Not found.' });
     } catch (error) {
       if (error.problem) return json(res, error.status ?? (error.code === 'not_enough' ? 402 : 400), { problem: error.problem, code: error.code });
