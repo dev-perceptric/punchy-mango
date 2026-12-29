@@ -53,7 +53,7 @@ const cookieOf = (req) => new RegExp(`(?:^|; )${COOKIE}=([\\w-]+)`).exec(req.hea
 const sendBlog = async (req, res, path, now) => {
   const text = await readFile(path, 'utf8').catch(() => null); const live = /<meta property="article:published_time" content="([^"]+)">/.exec(text ?? '')?.[1];
   if (text === null || Date.parse(live) > now) return json(res, 404, { problem: 'Not found.' });
-  const shown = text.replace(/<!--live (\S+)-->([\s\S]*?)<!--\/live-->/g, (_, at, part) => (Date.parse(at) > now ? '' : part));
+  const shown = text.replace(/<!--live (\S+?)-->([\s\S]*?)<!--\/live-->/g, (_, at, part) => (Date.parse(at) > now ? '' : part));
   const body = Buffer.from(shown.replace(/(<span id="count"[^>]*>)\d+/, (_, open) => open + shown.match(/<li><a href="\/blog\//g).length));
   res.writeHead(200, { 'Content-Type': TYPES[extname(path)], 'X-Content-Type-Options': 'nosniff', ...PAGE, 'Content-Length': body.length });
   return req.method === 'HEAD' ? res.end() : res.end(body);
