@@ -90,7 +90,7 @@ overall: Overall, it's what I'd pick for a PPC manager who's short on time.
 :::
 
 ::: tool adalysis
-best: Teams that only do Google and Microsoft
+best: Teams that mostly do Google and Microsoft
 how: Letting it watch everything and only looking when it warns me
 Adalysis checks your accounts all day with more than 100 tests and tells you when something changes. It's also really good at ad testing, which a lot of tools have kind of given up on.
 I like the pricing too. Every plan has every feature, with unlimited accounts and users. No table with 60 rows and little check marks. It's $149 a month for up to $50,000 in ad spend.
@@ -98,7 +98,7 @@ It's not the prettiest tool, and there's a lot of numbers on every screen. But i
 + Every feature on every plan
 + Unlimited accounts and users
 + 30-day trial
-- Only Google and Microsoft
+- Built for search first, with Meta and LinkedIn as newer additions
 - Can feel like a lot of numbers
 overall: Overall, it's a super solid choice for agencies that focus on search.
 :::

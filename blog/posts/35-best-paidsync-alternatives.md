@@ -218,15 +218,15 @@ overall: Overall, only worth it if reports are eating your team alive.
 ::: tool adalysis
 best: Serious Google and Microsoft Ads testing
 how: Letting it tell me which headline won, so nobody has to argue about it in a meeting
-Most of PaidSync's 14 platforms are useless to you if you're a search person. Adalysis does two, Google and Microsoft, and it does them properly.
+Most of PaidSync's 14 platforms are useless to you if you're a search person. Adalysis started with two, Google and Microsoft, and it does them properly. Meta and LinkedIn came later.
 You get 100+ audit checks that keep running, budget tools and automation. It also has an MCP server for Google Ads now. Users and accounts are unlimited on every plan.
 It's $149 a month for up to $50,000 in ad spend, or $126 if you pay yearly. The trial is a full 30 days, which is generous and also just long enough to see if it changes anything.
 + Real depth for search ads
 + 30-day trial
 + Unlimited people and accounts
-- No Meta, TikTok or anything social
+- Social is a side dish, and there's no TikTok
 - Costs more than PaidSync Pro
-overall: Overall, skip it if you do social. Look at it twice if you don't.
+overall: Overall, skip it if social is your main thing. Look at it twice if it isn't.
 :::
 
 ::: tool optmyzr
