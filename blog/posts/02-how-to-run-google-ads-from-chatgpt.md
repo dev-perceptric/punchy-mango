@@ -124,7 +124,7 @@ Let's go over each one.
 ::: tool mango
 best: Checking and fixing small accounts with approvals
 how: A quick check every Monday, exactly like the example above
-Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor. For Google, it checks your campaigns, finds broken links and rejected ads, changes budgets and wording, and builds search campaigns with your keywords.
+Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor. For Google, it checks your campaigns, finds broken links and rejected ads, changes budgets and links, and builds search campaigns with your keywords.
 Everything waits for your yes, and new campaigns are made paused. There's also a daily limit on the account that ChatGPT can't change.
 The big thing it's missing is search terms. It can't show you what people typed or block the bad ones, so you'd still do that in Google Ads or with Opus Growth.
 + Asks before every change

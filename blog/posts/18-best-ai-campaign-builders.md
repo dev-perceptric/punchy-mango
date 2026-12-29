@@ -181,12 +181,12 @@ how: Asking for one Meta campaign for one part of town
 **What it builds:** paused campaigns for traffic, awareness, engagement or video views, from ChatGPT, Claude or Cursor (now Grok Build).
 With Punchy Mango you type the brief into the AI app you already use. It writes the plan, sets the audience, budget and ads, and puts the campaign in your account switched off. If you don't have a picture, it can make one in the same chat.
 It fits when you want a small campaign and don't have anything to put in it yet. The piano mover could get a photo of a grand piano going down a staircase, a few lines of text and a paused Meta campaign for Columbus.
-But if you came here for structure and keywords, I'd pick something else from this list. On Google it only does search campaigns, and expect to finish the setup yourself, because it can't add negative keywords or set bid strategies. It also doesn't build campaigns that aim for sales or lead forms, on any platform.
+But if you came here for structure and keywords, I'd pick something else from this list. On Google it only does search campaigns, and it can't add negative keywords or set bid strategies, so you'd do that part yourself. Every new campaign is one ad set with one ad. It can aim for sales or leads, but you add the rest one by one.
 + You can brief it in plain words
 + Pictures and videos come from the same chat
 + Everything starts paused
-- Doesn't build sales or lead campaigns
-- Google search setups need your help to finish
+- Each new campaign starts with one ad
+- No negative keywords or bid strategies on Google
 - Free plan has 15 tasks, so plan before you ask
 overall: Overall, good for a simple social campaign with a fresh picture, and too light for a serious search build.
 :::
@@ -294,7 +294,7 @@ For everybody else:
 - **AdAmigo.ai** if you want exclusions thought through and also run Meta.
 - **Optmyzr** or **Opteo** if this is your job.
 - **Plai** if you like menus.
-- **Punchy Mango** for a small traffic campaign on social when you have no pictures yet.
+- **Punchy Mango** for a small campaign on social when you have no pictures yet.
 - **LinkedIn's own AI** for B2B on a budget, **Metadata** for B2B without one.
 - **Synter** if you don't know which channels yet.
 - **Ryze AI** if you want to see estimates.

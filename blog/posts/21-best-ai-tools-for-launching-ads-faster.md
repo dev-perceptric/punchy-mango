@@ -266,7 +266,7 @@ You approve before anything is created, and then you switch the campaigns on you
 + Nothing goes live by accident
 - Not made for big batches
 - No catalogs or A/B tests
-- New campaigns are for traffic and views, not sales or leads
+- Each new campaign starts with one ad
 overall: Overall, a quick way to launch small, and the wrong tool for the folder.
 :::
 
@@ -296,7 +296,7 @@ And do count your budget before you count your ads. At $100 a day, 40 ads get $2
 - **AdAmigo.ai** if the copy is missing too.
 - **Zeely** if you also need the ads made.
 - **Hunch** or **Smartly** for thousands of ads.
-- **Punchy Mango** for a few traffic ads on a few platforms.
+- **Punchy Mango** for a few ads on a few platforms.
 
 If you're not sure your process is really slow, time it once. Take one ad and use your phone's stopwatch. If it's under a minute, you don't need any of these. If it's six, you've found your afternoon back.
 

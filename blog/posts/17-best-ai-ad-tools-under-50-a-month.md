@@ -88,15 +88,15 @@ how: Using Claude for the plan, and the included credit for two or three new pic
 **What $29 gets you:** three ad accounts, unlimited tasks, ten ad platforms and $5 of credit a month for making ads.
 Punchy Mango is one of the few here that does both halves. It checks and changes your campaigns from ChatGPT, Claude or Grok Build, and it makes pictures, voices and videos in the same conversation.
 Five dollars of credit sounds like nothing. Pictures start at $0.02 and a five second video at $0.30, so it does go further than it looks. A talking video ad is about $0.92, and then five of those is your month.
-Two limits to know. New campaigns are for things like traffic and video views. It doesn't build ones that aim for sales, so you'd set those up in Ads Manager and let it look after them. And on Google it can't add negative keywords, so those "how to make candles" people from the Adsby section would keep clicking.
+Two limits to know. A new campaign starts with one ad, and a campaign that aims for sales needs a tracking tag on your site first. And on Google it can't add negative keywords, so those "how to make candles" people from the Adsby section would keep clicking.
 Also, adding it to ChatGPT by its link needs a Business, Enterprise or Edu plan. With Claude, a free account is enough.
 + Unlimited tasks at this price
 + Makes the ads too
 + New campaigns start paused, with a daily limit
-- Doesn't build sales campaigns
+- New campaigns start with one ad
 - Can't block bad searches
 - ChatGPT needs a work or school plan for it
-overall: Overall, a good $29 if you want new pictures and a watchful eye, and less so if you need sales campaigns built.
+overall: Overall, a good $29 if you want new pictures and a watchful eye, and less so if Google search is where your money goes.
 :::
 
 ::: tool pipeboard

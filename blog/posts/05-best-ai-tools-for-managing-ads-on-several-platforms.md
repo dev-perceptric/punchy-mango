@@ -47,7 +47,7 @@ best: Running up to ten platforms from ChatGPT or Claude
 how: Asking "where did I waste money last week?" and getting one answer for all of them
 Punchy Mango is an AI agent that runs ads on Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple. You do it all by chatting in ChatGPT, Claude or Cursor.
 You can check results, pause things, change budgets and build campaigns on all ten, and nothing happens until you approve it. It can make the ads too, so when TikTok needs a vertical video and Pinterest wants a tall image, you ask for both.
-There are some small differences between platforms. For example, you can change the text on a live ad on Meta, TikTok, LinkedIn and Google, but not on Pinterest or Snapchat. And on Google it only builds search campaigns.
+There are some small differences between platforms. For example, you can change the text on a live ad on Meta, TikTok and LinkedIn, but not on Google, Pinterest or Snapchat. And on Google it only builds search campaigns.
 What you don't get is a dashboard. There are no client reports and no separate logins for your team. So it's great for one person and not so great for a department.
 + Ten platforms, even on the free plan
 + Makes ads in the right size for each one

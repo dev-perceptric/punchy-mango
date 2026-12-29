@@ -142,14 +142,14 @@ how: Keeping three accounts on Plus and never thinking about the invoice
 Punchy Mango works inside ChatGPT, Claude or Cursor (now Grok Build) and looks after ads on ten platforms. Plus is $29 a month with three ad accounts and unlimited tasks, and another account is $10. Making pictures or videos comes out of a small monthly credit and you see the price first.
 **The math:** 1% at $3,000, 0.2% at $12,000.
 There's one number you should know if your budget is on the bigger side. Each ad account starts with a $50 daily limit, and you have to raise it yourself on the website. A $12,000 month is around $400 a day, so with the default setting you'd hit that wall right away. It's there to protect you, but do set it before a launch.
-It also skips search term reports and bid strategies, and the new campaigns it makes are for traffic, engagement and views, not for sales or leads. If most of that $12,000 is Google search, or a big sales push on Meta, I'd look at other tools here before this one.
+It also skips search term reports and bid strategies, and a new campaign starts with a single ad, so big setups take a lot of asking. If most of that $12,000 is Google search, I'd look at other tools here before this one.
 + Unlimited tasks from $29
 + Ten ad platforms to keep an eye on
 + Nothing changes without your yes
 - You'll need to raise the $50 daily limit yourself
-- No new sales campaigns, and no search terms
+- No search terms or bid strategies
 - No logins for teammates
-overall: Overall, it's good value if your money is spread over a few platforms, and a weaker pick for heavy search or big sales campaigns.
+overall: Overall, it's good value if your money is spread over a few platforms, and a weaker pick for heavy Google search.
 :::
 
 ::: tool opusg
