@@ -1,293 +1,249 @@
 ---
-title: 13 Best AI PPC Management Tools in 2027
+title: 13 best AI PPC management tools in 2027
 keyword: ai ppc management tools
 kind: Best tools
 date: 2026-12-29
-desc: Thirteen AI tools for managing pay-per-click ads, from free audits to rule engines, with real prices for a $20,000 budget.
+desc: The AI PPC tools I'd look at for audits, search terms, rules and new campaigns, with what each one costs.
 ---
-Google already gives you free AI for your ads. It sets the bids, mixes the headlines, picks the placements and sends you a friendly score out of 100 that goes up whenever you agree to spend more.
+Google Ads already comes with a lot of free AI.
 
-So you'd be right to ask why anyone pays for another one. The short version is that Google's AI works for your results and for Google's, and those are the same thing most of the time. PPC tools exist for the rest of the time.
+It sets your bids, mixes your headlines, picks your placements and gives you a score out of 100 that somehow always goes up when you agree to spend more money.
 
-What this choice hinges on is who's going to use it. Some of these are made for people who say "impression share" at dinner. Others are for people who have a business to run and would like the ads to behave. A tool from the wrong half will be either exhausting or useless to you. We read each company's website and pricing page in December 2026. Punchy Mango is ours. It's first for that second group, and if you're a full-time PPC manager you should start at number two.
+So why would you pay for another tool? Because Google's AI works for Google too. Most of the time you both want the same thing. PPC tools are for the rest of the time.
 
-## What Is an AI PPC Management Tool?
+The hard part is picking one, because they're made for two completely different people. Half of them are for PPC managers who can explain impression share without looking it up. The other half are for business owners who just want their ads to stop doing dumb things. If you pick from the wrong half, you'll either be bored or completely lost.
 
-PPC stands for pay per click, and it usually means search ads on Google and Microsoft, where you pay when someone clicks. An AI PPC management tool connects to those accounts, checks them, and suggests or makes changes to things like keywords, bids, budgets and ads.
+I went through the sites, docs and pricing of a lot of them, and these are the 13 I think are worth knowing about. I'll tell you which half each one belongs to.
 
-Most tools include:
+Quick note before we start. I haven't managed accounts in all of these, so this is about what they do and who they fit, and not a lab test.
 
-- Audits that compare your account with a list of good habits
-- Search term cleaning, which means blocking searches you don't want to pay for
-- Budget tracking, so you don't run out on the 24th
-- Suggestions you can apply with a click, and more and more often a chat
+Let's go.
 
-## Why Do Teams Use AI for PPC?
+## What are AI PPC management tools?
 
-- **Search terms never stop.** Every week people find new ways to search for something that's nearly what you sell. Going through them is important and dull, which is a good job for a machine.
-- **Google changes settings.** Some recommendations can apply themselves if you let them. It's good to have something that notices.
-- **Clients want an answer today.** Agencies spend a shocking amount of time finding out why Tuesday was bad.
+PPC stands for pay per click. It usually means search ads on Google and Microsoft, where you pay every time somebody clicks.
 
-There's a limit worth knowing. Bidding is mostly Google's job now, and a tool that promises to outbid it by hand is selling you 2015. The value today is in what you feed it: clean conversion tracking, sensible keywords, good ads and the right budget in the right place.
+An AI PPC management tool connects to those accounts, checks them, and suggests or makes changes to your keywords, bids, budgets and ads. More and more of them also let you just ask questions in a chat.
 
-## The 13 Best AI PPC Management Tools in 2027
+## What to look for in an AI PPC tool
 
-### Quick match
+- **Search terms:** People find new ways to search for something you almost sell, every single week. A good tool finds those and blocks them.
+- **Alerts:** You want to know that something broke on Tuesday, and not when you open the report on the 1st.
+- **Rules or suggestions:** Rules are great if you know what you're doing. Suggestions are better if you don't.
+- **How it's priced:** Most of these charge by ad spend. Check what happens to the price if you grow.
+- **How much of your job it does:** Some audit, some build, some report. Not many do all three.
 
-| Your situation | Start with |
-|---|---|
-| You run a business and want PPC help in ChatGPT or Claude | Punchy Mango |
-| You're a PPC professional who loves rules | Optmyzr |
-| You want a queue of one-click improvements | Opteo |
-| You want deep Google and Microsoft checks | Adalysis |
-| You want a free professional audit | TrueClicks |
-| You want a simple free check-up | Adzooma |
-| You write code | Google Ads MCP server |
-| You need new campaigns built | Adspirer |
-| You have many small accounts | Ryze AI |
-| You want to clean search terms by chatting | Opus Growth |
-| You've never used Google Ads | Shown |
-| You need reports as much as changes | Supermetrics |
-| You spend millions | Skai |
+And I'd be careful with any tool that promises to beat Google's bidding by hand. That was a thing in 2015. What helps now is feeding Google better stuff, like clean tracking, good keywords and decent ads.
+
+## 13 best AI PPC management tools in 2027
+
+Here are the best AI PPC tools:
+
+::: names
+:::
+
+Okay, let's go over what each one is best for.
 
 ::: tool mango
-best: business owners who want Google and Microsoft ads looked after by chatting
-Punchy Mango is our own agent, and it works in ChatGPT, Claude and Cursor. For PPC, it reads your results, points out campaigns that spend without selling, finds rejected ads and broken links, and suggests pauses, budgets and new wording. It can build a Google search campaign with your keywords and leave it paused.
-
-Now the part a PPC person will ask about in the first minute. It doesn't add negative keywords, it doesn't read search terms, and it doesn't touch bid strategies. Those are big parts of the job, so for an account that spends $20,000 a month on search, we'd send you further down this page.
-
-Where it's useful is the smaller company with some Google, some Meta and nobody in charge. It covers ten platforms in one chat, and each change waits for a yes.
-+ Easy for people who don't do PPC
-+ Approval for every change, plus a daily limit
-+ Google and Microsoft next to eight other platforms
-- No negative keywords or search terms
-- No bid strategy tools
-- Not for PPC specialists
+best: Business owners who want PPC help in ChatGPT or Claude
+how: Checking on Google and Meta together without opening either one
+Punchy Mango is an AI agent for ads that you use inside ChatGPT, Claude or Cursor. It's in the business owner half of this list. You ask how your ads are doing, and it tells you what's spending without selling, which ads got rejected and which links are broken. Then it suggests a fix and waits for your OK.
+It can also build a Google search campaign with your keywords and leave it paused for you.
+If you do PPC for a living, you'll want to know what's missing. It doesn't read search terms, it doesn't add negative keywords, and it doesn't do bid strategies. Those are big parts of the job. So if you're spending $20,000 a month on search, get Opteo or Adalysis.
+But if you're spending a bit on Google and a bit on Meta and nobody's really in charge of it, it covers a lot of ground for $29 a month.
++ Easy if you don't know PPC
++ You approve every change
++ Covers Microsoft and eight other platforms too
+- No search terms or negative keywords
+- No bid strategies
+overall: Overall, it's a great pick for owners and the wrong one for PPC specialists.
 :::
 
 ::: tool optmyzr
-best: professionals and agencies with their own way of doing things
-Optmyzr is the tool PPC people recommend to each other. Its Rule Engine lets you turn your own method into rules, run them on any number of accounts and get a warning before something odd happens. There's an AI assistant called Sidekick, and an MCP connection so Claude or ChatGPT can use it too.
-
-It has a tool for nearly every task: finding negatives, checking why performance dropped, shopping campaigns, budgets. It covers Google and Microsoft best, and also Amazon, Meta, LinkedIn and Yahoo Japan.
-
-One customer quoted on their own site says their team didn't take the time to learn the features at first, and calls that a mistake. We believe it. Block out a few afternoons, and use the 14-day trial when you have those afternoons.
-+ Your own rules on every account
-+ Excellent at explaining sudden changes
-+ Trial without a card
+best: PPC pros who want their own rules
+how: Turning everything I check on Mondays into rules
+Optmyzr is the tool that PPC people recommend to other PPC people. The Rule Engine lets you turn your own way of working into rules and run them on every account.
+It has something for pretty much every task. Finding negative keywords, figuring out why performance dropped, shopping campaigns, budgets. There's also an AI assistant called Sidekick, and an MCP connection so you can use it from Claude or ChatGPT.
+One of the customers on their own website says his team didn't take the time to learn it at first, and that this was a mistake. I believe him. Don't start the 14-day trial during a busy week.
++ Your own rules on any number of accounts
++ Great at explaining sudden drops
++ Trial with no card
 - A lot to learn
-- The price depends on your spend, so there's no simple number
+- Price depends on your ad spend
 - Too much for one campaign
+overall: Overall, this is the most powerful one here if you're willing to learn it.
 :::
 
 ::: tool opteo
-best: PPC managers who want the obvious things done quickly
-Opteo reads your accounts and gives you a queue of ready-made changes. You go through them like email: yes, yes, no, yes. Behind that there's an Agent that can make almost any change you describe, once you've reviewed it, and a set of tools for budgets, placements and groups of search words.
-
-Next to Optmyzr, it's quicker to like. Optmyzr asks how you want to work, and Opteo shows up with suggestions. Some people will find that restful and others will find it bossy.
-
-It now covers Meta, LinkedIn, TikTok and Microsoft along with Google. Plans go by ad spend, and $129 covers up to $25,000 a month.
-+ Fast to use from the first day
-+ Turns off settings Google applied by itself
-+ Shows what you'd save and what you'd lose
-- $129 to start
-- The AI allowance is counted in tokens, which is hard to picture
-- Less room for your own logic than Optmyzr
+best: Getting through improvements quickly
+how: Going through the queue like email
+Opteo looks at your accounts and gives you a queue of improvements. You go through it like your inbox. Yes, yes, no, yes. Done.
+There's also an Agent that can make almost any change you describe, once you've looked it over. And it finds settings that Google switched on by itself and turns them off, which is weirdly satisfying.
+Compared to Optmyzr, it's a lot easier to like on day one. Optmyzr asks you how you want to work. Opteo just shows up with ideas.
++ Quick to use from the start
++ Turns off settings you didn't ask for
++ Also does Meta, LinkedIn, TikTok and Microsoft
+- Starts at $129 a month
+- AI usage is counted in tokens, which is hard to picture
+- Not as flexible as Optmyzr
+overall: Overall, it's what I'd pick for a PPC manager who's short on time.
 :::
 
 ::: tool adalysis
-best: careful teams that only need Google and Microsoft
-Adalysis checks your accounts all day against more than 100 tests, warns you when something changes and helps you fix it. It's especially good at testing ads against each other, which a lot of tools have given up on.
-
-Every plan has every feature, with unlimited users and accounts. After the plan tables of some competitors, that's a relief. At up to $50,000 in ad spend it's $149 a month.
-
-It looks like a tool for work, and nobody will gather around your screen to admire it. If you want a chat and nice colors, look elsewhere. If you want to know that nothing's broken, it's one of the best here.
+best: Teams that only do Google and Microsoft
+how: Letting it watch everything and only looking when it warns me
+Adalysis checks your accounts all day with more than 100 tests and tells you when something changes. It's also really good at ad testing, which a lot of tools have kind of given up on.
+I like the pricing too. Every plan has every feature, with unlimited accounts and users. No table with 60 rows and little check marks. It's $149 a month for up to $50,000 in ad spend.
+It's not the prettiest tool, and there's a lot of numbers on every screen. But if you want to be sure nothing is broken, it's one of the best.
 + Every feature on every plan
-+ Unlimited accounts and people
++ Unlimited accounts and users
 + 30-day trial
 - Only Google and Microsoft
-- Lots of numbers on every screen
-- More than a small account needs
+- Can feel like a lot of numbers
+overall: Overall, it's a super solid choice for agencies that focus on search.
 :::
 
 ::: tool trueclicks
-best: anyone under $50,000 a month who wants a proper audit for free
-TrueClicks audits Google and Microsoft Ads accounts, gives each a score and lists what to fix, using more than 100 best practices. Many issues have a Fix button that handles them in bulk. There's an AI assistant and an MCP connection as well.
-
-It's free up to $50,000 a month in ad spend. We read that line twice too. For most small and medium companies, that makes a professional audit tool cost nothing at all.
-
-The score is useful and a little dangerous, because a team can start working for the score. An account can follow every best practice and still sell the wrong thing.
+best: A free professional audit
+how: Checking if my agency is doing its job
+TrueClicks audits your Google and Microsoft accounts, scores them and tells you what to fix. A lot of the problems have a fix button that handles them in bulk.
+It's free if you spend less than $50,000 a month. For most small and mid-size companies, that means a pro tool costs you nothing.
+Just don't get too attached to the score. You can follow every best practice there is and still be selling the wrong thing.
 + Free for most accounts
-+ Fixes in bulk
-+ A fair way to check on an agency
-- $249 a month right after the free limit
++ Bulk fixes
++ Has an MCP connection for Claude and ChatGPT
+- $249 a month once you pass the limit
 - Written for professionals
-- Little help with new campaigns
+- Won't help much with new campaigns
+overall: Overall, just connect it. It's free, and it'll find something.
 :::
 
 ::: tool adzooma
-best: small businesses that want a gentle check-up
-Adzooma looks at Google, Microsoft and Facebook and gives you a health score and a list of opportunities. It's TrueClicks for people who don't do this for a living, with simpler words and fewer of them.
-
-The free plan sends monthly reports for any number of accounts. Paid plans, from $69, make the reports weekly or daily and add more alerts.
-
-Be careful with suggestions to spend more or widen your targeting. They can be right. They're also the kind of suggestion that's always available.
+best: A simple check-up for small businesses
+how: Reading the monthly report and fixing two things
+Adzooma looks at Google, Microsoft and Facebook ads and gives you a health score with a list of opportunities. It's kind of like TrueClicks, but for people who don't do this for a living.
+The free plan has monthly reports for as many accounts as you want. If you want them weekly, that's $69.
+Watch out for suggestions to spend more or target more people. They can be right, but there's always one of those.
 + Easy to understand
 + Free for unlimited accounts
 + Includes Facebook
-- Monthly reports on free are slow
-- Not much depth for big accounts
-- $69 when the free plan stops being enough
+- Free reports are only monthly
+- Not much depth for bigger accounts
+overall: Overall, it's a nice free start if TrueClicks feels too technical.
 :::
 
 ::: tool googlemcp
-best: people comfortable with code who want their own setup
-Google's official server connects your Google Ads account to an AI app on your computer. It's free, and it answers questions a dashboard never thought of, because the AI writes the query for you.
-
-It can add negative keywords, labels and assets after you confirm. It can't change budgets or create campaigns, so it's an analyst with a few extra permissions.
-
-There's no support team. If the sign-in fails on a Sunday, it's you and a search engine.
+best: Developers who want a free setup
+how: Asking questions no dashboard has a button for
+Google has an official MCP server that connects your Google Ads account to an AI app on your computer. It's free, and the AI writes the queries, so you can ask pretty much anything.
+It can add negative keywords, labels and assets. It can't change budgets or create campaigns, so think of it as an analyst with a few extra permissions.
+And there's no support team. If the login breaks on a Sunday, it's just you.
 + Free and official
-+ Nothing in between you and Google
-+ Handles negative keywords
++ No other company in between
++ Can add negative keywords
 - You need Python and a Google Cloud project
 - No budgets or new campaigns
-- Google Ads only
+overall: Overall, great if you code, and skip it if you don't.
 :::
 
 ::: tool adspirer
-best: getting search campaigns built properly
-Adspirer builds campaigns from a brief in ChatGPT or Claude, with keyword research, ad text and structure, and leaves them paused for a check. For PPC, the start of a campaign is where the most time goes, so that's a good place to use AI.
-
-It also watches pacing and warns you early. Compared with Optmyzr or Adalysis it's lighter on daily care, and you'd still want to look at search terms every week.
-
-The $40 plan has 150 tasks a month. The free one is enough for a first campaign.
-+ Solid keyword research
+best: Building search campaigns from a brief
+how: Launching something new without spending a day on it
+Adspirer builds campaigns for you in ChatGPT or Claude. It does the keyword research, writes the ads, sets up the structure and leaves it all paused.
+Building is where most of the time goes, so it's a smart thing to hand to AI. It'll also warn you early if the pacing looks off. For the weekly cleaning, you'd still want something like Opteo or Opus Growth.
++ Good keyword research
 + Campaigns start paused
-+ Works in ChatGPT, Claude, Slack and email
++ Free plan is enough for a first campaign
 - Task limits
-- Less useful for old, complicated accounts
-- Yearly billing
+- Not as useful for old, messy accounts
+- Yearly billing for the listed prices
+overall: Overall, it's the best one here for starting from zero.
 :::
 
 ::: tool ryze
-best: freelancers with ten small clients
-Ryze AI costs $89 whether you have one Google account or thirty. It checks them for junk websites, bad hours, useless searches and broken tracking, puts an amount on each and fixes what you approve.
-
-Per account, it's the cheapest paid tool here as soon as you have more than a few. It isn't as deep as the specialist tools, and for small clients you don't need it to be.
-
-It's also moving into SEO and websites. That's handy if your clients ask for it, and one more menu if they don't.
+best: Freelancers with ten small clients
+how: A quick scan of every client before the monthly calls
+Ryze AI is $89 a month if you have one Google account or thirty. It checks for junk websites, bad hours, useless searches and broken tracking, and tells you what each one costs you.
+It's not as deep as Optmyzr or Adalysis. But for small clients, you don't really need it to be.
 + Unlimited accounts for one price
-+ Amounts on every suggestion
++ Puts a dollar amount on problems
 + Works in Claude and ChatGPT
-- Credits limit heavy months
-- 7-day trial, no free plan
-- Less control than Optmyzr
+- Credits limit busy months
+- 7-day trial and no free plan
+overall: Overall, it's the cheapest paid option per account once you have a few clients.
 :::
 
 ::: tool opusg
-best: people who'd clean their search terms if it were easier
-Opus Growth brings Google Ads into ChatGPT, Claude or Cursor and is good at the job most owners skip. You ask which searches wasted money, it shows you a list and what it left out, and you confirm. That takes ten minutes, and you can do it on the sofa.
-
-It handles campaigns, bids, budgets and targeting as well, and connects Search Console, so you can stop paying for searches where you're already first.
-
-At $49 a month it sits between the free audits and the professional tools, and that's about right for what it does.
-+ Search terms by chat, with a preview
-+ Ads and organic search together
-+ 7-day trial without a card
+best: Cleaning search terms by chatting
+how: Ten minutes on the couch every Sunday
+Opus Growth connects Google Ads to ChatGPT, Claude or Cursor, and it's great at the job everybody skips. You ask which searches wasted money, it shows you a list, tells you what it left out, and blocks the rest when you say yes.
+It connects to Search Console too, so you can see where you're paying for clicks you'd get for free.
++ Search terms in a chat, with a preview
++ Paid and organic search together
++ 7-day trial with no card
 - No free plan
-- $99 for more than one Google account
-- No standing alerts like Adalysis
+- $99 if you have more than one Google account
+- Doesn't send alerts like Adalysis
+overall: Overall, it's a nice middle ground between the free audits and the pro tools.
 :::
 
 ::: tool shown
-best: first-time advertisers who'd rather not see Google Ads at all
-Shown builds and runs Google and Microsoft campaigns for you, along with Meta, TikTok and X. You describe the business, and it handles keywords, ads and changes. It's a Google Premier Partner.
-
-A PPC manager would go mad with how little it shows. A florist will be delighted.
-
-Use your own ad accounts and it's $29 a month. Use theirs and there's 20% on top of your budget, so on $20,000 you'd be paying $4,000 for the convenience.
-+ No PPC knowledge needed
-+ Runs and adjusts campaigns for you
-+ Support for beginners
-- 20% extra with their ad accounts
-- Little control
-- Three campaigns on Starter
+best: People who never want to see Google Ads
+how: Setting up ads for my aunt's flower shop
+Shown builds and runs your Google and Microsoft campaigns for you, plus Meta, TikTok and X. You describe the business and it does the rest.
+A PPC manager would go crazy with how little you can control. A flower shop owner will love it.
+Make sure you use your own ad accounts. That's $29 a month and 0% on top. If you use theirs, it's 20% of your ad budget.
++ You don't need to know any PPC
++ Runs the campaigns for you
++ 7-day trial with no card
+- 20% fee if you use their accounts
+- Very little control
+- Three campaigns on the first plan
+overall: Overall, it's the easiest one on the list by far.
 :::
 
 ::: tool supermetrics
-best: teams whose biggest PPC problem is the monthly report
-Supermetrics gets your PPC data into Sheets, Looker Studio, a dashboard or an AI chat, and it's very good at it. You can now ask it to move budget or pause a campaign too.
-
-It won't audit your account or suggest keywords. It'll make sure that when somebody asks what you spent in March, four people don't give four answers.
-
-$44 a month covers two sources and one person. Once you add Microsoft, Meta and a colleague, you're on the $177 plan.
-+ Reliable data everywhere you need it
-+ Changes from a chat or dashboard
-+ Trial without a card
+best: PPC reports
+how: Never building the monthly report by hand again
+Supermetrics gets your PPC data into Google Sheets, Looker Studio, a dashboard or an AI chat. You can ask it to move budget or pause something now too.
+It won't audit your account or find keywords. What it does is make sure that when someone asks what you spent in March, there's only one answer.
++ Reliable data in the tools you already use
++ Changes from a chat or a dashboard
++ Trial with no card
 - No audits or keyword help
-- Costs climb with each source
-- More reporting than management
+- Gets expensive as you add sources
+overall: Overall, get it for reporting and use something else for the ads.
 :::
 
 ::: tool skai
-best: retailers and brands with millions in search and Amazon ads
-Skai runs paid search next to retail media and social for large advertisers. It handles budgets and search terms across many stores and countries, and its AI, Celeste, answers questions about all of it.
-
-The cheapest plan is $114,000 a year. For a company spending $4 million, that can pay for itself in a quarter. For everyone else, it's here so you know what the other end of the shelf looks like.
+best: Huge search and Amazon budgets
+how: I wouldn't, unless someone else was paying
+Skai runs paid search, retail media and social for very large advertisers. It handles budgets and search terms across lots of stores and countries, and it has an AI called Celeste that answers your questions.
+The first plan is $114,000 a year. If you spend $4 million, that's a little under 3%, so it can make sense.
 + Search, Amazon and social together
-+ Search term analysis built in
-+ Prices are public
++ Public prices, which is rare at this size
 - $114,000 a year
 - Long setup
-- Only for very large advertisers
+overall: Overall, it's here so you know what the top end looks like.
 :::
 
-## AI PPC Management Tools Comparison
+## Which AI PPC tool should you use?
 
-Here's the same customer for all of them: an online pet food shop that spends $20,000 a month, mostly on Google with some Microsoft, and has one person who does PPC half the week.
+Let's say you run an online pet food store. You spend $20,000 a month, mostly on Google, and one person does PPC for half the week. I'd connect **TrueClicks** first because it's free, and then add **Opteo** ($129) or **Adalysis** ($149) if that person needs to move faster. That's less than 1% of the budget.
 
-| Tool | Negative keywords | Alerts or audits | Builds campaigns | Cost for the pet food shop |
-|---|---|---|---|---|
-| Punchy Mango | No | When you ask | Search only | $29 |
-| Optmyzr | Yes | Yes | Yes | By ad spend |
-| Opteo | Yes | Yes | Yes | $129 |
-| Adalysis | Yes | Yes | Yes | $149, or $126 billed yearly |
-| TrueClicks | Yes | Yes | No | $0 |
-| Adzooma | Yes | Yes | Yes | $0 to $179 |
-| Google Ads MCP server | Yes | When you ask | No | $0 |
-| Adspirer | Not mentioned on its site | Pacing | Yes | $40, billed yearly |
-| Ryze AI | Yes | Yes | Yes | $89 |
-| Opus Growth | Yes | When you ask | Yes | $49 |
-| Shown | It decides | It decides | Yes | $29 with your own accounts |
-| Supermetrics | No | Dashboards | Not the main job | From $44, billed yearly |
-| Skai | Yes | Yes | Yes | $9,500 |
+For everybody else:
 
-For this shop, we'd start with TrueClicks for free and add Opteo or Adalysis if the person doing PPC wants to move faster. We wouldn't pick ours, and we'd rather tell you now than in a refund email.
+- Go with **Optmyzr** if you want to build your own system.
+- **Punchy Mango** if you're an owner who works in ChatGPT or Claude and also runs ads on other platforms.
+- **Opus Growth** if you just want to clean up your searches.
+- **Adspirer** if you need new campaigns.
+- **Ryze AI** if you have a lot of small clients.
+- **Adzooma** if you want something free and simple.
+- **Shown** if you want to stay far away from Google Ads.
+- **Google's MCP server** if you code.
+- **Supermetrics** if your real problem is reporting.
+- **Skai** if you spend millions.
 
-## How to Choose an AI PPC Tool
+If you're not sure which half you're in, look at the change history in your Google Ads account. If there are fewer than ten changes in the last month, nobody's really managing it, and you need a tool that tells you what to do. If there are hundreds, you need one that does them for you.
 
-Open your Google Ads change history and look at the last month. If there are fewer than ten changes, nobody is looking after the account, and you need something that suggests and reminds. A free audit plus an hour a week will do more than any rule engine.
-
-If there are hundreds of changes, look at what they are. When most of them follow a pattern, a person is doing the job of a rule, so Optmyzr or Opteo will give them their afternoons back.
-
-Then run two trials at the same time on the same account. Compare what each one found in the first hour. Tools that find the same three real problems are good. If one of them finds sixty, ask which three it would fix first.
-
-## FAQ
-
-::: faq
-What's the best free PPC tool?
-TrueClicks, if you spend up to $50,000 a month and understand PPC words. Adzooma is easier for beginners. Google's own Ads MCP server is free as well, if you're happy to set it up.
-
-Can AI manage PPC campaigns by itself?
-Partly. Google's bidding already runs by itself, and tools like Shown can build and adjust campaigns. Someone still has to check that the leads are good and the budget makes sense.
-
-Do I still need negative keywords with AI bidding?
-Yes. Smart bidding learns to avoid bad searches, but it learns by paying for them first. Blocking words like "free" or "jobs" is quicker and cheaper.
-
-Should I accept Google's recommendations?
-Look at each one. Fixing a broken link is always good. Raising a budget or adding broad match keywords can be right, but ask what it would cost and test it on one campaign first.
-
-How much should I pay for a PPC tool?
-Between 0.5% and 3% of your ad spend is common at medium budgets. On $20,000 a month that's $100 to $600, and several tools here cost less than that.
-:::
+And if you find out that nobody has touched the account since August, don't feel bad. You're definitely not the only one.

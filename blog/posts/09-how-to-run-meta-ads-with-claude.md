@@ -1,63 +1,51 @@
 ---
-title: How to Run Meta Ads With Claude
+title: How to run Meta ads with Claude
 keyword: run meta ads with claude
 kind: How to
 date: 2026-12-29
-desc: Connect Claude to Facebook and Instagram ads, find out why results dropped, and launch new ads safely. With prompts and 12 tools.
+desc: How to connect Claude to Facebook and Instagram ads, find out why results dropped, and launch new ads, plus 12 tools.
 ---
-Your cost per sale went up 40% this week and nobody touched anything. That's the whole mystery of Meta ads in one sentence.
+If you run Meta ads, you know this feeling. Your cost per sale goes up 40% in a week, and you didn't change anything.
 
-The usual next step is an hour in Ads Manager, adding columns until the table is wider than the screen. You find three possible reasons. You change something, so that it feels handled, and by Monday you can't tell if it helped.
+So you open Ads Manager, add a bunch of columns, and stare at it for an hour. You find three things that could be the reason. You change one of them so it feels like you did something. And by Monday you have no idea if it helped.
 
-Claude can do that hour properly. It'll compare the two weeks, go through every ad, and tell you which explanation fits the numbers and which only sounds good. Connected to your ad account, it can then prepare the fix and wait for you.
+This is where I think Claude is amazing. It'll compare the two weeks, go through every ad, and tell you which explanation actually matches the numbers. And if it's connected to your account, it can get the fix ready for you too.
 
-**To run Meta ads with Claude, add a connector that links Claude to your Meta ad account, sign in with Facebook, and ask it to compare this week with last week. Approve the changes you agree with, and have new campaigns made paused so you can check them first.** One connection covers Facebook and Instagram.
+So in this post, I'll go over how to connect Claude to Meta, the prompt I'd use to figure out why results dropped, and 12 tools that make it possible. It all works for both Facebook and Instagram.
 
-- Meta has its own connection for AI apps now, and it's being switched on gradually.
-- Ready-made connectors are easier to set up, and many also work for Google.
-- Ask for reasons before you ask for changes.
+Let's get into it.
 
-## Three Ways to Connect Claude to Meta Ads
+## How does Claude work with Meta ads?
 
-| Way | Good for | What to watch |
-|---|---|---|
-| Export from Ads Manager | One question, today | It's old as soon as you download it |
-| Meta's own Ads MCP server | Deep control of Meta alone | Not on every account yet, and setup can be technical |
-| A ready-made connector | Most small teams | What it can change, and how it asks |
+Claude can't see your ad account by itself. You connect it with something called an MCP server, which is just a standard way for AI apps to talk to other tools. In Claude they're called connectors.
 
-### 1. Export from Ads Manager
+You have three options:
 
-Choose your ads, pick the last 14 days, break it down by day and export. Then attach the file in Claude and ask your question. It's clumsy, but it shows you how good the answers are before you connect anything.
+- **Export a file:** Download your last 14 days from Ads Manager, broken down by day, and give it to Claude. It's a bit clumsy, but it's free and there's nothing to set up.
+- **Use Meta's own server:** Meta launched an official one in 2026. It goes super deep, but not every account has it yet.
+- **Use a ready-made connector:** You paste a link, sign in with Facebook and you're done. This is the easiest one.
 
-### 2. Meta's own server
+## How to connect Meta ads to Claude
 
-In 2026 Meta opened an official Ads MCP server at `https://mcp.facebook.com/ads`. MCP is the standard that lets AI apps talk to other services. Claude can use it to report on campaigns, create and edit them, and work with audiences and catalogs.
+I'll use Punchy Mango as the example, because you can do this on its free plan. Most of the others work the same way.
 
-Meta also lets you set rules for AI on your ad account, so you can make it read-only or ask for approval. That's a good idea whatever tool you use. If you'd rather use your own Meta app with Claude Code, Meta's guide gives you this command, with your app's ID in it:
+1. **Check that you can manage the ad account.** If an old agency still owns it, getting it back can take days. So find out now.
+2. **Go to claude.ai/customize/connectors**, click Add and choose "Add custom connector".
+3. **Paste** `https://punchymango.com/mcp`, click Continue, name it Punchy Mango and keep OAuth.
+4. **Click Connect** and sign in with your email and the six numbers you get.
+5. **Turn it on.** In a new chat, click the plus button, open Connectors and switch it on. People miss this one all the time.
+6. **Ask Claude to connect Meta.** Sign in with Facebook and choose one ad account.
+7. **Ask what you spent yesterday** and compare it with Ads Manager.
+
+If you want to use Meta's own server, the address is `https://mcp.facebook.com/ads`. And if you use Claude Code with your own Meta app, this is the command from Meta's guide:
 
 `claude mcp add --transport http --client-id <META_APP_ID> meta-ads https://mcp.facebook.com/ads`
 
-If your account doesn't have access yet, there's nothing you've done wrong. Meta is adding the tools a few accounts at a time.
+If you don't have access yet, you didn't do anything wrong. They're turning it on a few accounts at a time.
 
-### 3. A ready-made connector
+## How to find out why your Meta ads got worse
 
-This is a service that has done the technical part for you. You paste an address into Claude, sign in with Facebook and start asking. Most of the tools on the list below work this way, and several of them also make the ads or cover other platforms.
-
-## Connect Meta Ads to Claude
-
-We'll use Punchy Mango, our own connector, as the example.
-
-1. **Check who owns the ad account.** You need permission to manage ads in it. Old agencies often still own accounts, and that takes days to sort out, so check now.
-2. **Go to claude.ai/customize/connectors.** Press Add and choose "Add custom connector".
-3. **Paste the address** `https://punchymango.com/mcp`, press Continue, name it Punchy Mango and keep OAuth.
-4. **Press Connect.** Sign in with your email and the six numbers we send.
-5. **Switch it on in the chat.** In a new chat, press the plus button, open Connectors and turn it on.
-6. **Ask Claude to connect Meta.** Sign in with Facebook and choose one ad account.
-7. **Test it** by asking what you spent yesterday, and compare the answer with Ads Manager.
-
-## Find Out Why Your Meta Ads Got Worse
-
-This is the prompt we'd frame. It makes Claude behave like a doctor and go through the possible causes in order.
+This is the prompt I'd save from this whole post:
 
 ::: prompt Prompt for finding out why results dropped
 My Meta cost per sale went from [amount] to [amount]. Compare the last 7 days with the 7 days before. Don't change anything.
@@ -72,13 +60,11 @@ Check these causes in order and say if the numbers support each one:
 Tell me the most likely cause, how sure you are, and one thing I could do this week. If it's probably normal ups and downs, say that.
 :::
 
-The order matters. If your shop had the same number of orders, you don't have an ads problem. You have a counting problem, and a new video won't fix it.
+The order is on purpose. If your store had the same number of orders as last week, your ads are fine and your tracking is broken. You could spend a whole week making new videos for a problem you don't have.
 
-## A Worked Example: A Skincare Shop's Bad Week
+Say you run a skincare shop and spend $80 a day. A sale cost you $24 last week and now it's $37. Your store's orders dropped too, so it's not the tracking. The cost to show ads is up 6%, which is pretty normal before a holiday. But your best video has been seen 4.8 times by the average person, and clicks are way down.
 
-Let's use a made-up skincare shop, Olive & Fern. Sam runs it and spends $80 a day on Meta. Last week a sale cost $24, and this week it's $37.
-
-Sam gives Claude the order numbers and the prompt. The shop's own orders dropped as well, so tracking is fine. The cost to show ads went up by 6%, which is normal before a holiday. But one video that brings half the sales has now been seen 4.8 times by the average person, and far fewer people click on it than two weeks ago.
+There it is. People are just tired of the video.
 
 ::: chat Sample chat with made-up numbers
 Claude: The most likely cause is that your main video, “Morning routine”, is worn out. People have seen it 4.8 times on average and clicks are down by a third. I’m fairly sure. The other ads haven’t changed.
@@ -88,216 +74,201 @@ You: Do it, and lower the ad set to $30 a day until the new one is live.
 Mango: The budget change is ready: the ad set “Routines” from $50 to $30 a day. Shall I send it?
 :::
 
-Sam almost paused the video completely. But it still sells, just at a worse price, and stopping it before there's a replacement would have made the bad week worse. Turning it down was the calmer choice.
+You might want to just kill the old video. But it's still selling, only at a worse price. So turn it down until the new one is ready, and make the next one before people have seen it four times.
 
-Four days later there are two ads sharing the work. And there's a new line in Sam's notes: make the next video before the frequency reaches 4.
+## What Claude gets wrong with Meta ads
 
-## What Claude Gets Wrong With Meta Ads
+- **It'll always find a reason.** Costs can move 20% for no reason at all. If you ask why, it's going to come up with something. That's why the prompt ends with "if it's normal, say that".
+- **It doesn't watch videos like a person.** It can read the numbers, but it won't feel that your first three seconds are boring. Show it to a friend.
+- **It loves a tidy account.** It might tell you to merge your ad sets. That can be good advice, but it also resets what Meta has learned.
+- **It doesn't know your margins.** A $37 sale is great for a $140 set and terrible for a $29 cream.
+- **It writes claims you can't make.** "Clears acne in 7 days" is going to get you rejected.
 
-- **It finds a story in everything.** Costs go up and down by 20% for no reason. If you ask why, it'll find a why. That's what the last line of the prompt is for.
-- **It can't watch a video the way a customer does.** It may read the numbers and a description, but it won't feel that the first three seconds are boring. Show the ad to a friend.
-- **It likes tidy accounts.** It may suggest merging your ad sets. That's often good advice, and it also resets what Meta has learned, so do it once and in a calm week.
-- **It forgets your margins.** A $37 sale is fine for a $140 set and a disaster for a $29 cream. Tell it what you earn.
-- **It writes claims you can't make.** Skincare, health and money have strict rules on Meta. "Clears acne in 7 days" will get the ad rejected, or worse, approved for a while.
+Okay, now for the tools.
 
-## The 12 Best Tools to Run Meta Ads With Claude
+## 12 best tools for running Meta ads with Claude
 
-All of these work with Claude. We went by their websites, help pages and prices in December 2026.
+These are the best tools that connect Claude to Meta ads. This is based on their docs, sites and pricing pages, since I haven't spent real ad budget through each one:
 
-| If you want | Start with |
-|---|---|
-| To make, launch and fix ads in one chat | Punchy Mango |
-| Meta's own server | Meta Ads MCP server |
-| A Meta specialist | Madgicx |
-| Rules that run when Claude is closed | Birch |
-| Every Meta setting, for many clients | Pipeboard |
-| One flat price for many accounts | Ryze AI |
-| To study ads that already work | Atria |
-| Drafts and nothing more | AdKit |
-| On-brand ads in every size | Omneky |
-| A read-only connection for free | Synter |
-| Undo and before-and-after checks | PaidSync |
-| Meta numbers next to your shop's | Windsor.ai |
+::: names
+:::
 
 ::: tool mango
-best: one person who does the ads, the pictures and everything else
-Punchy Mango is our own connector. It compares results, spots rejected ads and tracking trouble, changes budgets, words and links, and makes new pictures and videos you can add to a campaign. All of it waits for a yes, and there's a daily limit on the account that Claude can't change.
-
-It doesn't manage audiences from customer lists, catalogs or formal A/B tests. If your Meta account depends on those, use Meta's own server next to it, or Madgicx.
-+ From idea to paused ad in one chat
-+ Shows the price before making anything
-+ Covers nine more platforms
+best: Finding the problem and making the new ad in one place
+how: The skincare example above, pretty much word for word
+Punchy Mango connects Claude to your Meta account, and to nine other platforms if you need them. It compares your results, finds rejected ads and tracking issues, and it can change budgets, text and links.
+What I like is that it also makes the next ad. So when Claude says your video is tired, you can ask for a new one in the same chat, see the price, and have it added as a paused ad.
+It doesn't do catalogs, customer list audiences or proper A/B tests. If your account runs on those, use Meta's server or Madgicx.
++ From problem to new ad in one chat
++ Shows the price before it makes anything
++ Nothing changes until you approve it
 - No catalogs or customer list audiences
-- No published results yet
+- No published customer results yet
+overall: Overall, it's a great fit if you're the one doing the ads, the videos and everything else.
 :::
 
 ::: tool metamcp
-best: people who only need Meta and like going to the source
-Meta's own server gives Claude the deepest access of anything here, with campaigns, audiences, catalogs, signals and tests. The rules live on Meta's side, so you can make an account read-only and know that no app can get around it.
-
-It's new, and it arrives account by account. It also only knows Meta, so it won't tell you that the drop came from Google.
+best: Deep access to Meta and nothing else
+how: Setting the account to read-only and asking a lot of questions
+Meta's own MCP server gives Claude access to campaigns, audiences, catalogs, signals and tests. Nothing else goes this deep.
+You set the rules in your Meta account, so you can make it read-only and know that no app can get around that. I really like that.
+It's still new, it's rolling out slowly, and the guides are written for developers. It also only sees Meta, so it can't tell you if your problem started on Google.
 + Official and very complete
 + Safety rules on Meta's side
-+ No middleman
-- May not be on your account yet
-- Setup guides are written for developers
++ No company in between
+- You might not have access yet
+- Setup guides are pretty technical
+overall: Overall, this is probably going to be the default one day. It's just not quite there for everyone.
 :::
 
 ::: tool madgicx
-best: shops where Meta is nearly the whole business
-Madgicx is an AI media buyer for Meta that also has a connection for Claude. Because it's only about Meta, its findings are more exact: which audience is tired, which ad deserves more, which placement wastes money.
-
-You could use Claude for questions and Madgicx's own screens for the daily work. It starts from $45 a month and goes up with your ad spend.
-+ Deep on Meta
-+ Has its own dashboard as well
-+ Makes ads from ideas in the Ad Library
-- Runs Meta only
-- Price follows your spend
+best: Stores that basically run on Meta
+how: Using its dashboard daily and Claude for questions
+Madgicx is an AI media buyer for Meta that also connects to Claude. Since Meta is all it does, it's more specific than most. It'll tell you which audience is tired, which ad deserves more budget and which placement is wasting money.
+It starts at $45 a month and goes up with your ad spend.
++ Goes deep on Meta
++ Has a good dashboard too
++ Helps with new ad ideas
+- Only runs Meta
+- Price goes up as you spend more
+overall: Overall, if Meta is your whole business, you'll want a specialist like this.
 :::
 
 ::: tool birch
-best: catching a bad ad at 2 am
-Claude only works while you're talking to it. Birch, which used to be Revealbot, runs rules on Meta around the clock. With its Claude connection you say "pause anything that costs more than $40 a sale after $100 in spend", and it builds the rule and shows what it would pause right now.
-
-Sam could have used one: "warn me when frequency goes over 4". Rules start on the $99 plan.
+best: Catching problems while you sleep
+how: "Tell me when frequency goes over 4"
+Claude only works while you're talking to it. Birch (which used to be Revealbot) runs rules on your Meta ads day and night.
+You can ask Claude to write a rule like "pause anything over $40 a sale after it spends $100", and Birch will show you what it'd pause right now before you turn it on.
+Rules start on the $99 plan, so skip the $49 one.
 + Works all night
-+ Test a rule before it runs
-+ Claude can read the rule history
-- $99 for rules
++ You can test rules first
++ Claude can see what the rules did
+- $99 to get rules
 - You need to know your numbers
+overall: Overall, Claude plus Birch is a really strong combo.
 :::
 
 ::: tool pipeboard
-best: agencies that already live in Claude
-Pipeboard is a Meta Business Partner and has one of the longest lists of Meta actions you can give to Claude. New campaigns are paused by default, and you can set a spending cap for safety.
-
-It doesn't make ads or give advice, and at $29.90 for three accounts it doesn't need to.
+best: Agencies that work in Claude all day
+how: Big batches of changes across clients
+Pipeboard is a Meta Business Partner and gives Claude one of the longest lists of Meta actions out there. New campaigns start paused, and you can set a spending cap.
+It won't make ads or tell you what to do. You bring the brain, it does the work.
 + Nearly every Meta setting
-+ Caps and read-only keys
-+ Free plan to test
-- No creative
++ Spending caps and read-only keys
++ Free plan to try it
+- No ad creation
 - No advice
+overall: Overall, it's a pro tool at a very fair price.
 :::
 
 ::: tool ryze
-best: people who look after Meta for several small brands
-Ryze AI's $89 plan has unlimited accounts and works in Claude. It checks for tired ads, double-counted purchases and money spent at useless times, and explains each point with an amount.
-
-It covers Google, TikTok and LinkedIn as well, so it can answer "is it Meta or is it everyone?"
+best: Running Meta for several small brands
+how: Asking if it's only Meta that's down or everything
+Ryze AI works in Claude on its $89 plan, with unlimited accounts. It looks for tired ads, purchases that get counted twice and money spent at bad times.
+It also does Google, TikTok and LinkedIn. So when Meta drops, you can check if everything else dropped too, and that's usually the first question you should ask.
 + Unlimited accounts
 + Finds tracking problems
-+ Approvals
-- Credits
-- Costs a lot for one tiny account
++ You approve changes
+- Uses credits
+- Expensive for one tiny account
+overall: Overall, a really good option once you have three or more brands.
 :::
 
 ::: tool atria
-best: working out what to make next
-Atria is a library of ads, with tools to make new ones and an AI strategist called Raya. You can save ads you like, ask what they have in common and create your own version. On the Core plan you can connect ad accounts and launch to Meta, and there's an allowance for using it from Claude.
-
-It's about ideas. It won't keep an eye on your budget.
-+ Huge source of ideas
-+ Makes ads from what it finds
-+ Its AI strategist reads your results
+best: Figuring out what to make next
+how: Saving ads I like and asking what they have in common
+Atria is a huge library of ads, with tools to make your own and an AI strategist called Raya. You can connect it to Claude as well.
+It's for ideas. It won't watch your budget. And you need the $129 plan if you want to connect your ad account and launch to Meta.
++ So many ads to learn from
++ Turns ideas into new ads
++ Raya can look at your results
 - Ad accounts start on the $129 plan
 - Not a media buyer
+overall: Overall, open this one when you've got no idea what your next video should be.
 :::
 
 ::: tool adkit
-best: letting Claude prepare everything and publish nothing
-With AdKit, Claude writes drafts and you publish them. You can upload fifty videos and have fifty ads built by the time you're back with a sandwich. It also tells you when a competitor launches something.
-
-The Single Project plan suits one brand, at $29 a month if you pay for the year.
-+ Drafts are the default
-+ Bulk ad building
+best: Letting Claude prepare it all without publishing
+how: Uploading 50 videos and going to lunch
+With AdKit, Claude writes drafts and you publish them. You can upload 50 videos and have 50 ads waiting for you when you're back.
+It also tells you when a competitor launches something new. The plan for one brand is $29 a month if you pay for the year.
++ Drafts by default
++ Builds ads in bulk
 + Competitor alerts
-- You publish outside Claude
-- Only a trial, no free plan
+- You have to publish in AdKit
+- Trial only, no free plan
+overall: Overall, it's a good choice if you're a little nervous about giving AI access.
 :::
 
 ::: tool omneky
-best: brands that make a lot of ads and need them to match
-Omneky runs inside Claude. Ask for three versions of your best ad, and it makes them with your colors, logo and fonts in every size Meta wants, then launches them if you say so.
-
-A high quality image uses 7 credits, so the $29 plan is around 28 images a month.
+best: Making lots of ads that all look like your brand
+how: Three new versions of whatever worked last month
+Omneky works right in Claude. Ask for three versions of your best ad and it makes them with your colors, logo and fonts, in every size Meta wants. It can launch them too.
+One high-quality image uses 7 credits. So on the $29 plan you get about 28 of them a month.
 + Stays on brand
-+ Images, video and avatars
-+ Launches to Meta and eight others
-- Video uses credits faster
-- Less help with finding problems
++ Images, videos and avatars
++ Launches on Meta and eight other channels
+- Videos use more credits
+- Won't help much with finding problems
+overall: Overall, a solid option for brands that go through a lot of ads.
 :::
 
 ::: tool synter
-best: letting Claude look without letting it touch
-Synter has a free, read-only server and an official Claude plugin. It can report on Meta and more than 30 other platforms, and it can't change anything. If you're nervous about connecting AI to your ads, this is a sensible first week.
-
-When you're ready for changes, plans start at $20 a month.
+best: Letting Claude look but not touch
+how: My first week with any new account
+Synter has a free read-only server and an official Claude plugin. It can report on Meta and 30+ other platforms, and it can't change a thing.
+If connecting AI to your ad account makes you nervous, this is a great way to start. When you want it to make changes, plans start at $20 a month.
 + Free and read-only
 + Official Claude plugin
-+ Looks at many platforms at once
-- Many tools, so ask precisely
-- Paid plan for changes
++ Sees lots of platforms at once
+- So many tools that you need to be specific
+- Changes need a paid plan
+overall: Overall, there's zero risk in trying this one.
 :::
 
 ::: tool paidsync
-best: people who want proof that a change worked
-PaidSync works in Claude and in its own app. After each change it compares seven days before with seven days after, so Sam would find out whether turning down that video helped. Many changes can be undone.
-
-The free plan has 100 tasks a month, which is plenty for one shop.
+best: Finding out if a change actually worked
+how: Lowering a budget and checking back a week later
+PaidSync works in Claude and in its own app. After every change, it compares the seven days before with the seven days after. So you'd know if turning down that video helped, and you don't have to rely on a feeling.
+A lot of changes can be undone too, and the free plan has 100 tasks a month.
 + Before and after for every change
 + Undo
-+ A generous free plan
-- $99 for the next step
++ Generous free plan
+- Next plan is $99
 - Doesn't make ads
+overall: Overall, this one will make you a better advertiser just by showing you when you were wrong.
 :::
 
 ::: tool windsor
-best: settling the argument between Meta and your shop
-Meta says 52 sales and your shop says 34. Windsor.ai gives Claude both numbers, plus Google Analytics if you like, for $19 a month.
-
-It can pause and change budgets too, but the comparison is the reason to get it.
+best: Comparing Meta's numbers with your store
+how: Asking why Meta says 52 sales and my store says 34
+Windsor.ai gives Claude your Meta data and your store data for $19 a month. You can throw in Google Analytics too.
+It can pause campaigns and change budgets, but the comparison is why you'd get it.
 + Meta next to real orders
 + Cheap
-+ A native Claude connector
++ Native Claude connector
 - Three sources on the first plan
-- No creative help
+- No help with creative
+overall: Overall, it's a small price for knowing what's real.
 :::
 
-## What It Costs
+## Which tool should you use?
 
-You can add a custom connector on Claude's free plan. Punchy Mango, Pipeboard, PaidSync and Synter all have a free way in, so your first audit costs nothing but time.
+Here's how I'd choose:
 
-Sam spends about $2,400 a month on ads. Our Plus plan is $29, or a bit over 1%, and making pictures and videos uses credit on top. Plus comes with $5 of credit a month, and you can add more from $10.
+- Go with **Punchy Mango** if you want to find the problem, make the ad and launch it in one chat.
+- **Meta's server** if you have access and only need Meta.
+- **Madgicx** if you want a Meta specialist with a dashboard.
+- **Birch** if you want something watching at night.
+- **Synter** if you want to start with read-only.
+- **PaidSync** if you want proof.
+- **Atria** if you need ideas, or **Omneky** if you need the ads.
+- **AdKit** if you want drafts.
+- **Pipeboard** or **Ryze AI** if you have clients.
+- **Windsor.ai** if the numbers don't match.
 
-## Run Meta Ads With Mango
+Most bad weeks on Meta have a pretty boring reason. People got tired of the ad, the page broke, or nothing happened at all and it was just a slow week. Claude is great at finding boring reasons.
 
-In Punchy Mango, our own product, a week like Sam's goes the same way: ask why, look at the answer, make a new ad, turn something down, say yes. It works in Claude, ChatGPT and Cursor with the same account.
+So ask it why first. Then change one thing, and leave it alone for four days. I know that's the hard part.
 
-There are things it won't do. It won't change a budget overnight, promise you a lower cost per sale or guess why your customers stopped buying. If the numbers don't show a reason, it should tell you so, and you should believe it.
-
-For the Google half of your budget, here's [how to run Google Ads with Claude](/blog/how-to-run-google-ads-with-claude).
-
-## Conclusion
-
-Most bad weeks on Meta have a boring explanation: people got tired of the ad, the page broke, or nothing happened at all. Claude is good at boring explanations, because it doesn't get bored and it doesn't need to look busy.
-
-So ask why first. Fix one thing. Then give it four days, even if your fingers itch.
-
-## FAQ
-
-::: faq
-Can Claude create Meta ads?
-Yes. Claude can write the text by itself. With a connector such as Punchy Mango, AdKit or Meta's own server, it can also add the ad to your account. Ask for it to be made paused.
-
-Is there an official Meta Ads connector for Claude?
-Meta has an official Ads MCP server that works with Claude. It's being switched on for ad accounts gradually, so yours may not have it yet. Several other companies offer their own connectors in the meantime.
-
-Can Claude change my budget without asking?
-That depends on the connector. Punchy Mango always waits for your yes. With other tools, look for an approval setting, and use Meta's own rules to make the account read-only or approval-only for AI.
-
-Does it work for Instagram?
-Yes. Instagram ads are part of your Meta ad account, so the same connection covers them.
-
-How often should I check my Meta ads with Claude?
-Once or twice a week is enough for most small budgets. If you check every day you'll be tempted to change things every day, and that makes it harder for Meta to learn.
-:::
+If half of your budget is on Google, check out [how to run Google Ads with Claude](/blog/how-to-run-google-ads-with-claude) next.

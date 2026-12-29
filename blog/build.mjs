@@ -17,20 +17,22 @@ const items = (lines, mark) => lines.map((l) => `<li>${inline(l.replace(mark, ''
 
 const toolCard = (id, n, lines) => {
   const t = TOOLS[id]; if (!t) throw new Error(`No tool called ${id} in tools.mjs`);
-  const best = lines.find((l) => l.startsWith('best: ')); const pros = lines.filter((l) => l.startsWith('+ ')); const cons = lines.filter((l) => l.startsWith('- '));
-  const text = lines.filter((l) => l && l !== best && !/^[+-] /.test(l));
+  const said = (key) => lines.find((l) => l.startsWith(`${key}: `))?.slice(key.length + 2); const pros = lines.filter((l) => l.startsWith('+ ')); const cons = lines.filter((l) => l.startsWith('- '));
+  const text = lines.filter((l) => l && !/^([+-]|best:|how:|overall:) /.test(l));
   const out = id === 'mango' ? '' : ' rel="nofollow noopener" target="_blank"'; const what = t.shot ?? `${t.name}’s homepage`;
+  if (!said('best') || !said('how') || !said('overall')) throw new Error(`${id} needs best, how and overall`);
   return `<section class="tool" id="${id}"><h3><img src="/blog/img/logos/${id}.webp" alt="" width="36" height="36" loading="lazy">${n}. ${esc(t.name)}</h3>
-<figure><a href="${t.url}"${out}><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>${t.site}</em></span><img src="/blog/img/shots/${id}.webp" width="1440" height="900" alt="${esc(what)}" loading="lazy" decoding="async"></a><figcaption>${esc(what)}, December 2026.</figcaption></figure>
-<p class="best"><b>Best for:</b> ${inline(best.slice(6))}</p>
+<figure><a href="${t.url}"${out}><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>${t.site}</em></span><img src="/blog/img/shots/${id}.webp" width="1440" height="900" alt="${esc(what)}" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> ${inline(said('best'))}</li><li><b>Pricing:</b> ${esc(t.start)}</li><li><b>How I’d use it:</b> ${inline(said('how'))}</li></ul>
 ${text.map((p) => `<p>${inline(p)}</p>`).join('\n')}
-<div class="pc"><div><h4>Pros</h4><ul class="pros">${items(pros, /^\+ /)}</ul></div><div><h4>Cons</h4><ul class="cons">${items(cons, /^- /)}</ul></div></div>
-<h4>Pricing</h4><ul class="price">${items(t.price, /^$/)}</ul></section>`;
+<div class="pc"><div><h4>What I like about ${esc(t.name)}</h4><ul class="pros">${items(pros, /^\+ /)}</ul></div><div><h4>Some cons with ${esc(t.name)}</h4><ul class="cons">${items(cons, /^- /)}</ul></div></div>
+<p>${inline(said('overall'))}</p>
+<h4>${esc(t.name)} pricing</h4><ul class="price">${items(t.price, /^$/)}</ul>${t.plans ? `<p class="more">You can view the ${esc(t.name)} pricing details <a href="${t.plans}"${out}>here</a>.</p>` : ''}</section>`;
 };
 
-// A small part of Markdown, plus blocks that start with ::: (tool, prompt, chat, note, faq).
+// A small part of Markdown, plus blocks that start with ::: (tool, names, prompt, chat).
 const render = (body) => {
-  const lines = body.split('\n'); const html = []; const jump = []; const faq = []; const tools = []; let i = 0;
+  const lines = body.split('\n'); const html = []; const jump = []; const tools = []; let i = 0;
   const take = (test) => { const got = []; while (i < lines.length && test(lines[i])) got.push(lines[i++]); return got; };
   while (i < lines.length) {
     const line = lines[i];
@@ -39,10 +41,9 @@ const render = (body) => {
     if (block) {
       i += 1; const inside = take((l) => l !== ':::'); i += 1; const [, kind, more] = block;
       if (kind === 'tool') { tools.push(more); html.push(toolCard(more, tools.length, inside)); jump.push({ id: more, text: `${tools.length}. ${TOOLS[more].name}`, sub: true }); }
+      else if (kind === 'names') html.push('<names>');
       else if (kind === 'prompt') html.push(`<div class="prompt"><div><b>${inline(more)}</b><button type="button" data-copy>Copy text</button></div><pre>${esc(inside.join('\n').trim())}</pre></div>`);
       else if (kind === 'chat') html.push(`<div class="chat" role="group" aria-label="${esc(more)}">${inside.filter(Boolean).map((l) => { const [, who, said] = /^(\w+): (.*)$/.exec(l); return `<p class="${who === 'You' ? 'me' : 'ai'}"><b>${who}</b>${inline(said)}</p>`; }).join('')}<small>${inline(more)}</small></div>`);
-      else if (kind === 'note') html.push(`<aside class="note"><b>${inline(more)}</b>${inside.filter(Boolean).map((l) => `<p>${inline(l)}</p>`).join('')}</aside>`);
-      else if (kind === 'faq') { const qs = inside.join('\n').trim().split(/\n\n+/).map((b) => { const [q, ...a] = b.split('\n'); return { q, a: a.join(' ') }; }); faq.push(...qs); html.push(`<div class="faq">${qs.map(({ q, a }) => `<details><summary>${inline(q)}</summary><p>${inline(a)}</p></details>`).join('')}</div>`); }
       else throw new Error(`Unknown block ${kind}`);
     } else if (/^#{2,3} /.test(line)) {
       const level = line.startsWith('###') ? 3 : 2; const text = line.slice(level + 1); const id = idOf(text); i += 1;
@@ -54,7 +55,8 @@ const render = (body) => {
     else if (/^\d+\. /.test(line)) html.push(`<ol>${items(take((l) => /^\d+\. /.test(l)), /^\d+\. /)}</ol>`);
     else html.push(`<p>${inline(take((l) => l.trim() && !/^(#{2,3} |\||- |\d+\. |::: )/.test(l)).join(' '))}</p>`);
   }
-  return { html: html.join('\n'), jump, faq, tools };
+  const names = `<ul>${tools.map((id) => `<li><a href="#${id}">${esc(TOOLS[id].name)}</a></li>`).join('')}</ul>`;
+  return { html: html.join('\n').replace('<names>', names), jump, tools };
 };
 
 const posts = readdirSync(join(HERE, 'posts')).filter((f) => f.endsWith('.md')).sort().map((file) => {
@@ -108,7 +110,6 @@ for (const p of posts) {
     title: p.title, desc: p.desc, path: p.url, type: 'article', image: `/blog/img/covers/${p.slug}.jpg`,
     data: [
       { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.desc, datePublished: p.date, dateModified: p.date, image: `${SITE}/blog/img/covers/${p.slug}.jpg`, mainEntityOfPage: SITE + p.url, author: { '@type': 'Organization', name: 'Punchy Mango', url: SITE }, publisher: { '@type': 'Organization', name: 'Punchy Mango', url: SITE } },
-      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
     ],
     main: `<section class="hero"><div class="r"><div class="lead"><div><nav class="crumb" aria-label="Breadcrumb"><a href="/blog">Blog</a> / <span>${p.kind}</span></nav><h1>${esc(p.title)}</h1></div>
 <div class="by"><p>By the Punchy Mango team</p><p><time datetime="${p.date}">${dayOf(p.date)}</time> · ${p.minutes} min read</p><p class="try">Your ads, run from ChatGPT or Claude. <a class="btn" href="/start">Start free</a></p></div></div>${cover(p, false).replace('<img', '<img class="cover"')}</div></section>

@@ -1,41 +1,73 @@
 ---
-title: How to Run Google Ads From ChatGPT
+title: How to run Google Ads from ChatGPT
 keyword: run google ads from chatgpt
 kind: How to
 date: 2026-12-29
-desc: Connect Google Ads to ChatGPT, find wasted spend, build a campaign and approve it safely. With prompts to copy and 12 tools compared.
+desc: How to connect Google Ads to ChatGPT, find wasted spend and build a campaign, plus 12 tools that make it work.
 ---
-ChatGPT knows a lot about Google Ads and nothing about yours.
+You can run your Google Ads from ChatGPT now, and I don't think enough people know about it.
 
-Ask it why your cost per click went up and it'll give you eight sensible reasons, all of them true for somebody. It can't see that your budget ran out by 2 pm yesterday, or that you've paid for the word "jobs" since August. Most guides stop at this point and hand you forty prompts for writing headlines.
+I'm not talking about asking it to write headlines. I mean ChatGPT opening your actual account, telling you which campaign is wasting money, and pausing it when you say so.
 
-Headlines are useful, but they aren't running your ads. To run them, ChatGPT needs a connection to your account, and you need a way to stop it doing something silly with your card.
+Google Ads is a lot. There are menus inside of menus, and half of them seem to exist so you'll raise your budget. So being able to type "what's costing me money without bringing in calls?" and get a straight answer is kind of a big deal.
 
-**To run Google Ads from ChatGPT, add an app that connects ChatGPT to your Google Ads account, sign in on Google's own page, and ask it to check your campaigns. Then have it suggest changes or build a new campaign, and approve each one before it goes live.** Keep new campaigns paused until you've looked at them in Google Ads yourself.
+In this post I'll go over how to set it up, what to ask, where ChatGPT tends to mess up, and 12 tools that can connect the two.
 
-- For writing headlines and keywords, plain ChatGPT is enough.
-- For checking results and making changes, you need a connected app.
-- Start by asking questions only. Let it change things in the second week.
+If you already know how all of this works and just want the tools, feel free to skip ahead.
 
-## Three Ways to Use ChatGPT With Google Ads
+## Can ChatGPT run Google Ads?
 
-| Way | Good for | What to watch |
-|---|---|---|
-| Plain ChatGPT | Headlines, descriptions, keyword ideas | It can't see your account, and it guesses numbers |
-| Upload a report | A one-time look at search terms or campaigns | The file is old by tomorrow, and you still make every change |
-| A connected app | Checking, changing and building | Who approves, and what it's allowed to touch |
+Yes, but not by itself. On its own, ChatGPT knows a lot about Google Ads and nothing about your Google Ads. Ask it why your clicks got more expensive and it'll give you eight reasons that could be true for anyone.
 
-### 1. Plain ChatGPT and a good prompt
+To get real answers, you need to connect your account with an app. You'll see these called plugins, connectors or MCP servers. MCP stands for Model Context Protocol, and it's basically a standard way for AI apps to talk to other tools.
 
-If you run one campaign and change it once a month, you may not need anything else. The trick is to give it facts, because without them it writes "Quality You Can Trust" and moves on.
+Once that's connected, ChatGPT can do things like:
 
-Google search ads take up to 15 headlines of 30 characters each and 4 descriptions of 90. ChatGPT is bad at counting characters, so ask it to show the count and then check the ones that look long.
+- Check what you spent and what you got for it
+- Find ads that were rejected or that link to a broken page
+- Pause campaigns and change budgets
+- Build a new search campaign with keywords and ads
+- Find searches you should stop paying for (with some tools)
 
-::: prompt Prompt for writing a Google search ad
+## How to connect Google Ads to ChatGPT
+
+I'll use Punchy Mango for this walkthrough because the free plan covers one ad account and it asks before every change. Most of the other tools on this list work in a similar way.
+
+1. **Open ChatGPT on your computer.** Go to chatgpt.com/plugins. This part doesn't work from your phone.
+2. **Click the plus button and choose "Add custom MCP server".** Call it Punchy Mango and paste `https://punchymango.com/mcp` as the server URL. Leave authentication on OAuth.
+3. **Check the box that says you understand, then create it.** ChatGPT shows you a warning here. Do read it, since you're connecting something that can spend money.
+4. **Install it and sign in.** You'll get a 6-digit code by email, so there's no password to make up.
+5. **Ask ChatGPT to connect your Google Ads.** It gives you a link, you sign in on Google's page, and you pick the account.
+6. **Ask it something you already know the answer to.** Like "how much did I spend last week?" If it matches what you see in Google Ads, you're good to go.
+
+If you're using ChatGPT at work, your admin might need to allow custom apps first. Better to find that out before you block off an afternoon for it.
+
+## What to ask first
+
+Don't start by changing things. Spend the first week just asking questions.
+
+Let's say you run a boiler repair company in Leeds (I'm making this one up). You spend about £40 a day on Google and you're getting fewer calls than last month. Here's how that could go:
+
+::: chat Sample chat with made-up numbers
+You: @mango check my Google Ads for the last 30 days. What’s costing me money without bringing calls?
+Mango: Your campaign “Boiler repair” spent £1,190 and brought 31 calls, so about £38 each. The ad group “Boiler installation” spent £310 of that and brought 1. One ad also sends people to a page that no longer opens.
+You: Pause that ad group, and send the broken ad to dorasboilers.example/repairs instead.
+Mango: Both changes are ready and nothing is sent yet. 1. Pause the ad group “Boiler installation”. 2. Change the link on the ad “Boiler broken today?”. Shall I send them?
+:::
+
+That broken page could've been sitting there for weeks. It's not something you'd notice unless you clicked on your own ad.
+
+But look at who made the call on the installation ads. ChatGPT only knows they brought in one call. You might know that one installation job pays for the whole month. So always read what it's suggesting and don't just say yes to everything.
+
+## Two prompts you can copy
+
+If you're only going to save two things from this post, save these. The first one works even if you never connect anything.
+
+::: prompt Prompt for writing Google search ads
 You write Google search ads for [business], which sells [product or service] in [place].
 
 Use only these facts:
-[prices, delivery times, guarantees, years in business, opening hours]
+[prices, delivery times, guarantees, opening hours]
 
 People will see this ad when they search for: [3 to 5 searches]
 
@@ -47,51 +79,9 @@ Write 15 headlines of 30 characters or fewer and 4 descriptions of 90 characters
 If you need a fact I haven't given you, write [CHECK: what's missing].
 :::
 
-### 2. Upload a report
+The facts are what make this work. Without them you'll get "Quality You Can Trust" and 14 more just like it.
 
-In Google Ads, open your search terms report, download the last 30 days, and drop the file into ChatGPT. Ask it to group the searches into ones that match what you sell, ones that don't, and ones it isn't sure about.
-
-This is the best free hour you can spend on a Google Ads account. A search terms report shows what people really typed before they clicked, and it's nearly always stranger than your keyword list. You still have to go back and block the bad ones by hand, though, and next month you do it all again.
-
-### 3. A connected app
-
-A connected app lets ChatGPT read your account and, if you allow it, change things. You'll see these called plugins, apps, connectors or MCP servers. They're the same idea: a safe door between ChatGPT and another service. MCP (Model Context Protocol) is the name of the standard they use.
-
-The rest of this guide is about this way, because it's the only one where you can fairly say you're running your ads from ChatGPT.
-
-## Connect Google Ads to ChatGPT
-
-We'll use Punchy Mango, our own app, for the steps. The other tools further down work in much the same way, and a few are already in ChatGPT's list, so you can skip the address.
-
-1. **Open ChatGPT on a computer.** Go to chatgpt.com/plugins. You can't add a custom app from the phone.
-2. **Add a custom MCP server.** Press the plus button, choose "Add custom MCP server", name it Punchy Mango, and paste `https://punchymango.com/mcp` as the server URL. Leave authentication on OAuth, which means you'll sign in instead of pasting a key.
-3. **Tick the warning and create it.** ChatGPT asks you to confirm that you understand the risk. That's a fair question, because you're giving an app access to something that spends money.
-4. **Install it and sign in.** We email you a 6-digit code, so there's no password.
-5. **Connect Google Ads.** Ask ChatGPT to connect your Google Ads account. It gives you a link, you sign in on Google's page, and you pick the account to share.
-6. **Ask something you already know.** "How much did I spend last week?" is perfect. If the answer matches Google Ads, you're ready.
-
-If you use ChatGPT at work, an admin may have to allow custom apps first. That's worth finding out before you plan your afternoon around it.
-
-## A Worked Example: Fixing One Campaign
-
-Let's follow a made-up company, Dora's Boiler Repair in Leeds. Dora spends about £40 a day on one Google search campaign and gets phone calls from it. This month there were fewer.
-
-She starts with a question and no instructions to change anything.
-
-::: chat Sample chat with made-up numbers
-You: @mango check my Google Ads for the last 30 days. What’s costing me money without bringing calls?
-Mango: Your campaign “Boiler repair” spent £1,190 and brought 31 calls, so about £38 each. The ad group “Boiler installation” spent £310 of that and brought 1. One ad also sends people to a page that no longer opens.
-You: Pause that ad group, and send the broken ad to dorasboilers.example/repairs instead.
-Mango: Both changes are ready and nothing is sent yet. 1. Pause the ad group “Boiler installation”. 2. Change the link on the ad “Boiler broken today?”. Shall I send them?
-:::
-
-Look at what happened there. Dora asked, looked at the answer, and then decided. The AI found the broken page, which nobody had noticed in three weeks. But it was Dora who knew that installation jobs were booked up until March anyway, so losing them was fine.
-
-She says yes to both. The next morning she asks for the same check again, which takes about a minute.
-
-## Build a New Google Campaign From ChatGPT
-
-A new campaign needs more from you than a fix does. Give it five things: what you're selling, where, the page people should land on, how much a day, and what counts as success.
+The second one is for building a campaign once you're connected:
 
 ::: prompt Prompt for building a Google search campaign
 Build a Google search campaign for [business]. Keep it paused.
@@ -109,216 +99,203 @@ Before you build it, show me:
 Wait for my yes before you make anything.
 :::
 
-Read the list of guesses first. It's the shortest part and it's where the trouble is. If it guessed your phone hours or your delivery area, it'll be wrong in a way that sounds completely normal.
+Read the guesses first. That's where it'll tell you it assumed you're open on Sundays.
 
-Once you say yes, the campaign appears in Google Ads, paused. Open it there and check the location, the budget and the landing page with your own eyes. Then switch it on.
+## Where ChatGPT gets Google Ads wrong
 
-## What ChatGPT Gets Wrong With Google Ads
+It's really good at this, but it's not perfect. Here are some things to watch out for:
 
-- **It judges too early.** Four days without a sale can be bad luck. Ask it how many clicks it's basing an opinion on, and be suspicious of anything under a hundred.
-- **It believes your tracking.** If your thank-you page counts a visit twice, you'll get confident advice built on double numbers.
-- **It loves more keywords.** Ten good ones beat eighty hopeful ones on a £40 budget, because the money gets spread thin.
-- **It forgets last week.** A new chat doesn't always remember what you changed. Ask for the recent changes, or keep a short note yourself.
-- **It treats a daily budget as a ceiling.** Google can spend up to twice your daily budget on a busy day and evens it out over the month. Don't panic, and don't let the AI panic either.
+- **It judges too fast.** Four days without a sale might just be bad luck. Ask it how many clicks it's looking at.
+- **It trusts your tracking.** If your website counts every form twice, you'll get very confident advice based on numbers that are wrong.
+- **It loves adding keywords.** On a small budget, ten good ones will do more for you than 80 okay ones.
+- **It doesn't know how daily budgets work in practice.** Google can spend up to twice your daily budget on a busy day and evens it out over the month. That's normal, so don't panic.
 
-## The 12 Best Tools to Run Google Ads From ChatGPT
+Okay, now let's get into the tools.
 
-All twelve connect ChatGPT to Google Ads. They differ in how much they're allowed to change, and in how they charge. We read their websites and pricing pages in December 2026.
+## 12 best tools for running Google Ads from ChatGPT
 
-| If you want | Start with |
-|---|---|
-| To approve every change, and advertise on other platforms too | Punchy Mango |
-| Campaigns researched and built for you | Adspirer |
-| Google's own free tool, and you're technical | Google Ads MCP server |
-| Drafts you publish yourself | AdKit |
-| The widest controls | Pipeboard |
-| Blocked searches, with a preview | Opus Growth |
-| To pay only for the work done | groas |
-| Ads made as well as bought | Superscale |
-| A ranked list of fixes | PaidSync |
-| The cheapest paid plan that reads and changes | Windsor.ai |
-| Reports that already run on Supermetrics | Supermetrics |
-| Tools made for full-time PPC people | Optmyzr |
+These are the tools I'd look at, based on their docs, websites and pricing pages (I haven't run a live account through all 12). All of them work with ChatGPT:
+
+::: names
+:::
+
+Let's go over each one.
 
 ::: tool mango
-best: small businesses that want to approve every change
-Punchy Mango is our own app, and it's the one in the steps above. It checks your campaigns, finds broken links and rejected ads, suggests pauses, budgets and new wording, and builds a search campaign with keywords that starts paused.
-
-It doesn't add negative keywords or read your search terms report, and that's a real gap for Google. If you want to clean up searches, use Opus Growth or PaidSync, or do it by hand once a month. We'd pick ours when Google is one of several places you advertise.
-+ Every change waits for your yes
-+ A daily limit that only you can raise
-+ Nine other ad platforms in the same chat
-- No negative keywords or search terms report
-- One ad in each new campaign to start with
+best: Checking and fixing small accounts with approvals
+how: A quick check every Monday, exactly like the example above
+Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor. For Google, it checks your campaigns, finds broken links and rejected ads, changes budgets and wording, and builds search campaigns with your keywords.
+Everything waits for your yes, and new campaigns are made paused. There's also a daily limit on the account that ChatGPT can't change.
+The big thing it's missing is search terms. It can't show you what people typed or block the bad ones, so you'd still do that in Google Ads or with Opus Growth.
++ Asks before every change
++ Same chat works for Meta, TikTok and seven others
++ Free plan for one ad account
+- Can't add negative keywords
+- Only builds search campaigns on Google
+overall: Overall, it's a great place to start if Google is one of a few places you advertise.
 :::
 
 ::: tool adspirer
-best: people who want keyword research and a finished campaign from one sentence
-Adspirer is already in ChatGPT's app list, so you search for it, press Connect and sign in. It then does the slow part of a Google campaign: finding keywords, grouping them and writing the ads. It leaves the result paused.
-
-You're buying tasks, and the free plan has 15. One proper campaign build with a few questions afterwards can use a good part of that, so save the free ones for a real job.
-+ Installs from ChatGPT's own list
-+ Real keyword research
-+ Campaigns start paused
-- 150 tasks a month on the first paid plan
-- Paid prices need a yearly payment
+best: Researching keywords and building campaigns
+how: Starting a new search campaign from a two-line brief
+Adspirer is already in ChatGPT's app store, so you just search for it, connect and sign in. That makes it the easiest one here to set up.
+It's great at building. It finds keywords, groups them, writes the ads and leaves the campaign paused. If you're starting from an empty account, I'd try this one first.
+You get 15 free tasks a month. That goes quickly when you're having fun with it, so save them for a real campaign.
++ Easiest install on the list
++ Keyword research is built in
++ Campaigns are created paused
+- Task limits on every plan
+- You need to pay yearly for the listed prices
+overall: Overall, Adspirer is the one I'd pick for launching something new.
 :::
 
 ::: tool googlemcp
-best: developers who want a free, official way to read their data
-Google makes its own MCP server for Google Ads. It's free, and the code is open for anyone to read. It can answer detailed questions about your account and prepare a few kinds of changes, such as negative keywords and labels, which you confirm.
-
-It can't create a campaign or change a budget. And ChatGPT needs the version that runs on a server, so you'd be setting up a Google Cloud project, Python and a sign-in screen. If that sentence was fine, you'll enjoy it. If it wasn't, choose anything else here.
+best: Developers who want the free official option
+how: Asking really specific questions about my data
+Google has its own MCP server for Google Ads. It's free, open source, and it can answer super detailed questions about your account.
+The catch is the setup. To use it with ChatGPT you have to host it yourself, which means a Google Cloud project, Python and a sign-in screen. If you read that and thought "easy", go for it.
+It's also mostly for reading. You can add negative keywords and labels, but you can't create a campaign or change a budget.
 + Free and made by Google
 + Very detailed answers
 + Can add negative keywords
-- Can't create campaigns or change budgets
-- You host it yourself for ChatGPT
+- You have to host it yourself for ChatGPT
+- Can't build campaigns or change budgets
+overall: Overall, it's awesome if you're technical, and a headache if you're not.
 :::
 
 ::: tool adkit
-best: anyone who wants the AI to leave drafts and nothing more
-AdKit connects ChatGPT to Google and eight other platforms. Everything ChatGPT does becomes a draft in AdKit, where you read it and publish it. It looks at search terms that never convert, and it can use Keyword Planner and Search Console to check its ideas.
-
-The extra step is the point. It does mean you'll have a second tab open, so it feels a bit less like "from ChatGPT" than the others.
-+ Drafts first, for every change
-+ Uses Keyword Planner and Search Console
-+ Access is set for each account
-- You publish in AdKit, outside the chat
-- No free plan
+best: Reviewing every change as a draft
+how: Having it find search terms that never convert
+AdKit connects ChatGPT to Google Ads and eight other platforms. Whatever ChatGPT wants to change becomes a draft in AdKit, and you publish it from there.
+It can also use Keyword Planner and Search Console to check its ideas, which is nice because ChatGPT might otherwise guess the search volumes.
++ Every change is a draft
++ Checks ideas against Keyword Planner
++ You set access per account
+- You have to leave the chat to publish
+- 7-day trial and no free plan
+overall: Overall, it's one extra step, but you'll sleep better.
 :::
 
 ::: tool pipeboard
-best: people who know Google Ads well and want full control by typing
-Pipeboard gives ChatGPT a very long list of Google Ads actions, from bids to assets. It suits someone who already knows what they want changed and is tired of clicking through to it.
-
-It won't suggest much by itself, so the quality depends on what you ask. The free plan has two ad accounts and 30 tool runs a week, and one question can use several of those.
-+ Almost everything in Google Ads is available
-+ Read-only access if you prefer
-+ Free plan with two accounts
-- No advice of its own
-- 30 free runs go quickly
+best: People who already know Google Ads really well
+how: Changing things that would take me 12 clicks
+Pipeboard gives ChatGPT access to almost everything in Google Ads. Bids, assets, schedules, you name it.
+It doesn't suggest much by itself. You need to know what to ask for. But if you do, it's so much faster than clicking around.
++ Access to nearly every setting
++ Has a read-only option
++ Unlimited use from $29.90 a month
+- No recommendations
+- 30 free runs a week isn't a lot
+overall: Overall, go with Pipeboard if you know Google Ads and you're just tired of the interface.
 :::
 
 ::: tool opusg
-best: cleaning up search terms without leaving the chat
-Opus Growth is in ChatGPT's plugin list and does the job we can't: it reads your search terms, picks the ones that don't fit, and prepares them as negative keywords. You see the list first and confirm it.
-
-It also handles campaigns, budgets, bids and targeting, all with a preview. At $49 a month for one Google account, it makes sense when Google is most of what you do.
-+ Negative keywords with a preview
-+ Explains which words it left out
-+ Trial without a card
+best: Cleaning up search terms
+how: Blocking bad searches once a week, right from the chat
+Opus Growth is in ChatGPT's plugin list and it does the thing Punchy Mango can't. It reads your search terms, picks out the ones that make no sense for you, and shows you the list before it blocks them.
+For a small Google account, this might be the most valuable 10 minutes of your week.
++ Great with negative keywords
++ Tells you what it left out and why
++ Trial doesn't need a card
 - $49 a month to start
 - One Google account on that plan
+overall: Overall, if most of your budget is on Google, this one is easy to justify.
 :::
 
 ::: tool groas
-best: a few big jobs a month
-groas works in ChatGPT and charges for each job, with the price shown before it starts. You could ask it to find wasted keywords in January, do nothing in February and pay nothing in February.
-
-It also has an autopilot for Google Ads. If you turn that on, give it a clear target and look at the log every few days, because "keep my cost per lead under $40" can be reached by switching off almost everything.
+best: Getting one job done without a subscription
+how: A one-time check on an account I've ignored for months
+groas works in ChatGPT and charges you per job. You see the cost first, and if you don't use it you don't pay.
+It can also run Google Ads on autopilot if you give it a goal. I'd be careful with that on a small budget, and I'd look at the log every few days.
 + No monthly fee
-+ Price shown before each job
-+ Can also work on the landing page
-- Costs are hard to predict in a busy month
-- Autopilot needs a clear target
++ Shows the price before each job
++ Can improve your landing pages too
+- A busy month can get expensive
+- Autopilot needs clear limits
+overall: Overall, it's perfect for the "I just need someone to look at this" moment.
 :::
 
 ::: tool superscale
-best: Performance Max and other campaigns that need lots of pictures
-Superscale makes ads and buys media on Google and Meta from inside ChatGPT. For plain search campaigns it's more than you need. For the kinds of Google campaigns that want images and video, it saves you hiring someone to make them.
-
-You get free credits every day, so you can judge the ads before paying. Pro is €49 a month plus VAT.
-+ Makes the images and videos
-+ Nothing goes live until you publish
-+ Free daily credits
-- More than you need for text ads
-- Media buying messages use credits too
+best: Google campaigns that need images and videos
+how: Making visuals for a Performance Max campaign
+Superscale makes ads and runs them on Google and Meta from inside ChatGPT. If you're only doing text ads on search, you don't need it.
+But Performance Max campaigns want images and video, and most small businesses don't have any. That's where this comes in.
++ Makes images and videos
++ You publish when you're ready
++ Free credits every day
+- Overkill for text ads
+- Asking about your account uses credits too
+overall: Overall, it's a creative tool first and a Google Ads tool second.
 :::
 
 ::: tool paidsync
-best: a weekly tidy-up with the biggest savings on top
-PaidSync gives your Google account a scored audit and a ranked list: wasted searches, tight budgets, weak ads. In ChatGPT, new things are previewed first, and pauses and budget changes need a clear yes.
-
-Its best feature lives in its own app, where each fix is a card you approve and most can be undone. So you may end up doing the thinking in ChatGPT and the approving there.
-+ Ranks fixes by money saved
-+ Undo where Google allows it
+best: Knowing which problem to fix first
+how: Fixing the top three things on the list and ignoring the rest
+PaidSync audits your Google account and ranks everything by how much money you'd save. Wasted searches, tight budgets, weak ads, it's all in one list.
+You can use it in ChatGPT, but the approval cards and the undo button are at their best in the PaidSync app. So you might end up using both.
++ Sorted by money saved
++ Undo for a lot of changes
 + 100 free tasks a month
-- The best approvals are in its app
 - $99 a month after the free plan
+- Works better in its own app
+overall: Overall, the free plan alone makes it worth connecting.
 :::
 
 ::: tool windsor
-best: people who mainly want answers and sometimes want a change
-Windsor.ai began as a way to move marketing data into spreadsheets and dashboards. It connects more than 350 sources to ChatGPT, and now it can pause campaigns, change budgets and launch ads from the same chat.
-
-At $19 a month for three sources, it's the cheapest paid plan here. It's still a data company at heart, so expect great answers and fewer opinions.
-+ $19 a month for three sources
-+ Joins ads with store and analytics data
+best: Asking questions about your data on a budget
+how: Comparing what Google says I sold with what my store says
+Windsor.ai connects more than 350 data sources to ChatGPT. It started as a data tool, and now you can also pause campaigns, change budgets and launch ads.
+At $19 a month for three sources, it's the cheapest paid plan here. Just know that it gives you answers and not so much advice.
++ Only $19 a month
++ Combines ads with store and analytics data
 + Has its own ChatGPT app
-- Little guidance on what to change
-- Changes are newer than the reporting
+- Doesn't tell you what to fix
+- Three sources on the first plan
+overall: Overall, it's a great pick if your main question is "are these numbers right?"
 :::
 
 ::: tool supermetrics
-best: teams that already use Supermetrics for reports
-Supermetrics feeds marketing data into the reports a lot of companies already have. It now works in ChatGPT as well, where you can ask about Google Ads, then move spend or pause a campaign.
-
-If your team pays for it already, try this before you buy something new. If you don't, $44 a month for two sources and one person is a lot when Windsor.ai starts at $19.
-+ Trusted data that matches your reports
-+ Can move budget and pause from chat
-+ 14-day trial without a card
-- One user on Starter
-- Two data sources on Starter
+best: Teams that already use Supermetrics
+how: Asking follow-up questions about the monthly report
+Supermetrics is the OG of marketing data. A lot of companies already use it to fill their spreadsheets and dashboards, and now it works in ChatGPT too.
+You can ask about your campaigns and then move budget or pause something. If your team already pays for it, try this before you buy anything else.
++ Same numbers as your reports
++ Can move budget from the chat
++ 14-day trial with no card
+- One user and two sources on Starter
+- Pricey next to Windsor.ai
+overall: Overall, it makes a lot of sense if you have it and not much sense if you don't.
 :::
 
 ::: tool optmyzr
-best: people who manage Google Ads for a living
-Optmyzr is a professional PPC platform with its own AI assistant and an MCP connection for ChatGPT. Its Rule Engine lets you write rules like "if a keyword spends $80 with no sale, pause it" and run them on a schedule.
-
-It's built for people with many accounts and strong opinions. If you have one campaign, you'd be buying a workshop to hang a picture. Prices depend on your ad spend, so check the slider on their page.
-+ Rules that run on a schedule
-+ Deep Google Ads tools
-+ Trial without a card
-- A lot to learn
-- Price depends on your spend
+best: PPC professionals with a lot of accounts
+how: Writing a rule once and running it on every client
+Optmyzr is a full PPC platform with its own AI assistant, and it has an MCP connection so ChatGPT can use it.
+The part people love is the Rule Engine. You write something like "if a keyword spends $80 with no sale, pause it" and it runs on a schedule. It takes a while to learn, and honestly, if you have one campaign it's way too much tool.
++ Rules that run on their own
++ Really deep Google Ads features
++ 14-day trial with no card
+- Steep learning curve
+- Price depends on how much you spend
+overall: Overall, this is the pro option. You'll know if you're the person it's for.
 :::
 
-## What It Costs
+## Should you run your Google Ads from ChatGPT?
 
-You pay twice: once for ChatGPT, if you use a paid plan, and once for the connected app. The app is the part that varies. Free plans from Punchy Mango, Adspirer, PaidSync and Pipeboard are enough to check a small account every week.
+I'd say yes, as long as you're the one approving things.
 
-Dora would be fine on a free plan for the first month. If she starts asking every day, she'd pay $29 for ours, $29.90 for Pipeboard or $49 for Opus Growth. Compare that with what one bad ad group cost her, which was £310.
+Here's how I'd choose a tool:
 
-## Run Google Ads With Mango
+- Go with **Punchy Mango** if you want simple checks and approvals across a few platforms.
+- **Adspirer** if you're starting from scratch.
+- **Opus Growth** if wasted searches are your problem.
+- **PaidSync** if you want to be told what to fix first.
+- **Windsor.ai** if you mostly have questions.
+- **Google's own server** if you're a developer.
+- **Optmyzr** if this is your full-time job.
 
-In Punchy Mango, our own product, you can do everything in the worked example. It looks back over up to 90 days, finds spend without sales, broken links, rejected ads and tracking trouble, and lines up the fixes. New campaigns are search campaigns with your keywords, and they're made paused.
+Start with one account, only ask questions for a week, and then let it make small changes. If it saves you from paying for one bad ad group, it already paid for itself.
 
-What it won't do is block a search word, choose your bids for you or tell you what a competitor pays. And it won't send a change because a web page or an ad told it to. Only you can say yes.
+And if you're running ads on Facebook too, I wrote a separate guide on [how to run Facebook ads from ChatGPT](/blog/how-to-run-facebook-ads-from-chatgpt). Same idea, but there the ads matter a lot more than the settings.
 
-If you also advertise on Facebook, the same chat works there. We wrote that up in [how to run Facebook ads from ChatGPT](/blog/how-to-run-facebook-ads-from-chatgpt).
-
-## Conclusion
-
-ChatGPT is good at the part of Google Ads that people put off: looking through everything, noticing what's odd and writing it up clearly. It's not good at knowing that you're booked until March.
-
-So let it look, and keep the yes for yourself. After two weeks you'll know which suggestions you approve without thinking, and those are the ones you can ask for in one sentence.
-
-## FAQ
-
-::: faq
-Can ChatGPT manage my Google Ads account?
-Yes, once you connect it through an app. It can then read your results and suggest or make changes. Without a connected app, it can only give general advice and write ads for you to paste in.
-
-Does Google have an official connection for ChatGPT?
-Google publishes an open-source MCP server for Google Ads. It reads data and prepares a few kinds of changes. To use it in ChatGPT you have to run it on a server yourself, so most people pick a ready-made app.
-
-Will Google ban me for using AI on my ads?
-Using a tool that signs in through Google's own page is normal, and agencies have done it for years. What gets accounts suspended is the ads themselves, such as false claims or a misleading landing page. Read what the AI writes before it runs.
-
-Can ChatGPT find negative keywords?
-Yes. Upload your search terms report and ask, or use an app that reads it directly, such as Opus Growth, PaidSync or AdKit. Check the list before you apply it, since a word like "used" might be exactly what your customers want.
-
-Is this different from ads inside ChatGPT?
-Yes. ChatGPT Ads are ads that appear in ChatGPT, and you buy them like any other. This guide is about using ChatGPT to look after your Google Ads.
-:::
+Now go find out what you've been paying for.

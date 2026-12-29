@@ -1,276 +1,251 @@
 ---
-title: 12 Best AI Ad Management Software Tools for Small Businesses in 2027
+title: 12 best AI ad management tools for small businesses in 2027
 keyword: ai ad management software for small business
 kind: Best tools
 date: 2026-12-29
-desc: Twelve AI ad tools a small business can afford, with what each one costs on a $1,000 monthly budget.
+desc: The AI ad tools I'd look at with a small budget, what they cost next to your ad spend, and which ones you can use for free.
 ---
-You opened Google Ads to change one headline. Forty minutes later you'd accepted three "recommendations", and you're fairly sure one of them raised your budget.
+Most ad software isn't made for small businesses.
 
-Ad platforms are made for people who do this all day. You do it on Sunday evening, between the invoices and the order that went to the wrong address. So software that promises to look after your ads sounds wonderful, right up to the pricing page, where the first plan costs more than your ads do.
+You can tell from the pricing page. The first plan is $149 a month, there's a slider that starts at $25,000 in ad spend, and someone named Brad wants to book a call with you.
 
-That's what this list hinges on: what the tool costs next to what you spend. A $99 tool on a $10,000 budget is 1%. On a $500 budget it's a fifth of your money, and it has to be brilliant to earn that back. We read every pricing page here in December 2026 with a small budget in mind. Punchy Mango is ours, and it's first for owners who'd rather type a question than learn another dashboard. We'll also say when you should skip it.
+Meanwhile you're spending $1,000 a month on ads, you're doing it on Sunday night, and all you want to know is whether it's working.
 
-## What Is AI Ad Management Software?
+The good news is that this got a lot better in the last year. There are AI tools now that will check your ads, tell you what's wrong in normal words, and even make new ones for you. And some of them are free.
 
-AI ad management software connects to your ad accounts and helps you make, check and change your ads. The AI part reads your results, points out what's wasting money, and often writes or designs the ads as well.
+So I went through a big pile of them with one question in mind. Would this make sense for someone with a small budget and no marketing team? These are the 12 that did.
 
-For a small business, the useful ones do three jobs:
+Quick note: this comes from going through their websites, docs and pricing pages in December 2026, and I haven't run a live account in each of them. Prices change, so double check before you buy.
 
-- They tell you in plain words what's working
-- They make changes for you, usually after you agree
-- They help you make new ads without a designer
+## What is AI ad management software?
 
-## Why Do Small Businesses Use It?
+AI ad management software connects to your ad accounts on Google, Facebook and so on, and helps you run them. The AI part looks at your results, tells you what's working, and in most cases can make changes or create new ads.
 
-- **Nobody is watching the ads.** A link breaks on Monday and you find out on the 30th, when the bill comes. Software can look every day.
-- **An agency is hard to justify.** Many agencies charge a monthly fee that's bigger than a small shop's whole ad budget.
-- **Making new ads takes the longest.** You know you should try a new picture. You've known since spring.
+For a small business, I think it needs to do at least one of these three things really well:
 
-There's a limit worth knowing. No tool here can fix an offer people don't want, or a website that takes nine seconds to open on a phone. If you have $300 a month, put it all into ads, use a free plan, and spend the time on your product page.
+- Tell you what's wrong without making you learn a new language
+- Fix it for you, after you say yes
+- Make new ads, since nobody has time to do that
 
-## The 12 Best AI Ad Management Tools for Small Businesses in 2027
+If a tool only gives you more charts, I'd skip it. You've got enough charts.
 
-### Quick match
+## How I picked these tools
 
-| Your situation | Start with |
-|---|---|
-| You already use ChatGPT or Claude | Punchy Mango |
-| You've never run an ad before | Shown |
-| You want a free check-up of Google, Microsoft and Facebook ads | Adzooma |
-| You want to approve drafts, one brand | AdKit |
-| You need new ads every week | Superscale |
-| You advertise now and then | groas |
-| All your sales come from Instagram and Facebook | Madgicx |
-| You like a to-do list | PaidSync |
-| You want to test many versions on Facebook, no AI chat needed | AdEspresso |
-| You sell with video | Creatify |
-| Google is most of your spend | Opus Growth |
-| You want rules that run by themselves | Birch |
+Here's what I looked at:
+
+- **Price next to your ad budget:** A $99 tool is nothing if you spend $10,000. If you spend $500, it's 20% of your money. I'd try to stay around 5%.
+- **A free plan or a real trial:** You should be able to see something useful before you pay.
+- **How much you need to know already:** Some tools assume you know what an ad group is. That's fine, but I'll tell you which ones.
+- **Protection from expensive mistakes:** Approvals, limits, or at least a clear log.
+- **Whether it makes ads:** Not a must, but it saves you from paying for a second tool.
+
+Okay, let's go over the list.
+
+## 12 best AI ad management tools for small businesses in 2027
+
+Here are the best AI ad tools for small businesses:
+
+::: names
+:::
 
 ::: tool mango
-best: owners who already ask ChatGPT or Claude for help with everything else
-Punchy Mango is an AI agent that runs your ads from the AI app you already use. It's our own product. There's no new dashboard to learn, because you type "check my ads" in ChatGPT, Claude or Cursor and it tells you what's going wrong. If something needs changing, it shows you the change and waits.
-
-We made two decisions with small budgets in mind. Every ad account has a daily limit of $50 to begin with, and only you can raise it, so a typing mistake can't cost you a month's rent. And it makes the pictures and videos too, with the price shown first.
-
-You should skip it if you don't use an AI app and don't want to, because then it's one more thing to learn. Skip it too if you want blocked searches on Google handled for you, since it can't do that. It's also new, and we have no customer results to show yet.
-+ Works where you already work
-+ A daily limit the AI can't change
-+ Ten ad platforms and ad making in one price
+best: Owners who already use ChatGPT or Claude
+how: Asking "is anything wrong with my ads?" while I'm already in ChatGPT for something else
+Punchy Mango is an AI agent that runs your ads from ChatGPT, Claude or Cursor. If you already use one of those, there's basically nothing to learn. You ask it to check your ads and it tells you what it found.
+Two things make it a good fit for a small budget. First, each ad account has a daily limit that starts at $50 and only you can change it. So a typo can't turn a $20 budget into a $200 one while you're at dinner.
+Second, it makes the ads too. You ask for a picture or a video, it shows you the price, and you decide.
+You do need to use an AI app though. If you've never opened ChatGPT, something like Shown will be easier. And it won't block bad Google searches for you, so you'd still have to do that part yourself.
++ No new dashboard to learn
++ A daily limit the AI can't raise
++ Makes pictures and videos
 + Free plan with 15 tasks a month
 - You need ChatGPT, Claude or Cursor
-- No negative keywords
-- Only one person per account for now
+- No negative keywords on Google
+- It's new and doesn't have customer results yet
+overall: Overall, if you're already asking ChatGPT for help with your business, this is the easiest way to add your ads to that.
 :::
 
 ::: tool shown
-best: people running their very first campaign
-Shown is ad software for beginners. You tell it about your business, and it writes the ads, picks the targeting and makes the pictures for Google, Microsoft, Meta, TikTok and X. Then it keeps adjusting them. It's a Google Premier Partner, and there's a lot of patient help along the way.
-
-If the words "ad group" mean nothing to you, start here. You get campaigns running in one place without ever seeing Google's own menus.
-
-Read one line on the pricing page twice, though. If you run the ads through Shown's ad accounts, they add 20% of your ad budget. On $1,000 a month that's $200, which is far more than the $29 plan. With your own accounts it's 0%, so use your own accounts.
-+ Made for beginners
-+ Five platforms in one simple dashboard
-+ 7-day trial without a card
-- 20% on top of your budget if you use their ad accounts
-- Three campaigns on the first plan
-- Less control once you know what you're doing
+best: Complete beginners
+how: Launching a first Google campaign for a friend's business
+Shown is an ad tool for people who have never run an ad before. You tell it about your business and it handles the targeting, the text and the images for Google, Microsoft, Meta, TikTok and X.
+You never have to see Google's own dashboard, and if you've ever seen Google's own dashboard, you know that's worth something.
+There's one thing on the pricing page you should read carefully. If you run ads through Shown's ad accounts, they take 20% on top of your budget. If you use your own accounts, it's 0%. So on $1,000 a month, that's a $200 difference for clicking the wrong option.
+Use your own accounts.
++ Super beginner friendly
++ Five platforms in one place
++ 7-day trial with no card
+- 20% extra if you use their ad accounts
+- Only three campaigns on the first plan
+- You might outgrow it once you know what you're doing
+overall: Overall, Shown is the one I'd recommend to someone who gets nervous just hearing the words "Google Ads".
 :::
 
 ::: tool adzooma
-best: a free monthly check-up
-Adzooma is a dashboard for Google, Microsoft and Facebook ads that finds problems and suggests fixes. It gives each account a health score, lists opportunities and watches your budgets.
-
-The free plan is generous where it counts: as many accounts as you like, with monthly reports. For someone who spends a few hundred dollars and wants a second opinion, that may be all the software you need.
-
-What you get for free is a slow version. Reports come once a month and you can set three alerts. If you want weekly reports, that's $69, and at that point several tools here will do more for less.
+best: A free check-up on your ads
+how: Running a free audit before I pay anyone for anything
+Adzooma connects to Google, Microsoft and Facebook ads and gives your account a health score. Then it shows you a list of things you could improve.
+The free plan lets you connect as many accounts as you want, which is pretty rare. You get monthly reports and three alerts. For a lot of small businesses, that's honestly enough.
+I'd be a bit careful with the suggestions. Any tool like this will sooner or later tell you to raise your budget. Sometimes that's right. Just make sure it's not the only idea it has.
 + Free plan with unlimited accounts
-+ Clear health scores
-+ Covers Microsoft Ads, which many skip
-- Free reports are monthly
-- $69 for the next step up
++ Easy to understand scores
++ Includes Microsoft Ads
+- Free reports only come once a month
+- The next plan is $69
 - No TikTok, Pinterest or LinkedIn
+overall: Overall, there's no reason not to run the free audit. You'll probably find something.
 :::
 
 ::: tool adkit
-best: a single brand that wants the AI kept on a short lead
-AdKit connects Claude or ChatGPT to nine ad platforms and turns every change into a draft. You read it and press Approve. The small plan covers one brand with one ad account on each platform, which is exactly what most small businesses have.
-
-You also get a library of competitors' ads, with an alert when they launch something new. It's surprisingly motivating to see what the shop across town is up to.
-
-The $29 price is for a year up front. Month to month it's $49, and after the 7-day trial there's no free plan to fall back on.
+best: One brand that wants to approve every change
+how: Checking what the shop across town is advertising
+AdKit connects Claude or ChatGPT to nine ad platforms, and everything the AI does becomes a draft that you approve.
+The small plan is for one brand with one account per platform. That's most small businesses, so you're not paying for stuff you won't use.
+It also lets you follow competitors and tells you when they launch a new ad. You might think you don't care about that. Then you connect it once and check it every day.
 + Drafts first, always
-+ Shows competitors' ads and new launches
-+ The founder answers support himself
-- $49 a month unless you pay for a year
-- Short trial
-- You need an AI app to get the most from it
++ Competitor ad alerts
++ You can talk to the founder on the chat
+- $49 a month unless you pay for the year
+- No free plan after the 7-day trial
+- Works best if you already use an AI app
+overall: Overall, it's a nice middle ground between doing it all yourself and handing over the keys.
 :::
 
 ::: tool superscale
-best: shops that know they need more ads and never make them
-Superscale makes picture and video ads and runs them on Meta and Google, from Claude, ChatGPT or Grok. You connect your brand and your shop, and it plans what to say before it makes anything.
-
-For a small shop, that planning is worth as much as the pictures. It reads what customers say about you, and customers are usually better copywriters than owners.
-
-The free plan gives you a few credits each day. Pro is €49 plus VAT for around 65 ads a month, or less than a euro an ad. If you'd only use five of them, buy a cheaper tool.
-+ Plans the idea as well as the picture
+best: Shops that never get around to making new ads
+how: Turning my best reviews into ads
+Superscale makes image and video ads and runs them on Meta and Google. You use it inside Claude, ChatGPT or Grok.
+I like that it starts with your reviews and your competitors and not with a blank page. Your customers usually explain your product better than you do.
+Pro costs €49 a month plus VAT for around 65 ads. If you're going to test a few new ads every week, that's a great price. If you make two ads a year, it's not.
++ Helps with the idea, not only the design
 + Free credits every day
-+ You press Publish
-- Meta and Google only
-- Too much if you make a few ads a month
-- Euros and VAT
++ You choose when to publish
+- Only Meta and Google
+- Too much if you rarely make ads
+- Priced in euros
+overall: Overall, this is the one to get if "we should make some new ads" has been on your list since summer.
 :::
 
 ::: tool groas
-best: seasonal businesses
-groas does ad work from inside Claude or ChatGPT and charges you for the job. There's no monthly plan. You put in $10, get 100 credits, and see what each job costs before it runs.
-
-Think of a Christmas tree farm. It needs help in November and doesn't need software in May. Every other paid tool on this list would bill it in May.
-
-The same idea is less comfortable if you advertise all year and like to know your costs in advance. Then a flat plan is easier to live with.
-+ Nothing to pay in quiet months
-+ Looks after ads, website and SEO
-+ Every feature included
-- No fixed monthly cost
+best: Seasonal businesses
+how: Loading $10 before a busy season and nothing after
+groas does ad work from inside Claude or ChatGPT, and you pay for each job. No monthly plan.
+Imagine you sell Christmas trees. You need a lot of help in November and zero help in May. Every other paid tool on this list would still send you a bill in May.
+It shows you what a job costs before it runs, and you get every feature from the start. If you advertise all year long, a flat monthly price is probably easier to plan around.
++ You don't pay for quiet months
++ Every feature is included
++ Helps with SEO and your website too
+- Hard to predict in a busy month
 - No TikTok ads
-- Easy to top up more often than you planned
+- Easy to keep topping up
+overall: Overall, it's a really fair way to charge, and I wish more tools did it.
 :::
 
 ::: tool madgicx
-best: online shops that live on Instagram and Facebook
-Madgicx is an AI ads manager for Meta. It shows where money is being wasted, explains what to change, and turns ideas from other brands' ads into new ones for you. Your Shopify and Klaviyo numbers can sit in the same dashboard.
-
-If Meta brings nearly all your orders, a tool that only thinks about Meta is a sensible choice. The advice is more specific than you'll get from the all-in-one tools.
-
-Watch the price as you grow. It's $45 a month under $1,000 of ad spend and rises from there, and the tracking add-on is another $49 for each account.
-+ Specific advice about Meta
-+ New ads from proven ideas
-+ Shop and email numbers in one view
+best: Online stores that sell through Facebook and Instagram
+how: Finding out which ads people are sick of
+Madgicx is an AI ads manager for Meta. It shows you where money is being wasted, what to change and why, and it can turn other brands' ads into ideas for yours.
+You can also connect Shopify and Klaviyo, so you're looking at real orders and not only what Facebook says you sold.
+It's $45 a month if you spend under $1,000 on ads. After that the price goes up with your spend, and tracking is another $49 per account. So it starts cheap and then you should keep an eye on it.
++ Explains why it suggests something
++ Good for new ad ideas
++ Works with Shopify and Klaviyo
+- Only runs Meta ads
 - Costs more as you spend more
-- Doesn't run Google or TikTok ads
-- The tracking add-on doubles the starting price
+- Tracking is extra
+overall: Overall, if Instagram brings in most of your orders, a tool that only thinks about Meta makes sense.
 :::
 
 ::: tool paidsync
-best: owners who want to be told what to do next
-PaidSync looks at your accounts and gives you a list of fixes, with the most expensive problem at the top. Press Approve and it's done, and for many changes there's an undo.
-
-The free plan has 100 tasks a month for one brand. That's the most generous free allowance we found, and for a small account it could last the whole month.
-
-It's a big jump after that. The next plan is $99, so treat PaidSync as a very good free tool until your ad budget is in the thousands.
+best: Owners who want a to-do list
+how: Using the free plan until I run out of tasks
+PaidSync checks your accounts and gives you a list of fixes with the most expensive problem at the top. You press approve and it's done. A lot of changes can also be undone.
+The free plan gives you 100 tasks a month for one brand. That's the most generous one I found, and for a small account it might be all you ever need.
+After that it's $99 a month, which is a lot if you're spending $1,000 on ads. So I'd treat it as an amazing free tool.
 + 100 free tasks a month
-+ The biggest savings come first
-+ Undo for many changes
-- $99 once you outgrow free
++ Biggest savings come first
++ Undo button
+- $99 a month is the next step
 - One seat on Pro
-- More detail than a beginner may want
+- Shows more detail than a beginner might want
+overall: Overall, connect it for free and see what's at the top of the list.
 :::
 
 ::: tool adespresso
-best: Facebook advertisers who like testing one thing against another
-AdEspresso is a tool for making and testing Facebook and Instagram ads. It's been around for years, and it's the least AI-heavy option here. You write three headlines, add three pictures, and it builds all nine combinations and shows you which did best.
-
-We've included it because that's still a good way to learn. You can see for yourself that the picture of the dog beats the picture of the office, and you'll remember it longer than any AI suggestion.
-
-It does show its age, though. Some of the articles on its homepage are from 2022, and there's no chat to ask questions. At $49 a month with a $1,000 spending limit, it has to be the testing you want.
-+ Very clear testing
-+ Your clients or partner can approve ads
+best: Testing different Facebook ads against each other
+how: Three headlines, three pictures, one winner
+AdEspresso is one of the older tools on this list, and it has the least AI. It's for Facebook and Instagram, and it's all about split testing.
+You give it three headlines and three pictures, it builds all nine versions and shows you which one did best. That's it. And I still think it's a great way to learn what your customers like.
+It does feel a bit dated. There are articles from 2022 on the homepage, and there's no chat where you can ask questions. But if you want simple testing and don't care about AI, it works.
++ Really clear split tests
++ Someone else can approve ads before they go live
 + 14-day trial
 - Only Facebook and Instagram
-- Starter stops at $1,000 of ad spend a month
-- Little AI help
+- The $49 plan stops at $1,000 of ad spend a month
+- Barely any AI
+overall: Overall, it's a decent pick if you want to learn by testing and not by chatting.
 :::
 
 ::: tool creatify
-best: products that need to be seen moving
-Creatify makes video ads from a product page. You paste a link and get a video with a script, a voice and an AI presenter, and its newer agent, Creatify Max, can research, launch and improve the ads as well. You approve every change.
-
-Video is usually the thing a small business can't make by itself, so this fills a real hole. The first plan is $15 a month, or less if you pay for a year.
-
-Look at the result as a customer would. AI presenters are good now, and some of your customers will still find them odd, particularly if you sell something personal like food or skincare. Mix in a video you shot on your phone.
+best: Making video ads without a camera
+how: Pasting in a product link and rewriting the first line of the script
+Creatify turns a product page into a video ad. You give it a link and it writes a script, adds a voice and puts an AI presenter in front of it. There's also an ad agent called Max that can research, launch and improve your ads.
+Video is the thing most small businesses can't make themselves, so starting at $15 a month, this is pretty hard to beat.
+I'd watch the result like a customer before you spend money on it, though. AI presenters are good now, but some people still find them a little creepy. If you sell food or skincare, try mixing in something you filmed on your phone.
 + Cheap way to try video ads
 + Launches to Meta, Google and TikTok
-+ You approve changes
-- 55 credits don't make many videos
++ You approve every change
+- 55 credits won't make a lot of videos
 - One ad account on the first plan
-- AI presenters don't suit every brand
+- AI presenters aren't for every brand
+overall: Overall, it's a quick and cheap way to find out if video works for you.
 :::
 
 ::: tool opusg
-best: local services that get their customers from Google
-Opus Growth connects Google, Meta and other ad accounts to ChatGPT or Claude, along with analytics, SEO and your Google Business Profile. For a plumber or a dentist, that's most of the ways people find you.
-
-It's strong on the unglamorous part of Google Ads. It reads what people searched for, finds the useless ones, and blocks them once you confirm. On a small budget that's often the quickest money you'll save.
-
-At $49 a month it needs a budget to match. We'd want to be spending at least $1,000 a month before paying for it.
-+ Blocks wasted searches after a preview
-+ Includes your Google Business Profile
-+ Trial without a card
+best: Local businesses that get customers from Google
+how: Blocking the searches that waste money every Friday
+Opus Growth connects your Google and Meta ads to ChatGPT or Claude, along with analytics, SEO tools and your Google Business Profile. If you're a plumber or a dentist, that's pretty much every way people find you.
+It's really good at wasted searches. If you fix boilers and you're paying for people who search "boiler engineer jobs", it'll find that and block it once you confirm.
+There's no free plan, and $49 a month is a lot if you're only spending $300. I'd wait until you're at around $1,000.
++ Blocks bad searches after a preview
++ Includes Google Business Profile
++ 7-day trial with no card
 - No free plan
-- $49 is a lot on a tiny budget
-- You need an AI app
+- Hard to justify on a tiny budget
+- You need an AI app to use it
+overall: Overall, for a local service on Google, this one could pay for itself in the first week.
 :::
 
 ::: tool birch
-best: owners who know their numbers and want rules
-Birch, which used to be called Revealbot, runs rules on your Meta, Google, TikTok and Snapchat ads. "If an ad has spent $30 and sold nothing, pause it." It checks as often as every 15 minutes, day and night, and its AI can write the rule from a sentence.
-
-A rule does the same thing every time, and that's comforting in a way AI sometimes isn't. You always know why something was paused.
-
-You need to know what a good rule is, though. And the cheaper plan, at $49, doesn't include automated rules, so the real price of the reason you came is $99.
-+ Predictable, and it never sleeps
-+ AI writes the rule for you
+best: People who know their numbers and want rules
+how: One rule: pause anything that spends $30 without a sale
+Birch (it used to be called Revealbot) runs rules on your Meta, Google, TikTok and Snapchat ads. You say "if an ad spends $30 and sells nothing, pause it" and it checks as often as every 15 minutes.
+There's AI in there to write the rule for you, but the rule itself is just a rule. It does the same thing every time. And there's something nice about that, because you always know why an ad was paused.
+One thing to look out for is that the $49 plan doesn't include automated rules. Which is the whole reason you'd get it. So the real price is $99.
++ Works day and night
++ AI writes the rules for you
 + 14-day trial
-- Rules start on the $99 plan
-- You have to know your target cost
+- You need the $99 plan for rules
+- You have to know what a sale is worth to you
 - Doesn't make ads
+overall: Overall, it's great if you know your numbers, and a bit early for you if you don't.
 :::
 
-## AI Ad Management Software Comparison
+## What's the best AI ad tool for a small business?
 
-Here's what each would cost a small candle shop that spends $1,000 a month, has one Google and one Meta account, and is run by one person. The last column is the tool's price as a share of the ad budget.
+If you're on a really tight budget, start with the free ones. **Adzooma** for a check-up, **PaidSync** for a to-do list, or **Punchy Mango** if you want to do it in ChatGPT or Claude.
 
-| Tool | Makes ads too | Monthly cost for the candle shop | Share of the budget |
-|---|---|---|---|
-| Punchy Mango | Yes | $29 | 3% |
-| Shown | Yes | $29 with your own ad accounts | 3% |
-| Adzooma | No | $0 | 0% |
-| AdKit | Yes | $29 billed yearly, or $49 | 3% to 5% |
-| Superscale | Yes | €49 plus VAT | About 6% |
-| groas | Yes | Pay per job | Depends |
-| Madgicx | Yes | $45 or more, Meta only | 5% or more |
-| PaidSync | No | $0 for 100 tasks, then $99 | 0% to 10% |
-| AdEspresso | Puts versions together | $49, Meta only | 5% |
-| Creatify | Yes, video | $15 | 2% |
-| Opus Growth | No | $49 | 5% |
-| Birch | No | $99 with rules | 10% |
+After that it comes down to what's bugging you:
 
-## How to Choose AI Ad Management Software
+- Go with **Shown** if you've never run an ad.
+- **AdKit** if you want to approve drafts.
+- **Superscale** or **Creatify** if you need new ads.
+- **groas** if you only advertise for part of the year.
+- **Madgicx** if you sell on Instagram and Facebook.
+- **Opus Growth** if people find you on Google.
+- **Birch** if you want rules.
+- **AdEspresso** if you like split tests.
 
-Write down three numbers: what you spend on ads in a month, how many hours you spend on them, and what an hour of your time is worth. If you spend $1,000 and four hours at $30, the ads really cost you $1,120. A tool that saves two of those hours has earned $60. That's your ceiling, unless it also finds waste.
+And if you're spending less than $300 a month, I honestly wouldn't pay for any of these. Put that money into the ads, use a free plan, and spend your Sunday night making your product page better. A tool can't fix a page that takes nine seconds to load.
 
-Next, look at your last bill and ask which part hurt. If the ads were old, buy something that makes ads. If you don't know what happened, buy something that explains. If you know exactly what happened and forgot to act, buy rules or a to-do list.
-
-And start with a free plan or a trial during a normal month. December will make any tool look like a genius.
-
-## FAQ
-
-::: faq
-What's the cheapest AI tool for managing ads?
-Adzooma, PaidSync and Punchy Mango have free plans that keep working after a trial ends. For paid plans, Creatify starts at $15 a month, and Shown and Punchy Mango at $29.
-
-Do I need software if I only run one campaign?
-Probably not. Check it once a week, look at the search terms or the comments, and change one thing at a time. Software starts to help when you have two platforms or no spare evening.
-
-How much should a small business spend on ad tools?
-A good rule is to stay under 5% of your ad budget, unless the tool replaces something you already pay for, like a designer. On $1,000 a month that means $50.
-
-Can AI ad software spend more than I planned?
-It can if you let it change budgets without asking. Look for approvals and a hard daily limit, and set a limit in the ad platform as well. Remember that Google can spend up to twice your daily budget on a single day and balance it over the month.
-
-Is an agency better than software?
-A good agency is better at strategy and at telling you uncomfortable things. Software is cheaper and checks more often. If you're under about $3,000 a month in ads, software and an hour of your own time usually make more sense.
-:::
+But once you're at $1,000 or so, having something that checks your ads when you can't is worth it. You've got a business to run.
