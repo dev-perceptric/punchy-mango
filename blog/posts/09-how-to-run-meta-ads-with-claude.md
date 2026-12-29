@@ -190,12 +190,12 @@ overall: Overall, open this one when you've got no idea what your next video sho
 ::: tool adkit
 best: Letting Claude prepare it all without publishing
 how: Uploading 50 videos and going to lunch
-With AdKit, Claude writes drafts and you publish them. You can upload 50 videos and have 50 ads waiting for you when you're back.
+With AdKit, everything Claude makes is a draft first. Choose "Draft only" in the settings and you're the only one who can publish, because new projects let Claude do it when you ask. You can upload 50 videos and have 50 ads waiting for you when you're back.
 It also tells you when a competitor launches something new. The plan for one brand is $29 a month if you pay for the year.
-+ Drafts by default
++ Every change starts as a draft
 + Builds ads in bulk
 + Competitor alerts
-- You have to publish in AdKit
+- "Draft only" isn't the default
 - Trial only, no free plan
 overall: Overall, it's a good choice if you're a little nervous about giving AI access.
 :::
@@ -263,7 +263,7 @@ Here's how I'd choose:
 - **Synter** if you want to start with read-only.
 - **PaidSync** if you want proof.
 - **Atria** if you need ideas, or **Omneky** if you need the ads.
-- **AdKit** if you want drafts.
+- **AdKit** if you want drafts, set to "Draft only".
 - **Pipeboard** or **Ryze AI** if you have clients.
 - **Windsor.ai** if the numbers don't match.
 

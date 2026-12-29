@@ -55,7 +55,7 @@ Six ads about six different worries will teach you something. Six versions of "D
 I'm using Punchy Mango for these steps since it has a free plan and asks before it does anything. If you go with a different tool from the list, it'll look pretty similar.
 
 1. **Make sure you can manage the ad account.** If a freelancer or an old agency set it up, check who owns it. This is where a lot of people get stuck, and no app can fix it for you.
-2. **Open chatgpt.com/plugins on a computer.** Click the plus button and pick "Add custom MCP server". (MCP is just the standard that lets AI apps talk to other tools.)
+2. **Open chatgpt.com/plugins on a computer.** Click the plus button and pick "Add custom MCP server". (MCP is just the standard that lets AI apps talk to other tools.) OpenAI says this is for Business, Enterprise and Edu plans. If you don't see the button, use the same link in Claude, where the free plan works too.
 3. **Name it Punchy Mango** and paste `https://punchymango.com/mcp` as the server URL. Keep OAuth, check the box that says you understand, and create it.
 4. **Install it and sign in** with your email and the 6-digit code you get.
 5. **Ask ChatGPT to connect Meta.** You'll get a link to sign in with Facebook and choose the ad account. Start with one.
@@ -183,7 +183,7 @@ Then you make your own version and it lands in AdKit as a draft. You can also up
 + Competitor alerts
 + Bulk uploads
 + Everything is a draft first
-- You publish in AdKit and not in ChatGPT
+- ChatGPT can publish too unless you pick "Draft only"
 - No free plan
 overall: Overall, it's a great mix of research and launching.
 :::

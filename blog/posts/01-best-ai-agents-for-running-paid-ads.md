@@ -135,17 +135,18 @@ overall: Overall, this is one of the best deals on the list if you manage more t
 ::: tool adkit
 best: Letting AI prepare changes without letting it publish them
 how: Uploading a folder of videos and having it draft an ad for each one
-AdKit lets you run nine ad platforms from Claude, ChatGPT or another AI app. The twist is that your agent never touches the ad account directly. Every change shows up in AdKit as a draft, and it only goes live when you click approve.
+AdKit lets you run nine ad platforms from Claude, ChatGPT or another AI app. The twist is that every change gets saved as a draft first. New projects do let the agent publish when you tell it to, though. If you want to be the only one who can, switch the access to "Draft only".
 You can set this per account too. So your own account can have full access while a nervous client gets read-only.
 It also comes with a competitor ad library, which I think is underrated. You can follow another brand and get an alert when they launch something new.
 One thing to know is that the founder answers the support chat himself, seven days a week. I think that's awesome. It also means you're dealing with a small company, so keep that in mind if you need something more corporate.
-+ Drafts by default on every platform
++ Every change is saved as a draft first
 + Competitor ad tracking is included
 + No extra fee per teammate
+- Agents can publish until you change the setting
 - No free plan, only a 7-day trial
 - The cheaper plan is for one brand
 - Doesn't support Snapchat or Amazon
-overall: Overall, AdKit is a solid choice if you like the idea of agents but want to be the one who hits publish.
+overall: Overall, AdKit is a solid choice if you like the idea of agents but want to be the one who hits publish. Just change that setting first.
 :::
 
 ::: tool superscale
@@ -268,7 +269,7 @@ It really depends on how much you want to let go. Here's how I'd break it down:
 - **PaidSync** makes the most sense if you want a to-do list.
 - Pick **Pipeboard** if you're technical and want every setting.
 - **Ryze AI** is the best value for lots of accounts.
-- **AdKit** is great if you only want drafts.
+- **AdKit** is great if you only want drafts. Set it to "Draft only".
 - Go with **Superscale** if you need more ads.
 - **groas** is the pick if you hate subscriptions.
 - **Opus Growth** and **Markifact** are both good if ads are only part of what you do.

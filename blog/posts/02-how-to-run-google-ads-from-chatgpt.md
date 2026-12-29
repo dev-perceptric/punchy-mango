@@ -40,7 +40,7 @@ I'll use Punchy Mango for this walkthrough because the free plan covers one ad a
 5. **Ask ChatGPT to connect your Google Ads.** It gives you a link, you sign in on Google's page, and you pick the account.
 6. **Ask it something you already know the answer to.** Like "how much did I spend last week?" If it matches what you see in Google Ads, you're good to go.
 
-If you're using ChatGPT at work, your admin might need to allow custom apps first. Better to find that out before you block off an afternoon for it.
+Check your ChatGPT plan before you start. OpenAI says adding your own MCP server is for Business, Enterprise and Edu, and at work your admin might need to allow it first. If you don't see the "Add custom MCP server" button, you can connect the same link in Claude, and the free plan works there. Better to find that out before you block off an afternoon for it.
 
 ## What to ask first
 
@@ -166,14 +166,14 @@ overall: Overall, it's awesome if you're technical, and a headache if you're not
 ::: tool adkit
 best: Reviewing every change as a draft
 how: Having it find search terms that never convert
-AdKit connects ChatGPT to Google Ads and eight other platforms. Whatever ChatGPT wants to change becomes a draft in AdKit, and you publish it from there.
+AdKit connects ChatGPT to Google Ads and eight other platforms. Whatever ChatGPT wants to change becomes a draft in AdKit first. On a new project ChatGPT can also publish it when you tell it to. Pick "Draft only" in the settings if you'd rather do that part yourself.
 It can also use Keyword Planner and Search Console to check its ideas, which is nice because ChatGPT might otherwise guess the search volumes.
-+ Every change is a draft
++ Every change starts as a draft
 + Checks ideas against Keyword Planner
 + You set access per account
-- You have to leave the chat to publish
+- ChatGPT can publish until you switch it to "Draft only"
 - 7-day trial and no free plan
-overall: Overall, it's one extra step, but you'll sleep better.
+overall: Overall, it's one extra setting, but you'll sleep better.
 :::
 
 ::: tool pipeboard

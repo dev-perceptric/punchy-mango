@@ -99,10 +99,10 @@ overall: Overall, there's no reason not to run the free audit. You'll probably f
 ::: tool adkit
 best: One brand that wants to approve every change
 how: Checking what the shop across town is advertising
-AdKit connects Claude or ChatGPT to nine ad platforms, and everything the AI does becomes a draft that you approve.
+AdKit connects Claude or ChatGPT to nine ad platforms, and everything the AI does is saved as a draft first. It can publish too if you tell it to, so choose "Draft only" if you want to approve every change yourself.
 The small plan is for one brand with one account per platform. That's most small businesses, so you're not paying for stuff you won't use.
 It also lets you follow competitors and tells you when they launch a new ad. You might think you don't care about that. Then you connect it once and check it every day.
-+ Drafts first, always
++ Every change starts as a draft
 + Competitor ad alerts
 + You can talk to the founder on the chat
 - $49 a month unless you pay for the year

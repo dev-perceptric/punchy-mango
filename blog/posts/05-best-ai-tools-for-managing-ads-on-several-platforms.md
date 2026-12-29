@@ -90,7 +90,7 @@ overall: Overall, I think this is the smartest way to look at several platforms 
 ::: tool adkit
 best: Small agencies with a team
 how: Giving each person access to their own clients
-AdKit works with Meta, Google, TikTok, Microsoft, LinkedIn, Reddit, X, Pinterest and ChatGPT Ads. Whatever the AI does, it's a draft until a person approves it.
+AdKit works with Meta, Google, TikTok, Microsoft, LinkedIn, Reddit, X, Pinterest and ChatGPT Ads. Whatever the AI does gets saved as a draft first. New projects let it publish when someone asks, so an admin should pick "Draft only" if a person has to approve everything.
 The reason it's on this list is the team part. Everybody gets their own access and there's no fee per person. If you're three people with nine clients, that's a big difference compared to PaidSync or Markifact.
 You won't find Snapchat or Amazon here. If you need those, look at Pipeboard or Punchy Mango.
 + Nine platforms, drafts on all of them

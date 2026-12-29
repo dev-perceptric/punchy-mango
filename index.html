@@ -688,7 +688,7 @@ const tAsk=(p,t)=>term([p+' <b>'+ASK+'</b>','','I can see 2 ad accounts:','  '+m
 /* what to do in each app: [title, words, thing to copy, drawing, link] */
 const IN='Type your email, then the 6 numbers we send you. Press <b>Connect</b>. No password to remember.',ADS='No ad accounts yet? Add them on your <a href="https://punchymango.com/ads">ads page</a>.',NM='Name it <b>Punchy Mango</b>. ';
 const hi=(t,a)=>['Say hello',t,ASK,a,0,ADS],A=[
-{i:'openai',n:'ChatGPT',note:'Do this in ChatGPT on the web. Using it at work? Your admin may have to allow it first.',s:[
+{i:'openai',n:'ChatGPT',note:'Do this in ChatGPT on the web. OpenAI offers this on Business, Enterprise and Edu plans, and your admin may have to allow it first. Don’t see the button? Use Claude, even the free plan works.',s:[
  ['Open your plugins','Press the plus button, then <b>Add custom MCP server</b>.',0,page('gpt','Plugins',k('plus'),['Add custom MCP server']),['Open ChatGPT plugins','https://chatgpt.com/plugins']],
  ['Paste our link',NM+'Paste this under <b>Server URL</b> and keep sign-in on <b>OAuth</b>.',L,form('gpt','Add custom MCP server',fld('Name','Punchy Mango')+fld('Description')+fld('Server URL',L,1)+fld('Authentication','OAuth'))],
  ['Create it','ChatGPT warns you about any server you add yourself. Choose <b>I understand and want to continue</b>, then <b>Create as a plugin</b>.',0,form('gpt','Add custom MCP server',fld('Server URL',L)+fld('Authentication','OAuth')+`<div class="wa">Only connect to servers you trust.<span><i class="ck">${k('ok')}</i>I understand and want to continue</span></div>`,'Create as a plugin')],

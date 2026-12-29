@@ -27,7 +27,7 @@ A connected tool works with the Google login you give it. So if you only want Ch
 
 **A ChatGPT plan that fits the way you connect.** If you install a plugin from ChatGPT's own directory, you're usually fine. Adspirer, for example, says its plugin works on every ChatGPT plan, even Free.
 
-If you want to add a server by pasting its address, it gets messy. Superscale and groas both say you need Business, Enterprise or Edu for the full thing, and that Pro can only read. TrueClicks says paid plans, including Plus. Pipeboard has the most practical answer: if your account shows the button, you can use it.
+If you want to add a server by pasting its address, it gets messy. OpenAI's help page says it's for Business, Enterprise and Edu, on the web only. Superscale and groas say the same, and add that Pro can only read. TrueClicks says paid plans, including Plus. Pipeboard has the most practical answer: if your account shows the button, you can use it.
 
 So go to chatgpt.com/plugins, click the plus, and look for "Add custom MCP server". If it's there, you have all three options. If it isn't, use the directory.
 
