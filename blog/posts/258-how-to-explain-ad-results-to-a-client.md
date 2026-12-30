@@ -3,284 +3,348 @@ title: How to explain ad results to a client
 keyword: explain ad results to clients
 kind: How to
 live: 2027-03-23T04:02:00Z
-desc: How to explain ad results to a client in plain words, with a five-sentence update, a full example of a bad month, words to drop and 12 tools that help.
+desc: Explain ad results to clients in plain language with a five-part update, a worked example of a weak month, wording advice and 12 useful tools.
 ---
-Your client doesn't care about the click-through rate. I'm sorry. They nodded, but they were thinking about lunch.
+Most clients want to know three things about their ads: what they achieved, what they cost and what happens next. Many reports answer with click rates, impressions and charts, and leave the client to work out the rest.
 
-They've got three questions, and it's always the same three: Did it work? What did it cost me? What happens now? If your report answers them in the first ten seconds, you can put anything you like on page two. If it doesn't, 14 charts won't save you.
+That's a particular problem after a weak month. If the report hides the decline behind other figures, the client will probably notice and trust the next report less.
 
-And it gets really interesting when the answer to the first question is "not so much". Everybody can present a good month. Clients stay with the people who can explain a bad one without hiding it behind a graph.
+This guide shows how to find the main reason for a change, turn it into a short update and discuss difficult results. It includes a complete example, wording suggestions and prompts. The tool section covers 12 products for analysis, writing, presentation and offline results, based on the companies' websites and pricing pages as of December 2026.
 
-So that's what we'll practice. I've got a form for the message, a full example with a worse month, a list of words I'd throw out, and what to do on the call. Then there are 12 tools for the parts that a tool can do. This works for freelancers and agencies, and also if your "client" is your boss.
+## What you need before you write
 
-## The example: a month that went down
+- **The client's goal in their own terms:** bookings, orders, calls or appointments, and what each is worth.
+- **Two comparable periods:** for example, the last two full months.
+- **A record of changes:** new ads, budgets, audiences, prices or website updates.
+- **The client's own figures:** orders from the store or bookings from the calendar.
+- **A target:** the highest cost per result the client can accept.
 
-The client's an escape room called *Locked In*. It's invented, and so are you, the person who runs its ads. Three rooms, open in the evenings and on weekends. A booking's worth $96 on average, so four people for $24 each.
+The example in this guide is a local cooking school with three classes an evening. An average booking is worth $96. These are the results:
 
-Here are the numbers:
+| | January | February | Change |
+|---|---|---|---|
+| Ad spend | $1,250 | $1,400 | +12% |
+| Bookings from ads | 125 | 112 | -10% |
+| Cost per booking | $10.00 | $12.50 | +25% |
 
-- **January:** $1,250 spent, 125 bookings, so $10.00 for each booking
-- **February:** $1,400 spent, 112 bookings, so $12.50 for each booking
+## Step 1: Find the main reason for the change
 
-More money, fewer bookings. 12% more spend, 10% fewer bookings, and each booking was 25% more expensive.
+Check possible causes in this order, and stop when the data supports one clearly:
 
-How do you tell them?
+1. **Technical problems:** broken links, rejected ads or missing tracking.
+2. **Changes at the client's business:** prices, opening hours, availability, staff or website.
+3. **Changes in the ad account:** new ads, budgets, audiences or bidding.
+4. **External factors:** season, holidays, weather or competitors.
 
-## The way it usually goes
+Many reports begin with the fourth point, although it's the hardest to prove. The second is often overlooked, because the information isn't in the ad account.
 
-> "In February we saw a slight decrease in conversions due to increased competition in the auction. CTR remained stable at 1.8% and we generated 214,000 impressions. We'll continue to optimize."
+In the example, the booking calendar shows that all Saturday classes were sold out in February. The ads continued to run on Saturdays, so people clicked and found no available places. The demand was there, but part of the budget was spent on days that couldn't produce bookings.
 
-You could send that to a dentist, a car dealer or a zoo. It says nothing, and the client can feel it. "We'll continue to optimize" is the "thoughts and prayers" of our business.
+::: prompt Find the reason for a change
+Compare [February] with [January] for my client, a [type of business]. Use spend, [bookings] and cost per booking for each campaign, ad set and ad.
 
-## Before you write: find the one reason
+1. Name the two largest changes in plain language.
+2. Check these causes one at a time: broken links or rejected ads, tracking faults, changes in the account, weaker results from older ads, a different split of the budget.
+3. For each cause, state which figures support it and which don't.
+4. List three questions for the client about things you can't see, such as prices, opening hours, availability or website changes.
 
-Not five. One, maybe two. Look in this order:
-
-1. **Did something break?** Tracking, a link, a rejected ad.
-2. **Did something change at the client's place?** Prices, opening hours, sold out, a new website.
-3. **Did we change something?** New ads, more budget, another audience.
-4. **Did the world change?** Season, weather, a competitor.
-
-Most people start with number 4, because nobody can be blamed for it. Number 2 is where the best stuff hides.
-
-At Locked In, somebody looked at the booking calendar. All three rooms were full on every Saturday in February. The ads were still running on Saturdays. So people clicked, saw "sold out", and left. The client paid for clicks to a locked door. (I know. It's an escape room. I couldn't resist.)
-
-That isn't a bad month for ads. That's a *full* month, with money spent in the wrong place. It's a totally different conversation.
-
-::: prompt Find the reason before I write
-Compare [February] with [January] for my client [name, type of business]. Look at spend, [bookings] and cost per booking, by campaign, ad set and ad.
-
-1. Tell me where the biggest change is. Only the top two, in normal words.
-2. Go through these possible reasons, one by one: something's broken (links, rejected ads, tracking), a change that was made in the account, a tired ad, a different mix of campaigns.
-3. For each one: what in the numbers speaks for it, and what against it?
-4. Give me three questions that I should ask the client, about things you can't see: prices, opening hours, sold-out days, staff, website.
-
-If the numbers don't show a reason, say "I don't know". Don't invent one.
+If the data doesn't show a clear reason, say so. Don't guess.
 :::
 
-That last line is important. An AI will always find a reason if you let it.
+## Step 2: Write a five-part update
 
-## The five-sentence update
+A useful update fits into five or six sentences:
 
-Now the message. Five sentences, in this order:
+1. **Result:** the number of bookings, orders or calls, and the cost of each.
+2. **Comparison:** better or worse than the previous period or the target.
+3. **Reason:** the main cause in one sentence.
+4. **Action:** what you'll change and when.
+5. **Request:** what you need from the client, or that nothing is needed.
 
-1. **The result,** in the client's own unit. Bookings, not conversions.
-2. **Compared to what,** and if that's good or bad. Use the word.
-3. **Why,** in one sentence.
-4. **What we're doing,** with a date.
-5. **What we need from you,** or "nothing".
+For the cooking school, it could look like this:
 
-For Locked In:
-
-> Hi Dana,
+> Your ads brought in 112 bookings in February at $12.50 each. That's a weaker result than in January, when we had 125 bookings at $10 each.
 >
-> your ads brought 112 bookings in February, at $12.50 each. That's worse than January, when it was 125 bookings at $10. The main reason is a nice one: your Saturdays were sold out all month, and we kept paying for clicks on days when nobody could book. From Monday, we'll move the Saturday money to Tuesday to Thursday, where all three rooms still have space. Could you tell me by Friday if you'd be okay with a small weekday offer?
+> The main reason is that all Saturday classes were sold out, while the ads were still running on Saturdays. From Monday, we'll move that part of the budget to Tuesday through Thursday, where places are available.
 >
-> For scale: $1,400 in ads, and about $10,750 in bookings.
+> Could you let us know by Friday whether you'd like to offer a weekday discount? In total, we spent $1,400, and the bookings were worth about $10,750.
 
-Read it out loud. It takes 30 seconds. Dana knows what happened, that you've noticed, that there's a plan, and what she has to do.
+The last figure is 112 bookings multiplied by $96. It's revenue and not profit, so label it correctly. If you know that some customers would have booked without the ads, mention that too.
 
-Did you see "that's worse"? Write it. If you leave it out, she'll find it herself, and then the whole message smells funny.
+Before you send the message, check whether each sentence would make sense to someone who has never opened an ad account.
 
-(The $10,750 is 112 bookings x $96. It's sales and not profit, so call it sales. And say if a few of those people would've come anyway.)
+::: prompt Write the client update
+Write an update to my client, a [type of business], with no more than 120 words. Use only these facts:
+- Result and cost: [numbers]
+- Previous period or target: [numbers]
+- Main reason: [reason]
+- Next action and date: [action]
+- What I need from the client: [request]
 
-## Words I'd throw out
+State clearly whether the result is better or worse. Use the client's words, such as [bookings], and avoid advertising terms. Don't add reasons or promises I haven't given you.
+Afterwards, list any sentence that a person without advertising knowledge might misunderstand.
+:::
 
-- **Conversions:** say what they are. Bookings, calls, orders.
-- **CPA:** "what one booking cost".
-- **ROAS of 7.7:** "for every dollar, $7.70 in bookings".
-- **Impressions:** "how often the ad was on a screen". Or just leave it out.
-- **CTR went up:** "more people who saw it tapped on it".
-- **Learning phase:** "the ad's new, so give it two weeks before we judge".
-- **We'll optimize:** say what you'll *do*. If you can't, you don't have a plan yet.
+## Step 3: Replace advertising terms
 
-My test is simple. Would Dana say this word to her business partner? If not, find another one.
+| Term | Plain wording |
+|---|---|
+| Conversions | Bookings, orders, calls or inquiries |
+| CPA of $12.50 | Each booking cost $12.50 |
+| ROAS of 7.7 | Every dollar spent brought in $7.70 in bookings |
+| Impressions | How often the ads were shown |
+| CTR increased | A larger share of viewers clicked |
+| Learning phase | The ad is new, and we need about two weeks before we can judge it |
+| We'll keep optimizing | On Monday, we'll move $300 to weekday ads |
 
-## One picture, if you need one
+If a figure doesn't influence a decision, leave it out of the main message and keep it in an appendix.
 
-If you show a chart, show one. The number of bookings per week, with a small note at the point where something happened: "Saturdays sold out from here."
+## Step 4: Use one annotated chart
 
-A chart without a note is homework. And choose the same chart every month, because the client will learn to read it. After three months they'll look at it before you say anything, and that's a great feeling.
+One chart is usually enough. Show the main result by week, such as bookings, and add a short note where something changed: "Saturdays sold out from February 6." Without the note, clients will draw their own conclusions from the line.
 
-## How to say the hard things
+Keep the same chart every month. Clients learn how to read it and can compare periods without a new explanation.
 
-**"The ad I loved didn't work."** Say it was your idea, say what it cost, say what you've learned. "I thought the horror clown would do well. It brought 3 bookings for $210, so $70 each. People want fun and not fear. He's gone."
+## Step 5: Prepare for difficult conversations
 
-**"We don't know why."** That's allowed! "I can't see a clear reason yet. Here are the two things I'm checking, and you'll hear from me on Thursday." Then really write on Thursday, even if there's nothing new.
+- **An ad didn't work:** state what it cost, what it achieved and what you learned. "The discount ad brought 3 bookings for $210. People responded better to ads that show the class, so we've stopped it."
+- **The reason is unknown:** name the two things you're checking and give a date for the answer. Then report back on that date, even if you have no final result.
+- **Tracking failed:** tell the client on the same day. Explain the affected period, use the client's booking figures as a check and confirm when it's fixed.
+- **The cause is on the client's side:** use a neutral tone and specific data. "31 people called after 6 p.m. and weren't answered. Covering those hours could add more bookings than a higher ad budget."
+- **A competitor seems to be everywhere:** explain that people who visit a competitor's website often see more of its ads. Then compare the actual messages and offers.
 
-**"The tracking was broken."** Same day, by phone. Don't put it in a monthly report on page four. Say from when to when, what you know from the client's own books, and that it's fixed.
+## Step 6: Use the call for decisions
 
-**"You're the reason."** Their page is slow, nobody answers the phone, the price went up. Be kind and use numbers. "31 people called after 6 pm, and nobody picked up. That's more than all the ads could improve this month."
+Send the update one day before the meeting. A 20-minute call can follow this structure:
 
-**"Your competitor's ad is everywhere, why isn't ours?"** Everyone sees more ads from their competitors, because they keep looking at them. You can say it with a smile.
+1. Result and main reason (2 minutes)
+2. Questions and observations from the client (5 minutes)
+3. One decision, for example the weekday offer (10 minutes)
+4. Tasks, names and dates (3 minutes)
 
-## If there's a call
+Send a written summary on the same day. Also agree on one main number and one reporting day. Daily figures vary too much for useful decisions and lead to unnecessary changes.
 
-Send the five sentences the day before. Then the call isn't for reading numbers, it's for deciding things. I'd plan 20 minutes:
+## Common problems
 
-- 2 minutes: the result, once more
-- 5 minutes: their questions. Ask "what have *you* noticed?", since they know things you can't see
-- 10 minutes: the one decision
-- 3 minutes: who does what until when
+- **The client's figures don't match yours:** explain that ad platforms count by their own rules. Compare both numbers every month and investigate if the gap changes suddenly.
+- **The client asks for more data every month:** find out which decision the data is needed for. Add it only if it helps with that decision.
+- **Every month sounds the same:** begin with what changed and leave out what stayed stable.
+- **The report arrives late:** automate the data and write only the comment by hand.
 
-Then write the decision down and send it the same day. In three months, somebody will say "but you wanted that offer", and you'll be glad.
+## 12 tools for explaining ad results
 
-And if the client likes to look at numbers in between? Then I'd agree on *one* number and *one* day. Daily numbers make everybody nervous, me included.
-
-## 12 tools that help you explain
-
-These come from reading what the companies offer, not from years with each one. I've put them in the order of the work: find the reason, write it, show it, and count what happens offline.
+The tools follow the order of the work: analyze, write, present and add results that ads can't measure.
 
 ::: names
 :::
 
-## To find the reason
+## For finding the reason
 
 ::: tool mango
-best: Freelancers with a handful of ad accounts
-how: The "find the reason" prompt from above, for one client after the other
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to your clients' ad accounts, and answers in plain words. You can ask what changed, and it also looks for broken links, rejected ads and tracking trouble. That's point one on my list.
-If you've found the reason, you can have the change prepared in the same chat, and it waits for your yes.
-There are no client logins, no PDF with your logo, and it doesn't know about full Saturdays. Pro covers 10 ad accounts for $99 a month, Agency 25 for $199.
-+ Explains, and doesn't only show
-+ Finds the boring problems first
-- No reports with your branding
-- Results by campaign, ad set and ad, but not by age or place
-overall: Overall, good for the hour before you write. For the pretty report, look further down.
+best: Freelancers who want to question ad accounts in plain language
+Punchy Mango is an AI agent that connects ad accounts on ten platforms with ChatGPT, Claude or Cursor (now Grok Build). It reads campaign results, checks for problems and prepares changes for approval.
+It's suited to step 1. Ask what changed between two periods within the last 90 days, and have it check for rejected ads, broken links and tracking faults first. If you decide to move a budget or pause an ad, you can approve that change in the same conversation. It doesn't produce a branded report, and clients can't log in, so you still write and send the update yourself. Pro covers 10 ad accounts for $99 a month.
+* **Plain-language analysis:** explains changes by campaign, ad set and ad.
+* **Technical checks:** covers the first cause on the list.
+* **Approved changes:** turns the next step into action.
++ **Fast preparation:** no report has to be configured.
++ **Several ad platforms:** one place for a client's main channels.
++ **Low-risk use:** nothing changes without your confirmation.
+- **No client reports:** there are no PDFs, dashboards or logos.
+- **Limited breakdowns:** results by age, place or keyword aren't available.
+- **One login:** team members can't have their own access.
+overall: Punchy Mango helps individuals who manage a few accounts to prepare a client update. Agencies that need scheduled reports should combine it with Swydo or AgencyAnalytics.
 :::
 
 ::: tool metaads
-best: Checking if it's really true
-how: Two months next to each other, sorted by the biggest change
-Before you write "that ad got tired", look at it yourself. In Ads Manager, you can compare two periods and see each ad with its own numbers. Any AI can mix up two campaigns with similar names.
-+ The original numbers
-+ Free
-- Don't ever send a screenshot of it to a client
-overall: Overall, two minutes that can save you an apology.
+best: Verifying figures for Facebook and Instagram
+Meta Ads Manager contains the original data for ads on Facebook, Instagram and Meta's other placements. It's free and shows results for campaigns, ad sets and individual ads.
+Before you name a reason, confirm it here. Select the date comparison, sort by spend and check which ads changed most. You can also add breakdowns by age, placement or day, which would reveal the Saturday problem from the example if you see clicks without bookings. This is an important check if an AI tool prepared the analysis. The interface isn't suited to clients, so take the relevant figure and explain it in your own words.
+* **Date comparison:** shows two periods next to each other.
+* **Breakdowns:** divide results by time, person or placement.
+* **Change history:** helps match results with edits.
++ **Primary source:** no import delay or connector errors.
++ **Detailed view:** useful for confirming a specific cause.
++ **Free:** included with the ad account.
+- **Technical presentation:** screenshots usually raise more questions.
+- **Meta only:** other channels need separate checks.
+overall: Use Ads Manager to verify a claim before you send it. It's an analysis tool and not a client report.
 :::
 
-## To write it
+## For writing the update
 
 ::: tool claude
-best: Turning your notes into the five sentences
-how: My messy notes in, five sentences out, and then I change half of it
-Give it the numbers, the reason, and the five points. Add one message that you've written before, so it sounds like you. Then ask: "What would Dana not understand here?" That's my favorite use.
-Take out everything that you wouldn't say yourself. Clients know how you write.
-+ A good first draft in a minute
-+ A patient test reader
-- Likes to make bad news sound cozy
-overall: Overall, let it write, but don't let it speak for you.
+best: Turning data and notes into a clear message
+Claude is an AI assistant that analyzes files, writes text and works with connected applications. You can upload an exported report or paste your notes and request a draft for a specific reader.
+Provide the facts, the five-part structure and one of your earlier messages as a style example. Then have Claude read the draft as a client and point out unclear sentences. This second step is often more valuable than the draft. Check that negative results are still stated directly, since AI tools often soften them. The free plan is enough for a few clients, and Projects help you keep each client's goals and past updates separate.
+* **Drafts with limits:** keeps to a word count and structure.
+* **Client perspective:** identifies terms that need explanation.
+* **File analysis:** compares two monthly exports.
++ **Adaptable style:** follows examples of your own writing.
++ **Useful for difficult topics:** suggests neutral wording.
++ **Free entry:** no reporting subscription is necessary.
+- **Can overstate a cause:** compare its explanation with the data.
+- **Needs current files:** it doesn't know your account without a connection.
+overall: Claude is the most flexible tool here for the written part. Send only what you've checked and would say in a meeting.
 :::
 
 ::: tool notebooklm
-best: Clients you've had for two years
-how: All the old reports in one notebook, and then "when did we last have full Saturdays?"
-Google's Gemini Notebook (it was NotebookLM) answers from the documents that you give it, and shows you where it's found something. Put in the old updates and the call notes, and you've got a memory for each client.
-+ Free, and it shows the source
-+ Finds what you promised in October
-- You have to feed it
-- Doesn't see the ad accounts
-overall: Overall, very nice before a yearly meeting.
+best: Finding earlier results, decisions and promises
+Gemini Notebook, previously NotebookLM, is Google's research assistant for your own sources. It answers questions based on the documents you add and links to the relevant passages.
+Create a notebook for each long-term client with past updates, reports and meeting notes. You can then ask when a similar decline occurred, what was changed at the time or what the client requested last autumn. This gives your explanation context without a long search. The free plan allows up to 50 sources in each notebook, enough for several years of monthly updates. It doesn't connect to ad accounts, so you need to add new reports regularly.
+* **Source-based answers:** refer to your documents.
+* **Citations:** lead to the original passage.
+* **Audio Overviews:** summarize sources as a recording.
++ **Client history in one place:** helps with annual reviews.
++ **Easy verification:** every answer can be checked.
++ **Free plan:** suitable for smaller client lists.
+- **Manual upkeep:** missing documents mean missing answers.
+- **No live results:** current data has to be exported.
+overall: Gemini Notebook is useful for long client relationships with many documents. For a new client, a simple notes page is enough.
 :::
 
 ::: tool notion
-best: Keeping promises
-how: One page per client: result, reason, decision, who, until when
-A page that you share with the client, with a new entry each month. On top there's always the last decision. That beats searching through emails, and the client can look whenever they like.
-+ Free to start
-+ One link for everything
-- Only works if you keep it up
-overall: Overall, simple and strangely trustworthy.
+best: Keeping results, decisions and tasks on a shared page
+Notion is an online workspace for notes, documents and databases. Pages can be shared with clients, who can read or comment depending on their permissions.
+Set up one page per client and add an entry every month with the result, reason, decision, responsible person and date. Both sides can later see why a budget was changed. This is more reliable than searching through emails and supports the summary from step 6. Notion doesn't replace a report, since data has to be entered or embedded. The free plan covers simple client pages. Plus costs $10 per person a month and adds options for team collaboration.
+* **Monthly entries:** follow the same template.
+* **Task tracking:** connects decisions with dates.
+* **Client comments:** keep questions next to the topic.
++ **Clear documentation:** reduces misunderstandings about agreements.
++ **One link:** clients always open the current page.
++ **Flexible structure:** add briefs, assets or meeting notes.
+- **No automatic ad data:** results aren't collected by default.
+- **Requires discipline:** gaps make the page less useful.
+overall: Notion is a good choice for documenting decisions. Use a reporting tool as well if clients expect current performance data.
 :::
 
-## To show it
+## For presenting results
 
 ::: tool loom
-best: Clients who don't read, but watch
-how: Three minutes, one chart, my face in the corner
-You talk over your screen, and the client watches it when they've got time. You can hear in a voice that somebody isn't worried, and that doesn't work in an email.
-The free plan has 25 videos of up to five minutes, and that's a good limit. Nobody needs six.
-+ Personal without a meeting
-+ They can pass it on to the business partner
-- A mistake in there is hard to fix
-overall: Overall, great for normal months. For a really bad one, call.
+best: Explaining a chart in a short video
+Loom records your screen, camera and voice and creates a link for the recipient. It works through a browser extension, a desktop app or a mobile app. Viewers can leave comments and read a transcript.
+Record a two- to three-minute explanation of the one chart from step 4. Clients can watch when they have time and forward the video to a partner. Your tone also shows how serious a change is, which is harder to express in writing. The free plan has 25 videos of up to five minutes per person. Avoid recorded messages for serious problems, where the client should be able to respond directly.
+* **Screen and camera recording:** shows data and speaker together.
+* **Transcripts:** make the content searchable.
+* **Comments:** collect questions at a specific point.
++ **Saves meetings:** suitable for stable months.
++ **Easy to forward:** other decision-makers hear the same explanation.
++ **Low effort:** no slides are required.
+- **Limited free plan:** older videos have to be managed.
+- **Difficult to correct:** a changed figure usually means a new recording.
+overall: Loom is a good supplement to a written update. For tracking failures or large declines, arrange a call.
 :::
 
 ::: tool datastudio
-best: The one chart, always up to date
-how: Bookings per week, with a line for spend, and nothing else
-Google's report builder is free, and the client gets a link. Resist the urge to add more. If you want numbers from Meta in there, you'll need a connector.
-+ Free for you and for them
-+ Same page every month
-- Can become a 12-page monster if you let it
-overall: Overall, one page, one chart, done.
+best: Providing a simple, current overview for free
+Data Studio, formerly Looker Studio, is Google's reporting tool. It creates interactive reports that clients can open through a link without paying for a license.
+Limit the first page to the main result, the cost and a weekly chart with notes. Google Ads, Analytics and Sheets connect directly, while Meta and other platforms need a partner connector or an intermediate spreadsheet. The report updates its data, but your explanation has to be edited every month. If you manage many clients, copying and maintaining separate reports takes more time than in a dedicated agency tool.
+* **Live charts:** use the connected data source.
+* **Text elements:** place comments next to a figure.
+* **Date controls:** let clients select a period.
++ **Free for both sides:** no cost per client or viewer.
++ **Flexible layout:** you decide what is shown.
++ **Simple access:** a link is sufficient.
+- **Additional connectors:** may be needed for non-Google data.
+- **Easy to overload:** extra pages make the message less clear.
+overall: Data Studio is a good solution for a small number of clients. Agencies with many monthly reports will save time with Swydo or AgencyAnalytics.
 :::
 
 ::: tool swydo
-best: The monthly report that has to exist
-how: The report goes out by itself, and my five sentences are on top
-Some clients want a proper report, for the folder or for the head office. Swydo builds it from more than 41 platforms, and you add your comment. From $26 a month, billed yearly.
-+ Saves the copying
-+ Works with ChatGPT and Claude too
-- A report without your sentences is just paper
-overall: Overall, for the duty part, so that you have time for the real part.
+best: Agencies that send recurring reports with written comments
+Swydo is a reporting and monitoring platform for agencies. It has more than 41 marketing integrations and creates branded reports, dashboards and scheduled emails. It also connects client data to Claude and ChatGPT.
+You build a template, link it to client reports and schedule delivery. A change to the template can update all linked reports. Swydo AI can write a recap, but add the real reason and next step yourself, because this information may not be in the data. Reports are part of Pro at $69 a month, or $62 billed yearly, for 10 data sources. The cheaper Connect plan only provides data to AI assistants. Pricing follows data sources, with unlimited clients and users.
+* **Linked templates:** keep a consistent structure across clients.
+* **Automated delivery:** sends reports with a log.
+* **Goals and alerts:** highlight results outside a target.
++ **No fee per client:** efficient for clients with few channels.
++ **Reports in 15+ languages:** useful for international clients.
++ **Personal comments:** can be added to automated data.
+- **Cost per source:** clients with many platforms raise the price.
+- **Generic recaps:** AI text needs your context.
+overall: Swydo fits agencies that send similar reports every month. Compare its price with AgencyAnalytics based on data sources per client.
 :::
 
 ::: tool agencyanalytics
-best: Agencies where clients want a login
-how: One place with your logo, the same layout for everybody
-Here, clients get their own portal under your brand, and can look whenever they feel like it. It's $20 per client a month, billed yearly, so it's easy to put into your price.
-Decide before what they see there. If there are 40 numbers in it, you'll get 40 questions.
-+ Looks like yours
-+ A price you can plan with
-- Some clients will look every day, and write to you every day
-overall: Overall, good from about five clients on.
+best: Giving each client a branded portal
+AgencyAnalytics is a client reporting platform with more than 90 integrations. It combines ads, SEO, social media, email and other channels in dashboards, reports and a white-label portal.
+Every client receives the same access structure, so the agency can define which numbers are visible. That's helpful if clients want information between meetings. Automated alerts notify your team about unusual changes before the client asks. The price is $20 per client a month, billed yearly, including unlimited data sources and staff accounts. Choose a small set of metrics for the portal. If it contains many figures without comments, clients will need additional explanations.
+* **White-label portal:** displays reports, tasks and results.
+* **Anomaly detection:** identifies unexpected changes.
+* **Benchmarks and forecasts:** provide context for results.
++ **Predictable price:** the cost per client is easy to include in a fee.
++ **All channels included:** more data sources don't cost extra.
++ **Unlimited staff:** the whole team can work with it.
+- **Expensive for small retainers:** each client adds to the bill.
+- **Constant access:** clients may react to normal daily variation.
+overall: AgencyAnalytics is a strong choice for agencies that want a professional portal. Freelancers with a few clients can begin with Data Studio.
 :::
 
 ::: tool whatagraph
-best: Bigger teams that write the same comment 30 times
-how: The draft from the tool, the first sentence from a human
-Whatagraph can write summaries of the month and watch for things that look off. You need the larger product for that, from $459 a month. The small one only brings data into an AI chat.
-+ Does the writing part as well
-+ Unlimited users
-- The part with the reports is expensive
-- A summary isn't a reason
-overall: Overall, for agencies that pay people to write these things.
+best: Larger agencies that want automated analysis and reports
+Whatagraph is a marketing intelligence platform for agencies and brands. It standardizes data from several channels and makes it available in reports, dashboards and AI assistants. It can also change campaigns after approval.
+Its agents check pacing, tracking and results every day and describe what changed. That can provide a draft for the reason section of your update. Common metric rules also prevent two reports from calculating return differently. White-label reports and agents are part of the Intelligence Hub, from $459 a month billed yearly. The Data Hub, from $43, focuses on using data in Claude or ChatGPT and isn't the full client reporting product.
+* **Standardized metrics:** align names, currencies and calculations.
+* **IQ Agents:** monitor results and explain changes.
+* **White-label reports:** include automated emails and PDFs.
++ **Consistent data:** reduces conflicting figures between reports.
++ **Unlimited users:** larger teams don't pay per seat.
++ **Early warnings:** problems can be raised before the monthly update.
+- **High price for reports:** the relevant plan starts at $459.
+- **Context still missing:** offline events have to be added by a person.
+overall: Whatagraph is suited to agencies with many clients and several analysts. Smaller agencies can cover the same communication tasks at a lower cost.
 :::
 
-## To count what the ads can't see
+## For results outside the ad account
 
 ::: tool callrail
-best: Clients whose customers call
-how: "31 calls after 6 pm, nobody answered", with a list
-That sentence about the phone only works if you can prove it. CallRail counts the calls from your ads, shows which ones were missed, and can write down what was said. From $55 a month.
-You have to tell people that you're recording, and the rules depend on where you are.
-+ Ends the "the leads are bad" discussion
-+ Shows problems that aren't yours
-- One more bill that you need to explain
-overall: Overall, if the phone's important, this pays for itself in one conversation.
+best: Clients who receive leads by phone
+CallRail is a call tracking and lead management service. It provides tracking numbers, records calls and texts and connects them with marketing sources. Higher plans include form tracking and AI analysis of conversations.
+It can support statements that ad platforms can't confirm, such as how many calls were missed after 6 p.m. or whether callers asked about the advertised service. This makes conversations about lead quality more factual. Lead Tracking costs $55 a month with five numbers and 250 local minutes, and additional use is charged separately. Recording laws differ by location, so inform callers and check the applicable rules before you activate it.
+* **Source tracking:** assigns calls to campaigns.
+* **Call log:** shows answered and missed calls.
+* **Transcripts:** document what callers asked for.
++ **Evidence for phone leads:** adds results missing from ad reports.
++ **Identifies service problems:** shows when calls go unanswered.
++ **14-day trial:** no credit card is required.
+- **Additional usage fees:** high call volume increases the cost.
+- **Legal requirements:** recording needs a compliant setup.
+overall: CallRail is valuable if calls are a major source of business. For clients with online bookings only, it adds little.
 :::
 
 ::: tool googlesheets
-best: The client's own numbers next to yours
-how: One shared sheet: bookings from the calendar on the left, bookings from the ads on the right
-Ask the client for one number each week, the real one from their own system. Then you'll both see how far apart the two are. Usually, it's a bit. If it's a lot, you've found your next job.
-+ Free
-+ The client's part of it
-- You'll have to remind them
-overall: Overall, a dull little sheet that builds more trust than any dashboard.
+best: Comparing ad results with the client's own numbers
+Google Sheets is a free online spreadsheet that you and your client can edit together. It works for small data sets and doesn't require a reporting account.
+Create a shared table with one row per week. The client enters actual bookings or sales, and you enter the results reported by the ad platforms. Add a column for the difference and another for notes such as "Saturday sold out". This table provides the information that was missing from the ad account in the example. It also makes tracking errors visible, because the gap between the two figures changes suddenly.
+* **Shared editing:** both sides contribute data.
+* **Notes column:** records events that affect results.
+* **Simple formulas:** calculate cost and difference.
++ **Real business results:** goes beyond platform reports.
++ **No additional cost:** clients usually know how to use it.
++ **Source for Data Studio:** can feed a visual report.
+- **Client input required:** the table only works if it's updated.
+- **Manual process:** larger clients need an automated connection.
+overall: Google Sheets is one of the simplest ways to improve client conversations. Set it up before you invest in a larger reporting platform.
 :::
 
-## If you only take three things from this
+## FAQ
 
-- **Write five sentences.** Result, compared to what, why, what now, what I need.
-- **Say "worse" when it's worse.** Then they'll believe you when you say "better".
-- **Look at the client's side** before you blame the auction.
+### How do you explain bad ad results to a client?
 
-And the tools? Go with Punchy Mango or Ads Manager for the reason, Claude for the draft, and Loom if you'd like to be heard. Go with AgencyAnalytics or Swydo if there's a contract that says "monthly report". The client won't remember any of them. They'll remember that you called.
+State the decline directly, give the main reason supported by data and present one specific action with a date. Avoid general statements about the market unless you can prove them.
 
-If you want the plain-words part to work for yourself first, here's how to get [a Facebook ads report in plain words](/blog/how-to-get-a-facebook-ads-report-in-plain-words).
+### What should be in a monthly ad report for clients?
 
-I'm fairly sure that the reports will write themselves soon. All of them, for everyone, with nice charts. And then the numbers won't be what clients pay you for. They'll pay for the person who picks up the phone and says: "It went down, here's why, and here's what I'm doing on Monday."
+Include the main result, its cost, a comparison with the target, the reason for changes, the next action and any decision needed. Further metrics can go into an appendix.
 
-That's a good job. I'd keep it.
+### How often should I report ad results to clients?
+
+A monthly report with a short interim update is suitable for most accounts. Contact the client immediately about tracking failures, unexpected spending or stopped campaigns.
+
+### Which metrics do clients care about most?
+
+Usually the number of orders, bookings or qualified leads, the cost of each and the revenue. Clicks and impressions are helpful for diagnosis but rarely show business value.
+
+### Can AI write client reports?
+
+AI can summarize data and improve wording. It doesn't know about sold-out days, staff shortages or other events unless you provide that information, so review the explanation before you send it.

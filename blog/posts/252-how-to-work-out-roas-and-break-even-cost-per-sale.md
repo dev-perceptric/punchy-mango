@@ -3,318 +3,357 @@ title: How to work out ROAS and break-even cost per sale
 keyword: break even roas
 kind: How to
 live: 2027-03-21T07:35:00Z
-desc: How to work out your break-even ROAS and cost per sale, with one worked example, returns included, what a 20% discount does to it, and 12 tools that help.
+desc: Calculate your break-even ROAS and cost per sale step by step, with returns, discounts and a profit goal included, and compare 12 tools that help.
 ---
-A ROAS of 3 sounds good, doesn't it? Three dollars back for every one you put in!
+A ROAS of 3 means that every dollar spent on ads brought in three dollars of sales. It doesn't tell you whether you earned anything, because it ignores what the product, shipping, payment fees and returns cost you.
 
-Could be great. Could also mean that you're losing money on every order, politely, with a rising line on the chart. ROAS doesn't know what your product costs. It doesn't know about shipping, or the customer who sent it back with a coffee stain.
+The number that answers that question is your break-even point: the highest cost per sale, or the lowest ROAS, at which an order doesn't lose money. It's different for every business and often for every product.
 
-That's why there's no "good ROAS". There's only *your* line, the one where you've made exactly nothing. Above it you earn, below it you pay for the fun. And most people who run ads have never worked out where it is.
+This guide shows how to calculate it with one worked example, how returns and discounts change it, and where to enter the result in Google Ads and Meta. It then compares 12 tools for tracking costs, profit and ad results, based on each company's website, documentation and pricing page, read in December 2026.
 
-It takes one page. In this post I'll do it with you: the cost per sale you can afford, the ROAS that belongs to it, what returns and discounts do to both, and where to type the number in. Then 12 tools that can do parts of it for you. All the sums are written out, so grab a calculator and catch me if I'm wrong.
+## What ROAS and cost per sale mean
 
-## Two words, one minute
+- **Cost per sale:** ad spend divided by the number of orders. It's also called CPA or cost per purchase. If you spend $900 and get 45 orders, your cost per sale is $20.
+- **ROAS (return on ad spend):** the revenue from those orders divided by ad spend. If 45 orders bring in $48 each, revenue is $2,160 and ROAS is 2.4.
+- **Break-even cost per sale:** the amount left from an average order after all costs except ads. If you pay exactly this much for a sale, your profit is zero.
+- **Break-even ROAS:** the same point expressed as a ratio, so you can compare it with the figure in your ad account.
 
-**Cost per sale** (or CPA, or cost per purchase): what you spent on ads, divided by the number of orders. $900 and 45 orders is $20.
+Cost per sale and ROAS describe the same result. If you know your average order value, you can convert one into the other: $48 / $20 = 2.4.
 
-**ROAS** (return on ad spend): what those orders brought in, divided by what you spent. 45 orders at $48 is $2,160. Divided by $900, that's 2.4.
+## What you need before you start
 
-They're the same story told from two ends. If you know one and the price, you've got the other: $48 / $20 = 2.4.
+- **Average order value:** without sales tax or VAT, because that money isn't yours.
+- **Product cost:** what you pay for each unit, including freight and import duty where they apply.
+- **Shipping and packaging:** the average amount you pay, not the amount you charge the customer.
+- **Payment fees:** the percentage and the fixed fee on your provider's statement.
+- **Return rate and return cost:** how many of 100 orders come back, what the return label costs, and whether you can sell the item again.
 
-"Break-even" is the point where the profit is zero. So we need the highest cost per sale that doesn't hurt.
+Leave out rent, salaries and software for now. They don't change with each order, so they belong in the profit goal in step 4.
 
-## The example: a very nice rolling pin
+## Step 1: Subtract the costs of one order
 
-*Dough & Behold* sells wooden rolling pins with patterns carved into them. You roll the cookies, and there are little foxes on them. The company's invented, sadly. One pin costs $48 with free shipping, and nearly every order is one pin.
+The example in this guide is an online store that sells a $48 product with free shipping. Nearly every order contains one item. Its costs per order are:
 
-## Step 1: Take everything off that leaves with the parcel
-
-Only count the costs that happen *because of this one order*. Rent and your laptop come later.
-
-- The pin itself: $14.00
+- Product: $14.00
 - Shipping: $6.80
-- Box and paper: $1.20
-- Card fee, 2.9% plus 30 cents: $1.69
+- Packaging: $1.20
+- Payment fee of 2.9% plus 30 cents: $1.69
 
-So $48 minus $23.69 leaves **$24.31**.
+The total is $23.69, which leaves $24.31. If no order ever came back, that would be the break-even cost per sale.
 
-Card fees depend on your provider, so use the number from your own statement. And if there's sales tax in your $48, take that out first. It was never yours.
+## Step 2: Include returns
 
-Many people stop here and say: "I can pay $24.31 for a sale." Nearly.
+In the example, one order in 20 is returned. The store refunds $48 and can sell the item again, but it doesn't recover the shipping ($6.80), the packaging ($1.20) or the payment fee ($1.69), and it pays $6 for the return label. Each returned order therefore costs $15.69.
 
-## Step 2: Now the returns
+For 20 orders, the calculation is:
 
-One in 20 pins comes back at Dough & Behold. What does a returned order cost?
+1. 19 kept orders at $24.31 each: $461.89
+2. One returned order: minus $15.69
+3. Total: $446.20
+4. Divided by 20 orders: **$22.31**
 
-They give back the $48. The pin can be sold again, luckily. But the money for shipping ($6.80), the box ($1.20) and the card fee ($1.69) is gone, and they pay $6 for the way back. That's a loss of **$15.69**.
+The break-even cost per sale is $22.31. If ads cost less than that per order, the store earns money. If they cost more, it loses money on each order.
 
-So out of 20 orders:
+If returned items can't be resold, as with food or cosmetics, subtract the product cost as well. For clothing and other categories with high return rates, this step can change the result more than any other.
 
-- 19 bring $24.31 each: $461.89
-- 1 costs $15.69
+## Step 3: Convert the result into break-even ROAS
 
-$461.89 - $15.69 = $446.20. Divided by 20, that's **$22.31** per order.
-
-**That's the break-even cost per sale.** If an order costs $22.31 in ads, you've made nothing, and lost nothing.
-
-If you can't sell the returned thing again (food, cosmetics, underwear), take the product cost off as well. Then it hurts much more. And if you sell clothes with 30% returns, please don't skip this step. It's not a detail for you, it's the main thing.
-
-## Step 3: Turn it into ROAS
-
-**break-even ROAS = price / break-even cost per sale**
+Divide the average order value by the break-even cost per sale:
 
 $48 / $22.31 = **2.15**
 
-So with a ROAS of 2.15, Dough & Behold is at zero. 3 is good. 2 is a loss, even if the app paints it green.
+The store breaks even at a ROAS of 2.15. At 3 it's profitable, and at 2 it loses money.
 
-A quick way without the cost per sale, if you know your margin: 1 divided by the margin. If you keep 46.5% of the price, that's 1 / 0.465 = 2.15. Same thing.
+You can also calculate it from your margin after returns and before ads. Divide 1 by the margin: 1 / 0.465 = 2.15. This shows how strongly the break-even point depends on margin:
 
-And look how much it depends on the margin:
+| Margin before ads | Break-even ROAS |
+|---|---|
+| 70% | 1.43 |
+| 50% | 2.00 |
+| 30% | 3.33 |
+| 20% | 5.00 |
 
-- You keep 70%: break-even is 1.43
-- You keep 50%: 2.0
-- You keep 30%: 3.33
-- You keep 20%: 5.0
+A ROAS of 1.8 is therefore profitable for a store with a 70% margin and a loss for one with 50%. Benchmarks from other companies can't tell you whether your own result is good.
 
-So somebody with a ROAS of 1.8 can be getting rich, and somebody with 4 can be going broke. Never compare yours at a dinner party.
+## Step 4: Add a profit goal
 
-## Step 4: Leave something for yourself
+At break-even, nothing is left for fixed costs or profit, so you need a second number to aim for. Divide your monthly fixed costs and the profit you want by your expected number of orders. The example store wants to keep $8 per order:
 
-Break-even is a cliff, not a goal. You've still got rent, software, and maybe an interest in being paid.
+- Goal for cost per sale: $22.31 - $8 = **$14.31**
+- Goal for ROAS: $48 / $14.31 = **3.35**
 
-Dough & Behold would like to keep $8 per order. So:
+You now have three zones for reviewing campaigns:
 
-- Goal for the cost per sale: $22.31 - $8 = **$14.31**
-- Goal for the ROAS: $48 / $14.31 = **3.35**
+- **Below $14.31:** the campaign meets the goal. You can test a higher budget.
+- **From $14.31 to $22.31:** the campaign earns money but less than planned.
+- **Above $22.31:** the campaign loses money. Improve it or stop it, once it has enough sales to judge.
 
-Now there are three zones, and that's all you need for every Monday:
+With the $20 cost per sale from the first section, the store keeps $2.31 per order, or $103.95 for 45 orders.
 
-- **Below $14.31:** great, spend more, carefully.
-- **$14.31 to $22.31:** it's making money, just less than you'd like.
-- **Above $22.31:** every order costs you. Fix it or stop it.
+::: prompt Calculate my break-even ROAS
+Help me calculate my break-even cost per sale and break-even ROAS. Ask me for these figures one at a time:
 
-The $900 example from the top? $20 per sale, so 45 orders x $2.31 = **$103.95** of profit. Not a loss, and not a holiday either.
+- average order value without sales tax, and items per order
+- product cost, shipping, packaging and payment fee
+- returns per 100 orders, the cost of a return, and whether I can resell the item
+- the profit I want to keep per order
 
-::: prompt Work out my break-even ROAS
-Help me work out my break-even cost per sale and break-even ROAS. Ask me for each of these, one by one:
-
-- price per order (without sales tax) and how many items are usually in it
-- product cost, shipping, packaging, payment fee
-- out of 100 orders, how many come back, what the return costs me, and if I can sell the item again
-- how much profit I want per order
-
-Show me every sum on its own line, so I can redo it on a calculator. Work out returned orders separately, and mix them in at the end.
-Then give me: break-even cost per sale, break-even ROAS, goal cost per sale, goal ROAS.
-Last, show what happens to all four if I give [20%] off. Don't round anything until the end.
+Show every calculation on its own line. Calculate returned orders separately and combine them at the end.
+Then list my break-even cost per sale, break-even ROAS, goal cost per sale and goal ROAS.
+Finally, show how all four change with a [20%] discount. Don't round until the end.
 :::
 
-## Step 5: See what a discount does
+## Step 5: Recalculate before a discount
 
-I love this one, because it shocks people. "Let's do 20% off, we'll sell a lot more!"
+A discount reduces the price while most costs stay the same. With 20% off, the example product sells for $38.40:
 
-The pin's $38.40 now. What changes?
+1. The payment fee falls to $1.41.
+2. A kept order leaves $14.99.
+3. A returned order costs $15.41.
+4. (19 x $14.99 - $15.41) / 20 = **$13.47**
 
-- The card fee drops to $1.41
-- What's left from a kept order: $38.40 - $14 - $6.80 - $1.20 - $1.41 = $14.99
-- A returned one costs $15.41
-- 19 x $14.99 - $15.41 = $269.40, divided by 20 = **$13.47**
+The break-even cost per sale falls from $22.31 to $13.47. The customer saves 20%, and the amount available for ads drops by 40%. Break-even ROAS rises from 2.15 to **2.85**. A campaign with a ROAS of 2.4 was profitable before the sale and loses money during it, although nothing in the ad account points this out.
 
-So the break-even cost per sale falls from $22.31 to $13.47. The customer got 20% off. **You lost 40% of what you could spend on ads.**
+Larger orders have the opposite effect. If a customer buys two items for $96, shipping rises to $8, packaging stays at $1.20 and the payment fee is $3.08. That leaves $55.72 before returns, more than twice the amount from a single item. Bundles and add-ons can therefore help as much as changes to the campaign. Our guide to [lowering your cost per sale on Facebook](/blog/how-to-lower-your-cost-per-sale-on-facebook-ads) covers the advertising side.
 
-And the break-even ROAS goes up from 2.15 to $38.40 / $13.47 = **2.85**.
+## Step 6: Decide how to treat repeat customers
 
-So if your ads had a ROAS of 2.4 before, they were making money. With the sale on, 2.4 is a loss. And the dashboard won't tell you, because it doesn't know there's been a change.
+If customers buy again, you can afford to pay more for the first order. Use actual orders and not a forecast:
 
-## The better lever: two in a parcel
+1. Take all customers whose first order was at least 90 days ago.
+2. Add up what their later orders left within 90 days, after costs.
+3. Divide that amount by the number of first-time customers in the group.
+4. Add the result to your break-even cost per sale.
 
-Now the other way round. Say somebody buys two pins for $96. Shipping goes up to $8, the box stays the same, and the fee is $3.08.
+If few customers return, leave this step out. Keep in mind that you pay for the ads today and receive the later orders over several months.
 
-$96 - $28 - $8 - $1.20 - $3.08 = $55.72, before returns.
+## Step 7: Enter the goal in your ad account
 
-The cost per sale they can afford has more than doubled. So a bundle, or "add the cookie cutter for $9", often does more than another week of moving buttons in the ad account. If that's your problem, I've got a post about [lowering your cost per sale on Facebook](/blog/how-to-lower-your-cost-per-sale-on-facebook-ads).
+- **Google Ads:** the bid strategy is called Target ROAS and uses a percentage, so 3.35 becomes 335%. For Search and Shopping campaigns, Google asks for at least 15 conversions in the last 30 days. Your tracking also has to send the value of each order.
+- **Meta:** choose the ROAS goal and enter 3.35. Meta aims for this figure on average and doesn't guarantee it.
 
-## What about people who come back?
+Start near your current result and raise the target gradually. If the target is far above what the campaign achieves today, both platforms may spend very little.
 
-If a third of your customers buy again, you can pay more for the first order. It's true, and it's also the most popular excuse for losing money.
+## Common problems
 
-So I'd do this: count only the second orders that really happened within 60 or 90 days. Take what's left from *those*, divide it by all the first-time customers, and add it to your break-even. Not what you hope for. What was in the bank.
+- **The ad account shows a profit and the bank account doesn't:** Meta and Google may both claim the same order. Divide total store revenue by total ad spend and compare that blended ROAS with your break-even point.
+- **Products have very different margins:** calculate a break-even point for each group and separate them into campaigns. One average hides products that lose money.
+- **Order values in the ad platform are too high:** check whether tax and shipping are included in the value your tracking sends.
+- **Returns arrive after the report:** judge a month again once your return period has ended.
+- **Costs are out of date:** review product and shipping costs every quarter and after each supplier change.
 
-Rolling pins last for 40 years. Dough & Behold adds nothing.
+## 12 tools for break-even ROAS and profit
 
-## Where does the number go?
-
-**In Google Ads,** the bidding strategy is called Target ROAS, and it's written in percent. 3.35 is 335%. For Search and Shopping, Google wants at least 15 conversions in the last 30 days before you can use it. And it needs the value of each order, so check that your tracking sends one.
-
-**In Meta,** there's a ROAS goal as well, and there you type 3.35 with a dot. Meta writes that it aims for this number on average, and that it isn't guaranteed.
-
-If you set the goal too high, both of them do the logical thing. They stop spending. So don't start with your dream. Start with what you're getting now, and go up slowly.
-
-## 12 tools that help with this
-
-A calculator is enough for one product. With 50 products and changing costs, you'll want help. I'm going by what the companies publish here, not by my own use.
+A spreadsheet is enough for a few products. The other tools help when costs change often, when you sell many products or when you want to apply the result to campaigns.
 
 ::: names
 :::
 
-## For the sum itself
+## For the calculation
 
 ::: tool googlesheets
-best: One to ten products
-how: One line per product, costs on the left, break-even on the right, the discount in one single cell
-Build it once, with the steps from above as columns. Put the discount in its own cell on top. Then type 0.2 in there, and watch all your margins go pale.
-+ Free, and you can see each step
-+ Perfect for "what if"
-- Costs change, and the sheet won't notice
-overall: Overall, start here. Everything else is for later.
+best: Stores with one to ten products
+Google Sheets is a free online spreadsheet for anyone with a Google account. It covers the whole calculation in this guide. Paid Workspace plans, from $7 per user a month, are aimed at companies that need business email and administration.
+Give each product a row and each cost a column, followed by return rate, break-even cost per sale and break-even ROAS. Put the discount in one cell that every price refers to, so you can see how a sale affects all products at once. Gemini in Sheets can write the formulas from a description. The sheet doesn't collect ad spend or notice a new shipping rate, which is the main difference from a profit app such as TrueProfit.
+* **Shared inputs:** one cell for the discount or shipping rate updates every row.
+* **Gemini in Sheets:** builds formulas and explains errors.
+* **Shared editing:** lets a partner or accountant update costs in the same file.
++ **Transparent:** you can follow each step of the calculation.
++ **Flexible scenarios:** compare discounts, bundles and shipping offers side by side.
++ **No cost:** the free version is sufficient.
+- **Manual updates:** costs and ad results have to be entered or imported.
+- **Hidden errors:** a wrong cell reference can go unnoticed for weeks.
+overall: Start here if you have a small product range. Move to a profit app when you spend more time updating the sheet than using it.
 :::
 
 ::: tool claude
-best: Finding the costs that you forgot
-how: Pasting an invoice from the shipping company, and asking what an order really costs
-Give Claude the prompt from above, and it asks you one thing after the other. It's good at saying "and who pays for the return label?" It can also build the sheet for you.
-Check one product by hand. If that's right, the others will be as well.
-+ Asks good questions
-+ Can explain the sum to your business partner
-- If your costs are guesses, you get a well-formatted guess
-overall: Overall, a patient person to do math with.
+best: Checking the calculation and finding missing costs
+Claude is Anthropic's AI assistant. It handles calculations, documents and data files on the web, on desktop and on phones, and it can create spreadsheets or connect to other apps. The free plan is enough to work through this guide.
+Use the prompt from step 4, and Claude asks for each figure and shows every line of the calculation. You can also upload a carrier invoice and ask what an average order costs to ship, or have it build the spreadsheet for you. It relies entirely on the figures you provide, so an estimated return rate leads to an estimated result. Check one product with a calculator before you apply the method to the rest.
+* **Guided questions:** collects the inputs step by step.
+* **File analysis:** reads invoices, exports and existing sheets.
+* **Spreadsheet creation:** delivers an editable file with formulas.
++ **Explains the result:** useful if you need to present it to a partner.
++ **Finds omissions:** can ask about return labels, duty or packaging.
++ **Fast scenarios:** recalculates for several discounts in one reply.
+- **Depends on your inputs:** it can't confirm that a cost is right.
+- **No live data by default:** store and ad figures need an upload or a connector.
+overall: Claude is a good choice if you want guidance or a second check. Keep the final numbers in a spreadsheet, so everyone uses the same version.
 :::
 
-## For your real costs
+## For actual costs and profit
 
 ::: tool shopify
-best: Product costs that sit next to the orders
-how: Filling in "cost per item" for all the pins, tonight
-Shopify has a field for what a product costs you. If you fill it in, you get reports with margins per product. But it only counts from the moment you fill it in, not backwards. That's why I said tonight.
-Shipping, returns and ads aren't in that margin. So it's step 1, and only a part of it.
-+ Built in
-+ Shows which products carry the others
-- Only works for sales after you've entered the cost
-- Gross margin, so not the end of the story
-overall: Overall, do it even if you never buy another tool.
+best: Recording product costs next to orders
+Shopify is an ecommerce platform with a store, checkout, payments and reports in one system. Every plan includes more than 200 reports. For this topic, the relevant parts are the "cost per item" field on each product and the margin reports that use it.
+Enter the cost for every product and Shopify calculates gross margin for later sales. Orders from before you entered the cost aren't updated, so fill in the field early. The margin doesn't include shipping, returns or ads, which means it covers only the first line of step 1. It's still a quick way to see which products leave room for advertising. For net profit, you need to add the other costs in a sheet or an app.
+* **Cost per item:** stores the product cost with each variant.
+* **Margin reports:** compare gross profit by product.
+* **Order data:** provides average order value and refund figures.
++ **Already available:** Shopify stores don't need another tool for this step.
++ **Reliable order count:** each sale appears once, whichever ad platform claims it.
++ **Good source data:** profit apps can build on it.
+- **Gross margin only:** shipping and ad spend are missing.
+- **No backdating:** earlier orders keep an empty cost.
+overall: Every Shopify store should fill in this field, even if it later uses a profit app. It isn't enough on its own to set an advertising limit.
 :::
 
 ::: tool trueprofit
-best: Seeing the profit per order, with everything in it
-how: Costs, shipping, fees and ads, all in one, every morning
-TrueProfit is made for this post, more or less. It takes your Shopify orders, subtracts what you've told it and what it can see, and shows what's left.
-It's from $35 a month for 300 orders. At Dough & Behold's $2.31 per order, that's the profit from about 15 pins.
-+ Real profit and not only sales
-+ Per product
-- Follows what you've typed in, also the mistakes
-- Costs grow with your orders
-overall: Overall, worth it from the moment your sheet has more than 20 lines.
+best: Shopify stores that want net profit calculated automatically
+TrueProfit is a Shopify app that calculates net profit. It combines orders with product costs, shipping, transaction fees, custom costs and ad spend and shows the remaining profit in real time. It has a mobile app and connects to ChatGPT and Claude.
+You enter product costs once, with different costs by quantity or shipping zone if needed, and connect your ad accounts. The product view then ranks items by net profit, so you can see which ones can carry a higher cost per sale. Basic costs $35 a month for 300 orders and allows one account per ad channel. Net profit by marketing channel requires the Ultimate plan at $100.
+* **Net profit dashboard:** updates with each order and cost.
+* **Product analytics:** breaks down cost and profit per item.
+* **Custom costs:** adds fixed and variable expenses.
++ **Covers the full calculation:** ads, fees and shipping are deducted automatically.
++ **Net profit on ad spend:** measures ads by what you keep.
++ **Trial:** 14 days to compare the results with your own sheet.
+- **Shopify only:** other store systems aren't supported.
+- **Extra order fees:** Basic charges $0.30 per order above 300, up to $300 a month.
+- **Attribution costs more:** it isn't part of the two lower plans.
+overall: TrueProfit fits Shopify stores with many products or frequent cost changes. With a few products and a low order count, a spreadsheet does the same job.
 :::
 
 ::: tool sellerboard
-best: Amazon, where fees have fees
-how: Looking at one product after returns, storage and ads
-On Amazon, step 1 is a small novel. Storage, commission, returns, and something that you've never heard of. sellerboard pulls it together and shows you the profit per product.
-You get a month for free, and then it's from $15 a month, billed yearly.
-+ A full month to try it
-+ Knows all of those fees
-- For marketplace sellers first of all
-overall: Overall, if you sell on Amazon, don't do this by hand.
+best: Amazon sellers who need all marketplace fees included
+sellerboard calculates profit for Amazon sellers. It brings together sales, refunds, advertising, Amazon fees and product costs and shows net profit by product and order.
+Step 1 is harder on Amazon, because storage, inbound shipping, commission and refund fees all affect an order. sellerboard accounts for more than 100 fee types. It also separates refund costs into the refunded amount, the fees you lose and the cost of items that can't be resold. Product costs can be tracked by batch or period, so a new purchase price doesn't distort older results. Standard costs $15 a month, billed yearly, for up to 3,000 orders.
+* **Fee tracking:** includes storage, labeling and inbound charges.
+* **Refund analysis:** shows cost and reason for returns.
+* **FIFO product costs:** applies the right purchase price to each batch.
++ **Detailed refunds:** the hardest part of the calculation is done for you.
++ **Advertising by keyword:** compares profit with bids and campaigns.
++ **Long trial:** one month to check it against your payouts.
+- **Focused on Amazon:** it's not intended for a store on your own website.
+- **Requires accurate costs:** purchase prices still come from you.
+overall: sellerboard is the right starting point for Amazon sellers of almost any size. Shopify stores should compare TrueProfit or Lebesgue.
 :::
 
 ::: tool polar
-best: Bigger brands with several shops
-how: Margin per campaign, in one place, for everyone in the meeting
-Polar puts shops, ads and costs into one database, and you can see the margin for each campaign. At that point, you stop talking about ROAS and start talking about dollars.
-It's $720 a month for brands under $5 million a year. Think about that number in rolling pins, and you'll know if you're the right size.
-+ Profit by campaign
-+ No limit on people
-- Far too much for a small shop
-overall: Overall, for companies where somebody's job is numbers.
+best: Larger ecommerce brands with several data sources
+Polar Analytics collects data from stores, ad platforms, email and other sources in a dedicated Snowflake database for each ecommerce brand and offers dashboards, attribution and AI agents. Every plan includes unlimited users and a success manager.
+Teams can define contribution margin once and use the same definition in every report, by campaign or by product. Agents in Slack can compare campaigns with a target and propose budget changes, which you approve. The Core plan costs $720 a month for brands with less than $5 million in yearly sales, so it only makes sense when decisions involve a substantial ad budget.
+* **Shared definitions:** more than 400 metrics plus your own formulas.
+* **First-party pixel:** links orders to ads.
+* **AI agents:** answer questions and propose changes in Slack or Teams.
++ **Margin by campaign:** goes further than ROAS from the ad platforms.
++ **One set of figures:** all departments work from the same data.
++ **Unlimited users and history:** neither raises the price.
+- **High starting price:** it's out of range for most small stores.
+- **Sales-led purchase:** you book a demo before you start.
+overall: Polar Analytics suits established brands with a data or growth team. Smaller stores can cover the same calculation with TrueProfit or Lebesgue.
 :::
 
 ::: tool lebesgue
-best: A small shop that wants a hint now and then
-how: The free plan, and one look a week
-Lebesgue is somewhere in between. It's for online stores, looks at ads and profit together, and tells you what it finds. Free to begin with, and $79 a month for the big plan.
-+ You can start without paying
-+ Ads and profit in the same picture
-- Only for stores
-- Advice isn't math, so check it with your own line
-overall: Overall, good company for a founder who works alone.
+best: Small stores that want profit tracking and ad audits for free
+Lebesgue is an analytics platform for ecommerce stores. It combines store data with advertising results and adds audits, competitor information and an AI assistant called Henri. It's used mainly with Shopify and covers Meta, Google and TikTok ads.
+The free plan includes product costs, custom costs, discounts, taxes and shipping, so you can follow net results without paying. It also audits your ad accounts automatically. That's a wider free offer than TrueProfit, which has a trial only. The Ultimate plan at $79 a month adds customer lifetime value, which is useful for step 6, and ten questions a month to Henri.
+* **Profit tracking:** deducts product and custom costs from sales.
+* **Automated audits:** review Meta, Google and TikTok campaigns.
+* **Lifetime value analysis:** shows what customers spend over time, from Ultimate.
++ **Useful free plan:** covers costs, profit and audits.
++ **First-time and repeat orders:** shown separately.
++ **Ads and margin together:** low-margin bestsellers are easier to spot.
+- **Few AI questions:** unlimited use requires the $149 plan.
+- **Expensive attribution:** its own tracking pixel costs $749 a month.
+overall: Lebesgue is a good first profit tool for a small store. Check its suggestions against your own break-even point before you change budgets.
 :::
 
-## For using it in your ads
+## For applying the goal to your ads
 
 ::: tool googleads
-best: Bidding toward your goal
-how: 335% as the target, once there's enough data
-Once your tracking sends the value of each order, Google can aim for your ROAS by itself. Start close to what you're getting now. If you get 240% and type in 335%, you'll see a very quiet account.
-The conversion value is what the customer paid, not what you keep. So your costs have to be in the target.
-+ Works with your number, not with a feeling
-- Needs 15 conversions in 30 days
-- Doesn't know when you've started a sale. You have to change the target
-overall: Overall, step 3 was made for this field.
+best: Automatic bidding toward a ROAS goal
+Google Ads is Google's platform for ads on Search, Shopping, YouTube, Display and other placements. The account is free, and you pay for the ads. It can use your goal directly through the Target ROAS bid strategy.
+With enough conversions, Google adjusts bids to reach the average return you set. Enter the ROAS goal from step 4 and not the break-even figure, or the campaign will aim for zero profit. The conversion value is normally revenue, so Google doesn't know your costs. Products with different margins therefore need separate campaigns with separate targets. Change the target before a sale starts, because the platform won't adjust it for a lower price.
+* **Target ROAS:** sets a percentage goal for each campaign.
+* **Conversion value columns:** compare revenue and cost by campaign.
+* **Shared budgets:** move money between campaigns with similar goals.
++ **Uses your number:** bids follow the goal you calculated.
++ **Works at auction level:** adjusts more often than a person can.
++ **No software fee:** bidding strategies are included.
+- **Needs data:** at least 15 conversions in 30 days for Search and Shopping.
+- **Unaware of margin:** revenue looks the same for every product.
+overall: Use Target ROAS once your tracking and conversion volume are reliable. Until then, compare cost per conversion with your limit manually.
 :::
 
 ::: tool metaads
-best: Two columns that belong next to each other
-how: Cost per purchase and purchase ROAS, and my $22.31 on a sticky note
-You can add both columns in Ads Manager and save the view. Then go down the list and compare each line with your number. It takes three minutes.
-Keep in mind that Meta also counts people who only saw the ad and bought within a day. So leave some room between the number on the screen and your cliff.
-+ Free, and quick to check
-+ A ROAS goal if you want one
-- Counts generously
-- Has no idea what a pin costs you
-overall: Overall, fine for reading, as long as the sticky note is right.
+best: Comparing each ad with your break-even point
+Meta Ads Manager is the free tool for creating and measuring ads on Facebook, Instagram, Messenger and Audience Network. It reports cost per purchase and purchase ROAS for every campaign, ad set and ad.
+Add both columns to a saved view and sort by spend. Compare each line with your two limits, starting with the ads that cost the most. Meta's default attribution also counts people who saw an ad and bought within a day without clicking, so its ROAS can be higher than the effect you see in the store. Leave a margin between the reported result and your break-even point. If you use a ROAS goal, Meta tries to reach it on average and may spend less than your budget.
+* **Custom columns:** save cost per purchase and ROAS in one view.
+* **ROAS goal:** asks Meta to aim for a minimum average return.
+* **Attribution settings:** compare results with and without view-through sales.
++ **Quick to check:** a saved view needs a few minutes a week.
++ **Detail by ad:** shows which creative exceeds the limit.
++ **Included in the account:** there's no separate reporting cost.
+- **Generous counting:** reported sales can exceed store orders.
+- **No cost data:** it can't show profit.
+overall: Ads Manager is sufficient for applying your limit to one platform. Check the total against store revenue before you raise budgets.
 :::
 
 ::: tool mango
-best: Asking "which ads are above my line?"
-how: "My break-even is $22.31 a sale. Go through the last 30 days and show me every ad above it"
-With Punchy Mango, you ask in ChatGPT, Claude or Cursor (now Grok Build), and it reads your results by campaign, ad set and ad, up to 90 days back. Tell it your line, and it can sort everything into the three zones from step 4. If you want to pause something, it prepares that and waits for your yes.
-It doesn't know your costs, and it isn't a profit tool. It works with the sales that the platforms report. Setting a target ROAS in Google isn't something it can do either.
-+ Your number, applied to every ad
-+ Works over several platforms
-- You have to bring the break-even yourself
-- No bidding settings
-overall: Overall, the sheet finds the line, and this one finds the ads on the wrong side of it.
+best: Finding ads above your limit on several platforms
+Punchy Mango is an AI agent that you use from ChatGPT, Claude or Cursor (now Grok Build) to manage paid ads. It reads results and prepares changes on ten platforms, including Meta, Google, TikTok, Pinterest and Amazon, and can also produce new ad creatives.
+Give it your break-even cost per sale and your goal, and ask it to sort all ads from the last 30 days into the three zones from step 4. It shows spend, results, cost per result and return for campaigns, ad sets and ads, up to 90 days back. If you decide to pause an ad or change a budget, it prepares the change and waits for your approval. It doesn't store product costs, so you need to include your limits in the request. It also can't set a Target ROAS bid strategy in Google.
+* **Custom limits:** applies the figure you provide to every ad.
+* **Several platforms:** checks connected accounts in one conversation.
+* **Prepared changes:** pauses and budget edits need a yes.
++ **From result to action:** you can act on an ad without opening each platform.
++ **Spending limit:** a daily cap per ad account starts at $50.
++ **Free to start:** 15 tasks a month with one ad account.
+- **Not a profit tool:** returns, fees and product costs aren't tracked.
+- **Platform-reported sales:** it uses the ad platforms' own counts.
+- **No bid strategies:** Target ROAS has to be set in Google Ads.
+overall: Punchy Mango is useful once you know your limits and want to check many ads against them. To find those limits, use a spreadsheet or a profit app first.
 :::
 
-## For making the line better
+## For raising your break-even point
 
 ::: tool klaviyo
-best: A second order
-how: An email after three weeks: "Out of foxes? We've got owls"
-If your product makes sense twice, a second order is the cheapest way to afford more for the first. Klaviyo sends those emails, and up to 250 profiles are free.
-Remember the rule: only count what's really come back.
-+ Moves the whole sum in your favor
-+ Shows what the emails brought in
-- It takes months until you know
-- The price grows with your list
-overall: Overall, better than fighting for another 50 cents per click.
+best: Earning more from each customer after the first order
+Klaviyo is a marketing platform for email, SMS, WhatsApp and push messages, used mainly by online stores. It combines customer and order data and sends automated messages based on what people do.
+A second order allows you to pay more for the first one, as described in step 6. In Klaviyo, you can set up a flow that starts some weeks after a purchase, for example when a consumable product is about to run out. Reports show the revenue from each flow, so you can use real figures in your calculation. The free plan covers 250 active profiles and 500 emails a month, which is enough to test one flow in a new store.
+* **Post-purchase flows:** send messages based on the order date or product.
+* **Abandoned cart emails:** recover visitors that ads have already brought in.
+* **Revenue reports:** attribute orders to individual messages.
++ **Lower dependence on ads:** repeat orders need little or no ad spend.
++ **Store data included:** messages can use past purchases.
++ **Free entry:** suitable for a small list.
+- **Slow effect:** it takes months to measure repeat orders.
+- **Price follows list size:** costs rise as you add profiles.
+overall: Klaviyo is worth setting up if customers have a reason to buy again. For one-time purchases, focus on order value instead.
 :::
 
 ::: tool googleanalytics
-best: The average order, by where people came from
-how: Is an order from Google larger than one from Instagram?
-We've used $48 for everything. But maybe people from one channel buy two pins, and people from the other buy one. Then they need two different lines. Analytics can show you order values by channel, for free.
-+ Free
-+ One surprise is guaranteed
-- Needs a clean setup
-- Its orders won't match the shop exactly
-overall: Overall, for the second round, when the simple line works.
+best: Comparing average order value by channel
+Google Analytics measures visits and purchases on your website and assigns them to traffic sources. It's free for most businesses, connects to Google Ads and can answer questions through its Ask Advisor assistant.
+The example in this guide uses one order value for all ads. In practice, visitors from search may buy more items than visitors from a social ad. Compare purchase revenue and number of purchases by channel to find out. If the averages differ clearly, calculate a separate break-even point for each channel. Purchases must be tracked with the correct value, and small differences from your store's own figures are normal.
+* **Channel reports:** show purchases and revenue by source.
+* **Ecommerce tracking:** records products and order values.
+* **Google Ads link:** shares conversions between both products.
++ **Neutral comparison:** applies one counting method to all channels.
++ **Free:** suitable even if you check it once a month.
++ **Shows drop-off:** funnels reveal where visitors leave the checkout.
+- **Setup required:** missing purchase values make the report unusable.
+- **Different totals:** its orders won't fully match the store.
+overall: Use Google Analytics to refine your limit once the basic calculation is in place. It doesn't replace the cost data from your store.
 :::
 
-## On one card
 
-For Dough & Behold, the whole post fits on this:
+## FAQ
 
-- Price: **$48**
-- Costs per order: **$23.69**
-- With returns, what's left: **$22.31** = break-even cost per sale
-- Break-even ROAS: **2.15**
-- Goal: **$14.31 per sale, or a ROAS of 3.35**
-- During a 20% sale: **$13.47 and 2.85**
+### What is a good break-even ROAS?
 
-Go with a sheet if you've got a few products. Go with TrueProfit if there are many, or sellerboard on Amazon. And go with Punchy Mango if you know your line and want to talk about which ads are crossing it.
+A lower break-even ROAS is better, because it means that you keep more of each sale. Stores with a margin of 50% before ads break even at 2, and those with 30% at 3.33. It's a result of your costs, so there's no target that applies to everyone.
 
-I've got a hope for the next years: that ad platforms ask what your product costs before they show you a green arrow. A few tools are getting close to that already.
+### How do I calculate break-even ROAS from profit margin?
 
-Until then, the card is on you. Write it, and hang it where you can see it when somebody says "but the ROAS is 3!"
+Divide 1 by your margin before ads, written as a decimal. A margin of 40% gives 1 / 0.4 = 2.5. Use the margin after shipping, payment fees and returns, not only after product cost.
 
-Then you can say "of what?"
+### What is the difference between ROAS and ROI?
+
+ROAS compares revenue with ad spend. ROI compares profit with all costs of the investment, including products and shipping. A campaign can have a ROAS of 2 and a negative ROI.
+
+### How often should I recalculate my break-even point?
+
+Review it every quarter, and also whenever prices, suppliers, shipping rates or return rates change. Always calculate it separately for a discount period before the sale begins.

@@ -3,229 +3,285 @@ title: 12 best AI ad tools for online courses and coaches in 2027
 keyword: ai ads for online courses
 kind: Best tools
 live: 2027-03-23T14:09:00Z
-desc: People buy the teacher before they buy the course. 12 AI ad tools for online courses and coaches, sorted by how long someone has spent with you.
+desc: Compare 12 AI ad tools for online courses and coaches, covering video clips, campaigns, sign-ups, testimonials, live classes and course sales.
 ---
-Think of the best teacher you ever had. How long did it take until you trusted them?
+An ad for a course or coaching program often asks for a large commitment from someone who has never heard of the teacher. A direct offer can work with a warm audience, but cold audiences usually need more information before they pay several hundred dollars.
 
-Let's say it was a chemistry teacher with a terrible tie, and it took about three weeks. If he'd walked up to you on day one and said "give me $390 and I'll change how you think about salt", you'd have crossed the street.
+The tools you need therefore depend on where people drop out. Some course creators don't reach enough people. Others get views but no sign-ups, or fill their free classes and sell few places.
 
-That's what most course ads do. They ask a stranger for $390 in the first six seconds, and then somebody concludes that ads don't work for courses.
+This guide covers 12 tools for the full path from the first video clip to the paid course. It also summarizes the main advertising rules for earnings and results. Product details are taken from the companies' websites and pricing pages, read in December 2026.
 
-I think it's the time that's missing. Nobody buys a course from a stranger, but they'll happily buy one from a person they've listened to for an hour. So an ad for a course or a coach has one small job: getting somebody from six seconds with you to ten minutes with you. Other things do the rest.
+## How ads for courses and coaching work
 
-So I've sorted this list by minutes. First the tools for the first few seconds, then the ones for ten minutes, for an hour, and for the weeks when you're really teaching. You'll also find the rules about promising money, because this corner of the internet has earned them.
+A typical path has four steps:
 
-This is all based on reading the companies' pages and the rule books. I don't coach anybody.
+1. **Attention:** a short clip or image introduces one problem and the teacher.
+2. **Trust:** a longer video, guide or free lesson shows how the teacher works.
+3. **Conversation or live class:** people ask questions and assess whether the course suits them.
+4. **Sale:** a course page, community or call leads to payment.
 
-Take a seat, any seat.
+For example, a four-week public speaking course costs $390. An ad with a 20-second clip leads to a free 50-minute class, and the paid course is offered at the end. The ads are measured by cost per sign-up, attendance rate and the number of sales per class, not only by clicks.
 
-## Count the minutes first
+Ask your last five customers what they watched or read before they paid. Their answers show which step your ads should lead to.
 
-Here's a small, invented business to think with. **Say It Out Loud** is a four-week course for people who have to give a wedding speech and would rather eat the microphone. Ines teaches it live to small groups. It's $390.
+## What to look for
 
-Now imagine what a buyer has seen before paying. Maybe three clips of 20 seconds, one video of nine minutes, and one free evening class of 50. That's an hour with Ines. By then she's not a stranger. She's the woman who said "stop apologizing in the first sentence", and it worked.
+- **Reuse of existing lessons:** recorded classes should become clips without a new production.
+- **Fees per sale:** some platforms charge a percentage. A higher monthly price can cost less once sales grow.
+- **Tracking:** your sign-up form and checkout need to support the Meta pixel or Google tag.
+- **Follow-up options:** you should be able to reach people who watched a video or registered for a class.
+- **Work for one person:** many coaches manage marketing alone, so setup and maintenance matter.
+- **Authenticity:** the teacher is a central part of the offer. Tools should help you edit your material without replacing you.
 
-Do this for your own last five buyers. Ask them what they'd watched or read before they paid. If the answer is always "that long video", you know what your ads should lead to.
+## Advertising rules for courses and coaching
 
-And you'll see quickly where it breaks. Plenty of coaches have a hundred clips and nothing that's ten minutes long. Others have a wonderful two-hour workshop that nobody's ever heard of.
+Check the current rules for your country before you publish. These points cause problems most often:
 
-## What you can't promise
+- **Earnings claims:** the US Federal Trade Commission acts against misleading claims about income. You need evidence for the results that customers can typically expect.
+- **Testimonials:** an unusual success story can mislead even if it's true. A small note such as "results not typical" may not be enough.
+- **Google Ads:** improbable results can't be presented as likely, and testimonials with specific results need a visible disclaimer.
+- **Meta:** ads shouldn't suggest that you know personal details about the reader, such as financial difficulties.
 
-I'm not a lawyer, so take this as a reason to read the real pages.
-
-- **Earnings.** The US Federal Trade Commission has put companies on notice about money-making claims. Misleading people about what they're likely to earn can cost real penalties, and so can saying that they don't need any experience when they do.
-- **The one star student.** A true story can still mislead. If one student earned $20,000 and most earned nothing, the FTC wants people to understand what's normal. "Results not typical" in tiny letters doesn't repair it.
-- **Google** doesn't allow an unlikely result to be sold as the likely one. Testimonials with specific results need a visible note that results vary, and if you guarantee something, you need a refund policy people can find.
-- **Meta** doesn't want ads that seem to know something about the reader's wallet. "Broke again this month?" is the kind of line that gets stuck.
-
-The good news is that a skill is easier to sell than a dream anyway. "You'll give a four-minute speech without reading it" is a promise Ines can keep.
-
-## What I paid attention to
-
-- **Does it bring more minutes, or only more views?** A view is not a minute.
-- **What happens to the price when a launch goes well?** Some take a share of every sale, and that adds up.
-- **Can one person run it?** Between lessons, with one free hand.
-- **Is your face still your face?** You're the product here, so I left out tools that replace the teacher with an avatar.
+Describe a skill the course teaches and avoid a guaranteed outcome. "Practice a five-minute speech and get feedback" is easier to support than a promise of a promotion.
 
 ## 12 best AI ad tools for online courses and coaches
 
 ::: names
 :::
 
-## The first few seconds
+| Tool | Best for | Starting price | Step |
+|---|---|---|---|
+| OpusClip | Clips from recorded lessons | Free, then $15 a month | Attention |
+| Meta Ads Manager | Reaching new students | Free to use | Attention |
+| Punchy Mango | Managing ads in a chat | Free, then $29 a month | Attention |
+| LinkedIn Campaign Manager | Professional training | Free to use | Attention |
+| Descript | Editing longer videos | Free, then $24 a month | Trust |
+| Claude | Messages and scripts | Free, then $20 a month | Trust |
+| Tally | Sign-up and application forms | Free, then $24 a month | Conversation |
+| Senja | Testimonials | Free, then $29 a month | Trust |
+| Livestorm | Live classes and webinars | $3 per attendee | Live class |
+| Skool | Community-based courses | $9 a month plus 10% | Sale |
+| Teachable | Recorded courses | $39 a month plus 7.5% | Sale |
+| Kajabi | An all-in-one business platform | $143 a month, billed yearly | Sale |
+
+## For creating and running ads
 
 ::: tool opusclip
-best: Finding the 20 good seconds inside a long lesson
-how: Feeding it one recorded class and keeping three clips out of all the ones it offers
-You've probably got hours of yourself on video already. OpusClip takes a long recording, looks for moments that work alone, cuts them upright and puts captions on them.
-It picks what sounds exciting, and that isn't always what makes people trust a teacher. For Ines I'd skip the joke and choose the moment where a student tries a line again and it's suddenly good.
-The free plan has 60 credits a month, with a watermark. Starter is $15.
-+ Uses material you already have
-+ Captions are included, and most people watch without sound
-- Clips can start in the middle of a thought, so check the first second
-- You need long recordings to begin with
-overall: Overall, wonderful for people who teach live, and useless for people who've never pressed record.
+best: Turning recorded classes into short video ads
+OpusClip uses AI to find suitable passages in long videos and turn them into short clips. It reframes them for vertical formats, adds captions and can publish them to social platforms. It supports more than 20 languages.
+Upload a recorded lesson or webinar and review the suggested clips. Choose passages in which you explain one idea or help a student, and make sure that the first sentence is understandable without context. The software ranks clips by their expected appeal, which doesn't tell you whether they attract suitable students. The free plan has 60 credits a month and adds a watermark. Starter costs $15 for 150 credits and removes it.
+* **Automatic clip selection:** finds passages in a long recording.
+* **Animated captions:** make clips understandable without sound.
+* **Reframing:** keeps the speaker visible in vertical video.
+* **Filler removal:** cuts pauses and filler words.
++ **Uses existing lessons:** no separate ad shoot is needed.
++ **Efficient testing:** one class can produce several messages.
++ **Low starting price:** suitable for individual coaches.
+- **Requires recordings:** new teachers need material first.
+- **Selection needs review:** clips can leave out necessary context.
+overall: OpusClip is a good starting point if you teach live and record your classes. For detailed editing of one video, Descript is better.
 :::
 
 ::: tool metaads
-best: Showing those clips to people who've never heard of you
-how: Running three clips, all leading to the same free class
-Facebook and Instagram are where most hobby and life courses find their people. Nobody searches for "how to stop shaking during a toast" in March, but they'll stop for a clip about it.
-Ads Manager is free and has all of Meta's options in it, sign-up forms included. You can also show ads to people who've already watched most of a video. For a teacher I find that the most useful button in the building, because those people have given you minutes.
-It's a big, busy cockpit, though, and it'll suggest AI changes to your ad while you're not looking. Read what's switched on before you publish.
-+ Can follow up with people who watched
-+ Costs nothing itself, you only pay for the views
-- Takes a few evenings to learn
-- Optional AI edits might change how your clip looks
-overall: Overall, the place to start if people don't know yet that they want your course.
+best: Reaching people who aren't searching for a course yet
+Meta Ads Manager runs campaigns on Facebook, Instagram, Messenger and Audience Network. It includes video ads, lead forms, website campaigns and tools for building audiences.
+Its main advantage for courses is the option to create audiences from video viewers. You can show clips to a broad audience first and then invite people who watched a large part to a free class. That second group already knows you. Use a sales campaign only when the pixel records enough purchases, and begin with sign-ups if your sales numbers are low. Check the automatic creative settings before you publish, since they can change text, music or image format.
+* **Video audiences:** group people by how much they watched.
+* **Lead forms:** collect sign-ups inside Facebook and Instagram.
+* **Lookalike audiences:** find people similar to your customers.
++ **Suitable for interest-based topics:** reaches people before they search.
++ **Detailed audience options:** separate new and warm audiences.
++ **No platform fee:** the budget goes to the ads.
+- **Setup takes time:** beginners need to learn campaign goals and tracking.
+- **Policy reviews:** claims about money, health or personal problems can be rejected.
+overall: Meta is the first channel to test for most consumer courses. It needs a useful free class or video behind the ad.
 :::
 
 ::: tool mango
-best: Coaches who already do everything in a chat with Claude or ChatGPT
-how: Asking "Which of my ads got the most free class sign-ups in the last 30 days, and what did one cost?"
-Punchy Mango connects your ad accounts to Claude, ChatGPT or Cursor (now Grok Build). You ask in normal words, and it reads your results for up to 90 days on Meta, Google, TikTok, LinkedIn and six more.
-It can also build a sign-up campaign on Meta or LinkedIn, with the form. New ones are always paused and nothing changes until you say yes. There's a daily limit as well, $50 per ad account at the start, and only you can raise it. If you've ever launched something at midnight, you'll like that.
-It won't tell you about minutes. It sees sign-ups and sales, not who stayed until the end of your class. And it can't upload your student list to find similar people, which is a pity, since a good student list is gold.
-+ You can begin for free, with 15 tasks each month
-+ Makes pictures, video and voice too, with the price shown first
-- No audiences from a customer list
-- Nothing to log in to and look at, it all happens in the chat
-overall: Overall, good if menus are what's stopping you. If you love Ads Manager, you won't need it.
+best: Coaches who want to manage ads without learning several dashboards
+Punchy Mango is an AI agent that manages paid ads through ChatGPT, Claude or Cursor (now Grok Build). It supports Meta, Google, TikTok, LinkedIn and six other platforms and can generate images, videos and voiceovers.
+You can ask it to prepare a campaign for free class registrations with a lead form on Meta or LinkedIn. It shows the audience, budget and text before you approve them and creates the campaign paused. Later, it can list who signed up and compare the cost per sign-up of your ads. It doesn't know who attended or bought unless that's tracked by the ad platform. It also can't create audiences from a customer list.
+* **Lead campaigns:** include form creation and sign-up lists.
+* **Results in plain language:** compare ads over up to 90 days.
+* **Creative production:** makes additional images and clips.
++ **Little platform knowledge needed:** you describe the task in words.
++ **Spending protection:** each account starts with a $50 daily limit.
++ **Free entry:** 15 tasks a month for one ad account.
+- **No customer list audiences:** existing students can't be uploaded.
+- **No attendance data:** compare it with your webinar tool.
+overall: Punchy Mango suits solo coaches who prefer guided steps and want to approve each change. Experienced advertisers have more options in Ads Manager.
 :::
 
 ::: tool linkedinads
-best: Coaches whose clients can put it on the company card
-how: Offering one page of real advice to a single job title
-If you coach new managers, or teach finance to people who aren't in finance, your buyer has a job title. LinkedIn lets you choose it. Its Campaign Manager can also suggest an audience and write a first draft of the ad.
-Clicks cost more than on Facebook, so the thing you sell has to cost more as well. For a $390 speech course I wouldn't do it. For a $4,000 program that an employer pays for, it's probably my first stop.
-+ Job titles, company sizes and industries
-+ The employer pays, so the price scares people less
-- Too expensive for hobby courses
-- Drafts sound like LinkedIn, so rewrite them
-overall: Overall, ignore it if you teach watercolor, and don't if you teach bosses.
+best: Coaching and training for professionals
+LinkedIn Campaign Manager is LinkedIn's advertising platform. You can select audiences by job title, seniority, industry and company size and use formats such as image, video, document and lead ads.
+It's relevant if your participants buy a course for their career or if an employer pays. A program for new managers, for example, can be shown only to people in that role. LinkedIn clicks usually cost more than clicks on Meta, so calculate whether the price of your offer allows for that. A $390 course has less room than a corporate program for several thousand dollars. The integrated AI can suggest audiences and draft copy from your page.
+* **Professional targeting:** uses job and company information.
+* **Lead gen forms:** fill in profile details automatically.
+* **Document ads:** share a guide or workbook in the feed.
++ **Suitable for corporate buyers:** reaches managers and training staff.
++ **Qualified audience:** less need for broad targeting.
++ **Drafting help:** creates first versions of ads.
+- **High cost per click:** low-priced courses can become unprofitable.
+- **Less suitable for hobbies:** personal interests are better covered by Meta or TikTok.
+overall: Choose LinkedIn for professional programs with a higher price. For hobby and lifestyle courses, begin on Meta.
 :::
 
-## The first ten minutes
+## For content, forms and testimonials
 
 ::: tool descript
-best: Editing a teaching video by deleting words
-how: Cutting a 25-minute ramble down to the nine minutes that matter
-Descript writes down everything you say, and you edit the video by editing that text. Delete a sentence and it's gone from the film. For teachers, who usually think in words and not in timelines, that's a gift.
-It takes out the "ums" for you too. Leave a few in. A person who never says "um" sounds like an ad.
-The free plan gives you one hour of media a month, and Hobbyist is $24.
-+ You can read your video before you cut it
-+ Good for lessons, not only for ads
-- One free hour is gone quickly
-- Better at talking than at fancy pictures
-overall: Overall, the tool I'd pay for first, because the ten-minute video is what most coaches are missing.
+best: Editing teaching videos through the transcript
+Descript is a video and podcast editor that converts speech to text. If you delete a sentence in the transcript, the corresponding part of the video is removed. It also improves sound, adds captions and creates clips.
+This method suits teachers who think in terms of content and not timelines. You can shorten a 25-minute recording to a focused 10-minute lesson and use it as the next step after an ad. In contrast to OpusClip, you decide in detail what remains. The free plan includes one hour of media a month. Hobbyist costs $24 a month, or $16 billed yearly, for 10 hours.
+* **Text-based editing:** changes video by changing words.
+* **Studio Sound:** improves recordings made without a studio.
+* **Filler word removal:** cuts repeated words and pauses.
+* **Clip creation:** produces short versions for ads.
++ **Easy to learn:** no knowledge of traditional video editing is required.
++ **Useful for ads and lessons:** one tool covers both.
++ **Precise control:** shortens content without losing the main point.
+- **Media limits:** longer courses require a higher plan.
+- **Limited visual effects:** complex animation needs other software.
+overall: Descript is the best choice for creating the longer video that builds trust. If you only need many quick clips, OpusClip is faster.
 :::
 
 ::: tool claude
-best: Working out what the ad should say before you film it
-how: Pasting in twenty student messages and asking what they were afraid of before they signed up
-Your students have written your ads for you. They're in your inbox, in sentences like "I nearly didn't come because I thought everybody else would be good at it".
-Put those into Claude (without names) and ask for the five worries that come up most. Each worry is a clip. Ask it as well to argue against your sales page like a tired, suspicious person would.
-What it writes itself tends to be smooth. Your own voice is the reason people come, so let it think and do the talking yourself.
-+ Finds patterns in messages you've stopped seeing
-+ You won't need to pay for a job this small
-- Knows nothing about your results unless you tell it
-- Its first draft sounds like everybody's course
-overall: Overall, a thinking partner and not your ghostwriter.
+best: Finding messages in student questions and feedback
+Claude is an AI assistant for analyzing text, planning and writing. For course creators, it can review surveys, emails and transcripts and turn the results into ad concepts or video scripts.
+Remove names from 20 to 30 student messages and ask which concerns came up before enrollment. Each concern can become a clip, for example the worry that everyone else has more experience. You can also have Claude review your sales page for unclear promises and claims that need proof. It doesn't replace your own language, so record the script in your words and don't read it exactly. The free plan is sufficient for this work.
+* **Feedback analysis:** groups questions and objections.
+* **Script drafts:** create short outlines for clips.
+* **Claim review:** marks statements that may be misleading.
++ **Based on real customers:** ads address actual concerns.
++ **Covers several tasks:** useful for pages, emails and class outlines.
++ **No ad budget required:** improve the message before you test it.
+- **No legal approval:** its review doesn't replace the official rules.
+- **Generic without material:** quality depends on the feedback you provide.
+overall: Claude helps you decide what to say before you produce ads. It's most useful for teachers who already have student feedback.
 :::
 
 ::: tool tally
-best: A short, friendly form between the ad and the call
-how: Three questions, and an honest "this isn't for you" at the end for the wrong people
-Coaches lose whole afternoons on calls with people who were never going to buy. A form with a few questions saves both of you the time.
-Tally's free plan has no limit on forms or answers, within fair use. If you want the Meta Pixel on it, so that Facebook learns who signed up, that's in Pro for $24 a month.
-Don't make it long. After the fourth question it starts to feel like the dentist.
-+ Free, and really quick to build
-+ Can send people to different endings
-- The tracking tag needs the paid plan
-- It's a form, so it won't write emails afterwards
-overall: Overall, small, cheap and worth it for anyone who sells through calls.
+best: Registrations, applications and short questionnaires
+Tally is an online form builder that works like a text document. It supports payments, file uploads, calculations and conditional questions, and an AI assistant can create the form.
+Coaches can use it between an ad and a call. Ask about the participant's goal, experience and budget, and show a different ending depending on the answers. That prevents calls with people who aren't a good fit. The free plan has unlimited forms and responses within fair use limits. To measure ad conversions with the Meta pixel, you need Pro at $24 a month. Tally doesn't send a complete email sequence, so connect it with an email tool.
+* **Conditional logic:** changes questions and endings.
+* **Integrations:** send responses to Google Sheets, Notion and others.
+* **Payments:** collect fees directly in a form.
++ **Generous free plan:** covers most small programs.
++ **Quick setup:** no design experience is necessary.
++ **Better preparation:** you know the participant's goal before a call.
+- **Pixel on Pro:** ad tracking requires a subscription.
+- **No complete CRM:** follow-up takes place elsewhere.
+overall: Tally is a good addition for coaches who sell through applications or calls. If registrations happen in Livestorm or Kajabi, you may not need it.
 :::
 
 ::: tool senja
-best: Collecting what students say, in their own words
-how: Asking on the last day of the course, when they're still proud
-Senja gathers text and video testimonials with a link, brings in the ones you already have on other sites, and turns them into pictures and pages. Fifteen of them are free, and paid plans begin at $29 a month.
-Remember the rules from above. "I spoke for four minutes and my sister cried" is lovely. "I made my money back in a week" needs a lot more care. And ask before you put a face in an ad.
-+ Makes it easy for students, so more of them answer
-+ Free for your first 15
-- Won't check if a quote is allowed in an ad
-- Needs happy students, and those take a while
-overall: Overall, start on day one of your next group and not when you need a quote.
+best: Collecting testimonials for ads and sales pages
+Senja collects and publishes customer testimonials. It supports text and video, imports reviews from more than 30 platforms and creates images, widgets, videos and case studies.
+Send the request at the end of the course and ask specific questions: what the student found difficult before, what changed and who would benefit from the course. The answers provide credible material for ads and the course page. Senja doesn't decide whether a statement is allowed in an ad, so check results and earnings claims yourself and obtain permission. The free plan includes 15 testimonials. Paid plans at $29 and $59 a month remove that limit.
+* **Collection forms:** guide students through text or video feedback.
+* **Import function:** gathers existing reviews.
+* **Ad-ready images and clips:** turn quotes into creatives.
++ **Organized evidence:** testimonials can be filtered by topic.
++ **Useful free plan:** enough for a first group.
++ **Several formats:** one response works on pages, posts and ads.
+- **Depends on participation:** new courses may have few testimonials.
+- **Responsibility remains with you:** claims require a separate review.
+overall: Senja is worthwhile once you have satisfied students. For a new course, offer a small first group and ask for feedback.
 :::
 
-## The whole hour
+## For live classes and course sales
 
 ::: tool livestorm
-best: A free live class people can join in the browser
-how: Running the same 50 minutes twice a month and changing one thing each time
-A live class is the fastest way to give a stranger an hour with you. Livestorm does the sign-up page, the reminder emails, the room and the replay, and guests don't need to install anything.
-You pay per person who shows up, $3 on the Pro plan, bought as a pack for the year. The example on its page is 400 people. For a $390 course the math works if even two people out of 40 buy. For a $29 course it doesn't, so record something instead.
-Its AI can cut replays into clips, as an add-on. Then you're back at the first few seconds, with new material.
-+ The page, the emails and the room are in one place
-+ You see who came and how long they stayed
-- A pack for a year is a real decision
-- Too much for a tiny course
-overall: Overall, for courses above a few hundred dollars and teachers who are better live.
+best: Free introductory classes and webinars
+Livestorm is a browser-based platform for webinars, meetings and online events. It provides registration pages, reminder emails, live sessions, replays and attendance reports.
+A live class allows people to experience your teaching before they buy. Participants join without installing software, and you can see who attended and for how long. The Pro plan charges $3 per attendee and session, bought as a package for 12 months. If 40 people attend and two buy a $390 course, revenue is $780 and attendance costs $120, before ads. With a $29 course, the same class would lose money. Creating clips from replays requires the AI Studio add-on.
+* **Registration pages:** collect sign-ups from ads.
+* **Automated emails:** remind people before the event.
+* **Engagement data:** shows attendance and participation.
++ **Complete webinar process:** fewer separate tools are required.
++ **No installation:** makes participation easier.
++ **Pay for attendees:** registrations that don't show up aren't charged.
+- **Package commitment:** you purchase credits in advance.
+- **Unsuitable for low-priced offers:** the cost per attendee is too high.
+overall: Livestorm fits courses above a few hundred dollars that are sold through live classes. For small groups, a standard video call may be enough.
 :::
 
-## The weeks after that
-
 ::: tool skool
-best: Coaches whose students stay for each other
-how: Giving away a small free group and selling the course inside it
-Skool puts a community, the lessons and live calls on one simple page. People come for the course and stay because somebody named Dave answered their question at 6 am.
-There are two prices. Hobby is $9 a month and Skool keeps 10% of what you take. Pro is $99 and the cut is 2.9%. My math says they cost the same at about $1,270 of sales a month. Above that, take the big one.
-Your group can also show up in Skool's own directory, so there's a chance of students who didn't cost you an ad.
-+ Very little to set up
-+ Members can find you without an ad
-- 10% on the small plan hurts once it's going well
-- An empty group is worse than no group, and you have to feed it
-overall: Overall, great for people who like people.
+best: Courses built around a community
+Skool combines a community, course lessons, a calendar and live calls in one platform. It's used by coaches who want members to interact and stay subscribed over a longer period.
+You can lead people from ads to a free group, publish useful lessons and offer the paid program inside. This requires regular activity, because an empty community doesn't build trust. Hobby costs $9 a month plus 10% of each payment. Pro costs $99 plus 2.9%. Both cost about the same at $1,270 in monthly sales, and Pro is cheaper above that. Members and courses are unlimited on both plans.
+* **Community feed:** keeps discussions and announcements together.
+* **Course area:** hosts lessons and videos.
+* **Live calls:** are included without a member limit.
+* **Affiliates:** let members recommend your group.
++ **Simple setup:** there are few design decisions.
++ **Low initial cost:** suitable for testing an offer.
++ **Supports retention:** members have a reason to return.
+- **High fee on Hobby:** 10% becomes expensive as sales increase.
+- **Ongoing moderation:** the community needs regular attention.
+overall: Skool is a good choice for group coaching and memberships. For self-paced courses without interaction, Teachable is more suitable.
 :::
 
 ::: tool teachable
-best: Selling recorded lessons with the least fuss
-how: One course, one page, and the ad tracking switched on before the first click
-Not everybody wants a community. Some of us want to put lessons online, take money and go for a walk. Teachable does that, and you can add your Meta and Google tracking in the settings.
-The $39 plan takes 7.5% of every sale. The $89 plan takes nothing. So at $667 of sales a month, it's a tie. For Ines that's not even two students.
-+ Simple for you and for students
-+ Tracking doesn't need a developer
-- The cheap plan isn't so cheap
-- You'll still need something else for live classes
-overall: Overall, the quiet, sensible pick.
+best: Selling self-paced courses with little administration
+Teachable is a platform for courses, coaching and digital downloads. It includes a checkout, student apps, tax handling, quizzes and tools for creating and translating content with AI.
+Create a sales page, add your tracking codes and send warm audiences directly to the course. Upsells and cart recovery can raise the revenue from each ad click. Starter costs $39 a month plus 7.5% of each sale. Builder costs $89 without a transaction fee. The two cost the same at about $667 in monthly sales, so two sales of a $390 course already favor Builder. Card processing fees apply in addition.
+* **Course builder:** supports video, text, quizzes and scheduled lessons.
+* **Checkout tools:** include upsells and abandoned cart emails.
+* **Student apps:** give access on iOS and Android.
++ **Clear focus on courses:** easier than a full marketing suite.
++ **Tax support:** calculates and pays taxes in many countries.
++ **Trial and guarantee:** 7 free days and a 30-day guarantee.
+- **Transaction fee on Starter:** low monthly pricing can be misleading.
+- **Separate webinar tool:** free live classes need another solution.
+overall: Teachable suits creators who want to sell recorded courses quickly. Choose Skool if student interaction is the main value.
 :::
 
 ::: tool kajabi
-best: People who've got a real business and nine subscriptions
-how: Moving the emails, the pages and the course into it, and cancelling the rest
-Kajabi wants to replace everything: the course, coaching, community, website, emails and checkout. It doesn't take a share of your sales, though card fees still apply.
-That costs $143 a month if you pay for the year, with room for 2,500 contacts. For a first course I think that's too much, too early. For somebody who's paying for five tools that don't talk to each other, it might come out cheaper.
-+ One login instead of nine
-+ No cut of your sales
-- Expensive before you've sold anything
-- Leaving later means moving everything at once
-overall: Overall, the place you move into, not the place you start in.
+best: Established experts who want one system for marketing and delivery
+Kajabi is an all-in-one platform for knowledge businesses. It includes courses, coaching, communities, websites, landing pages, email, checkout and automation.
+All steps after the ad can happen in one system. A visitor registers on a landing page, receives emails and later buys the course, and the contact record remains the same. This reduces integrations and makes the path easier to analyze. Basic costs $143 a month billed yearly for 2,500 contacts. Kajabi doesn't take a share of sales, although payment processing fees apply. For a first course with uncertain demand, the fixed cost is high.
+* **Landing pages and funnels:** connect ads with offers.
+* **Email marketing:** sends unlimited messages to included contacts.
+* **Courses and communities:** deliver the product after the purchase.
++ **Fewer subscriptions:** replaces several separate tools.
++ **No revenue share:** costs stay stable as sales grow.
++ **Unified customer data:** marketing and course activity are connected.
+- **High fixed price:** new creators pay before they know the demand.
+- **Complex migration:** changing platforms later affects many processes.
+overall: Kajabi is suitable for coaches with regular sales and several products. Start with Teachable or Skool if you're still testing your first offer.
 :::
 
-## Where are your missing minutes?
+## How to choose
 
-**Nobody knows you exist.** Take **OpusClip** and **Meta Ads Manager**. Three clips, and one place they lead to.
+- **Not enough people know you:** create clips with OpusClip and test them on Meta.
+- **People watch but don't register:** make a stronger 10-minute video in Descript and clarify the message with Claude.
+- **People register but don't buy:** teach a live class with Livestorm and add testimonials from Senja.
+- **Your offer is for professionals:** test LinkedIn with a specific job role.
+- **Ad management takes too much time:** use Punchy Mango for campaign setup and result checks.
+- **You haven't chosen a course platform:** select Teachable for recorded lessons, Skool for a community or Kajabi for a complete system.
 
-**They see you and don't stay.** You need the ten-minute thing. **Descript**, and **Claude** to find out what it should be about.
+Before you set a budget, calculate how much you can pay for one student. Our guide to [ROAS and break-even cost per sale](/blog/how-to-work-out-roas-and-break-even-cost-per-sale) includes the formula.
 
-**They stay and don't buy.** Teach live for an hour with **Livestorm**, and let old students speak through **Senja**.
+## FAQ
 
-**Everything works, and it's a mess.** Then **Kajabi**. Or keep it small with **Teachable**, or loud with **Skool**.
+### Do paid ads work for online courses?
 
-**Punchy Mango** makes sense if you'd like to run the ads by talking, and **LinkedIn** if a company pays the bill.
+They can work if the course price covers the cost of finding a student and the ad leads to a convincing next step. Test a free lesson or class before you send cold audiences to a sales page.
 
-Before you spend anything, work out what one student may cost you. I've explained the math in [how to work out ROAS and your break-even cost per sale](/blog/how-to-work-out-roas-and-break-even-cost-per-sale).
+### Which ad platform is best for coaches?
 
-There'll be a lot of AI teachers soon, and some will be good. They'll have endless patience and perfect lighting. But I don't think anybody will cry at graduation because of one. People remember the person who noticed they were nervous.
+Meta is a good starting point for consumer topics such as fitness, hobbies or personal skills. LinkedIn is more suitable for leadership, sales and other professional programs. Google Search works if people already search for the type of course.
 
-So go and record ten honest minutes. And if your tie's terrible, leave it on. It worked for chemistry.
+### How much should I spend on ads for an online course?
+
+Start with an amount that can produce enough sign-ups to judge the offer. If a sign-up costs $8, a $400 test brings about 50. Then compare attendance and sales with your maximum cost per student.
+
+### Can I use student testimonials in ads?
+
+Yes, with permission and as long as they don't mislead. Be careful with income, health and other specific results. Explain what students can typically expect and keep evidence for the claim.
+
+### Should I send ads directly to a course page?
+
+This is most suitable for inexpensive courses and people who already know you. For higher prices, a free class, detailed video or application form usually gives people more information before the purchase.

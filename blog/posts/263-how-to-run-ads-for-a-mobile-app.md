@@ -3,313 +3,396 @@ title: How to run ads for a mobile app
 keyword: run ads for a mobile app
 kind: How to
 live: 2027-03-24T21:15:00Z
-desc: How to run ads for a mobile app when you sell a subscription, with the first platform, a budget, what to track, six weeks and 13 tools.
+desc: Learn how to run ads for a mobile app, from target cost and tracking to Apple Ads, Google App campaigns, a six-week test and the right tools.
 ---
-Congratulations, 400 people installed your app this week. It cost $900. Do you know how many of them will pay you?
+App ads are often judged by cost per install. That number is easy to find, but it doesn't show whether people subscribe, buy something or delete the app after a day.
 
-Most people I'd ask couldn't say. They'd open the ad account and show me the price per install. It's a nice number! It goes down when things go well and up when they don't. It just has nothing to do with your bank account until you connect it to one.
+Measuring real results is more difficult than for a website. The install takes place in Apple's or Google's store, a free trial delays the first payment, and privacy rules limit the data you receive. These points need to be solved before you increase your budget.
 
-That's what makes app ads different from other ads. There's a store in the middle that isn't yours, a trial that hides the answer for a week, and Apple's privacy rules on top. By the time you know, you've already spent next week's money.
+This guide explains how to calculate a target cost, prepare the store page, connect ads with revenue and run a six-week test. The example is a small iPhone app for recording bird sightings that sells a yearly subscription. The steps also apply to other subscription apps.
 
-So I'd go slower than the ad platforms would like. In this post we'll take one small subscription app and go through it in order: what an install may cost, what has to be measured before the first ad, which platform goes first, six weeks on the calendar, and where you stop. Then 13 tools with the job I'd give each one.
+## What you need
 
-It's based on Apple's and Google's documentation and on what these companies publish. I haven't launched an app with this plan.
+- **A published app:** with a clear store page and a stable onboarding process.
+- **A monetization model:** a subscription, purchase or measurable in-app action.
+- **Revenue tracking:** a subscription tool or your own system that records trials, payments and refunds.
+- **An account with one ad platform:** Apple Ads for iPhone or Google Ads for Android.
+- **A test budget:** the example uses $900 over six weeks.
+- **A developer:** for software development kits (SDKs) and event tracking.
 
-Phones out. Let's go.
+## Step 1: Calculate what an install may cost
 
-## The app: Pocket Perch
+Use your organic installs to estimate how many people start a trial and pay. The example app has these figures:
 
-**Pocket Perch** helps you write down which birds you've seen. You hear something, you look it up, you add it to your list, and your sister-in-law gets jealous. I made it up, together with all the numbers here.
+| Item | Value |
+|---|---|
+| Yearly subscription | $29.99 |
+| Revenue after a 15% store fee | About $25.50 |
+| Trials per 100 installs | 28 |
+| Paying customers per 100 installs | 9 |
+| Revenue per install in the first year | About $2.29 |
 
-- It's on iPhone first. Android comes later.
-- It costs **$29.99 a year**, after a 7-day trial.
-- Of 100 people who install it, **28** start a trial and **9** end up paying.
+The calculation is 9 × $25.50 ÷ 100. An install can therefore cost up to $2.29 before the app loses money in the first year. A target of $1.80 leaves room for refunds and other costs. It corresponds to $20 per paying customer.
 
-Let's say the store keeps 15% (check your own share). Then one paying person is worth about **$25.50** in the first year. Nine of them are $229.50. Divided by the 100 installs, that's **$2.29** for an install.
+Use **cost per paying customer** as your main metric. Installs from different keywords can cost the same and still convert at different rates. Check your own store fee, since it depends on the program and subscription.
 
-So $2.29 is break-even in year one. I'd aim for **$1.80** or less, because some people ask for refunds, and because I'd like Pocket Perch to exist next year.
+If only one or two of 100 people pay, improve the app, price or trial before you buy more traffic.
 
-You can also turn it around: a *payer* may cost up to $25.50. I prefer that number. Installs from different ads aren't worth the same, and a payer is always a payer.
+## Step 2: Prepare the store page and onboarding
 
-## Three things to fix while ads are still off
+Almost every app ad leads to the store page. Improve these elements first:
 
-**The store page.** Every ad for an app ends there. If people arrive and don't install, you're paying for window shopping. The first screenshot should show the thing working, with a sentence a stranger understands. "Your life list, in your pocket" is cute. "Write down every bird you see" gets installed.
+1. **First screenshot:** show the main function and explain it in a few words. "Record every bird you see" is clearer than a slogan.
+2. **Subtitle and description:** use terms that people search for.
+3. **Ratings:** reply to problems and fix frequent errors before you advertise.
+4. **First session:** let people reach the main function quickly. Avoid a required account at the start if the app doesn't need it.
+5. **Trial screen:** show the price, billing period and end of the trial clearly.
 
-**The first two minutes.** If someone opens Pocket Perch and has to create an account before adding a robin, they're gone. Watch three people install it. Say nothing. It's painful and it's free.
+Watch three people who don't know the app install and use it. Don't explain anything. Note where they stop or ask a question, and correct those points before the campaign.
 
-**The trial screen.** Do people understand what it costs and when? Honest wording loses you a few trials and saves you the refunds.
+## Step 3: Set up tracking
 
-If fewer than two or three out of 100 people end up paying, stay here for a while. Ads won't fix it. They'll only show it to more people, faster.
+You need to connect three events:
 
-## What has to be counted
+- **The ad:** campaign, ad group and keyword.
+- **The install:** the platform that receives credit for it.
+- **The revenue:** trial start, first payment, renewal and refund.
 
-There are three things to connect, and each one lives somewhere else:
+**For Apple Ads,** a subscription platform such as RevenueCat or Adapty can link attribution data with revenue. Apple can attribute an install within 30 days of a tap or one day after an ad view, so check which definition a report uses.
 
-1. **The ad.** Which campaign and which keyword.
-2. **The install.** Apple Ads can tell your app that somebody came from an Apple ad. Apple counts an install if it happens within 30 days of a tap, or within a day of seeing the ad.
-3. **The money.** Trial started, trial turned into a payment, refund.
+**For several ad networks,** use a mobile measurement partner (MMP) such as Singular. It applies the same attribution rules to all platforms. Meta, Google and TikTok may otherwise claim the same install.
 
-For Apple Ads, a subscription tool can join these three without much work. For Meta, TikTok and the rest, you usually need a measurement partner's code in the app.
+**For iPhone privacy,** understand the limits of Apple's AdAttributionKit. It works without the tracking permission prompt, but reports arrive with a delay, usually 24 to 48 hours after the app is opened. Details can be missing when the number of installs is low.
 
-On iPhones there's also Apple's own system, called AdAttributionKit. It doesn't need the "Allow tracking?" question. But the reports arrive 24 to 48 hours after someone opens the app, and details are left out when only a few people installed. With ten installs a day, you'll see lots of blanks. That isn't a bug. It's Apple being Apple.
+Test the complete path before launch. Start a trial with a test account and check that it appears in your subscription tool. If you can't connect the ad and the payment, don't start with a large budget.
 
-So start on the one platform where the counting is easiest.
+## Step 4: Decide where to advertise first
 
-## Apple Ads first, and it isn't close
+**Apple Ads** is a good first channel for an iPhone app. People search in the App Store and can install immediately. Keywords also show which need led to the install.
 
-For Pocket Perch I'd begin with **ads in App Store search**. There are three reasons.
+**Google App campaigns** are the main option for Android. They run across Search, Google Play, YouTube and partner apps. Google selects placements and combinations automatically. For install campaigns, it recommends a daily budget of at least 50 times the target cost per install. With a $1.80 target, that's $90 a day.
 
-People there are searching for an app, with their thumb already next to the button. Someone who types "bird identifier" doesn't need a funny video. The keyword tells you what they wanted, too. And you can follow it from the word to the payment.
+**Meta and TikTok** are suitable for apps that can be explained in a short video. They need regular new creatives and reliable event tracking. Add them after the first channel has shown what a paying customer costs.
 
-Google's **App campaigns** would be the first choice if you were on Android. They do a lot by themselves, across Search, Google Play, YouTube and other apps. But look at the budget. For install campaigns, Google's help pages recommend a daily budget of at least **50 times** what you want to pay per install. At $1.80, that's **$90 a day**. So it isn't a "let's try it with ten dollars" platform.
+From January 2027, new TikTok app promotion campaigns created through its marketing interface for external tools have to use the automated Smart+ type.
 
-**Meta and TikTok** come after that, once you know what a payer is worth and have videos that show the real app. If you'd like all the platforms next to each other, I've compared the [best ad platforms for mobile apps](/blog/best-ad-platforms-for-mobile-apps).
+Our comparison of the [best ad platforms for mobile apps](/blog/best-ad-platforms-for-mobile-apps) describes more channels.
 
-One change to know about if you build TikTok campaigns through another tool: from January 2027, new app campaigns made that way have to be TikTok's automatic kind, called Smart+.
+## Step 5: Set the budget and bids
 
-## The budget, starting from the payer
+Begin with the number of paying customers you want to observe. With 30 customers at $20 each, you need $600. Some keywords won't produce customers, so the example plans $900 over six weeks, or about $21 a day.
 
-I want to see at least **30 payers** before I believe anything. At $20 each, that's $600. Some of the money will go to words that don't work, so I'd plan **$900 over six weeks**. That's a bit more than $21 a day.
+A smaller test of $300 can show which keywords generate installs. It usually doesn't provide enough payments for a reliable decision.
 
-With $300 you'll learn which words bring installs. You won't learn which words bring payers, and that's fine as long as you don't pretend.
+Calculate the maximum cost per tap from your store conversion rate:
 
-Set a highest price for a tap as well. If about half the people who tap also install, a $0.90 tap makes a $1.80 install. If it's a quarter, the same tap makes a $3.60 one. Your own rate shows up after a few days, so begin low.
+- If 50% of taps lead to an install, a $0.90 tap results in a $1.80 install.
+- If 25% lead to an install, the maximum tap price for the same target is $0.45.
 
-## Build four small campaigns
+Start with a cautious bid. Raise it only if a relevant keyword gets too few impressions and earlier installs convert into trials.
 
-This is a common way to set up Apple Ads, and it keeps things readable.
+## Step 6: Build the Apple Ads structure
 
-- **Your own name.** "pocket perch". Cheap, and it stops others from standing in front of you.
-- **What it does.** "bird log", "bird list app", "birdwatching journal".
-- **Other apps' names.** People looking for a competitor. They cost more and install less. Keep the budget small.
-- **Discovery.** Apple searches for new words for you. When one works, move it to the group where it belongs, and block it here so that you don't pay twice.
+Use four search campaigns so that budgets and results remain easy to compare:
 
-Here's how I'd get the words:
+- **Brand:** your app name and close variations.
+- **Category:** terms for the function, such as "bird log" or "birdwatching journal."
+- **Competitors:** names of similar apps. These often have lower conversion rates, so limit the budget.
+- **Discovery:** broad match and Search Match to find new terms.
 
-::: prompt Find words for App Store search ads
-My app is [name]. It helps [who] to [do what]. It costs [price] after a [length] trial.
+Use exact match in the first three campaigns. When Discovery finds a useful search, add it as an exact keyword to the suitable campaign and as a negative keyword in Discovery. This prevents both campaigns from targeting it.
 
-Give me 40 searches people might type into the App Store when they need this. Sort them into: what it does, the problem they have, other apps' names, and too broad. For each one, tell me how likely it is that this person would pay for a yearly subscription, and why. Mark every word where somebody might expect a free app.
+This prompt helps you collect ideas:
+
+::: prompt Find keywords for App Store ads
+My app is [name]. It helps [audience] to [main benefit]. It costs [price] after a [length] trial.
+
+Suggest 40 searches people might enter in the App Store. Group them into function, problem, competitor and too broad. For each search, explain whether the person is likely to need this app and whether they may expect a free product. Don't estimate search volume. Mark the terms I should check first in a keyword tool.
 :::
 
-And before you switch it on:
+Check popularity and relevance in a keyword tool before you add the terms. A detailed setup is available in our guide on [how to set up Apple Search Ads with AI](/blog/how-to-set-up-apple-search-ads-with-ai).
 
-::: prompt Check the App Store campaign first
-Look at the paused Apple campaign for [app]. Don't change anything. Tell me the daily budget, the highest bid, the countries, and every keyword.
+## Step 7: Review the campaigns before launch
 
-Then answer: what's the most this can spend in a week? Which keywords overlap with another campaign? Which three would you remove, if I only care about people who pay and not about installs?
+Check countries, budgets, maximum bids, match types and negative keywords while the campaigns are paused. With an AI tool that can read your Apple Ads account, use this prompt:
+
+::: prompt Review paused Apple Ads campaigns
+Review the paused Apple Ads campaigns for [app]. Don't make changes.
+
+List the countries, daily budgets, highest bids, keywords and match types. Calculate the maximum spend for seven days. Show keywords that appear in more than one campaign and terms that don't fit the app. State which settings you can't access, so that I can check them in Apple Ads.
 :::
 
-## Six weeks, and patience in the middle
+Also open the product page in each country you target. A campaign for Germany, for example, needs a German page unless your audience expects English.
 
-**Week 1.** Own name and "what it does", $15 a day. Check that installs and trials show up in your subscription tool. If they don't, pause. You'd be flying blind.
+## Step 8: Run a six-week test
 
-**Week 2.** Add discovery and competitor names. Look at the searches, not at the cost.
+1. **Week 1:** start Brand and Category with about $15 a day. Confirm that installs and trials appear in your revenue tool.
+2. **Week 2:** add Competitors and Discovery. Review search terms and exclude unsuitable ones.
+3. **Week 3:** look at the first completed trials. There aren't enough payments for large changes yet.
+4. **Week 4:** compare keywords by spend, installs, trials and payments. Pause terms with around 30 installs and no trial.
+5. **Week 5:** test one new first screenshot or a custom product page. Leave the other settings unchanged.
+6. **Week 6:** calculate the cost per paying customer and decide whether to continue.
 
-**Week 3.** The first trials from week 1 have ended. Now you have your first few payers. Don't celebrate or panic, it's four people.
+Trials need special attention. If your trial lasts seven days, installs from the last eight days can't show their final payment rate. Exclude them from the comparison.
 
-**Week 4.** Make a table: word, spend, installs, trials, payers. Turn off words with 30 installs and no trial.
+::: prompt Find keywords that bring paying customers
+Here's my keyword data for the last [number] weeks: spend, taps, installs, trials and trials that became payments. [paste data]
 
-**Week 5.** Change the store page. One new first screenshot, nothing else.
-
-**Week 6.** Decide.
-
-::: prompt Which keywords bring people who pay?
-Here's my data by keyword for the last [number] weeks: spend, taps, installs, trials started, trials that turned into payments. [paste]
-
-A payer is worth [amount] to me. Make three lists: raise the bid, leave it, turn it off. Only put a keyword in the first or last list if there's enough data, and tell me what you counted as enough. Ignore trials that started in the last [trial length + 1] days, since they can't have paid yet.
+A paying customer is worth [amount]. My target cost is [amount]. Ignore trials that started in the last [trial length + 1] days. Group the keywords into raise bid, keep, lower bid and pause. Explain the calculation and the amount of data for each group. Put uncertain keywords in keep.
 :::
 
-That last line matters. Fresh trials make every new keyword look terrible.
+## Step 9: Decide whether to scale
 
-## When it's time to stop
+Continue if the cost per paying customer stays below your target and the first refunds and cancellations are acceptable. Raise the budget of the strongest campaign by about 20%, wait several days and check the marginal cost. New customers often become more expensive when you've already reached the most relevant searches.
 
-- A payer costs you more than **$25.50** after you've had 20 of them. Stop and fix the app or the price.
-- Trials are cheap and nobody pays. That's not an ad problem. Read the cancellations.
-- You've spent $200 and your subscription tool shows nothing. Something's broken in the counting.
-- Taps are fine and installs aren't. Pause, and go back to the first screenshot.
-- It works, and the cost creeps up every time you add budget. You've probably reached most of the people who search. That's when a second platform makes sense.
+Pause and review the app in these cases:
 
-## 13 tools for running app ads
+- After 20 payments, one paying customer still costs more than $25.50.
+- Trials are inexpensive, but few people continue to pay.
+- $200 has been spent and no trials or payments appear in the tracking system.
+- Many people tap the ad, but only a few install the app.
 
-I went through each company's own pages for these.
+Add a second platform once the first one is profitable or reaches its search volume limit. Install an MMP before that point so that you can compare both channels.
+
+## Common problems
+
+- **Apple Ads shows more installs than your revenue tool:** the systems can use different attribution windows and time zones. Compare the definitions before you search for an error.
+- **The campaign receives few impressions:** the bid may be too low, or the keyword has little volume. Check relevance as well, since a higher bid doesn't always solve it.
+- **Many taps lead to few installs:** compare the search term with the first screenshot, price and ratings.
+- **Trials don't become payments:** read cancellation reasons and check the reminder, price and onboarding.
+- **Results change after you edit a campaign:** keep changes small. Google advises collecting about 100 conversions before major edits to App campaigns.
+- **Meta and Google claim the same users:** use an MMP and compare total revenue with total ad spend.
+
+## Tools for mobile app ads
+
+A small iPhone app doesn't need all 13 tools. One revenue tracker, one keyword tool and Apple Ads are sufficient for the first test.
 
 ::: names
 :::
 
-## Before the first tap
+### For research and store pages
 
 ::: tool claude
-best: Reading your reviews and turning them into words
-how: Pasting in 80 App Store reviews, mine and my competitors'
-Ask Claude what people were trying to do when they went looking for an app like yours. You'll get phrases like "I kept forgetting where I saw it", which is a screenshot headline and also three keywords.
-It'll happily invent numbers about search volume, though. Don't ask it for those. That's what the next two tools are for.
-+ You don't have to pay for this job
-+ Spots one complaint behind twenty wordings
-- No idea how many people search for something
-- Likes the word "seamless" a bit too much
-overall: Overall, it's a smart reader and a bad source for numbers.
+best: Turning app reviews into messages and keyword ideas
+Claude is an AI assistant for text analysis, research and planning. Developers can use it to review feedback, prepare ad concepts and evaluate exported campaign data.
+Paste 80 reviews of your app and similar products and ask which needs, problems and expressions occur most often. The results can become screenshot text, search terms or video ideas. For a birdwatching app, repeated complaints about lost records could lead to a message about backup. Claude doesn't have reliable App Store search volumes, so verify each keyword elsewhere.
+* **Review analysis:** groups similar feedback.
+* **Copy drafts:** creates variants for screenshots and ads.
+* **Data evaluation:** compares keywords from an uploaded table.
++ **Uses customer language:** results relate to real needs.
++ **Free plan:** sufficient for occasional analysis.
++ **Flexible:** supports research, text and reporting.
+- **No keyword data:** estimates shouldn't be used as facts.
+- **Manual input:** reviews and revenue data have to be provided.
+overall: Claude is useful for preparation and analysis. Combine it with Astro or AppTweak for search data.
 :::
 
 ::: tool astro
-best: Cheap keyword numbers for iPhone apps
-how: Splitting my 40 words into "free" and "pay"
-Astro shows how popular a search is, with numbers that come from Apple Ads, and how hard it would be to rank for it without paying.
-So for Pocket Perch I'd look for easy words to put in the title, and hard ones to buy. "bird log" might be free. "bird identifier" won't be.
-+ $9 a month, billed yearly
-+ No limit on apps or keywords
-- Doesn't touch your campaigns
-- Popularity is a score, not a number of people
-overall: Overall, for $108 a year I'd get it before the first ad.
+best: Affordable App Store keyword research
+Astro is an App Store optimization tool for independent developers and small studios. It shows keyword popularity, difficulty, rankings and suggestions for app listings.
+Use the data to separate terms for organic search from terms for ads. Relevant keywords with low difficulty can be added to your title, subtitle or keyword field. Competitive terms with clear intent are candidates for Apple Ads. The popularity value is a score and doesn't represent the exact number of searches. The subscription costs $108 a year, or $9 a month, without limits on apps or keywords.
+* **Keyword popularity:** compares demand between terms.
+* **Ranking difficulty:** estimates organic competition.
+* **Rank tracking:** monitors your position over time.
++ **Low annual price:** suitable for a first app.
++ **Clear focus:** easier than large market intelligence platforms.
++ **Unlimited keywords:** you can research several apps.
+- **No campaign management:** bids are changed elsewhere.
+- **Limited market data:** larger teams may need download and revenue estimates.
+overall: Astro is the best low-cost research tool for a small iPhone app. AppTweak is more suitable for teams with several markets.
 :::
 
 ::: tool pickfu
-best: Choosing the first screenshot
-how: Showing two versions to 50 strangers
-Everything you pay for lands on that screenshot. PickFu asks real people which of two they'd tap, and they have to write down why.
-"I thought it was a game" is the kind of sentence that saves you hundreds of dollars. Fifty answers to a simple question cost about $50.
-+ Real people with reasons
-+ No subscription
-- Choosing in a survey isn't the same as installing
-- Asking only bird people costs extra
-overall: Overall, it's a cheap argument-ender for a team of two.
+best: Comparing screenshots before you pay for traffic
+PickFu collects opinions from a panel of real people. You can compare app icons, screenshots, names or ad images and receive votes with written explanations.
+Show 50 participants two versions of the first screenshot and ask which app they'd rather install. Read what they believe the app does. If several people think it's a game or an identification tool, the message needs work. A simple survey costs $1 per person, while a narrower audience costs extra. The result shows preference and understanding, but an App Store test is needed to measure installs.
+* **Image comparison:** tests several creative options.
+* **Written responses:** explain the choice.
+* **Target groups:** select participants by traits and interests.
++ **Results before launch:** no app traffic is necessary.
++ **Payment per survey:** suitable for occasional tests.
++ **Clear qualitative feedback:** reveals misunderstandings.
+- **Not actual user behavior:** votes can differ from installs.
+- **Audience cost:** specific groups increase the price.
+overall: PickFu is a practical check before you change an important screenshot. Confirm the result with store data later.
 :::
 
-## Counting the money
+### For revenue and attribution
 
 ::: tool revenuecat
-best: Seeing which ad brought a payer
-how: Turning on the Apple Ads connection in week zero
-RevenueCat handles the subscription itself, so it knows when a trial becomes a payment. Connect Apple Ads and you can filter your income by campaign and ad group.
-It's free until your app makes $2,500 a month. After that it's 1%. For a small app, that's a very fair trade for not building it yourself.
-+ From the ad to the yearly payment
-+ Free while you're small
-- Shows you things, but doesn't change your ads
-- You need to add it to the app before launch
-overall: Overall, if you sell a subscription, start with this one.
+best: Connecting subscriptions with their source
+RevenueCat provides the infrastructure for in-app purchases and subscriptions on iOS, Android and the web. It records trials, payments, renewals and cancellations in one system.
+Connect Apple Ads attribution to see revenue by campaign and other acquisition data. In the example, this reveals whether "bird log" brings more yearly subscribers than a cheaper general keyword. Integrate the SDK before you start ads, because missing attribution can't be fully added later. RevenueCat is free up to $2,500 in monthly tracked revenue and then charges 1% of the revenue it tracks.
+* **Subscription management:** handles purchases across platforms.
+* **Revenue charts:** show trials, conversions and retention.
+* **Paywall tests:** compare offers and prices.
+* **Integrations:** send events to analytics and ad platforms.
++ **Free for small apps:** fees depend on revenue.
++ **Less backend work:** covers store changes and purchase validation.
++ **Reliable basis for ad decisions:** includes later payments.
+- **No ad management:** campaigns are changed in another tool.
+- **Developer work required:** the SDK has to be integrated.
+overall: RevenueCat is a strong standard choice for subscription apps. Set it up before the first paid install.
 :::
 
 ::: tool adapty
-best: Subscriptions and Apple campaigns in the same place
-how: Looking at cost per payer, keyword by keyword
-Adapty does the subscription part as well, and it has its own Ads Manager for Apple Ads on top. So you can see a keyword, what it cost and what it earned on one screen, and change the bid there.
-It's one or the other with RevenueCat. If your main plan is Apple Ads for a long time, I'd lean toward Adapty. If you want it simple, the other one.
-+ The money sits next to the keyword
-+ Free under $5,000 a month in app revenue
-- Moving from another subscription tool is real work
-- Changes there spend real money
-overall: Overall, a strong choice if Apple Ads is your main channel.
+best: Managing subscriptions and Apple Ads together
+Adapty combines subscription infrastructure, paywalls, analytics and A/B tests. It also has an Ads Manager for Apple Ads that connects spend with app revenue.
+This lets you evaluate a keyword by paying customers and adjust its bid in the same system. The function is particularly useful for apps that use Apple as their main channel. Adapty and RevenueCat cover the same basic area, so choose one. Compare the migration effort if your app already has active subscriptions. The service is free below $5,000 in monthly revenue and then charges 1%. The Ads Manager is an add-on for 3.5% of ad spend, free under the same limit.
+* **Apple Ads Manager:** displays keyword cost and revenue.
+* **Paywall Builder:** changes offers without an app update.
+* **Predicted value:** estimates future customer revenue.
++ **Shorter path to decisions:** ad and payment data are together.
++ **Higher free limit:** suitable for early growth.
++ **Integrated tests:** improve trials and prices.
+- **Complex migration:** switching affects active purchases.
+- **Focus on Apple Ads:** other networks need separate management.
+overall: Adapty is the better choice if Apple Ads will remain your most important channel. RevenueCat is suitable if you want ad-independent infrastructure.
 :::
 
 ::: tool singular
-best: The moment you add a second ad network
-how: Putting it in the app a month before I need it
-With only Apple Ads you can live without this. Add Meta or Google, and both will say that the same install was theirs. Singular is the referee, and it brings costs and income together.
-The free plan covers up to 15,000 paid conversions, so a small app may never see a bill.
-+ One count for every network
-+ A big free plan
-- A developer has to add it
-- Overkill for a single platform
-overall: Overall, install it early, use it later.
+best: Comparing several ad networks fairly
+Singular is a mobile measurement and marketing analytics platform. It attributes installs, combines cost data from many sources and connects them with in-app events and revenue.
+You need it when more than one network contributes to installs. The platform applies consistent rules, removes duplicate claims and shows return by channel. It also processes Apple's privacy-based reports. Integrate it before the second channel begins to retain a comparable period. The free plan includes 15,000 paid conversions, which is far more than the example app needs, and Growth costs $0.05 per conversion.
+* **Attribution:** assigns installs to campaigns.
+* **Cost aggregation:** collects spend from connected networks.
+* **Fraud prevention:** identifies suspicious activity.
+* **Creative reports:** compare ads across platforms.
++ **Neutral comparison:** independent of individual ad networks.
++ **Extensive free plan:** enough for many small apps.
++ **Prepared for growth:** supports complex channel mixes.
+- **Technical setup:** the SDK and events need planning.
+- **Unnecessary for one channel:** a subscription tool may be enough.
+overall: Singular becomes important when you add Meta, Google or TikTok to Apple Ads. Prepare the integration a few weeks earlier.
 :::
 
-## Running it
+### For Apple campaigns
 
 ::: tool appleads
-best: The first $900
-how: Four campaigns, exact words, low bids
-Apple Ads is where the plan above happens. You choose words, set the most you'd pay for a tap, and your app shows up in the App Store's search results.
-It can also find words by itself, which is what the discovery campaign is for. Go in once a week and move the good ones.
-+ The thumb is already next to the button
-+ You can follow a word all the way to a payment
-- Only for Apple devices, of course
-- It counts installs, so the payers have to come from somewhere else
-overall: Overall, there's no better first stop for an iPhone app.
+best: Reaching people who search in the App Store
+Apple Ads is Apple's advertising platform for apps. It offers placements in search results, on the Search and Today tabs and on product pages.
+Search results are the most useful starting point because keywords show clear intent. You set a maximum bid per tap, target countries and a daily budget. The ad uses your store page, and custom product pages can present suitable screenshots for different topics. Review search terms weekly and transfer good ones to exact match. Keep other placements separate, as they reach people at an earlier stage.
+* **Keyword campaigns:** support exact and broad match.
+* **Search Match:** finds additional searches automatically.
+* **Custom product pages:** adapt screenshots to the ad group.
++ **High installation intent:** people are already in the App Store.
++ **Good keyword control:** bids and terms are transparent.
++ **No fixed fee:** you pay for the ads.
+- **No Android reach:** you need a second channel for Google Play.
+- **Limited revenue data:** subscriptions require external tracking.
+overall: Apple Ads should be the first channel for most new iPhone apps. Focus on a small list of relevant keywords.
 :::
 
 ::: tool apptweak
-best: Automatic bids without paying for them
-how: One rule that lowers bids when installs get too expensive
-AppTweak's Campaign Manager is free up to $25,000 a month in Apple Ads spend, and it comes with 10 automation rules. It also puts your normal rank next to your ads.
-If you're already first for "bird journal" and nobody else is buying that word, you can stop paying for it. I'd check that before raising any bid.
-+ Free for nearly everybody reading this
-+ Shows paid and unpaid results together
-- The store research part is a separate plan
-- Rules need data, and week one doesn't have any
-overall: Overall, add it once your campaigns have been running for a month.
+best: Automating bids and comparing organic results
+AppTweak is a platform for app store optimization and Apple Ads. Its Campaign Manager supports reporting, bid rules, custom product page tests and keyword management.
+Rules can lower a bid when the cost per install exceeds a limit. You can also check whether your app already ranks well for a keyword before you raise the ad bid. Campaign Manager is free up to $25,000 in monthly Apple Ads spend and includes 10 rules and one seat. The broader ASO tools cost extra, starting at $79 a month with annual billing.
+* **Automation rules:** adjust campaigns based on results.
+* **Organic comparison:** considers rankings and paid traffic.
+* **AI agents:** answer questions on app pages and ads.
++ **High free spending limit:** covers most small developers.
++ **Less manual bidding:** useful for many keywords.
++ **Room for expansion:** includes extensive market data.
+- **Separate subscriptions:** ads and ASO have different plans.
+- **Sufficient data needed:** rules aren't useful in the first days.
+overall: AppTweak is worthwhile after about a month of campaign data. Beginners should first understand their manual results.
 :::
 
 ::: tool mango
-best: Building the App Store campaign by describing it
-how: Giving it my keyword list and checking the paused campaign
-Punchy Mango connects to ten ad platforms, Apple's among them, and you use it from ChatGPT, Claude or Cursor (now Grok Build). It makes new App Store search campaigns with your app, your keywords and one bid. They're paused, and you say yes before anything changes.
-Be clear about what it doesn't do here. It has no install campaigns for Google, Meta or TikTok, and it can't see who paid. You'd put your RevenueCat numbers into the chat yourself.
-+ A keyword list becomes a campaign in one conversation
-+ Can make pictures and short videos too
-- Apple search is the only kind of app campaign it makes
-- No negative keywords, so blocking is done at Apple
-overall: Overall, good for starting on Apple. For other app campaigns you'll need the platforms themselves.
+best: Creating Apple search campaigns through a chat
+Punchy Mango is an AI agent for paid ads in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms and can create new App Store search campaigns with an app, keywords and one bid.
+Provide your researched keyword list, countries and budget. The agent shows the settings before it creates a paused campaign. It can later compare spend and results and prepare images or videos for other channels. It doesn't create app install campaigns for Google, Meta or TikTok. Negative keywords and revenue tracking also require other tools, so export subscription data if you want to compare it in the chat.
+* **Campaign creation:** builds App Store search campaigns from instructions.
+* **Performance reports:** summarize the last 90 days or less.
+* **Creative generation:** produces images, videos and voiceovers.
++ **Simple first setup:** no knowledge of the Apple Ads menus is needed.
++ **Clear approval process:** you confirm each change.
++ **Spending limit:** new accounts start at $50 a day.
+- **Apple app campaigns only:** installs on other networks aren't supported.
+- **No revenue connection:** it can't recognize paying customers.
+overall: Punchy Mango is suitable for developers who want assistance with a first Apple campaign. Use Adapty or AppTweak for detailed optimization.
 :::
 
 ::: tool aisfapple
-best: Developers who'd rather have a free server than a subscription
-how: Asking Claude Desktop for my ten worst keywords every Friday
-You built an app, so a config file won't scare you. This open source server connects Apple's ads to an AI app on your computer, with 89 tools and sensible brakes. New things start paused, and bigger bid changes have to be confirmed.
-You need your own key from Apple, and you're the one who fixes it when it breaks.
-+ Free, with a lot of control
-+ Has a read-only mode
-- Doesn't work in ChatGPT or on the Claude website
-- No support desk
-overall: Overall, it's the obvious pick for people who like the terminal.
+best: Developers who want open-source access to Apple Ads
+The Apple Ads MCP by AI Shopping Feeds is a free server that connects Apple Ads with local AI applications such as Claude Desktop, Cursor or Codex. It contains 89 tools for reports and campaign changes.
+You can request poor keywords, search terms and impression share or prepare new campaigns. Safety functions include dry runs, limits for bid increases, confirmation for major actions and an audit log. A read-only mode is useful for the first weeks. You need your own Apple Ads API credentials and have to maintain the server. The project uses Apple's current Platform API.
+* **Broad API access:** covers campaigns, keywords, ads and reports.
+* **Read-only mode:** prevents account changes.
+* **Negative keywords:** can be managed directly.
++ **Free and open source:** no subscription is required.
++ **Detailed safety settings:** reduce the risk of incorrect actions.
++ **Suitable for automation:** works with developer tools.
+- **Local setup only:** it isn't ready for ChatGPT or the Claude website.
+- **No commercial support:** you handle updates and errors.
+overall: This server is a strong option for technical teams. Developers who don't want to maintain software should use Apple Ads or a hosted tool.
 :::
 
-## When Apple isn't enough
+### For other channels and creatives
 
 ::: tool googleappcampaigns
-best: Android, with a proper budget
-how: Waiting until I can afford $90 a day
-You give Google texts, pictures, videos, a bid and a budget, and it puts the ads together and decides where they go. You can ask for installs, or for people who do something inside the app.
-Google also says that changing things before you've reached 100 conversions can disturb the learning. So set it up well, then sit on your hands.
-+ Reaches Search, Play, YouTube and more
-+ Very little to manage
-- Needs a real daily budget to learn
-- You don't get to choose the places
-overall: Overall, it's the first choice for Android and the second step for everyone else.
+best: Growing an Android app across Google's network
+Google App campaigns promote apps on Search, Google Play, YouTube, Discover and partner websites and apps. Google combines your texts, images and videos and selects placements automatically.
+You choose installs or in-app actions as the goal and set a target cost and budget. Begin with installs only if you still need event data, then test an action such as starting a trial. Connect the app through Google's analytics or a measurement partner. Avoid frequent changes during the learning phase, and upload several clear screen recordings to give the system enough material.
+* **Automated placement:** reaches several Google services.
+* **Action-based bidding:** optimizes for events inside the app.
+* **Asset reports:** compare texts, images and videos.
++ **Large Android reach:** includes Google Play.
++ **Low creative production effort:** Google assembles the formats.
++ **Different goals:** supports installs, actions and pre-registration.
+- **High recommended budget:** small tests may not learn enough.
+- **Little placement control:** detailed keyword targeting isn't available.
+overall: Google App campaigns are the logical first option for Android. For an iPhone app, consider them after Apple Ads.
 :::
 
 ::: tool metaads
-best: Apps that look good in five seconds
-how: One screen recording with a robin in it
-Nobody on Instagram is searching for a bird app. But some people there really love birds, and Meta is good at finding out who.
-You'll have to connect the app properly first, through Meta's own code or a measurement partner. Then I'd run the plainest video possible: hear a bird, tap, it's on the list.
-+ Finds people who didn't know they wanted this
-+ You can test many short videos
-- Install numbers on iPhone are partly estimates
-- Needs new videos all the time
-overall: Overall, this is month three, not week one.
+best: Apps with a benefit that is visible in a short video
+Meta Ads Manager promotes apps on Facebook, Instagram and Audience Network. It uses app events and creative performance to find people who are likely to install or purchase.
+Integrate the Meta SDK or an MMP before launch and send trial and purchase events. Then test several videos that show one action in the app. For the example app, a clip could show how a sighting is saved in five seconds. Meta creates interest among people who aren't searching, so expect a different conversion rate from Apple Ads. Some iPhone results are modeled.
+* **App promotion campaigns:** optimize for installs or events.
+* **Video testing:** compares several openings and messages.
+* **Broad audiences:** use event data to find suitable people.
++ **Large reach:** goes beyond existing search demand.
++ **Many formats:** supports Reels, Stories and feed ads.
++ **Optimization for purchases:** possible with sufficient event data.
+- **Continuous creative work:** ads need regular updates.
+- **Less precise iPhone data:** privacy rules affect reporting.
+overall: Meta is a useful second channel after you know your cost per paying customer. Don't use it to repair a weak trial or paywall.
 :::
 
 ::: tool capcut
-best: Turning screen recordings into ads
-how: Cutting my recording to eight seconds and adding captions
-Record the app on your phone, in the park, with the wind in it. CapCut cuts it, writes the captions and makes it the right shape.
-Show the real app. If the ad has a feature the app doesn't, you'll buy installs that leave within a minute. Watch out with the music as well, because a song in the app isn't automatically okay for ads.
-+ The free plan covers the basics
-+ Works on the phone you recorded with
-- Templates make everybody look the same
-- Doesn't run anything
-overall: Overall, one honest recording and this app are enough for a month of ads.
+best: Editing screen recordings into app ads
+CapCut edits short videos on a phone, on a computer or in a browser. It provides captions, templates, voiceovers, translation and AI tools for creating short videos.
+Record the app on your phone and cut the clip to one task. Show the result first, then the steps, and add captions for people who watch without sound. An eight-second recording often explains a function better than a complex brand video. Make sure that the interface matches the current version. Music, templates and effects need a license for commercial use. The free plan covers basic editing.
+* **Automatic captions:** transcribe speech and style the text.
+* **Aspect ratios:** prepare vertical, square and wide videos.
+* **Voiceovers:** create narration in more than 40 languages.
++ **Quick production:** suitable for frequent creative tests.
++ **Works on a phone:** record and edit in the same place.
++ **Basic functions are free:** no subscription is needed at first.
+- **Recognizable templates:** ads can look similar to others.
+- **License differences:** not every asset is approved for ads.
+overall: CapCut is sufficient for most screen-recording ads. Use your real app and avoid effects that hide the function.
 :::
 
-## What I'd do with Pocket Perch
+## FAQ
 
-- **Before spending:** **RevenueCat** in the app, and a better first screenshot, with **PickFu** as the judge.
-- **The first six weeks:** **Astro** for the words and **Apple Ads** for the campaigns, $900 in total. **Punchy Mango** or the **AI Shopping Feeds** server if you'd rather talk to it.
-- **Month three:** **Singular**, then **Meta** with real screen recordings.
-- **When Android is ready:** **Google App campaigns**, and not a day before you can pay for them.
+### How much does it cost to advertise an app?
 
-There's a screen-by-screen walkthrough for the Apple part in my guide on [setting up Apple Search Ads with AI](/blog/how-to-set-up-apple-search-ads-with-ai).
+You choose the budget, but it should produce enough paying customers for a decision. The example uses $900 to aim for at least 30 payments at $20 each. Costs per install vary by country, category and platform.
 
-I expect Apple and Google to hide even more settings over the next few years. You'll hand over an app, a budget and a goal. Then the only thing you really bring is the goal, so it should be a good one. "People who pay" is a good one.
+### Where should I advertise a new app first?
 
-Now watch somebody install your app. Not a word from you, remember?
+For iPhone, start with search campaigns in Apple Ads. For Android, use Google App campaigns if you can fund the recommended daily budget. Social platforms are more suitable after tracking and conversion rates are stable.
+
+### What is a good cost per install?
+
+It's below the revenue you earn from an average install. Multiply the share of installers who pay by the revenue per customer after store fees. A $4 install can be profitable for one app, while $1 is too expensive for another.
+
+### When does an app need a measurement partner?
+
+A first test with Apple Ads usually works without one if your subscription tool records attribution. An MMP becomes important when you use several networks and need to prevent double counting.
+
+### How long should I test app ads?
+
+Plan about six weeks for an app with a seven-day trial. This allows time for trials to end, small adjustments and a comparison of paying customers. Longer trials require a longer test.
