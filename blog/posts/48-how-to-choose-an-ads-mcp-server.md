@@ -3,281 +3,391 @@ title: How to choose an ads MCP server
 keyword: how to choose an ads mcp server
 kind: How to
 live: 2027-01-10T21:09:00Z
-desc: How to choose an ads MCP server in seven steps, from access and approvals to real monthly cost, plus 13 options sorted by the kind of person they suit.
+desc: Choose an ads MCP server in seven steps: tasks, platform depth, write access, approvals, limits, AI app and monthly cost. With 13 servers compared.
 ---
-Here's a question I'd ask before any other. What's the worst thing this could do on a Tuesday while I'm at lunch?
+Ads MCP servers look similar on their homepages. Each one promises to connect ChatGPT or Claude to your ad accounts, and most list the same platform logos. In practice, one server can only read reports, another can launch campaigns, and a third can do both on Google but only pause campaigns on Pinterest.
 
-It sounds dramatic. But an ads MCP server is a way for ChatGPT or Claude to get into your ad account, and some of them can do nearly everything you can. Others couldn't spend a cent if they wanted to. On their homepages, they look exactly the same.
+Comparing tool counts or logos won't show you those differences. You need to know what the server can do on your platforms, what happens before it changes something and what it costs at your level of use.
 
-So most people compare the wrong stuff. They count tools ("this one has 700!") and logos, and pick the biggest number. Then they find out in week two that it can't touch the one platform they needed it for, or that their ChatGPT plan doesn't let them add it.
+This guide covers that decision in seven steps, followed by a short test you can run before you give a server real access. It then compares 13 servers by the type of user they suit. The details come from each company's website, documentation and pricing page, read in December 2026.
 
-You can avoid all of that with about an hour of looking around. I've put the steps in the order I'd do them, and after that there are 13 servers, grouped by the kind of person they're good for. All of it is based on what the companies write in their own docs, so the facts are theirs and the grumbling is mine.
+## What an ads MCP server does
 
-## The one-minute explanation
+MCP (Model Context Protocol) is a standard that lets an AI app use outside software. An ads MCP server applies it to ad platforms: you connect Google Ads, Meta or TikTok, ask a question in plain language, and the AI app retrieves the answer from your account.
 
-An MCP server lets an AI app use another piece of software. For ads, the software is Google Ads, Meta Ads Manager, TikTok and so on. You connect it, you ask something in normal words, and the AI gets the answer from your account.
+The server decides three things, and they're what you're really choosing between:
 
-The server decides three things: which platforms it reaches, what the AI is allowed to do there, and what happens right before a change. Your choice is really about those three.
+- **Reach:** which ad platforms and data sources it connects.
+- **Permissions:** what the AI can read, create, edit or delete on each platform.
+- **Change process:** whether a change runs immediately, waits as a draft or needs a confirmation.
 
-## Step by step: how to choose
+## What to prepare
 
-1. **Write down your platforms and one real task for each.** Not "manage ads". Something like "find wasted search terms in Google" or "pause tired Reddit ads". You'll use this little list for everything below. Mine would fit on a napkin, and yours should too.
+Collect the following before you open any product page:
 
-2. **Decide if it needs to change things at all.** Lots of people only want answers. If that's you, take one that can only read, and half of your worries are gone. You can always add another one later.
+- **Your ad platforms:** include small ones, because they're covered least often.
+- **The number of ad accounts per platform:** many plans are priced or limited by account.
+- **Your AI app and plan:** for example Claude Free, ChatGPT Plus or ChatGPT Business.
+- **The people involved:** who asks for reports, who approves changes and who pays.
 
-3. **Open the page for your exact platform.** This is where most of the disappointment lives. A server can be brilliant for Google and only have a pause button for Pinterest, and both count as "supported". Look for your task from step 1 in the docs, in words. If it isn't there, assume it can't do it.
+## Step 1: Write down one real task per platform
 
-4. **Find out where you say yes.** There are a few ways to do this. Some tools keep the change waiting in their own app. Some make a draft. Some ask in the chat. And some leave it all to the settings of your AI app, so if you once clicked "always allow", nobody asks you anymore. All of those can be fine. You just need to know which one you've got.
+Avoid general goals such as "manage ads". Write tasks that a server either supports or doesn't:
 
-5. **Look for a limit that the AI can't move.** Approvals help when you're paying attention. A daily limit helps when you aren't. Also check if new campaigns are made paused, since that's the cheapest safety feature there is.
+- Google Ads: list search terms with spend and no conversions, then add negative keywords.
+- Meta Ads: compare cost per purchase by ad set and pause the weakest one.
+- Pinterest Ads: create a paused campaign from a new Pin.
 
-6. **Check that it fits your AI app.** On Claude's free plan you can add one custom connector (tools from Claude's own directory are separate). In ChatGPT, adding a server by its address is for certain plans only, while anything in its directory is a lot simpler. If a server wants Python, Docker or a developer token, be honest about who's going to look after it.
+You'll check every server against this list. Keep it to four or five tasks, and mark the ones you can't do without.
 
-7. **Work out the price for a normal month.** Some charge per ad account, some per task, some by credits, some by ad spend. So do it with your own numbers. "Four accounts, one check every weekday, two campaigns a month" gives you a real answer. "From $29" doesn't.
+## Step 2: Decide whether you need write access
 
-If two servers are still tied after that, go with the one that's easier to leave. You should be able to disconnect it at the ad platform in a minute.
+Reading and changing are separate needs. If you only want answers, choose a server that can't edit your account, or one with a read-only mode. This removes the risk of an unwanted change and shortens your comparison.
 
-## Five things that put me off
+If you need changes, note which ones. Pausing and adjusting budgets are widely available. Creating campaigns, uploading creatives and managing negative keywords are supported less evenly.
 
-- The docs say "AI-powered optimization" but never list what it can change.
-- There's no word about what happens before money is spent.
-- Your platform has a logo on the homepage and no page of its own.
-- You have to talk to sales to find out if it's $50 or $5,000.
-- It promises results. Nobody can promise you a ROAS, and definitely not a connector.
+## Step 3: Check the documentation for your exact platform
 
-One of these isn't the end of the world. With three, I'd close the tab.
+"Supports Pinterest" can mean anything from full campaign creation to a pause function. Look for a page about your platform and find each task from step 1 in the text or the tool list.
 
-## The 13 servers, in one line
+- **The task is named:** count it as supported.
+- **The platform has a logo but no page:** ask support before you subscribe.
+- **The task isn't mentioned:** assume it isn't possible.
 
-I've sorted them by who they're for, so you can jump to your group:
+Also check the reporting level. Some servers report on campaigns only, which isn't enough if you need to compare ad sets or ads.
+
+## Step 4: Find out how changes are approved
+
+There are four common models:
+
+1. **Drafts in the tool:** the AI prepares a change, and a person publishes it in the server's own app.
+2. **Approval requests:** the server holds the change until somebody confirms it in the tool, in Slack or by email.
+3. **Confirmation in the chat:** the change is shown and runs after you agree.
+4. **Your AI app's settings:** the server relies on ChatGPT or Claude to ask you. If you've selected "always allow", nothing else stops the change.
+
+The first two suit teams, because the person who approves can be different from the person who asks. With the fourth, review the permission settings in your AI app before you connect a live account.
+
+## Step 5: Look for limits the AI can't change
+
+Approvals depend on your attention. A fixed limit still applies when you confirm something too quickly. Check for:
+
+- **A spending cap:** per day, per change or per account, and set outside the chat.
+- **Paused creation:** new campaigns shouldn't deliver until you activate them.
+- **Restricted deletion:** some platforms can't restore a deleted campaign.
+- **A change log:** you should be able to see what was changed, when and by whom.
+
+## Step 6: Confirm that it works with your AI app
+
+- **Claude Free:** allows one custom connector. Connectors from Claude's directory don't count toward it.
+- **ChatGPT:** adding a server by its address requires Business, Enterprise or Edu on the web. The plugin directory can be opened on every plan.
+- **Local servers:** these may need Python, Node.js, a developer app or a Google Cloud project. Decide who'll maintain the installation before you choose one.
+
+## Step 7: Calculate the cost of a normal month
+
+Servers charge by ad account, task, credit, seat or ad spend, so starting prices aren't comparable. Use your own numbers.
+
+Example: a store has 4 ad accounts, runs one check every working day and builds two campaigns a month.
+
+- **Priced by task:** about 22 checks plus the campaign work. If a check needs several look-ups or one campaign counts as 10 tasks, the total is well above 22.
+- **Priced by account:** the number of checks doesn't matter, but the fourth account may require a larger plan.
+- **Priced by ad spend:** the fee can rise when your budget does.
+
+If two servers are still equal, choose the one that's easier to leave. You should be able to export or see your change history and revoke access directly at the ad platform.
+
+## Warning signs on a product page
+
+- It mentions optimization but doesn't list the changes the tool can make.
+- It doesn't explain what happens before money is spent.
+- One of your platforms appears as a logo only.
+- The price is available only after a sales call.
+- It guarantees a return on ad spend.
+
+A single point can be harmless. If several apply, look at another product.
+
+## Test the server before you rely on it
+
+Connect one small ad account, set the permissions to read-only or "ask first", and send this prompt:
+
+::: prompt Capability check
+Using only [connector name], tell me what you can do in my ad account [account name].
+
+1. List what you can only read and what you can change.
+2. For each change, say whether it needs my approval and where I give it.
+3. Say whether new campaigns are created paused.
+4. Show yesterday's spend and the time zone you used.
+
+Don't change anything.
+:::
+
+Compare the two lists with the documentation. An AI app can describe its own abilities incorrectly, so trust the documentation if they differ. Then compare the spend with your ad platform.
+
+Next, test one harmless change, such as renaming a paused campaign:
+
+::: prompt First change
+Rename the paused campaign [current name] to [new name]. Show me the change before you apply it. Afterwards, read the campaign again and confirm the new name.
+:::
+
+### Common problems and fixes
+
+- **The spend doesn't match:** check the time zone, the currency and whether the day is complete.
+- **An account is missing:** it wasn't selected when you signed in, or your login has no role on it. Reconnect and select it.
+- **The change ran without a question:** your AI app is set to allow the function. Change it to "always ask".
+
+## 13 ads MCP servers compared
+
+The servers are grouped by what most buyers need first: an official connection, reports, fast execution, approvals or detailed permissions.
 
 ::: names
 :::
 
-## If you want it straight from the platform
+| Server | Best for | Starting price | How changes are approved |
+|---|---|---|---|
+| Google Ads MCP server | Technical Google analysis | Free | Proposal and confirmation in the chat |
+| Meta Ads MCP server | Meta-only advertisers | No price listed | Rules in Meta and your AI app |
+| Porter Metrics | A free start with reports | Free, then $15 per account | Confirmation in the chat |
+| Supermetrics | Marketing teams | $44 a month, billed yearly | Write access per account |
+| Pipeboard | Experienced media buyers | Free, then $29.90 a month | Settings in your AI app |
+| Adspirer | Building campaigns | Free, then $40 a month, billed yearly | Paused campaigns to review |
+| AdLoop | Search advertisers | Free, then $39 a month | Preview with a click to apply |
+| Punchy Mango | Owners who need a spending limit | Free, then $29 a month | Every change needs a yes |
+| AdKit | Teams that review drafts | $29 a month, billed yearly | Drafts in AdKit |
+| Markifact | Agencies with separate clients | $79 a month | Approval in chat or Slack |
+| Optmyzr | Professional PPC teams | Based on ad spend | Requests in Optmyzr |
+| InsightfulPipe | Permissions per action | $29.99 a month | Action switches |
+| PaidSync | Comparing several platforms | Free, then $25 a month | Dry run or approval card |
 
-The big platforms are making their own servers now. No extra company sits in between, which is great for privacy. The downside is that each one only knows its own ads.
+## Official servers from the ad platforms
+
+No other company sits between the platform and your AI app. In return, each server covers only its own ads.
 
 ::: tool googlemcp
-best: Technical people who only care about Google
-how: Letting an analyst ask very specific questions without giving them edit rights
-Google's server is open source, and you run it yourself. It's made for digging around in your account. If your question is "which campaigns lost impressions because of budget, by week, since October", this is the right place.
-Go back to step 2 for a second. If you only want to read, the missing buttons are a plus. It can do small jobs like labels and negative keywords, but it leaves budgets, bids and whole campaigns alone.
-Step 6 is where it loses people. You need Python and a Google Cloud project. If nobody on your team smiled when they read that, pick a hosted one.
-+ No other company gets your data
-+ Can't touch your budgets
-+ Costs nothing
-- Python and Google Cloud needed
-- One platform
-overall: Overall, passes the "worst thing on a Tuesday" test easily. You just have to get it running.
+best: Technical teams that need detailed Google Ads analysis
+Google's Ads MCP server is an open source connection to the Google Ads API. You install it on your computer or run it on Google Cloud. It's made for analysts and developers who want to query account data in plain language, and it works with AI apps that support MCP.
+For step 2, it's mainly a reading tool. It can also create assets, upload videos and manage labels and negative keywords, and it validates those changes before asking you to confirm. Budgets, bids and campaigns stay out of reach. Step 6 is the main obstacle: you need Python 3.11, a Google Cloud project and approved API access for live accounts.
+* **Account queries:** retrieve campaign, keyword and search term data by date and segment.
+* **Propose and confirm:** validates a supported change before it's applied.
+* **Read-only mode:** switches off all changes.
++ **Direct connection:** ad data doesn't pass through another vendor.
++ **Low financial risk:** the server can't raise a budget or a bid.
+- **Technical setup:** installation and API access need developer skills.
+- **Google Ads only:** other channels require a second server.
+overall: Google's server suits technical teams that want precise answers and rarely need changes. Choose a hosted server if nobody can maintain the installation.
 :::
 
 ::: tool metamcp
-best: Brands that spend almost everything on Facebook and Instagram
-how: Setting the rules at Meta first, then connecting Claude
-Meta's server goes deep into its own platform: campaigns, catalogs, audiences, tests and tracking signals.
-The reason I'd put it on a shortlist is where the rules are. You set them in your Meta business settings, for each account, and they count for any AI app you connect. So if a teammate has very relaxed settings in their chat app, Meta still says no.
-The settings begin with everything allowed, though. Go there before you ask your first question, not after. And it's a beta that not every account has.
-+ The rules are kept at Meta
-+ Knows its own catalogs and tests
-- Starts wide open
-- Only useful for Meta ads
-- You may not have access yet
-overall: Overall, check if you've got it. If yes, and Meta is your whole world, you might be done choosing.
+best: Advertisers with most of their budget on Facebook and Instagram
+Meta hosts its own ads MCP server for AI agents. It covers reporting, campaign creation and editing, catalogs, signal quality, A/B tests, conversion lift studies and activity logs for Meta ads. Nothing has to be installed.
+Its strong point is step 5. Permissions are set in Meta's Business Settings for each ad account and apply to every AI app you connect, so relaxed settings in a colleague's chat app don't override them. All actions are allowed at first, which means you should restrict them before the first request. The server is a beta, and some ad accounts don't have access yet.
+* **Editing tools:** cover campaigns, ad sets, ads and creatives.
+* **Catalog tools:** add product data and find feed problems.
+* **Tests:** set up A/B tests and conversion lift studies.
++ **Limits set at the platform:** they can't be changed from the chat.
++ **Meta-specific depth:** catalogs and lift studies are rarely covered elsewhere.
+- **Broad default access:** you have to turn actions off yourself.
+- **Limited rollout:** your account may not be eligible.
+overall: Check for access first if Meta is your only channel. With two or more platforms, a multi-platform server is easier to manage.
 :::
 
-## If you only want answers
+## Servers for reports and analysis
 
-These two come from the reporting world. They're a relaxed way to start, because the worst that can happen is a wrong sum.
+Both products started in reporting. They're suitable when most of your tasks from step 1 are questions.
 
 ::: tool porter
-best: A first try without a card
-how: One weekly question about all of my accounts
-Porter Metrics is a reporting tool with a server that works in Claude and ChatGPT. You can use it for free with three connected accounts, and it goes back 30 days.
-What it can change depends on the platform, and it's a good example for step 3. On Pinterest it can publish and edit. On Amazon and Reddit it can only read. Same company, same login, very different powers.
-Let's say you've got one Google, one Meta and one Amazon account. That's your three, and you'd pay nothing until you want older data.
-+ Three accounts for free
-+ Listed in Claude's directory
-+ Over 40 sources
-- A month of history isn't much
-- You need to check each platform for what it can do
-overall: Overall, a sensible place to learn what you even want from all this.
+best: Trying an AI connection without a payment card
+Porter Metrics connects more than 40 marketing sources to Claude, ChatGPT, Looker Studio and Google Sheets. It's intended for marketing teams and agencies that want reports, research and campaign work in one place.
+The free plan includes three connected accounts, 30 days of history and actions without a set limit. A store with one Google, one Meta and one Amazon account could use it without paying. Write access differs by platform, so step 3 matters here: Porter can publish and edit on Pinterest, while Amazon and Reddit are read-only. Paid plans remove the history limit and cost $15 per account a month.
+* **40+ sources:** ads, analytics, social media, SEO, stores and CRMs.
+* **Several destinations:** the same accounts feed AI apps, dashboards and spreadsheets.
+* **Campaign actions:** create and edit on supported platforms.
++ **Useful free plan:** three accounts and no card.
++ **Simple pricing unit:** you pay per account, with unlimited users.
+- **Short free history:** 30 days doesn't allow seasonal comparisons.
+- **Uneven write access:** check each platform before you plan changes.
+overall: Porter is a good first server if you're still finding out what you need. Teams with many accounts should calculate the per-account fee.
 :::
 
 ::: tool supermetrics
-best: Marketing teams with a reporting person
-how: Giving managers a chat window, so they stop asking for "one quick number"
-Supermetrics has moved marketing data into spreadsheets for ages, and now your AI can ask it questions too. It connects to ads, analytics, CRMs, shops, you name it.
-It can also change campaigns, but somebody has to turn that on for each ad account. That's how I'd want it in a bigger company, where the person asking questions often shouldn't be the person who's able to edit.
-In step 7, be careful here. The small plan is $44 a month billed yearly, with two sources and one user. If you've got Google, Meta and a CRM, you're on the $177 one already.
-+ A long list of sources
-+ Editing is off until someone wants it
-+ 14 days to try it
-- Gets pricey with the third source
-- One user on the first plan
-overall: Overall, a good choice for a company and an odd one for a freelancer.
+best: Marketing teams with several data sources and formal responsibilities
+Supermetrics is a marketing data platform that sends data to AI chats, spreadsheets, dashboards and warehouses. It connects advertising, analytics, store and CRM sources and can now also manage campaigns from Claude or ChatGPT.
+Write access has to be enabled for each ad account. This keeps reporting users separate from the people who may edit campaigns. For step 7, count your sources carefully. Starter costs $44 a month, billed yearly, and includes one user and two data sources. Google, Meta and a CRM already make three, which moves you to an add-on or to Growth at $177.
+* **Ready-made connectors:** cover ads, analytics, commerce, email and CRM.
+* **Supermetrics Studio:** builds a live dashboard from a written request.
+* **Campaign management:** pauses campaigns and moves budgets from the chat.
++ **Controlled editing:** changes are off until someone enables them.
++ **Trial without a card:** 14 days to check your sources.
+- **Cost by source and user:** wider use raises the price quickly.
+- **Small entry plan:** one user and two sources suit few teams.
+overall: Supermetrics fits companies that already treat reporting as a shared function. For one person with two ad accounts, Porter or Pipeboard is cheaper.
 :::
 
-## If you know ads and want speed
+## Servers for fast campaign work
 
-You've built campaigns before and you know what you want. You'd just like to stop clicking.
+These products suit people who know what they want to change and want fewer manual steps.
 
 ::: tool pipeboard
-best: Specialists who give exact instructions
-how: With a read-only link in week one and the full one after that
-Pipeboard has more than 700 tools over 11 platforms, and in the platform docs you can read what each tool does. For step 3 that's a dream. You look up your task and you've got a yes or a no.
-It assumes that you're the expert. You won't get a lot of advice, and safety is mostly up to you: read-only links and tokens, paused campaigns, and whatever your AI app asks before it acts.
-On the money side, it counts ad accounts on paid plans, not how much you ask. Three accounts cost $29.90. So if you're a chatty person with a few accounts, that's a good deal.
-+ Clear docs for each platform
-+ No counting of questions on paid plans
-+ A real read-only mode
-- Expects you to know your stuff
-- Costs jump when you add accounts
-overall: Overall, fast and exact. Give it to someone who'd notice a strange bid.
+best: Specialists who give exact instructions across several platforms
+Pipeboard connects AI assistants to 11 ad platforms, including Amazon DSP and AppLovin, with more than 700 tools. It serves media buyers, agencies and in-house teams that want detailed control through Claude, ChatGPT, Cursor or an automation tool such as n8n.
+Its documentation lists the tools for each platform, which makes step 3 straightforward. The AI app does the analysis, while Pipeboard provides access. You're responsible for approval settings, although read-only tokens are available. Paid plans don't limit use. Pro costs $29.90 a month with three ad account slots, and additional slots cost $10 each.
+* **Detailed platform tools:** cover campaigns, creatives, audiences and bids.
+* **Read-only tokens:** allow analysis without changes.
+* **Bulk edits:** up to 200 changes per request on paid plans.
++ **Clear documentation:** you can check a task before subscribing.
++ **Unlimited paid use:** frequent questions don't cost extra.
++ **Broad coverage:** all 11 platforms support reports and changes.
+- **Little guidance:** you need to know which setting to change.
+- **Account-based cost:** each extra account raises the fee.
+overall: Pipeboard is a strong choice for experienced buyers with a few accounts. Beginners will be better served by a tool that finds and explains problems.
 :::
 
 ::: tool adspirer
-best: Building campaigns more than checking them
-how: One product, one budget, and a full search campaign waiting in the morning
-Adspirer connects six ad platforms, Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. If yours is on that list, it's good at taking a rough idea and making a complete, paused campaign from it.
-You can install it from the directories in ChatGPT and Claude, so step 6 is easy.
-The thing to calculate is tasks. The free plan has 15 a month and Plus has 150. Take your napkin, count how many campaigns you make and how often you check them, and double it. (You'll ask more than you think.)
-+ Very good at building from scratch
-+ Simple to install
-+ New campaigns wait, paused
-- You pay by the number of tasks
-- No Pinterest or Reddit
-overall: Overall, right if launching is your bottleneck. For daily questions, take one that doesn't count them.
+best: Turning a written brief into a complete campaign
+Adspirer builds, checks and reports on campaigns for Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It's available in the ChatGPT and Claude directories and can also be used from Slack or email.
+Compared with Pipeboard, it handles more of the preparation. Adspirer researches keywords, writes ads, creates the structure and leaves the campaign paused for review. It can't delete existing campaigns. Tasks are the unit to calculate in step 7: a report counts as one, while building a campaign counts as several. Free includes 15 a month, Plus 150 and Pro 600.
+* **Keyword research:** provides volume, competition and cost per click from Google's planner.
+* **Campaign creation:** covers Search, Performance Max, Shopping, Meta and more.
+* **Waste analysis:** finds keywords with spend and no conversions.
++ **Less manual setup:** research and structure come from one request.
++ **Safe creation:** new campaigns stay paused.
+- **Metered use:** daily checks reduce the tasks left for building.
+- **Six platforms:** Pinterest, Reddit and Snapchat aren't included.
+overall: Choose Adspirer if launching takes most of your time. For constant questions, unlimited use on Pipeboard is more economical.
 :::
 
 ::: tool adloop
-best: Search advertisers who like to double-check
-how: Asking what a new negative keyword would block before adding it
-AdLoop does fewer platforms on purpose: Google, Microsoft and Reddit. In return you get checks that feel like they come from someone who's made the mistakes already.
-It'll tell you if your tracking looks off, or if a negative keyword would block one of your own good ones. That's a different kind of safety. It isn't a limit, it's a colleague who says "um, wait."
-There's a free plan with 250 operations a month and one account per platform. The code is open source too, so you could switch to running it yourself someday. Remember that point about being easy to leave? This is what it looks like.
-+ Checks that stop silly mistakes
-+ Free plan and open code
-+ Budget cap
-- Three ad platforms
-- Smaller company than most here
-overall: Overall, if your ads are mostly search, put this one on the list.
+best: Search advertisers who want each change validated
+AdLoop connects Claude, ChatGPT and other AI apps to Google Ads, Microsoft Advertising, Reddit Ads and Google's analytics tools. LinkedIn Ads is available for reading. The product is open source and also offered as a hosted service in the EU.
+It gives a detailed answer to step 4. You see the account, campaign and new values, Google validates the change in a test run, and you apply it with a click. By default, typing "yes" isn't enough. Real changes first have to be enabled in the dashboard. The free plan covers one account per platform and 250 ad operations a month.
+* **Test runs:** Google checks a change without applying it.
+* **Budget cap:** no daily budget can exceed your limit.
+* **Tracking audit:** compares your site, Tag Manager and Google Analytics.
++ **Strong change process:** preview, validation and a separate click.
++ **Free plan with editing:** no card required.
+- **Few ad platforms:** Meta and TikTok aren't supported.
+- **Daily limit on Free:** at most 100 operations a day.
+overall: AdLoop is a careful choice for accounts built around search. If Meta is an important channel, you'll need another server.
 :::
 
-## If you want to say yes to everything
+## Servers with approval at the center
 
-Same goal, four different ways of asking. Step 4 is what separates these.
+Each of these products asks before a change, but the approval happens in a different place.
 
 ::: tool mango
-best: Owners who run their own ads and don't want a new app
-how: Asking for a weekly check and approving two or three fixes from the chat
-Punchy Mango is one connection for ChatGPT, Claude and Cursor that reaches ten ad platforms. There's nothing to code. You sign in, you choose which ad accounts it can see, and you can start asking.
-Let's run it through the steps. Where do you say yes? In the chat, every time. Is there a limit the AI can't move? Yes, a daily one for each ad account. It starts at $50 and you're the only one who can raise it. Are new campaigns paused? Yes.
-It also makes ads, so pictures, videos and voices, with the price shown first.
-And where does it fail? If your napkin says negative keywords, search terms, bid strategies or a product catalog, it can't do those. There are no teammate logins. And in ChatGPT you'll need a Business, Enterprise or Edu workspace to add it by link, while Claude's free plan is enough.
-+ A daily limit only you can change
-+ Ten platforms with one address
-+ Ads get made in the same place
-- No negative keywords or search terms
-- No logins for a team
-- Free means one ad account and 15 tasks
-overall: Overall, a calm choice for one person with a few platforms. Search specialists and big teams need something else.
+best: Business owners who want one connection and a fixed spending limit
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms, including Google, Meta, TikTok, Pinterest and Amazon. It checks accounts, prepares changes, creates campaigns and also produces images, videos and voiceovers for ads.
+In step 4, approval happens in the chat, and every change needs it. In step 5, there's a daily limit for each ad account, which starts at $50 and can only be raised by you on the website. New campaigns are paused. Check step 1 closely, because negative keywords, search terms, bid strategies and catalogs aren't supported. For ChatGPT, you need Business, Enterprise or Edu, while Claude Free is enough.
+* **Account check:** finds rejected ads, broken links, tracking faults and waste.
+* **Creative production:** shows the price before a file is made.
+* **Ten platforms:** use one server address.
++ **Limit outside the chat:** the AI can't increase it.
++ **Consistent approval:** no change bypasses your confirmation.
+- **Limited search functions:** specialists will miss important controls.
+- **No team logins:** approval can't be assigned to a colleague.
+overall: Punchy Mango suits one person who runs ads on a few platforms and values strict limits. Search specialists and larger teams should choose AdLoop or AdKit.
 :::
 
 ::: tool adkit
-best: Teams that want to look at a draft
-how: "Drafts only" for the AI, publishing for one person
-AdKit answers step 4 with drafts. The AI prepares the change, it shows up in AdKit, and somebody looks it over and publishes it. You can choose for each account if the AI may read, draft or publish.
-I'd pick this when two people are involved. One has the ideas, the other one has the company card. The draft is the place where they meet.
-Two details for your notes: a new project allows publishing until you change it, and on some platforms you need to turn on Advanced Platform Access to do much at all.
-+ Drafts that a colleague can check
-+ Different rules for different accounts
-+ $49 a month, billed yearly, for unlimited accounts
-- Publishing is on by default
-- Some platforms are in beta
-overall: Overall, the nicest approval step if you don't work alone.
+best: Teams in which one person prepares and another publishes
+AdKit connects AI agents to nine ad platforms: Meta, Google, TikTok, Reddit, LinkedIn, X, Microsoft, Pinterest and ChatGPT Ads. It also includes an ad library, competitor tracking and an AI ad generator.
+For step 4, the agent creates drafts that appear in AdKit. A teammate can review and publish them without joining the conversation. You set read-only, drafts-only or full access for each ad account. A new project allows publishing at first, so change this during setup. Some platforms also need Advanced Platform Access for a wider set of functions. Members are unlimited on both plans.
+* **Draft queue:** collects pending campaigns and edits.
+* **Access levels:** set separately for each ad account.
+* **Team roles:** admin, write or read-only.
++ **Real separation of duties:** drafting and publishing can belong to different people.
++ **No seat fee:** useful when clients or managers review work.
++ **Flat price for several brands:** $49 a month, billed yearly, with unlimited accounts.
+- **Publishing starts enabled:** drafts-only has to be selected.
+- **Different maturity by platform:** some connections are in beta.
+overall: AdKit has the most practical review process here for a small team. A single owner may prefer to approve changes in the chat.
 :::
 
 ::: tool markifact
-best: Agencies that want a separate place for approvals
-how: One connection per client, each with its own accounts
-Markifact makes the AI stop and wait for your approval whenever it's about to write something. That happens in Markifact and not only in your AI app's settings, so an "always allow" click in the chat isn't the last line of defense.
-You can also set up several connections with different accounts in them. If you've ever sent the wrong report to the wrong client, you know why I bring it up.
-It runs on credits, 3,000 for $79 a month. A report is one, a change is one. That's easy to estimate, at least.
-+ Approvals don't depend on the chat app
-+ Client accounts can be kept apart
-+ Works with dozens of marketing tools
-- One seat, unless you go for the big plan
-- Takes some time to set up
-overall: Overall, good structure for people with clients. Way too much for one shop.
+best: Agencies that need a defined connection for each client
+Markifact offers AI agents, automated workflows and an MCP connection for more than 50 marketing platforms, 14 of them for ads. It's aimed at marketers and agencies that repeat the same reports and campaign tasks.
+You can create connections that contain only the accounts of one client, which supports step 2 and step 4 at the same time. Changes wait for an approval in the chat or in Slack and are recorded in an execution log. For step 7, calculate with credits: each report, list or change uses one. Pro includes 3,000 a month for $79.
+* **Separate agents:** keep instructions and accounts by client.
+* **Scheduled workflows:** send recurring reports and alerts.
+* **Execution log:** shows completed runs for 7 or 30 days.
++ **Approval outside the AI app:** chat settings aren't the only safeguard.
++ **Unlimited ad accounts:** the fee doesn't depend on the client list.
+- **Single user on Pro:** ten seats cost $249 a month.
+- **Setup time:** agents and workflows have to be configured.
+overall: Markifact is a good match for agencies that need client separation and repeatable processes. For one store, the structure is more than necessary.
 :::
 
 ::: tool optmyzr
-best: PPC teams that already have a process
-how: As a second pair of eyes that files requests, not changes
-Optmyzr has been doing PPC software for a long time, and its AI connection sits on top of that. When ChatGPT wants to change something, it becomes a request inside Optmyzr, and a person has to approve it there.
-So it's the strictest way of working in this group, and the heaviest one. You'd be buying the whole platform with its rules, reports and audits. The connection is only one door into it.
-The price goes by ad spend, and there's a slider on the website. Try it with your number before you fall in love.
-+ A person has to approve, no way around it
-+ Has a full PPC platform behind it
-+ 14 days free without a card
-- No fixed price to compare quickly
-- A lot to learn
-overall: Overall, for professionals with real budgets. If you had to google "PPC", it's not this one.
+best: PPC teams with an established review process
+Optmyzr is a PPC management platform with optimization, audit, reporting and budget tools. Its MCP connection makes data from Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Japan available in Claude, ChatGPT and other AI apps.
+Changes requested through the AI are staged in Optmyzr, checked against your policies and reviewed by a person. This makes step 4 especially strict. You're buying a complete platform, though, not only a connection. For step 7, use the slider on its pricing page, because the fee depends on your monthly ad spend. The trial lasts 14 days without a card.
+* **Staged changes:** appear in Optmyzr with policy checks.
+* **Rule Engine:** automates conditions and actions you define.
+* **Account analysis:** compares performance across accounts.
++ **Formal approval:** an AI request can't go live directly.
++ **Complete PPC toolkit:** audits, budgets and reports are included.
+- **Price depends on spend:** there's no simple flat rate.
+- **Learning effort:** the platform has many functions beyond MCP.
+overall: Optmyzr is appropriate for professionals who want AI inside an existing PPC process. It's too extensive for a small account that needs occasional checks.
 :::
 
-## If the choice is really about control or cost
+## Servers for detailed permissions or a broad test
 
 ::: tool insightfulpipe
-best: Turning single actions on and off
-how: Allowing one more action every week, as I get used to it
-InsightfulPipe lets you say yes or no to each action, for each ad account. So for one client the AI may add keywords but not touch budgets, and for another it may do nothing but read.
-If your step 1 list has exactly four tasks on it, you can turn on exactly those four. I find that weirdly satisfying.
-Check how it treats live campaigns on your platform. On Pinterest, for example, a budget edit works right away, while new campaigns stay paused.
-Starter is $29.99 a month with eight accounts and one person.
-+ Permissions for each action
-+ Eight accounts on the small plan
-- No free plan
-- More setup than the others
-overall: Overall, the pick for people who read the settings page first. You know who you are.
+best: Allowing individual actions for each connected account
+InsightfulPipe connects more than 50 marketing platforms to Claude, ChatGPT, Gemini and other agents. Together they offer over 2,000 read and write actions, covering ads, stores, analytics, email and social media.
+Each action can be switched on or off per account. If step 1 produced four tasks, you can enable those four and block the rest. For one client, the AI might add keywords but have no access to budgets. Check how live campaigns are handled on your platform. On Pinterest, new campaigns are paused, while an edit to an active budget applies immediately. Starter includes eight accounts and one person.
+* **Action controls:** set permissions one function at a time.
+* **Read-only connections:** block changes for a whole account.
+* **Published action counts:** show reading and writing functions by platform.
++ **Precise access:** useful when clients have different rules.
++ **Good account allowance:** eight for $29.99 a month.
+- **More configuration:** reviewing the switches takes time.
+- **No permanent free plan:** you can only start with a trial.
+overall: InsightfulPipe is the best fit if permission detail is your main criterion. If you prefer safe defaults with little setup, look at AdLoop or Punchy Mango.
 :::
 
 ::: tool paidsync
-best: Testing with real work before you pay
-how: Doing the same task here and in another server, then comparing the answers
-PaidSync has a free plan with 100 tasks a month, and that's enough for a proper trial instead of a five-minute one. Most of its changes start as a preview.
-It's also a great lesson about step 3. For Microsoft Ads it has 173 tools and builds campaigns. For Reddit and Pinterest it can pause things and change budgets, and it doesn't create any. The company says so on its own pages, which I respect.
-If you use it through Claude or ChatGPT, your chat app's settings decide when you're asked, so leave the questions on.
-+ 100 free tasks each month
-+ Tells you what it can't do
-+ Previews for most changes
-- Uneven from platform to platform
-- The first paid plan is $99
-overall: Overall, a good one to test against whatever else you like.
+best: Testing several platforms with ranked recommendations
+PaidSync works with 14 advertising and analytics platforms in its own app, Claude and ChatGPT. It checks connected accounts, ranks problems by cost and prepares changes for approval.
+It illustrates why step 3 matters. For Microsoft Ads, PaidSync offers 173 tools and campaign creation. On Pinterest, it can pause campaigns and adjust budgets and bids but doesn't create campaigns. In its own app, each change is an approval card. In Claude and ChatGPT, it performs a dry run and your app's settings control the confirmation. The free plan has 30 tasks a month, where four look-ups or one change count as one.
+* **Prioritized findings:** order problems by potential savings.
+* **Spending ceiling:** checks a change against your daily limit.
+* **Change log:** offers undo where the platform allows it.
++ **Broad free access:** all 14 platforms are available.
++ **Clear limits by platform:** documentation says what isn't supported.
++ **Affordable first plan:** $25 a month for 150 tasks.
+- **Uneven depth:** campaign creation isn't available everywhere.
+- **Single seat below Team:** shared work starts at $249 a month.
+overall: PaidSync is useful for finding and ranking problems across channels. Confirm the functions for your smaller platforms before you rely on it for launches.
 :::
 
-## Try it before you trust it
+## Which server should you choose?
 
-You've got one or two favorites now. Before you give them any real access, connect a small ad account, set everything to read-only or "ask me", and send this:
+- **One platform and technical support:** use Google's or Meta's own server.
+- **Mainly reports:** start with Porter, or use Supermetrics if several teams share the data.
+- **Detailed control:** Pipeboard for many platforms, AdLoop for search.
+- **Frequent launches:** Adspirer.
+- **One owner with a strict limit:** Punchy Mango.
+- **A separate reviewer:** AdKit for small teams, Optmyzr for PPC departments.
+- **Many clients:** Markifact for workflows, InsightfulPipe for permissions.
+- **Recommendations across channels:** PaidSync.
 
-::: prompt The ten-minute interview
-Tell me what you can do in my ad account through this connector. Make two lists: things you can only read, and things you can change.
+If approval is your most important criterion, see our comparison of [AI ad tools with human approval built in](/blog/best-ai-ad-tools-with-human-approval-built-in).
 
-For every change, tell me if it needs my approval, and whether new campaigns start paused.
+## FAQ
 
-Then get yesterday's spend for [account name] and tell me the time zone you used. Don't change anything.
-:::
+### Is an ads MCP server safe?
 
-Compare the lists with the docs, and the spend with your ad platform. The AI can get its own abilities wrong, so believe the docs if they disagree. If the spend is off by a lot, check the time zone first and the currency second.
+It depends on the permissions and the change process. Use the platform's official sign-in, connect only the accounts you need and begin with read-only access. A spending limit and paused campaign creation reduce the effect of a mistake.
 
-After that, let it do one small and boring thing. Pause a paused ad. Rename a campaign. See when it asks you, and see what the ad platform shows afterwards.
+### Do I need a developer to use an ads MCP server?
 
-## So which one is it?
+Not for a hosted server. You sign in, select your ad accounts and add the connector to your AI app. Local servers, such as Google's, require software installation and API credentials.
 
-If I had to say it in one breath: **Google's or Meta's own server** if you live on one platform and have some technical help. **Porter** if you're only curious. **Pipeboard** if you're an expert, **AdLoop** if you're a search person. **Punchy Mango** if you're a business owner who wants a hard limit and one chat for everything. **AdKit** for a team, **Markifact** or **InsightfulPipe** for an agency.
+### Can I use more than one ads MCP server?
 
-And if none of these groups sounds like you, the approval question is probably what's bothering you. I wrote more about that in the list of [AI ad tools with human approval built in](/blog/best-ai-ad-tools-with-human-approval-built-in).
+Yes, but give only one of them write access to the same account. Otherwise it's difficult to trace a change. A read-only server for analysis and a second one for changes is a workable combination.
 
-I don't think this choice is forever, by the way. Moving from one server to another mostly means disconnecting one and signing in to the next, and your campaigns stay where they are. It's more like changing your email app than changing your email address. So don't spend three weeks on it.
+### How much does an ads MCP server cost?
 
-Pick one, keep the limits low, and have a peaceful lunch on Tuesday.
+Several have a free plan. Paid plans for one user mostly start between $20 and $80 a month, and team plans cost more. The final price depends on accounts, tasks or data sources, so calculate it with your own usage.
+
+

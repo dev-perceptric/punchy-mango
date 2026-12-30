@@ -3,280 +3,327 @@ title: 14 best ChatGPT apps for advertising in 2027
 keyword: best chatgpt apps for advertising
 kind: Best tools
 live: 2027-01-14T04:55:00Z
-desc: The best ChatGPT apps (now called plugins) for advertising: official ones from OpenAI, LinkedIn and X, plus tools for Google, Meta, TikTok and more.
+desc: Compare 14 ChatGPT apps for advertising, now called plugins, by platforms, campaign changes, reporting, creative functions, permissions and price.
 ---
-If you're looking for the ChatGPT app store, it moved. OpenAI turned apps into **plugins** in July 2026, and the directory is under Plugins now. Same idea, new door.
+ChatGPT can connect to ad accounts, reporting software and creative tools. With the right app, you can compare campaigns, prepare an ad or change a budget without copying data into the conversation.
 
-And when you open that door and search for "ads", it gets a bit weird. There's an official plugin from LinkedIn. There's one from X. There's OpenAI's own, for ads *inside* ChatGPT. But nothing from Google and nothing from Meta that I could find, which is where most people spend their money.
+The available apps look similar in the directory but perform very different tasks. LinkedIn's official app only provides reports, for example, while others can create and activate campaigns on several platforms. Some are free with an ad account, and others require a monthly subscription.
 
-What you'll see instead is a row of plugins called things like "Ads by Somebody: Meta & Google". These are made by other companies, and some are very good. They just look a lot alike in a list of small icons, and the one-line descriptions don't tell you if a plugin can only read your account or if it can spend $500 before dinner.
+We compared 14 options using their ChatGPT listings, documentation and prices as of December 2026. The selection includes official apps, reporting connections, campaign managers and creative tools.
 
-So I read the listings, then the docs, then the price pages. These are the 14 I'd look at, sorted by who should use them. Thirteen are in ChatGPT's directory, and the other one you add with a link.
+## What are ChatGPT apps?
 
-## Apps, plugins, connectors: what's what?
+ChatGPT apps connect a conversation with an external service. OpenAI renamed them **plugins** in 2026, so you find them in the Plugins directory. You may still see the terms app and connector in help pages.
 
-A plugin gives ChatGPT access to another service, plus instructions for using it well. You install it once, connect your account, and then you can type @ and its name in a chat.
+After installation, sign in to the service and select the plugin in a chat, for example by typing `@` and its name. A plugin can include access to data, actions and instructions for specific tasks.
 
-"App" and "connector" are the older words. People still use all three, and so will I if I'm not careful.
+The directory is available on every ChatGPT plan. Installation can still depend on your country, workspace rules and the provider. If a tool isn't listed, a custom MCP server can be added on the web with Business, Enterprise and Edu workspaces. An administrator may need to do this.
 
-You can open the directory on every plan. Whether you can install a certain plugin depends on your plan, your country and your workspace, so don't be surprised if a colleague sees something you don't.
+## What to look for
 
-There's also a second way in. If a tool isn't listed, you can add its address yourself. OpenAI offers that on Business, Enterprise and Edu, and only in the browser. On Business it takes an admin or the owner.
+- **Ad platforms:** make sure the plugin supports each account you use. A large number of integrations may consist mainly of analytics sources.
+- **Reports or changes:** decide whether ChatGPT only needs to read data or should manage campaigns too.
+- **Approval:** look for a preview that includes the account, old value and new value.
+- **Launch status:** new campaigns should be created paused or as drafts.
+- **Usage limits:** compare accounts, tasks and credits, not only the monthly price.
+- **Connection type:** a directory plugin is easier to install than a custom server.
 
-## The setting I'd change on day one
+### Recommended ChatGPT permission
 
-ChatGPT has four levels for what a plugin may do without asking you:
+For an advertising plugin, choose **Allow read actions** at first. ChatGPT can retrieve reports without a repeated confirmation but asks before it makes a change. The broader **Allow low-risk actions** setting leaves more decisions to ChatGPT's classification.
 
-1. Always ask
-2. Allow read actions
-3. Allow low-risk actions (this is what you start with)
-4. Allow all actions
-
-For anything that's connected to an ad account, I'd go down to **Allow read actions**. Then looking is free and every change needs a click. "Low-risk" is ChatGPT's opinion, and it's your credit card.
-
-Never use the fourth one for ads. OpenAI itself puts a risk warning next to it.
-
-## How I picked
-
-- **It's about paid ads.** Plugins that only write ad copy aren't here, ChatGPT can do that by itself.
-- **You can really add it today**, from the directory or by link.
-- **It's clear what it can change.** "Manages your campaigns" isn't an answer.
-- **You can see what it costs** before you give it a login.
+Don't use **Allow all actions** for a live ad account. Add a spending limit on the ad platform or in the tool as well.
 
 ## 14 best ChatGPT apps for advertising
-
-Here are the best ChatGPT apps for advertising:
 
 ::: names
 :::
 
-## From the ad platforms themselves
+| Plugin | Best for | Starting price | Can it change ads? |
+|---|---|---|---|
+| ChatGPT Ads Manager | Ads in ChatGPT | No price listed | Yes |
+| LinkedIn Ads | LinkedIn results | No price listed | No |
+| X Ads | X campaigns | No price listed | Yes |
+| HYPD | Google and Meta analysis | Free, then $19.99 a month | Read-only by default |
+| Coupler.io | Ads and revenue data | Free, then $32 a month | Reports only for now |
+| Supermetrics | Team reporting | $44 a month, billed yearly | Yes, after activation |
+| Windsor.ai | Low-cost reporting | Free, then $19 a month | Yes, on selected platforms |
+| Adspirer | Campaign launches | Free, then $40 a month, billed yearly | Yes |
+| PaidSync | Guided optimization | Free, then $25 a month | Yes |
+| Markifact | Marketing workflows | $79 a month | Yes |
+| Opus Growth | Google and Meta management | $49 a month | Yes |
+| AdKit | Ad research and drafts | $29 a month, billed yearly | Yes |
+| Hermoso | Video creation and publishing | Free, then $29 a month | Yes |
+| Punchy Mango | Creatives and simple campaigns | Free, then $29 a month | Yes |
+
+## Official apps from ad platforms
+
+These plugins connect directly to one advertising platform. They don't combine results with other channels.
 
 ::: tool chatgptads
-best: Running ads inside ChatGPT
-how: Giving it a product page and asking for ten versions
-This is OpenAI's own plugin for the ads that show up in ChatGPT. You give it your website or a short brief, it drafts ads, shows you a preview, and can save up to 50 versions in one go. It also handles campaigns, tells you why something isn't running, and reads your results.
-Before anything is uploaded or changed, you confirm that exact thing. If a detail changes after your yes, it asks again. I wish everyone did it like that.
-One thing's missing that surprised me. It doesn't get the value of your sales, so it can't tell you your return on ad spend. You'd have to work that out from your shop.
-+ Drafts and previews even before you have an account
-+ Asks again when a detail changes
-+ Straight from OpenAI
-- Only for ads in ChatGPT
-- No revenue numbers
-overall: Overall, the first one to install if you want to try ChatGPT ads. For your Google and Meta campaigns, keep reading.
+best: Creating and managing ads that appear in ChatGPT
+ChatGPT Ads Manager is OpenAI's own advertising plugin. It's intended for businesses that want to prepare and run ads in ChatGPT, whether they already have an account or are developing the first drafts.
+You can provide a website or brief, preview ads and save up to 50 versions at once. The plugin also manages campaigns, explains delivery problems and shows results. Before an upload or change, it asks you to confirm the exact action. If the details change afterward, another confirmation is needed. It doesn't receive the value of sales, so you need store or CRM data to calculate return on ad spend.
+* **Draft creation:** turns a product page into ad variations.
+* **Delivery diagnosis:** explains why a campaign or ad isn't active.
+* **Performance reports:** show results from ChatGPT campaigns.
++ **Direct from OpenAI:** no additional campaign software is needed.
++ **Precise approval:** a changed proposal requires a new confirmation.
++ **Early preview:** you can work on drafts before an account is ready.
+- **One ad platform:** Google and Meta campaigns aren't included.
+- **No sales value:** profitability has to be calculated elsewhere.
+overall: This is the first plugin to try if you want to advertise in ChatGPT. Teams that manage several channels need another tool for a complete comparison.
 :::
 
 ::: tool linkedinplugin
-best: Asking LinkedIn questions in plain English
-how: "Which ad set got expensive this month?"
-LinkedIn has its own plugin in the directory, still called a beta. It shows you your ad accounts, your ad sets, and how each ad did by date.
-It can't change anything. Not a bid, not a name. I actually think that's the right way to start with LinkedIn, where one click can cost as much as lunch.
-What I'd miss is the bit about people. I didn't see job titles or company sizes in the listing, and those are the best part of LinkedIn's reports.
-+ Official, so no other company sees your data
-+ Zero risk
-+ Goes down to the single ad
-- Read-only
-- It's a beta, so expect it to change
-overall: Overall, install it, ask your questions, and make the changes in Campaign Manager.
+best: Reading LinkedIn campaign results without edit access
+LinkedIn's official ads plugin gives ChatGPT access to advertising reports from LinkedIn. It's a beta product in the ChatGPT directory and is mainly useful for B2B marketers who already run campaigns there.
+You can list accounts and ad sets and compare ad results by date. Ask, for example, which ad had the largest change in cost per lead compared with the previous month. The plugin can't create or edit campaigns, so you make decisions in Campaign Manager. Its listing also doesn't mention breakdowns by job title or company, which are important for a detailed LinkedIn review.
+* **Account overview:** find available LinkedIn ad accounts.
+* **Ad-level results:** compare performance for individual ads.
+* **Date comparisons:** review changes between two periods.
++ **Official connection:** no third-party ad tool is involved.
++ **Read-only access:** a request can't change spending.
++ **Simple scope:** useful for quick performance questions.
+- **No campaign management:** changes happen outside ChatGPT.
+- **Limited audience information:** use Campaign Manager for professional demographics.
+overall: The LinkedIn plugin is a useful free addition for basic reports. If you want to create campaigns in ChatGPT, compare PaidSync, AdKit and Opus Growth.
 :::
 
 ::: tool xads
-best: People who advertise on X
-how: Turning my best post of the week into a small campaign
-X made a proper plugin. It finds your accounts, builds campaigns, writes and promotes posts, uploads pictures and video, sets the targeting, makes lead forms, and installs the pixel.
-New campaigns are drafts that don't spend anything until you turn them on. But read this next line twice: changes to a campaign that's *already running* happen right away. New budget, new ad, live. That's exactly why I'd lower the permission setting from above.
-Some things from X's normal ads website aren't in there yet.
-+ Does nearly the whole job, from post to report
-+ Drafts are safe to play with
-+ Made by X
-- Edits to live campaigns are instant
-- Not for anything besides X
-overall: Overall, the most capable official plugin of the three. If X works for you, there's no reason to look further.
+best: Managing the complete process for ads on X
+X Ads is the official connection between X's advertising platform and AI apps. It covers campaign setup, creatives, audiences, reporting, lead generation and conversion tracking.
+You can promote an existing post, upload media, define targeting and analyze performance from ChatGPT. New campaigns and line items begin as drafts. Changes to an active campaign take effect directly, so use ChatGPT's approval setting before budget edits. If you connect X's server manually, a read-only address can remove all write functions. The directory version avoids most of the technical setup.
+* **Campaign setup:** create budgets, schedules, placements and targeting.
+* **Creative management:** upload media and promote posts.
+* **Audience and tracking tools:** manage audiences and conversion tags.
++ **Broad official coverage:** the server lists more than 100 tools.
++ **Draft creation:** new items don't spend until activation.
++ **Read-only option:** available for the manual connection.
+- **Immediate live edits:** changes to running items need careful review.
+- **No other channels:** cross-platform reporting requires a second tool.
+overall: X Ads is the best choice for advertisers who focus on that platform. It's more capable than LinkedIn's plugin but also needs stricter permissions.
 :::
 
-## For looking without touching
+## For analysis and reporting
+
+Choose from this group when the main task is to understand results or combine ad data with other business information.
 
 ::: tool hypd
-best: Checking Google and Meta with a bit of expert help
-how: An account check on the first of the month
-HYPD's plugin reads Google, Meta, Microsoft and LinkedIn ads, plus Analytics, Search Console and Merchant Center. Next to your own numbers you get keyword data and competitors' ads, so you can ask "is it me or is it the market?"
-Its listing in ChatGPT says it never changes a campaign. The company's website does describe changes on some platforms, but only after the account's owner turns them on. So it's read-only until somebody decides it isn't.
-It's hosted in the EU, and the free plan covers one account with a daily limit.
-+ Read-only from the start
-+ Keywords and competitor ads included
-+ Free for one account
-- The listing and the website tell slightly different stories
-- Three accounts at most on the cheapest plan
-overall: Overall, my pick for "tell me what's wrong with my ads". $19.99 a month is easy to say yes to.
+best: Reviewing Google and Meta accounts with additional market data
+HYPD connects AI assistants with ad accounts, analytics and marketing intelligence. It covers Google, Meta, LinkedIn, Microsoft, Amazon and TikTok Ads as well as Google Analytics, Search Console and Merchant Center.
+The connection is read-only by default. You can save goals and account rules for each client and use prompts for audits, reports and wasted spend. Keyword Planner, Google Trends and competitor ad libraries provide context beyond the account. HYPD also describes permission-based actions on its website, so check which ones apply to your platforms before relying on ChatGPT for changes. Starter supports three accounts for $19.99 a month.
+* **Client context:** save objectives, structure and performance targets.
+* **Market research:** use keywords, search trends and competitor ads.
+* **PPC workflows:** run prepared audits and reports.
++ **Good starting permission:** account changes aren't enabled at first.
++ **Affordable analysis:** the paid plan includes market data.
++ **EU hosting:** useful for European data requirements.
+- **Restricted free usage:** one account and a daily allowance.
+- **Edit functions need clarification:** listing and website focus on different uses.
+overall: HYPD is a strong choice for regular Google and Meta audits. If you need to launch campaigns every week, a campaign manager is more suitable.
 :::
 
 ::: tool coupler
-best: Ads next to deals, invoices and everything else
-how: Following $1,000 of ad spend all the way to paid invoices
-Coupler.io collects data from 400+ business apps. In ChatGPT, you ask about the data flows you've set up there. So it's not limited to ads, and you can ask how much of last quarter's ad money turned into signed deals.
-You set up the flows on Coupler's website first, which takes some work. After that it's all questions.
-It doesn't change campaigns. It'll tell you to move the money and leave the moving to you.
-+ Connects ads to sales and finance
-+ Unlimited people from the second paid plan
-+ A free plan to try the idea
-- Setup happens somewhere else
-- Free only refreshes when you press the button
-overall: Overall, good for companies where a sale takes weeks. A small shop doesn't need it.
+best: Comparing campaigns with CRM, store and finance results
+Coupler.io combines data from more than 400 business apps. It keeps datasets updated and sends them to ChatGPT, Claude, spreadsheets, dashboards or data warehouses.
+First, you select sources and prepare a data flow in Coupler.io. ChatGPT can then answer questions such as which campaigns produced closed deals instead of only leads. You can define revenue, currency and excluded records, and Coupler.io performs the calculation. Actions for Google, Microsoft and Amazon Ads are announced but marked as coming soon. At present, use it to analyze campaigns, not to change them.
+* **Blended datasets:** connect ad spend with deals, orders or invoices.
+* **Shared definitions:** explain what each metric includes.
+* **Scheduled refresh:** update the data used in reports.
++ **Business results included:** go beyond clicks and platform conversions.
++ **Consistent figures:** reports and ChatGPT can use one dataset.
++ **Many source types:** useful for companies with a long sales process.
+- **Preparation required:** a dataset has to be configured first.
+- **Small Starter allowance:** $32 a month includes three accounts and one user.
+overall: Coupler.io is best for companies that need to connect advertising with revenue. A small team that only reviews Meta results can use a simpler plugin.
 :::
 
 ::: tool supermetrics
-best: Bigger teams that need one set of numbers
-how: Asking which campaigns will run out of budget before the 31st
-Supermetrics has reports for more than 200 sources, and its plugin has grown some hands. It can manage campaigns on Google, Meta, TikTok, LinkedIn, Microsoft, Snapchat and ChatGPT Ads now.
-The owner decides, account by account, who gets to change things and what needs approval. If you've got interns, you see the value right away.
-Budget pacing and wasted-spend checks are part of it, and so are live dashboards.
-+ Reports and changes in one plugin
-+ Permissions for each account
-+ Dashboards you can share
-- From $44 a month billed yearly for just two sources
-- Setting it all up is a small project
-overall: Overall, best when several people argue about the same numbers.
-:::
-
-## For getting work done
-
-::: tool adspirer
-best: Launching on many platforms, including Amazon and Walmart
-how: One product, a Google campaign and an Amazon campaign, both paused
-Adspirer covers a wide field. Google, Meta, LinkedIn and TikTok, sure. But also Amazon and ChatGPT Ads, plus Walmart as a beta. For a brand that sells on marketplaces, that's rare in one plugin.
-New campaigns are paused. It can look at what competitors run and send you reports on a schedule, too.
-Its docs mention Microsoft campaigns too, but the homepage counts six platforms and that isn't one of them. So ask first if you need it. And each thing you do costs a task, with 15 free ones a month.
-+ Marketplaces and normal ad platforms together
-+ Everything starts paused
-+ Scheduled reports
-- Microsoft isn't on its main list
-- 15 tasks are gone after one afternoon
-overall: Overall, my pick for brands on Amazon and Walmart.
-:::
-
-::: tool adkit
-best: Getting ideas from other people's ads
-how: Finding ads that have been running for months and making our own version
-AdKit starts one step earlier than the others. It has a library with over a million ads. So you look at what others are doing, make your own, and put it on Meta, Google, TikTok, LinkedIn, Reddit, Microsoft or X.
-You decide how far the AI may go: only read, prepare drafts, or publish. You can set that for each project, so the important client gets drafts and your own test account can go wild.
-There's a 7-day trial. After that it's $49 for one brand if you pay monthly.
-+ Ideas and launching in the same place
-+ Three clear safety levels
-+ Seven ad platforms
-- No free plan
-- Tempting to copy instead of think
-overall: Overall, right for people who are stuck on "what should the ad be?"
-:::
-
-::: tool paidsync
-best: Following a recipe
-how: Running its search term cleanup once a week
-PaidSync covers 14 platforms, ChatGPT Ads among them. What I find clever is the ready-made skills, like one for cleaning up search terms. You don't have to know the right question, you just run the recipe.
-It builds Google Search and Meta campaigns, always paused, and shows a preview before it changes anything. On the smaller platforms it does less.
-You get 100 tasks a month for free, and that's a proper test. The jump to $99 after that is steep.
-+ Recipes for people who aren't experts
-+ 100 free tasks
-+ Preview first, by default
-- Nothing between free and $99
-- How much it can do depends on the platform
-overall: Overall, great for learning good habits without paying.
-:::
-
-::: tool markifact
-best: Everything around the ads as well
-how: Results into a slide deck, deck into Slack, me into a coffee
-Markifact connects more than 50 marketing tools. It builds ads, sure, including in ChatGPT and in Google's DV360, which I hardly see anywhere. And then it can take the results and put them in a Google Sheet, a document or a presentation, and post it in Slack.
-You review each change before it goes through. Reports and changes cost a credit each.
-If you only want to check Meta once a week, it's oversized. If Friday means "make the report", it's lovely.
-+ Finishes the boring part after the ads
-+ DV360 and ChatGPT Ads included
-+ You review everything
-- $79 a month after the trial credits
-- Takes a while to find out what it can do
-overall: Overall, for marketers with many small chores.
+best: Marketing teams with established reports and access rules
+Supermetrics connects more than 200 marketing and sales sources to spreadsheets, BI tools, data warehouses and AI assistants. Large teams use it to keep reporting data consistent across departments.
+In ChatGPT, it can answer performance questions, create a dashboard and manage campaigns on several major platforms. Editing remains off until it's enabled for an account. Administrators can define approval requirements and follow changes in a shared log. Confirm which functions your plan includes, because reporting and advanced campaign tools are packaged differently. Starter costs $44 a month with yearly billing.
+* **Performance questions:** compare platforms with common metrics.
+* **Budget monitoring:** identify campaigns that may exceed the plan.
+* **Shared dashboards:** turn an analysis into a team report.
++ **Mature reporting system:** the data also works outside ChatGPT.
++ **Account-level control:** changes can be limited to selected clients.
++ **Large source selection:** covers most marketing departments.
+- **Small first plan:** Starter is limited to two sources.
+- **More administration:** roles, sources and reports need setup.
+overall: Supermetrics fits marketing teams with several stakeholders. For affordable reports across three sources, Windsor.ai is easier to start with.
 :::
 
 ::: tool windsor
-best: Numbers from anywhere, with a few buttons
-how: Asking about Meta, GA4 and my store, then pausing two ads
-Windsor.ai reads from 350+ sources, and it can make changes on some of them. It asks for a yes each time, and new Google and Meta campaigns come out paused. It can post to Instagram, Facebook and LinkedIn, too.
-Search the directory carefully. There's the big Windsor.ai plugin and there are smaller ones by the same company just for Google Ads or Facebook Ads. If you only have one platform, the small one keeps ChatGPT from getting confused.
-It's $19 a month for three sources, which is one of the nicer prices on this page.
-+ Cheap for what it reads
-+ Every change needs a yes
-+ Smaller plugins for a single platform
-- Better at reports than at building
-- The free plan is one source, one account
-overall: Overall, the best value if numbers are 90% of what you want.
+best: Affordable access to several marketing sources
+Windsor.ai connects more than 350 sources to ChatGPT, Claude, spreadsheets, databases and BI tools. It focuses on collecting and combining data but includes actions for selected ad platforms.
+You can compare Meta, Google Analytics and store data and then request a budget change or pause an ad. Changes require confirmation, and new Google and Meta campaigns are paused. The ChatGPT directory contains a general Windsor.ai plugin and separate versions for individual platforms. Use the specific version if you only need one platform, because it exposes fewer functions to ChatGPT.
+* **Cross-source reports:** combine ads with website and sales information.
+* **Campaign actions:** manage status and budgets where supported.
+* **Social publishing:** post to selected networks.
++ **Low entry price:** three sources cost $19 a month.
++ **Many accounts on Basic:** the plan supports up to 75.
++ **Choice of plugin scope:** use one source or the complete connection.
+- **Limited free access:** one source and one account after the trial.
+- **Basic creation workflow:** specialists offer more help with a new campaign.
+overall: Windsor.ai offers the best value here for reports from several sources. Choose Adspirer or PaidSync if campaign management is the main reason for the purchase.
+:::
+
+## For creating and managing campaigns
+
+These plugins can change live accounts. Use a small test campaign to learn how each one presents a proposal and handles activation.
+
+::: tool adspirer
+best: Researching and launching campaigns on major platforms
+Adspirer creates and manages campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. Walmart support is available as a beta. It suits businesses that regularly launch campaigns on more than one channel.
+Start with a product page, target group and budget. The plugin can research keywords or competitors, suggest a structure and create a paused campaign. It also schedules reports and account checks. Every plan has a monthly task allowance, with 15 on Free. Plus costs $40 a month when billed yearly, or $49 on monthly billing, and includes 150 tasks.
+* **Keyword research:** retrieve demand and cost estimates for Google.
+* **Marketplace campaigns:** prepare ads for Amazon.
+* **Scheduled checks:** receive recurring information about performance.
++ **Guided launch:** research and setup happen in the same conversation.
++ **Paused campaigns:** check settings before activation.
++ **Broad channel mix:** combine search, social and marketplace advertising.
+- **Limited task allowance:** detailed research can use a large share.
+- **Missing platforms:** Pinterest, Snapchat and Reddit aren't covered.
+overall: Adspirer is the strongest option for launching search and marketplace campaigns from ChatGPT. For ongoing analysis without changes, choose HYPD or Windsor.ai.
+:::
+
+::: tool paidsync
+best: Repeating guided tasks such as search term reviews
+PaidSync is an AI agent for paid media with its own app and a ChatGPT plugin. It supports 14 platforms, including Google, Meta, TikTok, LinkedIn and ChatGPT Ads.
+Prepared skills guide common tasks such as account audits, creative reviews and search term cleanup. This is helpful if you know which campaign is weak but not which report to request. New campaigns are paused, and changes begin with a dry run. The platform coverage isn't equal, so review the functions for your main channel. The free plan offers 30 tasks a month, and Plus includes 150 for $25.
+* **Prepared skills:** follow a defined process for frequent tasks.
+* **Account memory:** use saved information about goals and brand rules.
+* **Change preview:** compare a proposal before approval.
++ **Useful for less experienced teams:** the process suggests relevant checks.
++ **Google depth:** covers Search, Shopping and Performance Max.
++ **No card for Free:** test an account before subscribing.
+- **Tasks can run out:** an audit followed by many edits uses several.
+- **One brand on Plus:** agencies need the $99 Pro plan.
+overall: PaidSync is a good choice for teams that want guided optimization. Users who prefer to write their own detailed instructions may find other connections more flexible.
+:::
+
+::: tool markifact
+best: Turning campaign work into a repeatable process
+Markifact connects ad platforms with documents, spreadsheets, presentations, analytics and messaging tools. Marketers can run a task in ChatGPT or automate it with an agent or workflow.
+For example, you can compare monthly results, prepare slides and send the report to Slack. It also creates campaigns on platforms such as Google, Meta, ChatGPT Ads and DV360 and asks for approval before a write action. Each report or change uses credits. The Pro plan costs $79 a month for one person and includes 3,000 credits. Run logs are kept for seven days.
+* **Workflow templates:** adapt processes for reports and optimization.
+* **Document actions:** create sheets, documents and presentations.
+* **DV360 access:** manage a platform that few ChatGPT plugins support.
++ **Work beyond campaign management:** complete the related report too.
++ **Several approval channels:** review requests outside the workflow.
++ **Suitable for repeated tasks:** save the process instead of the prompt.
+- **More initial setup:** a workflow needs sources, instructions and recipients.
+- **Higher price for occasional use:** one weekly question doesn't justify Pro.
+overall: Markifact is best for marketers with recurring reports and handoffs. If you only want to launch simple campaigns, another plugin will be faster to configure.
 :::
 
 ::: tool opusg
-best: Meta campaigns with someone checking the details
-how: Changing the text on three ads and reading the "before and after"
-Opus Growth has its main plugin, and a second one called "Meta Ads by Opus Growth" that only does Meta. I like that. If Facebook and Instagram are all you run, you don't need the other twelve platforms sitting in your chat.
-It shows you what'll change, you confirm, it does it. The bigger plugin goes far past ads and into search, analytics and your website.
-There's a 7-day trial and no free plan, then it's $49 a month.
-+ A small plugin just for Meta
-+ Shows changes before they're made
-+ Room to grow with the big one
-- No free plan
-- Two plugins with similar names, so check which one you're adding
-overall: Overall, a safe choice for people who live in Meta Ads Manager and would like to leave.
+best: Managing Google or Meta campaigns with a detailed preview
+Opus Growth connects ChatGPT to ten ad platforms, analytics, SEO tools and website functions. It also provides a separate Meta Ads plugin for advertisers who only use Facebook and Instagram.
+You can review ad text, search terms, audiences or budgets and compare the current value with a proposed change before you confirm it. The full version combines this work with Google Analytics, Tag Manager and Search Console. The separate Meta version keeps the connection smaller. New campaigns are paused, and large budget increases are restricted.
+* **Search term cleanup:** suggest negatives with supporting data.
+* **Meta plugin:** manage one platform without unrelated functions.
+* **Tracking review:** check analytics and tag settings.
++ **Clear edit preview:** compare current and future values.
++ **Large feature range:** connect ad results with website work.
++ **Unlimited people:** paid subscriptions don't charge by seat.
+- **No permanent free plan:** the trial ends after seven days.
+- **Two similar plugins:** select the correct listing during installation.
+overall: Opus Growth fits advertisers who want detailed Google or Meta functions with previews. Choose the smaller Meta plugin if you don't need the other sources.
 :::
 
-## For making the ad, too
+## For ad ideas, images and videos
+
+::: tool adkit
+best: Researching competitor ads and preparing new drafts
+AdKit combines an ad library, competitor monitoring and campaign management. It connects to AI assistants and supports major search and social ad platforms.
+Use ChatGPT to find ads from a competitor, identify the offer and format and prepare an original version for your brand. The draft can then be reviewed in AdKit and published to a connected platform. For each project, permissions can limit an agent to reading or drafting. A plan for one project costs $49 a month, or $29 with yearly billing, after a seven-day trial.
+* **Competitor tracking:** follow new ads on Meta, Google and LinkedIn.
+* **Draft review:** edit an ad before it's published.
+* **Project permissions:** choose reading, drafting or publishing.
++ **Research linked to production:** useful examples stay with the project.
++ **Unlimited teammates:** colleagues can review the draft.
++ **Performance data included:** compare the result after launch.
+- **One account per platform:** the entry plan has a clear limit.
+- **Originality needs attention:** competitor ads should provide direction, not text to copy.
+overall: AdKit is suitable for teams that need regular ad concepts and a review process. Hermoso is a better choice if finished presenter videos are the priority.
+:::
 
 ::: tool hermoso
-best: Video ads with people in them
-how: Remaking my old product video as a clip with a presenter
-Hermoso makes ads that look like a person filmed them in their kitchen. You can start from your website, from a photo, or from a link to an ad you like. Then it can post the clip or run it as an ad on Meta, Google, TikTok, LinkedIn, Reddit, Snapchat or ChatGPT.
-The listing says it never posts and never turns on a campaign unless you tell it to. New campaigns are paused.
-It wants to do your whole marketing, including email, comments and a website. Try to not let it. Pick the video part and see if you like the results.
-+ From idea to running ad in one chat
-+ Shows what competitors run
-+ Free to start
-- Credits go fast with video
-- So many features that it's hard to find the good ones
-overall: Overall, good if you need new video every week and don't want to be in it.
+best: Producing video ads and preparing their campaigns
+Hermoso creates images, videos and other marketing content from a website, product photo or reference ad. It also connects to 16 ad platforms and social media channels.
+In ChatGPT, you can request a presenter-style product video, revise the script and use the result in a paused campaign. The listing states that posts and campaign activation require an instruction from you. Paid plans use credits, and video needs more than a still image, so estimate the cost of several versions first. The free plan includes 165 credits, of which 30 are available at the beginning.
+* **Presenter videos:** turn a product and script into a short ad.
+* **Reference ads:** use an existing format as creative direction.
+* **Campaign publishing:** prepare ads on the main social and search platforms.
++ **Complete creative process:** research, script and media are connected.
++ **Many channels:** adapt a campaign to several destinations.
++ **Free test:** review output before choosing a plan.
+- **Credit use varies:** video tests can consume the balance quickly.
+- **Very broad product:** some teams won't need its social or website functions.
+overall: Hermoso is the best option here for frequent video production. Check generated product details carefully, especially labels, packaging and claims.
 :::
 
 ::: tool mango
-best: Small teams that need the picture, the video and the campaign
-how: "Make three pictures for the spring sale and set them up on Meta, paused"
-Punchy Mango is the one you add by link. The address is `https://punchymango.com/mcp`, and for that you need a ChatGPT Business, Enterprise or Edu workspace. On Plus, this isn't your tool. (It does work with Claude's free plan.)
-Once it's in, it covers ten ad platforms and makes pictures, video and voice with 29 AI models, with the price shown before each one. It finds rejected ads, dead links and wasted spend, and every change waits for you. A daily limit per ad account, $50 at first, stops the worst mistakes.
-It keeps things simple, and simple has a price. No search term reports, no A/B tests, no catalog ads. Each new campaign starts with one ad.
-+ Pictures and video included
-+ The AI can't raise the spending limit
-+ Free plan for one ad account
-- Not in the directory, so personal ChatGPT plans are out
-- Too basic for ads specialists
-overall: Overall, a good fit for a small company on ChatGPT Business with no designer. Everybody else has an easier option above.
+best: Small workspaces that need ad creative and campaign setup
+Punchy Mango manages ads on ten platforms and generates images, videos and voiceovers. It's designed for small businesses that want to create a campaign without using several separate tools.
+It isn't available in ChatGPT's directory. Add `https://punchymango.com/mcp` as a custom server in a Business, Enterprise or Edu workspace. You can then review an account, approve a creative cost and prepare a paused campaign with one ad. More ads can be added separately. Every change needs confirmation, and a daily account limit starts at $50. Plus costs $29 a month and includes three accounts with unlimited tasks.
+* **29 creative models:** select image, video or voice generation.
+* **Campaign creation:** use the result on supported ad platforms.
+* **Problem review:** find rejected ads, broken links and wasted spend.
++ **Combined process:** create the media and campaign in one place.
++ **Protected spending limit:** ChatGPT can't increase it.
++ **Simple free evaluation:** connect one account for 15 tasks a month.
+- **Workspace requirement:** personal ChatGPT plans can't add it by link.
+- **Limited expert functions:** no search term reports, catalogs or A/B tests.
+overall: Punchy Mango fits a small company with a ChatGPT workspace and basic campaign needs. If you want a directory installation or detailed optimization, choose another option.
 :::
 
-## Which one should you add?
+## Which ChatGPT app should you choose?
 
-Go with **the ChatGPT Ads Manager** if ads in ChatGPT are the thing you're curious about.
+- **Ads in ChatGPT:** use OpenAI's ChatGPT Ads Manager.
+- **LinkedIn or X only:** begin with the official plugin.
+- **A second opinion on Google and Meta:** HYPD.
+- **Advertising and revenue data:** Coupler.io, or Supermetrics for larger teams.
+- **Affordable reports:** Windsor.ai.
+- **New campaigns:** Adspirer.
+- **Guided optimization:** PaidSync.
+- **Reports and workflows:** Markifact.
+- **New ad creative:** AdKit for research, Hermoso for video or Punchy Mango for simple campaigns with media.
 
-Go with **LinkedIn's** or **X's** plugin if that's your main platform. Official and simple beats clever.
+If your budget is limited, compare the [AI ad tools with a free plan](/blog/best-ai-ad-tools-with-a-free-plan). For Google Ads alone, our guide on [connecting Google Ads to ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt) explains the individual options.
 
-Go with **HYPD** if you want a second opinion on Google and Meta, or **Windsor.ai** if you want it cheap and wide.
+### A first request after installation
 
-Go with **PaidSync** if you'd like to try real changes without paying. There are more like that in [this list of ad tools with a free plan](/blog/best-ai-ad-tools-with-a-free-plan).
+Start a new chat, select the plugin and send:
 
-Go with **Adspirer** if you sell on Amazon, **Markifact** if you make a lot of reports, and **AdKit** or **Hermoso** if you never know what to post.
+::: prompt Check the connection and last month's results
+Show the ad accounts you can access and ask me which one to use. After I choose, compare the last 30 days with the previous 30 days.
 
-And if Google Ads is all you've got, don't start with a plugin that has 14 platforms. Read [how to connect Google Ads to ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt) first.
+List spend, conversions and cost per conversion for each campaign. Identify the three largest changes and explain which data supports them. Don't make changes. If a metric or platform isn't available through this plugin, say so.
+:::
 
-## If the plugin doesn't do what it promised
+Compare the totals with the ad platform. If ChatGPT doesn't use the plugin, select it again with `@`. Workspace users should also check whether an administrator has approved it.
 
-It happens. Before you uninstall it, check these:
+## FAQ
 
-- **Did you name it?** Type @ and pick it. With five plugins installed, ChatGPT guesses.
-- **Is it a new chat?** After connecting something, start fresh.
-- **Is your workspace blocking it?** Some plugins need an admin to approve them first.
-- **Did you connect the right login?** Everyone has an old ad account from 2019. ChatGPT loves finding that one.
+### Are ChatGPT apps and plugins the same?
 
-I'm quite sure this directory will look different by summer. X and LinkedIn are in, OpenAI is in, and it'd be strange if Google and Meta watched forever from the outside. When they come, the plugins that only show you numbers will have a hard time.
+In ChatGPT, plugins are the current name for apps that connect to external services. Older articles and provider websites may use app, connector or integration for the same type of connection.
 
-For today, pick one, set it to read, and ask it what you wasted last month. If the answer's zero, please teach a class.
+### Does Google or Meta have an official ChatGPT advertising app?
+
+We didn't find an official Google Ads or Meta Ads plugin in the public directory in December 2026. Third-party plugins can access both platforms. Check the publisher's name before you connect an account.
+
+### Which ChatGPT advertising app is free?
+
+HYPD, Coupler.io, Windsor.ai, Adspirer, PaidSync, Hermoso and Punchy Mango offer free plans with limits. The official plugins don't list a separate subscription price. You still pay the ad platform for your ads.
+
+### Can ChatGPT publish an ad?
+
+Yes, if the plugin supports campaign creation and has permission to make changes. Most tools in this guide create paused items first. Review the targeting, budget, schedule and destination before activation.
+
+### Can I install these apps on a personal ChatGPT plan?
+
+You can browse the plugin directory on every plan, but availability may vary. Custom MCP servers are more restricted and require a Business, Enterprise or Edu workspace on the web.

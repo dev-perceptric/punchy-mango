@@ -3,313 +3,409 @@ title: How to stop an AI agent from overspending on ads
 keyword: stop ai agent overspending ads
 kind: How to
 live: 2027-01-14T01:59:00Z
-desc: Stop an AI agent from overspending on ads. How far Google, Meta, TikTok and LinkedIn can go past a daily budget, which limits really stop, and 12 tools that help.
+desc: Prevent AI ad overspending with campaign totals, account limits and approval rules. Includes platform budget rules, setup steps and 12 tools.
 ---
-You set a daily budget of $50. On Thursday, Google spends $96.
+An AI agent can raise a budget, start several campaigns or leave a test running after its planned end. Each action may look reasonable on its own, but together they can exceed what your business intended to spend.
 
-Did the AI do that? You open the chat, ready to be angry, and it says it hasn't touched a thing. And it's telling the truth. Google is allowed to do that. It says so in its help pages, which nobody reads until a Thursday like this one.
+There's a second cause of unexpected costs. Ad platforms often treat a daily budget as an average, so Google, Meta or LinkedIn may spend more than that amount on a single day. This can happen even if the agent hasn't changed anything.
 
-I think that's why "how do I stop an agent from overspending?" is such a confusing question. There are two different problems hiding in it. One is an agent that does something silly with your money. The other is an ad platform doing something completely normal that you didn't know about. If you only protect yourself from the first, you'll still get surprised by the second.
+A reliable setup covers both cases. This guide explains how daily budgets work, which limits to set and how to use approvals. It also compares 12 tools that stop, restrict or monitor spending, based on their documentation in December 2026.
 
-So let's take them in order. First what a budget means on each platform, in real numbers. Then the ways an agent can burn money, and the limits that catch each one. And then 12 tools, sorted by what happens when the money runs hot: they stop it, they ask, or they send you a message.
+## How much can a daily budget overspend?
 
-Bring a calculator. Just kidding, I did the math already.
+The following figures show what a daily budget of $50 can mean. Platform rules can change, so check the help page before a large campaign.
 
-## What does $50 a day really mean?
-
-"Daily budget" sounds like a promise. On most platforms it's an average. Here's what the companies' own help pages said when I read them.
+| Platform | Possible spend on one day | Longer period |
+|---|---|---|
+| Google Ads | $100 for most campaigns | $1,520 a month, or 30.4 times the daily budget |
+| Meta | $87.50 | $350 from Sunday to Saturday |
+| TikTok, dynamic daily budget | $62.50 | $350 from Sunday to Saturday |
+| LinkedIn | $100 | $350 from Monday to Sunday |
+| Amazon sponsored ads | Up to $100 by default | Balanced over the calendar month |
 
 ### Google Ads
 
-A single day on Google can cost **twice** your average daily budget. So $50 can be $100. In exchange, a month is capped at 30.4 times the daily budget for most campaigns, which makes $1,520.
+Google can spend up to twice the average daily budget on one day. The monthly limit for most campaigns is 30.4 times the daily budget.
 
-Now the part that matters with an agent. If the budget changes several times in one day, Google uses the *highest* one you had that day. Their example is a budget that goes from $10 to $50 and then to $5. You'd think the limit is $10 at the end. It's $100.
-
-So when your AI bumps a budget by accident and you put it back five minutes later, the day keeps the big number.
+If you change the budget several times in one day, Google uses the highest amount from that day to calculate the daily limit. For example, a budget changes from $10 to $50 and then to $5. The day can still cost up to $100, because the highest setting was $50. Correcting a wrong budget immediately doesn't fully reverse its effect.
 
 ### Meta
 
-Meta can go up to **75% over** on a day, so $50 can turn into $87.50. From Sunday to Saturday it won't pass seven times your daily budget, which is $350. If ad sets share budget with each other, one of them can go higher still.
+Meta can exceed a daily budget by up to 75% on a day. Over a week, spending stays within seven times the daily budget. If ad sets share budget, one ad set may receive more while another receives less.
 
 ### TikTok
 
-TikTok has the most kinds of budgets, so check which one you've got.
+A regular daily budget is described as a limit. A dynamic daily budget can be exceeded by 25% on a day but is balanced over the week.
 
-- **A regular daily budget** is described as a cap.
-- **A dynamic daily budget** can go 25% over on a day ($62.50), and stays within seven times the budget from Sunday to Saturday.
-- **Smart+ campaigns with a cost or return goal** can come with an automatic increase. TikTok can add 20% of your original budget up to ten times in one day. For $50, that's as much as $150. It goes back to normal the next day.
+Smart+ campaigns with a cost or return goal can also use **automatic budget increase**. TikTok may add 20% of the original budget up to ten times in one day. A $50 budget can therefore reach $150 before it resets the next day. This option may be active by default in new campaigns, so review it in the budget settings.
 
-And that last one is **switched on by default** for new campaigns. The switch is in the budget settings. If you run Smart+, look at it today.
+### LinkedIn and Amazon
 
-### LinkedIn
+LinkedIn can spend up to twice a daily budget on one day and up to seven times the amount from Monday to Sunday. Amazon sponsored ads can also exceed the daily amount by up to 100%. Amazon offers a setting that reduces this to 25%.
 
-Up to **double** on a single day, and at most seven times the daily budget from Monday to Sunday. Plenty of older guides still say 50% over. The current help page says 100%.
+## What you need before you start
 
-### Amazon
+- Your maximum ad budget for a day and a month
+- Administrator access to the ad accounts
+- A list of all active campaigns and their budgets
+- A named person who can approve increases
+- Working conversion tracking, if the agent optimizes for sales or leads
 
-Amazon can also go up to 100% over the daily budget on sponsored ads, and evens it out over the calendar month. There's a setting to bring that down to 25%.
+Set the maximum based on your business finances, not on the amount currently entered in campaigns. If you can spend $3,000 a month across Google and Meta, plan both platforms against that total.
 
-## Daily, lifetime or total?
+## Step 1: Add up every active budget
 
-If you can't live with "on average", don't use a daily budget.
+Look at all campaigns together. Eleven campaigns with $25 a day allow $275 a day before normal platform variation. Reviewing one campaign at a time can hide this total.
 
-A **lifetime budget** is a total for the whole run. Meta calls it a hard cap, and LinkedIn says it's never exceeded. You give it an end date, and the platform spreads the money out.
+Use your AI app with read-only access and send this prompt:
 
-Google has a version now too, called a **campaign total budget**. It works for a run of 3 to 90 days, on Search, Shopping, Performance Max and a few more. You can only choose it while making a new campaign, and you can't change the type later.
+::: prompt Check the total ad budget
+Review all active and scheduled campaigns in the connected ad accounts.
 
-So for anything with an end (a sale, an event, a test), I'd have the agent use a total. "Spend $400 between the 3rd and the 17th" can't go wrong in many ways. "$30 a day until I say stop" can, because you have to remember to say stop.
+Create a table with the platform, campaign, budget amount, budget type, end date and maximum spend allowed on one day. Add the daily total for each platform and for all platforms together.
 
-## Five ways an agent can burn money
-
-None of these need an evil robot. They're all quite boring.
-
-1. **The extra zero.** You type "make it 200", you meant 20.
-2. **The nice little raises.** 20% on Monday, 20% on Wednesday, 20% on Friday. That's 73% in a week, and every single one looked sensible.
-3. **The crowd.** Eleven campaigns at $25 each are $275 a day. Nobody ever approved $275.
-4. **The forgotten test.** It was made for a weekend, with no end date.
-5. **The happy autopilot.** Results look good, so it scales. Only the results were counted twice, because the tracking was broken.
-
-A budget on a campaign stops the first one, sort of. It does nothing about the third. That's why you want limits on more than one floor.
-
-## Build it in four floors
-
-### Floor 1: the campaign
-
-Use a total or lifetime budget with an end date wherever you can. On Meta there's also a **campaign spending limit**. When it's reached, everything in that campaign stops.
-
-### Floor 2: the whole account
-
-This is the floor most people leave out.
-
-Meta has an **account spending limit** under payment settings, and only an admin can set it. When you hit it, all ads pause. Two details, though. It's a running total and not a monthly allowance, so it normally doesn't start again by itself. And it isn't available if you pay with prepaid funds.
-
-Google has **account budgets**, but they're for accounts that pay by monthly invoice. With a normal card account you'd use campaign totals, plus a tool from the list below.
-
-### Floor 3: the tool
-
-A limit inside the AI tool. The good ones refuse a change that's too big, or cap what a day can cost. Ask one question about it: **can the agent change this limit?** If yes, it's a suggestion.
-
-### Floor 4: you
-
-A rule about who says yes to more money. Mine would be this. The agent may pause things and lower budgets alone. Every raise needs a person.
-
-::: prompt House rules for money
-These rules apply to everything you do in my ad accounts.
-
-- The most I want to spend per day, all campaigns together, is [$X]. Add up every active campaign before you suggest a raise, and show me the sum.
-- Never raise a budget by more than 20%, and never raise the same one twice in 7 days.
-- For every budget change, write it like this: campaign, old amount, new amount, daily or total, and the most the platform could spend on one day.
-- New campaigns get an end date and stay paused.
-- If results suddenly look much better, check the tracking before you suggest spending more.
-- You can suggest pausing something at any time. Ask me before you raise anything.
+Compare the total with my maximum of [$X] a day and [$Y] a month. List campaigns without an end date. Don't change anything, and tell me which platform rules or figures you couldn't verify.
 :::
 
-The line about the most a platform could spend on one day is my favorite. It forces the double-day thing into the open, every time.
+Compare the result with each ad platform. If a campaign uses a lifetime or total budget, divide the remaining amount by the remaining days for planning, but don't present that figure as a fixed daily limit.
 
-::: chat Sample chat with made-up numbers
-You: Raise the garden furniture campaign to $60 please.
-Mango: Here’s the change: “Garden furniture”, Google, from $40 to $60 a day. All active campaigns together would go from $145 to $165. Google can spend up to $120 on this one on a busy day. Your daily limit is $150, so I can’t send it as it is.
-You: Then lower the picnic one from $45 to $25 first.
-Mango: That brings it to $145 in total. I have two changes ready, the lower one first. Send both?
+## Step 2: Use a total budget for campaigns with an end
+
+A sale, event or test should have an end date and a total amount.
+
+- **Meta:** choose a **lifetime budget** in the campaign or ad set and enter the end date.
+- **LinkedIn:** use a lifetime budget. LinkedIn doesn't exceed this total.
+- **Google Ads:** choose a **campaign total budget** when you create an eligible campaign. The duration can be 3 to 90 days, and campaign types include Search, Shopping and Performance Max. You can't change the budget type later.
+
+For example, "spend up to $400 from March 3 to March 17" leaves less room for error than "$30 a day until further notice".
+
+Meta also offers a **campaign spending limit**. When the campaign reaches it, its ads stop. Use this in addition to a daily budget if you want a fixed total.
+
+## Step 3: Set a limit for the whole account
+
+An account limit protects you when an agent creates several campaigns.
+
+### Meta account spending limit
+
+1. Open **Billing & payments** in Meta Ads Manager.
+2. Find the account spending limit in the payment settings.
+3. Enter an amount above the planned monthly spend but below the maximum you can afford.
+4. Record the date on which you need to review or reset it.
+
+Meta pauses all ads in the account when the limit is reached. A new limit can take about 15 minutes to apply. It's normally a running total, not a fresh monthly allowance, although some accounts may offer a monthly reset. Accounts that use prepaid funds may not have this option.
+
+### Google Ads account budgets
+
+Google's account budgets are available to accounts with monthly invoicing. With a normal card payment, use campaign total budgets and a tool that pauses campaigns at a defined amount.
+
+## Step 4: Set a limit in the AI tool
+
+An agent should have a maximum that it can't change by itself. Look for one of these controls:
+
+1. **A daily or account limit** that only a user can raise in the tool's settings.
+2. **A maximum increase** for each change, such as 20% or 50%.
+3. **An approval threshold** that requires another confirmation for larger changes.
+4. **A read-only setting** for periods without campaign work.
+
+Ask the provider whether the restriction applies before a request reaches the ad platform. Also check if it covers all campaign types and changes made outside the tool.
+
+A percentage limit isn't sufficient on its own. Three increases of 20% raise a budget by about 73%. Combine it with a fixed total and a minimum time between changes.
+
+## Step 5: Require approval for increases
+
+Keep write functions on "always ask" in ChatGPT, Claude or the app you use. Let the agent prepare a budget increase, but have a person approve the final amount.
+
+Give it clear rules for the proposal:
+
+::: prompt Budget rules for the ad agent
+Follow these rules in this conversation:
+
+- The maximum for all active campaigns is [$X] a day and [$Y] a month.
+- Before you suggest an increase, calculate the new total for all campaigns.
+- Don't raise a budget by more than 20% at once or more than once in seven days.
+- Show the campaign, budget type, old amount, new amount, new total and maximum possible spend on one day.
+- Check conversion tracking before you recommend more budget.
+- Create campaigns paused and with an end date.
+- Ask for my approval before every increase or activation.
+- If a request exceeds these limits, refuse it and explain which limit applies.
 :::
 
-## An alert isn't a brake
+These instructions make proposals clearer, but they don't replace technical limits. A long conversation or a new chat may not contain them.
 
-You'll see "budget protection" on a lot of websites. Read the next sentence carefully, because it can mean two things.
+## Step 6: Add alerts and a review schedule
 
-A **brake** stops the spending. Ads pause, or the change is refused. An **alert** tells you about it. If the alert arrives on Saturday at 7 am and you read it on Sunday at noon, those were 29 expensive hours.
+An alert tells you that spending has changed. It doesn't necessarily stop a campaign. Use alerts at two levels:
 
-Alerts are still useful. They catch strange things a limit would allow, like a campaign that suddenly spends *nothing*. But I wouldn't let an alert be the only thing between an agent and your card.
+- **At 80% of the planned amount:** review whether the remaining period can still be funded.
+- **At 100%:** pause campaigns or have a tool enforce the limit.
 
-And even a brake needs a moment. Birch checks about every 15 minutes, Meta says a new account limit takes about that long to work, and Adpulse updates hourly. So set your limit a bit under the amount that would really hurt.
+Tools also work at different intervals. Adpulse updates hourly, while Birch can check rules every 15 minutes. Set the stop below your absolute maximum to allow for this delay and for spending that hasn't been reported yet.
 
-## 12 tools that keep an eye on the money
+Once a week, compare actual spend with the plan and look at the change history. For a new agent, check it every day during the first two weeks.
 
-I sorted these by what they do when spending gets too high. It's all from their own pages and help docs, and I haven't run any of them into a wall to see if it holds. For a small business, the free option at the very top might be enough.
+## Common problems and fixes
+
+### The day cost more than the campaign budget
+
+Compare the weekly or monthly result with the platform's rule. If it's within that range and the change history is empty, this is probably normal budget delivery. Use a total budget if you need a firm end amount.
+
+### The agent entered the wrong amount
+
+Pause the campaign, correct the budget and review the change history. On Google, the highest budget of the day still affects the limit. Consider leaving the campaign paused until the next day.
+
+### The account limit stopped every campaign
+
+Check whether an unexpected increase caused it or the running total was due for review. Raise the limit only after you've checked active campaigns.
+
+### Results improved suddenly and the agent wants to scale
+
+Check for duplicate conversions, a changed attribution setting or a tracking update. Compare the platform's sales with your store or CRM before you add budget.
+
+### A tool stopped its own campaign but another campaign kept running
+
+The limit may only apply to items created or managed in that tool. Set a control on the ad platform for spending from all sources.
+
+## 12 tools for controlling ad spend
+
+The tools are grouped by the type of control. A tool that pauses a campaign offers different protection from one that only sends an alert.
 
 ::: names
 :::
 
-## They stop it
+| Tool | Best for | Starting price | Budget control |
+|---|---|---|---|
+| Meta Ads Manager | Meta account limit | Free | Pauses all ads |
+| Adpulse | Monthly budgets across platforms | $33 a month | Adjusts budgets and protects a threshold |
+| Birch | Custom stop rules | $99 a month for rules | Pauses or changes campaigns |
+| Adalysis | Daily limits in search campaigns | $149 a month | Pauses and restarts campaigns |
+| Optmyzr | Agency billing cycles | From $209 a month, billed yearly | Pauses at a monthly amount |
+| Punchy Mango | Fixed limit in an AI chat | Free, then $29 a month | Refuses changes above the daily limit |
+| Opus Growth | Limiting budget increases | $49 a month | Restricts the size of each change |
+| Synter | Team spending caps | Free, then $20 a month | Checks changes before sending |
+| PaidSync | Extra approval for large changes | Free, then $25 a month | Dry run and second confirmation |
+| Pipeboard | Optional cap for technical users | Free, then $29.90 a month | Blocks changes over the cap |
+| TrueClicks | Monthly forecasts | Free up to $50,000 in spend | Suggests corrections |
+| Adzooma | Basic alerts | Free, then $69 a month | Sends notifications |
+
+## Tools that can pause or adjust campaigns
 
 ::: tool metaads
-best: A hard stop for all your Facebook and Instagram ads
-how: I'd set the account limit to about one and a half months of ads and note the date in my calendar.
-This is Meta's own Ads Manager, so there's no extra tool to buy. The account spending limit covers every campaign, no matter who made it, you or an agent.
-Say you spend $600 a month. Set the limit to $900. If something goes crazy, it ends at $900 and not at the edge of your credit card.
-You'll have to raise or reset it from time to time, since it counts up and up. If your ads stop for no reason one day, look here first.
-+ Free, and it covers everything in the account
-+ Only an admin can change it
-- Forgetting about it stops good ads too
-- Google and the others need their own limit
-overall: Overall, five minutes of work that I'd do before connecting any AI to Meta.
+best: A free account limit for all Facebook and Instagram ads
+Meta Ads Manager is the native tool for creating, managing and reporting on ads across Facebook, Instagram, Messenger and partner placements. Every advertiser can use it without a separate subscription.
+Its account spending limit covers campaigns created by employees, agencies and AI tools. When the total is reached, Meta pauses the whole account. Campaign spending limits and lifetime budgets add protection at a lower level. For a business that plans $600 a month, an account limit of $900 could allow some flexibility while preventing a much higher bill. Review it regularly, because it may not reset.
+* **Account limit:** apply one maximum to all Meta campaigns.
+* **Campaign limit:** stop an individual campaign after a defined amount.
+* **Lifetime budget:** combine a total with start and end dates.
++ **Independent of the AI tool:** changes from every source are covered.
++ **No subscription:** the control is part of the ad account.
++ **Administrator permission:** a normal editor can't change the account limit.
+- **Can stop successful ads:** reaching the total affects the full account.
+- **Meta spend only:** other platforms need their own controls.
+overall: Every Meta advertiser should review this limit before connecting an agent. It doesn't replace a cross-platform budget plan.
 :::
 
 ::: tool adpulse
-best: One place to watch budgets on lots of platforms
-how: I'd set the monthly amount for each platform and turn on AutoProtect before anything else.
-Adpulse is all about pacing, so spending your month's budget evenly instead of finding out on the 22nd that it's gone.
-AutoPacing changes daily budgets to hit the monthly number, and AutoProtect lets you set a spending threshold, so you don't go over. The numbers update every hour. It works with Google, Meta, Microsoft, TikTok, LinkedIn, Pinterest, Reddit and Amazon.
-It starts at $33 a month for up to $3,000 in ad spend, with as many users as you like.
-+ Made for this exact problem
-+ Unlimited users, even on the smallest price
-- It changes budgets itself, so it's one more thing with hands
-- The price follows your ad spend
-overall: Overall, the most focused pick here if you have several platforms and one monthly number.
+best: Managing monthly budgets for several ad platforms
+Adpulse is a paid media platform for agencies and in-house teams. It supports Google, Meta, Microsoft, TikTok, LinkedIn, Pinterest, Reddit, Amazon and ChatGPT ads and combines budget work with audits and optimization.
+You define a monthly amount, and AutoPacing adjusts daily budgets toward it. AutoProtect adds a threshold to prevent higher spending. Data is updated every hour, so keep a small reserve instead of setting the threshold exactly at your maximum. This is more suitable for a cross-channel plan than separate account limits, because Google can receive less when Meta has already used more.
+* **AutoPacing:** changes budgets during the month.
+* **AutoProtect:** monitors a selected spend threshold.
+* **Budget dashboard:** compares platforms, accounts and clients.
++ **Broad platform support:** one plan can cover nine channels.
++ **Unlimited users:** managers and specialists see the same budget.
++ **Affordable entry:** $33 a month covers up to $3,000 in ad spend.
+- **Automatic changes:** review its rules before activation.
+- **Spend-based price:** the subscription grows with your ads.
+overall: Adpulse is the best dedicated option for teams with one monthly budget across several channels. A single Meta account can start with Meta's free limit.
 :::
 
 ::: tool birch
-best: Pausing things at 3 am while you sleep
-how: I'd start with one rule, "pause anything that spent $60 today without a sale", and do a dry run first.
-Birch used to be called Revealbot. You make rules, and it goes through them up to four times an hour, all night long.
-What I like about a rule is that it can't get excited. It doesn't have a theory about your brand. $60 and no sale? Paused. Done.
-It acts without asking you, so the dry run is important. It shows what a rule would do now, before it's allowed to do it.
-+ Works when nobody's looking
-+ You can see the effect before you turn a rule on
-- Rules are on the $99 plan, not the $49 one
-- A badly written rule is just as tireless
-overall: Overall, a great night watchman, as long as you give it very clear instructions.
+best: Pausing ads when they meet specific cost conditions
+Birch, formerly Revealbot, automates campaign management on Meta, Google, TikTok and Snapchat. Teams can create detailed rules or use AI to turn a written condition into a draft rule.
+A rule can pause an ad after it spends $60 without a purchase or reduce a budget when costs exceed a target. Rules run as often as every 15 minutes, including at night. Use the preview to see which campaigns match before you enable an action. The Essential plan costs $49 but doesn't include automated rules. You need Pro at $99 a month for up to $10,000 in ad spend.
+* **Nested conditions:** combine spend, results and time periods.
+* **Rule preview:** test the current effect without a change.
+* **Execution log:** see when a rule ran and what it changed.
++ **Responds without an open chat:** rules continue in the background.
++ **Precise decisions:** the same condition produces the same action.
++ **MCP connection:** create or review rules through Claude.
+- **Pro plan required:** the lowest price doesn't cover this use.
+- **Conditions need care:** a short data window may pause a useful ad.
+overall: Birch is a strong choice when you know the exact condition for a stop. Use an account limit as well, because a cost rule isn't a total spending cap.
 :::
 
 ::: tool adalysis
-best: A daily stop for Google and Microsoft campaigns
-how: I'd put a daily stop at 120% of the budget on the two biggest campaigns.
-Remember the $96 Thursday? This one is for you.
-Adalysis can pause a campaign when it reaches the daily amount you chose, and start it again the next morning. That gives you something close to a real daily cap, which Google doesn't offer by itself.
-It can also carry unspent money over, and it limits how far its own automatic budget changes may go.
-+ Pauses today and restarts tomorrow
-+ Every feature on every plan
-- $149 a month is a lot for a small account
-- Pausing at 2 pm means no evening customers
-overall: Overall, if average budgets drive you up the wall, this is your tool.
+best: Creating a firmer daily stop for Google or Microsoft campaigns
+Adalysis is PPC software for audits, ad tests, bid management and budgets. It's mainly used for Google and Microsoft Ads by agencies and in-house search teams.
+Its budget automation can pause a campaign when a set daily amount is reached and enable it again the next day. This helps if Google's normal daily variation is unsuitable for your business. Start with a threshold slightly above the average budget, because pausing at exactly 100% may stop ads during valuable hours. Projections and rollovers can also distribute an unused amount over later days.
+* **Automatic pause:** apply rules at campaign or account level.
+* **Budget groups:** manage several campaigns against one total.
+* **Forecasts:** consider previous spend, seasonality and ad schedules.
++ **Designed for search accounts:** checks and budgets are combined.
++ **All functions included:** no higher feature plan is necessary.
++ **Long trial:** 30 days covers a large part of a monthly cycle.
+- **High price for small budgets:** plans begin at $149 a month.
+- **Possible loss of evening traffic:** daily stops need testing.
+overall: Adalysis is suitable when a firm daily stop is worth more than uninterrupted delivery. Small accounts may only need campaign total budgets.
 :::
 
 ::: tool optmyzr
-best: Agencies with clients who said "not a dollar more"
-how: I'd set up a monthly stop for each client and send the warnings to Slack.
-Optmyzr can pause campaigns when the month's budget is used up and switch them back on when the next month begins. And if your client's month runs from the 12th to the 11th, for reasons nobody remembers, it can handle that too.
-Automations get a percentage they can't go past in one run. There's also a summary of all budget changes from the last seven days, so the slow creeping raise from my list has fewer places to hide.
-+ Handles odd billing months
-+ A weekly look at who changed which budget
-- You need time to learn it
-- You won't find one fixed price
-overall: Overall, it's the professional answer, and too much of it for one small shop.
+best: Monthly client budgets with different billing dates
+Optmyzr provides budget control, automation, optimization and reports for Google, Microsoft, Amazon, Meta and other ad platforms. It's aimed at agencies and experienced advertisers with several accounts.
+Campaigns can be paused when a monthly target is reached and enabled in the next period. The cycle doesn't have to match the calendar month, which is useful for client contracts that begin on another date. Automations can have a maximum percentage change for each run. If you use AI through its MCP server, proposed changes go through policy checks and review.
+* **Custom billing cycles:** set the start and end of each budget period.
+* **Spend projection:** estimate the result at the end of the cycle.
+* **Rule limits:** restrict how much an automation can change.
++ **Good agency control:** separate targets for every client.
++ **Actions and warnings:** choose notification or automatic pause.
++ **Change review:** AI proposals don't have to go live directly.
+- **Costs more than simple monitoring:** Essentials is $209 a month with yearly billing.
+- **Requires configuration:** rules and access need regular maintenance.
+overall: Optmyzr is appropriate for agencies with contractual budgets and many campaigns. For one straightforward monthly target, Adpulse is easier to justify.
 :::
 
-## They refuse, or ask first
+## AI tools that restrict or approve changes
+
+These controls apply mainly to actions sent through the tool. They don't automatically stop changes made directly on an ad platform.
 
 ::: tool mango
-best: A daily ceiling that the AI can't lift
-how: I'd set the limit to my real maximum on the first day and leave it alone after that.
-In Punchy Mango, every ad account has a daily limit. It begins at $50, and you change it on the website. The agent has no way to do it, however nicely you ask in the chat.
-Every budget change also needs your yes, and whatever it builds starts out switched off. So it takes two mistakes in a row, and one of them has to be yours.
-It isn't a pacing tool, though. It won't spread $3,000 over the month for you, and it doesn't draw you a chart. The limit is on the budgets, so the platforms' own "up to 75% over on a good day" still applies on top. And it only controls what goes through it. If your colleague raises a budget in Google Ads, that's between them and Google.
-+ The limit is there from the first minute
-+ Same rule on ten ad platforms
-- No monthly pacing or budget dashboard
-- $50 a day is too low for bigger accounts until you raise it
-overall: Overall, a simple safety belt for a small account that you run from a chat.
+best: Keeping a daily limit outside the agent's control
+Punchy Mango lets ChatGPT, Claude and Cursor (now Grok Build) manage ads on ten platforms. Small businesses can check results, create ads and prepare campaigns without a separate dashboard.
+Each ad account has a daily limit that starts at $50. If a requested budget would exceed it, the tool refuses the change. Only the user can raise the limit on the website, not through the agent. Every other change still needs approval, and new campaigns are paused. This controls the configured budgets rather than the platform's normal daily variation. It also doesn't cover a budget that a colleague changes directly in Google Ads.
+* **Account-level limit:** considers the budget before a change is sent.
+* **Paused creation:** review a campaign before it starts.
+* **Approval request:** confirm changes in the conversation.
++ **Limit active from the beginning:** no initial configuration is required.
++ **Works across ten platforms:** use the same process in each account.
++ **Clear responsibility:** a person has to change the maximum.
+- **No monthly pacing:** it doesn't distribute a fixed amount over the month.
+- **No proactive alerts:** you have to ask for the current results.
+overall: Punchy Mango is a good option for a small business that manages ads through AI. Use a budget platform if you need monthly forecasts or automatic pauses.
 :::
 
 ::: tool opusg
-best: Stopping the "one more little raise" habit
-how: I'd let it suggest raises on Mondays only, and see how rarely you hit its limits.
-Opus Growth has rules for the size of a step. A budget can go up by at most 50% at once, and it can't more than double within 24 hours. Cuts are limited too, to 80% at a time.
-That second one is easy to laugh at. Who overspends by lowering a budget? But an agent that chops a good campaign down to $3 costs you money as well. You just don't see it on the bill.
-+ Limits in both directions
-+ Always on, so there's nothing to set up
-- Annoying on the one day you do want to triple it
-- A percentage says nothing about your total
-overall: Overall, it's great against typos and enthusiasm. Add an account limit for the rest.
+best: Preventing large or repeated budget increases
+Opus Growth connects AI apps with ten ad platforms and related marketing data. It's used to investigate accounts, prepare campaigns and make changes after a preview.
+The tool limits a single budget increase to 50%. Within 24 hours, it can't more than double a budget. Large reductions are restricted too, because a cut of almost the full amount can interrupt a useful campaign. For example, a mistaken change from $40 to $400 is refused. Three approved increases on different days can still lead to a high total, so set an account or campaign limit separately.
+* **Step limits:** restrict increases and reductions.
+* **Change preview:** compare the current and proposed amount.
+* **Change history:** review updates from the last 29 days.
++ **Built-in restriction:** you don't have to write a percentage rule.
++ **Protects from common input errors:** very large changes aren't accepted.
++ **Several channels:** use one product for search and social budgets.
+- **No fixed total from this rule:** gradual growth remains possible.
+- **Less flexibility for planned launches:** a legitimate large increase takes several steps.
+overall: Opus Growth is useful for preventing a wrong amount or rapid scaling. Combine it with a platform limit to protect the monthly budget.
 :::
 
 ::: tool synter
-best: Teams that want a real maximum before anything is sent
-how: I'd set one cap for the account and an alert at 80% of it.
-Synter compares a change with your spending cap *before* it goes to the ad platform. If it doesn't fit, it doesn't go.
-You also get warnings in Slack or by email on the way there, for example at 80%. The docs are nice and clear that these warnings don't pause anything. I wish everybody wrote it down like that.
-If something slipped through, the last ten changes can be rolled back.
-+ Checks first and spends later
-+ Honest about what an alert does
-- Caps are part of the bigger plans
-- Made for more people than just you
-overall: Overall, strong protection for a team with real budgets, and hard to justify for $20 a day.
+best: Checking team changes against a central cap
+Synter combines AI media planning, reporting and campaign management on more than 30 platforms. Its paid workspace adds approvals, roles and budget controls for teams.
+A change can be compared with a spending cap before it reaches the ad platform. If it exceeds the limit, Synter doesn't send it. Alerts by email or Slack can notify the team at a level such as 80%, but the alert alone doesn't pause campaigns. The entry plan requires an individual approval for actions, while broader automation and larger team controls belong to higher plans. Confirm which cap is included before you choose one.
+* **Check before execution:** apply a cap to a proposed change.
+* **Threshold alerts:** inform the team before the maximum is reached.
+* **Rollback:** restore supported recent changes.
++ **Clear distinction between controls:** caps and notifications have separate roles.
++ **Useful for collaboration:** assign the right approver.
++ **Drafts by default:** a new campaign can be reviewed before launch.
+- **Plan differences:** advanced controls aren't available at every level.
+- **Costs can grow with usage:** consider AI credits as well as seats.
+overall: Synter fits teams that want a central limit and approval process. One person with a single account can use a simpler product.
 :::
 
 ::: tool paidsync
-best: A second question when a change is big
-how: I'd write my daily ceiling into the Brand Brief before I ask it for anything.
-PaidSync does a trial run of a budget change first, and shows you what would happen. If the change is over 50%, you have to confirm it one more time.
-There's also a document about your business, the Brand Brief, where you can put a ceiling. When the app suggests a budget above that, it waits for a person.
-In a chat, keep your AI app on "always ask". You can undo changes, but only in PaidSync's own app.
-+ Big jumps need two yeses
-+ A free plan with 100 tasks a month
-- The rules differ a bit between app and chat
-- Undo isn't in the chat
-overall: Overall, solid manners around money, once you've told it what your ceiling is.
+best: Asking for another confirmation when a change is large
+PaidSync is an AI agent for managing paid media from its app or a connected AI assistant. It supports 14 platforms and combines account checks with campaign changes.
+Budget updates start with a dry run that shows the planned effect. An increase of more than 50% needs an additional confirmation. You can also record a maximum in the Brand Brief, so suggestions above it wait for approval in the PaidSync app. If you work in Claude or ChatGPT, keep that app's permission setting on "always ask" too. Undo is available for supported changes in PaidSync's own app.
+* **Dry run:** compare the current budget with the proposal.
+* **Brand Brief:** define business rules and a planned maximum.
+* **Action log:** follow approved and completed changes.
++ **Additional check for large increases:** routine edits remain faster.
++ **Business context:** a recommendation can consider your maximum.
++ **Entry without payment:** Free includes 30 tasks a month.
+- **Protection varies by interface:** the app and chat don't work identically.
+- **Undo isn't a spending limit:** money may be spent before you reverse a change.
+overall: PaidSync suits users who want AI recommendations and an extra review of larger increases. Add a native platform limit for a fixed maximum.
 :::
 
 ::: tool pipeboard
-best: Caps on a connection that can do almost everything
-how: I'd turn on the spending cap the same hour I give it write access.
-Pipeboard has hundreds of actions, and that's a lot of places for an extra zero to land. So it's good that you can set spending caps on it.
-They're optional, which means they only help people who go and find them. That's you now.
-New things are made paused by default, too. If you want a check on every budget change, your AI app has to do the asking.
-+ Very wide reach with a cap on top
-+ You can start without any write access
-- Nothing is capped until you do it
-- It assumes that you know what you're doing
-overall: Overall, powerful and a bit unsupervised, so set the cap before the first campaign.
+best: Experienced users who want to add a cap to broad access
+Pipeboard provides more than 700 tools for managing ads on 11 platforms. It connects to AI apps, automation systems and command-line tools and is intended for advertisers who want detailed control.
+An optional spending cap can restrict budgets that an agent sets. You need to configure it, because the default connection can use the actions allowed by your token. New campaigns are generally paused, which gives you time to check the schedule and budget. For additional protection, use a read-only token for analysis and a separate token for campaign changes.
+* **Optional budget cap:** limit amounts requested by an agent.
+* **Restricted tokens:** separate reading from campaign management.
+* **Paused campaigns:** inspect the setup before activation.
++ **Works with automated agents:** controls can be part of a technical setup.
++ **Precise access:** higher plans restrict functions or accounts.
++ **Wide campaign support:** use one connection for many tasks.
+- **Cap needs activation:** installation alone doesn't provide it.
+- **Confirmation depends on the AI app:** check that setting too.
+overall: Pipeboard is effective when an experienced user configures its restrictions. Beginners should use a product with a limit that is active by default.
 :::
 
-## They tell you
+## Tools that monitor and warn
 
 ::: tool trueclicks
-best: Seeing on the 9th that you'll be over on the 31st
-how: I'd turn on the pacing for the month and look at the forecast with my Monday coffee.
-TrueClicks shows where your month will end if nothing changes. It does that for Google, Microsoft and Meta, updates it every day and suggests what to adjust.
-I love a forecast for this. "You've spent $1,100" means nothing. "You'll end at $3,900 and you wanted $3,000" makes you act on the 9th, when it's still easy.
-And you don't pay anything below $50,000 of monthly ad spend.
-+ Free for nearly every small business
-+ A warning weeks before it hurts
-- It suggests, it doesn't stop
-- Built for people who know ads a little
-overall: Overall, the best free thing on this page, as long as you read what it sends you.
+best: Seeing whether the month is likely to exceed its budget
+TrueClicks combines PPC audits, performance monitoring and budget pacing for Google and Microsoft Ads. Its budget functions also support Meta. The free plan covers up to $50,000 in monthly spend.
+Enter the monthly target, and TrueClicks compares it with current and projected spending. If the forecast is $3,900 for a budget of $3,000, you can reduce campaigns before the month ends. It suggests daily adjustments but doesn't act as a hard stop. Review the forecast after promotions or tracking changes, because recent days may not represent the rest of the month.
+* **Monthly projection:** update expected spend each day.
+* **Suggested budgets:** calculate an amount for the remaining days.
+* **Performance monitors:** check unusual cost or conversion changes.
++ **Free for most small accounts:** includes unlimited users.
++ **Early information:** respond before the limit is reached.
++ **Useful account checks:** find wasted spend as well as pacing issues.
+- **No firm limit:** campaigns continue unless you change them.
+- **Search experience helps:** recommendations require some account knowledge.
+overall: TrueClicks is a strong free monitoring option. Pair it with campaign totals or an account limit if you need enforcement.
 :::
 
 ::: tool adzooma
-best: A free warning light for a tiny account
-how: I'd use one of the three free alerts for spend and forget about the rest.
-Adzooma's free plan has three alerts, and one of them can keep an eye on what you spend on Google, Microsoft or Facebook. Silver has ten, for $69 a month.
-For a business that spends $15 a day, that's honestly fine. You don't need a control room.
-Just remember the thing about brakes. If this one goes off, somebody still has to log in and press pause.
-+ Costs nothing to try
-+ No limit on ad accounts, even for free
-- It can't stop anything by itself
-- Three alerts are used up quickly
-overall: Overall, better than finding out from your bank, and that's a real step up for some of us.
+best: Basic spend alerts for a small ad account
+Adzooma offers audits, reports, suggestions and budget tracking for Google, Microsoft and Facebook Ads. Its free plan is designed for an individual advertiser who wants a simple overview.
+You can use up to three alert templates on Free, for example to report a change in spend or cost per result by email or Slack. Silver adds custom alerts and increases the number to ten for $69 a month. A notification doesn't pause the campaign, so assign one person to check it. For a daily budget of $15, that process may be sufficient.
+* **Alert templates:** cover common spend and performance changes.
+* **Budget overview:** compare spending across connected platforms.
+* **Regular audits:** show possible improvements in the account.
++ **Free monitoring:** no payment for the basic alerts.
++ **Many accounts supported:** connected ad accounts aren't limited on Free.
++ **Easy notifications:** use an existing email or Slack channel.
+- **No automatic stop:** a delayed response can increase the cost.
+- **Custom alerts need Silver:** free templates may not match your rule.
+overall: Adzooma is suitable for basic awareness at a low budget. Don't use it as the only control for a campaign that can scale automatically.
 :::
 
-## If it already happened
+## Which setup should you choose?
 
-Don't delete anything. Do this.
+- **Small Meta account:** use a lifetime budget and Meta's account spending limit.
+- **Google campaign with a fixed end:** use a campaign total budget.
+- **AI-managed small business account:** add Punchy Mango or Opus Growth to the platform limits.
+- **Monthly budget across platforms:** compare Adpulse and Optmyzr.
+- **Firm daily stop in search:** use Adalysis.
+- **Performance rules:** use Birch.
+- **Team approvals:** consider Synter.
+- **Free forecast:** use TrueClicks.
 
-1. **Pause the campaigns,** or the whole account if you're not sure which one it is.
-2. **Lower the limit** on the account and in the tool.
-3. **Open the change history.** Google and Meta both show what changed and who did it. If there's no change that day, it was the platform using its normal room.
-4. **Look at the week, not the day.** One double day on Google is allowed. A bill above its monthly limit isn't, and Google says you won't be charged for that part.
-5. **Fix the floor that was missing.** Most of the time that's the account limit.
+Every setup needs one hard limit, one approval rule and one person who checks alerts. Our comparison of [AI ad tools with human approval](/blog/best-ai-ad-tools-with-human-approval-built-in) covers the review process in more detail.
 
-If the agent did do it, find out which sentence made it happen. It's nearly always something like "scale what works", with no number in it.
+## FAQ
 
-## What I'd set up tonight
+### Can Google Ads spend more than my daily budget?
 
-Spending on **Meta**? Set the account limit now. It's free.
+Yes. Google can spend up to twice the average daily budget on one day, while most campaigns remain within 30.4 times that budget over a month. Google doesn't charge for spending above its applicable limit.
 
-Running **Google** with a fixed amount? Use a campaign total for the next one. If you need a real daily stop, that's **Adalysis**. Go with **Adpulse** or **Optmyzr** when there are many accounts and one monthly number for each. Let **Birch** watch the nights. If you work from a chat, **Punchy Mango**, **Opus Growth** and **Synter** all have limits the agent can't argue with. And **TrueClicks** is free, so there's not much of an excuse.
+### What is the safest budget type for an AI agent?
 
-Limits are only half of it, of course. The other half is a person who looks before saying yes, and there's a list of [AI ad tools with human approval](/blog/best-ai-ad-tools-with-human-approval-built-in) for that.
+A lifetime or campaign total budget with an end date is best for a fixed-length campaign. It limits the full run, while a daily budget continues until someone changes or stops the campaign.
 
-I have a feeling that platforms will move even further towards "give us a goal and we'll find the budget". TikTok's automatic increase is a pretty good hint. So the person who knows their own maximum, in dollars, on paper, is going to have a much calmer year.
+### Does a prompt prevent an agent from overspending?
 
-What's yours? Write it down before you open the chat again.
+A prompt can guide its proposals, but it isn't a technical limit. Use a cap that the agent can't change and require approval for increases in the AI app.
+
+### What should I do after an unexpected increase?
+
+Pause the affected campaigns, lower the relevant limits and open the change history. Then compare the daily, weekly and monthly spend with platform rules. Disconnect the tool if you can't identify who made the change.
+
+### Are budget alerts enough?
+
+They can be enough for low daily budgets that someone checks often. For higher spending, use a tool or platform limit that stops ads. An alert may be read several hours after it's sent.

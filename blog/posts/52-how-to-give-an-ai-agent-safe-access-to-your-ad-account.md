@@ -3,310 +3,410 @@ title: How to give an AI agent safe access to your ad account
 keyword: give ai access to ad account safely
 kind: How to
 live: 2027-01-12T20:41:00Z
-desc: Give AI access to your ad account safely. Who should own the login, which role to use on Google, Meta, TikTok and LinkedIn, and 12 tools with their access settings.
+desc: Give AI access to your ad account safely: choose the right role on Google, Meta, TikTok and LinkedIn, limit permissions and compare 12 tools.
 ---
-A new bookkeeper doesn't get your bank card on the first morning. They get to look at the statements, and if that goes well, you talk about the rest.
+Connecting an AI agent to an ad account usually takes a few clicks. You sign in, accept the requested permissions and start asking questions. If you use an administrator login and skip the details, the agent may be able to edit every campaign in every account you can open.
 
-Most people skip that conversation with AI. They find a tool, click "Continue with Google", click "Allow" on a screen they didn't read, and now something that joined ten seconds ago can edit every campaign in the business. It'll probably be fine! But "probably" is a strange word to use for your ad budget.
+You can prevent that with controls that ad platforms already provide. User roles, account selection, app permissions and partner access all apply to AI agents, because an agent reaches your account through a person's login or a technical key.
 
-The good news is that ad platforms solved this ages ago, for humans. There are roles, there are permissions, and there's a list of who has what. An AI agent has to live inside the same system, because it always gets in through a person's login or a key that somebody made.
+This guide shows how to choose the right role on Google, Meta, TikTok and LinkedIn, understand permission screens, assign ownership and remove access again. It then compares the access settings of 12 AI ad tools, based on their documentation as of December 2026.
 
-So this is a post about doors. Who holds the login, how big a role that login should have, what the permission screen is really asking, and how to lock up again when you're done. I'll finish with 12 tools and the access settings I found in their docs.
+## The four layers of access
 
-Got your admin login somewhere? You'll need it for five minutes, and then we'll try to use it less.
+An agent's access depends on four settings. Use the most restrictive option that still allows the task at each layer.
 
-## Your password never leaves the platform
+1. **Your role on the ad platform:** a tool can't do more than the login it uses.
+2. **The app permission:** the sign-in screen defines whether the tool may read or manage data.
+3. **The tool's settings:** these may include selected accounts, read-only access and approval rules.
+4. **Your AI app:** ChatGPT and Claude can ask before they use a function.
 
-Let's get this one out of the way first.
+An instruction such as "don't change the budgets" isn't one of these layers. It guides the conversation, but it doesn't remove the permission. A role that can't edit budgets does.
 
-A decent tool sends you to Google's, Meta's or TikTok's own page to sign in. That's called OAuth. You type your password there, and the tool gets a token, which is more like a visitor badge. Google's own explanation says the app never handles or stores your login details that way.
+### Never share a password
 
-A badge has three advantages over a password. It only opens certain doors, it can be switched off without changing anything else, and you can see on a list who has one.
+Reliable tools use OAuth. You sign in on the website of Google, Meta, TikTok or LinkedIn, and the tool receives a token. You can revoke this token without changing your password.
 
-So if a tool asks you to type your Facebook password into *its* form, or tells you to paste it into the chat, leave. There's no version of that story with a nice ending.
+Don't enter an ad platform password in a third-party form or a chat. If a tool asks for it, stop the setup and contact the platform or your administrator.
 
-## The role is the real limit
+## What you need before you start
 
-Here's the part I wish every setup guide said on line one. **An agent that signs in as you can't do more than you can.**
+- Administrator access to the ad account, or a person who has it
+- A list of current users, partners and connected apps
+- The tasks the agent should perform, such as weekly reports or new ad copy
+- One small ad account for the first test, if you have several
+- Two-step verification for every person with an important role
 
-You can write "please never touch the budgets" in every prompt, and that's a request. A login that isn't allowed to touch budgets is a fact.
+## Step 1: Review existing access
 
-So before you connect anything, look at the role of the person who's about to sign in.
+Open the user list in each ad platform before you add a new connection. Check employees, agencies, partners and connected apps.
+
+1. Remove people and companies that no longer work with you.
+2. Confirm that your business owns the ad account, not a former employee or agency.
+3. Make sure at least two trusted people have administrator access.
+4. Turn on two-step verification. Meta requires it before you can give access to a partner.
+
+A second administrator prevents a lockout if one person loses access to their login.
+
+## Step 2: Choose the lowest suitable role
+
+Give reporting agents a reading role. Move to an editing role only when the agent has to make changes.
+
+| Platform | For reports | For campaign changes | What to avoid |
+|---|---|---|---|
+| Google Ads | Read-only | Standard | Admin |
+| Meta | Analyst | Advertiser | Admin |
+| TikTok | Analyst | Operator | Admin |
+| LinkedIn | Viewer | Creative manager or Campaign manager | Account manager and billing admin |
 
 ### Google Ads
 
-Google has five levels. Email-only gets notifications. Billing handles payments. **Read-only** sees campaigns, reports and planning tools. **Standard** can edit campaigns, and also billing details, but can't manage users. **Admin** can do everything, including adding and removing people.
+**Read-only** gives access to campaigns, reports and planning tools. **Standard** can edit campaigns and some billing details but can't manage users. **Admin** can also add or remove people. Email-only and Billing roles don't suit campaign analysis.
 
-For a first month, I'd sign in with Read-only. When you want changes, move that login to Standard. I can't think of a reason for an agent to use an Admin login, except that it's the one you happened to be signed in with.
+Open **Admin**, then **Access and security**, to see and change roles. Adding or removing a user or changing a role can require approval from a second administrator. The request stays open for 20 days. Google doesn't send an email about it, so tell the other person to check that page.
 
 ### Meta
 
-Meta works with a business portfolio, and people get full or partial access to the things in it. In an ad account the roles are **Analyst** (sees ads and reports), **Advertiser** (creates and edits ads) and **Admin** (payment methods and permissions as well).
+In a Meta ad account, an **Analyst** can view ads and performance. An **Advertiser** can create and edit ads. An **Admin** also manages payment methods and permissions.
 
-There's a neat extra for trying something out, too. You can give temporary access to a portfolio for 3 to 75 days, and Meta removes it for you at the end.
+For a trial, you can grant temporary access to a business portfolio for 3 to 75 days. Meta removes it at the end. Don't create a second personal Facebook profile for the agent, because fake and shared profiles violate Meta's terms.
 
-One thing you shouldn't do is invent a second Facebook profile called "Ads Robot". Fake profiles and shared accounts are against Meta's terms, and losing the real account over this would be a terrible trade.
+Developers can use a **system user**, which isn't tied to an employee. For Meta's own MCP server, the system user must have the Employee role. Admin system users aren't accepted.
 
 ### TikTok
 
-Three roles again. **Analyst** can view ads and reports. **Operator** can create and edit ads, and also manage audiences and finance. **Admin** adds the account settings on top.
+An **Analyst** views ads and reports. An **Operator** creates and edits ads, and can also manage audiences and finance. An **Admin** controls account settings as well.
 
-Did you see the word "finance" in there? On TikTok, the role that makes ads can reach the money side as well. I'd keep the agent on Analyst a little longer because of that.
+Because Operator includes financial functions, keep the agent on Analyst until it needs to edit campaigns.
 
 ### LinkedIn
 
-LinkedIn cuts it into the thinnest slices. **Viewer** looks. **Creative manager** only edits ads. **Campaign manager** creates and edits campaigns. **Account manager** also handles users and details, and the **billing admin** has the payment side.
+A **Viewer** can only see data. A **Creative manager** edits ads, while a **Campaign manager** also creates and edits campaigns. Account and billing managers have wider administrative rights.
 
-If your agent's whole job is writing fresh text, Creative manager is a lovely fit. It can't move a cent.
+If the agent only writes new ad text, Creative manager is sufficient and doesn't include budget control.
 
-## What the "Allow" screen is asking you
+## Step 3: Check the permission request
 
-A role belongs to a person. A scope belongs to the app, and it's the line of text you click past at 11 pm.
+A role describes what the person may do. A scope describes what the app may do on that person's behalf.
 
-**Meta** splits its scopes, which is great, because you can tell a lot from them:
+**Meta** separates its permissions:
 
-- `ads_read` means reports.
-- `ads_management` means it can read *and* change ads.
-- `business_management` means it can work with the business itself, like claiming ad accounts for it.
+- `ads_read` allows reports.
+- `ads_management` allows the app to read and change ads.
+- `business_management` lets it work with business assets, such as claiming an ad account.
 
-If a reporting tool wants the second or the third one, ask why. There can be a reason, but it should be written down somewhere.
+If a reporting tool asks for management permissions, look for an explanation in its documentation before you continue.
 
-**Google Ads** has one scope for everything. There's no "just looking" version of it. So the screen looks equally serious for a harmless report tool and for one that builds campaigns, and you can't tell them apart there. On Google, the brake has to come from the user role or from a read-only setting in the tool.
+**Google Ads** has one API scope for all campaign access. The screen therefore looks the same for a reporting tool and a campaign editor. Limit the access with a Read-only user role or a read-only setting in the tool.
 
-If you only remember one thing from this post, I'd make it this one. People see the same Google screen every time and assume that they're giving away the same thing every time.
+## Step 4: Decide who owns the connection
 
-## Who should hold the login?
+Choose one person or business identity deliberately. If an agent uses an employee's login and that employee leaves, the connection can stop.
 
-Say Maya sets everything up. She's good at it, and she signs in with her own profile. In October, Maya gets a better job. Someone removes her from the business, and on Monday the agent has gone blind and nobody knows why.
+- **For an in-house team:** assign the connection to one named person and document a replacement.
+- **For an agency on Meta:** use partner access. Share the ad account with the agency's business ID and select the permitted tasks. The agency can't pass the partnership to another business.
+- **For technical automation:** consider a system user or service account where the platform and the tool support it.
 
-So pick the owner of the connection on purpose.
+Record the owner, tool, role, selected accounts and next review date in a shared document.
 
-- **The business owns the ad account.** Not Maya, not an agency, not your cousin. People and tools get access to it.
-- **At least two people are admins.** Google points out accounts that only have one, and it's right to. Admins lose phones.
-- **One named person owns the AI connection.** Write down who, which tool and which role. A shared doc is enough.
-- **An agency gets partner access, not a login.** On Meta, you share the ad account with the agency's business ID and choose what they can do with it. They can't pass it on to another business.
+## Step 5: Connect one ad account
 
-For developers, Meta has something better than a person: a system user, which is an account for software that doesn't quit in October. Meta's docs prefer it for automation. If you use its MCP server that way, it has to be a system user with the Employee role, since Admin ones aren't accepted.
+1. Sign in with the login and role you selected.
+2. Choose one ad account. Don't select future accounts automatically if the platform offers a narrower option.
+3. Turn on the tool's read-only mode if it has one.
+4. In your AI app, set functions that change data to ask every time or block them.
+5. Start a new chat and activate the connector.
 
-And Google now has a second lock on this. Adding a user, removing one or changing a role needs a second admin to approve it. The request lives for 20 days, and Google doesn't send an email about it, so tell your other admin to look under Admin, then Access and security.
+Then check the result with this prompt:
 
-## The setup I'd go with
+::: prompt Access review
+You're connected to my ad platform through [tool]. Before we begin, show me:
 
-Nothing here needs code. For one ad platform, I'd do it in this order.
+1. Every business and ad account you can access, including ones I haven't mentioned.
+2. The user or connection you're using, if that information is available.
+3. Your available functions in three groups: reading, changing and actions that can increase spending.
+4. Any function you don't need for [task].
 
-1. **Look at who's in there now.** Remove the agency from 2024 before you add anyone new.
-2. **Turn on two-step sign-in** for everybody with a real role. Meta even demands it before you can give a partner access.
-3. **Choose the login** the agent will come in through, and set its role to the lowest one that does the job.
-4. **Choose one ad account.** If the sign-in window offers you a list of nine, tick one.
-5. **Start with reading.** Use the tool's read-only switch as well, if it has one. Two locks are better than one.
-6. **Ask what it can see,** using the prompt below.
-7. **After two calm weeks, open one more door.** Editing, not Admin. And set a spending limit before you do. I'd keep that part separate, since access decides who gets in and a limit decides how much it can cost.
-
-::: prompt Show me your badge
-You're connected to my ad account through [tool]. Before we do any work, tell me:
-
-1. Which businesses and ad accounts can you open? List every one, also the ones I didn't mention.
-2. Whose login are you using, if you can see it?
-3. Sort what you can do into three groups: only reading, changing something, and spending money.
-4. Is there anything on that list that you wouldn't need for [weekly reports / writing ads / building campaigns]?
-
-Don't change anything. If you can't see one of these, say so.
+Don't change anything. Say clearly if you can't determine one of these points.
 :::
 
-Question one is where the surprises are. An old client, a test account, the shop you closed in spring.
+If an unwanted account appears, disconnect the tool and select the accounts again. Telling the agent to ignore the account isn't enough.
 
-::: chat Sample chat with made-up numbers
-You: Which ad accounts can you open?
-Claude: Three. “Bramble Bikes”, “Bramble Bikes Rentals” and “Tomas Personal”, which last spent money 14 months ago.
-You: You only need the first one.
-Claude: I’ll stay out of the others, but that’s only a promise. If you reconnect and select just “Bramble Bikes”, I won’t be able to open them at all.
+## Step 6: Extend access gradually
+
+Use the connection for reports for about two weeks. Compare the figures with the ad platform and check that only the selected account appears.
+
+If you then want changes:
+
+1. Move the login from a reading role to the lowest editing role.
+2. Set a spending limit outside the chat.
+3. Allow one type of change, for example pausing ads.
+4. Keep approval active for every write function.
+5. Review the ad platform's change history once a week.
+
+::: prompt First permitted change
+Prepare one change in ad account [name]: pause ad [name or ID].
+
+Before you do it, show the campaign, ad set, ad, current status and new status. Wait for my confirmation. Afterwards, read the ad again and report its status.
 :::
 
-## 12 AI ad tools and how they handle access
+## Step 7: Review and remove access
 
-I went through the docs and settings pages of these and looked for boring things. Can it be read-only? Can you leave accounts out? Can one person have less than another? All of this comes from reading, so check the switches yourself once you're inside.
+Check users, partners and connected apps every three months. When you stop using a tool, remove access on both sides:
+
+1. Disconnect the ad account in the tool before you cancel the subscription.
+2. Remove the connector or plugin from your AI app.
+3. In your **Google Account**, open the list of apps with account access and delete the tool.
+4. In **Facebook**, review Business Integrations for the profile that signed in. Check Partners in the business portfolio as well.
+5. Remove or reduce the user role if it was created only for the agent.
+
+## Common problems and fixes
+
+- **The agent sees too many accounts:** the login has access to them, or you selected the whole business. Reconnect with fewer accounts or a different role.
+- **A report works, but a change fails:** the role or tool is read-only. Confirm that you want editing before you increase the permission.
+- **Google shows full access for a reporting tool:** this is caused by the single Google Ads scope. Use a Read-only role.
+- **The connection stops without a warning:** the token may have expired, the password may have changed or the user may have been removed.
+- **A new Google user stays pending:** a second administrator has to approve the request within 20 days.
+
+## 12 AI ad tools and their access settings
+
+The following tools are grouped by the main way they limit access. Settings can change, so verify them after installation.
 
 ::: names
 :::
 
-::: tool adkit
-best: Giving each AI agent its own permission level
-how: I'd keep one agent on "Read-only" for reports and give a second one "Draft only" for new ads.
-AdKit treats an agent a bit like an employee, and I think that's the right idea.
-An agent can be shut out, only read, only write drafts, or also publish them. Each one gets its own setting, so Claude on your laptop and a script on a server don't need the same rights.
-People have roles too (owner, admin, write and read only), and an agent never gets past the role of the person it belongs to. Remove that person, and it stops right away.
-Two defaults are worth changing. In a fresh project the agent may already publish, and new teammates are invited to all projects.
-+ A level for every agent, not one for everything
-+ An agent can't outrank its person
-- Starts more open than I'd like
-- Someone has to be the admin who keeps it tidy
-overall: Overall, this is the clearest permission setup on the list, once you've turned two defaults down.
-:::
+| Tool | Best for | Starting price | Main access control |
+|---|---|---|---|
+| Google Ads MCP server | Direct Google connection | Free | Google role and read-only setting |
+| Meta Ads MCP server | Rules on Meta's side | No price listed | Actions per ad account |
+| TikTok for Business MCP server | Time-limited TikTok access | No price listed | TikTok role and 30-day sign-in |
+| AdKit | Different agent permissions | $29 a month, billed yearly | Four agent levels |
+| Synter | Approvers by platform | Free, then $20 a month | Team roles |
+| Markifact | Mixed client permissions | $79 a month | Read-only by account |
+| Pipeboard | Restricted tokens | Free, then $29.90 a month | Read-only address and tokens |
+| Windsor.ai | Reporting | Free, then $19 a month | Separate setting for changes |
+| GoMarble | Guaranteed read-only plan | $139 a month | Permissions by plan |
+| groas | Read-only by default | $10 for 100 credits | Permission at connection |
+| Punchy Mango | One account and owner | Free, then $29 a month | Account selection and approval |
+| Jumon | Existing platform roles | Free, then $79 a month, billed yearly | Platform role and approvals |
+
+## Official connections
 
 ::: tool googlemcp
-best: Keeping Google Ads data between you and Google
-how: I'd use it with a Read-only Google login, so there's a lock on both ends.
-With Google's own server, there's no extra company in the middle. It runs on your machine, and it uses your Google sign-in.
-It can only make a few small changes to begin with, like labels, assets and negative keywords, and there's a setting that takes those away as well. Google is open about the fact that this setting is there for accidents and not for security. The user role is the real lock.
-You'll need a Cloud project and Python, so this is one for whoever fixes your printer.
-+ No outside company holding a token
-+ Can't get near budgets or campaigns
-- Needs somebody technical
-- You look after the keys on that computer
-overall: Overall, the smallest circle of trust you can get for Google Ads, if you have the skills to set it up.
-:::
-
-::: tool pipeboard
-best: Read-only access that you can hand to someone else
-how: I'd add its address with `?read_only=true` for the first few weeks.
-Pipeboard has a trick I really like. Add a few characters to the end of its address, and everything that could change your account is hidden and refused.
-From the Pro plan you can make read-only tokens, and choose which actions a token is allowed to use. Tying a token to certain ad accounts is on the Agency plan, for $199 a month.
-It also says your Meta or Google login details aren't passed on to the AI app. The app only ever talks to Pipeboard.
-+ Read-only is one short piece of text
-+ Tokens you can limit action by action
-- Limits per account are on the Agency plan
-- You have to choose the safe version yourself
-overall: Overall, very good locks, but nobody turns them for you.
+best: Technical users who want to keep Google Ads access within their own environment
+Google's Ads MCP server connects an AI app to the Google Ads API without another software vendor. It's open source and can run on your computer or in your Google Cloud project.
+Use a Google login with Read-only access for analysis. The server has its own read-only setting too, but Google describes it as protection from accidental changes, not as a security boundary. Even with write functions active, it can only manage items such as assets, labels and negative keywords. You're responsible for storing the credentials safely and removing them from old devices.
+* **Google user roles:** define what the connection may access.
+* **Read-only configuration:** hides the server's change functions.
+* **Audit records:** store details of tool calls.
++ **No additional vendor:** ad data travels between Google and your chosen environment.
++ **Limited write scope:** budgets and campaigns can't be edited.
++ **Transparent code:** a technical team can inspect how it works.
+- **Credential management:** local keys need protection.
+- **Technical installation:** requires Python and Google Cloud.
+overall: Google's server is a good choice for technical teams with strict vendor rules. Other users will find a hosted connection easier to control and maintain.
 :::
 
 ::: tool metamcp
-best: Rules that Meta itself enforces
-how: I'd check Business Suite for agent rules first, and use an Analyst login if they aren't there yet.
-With most tools here, the brakes belong to the tool. With Meta's own server, they can sit on Meta's side.
-In the Business Suite settings you can forbid agents to create campaigns, change audiences or ads, or switch things on and off. You do it for each ad account. Meta is still handing this out in portions though, so you may not find it.
-Claude connects with a normal sign-in. ChatGPT is more work, since Meta's guide there asks for an app ID.
-+ A "no" from Meta can't be talked around
-+ Separate rules for each ad account
-- The rules aren't there for everybody yet
-- Meta ads only
-overall: Overall, the strongest kind of limit there is, as soon as your account gets it.
-:::
-
-::: tool groas
-best: Starting read-only without having to remember it
-how: I'd leave the box for changes empty at sign-in and come back to it in a month.
-groas asks at the right moment. When you connect, there's a box for allowing changes, and if you don't tick it, the connection just reads.
-Changing your mind means removing the connection and adding it again. That's a bit clumsy, and I sort of enjoy it. Nobody does that by accident.
-The tokens expire after an hour and renew while you're connected. There's an autopilot too, and it's off until you switch it on for a campaign.
-+ The careful choice is the default
-+ Short-lived tokens
-- You reconnect to change the setting
-- A card is needed, even if you pay as you go
-overall: Overall, a good pick for people who know they'll forget to check the settings.
-:::
-
-::: tool mango
-best: One owner who wants to choose the accounts and be done
-how: I'd connect a single ad account and tell it in the first message that we're only looking.
-You add Punchy Mango to Claude, ChatGPT or Cursor (now Grok Build), and when you connect an ad platform, you get a page where you choose which ad accounts it may use. The free plan has room for one, so there isn't much to get wrong.
-It doesn't have a read-only switch like Pipeboard. What it does is ask before every change, and stop at a daily limit that only you can raise, on the website and not in the chat. If you want it to be unable to change things, sign in with a viewer role.
-The weak spot is teams. There are no logins for teammates, so three people can't have three levels.
-+ You choose the accounts at the start
-+ The AI can't raise its own limit
-- No separate logins or roles for a team
-- Reading only depends on your role at the platform
-overall: Overall, simple and tidy for one person, and the wrong shape for a department.
-:::
-
-::: tool synter
-best: Teams that need different rights for different people
-how: I'd make the founder the approver for Google and the social person the approver for Meta.
-Synter has proper roles: admin, editor and viewer. And you can say who approves what on which ad platform, so the person who knows LinkedIn doesn't have to sign off on Bing.
-It keeps an audit log for two years. If someone asks in March who gave the okay for that thing in January, there's an answer.
-You can also begin with the free open-source version. It reads, checks and drafts, and it can't launch, which makes it a pretty safe first date.
-+ Approvers for each platform
-+ A free version that can't go live
-- Roles only pay off with a real team
-- More setup than a small shop needs
-overall: Overall, this is what I'd look at once "who's allowed to do that?" has more than one answer.
-:::
-
-::: tool windsor
-best: Reports, with changes switched off
-how: I'd connect the ad accounts and the store, and never open the setting for changes.
-Windsor.ai mostly carries numbers from A to B. Changing things in your ads is possible, but it's a separate switch in the settings, so asking questions doesn't open that door.
-If your agent only needs to answer "how did we do last week?", that's really all the access it should have.
-The free plan ends up as one source and one account. Tight, but for a trial of the idea it does the job.
-+ Changing things is a separate decision
-+ Good when you want ads and shop numbers together
-- Connects a lot of data, so choose what you add
-- Not much help with building ads
-overall: Overall, the best fit when an agent should know things and not do things.
+best: Limiting every AI app through Meta's business settings
+Meta's official MCP server gives AI apps access to reports, campaigns, catalogs, tests and signal data for Facebook and Instagram ads. Meta hosts the server and controls access through its own business tools.
+Where available, account rules can stop an agent from creating campaigns, changing audiences or ads, or activating items. These settings apply to an ad account, regardless of which AI app is connected. Meta is releasing the controls gradually. If you don't see them, sign in with an Analyst role until you need changes. Developers can connect with an Employee system user.
+* **Action restrictions:** block selected types of changes in Meta.
+* **Account-level settings:** use different rules for different businesses.
+* **Activity logs:** show changes made in the ad account.
++ **Enforced at the platform:** a chat instruction can't override a restriction.
++ **Applies across AI apps:** one setting covers every connected agent.
++ **No third-party storage:** access stays between Meta and your AI app.
+- **Not available to everyone:** controls and access are still being rolled out.
+- **Meta only:** other platforms need separate rules.
+overall: Meta's server offers strong protection when all controls are available. If they're missing in your account, limit the user role before you connect.
 :::
 
 ::: tool tiktokmcp
-best: TikTok access with an end date
-how: I'd sign in as an Analyst and let the 30 days remind me to look at it again.
-TikTok's official server works with your TikTok for Business login, so your role there decides what's possible.
-The sign-in lasts 30 days, and then you do it again. Annoying? Yes. But it also means a forgotten connection dies by itself, and I wish more platforms did that.
-Once you're in with a bigger role, it's a huge set of tools with nothing in TikTok's text about a draft-only mode. So take the role seriously here.
-+ Old connections switch themselves off
-+ Nobody between you and TikTok
-- Signing in again every month
-- I found no read-only setting of its own
-overall: Overall, great as long as your TikTok role does the limiting.
+best: Short-term access that must be renewed regularly
+TikTok's official MCP server connects Claude and other supported apps with TikTok Ads. It includes functions for reports, campaigns, audiences, catalogs and creatives. Claude lists it as a verified plugin from TikTok.
+Your TikTok for Business role decides which actions are possible. The sign-in expires after 30 days, so an unused connection doesn't remain active indefinitely. TikTok's documentation doesn't describe a separate drafts-only or read-only mode. Use the Analyst role for reports and set write functions to ask or block in your AI app before you move to Operator.
+* **Role-based access:** follows the user's TikTok permissions.
+* **Monthly authorization:** requires a new sign-in.
+* **Campaign and report functions:** include Smart+ and audience data.
++ **Automatic expiry:** old access ends without manual removal.
++ **Direct TikTok connection:** no additional ad software is required.
++ **Easy Claude setup:** the plugin is in its directory.
+- **No separate reading mode described:** your role has to provide the limit.
+- **Broad Operator role:** it can include financial functions.
+overall: TikTok's server is appropriate when you can control the user role. Teams that need draft approvals should use a third-party product.
+:::
+
+## Tools with roles or detailed permissions
+
+::: tool adkit
+best: Several AI agents that need different levels of access
+AdKit manages ads on nine platforms from Claude, ChatGPT, Codex and other agents. It includes a review screen for drafts and team functions for agencies and in-house departments.
+An agent can have no access, read-only access, drafts only or permission to publish. You could give a reporting agent read access and let a second agent prepare drafts. An agent can't exceed the rights of the person who connected it, and access ends when that person is removed. Change two defaults during setup: new projects allow publishing, and new teammates receive access to all projects.
+* **Agent levels:** apply to individual connections.
+* **Human roles:** include owner, admin, write and read-only.
+* **Project access:** restricts teammates to assigned brands.
++ **Clear separation:** reporting and publishing don't need the same agent.
++ **Automatic removal:** agent access ends with the user's account.
++ **Unlimited teammates:** no extra fee for reviewers.
+- **Permissive defaults:** adjust them before the first campaign.
+- **Requires administration:** someone has to maintain projects and users.
+overall: AdKit is the strongest choice for teams with several agents. A single user with one account can work with a simpler permission model.
+:::
+
+::: tool synter
+best: Assigning different approvers to different ad platforms
+Synter connects teams and AI agents to more than 30 ad platforms. It combines reporting, planning and campaign execution with user roles and approval rules.
+Admins, editors and viewers have different rights. You can also decide who approves work for each platform, for example a search manager for Google and a social manager for Meta. The audit log is kept for two years. For a cautious start, the free open source server provides reports, checks and drafts but can't launch campaigns. Team plans start at $149 a month for three seats.
+* **Three user roles:** separate administration, editing and viewing.
+* **Approvers by platform:** match responsibility with expertise.
+* **Long audit history:** documents changes for two years.
++ **Useful in larger teams:** approval doesn't depend on one person.
++ **Restricted free version:** campaigns can't go live from it.
++ **Broad platform support:** one permission process covers many channels.
+- **Cost for collaboration:** Solo has only one seat.
+- **More configuration:** roles need clear responsibilities.
+overall: Synter suits teams with specialists for different channels. For one owner, its role system adds little value.
 :::
 
 ::: tool markifact
-best: Making one ad account look-only and leaving the rest open
-how: I'd set the big client's account to read-only and let it work on the small test account.
-Say you look after a bakery that spends $900 a month and a hotel that spends $40,000. You might be happy to let an agent try things for the bakery. The hotel, not so much.
-In Markifact you can make a whole connection read-only, or do it for a single ad account. That's just what this situation needs.
-When it does want to change something, its own agent asks first, and you can answer in Slack or WhatsApp.
-+ Read-only for a single account
-+ Approvals where you already chat
-- In Claude or ChatGPT, that app's settings do the asking
-- No free plan, only trial credits
-overall: Overall, my pick for people with several accounts and different levels of nerves about each.
+best: Combining editable and read-only accounts in one tool
+Markifact provides AI agents, workflows and MCP access for ad platforms, analytics and other marketing tools. Agencies can use it to work with several clients without giving every account the same permissions.
+You can make an entire connection read-only or restrict one ad account. For example, a small test account could allow changes while a client with a large budget remains available for reports only. Markifact's own agent asks for approval, also in Slack or WhatsApp. If you work through Claude or ChatGPT, review that app's confirmation settings as well.
+* **Account permissions:** set reading or writing for individual accounts.
+* **Client agents:** separate instructions and data sources.
+* **Approval messages:** send requests to the responsible person.
++ **Good for mixed risk levels:** each client can have different access.
++ **Flexible approvals:** no need to open another dashboard.
++ **Run history:** records completed work.
+- **No long-term free plan:** you receive trial credits.
+- **Two sets of settings:** check Markifact and the AI app.
+overall: Markifact is a sensible option for agencies that need different rules by account. One business with one account may not need this level of detail.
+:::
+
+::: tool pipeboard
+best: Sharing a connection that can't edit ads
+Pipeboard connects AI apps and automation tools to 11 ad platforms. It has more than 700 tools, so access restrictions are important when several people or agents use the service.
+Add `?read_only=true` to the server address to hide and reject functions that make changes. From Pro, API tokens can be limited to selected tools. Restricting a token to certain ad accounts and adding read-only teammates require the Agency plan at $199 a month. Your ad platform credentials remain on Pipeboard's servers and aren't sent to the AI app.
+* **Read-only address:** a quick setting for analysis.
+* **Tool-level tokens:** permit selected functions.
+* **Account restrictions:** protect other clients on Agency.
++ **Available on Free:** read-only access doesn't require a subscription.
++ **Easy to revoke:** delete a token without changing passwords.
++ **Precise higher-plan controls:** suitable for technical agencies.
+- **Account restrictions are expensive:** lower plans don't include them.
+- **You choose the restrictions:** a normal connection can write.
+overall: Pipeboard is well suited to technical users who define their access carefully. If you want every change held for approval, compare AdKit.
+:::
+
+## Tools for reports or a read-only start
+
+::: tool windsor
+best: Giving an agent business data without campaign control
+Windsor.ai connects more than 350 marketing and business sources to AI apps, spreadsheets and databases. It's mainly used to combine and analyze data, although some ad platforms also support changes.
+Campaign actions are controlled by a separate setting. Leave it off when the agent only needs to answer questions. You can still combine ad results with store or CRM data. Select sources carefully, because access to customer or sales information can be sensitive even if nothing can be edited. The Free plan includes one source and one account after a 30-day trial.
+* **Read-focused setup:** reports work without campaign permissions.
+* **Selected data sources:** connect only what the analysis needs.
+* **External authorization:** clients can approve access through a link.
++ **Clear separation of reports and changes:** useful for data teams.
++ **Broad analysis:** ad data can be compared with revenue.
++ **Unlimited users:** included in paid plans.
+- **More data to protect:** wide connections need regular review.
+- **Few creative functions:** other products are better for building ads.
+overall: Windsor.ai is a good choice when an agent should report and not manage campaigns. Limit its sources as carefully as you limit its actions.
 :::
 
 ::: tool gomarble
-best: A plan that can't change anything
-how: I'd take Copilot, connect the accounts and let the whole team ask questions.
-Most tools have a read-only mode. GoMarble has a read-only *plan*. Copilot costs $139 a month and can look at five ad accounts, and changes only begin with Operator at $399.
-If your boss or your client is scared of AI in the ad account, "we didn't buy the part that can do that" is a wonderful sentence.
-On Scale you can also decide who's allowed to act on which account.
-+ Nothing to switch off on Copilot
-+ Control over who acts, on the higher plan
-- Expensive for reading
-- A big step up when you do want changes
-overall: Overall, it's a costly way to be calm, but for some companies calm is worth it.
+best: Companies that want read-only access defined by the plan
+GoMarble provides AI agents for paid media analysis, monitoring and reports. Higher plans can also change campaigns after approval. It's aimed at in-house teams and agencies with several ad accounts.
+Copilot is read-only and costs $139 a month for five ad accounts per source and one seat. Changes begin with Operator at $399, which includes five seats and an audit trail. Role-based access, approval policies and rules about who may act on each account require Scale at $799. The plan structure is easy to explain to a client or manager but costly if you only want a few reports.
+* **Read-only agents:** audit accounts and prepare reports.
+* **Approved changes:** available from Operator.
+* **Governance rules:** control people and accounts on Scale.
++ **No editing on Copilot:** the restriction doesn't rely on a setting.
++ **Useful analysis tools:** includes audits and creative reports.
++ **Growth path:** write access can be added later.
+- **High starting price:** other read-only options are free or cheaper.
+- **Advanced roles cost more:** account-level control requires Scale.
+overall: GoMarble fits teams that need analysis and a contractual limit on editing. Small businesses can achieve a similar restriction with a platform role.
+:::
+
+::: tool groas
+best: Starting with reading access and enabling changes later
+groas is a paid marketing agent that connects AI apps to Google, Microsoft, Meta, LinkedIn, Snapchat and ChatGPT Ads. It can also work on websites, SEO and competitor research.
+During sign-in, you decide whether the AI may make changes. If you don't select that permission, the connection is read-only. To change the setting, disconnect groas and connect it again. Access tokens expire after an hour and renew while the connection is active. Autopilot is a separate function that remains off until you enable it for selected work.
+* **Permission at sign-in:** changes require an active choice.
+* **Short-lived tokens:** reduce the lifetime of an access key.
+* **Change history:** records actions and supported undo options.
++ **Cautious default:** a missed option doesn't grant editing.
++ **Separate autopilot:** campaign access doesn't start automation.
++ **Unlimited seats and accounts:** work is charged through credits.
+- **Reconnection needed:** you can't simply change the setting in the chat.
+- **Payment card required:** also when you start for free.
+overall: groas is appropriate if you want read-only access first and may automate work later. Review its rules before enabling autopilot.
+:::
+
+## Tools for one account or a small team
+
+::: tool mango
+best: One business owner with a clearly selected ad account
+Punchy Mango connects Claude, ChatGPT and Cursor to ten ad platforms. It checks campaigns, prepares changes and creates images, videos and voiceovers. The product is designed for one person rather than a team with several roles.
+After you connect a platform, you select the ad accounts on a separate page. The free plan permits one. Every change needs approval, and a daily limit for each account can only be raised by you on the website. There's no dedicated read-only switch. To prevent all edits, connect with Read-only, Analyst or another viewing role on the platform.
+* **Account selection:** limits which ad accounts the AI can open.
+* **Change approval:** shows an action before it's sent.
+* **Spending limit:** starts at $50 a day outside the AI's control.
++ **Simple setup:** few settings need maintenance.
++ **Separate cost protection:** approval and spending limits work together.
++ **Free account test:** you can start with one connection.
+- **No team roles:** all work happens through one login.
+- **Reading depends on the platform role:** the tool has no own read-only mode.
+overall: Punchy Mango is suitable for an owner who manages one or a few accounts. A department needs AdKit, Synter or another product with user roles.
 :::
 
 ::: tool jumon
-best: Letting the role you already have do the work
-how: I'd invite the intern as an Analyst on the platform and connect Jumon with that login.
-Jumon follows the rights you have on the ad platform. If you can only view there, that's all it can do too.
-That's not special, strictly speaking. What I like is that it's explained in plain words, so you know what you'll get before you connect.
-Changes ask for a yes, and they end up in a change log. The free plan has one account on each of six platforms, and 15 changes a week once the first week is over.
-+ Clear about following your role
-+ A log of what was changed
-- Few changes on the free plan
-- The next step up is $79 a month
-overall: Overall, an easy way to try all this with a small role and no bill.
+best: Small PPC teams that already use platform roles correctly
+Jumon is an ads MCP server for LinkedIn, Google, Reddit, Meta, Microsoft and Google Analytics. It works with Claude, ChatGPT, Gemini, Copilot and Cursor and is intended for PPC teams and agencies.
+The connection follows the permissions of the login. An Analyst on Meta can therefore use Jumon for reports but can't publish an ad. If editing is allowed, changes wait for approval and appear in a log. Free includes one account per platform, five seats and unlimited reading. After the first week, it permits 15 changes a week.
+* **Inherited roles:** use the access already defined by the ad platform.
+* **Approval requests:** hold changes before they're sent.
+* **Usage dashboard:** shows activity by team member.
++ **Unlimited reading on Free:** useful for a long test.
++ **Easy to understand:** the platform role remains decisive.
++ **Five free seats:** a team can evaluate it together.
+- **Restricted free changes:** 15 a week may not cover daily work.
+- **Large price step:** Starter costs $79 a month, billed yearly.
+overall: Jumon is a good free option for teams with well-managed user roles. If you need separate rules for every agent, choose AdKit.
 :::
 
-## Locking up again
+## Which tool should you choose?
 
-You'll stop using at least one of these tools. Everybody does. Deleting the app from your chat isn't enough, because the platform might still list it.
+- **Direct access without another vendor:** use the official server of Google, Meta or TikTok.
+- **Reports only:** Windsor.ai is affordable, while GoMarble offers a dedicated read-only plan.
+- **Several agents:** AdKit.
+- **Several approvers:** Synter.
+- **Different rules for clients:** Markifact.
+- **Technical access tokens:** Pipeboard.
+- **One owner:** Punchy Mango or Jumon.
 
-So do both ends:
+If you're still comparing connections, our guide on [how to choose an ads MCP server](/blog/how-to-choose-an-ads-mcp-server) covers platform depth, AI app support and cost.
 
-- **In the AI app,** remove the connector or plugin.
-- **At Google,** open your Google Account and look for the apps with access. Remove it there.
-- **At Meta,** check the business integrations of the profile that signed in, and the partners in your portfolio.
-- **In the tool,** disconnect the ad account before you cancel the plan.
+## FAQ
 
-I'd put this in the calendar every three months. Open the user list, read the names out loud, and remove everything that makes you say "who's that?". It takes ten minutes, and I promise you'll find one.
+### Is it safe to give ChatGPT or Claude access to an ad account?
 
-## So how much access is enough?
+It can be, if you use official sign-in, a limited role and one selected account. Begin with reports, require approval for changes and set a spending limit. Remove connections you no longer use.
 
-Enough to do this week's job. That's the entire rule.
+### Can an AI agent see my payment details?
 
-Go with **GoMarble Copilot** or **Windsor.ai** if you only want answers. Go with **AdKit** or **Synter** if there are several people or agents and they shouldn't all have the same rights. If you're one person with one account, **Punchy Mango** or **Jumon** is less to think about. And if you don't want anyone in the middle, use what **Google**, **Meta** and **TikTok** made themselves.
+That depends on the platform role and the functions of the tool. Meta Admin and TikTok Operator, for example, include payment or financial permissions. Use a reporting role when the agent doesn't need them.
 
-If you're still choosing, I wrote about [picking an ads MCP server](/blog/how-to-choose-an-ads-mcp-server) with a few more things to compare.
+### Should I create a separate user for an AI agent?
 
-My guess is that before long, the platforms will have a proper "this is an agent" role, next to Admin and Analyst. Meta is already moving that way. Until then you have to build it yourself out of a small role and one ad account, and honestly, that works pretty well.
+A separate business login can make roles and logs easier to manage if the platform permits it. Don't create a fake personal Facebook profile. Use partner access or a system user on Meta where that's supported.
 
-Now go and see who else is on that user list.
+### Can a tool ignore my read-only role?
+
+It can't make changes that the platform denies to the signed-in user. Keep in mind that another connection or login may have more rights. Review all users and apps, not only the newest one.
+
+### How often should I review access?
+
+A review every three months is practical for most teams. Also check access when an employee, agency or tool changes. Confirm account ownership, administrators, roles and connected apps each time.

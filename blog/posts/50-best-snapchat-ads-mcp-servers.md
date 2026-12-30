@@ -3,240 +3,299 @@ title: 13 best Snapchat Ads MCP servers in 2027
 keyword: best snapchat ads mcp server
 kind: Best tools
 live: 2027-01-11T14:26:00Z
-desc: 13 MCP servers that connect Snapchat Ads to ChatGPT or Claude, what each one can read and change there, what they cost, and which one fits you.
+desc: Compare 13 Snapchat Ads MCP servers by reporting level, ad formats, video uploads, approvals and price, and find the one that fits your campaigns.
 ---
-Most tools treat Snapchat like the cousin who also came to the party. It's on the logo wall, it's in the drop-down, and when you look closer the tool can do about four things with it.
+Many advertising tools list Snapchat among their platforms, but the depth of that support differs a lot. A product with a hundred functions for Meta may only be able to pause a campaign on Snapchat.
 
-MCP servers have the same habit. A company will say "we do Meta, Google, TikTok and Snapchat" in one breath, and then the Meta part has a hundred buttons and the Snapchat part has a pause switch.
+That matters when you want to manage Snapchat Ads from ChatGPT, Claude or another AI app. You may need results for a single ad, a video upload, a lead form or a new ad squad, and not every server provides them.
 
-So I ignored the logo walls and read the Snapchat page of each one. Can it get down to a single ad, or does it stop at the campaign? Can it upload your video? Can it make a new ad squad, or only switch off an old one? Those answers are all over the place, and that's what this list is really about.
-
-It's 13 servers, from Snap's own one to a free one you run yourself. This is all from their docs and pricing pages. I haven't run campaigns through every one of them, and I'd rather tell you that now.
+This guide compares 13 Snapchat Ads MCP servers, from Snap's official read-only server to paid campaign tools and an open source option. For each, it describes what the server can read and change on Snapchat, where it stops and who should use it. The information comes from product documentation and pricing pages available in December 2026.
 
 ## What is a Snapchat Ads MCP server?
 
-It's a connection between your Snapchat ad account and an AI app such as ChatGPT or Claude. You type "which ad had the cheapest swipe last week?" and the AI goes and gets the answer.
+It's a connection between a Snapchat ad account and an AI app, based on the Model Context Protocol (MCP). You can ask which ad had the lowest cost per swipe-up last week, and the AI retrieves the figures from your account.
 
-Some of them can also do things for you. Pause an ad, move a budget, upload a video, set up a campaign. How much of that you get is different for each server, even though they all use the same three letters.
+Servers with write access can also carry out tasks, such as pausing an ad, changing a budget or setting up a campaign. Snapchat calls the level between the campaign and the ad an **ad squad**. It contains the audience, budget, bid and schedule, and corresponds to an ad set on Meta.
 
-One word you'll meet everywhere is **ad squad**. That's just Snapchat's name for an ad set: the box with the audience, the budget and the dates.
+## What to look for
 
-## What makes a Snapchat one good?
+- **Reporting level:** check for results by campaign, ad squad and ad. A campaign average can hide one expensive ad squad.
+- **Video handling:** Snapchat uses vertical, full-screen creatives. A server that checks format and file size prevents avoidable rejections.
+- **Ad formats:** Story, Collection, Lens, call and lead ads aren't available in every server.
+- **Paused creation:** campaign, ad squad and ad should remain inactive until you've reviewed them.
+- **Deletion:** a deleted Snapchat item can't be restored. Choose a server that restricts this action or lets you block it.
+- **Supported AI apps:** Snap's own server accepts selected apps only, while most third-party servers work more widely.
 
-A few things matter here that wouldn't matter on Google:
+Snap says its reporting data can take around 48 hours to settle. Compare completed periods and avoid decisions based on yesterday's figures.
 
-- **How deep it goes.** A campaign can look fine while one ad squad in it eats all the money. You want numbers for the ad squad and the ad, too.
-- **What it does with video.** Snapchat is vertical and full screen. A server that uploads your video and tells you it's the wrong shape saves you a rejection.
-- **Whether new stuff is paused.** Ideally the campaign, the ad squad and the ad are all off until you've looked.
-- **What happens with "delete".** Snapchat can't bring back something you deleted. I'd want that button hidden, or at least hard to press.
-- **Which app you use.** Snap's own server has a short list of apps it allows. Others work with nearly anything.
-
-And one more, for your own sanity: Snap says its numbers settle after about 48 hours. So whatever you connect, don't let it judge yesterday.
-
-## 13 best Snapchat Ads MCP servers
-
-Here are the best Snapchat Ads MCP servers:
+## 13 best Snapchat Ads MCP servers in 2027
 
 ::: names
 :::
 
+| Server | Best for | Starting price | Changes on Snapchat |
+|---|---|---|---|
+| Snapchat Ads MCP server | Official reports | No price listed | None |
+| Opus Growth | Launching with format checks | $49 a month | Create and edit |
+| Pipeboard | Large accounts | Free, then $29.90 a month | Create, edit and delete |
+| Markifact | Special ad formats | $79 a month | Create and edit |
+| InsightfulPipe | Permissions by action | $29.99 a month | 11 write actions |
+| Hermoso | Lead forms and video | Free, then $29 a month | Create, edit and delete |
+| groas | Occasional campaigns | $10 for 100 credits | Create and edit |
+| uplads | Bulk launches | €199 a month for Snapchat | Create and edit |
+| Punchy Mango | First campaigns without a video | Free, then $29 a month | Create and edit |
+| Windsor.ai | Reports with basic controls | Free, then $19 a month | Pause and set budgets |
+| PaidSync | Daily adjustments | Free, then $25 a month | Edit only |
+| Lemonado | Shared reports | $119 a month, billed yearly | Not clearly documented |
+| AI Shopping Feeds | Self-hosted control | Free | Create, edit and delete |
+
+## The official server
+
 ::: tool snapmcp
-best: Reading your numbers without a company in the middle
-how: "Which ad squads spent money and got no swipes?"
-This is the official one. It went live in August 2026, it reads everything you'd want to see, and it can't touch a thing. Snap says changes are planned.
-I'd still put it first for most people, because it's the only one where your data goes from Snap to your AI and nowhere else.
-Two catches. An admin of your Snapchat organization has to approve every AI app once, and each person signs in after that. And only the apps Snap lists will work, such as ChatGPT, Claude, Codex and Gemini CLI. I didn't see Cursor (now Grok Build) in there.
-If you get stuck on the setup, I wrote [a step-by-step for connecting Snapchat](/blog/how-to-connect-snapchat-ads-to-chatgpt-or-claude).
-+ Made by Snap, with no price listed
-+ Impossible to break something with it
-+ No application, no waiting
-- Can't pause a bad ad, only point at it
-- Only the AI apps on Snap's list
-overall: Overall, connect this one first. Then decide if you need any of the other twelve.
+best: Secure reporting without a third-party vendor
+Snap launched its own Ads MCP server in August 2026. It connects Snapchat ad data directly to supported AI apps such as ChatGPT, Claude, Codex and Gemini CLI. The current version is read-only, and Snap has said that changes are planned.
+An administrator of your Snapchat organization approves each AI app once. Every user then signs in with their own Snapchat account. You can review campaigns, ad squads and ads and ask for comparisons, but you make any change in Ads Manager. Cursor isn't among the listed apps. Our guide to [connecting Snapchat Ads](/blog/how-to-connect-snapchat-ads-to-chatgpt-or-claude) explains the setup step by step.
+* **Full reporting structure:** reads campaigns, ad squads and ads.
+* **Organization approval:** controls which AI apps can connect.
+* **Personal sign-in:** uses each person's existing permissions.
++ **Direct connection:** no additional company processes the data.
++ **No accidental edits:** the server has no write functions.
++ **Open access:** there's no beta application.
+- **Read-only:** a weak ad has to be paused elsewhere.
+- **Limited app list:** other MCP clients may not work.
+overall: Snap's server should be the starting point if you only need answers about Snapchat. You'll need another product to launch or edit campaigns.
 :::
 
+## Servers for building Snapchat campaigns
+
+These five go beyond simple edits and can prepare new campaigns or formats.
+
 ::: tool opusg
-best: Careful people who build new campaigns
-how: Handing it one vertical video and a $20 budget
-Opus Growth is the one I'd trust the most with a first Snapchat campaign, because it knows the rules and tells you them before Snapchat does.
-Headlines have to fit in 34 characters. Your brand name gets 32. Images can be 5 MB, video 32 MB, and everything has to be 9:16. An ad squad needs at least $5 a day. If something doesn't fit, you hear about it in the chat instead of in a rejection the next morning.
-Campaign, ad set and ad are created paused, and it switches them on one level at a time. A budget can go up by 50% at most in one step.
-It also makes call, text, Lens and collection ads. For lead ads it needs a form you've already made in Ads Manager, because it doesn't make those.
-+ Catches wrong sizes before you send anything
-+ Checks if your pixel is ready for a sales goal
-+ Results by age, region and device
-- No free plan anymore, just a 7-day trial
-- Hourly numbers come one week at a time
-overall: Overall, the best teacher on this list. I'd pick it for launching.
+best: Checking creatives and settings before a launch
+Opus Growth connects ten ad platforms and several website and analytics tools to ChatGPT, Claude, Grok and other AI apps. It's designed for businesses and agencies that manage campaigns from a chat and want a preview before each change.
+For Snapchat, it checks the platform's requirements while it prepares the campaign: headlines up to 34 characters, brand names up to 32, images up to 5 MB, videos up to 32 MB and a 9:16 format. It also applies the minimum daily budget of $5 for an ad squad. Campaign, ad squad and ad start paused and are activated separately. For lead ads, you need an existing form from Ads Manager.
+* **Creative validation:** reports unsuitable files before submission.
+* **Pixel check:** confirms whether a sales campaign can measure results.
+* **Several formats:** include Lens, Collection, call and text ads.
+* **Breakdowns:** show results by age, region and device.
++ **Fewer rejected ads:** technical limits are checked in advance.
++ **Controlled budgets:** one increase can't exceed 50%.
++ **Unlimited use:** launch checks don't consume tasks.
+- **No lead form creation:** forms must be prepared elsewhere.
+- **No permanent free plan:** the trial ends after 7 days.
+overall: Opus Growth is a strong option for a structured Snapchat launch. If you need new videos as well, consider Punchy Mango or Hermoso.
 :::
 
 ::: tool pipeboard
-best: Accounts with a lot of ads in them
-how: Cloning Friday's winner into six ad squads before lunch
-Pipeboard has over 60 tools just for Snapchat, and you can feel that it's made for people with many ads. You can copy an ad into several ad squads, change a pile of budgets in one request, and build lookalikes.
-Customer lists work from a link to a file, which is a small thing that saves a lot of clicking. Pixels and custom conversions are covered too. If you've got more than one Snapchat login, you can connect them side by side.
-It can also delete things. So tell your AI to always say "pause", and set a spending limit in Pipeboard's settings while you're there.
-+ The most Snapchat tools I found
-+ Audiences, pixels and lookalikes
-+ Free plan to look around
-- Delete is one of the 60 buttons
-- 30 tool runs a week on the free plan disappear quickly
-overall: Overall, great for people who already know Snapchat well. Beginners might find it a bit much.
+best: Agencies with many Snapchat ads and audiences
+Pipeboard provides access to 11 ad platforms through AI apps. Its Snapchat server includes more than 60 tools and suits specialists who already know the platform's campaign structure and settings.
+You can copy an ad to several ad squads, change many budgets in one request and create audiences from customer lists or lookalikes. Pixels and custom conversions are covered, and several Snapchat logins can be connected at the same time. The server can also delete items. Ask explicitly for "pause", restrict the function in your AI app and consider a spending limit in Pipeboard's settings.
+* **Bulk changes:** edit budgets and ads across ad squads.
+* **Audience tools:** create customer lists and lookalikes.
+* **Conversion tools:** manage pixels and custom events.
++ **High level of detail:** few Snapchat tasks require another product.
++ **Several logins:** practical for client accounts.
++ **No usage limit on paid plans:** suited to regular bulk work.
+- **Deletion is available:** a wrong instruction can remove an item permanently.
+- **Limited guidance:** beginners need to know the correct setting.
+overall: Pipeboard is the best fit for experienced buyers with complex accounts. For a first campaign, Opus Growth provides more checks.
 :::
 
 ::: tool markifact
-best: Snapchat's stranger ad types
-how: Turning five product photos into a Collection ad
-Snapchat has ad types that other platforms don't, and most servers skip them. Markifact doesn't. Story ads, Collection ads, Lenses, call and message ads, lead ads, even reminders are in its docs.
-You upload the files, it prepares the ad, and it waits. Every change has to be approved in Markifact before it reaches Snapchat, so nothing sneaks through because the AI got excited.
-You pay with credits, and reading a report or making a change costs one each. If your AI likes to check things five times, that adds up.
-+ Widest choice of ad types here
-+ Bulk edits, still with your approval
-+ Works with your other platforms and spreadsheets too
-- No free plan, only trial credits
-- $79 a month is a lot if Snapchat is all you want it for
-overall: Overall, I'd take it for creative work. If you only ever run one video ad, you're paying for things you won't use.
-:::
-
-::: tool insightfulpipe
-best: Deciding exactly what the AI may touch
-how: Switching on "pause" and leaving everything else off
-InsightfulPipe lists 46 actions for Snapchat. 35 of them read and 11 of them write, and you get a switch for each one.
-I like that a lot. You could allow pausing and nothing else. Then it doesn't matter how convincing the AI is, a budget can't change. Deleting is off until somebody turns it on.
-Reading covers creatives, previews and pixels, so you can ask which ads are running with an old logo. Building is thinner. Eleven writing actions is enough to look after a campaign, but it's not where I'd make twenty new ads.
-+ One switch per action, for each account
-+ You can connect an account as read-only
-+ Good for teams with mixed experience
-- More about control than about creating
-- No free plan
-overall: Overall, this one's for the person who reads the terms and conditions. (I mean that nicely.)
+best: Story, Collection, Lens and message campaigns
+Markifact combines AI agents, automated workflows and MCP access for marketing teams. It covers 14 ad platforms as well as analytics, spreadsheet, store and messaging tools, so Snapchat can be part of a larger process.
+Its Snapchat documentation includes formats that many servers leave out: Story and Collection ads, Lenses, calls, messages, lead ads and reminders. You provide the files, and Markifact prepares the ad for approval. The approval happens in Markifact or a connected channel such as Slack. Reports, lists and changes use credits, so repeated checks count toward the monthly amount.
+* **Broad format support:** covers visual and direct-response ads.
+* **Bulk edits:** prepare several changes with approval.
+* **Spreadsheet connection:** use a table as the source for repeated work.
++ **Suitable for advanced creatives:** Lens and Collection ads are included.
++ **Approval before publishing:** every write action waits.
++ **Several channels:** the plan isn't limited to Snapchat.
+- **High entry price:** Pro costs $79 a month.
+- **Credit limit:** detailed analysis can use several credits.
+overall: Markifact is the right choice when ad format is your main requirement. If you only use standard video ads, a lower-priced server is sufficient.
 :::
 
 ::: tool hermoso
-best: Lead forms on Snapchat
-how: Making a form, then asking who filled it in this week
-Hermoso is a marketing agent that does videos, posts, email and ads, and Snapchat is one of its corners. There are 26 things it can do there.
-The one that stands out is lead forms. It can create them and read the people who signed up, and I didn't find that in many others. Audiences, targeting, uploads, budgets and results are in as well.
-Running ads through it doesn't use credits. Making videos does. So the free plan is fine for looking after a campaign, and the bill starts when you want it to make the ad.
-+ Creates lead forms and brings you the leads
-+ Managing ads doesn't cost credits
-+ Can also make the video
-- It has buttons for everything, and you'll need ten of them
-- Can delete, so be careful with your wording
-overall: Overall, a nice pick for gyms, dentists, courses and anyone else who needs phone numbers more than sales.
-:::
-
-::: tool groas
-best: Paying only for the weeks you use it
-how: Ten dollars, three new videos, no subscription
-groas doesn't have a monthly fee for this. You buy credits, $10 for 100, and use them when you need them. If you run Snapchat twice a year, that's a refreshing idea.
-It shows results by campaign, ad squad and ad, updated every four hours. It'll make new ads from your photos or videos, paused, and it changes headlines, budgets, spend caps, bids and dates. It only does what you ask for, when you ask.
-Four hours is fine for a normal week. If you've got a two-day drop and want to steer it by the hour, use something else.
-+ No subscription
-+ New ads start paused
-+ Covers bids, dates and spend caps
-- You need a card to start
-- Numbers can be a few hours old
-overall: Overall, good for small, now-and-then campaigns.
-:::
-
-::: tool uplads
-best: Teams that test a lot of ads every week
-how: Preparing 30 versions in the chat, pressing launch myself
-uplads is a launcher, so its main job is getting many ads out quickly. From ChatGPT or Claude you can check results, read why an ad was rejected, copy things and set up paused campaigns. New Snap Ads get prepared as drafts, and you press the button in uplads.
-The logic behind the safety is smart. Spending less goes through at once: pausing, lower budgets, lower bids. Spending more needs a switch turned on in your workspace *and* your yes in the chat.
-Now the price. Snapchat isn't in the 69€ plan. You need Growth, at 199€ a month before tax.
-+ Easy to spend less, hard to spend more
-+ Explains rejections
-+ Every change is logged
-- 199€ a month before you see Snapchat
-- Can't edit the text of an ad that's already running
-overall: Overall, worth it if you launch ads in batches. For two ads a month it's way too much.
+best: Collecting leads with new video creatives
+Hermoso is a marketing agent for video ads, social posts, email and paid campaigns. It works in ChatGPT, Claude and other AI apps and can run ads on 16 platforms, including Snapchat.
+Its Snapchat connection offers 26 functions. In addition to uploads, targeting, budgets and results, it can create lead forms and retrieve submissions. That's useful for services such as gyms, dental practices or training providers. Campaign management doesn't use credits, while creating images and videos does. The free offer includes 165 credits, 30 at the start and the rest as you use the product.
+* **Lead forms:** create a form and read new submissions.
+* **Video production:** makes short ads from products or website content.
+* **Audience and targeting tools:** prepare ad squads for the campaign.
++ **Form and follow-up data together:** leads don't have to be exported manually.
++ **Campaign work without credits:** costs mainly depend on production.
++ **Creative tools included:** useful if you don't have a vertical video.
+- **Very broad product:** you may not need most of its functions.
+- **Deletion is possible:** restrict it in your AI app.
+overall: Hermoso fits businesses that want contact requests from Snapchat. Advertisers with finished videos and online sales can choose a more focused tool.
 :::
 
 ::: tool mango
-best: Having no vertical video at all
-how: Turning one product photo into two 9:16 clips
-Punchy Mango runs ads on ten platforms from ChatGPT, Claude or Cursor, and it makes the pictures and videos as well. On Snapchat that second part is what counts, because the usual reason people don't start is that they've got nothing to upload.
-You see what a video costs before it's made. New campaigns are paused, every change waits for a yes, and the budgets in one ad account can't go over a daily limit. That limit starts at $50 and the AI can't raise it.
-It isn't deep on Snapchat. New campaigns can go for sales, if your site has the Snap Pixel, but there are none for apps or lead forms. There are no audiences from customer lists. And it looks back 90 days, which won't show you last summer.
-+ Video, campaign and results in one chat
-+ A daily limit that's on from the start
-+ Same connection for nine other platforms
-- No app or lead form campaigns on Snapchat
-- No customer list audiences
-- One ad account and 15 tasks a month on Free
-overall: Overall, good for a first campaign from zero. If you've got videos and a pixel full of sales, choose Opus Growth or Pipeboard.
+best: Starting on Snapchat without an existing vertical video
+Punchy Mango is an AI agent for creating and managing ads on ten platforms. It works in Claude, ChatGPT and Cursor (now Grok Build) and combines campaign tools with image, video, voice and music production.
+You can turn a product image into a 9:16 video, check the price before production and use the finished file in a paused campaign. Snapchat campaigns can aim for sales, traffic or video views. A sales campaign needs the Snap Pixel on your website. Each new campaign contains one ad set with one ad, and more ads can be added individually. Every change waits for approval.
+* **Vertical video production:** uses AI models inside the chat.
+* **Daily spending limit:** begins at $50 for each ad account.
+* **Account check:** identifies rejected ads and tracking faults.
++ **Complete starting process:** creative and campaign use one tool.
++ **Fixed safeguards:** new campaigns can't begin spending without approval.
++ **Free entry:** 15 tasks and $1 in one-time creative credit.
+- **Missing campaign types:** no app or lead campaigns on Snapchat.
+- **Limited data:** up to 90 days, without customer list audiences.
+overall: Punchy Mango is suitable for a small business preparing its first Snapchat campaign. Advertisers with large accounts will need Pipeboard's detail.
+:::
+
+## Servers for launching and testing
+
+::: tool uplads
+best: Teams that publish batches of new ads every week
+uplads is a bulk ad launcher for Meta, TikTok, Google, Snapchat, LinkedIn, Microsoft and Pinterest. Teams can work in the browser or connect it to Claude and ChatGPT.
+In the chat, you can review results, find the reason for a rejection, copy items and create paused campaigns. New Snap ads are prepared as drafts and launched in uplads. Reducing a budget or pausing an ad can happen immediately, while an increase requires a workspace setting and your confirmation. Snapchat isn't included in Starter. You need Growth at €199 a month before VAT, with five ad accounts and five people.
+* **Batch launch:** combines many creatives with several ad squads.
+* **Rejection details:** show what needs to be corrected.
+* **Audit log:** records changes made by people and AI.
++ **Fast creative testing:** designed for large batches.
++ **Stricter rules for increases:** spending more needs two permissions.
++ **Trial without a card:** seven days with the Growth functions.
+- **Expensive for Snapchat alone:** the €69 plan excludes it.
+- **No text edits on active ads:** create a new version instead.
+overall: uplads is worthwhile for teams that launch the same creatives on several platforms. It costs too much for a few Snapchat ads a month.
+:::
+
+::: tool groas
+best: Occasional campaigns without a monthly subscription
+groas connects AI assistants to ad accounts, websites and marketing data. It supports Google, Microsoft, Meta, Snapchat, LinkedIn and ChatGPT Ads and uses prepaid credits instead of a subscription.
+On Snapchat, it can create paused ads from your photos or videos and edit headlines, budgets, bids, dates and spending caps. Reports cover campaigns, ad squads and ads and are updated every four hours. That's adequate for a normal weekly review, but not for close control of a short sale. Each job shows its credit cost before it runs, and $10 buys 100 credits.
+* **Paused ads:** can be checked before activation.
+* **Budget and bid control:** includes spending caps and schedules.
+* **Three reporting levels:** help locate weak ads or ad squads.
++ **No monthly fee:** useful for seasonal advertisers.
++ **Visible job cost:** you see the credits in advance.
++ **Unlimited accounts and users:** cost depends on work.
+- **Card required:** also for the free start.
+- **Delayed updates:** results may be several hours old.
+overall: groas is a practical choice for irregular Snapchat campaigns. Regular advertisers should compare the credit cost with a fixed plan.
+:::
+
+## Servers for reports and controlled adjustments
+
+::: tool insightfulpipe
+best: Allowing one specific change and blocking the rest
+InsightfulPipe connects AI apps to over 50 marketing platforms and gives you switches for individual actions. It suits agencies and teams in which each account needs different permissions.
+The Snapchat connection has 35 read actions and 11 write actions. You could allow the AI to pause ads while budgets, creation and deletion remain blocked. Deletion is off by default. The read functions include creatives, previews and pixels, so you can review active ads as well as results. The write range is small compared with Pipeboard and is better suited to management than bulk production.
+* **Action switches:** apply separately to every connected account.
+* **Creative previews:** show the videos behind the results.
+* **Read-only mode:** blocks all changes for an account.
++ **Precise permissions:** the AI only receives the functions you need.
++ **Detailed reading access:** covers creatives and tracking.
++ **Eight accounts:** included in the $29.99 plan.
+- **Limited creation tools:** complex launches need another server.
+- **Setup effort:** permissions should be reviewed for each account.
+overall: InsightfulPipe is a good solution when access control matters more than launch speed. Creative teams should compare Markifact or uplads.
 :::
 
 ::: tool windsor
-best: Reports with a pause button
-how: Looking at Snapchat and Shopify side by side, then turning one ad off
-Windsor.ai is a data connector first. It has 123 fields for Snapchat, and hundreds of other sources you can put next to them, so "did people who saw the ad also buy?" is a question it can help with.
-Then there's a small set of actions. You can pause or start a campaign, an ad squad or an ad, and set budgets. You can't create anything.
-For a lot of people that's the right amount of power. You spot the problem in the report and fix it right there, and the building stays in Ads Manager where you can see the preview.
-+ Your store and your ads in the same answer
-+ Actions reach every level, down to the ad
-+ Works with ChatGPT, Claude and more
-- No new campaigns or ads
-- The free plan has one source and one account
-overall: Overall, the best one for people who care about the report the most.
+best: Comparing Snapchat with store and website results
+Windsor.ai connects more than 350 marketing and business data sources to AI apps, spreadsheets, dashboards and databases. Snapchat is available with 123 data fields and can be combined with sources such as Shopify or Google Analytics.
+You can compare ad spend with store orders for the same period and then pause a campaign, ad squad or ad. Budgets can be changed as well. New Snapchat campaigns and ads aren't available, so you build them in Ads Manager. The Free plan allows one source and one account after the trial. Basic includes three sources for $19 a month.
+* **Combined reports:** join advertising with sales or web data.
+* **Status changes:** work at campaign, ad squad and ad level.
+* **Scheduled data transfers:** refresh dashboards or spreadsheets.
++ **Broad business view:** Snapchat isn't assessed in isolation.
++ **Low-cost reporting:** Basic covers up to 75 accounts.
++ **Suitable level of control:** you can act on a problem without a second tool.
+- **No Snapchat creation:** launches remain manual.
+- **AI app confirmation:** check its permission settings before editing.
+overall: Windsor.ai is a sensible choice for reporting across channels. Teams that mainly build Snapchat ads should use a campaign tool.
 :::
 
 ::: tool paidsync
-best: Small daily adjustments
-how: Shifting $10 from the slow campaign to the good one
-PaidSync has 15 Snapchat tools, and its page is unusually open about what they don't do. No new campaigns. No uploads. No targeting changes.
-What it does is the everyday stuff: pause, restart, budgets, bids, names, dates. You see a preview first.
-Watch out for one gap, though. Its reports stop at the campaign. So if you've got one campaign with eight ad squads, it can tell you that something's wrong and not where.
-+ Says clearly what it can't do
-+ Shows the change before it happens
-+ 100 free tasks a month
-- Results per campaign only
-- You can't launch from it
-overall: Overall, fine as a remote control. For answers, put Snap's own server next to it.
+best: Routine budget, bid and status changes
+PaidSync manages 14 advertising and analytics platforms from its own app, Claude or ChatGPT. It finds problems, ranks them and prepares changes. The depth differs by platform.
+On Snapchat, 15 tools cover campaign reports and simple edits. You can pause or restart items and change budgets, bids, names or dates. The documentation says that new campaigns, uploads and targeting changes aren't supported. Reports stop at campaign level, which means that you can't identify the weak ad squad within a campaign. Snap's official server can provide that missing detail.
+* **Preview of changes:** shows the planned edit first.
+* **Bid and budget edits:** support regular account maintenance.
+* **Change log:** records what was applied.
++ **Clearly documented scope:** missing functions are listed.
++ **Free plan:** 30 tasks a month for a small test.
++ **One place for several platforms:** routine edits follow the same process.
+- **Campaign totals only:** no reports for ad squads or ads.
+- **No launches:** you can't upload or build new ads.
+overall: PaidSync is suitable for maintaining existing campaigns. Combine it with Snap's server if you need detailed answers.
 :::
 
 ::: tool lemonado
-best: Showing Snapchat results to other people
-how: A page with the ads and their swipe-ups, sent to the boss
-Lemonado is made for teams that have to explain numbers to someone. It pulls in your campaigns, ad squads and ads with the creative next to them, plus swipe-ups, conversions, age and gender. Then you turn that into a report or a dashboard that stays up to date.
-You can set actions to Off, Ask or Approve. I couldn't find a clear list of what it changes on Snapchat, so I'd treat it as a reading tool and ask them before you count on more.
-It starts at $119 a month. Seats are unlimited, so it gets better the more people look at it.
-+ You see the ad next to its numbers
-+ Everyone on the team can use it
-+ A 10-day trial with $150 in credit, no card
-- Expensive for one person
-- Not clear how much it can change on Snapchat
-overall: Overall, good for a team with meetings. I wouldn't get it for a solo account.
+best: Shared Snapchat reports for teams and clients
+Lemonado is an AI workspace for marketing analysis, reports and recurring tasks. It connects to more than 3,000 tools and is available through its own app, Slack, Claude, ChatGPT and Cursor.
+For Snapchat, it reads campaigns, ad squads and ads with their creatives, swipe-ups, conversions, age and gender. You can build a report or dashboard and schedule updates. Actions can be set to off, ask or approve, but the public documentation doesn't clearly list the changes supported on Snapchat. Confirm those functions before buying it for campaign management. Prices start at $119 a month with unlimited seats.
+* **Creative analysis:** places the ad next to its results.
+* **Scheduled reports:** send updates to a team or client.
+* **Separate workspaces:** keep each client's data and context apart.
++ **Useful for collaboration:** no extra charge for more users.
++ **Presentation-ready results:** builds dashboards, reports and slides.
++ **Trial without a card:** ten days with $150 in credits.
+- **High starting price:** difficult to justify for one user.
+- **Unclear editing scope:** ask support about Snapchat changes.
+overall: Lemonado fits teams that share results frequently. For one advertiser, Snap's server or Windsor.ai provides less expensive reporting.
 :::
+
+## An open source option
 
 ::: tool aisfsnap
-best: Developers who want to see the code
-how: Running it in dry-run mode for a week
-This is a free, open source server that AI Shopping Feeds put on GitHub. It has 58 tools, including media uploads, audiences and product sets, and it runs on your own computer.
-For a free project, it's impressively careful. Everything new is paused. Raising a budget by more than 20% means typing a confirmation word, and so does deleting. There's a dry-run mode that shows what *would* happen, and a log of every change.
-The price is your time. You'll need Python, a terminal and your own Snap app with an ID and a secret. It doesn't work in ChatGPT or on claude.ai, just in local apps like Claude Desktop, Claude Code and Cursor. And nobody had starred it on GitHub when I looked, so you'd be early.
-+ Free, and you keep the keys
-+ Very good safety settings
-+ Works in Cursor
-- Not for ChatGPT or Claude in the browser
-- New, with hardly any users you can ask
-overall: Overall, a gift for technical people. Everybody else, skip it without feeling bad.
+best: Developers who need write access under their own control
+AI Shopping Feeds publishes a free Snapchat Ads MCP server under the MIT license. It runs locally with Claude Code, Claude Desktop, Cursor, Codex, Gemini CLI and other compatible apps, using your own Snap OAuth app.
+Its 58 tools cover campaigns, media uploads, audiences, product sets and reports. New items are paused. Deleting requires the word DELETE, while budget or bid increases above 20% require APPLY. A dry-run mode shows changes without sending them, and an audit log stores the values before each edit. The project is recent and has little public user feedback. ChatGPT and claude.ai aren't supported.
+* **Spending caps:** set absolute maximum budgets and bids.
+* **Dry-run mode:** test requests without changing the account.
+* **Large uploads:** support media files up to 1 GB.
++ **Strong technical safeguards:** confirmations, caps and logs are built in.
++ **Own credentials:** no additional hosted vendor is involved.
++ **Broad functions:** includes catalogs and audiences.
+- **Developer setup:** requires Python, uv and a Snap app.
+- **Local apps only:** no web version of ChatGPT or Claude.
+overall: AI Shopping Feeds' server is a capable option for technical users. Without a developer, choose a hosted server with support.
 :::
 
-## So who should use what?
+## How to choose a Snapchat Ads MCP server
 
-- Go with **Snap's own server** if you've got questions and no plans to change anything from a chat.
-- Go with **Opus Growth** if you want to launch properly and be told about mistakes early.
-- Go with **Pipeboard** if you've got lots of ad squads and hate copying.
-- Go with **Markifact** if you want Lenses, Stories or Collections.
-- Go with **InsightfulPipe** if someone in your team is nervous about this. They'll like the switches.
-- Go with **Hermoso** if you're collecting leads.
-- Go with **Punchy Mango** if you've got a product, no video, and other platforms to run as well.
+- **You only need reports:** start with Snap's official server.
+- **You're launching a first campaign:** use Opus Growth if the creatives are ready, or Punchy Mango if you need a video.
+- **You manage many ad squads:** Pipeboard covers bulk edits and audiences.
+- **You need special formats:** Markifact supports Stories, Collections and Lenses.
+- **You want contact requests:** Hermoso can create forms and retrieve leads.
+- **You advertise a few times a year:** groas has no monthly fee.
+- **You need strict access rules:** InsightfulPipe controls every action.
+- **You compare Snapchat with sales:** Windsor.ai combines the data.
 
-If you're running the same videos on TikTok, check that your pick is good there too. I've got [a list of TikTok Ads servers](/blog/best-tiktok-ads-mcp-servers) and the order looks quite different.
+Test your choice with a completed week and a read-only request:
 
-I think this list gets shorter once Snap lets its own server make changes. A paid tool that only pauses campaigns won't have much left to sell. The ones that make the video, or catch your mistakes, or put your store's sales next to your ads should be fine.
+::: prompt Snapchat account review
+For Snapchat ad account [name], compare the last 7 complete days with the 7 days before.
 
-Until then, connect Snap's server today and ask it one thing: "What did I spend on ads that nobody swiped on?" It's a slightly painful question. That's why it's a good one!
+Show spend, swipe-ups, conversions and cost per conversion for each campaign, ad squad and ad. List the three ad squads with the largest cost increase. Tell me which data may still change. Don't edit anything.
+:::
+
+If the server can't show ad squads or ads, you'll know before you rely on it. For the same comparison on TikTok, see the best [TikTok Ads MCP servers](/blog/best-tiktok-ads-mcp-servers).
+
+## FAQ
+
+### Is there an official Snapchat Ads MCP server?
+
+Yes. Snap launched one in August 2026. It works with selected AI apps and is currently read-only. An organization administrator has to approve each app before team members connect.
+
+### Can ChatGPT create Snapchat ads?
+
+Yes, through a server with write access that supports ChatGPT, such as Opus Growth, Pipeboard, Markifact or Punchy Mango. Snap's own server can only read results. Check your ChatGPT plan if the server has to be added by its address.
+
+### What is the cheapest way to connect Snapchat Ads to AI?
+
+Snap doesn't list a price for its server. Pipeboard, PaidSync, Windsor.ai, Hermoso and Punchy Mango have free plans with usage or account limits. The AI Shopping Feeds server is free but requires a technical setup.
+
+### Can an MCP server upload a Snapchat video?
+
+Opus Growth, Pipeboard, Markifact, Hermoso and several others support creatives or uploads. PaidSync and Windsor.ai don't create new Snapchat ads. Prepare a vertical 9:16 file and check the server's size limit.
+
+### Can deleted Snapchat ads be restored?
+
+No, a deleted item can't be brought back. Pause ads that you may need later and block delete functions in the server or your AI app where possible.
