@@ -3,242 +3,315 @@ title: 13 best Shown.io alternatives for small businesses in 2027
 keyword: shown.io alternatives
 kind: Alternatives
 live: 2027-02-13T04:03:00Z
-desc: Shown makes and runs ads for small businesses from $29 a month, for up to 3 campaigns. Here are 13 Shown alternatives with more room, more say or more help.
+desc: Compare 13 Shown.io alternatives for small businesses by campaign limits, automation, ad platforms and price, and learn when staying with Shown makes sense.
 ---
-Three campaigns is plenty, until you want a fourth.
+Shown.io creates and optimizes ads for small businesses that don't have a marketing department. You describe the business, and the software prepares the text, images and targeting for several ad platforms.
 
-That's roughly how it goes with Shown. A flower shop starts with one for bouquets, one for weddings and one for the workshops. It works! Then Mother's Day comes around, or a second shop opens, and the $29 plan says no. The next one's $120.
+The entry plan costs $29 a month but is limited to three campaigns. The next plan costs $120. If you need a fourth campaign, more control over changes or stronger creative tools, it's worth comparing other products.
 
-I don't think that makes Shown a bad deal. It's a friendly tool that does a lot of the hard parts for people with no time. But it's fair to look around at the moment the price quadruples, and that's what we'll do here.
+This guide covers 13 Shown alternatives for small businesses, including automated services, AI assistants and the free tools from Google and Meta. The information is taken from the companies' websites and pricing pages in December 2026.
 
-Below are 13 Shown alternatives. They're all things that a small business could use without hiring someone. Some do everything for you like Shown, some let you hold the pen, and a couple are free. I compared them by reading what they say and charge, not by running your flower shop for you. (I'd kill the flowers.)
+## What is Shown?
 
-Off we go.
+Shown is an AI advertising platform for Google, Microsoft, Meta, TikTok and X. According to the company, more than 20,000 small businesses use it. It's designed for owners who want to advertise without learning each ad manager.
 
-## What Shown is good at
+Its main strengths are:
 
-You tell it about your business. It writes the ads, makes the banners, picks the audience and puts them online on Google, Microsoft, Meta, TikTok or Twitter. After that it keeps adjusting, day and night: it pauses keywords that don't work, and tests new ads against the old ones. There's a chat if you'd like to ask something.
+- **Guided campaign creation:** the AI writes copy, creates banners and suggests an audience.
+- **Automatic optimization:** Shown pauses keywords, tests new ads and proposes new targeting.
+- **Several platforms:** results are combined in one dashboard.
+- **Website connections:** it integrates with shop and website systems such as Shopify, Wix, WordPress and Squarespace.
+- **Low-risk trial:** you can use it for seven days without a credit card.
 
-It plugs into Shopify, Wix, WordPress and Squarespace. It's a Google partner, and it says 20,000 small businesses use it. You can try it for seven days without a card.
+### Shown pricing
 
-For someone whose alternative is *not advertising at all*, that's a lot of worry gone for $29.
+- Starter: $29 a month for 3 campaigns, 30 creatives and 3 team members
+- Advanced: $120 a month for 20 campaigns, 300 creatives and 10 team members
+- Own ad accounts: no commission on the ad budget
+- Shown's ad accounts: 20% commission on the ad budget
 
-## Where the shoe starts to pinch
+At $1,000 in monthly ad spend, the commission is $200. You can check the current limits on [Shown's pricing page](https://shown.io/en/pricing).
 
-- **Campaigns are counted.** Three on Starter, 20 on Advanced. Pictures are counted too: 30 and 300. It's all on [the pricing page](https://shown.io/en/pricing).
-- **There's nothing between $29 and $120.** A business with five campaigns pays for 20.
-- **Watch whose ad account it is.** With your own, Shown adds nothing. If you use theirs, 20% comes on top of your ad budget. On $1,000 of ads that's $200, much more than the plan itself.
-- **It drives.** That's the point of it, and it's lovely until you'd like to know *why* it paused something.
+## Why small businesses look for an alternative
 
-My advice before anything else: if you're using Shown's ad accounts, ask about switching to your own. That might fix it, and you can close this page.
+- **Campaign limit:** three campaigns can be too few if you advertise several services, locations or seasonal offers.
+- **Large price step:** there's no plan between $29 and $120. A business with five campaigns has to pay for the 20-campaign plan.
+- **Creative allowance:** 30 creatives a month may not be enough for regular testing.
+- **Limited insight:** automatic optimization saves time but gives you less practice in making decisions.
+- **Commission:** the 20% charge makes Shown's own ad accounts expensive.
 
-## 13 Shown alternatives for small businesses
+Stay with Shown if three campaigns are enough, you use your own ad accounts and you prefer automation to detailed control. If the commission is your only concern, ask support about connecting your accounts before you switch.
 
-Your shortlist, long version:
+## What to compare
+
+- **What the price depends on:** campaigns, brands, credits, ad spend or connected accounts.
+- **Who makes the changes:** some tools optimize automatically, while others wait for your approval or only act when asked.
+- **Supported platforms:** few alternatives cover all five platforms that Shown offers.
+- **Creative tools:** check whether images and videos are included and how many you can make.
+- **Account ownership:** campaigns should run in ad accounts that belong to you, so the history remains available after a change of tool.
+
+## 13 best Shown alternatives for small businesses
 
 ::: names
 :::
 
-### It does the work, like Shown
+| Tool | Best for | Starting price | Campaign limit |
+|---|---|---|---|
+| WASK | Several Google and Meta campaigns | $25 a month at $2,500 in ad spend | Price depends on spend |
+| Plai | Ads, landing pages and leads | $97 a month | Price depends on brands |
+| Sprites | Reviewing changes before launch | $29 to $99 a month | No campaign count listed |
+| AdAmigo.ai | Daily proposals for Google and Meta | $99 a month | One account per platform |
+| Punchy Mango | Ads managed from an AI chat | Free, then $29 a month | Price depends on accounts |
+| Opus Growth | Ads and search data together | $49 a month | One account per platform |
+| Ryze AI | Owners of several businesses | $89 a month | Unlimited ad accounts |
+| Zeely | Product videos for Meta | $59 a month | Depends on credits |
+| Superscale | Ads based on customer reviews | Free, then €49 a month | Depends on credits |
+| Adsby | Guided Google Ads | $29 a month | One account |
+| Semrush | Competitor research | $99 a month | Depends on toolkit limits |
+| Google Ads | Search campaigns without a tool fee | Free to use | High platform limits |
+| Meta Ads Manager | Facebook and Instagram | Free to use | High platform limits |
 
-::: tool plai
-best: One tool for ads, landing pages and leads
-how: One landing page per offer, before I spend on clicks
-Plai comes closest to Shown's promise: you're not a marketer, and that's okay. It helps you set up ads for Google, Meta, TikTok and LinkedIn, and can keep improving them. On top of that you get landing pages, a content calendar and a place for your leads.
-All this for $97 a month and one brand. So it's between Shown's two plans in price, with more around the ads. If you spend over $20,000 a month there's a fee of 2.5%, but then you've got nicer problems.
-+ Covers the page after the click, too
-+ Made for non-marketers
-+ LinkedIn included
-- You can't publish in the trial
-- One brand on the first plan
-overall: Overall, better than Shown's $120 plan if you need more than ads, and pricier if you don't.
-:::
+## Tools with a similar level of automation
+
+These products prepare campaigns for you and continue to work on them after launch.
 
 ::: tool wask
-best: More than three campaigns for a small bill
-how: Letting its AI agent suggest, and me decide
-WASK counts your ad budget and not your campaigns. Spend up to $2,500 a month and it's $25, with as many Google and Meta accounts as you want. For the flower shop, that alone fixes the problem.
-There are templates by the hundred, automatic rules, and you choose if the AI acts by itself or waits. It won't take you to TikTok or Microsoft as Shown does.
-+ No campaign limit to bump into
-+ You can take the wheel
-+ Redesigns weak ads
-- Google and Meta only
-- Its AI runs on credits, 75 a month to begin with
-overall: Overall, the first one I'd check if the fourth campaign brought you here.
+best: Businesses that need more campaigns at a low price
+WASK manages Google and Meta campaigns. The platform combines optimization workflows, an AI agent, reports and tools for creating images and videos. It's aimed at local businesses, online stores and agencies.
+The main advantage over Shown is the pricing model. WASK charges by ad spend and includes unlimited Google and Meta accounts, so a fourth campaign doesn't force an upgrade. At $2,500 in monthly spend, it costs $25. You can start with an optimization template or define your own conditions and decide whether actions run automatically. The 75 AI credits at this level are limited, so check how many creatives you need.
+* **Optimization workflows:** apply rules based on cost, clicks and other metrics.
+* **AI agent:** answers questions and creates tasks for Google and Meta campaigns.
+* **Creative improvement:** redesigns weak images and adjusts their size.
++ **Room for more campaigns:** the plan doesn't count them.
++ **Adjustable automation:** you can keep decisions manual.
++ **Low entry price:** it's slightly cheaper than Shown Starter at this spend.
+- **Two platforms:** TikTok, Microsoft and X aren't supported.
+- **Rising cost:** the subscription increases with your ad budget.
+overall: WASK is the first alternative to check if the campaign limit is your main problem. Stay with Shown if you need Microsoft or TikTok.
+:::
+
+::: tool plai
+best: Managing ads, landing pages and leads in one product
+Plai is a marketing platform for businesses and agencies without specialist knowledge. It creates and launches ads on Meta, Google, TikTok, LinkedIn and other channels and includes content creation, social publishing and lead management.
+Setup begins with your website, products and ad accounts. Plai uses this information to write campaigns and build related landing pages. An option called Optimize for Me can then adjust creatives and budgets. At $97 a month for one brand, it costs less than Shown Advanced and covers more of the process after a click. The 7-day trial doesn't allow publishing, so you can only assess setup and content before paying.
+* **Campaign drafts:** create ads and targeting from a short description.
+* **Landing pages:** connect an offer to its own page and form.
+* **Social calendar:** plans posts next to paid campaigns.
++ **Broader feature set:** a separate landing page tool may not be necessary.
++ **LinkedIn support:** useful for companies that sell to other businesses.
++ **Hands-off optimization:** suitable for owners with little time.
+- **Limited trial:** you can't test real campaign results.
+- **One brand per entry plan:** a second business requires the $297 plan.
+overall: Plai is a good replacement if you want automation and also need landing pages. It's too expensive if you only want a fourth campaign.
 :::
 
 ::: tool sprites
-best: Seeing the numbers before you say yes
-how: Changing "$30 a day" to "$12 a day" on the card, and approving that
-Sprites is a chat that makes ads for Google, Meta and TikTok. Before anything goes live you get a card with the details, and you can edit the numbers right there. I love that. It's the difference between "trust me" and "is this okay?"
-You can try it for seven days for $1, and plans go from $29 to $99.
-+ Clear approvals
-+ Starts at the same price as Shown
-+ Quick to learn
-- Fewer platforms
-- A dollar isn't free, technically
-overall: Overall, Shown for people who like to read what they sign.
+best: Automated ads with a clear confirmation step
+Sprites is an AI ads agent that researches competitors, creates images and videos and manages campaigns. It connects with Meta, Google, LinkedIn, TikTok, Reddit and Microsoft, along with analytics, CRM and website systems.
+Proposed changes appear as cards with the old and new values. You can correct a budget or bid on the card before approval. That provides more insight than Shown's automatic changes without requiring an ad manager. The Build plan costs $29 to $99 a month, with the price based on your business. You'll only see the exact amount during signup, and the seven-day trial costs $1.
+* **Competitor research:** finds ads that have been running for a long time.
+* **Editable approval cards:** let you adjust a value before publication.
+* **Slack approvals:** bring campaign plans to your team.
++ **More control:** each important change can be checked.
++ **Good platform range:** six advertising platforms are listed.
++ **Works in several AI apps:** including Claude, ChatGPT and Gemini.
+- **Variable price:** you don't know your exact plan cost in advance.
+- **Paid trial:** there's no permanent free plan.
+overall: Sprites is suitable for owners who want help from AI but prefer to approve budgets. Shown is simpler if you don't want to review regular suggestions.
 :::
 
 ::: tool adamigo
-best: Shops that earn enough to want a proper agent
-how: Checking its three best ideas every morning with coffee
-AdAmigo looks after Meta and Google ads, comes up with changes, makes new ads and learns what you like. You could say it's the colleague version of Shown, the one who asks questions and remembers the answers.
-The entry plan costs $99 per brand, for accounts that spend less than $2,000 a month. There's nothing for TikTok or Microsoft.
-+ Explains its suggestions
-+ Makes ads and manages them
-+ Can go automatic on the bigger plan
-- More than three times Shown's price to start
-- Limits on how many prompts you can send
-overall: Overall, a step up in brains, if Meta and Google are where your customers are.
+best: Established small businesses focused on Google and Meta
+AdAmigo.ai is an AI marketer that designs, launches and improves ads on Google and Meta. It learns from account history, brand material and feedback. The company also offers a managed service.
+Autopilot reviews the account daily and explains each recommendation. The Entry plan for $99 a month is intended for accounts spending less than $2,000. It includes two recommendations a day and around ten creatives a month, which is fewer than Shown's 30. Automatic application of approved optimizations requires the $349 plan. Consider it if better explanations matter more than additional platforms.
+* **Daily recommendations:** state the action, reason and expected effect.
+* **Chat agent:** creates campaigns and answers account questions.
+* **Creative generation:** produces image and video ads from past winners.
++ **Transparent suggestions:** you can learn from the reasoning.
++ **Unlimited team members:** nobody needs a paid seat.
++ **Human service available:** a media buyer can take over for $899 a month.
+- **Higher price:** Entry costs more than three times Shown Starter.
+- **One account per platform:** another brand needs its own workspace.
+overall: AdAmigo.ai fits businesses that earn enough from ads to justify closer analysis. It's not the right step for someone who only wants a cheaper Shown plan.
 :::
 
-### You talk, it works
+## AI assistants for hands-on owners
+
+With these tools, you work in a chat. You have more influence, but you also need to start the work yourself.
 
 ::: tool mango
-best: Ten platforms, no campaign counter, in an app you already have
-how: "Make a Mother's Day picture ad for my shop, $10 a day, and leave it paused"
-Punchy Mango isn't a website you log in to all the time. You connect it to ChatGPT, Claude or Cursor (now Grok Build) and type what you want. It makes pictures and videos, sets up campaigns, and finds rejected ads and money that goes nowhere.
-There's no limit on campaigns, and it's $29 a month for three ad accounts. New ones start paused and the daily budget has a ceiling that only you can lift.
-But Shown works while you're tying bouquets, and Punchy Mango doesn't. No night shift, no keyword pausing on its own, no A/B tests. You ask, it answers. Busy week and no time to ask? Then nobody's watching the ads.
-+ Flat price for any number of campaigns
-+ Always your own ad accounts
-+ Free for your first ad account, up to 15 tasks a month
-- Doesn't optimize by itself
-- Google means search ads only
-overall: Overall, great for people who want to stay the boss, and not for those who want to forget about ads.
+best: Running more campaigns without a campaign-based fee
+Punchy Mango lets you manage ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, among them Meta, Google, TikTok and Microsoft, and also creates images and videos.
+You could ask for a $10-a-day Meta campaign with a new product image. The tool prepares it, shows the details and creates it paused after your approval. Plus costs $29 a month for three ad accounts and doesn't limit tasks or campaigns. In contrast to Shown, Punchy Mango doesn't monitor or optimize by itself. You have to ask for a review each week. It always uses your own ad accounts.
+* **Campaign preparation:** includes text, image, targeting and budget.
+* **Problem check:** looks for rejected ads, broken links and spend without results.
+* **Creative generation:** offers images, video and voice, with a price before each job.
++ **No campaign counter:** the plan depends on connected ad accounts.
++ **Spending protection:** the daily limit can only be changed by you.
++ **Free plan:** enough to try one account with 15 tasks a month.
+- **No automatic optimization:** campaigns aren't improved while you're away.
+- **Limited Google support:** only search campaigns can be created.
+- **No A/B tests:** Shown handles ad testing for you.
+overall: Punchy Mango is a good alternative for owners who want to make decisions and use an AI app anyway. Businesses that chose Shown to save time should stay with automation.
 :::
 
 ::: tool opusg
-best: Ads, search rankings and website numbers in one chat
-how: Asking which searches I should pay for, and which I get for free
-Opus Growth works in ChatGPT, Claude and others too, and mixes your ads with Google Analytics and SEO data. For a small business that's a smart mix. Why pay for a click on your own name when you're already at the top?
-It can add negative keywords, with a preview, and it won't let a budget jump by more than half at once. $49 a month covers one account per platform.
-+ Looks at paid and free traffic together
-+ Safety brakes on budgets
-+ A week to try, no card
-- One account per platform at $49
-- You need to know what to ask
-overall: Overall, for the owner who's a bit curious about how it all works.
+best: Combining paid ads with website and search data
+Opus Growth connects ChatGPT, Claude and other AI apps to ten ad platforms and tools such as Google Analytics, Search Console, Business Profile and WordPress. It's published in the ChatGPT plugin directory and Claude's connector directory.
+Small businesses can use it to compare paid keywords with searches where the website already ranks. If a service page gets free clicks, you may decide to spend the budget elsewhere. The tool can also find irrelevant search terms and prepare negative keywords. Changes are shown as a preview. Shown requires less knowledge, while Opus Growth offers more analysis if you ask specific questions.
+* **Search term analysis:** identifies queries that cost money without conversions.
+* **Google Business Profile access:** useful for businesses with a local presence.
+* **Budget safeguard:** prevents an increase of more than 50% in one step.
++ **Wider view of performance:** ads, website and search data are connected.
++ **Unlimited use:** paid plans don't count questions.
++ **Easy to try:** the seven-day trial doesn't ask for a card.
+- **One account per platform:** the $49 plan isn't suitable for several businesses.
+- **More knowledge required:** it doesn't guide beginners through every decision.
+overall: Opus Growth suits owners who want to understand their marketing data. For a simple campaign setup, choose Shown, Plai or Adsby.
 :::
 
 ::: tool ryze
-best: Owners with several small businesses
-how: Same five questions on Monday, one business after the other
-Shown's plans are built around one business. Ryze AI doesn't count ad accounts at all: $89 a month, about a dozen platforms, connect everything you've got. It tells you what each problem costs, and does the fix once you agree.
-For one flower shop that's too much money. For a flower shop, a café and your sister's yoga studio it's a bargain.
-+ Unlimited accounts
-+ Puts a price on each problem
-+ Many platforms
-- Credits limit how much you do
-- Assumes you already use an AI app
-overall: Overall, buy it for the family, not for one shop.
+best: Owners who advertise more than one business
+Ryze AI analyzes and manages ads on Google, Meta, TikTok, LinkedIn and Microsoft. It works in its own app, Claude and ChatGPT and offers additional products for SEO and websites.
+The Paid Ads plan includes unlimited ad accounts for $89 a month. Three businesses would therefore pay about $30 each, while a separate Shown subscription adds campaign and creative limits. Ryze reviews accounts, estimates the cost of problems and prepares corrections. Approval remains with you. The included credits are shared across accounts, so three active businesses will use them faster than one.
+* **Account audits:** find wasted placements, unprofitable hours and duplicate conversions.
+* **Ad creation:** prepares creatives and campaigns.
+* **Revert function:** reverses approved changes.
++ **Unlimited accounts:** adding a second business doesn't change the plan.
++ **Regular monitoring:** the agent checks without a new request.
++ **Clear priorities:** findings show their estimated cost.
+- **Expensive for one small shop:** it costs three times as much as Shown Starter.
+- **Credit limit:** heavy use can exceed the monthly allowance.
+overall: Ryze AI offers good value when several businesses share one plan. For a single account with a small budget, WASK or Adsby is more economical.
 :::
 
-### Mostly for the ads themselves
+## Tools with stronger creative features
+
+Consider these if your campaigns work but you need better or more frequent ads.
 
 ::: tool zeely
-best: Selling products with video
-how: One product, three videos, keep the one with comments
-Zeely takes a product and makes picture and video ads that look like someone's phone made them (in the good way). It sets up the campaign on Meta and shows which ad does best.
-Shown makes banners and texts, and goes to more places. Zeely is about the look. $59 a month is okay, but don't get used to it, because the next plan is $375.
-+ Videos without a camera
-+ Simple Meta campaigns included
-+ Ranks your ads for you
-- No Google, no TikTok ads
-- That second price
-overall: Overall, for products that sell because of how they look.
+best: Product videos and basic Meta campaigns
+Zeely creates image ads, product videos and talking-avatar videos for small businesses. It also sets up campaigns on Meta and ranks ads by performance.
+You provide a product photo or description, choose a template or avatar and generate several versions. Create costs $59 a month and includes 1,000 credits and basic campaign setup. That gives you more video options than Shown, but Google and TikTok campaigns have to be handled elsewhere. Check the credit cost for the video model you want, since long or high-quality videos use the allowance faster than images.
+* **Avatar videos:** present a product without filming a person.
+* **Ad recreation:** adapts the structure of an existing image ad.
+* **Performance ranking:** shows which Meta ads achieve better results.
++ **Strong video selection:** suitable for products that need a demonstration.
++ **Simple workflow:** creation and Meta setup are combined.
++ **Many references:** templates help beginners choose a format.
+- **Meta campaigns only:** it can't replace Shown on Google or Microsoft.
+- **Large upgrade:** the next plan costs $375 a month.
+overall: Zeely is a good choice for product sellers who need short videos for Facebook and Instagram. Service businesses that depend on Google should look at Adsby.
 :::
 
 ::: tool superscale
-best: Ads made from what customers already say about you
-how: Pasting in our reviews and reading what it noticed
-Got 80 nice reviews? Superscale turns them into headlines, pictures and videos, after a look at what similar businesses do. You can publish to Meta and Google from there.
-On the free plan you get three credits a day. Pro is €49 plus VAT, enough for around 65 ads a month. More than double of Shown's 30, by the way.
-+ Finds the words your customers use
-+ Pictures and videos
-+ You can stay on free for a while
-- Looks after ads, not budgets
-- Prices in euros, plus tax
-overall: Overall, great when your ads are fine but boring.
+best: Creating better ads from reviews and competitor research
+Superscale is an AI performance marketing tool that works in Claude, ChatGPT and Grok. It researches customer opinions and competitors, creates images and videos, and connects with Meta and Google campaigns.
+Instead of generating copy only from a business description, it looks for repeated reasons and concerns in reviews. These insights are then used in headlines and creatives. The Pro plan includes 100 credits, or about 65 ads, and two brands. That is more than twice the 30 creatives in Shown Starter. New ads and changes are published only after you confirm them, so it isn't a fully automatic replacement.
+* **Customer research:** summarizes reviews, searches and discussions.
+* **Competitor analysis:** groups Meta ads by message and target audience.
+* **Campaign review:** explains performance and drafts changes.
++ **Specific messages:** ads can address real customer concerns.
++ **More creative output:** images and videos are included.
++ **Free plan:** three credits a day are available without a card.
+- **Regular involvement:** you need to request and approve the work.
+- **Two ad platforms:** Microsoft, TikTok and X aren't covered.
+overall: Superscale is suitable if better ads matter more than automatic management. New businesses without reviews will benefit less from its research.
 :::
 
-### If Google is what matters
+## Tools for Google search campaigns
 
 ::: tool adsby
-best: Learning Google Ads while you do it
-how: Its suggestions with my morning coffee, one click each
-Shown runs Google for you and tells you afterwards. Adsby shows you what it would do today, and you click yes. After two months of that, you'll know more about search ads than most of your competitors.
-It has a guided builder and a keyword tool. One account costs $29 a month, the same as Shown.
-+ You learn something
-+ Good help with keywords
-+ Also works in AI apps
-- Only Google for building campaigns
-- Needs a few minutes of your day
-overall: Overall, for services and local shops that people search for.
+best: Learning Google Ads with daily guidance
+Adsby is an optimization platform for Google and Meta ads, with Google Analytics data included. It can create new Google campaigns. Campaign creation for Meta is announced but not available yet.
+The builder guides you through goal, keywords, ad groups and copy. After launch, daily suggestions cover irrelevant searches, bids and weak ads. You review each one, which makes it easier to learn how search advertising works. Launch costs $29 a month for one account and one user, the same as Shown Starter. It has fewer platforms but gives you more detail for Google.
+* **AI campaign builder:** creates the structure, keywords and ad text.
+* **Daily optimizations:** prepare negative keywords, bids and pauses.
+* **Budget and link alerts:** report unusual spend and broken pages.
++ **Educational approach:** you see what would change and why.
++ **Affordable search tool:** yearly billing lowers the price to $19 a month.
++ **AI app connection:** reports and Google changes are available through MCP.
+- **Meta isn't complete:** you can't create new Meta campaigns yet.
+- **Single user on Launch:** teams need the $49 plan.
+overall: Adsby is the best match on this list for local services that rely on Google searches. It isn't suitable for a business focused on social media.
 :::
 
 ::: tool semrush
-best: Finding out what the shop across the street pays for
-how: One month, one big research session, cancel, repeat in autumn
-Semrush shows which keywords your competitors buy and what they write in their ads. Then its Ads Launch Assistant helps to build your own for Google and Meta. Shown just doesn't have that view of others.
-It's $99 a month for the Advertising Toolkit, so I wouldn't keep it all year as a small business.
-+ You see what works for others
-+ From research to launch in one place
-+ A week's trial
-- Expensive for a small shop
-- It's a tool with lots of buttons
-overall: Overall, a one-month treat before you spend real money on search.
+best: Researching competitors before starting a campaign
+Semrush is a visibility and competitor research platform. Its Advertising Toolkit shows the keywords and ads of other companies and includes an assistant for creating Google and Meta campaigns.
+This is useful if Shown produces acceptable ads but you don't know which searches or offers to target. You can examine several local competitors, select relevant keywords and turn them into campaign drafts. The Base plan costs $99 a month and includes 100 AI-written Google ads. Its figures for competitors are estimates. One month of research may be enough for a small business, unless you launch campaigns regularly.
+* **Advertising research:** shows competitors' paid keywords and ad copy.
+* **Ads Launch Assistant:** creates campaigns from website information.
+* **Keyword lists:** help you separate relevant terms from exclusions.
++ **Market information:** you can learn from established advertisers.
++ **Research and setup connected:** findings can be used in a campaign.
++ **Trial available:** seven days are enough for a first analysis.
+- **High ongoing cost:** daily optimization isn't its main strength.
+- **Separate toolkits:** an SEO subscription doesn't automatically include it.
+overall: Semrush is useful before you invest in a competitive search campaign. It's not a direct replacement for Shown's automatic management.
 :::
 
-### Free, from the source
+## Free tools from the ad platforms
 
 ::: tool googleads
-best: The patient ones
-how: A small search campaign, exact words, my own city
-Google's own screen can suggest keywords, write ads and set bids. With Performance Max you can hand over even more. No plan, no campaign limit. You only pay for clicks.
-Shown saves you from learning it, and that's really what its fee is for. So the question is what an evening of yours is worth.
-+ No monthly cost
-+ As many campaigns as you want
-+ Nothing between you and your account
-- You'll have to learn some words like "broad match"
-- Its tips like bigger budgets
-overall: Overall, free if your time is.
+best: Owners who want full control of search ads
+Google Ads is the platform behind ads on Google Search, YouTube, Shopping, Maps and partner sites. It includes keyword suggestions, automatic bidding, AI-generated text and Performance Max campaigns.
+You can run considerably more campaigns than with Shown without paying a software fee. A local service could begin with one search campaign, exact or phrase match keywords and a defined service area. Allow several hours for setup and check search terms each week. Shown saves this work, so compare its $29 fee with the value of your time.
+* **Search campaigns:** reach people looking for a product or service.
+* **Smart bidding:** adjusts bids toward conversions or value.
+* **Performance Max:** covers several Google channels in one campaign.
++ **No subscription:** the entire budget goes to ads.
++ **Direct ownership:** you control the account and its data.
++ **Complete settings:** location, schedules and keywords can be adjusted precisely.
+- **Learning time:** wrong defaults can waste money.
+- **Google only:** social ads need a separate account and process.
+overall: Google Ads is a strong option if you have a small number of services and time to learn. Choose Adsby if you want guidance.
 :::
 
 ::: tool metaads
-best: Local businesses with nice photos
-how: One good photo, five kilometers around the shop, two weeks
-Ads Manager is free too, and for a shop with good pictures and a clear area it's enough. Meta finds the people and can touch up your pictures if you let it. (Look at what it did before you publish. Sometimes the roses turn out a bit… creative.)
-It only does Facebook, Instagram and its own apps, and nobody combines it with Google for you.
-+ Zero software cost
-+ Good at finding people nearby
-+ Every new Meta feature
-- Confusing the first time
-- You write and check it all yourself
-overall: Overall, better than its reputation, and a good reason to spend nothing yet.
+best: Local and visual businesses on Facebook and Instagram
+Meta Ads Manager creates and measures ads on Facebook, Instagram, Messenger and Audience Network. It includes automated audiences, creative adjustments and an app for checking campaigns.
+A restaurant, salon or shop can start with a good photo, a clear offer and a defined area around its location. There's no monthly fee and no small campaign allowance. Unlike Shown, the platform doesn't build a coordinated campaign for Google or Microsoft. Check automatic image and text changes in the preview, since they can alter how your product or offer appears.
+* **Location targeting:** limits delivery to the area you serve.
+* **Automatic placements:** distribute ads across Meta's apps.
+* **Lead forms:** collect inquiries without a website form.
++ **Free software:** you pay only for ads.
++ **Suitable for visual offers:** photos and videos appear in the feed, stories and reels.
++ **Direct access to new features:** no external tool has to add them first.
+- **Beginner complexity:** campaign goals and settings require explanation.
+- **Manual work:** you write, launch and evaluate the ads yourself.
+overall: Meta Ads Manager is sufficient for a simple campaign on Facebook and Instagram. Use a tool if you regularly postpone the work or need several platforms.
 :::
 
-## So, which one for the flower shop?
+## Which Shown alternative should you choose?
 
-If it were mine, I'd go through it like this:
+- **You only need more campaigns:** choose WASK for automated Google and Meta ads, or Punchy Mango if you're comfortable starting the work in a chat.
+- **You want the same level of automation:** compare Plai at $97 with Shown Advanced at $120. Shown still covers Microsoft and X.
+- **You want to see changes first:** Sprites offers editable approvals, and Adsby explains its Google suggestions.
+- **You need better creatives:** Zeely focuses on video, while Superscale starts with customer research.
+- **You own several businesses:** Ryze AI has unlimited ad accounts at a fixed price.
+- **You have no tool budget:** start with Google Ads or Meta Ads Manager. Our guide to [running paid ads without an agency](/blog/how-to-run-paid-ads-without-an-agency) explains the process.
 
-**"I just need more campaigns."** WASK, or Punchy Mango if I'm fine with doing the asking.
+Before you cancel Shown, export your results and creatives and list all active campaigns. Check who owns the ad accounts. Then test one existing campaign in the new product before you move the others, and don't let both tools edit it at the same time.
 
-**"I want it to run by itself, like now."** Stay with Shown, honestly, or go to Plai. Do the sum first: Shown's Advanced is $120 and Plai is $97.
+## FAQ
 
-**"I want to understand it a bit."** Adsby or Sprites, since both show you the change first.
+### Does Shown take a percentage of ad spend?
 
-**"I've no money for tools."** Google and Meta directly. There's [a guide to running paid ads without an agency](/blog/how-to-run-paid-ads-without-an-agency) that takes you through it.
+Only if you use Shown's own ad accounts. In that case, it charges a 20% commission on the ad budget. There's no commission if you connect your own accounts.
 
-**"My ads look dull."** Zeely or Superscale, together with whatever you have.
+### Is there a free alternative to Shown?
 
-And please, whichever one you pick, keep the ad accounts in your own name. Tools come and go. Your account, with all it has learned, should come with you.
+Google Ads and Meta Ads Manager have no software fee. Punchy Mango offers a free plan with one ad account and 15 tasks a month, and Superscale includes three free credits a day. None of them fully replaces Shown's automatic management at no cost.
 
-## Will small shops still need any of this?
+### Which Shown alternative is best for Google Ads?
 
-More than ever, I'd guess, but they'll notice it less. Making an ad has become the easy part. Everyone on your street can have a decent one by tonight. So the difference goes back to where it always was: a good offer, real photos, answering the phone.
+Adsby is the closest option for a small business that wants guidance with search campaigns. Opus Growth offers search term analysis in an AI chat. Google Ads itself is sufficient if you're ready to learn the settings.
 
-I kind of like that. The florist who knows her customers beats the one with the bigger ad budget, as long as people know she's there. That's all the ads are for.
+### Can I move my campaigns away from Shown?
 
-Now go and sell some tulips.
+If the campaigns run in your own ad accounts, they remain there, and you can connect another tool. If they run in Shown's accounts, ask support what you can export. You'll probably need to rebuild campaigns in a new account.
+
+### How many campaigns does a small business need?
+
+One or two campaigns are often enough at the beginning, because a small budget shouldn't be split too widely. Create another when it has a different goal, location or offer. If you regularly need more than three, check whether several ads in one campaign would serve the same purpose.

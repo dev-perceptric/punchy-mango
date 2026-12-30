@@ -160,7 +160,7 @@ overall: Ads Manager is essential for Facebook advertising, even if you use othe
 ::: tool mango
 best: Creating and checking small Facebook campaigns in ChatGPT or Claude
 Punchy Mango is an AI agent for paid ads that you use through ChatGPT, Claude or Cursor (now Grok Build). It manages Facebook and Instagram ads along with nine other platforms, and it can also create images, videos and voiceovers for them.
-You describe a campaign in the chat, for example a lead campaign for one service area with a budget of $20 a day. The agent shows the settings, waits for your approval and creates the campaign paused, so you can still inspect it in Ads Manager. It can build a Facebook lead form and list the people who completed it. Each new campaign begins with one ad set and one ad, and further ads are added individually. For a large creative test, Madgicx is faster because it launches ads in bulk.
+You describe a campaign in the chat, for example a lead campaign for one country with a budget of $20 a day. The agent shows the settings, waits for your approval and creates the campaign paused, so you can still inspect it in Ads Manager. It can build a Facebook lead form and list the people who completed it. Each new campaign begins with one ad set and one ad, and further ads are added individually. For a large creative test, Madgicx is faster because it launches ads in bulk.
 * **Account check:** looks for rejected ads, broken links, tracking problems and wasted spend.
 * **Lead forms:** creates forms and shows new leads in the chat.
 * **Creative tools:** generate images, video and voice, with the cost shown beforehand.

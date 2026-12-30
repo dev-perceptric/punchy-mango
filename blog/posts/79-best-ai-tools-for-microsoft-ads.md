@@ -195,7 +195,7 @@ overall: Adpulse is a good choice for agencies with cross-platform budgets. Spec
 best: Creating a simple traffic campaign in a chat
 Punchy Mango adds advertising functions to ChatGPT, Claude or Cursor (now Grok Build). Microsoft is one of ten platforms it covers. The product is aimed at small teams that want to approve changes individually.
 For Microsoft, it creates search campaigns with traffic as the goal. The campaign begins paused with one ad group and one ad, and you can add more ads. It also checks existing campaigns for rejected ads, broken links and spend without results. For ongoing search optimization, important features are missing: it can't show search terms, add negative keywords or change bid strategies.
-* **Campaign creation:** uses your keywords, text, location and budget.
+* **Campaign creation:** uses your keywords, text, country and budget.
 * **Account check:** reviews up to 90 days of results.
 * **Daily limit:** starts at $50 and is controlled by the account owner.
 + **Easy first setup:** suitable if you don't know the Microsoft interface.

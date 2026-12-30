@@ -3,250 +3,308 @@ title: 12 best AI video generators with pay-as-you-go pricing in 2027
 keyword: pay as you go ai video generator
 kind: Best tools
 live: 2027-02-08T19:30:00Z
-desc: 12 AI video generators you can pay for by the second instead of by the month, with real prices, minimum top-ups, when credit runs out, and who needs code.
+desc: Compare 12 pay-as-you-go AI video generators by price per second, smallest top-up, credit expiry and ease of use, with no monthly plan required.
 ---
-I've got nothing against subscriptions. I've got something against paying one in the month when I didn't open the thing.
+A pay-as-you-go AI video generator charges for the clips you make and has no monthly fee. That suits advertisers who produce several videos for a launch and then nothing for weeks.
 
-And that's how most of us make video ads, isn't it? Nothing for five weeks, then a panicky Tuesday with eleven clips, then nothing again. A monthly plan is built for somebody who shows up every day. You might be more of a taxi person than a car person.
+The offers differ more than the label suggests. Some charge by the second, others sell credits that expire after a year or two. Some have a normal web interface, while others are intended for developers.
 
-The good news is that you can take a taxi now. Lots of places sell the same famous video models by the second, with no plan at all. The bad news is that a few of them expect you to know what an API is. (I'll tell you which ones. There's no shame in it.)
+This guide compares 12 options that you can use without a subscription, with prices for typical models. The information comes from the companies' own websites, documentation and price lists, read in December 2026.
 
-So here are 12 of them, what a second costs, what you have to put in first, and what happens to the money you don't use. Get a coffee, this one has numbers in it.
+## How pay-as-you-go pricing works
 
-## What does pay as you go mean here?
+There are three common models:
 
-It should mean three things. No monthly fee. You pay for what comes out. And you can stop without cancelling anything.
+- **Price per second:** the length of the clip is multiplied by a rate. A 5-second clip at $0.05 a second costs $0.25.
+- **Prepaid balance:** you add money, for example $10, and each clip is deducted from it.
+- **Credit packs:** you buy a fixed number of credits. The number of credits per clip depends on the tool, model and resolution.
 
-In real life there are three flavors:
+Tools that sell extra credits only to subscribers aren't included here.
 
-- **By the second.** The purest one. A 5-second clip at $0.05 a second is 25 cents.
-- **By prepaid credit.** You put in $10, and each clip eats a bit of it. It's the same idea, with a jar.
-- **By credit pack.** You buy a lump of credits without a plan. Fine, as long as you know when they run out.
+## What a short video ad costs
 
-I left out tools where you can only buy extra credits once you have a subscription. That's a tip jar on top of a rent.
+The price of the finished ad depends mostly on how many attempts you need. Take a 15-second product ad with three clips of 5 seconds each. If you generate four versions of every clip, you pay for 60 seconds of video:
 
-## The hammock test
+| Price per second | Cost of 60 seconds |
+|---|---|
+| $0.04 | $2.40 |
+| $0.09 | $5.40 |
+| $0.157 | $9.42 |
+| $0.38 | $22.80 |
 
-It's always easier with a real thing. Say you sell a camping hammock for $69. You want a 15-second ad with three clips of 5 seconds: it rolls out of its little bag, somebody ties it between two trees, and somebody's feet swing in the evening sun.
+It's sensible to try ideas with a low-cost model in low resolution and to use the expensive model only for the final version. The four attempts are an assumption. Hands, small text and moving parts often need more. Our guide on [how to work out what an AI video ad costs](/blog/how-to-work-out-what-an-ai-video-ad-costs) explains the calculation in detail.
 
-You won't like the first version. So count on four tries for each clip. That's 12 clips, or 60 seconds of video.
+## What to check before you add money
 
-Here's what 60 seconds cost, using prices I found on these companies' own pages:
+- **Smallest top-up:** it ranges from a few dollars to $10 or more.
+- **Credit expiry:** some credits last indefinitely, others 12 or 24 months.
+- **Failed jobs:** look for automatic refunds. A finished clip that you don't like is normally charged.
+- **Resolution and sound:** 1080p can cost twice as much as 720p, and audio may be extra.
+- **Interface:** an API needs a developer or some programming knowledge.
+- **License:** commercial use has to be permitted by the platform and the model.
 
-- At $0.04 a second: **$2.40**
-- At $0.09 a second: **$5.40**
-- At $0.157 a second: **$9.42**
-- At $0.38 a second: **$22.80**
-
-So the same small ad is either a sandwich or a dinner. And here's the trick that everybody who does this a lot will tell you: try out your ideas with the cheap model in low quality. Only do the last take with the expensive one.
-
-One more thing about that sum. Four tries is a guess. It's kind to you on the bag and unkind on the feet, because knots, ropes and toes are hard for these models.
-
-## Before you put money in, look for this
-
-- **The smallest top-up.** Is it $1, $10, or $200?
-- **Does the credit run out?** Some last forever, some a year.
-- **Who pays when it goes wrong?** Look for a refund when the job fails. (A clip that worked but looks silly isn't a failed job. You pay for that one.)
-- **What's a second?** 480p and 1080p can be miles apart, and a few models charge extra for sound.
-- **Where's the button?** Some of these have a normal page where you type and click. Some only give you a key and a manual.
-- **Are you allowed to use it in an ad?** The place that sells the model and the model itself can both have rules. Read both.
-
-I've read the price pages and the docs for all of these, and I haven't run the same clip through twelve of them. So I'll tell you what things cost and how they're set up, and I won't rank how pretty the videos are.
-
-Here are the 12:
+## 12 best AI video generators with pay-as-you-go pricing
 
 ::: names
 :::
 
-## You can use these without writing code
+| Tool | Best for | Example price | Works without code? |
+|---|---|---|---|
+| WaveSpeedAI | Many models, simple start | HappyWan from $0.05 a second | Yes |
+| Magic Hour | Occasional use | 4,000 credits for $10, no expiry | Yes |
+| Martini | Producing and editing a full spot | $10 for 100 credits | Yes |
+| AdsTurbo | Finished product ads | 500 credits for $8.90 | Yes |
+| Punchy Mango | Video and campaign from one chat | 5-second video from $0.30 | Yes |
+| Google AI Studio | Google's video model with sound | About $0.07 a second at 720p | Partly |
+| fal | Developers who compare models | Kling 4.0 at $0.157 a second | No |
+| Replicate | Experiments with niche models | Wan 2.1 at $0.09 a second in 480p | Partly |
+| Runway API | Automated clips with simple pricing | Gen-4 Turbo at $0.05 a second | No |
+| LTX API | Low-cost 1080p and 4K | From $0.09 a second at 720p | No |
+| Segmind | Repeatable production steps | From $10, price per model | Partly |
+| OpenRouter | One balance for text and video | Price per model plus 5.5% | No |
+
+## Tools with a web interface
+
+You can use these six in the browser or in a chat, without programming.
 
 ::: tool wavespeed
-best: Trying lots of models without a plan or a manual
-how: Doing the ten bad versions of the hammock with a five-cent model
-WaveSpeedAI says "zero subscription" at the top of its page, which is a lovely thing to read. It has more than 1,000 models, and there's a video generator in the browser next to the API. So you can start by typing, and hand it to a developer later.
-The prices are easy to find. HappyWan starts at $0.05 a second, Seedance 2.6 Flash is $0.08, and the full Seedance 2.6 is $0.38. That's the whole hammock sum from above, in one shop.
-New accounts that qualify get $1 to play with. That's about 20 seconds with the cheap one, so it's a taste and not a meal.
-+ Works in the browser and by API
-+ Failed jobs get refunded
-- 1,000 models is a lot of doors
-- Its "fastest" claims are its own numbers
-overall: Overall, that's where I'd send somebody who wants to pay by the second and has never seen a line of code.
+best: Trying many video models without a subscription
+WaveSpeedAI is a platform with more than 1,000 image, video, audio and language models. It offers a video generator in the browser, a desktop app and an API, so both marketers and developers can use the same account.
+The range of prices makes it easy to follow the usual process of cheap drafts and one expensive final version. HappyWan starts at about $0.05 a second, Seedance 2.6 Flash costs $0.08 and the full Seedance 2.6 costs $0.38. Eligible new accounts receive $1 of credit, enough for around 20 seconds with the cheapest of these. If a video job fails or times out, the full amount goes back to your balance automatically.
+* **Large model library:** more than 120 video models from different companies.
+* **Browser and desktop app:** create clips without an API key.
+* **Reference and editing models:** keep a product consistent or change existing footage.
+* **MCP server and API:** connect the models to an AI assistant or your own software.
++ **Published prices:** the rate per second is shown next to the model.
++ **Automatic refunds:** failed video jobs aren't charged.
++ **No plan required:** you use the balance when you need it.
+- **Large selection:** beginners need time to find a suitable model.
+- **Limited trial:** some premium models can't be used with the free credit.
+overall: WaveSpeedAI is the best starting point for most people who want to pay per clip and work in the browser. Begin with one low-cost and one high-quality model.
 :::
 
 ::: tool magichour
-best: Credits that wait for you
-how: Buying one pack, and still having it in autumn
-What caught my eye on Magic Hour's price page is one sentence: credits never expire, even if you cancel. For people who make an ad every now and then, that's worth more than a discount.
-You can buy a credit pack once, or take a plan from $19 a month. It's less of a model shop and more of a toolbox: picture to video, talking photos, lip sync, upscaling, an ad maker in the UGC style, more than 100 tools in total.
-If a job fails you get your credits back. The paid options come without a watermark and with commercial use, and there are free credits for a first look.
-+ You really can disappear for six months
-+ Tools with clear names, no manual needed
-- You have to work out what a credit is worth per tool
-- Longer and sharper clips are for the paid side
-overall: Overall, the nicest rules in this list for people who only drop by.
+best: Making a few videos a year without losing credits
+Magic Hour is a set of more than 100 AI tools for video, images and audio. It includes image to video, talking photos, lip sync, upscaling and a generator for UGC-style ads.
+Its main advantage in this comparison is the credit policy. According to the pricing page, credits never expire, even if you cancel a plan, and failed generations are refunded. You can buy a one-time pack, for example 4,000 credits for $10. The number of credits per clip depends on the tool and the resolution. If you make videos regularly, the Creator plan at $19 a month, or $12 billed yearly, gives you more credits for the money.
+* **UGC ad generator:** creates short ads with a presenter.
+* **Image to video:** animates product photos with several models.
+* **Lip sync and dubbing:** adapt a video to another script or language.
+* **MCP server:** creates media from ChatGPT or Claude.
++ **Credits don't expire:** practical for irregular projects.
++ **Tools by task:** you choose a function and don't need to know the models.
++ **Free credits:** you can check the quality before you buy.
+- **Cost per clip varies:** check the credit amount before every generation.
+- **Plan advantages:** long clips and some high resolutions are tied to paid subscriptions.
+overall: Magic Hour has the most suitable conditions for occasional users. Teams that need exact prices per second will find WaveSpeedAI easier to calculate.
 :::
 
 ::: tool martini
-best: Making a whole film with friends and no monthly bill
-how: Putting in $10, and seeing what each shot costs before I send it off
-Martini sells olives. I'm not kidding. One olive is ten cents, $10 buys 100, and they keep for 12 months.
-The Indie plan has no monthly fee and still comes with a commercial license, which I didn't expect. You get a canvas, a timeline that more than one person can edit at the same time, and a way out to Premiere, DaVinci Resolve and CapCut.
-Prices are by the second and depend on the model. H3 Max Turbo is about $0.04 at 768p, and Seedance 2.6 is $0.65 at 720p. Yes, that's 15 times as much. Check before you click.
-The catch with Indie: your projects are public. If your hammock is a secret until spring, take Pro for $30 a month.
-+ Commercial use without a subscription
-+ You can edit in the same place
-- Free means public
-- Olives run out after a year
-overall: Overall, a lovely choice if you want to cut your clips together too.
+best: Generating, arranging and editing clips in one project
+Martini is a production workspace for AI films and commercials. It combines models from several companies with a visual canvas and a timeline that a team can edit together.
+The Indie plan has no monthly fee. You buy credits, which Martini calls olives: $10 gives you 100, and unused ones last 12 months. Every plan includes a commercial license. Prices depend on the model and length, and the difference is large. MiniMax H3 Max Turbo costs around $0.04 a second at 768p, while Seedance 2.6 at 720p is about $0.65. Projects on Indie are public. For a product that isn't announced yet, you need Pro at $30 a month.
+* **Shared timeline:** arranges clips, voice and music.
+* **XML export:** continues the edit in Premiere Pro, DaVinci Resolve or CapCut.
+* **Camera control:** sets position, lens and movement in 3D.
+* **Spend overview:** shows costs by person, project and model.
++ **Editing included:** you don't need a second app for simple cuts.
++ **Clear rights:** commercial use is allowed on every plan.
++ **Version history:** prompts and references are stored with each clip.
+- **Public projects on Indie:** privacy requires a subscription.
+- **Made for film work:** there are no ad templates or product link imports.
+overall: Martini is the best choice here for a complete spot with several scenes. For single product clips, a simpler generator is faster.
 :::
 
 ::: tool adsturbo
-best: Product ads from a credit pack
-how: One small pack for one launch, and no plan
-Most tools that make finished ads want a subscription. AdsTurbo sells packs to everybody: 500 credits for $8.90, 2,000 for $35, 5,000 for $85. The credits are good for two years.
-And it's made for ads, so you don't start with an empty box. You give it a product link or a photo and it comes back with a few versions. There are templates, more than 300 AI actors, and a thing called Video Mashup that turns one ad into many, for about $0.30 each.
-Those actors can't pretend to have slept in your hammock, by the way. Let them present it, and leave the "I've had it for months" to a person who has.
-+ Two years to use a pack
-+ It thinks in ads and not in clips
-- $8.90 is described as a holiday price, so look again
-- Its page shouts a lot about winning
-overall: Overall, good for shops that need a handful of product ads twice a year.
+best: Turning a product link into several ad versions
+AdsTurbo is a video ad generator for online stores. You enter a product link or upload a photo, and it creates ads with templates, AI actors and voiceover.
+Credit packs are available to everyone, with or without a plan, and stay valid for two years. The sizes are 500 credits for $8.90, 2,000 for $35 and 5,000 for $85. The page labels these as holiday prices, so check them again before you calculate a budget. In contrast to the model platforms above, you pay for a finished ad format. Video Mashup, for example, creates new versions of an existing ad for about $0.30 each. Don't let an AI actor claim personal experience with your product.
+* **Product link to video:** collects images and information from your page.
+* **AI actors:** more than 300 presenters read your script.
+* **Video Mashup:** combines one ad with new shots.
+* **Ad cloning:** applies the structure of a reference video to your product.
++ **Suited to advertising:** script, format and presenter are included.
++ **Long validity:** two years are enough for several launches.
++ **Many versions quickly:** useful for creative tests.
+- **Holiday pricing:** the regular pack price isn't clear.
+- **Less control:** you can influence single shots less than in a model platform.
+overall: AdsTurbo is a practical choice for stores that need product ads a few times a year. Use reference ads only as a guide and don't copy another brand's work.
 :::
 
 ::: tool mango
-best: Paying for the clip and running the ad from the same chat
-how: Asking for the feet-in-the-sun clip, seeing the price, and then saying yes or no
-Punchy Mango isn't a video site you visit. You add it to ChatGPT, Claude or Cursor (now Grok Build), and then you ask for the clip in your own words. Before it makes one, it tells you what it'll cost. A 5-second video starts at $0.30.
-You don't need a paid plan for it. The free one comes with $1 of credit, once, and you can add $10 or more whenever you like. Credit you've bought doesn't run out. If a job fails, the money goes back.
-Afterwards it can put that clip into a campaign on places like Meta, TikTok or Pinterest. New campaigns are paused, and nothing changes without your yes.
-It's not for everyone. There's no timeline to cut three clips together, so you'd still do that in another app. And 29 models is plenty for ads, but it's tiny next to a shop with a thousand.
-+ The price comes first, every time
-+ Bought credit stays there
-- You can't edit the clips in it
-- Going live on TikTok or Meta still means having an ad account there
-overall: Overall, handy if the video's only half the job and the ad is the other half.
+best: Paying per clip and launching the ad from the same conversation
+Punchy Mango adds ad management and media generation to ChatGPT, Claude and Cursor (now Grok Build). It creates images, video, voice and music with 29 models and can use the results in campaigns on ten ad platforms.
+The price appears before each generation, and you decide whether to continue. Videos of 5 seconds start at $0.30. Ad creation is available on the free plan, which includes $1 of credit once. Further credit starts at $10 and doesn't expire, and failed jobs are refunded. Afterwards, the clip can go into a new paused campaign on Meta, TikTok or Pinterest, for example. Compared with WaveSpeedAI or fal, the choice of models is much smaller and there's no editor for combining clips.
+* **Price before generation:** you confirm the cost of each clip.
+* **Product photos as a reference:** the clip starts from your own image.
+* **Ad formats:** 1:1, 4:5, 9:16 and 16:9.
+* **Campaign setup:** prepares ads and waits for your approval.
++ **No plan needed for media:** you can buy credit on the free version.
++ **Direct use in ads:** no download and upload between tools.
++ **Creative and results together:** you can ask later which video performed better.
+- **No timeline:** longer ads have to be edited elsewhere.
+- **AI app required:** there's no separate video website.
+- **Ad account needed:** campaigns run through your own account on each platform.
+overall: Punchy Mango makes sense if the video is part of an ad campaign. If you only need clips or want to compare many models, choose a dedicated platform.
 :::
 
 ::: tool geminitts
-best: Google's own video model, straight from Google
-how: Making the sunset clip with sound already in it
-Google AI Studio is Google's place for trying its models. For video you get Gemini Omni 1.2 Flash, which makes and edits clips of up to 15 seconds and makes the sound as well.
-Google charges by tokens, which nobody can picture. But its page does the sum for you: about $0.07 a second at 720p. So a 10-second clip is around 70 cents, and the whole hammock adventure is a bit over $4.
-It's only on the paid tier. You connect billing first, and then it's strictly for what you use.
-+ Cheap for a clip with sound
-+ You buy it where it's made
-- Video isn't free here, not even a bit
-- It looks like a tool for developers, because it is one
-overall: Overall, a good price if one model's enough for you and a plain screen doesn't bother you.
+best: Creating clips with sound using Google's own model
+Google AI Studio is Google's workspace for testing its AI models and getting access to the API. For video, it offers Gemini Omni 1.2 Flash, which creates and edits clips of up to 15 seconds with sound.
+Google charges by tokens but also states the approximate price: $0.07 a second at 720p and about $0.10 at 1080p. A 10-second clip in 720p therefore costs around $0.70 including audio. The 60 seconds from our example would be about $4.20. Video isn't part of the free tier, so you have to activate billing. The interface is made for testing prompts and settings, and there are no templates, brand kits or ad formats.
+* **Native audio:** speech and sound are generated with the picture.
+* **Video editing:** changes an existing clip by prompt.
+* **Low-resolution drafts:** 360p costs about $0.02 a second.
+* **API access:** a developer can automate the same prompt.
++ **Good price with sound:** no second tool for sound effects.
++ **Direct from the provider:** no additional platform fee.
++ **Affordable tests:** drafts cost only a few cents.
+- **No free video:** a payment method is necessary from the first clip.
+- **Technical interface:** token prices and settings need some reading.
+overall: Google AI Studio is a good option if one model is enough. For a comparison with Kling or Seedance, you need another platform.
 :::
 
-## For you if you (or your nephew) can code a little
+## Platforms mainly for developers
 
-An API is just a way for one program to order from another. You get a key, you send your prompt and your photo, and a video comes back. If that sounds like a horror film, skip to the end. If it sounds like a Saturday, these are cheaper and bigger.
+These services are used through an API. Your software sends a prompt or image and receives the finished video. They're suitable if you want to automate production or build it into your own system.
 
 ::: tool fal
-best: A clear price for every model
-how: Reading the example price on a model's page before sending anything
-fal has more than 1,500 models for pictures, video, sound and 3D. What I like is how it talks about money. It doesn't only say $0.04 a second. It says what an example run costs, and how many seconds you get for a dollar.
-So: H3 Max Turbo is $0.04 a second at 768p, and you get 25 seconds for a dollar. Kling 4.0 is $0.157 a second at 720p and $0.235 at 1080p.
-Each model has its own page where the price is written out. That's the page I'd bookmark.
-+ Prices you understand right away
-+ New models show up fast
-- Made for developers first
-- It's easy to pick a model that's ten times too good
-overall: Overall, the one I'd show a developer first.
+best: Comparing model prices before a technical project
+fal is a cloud platform for image, video, audio and 3D models. It's used by developers who want to include generative media in an app or an internal workflow.
+Its pricing page is particularly clear. For many models, it shows the price per second, the cost of an example run and the number of seconds you get for $1. MiniMax H3 Max Turbo starts at $0.025 a second, and Kling 4.0 costs $0.157 at 720p or $0.235 at 1080p. Each model also has a page where you can test inputs in the browser. Building a repeatable process still requires code. For a business without a developer, WaveSpeedAI is more accessible.
+* **More than 1,000 models:** covers all common media types.
+* **Playground:** tests a model before you integrate it.
+* **Example costs:** show what a normal request costs.
+* **Queue and webhooks:** handle longer video jobs.
++ **Transparent rates:** costs can be compared model by model.
++ **New models:** recent releases are usually added quickly.
++ **Good documentation:** includes code for several languages.
+- **Developer focus:** there's no finished ad workflow.
+- **Different units:** some models charge per second, others per video.
+overall: fal is the first choice for teams with a developer that want to compare several models. Set a spending limit before you automate requests.
 :::
 
 ::: tool replicate
-best: Small experiments and strange models
-how: Trying an older, cheaper model when quality isn't the point
-Replicate is a bit like a huge market where people bring their own stalls. There are the famous video models, and also the odd little ones that do one thing.
-Every model has its own page with a price. For example, Wan 2.1 is $0.09 a second in 480p and $0.25 in 720p. Look how much the size of the picture matters there!
-Watch out for one thing. Some models are billed by the second of *computer time*, and not by the second of video. So a slow model costs more than you’d guess from the clip.
-+ Enormous choice
-+ One line of code to start, says its homepage
-- Two ways of billing, which is one too many
-- You have to test a lot to find the good stuff
-overall: Overall, for curious people. You'll lose an afternoon and enjoy it.
+best: Testing specialized and community models
+Replicate is a platform for running AI models through an API. It lists models from large companies along with thousands of models published by its community.
+That's useful for unusual tasks, such as restoring old footage or applying a certain motion style. Each model has a page with an input form, examples and a price. Wan 2.1, for instance, costs $0.09 a second in 480p and $0.25 in 720p, so resolution has a large effect. Some models are billed by computing time and not by the length of the video. In that case, look at the typical cost per run on the model page before you start a larger batch.
+* **Community models:** offer functions that large platforms don't include.
+* **Browser form:** runs most models without code.
+* **Short integration:** one line of code is enough for a basic request.
+* **Custom models:** developers can train and publish their own.
++ **Wide selection:** well suited to experiments.
++ **Public examples:** you see inputs and results before you pay.
++ **No minimum plan:** costs arise only when a model runs.
+- **Two billing methods:** prices are harder to compare.
+- **Uneven quality:** community models differ in maintenance and license.
+overall: Replicate is best for specific technical tasks. For standard product clips, fal or WaveSpeedAI provides clearer prices.
 :::
 
 ::: tool runwayapi
-best: Runway without a Runway plan
-how: Running the bag shot 20 times with the fast model, and once with the good one
-Runway the app is a subscription. Runway the API isn't. You buy credits at one cent each, and each model has a price in credits per second.
-That makes the maths really easy, because a credit is a cent. Gen-4 Turbo is 5 cents a second. Gen-4.5 is 12. Kling 4.5 at 1080p is about 25, and you can get Seedance and Veo through the same door.
-It's not the friendly editor from the ads, though. You get documentation and a key.
-+ One credit is one cent, thank you
-+ Other companies' models too
-- No nice screen to play with
-- Some models have a minimum per job, so read the table
-overall: Overall, great for a script that makes product clips. Take the normal app if you want to click.
+best: Automating product clips at a predictable price
+Runway API gives developers access to Runway's video models and to selected models from other companies, such as Kling, Seedance and Muse Video. It's separate from the Runway app, which is sold as a subscription.
+One credit costs $0.01, which makes the price list easy to read. Gen-4 Turbo needs 5 credits a second, or $0.05. Gen-4.5 needs 12, and Kling 4.5 at 1080p about 25. A script could therefore create drafts with Gen-4 Turbo and repeat only the selected clips with a better model. Several models have a minimum charge per job. Kling 4.5 at 1080p, for example, is billed for at least 3 seconds.
+* **Runway models:** includes the Gen-4 family and editing functions.
+* **Third-party models:** use the same account and format.
+* **SDKs:** available for Node and Python.
+* **Model router:** can select a model and reports the actual cost.
++ **Easy calculation:** credits correspond directly to cents.
++ **Complete price table:** rates for resolution and input video are documented.
++ **No subscription:** you buy only the credits you need.
+- **No visual editor:** marketers need the regular Runway app.
+- **Minimum charges:** very short clips can cost more than expected.
+overall: Runway API is a good choice for automated production of similar clips. If you prefer to work by hand, compare the price of the Runway app.
 :::
 
 ::: tool ltx
-best: Long, simple shots for little money
-how: The slow evening shot, where hardly anything has to happen
-LTX makes its own model and sells it by the second. The Fast version is $0.09 at 720p and $0.13 at 1080p. The Pro version is $0.12 and $0.17. If you want 4K, that's $0.30 or $0.39.
-There are also small jobs with their own price, like changing the shape of a video or making it sharper. For ads that's useful, because you always need the thing in one more size.
-And here's something unusual: you can download the model and run it yourself. Then it costs you electricity and a very serious graphics card.
-+ A short, clear price list
-+ You can own the engine, if you have the garage
-- One family of models only
-- The low price is for the API, and that needs code
-overall: Overall, honest prices for people who know what they want.
+best: Clips in 1080p or 4K at a low rate
+LTX API provides access to the LTX video models. They're developed by the company behind LTX Studio, and the model weights can also be downloaded and run on your own hardware.
+The price list has few variables. LTX-2.5 Fast costs $0.09 a second at 720p, $0.13 at 1080p and $0.30 at 4K. The Pro version costs $0.12, $0.17 and $0.39. There are separate prices for reframing and upscaling, which helps when a finished ad needs another format. The model is best considered for simple camera movements around a product. For complex scenes with several people, compare it with Kling or Seedance on another platform first.
+* **Fast and Pro versions:** choose between lower cost and higher quality.
+* **4K output:** available at a fixed rate.
+* **Reframe and upscale:** adapt existing videos.
+* **Open weights:** free for companies below $10 million in annual recurring revenue.
++ **Simple prices:** the rate depends on version and resolution.
++ **Self-hosting:** an option for high volume or strict privacy rules.
++ **Low 4K price:** cheaper than many models at 1080p.
+- **One model family:** no comparison with other providers.
+- **Technical setup:** both the API and self-hosting need a developer.
+overall: LTX is a sensible choice if resolution and cost matter more than a large selection. Run a test on another platform such as WaveSpeedAI before you integrate the API.
 :::
 
 ::: tool segmind
-best: Turning five steps into one
-how: Photo in, cleaned picture, clip, sound, done
-Segmind has more than 600 models behind one key, and a drag-and-drop thing called Pixelflow. You connect steps: take the product photo, clean it, make it move, add sound. Next time you only swap the photo.
-Pay as you go starts with $10. You get five Pixelflows with that, and your results are kept for seven days.
-Read that again. Seven days! Download your videos right away, because this isn't a cupboard.
-+ You build it once and use it again
-+ $10 gets you in
-- Files are gone after a week
-- The first flow takes some patience
-overall: Overall, clever if you've got 30 products and not just one hammock.
+best: Processing many products with the same steps
+Segmind offers more than 600 media models through one API. Its visual builder, Pixelflow, connects several models into a workflow that can be run again with new inputs.
+An example is a flow that takes a product photo, removes the background, animates it and adds sound. For the next product, you only change the photo. That makes Segmind more interesting for a catalog than for a single clip. Pay as you go starts with a balance of $10. On this level, finished files are kept for only seven days, so save them right away. The Pro plan at $39 a month stores outputs for 30 days and includes $50 of credit.
+* **Pixelflow:** builds workflows by connecting blocks.
+* **Templates:** ready-made flows for catalogs, formats and translations.
+* **Broad model range:** image, video and audio in one account.
+* **API for workflows:** starts a complete flow from your software.
++ **Efficient for series:** you build the process once.
++ **Visual builder:** simple flows don't need code.
++ **Low entry amount:** $10 without a subscription.
+- **Short storage time:** outputs disappear after seven days.
+- **Setup effort:** a flow needs testing before it saves time.
+overall: Choose Segmind if you have dozens of similar products. For occasional clips, a simple generator is the better option.
 :::
 
 ::: tool openrouter
-best: One wallet for words, pictures and video
-how: Writing the hook with one model and making the clip with the next one
-OpenRouter is best known for text models. It has video too: 37 of them when I looked, next to several hundred for text. So one balance pays for the script, the picture and the clip.
-There's no plan you have to take. It adds a 5.5% fee, so $20 of credit costs you about a dollar extra.
-For video you go through its API. You send the job, wait, and collect the file. It's made for apps that do this all day.
-+ One bill for everything
-+ Easy to swap one model for the other
-- A fee on top
-- Video is the smaller part of what it does
-overall: Overall, sensible if you already use it for text. I wouldn't start here only for video.
+best: Paying for script, image and video models from one balance
+OpenRouter gives access to more than 800 AI models from over 100 providers through a single API. Text models are the main part of the service, but it also lists several dozen video models.
+It's practical if your software already uses OpenRouter for text. The same balance can pay for the script, the image and the clip, and you can change providers without a new contract. The Standard plan has no monthly fee, but a platform fee of 5.5% is added when you buy credit. For $20 of credit, that's about $1.10. Video jobs run through the API: your program submits a request, waits for the result and downloads the file.
+* **One API for many providers:** the format stays similar across models.
+* **Budgets:** set limits for keys and projects.
+* **Activity log:** shows the cost of each request.
+* **Model comparison:** filters by media type and price.
++ **Single invoice:** covers text, image, audio and video.
++ **Easy to switch:** a new model often needs only a different name.
++ **Spending controls:** useful for automated systems.
+- **Additional fee:** 5.5% on top of the model price.
+- **Few video functions:** there's no editor and no ad workflow.
+overall: OpenRouter is convenient for existing users. If you need only video, fal or WaveSpeedAI is the more direct choice.
 :::
 
-## When a subscription is the better deal
+## Is pay as you go cheaper than a subscription?
 
-I promised honesty, so here it is. Paying by the second isn't always cheaper.
+It depends on how regularly you produce. Add up the seconds you generated last month, including rejected clips, and multiply them by the rate of your usual model. If the result is higher than the price of a plan for three months in a row, a subscription is probably cheaper.
 
-If you make video every week, a plan often gives you a lower price per second, and a nice editor with it. A quick way to find out: write down how many seconds you made last month, bad ones included. Multiply by the price per second of the model you like. If it's more than the plan, and it's been more for three months, take the plan.
+Also consider what a plan includes. A subscription often comes with an editor, templates and private projects, while pay-as-you-go services may charge only for the clip.
 
-I've gone through that sum step by step in [how to work out what an AI video ad costs](/blog/how-to-work-out-what-an-ai-video-ad-costs).
+To keep costs under control:
 
-And if it's a quiet month? Then you've spent nothing. That's the entire charm.
+1. **Start with the smallest top-up.** Ten dollars is enough for a realistic test.
+2. **Switch off automatic top-ups** until you know your usual spend, and set a limit if the service offers one.
+3. **Record the cost of each finished clip.** Include all attempts. After ten or twelve clips, you have a reliable average.
 
-## Three ways to not get a surprise
+## Which pay-as-you-go video generator should you choose?
 
-1. **Put in the smallest amount first.** You'll learn more from $10 than from any price page (this one too).
-2. **Turn off automatic top-ups** until you know your habits. If there's a spending limit, set it.
-3. **Write down the price next to each clip.** Two columns, "what I asked for" and "what it cost". After 12 clips you know your real number, and it's always a bit higher than you thought.
+- **For most users without code:** WaveSpeedAI.
+- **For one or two projects a year:** Magic Hour, because its credits don't expire.
+- **For complete product ads:** AdsTurbo.
+- **For a spot with several scenes:** Martini.
+- **For a video that goes directly into a campaign:** Punchy Mango.
+- **For developers:** fal for selection, Runway API for simple calculation and Segmind for recurring workflows.
 
-## Taxi, please
+If you're still deciding between model platforms, our comparison of [tools for using several AI video models in one place](/blog/best-tools-for-using-several-ai-video-models-in-one-place) also covers subscriptions.
 
-- **You want to click and not code:** **WaveSpeedAI**. Or **Google AI Studio** if one model will do.
-- **You make two ads a year:** **Magic Hour**, since the credits wait for you, or an **AdsTurbo** pack for finished product ads.
-- **You want to edit as well:** **Martini**.
-- **You'd like the clip to become a campaign in the same chat:** **Punchy Mango**.
-- **You've got a developer:** **fal** for choice, **Runway's API** for easy sums, **Segmind** for steps that repeat.
-- **You own a monster of a computer:** download **LTX** and tell me about your electricity bill.
+## FAQ
 
-One day, a monthly plan for video will look as odd as a monthly plan for printing. The models get swapped every few weeks now, and it's hard to marry one of them.
+### What is the cheapest pay-as-you-go AI video generator?
 
-So keep your ten dollars loose, make the hammock swing, and go outside when it's done. That's what it's for.
+For single models, rates start below $0.05 a second, for example MiniMax H3 Max Turbo on fal. The cheapest option for a finished ad depends on the number of attempts. A better model that works on the second try can cost less than a cheap one that needs ten.
+
+### Can I use AI video without a subscription?
+
+Yes. WaveSpeedAI, Magic Hour, Martini, AdsTurbo and Google AI Studio let you create videos in the browser without a monthly plan. You buy credits or pay for actual use.
+
+### Do AI video credits expire?
+
+That depends on the provider. Magic Hour and Punchy Mango credits don't expire. AdsTurbo packs last two years and Martini credits 12 months. Read the current terms before you buy a large pack.
+
+### Do I pay for failed videos?
+
+Many platforms refund jobs that end with a technical error. You usually pay for a completed clip, even if the result doesn't match your idea. Low-resolution drafts reduce this cost.
+
+### Can I use pay-as-you-go videos in ads?
+
+Usually yes, but check the commercial terms of the platform and the model. You're also responsible for the content: product claims must be true, and people or brands may only appear with permission.

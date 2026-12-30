@@ -3,238 +3,285 @@ title: 11 best tools for finding wasted ad spend in 2027
 keyword: wasted ad spend tool
 kind: Best tools
 live: 2027-02-15T04:25:00Z
-desc: 11 tools for finding wasted ad spend, sorted by who takes the money, from bots and wrong searches to ads for people who'd have bought anyway.
+desc: Compare 11 tools for finding wasted ad spend on irrelevant searches, invalid clicks, poor leads, weak products and unprofitable ads, with prices.
 ---
-Every tool in this category has a big number on its homepage. You're wasting 30%. You're wasting 64%. One day, someone will claim 110%, and I'll be first in line to see the math.
+Wasted ad spend has several causes. Search ads may appear for unsuitable queries, bots may click on them, or a campaign may generate leads that never become customers. Online stores can lose money on products that receive many clicks but no orders, while larger brands may pay for customers who would have bought anyway.
 
-Here's what bugs me about those numbers. They treat waste like it's one thing, a hole in a bucket. Buy the patch, done. But when I went through what these tools really look for, I found at least five different things, and a tool that catches one of them walks right past the other four.
+No single tool finds all of these problems. Click fraud software can't recognize an unprofitable product, and a call tracking tool won't show irrelevant search terms. Before you compare prices, you need to know which type of waste is likely in your account.
 
-A bot that clicks your ad is waste. So is a real, lovely person who searched for something else. So is a phone call from someone who wants a job. So is an ad shown to a customer who had the checkout open already. They all cost the same per click, and you'd need a totally different trick to catch each one.
+This guide compares 11 tools and groups them by cause. It includes free options, specialized software and platforms for large advertising budgets. The descriptions are based on product and pricing pages checked in December 2026. Savings figures from providers are identified as their own claims.
 
-So before you buy anything, you should know who's taking your money. I've sorted these 11 tools by culprit, and I've tried to be honest about which culprits are common and which ones mostly live on homepages. It's all based on what the companies publish, and I'll point it out when a number is their own claim.
+## What counts as wasted ad spend?
 
-Think of it as a police lineup. Number one, please step forward.
+Wasted spend is money that had no realistic chance of supporting your goal, or that continued to run after enough data showed poor results. The most common types are:
 
-## Who's taking the money?
+- **Irrelevant searches:** people are looking for information, jobs or a different product.
+- **Unsuitable placements:** ads appear on websites, apps or videos that don't produce valuable visits.
+- **Invalid clicks:** bots, automated systems or repeated clicks use the budget.
+- **Low-quality leads:** calls and forms are counted as conversions but don't create revenue.
+- **Unprofitable products:** some items spend budget without producing enough sales.
+- **Low additional value:** ads reach customers who were already going to buy.
+- **Technical problems:** broken links, sold-out products or incorrect tracking prevent results.
 
-Let me borrow an example. Pestless is a small company in Tucson that gets rid of ants, wasps and other uninvited guests. (Invented, like all the good ones.) They spend $6,000 a month on Google and Meta. This is their lineup:
+### What isn't necessarily waste
 
-1. **The wrong searcher.** Types "ant farm kit". Clicks. Is disappointed. Costs $7.
-2. **The fake visitor.** A bot, or a competitor with a long lunch break.
-3. **The wrong lead.** Calls, talks for four minutes, and wants to sell *you* something.
-4. **The product nobody wants.** For Pestless it's a $29 ant trap in the online shop, which eats clicks and never sells.
-5. **The customer you already had.** Was going to book anyway. Saw your ad on the way.
+A new campaign needs time to collect data. If a sale normally costs $60, an ad without a sale after $40 hasn't failed yet. A test that produced a clear negative result also isn't waste if you stop it and use what you learned.
 
-Guess which one is the biggest for a normal small business. In my view, it's nearly always the first one, and it's also free to fix. The second one gets all the headlines.
+Brand awareness campaigns need different metrics as well. Don't judge them only by last-click purchases.
 
-## What isn't waste, although it looks like it
+## How much wasted ad spend is normal?
 
-Two quick things, or you'll switch off the wrong stuff.
+There's no reliable percentage for every business. Providers often publish large averages, but their customers and definitions differ. Calculate your own figure instead.
 
-A new ad that hasn't sold anything after $40 isn't waste if a sale normally costs you $60. It just isn't done yet. And an ad you tried that failed isn't waste either. That's how you found out.
+Take a pest control company with $6,000 in monthly ad spend. A review finds $480 in irrelevant searches, $150 on clicks to a broken page and $300 for calls from outside the service area. The identified waste is $930, or 15.5% of the budget. This result is more useful than an industry average because each amount leads to a specific action.
 
-Waste is money that couldn't have worked, or that you kept spending after you knew. Keep that sentence next to you when a dashboard shows you something in red.
+## What to look for in a wasted spend tool
 
-## 11 best tools for finding wasted ad spend
+- **Type of waste:** choose a tool for the problem you've seen, not for the largest savings claim.
+- **Data source:** sales, CRM or call information provides more context than ad clicks alone.
+- **Action:** check whether the tool only reports waste or can also exclude, pause or reduce it.
+- **Minimum volume:** small accounts don't have enough data for advanced attribution.
+- **Cost:** the monthly fee should be clearly below the expected saving.
+- **Control:** automatic exclusions need limits, a history and a way to reverse mistakes.
+
+## 11 best tools for finding wasted ad spend in 2027
 
 ::: names
 :::
 
-**Culprit one: the wrong searcher**
+| Tool | Type of waste | Best for | Starting price |
+|---|---|---|---|
+| Google Ads | Irrelevant searches | Every Google advertiser | Free reports |
+| TheOptimizer | Weak placements | Native and display campaigns | $111 a month, billed yearly |
+| Punchy Mango | Ads without results and broken links | Small multi-platform accounts | Free, then $29 a month |
+| RedTrack | Unprofitable campaigns | Performance marketers | $141 a month, billed yearly |
+| Fraud Blocker | Invalid clicks | Small and medium-sized businesses | $79 a month |
+| ClickGuard | Invalid clicks | Detailed click analysis | $74 a month, billed yearly |
+| Lunio | Invalid traffic | Large budgets | Price on request |
+| CallRail | Low-quality calls and leads | Local services | $55 a month |
+| HockeyStack | Campaigns without B2B sales | B2B companies | Price on request |
+| Producthero | Unprofitable products | Online stores | €29 a month, €99 with segmentation |
+| Northbeam | Low additional value | Large ecommerce brands | Price on request |
+
+## Tools for irrelevant searches and weak ads
 
 ::: tool googleads
-best: Finding searches that have nothing to do with you
-how: Opening the search terms report, sorting by cost, and reading aloud
-The tool is called "search terms report", and you already have it. It shows what people typed before they clicked on your ad. Not your keywords. *Their* words.
-Pestless would find "ant farm kit", "Ant-Man costume" and "do wasps feel pain". Add "farm", "costume" and so on as negative keywords, and those clicks stop. That's it. That's the fix with the best return in this whole post.
-Google doesn't show you every search, only those that enough people make. So it's not the full truth, but it's plenty to start with.
-+ Free
-+ You can fix it right there
-+ Funny, sometimes
-- Not every search is listed
-- It takes regular visits, not just one
-- Google won't remind you to do it
-overall: Overall, do this before you pay for any of the others. Really.
+best: Removing irrelevant searches without another subscription
+Google Ads includes several free reports for locating waste. The search terms report is the most important one for search advertisers because it shows many of the actual queries that led to clicks.
+Open the report, choose the last 30 to 90 days and sort by cost. Look for queries without conversions that don't match your offer. A pest control company might exclude "ant farm kit" and "pest control jobs", but should keep a relevant service query until it has enough data. Then review locations, devices and placements in the same way. Google doesn't show every search for privacy reasons, so part of the spend remains without detailed information.
+* **Search terms report:** shows cost and conversions for each visible query.
+* **Negative keywords:** prevent ads for selected words or phrases.
+* **Invalid traffic report:** displays clicks filtered by Google.
++ **Direct data and action:** you find and correct the problem in one place.
++ **No additional price:** suitable for every account size.
++ **Quick improvement:** a few exclusions can stop recurring costs.
+- **Regular manual work:** new irrelevant queries appear over time.
+- **Incomplete query list:** low-volume searches may be hidden.
+overall: Google Ads should always be the first place to search for waste. Pay for another tool only if you need more automation or a different type of data.
 :::
 
 ::: tool theoptimizer
-best: Cutting off bad websites and placements automatically
-how: One rule, "spent twice my limit and sold nothing, so block it"
-Wrong people don't just come from searches. If your ads run on other websites and in apps, some of those places send you nothing but accidental taps from people playing a bubble game.
-TheOptimizer lets you write rules for that. It works with Meta, TikTok, Google and native networks like Taboola, and it can take the sales from your own tracker. So a rule knows about money and not just clicks.
-It's a tool for people who buy ads all day. You can feel it in the words they use.
-+ Blocks bad placements by itself
-+ Uses your own sales numbers
-+ A trial week without a card
-- From $159 a month, or $111 by the year
-- Five active rules on the first plan
-- A bad rule can cut off good stuff, too
-overall: Overall, for people who run ads on lots of websites. Pestless doesn't need it.
-:::
-
-**Culprit two: the fake visitor**
-
-Google has its own filter for fake clicks, and you don't pay for the ones it catches. (There's an "Invalid traffic" card on the Overview page in Google Ads that shows how many. Look there first, it's free.) So these tools hunt for what's left. How much is that? Depends on who you ask, and everyone you can ask sells something.
-
-::: tool fraudblocker
-best: Checking if you've got a bot problem at all
-how: Using the free week as a test and not as a purchase
-Fraud Blocker looks at the clicks on your ads and blocks the ones that look like bots, competitors or fake leads. You set how strict it should be.
-What I'd do is this. Take the seven days, look at what it blocks, and see if you'd agree. If you see the same address clicking 14 times on "wasp removal", you've got something. If it's a handful of odd ones, you can cancel with a good feeling.
-Starter is $79 a month for up to 5,000 ad clicks.
-+ Clear prices
-+ You can adjust the rules
-+ Cheap enough to just find out
-- Pays off only if clicks are expensive in your trade
-- One website on Starter
-- Too strict, and you'll block real customers
-overall: Overall, my first pick for this culprit, mostly because you can leave after a week.
-:::
-
-::: tool clickguard
-best: Seeing the story behind each click
-how: Going through a week of blocked clicks like a bored detective
-ClickGuard does the same job for Google, Meta and Microsoft, and goes further into detail. You can see where a click came from and what the visitor did on your site afterwards. That's nice if you'd like proof and not only a score.
-The company says it saves "up to 30%" of your ad budget. The important words in that sentence are "up to".
-Plans depend on your ad spend and start at $74 a month, when you pay for a year.
-+ Lots of detail on each visitor
-+ Three ad platforms from the Standard plan on
-+ Unlimited clicks
-- Lite covers only one platform and $5,000 in spend
-- The nice prices are yearly
-- Easy to get lost in detail
-overall: Overall, for people who want to see the evidence.
-:::
-
-::: tool lunio
-best: Big budgets on many channels
-how: Asking for the free traffic check, and reading it with one eyebrow up
-Lunio is for the large ones. The form on its pricing page starts at $500,000 a year in ad spend. It covers search, social, display and a long list of platforms, some of which I had to look up.
-When it catches something bad in one place, it can keep it out of the others as well. At that size, even one or two percent is real money. The company says that more than 10% of ad clicks are invalid. That's their number.
-You can ask for a 14-day check of your traffic for free.
-+ Covers far more than Google and Meta
-+ Shares what it learns between platforms
-+ Free check first
-- No price on the site
-- Not for small companies, and it says so
-- The one who checks also sells the cure
-overall: Overall, sensible insurance if you spend six figures a month.
-:::
-
-**Culprit three: the wrong lead**
-
-::: tool callrail
-best: Finding out which ads bring calls that go nowhere
-how: Giving every campaign its own phone number, and listening for a week
-In Google Ads, a call is a call. In real life, one is a kitchen full of ants, and the next one wants to talk about your energy contract.
-CallRail gives each ad source its own number, so you know which one made the phone ring. Bigger plans write a summary of the calls and sort them. After a month, Pestless might see that the campaign with the cheapest calls also has the worst ones.
-That's waste you'd never find in an ad account, because in there it looks like a success.
-+ Connects a call with an ad
-+ Sorts good calls from bad ones on the higher plans
-+ 14 days free, no card
-- From $55 a month
-- Only makes sense if people call you
-- You have to tell people that calls are recorded
-overall: Overall, for local services, this could be the most useful one here.
-:::
-
-::: tool hockeystack
-best: Companies where a sale takes six months
-how: Looking at which campaigns led to signed contracts, and ignoring the form fills
-If you sell software to companies, your ads can look great for half a year and still be useless. Lots of forms, lots of webinars, zero contracts.
-HockeyStack connects your ads, your website and your CRM, and shows what happened from the first visit to the signature. It can also compare companies that saw your ads with ones that didn't.
-Pestless would need this like a fish needs a parking space. But for a B2B team with several channels, "which of these never turns into money?" is *the* question.
-+ Goes all the way to the signed deal
-+ Compares people who saw ads with people who didn't
-+ Covers events and sales calls, too
-- You need a demo to hear a price
-- A project, not a quick install
-- Needs a tidy CRM, and whose is?
-overall: Overall, only for B2B, and only if somebody has time for the setup.
-:::
-
-**Culprit four: the product nobody wants**
-
-::: tool producthero
-best: Online shops with a few hundred products
-how: Looking up the villains, and giving their money to the heroes
-Google Shopping spreads your budget over all your products, and some of them collect clicks for months without a sale. In a list with 600 items, you won't notice.
-Producthero sorts products into groups. The ones that sell are heroes. The ones that cost money and don't sell are villains. Then you can spend less on the second group.
-For the $29 ant trap, the trial would be short.
-+ You see the bad products right away
-+ Names that everybody remembers
-+ €99 a month for the plan with sorting
-- Only for Google Shopping
-- Built around a European program, so part of it won't matter elsewhere
-- It's moving under the roof of Channable at the moment
-overall: Overall, a fun way to look at a boring problem.
-:::
-
-**Culprit five: the customer you already had**
-
-::: tool northbeam
-best: Brands that spend a lot on people who'd have bought anyway
-how: Asking which campaigns bring *new* customers, and starting there
-This one's the hardest to see. Your best-looking campaign shows ads to people who put something in the cart yesterday. Of course they buy. Meta takes a bow.
-Northbeam measures across all your channels and tells you which ads create demand, and which ones mostly follow existing customers around. It also has bigger statistical models for "what would have happened without the ads?"
-It's made for brands with serious budgets. All the plans are "contact us", including the smallest.
-+ Separates new customers from old ones
-+ One neutral count for all platforms
-+ Goes deeper than any ad account
-- No public prices
-- Needs a decent amount of sales to say anything
-- You'll want someone who likes statistics
-overall: Overall, the right tool for the most expensive kind of waste. Just not for small shops.
-:::
-
-**And someone to pull the plug**
-
-::: tool redtrack
-best: Stopping an ad once it has lost enough
-how: One Stop Rule for each campaign, with a number I decided on a calm day
-Finding waste is one thing. Finding it at 11 pm on a Saturday is another.
-RedTrack counts clicks and sales itself, on all your channels, and has Stop Rules on every plan. "If this ad has spent $90 and there's no sale, pause it." It checks while you're having a life.
-Solo is $169 a month, or $141 if you pay for a year. For a small account, that's a lot of money to save money.
-+ Works on real sales, not only on what the platform says
-+ Stop Rules included from the start
-+ 14 days free, no card
-- Costs more than some people waste
-- The rules that scale things up cost a lot more
-- Takes a bit of setup
-overall: Overall, good for people with many ads and little sleep.
+best: Excluding poor placements across native and display ads
+TheOptimizer automates campaign management for Meta, TikTok, Google and native advertising networks such as Taboola. It's intended for media buyers, affiliates and agencies with many campaigns, publishers and creatives.
+Native and display ads may run on hundreds of websites. TheOptimizer can block a placement when it exceeds a defined cost without enough conversions. It also connects tracking platforms, so rules can use revenue instead of clicks. A typical condition would be to exclude a site after twice the target cost without a sale. Solo costs $111 a month with yearly billing or $159 monthly, with five active rules.
+* **Placement rules:** exclude weak websites, apps and publishers.
+* **Tracker connections:** use external conversion and revenue data.
+* **Creative automation:** pauses ads that miss selected targets.
++ **Broad network support:** native platforms are often missing in general ad tools.
++ **Reacts continuously:** exclusions don't wait for the weekly review.
++ **Results-based decisions:** rules can consider actual profit.
+- **Rules require experience:** early exclusions may remove useful placements.
+- **Limited entry plan:** five rules are quickly used in complex accounts.
+overall: TheOptimizer suits advertisers with large native, display or social campaigns. A business that only uses search ads doesn't need it.
 :::
 
 ::: tool mango
-best: Asking where money went without a sale
-how: One question at the start of the month, and three yes-or-no answers
-With Punchy Mango you ask in ChatGPT, Claude or Cursor (now Grok Build): "What did I spend in the last 30 days that brought no sales?" It checks your accounts on Google, Meta and eight more, and lists the ads. It also finds the really silly kind of waste, like ads that lead to a page that doesn't exist.
-Then you go through them. Pause this one, move that budget, leave the third one because it only started on Tuesday. It does what you say yes to, and nothing else.
-Two things it can't do. It doesn't see search terms, so culprit number one is still yours. And it doesn't detect bots.
-+ One question for all your ad accounts
-+ Finds broken links that cost you clicks
-+ You can start on the free plan
-- No search terms, no negative keywords
-- No bot detection
-- Only as right as your sales tracking
-overall: Overall, good for the obvious waste. You'd be surprised how much of it is obvious.
+best: Finding ads without results in several accounts
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) with accounts on ten advertising platforms. You can request a review of spend and results, then approve corrections in the same chat.
+A simple question such as "Which ads spent more than $50 without a sale in the last 30 days?" provides a clear starting point. The tool also checks rejected ads, broken links and tracking. It explains the finding and proposes to pause an ad or move part of its budget. You need to consider whether each ad has had enough time. Search terms and individual visitors aren't available, so irrelevant searches and click fraud need other tools.
+* **Waste check:** lists spend without results across connected accounts.
+* **Broken link detection:** identifies ads that send people to unavailable pages.
+* **Approved budget changes:** reduce or pause spend after confirmation.
++ **One process for several platforms:** no manual exports are necessary.
++ **Practical next steps:** a correction can follow immediately.
++ **Free plan:** one account and 15 monthly tasks are sufficient for a basic check.
+- **No search query analysis:** Google's own report is still required.
+- **No bot protection:** it can't inspect or block visitors.
+- **Not automatic:** you have to start the review.
+overall: Punchy Mango is a good option for a monthly check of small accounts. It finds obvious waste but doesn't replace specialized search or fraud software.
 :::
 
-## The order I'd go in
+::: tool redtrack
+best: Pausing unprofitable ads with independent conversion data
+RedTrack tracks clicks, conversions, costs and revenue across advertising channels. It serves affiliates, performance teams, agencies and ecommerce brands that don't want to rely only on platform reports.
+Its Stop Rules pause campaigns or ads when they meet a defined condition. For example, an ad can stop after $90 without a sale. RedTrack compares the cost with its own conversion records and can send events back to ad platforms. Solo includes Stop Rules and costs $169 a month, or $141 with yearly billing. Scaling rules and more advanced campaign management require higher plans.
+* **Server-side tracking:** records conversions across several channels.
+* **Stop Rules:** limit losses according to your threshold.
+* **Profit reports:** include cost and revenue for each ad.
++ **Independent basis:** all platforms use the same attribution rule.
++ **Automatic reaction:** poor ads can stop outside working hours.
++ **Useful for complex sources:** affiliate offers and traffic networks are supported.
+- **Setup takes time:** tracking links and events must be tested.
+- **High cost for small accounts:** the subscription may exceed the saving.
+overall: RedTrack is worth considering if you manage many ads and need reliable profit data. A small account can use free platform rules instead.
+:::
 
-If it was my money, I wouldn't start with the scary stuff. I'd start with the likely stuff.
+## Tools for click fraud and invalid traffic
 
-**This week, for free:** the search terms report in Google Ads. Half an hour. Then ask Punchy Mango what spent money without sales and which links are dead.
+Google already filters many invalid clicks and doesn't charge you for them. Check the invalid click columns or the traffic report in Google Ads first. Additional protection makes sense if you still find repeated clicks, unusual locations or visits without any normal activity.
 
-**This month:** CallRail if your customers call. Producthero if you have a shop with a long list of products.
+::: tool fraudblocker
+best: Testing whether a small account has a click fraud problem
+Fraud Blocker detects bots, repeated competitor clicks and suspicious leads. It connects with ad campaigns, evaluates traffic and blocks sources according to rules you can adjust.
+Use the seven-day trial as a diagnosis. Review blocked visits and compare them with location, time and behavior on your website. If only a few clicks look suspicious, the monthly fee isn't justified. Starter costs $79 for 5,000 ad clicks and one website. A company that pays $20 per click would need to prevent about four invalid clicks a month to cover this price.
+* **Fraud score:** estimates the risk of each visit.
+* **Custom blocking rules:** define how strict the system should be.
+* **Automatic exclusions:** stop repeated clicks from identified sources.
++ **Clear prices:** you can calculate the required saving in advance.
++ **Suitable for smaller accounts:** no enterprise contract is needed.
++ **Adjustable protection:** local companies can use stricter location rules.
+- **False positives are possible:** real visitors may be excluded.
+- **Limited value for inexpensive clicks:** the saving may stay below the fee.
+overall: Fraud Blocker is the best first test for small and medium-sized advertisers. Continue only if the trial finds enough credible cases.
+:::
 
-**Only if there's a sign of it:** Fraud Blocker for a week. ClickGuard if you find something and want to dig. Lunio if you're huge.
+::: tool clickguard
+best: Investigating the source and behavior of suspicious clicks
+ClickGuard protects Google, Meta and Microsoft campaigns from invalid traffic. It offers automatic blocking, visitor analysis and detailed reports for businesses and agencies.
+It's more suitable than a basic blocker if you want to understand individual decisions. Reports show the origin, device and activity of a click, which helps you distinguish a repeated customer from a bot. The provider claims that customers can save up to 30% of their ad budget. Treat this as a maximum and not as a forecast. Lite costs $74 a month with yearly billing and covers one website, one platform and $5,000 in ad spend.
+* **Click forensics:** displays information about source and behavior.
+* **Protection rules:** allow different settings for campaigns.
+* **Conversion data:** adds business results to the traffic review.
++ **Transparent evidence:** exclusions are easier to check.
++ **Three ad platforms:** Standard supports Google, Meta and Microsoft.
++ **No click cap:** plans depend on spend and websites.
+- **Entry plan is limited:** multi-channel advertisers need Standard for $119.
+- **More data to review:** beginners may prefer Fraud Blocker.
+overall: ClickGuard suits companies with evidence of invalid clicks that want a closer analysis. For a quick first check, Fraud Blocker is simpler.
+:::
 
-**When you're big enough to worry about proof:** Northbeam for shops, HockeyStack for B2B.
+::: tool lunio
+best: Protecting large budgets across many channels
+Lunio identifies invalid traffic in paid search, social, display and video campaigns. It uses click, context and conversion data and supports a wide range of advertising platforms.
+Its information can be used across channels. Traffic identified in one campaign can contribute to an exclusion elsewhere if the platform supports it. The contact form begins at $500,000 in yearly ad spend, which shows the intended customer size. Lunio says that more than 10% of ad clicks are invalid on average. Request the free 14-day traffic analysis to measure your own account instead of relying on this figure.
+* **Cross-channel protection:** combines findings from several platforms.
+* **Detailed segments:** show invalid traffic by location, keyword or placement.
+* **Audience exclusions:** reduce repeated exposure to suspicious users.
++ **Suitable for complex programs:** many channels can use one method.
++ **Analysis before purchase:** the traffic report helps estimate the benefit.
++ **More than IP blocking:** the system also uses audiences and behavior.
+- **No public prices:** you need to complete a sales process.
+- **Not intended for small companies:** the spending requirement is high.
+overall: Lunio is a good option for enterprise advertisers with a measurable invalid traffic problem. Smaller companies should test Fraud Blocker or ClickGuard.
+:::
 
-**When you don't want to look on weekends anymore:** RedTrack or TheOptimizer.
+## Tools for poor leads and unprofitable products
 
-For the Google side in detail, with prompts and a way to decide what counts as waste, see [how to find wasted spend in Google Ads](/blog/how-to-find-wasted-spend-in-google-ads).
+::: tool callrail
+best: Connecting campaigns with the quality of phone calls
+CallRail tracks calls, texts and forms for businesses and agencies. It assigns phone numbers to marketing sources and records which campaign generated a conversation.
+A campaign may look successful because it produces inexpensive calls, although most callers need a different service. Recordings and transcripts show this difference. Lead Tracking starts at $55 a month, or $50 with yearly billing, and includes five numbers and 250 minutes. Automatic summaries and lead qualification require the $150 Lead Conversion level. Inform callers about recordings and follow the rules in your location.
+* **Call attribution:** links a conversation to a campaign or keyword.
+* **Transcription:** helps identify common questions and unsuitable inquiries.
+* **Conversion tagging:** marks qualified calls on higher plans.
++ **Shows hidden waste:** ad platforms often count every long call as a success.
++ **Useful feedback:** excluded services can be added to ads and negatives.
++ **No-card trial:** 14 days allow a first assessment.
+- **Additional usage costs:** more minutes and numbers increase the bill.
+- **Only relevant with enough calls:** online-only businesses need another tool.
+overall: CallRail is the best choice for local services that depend on phone inquiries. Manual notes may be sufficient if you receive only a few calls each week.
+:::
 
-I'll admit that some waste is unavoidable. You could get it down to zero, by the way. Just stop advertising. For everyone else, a bit of waste is the price of finding new people, and the goal is to know which bit it is.
+::: tool hockeystack
+best: Identifying B2B campaigns that don't create revenue
+HockeyStack is a marketing analytics platform for B2B companies. It combines data from ad platforms, website visits, CRM and sales activities to show the path from the first contact to a closed contract.
+Long sales cycles make lead reports misleading. A campaign may create hundreds of downloads but no qualified opportunity after six months. HockeyStack compares attribution models and also provides lift reports, which compare companies that saw a campaign with those that didn't. This helps you reduce spend that looks good only at the first stage. Pricing and implementation require a demo and depend on your data.
+* **Revenue attribution:** connects campaigns with opportunities and contracts.
+* **Lift analysis:** estimates the additional effect of advertising.
+* **Account journeys:** combine activity from several people at one company.
++ **Focus on sales results:** inexpensive leads aren't automatically rated as good.
++ **Online and offline touchpoints:** events and sales activities can be included.
++ **Flexible models:** marketing and sales can compare different views.
+- **Good CRM data is essential:** missing stages lead to weak conclusions.
+- **Too complex for small teams:** setup needs time and clear responsibility.
+overall: HockeyStack suits B2B companies with several channels and a structured sales process. If you have few leads, compare them manually in your CRM first.
+:::
 
-As the bots get better, I expect the homepages to get scarier. Don't let them rush you. Start with the ant farm.
+::: tool producthero
+best: Reducing spend on weak products in Google Shopping
+Producthero provides Google Shopping software for online stores and agencies. It includes a comparison shopping service in Europe, product title optimization, price data and performance segments. The product is being integrated with Channable.
+Its segmentation separates products with good sales from those with high costs or little visibility. You can then use labels to assign different budgets or targets in Google Ads. That prevents a few unprofitable items from disappearing in a campaign average. The Premium CSS plan costs €29 a month, but segmentation is part of Pro for €99. The CSS price advantage is mainly relevant in European markets.
+* **Performance groups:** classify products by clicks, cost and conversions.
+* **Label transfer:** makes the groups available for Shopping campaigns.
+* **Price comparison:** helps explain why a product doesn't sell.
++ **Product-level decisions:** successful items can continue without interruption.
++ **Clear structure:** large catalogs become easier to manage.
++ **Several possible causes:** price and product title can be reviewed together.
+- **Google Shopping only:** social and search text ads aren't covered.
+- **Regional difference:** businesses outside Europe receive less benefit from CSS.
+overall: Producthero is useful for European stores with several hundred products. For a small catalog, a product report in Google Ads is enough.
+:::
+
+## A tool for measuring additional sales
+
+::: tool northbeam
+best: Reviewing spend on customers who might buy without ads
+Northbeam is a measurement platform for ecommerce and consumer brands with large advertising budgets. It offers multi-touch attribution, media mix modeling and incrementality analysis across channels.
+Retargeting often shows a high return because it reaches people who have already visited the store. Part of these sales would have happened without the ad. Northbeam separates new and returning customers and compares the contribution of different channels. Incrementality tests provide stronger evidence than attribution alone. All plans require a quote, and reliable results need sufficient traffic, orders and stable data.
+* **New customer reports:** show which channels bring first-time buyers.
+* **Media mix modeling:** estimates the effect of budget changes.
+* **Independent attribution:** applies one method to all channels.
++ **Finds less visible waste:** a high platform return doesn't hide low additional value.
++ **Supports budget planning:** scenarios can be compared before a change.
++ **Suitable for many channels:** search, social and other media are evaluated together.
+- **No public price:** the tool isn't practical for a small test.
+- **Specialist knowledge required:** models still depend on assumptions.
+overall: Northbeam is appropriate for large brands that already have reliable tracking and several channels. Smaller stores should begin by excluding recent customers and testing lower retargeting budgets.
+:::
+
+## How to find wasted ad spend step by step
+
+1. **Check tracking first.** Complete a test conversion and compare platform results with actual orders or leads.
+2. **Sort by cost without conversions.** Review search terms, ads, products and placements for at least 30 days.
+3. **Use your target cost.** Investigate when spend reaches the target cost and act when it reaches two to three times that amount without a result.
+4. **Check quality.** Compare conversions with calls, contracts, margins and returns.
+5. **Correct one cause at a time.** Record the date and amount, then review the effect after two weeks.
+6. **Estimate the saving.** Count only money that would probably have been spent again.
+
+The guide to [finding wasted spend in Google Ads](/blog/how-to-find-wasted-spend-in-google-ads) explains this process in more detail and includes AI prompts.
+
+## Which tool should you choose?
+
+- **You use Google search campaigns:** begin with the free search terms report.
+- **You manage several small accounts:** use Punchy Mango for a monthly overview.
+- **You advertise on many websites and apps:** choose TheOptimizer.
+- **You need automatic limits based on tracked sales:** compare RedTrack.
+- **You suspect invalid clicks:** test Fraud Blocker, then ClickGuard if you need more detail. Large enterprises can compare Lunio.
+- **Your customers call:** use CallRail to measure lead quality.
+- **You sell to businesses:** consider HockeyStack if your CRM data is complete.
+- **You have a large product catalog:** use Producthero for Google Shopping.
+- **You spend heavily on several ecommerce channels:** request a Northbeam demo.
+
+Most small advertisers should first correct search terms, broken links and low-quality conversions. Click fraud and attribution software become relevant only when there's evidence that these areas cause significant costs.
+
+## FAQ
+
+### What is the best free tool for finding wasted ad spend?
+
+The Google Ads search terms report is the best free starting point for search campaigns. For Meta, use Ads Manager breakdowns and sort ads by spend without conversions. Punchy Mango's free plan can combine a basic review of one connected account with suggested corrections.
+
+### How do I calculate wasted ad spend?
+
+Add the cost of irrelevant searches, unsuitable placements, broken links and unqualified leads in the selected period. Divide the total by your ad spend. Don't include new ads that haven't collected enough data.
+
+### Does Google refund fraudulent clicks?
+
+Google filters many invalid clicks automatically and doesn't charge for them. If it detects additional invalid activity later, it can issue a credit. Third-party tools may block other suspicious visitors, but their definitions can differ from Google's.
+
+### How often should I check for wasted spend?
+
+Review large search accounts every week and small accounts at least every two weeks. Check products, lead quality and audience overlap once a month. Automated rules can help between reviews.
+
+### Can AI reduce wasted ad spend?
+
+Yes. AI can group search terms, detect unusual costs and prepare budget changes. It needs correct conversion data and clear targets. Review each recommendation if the data volume is low or a campaign has a purpose other than direct sales.

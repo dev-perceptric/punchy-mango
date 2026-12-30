@@ -3,323 +3,389 @@ title: How to run ads for a local business with AI
 keyword: run local business ads with ai
 kind: How to
 live: 2027-02-09T21:55:00Z
-desc: Run local business ads with AI in the right order. Pay per lead first, then search, calls that really count, a month week by week, when to stop, and 12 tools.
+desc: Learn how to run local business ads with AI, from Google Business Profile and pay-per-lead ads to search settings, call tracking and a four-week plan.
 ---
-"Hi, it's about my fridge. Are you anywhere near me?"
+A local business needs a manageable number of customers from a limited area. Reach and follower numbers matter less than calls, bookings and visits from people you can actually serve.
 
-That's the whole customer journey for a local business. There's no funnel. Somebody's fridge got warm, they've got $90 of groceries going soft, and they'll call the first person who looks real and picks up.
+AI can help plan the campaign, write ads, review search terms and find technical problems. It can't answer every customer question or decide how many extra jobs your team can handle.
 
-Which is why most advice about ads doesn't fit you. You don't need to reach a million people. You need about nine good phone calls a week, from the right side of the river, while you're awake.
+This guide explains which local ads to start with, how to set them up and how to measure calls. It also includes a plan for the first month and 12 tools for different tasks.
 
-AI can help with a lot of that. It writes the ad, watches the budget and notices that your phone number is wrong on one page. It can't answer the phone with a kind voice and say "I can be there at two". (There are tools that try. We'll get to that.)
+## What you need before you start
 
-I'll go through it in the order I'd do it: the free thing first, then the ads where you pay per lead, then the ones where you pay per click. There's one repair business as an example, a plan for the first month, and 12 tools at the end.
+- **A complete Google Business Profile** with correct hours, services and contact details.
+- **Your service area,** defined by towns, postal codes or a radius.
+- **The value of a normal job** after direct costs.
+- **Someone who answers the phone** and messages during the hours you advertise.
+- **A website or booking page** that works on a phone.
+- **A free or paid AI assistant,** such as ChatGPT or Claude, for planning and analysis.
 
-Is your phone charged? Good.
+Some businesses should get professional help first. Legal, insurance and medical services have strict rules and high click prices. The agency WebFX gives $50 to $100 per click for many legal and insurance keywords. Companies with several nearby locations also need careful planning, so their campaigns don't compete for the same customers.
 
-## One van, one town
+## Step 1: Calculate what a call is worth
 
-Let me introduce **Fernhill Appliance Repair**. It's Marcus, a van and a very loud toolbox. He's made up and so are his figures.
+Start with your margin and your booking rate. The example in this guide is an appliance repair business with one technician:
 
-- A normal repair brings in **$240**.
-- After parts and fuel, **$140** is left.
-- Out of every two people who call, **one** books him.
+| Figure | Example |
+|---|---|
+| Average repair | $240 |
+| Left after parts and fuel | $140 |
+| Callers who book | 1 in 2 |
+| Maximum cost per job | $140 |
+| Maximum cost per call | $70 |
+| Target cost per call | $45 or less |
 
-So a job can cost up to $140 in ads before he works for free, and a call can cost up to **$70**. He'd like to pay $45 or less.
+At the maximum, the business makes no profit on the job. The target should therefore be well below it.
 
-And there's a number that most ad guides forget: **he can do four jobs a day.** If ads bring him 12 calls on a Monday, he's paid for eight annoyed people. A local business has a ceiling, so your budget should have one as well.
+Capacity is the second limit. If the technician can complete four jobs a day and already has two, there's room for only two more. Paying for additional calls doesn't help. Set a budget that matches the free capacity.
 
-::: prompt What's a call worth to me?
-I run a local [type of business] with [number] people. Ask me one question at a time about:
+::: prompt Calculate my local ad budget
+I run a local [type of business] with [number] employees. Ask me one question at a time about:
 
-- what a normal job brings in, and what's left after costs
-- how many callers end up booking
-- how many jobs we can do in a week, and how many we already have
+- average revenue per job and the amount left after direct costs
+- how many callers book
+- how many jobs we can do per week and how many we already have
 
-Then tell me the most I can pay for one call, how many extra calls a week I can handle, and the monthly ad budget that follows from that. If I'm already nearly full, say so.
+Then calculate the maximum cost per call, a sensible target, the number of extra calls we can handle and a monthly budget. Mark any assumptions. If we have no free capacity, tell me not to advertise yet.
 :::
 
-## First, the free thing
+## Step 2: Complete your Google Business Profile
 
-Before you pay for anything, go and look at your Google Business Profile. It's free, and it's what people see in Maps with the stars next to it.
+The profile is free and appears in Google Search and Maps. Many people check it after seeing an ad, so improve it first.
 
-Check the hours, the phone number, the area you serve and the photos. Google also says you should choose the fewest categories that describe what you do. "Appliance repair service" is enough. You don't need "kitchen" as well.
+1. Search for your business on Google and claim or create the profile.
+2. Check the name, address, phone number, website and opening hours.
+3. Select the main category and only a few additional ones. Google recommends using the fewest categories that describe the business.
+4. Add your services, service area and current photos of your work, team or premises.
+5. Reply to recent reviews and ask satisfied customers for new ones.
 
-Then ask your last ten happy customers for a review. Every ad you run after this gets better, because people read the ad and then check the stars. Two reviews from 2021 aren't going to calm down a person with a warm fridge.
+Don't pay for reviews or write them with AI. An assistant can help you draft a polite reply, but check that it fits the case and contains no personal details.
 
-## Which ads go first?
+## Step 3: Choose the right type of local ad
 
-For a business where people call when they need you, I'd do it like this.
+The best start depends on how people find your service.
 
-**1. Local Services Ads.** They sit in the search results with a name, stars and a call button, and **you pay for a lead and not for a click.** For one van, that's a wonderful deal. They only exist for certain trades, but that list has become long: plumbers, dentists, tutors, pet trainers, bakeries. Appliance repair is on it in the US. Google has a page where you check your own trade and area.
+- **People need help quickly,** for example with repairs, plumbing or towing: begin with Local Services Ads if your trade is eligible. Add Google Search Ads later.
+- **People compare options,** for example for a dentist, lawyer or tutor: use Google Search Ads and, where available, Local Services Ads.
+- **People decide spontaneously or visually,** for example for a restaurant, salon, gym or florist: begin with Facebook and Instagram.
 
-**2. Google search ads.** Here you pay for each click. You get more control, and you'll need more care.
+Local Services Ads charge per lead. Search ads normally charge per click. Meta campaigns can bring clicks, messages, calls or lead forms.
 
-**3. Facebook and Instagram.** Nobody scrolls Instagram thinking "I hope I see a dryer repairman". For a bakery, a gym or a hair salon, though, I'd turn this list around. If people *decide* to come to you and don't *need* to, a good photo works better than a keyword.
+## Step 4: Set up Local Services Ads
 
-Marcus starts with number one, and adds number two in the third week.
+Check first whether your trade and region are eligible. In the US, the list includes home services, lawyers, dentists, tutors, pet trainers, mechanics and beauty services.
 
-## Setting up Local Services Ads
+1. Enter your services, area and business hours.
+2. Provide the requested documents. Google may check registration, insurance or licenses. Some trades can start with limited ads during the check.
+3. Set an average weekly budget. With $150 a week, the monthly maximum is about $651 ($150 multiplied by 30.4 and divided by 7). Spend can be higher in a single week.
+4. Switch off services and areas you don't want.
+5. Turn on notifications and test how calls and messages reach you.
 
-You'll fill in your services, your area and your hours, and Google checks your business. Expect questions about your license or registration. It takes some time, so start before you need it. In some trades you can go live with "pre-badge" ads while the rest is being checked, and you'll be listed below the businesses that are done.
+Two rules affect the cost:
 
-You choose an **average weekly budget**. Marcus takes $150. Google multiplies that by 30.4 and divides by seven, and that's the monthly maximum: **$651**. It can go over in one week, and it stays under the maximum for the month.
+- **Missed calls can be charged.** If someone calls during your listed hours and stays on the line for more than 20 seconds, it may count as a lead. Enter only the hours in which someone answers.
+- **Response affects your position.** According to Google, regularly missing calls or messages can lower the ranking.
 
-There are two rules in the help pages that I'd print out and stick on the dashboard:
+Google credits many invalid leads automatically. Rate the leads in your account so that unsuitable ones are recognized.
 
-- **A missed call can still cost you.** If someone calls in your business hours and stays on the line for more than 20 seconds, that's a lead, and you pay for it. So your hours in there should be the hours when a human picks up.
-- **Not answering hurts twice.** Google says that if you regularly miss calls or ignore messages, your ranking can go down.
+Most AI ad tools don't manage Local Services Ads. You can still copy your lead list into an assistant every week, without names and phone numbers, and ask which services lead to bookings.
 
-Bad leads can be credited back, and Google does a lot of that by itself. Give feedback on the silly ones anyway.
+## Step 5: Create a local Google Search campaign
 
-Now, the AI part. Honestly, there isn't much for a chat assistant to do in here. These ads run in their own place, and I haven't seen the tools below promise much for them. What you *can* do is paste your last 20 leads into Claude or ChatGPT every Friday and ask which services bring jobs. If "dishwasher" never books, turn dishwashers off.
+Keep the first campaign small, with one ad group for each main service. Pay special attention to these settings:
 
-## Search ads that don't pay for the next county
+- **Location:** select **Presence**, so ads show to people who are in your area. The default "Presence or interest" also includes people elsewhere who have shown interest in it.
+- **Radius:** choose the distance you would really travel for an average job.
+- **Schedule:** show ads when someone can take the call. The call asset can have its own schedule.
+- **Keywords:** start with 15 to 20 phrase or exact match terms, such as "fridge repair near me" or "washing machine not draining repair".
+- **Negative keywords:** consider "parts", "manual", "how to", "jobs", "used" and services you don't offer.
+- **Call asset:** add your phone number to the ads. Google is phasing out the old call-only ads and stops showing existing ones in February 2027, so move those numbers to call assets.
 
-In week three, Marcus adds a small search campaign. $20 a day, which is about $608 a month at most.
+::: prompt Plan a search campaign for one area
+Plan a Google Search campaign for [business] in [town]. Don't create or change anything yet.
 
-These are the settings where local money disappears:
-
-**Where people are.** Google's default shows your ad to people who are in your area *or interested in it*. For a repair van, choose "Presence", so only people who are really there. Somebody in Florida who's looking up your town isn't going to need a dryer belt.
-
-**How far you'll drive.** You can set a radius around your address. Pick the distance you'd drive for a $240 job in the rain.
-
-**When you're awake.** Only show ads when somebody can answer. You can set the phone button to business hours too.
-
-**What people type.** Start with 15 to 20 phrases like "fridge repair near me" and "washing machine not draining repair". Keep out "parts", "manual", "how to", "jobs" and "used".
-
-**The phone button.** Add your number as a call asset. If you still have the old call-only ads, Google's switching those off for good in February 2027, so move the number over.
-
-::: prompt Build a small campaign for one town
-Plan a Google search campaign for [business] in [town]. Don't create anything yet.
-
-- Area: [miles] around [address], only people who are physically there
+- Area: [number] miles around [address], only people who are physically there
 - Hours: [when someone answers the phone]
-- Budget: $20 a day
-- Services I want: [list]. Services I don't do: [list]
-- Things I can honestly say: [years in business, same-day or not, warranty]
+- Budget: $[amount] a day
+- Services: [list]. Not offered: [list]
+- Verified facts: [experience, license, warranty, response time, prices]
 
-Show me ad groups, up to 20 keywords, words to block, and three ads. Mark every claim you're not sure about, so I can check it.
+Suggest ad groups, up to 20 keywords in phrase or exact match, negative keywords and three ads with character counts. Explain which negatives could block a real customer. Mark every claim that isn't in my facts.
 :::
 
-## Count calls, not clicks
+Review the plan before you or a connected tool creates the campaign. Leave it paused until the phone number, landing page and tracking work.
 
-A click means someone's thumb moved. You want to know who called.
+## Step 6: Track calls and bookings
 
-Google can count three things here: calls from the ad itself, calls to a special number it shows on your website, and taps on your number on a phone. The last one only counts the tap. Somebody who taps and hangs up looks exactly like a customer.
+A click doesn't show whether someone became a customer. Google Ads can measure several actions:
 
-By default, a call has to last **60 seconds** before it counts. I like that. "Do you fix air conditioners?" "No." takes 12 seconds. Listen to how long your real bookings take and set it to that.
+- calls directly from the ad
+- calls to a Google forwarding number on your website
+- taps on the phone number on a mobile website
+- completed forms or bookings
 
-And then do the part that no tool does for you. Ask every caller, "how did you find me?" and write it in the notebook. It's old, it's slightly wrong, and it catches things no software will.
+A tap isn't always a real call. For calls that Google can measure, you can set a minimum length. The default is 60 seconds. Listen to typical bookings and adjust the value if necessary.
 
-## The first month, week by week
+Also ask new customers how they found you and record the answer with the booking. This catches cases that software misses, for example someone who sees an ad and later calls from another phone. If you record calls, check the consent rules in your state or country.
 
-**Week one.** Fix the profile. Collect reviews. Apply for Local Services Ads. Money spent: zero.
+## Step 7: Follow a four-week plan
 
-**Week two.** The first leads come in, if Google's finished checking you. Answer everything within five minutes. Write down each one: job, no job, why not.
+- **Week 1:** complete the profile, request reviews and apply for Local Services Ads. No ad spend is necessary.
+- **Week 2:** activate Local Services Ads after approval. Answer leads quickly and note the service, result and reason if nobody books.
+- **Week 3:** start the search campaign with about $20 a day. Check the search terms every day.
+- **Week 4:** compare both channels by cost per booked job.
 
-**Week three.** Switch on search with $20 a day. Every evening, spend five minutes on what people typed.
+An example calculation at the end of the month:
 
-**Week four.** Do the big sum. Take both budgets together, divide by *jobs*, and put it next to $140.
+| Channel | Spend | Calls or leads | Jobs | Cost per job |
+|---|---|---|---|---|
+| Local Services Ads | $380 | 9 | 5 | $76 |
+| Google Search | $210 | 6 | 2 | $105 |
+| Total | $590 | 15 | 7 | About $84 |
 
-Say Marcus spent $380 on 9 leads and got 5 jobs, and $210 on search and got 2 jobs. That's $590 for 7 jobs, so about $84 a job, and $140 is what each of them left behind. It works, and the first kind works better.
+With $140 left after parts and fuel, both channels are below the limit, and Local Services Ads work better. The numbers are still small, so continue for another month before you make large changes.
 
-## When to turn it off
+::: prompt Review my local ads
+Here are my spend, leads and bookings by channel without customer names: [data]
 
-Local ads have a nice property: you can turn them off on a Tuesday afternoon and nobody gets hurt.
+Calculate the cost per lead, booking rate and cost per booked job for each channel and service. Compare them with my maximum of $[amount] per job.
 
-- **You're booked out for the week.** Pause. Paying for calls you'll turn down is silly. Come back on Thursday.
-- **$150 on search and no real call:** stop and read what people typed. It's nearly always the keywords or the area.
-- **Ten calls and one job:** the ads are fine. Listen to the calls, or look at your price.
-- **After $600, a job costs more than $140:** go back to Local Services Ads only, or to nothing. Some towns don't have enough warm fridges.
+Tell me which services or areas to reduce, which calls we should handle better and where there isn't enough data. Suggest no more than three changes and don't apply them yet.
+:::
 
-## Who shouldn't do this with AI?
+## Common problems with local ads
 
-Some people, for sure.
+- **Calls from outside your area:** check the Presence setting, the radius and the service areas in every campaign.
+- **Clicks but no calls:** test the phone button on several devices, then read the search terms. After about $150 without a real inquiry, pause and review both.
+- **Many calls but few bookings:** the reason is often price, availability or how the call is handled. Listen to several calls before you change the ads.
+- **Fully booked:** pause the campaigns and restart them when you have capacity.
+- **Unanswered evening leads:** limit the schedule or arrange a reliable callback.
+- **High cost per job after several weeks:** keep the better channel and stop the other one. A small town may not have enough searches for both.
 
-If you're a lawyer or do rehab, clicks can cost a small fortune and the rules are strict. WebFX says legal and insurance keywords often run $50 to $100 a click. One wrong setting costs more than a freelancer's afternoon, so hire the freelancer.
+## 12 tools for local advertising
 
-If you can't answer the phone, solve that first. And if you're a business with six locations, please get a person or an agency who's done it before. Six locations with one overlapping radius can bid against each other, and that's a sad way to spend money.
-
-## 12 tools for local ads
-
-I read the sites and help pages for these. I don't own a van, so "how I'd use it" is what I'd do in Marcus's seat.
+The tools are grouped by task. Most small businesses need only three or four of them. The information is based on each company's website, documentation and pricing page, read in December 2026.
 
 ::: names
 :::
 
-## Getting found
+## Tools for being found locally
 
 ::: tool googlebusiness
-best: Showing up on the map without paying
-how: Correct hours, eight real photos, and an answer to every review
-It's the only thing in this list I'd call required. The profile puts you on Google Maps and Search with your hours, your services and your stars, and customers can call or book from there.
-Reply to the bad reviews too. "Sorry, I was late, here's what I did about it" sells better than twenty stars without a word.
-It's free, and it's the thing people look at right after they've seen your ad.
-+ No cost
-+ Reviews work for you day and night
-- Google can suspend a profile that breaks its rules, so use your real name and address
-- Reviews take months
-overall: Overall, do this today. The ads can wait until Thursday.
+best: Every local business that serves customers in person
+Google Business Profile manages how your company appears in Google Search and Maps. It shows hours, services, photos, reviews and contact options.
+Customers can call, request directions or book directly from the profile. The performance report also shows which searches led people to it, which is useful for your keyword list in Step 5. Keep holidays and temporary closures current, because wrong hours lead to bad reviews. The profile supports your ads but doesn't guarantee a position. Distance, relevance and prominence influence the local results.
+* **Reviews:** collect feedback and publish replies.
+* **Services and products:** describe what you offer.
+* **Posts:** announce changes, events or offers.
+* **Performance data:** shows calls, bookings and search terms.
++ **Free:** there's no fee for creating a profile.
++ **Works without ads:** provides visibility every day.
+- **Rules for names and addresses:** incorrect details can lead to suspension.
+- **Reviews need time:** you can't build trust overnight.
+overall: Complete this profile before you spend money on ads. It's the basis for every other step.
 :::
 
 ::: tool localservices
-best: Trades that want to pay per lead
-how: $150 a week, only the services I like doing, and hours that match my real life
-You pay when a customer calls, writes or books, and never because somebody was curious. For one person with a van, it's the easiest ad on Google to understand.
-You'll have to prove that you're a real business. That's annoying for you, and it's worse for the guy with three fake names, so I'm in favor.
-You can't write much of an ad, though. Your stars and your answering speed do the talking.
-+ Paying for leads fits small budgets
-+ Bad leads can be credited
-- Only some trades and countries
-- A missed call can go on the bill
-overall: Overall, where I'd put a local business's first $150.
+best: Eligible services that prefer to pay for leads
+Google Local Services Ads show verified providers in search results with name, rating and a way to call or message. You pay for valid leads instead of clicks.
+For a small service business, that makes the budget easier to understand than in a normal search campaign. The setup requires no keywords or long ad texts. In return, you have less control over which searches trigger the ad. Rating, distance, response and availability influence the position. If your trade isn't eligible, use Google Search Ads with a narrow service area.
+* **Google Verified badge:** shows that required checks are complete.
+* **Lead inbox:** collects calls, messages and bookings.
+* **Service selection:** excludes jobs you don't want.
+* **Weekly budget:** limits spend with a monthly maximum.
++ **Easy cost control:** you pay per contact.
++ **Lead credits:** invalid contacts can be refunded as credit.
+- **Limited availability:** depends on country and profession.
+- **Little control over text:** reviews and profile details matter more.
+overall: Local Services Ads are the best first test for most eligible trades. Answer reliably, or the budget will be wasted.
 :::
 
-## Running search and social
+## Tools for creating and managing ads
 
 ::: tool adsby
-best: Doing Google Ads yourself, ten minutes a day
-how: Reading its suggestions with the first coffee and saying yes to two of them
-Adsby walks you through your first campaign, goal, area, words, ads, and then it comes back with small suggestions. Block this search. Try this headline.
-For a one-town campaign, that's about as much management as you need. It starts at $29 a month for one ad account.
-+ Goes step by step
-+ Suggests searches to block
-- New campaigns on Google only
-- A week's trial isn't long for a quiet town
-overall: Overall, the best fit here for somebody who wants to understand their own ads.
+best: Owners who want guidance with their own Google campaign
+Adsby is software for creating and optimizing Google Ads and analyzing Meta Ads. It's intended for small companies and freelancers without a large PPC team.
+You enter your business, goal and location, and it prepares keywords and ads. After launch, it analyzes the account and suggests search terms to block, budget changes or ads to pause. You decide which suggestions to use. That fits a campaign for one town, where a short check a few times a week is enough. AI creation of Meta campaigns was still marked as coming soon in December 2026.
+* **Campaign creation:** builds a Google Search campaign step by step.
+* **Optimization suggestions:** lists changes with an explanation.
+* **Alerts:** report wasted searches, budgets and broken links.
+* **MCP server:** provides data in ChatGPT or Claude.
++ **Understandable process:** suitable without deep Google Ads knowledge.
++ **Affordable entry:** $29 a month, or $19 billed yearly.
+- **One account on the entry plan:** agencies need a larger version.
+- **Limited Meta support:** reporting and optimization are further along than creation.
+overall: Adsby is a good choice for local businesses that want to stay involved without working in Google Ads every day.
 :::
 
 ::: tool adloop
-best: Finding out if you pay for people in the wrong place
-how: Comparing people who are in Fernhill with people who only typed "Fernhill"
-Remember the presence setting? AdLoop can show you the difference it makes. It splits your clicks into people who *are* in your area and people who only *searched about* it, and I didn't see another tool here do that.
-Before it blocks a word, it warns you about good keywords you'd be blocking by accident. New search campaigns are made paused.
-There's a free plan with 250 operations a month, and that's plenty for one van.
-+ Checks the exact thing that local ads get wrong
-+ Free for one account per platform
-- Works inside an AI app, so you need one of those
-- No Facebook or Instagram
-overall: Overall, a clever free helper if you search in English and drive in miles.
+best: Checking location and search terms in detail
+AdLoop connects Google Ads, Analytics, Microsoft Ads and other accounts to Claude, ChatGPT and similar AI apps. You ask questions in the chat and approve each change on a preview card.
+It addresses two frequent problems of local campaigns. It can separate clicks from people in your area from clicks by people who only showed interest in it. It also checks whether a proposed negative keyword would block one of your own keywords. New campaigns are created paused, and you can set a maximum daily budget. AdLoop doesn't manage Facebook or Instagram ads, and LinkedIn is available for reading only.
+* **Location analysis:** separates presence from interest.
+* **Search term review:** finds terms without conversions.
+* **Test run:** Google validates a change before it's applied.
+* **Change log:** records values and dates.
++ **Generous free plan:** 250 operations a month for one account per platform.
++ **Careful approval process:** a click on the preview is required.
+- **AI app required:** there's no complete campaign editor.
+- **No Meta Ads:** you need another tool for Instagram.
+overall: AdLoop is the best option here for careful control of a small Google campaign. The free plan is enough for most single-location businesses.
 :::
 
 ::: tool shown
-best: Owners who don't want to see an ads screen in their life
-how: My own ad accounts, one campaign, and a look at it on Sundays
-Some people love learning this. And some people have been under a dishwasher since seven and want it to be over.
-Shown makes the text, the pictures and the targeting for Google, Meta and a few others, and adjusts them for you. $29 a month covers three campaigns.
-Please connect your own ad accounts. If you run through theirs, 20% gets added on top of your budget, and on Marcus's $600 that's $120 a month for nothing much.
-+ Very little to learn
-+ You can look around for a week without a card
-- You won't find out why something worked
-- Doesn't know that you hate dishwashers unless you tell it
-overall: Overall, right for the owner who'd otherwise do nothing.
+best: Owners who want software to handle most of the work
+Shown creates and optimizes ads for Google, Microsoft, Meta, TikTok and X. It's aimed at small companies without advertising experience.
+You describe the business, and the software prepares targeting, copy and images. It then adjusts keywords and ads automatically. This saves more time than Adsby but gives you less insight into individual decisions. Connect your own ad accounts. If you use Shown's accounts, a commission of 20% is added to the ad budget. On $600 a month, that would be $120. Enter excluded services and the exact area, and check them again after the first week.
+* **Automatic setup:** creates texts, visuals and audiences.
+* **Several channels:** manages search and social ads in one dashboard.
+* **Automatic changes:** stops weak keywords and adds new ad versions.
+* **AI chat:** answers questions about the campaign.
++ **Little effort:** suitable if you have no time for ad platforms.
++ **Trial without a card:** seven days to look at the process.
+- **Less transparency:** decisions aren't always easy to follow.
+- **Commission without your own account:** increases the real cost.
+overall: Shown suits owners who would otherwise not advertise at all. Review costs and calls yourself, even with automatic optimization.
 :::
 
 ::: tool mango
-best: Local businesses that use both Google and Facebook, from one chat
-how: One search campaign, built paused, and a question on Friday: is anything broken?
-Punchy Mango works inside Claude, ChatGPT or Cursor (now Grok Build). You tell it what you do and where, it shows you a campaign, and it builds it switched off when you say yes.
-The part I'd use most is the check for broken links and rejected ads. When you're under a sink, nobody tells you that your contact page has been down since Tuesday. And for a photo business, like a bakery, it can also make a picture for Instagram and a lead form on Meta.
-Each ad account has a daily limit. It begins at $50, the AI can't raise it, and Marcus will never need more.
-What bothers me for a local business is that it can't block searches. "Fridge manual pdf" will come, and you'll have to go into Google Ads for that. It also shows no numbers by town or area, and it doesn't run Local Services Ads.
-+ Google, Facebook and eight others in one place
-+ A spending limit that only you can move
-+ Free for one ad account
-- Can't exclude searches
-- No results by place
-overall: Overall, good if you're on two platforms. If you only do search in one town, take Adsby or AdLoop.
+best: Managing Google and Facebook ads in one AI chat
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to Google, Meta and eight other ad platforms. It can create campaigns, images and lead forms after your approval.
+For local companies, it's most useful if you advertise on both Google and Facebook. You could prepare a paused search campaign for a repair service or an Instagram ad for a salon in the same conversation. Regular checks can find a broken booking page or a rejected ad. Three limits matter here. It targets whole countries, so set your town or radius in Google Ads or Meta Ads Manager before you switch the paused campaign on. It also can't add negative keywords, and results aren't available by town or distance.
+* **Campaign drafts:** prepares keywords, ads and a budget, with the country as the location.
+* **Lead forms:** creates forms on Meta and shows new contacts.
+* **Image creation:** adapts a real photo for ad formats.
+* **Daily spending limit:** starts at $50 for each ad account.
++ **Search and social together:** no second management tool for basic tasks.
++ **Changes need consent:** nothing is published without your approval.
+- **No town or radius targeting:** you have to complete this step in the ad platform.
+- **No negative keywords:** important for ongoing search campaigns.
+- **No Local Services Ads:** these remain in Google's own interface.
+overall: Punchy Mango can help with ads and checks if you use several channels and set the local area yourself. For search only, AdLoop or Adsby is better.
 :::
 
 ::: tool metaads
-best: Businesses that look good in a photo
-how: A bakery's Saturday buns, shown within five miles, from Thursday to Saturday
-For Marcus this comes last. For a café, a barber, a gym or a florist, I'd start right here.
-You need a photo of something real, a small radius and a reason to come this week. Meta's own Ads Manager is free and does all of that. Its AI will offer to improve your picture. Check each change, because a croissant with a new background can look like a croissant in an airport.
-+ Great for things people want and don't need
-+ Works with one good phone photo
-- Hard to know who came through the door because of it
-- Bad at emergencies
-overall: Overall, first choice if your customers come for fun.
+best: Restaurants, salons, gyms and other visual businesses
+Meta Ads Manager creates and measures ads on Facebook, Instagram, Messenger and other Meta placements. There's no software fee, only the cost of the ads.
+Choose a small radius and show something specific, such as a new menu, a course start or a free appointment. Real photos from your business usually explain more than a general stock image. Meta's AI can create text variations and adapt images. Review each enhancement in the preview so that food, rooms and results remain realistic. For emergencies such as a broken heating system, search ads are more suitable, because people aren't looking for help on Instagram.
+* **Radius targeting:** shows ads around a location.
+* **Call and message goals:** start a direct conversation.
+* **Instant forms:** collect inquiries without a website visit.
+* **AI variations:** adjust text and image formats.
++ **Good for local offers:** creates interest before people search.
++ **Low creative effort:** one good phone photo can be enough.
+- **Store visits are hard to attribute:** ask customers or use a code.
+- **Broad automatic targeting:** check the location settings carefully.
+overall: Start with Meta if customers choose you for appearance, atmosphere or an event. Repair and emergency services should begin with Google.
 :::
 
 ::: tool trueclicks
-best: Getting a warning before the money's gone
-how: One look a week at the list of problems
-TrueClicks looks for things like dead landing pages, wasted searches and odd settings in Google Ads. It's free as long as you spend less than $50,000 a month, and I'm fairly confident about Marcus there.
-It's made for professionals, so some of the words will be new. Paste the ones you don't know into an AI chat and ask for the version for a repairman.
-+ Free with everything included
-+ Runs by itself
-- A lot of screen for a tiny campaign
-- Doesn't check Local Services Ads as far as I could see
-overall: Overall, a free smoke alarm. Hang it up.
+best: A regular check of Google Ads at no cost
+TrueClicks audits Google and Microsoft Ads accounts. It finds structural mistakes, wasted searches, broken links and budget problems.
+For a local campaign, connect it after launch and look at the main findings once a week. Prioritize wrong locations, missing negatives and landing page errors. The software is free for ad spend of up to $50,000 a month. It was made for professionals, so some reports contain more detail than a small company needs. If a term is unclear, ask an AI assistant to explain it with your account as an example.
+* **Audit score:** rates the condition of the account.
+* **Issue list:** sorts problems by importance.
+* **Bulk corrections:** apply selected fixes together.
+* **Budget monitoring:** shows whether spend is on plan.
++ **Free for local budgets:** no reduced trial version.
++ **Finds setup errors:** useful even with one campaign.
+- **Professional terminology:** beginners need some time.
+- **Search only:** Meta and Local Services Ads aren't covered.
+overall: TrueClicks is a useful free safety check for Google Ads. It doesn't replace your own review of calls and bookings.
 :::
 
-## The phone
+## Tools for calls and lead follow-up
 
 ::: tool callrail
-best: Knowing which ad made the phone ring
-how: One number for the ads, one for the van, one for the fridge magnet
-CallRail gives every source its own number, and you pick them all up on the same phone. After a month you know if it was the ad or the magnet. (My money's on the magnet.)
-More expensive plans summarize the calls. There's an AI voice that can answer for you too, from $95 a month on top. For an emergency trade, I'd let it take evenings and keep the days for myself.
-Tell people if calls are recorded. In some places that's the law.
-+ Settles the "where did they come from" question
-+ 14 days free, without a card
-- $55 a month is a lot if you get 15 calls
-- The minutes in the plan can run out
-overall: Overall, get it when you've got three sources and can't tell them apart.
+best: Finding out which ad led to a call
+CallRail assigns different phone numbers to ads, website and other sources and forwards all calls to your normal line. It's made for businesses that win many customers by phone.
+The reports show the source, time and length of each call. Transcripts can also reveal why callers don't book, for example because of the price or a service you don't offer. Lead Tracking costs $55 a month, or $50 billed yearly, with five numbers and 250 minutes. Voice Assist answers missed calls with AI from another $95 a month. Test it with typical customer questions before you use it for urgent requests.
+* **Source tracking:** connects calls with campaigns and channels.
+* **Transcription:** makes conversations searchable.
+* **Google Ads connection:** sends qualified calls back as conversions.
+* **Call routing:** forwards calls by time or location.
++ **Clear channel comparison:** useful with several ads or print materials.
++ **Trial without a card:** 14 days.
+- **High fixed cost for few calls:** Google's own call tracking may be enough.
+- **Recording rules:** callers may need to be informed or agree.
+overall: CallRail pays off when phone calls are your main source of sales and you use several channels. With one campaign, begin with Google's tracking.
 :::
 
 ::: tool zapier
-best: Answering a form while the fridge is still cold inside
-how: New lead comes in, I get a text, they get one too: "I'll call you in ten minutes"
-People who fill in a form at 9 pm are often filling in three. The first one to answer usually gets the job.
-Zapier connects your forms with your phone, your calendar and a spreadsheet, and you can describe it in normal words. Google Ads lead forms can be sent through it, that's in Google's own help page.
-The free plan is good for testing. Check which apps count as premium before you promise yourself anything.
-+ Fast replies without hiring someone
-+ Works with nearly everything
-- When it breaks, it breaks silently
-- Not needed if everybody calls you
-overall: Overall, great for businesses with forms, and useless for ones with a ringing phone.
+best: Responding quickly to website and form leads
+Zapier connects apps and moves information automatically. It can link lead forms, email, calendars, spreadsheets and text messages without programming.
+A simple local setup sends you a message for each new form, confirms receipt to the customer and adds the contact to a spreadsheet. A quick answer matters, since people often contact several providers. Google Ads and Meta lead forms can both be connected. The free plan is sufficient for a test, and Professional starts at $19.99 a month billed yearly. If almost all customers call, you don't need it at the beginning.
+* **Lead notifications:** inform the right person immediately.
+* **Multi-step workflows:** combine confirmation, calendar and list.
+* **AI builder:** creates a workflow from a description.
+* **Error history:** shows failed runs.
++ **Faster responses:** works outside office hours too.
++ **Wide app selection:** supports most common small business tools.
+- **Regular checks needed:** a changed form can stop the process.
+- **Task limits:** high volume requires a larger plan.
+overall: Zapier is a helpful addition for companies that receive inquiries through forms. Test the complete process once a month.
 :::
 
-## If things get weird
+## Tools for special cases
 
 ::: tool clickcease
-best: Expensive trades with suspicious clicks
-how: The seven-day trial, and only if I see the same clicks again and again
-Every local business owner has a theory about the competitor who clicks on his ads. Sometimes it's true!
-ClickCease blocks visitors who keep clicking and never do anything, and fake form entries as well. But it's $149 a month for up to 10,000 visits. Marcus spends $600, so it'd be a quarter of his budget to guard the rest.
-Google already takes out many invalid clicks itself and doesn't charge for them. Look at that column first.
-+ Can stop repeat clickers
-+ Checks forms as well
-- Far too expensive for a small budget
-- Hard to prove it paid for itself
-overall: Overall, for locksmiths and lawyers. Marcus should buy a better drill.
+best: Expensive keywords with repeated suspicious clicks
+ClickCease detects invalid visits and blocks suspicious sources from seeing ads again. It supports Google, Meta and Microsoft campaigns and also checks form submissions.
+Local competitors are often suspected of clicking on ads. Before you buy software, look at the invalid clicks column in Google Ads, because Google already filters many of them and doesn't charge you. ClickCease costs $149 a month for up to 10,000 website visits. With an ad budget of $600, that would be an additional 25%. It makes more sense for legal or emergency services with very high click prices.
+* **Visit analysis:** checks traffic for unusual behavior.
+* **Automatic blocking:** excludes sources from future ads.
+* **Form protection:** marks fake inquiries.
+* **AI agent tracking:** shows visits by automated assistants.
++ **Broader than Google's report:** includes website and form activity.
++ **Useful for expensive clicks:** a few prevented clicks can matter.
+- **Too expensive for small campaigns:** compare the fee with your budget.
+- **Card required for the trial:** cancel in time if it brings no benefit.
+overall: Consider ClickCease only if you see a repeated pattern. Most small local campaigns should improve locations and keywords first.
 :::
 
 ::: tool adzooma
-best: One easy report a month
-how: Reading it on the first, fixing two things, forgetting about it
-If you don't want a chat, a dashboard and a coffee routine, this is the lazy option, and I mean that kindly. Adzooma looks at your Google, Microsoft and Facebook ads and tells you what it'd improve.
-The free version reports once a month and gives you three alerts. Use one for "spent more than usual".
-+ No cost and no homework
-+ Works for Facebook too
-- A month is long if something breaks on the 3rd
-- Hides part of its advice behind the paid plans
-overall: Overall, better than never looking. And never looking is very common.
+best: A free monthly overview of several ad accounts
+Adzooma audits Google, Microsoft and Facebook campaigns and collects recommendations in one dashboard. It's designed for small companies and agencies.
+The free version creates a monthly report and includes three alerts. For a local business, one alert could report unusual spend and another a sudden drop in conversions. It's less detailed than TrueClicks for Google but also covers Facebook. Weekly reports begin with Silver at $69 a month, which is a lot for a single small account. Review recommendations with your actual capacity in mind, since more budget isn't useful if you're fully booked.
+* **Account audits:** identify issues and possible improvements.
+* **Alerts:** notify you about selected changes.
+* **Shared dashboard:** compares three advertising platforms.
+* **Performance reports:** summarize results for a period.
++ **Low effort:** enough for a basic monthly check.
++ **Free entry:** several accounts can be connected.
+- **Long interval:** a monthly report finds urgent problems late.
+- **Large step to Silver:** more frequent reports cost $69.
+overall: Adzooma works as a simple additional check for Google and Facebook. Use it only if you don't need frequent analysis.
 :::
 
-## What I'd do in your town
+## Which setup should you choose?
 
-- **People call you when something breaks:** Business Profile, then **Local Services Ads**, then a small search campaign with **Adsby** or **AdLoop**.
-- **People come because they feel like it:** Business Profile, then **Meta** with a good photo.
-- **You use both and like chatting with an AI:** **Punchy Mango**, plus five minutes a week in Google Ads for the searches.
-- **You want to be left alone:** **Shown**, on your own accounts.
-- **Your phone rings and you don't know why:** **CallRail**.
+- **Emergency or repair service:** Google Business Profile and Local Services Ads, then a small search campaign with Adsby or AdLoop.
+- **Restaurant, salon, studio or shop:** Google Business Profile and Meta Ads Manager with real photos.
+- **Google and Facebook together:** Punchy Mango, plus a weekly search term check in Google Ads.
+- **As little work as possible:** Shown with your own ad accounts.
+- **Mostly phone customers from several sources:** add CallRail.
 
-There's more on the tools side in my list of [AI ad software for small businesses](/blog/best-ai-ad-management-software-for-small-businesses).
+For more products, compare our list of [AI ad management software for small businesses](/blog/best-ai-ad-management-software-for-small-businesses).
 
-People have started asking ChatGPT "who can fix my fridge near me?" and that'll only grow. I don't think it changes the job a lot. It's still going to look for a real business with real reviews, open right now, that picks up.
+## FAQ
 
-So pick up. It might be about a fridge.
+### How much should a local business spend on ads?
+
+Start from your capacity and the acceptable cost per job. For many small services, $150 a week for Local Services Ads or $20 a day for search is enough for a first test. Expensive trades and large cities need more.
+
+### Are Google or Facebook ads better for a local business?
+
+Google is usually better when people urgently need a service. Facebook and Instagram suit businesses that attract customers with photos, events or offers. If you have enough budget, test the second channel after the first one works.
+
+### Can AI run my local ads automatically?
+
+Tools such as Shown can automate much of the management. You should still check the area, services, claims, spend and bookings. AI doesn't know about a sick employee or a full calendar unless you tell it.
+
+### How long do local ads need to bring customers?
+
+Local Services Ads and search campaigns can bring inquiries within days after approval. Plan at least a month before you compare channels. With only a few jobs, even one booking changes the average considerably.
+
+### Should I use my normal phone number in ads?
+
+You can. A tracking number helps identify the source, though. Google can provide forwarding numbers for its ads, and tools such as CallRail do this for several channels.

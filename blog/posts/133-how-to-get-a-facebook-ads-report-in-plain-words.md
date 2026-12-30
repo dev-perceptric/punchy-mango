@@ -3,311 +3,358 @@ title: How to get a Facebook ads report in plain words
 keyword: facebook ads report with ai
 kind: How to
 live: 2027-02-07T19:54:00Z
-desc: Make a Facebook ads report with AI that anyone can read. What each number means in plain words, a clean export, prompts to copy, and 13 tools that help.
+desc: Turn a Meta Ads Manager export into a short report anyone can read, with each metric explained, prompts to copy, and 13 tools compared.
 ---
-CPM 7.56. CTR 1.20%. Frequency 3.31. ROAS 6.39.
+A Facebook ads report is often a screenshot of Ads Manager with abbreviations such as CPM, CTR and ROAS. People who work with ads every day can read it. A business owner, a client or a colleague from finance usually can't, so the report gets acknowledged and not understood.
 
-If you showed that to my grandmother, she'd ask if it's the wifi password.
+A useful report answers three questions in ordinary language: what was spent, what came back, and whether anyone needs to do something. AI is well suited to this translation. It also tends to present weak results in a positive tone, so it needs clear instructions and a check.
 
-And she'd have a point. Facebook ads come with their own language, and people who work with it every day forget that nobody else speaks it. So they send a screenshot of Ads Manager to the boss, the client or the business partner, who looks at it for four seconds and writes back "looks good!" That's not reading. That's being polite.
+This guide explains the main metrics, shows how to export them from Meta, and provides prompts that turn the table into about ten sentences. The final part compares 13 tools, based on each company's website, documentation and pricing page, read in December 2026.
 
-A report in plain words is different. It says what you paid, what you got, and if anybody has to do something. AI is great at this, because translating is what it does best. But it's also a bit of a flatterer, and if you're not careful you get three paragraphs of sunshine about an ad that sold nothing.
+## What you need before you start
 
-So first I'll translate the numbers myself, so you can catch the AI when it's wrong. Then we get a clean export out of Meta, turn it into ten sentences, and choose who sends it. The 13 tools at the end go from free to "ask us for a price".
+- **Access to the ad account:** permission to view results in Ads Manager is enough.
+- **A defined reader:** write down who the report is for and what that person decides. An owner needs different details from a designer.
+- **One number from your own records:** bookings, orders or leads for the same period. It shows whether Meta's figures are plausible.
+- **An AI assistant:** Claude, ChatGPT or a similar tool. A free plan is enough for one report a month.
 
-## Meet the reader
+## What each Facebook ads metric means
 
-Windmill Nine is a family mini golf place with nine holes and one windmill. Totally made up. Rosie runs the ads. Her dad Walt built the windmill, pays the bills, and wants to know what "the Facebook thing" does.
+The example is a small venue that advertises birthday parties for $180 each. The figures are made up, and the calculations are correct.
 
-The ads sell birthday parties, $180 each, booked on the website.
+| Metric in Meta | Example | In plain words |
+|---|---|---|
+| Amount spent | $310 | What the ads cost |
+| Reach | 12,400 | About how many different people saw an ad (an estimate) |
+| Impressions | 41,000 | How many times the ads were shown |
+| Frequency | 3.31 | How often the average person saw them |
+| CPM | $7.56 | The cost of showing the ads 1,000 times |
+| Link clicks | 490 | Taps that lead to the website |
+| CTR | 1.20% | About one tap for every 83 views |
+| Landing page views | 372 | How often the page actually opened |
+| Purchases | 11 | Bookings that Meta connects to the ads |
+| Cost per purchase | $28.18 | Ad cost for each booking |
+| ROAS | 6.39 | Revenue for each dollar spent on ads, before other costs |
 
-Walt's 71. He's not stupid, he ran a business for forty years. He just doesn't know what a CPM is, and he shouldn't have to. If you keep somebody like Walt in mind, your report will be fine for everyone, including people with "Chief" in their title.
+Most readers need only four of these: amount spent, purchases, cost per purchase and landing page views. Two others are often misread:
 
-## The numbers, translated
+- **Clicks (all) and link clicks are different.** Clicks (all) includes likes, taps on the page name and opened photos. Use link clicks in the report.
+- **Purchases are attributed by Meta.** They include people who saw or clicked an ad and booked within a set period. Some would have booked anyway. Write "Meta reports 11 bookings" and not "the ads brought 11 bookings".
 
-Here's Rosie's month, in Meta's words and then in Walt's. All made-up numbers, but the math is right.
+## Step 1: Export the data from Ads Manager
 
-- **Amount spent, $310.** What we paid.
-- **Reach, 12,400.** About how many different people saw it. (Meta estimates this one.)
-- **Impressions, 41,000.** How many times it was shown. The same person can see it a lot.
-- **Frequency, 3.31.** The average person saw it about three times.
-- **CPM, $7.56.** Showing it 1,000 times cost us $7.56. *Walt doesn't need this one.*
-- **Link clicks, 490.** How often someone tapped to go to our website.
-- **CTR, 1.20%.** Out of 100 times we showed it, someone tapped about once. Which sounds terrible, and is normal life.
-- **Landing page views, 372.** How often the page really opened. The rest gave up, or tapped by accident.
-- **Purchases, 11.** Eleven parties booked, says Meta.
-- **Cost per purchase, $28.18.** What we paid in ads for each party.
-- **ROAS, 6.39.** For each dollar in ads, $6.39 in party money came in. *Before* pizza, staff and the clown.
+A table gives an AI more reliable input than a screenshot.
 
-Two of those need a warning label.
+1. Open **Ads Manager** and set the date range. Use complete weeks or a complete month, and leave out today.
+2. Choose the level. **Campaigns** is enough for an owner. Use **Ads** if you want to say which image or video worked.
+3. Click **Columns** and keep only what the report needs: amount spent, reach, link clicks, landing page views, purchases and cost per purchase.
+4. Use **Breakdown** only for a specific question. "By time" splits the results into weeks, and "By delivery" splits them by age, place or platform.
+5. Click **Export** and save a CSV or Excel file.
+6. Repeat the export for the previous period. A cost of $28 per booking means little without a comparison.
 
-**Clicks (all) isn't link clicks.** The first one also counts likes, taps on your name and people opening the photo to see it bigger. It's always the nicer number, and so it's the one that ends up in reports. Use link clicks.
+Delete columns that you don't recognize before you upload the file. Otherwise the AI will explain them in the report.
 
-**Meta's purchases are Meta's opinion.** It counts people who saw or clicked an ad and booked within a certain time. Some of them would've come anyway, because they live next door and can see the windmill. That doesn't make the number useless. Just write "Meta says 11" and not "we got 11 thanks to Facebook".
+You can skip the export if you connect the ad account to your assistant. Our guide to [running Meta ads with Claude](/blog/how-to-run-meta-ads-with-claude) describes that setup. For one report a month, two files are sufficient.
 
-## Get a clean export out of Meta
+## Step 2: Turn the export into a short report
 
-You can take a screenshot, but an AI does better with a table.
+Give the AI a reader, a length, an order and a list of words to avoid.
 
-1. **Open Ads Manager** and set the dates in the corner. Choose whole weeks or a whole month, and leave today out.
-2. **Go to the level you need.** Campaigns for Walt. Ads, if you want to say which picture worked.
-3. **Click Columns** and choose only what's in your report. Spend, reach, link clicks, landing page views, purchases and cost per purchase will do.
-4. **Add a breakdown if you have a question.** It's in the **Breakdown** menu. "By time" splits it into weeks. "By delivery" splits it by age, place or platform. No question, no breakdown.
-5. **Click Export** and save the table as a CSV or an Excel file.
-6. **Do it again for the month before.** A number alone doesn't mean a thing. "$28 for each party" could be great or awful, and only last month knows.
-
-Then open the file and delete columns you don't recognize. If you don't know what it is, the AI will be glad to explain it to Walt, for a whole paragraph.
-
-(There's a way to skip the export, by connecting your ad account to Claude or ChatGPT. I've written that down in [how to run Meta ads with Claude](/blog/how-to-run-meta-ads-with-claude). For one page a month, a file is honestly fine.)
-
-## Turn it into ten sentences
-
-::: prompt Write it for Walt
+::: prompt Report for a business owner
 Here are two exports from Meta Ads Manager: [last month] and [the month before].
-Write a report for [Walt, 71, owner of a mini golf place]. He's smart, he knows his business, and he's never seen Ads Manager.
+Write a report for [the owner of the business], who knows the business well but has never used Ads Manager.
 
-Ten sentences at most. In this order:
+Ten sentences at most, in this order:
 1. What we paid and what we got for it, in one sentence.
-2. Is that better or worse than the month before? Use whole numbers.
-3. Which ad did the most work? Describe what's in the picture, don't give me its name.
-4. What didn't work. There's always something.
-5. What we'll do next month, or "nothing, leave it alone".
+2. Whether that's better or worse than the month before, in whole numbers.
+3. Which ad did the most work. Describe what it shows, don't use its name.
+4. What didn't work.
+5. What we'll do next month, or "no change".
 
 Rules:
-- No abbreviations. No "engagement", "performance", "optimize", "leverage" or "insights".
-- Say "Meta says" in front of the number of sales.
-- Money in whole dollars.
-- If a number is too small to mean something, say so in plain words.
-- Don't cheer. If the month was bad, the first sentence says that it was bad.
+- No abbreviations. Avoid "engagement", "performance", "optimize", "leverage" and "insights".
+- Write "Meta reports" in front of the number of sales.
+- Use whole dollars.
+- If a number is too small to mean something, say so.
+- If the month was bad, say that in the first sentence.
 :::
 
-Here's the kind of thing you'd be aiming for. I wrote this one myself, with Rosie's numbers, so you know what "done" looks like:
+A finished report for the example could look like this:
 
-*"In June we paid $310 for Facebook ads, and Meta says that 11 birthday parties were booked because of them. That's about $28 for each party, and a party brings in $180. In May it was 9 parties for $300, so June was a little better, but two parties more could also be luck. The photo of the kid stuck under the windmill did most of the work. The video of the empty course at sunset cost $70 and brought nobody. We'll switch that one off and leave the rest alone."*
+*"In June, we paid $310 for Facebook ads, and Meta reports 11 birthday party bookings from them. That's about $28 for each party, and a party costs $180. In May, it was 9 bookings for $300, so June was slightly better, although two more bookings could be chance. The photo of children on the course led to most of the bookings. The video of the empty course cost $70 and led to none. We'll switch the video off and keep everything else as it is."*
 
-That's six sentences. Walt can read it standing up.
+## Step 3: Check the report before you send it
 
-## Ask the three questions Walt would ask
+First, compare two figures with the export by hand, for example total spend and cost per purchase. AI assistants can present a wrong calculation convincingly.
 
-This is the step that nearly everyone skips. Before you send it, let the AI play your reader.
+Then have the AI read the report from the recipient's point of view.
 
-::: prompt Be the reader
-You're [Walt]. You've just read the report below. You're friendly and in a hurry, and you don't like being fooled.
+::: prompt Questions the reader will ask
+Read the report below as [the business owner] would. You have little time and want a clear picture.
 
 [paste the report]
 
-1. Which three questions do you ask?
-2. Which sentence sounds like somebody's hiding something?
-3. Is there a word you'd have to look up?
+1. Which three questions would you ask?
+2. Which sentence seems to avoid a problem?
+3. Which word would you have to look up?
 
-Then stop being Walt. Tell me which of these questions the export can answer, answer those, and tell me what I'd have to find out somewhere else.
+Then tell me which of these questions the export can answer, answer those, and list what I need to find out elsewhere.
 :::
 
-::: chat Sample chat with made-up numbers
-You: Okay Walt, what do you think?
-Claude: “Eleven parties. But the Hendersons book every June. Are they in there?”
-You: Ouch. Probably.
-Claude: The export can’t answer that one, because it has no names. You could compare the bookings in your calendar with last June. If you had 14 parties then and 25 now, that’s a good sign. If it was 24 then, I’d keep the champagne in the fridge.
-You: It was 17 last year and 25 this year.
-Claude: Then I’d write: “We had 8 more parties than last June. Meta says that 11 came from the ads, so the truth is probably somewhere around there.” Walt will trust that more than the 11.
-:::
+A common question is whether the bookings would have happened without the ads. The export can't answer that, but your own records can help. If you had 17 bookings last June and 25 this June, a fair statement is: "We had 8 more bookings than last June. Meta reports 11 from the ads, so the true number is probably close to that."
 
-I love that last sentence. A report that admits what it doesn't know is one that people believe next month.
+Finally, replace phrases that hide a result:
 
-## Let Meta send the numbers by itself
+- **"Strong engagement"** usually means likes without sales. State the sales.
+- **"Brand awareness"** is often used when no result was measured. Say what is known.
+- **"In the learning phase"** means that it's too early to judge. Write that.
+- **"Up 100%"** can mean an increase from one to two. Give both numbers.
 
-If you want the raw table to arrive without you, Meta can do that. In **Ads Reporting** you can save a report, and there's a setting under the report's name to email it on a schedule. You add who should get it.
+## Step 4: Send the numbers on a schedule
 
-There's a catch for Walt. Only people with permission for the ad account can open that report, and it works for one account at a time. So let it come to *you*, run your prompt, and send Walt the ten sentences.
+Meta can deliver the raw table automatically. In **Ads Reporting**, save a report and use the schedule setting under its name to email it. You choose the recipients.
 
-Or give the job to one of these.
+There are two limits. Only people with permission for the ad account can open the report, and each report covers one account. It therefore works best as a reminder for you: receive the table, run the prompt from step 2 and send the ten sentences to your reader.
 
-## 13 tools for a report people read
+## Common problems
 
-I sorted these by the way you'd like to work. What I know about them comes from their own pages. I haven't made Walt a report with any of them, he's got a windmill to paint.
+- **The AI's totals don't match Ads Manager:** the export probably includes a totals row that was counted twice. Delete it, or tell the AI to ignore it.
+- **Purchases differ between two reports:** check that both use the same attribution setting and date range. Meta can also add late conversions to past days.
+- **Many link clicks but few landing page views:** the page may load slowly, or your pixel may not fire on it.
+- **No purchases are shown at all:** the campaign may count another action, such as leads or messages. Choose the matching column.
+
+## 13 tools for clear Facebook ads reports
+
+The tools are grouped by how you get from the numbers to the text.
 
 ::: names
 :::
 
-## Export it, then translate it
+## For writing the report from an export
 
 ::: tool metaads
-best: The numbers that everything else is based on
-how: Saved columns with a normal name, like "for dad"
-It's free, it has every number, and you can save your set of columns so you don't have to pick them each month. For checking what an AI tells you, this is where you go.
-But it's written for people who place ads. The only plain word in there is "Export".
-+ Free, and the original source
-+ Can email a saved report on a schedule
-- Not something to show Walt
-- The most flattering number is often the default one
-overall: Overall, you'll use it anyway, and only you should.
+best: The original data behind every report
+Meta Ads Manager is Meta's free tool for running and measuring ads on Facebook, Instagram, Messenger and Audience Network. Its reporting section contains every metric Meta offers, for campaigns, ad sets and single ads.
+For this guide, it supplies the export and serves as the reference when you check an AI's figures. You can save a set of columns and use it again next month, and Ads Reporting can email a saved report. The interface is written for advertisers, so it isn't suitable for readers without experience. Unlike the dashboards further down, it also shows Meta's results alone.
+* **Custom columns:** save the metrics that belong in your report.
+* **Breakdowns:** split results by time, age, place or platform.
+* **Scheduled reports:** send a saved table by email.
++ **Free and complete:** no other tool has more Meta data.
++ **Reliable for checks:** the figures come from the source.
++ **Flexible export:** CSV and Excel work with any AI assistant.
+- **Specialist language:** most column names need an explanation.
+- **Restricted sharing:** recipients need access to the ad account.
+overall: You'll need Ads Manager in every case. Use it to collect and verify the numbers, and send something else to your reader.
 :::
 
 ::: tool claude
-best: Turning a file into six honest sentences
-how: Both exports, the prompt above, and then the Walt test
-Claude reads the CSV, compares the months and writes like a person if you ask it to. It also takes criticism well. "Shorter, and stop being so happy" works.
-The free version has limits, but one report a month won't bother them.
-+ Good at a natural tone
-+ Will play your grumpy reader
-- Can make a wrong sum sound really convincing, so check two numbers by hand
-- A file has to come from you unless you connect the account
-overall: Overall, for one business and one reader, this might be all you need.
+best: Writing a clear summary from two files
+Claude is an AI assistant from Anthropic for writing, analysis and work with files. It runs in the browser, on the desktop and on phones, and it can connect to other services.
+Upload both exports, paste the prompt from step 2 and ask for a shorter or more critical version if needed. Claude can calculate the changes between two months and describe them in the tone you set. It can also take the reader's role in step 3 within the same conversation. The free plan has usage limits, but a monthly report stays well below them. If you report every week, a connector saves you the export.
+* **File analysis:** reads CSV and Excel files and compares periods.
+* **Projects:** keep your instructions and earlier reports together.
+* **Connectors:** link Claude to an ad account or a reporting tool.
++ **Good control over style:** it follows detailed rules on length and wording.
++ **No extra software:** the export and one prompt are enough.
++ **Free for this purpose:** Pro at $20 a month is only needed for more use.
+- **Calculations need checking:** compare at least two figures with the export.
+- **Manual work:** without a connector, you upload new files each month.
+overall: Claude is the simplest solution for one business with one reader. For a report that updates itself, use Porter Metrics or Data Bloo.
 :::
 
 ::: tool notebooklm
-best: Keeping a year of reports and asking questions about them
-how: One notebook, twelve exports, and "when did parties get expensive?"
-Gemini Notebook (it used to be called NotebookLM) answers from the documents you put in and shows you where it found the answer. So when Walt asks "how was last summer?", you've got it, with the source.
-Free gives you up to 50 sources in a notebook. That's four years of months.
-+ Shows where each answer comes from
-+ Free for this
-- Has no connection to your ad account
-- Tables aren't its favorite food, so check the numbers
-overall: Overall, a lovely archive, and not the writer of the report.
+best: Asking questions about a year of reports
+Gemini Notebook, formerly NotebookLM, is Google's research assistant. It answers questions only from the documents you add and shows the source of each answer.
+Its strength here is the archive. Put your monthly reports into one notebook and ask when the cost per booking rose, or what was planned after a weak month. The free version accepts up to 50 sources per notebook, so monthly reports for four years fit. It has no connection to Meta, and long tables are harder for it than text. Add the finished reports as well as the exports.
+* **Source references:** link each answer to the original document.
+* **Audio Overviews:** summarize the documents as a spoken discussion.
+* **Slides and reports:** create new formats from the same sources.
++ **Traceable answers:** you can check where a figure comes from.
++ **Useful for reviews:** compares many months in one question.
++ **Free plan is sufficient:** no upgrade is needed for one business.
+- **No live data:** every period has to be added by hand.
+- **Weaker with tables:** verify figures that come from a CSV.
+overall: Gemini Notebook is a good archive for reports you've already written. Use another assistant for the monthly text itself.
 :::
 
 ::: tool hemingway
-best: Catching the marketing words you didn't notice
-how: Pasting in the finished report and fixing whatever lights up
-Hemingway highlights long sentences and complicated words. It's free in the browser. If your report comes out clean, your reader won't need a dictionary.
-+ Takes one minute
-+ No AI needed
-- Knows nothing about ads or numbers
-- Simple sentences can still be wrong
-overall: Overall, a spell check for showing off.
+best: Finding sentences that are hard to read
+Hemingway Editor is a writing tool that highlights long sentences, passive voice and complicated words, and it shows a reading level for the text. The basic editor is free in the browser.
+Paste the report after step 3 and rewrite whatever is highlighted. Text from an AI often contains long sentences with several figures, and those are the ones a busy reader skips. The editor evaluates only style. It can't tell whether a number is right or whether an important result is missing. That's why it comes last, after the content has been checked.
+* **Color highlights:** mark difficult sentences and unnecessary adverbs.
+* **Reading level:** estimates the education needed to understand the text.
+* **Editor Plus:** the paid version, which adds AI suggestions.
++ **Immediate feedback:** works without an account.
++ **Keeps your wording:** the free version doesn't rewrite the text.
+- **No understanding of ads:** a simple sentence can still be misleading.
+- **Limited to style:** it doesn't replace any other step.
+overall: Hemingway is a useful final check that takes a minute. It isn't needed if your AI already writes short sentences.
 :::
 
-## Ask your account directly
+## For asking the ad account directly
 
 ::: tool metamcp
-best: Skipping the export, straight from Meta
-how: "How did June go? Tell it like you'd tell my father"
-Meta has its own connection for AI apps. With that, Claude or ChatGPT can look at the campaigns directly, and you decide on Meta's side what they're allowed to do.
-It's being rolled out bit by bit, so you may have to wait. And the setup page is itself a good example of something that needs a plain-words version.
-+ No company in between
-+ Looks deeper than an export
-- Not available to everybody yet
-- Facebook and Instagram only
-overall: Overall, check if you have it. If not, the CSV still works.
+best: Reports without an export or a third company
+Meta's ads MCP server is a hosted connection between Meta ads and AI agents. Once it's added to an assistant that supports it, such as Claude, you can ask for results in the chat.
+This removes step 1. You can ask for last month's spend and bookings and give the writing rules from step 2 in the same message. The server also reads tracking quality and the activity log, so it can show whether a change in the account explains a change in results. It can edit campaigns too. If you only want reports, block the editing functions in your assistant and in Meta's Business Settings.
+* **Reporting tools:** retrieve results for campaigns, ad sets and ads.
+* **Activity log:** lists changes made in the account.
+* **Signal checks:** show the condition of your tracking data.
++ **Direct connection:** data goes from Meta to your assistant.
++ **More context than a CSV:** settings and history are included.
+- **Not available everywhere:** Meta is adding ad accounts gradually.
+- **Technical documentation:** the guides address developers.
+- **Meta data only:** you can't add Google or your booking system.
+overall: Try Meta's server if your account has access and you report regularly. Otherwise, the export gives you the same main figures.
 :::
 
 ::: tool mango
-best: Asking about ads and getting the broken things thrown in
-how: "Explain my last 30 days in five sentences, and tell me if something's broken"
-Punchy Mango connects your ad account to ChatGPT or Claude, so you can ask in normal language, and it'll also notice a rejected ad or a link that doesn't open. For Rosie, that's worth more than a nicer sentence.
-Just don't expect a report. There's nothing to send, no page with charts and no monthly email. It also can't tell you which ages booked, because it doesn't split results by age, place or placement.
-+ Finds what's broken and prepares the fix
-+ The free plan's 15 tasks are enough for this
-- You write and send the report yourself
-- No breakdowns
-overall: Overall, good for Rosie's own questions, and Walt needs something else.
+best: A plain summary combined with a check for problems
+Punchy Mango is an AI agent for paid ads on Meta and nine other platforms. You use it in ChatGPT, Claude or Cursor (now Grok Build), and it reads up to 90 days of results.
+Ask it to explain the last 30 days in five sentences and to list anything that's broken. It reports spend, results, cost per result, return and clicks, and it also finds rejected ads, faulty links and tracking problems. If you want something fixed, it prepares the change and waits for your approval. It doesn't produce a document, a dashboard or a scheduled email. You copy the text from the chat and send it yourself.
+* **Results by level:** compares campaigns, ad sets and single ads.
+* **Error check:** covers rejections, links and tracking.
+* **Prepared fixes:** are applied only after you agree.
++ **Explanation and action together:** a problem in the report can be solved in the same chat.
++ **Free plan:** 15 tasks a month cover a monthly report.
++ **Ten platforms:** the same question works for Google or TikTok.
+- **No shareable report:** clients can't open a page or a chart.
+- **Limited metrics:** no reach, frequency, or breakdown by age and place.
+overall: Punchy Mango suits owners who want to understand and fix their own account. For regular reports to other people, choose Data Bloo or Porter Metrics.
 :::
 
 ::: tool metaanalyzer
-best: Not saying something wrong with a lot of confidence
-how: Letting it check my explanation before it goes to Walt
-This free project teaches Claude Code how Meta's delivery works, with guides based on Meta's documentation. It stops the classic mistake, where the AI says "Stories is more expensive, switch it off" and that's bad advice.
-You need to be okay with a terminal. If you're not, you can still read the guides. They're in fairly normal English.
-+ Better explanations
-+ Works with an export
-- Only for Claude Code
-- Too technical for most people who need a simple report
-overall: Overall, for the one person in the family who fixes the printer.
+best: More accurate explanations of why results changed
+Meta Ads Analyzer is a free, open source project for Claude Code. It adds nine reference guides based on Meta's documentation, so the AI can explain results with knowledge of how Meta delivers ads.
+This prevents a common error. If Stories shows a higher cost per sale than the feed, an AI may recommend turning Stories off. Meta often spends there because further sales in the feed would have cost even more. The project calls this the breakdown effect and explains it. You can use it with a CSV or a screenshot. Live data requires your own Meta developer app and a token that has to be renewed about every 60 days.
+* **Reference guides:** cover pacing, auctions, the learning phase and bidding.
+* **Diagnosis:** looks for creative fatigue and overlapping audiences.
+* **Optional live connection:** retrieves data through Meta's API.
++ **Better reasoning:** advice takes Meta's system into account.
++ **Works with exports:** no developer app is needed for files.
+- **Claude Code required:** it isn't made for the normal chat.
+- **Setup by command line:** unsuitable for most business owners.
+overall: This project fits technical users who write reports for others. Everyone else can read its guides and keep the simpler workflow.
 :::
 
 ::: tool databloo
-best: Summaries and slides from a tool that can't touch your ads
-how: One page a month, without charts
-Data Bloo reads your ads and turns them into summaries, dashboards or slides. You can use it from Claude or ChatGPT, and since it's only able to read, you could let Walt ask questions himself.
-Imagine that. No report at all, just Walt asking his own questions.
-+ Nothing can go wrong in the account
-+ Free with one account
-- One user on the free plan, so Rosie or Walt
-- Costs $24.99 a month from the second account on, if you pay yearly
-overall: Overall, my pick if your reader likes to ask back.
+best: One-page summaries for a reader who asks follow-up questions
+Data Bloo is a reporting tool for marketing data with more than 20 sources, including Meta Ads, Google Ads and Google Analytics. It creates AI dashboards, summaries and slide decks and also works inside Claude and ChatGPT.
+Its executive summary is close to the goal of this guide: one page in plain English on what changed, why, and what to do next. Reports are shared through a link that shows current figures. The connection is always read-only, so you can let the owner ask questions without risk to the account. After a 14-day trial, one account and one user are free. Up to 10 accounts cost $24.99 a month with yearly billing.
+* **Executive summary:** explains the period on a single page.
+* **AI dashboards:** add a written explanation to each number.
+* **Branding:** applies your logo and colors.
+* **Share links:** can be protected with a password.
++ **Closest to a finished report:** text and charts come together.
++ **No risk to campaigns:** it can't change or delete anything.
++ **Low entry cost:** free for a single ad account.
+- **Credits for text:** each summary uses 10 of the 150 monthly credits on the smallest paid plan.
+- **One user on Free:** the owner and the advertiser can't both have a login.
+overall: Data Bloo is the best fit if someone else reads your report every month. It isn't meant for managing ads.
 :::
 
-## Reports that look like reports
+## For dashboards and visual reports
 
 ::: tool porter
-best: A page with a few big numbers, for free
-how: Three numbers, one picture of the best ad, done
-With Porter Metrics you build a report once and it stays up to date. You can connect three accounts for free, with the last 30 days.
-You decide what's on it. The temptation will be to add more. Don't. If there are eleven boxes on it, you've rebuilt Ads Manager.
-+ Always there when someone asks
-+ Free for one family business
-- No comparing with last summer on the free plan
-- Charts don't explain themselves
-overall: Overall, good next to the ten sentences, and not in place of them.
+best: A live page with a few key figures
+Porter Metrics brings marketing data from more than 40 sources into Looker Studio, Google Sheets, Claude and ChatGPT. It's used by marketing teams and agencies for recurring reports.
+You build the page once, and it stays current. For a non-specialist, limit it to spend, bookings, cost per booking and the best ad, and add your short text above the figures. More charts bring back the original problem. The free plan covers three connected accounts and 30 days of history, which is enough for the current month. A comparison with last year requires a paid account at $15 a month, or $12.50 billed yearly.
+* **Templates:** 175 reports and dashboards to start from.
+* **Combined sources:** shows ads next to Google Analytics or Shopify.
+* **Scheduled emails:** deliver the report every week.
++ **Always available:** the reader doesn't have to ask for an update.
++ **Free for one business:** three accounts are included.
++ **Several formats:** use a dashboard, a sheet or a chat.
+- **Charts without explanation:** you still need to add the text.
+- **Little history on Free:** 30 days don't allow a monthly comparison.
+overall: Porter Metrics is a good choice if your reader wants to look things up. Combine it with the ten-sentence report.
 :::
 
 ::: tool metricool
-best: Places that post a lot and advertise a little
-how: The windmill photo as a normal post and as an ad, next to each other
-Metricool shows your normal posts and your ads in one spot. For Windmill Nine that's a nice story: the free post reached this many, the paid one that many.
-There's a free plan for one brand, with 30 days of numbers.
-+ Easy to look at
-+ You can plan your posts in it
-- Not much depth on ads
-- Won't write the sentences for you
-overall: Overall, for people who are the whole marketing department.
+best: Showing ads next to regular social media posts
+Metricool is a social media management tool for planning posts, answering messages and measuring results. It also includes Facebook, Google and TikTok ads.
+It's useful when the same person posts and advertises. A report can show how many people a normal post reached and how a paid ad compared with it, which most owners understand quickly. The free plan covers one brand with 30 days of analytics. Reports can be generated automatically on paid plans, starting at $25 a month for up to five brands. The ad data stays fairly general, so use Ads Manager when a figure needs an explanation.
+* **Combined analytics:** paid and unpaid results in one tool.
+* **Automatic reports:** create a document from your social data.
+* **Content planner:** schedules posts on several networks.
++ **Easy to read:** designed for social media managers and not for analysts.
++ **Several jobs in one:** planning, inbox and reporting.
+- **Limited ad detail:** it's less precise than Meta's own reports.
+- **Custom templates cost more:** they're part of the Advanced plan from $67.
+overall: Metricool suits small businesses where social posts matter as much as ads. For ad reports alone, it offers less than Data Bloo.
 :::
 
 ::: tool motion
-best: Readers who understand pictures better than tables
-how: The best and the worst ad next to each other, and one line under each
-Motion shows ads as pictures with their results. You could put that in front of Walt and he'd get it at once. Kid under the windmill, good. Empty course, bad.
-It's made for companies with lots of ads, though, and the main plan has no public price.
-+ Nobody has to know a single abbreviation
-+ Good for talking with a designer
-- Way too big for two ads and a video
-- You need to ask what it costs
-overall: Overall, steal the idea with two screenshots until you're bigger.
+best: Reports for designers and creative teams
+Motion analyzes ad creatives from Meta, TikTok, YouTube and LinkedIn. It places images and videos next to their results and groups them by features such as hook, format or message.
+People who don't read tables can see at once which ads worked. AI tags each ad automatically, and a one-click analysis writes a summary of what to keep and what to stop. Shared reports use live data, and you can hide sensitive figures from freelancers. Motion is made for teams that test many ads. The Professional plan has no public price, and the free Community plan is still a waitlist.
+* **Visual reports:** show the ad and its metrics side by side.
+* **AI tagging:** sorts ads by hook, format and angle.
+* **Frame analysis:** shows where viewers stop watching a video.
++ **Clear for non-specialists:** results are linked to pictures.
++ **Useful for the next ad:** patterns become visible across many creatives.
++ **No limit on colleagues:** Professional includes any number of seats.
+- **No public price:** you have to speak to sales.
+- **Too extensive for small accounts:** a few ads don't show a pattern.
+overall: Motion is worth a trial if your team produces new ads every week. With three or four ads, screenshots do the same job.
 :::
 
 ::: tool piktochart
-best: The once-a-year version for the wall
-how: "Our summer in five numbers", printed, next to the coffee machine
-Piktochart turns text into an infographic. It's too much for every month. But at the end of a season, a page with "61 birthday parties, $1,700 in ads, 1 broken windmill" is something people look at.
-Free includes two PNG downloads. Pro is $15 a month, or $10 when you pay for a year.
-+ Makes numbers friendly
-+ No designer needed
-- You type in the numbers yourself
-- Pretty can hide a bad month
-overall: Overall, fun, and you don't need it.
+best: A designed summary for a yearly or seasonal review
+Piktochart creates infographics, reports, presentations and social graphics from text, documents or templates. It's aimed at people without design experience.
+It fits an occasional report that many people will see, such as a season summary for staff or partners. Paste your finished text and four or five figures, let the AI create a layout and correct it by hand. There's no connection to Meta, so each number is entered manually. On the free plan, you can download two PNG files. Pro costs $15 a month, or $10 with yearly billing, and allows unlimited PNG downloads.
+* **AI generator:** turns a prompt or document into a visual.
+* **Templates:** cover infographics, one-page reports and slides.
+* **Brand kit:** stores logos, colors and fonts on the Business plan.
++ **Attractive result:** no design software is required.
++ **Editable layout:** you can correct every element.
+- **Manual data entry:** unsuitable for weekly reports.
+- **PDF and PowerPoint cost more:** they require Business at $20 a month.
+overall: Piktochart is a good addition once or twice a year. For monthly reports, the design work takes longer than the text.
 :::
 
 ::: tool gomarble
-best: Explanations every time something moves
-how: Reading "why" for a week, and seeing if I agree
-GoMarble has agents that watch the account and write down why a number changed. In words. It's exactly the idea of this post, as a product.
-It starts at $139 a month, and that plan only reads. Rosie's whole ad budget is $310, so no.
-+ The reason comes with the number
-+ Several platforms
-- Costs almost half of what this account spends
-- Made for marketing teams, and it sounds like that
-overall: Overall, for companies where someone asks "why?" every single day.
+best: Written explanations whenever results change
+GoMarble provides AI agents that monitor ad accounts, explain changes and prepare actions. It connects to Meta, Google and other platforms and is used by agencies and in-house teams.
+Its agents check performance daily and describe the cause of a change, for example an ad that lost effect while spend stayed the same. Weekly reports can go to Slack or Gmail automatically. The Copilot plan costs $139 a month, reads up to five ad accounts and can't edit campaigns. Making changes requires Operator at $399. For the example account with $310 in monthly spend, that's out of proportion.
+* **Root cause analysis:** estimates which campaign caused a decline.
+* **Scheduled reports:** arrive weekly with results and next steps.
+* **Anomaly alerts:** compare today with recent days.
++ **Reasons are included:** the report explains the figures.
++ **Runs without a request:** monitoring continues on its own.
++ **Suitable for client work:** white-label reports from Operator.
+- **High price for small budgets:** the first plan costs more than many accounts can justify.
+- **One seat on Copilot:** teams need the larger plan.
+overall: GoMarble fits teams that have to explain changes in several accounts every week. A single small business doesn't need it.
 :::
 
-## Words that give you away
+## Which reporting method should you choose?
 
-If you find one of these in your report, somebody (you or the AI) is hiding behind it:
+- **One reader, once a month:** export the data and write the report with Claude.
+- **A reader who asks many questions:** Data Bloo, because access is read-only.
+- **A page that's always current:** Porter Metrics with four figures at most.
+- **You also want to fix problems:** Punchy Mango or Meta's own server.
+- **Reports for a creative team:** Motion.
+- **Several accounts with frequent changes:** GoMarble.
 
-- **"Strong engagement"** means people liked it and didn't buy.
-- **"Brand awareness"** often means we don't know.
-- **"In the learning phase"** means wait, which is fine. Say "it's too early to tell".
-- **"Up 100%"** can mean from one to two.
-- **"Overall positive trend"** means please don't ask.
+## FAQ
 
-## So, what would I use?
+### Can ChatGPT or Claude create a Facebook ads report?
 
-- **One business, one reader, once a month:** the export and **Claude**. Costs nothing and it's done before lunch.
-- **Your reader likes to ask questions:** **Data Bloo**.
-- **You want a page that's always there:** **Porter Metrics**, with three numbers on it.
-- **You show ads to creative people:** **Motion**, or two screenshots.
-- **You're worried that something's broken:** **Punchy Mango**, and write the report yourself.
+Yes. Both can read an export from Ads Manager and write a summary. With a connector, they can also retrieve the figures directly. Check the totals against Ads Manager before you send the report.
 
-I hope that ad platforms will just talk like this one day. "You paid $310 and got around 11 parties, and the sunset video is a dud." There's no technical reason for them not to. Meta could write that sentence tomorrow, though I'm not holding my breath for the part with the dud.
+### What should a simple Facebook ads report include?
 
-Until then, write it for one real person, and read it out loud before you send it. And if you're ever near a windmill, bring your own ball. The ones there are always chipped.
+Include the amount spent, the result, the cost per result, a comparison with the previous period, the best and weakest ad, and the next step. Leave out metrics that the reader can't act on.
+
+### How often should I send a Facebook ads report?
+
+Monthly is enough for most small businesses, since weekly results vary a lot at low budgets. Weekly reports make sense when someone decides on budgets or new ads every week.
+
+### What is a good ROAS for Facebook ads?
+
+It depends on your margin. If you keep 40% of the price after product costs, you break even at a ROAS of 2.5. State this break-even figure in the report, so the reader can interpret the number.
+
+### Why does Meta show more sales than my own system?
+
+Meta also counts people who saw or clicked an ad and then bought through another route. It may count a sale that another platform claims too. Use your own system for the total and Meta's figure to compare ads.

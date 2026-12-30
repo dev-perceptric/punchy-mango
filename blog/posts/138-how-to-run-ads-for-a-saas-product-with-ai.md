@@ -3,323 +3,407 @@ title: How to run ads for a SaaS product with AI
 keyword: run saas ads with ai
 kind: How to
 live: 2027-02-09T06:33:00Z
-desc: Run SaaS ads with AI without paying for trials that never convert. The payback math, first keywords, tracking trials and paid plans, week by week, and 13 tools.
+desc: Learn how to run SaaS ads with AI, from customer payback and search keywords to tracking paid users and a six-week test plan, with 13 useful tools.
 ---
-A free trial is the most expensive free thing in software.
+Ads for a SaaS product are harder to judge than ads for an online store. A visitor starts a trial today, but you may not know for two or three weeks whether that person becomes a paying customer.
 
-Think about it. Somebody clicks your ad, and you pay. They look around the site and sign up, and your dashboard throws a little party. Then they log in once, get distracted by lunch, and you never see them again. You bought that. It's in your report as a success.
+AI can help with keyword research, ad copy, campaign setup and analysis. It can't decide what a customer is worth to you, and it will optimize for the wrong users if the ad platform only sees trial sign-ups.
 
-That's what makes SaaS ads tricky. An online shop knows by tonight if an ad worked. You know in two or three weeks, if you're lucky, and by then you've spent the next two weeks' budget as well.
+This guide shows how to calculate an acceptable customer cost, choose the first channel, measure activated and paid users and run a six-week test. At the end, you'll find 13 tools for the individual steps.
 
-So the clever part isn't getting an AI to write 40 headlines. It's telling the ad platform which trials turned into money, and having enough patience to wait for that.
+## What you need before you start
 
-I'll do this with one small, invented product. We'll work out what a customer may cost, pick the first platform, set up the counting, and go through the first six weeks. (Yes, six. I'll explain.) After that there are 13 tools and what I'd use each one for.
+- **A working product with paying customers.** With fewer than about ten, interviews and direct outreach usually teach you more than ads.
+- **Your trial figures.** You need the share of trials that become paying customers and the average time they stay.
+- **A landing page** that shows the product, the price and the next step.
+- **Conversion tracking** and access to your billing data.
+- **A test budget for at least six weeks.** The example below uses $60 a day.
 
-Let's start with a number that may ruin your morning.
+Paid ads are often a poor fit for products that cost less than about $10 a month, because the click price leaves little room. They're also difficult if your category has no name yet and nobody searches for it. Enterprise software with yearly contracts needs a different plan with target accounts and sales calls. Our list of [Metadata.io alternatives](/blog/best-metadata-io-alternatives) covers tools for that case.
 
-## Meet Shiftloom
+## Step 1: Calculate what a customer may cost
 
-**Shiftloom** is a scheduling app for small restaurants. The owner drags names onto shifts, the staff gets a message, nobody texts at midnight. It doesn't exist, and the figures are mine.
+Use the payback period: the number of months until a customer's margin has covered the cost of winning them.
 
-It costs **$59 a month** for each restaurant. There's a 14-day trial, and you don't need a card. After hosting and support, about 80% of the price is left, so **$47 a month**.
+The examples in this guide use scheduling software for restaurants. It costs $59 a month and has a 14-day trial without a credit card. After hosting, support and payment fees, $47 a month remains.
 
-What may a new customer cost? People love to answer this with "lifetime value", and then they multiply by some lovely long number of years. I prefer payback: **how many months until this customer has paid for the ad that brought them?**
+| Step | Assumption | Cost |
+|---|---|---|
+| Click on a search ad | $3.50 | $3.50 |
+| Trial | 8% of visitors sign up | About $44 |
+| Paying customer | 10% of trials convert | About $437 |
+| Payback | $47 margin a month | About 9 months |
 
-- **3 to 6 months:** great, spend more.
-- **Around 12 months:** okay, if customers stay and you've got cash.
-- **Over 18 months:** you're a bank now.
+The click price and sign-up rate are within the ranges the agency WebFX gives for 2026: $2 to $4 for an average Google search click and 5% to 10% for B2B service conversions. For trials without a credit card, ChartMogul's analysis of 200 B2B products from January 2026 calls 4% to 6% good and 10% to 15% great. Replace all of these with your own numbers as soon as you can.
 
-## The math that surprises founders
+As a general guide:
 
-Let's walk down the stairs, one step at a time.
+- **3 to 6 months:** strong, there's room to increase the budget.
+- **Around 12 months:** acceptable if customers stay and you can finance the wait.
+- **More than 18 months:** too long for most small companies.
 
-**The click.** WebFX, a big US agency, puts the average Google search click at $2 to $4 in 2026. Let's say $3.50.
+The table also shows where improvements matter. If the click becomes $0.50 cheaper, the customer costs about $62 less. If the trial conversion rate falls from 10% to 5%, the customer cost doubles to about $875. Better onboarding can therefore help more than better ads.
 
-**The trial.** They also put conversion rates for B2B services at 5% to 10%. I'll take 8% of visitors starting a trial. So a trial costs **about $44**.
+::: prompt Calculate my payback period
+I sell software by subscription. Ask me for these figures one at a time and don't estimate any without telling me:
 
-**The customer.** Here's the painful step. ChartMogul looked at 200 B2B software products in January 2026. For a trial without a credit card, about 4% to 6% becoming paying customers is good, and 10% to 15% is great. Suppose Shiftloom is great, at 10%. A customer costs **about $437**.
+- price per month and the margin after hosting, support and fees
+- share of trials that became paying customers in the last six months
+- average time a customer stays
+- share of visitors who start a trial
+- cost per click in my market, if known
 
-At $47 a month, that takes a bit over **nine months** to earn back. At 5% it's more than 18 months.
-
-Did you notice that the ad hardly mattered? A better headline might take the click from $3.50 to $3. Getting trials from 5% to 10% cuts the price of a customer in half. If your product loses people on day one, fix day one first. It's the best ad optimization there is, and it doesn't involve ads.
-
-::: prompt Do my payback math
-I sell software. Ask me these one by one and don't guess any of them:
-
-- price per month, and what's left after hosting, support and fees
-- how many trials become paying customers (real number, last 6 months)
-- how long customers stay
-- what a click costs in my market, if I know it
-
-Then show the cost per trial and per customer at three trial rates: my real one, half of it, and double. For each one, give me the payback in months, and tell me which of my numbers matters most.
+Calculate the cost per trial, the cost per customer and the payback in months. Show the result for my real trial conversion rate, half of it and double. Then explain which figure has the largest effect and which ones are assumptions.
 :::
 
-## Who should wait with this
+## Step 2: Choose the first channel
 
-- **You have fewer than ten paying customers.** Go and talk to people. Ads will send you strangers before you know who you're looking for.
-- **You charge $9 a month.** The math above doesn't care about your feelings. At $9, you need word of mouth, a marketplace or an app store.
-- **You sell a $40,000 contract.** That's a different job, with company lists, salespeople and a lot of waiting. A specialist agency has done it 30 times, and I'd pay for that.
-- **Nobody has a name for what you built.** If there's no word for it, nobody can search for it.
+For most SaaS products with an established category, begin with Google Search. It reaches people who are already looking for a solution.
 
-## Start with people who are complaining
+- **LinkedIn:** suitable if the buyer has a clear job title and the contract value is high. WebFX gives $5 to $10 as a typical click price, which is too expensive for the $59 product in our example.
+- **Reddit:** suitable if your buyers discuss their work in specific communities. It's usually a second channel.
+- **Meta:** useful for retargeting and for products with a broad audience, such as tools for freelancers.
 
-For most SaaS products, I'd start with Google search. You want the restaurant owner who had a bad Sunday and is typing about it on Monday.
+Run one channel until you can assess it. Splitting a small budget over three platforms gives each too little data.
 
-There are three kinds of searches, and I'd buy them in this order:
+## Step 3: Select keywords by intent
 
-1. **"I want one of these."** Restaurant scheduling app, staff rota software.
-2. **"I'm unhappy with mine."** [Big competitor] alternative, [big competitor] pricing. Few searches, very good ones. Have an honest comparison page for them.
-3. **"I have this problem."** How to make a staff schedule. Cheap, plentiful, and mostly people who want a free spreadsheet. Leave these for your blog.
+Group searches by what the person wants. Start with the first two groups:
 
-Now the words to keep out: free, template, Excel, jobs, login, and the names of competitors' help pages. "Login" is my favorite. Those people already have software. They just forgot where it is.
+1. **Category searches:** "restaurant scheduling app" or "staff rota software". These people are looking for a product.
+2. **Competitor searches:** "[competitor] alternative" or "[competitor] pricing". Volume is low, but many of these users want to switch. Send them to a fair comparison page.
+3. **Problem searches:** "how to make a staff schedule". Clicks are cheaper, but many people want a free template. Blog articles are often a better way to reach them.
 
-LinkedIn can come later, if your buyer has a clear job title and you charge enough. WebFX puts a click there at $5 to $10. For a $59 product, that's a hard no from me.
+Use phrase and exact match at the beginning. Typical negative keywords for SaaS are `free`, `template`, `excel`, `jobs`, `login`, `tutorial` and `support`. "Login" matters in particular, because these users already have an account somewhere. Think before you block `free` if you offer a free plan.
 
-## Tell Google what happened after the trial
+::: prompt Find keywords for my software
+I want to run a Google Search campaign for [product and link]. It's for [type of company] and costs [price].
 
-If you only do one section of this post properly, please pick this one.
+Read the website and suggest keywords in two groups: people looking for this type of software, and people looking for an alternative to [competitors]. Use only phrase and exact match, with no more than 10 keywords per group.
 
-Out of the box, your campaign will chase trials. And Google is very good at finding you people who start trials! Students. Competitors. A man who starts every trial. To Google, he's your best customer.
-
-So give it better information, in three steps:
-
-1. **Trial started.** The basic one. If you have it in Google Analytics, you can mark it as a key event and import it. Google's help page says you need Admin access in Google Ads and Edit access in Analytics, and it can take 24 to 48 hours to show up.
-2. **Trial that did something.** Pick the moment when somebody gets the point. For Shiftloom, that's publishing the first schedule. This happens on day one or two, so it's a quick signal, and it's a far better one.
-3. **Paid.** This happens off the ad's radar, inside your billing. You save the click ID with the sign-up and send it back when they pay. Google calls the current version "enhanced conversions for leads", and it matches on hashed emails as well. The click ID has to be less than 90 days old.
-
-Let the campaign aim for number two when you've got enough of them, and use number three to judge it.
-
-One change from last year that might bite your developer: since June 15, 2026, Google wants these uploads through its Data Manager API. An old script that sends them through the Google Ads API may simply have stopped.
-
-::: chat Sample chat with made-up numbers
-You: The campaign got 38 trials last month, and the "scheduling template" keyword brought the cheapest ones, $19 each. Should I move the budget there?
-Claude: Not yet. Of those 14 trials, one published a schedule. The keyword "restaurant scheduling app" cost $51 a trial, but 9 of its 13 trials published one.
-You: So the expensive one is cheaper.
-Claude: Yes. Per person who really used it, it’s about $74 against $266. I'd pause the template keyword.
+Then list negative keywords for existing users, job seekers, students and people looking for templates. Mark any negative that could block a real customer. State clearly which volumes and click prices are estimates. Don't change anything in my account.
 :::
 
-## What the first test costs
+Compare the suggestions with Google Keyword Planner. If your main search terms have only 40 searches a month together, a budget of $1,800 can't be spent sensibly.
 
-Shiftloom spends **$60 a day**. Google can go up to double on a single day, but over a month it won't charge more than 30.4 times the daily budget, so that's **$1,824 at the most**.
+## Step 4: Track activation and payment
 
-With our numbers it buys around 520 clicks, 42 trials and four customers. Four! You can't judge anything from four customers. That's exactly why step two above matters so much. If half of the trials publish a schedule, you've got 21 useful signals and not four.
+This is the most important step. If trials are your only conversion, Google looks for people who start trials. That includes students, competitors and users who never return.
 
-Less than $30 a day, and I'd wait or pick a narrower market. "Scheduling for pizza places" can be a real plan.
+Measure three events:
 
-## Six weeks, since a month is too short
+1. **Trial started.** Mark the event as a key event in Google Analytics and import it into Google Ads. According to Google, you need Admin access in Google Ads and Edit access in Analytics. The import can take 24 to 48 hours to appear.
+2. **Product activated.** Choose the action that shows a user has understood the value. In the scheduling example, it's publishing the first schedule. It usually happens in the first two days, so the signal arrives quickly.
+3. **Subscription paid.** Save the Google click ID with the sign-up and send it back when the customer pays. Google's method is called **enhanced conversions for leads** and can also match hashed email addresses. The click ID must be less than 90 days old.
 
-A trial takes 14 days. So whoever clicks on day 28 can't become a customer before day 42. If you judge a SaaS campaign after 30 days, you've judged about half of it.
+If your developer built an upload in the past, check that it still works. Since June 15, 2026, Google requires these uploads to go through its Data Manager API. Older scripts for the Google Ads API may have stopped.
 
-**Before week one.** Build one campaign with two ad groups: "want one" and "unhappy with mine". Keep it paused, sign up through your own ad link, and check that the trial shows up with its click ID.
+Set activation as the primary conversion once it happens often enough. Use paid subscriptions to judge the campaign. This table shows why cost per trial alone can mislead:
 
-**Week one.** Read what people typed, every day, for ten minutes. Block the silly ones. That's the whole job.
+| Keyword | Trials | Cost per trial | Activated | Cost per activated user |
+|---|---|---|---|---|
+| Scheduling template | 14 | $19 | 1 | $266 |
+| Restaurant scheduling app | 13 | $51 | 9 | About $74 |
 
-**Week two.** Look at the page. If fewer than 3% of visitors start a trial, the page isn't answering the search. Put the price, one screenshot and "no card needed" at the top, where they are.
+The first keyword looks cheaper but brings hardly any real users.
 
-**Weeks three and four.** The first trials end now. Email the ones who left and ask one question: what were you hoping it would do? You'll get better ad copy out of eight replies than out of any AI.
+## Step 5: Write ads and landing pages
 
-**Week five.** Switch off keywords that bring trials and no activity. Give their money to the others.
+Create one landing page for each keyword group. A person who compares products needs different information from someone who sees your category for the first time.
 
-**Week six.** Count customers, and work out the payback again with your own numbers. Now you've got something to decide with.
+Place these elements at the top of the page:
 
-## When do I pull the plug?
+- what the software does and for whom
+- a screenshot of the actual product
+- the price, or at least the starting price
+- the trial terms, such as "14 days, no card required"
 
-- **$500 spent and fewer than five trials:** wrong searches or a weak page. Stop and look.
-- **20 trials and nobody used it:** stop the ads and watch five people try your product. The problem lives in there.
-- **Payback over 18 months after six weeks:** pause. You can raise the price, sell yearly plans, or ask for a card. In ChartMogul's data, trials with a card converted more than five times as often. You'd get fewer sign-ups, though, so test it carefully.
-- **Payback under nine months:** add 20% every other week, for as long as it holds.
+Support tickets, cancellation reasons and sales calls are good sources for ad copy, since they contain the words your customers use. Remove names and personal data before you give them to an AI app.
+
+::: prompt Write SaaS search ads from customer language
+Here are [number] support messages and cancellation reasons without personal data: [text]
+
+Find the problems customers mention most often and quote their typical wording. Then write 15 headlines of up to 30 characters and 4 descriptions of up to 90 characters for the keyword group [group].
+
+Use only features and prices from this page: [link]. Mention the trial terms in at least two lines. Show character counts and mark every claim you can't verify.
+:::
+
+## Step 6: Set the budget and launch
+
+At $60 a day, Google can charge up to 30.4 times the daily budget per month, or $1,824. Based on the assumptions in Step 1, this buys about 520 clicks, 42 trials and four customers.
+
+Four customers aren't enough to compare keywords. If half of the trials activate the product, you get about 21 activated users, which is a much better basis. With less than $30 a day, choose a narrower market, such as scheduling software for one type of restaurant.
+
+Before you switch the campaign on:
+
+1. Create one campaign with two ad groups: category and competitor searches.
+2. Turn off the Display Network and decide whether you want search partners.
+3. Keep the campaign paused and complete a trial sign-up through your own tagged link.
+4. Check that the trial appears in your database with its source and click ID.
+
+For the campaign settings in detail, see [how to build a Google search campaign with AI](/blog/how-to-build-a-google-search-campaign-with-ai).
+
+## Step 7: Review the campaign for six weeks
+
+With a 14-day trial, someone who clicks on day 28 can't become a customer before day 42. A decision after 30 days would ignore nearly half of the users.
+
+- **Week 1:** read the search terms every day and exclude unsuitable ones. Don't change anything else.
+- **Week 2:** check the landing page. If fewer than 3% of visitors start a trial, compare the page with the search terms.
+- **Weeks 3 and 4:** the first trials end. Ask users who left what they expected from the product.
+- **Week 5:** pause keywords that bring trials but no activation, and move their budget.
+- **Week 6:** count paying customers and calculate the payback again with real figures.
+
+::: prompt Review my SaaS campaign
+Compare all keywords of the last [number] days by spend, trials, activated users and paying customers. I'm attaching the activation and payment data from our system: [data]
+
+Calculate the cost per activated user for each keyword. Ignore users whose 14-day trial hasn't ended when you calculate paid conversion. Point out where the data is too small for a decision.
+
+Suggest up to three changes and explain the reason for each. Don't apply them until I agree.
+:::
+
+## Common problems with SaaS campaigns
+
+- **$500 spent and fewer than five trials:** the searches don't match the offer, or the page is unclear. Pause and review both.
+- **Twenty trials and no activation:** stop the ads and watch several new users try the product. The onboarding needs work.
+- **Many trials from students or competitors:** optimize for activation and exclude more search terms.
+- **Payback above 18 months after six weeks:** test a higher price, a yearly plan or a trial with a credit card. In ChartMogul's data, trials with a card converted more than five times as often, but expect fewer sign-ups.
+- **Payback below nine months:** raise the budget by about 20% every two weeks while the result holds.
 
 ## 13 tools for running SaaS ads
 
-I put these together from the companies' own sites and docs. I don't have a restaurant app to try them on, so take "how I'd use it" as a plan.
+You don't need all of these. The selection is grouped by task and based on each company's website, documentation and pricing page, read in December 2026.
 
 ::: names
 :::
 
-## Finding the searches and fixing the page
+## Tools for research, pages and copy
 
 ::: tool keywordplanner
-best: Finding out if anyone searches for your category at all
-how: Typing in "restaurant scheduling app" and hoping that the number isn't zero
-It's inside Google Ads, it's free, and it answers the scariest question a founder has. Are there people looking for this?
-You'll see related searches, a rough monthly volume and what a click tends to cost. If your best phrase has 40 searches a month, no agent on earth can spend $1,800 on it.
-Treat the numbers as weather. Useful, and not a promise.
-+ Tells you the size of the pond
-+ Click prices for your own payback math
-- You have to enter billing details to get in
-- Knows words, and has no clue about your product
-overall: Overall, half an hour here can save you a whole quarter.
+best: Checking demand before you spend money
+Keyword Planner belongs to Google Ads and is used for keyword research. It suggests related searches and shows estimated volumes and click prices for a country or region.
+Use it in Step 1 for a realistic click price and in Step 3 to see whether people search for your category at all. Enter your own keywords as well as the website of a competitor. In accounts with little spend, volumes may appear only as broad ranges. The tool doesn't know your product, so sort the suggestions by intent yourself or with an AI assistant.
+* **Search volume:** estimates monthly demand by location.
+* **Bid ranges:** show typical prices for the top of the page.
+* **Website input:** suggests keywords from any URL.
+* **Forecast:** estimates clicks and costs for a list.
++ **Free:** you need only a Google Ads account.
++ **Data from Google:** covers the channel you plan to use.
+- **Billing setup required:** you have to complete the account first.
+- **Broad estimates:** don't treat forecasts as targets.
+overall: Keyword Planner should be the first tool for every new SaaS search campaign. It also shows early whether a market is too small.
 :::
 
 ::: tool semrush
-best: Seeing which searches a bigger rival pays for
-how: Looking up two competitors and noting which keywords they never stop buying
-If a competitor with more money than you has been paying for the same phrase for a year, there's a decent chance that it works.
-Semrush's Advertising Toolkit shows the ads and keywords of other companies on Google. It can also draft a campaign from your website, with keywords to exclude, and launch it.
-It's $99 a month, so I'd pay for one month, write everything down and cancel. You don't need to spy every day.
-+ Learns from other people's budgets
-+ Suggests what to block
-- Too expensive to leave running for one small product
-- Their SEO plans are something else, so read before you click
-overall: Overall, a good one-month purchase.
+best: Researching competitors' paid keywords
+Semrush collects data on search visibility and on competitors' marketing. Its Advertising Toolkit is a separate product for Google and Meta ads.
+For SaaS companies, it's most useful in established categories. You can look up which keywords a competitor buys, how its ads are written and which terms it has used for a long time. A keyword that several rivals pay for over months is worth testing, although it doesn't prove a profit. The toolkit can also draft campaigns with negative keywords. It costs $99 a month, so a single month of research may be enough.
+* **Competitor keywords:** shows estimated paid search terms.
+* **Ad examples:** collects current and past text ads.
+* **Campaign assistant:** creates a draft from your website.
+* **Negative suggestions:** finds terms to exclude.
++ **Useful for competitor campaigns:** shows how others position themselves.
++ **Trial available:** seven days to test the toolkit.
+- **Separate price:** SEO plans don't replace the Advertising Toolkit.
+- **Estimated data:** small competitors may be missing.
+overall: Semrush is a good short-term purchase before launch. A continuous subscription is worthwhile only if you check competitors regularly.
 :::
 
 ::: tool webflow
-best: Making a page for each kind of search
-how: One page for "want one", one for "unhappy with mine", and both live by Thursday
-A person who searched for an alternative to a competitor shouldn't land on your homepage and a drawing of happy people pointing at a laptop.
-With Webflow you can copy a page and change it without asking a developer. It connects to Claude too, so you can have the first version written into the page and then fix it yourself.
-If your site runs on something else, stay there. Moving a website for one campaign is a great way to never start the campaign.
-+ New pages without waiting for engineering
-+ AI can do the first draft
-- Doesn't make sense if your site isn't on it
-- Pretty is easy, and clear is still up to you
-overall: Overall, for a small team this is the difference between one page and four.
+best: Building landing pages without a developer
+Webflow is a visual website builder and content management system. Marketing teams can create, duplicate and publish pages without using engineering time.
+That's valuable in Step 5, where each keyword group needs its own page. Build one good page with screenshot, price and trial form, then copy it for competitor searches and adjust the text. Webflow also connects to Claude, so an AI assistant can prepare a first version. If your current website already lets you duplicate pages, stay with it. A complete website move would only delay the campaign.
+* **Visual editor:** controls layout and content in the browser.
+* **Reusable components:** keep prices and forms consistent.
+* **AI connection:** creates and edits content by instruction.
+* **Hosting:** publishes pages directly.
++ **Independent of releases:** pages don't wait for product development.
++ **Affordable start:** a free plan, and Basic from $15 a month billed yearly.
+- **Learning effort:** the editor has many options.
+- **Limited use without a Webflow site:** separate domains complicate tracking.
+overall: Webflow suits SaaS teams that publish pages often. For a single test page, use the system you already have.
 :::
 
 ::: tool claude
-best: Turning support tickets into ad copy
-how: Pasting in 60 tickets and cancel reasons, and asking for the exact words people use
-Founders write "streamlined workforce coordination". Their customers write "Dave didn't know he was working". One of these is an ad.
-Give Claude your tickets, calls and cancel emails, with the names taken out. Ask for the sentences that keep coming back. It can write headlines from those, and it's good at arguing with your pricing page as well.
-Tell it that Google headlines stop at 30 characters, or you'll be cutting all evening.
-+ Finds the sentence you're too close to see
-+ The free version will do
-- Will happily invent a feature that you don't have
-- Can't see your ad results unless you connect something
-overall: Overall, start with this one, even if you skip the other twelve.
+best: Analyzing customer feedback and preparing ad copy
+Claude is an AI assistant that works with long documents and can connect to other software. It's useful for the text and analysis work around a campaign.
+You can provide support messages, reviews and call notes and ask for repeated problems and wording. Claude can then write headlines, compare a landing page with the ad and calculate payback scenarios. To see live campaign figures, it needs a connection to your ad account, for example through one of the tools below. Always check features and prices in the copy, because the assistant may describe functions you don't offer.
+* **Long inputs:** processes many tickets or documents together.
+* **Files and tables:** calculates results from an export.
+* **Connectors:** link ad accounts, CRM or website tools.
+* **Projects:** keep product facts and rules in one place.
++ **Versatile:** helps in almost every step of this guide.
++ **Free version:** sufficient for a first plan, with usage limits.
+- **No own market data:** search volumes need another source.
+- **Verification needed:** claims and calculations must be reviewed.
+overall: Claude is a good general assistant for a small SaaS team. ChatGPT can do the same work if you already use it.
 :::
 
-## Running the campaigns
+## Tools for managing campaigns
 
 ::: tool googleads
-best: Search ads for people who are already looking
-how: One campaign, two ad groups, phrase and exact match, and Search partners switched off
-There's no way around it, and there's no fee. The helper inside, Ask Advisor, can suggest keywords and explain why an ad was refused, if your account has it.
-For SaaS, look at "Conversions" in the settings before anything else. Check which ones are marked as primary. If a page view is in there, you're training a very expensive machine to find page views.
-+ Reaches people at the right moment
-+ You can import what happened after the click
-- Recommendations tend to end with a bigger budget
-- Complicated enough to hide mistakes
-overall: Overall, the first $1,800 goes here.
+best: Reaching people who are searching for your type of software
+Google Ads is the platform where the search campaign runs. You need it regardless of which AI tool you add.
+For SaaS, check the list of conversions first. Only trials or, better, activated users should be marked as primary. If a page view counts as a conversion, automatic bidding optimizes for the wrong goal. Google's AI features can suggest keywords and texts and answer questions about the account. Review recommendations to raise the budget or expand keywords carefully, since you have little data in the first weeks.
+* **Search campaigns:** show ads for selected terms.
+* **Conversion import:** accepts Analytics events and offline payments.
+* **Search terms report:** lists actual searches.
+* **Ask Advisor:** explains results and settings in supported accounts.
++ **High intent:** reaches people at the time of research.
++ **Complete control:** all settings and reports are available.
+- **Complex interface:** wrong defaults are easy to overlook.
+- **Competitive prices:** established software categories can be expensive.
+overall: Google Ads is the right first channel for most SaaS products with existing demand. Use the other tools to set it up and review it.
 :::
 
 ::: tool opusg
-best: Reading and blocking searches from a chat
-how: "Which searches brought trials last week, and which ones brought students?"
-Search terms are where a small SaaS budget leaks, and Opus Growth lets you ask about them and add the blocks after a preview.
-It connects analytics and SEO tools next to the ads. That's useful for software, since you want to know if you're paying for a click that you'd have got for free two lines further down.
-It costs $49 a month with one account per platform. The seven-day trial doesn't need a card (they've read the statistics too).
-+ Handles negative keywords
-+ Paid and free search in the same conversation
-- No free plan
-- No pictures or videos
-overall: Overall, my pick if Google is your main channel and you like asking questions.
+best: Reviewing search terms from an AI chat
+Opus Growth is an MCP server that connects advertising, analytics and SEO accounts to ChatGPT, Claude, Cursor and other AI apps.
+It covers the most frequent task of the first week. You can ask which searches cost money without a trial, and it prepares negative keywords for your approval. Because Google Analytics and Search Console can be connected too, you can also compare paid and organic results for the same term. That helps software companies avoid paying for searches they already win. It costs $49 a month for one ad account per platform.
+* **Search term analysis:** finds irrelevant queries and their cost.
+* **Change preview:** shows negatives and match types before applying them.
+* **Analytics data:** adds behavior after the click.
+* **Several ad platforms:** can include Meta, LinkedIn or Reddit later.
++ **Negative keywords in chat:** not every ad connector offers this.
++ **Trial without a card:** seven days with your own account.
+- **No free plan:** you pay from the second week.
+- **No image or video creation:** creatives need another tool.
+overall: Opus Growth is a strong choice if Google Search is your main channel. For a single small campaign, the reports in Google Ads may be enough.
 :::
 
 ::: tool trueclicks
-best: A free second pair of eyes
-how: Connecting it in week two and sorting by "wasting money"
-TrueClicks runs a big list of checks on Google and Microsoft accounts. Dead links, odd settings, budgets that run out at noon.
-It's free up to $50,000 a month in ad spend. At $1,824, you've got some space.
-It doesn't know that your trial has a 14-day tail, so it may tell you that something's bad when it's only young.
-+ Free at your size, with every feature
-+ You can ask it things from ChatGPT or Claude
-- Search only, more or less
-- Lots of findings, and some don't matter for you
-overall: Overall, there's no good reason not to connect it.
+best: A free technical check of the search account
+TrueClicks is audit and management software for Google and Microsoft Ads. It compares an account with more than 100 best practices and gives it a score.
+Connect it before launch and again after a few weeks. It can find broken links, conflicting settings, budget limits and structural errors that a founder may overlook. The free plan covers ad spend of up to $50,000 a month, far above the budget in our example. Findings still need context. The tool can't know that trials from last week may turn into customers later.
+* **Account score:** summarizes the state of the account.
+* **Prioritized findings:** explain issues and possible effects.
+* **Bulk fixes:** correct similar errors together.
+* **AI access:** answers questions through an MCP connection.
++ **Free for small budgets:** all important checks are included.
++ **Independent view:** complements Google's own recommendations.
+- **Technical language:** some findings require PPC knowledge.
+- **Only search platforms:** it doesn't audit LinkedIn or Reddit.
+overall: TrueClicks is worth connecting for any SaaS company with a Google Ads account. Work on errors first and don't chase the score itself.
 :::
 
 ::: tool mango
-best: Founders who do the ads between two releases
-how: A paused search campaign from one message, and a Monday check for broken links
-Punchy Mango lives in Claude, ChatGPT or Cursor (now Grok Build). For a technical founder that's handy, since the ads are in the window that's open anyway.
-You describe the product and it suggests a search campaign, which it creates switched off once you agree. It looks for dead landing pages and tracking that stopped, and that happens a lot at companies that ship on Fridays. If you want to try Meta, LinkedIn or Reddit later, it's the same connection.
-For SaaS on Google it leaves out important things, though. It can't show you what people typed and it can't block words. You'd do that part in Google Ads by hand or with another tool. And it doesn't know which trials paid, unless that's counted in the ad platform.
-+ You approve each change, one by one
-+ Ten ad platforms, in case search is too small
-+ Free for one account
-- No search terms and no negative keywords
-- Can't upload your paid customers to Google
-overall: Overall, good for building and keeping watch. Pair it with something that reads searches.
+best: Founders who want to create campaigns from an AI app
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to ten ad platforms. It's meant for small teams that manage ads alongside other work.
+For this guide, it can create a paused Google Search campaign from your product details, check for broken landing pages and tracking errors and compare results by campaign and ad. It can also prepare images and campaigns for LinkedIn, Meta or Reddit if you add a channel later. Two parts of Step 3 and Step 7 aren't covered: it doesn't show search terms and can't add negative keywords. Use Google Ads or Opus Growth for those.
+* **Campaign setup:** drafts keywords, ads and budget for your approval.
+* **Account check:** finds rejected ads, dead links and missing tracking.
+* **Creative tools:** makes images and videos for social campaigns.
+* **Spending limit:** restricts the daily budget per ad account.
++ **Approval before changes:** new campaigns stay paused until you decide.
++ **Several channels:** one connection for search and social ads.
++ **Free to test:** up to 15 tasks a month for one ad account.
+- **No search term management:** a second tool is necessary for Google.
+- **No upload of paying customers:** payment data must reach Google another way.
+overall: Punchy Mango is helpful for setup and for later tests on social platforms. It shouldn't be the only tool for a Google Search campaign.
 :::
 
 ::: tool notfair
-best: Finding out if your last change helped
-how: One change a week, and asking about it two weeks later
-With a slow product, you forget what you did. You paused a keyword, trials went up, and was that you or the weather?
-NotFair remembers. It compares before and after for each change, and can undo it in Google Ads. For a trial with a two-week delay, look at the result later than you'd like to.
-You get a week without limits and then 300 operations a month for free.
-+ A memory for your experiments
-+ Undo on Google
-- Paid monthly, it's $99
-- With few trials, "before and after" can be noise
-overall: Overall, for people who change things and then wonder.
+best: Measuring the effect of a campaign change
+NotFair connects Claude, ChatGPT and other AI agents to Google Ads, Meta, LinkedIn, Reddit and further platforms. It's especially detailed for Google Ads.
+It records changes and compares results before and after. In a SaaS account, where the effect appears with a delay, that log prevents wrong conclusions. If you paused a keyword two weeks ago, you can ask what happened to trials since then. Many Google changes can be undone. With only a few trials a week, a difference may still be coincidence, so look at clicks and activation as well.
+* **Change history:** keeps a record of decisions and results.
+* **Search term tools:** finds and applies negative keywords.
+* **Batch changes:** handles several edits in one approval.
+* **Undo:** reverses supported Google Ads changes.
++ **Good fit for long sales cycles:** past changes remain traceable.
++ **Free plan:** 300 operations a month after an unlimited first week.
+- **High next price:** Growth costs $99 a month, or $950 a year.
+- **Technical answers:** results are easier to use with some PPC knowledge.
+overall: NotFair is a good alternative to Opus Growth if a change history matters to you. The free plan is enough to test one small account.
 :::
 
-## Knowing who paid
+## Tools for measuring trials and customers
 
 ::: tool googleanalytics
-best: Counting "started a trial" and "published a schedule"
-how: Two key events, one funnel, and nothing else until those are right
-Free, and good enough for steps one and two from the tracking section. Mark both moments as key events and Google Ads can import them.
-Then build one funnel: visited, started, published. The biggest drop is your job for next week.
-Everything else in there is optional. I'd say that's 95% of it.
-+ Connects straight to Google Ads
-+ Shows where trials get stuck
-- Doesn't know who paid, without some extra work
-- Easy to get lost in
-overall: Overall, set up two events and close it.
+best: Counting trials and activated users for free
+Google Analytics measures visits and actions on a website or in an app. For a SaaS campaign, it's the simplest way to record the first two events in Step 4.
+Define one event for a started trial and one for activation, mark them as key events and import them into Google Ads. Then create a funnel with visit, trial and activation. It shows at which step users leave and whether paid visitors behave differently from organic ones. Subscriptions that are charged later on your server aren't recorded automatically. Your developer has to send them or compare them in the billing system.
+* **Key events:** mark the actions that matter.
+* **Funnel exploration:** shows losses between steps.
+* **Traffic sources:** compare campaigns and channels.
+* **Google Ads link:** shares conversions and audiences.
++ **No cost:** the standard version is free.
++ **Direct import:** no additional tool between Analytics and Google Ads.
+- **Setup errors are common:** test each event yourself.
+- **Payment data is missing:** server events need development work.
+overall: Google Analytics is sufficient for a first campaign. Keep the setup limited to the few events you use for decisions.
 :::
 
 ::: tool clarity
-best: Watching somebody's first five minutes
-how: Filtering for visitors from the ad and following ten of them to the sign-up form
-You'll see things that you can't unsee. Someone looks for the price, doesn't find it, scrolls up, scrolls down, leaves. That was $3.50.
-Microsoft gives it away for free. Be careful with your app itself, where real staff names and shifts are on the screen. I'd put it on the website and leave the product alone, or hide those fields.
-+ Free
-+ Shows the problem and not only the percentage
-- Privacy needs some thought
-- Watching recordings can eat an evening
-overall: Overall, ten recordings will change your page more than ten opinions.
+best: Seeing why visitors don't start a trial
+Microsoft Clarity records website sessions and creates heatmaps. It helps you understand a low sign-up rate that Analytics can only report as a number.
+In week 2, filter for visitors from the campaign and watch ten to twenty sessions. Look for people who search for the price, abandon the form or don't scroll to the product screenshot. Clarity's AI can summarize several sessions. Be careful inside your application, because screens may contain customer data. Limit recording to the public website or mask sensitive fields, and mention the tool in your privacy notice.
+* **Session recordings:** show clicks, scrolling and pauses.
+* **Heatmaps:** reveal which parts receive attention.
+* **Filters:** separate paid visitors from other traffic.
+* **AI summaries:** describe repeated behavior.
++ **Free without a paid tier:** suitable for every budget.
++ **Quick to install:** one tag on the website.
+- **Privacy work:** masking and consent need to be checked.
+- **Time for review:** individual recordings can be misleading.
+overall: Use Clarity if visitors arrive but don't sign up. It's one of the best free additions to a SaaS landing page.
 :::
 
 ::: tool hubspot
-best: SaaS with a demo call in the middle
-how: A stage called "used it", a stage called "paid", and the ad source on every contact
-If people talk to you before they buy, you need a place that remembers which ad they came from. HubSpot has free tools for up to two users, and that's enough for the first 50 trials.
-The reason to be careful is what comes after. Starter is from $20 a seat, and Professional is from $800 a month plus a setup fee.
-For a pure self-serve product, your billing data and a spreadsheet do the same job.
-+ Keeps the source next to the sale
-+ Free to begin with
-- The jump to the big plan is a cliff
-- Too much if nobody ever calls you
-overall: Overall, for demos yes, for self-serve not yet.
+best: Products sold through a demo or sales call
+HubSpot is a CRM with marketing and sales tools. It stores contacts, their source and the deals that follow.
+If your sales process includes a demo, activation in the product isn't the only important step. HubSpot can show which campaign brought a contact and whether the deal was won. The free tools for up to two users are enough to begin. Starter costs from $20 a month per seat, while Professional starts at $800 a month billed yearly plus a $3,000 setup fee. For a pure self-service product, billing data and a spreadsheet usually do the same job.
+* **Contact source:** records the ad or channel.
+* **Deal stages:** show progress from demo to contract.
+* **Ad connections:** link Google, Meta, LinkedIn and other accounts.
+* **Email follow-up:** contacts users during the trial.
++ **Ads and sales together:** no manual matching of leads and deals.
++ **Free entry:** suitable for the first campaigns.
+- **Expensive automation:** important functions require Professional.
+- **Maintenance:** sales has to keep deal stages current.
+overall: HubSpot makes sense for SaaS with personal sales contact. Self-service products can wait until the number of leads requires a CRM.
 :::
 
 ::: tool redditads
-best: Products that people discuss with strangers
-how: One honest ad in communities for restaurant owners, in month three
-If your buyers complain to each other online, it's probably on Reddit. You can choose the communities, and the software for it is free.
-I wouldn't start here. Trials from Reddit come slowly, and people there test your patience as well as your product. But when search is used up, and in a small market it will be, this is a more affordable second step than LinkedIn.
-Answer the comments yourself. "Does it work for a food truck?" is a customer talking.
-+ You reach people by what they care about
-+ The questions under the ad are free research
-- Slow, and hard to measure
-- An ad that sounds like marketing gets roasted
-overall: Overall, a good second channel for a product with opinions around it.
+best: A second channel for products with active communities
+Reddit Ads Manager lets you advertise in selected communities and to people with certain interests. The software is free, and you pay for the ads.
+It can suit developer tools, software for specific professions and products people compare in forums. For our restaurant example, communities for owners and managers would be the starting point. Describe the product plainly and answer questions in the comments, because users react critically to generic advertising. Reddit usually brings fewer direct trials than search. Test it after you know your activation rate from Google.
+* **Community targeting:** selects relevant subreddits.
+* **Keyword and interest targeting:** reaches related discussions.
+* **Conversion tracking:** measures sign-ups through a pixel.
+* **Max campaigns:** automate targeting and creative where available.
++ **Specific audiences:** many professions have active communities.
++ **Direct feedback:** comments reveal objections and missing features.
+- **Lower purchase intent:** people aren't searching for software at that moment.
+- **Active support needed:** unanswered criticism remains visible below the ad.
+overall: Reddit Ads is a reasonable second test after search. LinkedIn is the better option if job titles matter more than interests.
 :::
 
-## So where would I start?
+## Which tools should you start with?
 
-- **With no budget for tools:** Keyword Planner, **Claude**, **Google Analytics** and **TrueClicks**. All free, and that's a real setup.
-- **With $50 a month:** add **Opus Growth** for the searches.
-- **If you'd like to build campaigns by chatting,** and you may want other platforms, try **Punchy Mango** and keep an eye on the search terms yourself.
-- **If trials sign up and vanish:** **Clarity** first, and save the ad money.
-- **If you do demos:** **HubSpot**, the free part.
+- **Without a tool budget:** Google Ads, Keyword Planner, Google Analytics, Clarity and TrueClicks. A free AI assistant can help with copy.
+- **For regular search term work:** add Opus Growth, or NotFair if you want a history of changes.
+- **For setup across search and social:** Punchy Mango, combined with search term reviews in Google Ads.
+- **If sales calls are part of the process:** HubSpot's free tools.
+- **If trials don't activate:** pause new tools and ads and improve the onboarding first.
 
-If you want the campaign itself in more detail, here's [how to build a Google search campaign with AI](/blog/how-to-build-a-google-search-campaign-with-ai).
+## FAQ
 
-AI has made it cheap to build software, so there'll be five more scheduling apps by summer. They'll all have fine ads, because that got cheap as well. What a copycat can't buy is knowing which 21 people really used the thing, and what they had in common.
+### How much should a SaaS company spend on ads?
 
-Send those 21 an email. I'd start there.
+Plan enough for about 20 activated users in the test period. In the example above, that means around $1,800 a month at $3.50 per click. Your amount depends on click price, sign-up rate and activation rate.
+
+### Which ad platform is best for SaaS?
+
+Google Search is usually the best start if people already search for your category. LinkedIn suits expensive products for clear job titles. Reddit and Meta can add demand once your tracking works.
+
+### What is a good cost per trial?
+
+There's no general value. A trial for $50 can be better than one for $20 if more users activate and pay. Compare cost per activated user and payback period.
+
+### Should I ask for a credit card before the trial?
+
+A card requirement normally reduces sign-ups and increases the share of trials that become paying customers. Compare the final cost per customer and not only the conversion rate.
+
+### Can AI manage SaaS ads on its own?
+
+It can handle research, drafts, routine checks and approved changes. You still need to define the target cost, provide activation and payment data and review the claims. Without these inputs, automated decisions rely on trial numbers alone.

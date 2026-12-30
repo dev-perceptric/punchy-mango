@@ -3,309 +3,360 @@ title: How to choose between an ads agency, a freelancer and AI
 keyword: ads agency vs freelancer vs ai
 kind: How to
 live: 2027-02-12T21:40:00Z
-desc: Ads agency vs freelancer vs AI, with real prices, the hidden cost of your own hours, six questions that decide it, a fair four-week test, and 13 options.
+desc: Compare the real cost of an ads agency, a freelancer and AI, including your own time, with six questions, a four-week test plan and 13 options.
 ---
-Ask an agency who should run your ads, and it'll be an agency. Ask a freelancer, and agencies are overpriced. Ask an AI company, and both of them are dinosaurs.
+An agency, a freelancer and an AI tool can all manage your ads, but they solve different problems. An agency offers a team, a freelancer offers personal expertise and AI offers low-cost support for work you do yourself.
 
-I read price pages from all three sides for this. They're all a bit right, which is annoying if you just wanted an answer.
+The monthly fee alone is therefore a poor basis for the decision. An AI tool for $29 can be the most expensive option if it takes 20 hours of your time, and a $1,200 agency can be good value if it brings enough additional sales.
 
-So let me tell you where I landed. The question "which one is best?" doesn't go anywhere. A better one is: **what are you short of?** If you're short of money, that's one answer. If you're short of time, it's another. And if what you're missing is somebody who knows what they're doing, that's the third.
+This guide compares the costs, strengths and limits of all three options. It includes six questions to help you decide, a four-week test plan and 13 services and tools, based on their websites and pricing pages from December 2026.
 
-In this post I'll put real prices next to each other, including the price nobody prints, which is your own Saturday. Then there are six questions, a way to test your choice in four weeks, and 13 options from "a person does everything" to "you and a chat window".
+## What you need before you decide
 
-I'll try to be fair to everybody. Let's see how that goes.
+Collect these figures first, because every comparison depends on them:
 
-## What each of them costs
+- **Monthly ad budget:** the amount paid to platforms such as Google and Meta, without management fees.
+- **Profit per sale or customer:** the amount left after product, delivery and other direct costs.
+- **Available time:** the number of hours you can spend on ads every week, not only in the first one.
+- **Current results:** cost per sale or lead for the past 30 to 90 days, if you've already advertised.
+- **Missing skills:** for example strategy, design, tracking or regular account management.
 
-Ad budget is always extra. This is only what you pay for the work.
+Conversion tracking should also work. Otherwise you can't judge whether an agency, freelancer or AI improves the results.
 
-**An agency.** OuterBox, a US agency, publishes typical monthly fees:
+## Step 1: Compare the direct costs
 
-- **$500 to $2,000** if you spend $1,000 to $5,000 a month on ads
-- **$1,500 to $5,000** if you spend $5,000 to $25,000
-- **$4,000 to $12,000** if you spend $25,000 to $100,000
+The ad budget comes on top of all prices below.
 
-WebFX, another one, says 10% to 20% of the ad budget, or around $1,000 to $3,000 a month. Its own ad management starts at $750. Both of them sell this service, so don't read it as a study. But they're putting numbers on a public page, and I respect that.
+| Option | Typical price | Source or basis |
+|---|---|---|
+| Agency, $1,000 to $5,000 in ad spend | $500 to $2,000 a month | OuterBox price guide |
+| Agency, $5,000 to $25,000 in ad spend | $1,500 to $5,000 a month | OuterBox price guide |
+| Agency, $25,000 to $100,000 in ad spend | $4,000 to $12,000 a month | OuterBox price guide |
+| Freelancer, mid-level | $40 to $80 an hour | goLance rate guide |
+| Freelancer, senior | $80 to $140 an hour | goLance rate guide |
+| AI tool for a small business | Free to about $100 a month | Prices of the tools below |
 
-**A freelancer.** The rate guide from goLance, a freelancer marketplace, has **$40 to $80 an hour** for someone with two to five years of experience, and $80 to $140 for a senior. Twine, another marketplace, says $25 to $50 for beginners and $75 to $200 or more for experts. On goLance itself, most people ask for much less, $6 to $20 an hour.
+WebFX describes agency fees of 10% to 20% of the ad budget, or about $1,000 to $3,000 a month. These sources sell or arrange such services, so use the figures as orientation and request your own quotes. Many freelancers on goLance also ask for less than the guide suggests, usually $6 to $20 an hour.
 
-**AI.** From nothing to about $100 a month for most small businesses. Some go a lot higher.
+## Step 2: Add the value of your own time
 
-If you stop reading here, AI wins by a mile. That's what the AI companies hope you'll do.
+Someone has to review suggestions, provide photos, answer questions and check leads. With AI, that person is usually you.
 
-## Now add your own hours
+As an example, take a heating company that spends $2,000 a month on ads and earns $900 per installation. The owner values an hour at $40:
 
-AI doesn't run your ads. *You* run your ads, with AI. Somebody reads the suggestions, says yes, takes the photos, notices that the form is broken and worries at night.
+- **Agency:** $1,200 fee plus one hour for a call, or **$1,240**.
+- **Freelancer:** eight hours at $60 plus two hours of the owner's time, or **$560**.
+- **AI tool:** $29 to $99 plus eight hours of the owner's time, or **$349 to $419**.
 
-Let me show you with a company. **Bramwell Stoves** sells and installs wood stoves. Four people, one showroom, and Helen, who does everything that isn't a stove. (I invented it. I'd still like a stove.) They spend $2,000 a month on ads, and a stove job leaves them $900.
+If the AI option takes 14 hours, it costs more than the freelancer. The agency costs over $800 more than AI, so it has to bring about one additional installation a month to justify the difference.
 
-- **Agency:** let's say $1,200, plus one hour of Helen's time for a call. **About $1,240.**
-- **Freelancer:** eight hours at $60, so $480, plus two hours of Helen. **About $560.**
-- **AI:** a $29 to $99 tool, plus eight hours of Helen at $40. **$349 to $419.**
+::: prompt Compare my real costs
+Help me compare an ads agency, a freelancer and an AI tool. Ask me these questions one at a time:
 
-See how the gap between the freelancer and AI nearly disappears? If Helen needs 14 hours and not eight, the freelancer's cheaper. And if she'd use those hours to sell one more stove, AI is the most expensive thing on the list.
+1. What is my monthly ad budget, and how much profit do I make per sale?
+2. What is an hour of my time worth, and how many hours can I spend each week?
+3. Which quotes do I have?
+4. Which advertising tasks can I do well, and which do I usually postpone?
 
-On the other side, look at the agency. The difference to AI is over $800 a month. An agency has to bring one extra stove a month, every month, to be worth it. That's not crazy at all! It's a fair thing to ask them about.
-
-::: prompt What would each option cost me for real?
-Help me compare an ads agency, a freelancer and doing it myself with AI. Ask me one question at a time:
-
-- my monthly ad budget, and what I earn on a typical sale after costs
-- what an hour of my time is worth, and how many I can honestly give this each week
-- quotes I already have
-- what I'm good at, and what I always put off
-
-Then make a table with the full monthly cost of each, my hours included, and how many extra sales each one has to bring to pay for itself. Finish with the strongest argument AGAINST the option that looks best.
+Then create a table with the full monthly cost of each option, including my time. Show how many additional sales each option needs to pay for itself. End with the strongest argument against the option that looks best.
 :::
 
-## What each one is good at
+## Step 3: Understand what each option does well
 
-**Agencies are good at being several people.** One writes, one films, one knows Google, and when someone's on holiday, the ads don't notice. They've also seen 40 businesses like yours. The weak spot is that a small client often gets the least experienced person, and you'll only find out who that is after you've signed.
+**Agencies** combine several skills. Strategy, copy, design and media buying can be handled by different specialists, and work continues when one person is absent. The main risks are high minimum fees and limited attention for small accounts. Ask who will work on your campaigns before you sign.
 
-**Freelancers are good at caring.** You talk to the person who does the work. There's no account manager in between who "circles back". The weak spot is that it's one person. They get sick, they get full, and nobody's good at everything.
+**Freelancers** give you direct contact with the person doing the work. Communication is short, and you can book a few hours or a permanent arrangement. The risk is dependence on one person, who may be ill, fully booked or lacking a skill you need.
 
-**AI is good at not getting bored.** It'll check for dead links on a Sunday, compare 90 days without sighing, and write the tenth version as patiently as the first. The weak spot is that it doesn't know what it doesn't know. It won't call you to say "Helen, honestly, nobody wants the green one."
+**AI tools** handle frequent, structured tasks well. They compare results, find broken links, draft ads and prepare campaigns at any time. They don't know everything about your business, and a confident recommendation can still be wrong. You remain responsible for every decision.
 
-You might've noticed that those are three different things. That's why "a freelancer who uses AI" is the answer for so many people.
+The options can be combined. A freelancer can review an AI-managed account every two months, for example.
 
-## Six questions that decide it
+## Step 4: Answer six questions
 
-Answer them quickly. The first answer's normally the true one.
+1. **Do you spend more than $10,000 a month on ads?** A 10% error costs $1,000, so experienced people are usually worth their fee.
+2. **Can you spend two hours on your ads every week?** If not, an AI tool that depends on your approval isn't suitable.
+3. **Do you constantly need new photos or videos?** Look for an agency with production or a specialized freelancer. AI can help with variations but can't film your real product.
+4. **Could a wrong claim cause serious harm?** In health, finance or legal services, work with someone who knows the rules.
+5. **Have you run profitable ads before?** With experience, AI makes you faster. Without it, book a few hours with a freelancer first.
+6. **Would you recognize poor performance?** Learn to read cost per customer before you hand the work to anyone.
 
-1. **Do you spend more than $10,000 a month on ads?** Then take people. A 10% mistake is $1,000, and a good person prevents more than one of those.
-2. **Can you give it two hours every single week?** If you hesitated, that's a no, and AI on its own will slowly go wrong.
-3. **Do you need new videos and photos all the time?** An agency with a studio, or a freelancer who makes ads. AI helps, but somebody still has to film a real stove.
-4. **Is a wrong sentence dangerous for you?** Health, money, law, or, well, fire. Take someone who knows the rules.
-5. **Have you ever run ads that worked?** If yes, AI makes you faster. If no, spend a few hours with a freelancer first.
-6. **Would you know if it's going badly?** If you can't tell, you can't manage any of the three. Learn to read one number, the cost per customer. Everything else can wait.
+If most answers point to expert help, a freelancer fits smaller budgets and an agency larger ones. If you have time, basic knowledge and a simple offer, start with AI.
 
-Mostly "people" in there, and money's tight? Freelancer. Mostly "people" and money's fine? Agency. Two hours a week and curious? AI.
+## Step 5: Test your choice for four weeks
 
-## A fair test in four weeks
+Agree on the rules before the first ad runs. The following plan uses a daily budget of $50, or $1,400 for four weeks. Lower budgets can work for cheap products but may produce too few results for expensive services.
 
-Helen decides on AI for the first test, with a freelancer looking over it once. You can use the same four weeks for any of the three. What counts is that you write the rules *before*.
+1. **Before the start:** choose one platform and one goal. Send yourself a test lead or place a test order.
+2. **Week 1:** create one campaign and keep it paused. If you use AI, have a freelancer review it for two hours.
+3. **Week 2:** start the campaign and check search terms, placements and lead quality.
+4. **Week 3:** make one change and write down the reason.
+5. **Week 4:** compare ad spend, fees, hours and actual sales.
 
-**Which platform first?** People who want a stove look for one, so it's Google search. One platform, or you'll be testing the platform and the helper at the same time.
+Set two limits as well. For example, stop after $500 without an inquiry, and change the approach if you've skipped the weekly review twice. The second case shows that you need someone to do the work for you.
 
-**What budget?** $50 a day, so $1,400 in four weeks. With $900 per job, she needs two jobs to be ahead. I'd be careful below $30 a day for something this expensive, because you'd wait forever for an answer.
+Suppose the test brings three installations with $2,700 in profit. After $1,390 in ad spend, 19 hours at $40, a $29 tool and a $120 review, about $400 remains. The test was positive, but the time needs to fall. At 19 hours a month, a freelancer would probably be the better choice.
 
-**What counts?** Calls over a minute and quote requests. She sends herself a test request before anything starts.
+## Step 6: Ask the right questions before signing
 
-**Week one.** Build it, paused. The freelancer gets two hours, about $120, to look at the campaign before it runs. Best money in the whole test.
+**For an agency:**
+- Who will manage the account, and how many clients does that person have?
+- Will the ad account, data and conversion tracking belong to us?
+- What are the minimum term and notice period?
+- What did you recently stop doing for a client, and why?
 
-**Week two.** Running. Helen reads what people typed and blocks the junk. "Stove parts" and "stove top recipes" show up on the first day.
+**For a freelancer:**
+- How many hours are included, and which tasks aren't?
+- Who takes over during illness or vacation?
+- Can you show an anonymized report?
 
-**Week three.** One change, for a reason she can say in a sentence.
+**For an AI tool:**
+- Can it change campaigns without approval?
+- What is the highest amount it can spend in a day?
+- Does it use my own ad account?
+- Which functions of my ad platform are missing?
 
-**Week four.** Count. Hours, dollars, quotes, jobs.
+## 13 options from full service to do-it-yourself
 
-**When to stop:** $500 and no quote request at all. Or Helen has skipped two weeks in a row. The second one is the more honest result, by the way. It says "hire somebody", and it cost her very little to find out.
-
-::: chat Sample chat with made-up numbers
-Helen: Four weeks done. $1,390 in ads, 17 quote requests, 3 jobs. I spent 19 hours on it.
-Claude: Three jobs at $900 leave $2,700, minus the ads that’s $1,310. Your 19 hours at $40 are $760, plus $29 for the tool and $120 for the review. So you’re about $400 ahead.
-Helen: So it works?
-Claude: It works a little. If the hours drop to 8 now that it’s set up, you’d be about $960 ahead in a month like this. If they stay at 19, a freelancer would be the better deal.
-:::
-
-## Questions to ask before you sign anything
-
-**An agency:** Who exactly will work on this, and how many clients do they have? Is the ad account in my name? What do I get if I leave after three months? What did you *stop* doing for a client recently, and why?
-
-**A freelancer:** What happens in the two weeks when you're away? How many hours is this really? Can I see a report you've sent somebody? What don't you do?
-
-**An AI tool:** Can it change things without asking me? What's the most it can spend in a day? Does it use my own ad account? What can't it do on my platform?
-
-I like the "what don't you do" question for all three. If somebody says "nothing, we do it all", they've answered it.
-
-## 13 options, from most human to most you
-
-This is a list of examples and not a ranking. I know them from their own websites. I haven't hired or tested them, so ask those questions yourself.
+The list contains examples of each approach, ordered roughly from most to least human support.
 
 ::: names
 :::
 
-## A person does it
+| Option | Type | Starting price | Your part of the work |
+|---|---|---|---|
+| WebFX | Agency | $750 a month | Goals, feedback and approval |
+| goLance | Freelancer marketplace | Hourly rates | Selection and briefing |
+| BrightBid | Software and specialists | Price on request | Goals and final decisions |
+| groas | Software or full service | $10 in credits | Depends on the model |
+| AdAmigo.ai | Software, optional media buyer | $99 a month | Reviewing proposals |
+| Shown | Automated campaigns | $29 a month | Business details and checks |
+| Punchy Mango | AI agent in a chat | Free, then $29 a month | Decisions and approval |
+| Adspirer | AI campaign builder | Free, then $49 a month | Brief and approval |
+| Google Ads | Ad platform | Free to use | All campaign work |
+| Claude | AI assistant | Free, then $20 a month | Questions and verification |
+| SEISO | Account audit | Free | Fixing the findings |
+| TrueClicks | Account monitoring | Free up to $50,000 in spend | Fixing or delegating issues |
+| Adzooma | Audits and alerts | Free, then $69 a month | Reviewing suggestions |
+
+## Agencies, freelancers and mixed models
 
 ::: tool webfx
-best: Handing over ads completely
-how: Asking for the name of the person who'd do the work, then deciding
-I put one real agency in here so you can see what one looks like. WebFX is a big American one with over 750 people, and it does something I'd like more agencies to do. It prints its prices.
-Ad management starts at $750 a month. Social ads are listed at $975, and testing landing pages costs $1,800. Your ad budget comes on top.
-Big means processes and lots of specialists. It can also mean that you're client number 1,450.
-+ Prices on the website
-+ Specialists for every part
-- A lot of money next to a $1,000 ad budget
-- You're one of very many
-overall: Overall, a good quote to have on the table, even if you go somewhere smaller.
+best: Companies that want to outsource several marketing tasks
+WebFX is a US digital marketing agency with more than 750 specialists. It offers paid advertising, SEO, web design, content and conversion optimization. Its proprietary platform, RevenueCloudFX, connects marketing data with leads and revenue.
+It represents the full-service option in this comparison. You provide goals, access and feedback, while the agency plans and manages the campaigns. Published prices make it a useful reference for other quotes. PPC services start at $750 a month, social media advertising costs $975 and landing page testing $1,800, each without the ad budget. With $1,000 in monthly ad spend, the fee would nearly double your cost.
+* **Campaign management:** covers paid search and social advertising.
+* **Revenue tracking:** links marketing activity to CRM data.
+* **Additional services:** include SEO, websites and landing page testing.
++ **Many skills in one contract:** no separate freelancers to coordinate.
++ **Public starting prices:** you can check the budget before a sales call.
+- **High fixed cost:** small ad budgets rarely justify it.
+- **Large organization:** ask who your regular contact will be.
+overall: WebFX suits companies that want a broad service and have the budget for it. A small business with one campaign should compare freelancers first.
 :::
 
 ::: tool golance
-best: Finding a freelancer for a few hours or for good
-how: Two hours of review from a senior person before my campaign starts
-goLance is a marketplace. You post what you need, look at profiles and hire by the hour. Its pricing page says that clients pay no fee, and the freelancer pays 7.95%.
-Most Google Ads people there ask for $6 to $20 an hour, which is far below what the same site calls the market rate. A low price doesn't have to be bad. Just start with a small paid job, like checking your account, and see how they explain things.
-+ You can start with a two-hour job
-+ Rates are visible before you talk to anyone
-- You have to judge the quality yourself
-- One person, so no cover for holidays
-overall: Overall, my favorite first step for people who don't know what they need.
-:::
-
-::: tool groas
-best: Choosing between software and a team at the same company
-how: $10 of credits first, and a serious talk about the other one much later
-groas does both ends. You can use the agent from Claude or ChatGPT and pay only for what you use, $10 for 100 credits. Or they do everything for you, from $3,000 a month.
-So you can find out if you like how it thinks before anybody sends you a contract. For Bramwell, $3,000 is more than their whole ad budget. For a company that spends $40,000, it's a normal price.
-+ No subscription for the software
-+ The price is shown before each job
-- Nothing in the middle between $10 and $3,000
-- No TikTok
-overall: Overall, a clever way to compare "me with AI" and "them with AI".
-:::
-
-## A mix of both
-
-::: tool adamigo
-best: Software with a real media buyer next to it
-how: The $99 plan for a month, and the human only if I get stuck
-AdAmigo.ai has a plan for $899 a month for each brand where a human media buyer comes with the software. On its own, the software is $99 or $349.
-At $899 it competes with a small agency and with 15 hours of a freelancer. I'd ask how many hours of that person I really get.
-It works on Google and Meta.
-+ You can add the human later
-+ Changes wait for your approval
-- Costs add up for each brand
-- No free plan
-overall: Overall, a nice middle for people who want to press fewer buttons.
+best: Booking expert help by the hour
+goLance is a freelance marketplace that also handles contracts, time tracking and international payments. Companies can hire specialists for Google Ads, video editing, design and other tasks.
+You post a job or search profiles, compare rates and agree on the scope. Clients pay no marketplace fee, while freelancers pay 7.95%. The site is practical for a limited assignment, such as a two-hour campaign review or tracking setup. Begin with a paid test task and ask for a written explanation of the findings. That tells you more than a low hourly rate, which can lead to extra hours if the person lacks experience.
+* **Freelancer search:** shows skills, profiles and hourly rates.
+* **Time tracking:** records billed hours in the platform.
+* **Payment handling:** supports hourly work, invoices and bonuses.
++ **Flexible commitment:** you can book one task or ongoing support.
++ **No client fee:** the freelancer's rate is easier to compare.
+- **Quality varies:** you're responsible for selection and supervision.
+- **No built-in replacement:** plan for illness and vacation yourself.
+overall: goLance is a sensible place to begin if you need expertise but not a full agency. It isn't suitable if you can't judge or brief a freelancer.
 :::
 
 ::: tool brightbid
-best: European companies that want software and specialists
-how: Two weeks of the software for free, then a call
-BrightBid sells its software, its people, or both together. The specialists are in Stockholm and Oslo.
-There's no price on the site, so you'll have to talk to somebody. If you're the type who likes that, good. If you're comparing three options on a Sunday evening, it's annoying.
-+ You can change the mix later
-+ Checks accounts every day
-- No public prices
-- Time zones, if you're in the US
-overall: Overall, worth a call if you're in Europe and spend a few thousand.
+best: Businesses that want software supported by specialists
+BrightBid offers advertising software, agency services or a combination of both. Its specialists work in Stockholm and Oslo and manage campaigns across search, social media and AI assistants.
+The software checks accounts daily and explains changes through Brighty, its AI assistant. Specialists can then plan and apply improvements, while you set the goals and budget. This makes it possible to begin with software and add support later. You can test the software for 14 days. Prices for the software and the service aren't published, so request both separately and ask how much specialist time is included.
+* **Daily account checks:** identify problems and possible improvements.
+* **Competition monitoring:** shows rivals bidding on your brand name.
+* **Specialist support:** includes strategy, management and reporting.
++ **Adjustable level of help:** software and people can be combined.
++ **Free trial:** you can evaluate the software before a contract.
+- **No public prices:** comparison requires a sales conversation.
+- **European working hours:** this can be inconvenient for US teams.
+overall: BrightBid is a good fit for companies that want advice but also direct access to their data. Businesses looking for a fixed self-service price should choose another option.
 :::
 
-::: tool seiso
-best: A free check of what you're paying for now
-how: Running it on the account that my agency manages, and asking them about page three
-SEISO reads your Google Ads account and writes a long report. It's free, with a new one every month. If you've got an agency or a freelancer already, it's a good way to have better conversations with them. Please be nice about it. A report from a robot doesn't know why they did things.
-For $599 a month, you get half a day with a consultant on top.
-+ Free, and it can't change anything
-+ Gives you good questions to ask
-- Only Google Ads
-- Finds problems, and leaves them with you
-overall: Overall, use it before you fire anyone. And before you hire anyone.
+::: tool groas
+best: Comparing self-managed AI with a managed service
+groas connects ad accounts, websites and competitor data to AI assistants such as Claude and ChatGPT. It covers Google, Meta, Microsoft, LinkedIn, Snapchat and ChatGPT ads. The company also offers a done-for-you service.
+You can ask the agent for a single task or allow autopilot to manage campaigns within your rules. Credits cost $10 for 100, with no subscription, and you see the price before each job. The managed service starts at $3,000 a month, which puts it in the range of an established agency. There's no plan between these two levels, so the software option still requires your own time and judgment.
+* **Campaign creation:** researches keywords and builds ads from a request.
+* **Autopilot:** changes bids, budgets and ads within set limits.
+* **Market monitoring:** gathers competitors' ads, funnels and pages.
++ **No monthly minimum:** suitable for a short trial.
++ **Two service levels:** you can move from software to full management.
+- **Large price difference:** nothing is offered between credits and $3,000.
+- **Card required:** you can't connect without payment details.
+overall: groas is interesting if you want to test the software before considering its service. It's too expensive as an outsourced solution for small budgets.
 :::
 
-## Mostly the software
+::: tool adamigo
+best: AI management with the option of a human media buyer
+AdAmigo.ai is advertising software for Meta and Google with an optional managed service. It audits accounts, creates ads, launches campaigns and proposes daily changes. TikTok is listed as coming soon.
+The software learns from past results and shows a reason and expected effect for each proposal. You can approve changes individually or activate automatic application within limits. Entry costs $99 a month per brand. The $899 plan adds a human media buyer and therefore competes with a small agency or about 15 hours from a $60 freelancer. Ask which tasks and how many hours are included before you choose it.
+* **Autopilot:** reviews the account and suggests actions every day.
+* **Creative production:** makes image and video ads in your style.
+* **Goals and limits:** define what the agent may change.
++ **Human support available:** you can add expertise without changing systems.
++ **Explained proposals:** you see the reason before approving.
+- **Price per brand:** several businesses multiply the cost.
+- **Two platforms:** Google and Meta only.
+overall: AdAmigo.ai fits advertisers who want less manual work and may need a specialist later. It's less suitable for a one-off campaign.
+:::
+
+## AI tools for running campaigns
 
 ::: tool shown
-best: People who picked "agency" but can't pay for one
-how: One campaign, on my own ad accounts, checked on Fridays
-This is about as close as a $29 tool gets to handing it over. You describe the business, and Shown makes the ads, picks the audience and keeps adjusting on Google, Meta and more.
-It won't tell you that your prices are too low, and a good agency would.
-Use your own accounts. With theirs, there's 20% on top of your ad budget, and that's an agency fee without the agency.
-+ Takes very little of your time
-+ A week to try, no card needed
-- You learn next to nothing
-- Three campaigns on the first plan
-overall: Overall, for the person who said no to question two.
+best: Small businesses with little time for campaign management
+Shown is an automated ad service for Google, Microsoft, Meta, TikTok and X. It's intended for small businesses without advertising experience and includes AI copy, banners and targeting.
+You describe your business, review the proposed campaign and publish it. The system then pauses keywords, creates new ad tests and suggests audiences. It requires less daily attention than a chat-based agent, but it doesn't offer personal business advice. Starter costs $29 a month and includes three campaigns. Connect your own ad accounts. If you use Shown's accounts, a 20% commission is added to the ad budget.
+* **Campaign wizard:** prepares targeting, text and creative.
+* **Automatic optimization:** adjusts campaigns after launch.
+* **Shared dashboard:** compares results across platforms.
++ **Low time requirement:** suitable if you can't work on ads every day.
++ **Affordable start:** the entry plan includes creative production.
+- **Less control:** detailed settings aren't its main focus.
+- **Commission on managed accounts:** it can cost more than the subscription.
+overall: Shown is the closest low-cost alternative to handing over campaign work. Choose a person if you need strategic advice.
 :::
 
-## You and an AI
-
 ::: tool mango
-best: Two hours a week, and you like to decide yourself
-how: Building the test campaign paused, and letting the freelancer look at it in Google Ads before it runs
-You ask Claude, ChatGPT or Cursor (now Grok Build), and Punchy Mango does the work in your ad accounts. It reads up to 90 days, finds broken and wasteful things, builds campaigns on ten platforms and makes the pictures.
-It asks before every change, and there's a daily limit for each ad account that only you can raise. So your worst day has a ceiling, and that's worth a lot in a test.
-What you don't get is a person. It won't know that wood stoves need a permit in your county. And on Google it can't show what people typed or block words, so Helen's week two happens in Google Ads.
-If you say yes to everything without reading, you've got the worst of all three options.
-+ Free plan with one ad account
-+ New campaigns wait, switched off
-- You need the time and the interest
-- No login for your freelancer
-- Can't block searches
-overall: Overall, good for owners who want to keep hold of the wheel. Bad for owners who don't want a wheel.
+best: Owners who want AI to do the work but keep every decision
+Punchy Mango is an AI agent that manages ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms and can also create images, videos and voiceovers.
+You ask for an account review, a new campaign or a change, and it prepares the action for approval. New campaigns start paused. A daily limit for each ad account begins at $50 and can only be raised by you. This is a practical setup if you have two hours a week and want to learn. It doesn't replace expert advice, and there's no separate login for a freelancer. Someone reviewing the work needs access through the ad platform.
+* **Account review:** finds rejected ads, broken links and spend without results.
+* **Campaign setup:** prepares paused campaigns across ten platforms.
+* **Creative production:** shows the cost before making an asset.
++ **Controlled risk:** approval and spending limits are always active.
++ **Free plan:** one ad account and 15 monthly tasks allow a basic test.
++ **Campaigns and creative together:** useful for a business without a designer.
+- **Requires regular attention:** nothing improves if you don't open the chat.
+- **Limited Google features:** negative keywords and search terms have to be handled in Google Ads.
+overall: Punchy Mango suits owners with time and an interest in learning. If you want someone else to take responsibility for results, choose a freelancer or agency.
 :::
 
 ::: tool adspirer
-best: Getting a search campaign that somebody else could review
-how: A brief, the keyword research, and a paused campaign by the afternoon
-Adspirer looks up keywords with real click prices before it builds anything. For a test, that's helpful, because you see early that "wood stove installation" costs more than you hoped.
-The free plan has 15 tasks a month. Plus is $40 a month, billed for the year.
-+ Research first, building second
-+ Easy to install in ChatGPT and Claude
-- You can run out of tasks
-- Paying by the year is a big yes for a test
-overall: Overall, a strong builder. Do your thinking before you use up tasks.
-:::
-
-::: tool trueclicks
-best: Checking whoever does it, also if it's you
-how: A look every week at what's broken, with no opinion about who broke it
-Whichever way you go, you'll want something neutral that watches the account. TrueClicks checks Google and Microsoft Ads, and it's free up to $50,000 a month in ad spend.
-It works the same for an agency, a freelancer or an AI. It has no feelings about any of them.
-+ Free for almost everyone reading this
-+ Shows you what to ask about
-- Doesn't replace the person who fixes it
-- Written for people who know the terms
-overall: Overall, connect it on day one of your four weeks.
-:::
-
-::: tool adzooma
-best: Owners who'd like one score and a short list
-how: Comparing the score at the start and at the end of the test
-If TrueClicks sounds like a cockpit, Adzooma is the dashboard of a small car. A score, a list, three alerts, once a month, for free. Google, Microsoft and Facebook.
-Don't treat the score like a school grade. You can have a bad score and a full order book.
-+ Simple to read
-+ Works for all your accounts
-- Monthly is slow in a four-week test
-- Shows only some suggestions for free
-overall: Overall, fine as a rough before and after.
+best: Preparing search campaigns that an expert can review
+Adspirer covers paid campaigns on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. You brief it in ChatGPT, Claude, Slack or email, and it plans, builds and monitors campaigns.
+For Google Search, it researches keywords and costs before creating ad groups and ads. The finished campaign stays paused, so a freelancer can inspect it in Google Ads. That combination limits the paid expert hours. The free plan has 15 monthly tasks. Plus has 150 for $49 a month, or $40 on yearly billing, and creating a campaign uses several tasks.
+* **Keyword research:** checks demand before the campaign is built.
+* **Paused campaign creation:** leaves time for an external review.
+* **Recurring checks:** monitor pacing, performance and tracking.
++ **Strong preparation:** research, structure and copy are combined.
++ **Easy connection:** listed in the ChatGPT and Claude directories.
+- **Task allowance:** several launches a month can exhaust a small plan.
+- **No personal consultant:** strategic questions still need experience.
+overall: Adspirer works well with occasional freelance support, especially for search ads. It's not the right option if you don't want to review campaigns.
 :::
 
 ::: tool googleads
-best: Doing it yourself with no extra tool
-how: Ask Advisor for the words I don't know, and never for the budget
-It's worth saying: you can do all of this inside Google Ads. The AI help in there explains things, suggests keywords and can change things if you agree.
-It costs nothing extra. Just remember who pays it. Helen's freelancer earns the same whether she spends $1,000 or $2,000. Google doesn't.
-+ No other tool or bill
-+ You'll understand what others do for you
-- Hard to learn while you're running a showroom
-- The advice has an interest in the answer
-overall: Overall, spend an evening in there, whatever you choose.
+best: Learning campaign management without another subscription
+Google Ads is Google's platform for search, shopping, YouTube, display and other campaigns. You can create and optimize ads yourself, supported by recommendations and an AI assistant in the account.
+There's no management fee, and you get direct access to every setting. That makes it the cheapest option on paper, but also the one with the steepest learning curve. Google's recommendations can be useful for technical problems. Review suggestions to raise budgets or add broader targeting carefully, since Google earns more when you spend more. New US advertisers may qualify for ad credit after reaching a minimum spend.
+* **Keyword Planner:** estimates search demand and click prices.
+* **Search terms report:** shows many of the queries that triggered ads.
+* **Google Ads Editor:** allows larger changes offline.
++ **Complete control:** new functions are available here first.
++ **No management fee:** the whole budget goes into ads.
+- **Time-consuming:** beginners need several hours for a sound setup.
+- **Conflict of interest:** recommendations may favor higher spending.
+overall: Google Ads is suitable if you want to learn and run a simple campaign yourself. Pay for a short expert review before spending a larger budget.
 :::
 
 ::: tool claude
-best: Comparing three offers without the sales voice
-how: Pasting in all the quotes and asking what's missing in each
-This is an odd one for a list like this. But if there's a proposal from an agency, an email from a freelancer and a price page from a tool in front of you, give all three to Claude and ask it to compare them.
-"Which costs aren't mentioned? What happens when I leave? Who owns the account?" It reads the small print you'd skip.
-Take out names and prices if you've promised to keep them private.
-+ Finds the sentence about the notice period
-+ Free for a job like this
-- Knows nothing about their reputation
-- Sounds sure, also when it's guessing
-overall: Overall, half an hour that can save you a bad year.
+best: Comparing proposals and preparing questions
+Claude is an AI assistant for writing, analysis and document work. It can read proposals, contracts, spreadsheets and reports, and it can connect to ad accounts through additional tools.
+Before you hire anyone, give it all quotes and ask for a table of services, exclusions, notice periods and ownership of accounts. It can also calculate how many additional sales each offer requires. After the decision, it helps you interpret reports. Remove confidential information if you've agreed not to share it. Claude can't verify a provider's reputation from a proposal, so ask for references yourself.
+* **Document comparison:** finds differences and missing details.
+* **Cost calculations:** include fees, ad budget and your time.
+* **Connectors:** link supported ad tools to the conversation.
++ **Low cost:** the free plan is sufficient for a few proposals.
++ **Better preparation:** you can enter a sales call with specific questions.
+- **No responsibility:** it can overlook or misinterpret a clause.
+- **No ad management by itself:** you need a connected tool.
+overall: Claude is helpful during the selection, whatever you choose. Have a lawyer review contracts with significant obligations.
 :::
 
-## So, who should run your ads?
+## Tools for checking the work
 
-- **Agency,** if you spend more than about $10,000 a month, need several skills at once, or can't afford mistakes in what you say.
-- **Freelancer,** if you spend $1,500 to $10,000 and want somebody who thinks along. Start on **goLance** or, better, ask another business owner.
-- **AI,** if you've got two real hours a week, a simple offer, and you'd like to know how it works. **Punchy Mango** or **Adspirer** to build, **TrueClicks** to check.
-- **A bit of both,** if you're not sure. AI for the weekly work, and a freelancer for two hours every other month. For most small companies, this is the one I'd choose.
-- **Nobody,** if the thing you sell doesn't sell without ads yet. That's allowed.
+These tools are useful alongside an agency, a freelancer or your own campaigns.
 
-If you already have an agency and you're thinking about leaving, read [how to run paid ads without an agency](/blog/how-to-run-paid-ads-without-an-agency) before you write that email.
+::: tool seiso
+best: A free Google Ads audit before changing provider
+SEISO analyzes Google Ads accounts and produces a detailed report on wasted spend, search terms, Quality Score and growth opportunities. The free plan covers 12 months of data, unlimited accounts and a new analysis each month.
+Run the report before you talk to an agency or freelancer. It gives you specific questions about keywords, ads and locations and creates a baseline for later comparison. Don't treat every finding as an error, because your current provider may have a valid reason. The Pro plan adds labels in Google Ads. Business costs $599 a month and includes half a day with a senior consultant.
+* **Waste analysis:** shows which keywords, audiences and placements don't pay off.
+* **Quality Score review:** explains the factors that limit ads.
+* **Brand separation:** distinguishes brand from non-brand performance.
++ **Free baseline:** the main report doesn't require a card.
++ **Good discussion material:** findings refer to actual account data.
+- **Google Ads only:** other channels need a separate review.
+- **No implementation:** someone still has to make the changes.
+overall: SEISO is worth running before you hire or replace a provider. It doesn't answer whether that provider communicates or plans well.
+:::
 
-I think these three will grow together. Agencies use the same AI you can use, freelancers do too, and in a few years you'll mostly be choosing how much *person* you want with it. That's a nicer question than "man or machine".
+::: tool trueclicks
+best: Monitoring an account regardless of who manages it
+TrueClicks audits and monitors Google and Microsoft Ads accounts. It scores account management against more than 100 best practices and reports problems with budgets, links, keywords and settings.
+It can serve as a second check for agencies, freelancers and AI tools. You see how the score develops and which issues remain open, and many problems can be corrected in bulk. The service is free for up to $50,000 in monthly ad spend. That covers most small and medium businesses. Someone with PPC knowledge should assess the recommendations, because a high score isn't the same as a profitable campaign.
+* **TrueClicks Score:** evaluates how well an account is managed.
+* **Budget monitoring:** shows accounts that spend too fast or too slowly.
+* **Bulk fixes:** apply prepared corrections to several campaigns.
++ **Neutral reference:** the same checks apply to every provider.
++ **Generous free limit:** many companies won't need a paid plan.
+- **Technical language:** beginners may need an explanation.
+- **Search platforms only:** Meta and TikTok aren't included.
+overall: TrueClicks is a useful control for Google and Microsoft Ads at no cost. It doesn't replace the person who sets strategy and fixes issues.
+:::
 
-Back to the first question, then. What are you short of? If the first word in your head was "sleep", get the freelancer.
+::: tool adzooma
+best: A simple overview for owners
+Adzooma analyzes Google, Microsoft and Facebook ad accounts and provides health scores, optimization suggestions and alerts. It's designed for small businesses, freelancers and agencies.
+Use the score as a rough reference before and after your test. The report shows which areas have improved, although changes in sales matter more. The free plan includes monthly reports, three alerts and one seat. For a four-week test, that means one report at the beginning and one at the end. Weekly reports and unlimited seats start at $69 a month, which is only useful if you check the account that often.
+* **Account health score:** summarizes the condition of campaigns.
+* **Budget tracking:** compares spend with the monthly target.
+* **Alerts:** report unusual changes in cost, clicks or conversions.
++ **Easy to understand:** the main findings are prioritized.
++ **Three ad platforms:** includes Facebook in addition to search.
+- **Monthly updates on Free:** problems can remain unnoticed for weeks.
+- **Limited suggestions:** not all opportunities are visible without a paid plan.
+overall: Adzooma is suitable for owners who want a clear summary. Experienced advertisers will get more detail from TrueClicks or SEISO.
+:::
+
+## Which option should you choose?
+
+- **Choose an agency** if you spend more than about $10,000 a month, need several skills or can't risk incorrect claims.
+- **Choose a freelancer** if you spend roughly $1,500 to $10,000 and want direct advice at a moderate cost.
+- **Choose AI** if you have two hours a week, a simple offer and some interest in learning. Use Punchy Mango or Adspirer for campaigns and TrueClicks for checks.
+- **Combine AI and a freelancer** if you can do the weekly work but want an expert review every one or two months.
+- **Don't choose any of them yet** if the offer doesn't sell or tracking is missing. More traffic won't solve those problems.
+
+If you're planning to replace an existing provider, our guide to [running paid ads without an agency](/blog/how-to-run-paid-ads-without-an-agency) covers the work you'll need to take over.
+
+## FAQ
+
+### Is AI cheaper than an ads agency?
+
+The software is cheaper, often below $100 a month. The full cost depends on your time. At $40 an hour, 20 hours of work add $800, which can bring the total close to a small agency's fee.
+
+### When is an ad budget large enough for an agency?
+
+There's no fixed threshold, but the fee should be reasonable compared with the possible additional profit. With $1,000 to $5,000 in ad spend, published agency fees of $500 to $2,000 take a large share. A freelancer is often more economical at that level.
+
+### Should an agency own my ad account?
+
+No. The account, billing data and tracking should belong to your business, and the agency should receive access as a partner or manager. This allows you to keep the history when you change providers.
+
+### Can a freelancer work with my AI tool?
+
+Yes, but check the access options. Some tools don't offer separate logins, so the freelancer may have to work in the ad platform. Agree on who may change campaigns to avoid conflicting edits.
+
+### How long should I test an agency, freelancer or AI tool?
+
+Four weeks can show whether communication, tracking and the working method are reliable. Businesses with expensive products or long sales cycles need longer to judge profit. Agree on interim measures, such as qualified leads, at the start.

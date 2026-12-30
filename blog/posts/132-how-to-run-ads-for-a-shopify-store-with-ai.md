@@ -3,356 +3,387 @@ title: How to run ads for a Shopify store with AI
 keyword: run shopify ads with ai
 kind: How to
 live: 2027-02-07T18:26:00Z
-desc: Run Shopify ads with AI from the first test order to week four. The margin math, which platform goes first, tracking that counts right, when to stop, and 13 tools.
+desc: Run Shopify ads with AI in eight steps: work out what an order may cost, set up tracking, build one campaign, review it weekly, and compare 13 tools.
 ---
-Every Shopify store owner I can picture has the same browser tab open: the live view, with the little globe, waiting for a dot.
+AI can help a Shopify store with almost every part of advertising: the math, the ad copy, the pictures, the campaign setup and the weekly review. The parts that decide whether ads pay off come before the copy: how much an order may cost you, and whether sales are counted correctly.
 
-Ads are how you buy dots. And they're easy to buy! You can have 400 people in your store by tonight. The awkward part comes at 11 pm, when all 400 have left again and you're looking at a globe with nobody on it.
+This guide follows that order. It takes a store from the first calculation to the end of a four-week test, with a fixed budget and clear conditions for stopping.
 
-I think AI is really helpful with this job, but not at the point where most people bring it in. They ask it for ad copy. I'd ask it to do the math first, then check the tracking, then build one small campaign that stays switched off until I've read it. The copy is step five.
+The second part covers 13 tools for the individual jobs. The descriptions are based on each company's website, documentation and pricing page, read in December 2026.
 
-So that's the order of this post. We'll take one store from "should I even advertise?" to the end of the first month, with a budget and a line where you stop. Then I'll go through 13 tools, sorted by the job you'd give them.
+## What you need before you start
 
-Bring your real product cost. A guess won't do, and you'll see why in about a minute.
+- **Some sales without ads.** If friends, markets, social media and email haven't produced any orders, paid visitors are unlikely to change that. They'll see the same page.
+- **Your real costs per order.** Product, packing, shipping, payment fees and returns. An estimate isn't enough for the first step.
+- **At least $15 left per order after those costs.** With less, a single weak week uses up the profit of a good month.
+- **Enough stock.** If you only have a few units, sell them to your email list.
+- **A test budget you can afford to lose.** The first month may not break even.
 
-## The store: an apron with a pocket for everything
+If you sell supplements, alcohol or anything else with special advertising rules, ask someone who knows those rules before you launch. Repeated rejections can lead to a restricted ad account.
 
-**Tuck & Tansy** sells one thing, a linen apron with a pocket deep enough for a phone, a towel and half an onion. I made the store up, and all of its numbers with it.
+## Step 1: Work out what one order may cost
 
-- The apron costs **$68**.
-- Linen, sewing, packing and shipping come to **$29.70**.
-- Shopify's card fee on the Basic plan is 2.9% plus 30 cents, so **$2.27**.
-- Left over: **about $36**.
+The example in this guide is a store that sells a linen apron for $68. All figures are made up for illustration.
 
-That $36 is the most important number in this whole post. It's what an order may cost in ads before the store starts paying people to wear its aprons.
+| Item | Amount |
+|---|---|
+| Selling price | $68.00 |
+| Materials, sewing, packing and shipping | $29.70 |
+| Card fee on Shopify Basic (2.9% + 30 cents) | $2.27 |
+| Left per order | about $36 |
 
-If you want to keep something, you need to land below it. Let's say the goal is **$25 an order**, and $36 is the wall.
+The $36 is the break-even cost per order. If ads cost more than that for each sale, the store loses money. To keep a profit, the store sets a target below it, in this case $25.
 
-Ask an AI to do this with your own product, but make it ask you for the numbers. If you don't, it'll assume a 60% margin, because that's what margins look like on the internet.
+Have an AI assistant do the same calculation for your product, and make sure it asks for each number. Without that instruction, assistants tend to assume a typical margin.
 
-::: prompt What can I pay for one order?
+::: prompt Break-even cost per order
 Help me work out the most I can spend on ads per order. Ask me for each number, one at a time:
 
 - selling price, and the discount I usually give
 - product, packing and shipping cost
 - payment fee
-- how many orders come back, and what a return costs me
+- how many orders are returned, and what a return costs me
 
-Then show me: what's left per order, my break-even cost per order, and a target that leaves me a profit. Don't fill in a number I haven't given you.
+Then show what's left per order, my break-even cost per order, and a target that leaves me a profit. Don't fill in a number I haven't given you.
 :::
 
-## Should you be running ads yet?
+## Step 2: Choose one platform
 
-This is where I'd send some people home, in a friendly way.
+Think about how your most recent customers found out that your product exists.
 
-I'd wait with ads if:
+- **They searched for it:** start with Google. Someone who types "cross back linen apron" already wants to buy one. Stores usually use Shopping ads, which show a photo and a price and are built from your product data.
+- **They discovered it by chance:** start with Facebook and Instagram.
 
-- **Nobody has bought without ads.** If friends, markets, Instagram and email haven't sold a single apron, strangers won't fix that. Ads bring more people to the same page.
-- **There's less than about $15 left per order.** One bad week eats a month.
-- **You've got nine units.** Sell those to your email list.
-- **You can't lose the test budget.** I mean it. The first month is tuition.
+Use one platform for the first month. Splitting $40 a day between two platforms gives each one too few orders to judge. You can still connect Google for free listings, because Shopify's Google & YouTube app sends your products to Google with or without paid ads.
 
-And there's a type of store that shouldn't use AI for this at all. If you sell supplements, alcohol, or anything a platform has special rules for, get a person who knows those rules. A rejected ad is annoying. A closed ad account is a different kind of month.
+The example store chooses Meta, because the apron's main feature is a deep pocket that has to be shown.
 
-## Which platform goes first?
+## Step 3: Set up tracking and place a test order
 
-Ask yourself how your last ten customers found out that your product exists.
+### Tracking for Meta
 
-**If they were looking for it,** start with Google. Somebody who types "cross back linen apron" has already decided to buy an apron. For a store this usually means Shopping ads, the ones with a photo and a price, and those read your product data.
+1. Install the Facebook & Instagram app by Meta in your Shopify admin.
+2. Connect your Meta pixel. The pixel records what visitors do in your store.
+3. Update your privacy policy, because customer data such as names and email addresses is shared with Meta.
 
-**If they weren't looking for it,** start with Facebook and Instagram. Nobody searches for "apron with a pocket for half an onion". But show it to someone who cooks and they get it in two seconds.
+According to Shopify's help page, the older Standard, Enhanced and Maximum choices were removed on November 11, 2026. If you connect a pixel now, the store uses the browser pixel and the Conversions API together. The Conversions API sends the sale from server to server, so an ad blocker doesn't stop it.
 
-Tuck & Tansy goes with Meta. The pocket is the reason to buy, you have to see it, and people don't know to search for it.
+In an older store, an earlier choice of "Standard" or sharing switched off still applies, and the server part isn't sent. To change it, you have to remove the sales channel and install it again, says Shopify. That can affect your Facebook Shop and catalog.
 
-Whichever you choose, connect the other one for free listings. Google's own Shopify app is called Google & YouTube, and it brings your products to Google with or without paid ads.
+### Tracking for Google
 
-One platform for the first month, please. Two platforms with $20 a day each will teach you half as much, twice.
-
-## Get the counting right before you spend
-
-This is the boring part, and it might save you the most money.
-
-### For Meta
-
-Install Meta's Facebook & Instagram app in Shopify and connect your pixel. The pixel is a bit of code that tells Meta what people do in your store.
-
-A lot of guides will tell you to choose "Maximum" data sharing here. You can stop looking for it. Shopify's help page says that the Standard, Enhanced and Maximum choices went away on November 11, 2026. If you connect a pixel today, you get two things at once: the pixel in the browser, and the Conversions API, which sends the sale from server to server. An ad blocker can stop the first one and not the second.
-
-There's a trap for older stores. If you once saved "Standard" or switched sharing off, that choice still counts, and the server part isn't sent. To change it, Shopify says you have to remove the sales channel and install it again. That can affect your Facebook Shop and catalog, so don't do it on a busy Friday.
-
-You're also sharing customer data like names and emails with Meta, so say so in your privacy policy.
-
-### For Google
-
-Install Google & YouTube and connect your Google Ads account. Google suggests three things to count: purchases, add to carts, and started checkouts.
-
-I'd only let **purchases** steer the campaign. If all three count, Google can be very proud of finding you people who fill carts for fun.
-
-And if an old Google tag is still sitting in your theme, take it out. Otherwise one sale gets counted twice, and you'll think you're a genius.
+1. Install the Google & YouTube app and connect your Google Ads account.
+2. Google suggests three actions to count: purchases, add to carts and started checkouts. Let only purchases steer the campaign.
+3. Remove any old Google tag from your theme. If both remain, one sale can be counted twice.
 
 ### The test order
 
-Buy your own apron. Really, with a card, on your phone. Then look in Meta's Events Manager. One purchase, with the right value, once? Good. Refund yourself and move on.
+Buy one of your own products on a phone with a real card. Then open Meta's Events Manager, or the conversions page in Google Ads. You should see one purchase with the correct value, counted once. Refund the order afterwards.
 
-## How much should the first month cost?
+## Step 4: Set the test budget
 
-Here's where I'd rather be honest than exciting.
+Meta says that an ad set usually becomes stable after about 50 results in a week. At $25 per order, that would be $1,250 a week. Most small stores run a smaller test and accept that results will vary more.
 
-Meta says an ad set usually settles down after about 50 results in a week. At $25 an order, that would be $1,250 a week. A small store doesn't have that, and it shouldn't pretend to.
+The example store spends **$40 a day for four weeks, or $1,120**. At a break-even cost of $36, it needs 32 orders to cover the ad spend. At $25 to $36 per order, $40 buys one or two orders a day. With $10 a day, you'd wait about three days for a single order and couldn't tell a weak ad from a slow day.
 
-So we do a smaller test and accept that it'll wobble. Tuck & Tansy takes **$40 a day for four weeks, so $1,120**. To break even at $36 an order, they'd need **32 orders**.
+A result close to the limit isn't proof in either direction. If break-even is 32 orders, 28 or 36 could be chance.
 
-Why $40? Because at $25 to $36 an order it buys one or two orders a day. That's about the least you can learn from. At $10 a day you'd wait three days to find out if anything is happening, and you'd start changing things out of boredom.
+## Step 5: Prepare three ads with different arguments
 
-::: chat Sample chat with made-up numbers
-You: I've got $1,120 for four weeks and an order can cost me $36 at most. Is that enough to know if this works?
-Claude: It's enough to spot something clearly good or clearly bad. At break-even it's 32 orders. If you end up with 28 or 36, that could easily be luck.
-You: So what would "clearly bad" look like?
-Claude: Around $110 spent and no orders at all. That's three times your limit for one order. I'd stop there and look at the product page before the ads.
+Three versions of the same idea teach you little. Give each ad its own reason to buy:
+
+1. **The main feature.** A short video of the pocket in use.
+2. **A second benefit.** The cross-back straps, for people who don't like weight on the neck.
+3. **An occasion.** The apron as a gift.
+
+Your customer reviews are the best source for the second and third idea.
+
+::: prompt Ad angles from reviews
+Here are all my customer reviews: [paste them]
+
+List the reasons people give for buying or liking the product, with the number of reviews that mention each one. For the top five, quote one line word for word.
+
+Then suggest three ads, each based on a different reason. Only use quotes that are in the text. Don't invent customers, numbers or claims.
 :::
 
-## Build one campaign, and leave it off
+For images, start from a real photo of your product and check the details after every AI edit. Our guide to [product photos for ads with AI](/blog/how-to-make-product-photos-for-ads-with-ai) explains the process.
 
-One campaign, goal: sales. One audience, and keep it wide: the country you ship to, adults. Three ads that say three *different* things.
+## Step 6: Build one paused campaign
 
-For the apron, that's:
+Keep the structure simple:
 
-1. **The pocket.** A video of things going in. Phone, towel, onion, more onion.
-2. **The straps.** "Nothing around your neck." For people whose neck hurts after Sunday lunch.
-3. **The gift.** A person who has everything, except this.
+- **Objective:** sales, with purchases as the conversion.
+- **Audience:** broad. Use the country you ship to, adults, and no further restrictions.
+- **Ads:** the three from step 5.
+- **Budget:** your daily amount from step 4.
+- **Status:** paused.
 
-If all three show the pocket from three angles, you've made one ad three times.
+You can build this in Ads Manager or have an AI agent do it. In both cases, open the paused campaign in Ads Manager before launch and check the country, the budget, the link and the price in the creative. Also review Meta's Advantage+ creative options, because some changes to your ad can be switched on by default.
 
-AI is great at finding angle two and three, if you feed it reviews. Paste in everything your customers ever wrote and ask what they mention without being asked. It'll invent a customer quote if you let it, so tell it to only use lines that are in there.
+## Step 7: Review it once a week
 
-Then have the campaign built and paused, open it in Ads Manager and check the country, the budget, the link and the price in the picture. And look at the extra "creative enhancements" that Meta offers. Decide on each one yourself.
+**Week 1: don't edit.** Check daily that the campaign spends and that orders arrive in Shopify. Meta says that a significant edit can restart the learning phase, so changes in the first days have a cost.
 
-## The first four weeks
+**Week 2: look at the store.** Many clicks without add-to-carts point to the product page. Many carts without orders often point to shipping costs or the checkout.
 
-**Week one: hands off.** You check two things a day: is it spending, and are orders arriving in Shopify? Don't change the ads. Meta says that a meaningful edit can send an ad set back to the start of its learning phase, so fiddling really does cost you.
+**Week 3: change one thing.** Pause the ad with the highest spend and the fewest sales. Add one new ad that builds on the best one.
 
-**Week two: read the store and not just the ads.** Lots of clicks and no add to carts means the page is the problem. Lots of carts and no orders means it's shipping costs. (It's nearly always shipping costs.)
+**Week 4: compare with Shopify.** Meta counts some sales that would have happened anyway. If Meta reports 40 orders and your store's total grew by 25, plan with 25.
 
-**Week three: one change.** Switch off the ad that spent the most and sold the least. Add one new ad about whatever the best one is about.
+::: prompt Weekly ad review
+Look at my campaigns for the last 7 days and the 7 days before. Read only.
 
-**Week four: compare with the bank.** Take all orders in Shopify, take the ad spend, and see what's left over. Meta will claim some sales that would've come anyway. If Meta says 40 and your store grew by 25, plan with 25.
+Show spend, purchases and cost per purchase, and compare the cost with my break-even of $[amount].
 
-::: prompt My Friday question
-Look at my campaigns for the last 7 days, and the 7 days before. Read only.
-
-Tell me the spend, purchases, cost per purchase, and how that compares with my limit of $36.
-Then: which ad would you turn off, and which one deserves a new version?
-If there's too little data to say, tell me that and stop there.
+Then tell me which ad you'd pause and which one deserves a new version. If there's too little data to decide, say so and stop there.
 :::
 
-## When to stop
+## Step 8: Decide whether to continue
 
-Write this down before you start, while you're still calm.
+Write these conditions down before launch. The amounts belong to the example, so replace them with your own.
 
-- **$108 and no orders at all:** pause everything. Fix the page, the price or the offer.
-- **$560 (half the budget) and orders cost over $60:** stop and change the idea, not the headline.
-- **The whole $1,120 and orders at $36 to $45:** you're close. One more round with better ads makes sense if people come back and buy a second time.
-- **Under $25 for two weeks:** go up by about 20%, wait a week, and look again.
+- **Three times the break-even cost spent, no orders ($108):** pause the campaign and work on the page, the price or the offer.
+- **Half the budget spent, cost per order far above break-even ($560 and over $60):** stop and change the main idea, not only the headline.
+- **Whole budget spent, cost slightly above break-even ($36 to $45):** another round with new ads can make sense if many customers buy again.
+- **Cost under the target for two weeks (below $25):** raise the budget by about 20%, wait a week and check again.
 
-If the first month fails, you've paid for an answer. Paying for the same answer again in March is the expensive part.
+## Common problems
+
+- **Orders appear in Shopify but not in Meta:** check in Events Manager whether the pixel receives purchases, and whether data sharing is still switched off from an older setup.
+- **Meta reports about twice as many sales as Shopify:** look for an old pixel in your theme or a second tracking app.
+- **The ad shows an old price:** prices inside images don't update by themselves. Leave the price out, or use a catalog tool that refreshes it.
+- **An AI agent can't create a sales campaign:** in most cases, no tracking tag is connected to the ad account.
 
 ## 13 tools for running Shopify ads
-
-I picked these from what the companies say on their own pages, and I haven't run a store through all of them. The "how I'd use it" lines are my plan for Tuck & Tansy.
 
 ::: names
 :::
 
-## Before the ads
+## Tools for research and the product page
 
 ::: tool shopify
-best: Asking your own store why nobody bought
-how: Asking Sidekick which page phone visitors leave from, before spending the first dollar
-You're paying for it already, so squeeze it. Shopify has an AI helper called Sidekick inside, and the pricing page lists more than 200 real-time reports, even on the smallest plan.
-This is also where the truth lives. When Meta and Google both say that they sold the same apron, Shopify knows there was one apron.
-What it won't do is judge an ad for you in Ads Manager. It sees the visit and the order, and what happened before that is blurry.
-+ The only order count you should believe
-+ Marketing reports are in the Basic plan
-+ Free apps for both Meta and Google
-- You pay card fees on every sale, so put them in your math
-- Not the place to fix a campaign
-overall: Overall, open this tab first and the ads tab second.
+best: The order data that every ad result should be checked against
+Shopify is the ecommerce platform your store already runs on. It handles products, checkout, payments and shipping, and it includes marketing reports and an AI assistant called Sidekick.
+For advertising, it has two roles. It passes purchase data to the ad platforms, and it holds the only order count that isn't an estimate. When Meta and Google both claim the same sale, Shopify shows one order. You can ask Sidekick about store data, for example which products are left in carts most often. The Basic plan is enough for a first ad test.
+* **Sidekick:** answers questions about your store and automates admin tasks.
+* **Marketing reports:** show which channels bring visitors and orders.
+* **Abandoned checkouts:** list the people who entered contact details but didn't pay.
++ **Reliable order count:** one order appears once, whichever platform claims it.
++ **Official tracking apps:** the pixel and the Conversions API work without code.
+- **Card fees:** 2.9% plus 30 cents per order on Basic belongs in your calculation.
+- **No ad management:** you can't diagnose or edit a Meta campaign in detail here.
+- **Unclear credit per ad:** it shows the order, but often not which ad convinced the buyer.
+overall: Use Shopify as the reference for every other report in this guide. You'll need a second tool to build and edit ads.
 :::
 
 ::: tool metaadlibrary
-best: Finding out what other apron sellers say
-how: Searching "linen apron" and collecting the first three seconds of each video
-Before you ask an AI for ideas, spend a coffee here. Meta shows you all active ads, for free, and you can look up a brand or a word.
-You can't see what an ad earned. But you'll notice what everybody repeats, and that's your list of things *not* to open with. If eleven stores begin with "Elevate your kitchen", you've got the pocket all to yourself.
-+ Costs nothing
-+ Real ads, running today
-- You have to guess which ones work
-- Easy to end up copying someone
-overall: Overall, look at 20 ads and close it again. More than that and you'll start sounding like them.
+best: Seeing which arguments competitors already use
+The Meta Ad Library is a public database of ads that are currently running on Facebook and Instagram. Anyone can search it by brand or keyword, without an account and without paying.
+Use it before step 5. Search for your product type, open about 20 ads and note the first sentence and the first seconds of each video. Arguments that nearly every store repeats are weak candidates for your own ads. The start date is a useful hint, since few companies pay for the same losing ad for months.
+* **Search:** finds ads by topic or by advertiser.
+* **Start dates:** show how long each ad has been active.
+* **Original creatives:** displays the image or video, the text and the link.
++ **Free and open:** no login is needed for a normal search.
++ **Good preparation for prompts:** your notes tell an AI what to avoid.
+- **No performance data:** popular and profitable can't be told apart.
+- **Meta only:** Google and TikTok have their own libraries.
+overall: Spend half an hour here before you write anything. It's a research source and doesn't replace testing your own ads.
 :::
 
 ::: tool clarity
-best: Watching where shoppers give up
-how: Ten recordings of phone visitors who got to the product page and left
-Clarity is Microsoft's free recorder for websites. You see where people scroll, where they tap, and where they tap five times because something looks like a button and isn't.
-For an apron, I'd bet that people hunt for the length. If they do, put the length next to the price and you've improved every ad you'll ever run.
-Mention it in your privacy notice, since you're recording visits.
-+ Free
-+ Makes the page problem visible
-- You need visitors first
-- Shows what happened, and you figure out why
-overall: Overall, switch it on the day before the ads start.
+best: Finding out why visitors from ads don't buy
+Microsoft Clarity records visits to your website and turns them into session replays and heatmaps. It's free, has no traffic limits and supports unlimited sites and team members.
+Install it before the campaign starts, because it can't show visits from before that day. In week two, filter for phone visitors who reached the product page and left. Watch about ten recordings and look for repeated behavior, such as searching for shipping costs or tapping an image that doesn't enlarge. Clarity's AI can summarize recordings and heatmaps, which saves time once you have many.
+* **Session recordings:** replay how a visitor scrolled, tapped and left.
+* **Heatmaps:** mark which parts of a page get attention.
+* **Rage and dead clicks:** mark places where visitors tap without a result.
++ **No cost:** every feature is included, without a paid tier.
++ **Concrete evidence:** you see the problem on your own page.
++ **MCP server:** AI assistants can read the data directly.
+- **Needs visitors:** a store with little traffic learns nothing at first.
+- **No explanation of cause:** you still have to decide what to change.
+overall: Clarity is worth installing in every store that pays for traffic. It's most useful together with Shopify's checkout data.
 :::
 
-## Making the ads
+## Tools for making the ads
 
 ::: tool photoroom
-best: Clean product pictures from a phone
-how: Cutting out the apron, white background for Google, kitchen background for Instagram
-You take the photo at the window, Photoroom removes the ironing board behind it. It works on your phone, and it connects to Shopify, so you can fix the photos that are already in the store.
-Pro lets you export 1,000 pictures a month for $12.99. A one-product store will use about twelve of them.
-Linen is a texture, so zoom in on what the AI did. A fake crease is a small lie, and customers notice when the parcel arrives.
-+ Quick, and hard to get wrong
-+ Talks to Shopify directly
-- 4K pictures need the $99 plan
-- Doesn't come up with ideas
-overall: Overall, a very good first $13.
+best: Clean product images from a phone photo
+Photoroom is a photo editor for ecommerce that removes backgrounds, adds shadows and creates new scenes around a product. It works on phones and the web and connects to Shopify.
+For a small store, one good photo of each product is enough to begin. You can export it on white for Google Shopping and in a lifestyle setting for Instagram. Pro costs $12.99 a month and includes 1,000 exports and 8,000 AI credits. Compare each generated picture with the real item, because AI can change texture, seams or color.
+* **Background remover:** cuts out the product in one step.
+* **AI Backgrounds:** builds a scene from a text prompt or a reference image.
+* **Batch editing:** applies the same edit to many photos.
++ **Low cost:** the smallest plan covers most small stores.
++ **Shopify integration:** edited images can go directly to the store.
+- **4K costs more:** it's included from the $99 Ultra plan.
+- **Video isn't in Pro:** video ads require Max at $34.99.
+overall: Photoroom suits stores whose own photos are decent but unpolished. It won't tell you what the ad should say.
 :::
 
 ::: tool superscale
-best: Turning reviews into ad ideas
-how: Letting it read my store and my reviews, then making the strap ad
-Superscale starts by looking at your brand, your customers' reviews and your competitors, and then it makes the ad. For a store with 80 reviews that's a nice order of doing things, because angle number two is probably in there somewhere.
-It can publish to Meta and Google as well. Three free credits a day are enough to find out if you like its taste.
-+ Starts with what buyers wrote
-+ A bit of it is free, every day
-- Priced in euros, plus VAT
-- Videos use up credits quickly
-overall: Overall, the one to try if your ads look good and say nothing.
+best: Turning customer reviews into finished ads
+Superscale researches your brand, your customers and your competitors, and then produces image and video ads. It works inside Claude, ChatGPT and Grok and can manage campaigns on Meta and Google.
+It covers steps 5 and 6 in one product. After you connect your store and ad account, it reads reviews and competitor ads and proposes positions that others don't use. You choose one, it creates the ads, and nothing is published until you approve it. The free plan offers three credits a day, and an image costs one credit. Video is charged per second or per two seconds, depending on the model.
+* **Review analysis:** groups customer statements into reasons to buy.
+* **Competitor research:** maps the messages other brands use on Meta.
+* **Statics and video:** follow your brand's colors, type and voice.
++ **Research before production:** ads are based on what customers wrote.
++ **Approval required:** publishing always needs your confirmation.
+- **Two ad platforms:** TikTok and Pinterest aren't covered.
+- **Prices in euros plus VAT:** Pro costs €49 a month before tax.
+- **Video uses credits quickly:** 100 a month go further with images.
+overall: Superscale fits stores that have reviews but no clear message. If you already know what to say, a pure production tool costs less.
 :::
 
 ::: tool creatify
-best: Product videos from a store link
-how: Pasting the product page and asking for three different openings
-Give Creatify the link to your apron and it makes a video out of it, with a script, a voice and an AI presenter if you want one.
-I'd leave out the presenter. A pretend cook who says she loves the pocket is a pretend review, and that's a bad idea for lots of reasons. Hands and a pocket are enough.
-At $15 a month it's cheap to find out which opening works. You can film the winner properly later.
-+ A video in minutes, from a link
-+ Low first price
-- One ad account on the smallest plan
-- The avatars are tempting, and I'd skip them
-overall: Overall, good for testing an idea before you clean the kitchen and film it.
+best: Testing several video ideas from a product page
+Creatify creates video ads from a product link. It writes a script, adds a voice and visuals, and can include one of 300 AI actors on the entry plan. An agent called Max helps with research, launch and optimization.
+Paste the product page, ask for three different openings and compare them before you film anything yourself. Standard costs $15 a month with 55 credits, videos of up to two minutes and one connected ad account. Be careful with AI actors. A generated person who claims to use your product is a false testimonial, so use them to explain and not to recommend.
+* **URL to video:** builds a draft from the product page.
+* **300+ templates and actors:** set the format and the presenter.
+* **Creatify Max:** researches competitors and prepares launches.
++ **Low starting price:** cheaper than a single day of filming.
++ **Fast comparison:** several openings can be tested in the same week.
+- **Limited credits:** 55 a month don't cover many longer videos.
+- **One video at a time:** Standard allows a single generation at once.
+overall: Creatify is a practical choice if you lack video material. Stores that can film their product well should use it for variations only.
 :::
 
-## Running them
+## Tools for running the campaigns
 
 ::: tool metaads
-best: The final look before the money starts
-how: Going through country, budget, link and enhancements with the store open next to it
-You can let an AI build everything and you'll still want to know this screen. It's free, it's Meta's own, and it's where you find the switch when something goes wrong on a Sunday.
-For a new store I'd let it choose the audience by itself, and spend my energy on the ads. That's what it's good at now.
-Be suspicious of friendly suggestions that end with a bigger budget.
-+ Everything Meta can do is in here
-+ No subscription
-- So many screens
-- Extras can be on before you notice
-overall: Overall, learn where "off" is, and the rest can wait.
+best: Full control over Facebook and Instagram campaigns
+Meta Ads Manager is Meta's own tool for creating, managing and measuring ads on Facebook, Instagram, Messenger and Audience Network. It's free, available on desktop and mobile, and contains every option that Meta offers to advertisers.
+Even if an AI builds the campaign, use Ads Manager for the final check and for emergencies. You'll need to find the campaign switch, the budget, the ad preview and the Delivery column. For a new store, a broad audience is usually sufficient, so most of your time should go into the ads.
+* **Advantage+ creative:** generates text, backgrounds and format changes.
+* **Delivery column:** shows learning status and warnings for worn-out ads.
+* **Catalog ads:** advertise products directly from your store's catalog.
++ **Complete feature set:** nothing on Meta requires another tool.
++ **Mobile app:** you can pause a campaign from your phone.
+- **Many settings:** beginners need time to find the relevant ones.
+- **Default enhancements:** some creative changes are active unless you turn them off.
+overall: Learn the basics of Ads Manager whichever tool you add. It's the most reliable place to verify what's really running.
 :::
 
 ::: tool mango
-best: Owners who'd rather type a sentence than open Ads Manager
-how: One sales campaign on Meta, built switched off, and the Friday question every week
-With Punchy Mango you ask Claude, Cursor (now Grok Build) or ChatGPT to set up the campaign, and it does that in your own ad account. It'll make the picture or video too, and tells you the price before it starts.
-It suits a one-person store for a simple reason. Nothing it builds runs until you say so, and there's a daily limit per ad account that begins at $50 and that only you can raise. Our $40 a day fits under that.
-A sales campaign needs a tracking tag on your site, so do the pixel part first. And it makes one ad at a time. For the other two ads, you ask again.
-Its weak spot for stores is easy to name: no catalogs. So no Shopping ads on Google, and no ads that pull in all your products by themselves.
-+ Finds broken links and rejected ads
-+ You can test it free with one ad account
-+ The limit is yours and not the AI's
-- Nothing for product catalogs or Shopping
-- Won't look into your Shopify orders
-- ChatGPT needs a Business, Enterprise or Edu plan to add it
-overall: Overall, nice for a store with a few products on Meta. With 300 products, you'll need something that speaks catalog.
+best: Building and checking a small campaign from a chat
+Punchy Mango manages paid ads from ChatGPT, Claude or Cursor (now Grok Build). It works with ten platforms, including Meta, Google, TikTok and Pinterest, and generates images, video and voiceovers.
+For the test in this guide, you'd ask it to create one Meta sales campaign. It sets up one ad set with one ad, paused, and adds the other two ads one by one. A sales campaign requires a working tracking tag, so finish step 3 first. The daily limit of $50 per ad account covers the example's $40, and only you can raise it.
+* **Approval for every change:** nothing is sent to the ad account without your yes.
+* **Account check:** finds rejected ads, broken links and tracking problems.
+* **Creative tools:** 29 AI models, with the price shown before you start.
++ **Little setup:** no separate dashboard to learn.
++ **Protected budget:** the AI can't exceed the limit you set.
++ **Free trial of the workflow:** one ad account and 15 tasks a month.
+- **No catalogs or Shopping ads:** it isn't suitable for stores that rely on product feeds.
+- **No order data:** it can't read your Shopify sales.
+- **ChatGPT plan:** adding it by link requires Business, Enterprise or Edu. Claude's free plan works.
+overall: Punchy Mango suits stores with a few products that advertise on Meta and want to approve each step. A store with hundreds of products needs a tool that supports catalogs.
 :::
 
 ::: tool googleads
-best: Shopping ads, when people already search for your thing
-how: Month two, with purchases as the only goal and $15 a day
-When Meta has shown that people want the apron, Google is where you catch the ones who go and look for it.
-Shopping ads use your product title, photo and price, so there's no headline to write. "Linen apron, cross back, deep pocket, sage" is a title that does some work. "The Tansy" is not.
-Google may spend double your daily budget on one day and evens it out over the month. So $15 a day tops out at $456.
-+ People there want to buy
-+ Google & YouTube brings your products over from Shopify
-- You can't see everything it decides
-- Bad titles sink good products
-overall: Overall, the second platform for this store, and the first for a store that sells things people have a word for.
+best: Reaching people who already search for your product
+Google Ads is Google's platform for ads in Search, Shopping, YouTube, Gmail and partner sites. Stores mainly use Shopping campaigns and Performance Max, which take product titles, photos and prices from the store's product data.
+In the example, Google follows after the first month. If people already have a word for what you sell, it should come first. Shopping ads don't use a written headline, so the product title does the work: "Linen apron, cross back, deep pocket, sage" matches more searches than a product name. Google may spend up to twice the daily budget on a single day and balances it over the month. A budget of $15 a day is therefore limited to about $456 a month.
+* **Shopping campaigns:** show photo, price and store name in search results.
+* **Search terms report:** lists what people typed before they saw an ad.
+* **Negative keywords:** block searches that don't fit.
++ **High purchase intent:** many visitors already know what they want.
++ **Easy product import:** Shopify's Google app connects your catalog.
+- **Limited transparency:** Performance Max decides much of the placement itself.
+- **Depends on product data:** unclear titles reduce how often you appear.
+overall: Google Ads is the first choice for products with clear search demand. For unfamiliar products, start on social media.
 :::
 
-## When the store gets bigger
+## Tools for larger catalogs
 
 ::: tool datafeedwatch
-best: Lots of products with messy titles
-how: Rewriting titles by rule, so the color and size are always in there
-One apron doesn't need this. Four hundred products do. DataFeedWatch cleans up the list you send to Google and other channels: titles, missing sizes, errors that would've got a product refused.
-It also labels products by how their ads did. Then the thing that never sells can stop eating the budget of the thing that does.
-+ Fixes many products with one rule
-+ Catches mistakes before Google does
-- The price depends on the size of your catalog
-- Pointless for a tiny store
-overall: Overall, buy it when you've got more products than patience.
+best: Correcting product data for hundreds of items
+DataFeedWatch manages product feeds for online stores and agencies. It takes the catalog from Shopify or another system, improves the data and sends it to more than 2,000 channels, including Google, Meta, TikTok and AI shopping assistants.
+Its value for ads lies in the product title and the labels. You write rules, for example "brand, product, color, size", and apply them to the whole catalog. AI can fill in missing attributes. Performance labels then separate best sellers from products that spend without selling, so you can give them different budgets. Shop costs $64 a month for 1,000 products.
+* **Feed rules:** change titles and attributes across all products.
+* **Feed Review:** finds missing GTINs, colors, sizes and descriptions.
+* **Performance labels:** group products by sales, margin or season.
++ **Fewer rejections:** errors are found before the channel reviews the feed.
++ **One source for every channel:** settings can be copied from Google to Meta or TikTok.
+- **Cost grows with the catalog:** 5,000 products require the $84 plan.
+- **No campaign management:** budgets and bids stay in the ad platform.
+overall: DataFeedWatch is a sound investment for stores with several hundred products on Google Shopping. Small stores don't need it.
 :::
 
 ::: tool cropink
-best: Ads that show the right price by themselves
-how: One design, 25 products, on the free plan
-If your sale starts on Friday, somebody has to change the price on every picture. Cropink does that for you. It takes your product list, puts your design around each item and updates the ad when the price changes.
-The free plan covers 25 products, so a small store can try it with everything it has.
-Starter refreshes once a day. For a sale that ends at noon, that's too slow.
-+ No wrong prices on old pictures
-+ Free for very small catalogs
-- A big step up to the first paid plan
-- Needs a product feed to do anything
-overall: Overall, lovely for stores with sales and seasons.
+best: Branded catalog ads with current prices
+Cropink designs catalog ads for Facebook, Instagram, TikTok and Snapchat. It takes your product data and places each item in a template with your colors, price, discount or other information.
+Catalog ads normally show a product photo on a plain background. With Cropink, one design is applied to every product, and the image is updated when the data changes. The free plan includes 25 products. Starter covers up to 1,000 and costs $119.08 a month, billed yearly, with an automatic update every 24 hours. You can connect a Meta catalog or an XML or CSV feed.
+* **Dynamic templates:** fill in price, sale price and product details.
+* **Conditional design:** changes elements based on product data.
+* **Scheduler:** switches designs for a promotion.
++ **Consistent brand:** hundreds of ads follow one layout.
++ **Correct prices:** images follow the product data.
+- **Large step to the paid plan:** from free to $119.08 a month.
+- **Requires a feed:** it isn't useful for single product ads.
+overall: Cropink fits stores with frequent sales and more than a few dozen products. With fewer than 25, the free plan may be enough.
 :::
 
-## So the second order is free
+## Tools for repeat orders and reporting
 
 ::: tool klaviyo
-best: Selling the second apron without an ad
-how: One email after 10 days, asking how the pocket is doing
-This one doesn't run your ads. It makes them cheaper. If one in five buyers comes back, that $36 wall moves, and suddenly you can pay more for the first order than your competitor.
-Klaviyo is built for stores and reads what people bought. It's free for up to 250 profiles, which is about where Tuck & Tansy is in month one.
-+ Gives your ad money a second chance
-+ Free while your list is small
-- Gets more expensive with every subscriber
-- Another thing to learn in a busy month
-overall: Overall, set up one email before you double any ad budget.
+best: Raising the value of each customer you pay for
+Klaviyo is a marketing platform for consumer brands that covers email, SMS, WhatsApp and push messages. It uses purchase and browsing data from your store to send automatic messages.
+It doesn't run your ads, but it affects what you can pay for them. If one in five buyers orders a second time, the first order may cost more than the $36 in the example. Begin with two automations: a reminder for abandoned carts and a message after the first purchase. The price follows the number of active profiles, so remove contacts who no longer react to your emails.
+* **Automated flows:** react to a purchase, a cart or a period without orders.
+* **Composer:** an AI agent that plans campaigns for your approval.
+* **Segments:** group customers by orders, products or activity.
++ **Recovers paid visitors:** cart messages reach people you've already paid to attract.
++ **Free start:** 250 active profiles and 500 emails a month are enough for a first ad test.
+- **Rising cost:** every additional active profile affects the price.
+- **Extra setup work:** flows need to be written and tested.
+overall: Set up Klaviyo before you raise your ad budget.
 :::
 
 ::: tool porter
-best: Meta, Google and the store in one table
-how: One line per week: spend, orders, cost per order
-Once you're on two platforms, each one tells you its own story. Porter Metrics puts the numbers side by side in a report, or lets you ask about them in an AI chat.
-It only reads. The free plan has three connected accounts and 30 days of history, and that's just what we need for this first month.
-+ Free for a small setup
-+ Can't change anything by accident
-- History beyond 30 days is paid
-- It shows you the leak, you fix it
-overall: Overall, better than the spreadsheet you'd stop updating in week two.
+best: Comparing Meta, Google and Shopify in one report
+Porter Metrics is a marketing data connector for Claude, ChatGPT, Google Sheets and Looker Studio. It covers more than 40 sources, including Meta Ads, Google Ads, Shopify and Klaviyo, and can also manage campaigns from the chat.
+It becomes useful when you advertise on two platforms. A simple weekly table with spend, Shopify orders and total cost per order shows more than two separate reports that each claim the same sales. The free plan connects three accounts, which matches a store with Meta, Google and Shopify, and keeps 30 days of history. Paid accounts cost $15 a month each, or $12.50 with yearly billing.
+* **Blended reports:** combine ad spend and store orders.
+* **175 templates:** provide ready-made reports and dashboards.
+* **Google Sheets export:** keeps a live table of your results.
++ **Free for a small setup:** three sources are enough for this guide.
++ **Shared view of cost per order:** uses real store orders.
+- **Short history on Free:** last year's season isn't included.
+- **Price per account:** each additional ad account or store adds to the bill.
+overall: Porter Metrics is a good addition once you use a second platform.
 :::
 
-## What I'd use for the first month
+## Which tools should you start with?
 
-If it were my apron, I'd keep it small. **Shopify** for the truth, **Clarity** for the page, and **Photoroom** plus a phone for the ads.
+- **First test on Meta:** Shopify, Clarity and Ads Manager are enough. Add Punchy Mango if you'd rather work from a chat.
+- **Weak photos:** Photoroom.
+- **No clear idea for the ad:** the Meta Ad Library first, then Superscale.
+- **No video:** Creatify.
+- **People already search for your product:** Google Ads, with DataFeedWatch once the catalog grows.
+- **Frequent sales:** Cropink.
+- **Before you raise the budget:** Klaviyo, and Porter Metrics when you add a second platform.
 
-- **To build and watch the Meta campaign,** I'd use **Punchy Mango** if I liked working in a chat, and **Ads Manager** itself if I didn't.
-- **If ideas are your problem,** use **Superscale**. If it's videos, use **Creatify**.
-- **If people search for your product,** go straight to **Google Ads**, and add **DataFeedWatch** when the list gets long.
-- **If you've got sales every other week,** look at **Cropink**.
-- **Before you raise the budget,** set up **Klaviyo**.
+## FAQ
 
-I rushed through the pictures here, so there's a separate guide on [product photos for ads with AI](/blog/how-to-make-product-photos-for-ads-with-ai).
+### Can AI run my Shopify ads completely by itself?
 
-I like where this is going for small stores. The technical part of advertising is getting so easy that a good product with an honest price has a real chance against a company with a media team. And the reverse is true as well: a so-so product can now find out that it's so-so in four weeks.
+Some agents can create, pause and adjust campaigns with little input. For a small store, it's safer to approve each change, because the AI doesn't know your stock, margins or returns unless you provide them. Check the first campaign in Ads Manager yourself.
 
-Go order your own apron. And check that it only counts once.
+### How much should a new Shopify store spend on ads?
+
+Work backwards from your break-even cost per order. A daily budget that pays for one or two orders at that cost is a reasonable minimum. With a break-even of $36, that's roughly $40 to $70 a day for about four weeks.
+
+### Is Meta or Google better for a Shopify store?
+
+Google works better when people already search for your type of product. Meta works better when they need to see it first. Test one of them for a month before you add the other.
+
+### Do I need the Meta pixel if I use Shopify?
+
+Yes, if you want to run sales campaigns on Meta. The Facebook & Instagram app connects the pixel and the Conversions API without code. Place a test order to confirm that purchases are counted once.
+
+### Can I create Google Shopping ads with an AI chat tool?
+
+Not with every tool. Punchy Mango, for example, only creates search campaigns on Google. For Shopping ads, connect your products through the Google & YouTube app and create the campaign in Google Ads.

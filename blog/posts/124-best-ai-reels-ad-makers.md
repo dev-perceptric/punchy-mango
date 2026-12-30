@@ -200,10 +200,10 @@ overall: Kapwing is a good fit for small marketing teams. If you work alone on s
 ::: tool mango
 best: Adding a missing shot or voice and preparing the Meta campaign
 Punchy Mango is an ad agent for ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos, voices and music and manages ads on Meta and nine other platforms.
-It complements the editors in this guide. You describe a scene that you didn't film, confirm the price and download the clip, which costs from $0.30 for five seconds. After you've put everything together elsewhere, you can use the finished video for a Meta campaign. The agent sets the area, budget and text and creates the campaign paused, once you approve it. It can't cut clips or add captions, so an editor is still necessary.
+It complements the editors in this guide. You describe a scene that you didn't film, confirm the price and download the clip, which costs from $0.30 for five seconds. After you've put everything together elsewhere, you can use the finished video for a Meta campaign. The agent sets the country, budget and text and creates the campaign paused, once you approve it. It can't cut clips or add captions, so an editor is still necessary.
 * **Vertical video generation:** produces 9:16 clips from text or a photo.
 * **Voiceovers:** turn a short script into speech.
-* **Campaign setup:** prepares the ad set, ad and location.
+* **Campaign setup:** prepares the ad set, ad and country.
 + **No extra video subscription:** you pay for each generated clip.
 + **Approval at two points:** before generation and before anything is sent to Meta.
 + **Results in the same chat:** you can check spend and cost per result later.

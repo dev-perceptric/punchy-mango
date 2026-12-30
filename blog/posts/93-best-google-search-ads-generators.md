@@ -274,7 +274,7 @@ overall: Adspirer is the best option here for users who want to build a research
 ::: tool mango
 best: Beginners who want each search ad explained and approved
 Punchy Mango is an advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It creates Google Search campaigns and also works with Meta, TikTok, LinkedIn, Microsoft and five other platforms.
-You describe the offer and area, and it proposes keywords, ads, budget and settings. You can request shorter headlines or remove a claim before the paused campaign is created. Afterwards, it can check whether an ad was rejected or a link stopped working. Google texts can't be edited once an ad exists, so changes require a new ad. Negative keywords need to be added manually in Google Ads.
+You describe the offer and country, and it proposes keywords, ads, budget and settings. You can request shorter headlines or remove a claim before the paused campaign is created. Afterwards, it can check whether an ad was rejected or a link stopped working. Google texts can't be edited once an ad exists, so changes require a new ad. Negative keywords need to be added manually in Google Ads.
 * **Conversation-based drafts:** explain and revise each text.
 * **Search campaign setup:** creates keywords, ad and budget together.
 * **Ad review:** checks status, links and results on request.
