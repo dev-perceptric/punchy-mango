@@ -3,329 +3,409 @@ title: How to move budget to your best ads
 keyword: move budget to best ads
 kind: How to
 live: 2027-03-15T12:36:00Z
-desc: Move ad budget to what works without breaking it. Why the next sale costs more than the last, how big a step to take, and 13 tools that help.
+desc: Move ad budget in small steps, check whether a campaign can use more money and calculate the cost of each extra sale. Includes 13 useful tools.
 ---
-The best ad in your account might be the worst place for your next dollar.
+Moving money to the campaign with the lowest cost per sale seems like an obvious decision. In practice, the next sale often costs more than the previous ones. A campaign that brings sales for $20 at $40 a day may not keep that cost at $80 a day.
 
-It took me a while to understand that sentence, so let me try it with ice cream. The first scoop is wonderful. The second is still very good. By the sixth, you're eating it because it's there. If somebody asks "what's the best food in the house?", you'd say ice cream. If they ask "what should you eat next?", please have a carrot.
+The reason is that the easiest customers are usually reached first. Additional budget has to find less interested people or enter more expensive auctions. The average in your report hides this effect.
 
-Budgets are like that. A campaign that brings sales for $20 each at $40 a day doesn't automatically bring them for $20 at $80 a day. It has already found the people who were easy to find. The next ones cost more. Sometimes a bit more, sometimes silly amounts.
+This guide shows how to confirm the best campaign, check whether it can use more budget, make one controlled change and calculate the cost of the additional sales. It also explains the rules on Google, Meta and TikTok and compares 13 tools. The information comes from official help and product pages, read in December 2026.
 
-But most advice stops at "move money to your winners", as if it were a drawer.
+## What you need before you start
 
-So let's do it slowly. We check that the winner really is one, take the money from the right place, move a small piece, and measure the price of the extra sales. That's the one calculation you'll want to steal. Then come the platform rules (each has its own way of getting upset), two prompts and 13 tools.
+- **Results for at least four weeks:** spend and sales per campaign and day.
+- **Profit per sale before advertising:** price minus product, shipping, payment and return costs.
+- **A stable period:** avoid weeks with a major sale, stock shortage or tracking error.
+- **Permission to edit budgets:** in every ad account involved.
+- **A change log:** a simple table with dates and amounts.
 
-Spoons out.
+The example in this guide is an online store that sells a camping tent for $240. About $90 remains per sale before advertising. The store spends $120 a day on three campaigns:
 
-## Three campaigns and a tent
-
-**Fogline** sells a tent that one person can put up in the rain. $240, with about $90 left over per tent. It's an invention of mine, and in my head it's green.
-
-They spend $120 a day in three places:
-
-| Campaign | Per day | Tents in 4 weeks | Cost per tent |
+| Campaign | Daily budget | Sales in 4 weeks | Cost per sale |
 |---|---|---|---|
-| Google, "one person tent" | $30 | 21 | $40 |
-| Meta, rain video | $60 | 30 | $56 |
-| TikTok, setup race | $30 | 8 | $105 |
+| Google Search | $30 | 21 | $40 |
+| Meta video | $60 | 30 | $56 |
+| TikTok video | $30 | 8 | $105 |
 
-It seems obvious. TikTok loses money, since a tent leaves $90. Google's the hero. Move the $30 from left to right, done, go camping.
+TikTok costs more than the available profit, and Google has the lowest cost. That doesn't mean the full $30 should be moved immediately.
 
-Not so fast.
+## Step 1: Confirm that the best campaign is really better
 
-## First: Is it really the winner?
+### Compare the way sales are counted
 
-Three quick checks.
+Google, Meta and TikTok use their own attribution settings, and more than one platform can claim the same order. In the example, the platforms report 59 sales in total, while the store recorded 47 orders from online channels. If two campaigns have similar results, this difference can change the order. Use the same attribution period where possible and compare the total with store sales.
 
-**Do they all count the same way?** Google, Meta and TikTok each count sales by their own rules, and two of them like to claim the same tent. Add up the three: 59. The shop sold 47 to people who came from somewhere online. So everyone's a little generous. For moving money, that's okay as long as the order is right. If two campaigns are close, it isn't clear who's better.
+### Check the number of sales
 
-**Is the winner big enough to trust?** 21 tents are fine. If it's three tents, you've found luck and not a winner.
+A campaign with 21 sales provides more reliable information than one with three. As a minimum for this process, use campaigns with at least 10 sales in the period. Fewer results can still show a problem but don't support a large budget increase.
 
-**Is the winner just collecting?** People who search for "Fogline tent" were going to buy anyway. If your best campaign is mostly your own brand name, more money won't make more people search for it.
+### Separate brand searches
 
-Fogline's Google campaign is about general searches. Good.
+A Google campaign for your own brand name often has a low cost because people already know the company. More budget won't necessarily create more searches. Evaluate brand and non-brand campaigns separately.
 
-## Second: Can the winner even use the money?
+## Step 2: Check whether the campaign can use more money
 
-This one gets forgotten all the time. You can't pour water into a full glass.
+A good campaign doesn't benefit from a higher budget if it isn't spending the current one.
 
-**On Google,** look at the campaign's status. If it says **Limited by budget**, there were more searches than money. If it doesn't, extra budget will mostly lie around. There are only so many people per day who type "one person tent".
+- **Google Ads:** open **Campaigns**, add the **Status** filter and select **Limited by budget**. The chart icon beside the status can show estimates for different budgets.
+- **Meta Ads Manager:** compare daily spend with the budget. If a $60 campaign regularly spends $41, audience, bid or creative may be the limit.
+- **TikTok Ads Manager:** confirm that the ad group spends its budget and has completed the learning phase.
 
-You can filter for that: **Campaigns**, then **Status**, then **Limited by budget**. Click the small chart next to it, and Google estimates what different budgets would bring. It's an estimate by somebody who sells ads, so read it with one eyebrow up.
+Google's estimate isn't a guarantee. Use it to see where additional spend brings fewer results, and calculate the actual effect after the change.
 
-**On Meta,** see if the campaign spends its budget every day. If it's stuck at $41 of $60, then more budget isn't what it's missing.
+## Step 3: Choose where the money comes from
 
-**On TikTok,** the same thing. Does it spend it all, and is it through the learning phase?
+Reduce the budget of the campaign that would lose the fewest profitable sales. This is often the campaign with the highest cost, but check its purpose first. A new product test or a prospecting campaign can have a different target from a brand campaign.
 
-Fogline's Google campaign is limited by budget. So there's room. How much? Let's find out by asking it nicely.
+In the example, TikTok costs $105 per sale and only $90 is available. The store lowers its budget from $30 to $20 instead of pausing it completely. A smaller budget may retain the most suitable audience and gives the team more data.
 
-## Third: A small step
+## Step 4: Make one small change
 
-I'd move $10 a day. Not $30.
+Move the $10 to Google and increase its daily budget from $30 to $40. Leave Meta unchanged. The total budget remains $120 a day.
 
-Where should it come from? From the worst next dollar, and that isn't always the worst campaign. Here it's TikTok, clearly: $105 for a tent that leaves $90. But I wouldn't turn it off either. At $20 a day it can keep going while we see if the good people were among the first ones.
+Record the date, old budget, new budget and reason. Then avoid other major edits for about two weeks. If you change the ads, target cost and budget at the same time, you won't know which action caused the result.
 
-So: TikTok from $30 to $20. Google from $30 to $40. Meta doesn't get touched. It's having a nice time.
+With larger budgets, a quarter of the smaller budget is a cautious maximum for one step. This is a planning rule, not an official limit.
 
-Write down the date. Then hands in your pockets, for two weeks.
+## Step 5: Calculate the cost of the additional sales
 
-## Fourth: The price of the next tent
+After two weeks, compare average daily sales and spend:
 
-Now the calculation. After two weeks at the new budget, Fogline looks at Google:
+- **Before:** $30 a day and 0.75 sales a day
+- **After:** $40 a day and 0.93 sales a day
+- **Additional spend:** $10 a day
+- **Additional sales:** 0.18 a day
+- **Cost of each additional sale:** $10 divided by 0.18, or about $56
 
-- **Before** ($30 a day): 21 tents in 4 weeks, that's 0.75 a day.
-- **After** ($40 a day): 0.93 a day.
+The average cost per sale only rose from $40 to $43. The additional sales, however, cost about $56 each. That's still below the $90 available, so the increase was profitable in this example.
 
-The report says: cost per tent went from $40 to $43. Fine, right? Only $3 more.
+This figure is called the marginal cost per sale. **Use it to choose the next budget step.** If another $10 on Google would bring sales for $75 and Meta would bring them for $65, the next increase belongs on Meta, even if Google's average is lower.
 
-But look at what the extra money bought. $10 more per day, and 0.18 more tents per day. $10 divided by 0.18 is about **$56**.
+Small numbers create uncertainty. A difference of 0.18 sales a day can be caused by chance, especially after only two weeks. If the result is unclear, extend the period before you take another step.
 
-So the next tent didn't cost $43. It cost $56. That's still under $90, so it was a good move. And now you know something that the report hides: one more step like this, and the next one might be $75. After that, it's over $90, and you'd be paying to give tents away.
+::: prompt Calculate the effect of my budget change
+On [date], I changed the daily budget of [campaign A] from [amount] to [amount].
+The money came from [campaign B].
+My profit per sale before advertising is [amount].
 
-**Compare that number across campaigns, and not the average.** Money should go where the next sale is cheapest. If Google's next tent costs $75 and Meta's next one would be $65, then the next $10 goes to Meta, even though Google looks better in every report.
+Here are the daily results: [paste date, campaign, spend and sales for three weeks before and two weeks after].
 
-One honest warning. With numbers this small, two weeks is a rough guess. 0.93 a day could've been luck. If a step looks great, that's a reason to take one more step, and not three.
+1. Compare actual daily spend and sales before and after the change.
+2. Calculate the cost of each additional sale in campaign A and show the formula.
+3. Calculate how many sales campaign B lost.
+4. Compare the result with my profit per sale.
+5. Exclude the last [number] days if conversions are still arriving.
+6. Explain in one sentence how reliable the result is with this amount of data.
 
-::: prompt What did the extra money buy?
-On [date], I changed the daily budget of [campaign] from [old] to [new]. I took it from [campaign].
-Profit per sale before ads: [amount].
-
-Daily numbers: [paste: date, campaign, spent, sales], for 3 weeks before and 2 weeks after.
-
-1. For both campaigns: sales per day and spend per day, before and after. Use what was really spent, not the budget.
-2. The extra spend divided by the extra sales. That's the price of the next sale. Show the math.
-3. Is that below my profit per sale?
-4. How sure can I be with this number of sales? Say it in one plain sentence.
-5. Leave out the last 3 days if sales usually come in late.
-
-End with one suggestion: another step, stay here, or go back.
+End with one recommendation: increase again, keep the budget or return to the previous amount.
 :::
 
-## What each platform thinks about it
+## Step 6: Follow the rules of each platform
 
-**Google** is relaxed. Its help page says that changing a daily budget is always safe, works right away, and doesn't send automatic bidding back to school. Just remember that Google can spend up to twice the daily amount on a busy day, and makes up for it over the month.
+### Google Ads
 
-But there's a new thing. Since August 2026, campaigns that are limited by budget and have a target cost (like "$60 per sale") stick closer to that target. So if yours has been getting sales for $40 with a target of $60, it may slowly drift up to $60. Before you raise the budget, set the target to what you've really been paying.
+According to Google's help center, budget changes take effect quickly and don't restart the learning period of automated bidding. On individual days, Google can spend up to twice the average daily budget and balances this over the month.
 
-**Meta** cares about the size of the step. A tiny change does nothing. A huge one can push the ad set back into its learning phase, when results jump around. Meta's own example is $100 to $101 (nothing happens) against $100 to $1,000 (it may start over). In between, they don't give a number. The "never more than 20%" that everybody quotes isn't something I could find in their general help pages. A small step's still a good idea.
+Pay attention to target CPA and target ROAS. Google has announced that budget-limited campaigns follow these targets more closely since August 2026. If the target is $60 but recent sales cost $40, the cost can rise toward the target. Adjust it to a realistic value before you increase the budget.
 
-**TikTok** gives numbers. No budget changes before the ad group has finished learning. Afterwards, stay within 50% of the old budget, and wait at least two days in between.
+### Meta Ads
 
-## Or let the platform do the moving
+A small budget change normally has little effect, while a very large one can return an ad set to the learning phase. Meta gives $100 to $101 and $100 to $1,000 as examples but doesn't name a universal percentage. The common 20% rule is a cautious practice, not an official threshold on its general help pages.
 
-Inside one platform, you can hand over the job. On Meta, it's called **Advantage+ campaign budget**: one budget for the whole campaign, and Meta moves the money between ad sets the whole day. Google has shared budgets. TikTok has its own version of a campaign budget.
+### TikTok Ads
 
-It's convenient, and it's better at it than you at 3 am. Two things to know:
+Wait until the ad group has completed the learning phase. TikTok recommends that a single budget change stays within 50% of the previous amount. Leave at least two days between changes.
 
-- It'll look unfair. One ad set gets nearly everything, and another gets $4. Meta asks you to judge the campaign and not the pieces, since the cheap sales in the small one may have been the only cheap ones.
-- It never looks over the fence. Meta won't tell you that Google could use the $10 better. That part stays with you.
+## Step 7: Decide whether the platform should distribute the budget
 
-And between ads in the same ad set, the platform does it anyway. If you want your best ad to get more, the simplest way is to pause the one that's clearly bad.
+Platforms can distribute budgets automatically within a campaign:
 
-## The 15-minute routine
+- **Meta Advantage+ campaign budget:** assigns one budget across ad sets.
+- **Google shared budgets:** lets several campaigns use one amount.
+- **TikTok campaign budget optimization:** distributes money among ad groups.
 
-Every second Monday:
+This saves time and allows quick reactions. The distribution may look unequal, because the system looks for the best total result and not the lowest average in every ad set. Evaluate the campaign as a whole.
 
-1. Cost per sale for each campaign, for the last four weeks.
-2. Which ones can't use more money? Cross them out.
-3. What did the last step buy? (That's the prompt above.)
-4. One move. From one place to one other place.
-5. Write it down.
+Use separate budgets for tests that need a minimum amount. Also remember that Meta can't recommend moving money to Google. Decisions between platforms remain your responsibility.
 
-::: prompt Suggest one move
-Here are my campaigns on all platforms for the last 28 days: [paste, or "read them from my connected accounts"].
-Profit per sale before ads: [amount]. Total budget: [amount] a day, and it stays the same.
+If you only want a better ad within the same ad set to receive more money, pause ads that have clearly failed. The remaining ads will share the budget.
 
-- Leave out campaigns with fewer than 10 sales, and say which.
-- Tell me which campaigns spend their whole budget and which don't.
-- Suggest exactly ONE move: from where, to where, how many dollars a day. At most a quarter of the smaller budget.
-- Tell me what would have to be true for this to be a bad idea.
-- Tell me the date when I should look again.
+## A regular budget routine
 
-Prepare it and wait for my yes.
+Repeat this process every two weeks:
+
+1. Review the cost per sale over the last four weeks.
+2. Exclude campaigns that can't spend their current budget.
+3. Calculate the marginal cost of the previous change.
+4. Select one source and one destination for the next change.
+5. Record the decision and the next review date.
+
+::: prompt Recommend one budget move
+Review my campaigns for the last 28 days: [paste data or name the connected accounts].
+Profit per sale before advertising: [amount]
+Total daily budget: [amount]. This total must not change.
+
+- Exclude campaigns with fewer than 10 sales and list them separately.
+- Show which campaigns spend their full budget.
+- Recommend one budget move with the source, destination and daily amount.
+- Limit the change to 25% of the smaller budget.
+- Name the facts that would make this recommendation wrong.
+- Suggest a review date.
+
+Prepare the change, but don't apply it without my approval.
 :::
 
-"What would have to be true for this to be a bad idea?" is my favorite question in this whole post. Works for tents, too.
+## Common mistakes
 
-## 13 tools for moving money
+- **Moving the complete budget at once:** a high increase can make results less stable and more expensive.
+- **Reacting to one weekend:** use full weeks to reduce the effect of weekdays.
+- **Ignoring stock:** a successful campaign shouldn't promote a product that will soon be unavailable.
+- **Looking only at the lowest cost:** new customers and larger orders may justify a higher amount.
 
-They're for three different jobs: seeing everything side by side, moving it, and having it moved. I've read their sites and price pages, and I haven't let any of them near a tent.
+## 13 tools for moving ad budget
+
+Data tools prepare the comparison, ad platforms change the budget and automation tools repeat approved rules. Small accounts usually need one tool from each of the first two groups.
 
 ::: names
 :::
 
-## To see everything side by side
+| Tool | Suitable for | Starting price | Can it edit a budget? |
+|---|---|---|---|
+| Google Sheets | Manual calculation | Free | No |
+| Windsor.ai | Automatic data import | Free, then $23 a month | Not its main use |
+| Funnel | Data from many markets | From $300 a month, billed yearly | No |
+| Northbeam | Attribution across channels | By quote | No |
+| Shopify | Checking total sales | $29 a month, billed yearly | No |
+| Google Ads | Estimates and Google budgets | Free | Yes |
+| Meta Ads Manager | Distribution between ad sets | Free | Yes, automatically if selected |
+| Punchy Mango | One change across platforms | Free, then $29 a month | After approval |
+| Adspirer | Research and changes in a chat | Free, then $49 a month | After approval |
+| Optmyzr | Budget plans for many accounts | $209 a month, billed yearly | After review or by rule |
+| Birch | Rule-based budget steps | $99 a month for rules | Automatically |
+| AdStellar | Automated Meta campaigns | $500 a month | Yes |
+| Markifact | Workflows with approval | $79 a month | After approval |
+
+## For comparing campaign data
 
 ::: tool googlesheets
-best: Three campaigns and a calm Monday
-how: One tab per step: before, after, price of the next sale
-The calculation is one division. You don't need software for that, you need the habit. Put in the date and both budgets whenever you change something.
-+ Free
-+ The number that no report shows you
-- You copy the data over yourself
-- Typing errors look like insights
-overall: Overall, start here, and stay here if you've got three campaigns.
+best: Calculating marginal cost without another subscription
+Google Sheets is suitable for a small number of campaigns. You can combine platform exports, store orders and profit data in one table.
+Use one row per campaign and day with budget, actual spend and sales. A second tab contains the change dates. Simple formulas can then calculate average daily sales before and after the change and divide additional spend by additional sales. This shows the figure that most standard reports omit. Exclude days with missing data so that a failed import doesn't influence the result.
+* **Custom formulas:** calculates average and marginal cost.
+* **Change log:** connects results with a specific date.
+* **Charts:** shows spend and sales over time.
++ **Free and transparent:** everyone can check the calculation.
++ **Independent of a platform:** the same format works for all channels.
+- **Manual data entry:** regular exports take time.
+- **No validation by default:** incorrect cells can remain unnoticed.
+overall: Google Sheets is enough for most small budgets. Add a connector when manual updates become the main effort.
 :::
 
 ::: tool windsor
-best: Not copying the data over yourself
-how: Google, Meta and TikTok into one sheet, every morning
-Windsor.ai fills your sheet, or your AI app, with fresh numbers from lots of sources. For Fogline that's three, so the $19 plan is enough.
-It moves data, not budgets.
-+ Saves the boring half hour
-+ Feeds the first prompt directly
-- A fourth source means the next plan
-- No advice included
-overall: Overall, good value for one small job.
+best: Importing current ad data into a spreadsheet or AI assistant
+Windsor.ai connects marketing sources with spreadsheets, dashboards, databases and AI tools. It's made for companies that need regular data without programming.
+For a budget comparison, it can send daily spend, conversions and campaign names to one table. This gives the marginal cost calculation a consistent source. Free includes one data source after the trial. Basic costs $23 a month, or $19 billed yearly, and includes three sources, for example Google, Meta and TikTok. Your store counts as an additional source, so check the required number.
+* **Scheduled imports:** updates a report automatically.
+* **AI connection:** makes marketing data available in an assistant.
+* **Cross-channel fields:** places comparable metrics in one structure.
++ **Affordable for three platforms:** Basic covers a typical small setup.
++ **Flexible destinations:** the data can be used beyond budget planning.
+- **Source limits:** a fourth connection requires a higher plan.
+- **Data preparation remains important:** attribution settings still differ.
+overall: Windsor.ai is a practical addition to a spreadsheet. It provides the data but not the final budget decision.
 :::
 
 ::: tool funnel
-best: Several countries and currencies
-how: One table where a dollar's a dollar
-Once there are 40 campaigns in five countries, "side by side" is a project. Funnel collects, converts and names everything the same way, and you can add budgets to compare.
-From $300 a month, paid yearly.
-+ Ends the spreadsheet with 14 tabs
-+ As many users as you like
-- Way too much for a tent
-- Moving the money stays your job
-overall: Overall, for marketing teams with a finance team.
+best: Companies with several countries, currencies and data teams
+Funnel is a marketing data platform for companies and agencies. It collects information from many sources and standardizes names, currencies and metrics.
+It's useful when the main problem isn't one budget change but inconsistent reporting. You can define target budgets, compare them with actual spend and send the prepared data to dashboards or an AI assistant. Funnel also offers measurement functions for assessing how much each channel contributes to sales. Starter costs from $300 a month with yearly billing, for as many users as you need.
+* **Data harmonization:** applies common names and currencies.
+* **Budget tracking:** compares planned and actual spend.
+* **Funnel Agent:** answers questions and helps maintain data rules.
+* **Multiple destinations:** supplies dashboards, warehouses and AI tools.
++ **Reliable foundation for large teams:** everyone can use the same definitions.
++ **Unlimited users:** departments don't need separate licenses.
+- **High starting cost:** three campaigns don't justify the system.
+- **Implementation effort:** data rules must be planned.
+overall: Funnel is suitable for complex international reporting. Small stores should begin with Windsor.ai or manual exports.
 :::
 
 ::: tool northbeam
-best: Finding out who really sold the tent
-how: Its count beside the platforms' counts, before any big move
-59 claimed, 47 sold. If you spend a lot, that gap can send your money to the wrong place. Northbeam counts across channels and tries to say which one brought new people.
-The price comes after a talk with them.
-+ Answers "is it just collecting?"
-+ One count for all
-- Needs big budgets to make sense
-- No public price
-overall: Overall, for brands where one wrong move costs thousands.
+best: Measuring the value of channels at higher budgets
+Northbeam is an analytics platform for ecommerce and consumer brands. It combines multi-touch attribution, incrementality and media mix modeling.
+Platform reports can overstate a channel or favor people who would have purchased anyway. Northbeam provides an independent comparison and separates the effect on new and returning customers. Budget scenarios can estimate how a different channel mix might perform next month. These estimates need sufficient historical data and shouldn't be treated as exact forecasts of revenue. All prices are given on request and depend on advertising spend.
+* **Multi-touch attribution:** considers several contacts before a sale.
+* **Media mix modeling:** estimates the influence of channels.
+* **New customer analysis:** shows whether campaigns create additional demand.
++ **Broader than platform attribution:** useful for channel decisions.
++ **Scenario planning:** supports discussions about larger changes.
+- **No public price:** a sales conversation is required.
+- **High data requirement:** small budgets don't produce reliable models.
+overall: Northbeam is worth considering when a wrong channel decision could cost thousands. It's unnecessary for a small $120-a-day account.
 :::
 
 ::: tool shopify
-best: The number that nobody can argue with
-how: Total orders per week, before and after a move
-Do this once: add up everything you spent and divide by all orders. If that gets better after a move, the move was good, whatever the platforms say.
-+ Can't be claimed twice
-+ In your shop already
-- Slow to react
-- Sees the total, not the reason
-overall: Overall, the final judge.
+best: Checking a budget change against actual orders
+Shopify records orders, discounts, returns and customers for an online store. It provides a useful control for sales reported by several ad platforms.
+Compare total ad spend with total orders before and after the budget change. If the platforms report more sales but store orders remain the same, one channel may only be claiming purchases from another. Also separate new and returning customers. Shopify can't isolate every external influence, so note promotions, holidays and stock problems in the same change log that you use for budgets.
+* **Order reports:** shows sales independently of platform totals.
+* **Customer reports:** separates first and repeat purchases.
+* **Product data:** reveals stock and margin issues.
++ **Actual transactions:** orders aren't counted once per ad platform.
++ **Already available to merchants:** no new integration is needed for a basic check.
+- **Limited explanation:** total sales don't identify the exact cause.
+- **Slow signal:** small changes need several weeks.
+overall: Shopify should be part of every ecommerce budget review. Use it to confirm the total effect and platform data to choose the campaign.
 :::
 
-## To make the move
+## For changing budgets
 
 ::: tool googleads
-best: Seeing how much room there is
-how: The budget chart for campaigns that are limited
-The estimate shows several budgets with the clicks or sales they might bring. The interesting part is where the line gets flat. That's the sixth scoop.
-Changing a budget works at once, and you can change it back at once.
-+ The only one with an estimate built in
-+ No punishment for small changes
-- It'd like you to spend more, of course
-- No estimate for campaigns with little data
-overall: Overall, look at the curve before each step.
+best: Estimating additional potential in Google campaigns
+Google Ads manages budgets for Search, Shopping, YouTube, Display and Performance Max. Budget simulations can show estimated clicks, cost and conversions at different amounts.
+Look at the difference between two points and not only at the highest result. If another $20 a day adds very few conversions, the campaign is approaching its limit. Before an increase, check brand searches, the target cost and lost impression share. Changes can be reversed quickly, but conversion delay may hide the full effect of a change for several days.
+* **Budget simulator:** estimates results at different budget levels.
+* **Limited by budget status:** identifies possible restrictions.
+* **Performance Planner:** develops plans for several campaigns.
++ **Direct access to search data:** estimates include current auctions.
++ **No additional cost:** functions are part of the account.
+- **Estimates aren't always available:** new campaigns need more data.
+- **Google only:** no comparison with other platforms.
+overall: Google Ads is the first place to check for additional search demand. Confirm every estimate with your own marginal cost.
 :::
 
 ::: tool metaads
-best: Moving money inside Meta without lifting a finger
-how: Advantage+ campaign budget for ad sets that want the same thing
-One budget, several ad sets, and Meta spreads it all day long. You check the total.
-If one ad set is a test that needs its share, keep it in a separate campaign, or it'll starve.
-+ Free and quick
-+ Reacts in minutes, not Mondays
-- Looks unfair and won't explain itself
-- Only sees Meta
-overall: Overall, let it, inside one campaign.
+best: Automatic budget distribution between Meta ad sets
+Meta Ads Manager controls campaigns on Facebook, Instagram and other Meta placements. You can set budgets by ad set or use Advantage+ campaign budget for the full campaign.
+With a shared campaign budget, Meta moves money continuously toward expected results. This is useful for ad sets with the same goal and similar value. Keep new audience or creative tests separate if they need guaranteed spend. Judge the total cost and not a small ad set in isolation, since additional spend there might have produced more expensive results.
+* **Advantage+ campaign budget:** distributes one amount automatically.
+* **Ad set limits:** defines minimum or maximum spend when needed.
+* **Automated rules:** changes budgets after conditions are met.
++ **Continuous adjustment:** no daily manual transfers are required.
++ **Less fragmented learning:** ad sets work with one total budget.
+- **Limited insight:** Meta doesn't explain every distribution decision.
+- **Unequal test spend:** new ad sets may receive little delivery.
+overall: Advantage+ campaign budget is useful for established Meta campaigns. Use separate budgets when a fair test is more important.
 :::
 
 ::: tool mango
-best: One move across several platforms
-how: The second prompt, every other Monday
-Moving $10 from TikTok to Google normally means two logins and two sets of menus. In Punchy Mango it's one sentence in ChatGPT, Claude or Cursor (now Grok Build), and both changes wait for your yes.
-There's a safety line as well: a daily limit per ad account, starting at $50, that only you can raise. If your budgets are higher than that, you'll meet it on day one.
-It doesn't do forecasts, and it won't move money by itself on a Thursday.
-+ Ten platforms in one conversation
-+ Can't go past your limit
-- No dashboard and no curves
-- You have to remember the Monday
-overall: Overall, handy for people with small budgets in many places.
+best: Preparing a budget move between several platforms
+Punchy Mango connects ten ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It's aimed at small teams that want to review and change campaigns through a conversation.
+You can ask it to compare results for the last 28 days and prepare a $10 reduction on TikTok with a matching increase on Google. Both changes require confirmation. The daily limit for each ad account starts at $50 and can only be raised by you on the website, so larger accounts must adjust it first. The assistant doesn't create a budget forecast or monitor the campaign between conversations.
+* **Combined review:** reads spend and conversions across accounts.
+* **Prepared changes:** displays old and new budgets for approval.
+* **Daily account limit:** prevents an increase above your chosen amount.
++ **One process for both platforms:** source and destination can be changed together.
++ **Clear control:** each budget edit needs a yes.
++ **Suitable free plan for a first check:** includes one ad account.
+- **Two platforms need a paid plan:** Free only connects one account.
+- **No simulation:** calculate the marginal cost from past results.
+overall: Punchy Mango is practical for occasional budget moves between platforms. Continuous optimization needs platform automation or a rule-based product.
 :::
 
 ::: tool adspirer
-best: Research and budget in the same chat
-how: Asking for wasted spend first, then for the move
-Adspirer connects Google, Meta, TikTok, LinkedIn and Amazon with AI apps. It can look for waste and change budgets after you agree. 15 tasks a month are free.
-+ Good with Google keywords, so it may find room where you saw none
-+ Remembers your targets
-- $40 a month is the price for a whole year
-- Tasks add up when you ask a lot
-overall: Overall, a strong pick if Google's your biggest channel.
+best: Combining budget checks with keyword research
+Adspirer manages paid campaigns from an AI chat, Slack or email. Its six platforms are Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads.
+It can check pacing, identify waste and prepare a budget change. The keyword research is helpful if a successful Google campaign has reached its current search volume. In that case, new relevant keywords may be better than a higher budget. You can start with 15 free tasks a month. Plus costs $49 a month, or $40 with yearly billing, and includes 150 tasks.
+* **Pacing check:** compares spend with the planned budget.
+* **Saved targets:** considers earlier rules and decisions.
+* **Keyword research:** finds possible expansion for search campaigns.
++ **Broader than a budget editor:** can identify the reason for limited spend.
++ **Approval for important changes:** new campaigns remain paused.
+- **Task allowance:** frequent checks require a larger plan.
+- **Six platforms:** some channels need another tool.
+overall: Adspirer is a good choice for advertisers with a focus on Google. For more social platforms, compare its coverage with Punchy Mango.
 :::
 
 ::: tool optmyzr
-best: Budgets for 30 clients
-how: Checking pace and plan for all accounts before lunch
-Optmyzr has tools for budgets that show you what'll be left at the end of the month and suggest where to put it. You see a preview before anything changes.
-The price goes by ad spend, with a two-week trial.
-+ Knows the end of the month before you do
-+ Preview for every change
-- A cockpit, with all the switches
-- Not for one small shop
-overall: Overall, a classic for agencies.
+best: Planning monthly budgets for many client accounts
+Optmyzr is a paid media management platform for agencies and in-house teams. It provides budget monitoring, optimization suggestions, reports and rules.
+You can combine campaigns into a budget group and compare expected month-end spend with the target. Suggestions show where money may be redistributed before you apply them. This is useful if several clients have fixed monthly amounts that mustn't be exceeded. The price starts at $209 a month with yearly billing and depends on ad spend. A 14-day trial is available without a card.
+* **Budget forecasts:** estimates spend at the end of the month.
+* **Optimization suggestions:** recommends distribution between campaigns.
+* **Rule Engine:** creates custom conditions and actions.
+* **Alerts:** reports unusual pacing.
++ **Strong monthly control:** suitable for fixed client budgets.
++ **Preview before changes:** recommendations can be reviewed.
+- **Large feature range:** new users need training time.
+- **Cost for small companies:** one campaign can be managed without it.
+overall: Optmyzr is recommended for agencies with recurring budget work. A small store can follow the same process in a spreadsheet.
 :::
 
-## To have it moved
+## For automatic budget changes
 
 ::: tool birch
-best: Small steps while you're out camping
-how: "Cost per sale under $45 for 7 days: plus 10%, not more than once a week"
-You can write my routine as a rule, with a top limit. Birch covers four platforms and does the step without coffee.
-Rules come with the $99 plan.
-+ Never takes three steps because it's excited
-+ Every change has a reason you wrote
-- Looks at averages, not at the next sale
-- Needs a limit, so give it one
-overall: Overall, for people who know their rule by heart.
+best: Applying defined budget steps on four platforms
+Birch automates campaigns on Meta, Google, TikTok and Snapchat with rules. It suits teams that already know the conditions for an increase or reduction.
+A rule can raise a budget by a small percentage when cost is below target, spend is sufficient and a maximum amount hasn't been reached. Add a waiting period to avoid repeated increases. Birch works with average metrics unless you provide a suitable custom metric, so review the marginal cost separately. Automated rules are included in Pro from $99 a month.
+* **Budget actions:** increases or decreases by an amount or percentage.
+* **Maximum values:** limits automatic growth.
+* **Comparison periods:** uses recent and earlier results in a rule.
++ **Consistent execution:** the same process applies at any time.
++ **Detailed conditions:** spend, age and cost can be combined.
+- **Average cost can be misleading:** a rule may continue after profitable growth ends.
+- **Careful setup required:** missing limits can cause excessive spend.
+overall: Birch is suitable after you have tested the budget process manually. Always include a maximum budget and a waiting period.
 :::
 
 ::: tool adstellar
-best: Meta accounts with a lot of ads
-how: Letting it suggest for a month, then letting it act
-AdStellar makes ads, launches them, pauses the weak ones and moves money to the strong ones, and it writes down its reasons.
-$500 a month, with a free week.
-+ Does the whole circle on Meta
-+ You can read why
-- Only pays off with a serious budget
-- Needs history to learn from
-overall: Overall, for busy Meta accounts, and only for those.
+best: Larger Meta accounts that want creation and scaling in one product
+AdStellar is an AI media buying platform that generates ads, launches Meta campaigns, pauses poor results and shifts budgets. It connects additional data sources through more than 1,300 integrations.
+The agent shows the reasons for its suggestions and can work on creative and budget at the same time. This helps when a successful campaign needs new ads before it can use more money. Prices start at $500 a month with unlimited accounts and team members. A 7-day trial with $100 in credit is available, but that's too short to measure every budget change.
+* **Automated budget shifts:** moves spend to better campaigns.
+* **Creative generation:** adds image and video versions.
+* **Explained decisions:** gives a reason for planned actions.
++ **Covers the entire Meta process:** creatives and budget are managed together.
++ **No charge per user:** suitable for larger teams.
+- **High monthly price:** requires a substantial advertising budget.
+- **Meta as the launch platform:** transfers to Google need another solution.
+overall: AdStellar can suit high-volume Meta advertisers. Smaller accounts should use Advantage+ campaign budget first.
 :::
 
 ::: tool markifact
-best: A move that needs the boss to say yes
-how: Monday's suggestion arrives in Slack with two buttons
-You build a small workflow once: get the numbers, ask the AI for one move, send it to someone, wait. Markifact does the asking.
-$79 a month for one seat.
-+ Approval where your team already is
-+ The routine runs even if you forget it
-- An afternoon to build
-- Paid in credits, so watch them
-overall: Overall, good for teams that like processes.
+best: Scheduled recommendations with approval by a manager
+Markifact is a platform for marketing agents and workflows. It connects ad platforms, analytics, spreadsheets and communication tools.
+Build a workflow that collects campaign data every two weeks, calculates possible changes and sends one recommendation to Slack. A manager can approve it before the budget is updated. The execution log records each run. Pro costs $79 a month for one seat and 3,000 credits, while Team includes 10 seats for $249. Test the workflow with a read-only version first, and compare its calculation with your own spreadsheet.
+* **Visual workflows:** combines data, AI analysis and actions.
+* **Approval requests:** waits for a decision in chat or Slack.
+* **Execution log:** documents completed steps.
+* **Templates:** offers a starting point for recurring reports.
++ **Regular process:** the review isn't forgotten.
++ **Clear responsibility:** a selected person approves the change.
+- **Setup effort:** calculations and exceptions need testing.
+- **Credit use varies:** AI steps and frequent runs increase consumption.
+overall: Markifact is a strong option for teams with a formal approval process. For one owner, a calendar reminder and Google Sheets are simpler.
 :::
 
-## Where I'd put my next ten dollars
+## Which tool should you choose?
 
-Into the campaign with the cheapest next sale. It might not be the one at the top of your list, and that's the whole post in one line.
+- **Three or fewer campaigns:** use Google Sheets and the ad platforms.
+- **Only Meta campaigns:** compare Advantage+ campaign budget with separate ad set budgets.
+- **Several small accounts:** choose Punchy Mango for platform coverage or Adspirer for Google research.
+- **Many client budgets:** consider Optmyzr.
+- **Repeated rules:** use Birch with clear limits.
+- **Unclear attribution at high spend:** examine Northbeam before a large channel change.
 
-- **Three campaigns:** **Google Sheets** and one move every second Monday.
-- **All your money's on Meta:** **Advantage+ campaign budget**, and stop looking at the pieces.
-- **Small budgets in many places:** **Punchy Mango**, or **Adspirer** if it's mostly Google.
-- **A rule you trust:** **Birch**.
-- **Many accounts:** **Optmyzr**.
+If you haven't identified unnecessary spend yet, begin with our comparison of the [best tools for finding wasted ad spend](/blog/best-tools-for-finding-wasted-ad-spend). Removing waste can provide money for a better campaign without a higher total budget.
 
-And if you're not sure what's wasted to begin with, look at [these tools for finding wasted ad spend](/blog/best-tools-for-finding-wasted-ad-spend) first.
+## FAQ
 
-Platforms are getting very good at moving money within their own fence. I don't think any of them will ever recommend the neighbor. So that last bit, over the fence, will be a human job for a while.
+### How much should I increase an ad budget at once?
 
-Fogline's TikTok campaign is still running at $20. Last week it sold two tents to people who'd watched the race three times. I'd give it until Monday.
+Start with a small step of about 10% to 25% when the campaign has enough data. TikTok recommends staying within 50% for one change, while Meta doesn't publish one general percentage. The increase should be large enough to measure but affordable if results become worse.
+
+### How often should I move budget between campaigns?
+
+Every two weeks is suitable for many small accounts. Campaigns with a high number of daily conversions can be reviewed more often. Leave enough time for delayed sales and don't make several major changes at once.
+
+### Does a budget increase reset the learning phase?
+
+It can on Meta if the change is significant. Google states that budget changes don't restart learning for automated bidding. On TikTok, wait until the learning phase is complete and follow the recommended limits.
+
+### What is marginal cost per sale?
+
+It's the cost of each additional sale after a budget increase. Divide the additional spend by the additional number of sales. It shows whether the last part of the budget was profitable, while the normal average includes all earlier sales.
+
+### Should I use one campaign budget or separate budgets?
+
+A shared campaign budget suits ad sets with the same goal and comparable customer value. Separate budgets are better for tests, regions with fixed amounts or products with different margins. Use one method for a complete test period so the results remain comparable.

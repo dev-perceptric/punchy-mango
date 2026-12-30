@@ -3,233 +3,288 @@ title: 12 best ad platforms for small budgets in 2027
 keyword: best ad platforms for small budgets
 kind: Best tools
 live: 2027-03-11T11:39:00Z
-desc: The best ad platforms for small budgets, with the real minimums from their own help pages, and which ones still make sense at $5, $10 or $20 a day.
+desc: Compare 12 options for advertising on $5 to $20 a day, with each platform's official minimum, what it recommends spending and who it suits.
 ---
-Let's say you have $15 a day.
+Most advice about online advertising assumes that you can spend thousands of dollars before you learn anything. Many small businesses have $10 or $15 a day, and they need to know which platform will accept that amount and which one can do something useful with it.
 
-That's not nothing. It's $450 a month, a used bike, or two very nice dinners. But when you google where to advertise, you get articles that say "start with $3,000 to learn what works", and you quietly close the tab.
+Those are two different questions. Several platforms accept a few dollars a day but recommend five to twenty times as much. Others have no minimum and work well with a small amount, as long as the campaign stays narrow.
 
-So I went the other way around. I looked up what the ad platforms themselves say is the smallest amount they'll accept, in their own help pages. And the answers are all over the place. One wants 5 cents a day (really), one wants $20 for every single ad group, a few say there's no minimum at all, and one lets you pay only after somebody has bought something.
+This guide covers 11 ad platforms and one tool for managing several of them. For each platform, you'll find the official minimum, how billing works and the type of business it suits. The figures come from the platforms' own websites and help pages, checked in December 2026.
 
-The smallest amount a platform *takes* and the smallest amount that *does something* are different, though. A gym will also let you come once a month. So for each of the 11 platforms here you'll get both: the official minimum, and whether I think a small budget has a fair chance there. Number 12 isn't a platform, it's a way to run a few of them without living in browser tabs.
+## How much does a useful test cost?
 
-This all comes from reading, I didn't run test campaigns for it. And I won't quote "average click prices", because yours will be different anyway. Alright, let's spend that $15.
+Before you choose a platform, work out what a test has to cost. You need three figures:
 
-## The one sum to do first
+1. **What you can pay for one customer.** For example, a music teacher might be able to spend $60 to win a new student.
+2. **How many results you need.** Ten is a reasonable lower limit. With two or three results, one lucky week can change the conclusion.
+3. **Your daily budget.** Multiply the first two figures, then divide by the daily amount.
 
-Forget averages. Do this with your own numbers:
+In this example, 10 results at $60 cost $600. At $15 a day, the test takes 40 days on one platform. Spread over four platforms, the same test would take more than five months.
 
-1. What can you pay for one customer? Say you teach guitar and a new student is worth $60 to you.
-2. How many results do you need before you can trust what you see? I'd say at least ten. With two or three you're reading tea leaves.
-3. Multiply: 10 times $60 is **$600**. That's what one honest test costs.
+If that's too long, measure an earlier step, such as a booked trial lesson or a quote request. These cost less than a sale, so you reach ten results sooner. Avoid judging a campaign by clicks alone, because they don't show whether anyone became a customer.
 
-At $15 a day, that's 40 days, on *one* platform. On four platforms it's more than five months, and by then it's a different season.
+## What to look for in a platform
 
-That sum is the whole strategy for a small budget. One place, one offer, long enough.
+- **Existing demand:** people who search for a service already want it. You don't have to pay to create the interest.
+- **Narrow targeting:** a town, a product or a community lets a small budget reach the same relevant people often enough.
+- **Low creative demands:** a platform that needs new videos every week adds a production cost on top of the ad spend.
+- **Few results needed for optimization:** automatic bidding learns from conversions. With two sales a week, it has little to work with.
+- **Clear billing:** some platforms charge after the clicks, others charge a month in advance, and one charges only when you make a sale.
 
-If the number scares you, count an earlier step, like a booked trial lesson. Those are cheaper than students, so you'll get to ten sooner. Just don't count clicks and call it success.
-
-## What makes a platform good for little money
-
-- **People who are already looking.** You don't have to convince them, only show up.
-- **You can draw a small circle.** One town, one product, one community.
-- **It works with what you have.** If you need a new video every week, the ads aren't the expensive part.
-- **It doesn't need lots of results to get going.** Automatic systems learn from sales. With two sales a week, there's not much to learn from.
-
-## 12 best ad platforms for small budgets
-
-Here they are, starting with the ones I'd look at first:
+## 12 best ad platforms for small budgets in 2027
 
 ::: names
 :::
 
-## People who are already searching
+| Platform | Best for | Official minimum | What the platform recommends |
+|---|---|---|---|
+| Google Ads | Existing search demand | None | Depends on your click prices |
+| Microsoft Advertising | A second search channel | $0.05 a day | No fixed amount |
+| Amazon Ads | Products sold on Amazon | $1 a day | $10 a day to start |
+| Meta Ads Manager | Visual offers in a chosen area | Depends on country and goal | 5 times your target cost per result |
+| Nextdoor Ads | Neighborhood services | You choose | $3, $5 or $10 a day |
+| Reddit Ads | Niche communities | $5 a day | $100 a day for purchases |
+| Quora Ads | Products that answer a question | $5 a day per campaign | $50 to $200 a day for tests |
+| Pinterest Ads | Products people plan for | None for Performance+ | 5 times your target cost per result |
+| Snapchat Ads | Younger customers | $5 a day | $20 to $50 a day |
+| Shop Campaigns | Shopify stores | No upfront budget | You set the cost per customer |
+| TikTok Ads | Businesses with regular video | $20 a day per ad group | More for conversion goals |
+| Punchy Mango | Managing several platforms | Set by each platform | Not applicable |
+
+## Platforms where people already search
+
+On these three, the ad answers a request. That usually makes them the most economical place to start, provided enough people search for what you sell.
 
 ::: tool googleads
-best: Being there when somebody types what you do
-how: One service, one town, ten keywords, exact match
-**Smallest budget:** none, says Google. You set a daily amount.
-Search ads are the best friend of a small budget because you pay for people who've raised their hand. "Guitar lessons near me" is somebody with a guitar and no idea what to do with it.
-You should know how the daily budget works. On a busy day Google can spend up to twice the amount, and over a month it won't go beyond 30.4 times your daily budget. So $15 a day is $456 at most, but not $15 every single day.
-What eats small budgets here is Google's enthusiasm. It'll suggest broad keywords, display partners, more automation. With $15, politely say no to all three.
-+ You reach people at the right moment
-+ Small areas work well
-+ No minimum
-- In some trades, clicks are painfully expensive
-- The default settings are made for bigger wallets
-overall: Overall, my first choice if people search for what you sell.
+best: Services and products that people actively search for
+Google Ads places text, shopping, display and video ads across Google Search, YouTube, Gmail, Maps and partner sites. For a small budget, the Search campaign is the relevant part. You choose keywords and a location, write the ads and pay when someone clicks.
+There's no minimum budget. You set an average daily amount, and Google may spend up to twice that on a busy day while staying within 30.4 times the daily budget over a month. At $15 a day, the most you'd pay in a month is $456. Keep the first campaign to one service, one area and around ten exact or phrase match keywords. Leave out display partners and broad match until you know which searches bring customers.
+* **Keyword targeting:** shows ads for searches you select, with match types that control how closely they must match.
+* **Location settings:** limits ads to a town, postcode or radius.
+* **Negative keywords:** excludes searches that don't fit your offer.
+* **Search terms report:** lists the searches that triggered your ads and what they cost.
++ **Strong intent:** the person is looking for the service at that moment.
++ **No spending floor:** you can run a very narrow campaign for a few dollars a day.
++ **Credit for new advertisers:** offers start at $500 in credit after you spend $500 within 60 days.
+- **Expensive clicks in some industries:** legal, insurance and emergency services can use up a small daily budget with a few clicks.
+- **Broad defaults:** suggested settings often widen the reach, so check networks, match types and automatically applied recommendations.
+overall: Start with Google Ads if people search for what you sell. If your product is new or unknown, a visual platform such as Meta is a better first test.
 :::
 
 ::: tool microsoftads
-best: The same idea, with less elbowing
-how: Copying a Google campaign that already works
-**Smallest budget:** Microsoft's own currency table says 5 cents a day in US dollars. Please don't.
-These ads show up on Bing and its partners. Fewer people search there, which sounds bad and is actually relaxing when you only need ten students.
-You can import a campaign from Google Ads in a few minutes, and from Meta and Pinterest as well. Check the budget, the location and the tracking tag after the import. The tag never comes along.
-+ Import saves you the work
-+ Often fewer advertisers per search
-- Fewer searches, and in a small town maybe none
-- You need its own tracking tag
-overall: Overall, the ideal second platform once Google works. Hardly ever the first.
+best: Extending a Google campaign that already works
+Microsoft Advertising shows search ads on Bing, Yahoo, DuckDuckGo, Ecosia and other partners. It also offers shopping, display and Performance Max campaigns. The platform works much like Google Ads, so most of what you know about keywords, bids and ads carries over.
+The official minimum is only a few cents a day, but the practical limit is search volume. In a small town, there may not be enough searches to spend even $5. The usual approach is to import a proven Google campaign, reduce the budget to about a fifth and keep the best keywords. Choose the custom import, because the quick version copies budgets and default settings. You also have to install Microsoft's own tracking tag, since conversions don't transfer.
+* **Campaign import:** brings in campaigns from Google Ads, Meta and Pinterest.
+* **Scheduled sync:** can repeat the import so that later changes carry over.
+* **Copilot:** helps write ads and answers questions during setup.
+* **LinkedIn profile targeting:** adjusts bids by company, industry or job function in supported countries.
++ **Little extra work:** a tested campaign can be copied in one session.
++ **No practical minimum:** a trial with $3 to $5 a day is possible.
+- **Low volume:** narrow local campaigns may receive very few impressions.
+- **Imported mistakes:** weak keywords and wrong settings come along with the campaign.
+- **Separate tracking:** you need another tag before you can compare results.
+overall: Microsoft Advertising is a sensible second platform once Google Search is profitable. It's rarely the right place for a first test.
 :::
 
 ::: tool amazonads
-best: Sellers on Amazon with one good product
-how: One product, automatic targeting, $10 a day for three weeks
-**Smallest budget:** $1 a day by Amazon's FAQ. Its guide recommends $10 for a first campaign.
-If you sell there, Sponsored Products puts your item in front of people who have their card ready. You pay per click, and with automatic targeting you don't even have to pick keywords.
-Do the sum with your *profit* and not your price. After fees, a $20 product might leave you with $5, and that has to pay for the ad.
-+ Buyers and not browsers
-+ Easy to start
-- Fees plus ads can leave nothing
-- An unreviewed product burns money
-overall: Overall, great if you're already there with some reviews.
+best: Sellers with a reviewed, profitable product on Amazon
+The Amazon Ads console manages Sponsored Products, Sponsored Brands and Sponsored Display. Sponsored Products is the simplest format. It promotes an existing listing in search results and on product pages, and you pay per click.
+Amazon's FAQ allows budgets from $1 a day, while its guide suggests $10 for a first campaign. With automatic targeting, Amazon chooses the searches. After two or three weeks, the search term report shows which ones led to orders, and you can move those into a manual campaign with your own bid. Base your limit on profit, not on the selling price. If a $20 product leaves $5 after fees, an order can't cost more than $5 in ads without a loss.
+* **Automatic targeting:** matches your listing to searches and products without a keyword list.
+* **Search term report:** shows the queries behind clicks and orders.
+* **Adjustable bids:** lets Amazon raise or lower bids by the chance of a sale.
++ **Shoppers ready to buy:** ads appear next to the purchase button.
++ **No creative required:** Sponsored Products uses your listing.
++ **New seller credit:** Amazon offers eligible new sellers up to $1,000.
+- **Fees reduce the margin:** selling and fulfillment fees are due in addition to the ad cost.
+- **Depends on the listing:** a product without reviews or clear photos will waste clicks.
+- **Amazon keeps the customer:** you can't build your own contact list from these orders.
+overall: Amazon Ads is a good use of $10 a day if you already sell there and know your profit per unit. It isn't a reason on its own to open an Amazon store.
 :::
 
-## Small circles of people
+## Platforms for a defined local or niche audience
+
+These platforms reach people who aren't searching. A small budget can still work if the audience is specific.
 
 ::: tool metaads
-best: Things that look good, in one area
-how: One ad set, two pictures, a week without touching anything
-**Smallest budget:** Meta's help page doesn't name one number. It says the minimum depends on country and what you're paying for, and Ads Manager warns you when you're too low.
-Facebook and Instagram are the default for a reason. You can pick a town, and one good photo is enough. Nobody's searching for guitar lessons there, but the parent of a bored 12-year-old scrolls past anyway.
-The catch is learning. An ad set wants around 50 results in a week to settle in, says Meta. You won't get there with $15 a day, and that's alright, but it means **one** ad set. Not five.
-A tip from the same help page: if you set a target cost per result, make the daily budget at least five times that.
-+ A phone photo can do the job
-+ Nearly everyone's there
-- Splitting a small budget kills it
-- Needs patience you may not have
-overall: Overall, the first choice when nobody's searching for your thing.
+best: Visual products and local offers that people don't search for
+Meta Ads Manager runs ads on Facebook, Instagram, Messenger and the Audience Network. You choose a goal, an area and an audience, then add images, videos or a carousel. It can send people to a website, a message thread or a lead form.
+Meta doesn't publish one minimum. The amount depends on your country and on what you pay for, and Ads Manager warns you if the budget is too low. A more relevant figure is the learning phase, which needs about 50 results per ad set within a week. A $15 budget won't reach that for sales, so use one ad set with two or three ads and leave it unchanged for at least a week. If you set a target cost per result, Meta advises a daily budget of at least five times that amount.
+* **Location targeting:** reaches people in a city or around an address.
+* **Lead forms:** collects contact details without a website visit.
+* **Automated rules:** pauses ads or sends a notice when a condition is met.
++ **Large audience:** covers most age groups and interests.
++ **Simple creative is enough:** a clear photo of the product or work can be used.
++ **Several goals:** messages and leads cost less than purchases, which suits small tests.
+- **Splitting hurts results:** several ad sets on $15 a day will each receive too little data.
+- **No active demand:** many people who see the ad aren't ready to buy.
+overall: Choose Meta first when the offer is visual and few people search for it. Keep the structure to one campaign and one ad set until the budget grows.
 :::
 
 ::: tool nextdoor
-best: Services that stay within a few miles
-how: $5 a day in the three neighborhoods I can walk to
-**Smallest budget:** Nextdoor's guide suggests plans of $3, $5 or $10 a day.
-This is the neighborhood app, with the lost cats and the opinions about parking. For a plumber, a dog walker or a guitar teacher, that's a pretty perfect crowd.
-Look at how it bills. You're charged up front for up to 31 days. So $5 a day means $155 leaves your account now. That's fine if you know it, and a nasty surprise if you don't.
-+ Truly local
-+ Starts tiny
-- You pay in advance
-- Pointless for anything you ship
-overall: Overall, underrated for local trades. Reply to the comments, that's half of it.
+best: Home services and shops with customers in the immediate area
+Nextdoor is a neighborhood network where people ask for recommendations, sell items and discuss local news. The company reports more than 100 million verified users in 11 countries. Businesses can claim a free page and promote it, or run an ad to a website or message thread.
+The recommended plans are $3, $5 and $10 a day, and you can set your own amount and duration. The important detail is the billing. You pay in advance for the whole period, up to 31 days. A $5 daily plan is therefore a $155 charge at the start, and it renews until you cancel. To limit the risk, choose a custom duration. An ad with $8 a day for 7 days costs $56 upfront.
+* **Neighborhood targeting:** shows the ad around your business location.
+* **Free business page:** collects recommendations and lets you post without paying.
+* **Custom duration:** sets a fixed number of days in place of a continuous plan.
++ **Suitable for low budgets:** the platform's own plans start at $3 a day.
++ **High share of homeowners and decision makers:** relevant for repairs, cleaning and garden work.
+- **Payment in advance:** the first charge covers up to a month.
+- **Limited cancellation:** a custom ad that runs 31 days or less can be edited but not canceled.
+- **Local use only:** it offers little to businesses that ship nationwide.
+overall: Nextdoor suits trades and local services with a tight service area. Online stores should choose another platform.
 :::
 
 ::: tool redditads
-best: Products with a community of slightly obsessed people
-how: Two communities, one honest ad, reading the replies
-**Smallest budget:** $5 a day in Reddit's help pages. For purchases, it recommends $100.
-On Reddit you can point your ads at communities. If you sell guitar strings, there's a room full of people arguing about guitar strings right now.
-They'll also tell you exactly what's wrong with your product. It's free market research, if you can take it.
-With a small budget, I'd go for visits or sign-ups and not for sales, given that gap between $5 and $100.
-+ Very specific groups
-+ A simple text can beat a pretty picture
-- Smells marketing from a mile away
-- Sales campaigns want far more money
-overall: Overall, brilliant for a niche and a waste for everything else.
+best: Products with an active community around the topic
+Reddit Ads Manager places promoted posts in feeds and conversations. You can target communities, interests, keywords and locations, and use text, images or video. It suits products that people discuss in detail, such as software, hobby equipment and games.
+The minimum is $5 a day, but Reddit recommends $100 for campaigns that optimize for purchases. With a small budget, choose traffic or sign-ups and select two or three closely related communities. Read their discussions first, so the ad uses the right terms and addresses a real question. People can comment if you allow it, so plan time to answer during the first days.
+* **Community targeting:** shows ads to people who take part in selected subreddits.
+* **Keyword targeting:** places ads by the subject of a conversation.
+* **Max campaigns:** automates audience, bids and creative selection where available.
++ **Precise interests:** communities exist for very narrow subjects.
++ **Low production cost:** a plain text or image post is often sufficient.
++ **Direct feedback:** comments show which objections people have.
+- **Large gap to the sales recommendation:** $5 a day isn't enough for purchase optimization.
+- **Critical audience:** ads that read like generic marketing can attract negative comments.
+overall: Reddit is worth a test if you can name two or three relevant communities. For general consumer products, Meta is easier to use.
 :::
 
 ::: tool quoraads
-best: Products that answer a question
-how: Ten questions that my product solves
-**Smallest budget:** $5 a day for each campaign, no setup fee.
-On Quora, you can place ads next to specific topics and questions. "How long does it take to learn guitar as an adult?" is a very nice place to stand.
-Quora says itself that $5 a day gives you very little data, and that most test campaigns run at $50 to $200. I respect a company that writes that on its own price page.
-+ You can choose the exact questions
-+ Plain text ads are enough
-- Low numbers in small niches
-- Not much help from other tools
-overall: Overall, a nice side bet for software, courses and advice.
+best: Software, courses and services that solve a specific question
+Quora is a question-and-answer site with more than 300,000 topics. Its ads appear next to questions and in the feed. Available formats include text, image and video ads, lead forms and promoted answers.
+A campaign needs at least $5 a day, and there's no setup fee. Quora itself says that this amount produces little data and that most tests run at $50 to $200 a day. A small budget works best when it's concentrated on a short list of questions. Search for the questions your customers ask, check that they still receive traffic and write an ad that answers them. A promoted answer can be a good choice, because it lets you explain a more complex product.
+* **Question targeting:** places ads on individual questions.
+* **Topic targeting:** covers a whole subject when single questions are too small.
+* **Promoted answers:** extends the reach of an answer you've written.
++ **Clear context:** you know what the person is reading about.
++ **Text ads available:** you can start without images.
+- **Slow learning at the minimum:** the company's own recommendation is ten times higher or more.
+- **Small niches:** some questions receive only a few visits a day.
+- **Mixed intent:** many readers are curious and don't plan to buy.
+overall: Quora is a reasonable addition for products that need an explanation. It shouldn't take budget away from a search campaign that works.
 :::
 
-## Pretty things and patience
+## Visual platforms
+
+These platforms depend on images and video. They can accept small budgets, but the creative decides more than the targeting.
 
 ::: tool pinterestads
-best: Homes, weddings, food, crafts
-how: Three tall pictures that already did well without ads
-**Smallest budget:** none for its automatic Performance+ campaigns. Pinterest suggests a daily budget of at least five times what you want to pay per result.
-People on Pinterest plan. A wedding in June starts as a pin in November. So an ad can work slowly and for a long time, and that suits a small budget as long as you don't need sales by Friday.
-Post first, pay second. Put money only behind pins that people already save.
-+ Works long after you've paid
-+ No video necessary
-- Slow
-- Useless if your product isn't something people look at
-overall: Overall, lovely for a patient shop with good photos.
+best: Home, wedding, fashion, food and craft products
+Pinterest is used to collect ideas for future purchases and projects. Ads look similar to regular Pins and appear in the home feed, in search results and next to related Pins. A free business account gives you access to the ads manager and analytics.
+Performance+ campaigns, which automate bidding and most of the targeting, have no fixed minimum. Pinterest suggests a daily budget of at least five times your target cost per result. Publish Pins without paying first and promote the ones that people save. Sales campaigns need a tag and work best with 50 or more conversions a week, so a small store should begin with a consideration or traffic goal. Allow several weeks, because people often save an idea long before they buy.
+* **Promoted Pins:** turns an existing Pin into an ad.
+* **Keyword and interest targeting:** reaches people who are looking for related ideas.
+* **Performance+:** automates bids and targeting for consideration, leads and sales.
+* **Shopping ads:** uses your product catalog.
++ **Free test phase:** saves and clicks on regular Pins show which images to promote.
++ **Long consideration period:** saved Pins can bring visits after the campaign.
+- **Volume needed for sales campaigns:** 50 weekly conversions are out of reach for many small stores.
+- **Limited product fit:** services and products without visual appeal have few opportunities.
+overall: Pinterest fits businesses with strong photos and customers who plan ahead. Choose a search platform if you need immediate demand.
 :::
 
 ::: tool snapads
-best: A young crowd
-how: One vertical phone video, $20 a day for two weeks
-**Smallest budget:** $5 a day. Snapchat recommends $20 to $50, so its system can finish learning.
-Snapchat is easy to forget when you're over 30, and that's an opportunity if your customers aren't. At the moment its price page also promises $75 of ad credit once you've spent $50, but read the conditions, since offers like that change.
-+ Low minimum
-+ Free credit for new accounts, for now
-- Needs vertical video or pictures that feel right
-- Their "recommended" is four times their minimum
-overall: Overall, only if you can picture your customer using it.
+best: Brands and local businesses with customers under 35
+Snapchat Ads Manager offers full-screen vertical ads that appear between Stories, in Spotlight and in other parts of the app. Campaigns can aim for awareness, website visits, leads, app installs or sales. The company reports 971 million monthly users.
+You can start at $5 a day, while Snapchat recommends $20 to $50 so that the system collects enough data. At the recommended amount, a two-week test costs $280 to $700. New advertisers may receive ad credit, and the terms are shown during sign-up. The Smart Assistant in Ads Manager answers questions about setup and can refer you to a person. Without vertical video, you can use an image or turn one into a short clip with the built-in tools.
+* **Radius targeting:** limits ads to an area, for example around a campus or venue.
+* **Smart Assistant:** explains settings and helps with the Pixel.
+* **Creative tools:** converts images to video, cleans up backgrounds and enlarges small pictures.
+* **Snap Pixel:** records visits and purchases on your website.
++ **Low official minimum:** $5 a day is enough for a limited local campaign.
++ **Help for beginners:** the assistant is available to all advertisers.
+- **Recommended budget is higher:** the platform's advice starts at four times its minimum.
+- **Age profile:** it's less useful for products aimed at older customers.
+overall: Snapchat is a good test if your customers are young and you can produce vertical creative. Otherwise, Meta covers a wider range of people for the same amount.
 :::
-
-## Pay after it works
-
-::: tool shopcampaigns
-best: Shopify stores that can't risk anything up front
-how: Setting what a new customer may cost and waiting
-**Smallest budget:** you don't pay for views or clicks. You pay when a campaign brings an order.
-If you have a Shopify store, this is the calmest deal on the list. You say what a new customer may cost on average, and Shopify shows your products in its Shop app and on other places. When somebody buys, you get charged.
-There are rules. You need Shopify Payments, a supported country, and a shop that sells directly in the Shop app. And if a customer sends the order back, the fee stays paid. So leave room for returns in your number.
-+ No sale, no bill
-+ Nothing to design
-- Shopify only
-- Fees aren't refunded with the order
-overall: Overall, if you qualify, try this before anything else on this page.
-:::
-
-## Not with $15, sorry
 
 ::: tool tiktokads
-best: Later, when you have more money and more videos
-how: Posting normal videos for free until one takes off
-**Smallest budget:** $20 a day for an ad group. If you set the budget on the campaign instead, it's $50.
-TikTok is on every list of cheap platforms, and I'd like to disagree. $20 a day is $600 a month for one ad group, before you've made a single video. And you need plenty of videos.
-But posting costs nothing. So post. If one of them runs away from you, put $20 a day on that one, for a week.
-+ Free reach if a video is good
-+ Works for things that move
-- The highest entry price on this page
-- Eats new videos for breakfast
-overall: Overall, a free platform for you now and a paid one next year.
+best: Businesses that already publish short videos
+TikTok Ads Manager runs in-feed video, search and shopping campaigns. It also lets you promote existing posts, so an ad can keep its likes and comments. The platform suits products that can be shown in use within a few seconds.
+It has the highest entry price of the ad networks here. An ad group needs at least $20 a day, and a budget set at campaign level must be $50 or more. One ad group therefore costs about $600 a month before production. A lower-risk approach is to publish videos for free, wait until one performs well above your average and promote it for one or two weeks. TikTok recommends several creatives, because videos lose their effect quickly.
+* **Promoted posts:** uses a regular video as an ad, with permission from the creator if it isn't yours.
+* **Smart+ campaigns:** automates targeting, bids and creative selection.
+* **Search ads:** appears next to TikTok search results for selected keywords.
+* **Symphony:** generates and edits videos with AI.
++ **Free validation:** organic posts show which video deserves a budget.
++ **Simple production style:** phone videos fit the platform.
+- **High minimum:** $20 a day is more than many small businesses can commit to one test.
+- **Ongoing video demand:** you need replacements every few weeks or sooner.
+overall: Use TikTok as a free channel first and add paid promotion when a video has proven itself. With less than $20 a day, choose another platform.
 :::
 
-## Two or three platforms, one chat
+## Payment per sale
+
+::: tool shopcampaigns
+best: Eligible Shopify stores that can't risk an advertising budget
+Shop Campaigns is Shopify's own advertising program. It promotes your products in the Shop app, on shop.com and, if you allow it, on channels such as Meta, Google, Pinterest and ChatGPT. You don't need an ad account or tracking pixel for any of them.
+You set the average amount you're willing to pay for a customer, and Shopify charges you when an order comes in. Views and clicks are free. This removes the main risk of a small budget, but the cost per order still has to fit your margin. Your store needs Shopify Payments, a supported country and direct checkout in the Shop app. The fee isn't refunded when a customer returns the order, so include your return rate in the calculation.
+* **Cost per customer:** sets an average for new customers and a separate one for returning buyers.
+* **Automatic ads:** creates ads from your product data.
+* **Multiple channels:** covers more than ten placements without separate accounts.
++ **No cost without a sale:** you don't pay for a failed test.
++ **Fast setup:** Shopify says that creating a campaign takes under two minutes on average.
++ **Customer data stays available:** you can contact buyers from your store as usual, within their consent.
+- **Shopify only:** other store systems can't use it.
+- **Little creative control:** you can't decide how each ad looks.
+- **Returns still cost money:** the fee remains due after a refund.
+overall: Eligible Shopify stores should try this before paying for clicks. It's less suitable for brands that want to test messages or control their presentation.
+:::
+
+## For managing several platforms
 
 ::: tool mango
-best: A small budget that's spread over a few platforms
-how: One question on Monday, "what did I get for my $105?"
-When you're on Google and Meta and maybe Reddit, checking each one takes longer than playing guitar. Punchy Mango puts ten platforms into ChatGPT or Claude. You ask, it answers, and it can make a campaign, which starts paused.
-For small budgets there's one feature I'd point at: a daily limit for each ad account. It begins at $50, and only you can raise it. If a zero slips in, it gets stopped there.
-You still pay each platform, and their minimums still count. From the 11 above, it doesn't cover Nextdoor, Quora or Shop Campaigns. On Google it only makes search campaigns, and it can't add negative keywords, so you'd do that part in Google Ads.
-Free includes one ad account and 15 tasks a month. With two platforms you're at $29, and out of $450, that hurts a bit.
-+ A limit against expensive typos
-+ One place for the numbers
-- $29 is a lot next to a $300 budget
-- No negative keywords on Google
-overall: Overall, worth it from the second platform on. With one, use the platform's own app for free.
+best: Small teams that advertise on two or more platforms
+Punchy Mango isn't an ad platform. It's an AI agent that connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple ad accounts to ChatGPT, Claude or Cursor (now Grok Build). You use it to compare results, create campaigns and make changes in a chat.
+For small budgets, the main benefit is control over spending. Every change needs your approval, new campaigns are created paused, and each ad account has a daily limit that starts at $50. Only you can raise it. The minimums of the ad platforms still apply, and the subscription has to be in proportion. The free plan covers one ad account and 15 tasks a month. Plus costs $29, which is a noticeable share of a $300 monthly budget. It targets whole countries only, so local businesses must set their town or radius in the ad platform before they activate a campaign.
+* **Combined results:** compares spend and cost per result across accounts for up to 90 days.
+* **Account checks:** finds broken links, rejected ads and spending without results.
+* **Daily limit:** blocks budgets above the amount you set for an ad account.
+* **Ad production:** generates images and video and shows the price first.
++ **Protection against typing errors:** a budget with an extra zero is stopped by the limit.
++ **Free plan available:** sufficient for a monthly check of one account.
+- **No local targeting:** areas smaller than a country have to be set elsewhere.
+- **Not every platform:** Nextdoor, Quora and Shop Campaigns aren't connected.
+- **Limited Google features:** it creates Search campaigns only and can't add negative keywords.
+overall: Punchy Mango is worth considering when you run at least two of its supported platforms. With one platform and a small local campaign, the free ads manager is enough.
 :::
 
-## So where does the $15 go?
+## How to choose a platform for your budget
 
-- **People search for it:** **Google Ads**, all $15, for 40 days.
-- **Nobody searches, but it looks good:** **Meta**, one ad set.
-- **You drive to your customers:** **Nextdoor**, and Google next to it when you can.
-- **You have a Shopify store and nerves:** **Shop Campaigns**.
-- **You sell on Amazon:** **Amazon Ads**, $10, best product only.
-- **You sell something to a very specific crowd:** **Reddit** or **Quora**.
-- **You're planning for next season:** **Pinterest**.
-- **You found something that works:** copy it to **Microsoft Ads**.
+- **People search for your service:** put the full budget into Google Ads and keep the keyword list short.
+- **Your offer is visual and unknown:** use Meta with one ad set.
+- **You serve one neighborhood:** compare Nextdoor with a small local search campaign.
+- **You have a Shopify store:** start with Shop Campaigns if your store qualifies.
+- **You sell on Amazon:** advertise your most profitable product with $10 a day.
+- **You sell to a specialist group:** test Reddit or Quora with traffic or lead goals.
+- **Your customers plan ahead:** use Pinterest and start several weeks before the season.
+- **You already have a profitable Google campaign:** import it into Microsoft Advertising.
 
-What I wouldn't do is $5 on three platforms. It feels safe, and after two months you'd know nothing about all three.
+Avoid dividing $15 between three platforms. Each one receives too little data, and you won't know which of them works. Finish one test, record the cost per customer and use that figure as the benchmark for the next platform.
 
-If this is your very first campaign, build it switched off first. There's a gentle walkthrough in [how to run paid ads with no experience](/blog/how-to-run-paid-ads-with-no-experience).
+If you haven't advertised before, our guide on [how to run paid ads with no experience](/blog/how-to-run-paid-ads-with-no-experience) explains the setup from the first campaign to the first review.
 
-I have a feeling that small budgets will have it harder on the big automatic systems, since those run on lots of data and you can't buy lots of data with $15. But they'll have it easier wherever a human still chooses the place: one street, one question, one search. Little money, small circle. That's the trick, and I don't think it'll get old.
+## FAQ
 
-Now do the sum with your own number. If it says $600, save up for two weeks and then start. The guitar isn't going anywhere.
+### What is the cheapest platform to advertise on?
+
+By official minimum, Microsoft Advertising and Amazon Ads are the cheapest, with $0.05 and $1 a day. Google has no minimum. The cheapest platform for your business is the one with the lowest cost per customer, which you can only find out with a test.
+
+### Is $5 a day enough for online ads?
+
+It can be enough for a narrow search campaign, a Nextdoor ad or traffic from a small Reddit community. It isn't enough for campaigns that optimize for purchases on most social platforms. Expect to wait several weeks before the results mean anything.
+
+### Should a small business use Google Ads or Facebook ads?
+
+Use Google Ads if people already search for your product or service, for example a plumber or an accountant. Use Facebook and Instagram if people need to see the offer first. With less than $20 a day, choose one and finish the test before you add the other.
+
+### How long should I run a small test?
+
+Run it until you have about ten results or have spent ten times your acceptable cost per customer. Two weeks is a practical lower limit, because it covers two weekends. Stop earlier only if tracking is broken or the ad reaches the wrong people.
+
+### Can a platform spend more than my daily budget?
+
+Yes. Google can spend up to twice the daily budget on a single day but keeps to a monthly limit of 30.4 times that amount. Other platforms have similar averaging rules. Set an account spending limit where one is available if you need a firm maximum.

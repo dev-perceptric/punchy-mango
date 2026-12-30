@@ -3,226 +3,277 @@ title: 12 best ad platforms for mobile apps in 2027
 keyword: best ad platforms for mobile apps
 kind: Best tools
 live: 2027-03-14T17:02:00Z
-desc: The best ad platforms for mobile apps in 2027, with what they need before you start, realistic daily budgets from their own docs, and who should wait.
+desc: Compare 12 options for app advertising by audience, tracking requirements and realistic daily budget, from Apple Ads and Google to Moloco.
 ---
-Your app is live. It has 37 users, and one of them is your aunt.
+Advertising a mobile app is different from advertising a website. Someone has to open the app store, install the app and use it before you can judge the result. The ad platform also needs data from inside the app to learn which users are valuable.
 
-She's given it five stars. She can't open it, but she believes in you.
+This has two practical consequences. You need a reliable way to measure installs and later actions, and many platforms recommend a daily budget based on your target install price. Google, for example, advises at least 50 times that amount for App campaigns.
 
-So now you want to advertise, and this is where apps get odd compared to any other product. A shop can put up an ad for $10 a day and see a sale. For an app, the ad platform first asks which measurement partner you use, whether Apple's privacy system is set up, and how you feel about a daily budget of 50 times your install price. Fifty!
+This guide compares 11 ad platforms for mobile apps and one tool that supports Apple Ads and creative production. It covers the audience, setup, limits and realistic budget of each. The information comes from the platforms' own documentation and websites, read in December 2026.
 
-I found that number on Google's help pages, and then on Reddit's too. It explains a lot. These systems learn from installs, and they'd like plenty of them, quickly. If you know that before you start, you pick differently.
+## Two things to prepare before you advertise
 
-So this list is in the order I'd go through it with a new app: first the store itself, then the big apps everybody has, then the ad networks inside other apps. I've read each platform's docs for budgets and requirements. I haven't launched an app with these, and I say that because app people love to share install prices like fishing stories.
+### Know what an install is worth
 
-## Two things to sort out before any ad
+Calculate the average revenue from 100 installs. Suppose an app costs $30 a year and 4 of 100 new users subscribe. That creates $120 in revenue. If the store keeps 15%, $102 remains, so an install is worth about $1.
 
-**1. What's an install worth?**
+With an average cost of $2 per install, the campaign would lose money in the first year. Improve onboarding, retention or the price before you increase the ad budget. Include renewals only if you have data that supports them.
 
-Let's say your habit app costs $30 a year, and out of 100 people who install it, 4 pay. That's $120. The store takes its share, say 15%, so $102 is left. Divide by 100 and an install is worth about **$1** to you.
+### Set up measurement
 
-If installs cost $2, no platform on this page will save you. The app has to earn more first, or more people need to stay. That's annoying to hear, and it's cheaper to hear it now.
+A mobile measurement partner (MMP) such as AppsFlyer, Adjust, Branch or Singular connects ad clicks with installs and actions in the app. Several platforms require one for install campaigns. On iPhone and iPad, Apple's privacy rules limit the data, and results from SKAdNetwork can arrive days later.
 
-**2. Who's counting?**
+Allow at least two weeks for the setup. Reddit, for example, wants to receive app events for 14 days before a campaign starts.
 
-When someone taps an ad, goes to the store and installs, somebody has to connect those two moments. That's a job for a measurement partner (an "MMP"), like AppsFlyer, Adjust, Branch or Singular. Some platforms can't run install campaigns properly without one. On iPhones there's also Apple's own privacy-friendly counting, which is called SKAdNetwork and arrives late, sometimes by days.
+## What to compare
 
-Set this up two weeks before the first ad. Reddit, for example, wants to receive your app's events for at least 14 days before you launch.
+- **User intent:** app store searches reach people who are looking for a solution. Social and in-app ads have to create interest.
+- **Optimization goal:** installs are easy to count, but subscriptions, purchases or retained users show the real value.
+- **Data requirements:** an SDK, server connection or measurement partner may be mandatory.
+- **Creative formats:** you may need store images, vertical video, playable ads or end cards.
+- **Realistic budget:** the technical minimum is often much lower than the amount needed for learning.
 
-## 12 best ad platforms for mobile apps
+## 12 best ad platforms for mobile apps in 2027
 
 ::: names
 :::
 
-## Start in the store
+| Platform | Best for | Budget guideline | Measurement requirement |
+|---|---|---|---|
+| Apple Ads | iOS app searches | No minimum | None for basic use |
+| Google App campaigns | Android and broad Google reach | 50 times the target install cost per day | Firebase, Google Play or a partner |
+| Meta Ads Manager | Consumer apps with strong video | About 50 target events a week | Meta SDK or a partner |
+| TikTok Ads | Visual and entertaining apps | From $20 a day per ad group | Measurement partner |
+| Snapchat Ads | Younger users | From $5, better $30 a day | Partner or server connection |
+| Reddit Ads | Apps for specific interests | 50 times the target install cost per day | Measurement partner |
+| X Ads | News, sports, finance and technology | No minimum | Approved partner |
+| Quora Ads | Learning, health and finance apps | From $5 a day, better $50 | Partner for install data |
+| AppLovin Ads | Games and proven apps | 15 to 20 conversions a day | Measurement partner |
+| Unity Ads | Mobile games | $50 to $100 a day in major markets | Measurement partner |
+| Moloco Ads | Large app marketing programs | From $300 a day | Measurement partner |
+| Punchy Mango | Apple Ads setup and creatives | Free, then $29 a month | None for Apple campaigns |
+
+## App store and search campaigns
+
+These platforms reach people close to an installation and should be considered first.
 
 ::: tool appleads
-best: iPhone apps, as the very first step
-how: My own app's name, five exact searches, and nothing broad
-**Before you start:** an app in the App Store. That's it. For the start you don't even need a measurement partner.
-Somebody searches "habit tracker" in the App Store and your app stands on top. They're one tap away from installing. Nowhere else are people this close.
-**Budget:** no minimum. The simple version (Basic) goes up to $10,000 per app and month, and Advanced lets you choose keywords and more places, like the Today tab.
-Two habits I'd get into. Bid on your own name, because your competitors might. And look at what people really typed every week, then block the nonsense.
-+ People are already looking for an app
-+ You can start small
-- iPhone and iPad only
-- Popular searches get expensive
-overall: Overall, the first $300 of any iPhone app should go here.
+best: iPhone and iPad apps at almost any budget
+Apple Ads places app promotions in the App Store. Placements include search results, the Search tab, the Today tab and product pages. The ads are created mainly from your store listing.
+Start with search results. Someone who types "habit tracker" is already looking for an app and can install it immediately. The simplified Basic version is limited to $10,000 per app each month. Advanced lets you select keywords, audiences and placements. Use exact match for proven terms and a separate campaign for discovery. Review the search term report weekly and exclude unsuitable words. New advertisers can receive a $100 credit, subject to Apple's terms.
+* **Search results ads:** appears for selected searches.
+* **Custom product pages:** connects a search theme with suitable screenshots.
+* **Maximize Conversions:** adjusts bids to a target cost.
+* **Discovery campaigns:** finds new terms through broad match and Search Match.
++ **High install intent:** the user is already in the store.
++ **Simple entry:** a store listing is enough for the first ads.
++ **Flexible budget:** suitable for a small number of keywords.
+- **Apple devices only:** Android needs another platform.
+- **Competitive keywords:** general terms in popular categories can cost too much.
+- **Volume is limited by searches:** new app ideas may have little demand.
+overall: Apple Ads is the best first test for most iOS apps. Expand to social platforms once users stay and generate revenue.
 :::
 
 ::: tool googleappcampaigns
-best: Android, and lots of places in one go
-how: Five headlines, five pictures, two videos, and no peeking
-**Before you start:** decent texts and pictures, because Google mixes the ads itself.
-You hand over the pieces, a budget and what an install may cost. Google then shows them in Search, Google Play, YouTube, Discover and on other sites and apps. You don't choose keywords or places.
-**Budget:** at least **50 times** what you want to pay per install. For a $2 install that's $100 a day. Google asks for a week or two of patience before you judge it.
-Can't afford $100 a day? Then go for a cheaper country or wait. Running it on $10 mostly teaches you patience.
-If your app isn't out yet, there's also a campaign for pre-registration, on Android only.
-+ Huge reach with little work
-+ Can look for people who do something in the app, and not just install it
-- You see very little of what happens inside
-- Too small a budget goes nowhere
-overall: Overall, a must for Android, once the budget's there.
+best: Android apps that need reach across Google's services
+Google App campaigns promote Android and iOS apps on Search, Google Play, YouTube, Discover, Gmail and partner apps. You supply text, images, video, a bid and a budget, and Google combines them automatically.
+You can aim for installs, actions in the app or users with a certain expected value. Google recommends a daily budget of at least 50 times the target cost per install. At a $2 target, that's $100 a day. Smaller budgets may take a long time to learn. Don't change bids and assets every day, and allow one to two weeks before the first evaluation. Pre-registration campaigns are also available for Android apps.
+* **Automatic placements:** covers Google's main services with one campaign.
+* **In-app action bidding:** optimizes for events after the install.
+* **Asset report:** compares text, images and video.
+* **Pre-registration:** builds interest before an Android launch.
++ **Very large reach:** includes store searches and video.
++ **Low campaign maintenance:** placements and combinations are automated.
++ **Suitable for value goals:** higher-quality users can be prioritized.
+- **Little transparency:** you have limited control over searches and placements.
+- **High learning budget:** small daily amounts often give unclear results.
+overall: Google App campaigns are the main choice for Android. Developers with less than about $50 a day should first improve the store listing or test a narrower channel.
 :::
 
-## The apps everybody has
+## Social platforms
+
+Social ads show the app to people who aren't searching for it. Plan several videos and compare the quality of users as well as the install price.
 
 ::: tool metaads
-best: Finding people who didn't know they needed your app
-how: Eight very different videos, one campaign, most of the world left out
-**Before you start:** your app registered with Meta, and either its SDK or a measurement partner. Without it, Meta says, the ads will go for link clicks and won't count your installs. That's a sad way to spend money.
-Advantage+ app campaigns do the targeting for you. Your job is the video.
-**Budget:** no single minimum. Plan for about 50 of your chosen events in a week, since that's what an ad set needs to settle.
-I'd show the app's best three seconds first. Not the logo, not the founder. The moment where the thing happens.
-+ Finds people by what they do
-+ Can go after payers and not only installers
-- Needs the technical part done right
-- Old videos wear out
-overall: Overall, the biggest engine on this list, and it runs on videos.
+best: Consumer apps that can show their benefit quickly
+Meta Ads Manager promotes apps on Facebook, Instagram and the Audience Network. Advantage+ app campaigns automate targeting, placements and creative combinations.
+Register the app with Meta and connect the SDK or a measurement partner. Without install data, a campaign can only aim for less useful results such as link clicks. Choose an event that happens often enough, because an ad set needs around 50 results a week. If subscriptions are too rare, registration or a completed introduction may be a suitable first event. Show the main function in the opening seconds and vary the use case between videos.
+* **Advantage+ app campaigns:** simplifies structure and targeting.
+* **App event optimization:** looks for users who complete a selected action.
+* **Value optimization:** considers expected purchase value.
+* **Creative formats:** supports video, images, carousels and playable ads.
++ **Large and varied audience:** suitable for many consumer categories.
++ **Beyond installs:** campaigns can target valuable actions.
++ **Fast creative feedback:** several ideas can be compared.
+- **Technical preparation:** missing or incorrect events weaken optimization.
+- **Creative fatigue:** successful videos need replacements.
+overall: Meta is a strong second channel after store ads. It isn't a good choice until app events are measured correctly.
 :::
 
 ::: tool tiktokads
-best: Apps that look fun over somebody's shoulder
-how: Screen recordings with a voice that sounds like a friend
-**Before you start:** a measurement partner, and Apple's counting set up for iPhone. iPhone campaigns are limited to 15 per app.
-**Budget:** the technical minimum is $20 a day for an ad group. For its automatic campaigns, TikTok recommends at least 10 times what a result has cost you so far.
-From January 2027, new app campaigns made by outside tools must be Smart+, the automatic kind. It's where TikTok has been heading anyway. Give it seven days before you touch it.
-+ Cheap-looking videos are welcome
-+ Good for games, photo, learning and dating apps
-- Your video is old after a week or two
-- iPhone numbers come late
-overall: Overall, start posting without paying. If nobody likes the free ones, ads won't fix it.
+best: Apps with a visual, entertaining or surprising function
+TikTok Ads reaches people through vertical video in the feed, search and partner placements. App campaigns can optimize for installs, events or value.
+You need a measurement partner, and iOS campaigns require SKAdNetwork setup. TikTok allows a maximum of 15 campaigns per iOS app. An ad group must have at least $20 a day, while Smart+ campaigns should have about ten times the previous cost per result. New app campaigns created through external tools have to use Smart+ from January 2027. Use screen recordings, a spoken explanation and a clear example. Wait about seven days before you make major changes.
+* **Smart+ app campaigns:** automates bids, targeting and creative delivery.
+* **Playable ads:** lets users try a short version.
+* **Spark Ads:** promotes posts by the company or creators.
++ **Good for demonstrations:** the function can be explained in one clip.
++ **Simple production is accepted:** screen recordings and phone videos fit the feed.
++ **Organic test available:** posts can reveal suitable ideas.
+- **Continuous production:** several new videos are needed each month.
+- **Delayed iOS data:** decisions take longer than on Android.
+overall: TikTok fits consumer apps that are easy to demonstrate. Business apps with a complex purchase process usually need a different channel.
 :::
 
 ::: tool snapads
-best: Apps for people under 30
-how: One vertical video, Android first
-**Before you start:** a Snap App ID, plus a measurement partner or Snap's own server connection. Without one, Snapchat says it can't optimize for installs or report them.
-**Budget:** $5 a day is the floor. Its page for apps has advised at least $30 a day.
-Snapchat opens with the camera, so apps with photos, filters, friends or jokes feel at home here.
-+ Low floor
-+ Quieter than the two above, I'd say
-- Fits a certain age
-- iPhone tracking takes extra setup
-overall: Overall, a decent number three for a young app.
+best: Photo, social, education and entertainment apps for young users
+Snapchat Ads Manager supports app install and engagement campaigns with full-screen vertical ads. Its audience is relevant for apps aimed at teenagers and young adults, subject to age and privacy rules.
+Create a Snap App ID and connect a measurement partner or Snapchat's server interface. Otherwise, the platform can't optimize for or report installs. Campaigns start at $5 a day, but at least $30 a day is more realistic for app promotion. Test Android and iOS separately, since the measurement differs. An ad should show the app itself immediately, with a short description of one benefit.
+* **App install ads:** links directly to the store.
+* **App engagement ads:** brings existing users back through deep links.
+* **Smart Assistant:** explains settings during campaign creation.
++ **Low technical minimum:** useful for a limited market test.
++ **Suitable format for mobile use:** ads fill the screen.
+- **Age concentration:** apps for older users have fewer opportunities.
+- **Measurement setup:** store clicks alone don't provide enough information.
+overall: Snapchat is a useful additional platform for apps with a young audience. Meta offers a wider age range and more flexible testing.
 :::
 
 ::: tool redditads
-best: Apps for a hobby or a problem
-how: One community per ad group, and the story of why I built it
-**Before you start:** installs and events coming in from a measurement partner, for two weeks.
-**Budget:** Reddit recommends 50 times your target install price per day. The general minimum in its help pages is $5.
-A budgeting app in a community of people who love budgets, a trail app for hikers. That can work beautifully. "Hi, I made this because I was annoyed" is a good first line, as long as it's true.
-Leave the comments on. You'll get feature requests, and one of them will be great.
-+ Niches you can point at
-+ Users who explain what's wrong
-- Small numbers for a narrow app
-- Marketing talk gets you roasted
-overall: Overall, my pick for an indie app with a clear crowd.
+best: Apps with a clearly defined interest or use case
+Reddit Ads can promote apps in communities and conversations about topics such as budgeting, fitness, games or software. It offers app install campaigns with events from a measurement partner.
+Connect the events at least two weeks before launch. Reddit recommends a daily budget of 50 times the target install cost, although its general minimum is $5. For a small test, use traffic to a store or landing page in one community and treat it as message research. Explain which problem the app solves and what makes it different. If comments are open, answer questions about data protection, price and missing functions.
+* **Community targeting:** reaches users around a common interest.
+* **Keyword targeting:** selects relevant conversations.
+* **App event optimization:** aims for installs or later actions.
++ **Precise context:** useful for specialist apps.
++ **Qualitative feedback:** comments identify missing information and features.
+- **Budget recommendation can be high:** a $2 target means $100 a day.
+- **Limited scale:** narrow communities may be exhausted quickly.
+overall: Reddit is worth testing for apps with an active topic community. Broad entertainment apps will find more reach elsewhere.
 :::
 
 ::: tool xads
-best: Tech, finance, news and sports apps
-how: Lookalikes of accounts my users follow
-**Before you start:** one of X's approved measurement partners. You can't bid for installs without.
-**Budget:** no minimum. The first days are an exploration phase, so don't change things on day two.
-You can aim at people similar to the followers of certain accounts, which is handy if your app belongs to a scene.
-+ Follows scenes and live events well
-+ No minimum
-- Weak for broad family apps
-- No SDK from X, so you need the partner
-overall: Overall, only for apps whose people hang out there.
+best: Apps related to current events, finance, sports or technology
+X Ads promotes app installs and app engagement through posts, video and other mobile placements. It can target keywords, interests and people similar to the followers of selected accounts.
+Bidding for installs requires one of X's approved measurement partners, because the platform doesn't provide its own app SDK. There's no fixed minimum budget. The first phase explores different audiences, so avoid changing the campaign after a day or two. The channel is most relevant if your app belongs to an ongoing discussion, such as live scores or market news.
+* **Follower similarity:** targets audiences around relevant accounts.
+* **Keyword targeting:** responds to posts and searches.
+* **App cards:** combines creative and a direct store link.
++ **Strong connection to events:** useful during launches and live moments.
++ **No budget floor:** you decide the size of the test.
+- **Partner required:** independent developers have an additional setup step.
+- **Unequal audience:** many everyday categories have limited activity.
+overall: X can work for apps connected to a specific public conversation. It should follow store and larger social campaigns in priority.
 :::
 
 ::: tool quoraads
-best: Apps that answer a "how do I" question
-how: Next to "how do I stick to habits?", with one plain sentence
-**Before you start:** the questions. Look them up first and see if anyone's still reading them.
-**Budget:** $5 a day per campaign, though Quora says most tests run at $50 to $200.
-It has ads for app installs, and you can place them next to topics and questions. It'll never be your main source, but the person reading about sleep problems at 3 am is quite the audience for a sleep app.
-+ Exact questions
-+ Simple text ads
-- Small
-- Slow learning
-overall: Overall, a little extra for apps about health, money and learning.
+best: Apps that answer a practical question
+Quora Ads reaches people who read questions and answers on topics such as language learning, personal finance or habits. It supports app installs, text ads, images and video.
+Collect questions that your app solves and check whether they still receive views. The ad can then offer the app as a next step. A campaign needs at least $5 a day, while Quora recommends $50 to $200 for most tests. Because the audience is limited, use it to learn about messages and reach a specific topic, not as the main source of installs.
+* **Question targeting:** connects the ad with a concrete problem.
+* **Topic targeting:** widens the reach to related discussions.
+* **Text and image formats:** allows campaigns without video.
++ **Relevant context:** users are reading about the problem.
++ **Little creative effort:** a clear text can be enough.
+- **Low volume:** scaling is difficult.
+- **Slow evaluation at the minimum:** few installs may be generated each week.
+overall: Quora is a complementary option for educational apps. It's unsuitable if you need a large number of users quickly.
 :::
 
-## Inside other apps
+## Advertising in other apps
+
+These networks buy space in games and other apps. They work best for teams with stable measurement and proven revenue per user.
 
 ::: tool applovin
-best: Games, and apps with proven numbers
-how: Videos plus a playable, aimed at buyers
-**Before you start:** a measurement partner, and you need to know what a user brings in.
-Here you're in the world of ads inside mobile games. People see your video between levels, or watch it for a reward. AppLovin can go after return on what you spend, so it looks for people who pay and not for people who tap.
-**Budget:** its guide wants enough for **15 to 20 conversions a day** across the campaign. If a paying user costs $20, that's $300 to $400 a day.
-Longer videos usually do better than short ones there, it says. That's the opposite of what everybody tells you about TikTok, so make both.
-+ Enormous reach among people who play
-+ Goes after revenue
-- Not for a first campaign
-- Your best users may be someone's puzzle addicts
-overall: Overall, very strong once you know your numbers. Before that, no.
+best: Games and apps with reliable revenue data
+AppLovin Ads places video, playable and other full-screen ads in mobile apps, especially games. Campaigns can optimize for installs, events or return on ad spend.
+Connect your measurement partner and send revenue before you begin. The guide recommends enough budget for 15 to 20 conversions a day. With a target cost of $20 per paying user, that's $300 to $400 daily. AppLovin also notes that longer videos often perform better than very short ones in this environment. Provide several lengths and explain the app clearly, because many viewers see the ad while waiting for a reward.
+* **Return on ad spend campaigns:** uses revenue as the optimization signal.
+* **Playable ads:** demonstrates an app or game interactively.
+* **Global in-app reach:** covers many mobile games.
++ **Focus on user value:** campaigns can aim for revenue.
++ **Large supply of game placements:** offers scale after social campaigns.
+- **High data requirement:** early-stage apps don't have enough conversions.
+- **Incidental installs:** check retention, not only the number of downloads.
+overall: AppLovin is suitable for apps with a known user value and sufficient budget. It isn't recommended for an untested launch.
 :::
 
 ::: tool unityads
-best: Games that find gamers
-how: One country, one playable, a hard stop after a week
-**Before you start:** a game people can grasp in 15 seconds.
-Unity sits in a whole lot of games, so its ads reach people while they're playing. You can use videos and playables, which are tiny trial versions of your game.
-**Budget:** its dashboard recommends a minimum. For the US and similar countries, Unity's docs talk about $50 to $100 a day for each set of ads, and $200 and up if you're after people who pay.
-For a non-game app I'd be careful. Somebody who's been interrupted at level 80 isn't thinking about their habits. (Or maybe they should.)
-+ Your ad lands between games, next to people who love games
-+ Playables let people try first
-- Made for games first
-- Paying users need a real budget
-overall: Overall, for games, yes. For anything else, later.
+best: Mobile games that acquire users from other games
+Unity Ads is an advertising network for mobile apps and games. Developers can also use it to earn money with ads in their own apps. The user acquisition product offers install, event, retention and return campaigns.
+Prepare 15- to 30-second videos, end cards and, where possible, a playable version. Unity's documentation gives a guideline of $50 to $100 a day per creative pack in large markets and $200 or more for campaigns based on revenue. The dashboard shows a recommended minimum for your settings. Compare retention after one and seven days to find sources that bring suitable players.
+* **Playable ads:** lets people experience the game before installation.
+* **Creative testing:** distributes exposure evenly between creative packs.
+* **Retention campaigns:** looks for users who are likely to stay.
++ **Relevant audience for games:** ads appear while people are playing.
++ **Useful testing method:** creative packs can be compared directly.
+- **Limited fit for other apps:** the environment is centered on games.
+- **Production effort:** playable ads require additional development.
+overall: Unity Ads is a good option for games with several creatives and stable retention. Non-gaming apps should test Meta or Google first.
 :::
 
 ::: tool moloco
-best: Apps that already spend a lot elsewhere
-how: Comparing its users after 30 days with those from Meta
-**Before you start:** clean data from your measurement partner, and quite some budget.
-Moloco buys ad space in millions of apps outside the big platforms and uses your data to find similar users.
-**Budget:** at least **$300 a day** for a new campaign. It recommends $500 and more. That's $9,000 a month at the very least, and I find it refreshing that they simply write it down.
-+ Clear about its price
-+ New users when the big platforms are used up
-- $300 a day is the front door
-- Needs lots of data
-overall: Overall, a grown-up step for a grown-up app.
+best: App teams with large budgets and extensive event data
+Moloco Ads is a performance platform that buys placements in more than three million mobile apps. It uses your app data to find new users and bring back existing ones.
+The entry requirements are much higher than on social platforms. A new app campaign needs at least $300 a day, and the help center recommends $500 or more. At the minimum, that amounts to roughly $9,000 a month. Prepare complete event data, a clear value target and enough creative variations. The platform can then optimize for return or cost per action across independent apps.
+* **User acquisition:** identifies people similar to valuable users.
+* **Re-engagement:** addresses former or inactive users.
+* **Value-based optimization:** aims for revenue or in-app actions.
++ **Reach beyond major platforms:** useful when existing channels are saturated.
++ **Clear minimum budget:** requirements are published in advance.
+- **High minimum spend:** early-stage teams are excluded in practice.
+- **Strong dependence on data:** incomplete events lead to weak optimization.
+overall: Moloco fits established app companies that need an additional growth channel. Small developers should complete profitable tests elsewhere first.
 :::
 
-## A helper on the side
+## For Apple Ads setup and creative production
 
 ::: tool mango
-best: The App Store ads and the pictures for all the others
-how: "Which of my App Store campaigns cost money and brought nothing?"
-With Punchy Mango you talk to your ad accounts from inside ChatGPT, Claude or Cursor. It covers ten platforms, but for apps it has limits you should know before you get excited:
-**Apple Ads:** it can create an App Store search campaign with your app, keywords and one bid. It begins paused and waits for your yes. **Everywhere else: no app campaigns.** Not on Google, not on Meta, not on TikTok, Snapchat or Reddit.
-- It can still read what your accounts on those platforms spent and find rejected ads there.
-**AppLovin, Unity, Moloco, X, Quora:** not connected at all.
-
-What I'd use it for is the material. It makes pictures and vertical videos with 29 AI models and tells you the price first. You'll need plenty of those for every platform above.
-One warning: it can't add negative keywords, so blocking those useless App Store searches is still your job in Apple's own dashboard.
-+ App Store campaigns from a chat
-+ Lots of ad pictures and videos
-- No install campaigns outside Apple
-- Doesn't know what users do in your app
-overall: Overall, a side dish for app makers and not the main course.
+best: Small teams that need App Store campaigns and ad material
+Punchy Mango is an AI agent for ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and generates images, vertical videos and voiceovers. Its app campaign support is limited to Apple Ads.
+It can prepare a new App Store search campaign with an app, keywords and one bid. The campaign is paused until you approve and activate it. On Google, Meta, TikTok, Snapchat and Reddit, it can't create app install campaigns, although you can use its videos there. Results in connected accounts can be reviewed as spend and conversions. AppLovin, Unity, Moloco, X and Quora aren't connected, and there's no information about retention inside your app.
+* **Apple Ads campaigns:** creates search campaigns from a chat request.
+* **Creative generation:** offers 29 models and shows the cost first.
+* **Account overview:** compares spend on connected platforms.
+* **Spending limit:** restricts the daily amount per ad account.
++ **Suitable for small Apple tests:** a limited keyword campaign can be prepared quickly.
++ **Vertical video for several channels:** supports regular creative tests.
++ **Approval required:** no campaign begins without a decision.
+- **Only Apple for app campaigns:** other install campaigns need the original platforms.
+- **No negative keywords:** unsuitable App Store searches must be excluded in Apple Ads.
+- **No app analytics:** you need a measurement partner for user quality.
+overall: Punchy Mango can support an Apple Ads launch and creative production. It isn't a complete user acquisition platform.
 :::
 
-## Which one, with which budget?
+## Which platform fits your daily budget?
 
-Here's how I'd go, by what you can spend in a day:
+- **Less than $20:** use Apple Ads with a few exact keywords. For Android, improve the Play Store listing and publish videos without ad spend.
+- **$20 to $50:** continue with Apple Ads and test one message on Snapchat, Quora or Reddit.
+- **$50 to $200:** choose Google App campaigns or Meta and keep the test stable for several weeks.
+- **$200 to $500:** add TikTok for visual apps or Unity Ads for games.
+- **More than $500:** consider AppLovin and Moloco if you know the value of a paying user.
 
-- **Under $20:** **Apple Ads** on exact searches. On Android, improve the store page and post videos for free.
-- **$20 to $50:** Apple, plus one community on **Reddit** or a small **Snapchat** test.
-- **$50 to $200:** **Google App campaigns** for Android or **Meta**, one of them, for a month.
-- **$200 to $500:** add **TikTok**, and if it's a game, **Unity**.
-- **Over $500 and users who pay:** **AppLovin**, then **Moloco**.
+Expand only when installed users remain active and generate sufficient revenue. A lower install price isn't helpful if most people delete the app after the first day. For the first iOS campaign, our guide on [how to set up Apple Search Ads with AI](/blog/how-to-set-up-apple-search-ads-with-ai) covers the structure and settings.
 
-And do things in this order: people stay, then people pay, then ads. If 90 out of 100 leave on the first day, ads only make it happen faster.
+## FAQ
 
-For the App Store part, there's a full walkthrough in [how to set up Apple Search Ads with AI](/blog/how-to-set-up-apple-search-ads-with-ai).
+### What is the best ad platform for a new app?
 
-I believe the next big change for apps won't be an ad platform at all. People will ask an assistant to track their habits, and it'll either do it itself or send them to an app it trusts. So being the app that people recommend by name will count for more every year.
+Apple Ads is usually the best start for an iOS app because it reaches people during a search and works with a small budget. For Android, Google App campaigns offer the most direct access to Google Play but need more budget to learn. Test the store listing and onboarding before you scale either one.
 
-Which means that your aunt was ahead of her time. Go fix her login, and good luck!
+### How much does it cost to advertise a mobile app?
+
+You can start with a few dollars a day on Apple Ads or Snapchat. For automated install campaigns, plan about 50 times your target install price per day on Google or Reddit. A $2 target therefore means around $100 a day.
+
+### Do I need a mobile measurement partner?
+
+You need one for several platforms and for a fair comparison between channels. Apple Ads can be started without one, and Google and Meta offer their own measurement options. A partner becomes important as soon as you use multiple networks or optimize for revenue.
+
+### Should I optimize for installs or subscriptions?
+
+Start with an event that occurs often enough to provide data. Move from installs to registration, trial or subscription when you have sufficient volume. Always compare the later value of users, even if the campaign is optimized for installs.
+
+### Are ads in mobile games useful for non-gaming apps?
+
+They can be, especially for consumer apps with a broad audience and strong video. The user's attention is on the game, so retention may be lower than from search. Begin with a limited test and compare the revenue of these users with other channels.

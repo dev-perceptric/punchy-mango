@@ -3,326 +3,372 @@ title: How to find broken links in your ads
 keyword: find broken links in ads
 kind: How to
 live: 2027-03-12T18:41:00Z
-desc: Find every broken link in your ads in an afternoon. Where links hide, how to test them, why a redirect often beats editing the ad, and 13 tools.
+desc: Collect every link from your ad accounts, test the pages in two passes, repair them without resetting your ads, and compare 13 tools that help.
 ---
-How many links do your ads have? Not how many ads. Links.
+A broken link means that you pay for a click and the visitor sees an error page. It often stays unnoticed, because the ad continues to run and the ad platform keeps reporting clicks as usual.
 
-If you said "about ten", I'd like to bet a sandwich. You've got the main link in each ad. Then the four small ones underneath your search ads. The ones on single keywords that someone added in 2024. Every card in a carousel. The button at the end of a lead form. The thing in your tracking template. And the ad that's paused, which somebody will switch on again in November without looking.
+Testing a link takes a few seconds. The harder part is finding every link that your ads use. Besides the main address, there are sitelinks, carousel cards, form buttons, tracking templates and paused ads that will be switched on again later.
 
-That's why broken links are so hard to find. Testing them is easy, a child could do it. The trouble is that nobody has the list.
+This guide shows how to collect all of these links, reduce them to a short list, test them and repair them. It also explains why a redirect is often better than editing the ad. The last part covers 13 tools for the individual steps, based on their documentation and pricing pages from December 2026.
 
-So this is a post about making that list, and it's more fun than it sounds. We'll collect every link from three ad accounts, clean it down to something human, test it in two passes, and repair what's broken. For the repair I'll make a case for not touching the ad at all, since an edit can cost you more than a day. In the end, we'll set a trap for the next one.
+## What you need before you start
 
-There are prompts for the boring middle part and 13 tools. You'll need a spreadsheet, a phone and some patience.
+- **Access to each ad account:** read access is enough to collect the links. You need edit access to change an ad.
+- **A spreadsheet:** one shared file for all platforms.
+- **A phone with mobile data:** most ad clicks come from phones, and your office network may behave differently.
+- **Access to your website or a contact who has it:** redirects are created there.
 
-Sandwich is on me if you really have ten.
+Plan about two hours for the first check of a medium-sized account. Later checks are much faster, because you can reuse the list.
 
-## Sixty-three ads about cheese
+## Step 1: Collect every link
 
-**Second Tuesday** sends out a box of cheese once a month. $39. I invented it, and I've regretted it since, because now I want one.
-
-They've got 63 ads on Google, Meta and TikTok. In January they moved to a new website, and the address of nearly every page changed a little. The person who did it said "I've set up redirects for the important ones."
-
-Which ones are important? He'd asked the cheese people. Nobody had asked the ads.
-
-## Step 1: Hunt down the hiding places
-
-Go through this list for each account. Tick what you have, cross out what you don't.
+Go through each platform and export the ads as a table. Add these locations, since some of them don't appear in a basic export.
 
 **Google Ads**
 
-- the final URL of each ad
-- sitelinks (the small links below)
-- keywords with their own final URL
-- a tracking template, at account or campaign level
-- products in a shopping feed
+- Final URL of each ad, including the mobile final URL if you use one
+- Sitelinks and other assets with links
+- Keywords with their own final URL
+- Tracking templates at account, campaign or ad group level
+- Product links in your Merchant Center feed
 
-There's a shortcut. Under **Campaigns**, **Insights & reports**, **Landing pages**, Google lists the pages it sent people to, sitelinks included. It only knows pages from ads that were shown, though. So paused ads and brand new ones aren't on it.
+As a shortcut, open **Campaigns**, **Insights and reports** and then **Landing pages**. Google lists the pages that received traffic from your ads. Pages from paused or new ads are missing there, so the report doesn't replace the export.
 
 **Meta**
 
-- the website link of each ad
-- each card of a carousel
-- the extra text in the "URL parameters" field
-- the thank-you button at the end of an instant form
+- Website link of each ad
+- Link on each carousel card
+- URL parameters field
+- Button on the final screen of an instant form
 
-**TikTok**
+**TikTok and other platforms**
 
-- the link of each ad
-- the privacy policy link in a lead form
+- Destination link of each ad
+- Privacy policy link in lead forms
+- Links on interactive cards or buttons
 
-**And the forgotten ones:** QR codes on flyers, the link in your bio, the PDF in your welcome email. Not ads, but the same page move broke them too.
+Copy everything into one sheet with these columns: platform, campaign, ad name, status and link. Include paused ads that might run again.
 
-Export the ads from each platform as a table, and put all links into one column in a spreadsheet. Add where each one came from. Second Tuesday ends up with 171 rows. For 63 ads!
+## Step 2: Reduce the list to unique pages
 
-## Step 2: Make it short
+Many ads point to the same page with different tracking parameters. Everything after the question mark usually serves measurement and doesn't change the page. An account with 170 links may only use 15 pages.
 
-171 rows sounds like a lot of clicking. Most of them are the same few pages with different tails. Everything after the `?` is usually just tracking.
+In Google Sheets, split the link at the question mark and use the UNIQUE function on the first part. You can also give the table to an AI assistant:
 
-::: prompt Clean up my link list
-Here's a table with all links from my ads: [paste or attach: platform, campaign, ad name, active or paused, link].
+::: prompt Reduce my links to unique pages
+This table contains all links from my ads: [paste or attach: platform, campaign, ad name, status, link].
 
-1. For each link, split off everything after "?" into a second column.
-2. Group rows with the same page. Give me one row per page: page, number of ads that use it, platforms, active or paused.
-3. List links that look odd: http instead of https, a different domain, spaces, two question marks, a link shortener, "test" or "old" in the name.
-4. Tell me how many rows went in and how many are covered in your table. The numbers have to match.
+1. Separate everything after "?" into a second column.
+2. Create one row per page with the number of ads that use it, the platforms and whether any of those ads are active.
+3. List links that look unusual: http instead of https, a different domain, spaces, two question marks, a link shortener, or "test" or "old" in the address.
+4. Compare the number of rows you received with the number covered in your table. Both have to match.
 
-Don't open any links and don't guess whether they work.
+Don't open the links and don't guess whether they work.
 :::
 
-For the cheese people, it's 14 pages. Fourteen! That's ten minutes on a phone.
+Keep two or three complete links per platform as well. Sometimes a page works, but the version with tracking parameters doesn't.
 
-But keep two or three links with their full tails. Sometimes the page works, and the page with the tracking stuff doesn't.
+## Step 3: Test the pages with a link checker
 
-## Step 3: First pass, by machine
+Enter the unique pages in a link checker or use one of the tools below. The result is a status code for each page:
 
-Put the 14 pages into a link checker, or let one of the tools below do it. You'll get a number for each:
+- **200:** the server returned a page. Check the content in the next step.
+- **301 or 302:** the address redirects. Note where it leads.
+- **403:** access was refused. The page may work for visitors and only block automated checks.
+- **404 or 410:** the page doesn't exist.
+- **500 to 599:** the website or server has a fault.
 
-- **200:** the page answered. Good, probably.
-- **301 or 302:** it sent you somewhere else. Find out where.
-- **404 or 410:** gone.
-- **403:** "you're not allowed in". Often the page is fine and it just doesn't like robots.
-- **500 and up:** the website itself has a problem.
+Sort the results by the number of active ads that use the page. Repair a missing page behind 11 active ads before you look at a single paused one.
 
-Second Tuesday gets nine times 200, three redirects and two 404s. One of the two is the page for gift boxes. That one's in 11 ads.
+## Step 4: Check the content on a phone
 
-## Step 4: Second pass, by thumb
+A status code of 200 doesn't prove that the page is right. It may show a sold-out product, a different price or a message such as "We couldn't find this item".
 
-A machine says "the page answered". It doesn't say what it answered. So take your phone, switch off the Wi-Fi, and open each page like a customer who saw the ad four seconds ago.
+Turn off Wi-Fi, copy each address into the browser and check four points:
 
-Say these four things out loud:
+1. The product or service from the ad is visible without searching.
+2. The price and the offer match the ad.
+3. The buy button, form or phone number works.
+4. No login, country selection or pop-up blocks the page.
 
-1. This is the thing from the ad.
-2. This is the price from the ad.
-3. I can buy it.
-4. I didn't have to log in, choose a country, or close three boxes to get here.
+Don't click your live ads for this test. You'd pay for the click and distort your data. Use the copied address or the preview in the ad platform.
 
-Two of the nine "good" pages fall over. The Christmas box says "Sold out". And one of the redirects drops you on the homepage. The website guy had sent everything that he couldn't place to the front door. For a machine that's a success. For someone who wanted the goat cheese, it's a shrug.
+::: prompt Compare ads with their landing pages
+For each pair, I've pasted the ad text and the text of its landing page.
 
-(Don't click your own ad to test it. Copy the address. You'd pay for that click.)
+[Ad 1] / [Page 1]
+[Ad 2] / [Page 2]
 
-::: prompt Is it the right page?
-For each pair below, I've pasted the ad text and what's on the page behind it.
-
-[Ad 1 text] / [Page 1 text]
-[Ad 2 text] / [Page 2 text]
-
-For each: does the page show the same product, the same price and the same offer? Is there a clear button?
-Answer "match", "partly" or "no", and quote the words that don't fit together.
-Sort by the worst one first.
+Check whether the page shows the same product, price and offer and has a clear next step. Answer "match", "partial match" or "no match" and quote the parts that differ. Start with the most serious problem.
 :::
 
-## Step 5: Fix the page, not the ad
+## Step 5: Repair the page before you edit the ad
 
-Here's the part that most guides leave out. You've got a dead link and two ways to repair it.
+There are two ways to repair a dead link. You can change the link in each ad, or you can redirect the old address to the correct page.
 
-**You could edit the ad.** But an edited link is a changed ad. Meta checks it again, and counts any change to the ad itself as a significant one, so the ad set goes back into its learning phase. Google reviews an edited ad again, too. And on TikTok, changing the link starts a new review.
+**Changing the ad has side effects.** Google and TikTok review an ad again after its link changes. On Meta, an edit to the ad counts as a significant change, which can return the ad set to the learning phase.
 
-**Or you could repair the road.** Tell your website that the old address now leads to the new one. That's called a redirect, and most shop systems have a page for it. The ad doesn't change, nothing goes back to review, and all 11 ads are fixed at once. Also the flyer.
+**A redirect leaves the ad unchanged.** The visitor goes from the old address to the new page. One redirect repairs every ad, email and printed QR code that uses the address.
 
-On Shopify it's under **Content**, **Menus**, **URL redirects**: old path in the first box, new one in the second. It only works if the old page is really gone.
+In Shopify, open **Content**, then **Menus** and **URL redirects**. Enter the old path and the new one. The redirect only works if the old page no longer exists. Other website systems offer the same function in their settings or through a plugin.
 
-I'd take the redirect nearly every time. Three exceptions:
+Edit or pause the ad in these cases:
 
-- **It goes to another domain.** Google doesn't allow an ad whose link ends up on a different domain. Change the ad.
-- **There's no real replacement.** If the Christmas box is over, a redirect to "all products" is that shrug again. Pause the ad.
-- **It's a chain.** Old address to newer address to newest address. Point the first one straight at the last one.
+- **The new page is on another domain.** Google requires the final URL and the displayed page to use the same domain.
+- **There's no suitable replacement.** Sending people to the homepage doesn't help them find a discontinued product. Pause the ad.
+- **The redirect passes through several addresses.** Point the oldest address directly to the final page, so the visitor doesn't have to wait and tracking parameters aren't lost.
 
-So Second Tuesday sets up two redirects, corrects one, and pauses the three ads with the Christmas box. Nobody touched a headline.
+After the repair, test the complete link, including its tracking parameters. Then check whether the ad was rejected in the meantime and request a new review if necessary.
 
-## Step 6: Set a trap
+## Step 6: Prevent the next broken link
 
-It'll happen again. It always happens again on a day when someone tidies up. So do two things:
+- **Share the page list:** give it to everyone who edits the website and ask them to report address changes in advance.
+- **Set up monitoring:** use a service that opens the most important pages regularly and looks for a specific word, such as the label of the buy button.
+- **Define fixed occasions:** repeat the check after a website move, at the end of a promotion and before you reactivate old campaigns.
+- **Name an owner:** one person receives the alerts and decides whether to redirect or pause.
 
-**A person:** whoever changes the website gets the list with the 14 pages, printed if necessary. Title: "Don't rename these without telling me."
+## Common problems
 
-**A machine:** something that visits the 14 pages by itself and complains. There are several below, and a couple are free.
+- **The checker reports 403, but the page opens for you:** a firewall is blocking the tool. If Google rejected the ad, make sure that its crawler, AdsBot, isn't blocked as well.
+- **The page works on a computer but not on a phone:** check the mobile final URL and any separate mobile version of the site.
+- **The page works for you but not for customers abroad:** test country redirects with a colleague or a VPN in the target country.
+- **The link works without tracking but fails with it:** look for a second question mark. Additional parameters must be joined with "&".
+- **Google rejects the ad for "Destination not working":** correct the page first and then appeal or save the ad again to start a review.
 
-And repeat steps 1 to 4 whenever there's a new website, a finished sale, or a sleeping campaign that somebody wants to wake up.
+## 13 tools for finding and fixing broken ad links
 
-## 13 tools that do some of the clicking
-
-They're sorted by step, because hardly any of them does the whole job. My knowledge here comes from reading their sites. If you'd like a comparison of the checkers alone, I did that in [the best tools for finding broken links in ads](/blog/best-tools-for-finding-broken-links-in-ads).
+Few products cover the full process, so the tools are grouped by step. For a closer comparison of link checkers, see our list of the [best tools for finding broken links in ads](/blog/best-tools-for-finding-broken-links-in-ads).
 
 ::: names
 :::
 
-## To get the list
+| Tool | Step | Starting price | Checks automatically |
+|---|---|---|---|
+| Punchy Mango | Collecting links from ads | Free, then $29 a month | No, on request |
+| Google Ads | Collecting Google landing pages | Free | No |
+| Google Sheets | Organizing the list | Free | No |
+| Google Ads Link Checker | Testing Google links | Free | Yes |
+| Dead Link Checker | Testing pages | Free | From $9.95 a month |
+| Dr. Link Check | Finding hidden error pages | Free | From $13 a month |
+| Sitebulb | Checking a full website | $18 a month | On higher plans |
+| Microsoft Clarity | Reviewing visits | Free | Records continuously |
+| Google Analytics | Counting error page visits | Free | Records continuously |
+| Shopify | Creating redirects | $29 a month, billed yearly | No |
+| UptimeRobot | Monitoring key pages | Free | Yes |
+| Visualping | Monitoring external pages | Free | Yes |
+| Opteo | Monitoring live ads | $129 a month | Yes |
+
+## For collecting the links
 
 ::: tool mango
-best: One question for all your ad accounts
-how: "List every page my ads link to, on all platforms, and tell me which ones don't open"
-The list is the hard part, and Punchy Mango can read links from up to ten ad platforms in one chat, in ChatGPT, Claude or Cursor (now Grok Build). It looks for broken ones as well, and can line up a pause for your yes.
-It doesn't stand guard. You ask, it looks, and then it's quiet until the next time. The step with the thumb is still yours, too.
-+ Three platforms, one list
-+ Free for one ad account, and 15 tasks a month
-- Doesn't check by itself on a schedule
-- Won't fix your website
-overall: Overall, the quickest way to the list if you advertise in several places.
+best: Advertisers with accounts on several platforms
+Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it can review accounts as well as create and change campaigns.
+For this task, you ask for all destination links and the ones that don't open. The answer combines the platforms, which replaces several exports. If an ad leads to a missing page, you can have it paused after your approval. The check runs only when you ask for it, so ongoing monitoring needs another tool. It also can't create the redirect on your website or confirm that a product is in stock.
+* **Broken link check:** tests the destinations of ads in connected accounts.
+* **Rejected ads:** shows ads that a platform has stopped.
+* **Approved changes:** prepares a pause and sends it after a yes.
++ **One list for several platforms:** saves separate exports.
++ **Action in the same place:** you can pause affected ads directly.
++ **Free for one account:** 15 tasks a month cover a regular check.
+- **No scheduled monitoring:** a link that breaks tomorrow is found at your next check.
+- **No website access:** redirects have to be set elsewhere.
+overall: A good starting point if you advertise on two or more platforms. For Google Ads alone, the free Link Checker script is more thorough.
 :::
 
 ::: tool googleads
-best: Seeing which pages got the clicks
-how: The Landing pages report, sorted by clicks
-Look at the page with the most clicks first. If that one's broken, stop reading and fix it.
-The report shows the extra links as well. What it can't show you is an ad that hasn't run yet.
-+ Free, and sorted by what matters
-+ Includes sitelinks
-- Only pages that already had visitors
-- Google's ads and nobody else's
-overall: Overall, the best first ten minutes for a Google account.
+best: Finding the landing pages that receive the most ad traffic
+Google Ads includes a Landing pages report for Search, Shopping, Display and other campaigns. It shows which addresses received clicks and how they performed. No extra software or setup is needed.
+Sort the report by clicks and test the top pages first. This limits the damage quickly, because a small number of pages usually receives most of the budget. The report covers sitelinks and shows expanded addresses after tracking is applied. It doesn't include links from ads without traffic, so export paused ads and keyword links separately before a complete check. Ads with a missing page may also show the status "Destination not working".
+* **Landing pages report:** lists addresses with clicks and conversions.
+* **Policy status:** displays rejected ads and the reason.
+* **Ad preview:** opens the destination without a paid click.
++ **Prioritized by traffic:** the most expensive problems appear first.
++ **Original data:** includes pages reached through assets.
+- **Only pages with traffic:** new and paused ads are missing.
+- **Only Google campaigns:** other platforms need their own export.
+overall: Use this report for a first ten-minute check. It isn't complete enough for a website move.
 :::
 
 ::: tool googlesheets
-best: Turning 171 rows into 14
-how: One tab with everything, one tab with unique pages
-The work in step 2 is two formulas: split at the question mark, then keep the unique ones. If you don't want to give the list to an AI app, do that.
-Keep the sheet. The next hunt will take 20 minutes instead of two hours.
-+ Free, and it counts correctly
-+ Doubles as the "don't rename these" list
-- Doesn't open a single page
-- Out of date the day after someone adds an ad
-overall: Overall, the home for your list.
+best: Turning exports into one shared page list
+Google Sheets is an online spreadsheet. It's useful here because several people can work in the same list and the necessary functions are built in.
+Paste each platform's export into one tab. SPLIT separates the address from its parameters, UNIQUE creates the page list, and COUNTIF shows how many ads use each page. Add columns for the status code, the result of the phone check, the repair and the owner. The finished sheet can also serve as the import file for redirects. It doesn't open any pages on its own, so you'll need one of the checkers below.
+* **Functions for links:** SPLIT, UNIQUE and COUNTIF cover the cleanup.
+* **Sharing:** website and advertising teams can use the same version.
+* **Version history:** shows who changed an entry.
++ **Free:** a personal Google account is sufficient.
++ **Reusable:** the next check starts with an existing list.
+- **No page testing:** results have to be added by hand or with a script.
+- **Becomes outdated:** new ads must be included regularly.
+overall: Every version of this process needs a central list, and a spreadsheet is enough for most accounts.
 :::
 
-## To test pages by machine
+## For testing the pages
 
 ::: tool googlelinkchecker
-best: Google accounts with hundreds of links
-how: Running on a schedule, with "sold out" as a word it has to report
-This free script goes through ads, keywords and sitelinks, and that's exactly the stuff that people forget. You can tell it to look for certain words on the page. That's how you'd catch the Christmas box.
-Leave paused ads in or out, as you like. Before November I'd put them in.
-+ Goes through the hiding places on its own
-+ Can look for words like "sold out"
-- Copying a script into Google Ads isn't for everyone
-- No Meta, no TikTok
-overall: Overall, the best free thing in this post for search ads.
+best: Google Ads accounts with many keywords and sitelinks
+Google Ads Link Checker is a free script provided by Google. It opens the addresses of ads, keywords and sitelinks, records errors in a spreadsheet and sends an email.
+You copy the code into the Scripts area of your account, connect the spreadsheet and set a schedule. Large accounts are checked over several runs, and the script remembers where it stopped. You can include paused items and define failure strings such as "sold out" or "product not found". A page with one of these texts is then reported even if it returns status 200. Google recommends an hourly schedule so that a complete analysis finishes quickly.
+* **Scope settings:** include or exclude ads, keywords, sitelinks and paused items.
+* **Failure strings:** search the page text for terms you define.
+* **Email summary:** after each run, after a full analysis or only for errors.
++ **Covers overlooked links:** keywords and sitelinks are part of the check.
++ **Runs on a schedule:** no manual start after setup.
+- **Google Ads only:** no other platforms are supported.
+- **Requires a script:** the setup involves code, although programming isn't necessary.
+overall: This is the best free option for ongoing checks in Google Ads. Small accounts with a few pages can use a simpler monitor.
 :::
 
 ::: tool deadlinkchecker
-best: Fourteen pages, right now, for free
-how: Pasting the list into its Multi Check
-Dead Link Checker can go through a website, and it has a multi check for several addresses as well. It's free up to 2,000 links, and you don't need an account.
-Do it now, in the time that you'd need to read the next three tools.
-+ No sign-up
-+ Tells you the status of each link
-- Looks a little like 2009
-- "OK" only means the page answered
-overall: Overall, where I'd start this minute.
-:::
-
-::: tool sitebulb
-best: Finding out what a website move really did
-how: One full crawl of the new site, then the report about redirects
-If you've moved a whole website, you want to see chains and wrong turns, too. Sitebulb crawls everything and explains it in normal language.
-It's from $18 a month after a two-week trial.
-+ Shows every stop on the way
-+ Explains why something's a problem
-- Doesn't know your ads
-- Takes an evening
-overall: Overall, for the week after a relaunch.
+best: A quick check without software
+Dead Link Checker is a web service that examines a single page or a full website for links that return errors. It's aimed at website owners who want a simple report.
+Enter a page, start the check and review the status codes. The free site check needs no account and stops at 2,000 links. Multi Check examines several sites and sends the report by email, for which you need a free login. The paid Auto Check scans up to 5 websites daily, weekly or monthly for $9.95 a month. The service follows links on your site, so campaign pages that aren't linked anywhere have to be entered separately.
+* **Site check:** crawls the website or one page.
+* **Multi Check:** processes a list of websites.
+* **Auto Check:** repeats scans and emails the results.
++ **Immediate start:** suitable for an urgent check.
++ **Low price for automation:** the first paid plan costs less than $10.
+- **Status codes only:** wrong content on a working page isn't detected.
+- **No connection to ads:** you need to supply the addresses.
+overall: Choose it for a fast technical check of a few pages. It doesn't replace the phone check in step 4.
 :::
 
 ::: tool drlinkcheck
-best: Pages that are broken and won't admit it
-how: Running it over the site before the thumb test
-Some systems show "we couldn't find that cheese" and still report 200. Dr. Link Check reads the text and notices.
-You get one check at a time for free. If you want it monthly, it's $13.
-+ Finds the liars
-+ A list that you can download
-- It follows links on your website, so a page only made for ads may be missed
-- Daily checks are expensive
-overall: Overall, a good companion for the one above.
+best: Pages that show an error message but report no error
+Dr. Link Check crawls websites and tests internal links, external links, images and other files. It also looks for invalid certificates and links to dangerous websites.
+Its soft error check is relevant for ads. Some shops return the normal status 200 for a deleted product and only display a message. The service examines the content of such pages and marks them. The Lite plan is free for two websites with 1,500 links each, but the checks are started manually. Scheduled checks begin with the Standard plan at $13 a month, and weekly checks require Professional at $49.
+* **Soft error detection:** finds error messages on pages with status 200.
+* **Certificate check:** identifies problems that trigger browser warnings.
+* **Filters and export:** sort the report and save it as CSV.
++ **More than status codes:** it detects errors that basic checkers miss.
++ **Free entry plan:** useful for a one-time check.
+- **Based on website crawling:** isolated landing pages may be missed.
+- **Frequent checks cost more:** daily scans are part of the $159 plan.
+overall: A useful second check for stores with changing products. Large websites may exceed the link limits of the lower plans.
 :::
 
-## To see what people see
+::: tool sitebulb
+best: Checking redirects after a website move
+Sitebulb is a website crawler for search engine optimization, available as desktop software and in the cloud. It analyzes redirects, status codes, page structure and more than 300 other points.
+After a move, a list of dead pages isn't enough. You also need to know whether old addresses lead to the correct page and whether several redirects follow each other. Sitebulb displays each stage and explains why an issue matters. Add your list of ad pages to the crawl, because those may not be linked on the website. Lite costs $18 a month and covers 10,000 pages per audit.
+* **Redirect analysis:** finds chains, loops and wrong targets.
+* **URL list audits:** examines a defined set of addresses.
+* **Explanations:** describes each issue and its priority.
++ **Detailed results:** suited to a complete review after a relaunch.
++ **Clear reports:** you can forward them to a developer.
+- **Broad scope:** many findings concern search rankings and not ads.
+- **More effort:** configuration and review take longer than a simple check.
+overall: Sitebulb is worthwhile around a relaunch. For a monthly check of 15 pages, it's more than you need.
+:::
+
+## For finding problems from visitor data
 
 ::: tool clarity
-best: Watching somebody land on the wrong page
-how: Recordings of visits that lasted under ten seconds
-If you want to convince a colleague that a redirect to the homepage is a bad idea, show them one recording. A person arrives, scrolls, looks for the goat cheese, and leaves.
-Clarity is free and also shows clicks on things that don't work.
-+ Real proof
-+ No price, no limit to argue about
-- Tells you afterwards
-- You have to mention it in your privacy notice
-overall: Overall, the best argument for step 4.
+best: Understanding what visitors do on a wrong or faulty page
+Microsoft Clarity records visits as replays and creates heatmaps. It's free for websites of any size and shows how people scroll, click and leave.
+Filter by campaign or landing page and look at short visits. You may see that people search for a product after being redirected to the homepage, or click a button that doesn't respond. These problems don't appear in a status code report. Clarity also marks repeated and ineffective clicks. Data is collected only after installation, and visitors may have to consent first, depending on your country.
+* **Session recordings:** show the visit from the landing page onward.
+* **Dead clicks:** highlight elements that don't respond.
+* **JavaScript errors:** lead to recordings with a technical fault.
++ **Shows the cause:** helpful for functional problems on working pages.
++ **No usage fee:** there's no paid plan.
+- **After the fact:** it doesn't warn you before people click.
+- **Consent required in some regions:** recordings may be incomplete.
+overall: Use Clarity to investigate pages with many clicks and few results. It isn't a link checker.
 :::
 
 ::: tool googleanalytics
-best: Counting how many people hit the error page
-how: Looking at the title of my "not found" page, by source
-Every website has an error page, and it has a title. In Analytics, look for that title in your page report, and see where the visitors came from. If one of the sources is an ad, you've found one.
-It's detective work, but it catches links that weren't on your list.
-+ Free, and it's looking backward for you
-+ Finds the ones you forgot
-- Only if your error page has the tracking on it
-- People who refuse cookies are missing
-overall: Overall, a safety net under the list.
+best: Finding links that weren't on your list
+Google Analytics measures visits and actions on your website. Most websites have a specific title for their error page, and Analytics can show how often that page was viewed.
+Open the pages and screens report, search for the title of the error page and add the session source or campaign as a second dimension. If a paid campaign appears, one of its links is broken. The page address then shows which one. This method finds old links in emails and partner websites as well. It requires the Analytics tag on the error page, so open a non-existent address first to confirm that the visit is recorded.
+* **Page title report:** counts views of the error page.
+* **Campaign dimensions:** connect the error to a source.
+* **Custom reports:** save the view for later checks.
++ **Finds unknown links:** no list is required.
++ **Uses existing data:** past weeks can be examined.
+- **Depends on tagging:** an untagged error page remains invisible.
+- **Incomplete data:** visitors who refuse tracking may not be counted.
+overall: A good safety check in addition to the list. It reports a problem only after visitors have reached it.
 :::
 
-## To repair the road
+## For repairing the address
 
 ::: tool shopify
-best: Fixing 11 ads with one line
-how: URL redirects, old path to new path
-If your shop runs on Shopify, redirects are built in and work right away. You can upload a whole table of them, so your sheet from step 2 becomes the repair.
-There are some addresses it won't redirect, and the old page has to be gone first.
-+ Repairs the ad, the flyer and the bio at once
-+ Takes a table
-- Only for Shopify shops
-- Too easy to send everything to the homepage
-overall: Overall, the real fix is on this kind of page, whichever shop system you use.
+best: Shopify stores with renamed or deleted products
+Shopify is an ecommerce platform with a built-in redirect function. It's relevant here because it repairs links without a change to the ads.
+Create single redirects under URL redirects or import a file with old and new addresses. The page list from step 2 can be the basis for that file. When you change a product's address in the editor, Shopify also offers to create a redirect. The old page must be deleted or renamed, since an existing page takes priority. Some system paths can't be redirected. Choose a matching product or category as the destination wherever possible.
+* **URL redirects:** connect old and new paths.
+* **CSV import:** adds many redirects at once.
+* **Prompt on address changes:** helps avoid new broken links.
++ **Repairs every use of a link:** ads, emails and QR codes.
++ **No new ad review:** the ad itself stays the same.
+- **Shopify only:** other systems need their own solution.
+- **Doesn't judge relevance:** a redirect to the wrong page still counts as valid.
+overall: For Shopify stores, this is usually the correct place for the repair. On other systems, look for an equivalent redirect function.
 :::
 
-## To set the trap
+## For ongoing monitoring
 
 ::: tool uptimerobot
-best: Guarding 14 pages without paying
-how: Watching for the word "Add to box" on each of them
-UptimeRobot looks at all 14 pages, day and night, for a word you choose. If "Add to box" disappears, something's sold out, renamed or broken, and you get a message.
-50 pages are free. Second Tuesday has 36 left over.
-+ Free for this size
-+ Notices more than dead pages
-- You add each page by hand
-- Buttons that load late can fool it
-overall: Overall, my pick for the trap.
+best: Monitoring your most important landing pages for free
+UptimeRobot checks websites and services at regular intervals and sends an alert when something fails. It's used by developers and website owners and includes 50 monitors in the free plan.
+Create a keyword monitor for each landing page and enter a word that only appears when the page works, such as "Add to cart". You'll get an alert if the word disappears, for example because the product was removed. Test the monitor with a page that you know is sold out. Text that loads late through JavaScript may not be recognized. For most small advertisers, the free plan covers every page used in ads.
+* **Keyword monitoring:** alerts you if a word appears or disappears.
+* **Certificate monitoring:** warns about expiring SSL certificates.
+* **Notifications:** through email, app, Slack and other channels.
++ **Large free plan:** 50 pages are included.
++ **Checks content:** not only the server response.
+- **Manual setup:** each page has to be added separately.
+- **No link to campaigns:** it doesn't know which ads use a page.
+overall: UptimeRobot is a simple way to complete step 6. Accounts with hundreds of changing pages need an automated import or another product.
 :::
 
 ::: tool visualping
-best: Pages that belong to someone else
-how: One check per day on the marketplace page where our box is listed
-If an ad leads to a page that you don't run, nobody will tell you when it changes. Visualping compares pictures of it and mails you the difference.
-Five pages are free, with 150 checks a month.
-+ Works on any page
-+ Shows before and after
-- Rare checks on the free plan
-- Some alerts are only about a new banner
-overall: Overall, perfect for that one page you can't control.
+best: Landing pages that you don't control
+Visualping compares versions of a webpage and reports changes. It's helpful if ads lead to a marketplace listing, booking portal or partner website.
+Select the full page or an area, such as the price or availability. When it changes, you'll receive an email with a comparison of both versions. On your own website, it can also reveal unplanned edits. The free plan covers 5 pages and 150 checks a month, which is one check per day for each page. Select a small area to avoid alerts about banners and reviews.
+* **Area selection:** monitors only the relevant part.
+* **Before-and-after comparison:** highlights the difference.
+* **AI summary:** describes whether a change is likely to matter.
++ **Works on external pages:** no access to the website is needed.
++ **Detects price and stock changes:** useful for partner offers.
+- **Limited frequency for free:** a problem may remain for a day.
+- **Possible false alerts:** changing page elements trigger messages.
+overall: Choose Visualping for a few external pages. For availability checks on your own site, UptimeRobot includes more pages.
 :::
 
 ::: tool opteo
-best: Having the list and the trap in one tool
-how: Letting it watch live ads on all platforms
-Opteo looks at the pages behind your running ads on Google, Microsoft, Meta, LinkedIn and TikTok, and puts the dead ones on your to-do list. So you never have to build the sheet.
-But it's $129 a month, since it's really a tool for managing ads.
-+ New ads get watched without you doing anything
-+ Five platforms
-- Too expensive for links alone
-- A sold-out cheese is still a working page
-overall: Overall, worth it if you'd use it for other things, too.
+best: Agencies that want link checks as part of account management
+Opteo is a management platform for Google, Microsoft, Meta, LinkedIn and TikTok Ads. It finds improvements, tracks performance and lists account problems, including broken landing pages.
+It checks the pages behind your ads and creates an issue when one returns an error. Its Agent can then search for the closest live page and update the final URL in every affected ad. This saves time, but the edited ads go through review again. A redirect may still be the better solution. Opteo starts at $129 a month for 10 accounts and up to $25,000 in monthly ad spend, so the price is only justified if you use its other functions.
+* **Issues:** collects broken links, rejected ads and other faults.
+* **Agent:** proposes a replacement and applies it after review.
+* **Alerts:** informs the team about new problems.
++ **No page list required:** links come from the connected accounts.
++ **Several platforms:** useful for agency portfolios.
+- **High price for link checks alone:** free tools cover smaller accounts.
+- **Changes the ad:** its repair doesn't set up a redirect.
+overall: Opteo suits teams that already need a management platform. For a single business, combine a free checker with UptimeRobot.
 :::
 
-## Where to begin
+## FAQ
 
-Make the list. Even a bad one. I'd rather have 14 pages on paper than the best tool with nothing in it.
+### Does Google check my landing pages?
 
-- **You've got 20 minutes:** **Dead Link Checker** and your thumb.
-- **You've got Google only:** Google's **Link Checker**. Set it up once and forget it.
-- **You've got three platforms:** **Punchy Mango** for the list, **UptimeRobot** for the watching.
-- **You've just moved your website:** **Sitebulb**, this week.
-- **You've got a budget and no time:** **Opteo**.
+Yes. Google visits the pages during ad review and rejects ads with a destination that doesn't work. The check doesn't happen at every moment, so ads can receive clicks after a page breaks. It also won't tell you that a product is sold out.
 
-I suspect the ad platforms will do this for us one day. They visit our pages anyway. A small message like "eleven of your ads lead to nowhere, shall we stop them?" doesn't seem like too much to ask.
+### How often should I check the links in my ads?
 
-Until then it's you, a spreadsheet and your thumb. The gift box is back, by the way. And I still want one.
+Check them once a month and after every change to your website structure. Pages with a high daily budget should be monitored automatically. Always test old campaigns before you reactivate them.
+
+### Do redirects affect ad tracking?
+
+A direct redirect normally keeps the parameters, but some systems remove them. Test one complete link and check whether the campaign appears in your analytics. Avoid several redirects in a row.
+
+### Will I get a refund for clicks on a broken page?
+
+Usually not, because the platform delivered the click as agreed. Refunds generally concern invalid clicks. Report a fault to support if it was caused by the platform.
+
+### Which free tool should I start with?
+
+Use Dead Link Checker for a one-time test and UptimeRobot for continuous monitoring. In Google Ads, add the Link Checker script because it also covers keywords and sitelinks. Finish with a manual check of each page on a phone.

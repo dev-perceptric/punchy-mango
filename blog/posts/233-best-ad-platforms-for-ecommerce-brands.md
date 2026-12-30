@@ -3,250 +3,299 @@ title: 13 best ad platforms for ecommerce brands in 2027
 keyword: best ad platforms for ecommerce
 kind: Best tools
 live: 2027-03-13T13:59:00Z
-desc: The best ad platforms for ecommerce, matched to what you sell. Catalog ads, minimum budgets, what each one needs from your shop, and which I'd skip.
+desc: Compare 13 options for ecommerce advertising by product type, catalog ads, minimum budget and store requirements, and choose the right channels.
 ---
-A garlic press and a mushroom lamp walk into an ad platform.
+The right ad platform for an online store depends mainly on the product. A replacement part sells well in search, because people look for it by name. An unusual lamp or a new beauty product usually has to be shown to people before they want it.
 
-The garlic press does great on Google. People's old one breaks, they search for a new one, they buy it, done. Put the same press on TikTok and it dies quietly between two dancing dogs.
+Budget and technical requirements matter as well. Some platforms start at a few dollars a day, while others need at least ten sales a day to optimize. Most of them expect a product feed and correct purchase tracking.
 
-The mushroom lamp is the other way around. No one has ever searched for "lamp shaped like a mushroom that makes my hallway look like a fairy tale". But show it glowing in a dark hallway for three seconds, and a surprising number of adults will reach for their wallet.
+This guide covers 12 ad platforms for ecommerce brands and one tool that works across several of them. It explains which products suit each platform, what your store needs and how much budget to plan. Formats, requirements and minimums come from the platforms' websites and help pages as of December 2026.
 
-I think most "best ad platforms for ecommerce" lists skip this. They rank platforms from 1 to 13 as if every shop sold the same thing. Your product picks the platform much more than your budget or your taste does.
+## Calculate your limit per sale first
 
-So here are 13, and for each I'll say what kind of product belongs there. I went through the help pages for formats, minimum budgets and what your shop has to provide. It's homework and not a field report, so I won't tell you what return you'll get. (Anyone who promises that hasn't seen your returns pile.)
+Before you choose a platform, work out how much advertising each order can carry. This example uses a product that sells for $48:
 
-## What can you pay for a sale?
-
-Before the platforms, one bit of math. It takes two minutes, and I'd tape it to the wall.
-
-Say the lamp sells for $48.
-
-- The lamp itself: $14
-- Shipping and box: $6
+- Product cost: $14
+- Shipping and packaging: $6
 - Payment fees: $2
-- Set aside for returns: $3
+- Allowance for returns: $3
 
-That leaves **$23**. If an ad sale costs you more than $23, you're paying people to take your lamps.
+The remaining margin is $23. If advertising costs more than $23 per order, the first sale makes a loss. Divide the price by the margin to get the break-even return on ad spend: $48 divided by $23 is about 2.1.
 
-Divide 48 by 23 and you get about **2.1**. So a return on ad spend of 2.1 is your zero line. A dashboard that proudly shows "1.8" is showing you a loss with a nice green arrow.
+Repeat the calculation for each main product. A $12 item often can't pay for a click-based campaign on its own, while a bundle of three might. If customers buy again regularly, you can accept a smaller margin on the first order, provided your sales data confirms the repeat rate.
 
-Do this for each product, because the garlic press at $12 has a very different answer. (It's roughly "no ads for you, little press, unless you come in a set".)
+## What to look for in an ecommerce ad platform
 
-## And get the product feed right
+- **Catalog ads:** the platform creates ads from your product feed and updates price and availability.
+- **Purchase optimization:** campaigns can aim for orders or order value and not only for visits.
+- **Store integration:** an official app for Shopify, WooCommerce or your system simplifies the pixel and feed.
+- **Creative requirements:** search ads use product data, while social platforms need new images and videos regularly.
+- **Ownership of the customer:** ads for your own store let you build a customer list. On marketplaces, the marketplace keeps that relationship.
 
-Almost all of these platforms want the same thing: a list of your products with title, price, picture, link and stock. It's called a feed or a catalog. The product IDs in that list must match the IDs your pixel sends. If they don't, the platform sees a sale and shrugs.
+A product feed contains titles, prices, images, links and stock levels. The product IDs in the feed must match the IDs that your tracking sends. Otherwise the platform can't assign sales to products.
 
-One good feed opens eight doors. It's the best afternoon you can spend.
-
-## 13 best ad platforms for ecommerce
+## 13 best ad platforms for ecommerce in 2027
 
 ::: names
 :::
 
-## For things people search for
+| Platform | Best for | Entry budget | Catalog ads |
+|---|---|---|---|
+| Google Ads | Products people search for | No minimum | Yes |
+| Microsoft Advertising | Extending Google campaigns | No practical minimum | Yes |
+| Amazon Ads | Products sold on Amazon | $1 a day | Uses your listings |
+| Walmart Connect | Competitive everyday products | $10 a day and $50 in total | Uses your listings |
+| Instacart Ads | Grocery and household brands | $20 a day suggested | Uses retailer listings |
+| Meta Ads Manager | Visual and giftable products | Depends on goal | Yes |
+| TikTok Ads | Products that work in video | $20 a day per ad group | Yes |
+| Pinterest Ads | Home, fashion and event products | No fixed minimum | Yes |
+| Reddit Ads | Products with an active hobby | $5 a day | Yes |
+| AppLovin Ads | Scaling beyond social media | $10 to $15 a day | Yes |
+| Shop Campaigns | Shopify stores | No upfront cost | Yes |
+| Criteo | Retargeting with large catalogs | No published minimum | Yes |
+| Punchy Mango | Managing several channels | Free, then $29 a month | No |
+
+## For products people search for
+
+These platforms capture existing demand. They suit replacement products, known categories and exact specifications.
 
 ::: tool googleads
-best: Products with a name people type
-how: A clean feed, one campaign for bestsellers, one for the rest
-**Belongs here:** garlic presses, printer ink, spare parts, running shoes in size 11.
-Shopping ads show picture and price before the click, so whoever clicks has already said yes to both. You need a Merchant Center account with your products, and it has to be linked to Google Ads. Google also lists products for free from the same feed, so do that either way.
-**Budget:** no minimum.
-Performance Max is the automatic version that also shows up on YouTube, Gmail and more. Google recommends leaving it alone for at least 14 days, and I know you won't, but try.
-+ People arrive wanting it
-+ Free listings from the same feed
-- Useless for things nobody knows exist
-- The automatic campaigns don't tell you much
-overall: Overall, first for anything with a search. That's most shops.
+best: Products that people look for by name, type or specification
+Google Ads offers Shopping, Search, Performance Max, YouTube and Display campaigns. For ecommerce, Shopping ads are central because they show the image, price and store before the click.
+You upload products to Merchant Center and link it to Google Ads. The feed determines which searches trigger your ads, so include brand, product type, size and color in the title. A standard Shopping campaign gives you more control over products and searches. Performance Max adds YouTube, Gmail and Display and automates more decisions. Google recommends waiting at least 14 days before judging it. The same feed can also appear in free product listings.
+* **Shopping campaigns:** place products directly in search results.
+* **Performance Max:** uses one feed and set of assets across Google's channels.
+* **Merchant Center:** checks product data, prices and availability.
+* **Conversion values:** optimize for revenue or target return.
++ **Strong purchase intent:** people see the price before they visit.
++ **Free listings available:** the feed also creates unpaid visibility.
++ **No minimum:** you can start with your best products only.
+- **Limited demand creation:** new product types receive few searches.
+- **Feed quality is critical:** missing or incorrect data limits delivery.
+- **Less transparency in automated campaigns:** Performance Max offers fewer controls than Shopping.
+overall: Google is the first choice for products with clear search demand. For novel products, begin with Meta or TikTok.
 :::
 
 ::: tool microsoftads
-best: A second helping of Google
-how: Importing the shopping campaign and setting it to repeat
-**Belongs here:** the same products, and I'd guess especially those for people who sit at an office computer.
-It can take over your Google campaigns, including Shopping and the Merchant Center data. Later changes can sync on their own.
-**Budget:** practically none, its tables start at cents.
-Watch out for one thing: import a messy account and you'll have two messy accounts.
-+ Little work for extra sales
-+ Your feed is already done
-- It'll stay small
-- Not worth a daily look
-overall: Overall, the leftovers that are nearly as good as dinner.
+best: Stores with a profitable Google Shopping campaign
+Microsoft Advertising displays product and search ads on Bing, Yahoo, DuckDuckGo and other partner websites. It also has its own Merchant Center and Performance Max campaigns.
+Stores can import Google campaigns and product data and schedule regular updates. That makes it a low-effort second channel. Start with products that already convert, lower the budget and install the Microsoft tag before the campaign goes live. Expect fewer orders than on Google and evaluate the channel monthly, because weekly numbers are often too small. Errors in your Google structure are transferred too, so clean it up before the import.
+* **Shopping import:** transfers campaigns and Merchant Center products.
+* **Automatic sync:** updates imported campaigns on a schedule.
+* **Performance Max:** covers Microsoft's search and content placements.
++ **Limited setup time:** the existing feed can be used again.
++ **Additional search audience:** includes people who don't use Google.
++ **Suitable for small budgets:** minimum amounts are very low.
+- **Smaller volume:** niche stores may need months for a clear result.
+- **Own conversion tag:** tracking doesn't transfer with the import.
+overall: Add Microsoft Advertising after Google works. It isn't an efficient place to discover which products sell.
 :::
 
 ::: tool amazonads
-best: Products that already sell on Amazon
-how: Automatic targeting first, then moving good searches to their own campaign
-**Belongs here:** things people compare and reorder, like batteries, vitamins and dog treats.
-Sponsored Products pushes a listing up in the results, and you pay per click. Sponsored Brands shows a headline with several products, but you need a registered brand for that.
-**Budget:** $1 a day is allowed. Amazon recommends starting with $10.
-You're renting, though. The customer is Amazon's, and so is the email address. And a competitor can place an ad right on your product page. Rude, but allowed.
-+ Shoppers with a saved card
-+ Easy campaigns
-- Fees come on top of ads
-- You don't get the customer
-overall: Overall, a must on Amazon, and no help for your own shop.
+best: Everyday and repeat-purchase products on Amazon
+Amazon Ads promotes listings on Amazon through Sponsored Products, Sponsored Brands and Sponsored Display. The ads appear in search results and on product pages, close to the purchase decision.
+Sponsored Products is the simplest entry. Automatic targeting finds relevant searches, and the search term report shows which ones lead to orders. You can start at $1 a day, while Amazon suggests $10. Include referral, storage and shipping fees in your margin before you set a target. Sponsored Brands can show several products but requires brand registration. The sale strengthens your Amazon listing and not your own customer base.
+* **Sponsored Products:** advertises individual listings per click.
+* **Sponsored Brands:** presents a logo, headline and several products.
+* **Automatic targeting:** identifies suitable searches and products.
+* **Search term report:** connects customer searches with orders.
++ **High readiness to buy:** payment and delivery details are often saved.
++ **Simple creative:** Sponsored Products uses the listing content.
+- **Several fees:** ads are paid in addition to marketplace costs.
+- **Limited customer access:** you can't market freely to Amazon buyers.
+- **Direct competition:** rival products can appear on your page.
+overall: Amazon Ads is important for brands already selling there. For your own store, Google and Meta offer more control.
 :::
 
 ::: tool walmartconnect
-best: Everyday goods on Walmart's marketplace
-how: The 20 products with the best price
-**Belongs here:** household things where your price is good. Really good.
-It works a lot like Amazon's ads. Sponsored products appear in search on Walmart's site and app, and you pay for clicks.
-**Budget:** marketplace sellers need at least $10 a day and $50 in total.
-Walmart shoppers look at the price first. If yours is a dollar higher, an ad just makes that more visible.
-+ Fewer sellers fighting for each spot, I'd assume
-+ Affordable to try
-- Only if you sell on Walmart
-- Price beats everything
-overall: Overall, good as a second marketplace.
+best: Marketplace sellers and suppliers with competitive prices
+Walmart Connect is Walmart's advertising business. It offers Sponsored Products, Sponsored Brands, display ads and in-store placements for brands and marketplace sellers.
+Sponsored Products works on a cost-per-click basis and appears in search, browse and product pages. You can choose automatic targeting to avoid keyword selection at the beginning. Marketplace sellers should plan at least $10 a day and $50 in total. Select products with a competitive price, good content and reliable stock, because an ad only brings people to the listing. Campaigns can be managed in Ad Center or through an ad partner.
+* **Sponsored Products:** promotes items on the Walmart website and app.
+* **Sponsored Brands:** shows a logo and up to four products.
+* **Automatic targeting:** matches ads without a keyword list.
++ **Access to Walmart shoppers:** reaches people at the time of purchase.
++ **Accessible minimum:** a test costs less than on many social platforms.
++ **Store sales data:** suppliers can relate ads to purchases in stores.
+- **Only for products sold at Walmart:** it can't send buyers to your own store.
+- **Price comparison is strong:** expensive listings may not benefit from ads.
+overall: Walmart Connect fits established marketplace sellers. Don't join the marketplace only to use the ads.
 :::
 
 ::: tool instacartads
-best: Food and drinks that sit in supermarkets
-how: Showing up when somebody searches "hot sauce"
-**Belongs here:** hot sauce, oat milk, snacks. Brands whose products are on the shelves of stores that deliver through Instacart.
-Someone's filling a cart for Thursday. Your sauce appears next to the tortillas. They tap plus. No checkout, no shipping, no box.
-**Budget:** I found no fixed minimum. For automatic bidding, Instacart suggests over $20 a day, and says it learns faster above $100.
-+ Ads at the moment of the grocery list
-+ Good for being bought again
-- Brands only, and your product has to be in the stores
-- Nothing for your own web shop
-overall: Overall, brilliant for a small group of brands and irrelevant for everyone else.
+best: Food, beverage and household brands in grocery stores
+Instacart Ads reaches people who are ordering groceries. Campaigns can run on Instacart and on the websites of more than 310 connected retail partners. It's intended for brands whose products are sold by participating stores.
+Sponsored products appear in searches and categories, and shoppers can add them directly to the cart. You pay per click and set a maximum bid. There's no clearly published minimum. For automatic bidding, Instacart suggests more than $20 a day and says that $100 or more speeds up learning. Check the availability of your product by region first, because an ad can't help where stores don't carry it.
+* **Sponsored products:** highlights items during grocery shopping.
+* **Universal Campaigns:** distributes a budget across ad types.
+* **New-to-brand reporting:** separates first-time buyers from existing ones.
++ **Direct add to cart:** no separate shipping or checkout is needed.
++ **Suitable for repeat purchases:** products can return to the next order.
+- **Requires retail distribution:** pure online brands can't use it.
+- **Clicks can exceed the margin:** calculate carefully for inexpensive items.
+overall: Instacart is useful for brands with broad grocery distribution. It isn't relevant for a store that ships its products directly.
 :::
 
-## For things people didn't know they wanted
+## For products people discover
+
+On these platforms, images and videos create the interest. Plan time and budget for new creative.
 
 ::: tool metaads
-best: The mushroom lamps of this world
-how: Catalog ads for the range, three phone videos for the star
-**Belongs here:** gifts, fashion, beauty, gadgets, anything with a "wait, what's that?"
-Facebook and Instagram can take your whole catalog and show each person the products they're likely to buy, or the one they looked at yesterday. For that, your pixel has to send three events (viewed, added to cart, bought), each with the right product ID.
-**Budget:** depends on country and goal. More important is that Meta wants about 50 results a week per ad set to settle down.
-So with ten sales a week, keep everything in one ad set and don't get creative with the structure. Get creative with the videos.
-+ Finds buyers you'd never have thought of
-+ Whole catalogs at once
-- Needs new pictures and videos all the time
-- Likes to take credit for sales you'd have had anyway
-overall: Overall, still the first place I'd go with a product that surprises.
+best: Visual products, gifts, fashion and beauty
+Meta Ads Manager covers Facebook, Instagram, Messenger and partner apps. It supports individual image and video ads as well as catalog campaigns that select products automatically.
+For sales campaigns, connect your store, catalog and pixel. The events for product views, cart additions and purchases must include the correct product IDs. Meta's system needs about 50 results per ad set each week to finish the learning phase. A store with ten weekly sales should therefore use a simple structure with one ad set and several different creatives. Compare Meta's figures with total store revenue, because it may count buyers who would have ordered anyway.
+* **Advantage+ catalog ads:** displays products based on interest and behavior.
+* **Retargeting:** reaches visitors who viewed or added a product.
+* **Wide choice of formats:** images, video, carousels and collections.
+* **Value optimization:** looks for customers with a higher expected order value.
++ **Creates new demand:** useful for products without search volume.
++ **Handles large catalogs:** products are matched automatically.
++ **Broad audience:** suits many categories and price levels.
+- **Constant need for creative:** ads lose their effect after repeated views.
+- **Learning requires sales:** small stores collect data slowly.
+- **Attribution can differ:** reported sales won't match your store exactly.
+overall: Meta is the most versatile platform for discovery. Stores with low margins and few new creatives should start with search.
 :::
 
 ::: tool tiktokads
-best: Products that do something in front of a camera
-how: Ten rough videos, then money on the best one
-**Belongs here:** things that clean, glow, transform, squeak or go wrong in a funny way.
-TikTok has normal ads that lead to your shop, and GMV Max for TikTok Shop, where people buy without leaving the app. With GMV Max you give it a budget and a target return, and it does the rest.
-**Budget:** $20 a day for an ad group, $50 if you set it on the campaign.
-Since January 2027, sales campaigns that outside tools create have to be the automatic Smart+ kind. So the video matters even more, because there's not much else left for you to decide.
-+ One video can carry a product
-+ TikTok Shop shortens the way to the sale
-- Hungry for videos
-- TikTok Shop isn't in every country
-overall: Overall, if your product looks boring on video, believe it.
+best: Products with a visible effect or demonstration
+TikTok Ads supports video ads for your website, catalog campaigns and ads for TikTok Shop. It suits beauty, household, fashion and novelty products that can be explained in a short clip.
+You can promote normal videos or use automated Smart+ campaigns. For TikTok Shop, GMV Max distributes the budget according to a target return. Since January 2027, new sales campaigns created through external tools have to use Smart+. The minimum is $20 a day for an ad group and $50 for a campaign budget. Publish several videos before you pay, and choose those with good watch time and comments about the product.
+* **Smart+ campaigns:** automates audience, bids and creative.
+* **GMV Max:** promotes products in TikTok Shop.
+* **Spark Ads:** uses posts from your account or a creator.
++ **Strong product demonstrations:** the function is visible immediately.
++ **Purchase within the app:** TikTok Shop reduces the number of steps.
++ **Free test through posts:** you can identify promising content first.
+- **High creative demand:** successful videos need regular replacement.
+- **Regional limits:** TikTok Shop isn't available in every country.
+overall: TikTok is a good choice if your team can produce video every week. Products without a clear visual story perform better elsewhere.
 :::
 
 ::: tool pinterestads
-best: Homes, weddings, outfits, party tables
-how: The whole catalog plus 15 room photos
-**Belongs here:** the lamp again! And everything people save for "one day".
-Pinterest turns your catalog into shopping ads and doesn't need targeting from you. Your site must be claimed, the tag installed, and your shop gets a review first.
-**Budget:** none fixed. The automatic sales campaigns work best with **50 or more sales a week**, according to its help page. Below that, it suggests the consideration goal, and I think that's honest advice.
-+ People come to plan a purchase
-+ Pretty catalogs shine here
-- A pin from March may sell in June
-- Low interest in plain, practical stuff
-overall: Overall, lovely for a beautiful range and a bit of patience.
-:::
-
-::: tool applovin
-best: Consumer brands who've filled up Meta
-how: Three vertical videos of 30 seconds, one budget
-**Belongs here:** gifts, beauty, gadgets, and other things you can buy between two levels of Candy Crush.
-AppLovin shows full-screen videos in mobile games. That sounded like a joke for physical products a while ago, and now it has a Shopify app that sets up the pixel and brings in your products.
-**Budget:** its site says from $10 a day, one of its help pages says $15. It tells you to aim for at least ten sales a day, so the real number is higher.
-People either watch the ad because they have to or because they get an extra life. You'll have to be interesting, quickly.
-+ People you can't reach in a feed
-+ Pays attention to purchases and not clicks
-- Not for ten sales a week
-- 3.5 stars in the Shopify store, so read the reviews
-overall: Overall, an exciting third platform. Please don't make it your first.
+best: Home decor, fashion, weddings and seasonal products
+Pinterest Ads places products in a feed and search environment that people use for planning. Catalogs can be turned into shopping ads, while individual Pins present a style or project.
+Claim your website, install the Pinterest tag and upload the catalog before you start. Performance+ sales campaigns use the full catalog and work best with at least 50 conversions a week. Smaller stores can choose a consideration campaign and measure visits or cart additions. Begin several weeks before the season, because users save products and return later. A short attribution period may therefore underestimate the result.
+* **Shopping ads:** creates product Pins from the catalog.
+* **Performance+ creative:** adjusts image formats and generates product backgrounds.
+* **Keyword targeting:** connects products with planned projects.
++ **Commercial purpose:** people actively look for products and ideas.
++ **Works with images:** professional photos are often enough.
++ **Long life of content:** saved Pins can continue to bring visitors.
+- **Longer purchase time:** quick decisions based on daily results are misleading.
+- **Limited categories:** practical products without visual appeal receive less interest.
+overall: Pinterest is a strong addition for attractive products with a planned purchase. It isn't suitable for clearing stock within a few days.
 :::
 
 ::: tool redditads
-best: Products for people with a hobby
-how: Catalog ads for visitors, one honest post for a community
-**Belongs here:** mechanical keyboards, fountain pens, hiking gear, coffee grinders that cost more than a bike.
-Reddit has catalog ads as well, for physical products, and they can reach new people or those who've looked at something. You'll need its pixel with the viewed, cart and purchase events.
-**Budget:** its help pages say $5 a day, but for purchases it recommends **at least $100 a day**.
-Before you pay, read what people there already say about your product. Then maybe fix the product.
-+ Buyers who know exactly what they want
-+ Loves a proper explanation
-- Mean to lazy ads
-- $100 a day is a serious test
-overall: Overall, for a true hobby product, worth every angry comment.
+best: Specialist products for hobbies and enthusiasts
+Reddit Ads reaches communities that discuss products in detail. For ecommerce, it offers standard posts and Dynamic Product Ads based on a catalog.
+Install the Reddit pixel with product view, cart and purchase events and connect the feed. You can address new customers or people who have already seen products. The minimum is $5 a day, but Reddit recommends at least $100 a day for purchase campaigns. With less budget, use a traffic campaign in one or two communities and measure the quality of visits. Explain materials, technical details or differences, since general advertising claims often receive critical comments.
+* **Dynamic Product Ads:** displays items from the catalog.
+* **Community targeting:** selects groups around a product or interest.
+* **Conversation ads:** appears within relevant discussions.
++ **Informed buyers:** suitable for products with technical advantages.
++ **Useful feedback:** discussions reveal objections and alternatives.
+- **Substantial sales budget:** the recommended amount is high for a test.
+- **Critical environment:** weak products or claims are challenged publicly.
+overall: Reddit is worthwhile if your category has active communities. For general gifts and fashion, Meta is usually easier.
 :::
 
-## For letting others do the work
+::: tool applovin
+best: Established stores that want to grow outside social media
+AppLovin places full-screen video ads in mobile games and apps. Its platform for consumer brands optimizes for purchases and offers a Shopify app for pixel and catalog setup.
+The company's website names a minimum of $10 a day, while a help page says $15. More important is its recommendation of at least ten purchases a day. Stores below that level give the system too little information. Prepare several vertical videos that explain the product without previous knowledge, and compare total store sales before and after the test. Many viewers watch the ad to continue a game or receive a reward.
+* **Purchase optimization:** looks for people with a higher chance of buying.
+* **Dynamic product content:** uses catalog items in ads.
+* **Shopify app:** installs tracking and synchronizes products.
++ **Additional reach:** includes people outside social feeds.
++ **Full-screen format:** the ad has the viewer's screen to itself.
+- **Requires steady sales:** small stores won't generate enough data.
+- **Interrupts another activity:** not every viewer is interested in products.
+- **Mixed app reviews:** its Shopify app had a 3.5-star rating when checked.
+overall: Consider AppLovin when Meta and Google are profitable and growth has slowed. It's not suitable as the first paid channel.
+:::
+
+## For automated sales and retargeting
 
 ::: tool shopcampaigns
-best: Shopify shops who want to pay per sale
-how: "A new customer may cost me $15 on average"
-**Belongs here:** anything on Shopify, really, as long as the margin can take it.
-You set the price for a new customer. Shopify advertises your products in the Shop app and, if you allow it, on platforms like Meta, Google, Pinterest and even ChatGPT, through its own accounts. You're charged when an order comes in.
-**Budget:** nothing up front. But you need Shopify Payments and direct checkout in the Shop app, and your country has to be on its list.
-Remember our $23? That's where this gets nice. You put in a number below it, and you know what you've got. Your cost is an average, though, so single orders can be higher, and the fee isn't refunded when a lamp comes back.
-+ You know the price before the sale
-+ No ads to make
-- You learn little about who bought and why
-- Shopify only
-overall: Overall, the calmest way to start, next to your own ads.
+best: Shopify stores that want to pay only for orders
+Shop Campaigns advertises Shopify products in the Shop app and on external channels such as Meta, Google, Pinterest and ChatGPT. Shopify manages the placements, so you don't need separate ad accounts.
+Enter the average cost you accept for a new customer, and optionally a different amount for returning customers. In the $48 example above, that amount should be below $23. You're charged after an order and not for views or clicks. The amount is an average, so an individual order may cost more. Requirements include Shopify Payments and direct checkout in the Shop app. Fees aren't returned if the customer sends the product back.
+* **Target acquisition cost:** sets the average price per customer.
+* **External channels:** adds placements outside the Shop app.
+* **Audience pricing:** separates new and returning customers.
++ **Predictable cost:** the relation to your margin is clear in advance.
++ **Minimal setup:** ads are created from existing products.
++ **No tracking work:** it runs without additional pixels.
+- **Little insight:** you learn less about creative and audience performance.
+- **Restricted availability:** not every store or country qualifies.
+overall: Shop Campaigns is a low-risk start for eligible stores. Brands that want to control messages and audiences also need their own campaigns.
 :::
 
 ::: tool criteo
-best: Bringing visitors back with the product they looked at
-how: Ads for people who left with a full cart
-**Belongs here:** shops with lots of visitors and lots of products.
-You know the shoes that follow you around the internet? That's what Criteo became famous for. Its self-service version, Criteo GO, is open in the US and UK, and it takes your product feed plus a tag on your site.
-**Budget:** I couldn't find a published minimum.
-With 200 visitors a day, there's hardly anyone to bring back. And please leave out people who've already bought. Nobody wants to be chased by the shoes they're wearing.
-+ Strong with large catalogs
-+ Reaches far beyond social apps
-- Needs traffic first
-- Annoying when it's set up lazily
-overall: Overall, for shops that already have a crowd.
+best: Stores with many visitors and a large product range
+Criteo is an advertising company specialized in commerce data. It's known for dynamic retargeting, in which people see products they've viewed or similar items on other websites. It also sells retail media and customer acquisition campaigns.
+For smaller advertisers, Criteo GO offers self-service in the US and UK. You connect a product feed and website tag, and the platform chooses products and placements. There must be enough visitors to form an audience. A store with 200 visits a day will reach only a small group. Exclude recent buyers and limit repetition, so the campaign doesn't spend money on people who no longer need the product.
+* **Dynamic retargeting:** creates ads from viewed products.
+* **Customer acquisition:** uses shopping data to find new audiences.
+* **Retail media:** buys placements at connected retailers.
++ **Strong with large catalogs:** product selection is automated.
++ **Reach on the open web:** includes websites outside Google and Meta.
+- **Traffic required:** new stores have too few visitors.
+- **No clear entry price:** we found no published minimum budget.
+- **Self-service in two countries:** other markets may require sales contact.
+overall: Criteo is suitable for stores with established traffic. Smaller stores can use retargeting within Meta or Google first.
 :::
 
-## For running several without going mad
+## For managing several channels
 
 ::: tool mango
-best: A small brand on three or four platforms
-how: "Which ads cost me more than $23 a sale last month?"
-Punchy Mango connects ten ad platforms to ChatGPT, Claude or Cursor. You ask about your ads, and it can make new campaigns that stay paused until you say go.
-For a shop, look closely at what it can do where:
-**Meta, Reddit, Snapchat:** sales campaigns, with a tracking tag in place. **TikTok:** sales campaigns as Smart+, with a video. **Google:** sales campaigns as search ads. No Shopping, no Performance Max. **Pinterest, Microsoft:** visits, but no sales campaigns. **Amazon:** new Sponsored Products campaigns. **Walmart, Instacart, AppLovin, Criteo, Shop Campaigns:** not connected.
-
-And the big one: it **can't do catalog ads**. So for 400 products, you'll set those up in the platforms themselves. I'd use it for the star product, for making pictures and videos of the lamp (it shows the price first), and for asking where money's leaking.
-+ Finds rejected ads, broken links and waste
-+ Pictures and videos in the same chat
-- No catalogs, a real gap for shops
-- One new ad set with one ad at a time
-overall: Overall, helpful for the few products that matter most. For the long tail, look elsewhere.
+best: Small stores that promote selected products on several platforms
+Punchy Mango lets you manage ad accounts and produce creatives in ChatGPT, Claude and Cursor (now Grok Build). It connects ten platforms, including Meta, Google, TikTok, Pinterest, Snapchat, Reddit, Microsoft and Amazon.
+It's most useful for individual products and account checks. You can create a video or image, see the generation price first and prepare a paused campaign. Sales campaigns are available on Meta, TikTok, Snapchat and Reddit with the platform's tracking tag, and on Google Search. Pinterest and Microsoft campaigns can't aim for sales. On Amazon, it creates Sponsored Products campaigns. Catalog ads, Google Shopping and Performance Max aren't available, so stores with many products still need the original ad managers.
+* **Creative production:** makes product images, video and voiceovers.
+* **Account review:** finds broken links, rejected ads and wasted spend.
+* **Cross-channel results:** compares spend and return for up to 90 days.
+* **Approval and limits:** every change needs a yes, with a daily limit per account.
++ **Creative and campaigns connected:** suitable for a single product launch.
++ **Protected budget:** the assistant can't raise the daily limit.
+- **No catalog support:** an important gap for larger stores.
+- **One ad per new campaign:** additional ads are added separately.
+- **Missing retail platforms:** Walmart, Instacart, AppLovin and Criteo aren't connected.
+overall: Punchy Mango helps small teams with creatives, checks and simple campaigns. It can't replace a feed or catalog management tool.
 :::
 
-## What would I pick for your shop?
+## How to choose your channels
 
-- **People search for it by name:** **Google**, and **Microsoft** a month later.
-- **It surprises people:** **Meta**. If it moves, add **TikTok**.
-- **It's beautiful and people plan for it:** **Pinterest** next to Meta.
-- **It's food in supermarkets:** **Instacart**.
-- **It has a hobby around it:** **Reddit**.
-- **You're scared of ad bills and on Shopify:** **Shop Campaigns**.
-- **Meta's working and won't grow any more:** **AppLovin**.
-- **You have lots of visitors who leave:** **Criteo**.
+- **People search for the product:** start with Google Shopping. Add Microsoft after it becomes profitable.
+- **The product has to be seen:** begin with Meta. Add TikTok if you can produce demonstration videos.
+- **The purchase is planned:** combine Pinterest with Meta or Google.
+- **The product is sold in grocery stores:** consider Instacart or Walmart Connect.
+- **There's an active hobby community:** test Reddit after studying its discussions.
+- **You use Shopify and have little budget:** try Shop Campaigns with an amount below your margin.
+- **Your main channels no longer grow:** test AppLovin for new customers or Criteo for retargeting.
 
-Take one from the "search" group and one from the "surprise" group, and get those two to pay for themselves. A third can wait. And if you're on Shopify, [how to run ads for a Shopify store with AI](/blog/how-to-run-ads-for-a-shopify-store-with-ai) goes through the setup.
+For most stores, one search platform and one discovery platform are enough at the beginning. Bring both below your break-even cost before you add a third. If your store runs on Shopify, the guide on [how to run ads for a Shopify store with AI](/blog/how-to-run-ads-for-a-shopify-store-with-ai) explains the preparation and first campaigns.
 
-What I find interesting is how fast these places are merging. You can buy inside TikTok, get lamps offered inside a puzzle game, and soon enough an assistant will order the garlic press for you. When that happens, the shop with the best feed wins, because a machine reads the feed and not the fairy tale.
+## FAQ
 
-But somebody still has to want the lamp. That part's yours.
+### Which ad platform is best for a new online store?
 
-Good luck, and give the little garlic press a set of friends to be sold with.
+Use Google if people already search for the product and Meta if they need to discover it. Eligible Shopify stores can add Shop Campaigns without an upfront ad budget. Test one main channel with your most profitable product before you expand.
+
+### How much should an ecommerce store spend on ads?
+
+Multiply your maximum cost per sale by at least ten to estimate a first test. With a $23 limit, that's $230 per product and platform. Platforms that optimize for purchases often need considerably more data to become stable.
+
+### What is a good return on ad spend for ecommerce?
+
+A good return is above your own break-even point. Divide the selling price by the margin available for advertising. A return of 2.1 can be sufficient for one product and cause a loss for another.
+
+### Do I need a product feed to advertise?
+
+You need one for Google Shopping, Meta catalog ads and similar formats. Regular image, video and search ads work without a feed. If you have many products, a complete feed is usually worth the effort because several platforms can use it.
+
+### Is Google Ads or Meta better for ecommerce?
+
+Google is generally better at capturing existing demand, and Meta is better at creating it. Many stores use both, with separate targets. Compare the change in total store orders as well, since the platforms may claim the same sale.
