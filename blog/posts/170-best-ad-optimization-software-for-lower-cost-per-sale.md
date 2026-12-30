@@ -3,243 +3,271 @@ title: 12 best ad optimization tools for a lower cost per sale in 2027
 keyword: ad optimization software
 kind: Best tools
 live: 2027-02-20T22:44:00Z
-desc: 12 ad optimization tools sorted by the four ways to lower your cost per sale, with prices, limits, and a quick sum that shows where to begin.
+desc: Compare 12 ad optimization tools that lower cost per sale through better tracking, landing pages, bids or budget rules, with prices, limits and advice.
 ---
-Cost per sale is a fraction, and I wish that was printed on the first page of every ads account. It would save a lot of people a lot of evenings with bids.
+Ad optimization software promises a lower cost per sale, but the products work on very different parts of the problem. Some adjust bids and budgets, others improve the landing page or correct the conversion data that ad platforms use.
 
-On top there's what you pay for clicks. On the bottom there's how many of those clicks turn into a sale. Most ad optimization software only works on the top. It nags the auction for a cheaper click, a few cents at a time. Meanwhile the bottom half, the part where 98 of 100 people look at your page and leave, gets a shrug.
+Choosing the wrong type is expensive. A bid tool can't repair a page that loses most visitors, and a page test won't help if the platform counts only half of your sales.
 
-That's a pity, because the bottom moves the number much more. You'll see in a second, there's a sum.
+This guide sorts 12 tools by the part of the cost they influence. It also shows a short calculation that tells you where to begin. All product details are based on the companies' own websites, help centers and pricing pages in December 2026.
 
-So I haven't sorted these 12 tools from "best" to "less best". I've put them where they work on the fraction. Some get you cheaper clicks, some lose fewer people after the click, some make sure the sales are counted right, and some just stop the bad stuff sooner. Everything about them comes from the companies' own pages, prices included. For the ones that promise a certain percentage, I've left the promise on their website, where it lives.
+## What determines your cost per sale?
 
-Grab something to write on. A receipt will do.
+Cost per sale is the cost of a click divided by the share of visitors who buy. An online store that pays $1.20 per click and converts 2% of visitors spends $120 for 100 clicks and gets two sales. Its cost per sale is $60.
 
-## Do this sum before you buy software
+The same example shows how different improvements compare:
 
-Meet Second Wind, a bike repair kit brand that exists only in this paragraph. A click costs $1.20. Out of 100 visitors, 2 buy.
+| Improvement | Calculation | Cost per sale |
+|---|---|---|
+| Starting point | $120 for 2 sales | $60 |
+| Clicks cost 10% less | $108 for 2 sales | $54 |
+| Conversion rate rises from 2% to 3% | $120 for 3 sales | $40 |
+| 25% of spend is wasted and removed | $90 for 2 sales | $45 |
 
-So 100 clicks cost $120 and bring 2 sales. **Cost per sale: $60.**
+Repeat the calculation with your own numbers. If fewer than 1% of visitors buy, look at the page and the offer first. If the conversion rate is healthy and the cost is still too high, work on clicks, bids and wasted spend. If the ad platform and your store report very different sales, begin with tracking.
 
-Now improve one thing at a time:
+## What to look for in ad optimization software
 
-1. **Clicks get 10% cheaper.** $108 for 2 sales is $54.
-2. **3 of 100 buy, and not 2.** $120 for 3 sales is $40.
-3. **A quarter of the spend went to ads that never sell, and you stop them.** If the 2 sales stay, that's $90 for 2, so $45.
-
-Same shop, same product. The page change wins by a mile here, and it isn't even ad software.
-
-Your numbers will be different, so do it with yours. If only 0.5% buy, start with the page. If 5% buy and you're still losing money, your clicks are too expensive or your price is too low. And if you don't know how many buy, go straight to the part about counting.
-
-## What good optimization software does
-
-It finds a problem, shows its reasoning, and lets you decide. I'd look for these:
-
-- **It knows a sale from a click.** Software that aims for cheap clicks will find you the cheapest clickers on earth. They won't buy.
-- **It leaves things alone for a while.** Platforms need time to learn after a change. Ten tweaks a day isn't optimizing, it's fidgeting.
-- **You can see what it did.** And why, and how to undo it.
-- **It costs less than it saves.** At $2,000 a month in ads, a $149 tool has to improve things by more than 7% just to break even.
+- **Optimization toward sales:** the tool should use purchases or profit as its target. Cheap clicks don't necessarily produce customers.
+- **Visible reasoning:** each recommendation should show the data behind it, so you can judge whether it fits your business.
+- **Change control:** check whether edits need approval, whether there's a log and whether you can undo them.
+- **Suitable data volume:** bid algorithms and page tests need enough conversions. A store with ten sales a month can't get reliable results from every method.
+- **Reasonable cost:** at $2,000 of monthly ad spend, a $149 tool has to improve results by about 7.5% to pay for itself.
 
 ## 12 best ad optimization tools for a lower cost per sale
 
 ::: names
 :::
 
-**First, count the sales right**
+| Tool | Best for | Starting price | What it improves |
+|---|---|---|---|
+| Stape | Missing conversions | Free, then $20 a month | Conversion data |
+| Microsoft Clarity | Finding page problems | Free | Conversion rate |
+| Replo | New landing pages | Free, then $119 a month | Conversion rate |
+| Wingify (formerly VWO) | Controlled page tests | Custom price | Conversion rate |
+| Google Ads | Automated bidding | Free to use | Bids and searches |
+| Adalysis | Detailed search audits | $149 a month | Bids, ads and keywords |
+| Opteo | Ready-made improvements | $129 a month | Bids and settings |
+| Optmyzr | Large search accounts | $209 a month, billed yearly | Bids and budgets |
+| Madgicx | Meta advertisers | $45 a month | Budgets and creative |
+| Birch | Fixed cost limits | $99 a month for rules | Wasted spend |
+| groas | Hands-off optimization | $10 for 100 credits | Bids and landing pages |
+| Punchy Mango | Checks in small accounts | Free, then $29 a month | Waste and errors |
+
+## Tools for accurate conversion data
+
+Optimization depends on correct sales data. If purchases are missing, the reported cost per sale is too high and automated bidding learns from an incomplete picture.
 
 ::: tool stape
-best: Sales that happened but never got reported
-how: The free checker today, and hosting only if it finds something
-If the ad platform hears about 40 of your 60 sales, two bad things happen. Your cost per sale looks a third worse than it is, and the platform learns from the wrong people.
-Stape sells the fix. It runs tracking on a server, so a sale is reported even if the browser blocked the usual script. You can check your site for free with nothing more than the address.
-For a small site the hosting can be free as well, and Pro is $20 a month. The setup isn't a one-click thing, though. You'll need Google Tag Manager and some patience, or a person who has both.
-+ Improves what the platforms learn from
-+ Very cheap next to other fixes
-+ The check needs no account
-- Technical to set up properly
-- Its checker is also its shop window
-- Doesn't make more sales, it finds the hidden ones
-overall: Overall, first stop if your shop and your ad account disagree by a lot. If they match, move on.
+best: Recovering conversions that browser tracking misses
+Stape provides hosting and tools for server-side tracking. Events are sent to ad and analytics platforms from a server and not only from the visitor's browser. It supports Google Tag Manager, Meta's Conversions API, Shopify, WordPress and other systems.
+Start with the free tracking checker, which rates your website from 0 to 100 and lists weaknesses without a login. If ad blockers or browser limits hide a significant share of sales, server-side tracking can return some of them to Google and Meta. Your actual sales don't change immediately. The benefit is a more accurate cost per sale and better data for automated bidding. Since the checker comes from a company that sells server-side tracking, compare its estimate with your store's orders.
+* **Tracking checker:** reviews tags, cookies, page speed and tracking architecture.
+* **Server hosting:** runs a server container for Google Tag Manager.
+* **POAS data feed:** can send profit data for bidding on the Pro plan.
++ **Low cost:** hosting is free for up to 10,000 requests a month, and Pro costs $20.
++ **Benefits several platforms:** one setup can improve data for Google, Meta and others.
+- **Technical setup:** you need experience with Tag Manager or outside help.
+- **No campaign optimization:** Stape doesn't change ads, bids or budgets.
+overall: Stape is the right first step when reported conversions are clearly below actual orders. If both figures already match, invest in another area.
 :::
 
-**Lose fewer people after the click**
+## Tools for a better conversion rate
+
+These tools work after the click. In the example above, one additional buyer per 100 visitors had a greater effect than a 10% cheaper click.
 
 ::: tool clarity
-best: Finding out why 98 people left
-how: Ten recordings of ad visitors on a phone, with a coffee
-Microsoft Clarity films what visitors do on your site (no faces, just clicks and scrolls) and draws maps of where they tap. It's free without a paid plan hiding behind it.
-For Second Wind, I'd filter for phone visitors from Meta and look for the moment they give up. It's usually something silly. A chat bubble on top of the buy button. Shipping costs that jump out at the end.
-It won't tell you what to do about it. You'll know, though. You'll be yelling it at the screen.
-+ Free, and not in a sneaky way
-+ AI sums up long recordings
-+ Shows problems no ad tool can see
-- You still need to fix the page
-- Belongs in your privacy notice
-overall: Overall, I'd do this before paying for anything here. There's really nobody it's wrong for, except sites with no visitors.
+best: Identifying why paid visitors leave
+Microsoft Clarity records website sessions and shows clicks and scrolling in heatmaps. It's free for sites of any size and also offers AI summaries and a chat for questions about visitor behavior.
+Filter the recordings by campaign or landing page and review visitors who left without buying. Common findings are hidden shipping costs, buttons that don't react and important information far down the page. Clarity gives you a list of possible causes before you pay for a page builder or a test. It doesn't prove that a change improves sales, so compare the conversion rate before and after the correction, or run a controlled test if you have enough traffic.
+* **Recordings:** show the path of individual visitors through the site.
+* **Rage and dead clicks:** point to elements that don't work as expected.
+* **Page comparisons:** put heatmaps from two versions side by side.
++ **Free for all traffic levels:** there's no paid plan.
++ **Specific evidence:** you can show a developer the exact problem.
+- **No history before installation:** recording starts when you add the code.
+- **Manual interpretation:** the tool can't confirm why a visitor left.
+overall: Every advertiser with a low conversion rate should use Clarity before buying other software. It identifies problems but doesn't fix them.
 :::
 
 ::: tool replo
-best: Shops that need a page for each ad, without a developer
-how: One page for the best ad, with the same promise at the top
-Someone taps an ad for a tire kit and lands on your homepage, with helmets. That's a lost sale you already paid for.
-Replo makes landing and product pages by chat, and connects to Shopify. It can also put ad spend next to the orders in your store and shows which page sells best, so you learn where to send people.
-The free plan lets you build on a Replo address. For your own domain it's $119 a month ($99 if you pay yearly), and that only pays off if you make pages regularly.
-+ From idea to page in one sitting
-+ Shows which pages turn visits into orders
-+ Free to try out for as long as you want
-- One custom domain on the first paid plan
-- Usage limits, and Pro is $599 a month
-- An AI page can look like an AI page, so edit it
-overall: Overall, good for shops with several products and several ads. With one product, fix the page you have.
+best: Building landing pages that match individual ads
+Replo creates websites, landing pages and product pages from written instructions, designs or links. It works with stores such as Shopify and WooCommerce or with its own checkout, and it can also produce ad variations.
+A dedicated page is useful when an ad promotes one product or offer but leads to a general page. Replo can create a version for each message, split traffic between two pages and show clicks in a heatmap. The free plan lets you build and publish on a Replo address. Your own domain requires Starter at $119 a month, or $99 on yearly billing. Check text, reviews and product claims carefully before you publish an AI-generated page.
+* **AI site builder:** creates and edits pages from prompts.
+* **A/B tests:** compare the performance of two versions.
+* **Benchmarks:** compare your conversion rate with businesses of a similar size.
++ **Page and test in one tool:** small teams don't need separate software.
++ **Unlimited time on Free:** you can evaluate the builder without a deadline.
+- **Usage limits:** Starter includes 100,000 sessions, and Pro costs $599 a month.
+- **Regular use required:** a single page rarely justifies the monthly price.
+overall: Replo suits online stores that create campaign-specific pages often. If you only need to correct one product page, use your existing store editor.
 :::
 
 ::: tool vwo
-best: Sites with enough traffic to test properly
-how: One big change at a time, and no peeking for two weeks
-VWO has a new name, Wingify. It shows half of your visitors one version of a page and half the other, and then tells you which one sold more. That's the grown-up way to go from 2 buyers to 3.
-There's an AI helper in every product. The hard part isn't the software, though. It's having enough visitors. If you get 300 a week, a test may need months before the difference is more than luck.
-You won't find a price on the site. You ask, they quote.
-+ Tells you what works on your page, and not in general
-+ Can test small changes or whole pages
-+ AI help is included
-- No public prices
-- Pointless without a lot of traffic
-- Slow by nature
-overall: Overall, for shops with tens of thousands of visits a month. Smaller ones should just make the obvious fix.
+best: Companies with enough traffic for controlled experiments
+VWO and AB Tasty have merged under the name Wingify. The platform covers A/B tests, personalization, visitor analytics, feature releases and product search for websites and apps.
+A controlled test divides visitors between two versions and measures which one produces more sales. That's more reliable than comparing one month with another, because seasonality and campaign changes affect both groups. The Wingz AI assistant can propose ideas, set up tests and interpret results. The method needs sufficient traffic. A small store with a few sales a week may have to wait months for a dependable result. Prices for the Growth, Pro and Enterprise plans are provided on request.
+* **Experimentation Suite:** tests texts, layouts and complete pages.
+* **Personalization Suite:** adapts content to visitor groups or behavior.
+* **Visitor analytics:** combines behavior, journeys and feedback.
++ **Reliable comparisons:** random assignment reduces the influence of external factors.
++ **Broad platform:** research, testing and release are connected.
+- **No public prices:** you need a sales conversation to estimate the cost.
+- **High traffic requirement:** small accounts will get few conclusive tests.
+overall: Wingify is suitable for established stores and larger companies with a testing program. Smaller teams should use Clarity and correct obvious problems first.
 :::
 
-**Pay less for the right click**
+## Tools for bids, searches and search campaigns
+
+These products help you pay a suitable price for each click and stop searches that don't lead to sales.
 
 ::: tool googleads
-best: Telling Google your number and letting it bid
-how: Setting the target at what I pay now, and lowering it slowly
-You may already own the software you're looking for. In Google Ads, you can give a campaign a target cost per sale (Target CPA), and Google sets each bid to get there on average.
-The classic mistake is wishing. If you pay $60 today and type in $25, your ads will just stop showing. Start at $60, wait, then try $54.
-Google [says](https://support.google.com/google-ads/answer/6268632) that a campaign can start without any history, that the real cost may end up above your target, and that a single day can cost up to twice your daily budget. So don't panic on a Tuesday.
-+ Costs nothing extra
-+ Bids on signals no outside tool gets to see
-+ Aims at sales, not clicks
-- An average, not a promise
-- Terrible if your tracking counts the wrong thing
-- Google decides, and explains little
-overall: Overall, the default for Google advertisers with working tracking. Wrong for a campaign that sells once a month.
+best: Setting a target cost per sale at no extra charge
+Google Ads includes automated bidding, search term reports, experiments and recommendations for Search, Shopping, YouTube and other campaign types. You pay for ads and not for the optimization functions.
+Target CPA tells Google the average amount you want to pay for a conversion, while Target ROAS aims for a certain return. Both adjust bids for each auction. Set the first target close to your recent average. An unrealistically low target can reduce impressions until the campaign hardly spends. Review search terms regularly and add negative keywords for irrelevant searches. The Recommendations page can help, but dismiss suggestions that increase the budget without solving your problem.
+* **Smart Bidding:** adjusts each bid according to the expected conversion or value.
+* **Search terms report:** reveals which searches generate cost without sales.
+* **Experiments:** compare a campaign change with the original version.
++ **Direct access to auction signals:** external tools can't use the same data for every bid.
++ **Included in the platform:** no subscription is required.
+- **Depends on conversion data:** incorrect tracking leads to incorrect bids.
+- **Potential conflict of interest:** some recommendations raise your spending.
+overall: Use Google's own bidding and search reports before you add paid software. Larger accounts can then benefit from Opteo, Adalysis or Optmyzr.
 :::
 
 ::: tool adalysis
-best: Better ads and cleaner accounts on Google search
-how: Fixing what the checks find before testing new texts
-When more people click your ad because it says the right thing, Google often charges you less for the click. Adalysis is good at this unglamorous stuff. It compares ad texts properly, runs a long list of checks, and collects search terms you'd rather not pay for.
-It also warns you when Performance Max grabs people who were on their way to your other campaigns. That's a sneaky one. The sale gets counted, and it would've happened anyway.
-From $149 a month for up to $50,000 in ad spend, the sum from above says you should spend a few thousand first.
-+ A whole month to try
-+ Nothing is held back for bigger plans
-+ Unlimited users and accounts
-- Looks like it was designed by an analyst
-- Its heart is in search, even if it reads more now
-overall: Overall, for people who enjoy finding 3% here and 4% there. Not for people who don't like tables.
+best: Specialists who want detailed audits and ad tests
+Adalysis is a PPC management platform for Google Ads and Microsoft Ads. According to its help center, it also connects Meta and LinkedIn. It combines audits, monitoring, ad testing, budgets and bid management.
+More than 100 checks search for problems that affect cost per sale, such as weak ads, poor Quality Scores, budget limits and unsuitable search terms. The root cause analysis helps explain a sudden increase, for example a change in conversion rate or click price. You decide which findings to correct and can automate selected ones. The first plan costs $149 a month for up to $50,000 of ad spend and includes all functions, accounts and users.
+* **Ad testing:** compares active ads across ad groups.
+* **Quality Score tracking:** records changes over time.
+* **Performance Analyzer:** separates the factors behind a rise or fall in results.
++ **Full functions on every plan:** the price changes with ad spend only.
++ **30-day trial:** enough time to complete several checks and corrections.
+- **Large amount of data:** occasional users may find it difficult to prioritize.
+- **Search focus:** creative work for social ads isn't its main purpose.
+overall: Adalysis is a strong option for search specialists and agencies that want to understand each problem. For a short list of suggested changes, Opteo is easier.
 :::
 
 ::: tool opteo
-best: Ten minutes of improvements a day
-how: Saying yes to the dull ones, and thinking about the rest
-Opteo reads your Google Ads account and gives you a list. This search costs money and never sells, block it. This bid is too high. This ad lost. For each one you accept or dismiss, and then you get on with your life.
-I think that format is right for cost per sale. It gets better through 50 small decisions, and few people make those without a list in front of them.
-$129 a month includes ten accounts, so a freelancer gets more from it than a single shop does.
-+ Decisions come ready to make
-+ Undoes Google's auto-applied "help"
-+ Doesn't take long to learn
-- Up to $25,000 a month in ad spend on Basic
-- Your landing page isn't its business
-overall: Overall, very good for steady search accounts. Mostly on Meta? Look elsewhere.
+best: Reviewing and applying suggested improvements quickly
+Opteo connects Google, Meta, Microsoft, LinkedIn and TikTok Ads. Its Improvements function turns account data into a list of changes, and its AI agent answers questions and prepares edits.
+Each suggestion shows the relevant figures, for example a bid target that no longer fits results or a negative keyword with its estimated savings. You review it and publish it with one click. You can define maximum bid changes, protected brand terms and minimum data requirements. That makes it faster to work with than a set of custom rules. Basic costs $129 a month for ten accounts and up to $25,000 of monthly ad spend.
+* **Improvements queue:** collects changes for Google, Microsoft, Meta and LinkedIn.
+* **N-gram analysis:** groups search terms and shows possible savings.
+* **Setting control:** finds and switches off automatically applied platform recommendations.
++ **Clear workflow:** the next useful tasks appear in one list.
++ **Adjustable thresholds:** you decide how cautious the suggestions are.
+- **Requires PPC knowledge:** you still need to recognize a poor recommendation.
+- **Spend limits by plan:** more than $25,000 a month requires a higher tier.
+overall: Opteo fits busy account managers who want regular suggestions with a quick approval step. Very small advertisers may not recover the subscription cost.
 :::
 
 ::: tool optmyzr
-best: Big accounts with somebody at the wheel
-how: Building the rule, running the preview, and only then switching it on
-Optmyzr is the one for people who say "if cost per sale is above $70 for 14 days and there were 100 clicks, lower the bid by 10%". You can write that as a rule, see what it would do, and let it run.
-It's strongest on Google, and it looks after budgets, shopping campaigns and search terms as well. With several people, you can decide who may change what.
-The price depends on your ad spend, and there's a slider for it on their site. Move it before you fall in love.
-+ Your own logic, carried out every day
-+ Shows the effect first
-+ 14 days free without a card
-- Lots to learn
-- Costs more as you spend more
-overall: Overall, excellent in expert hands. In beginner hands it's a cockpit.
+best: Large accounts with their own optimization rules
+Optmyzr is a management platform for paid media teams, with a focus on Google Ads and Microsoft Ads. It also supports Amazon, Meta, LinkedIn and Yahoo Japan and has an AI assistant and an MCP connection.
+The Rule Engine lets a team define its own logic. An example is a rule that finds keywords with a cost per conversion above $50 and fewer than five conversions in 30 days. The same rule can run across several accounts on a schedule. Budget tools and the PPC Investigator help find the campaigns behind a cost increase. Prices start at $209 a month when billed yearly and rise with ad spend.
+* **Rule Engine:** applies custom conditions to bids, keywords and campaigns.
+* **PPC Investigator:** traces a change to devices, campaigns or keywords.
+* **Budget alerts:** warn about over- or underspending by email or Slack.
++ **Highly adaptable:** suited to agencies with established methods.
++ **Works across accounts:** one process can cover a whole portfolio.
+- **Longer introduction:** useful rules take time to design and test.
+- **Higher starting cost:** small budgets won't justify the price.
+overall: Optmyzr is the best fit for experienced teams with many accounts or strict procedures. Opteo is simpler if you don't want to build rules.
 :::
+
+## Tools for budgets and wasted spend
+
+These tools reduce cost per sale by moving money away from ads, keywords or campaigns that don't perform.
 
 ::: tool madgicx
-best: Shops that spend nearly everything on Meta
-how: Looking at the tired ads list on Mondays
-On Meta you don't bid on words, so cost per sale is mostly about the ads. People have seen yours nine times, they stop clicking, and the price goes up.
-Madgicx watches for that. It audits the account, points at waste, helps you make a fresh version, and puts it into an ad set that's already running. It'll also pull in Shopify numbers, so you can compare with real orders.
-It begins at $45 a month if you spend under $1,000, and follows your spend upward. Do check where you'd land.
-+ Connects the finding with a new ad
-+ Made around Meta's quirks
-+ A cheap entry for tiny accounts
-- Google and TikTok are only for looking at
-- Tracking costs $49 more per account
-overall: Overall, for Meta-first shops that are out of ideas. If Google is your main channel, it's no use.
+best: Improving budgets and creatives on Meta
+Madgicx is an AI ads manager for Facebook and Instagram. It combines optimization suggestions, ad creation, automation and reporting. Google, TikTok, Shopify and Klaviyo data can be added to its dashboards, but campaign management is limited to Meta.
+The software identifies wasted budget and ads with potential to scale, explains the reason and prepares changes for approval. It also lets you search competitor ads and create new variations, which helps when a rising cost per sale is caused by tired creatives. The Pro Complete plan starts at $45 a month for less than $1,000 in monthly ad spend. The price increases by spending tier, and additional tracking costs $49 for each account.
+* **AI recommendations:** suggest changes to budgets, audiences and ads.
+* **Automation tools:** pause or adjust ads according to conditions.
+* **Creative generator:** produces new variations from ad concepts.
++ **Covers spend and creative:** both are common causes of high Meta costs.
++ **Affordable entry for small spenders:** the first tier is below most competitors.
+- **Meta management only:** Google and TikTok campaigns can only be reported.
+- **Growing costs:** higher ad spend and add-ons increase the monthly price.
+overall: Madgicx is a good choice when Meta takes most of the budget. For a mixed account, Birch or Opteo offers wider management.
 :::
 
-**Stop the bad stuff sooner**
-
 ::: tool birch
-best: Rules that work while you sleep
-how: One rule to begin with: two times my target spent and no sale, pause
-Birch (Revealbot, before) checks your ads as often as every 15 minutes against rules that you wrote. For cost per sale, the best rule is the simplest one. Second Wind can pay $60, so an ad that's eaten $120 without a sale goes to bed.
-Don't make it stricter than that. An ad that spent $40 without selling hasn't failed, it's just been unlucky so far, and jumpy rules kill winners.
-You'll need the $99 plan, since the $49 one can't run automatic rules.
-+ Works nights
-+ Meta, Google, TikTok and Snapchat
-+ You can see what a rule would've done
-- Rules are only on the $99 plan and up
-- Bad rules work around the clock, too
-- Costs grow with ad spend
-overall: Overall, great if you know your number. If you don't, it'll enforce a guess.
+best: Stopping ads at a defined cost limit
+Birch automates campaign tasks on Meta, Google, TikTok and Snapchat. Rules check your conditions as often as every 15 minutes and then pause ads, change budgets or send a notice.
+It suits advertisers who know the maximum they can pay for a sale. For a product with $60 of margin, a rule could pause an ad after $90 of spend without a purchase and increase the budget slowly when the cost stays below $45. Use a time window with enough data, otherwise a good ad may be stopped after a short weak period. Automated rules begin with the Pro plan at $99 a month for up to $10,000 of ad spend.
+* **Nested conditions:** combine cost, sales, time and comparisons in one rule.
+* **Custom metrics:** use your own calculations as a trigger.
+* **Run history:** documents every action and its reason.
++ **Consistent application:** the rule works outside office hours.
++ **Predictable behavior:** the software only follows the limits you set.
+- **No rules on Essential:** the $49 plan isn't suitable for this purpose.
+- **Knowledge required:** a poorly chosen limit can stop profitable ads.
+overall: Choose Birch if you have clear cost targets and want them enforced continuously. If you don't know why costs are high, analyze the account first.
 :::
 
 ::: tool groas
-best: Handing over the target and stepping back
-how: A small budget, a clear goal, and a look every other day
-groas is an agent with an autopilot. You tell it something like "stay under $60 a sale", and it works on bids, budgets and keywords across Google, Meta, Bing and a few others. There's no subscription. $10 buys 100 credits, and each job shows its price first.
-What I'd watch is the loophole. The surest way to a low cost per sale is to only sell to people who were going to buy anyway, or to hardly advertise at all. So give it a second goal, such as a minimum number of sales a week.
-+ No monthly bill
-+ Can work on its own if you let it
-+ Makes landing pages as well
-- You can't tell in advance what a month will cost
-- Does nothing for TikTok
-- Autopilot takes trust, and that takes time
-overall: Overall, for busy people with a clear target and a habit of checking. Control freaks (hello) will prefer the next one.
+best: Delegating routine optimization to an AI agent
+groas is a marketing agent for ads, SEO and websites that you use in Claude, ChatGPT and other AI apps. It supports Google, Bing, Meta, Snapchat, LinkedIn and ChatGPT ads.
+You can request single jobs, such as pausing keywords without sales, or turn on Autopilot with a cost limit. It then adjusts bids, budgets, keywords and ads continuously and records each change. It can also create landing page versions that match the wording of each ad, so it works on both parts of the cost calculation. There's no subscription. Credits cost $10 for 100, and the price of a job is shown before it starts. Define a minimum number of sales as well as a cost limit, because an agent can reduce cost by reducing volume.
+* **Autopilot:** manages selected campaigns within your rules.
+* **Dynamic landing pages:** match page text to the ad.
+* **Competitor research:** collects ads and messages from other brands.
++ **No monthly fee:** you don't pay when you don't use it.
++ **Ads and pages together:** few tools on this list change both.
+- **Variable costs:** frequent automated work makes the monthly bill harder to plan.
+- **Requires clear limits:** Autopilot should start on a small part of the budget.
+overall: groas is worth considering if you want an agent to act and are prepared to review its log. Companies that need approval for each edit should choose Opteo or Punchy Mango.
 :::
 
 ::: tool mango
-best: Finding leaks across all of your platforms, with you deciding
-how: "Which ads spent more than $120 in 30 days without a sale? Check their links too."
-Punchy Mango works on that third line of the sum. From ChatGPT, Claude or Cursor (now Grok Build), it goes through your ad accounts and looks for money without results, ads that were rejected, links that broke and tracking that seems off. Then it suggests what to pause or where to move the budget, and waits for your yes.
-It can make the replacement as well. A picture or a video, with the price shown before it starts.
-Be clear about what it isn't. It has no bid strategies, no negative keywords and no A/B tests, so the fine-tuning of a Google account stays with Adalysis or Opteo. It doesn't run on its own at night either. You ask, it looks.
-+ Checks links and tracking along with the spend
-+ Ten platforms for the same flat price
-+ Free for one ad account
-- No bids and no search terms
-- Nothing happens until you ask
-- Young, with no published results from customers
-overall: Overall, good for owners on two or three platforms who want the big leaks closed. Not for squeezing the last 5% out of Google.
+best: Finding obvious waste in a small account
+Punchy Mango is an AI agent that checks and manages ads on ten platforms from ChatGPT, Claude or Cursor (now Grok Build). It also creates images and videos for new ads.
+Its account check looks for rejected ads, broken links, tracking problems and campaigns that spend without results. For many small accounts, these errors matter more than bid adjustments. It compares cost per result by campaign, ad set or ad for up to the last 90 days and prepares changes such as a pause or a lower budget. You approve each one. It doesn't handle bid strategies, negative keywords or search terms, so it can't replace a specialist tool for Google Ads.
+* **Waste check:** lists spend without results and technical errors.
+* **Budget changes:** are prepared in the chat and applied after approval.
+* **New creative:** replaces weak ads with images or videos.
++ **Low cost:** the free plan covers one account and 15 tasks a month.
++ **Ten ad platforms:** you can compare cost per result across channels.
+- **No search optimization:** keywords and bids need another product.
+- **No continuous monitoring:** it checks the account when you ask.
+overall: Punchy Mango is useful for small advertisers who need a regular check and simple corrections. Accounts with high search spend should prioritize Opteo or Adalysis.
 :::
 
-## Pick by where your fraction hurts
+## How to choose
 
-- **You don't trust the number:** Stape.
-- **Clicks are fine, sales aren't:** Clarity first. Then Replo if you're small, Wingify if you're big.
-- **Google clicks are too expensive:** Target CPA, plus Opteo if you like lists or Adalysis if you like tables.
-- **A large Google account:** Optmyzr.
-- **Meta is most of your budget:** Madgicx.
-- **You know your limit and want it enforced:** Birch.
-- **You'd like someone else to do it:** groas, with a leash.
-- **You've never gone through everything for leaks:** Punchy Mango.
+- **Your reported sales are incomplete:** begin with Stape or fix your existing tags.
+- **Visitors click but don't buy:** use Clarity to find the cause, then Replo for new pages. Choose Wingify if you have enough traffic for tests.
+- **Google clicks cost too much:** use Target CPA and the search terms report first. Add Opteo for suggestions or Adalysis for deeper audits.
+- **You manage a large search portfolio:** choose Optmyzr.
+- **Meta takes most of your budget:** compare Madgicx with rule-based control in Birch.
+- **You want an agent to work independently:** test groas with a small budget and a fixed limit.
+- **You haven't checked a small account for errors:** Punchy Mango covers the basic problems.
 
-If your ads get clicks and nothing at all comes out at the bottom, that's a different illness, and I've written about [fixing Facebook ads that spend without selling](/blog/how-to-fix-facebook-ads-with-spend-but-no-sales).
+Change one major factor at a time and compare periods of similar length and demand. If Facebook ads generate clicks but no sales at all, follow our guide to [fixing Facebook ads with spend but no sales](/blog/how-to-fix-facebook-ads-with-spend-but-no-sales) before you buy optimization software.
 
-What I see coming is that the platforms take over the top of the fraction completely. They've got more data, and bidding by hand is already a hobby. That leaves the bottom for us: the page, the offer, the price, the thing itself. I don't mind. It's the more interesting half.
+## FAQ
 
-And if after all of this a sale still costs more than it earns, it's allowed to be the product. Software can't fix that one, but it's cheaper to find out this month than next.
+### What is ad optimization software?
+
+It analyzes advertising results and helps you change bids, budgets, keywords, creatives or landing pages. Some tools only suggest improvements, while others apply them automatically. The common goal is more sales or profit from the same budget.
+
+### What is a good cost per sale?
+
+It has to be lower than the margin you earn from an order, unless repeat purchases recover the difference. If $50 remains after product, shipping and fees, a cost per sale of $35 leaves $15. Industry averages can't replace this calculation.
+
+### How quickly can optimization lower my cost per sale?
+
+Broken links, missing exclusions and obvious waste can be corrected on the same day. Bid changes usually need one to several weeks before you can judge them. Page tests depend on the number of visitors and purchases.
+
+### Do I need paid software for a small budget?
+
+Often not. Google's bidding functions, the reports in each ad platform and Clarity are free. Paid tools become easier to justify when several accounts, high ad spend or repeated manual work make a time saving measurable.
+
+### Can AI optimize my ads without approval?
+
+Yes. Birch follows active rules, and groas can run on Autopilot. Set cost, volume and budget limits before you activate them. Opteo and Punchy Mango let you review a change first.

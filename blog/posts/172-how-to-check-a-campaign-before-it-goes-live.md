@@ -3,338 +3,369 @@ title: How to check a campaign before it goes live
 keyword: ad campaign launch checklist
 kind: How to
 live: 2027-02-21T05:17:00Z
-desc: An ad campaign launch checklist with 21 checks in five rounds, prompts that find mistakes, a plan for the first 24 hours, and 13 tools.
+desc: Use this ad campaign launch checklist with 21 checks for budget, targeting, text, links and tracking, plus prompts, a 24-hour plan and 13 tools.
 ---
-Pilots read their checklist out loud before every flight. All of them, also the ones with 30 years and a gray mustache. Nobody thinks they've forgotten how to fly.
+Most campaign errors are simple: a budget with an extra zero, the wrong city, an outdated price or a purchase that is counted twice. They're easy to fix before the launch and expensive afterwards.
 
-They do it because a tired brain says "yeah yeah, flaps, sure" and skips the flaps.
+They remain unnoticed because the person who built the campaign also checks it, often immediately after hours of work. A fixed checklist makes the review independent of memory and concentration.
 
-With ads, we do it the other way round. You've been building for three hours. You've read the text 40 times, so you can't see it anymore. It's late, the button is blue, and everything in you wants to press it. That's the worst possible moment to judge your own work, and it's exactly when everyone does.
+This guide contains 21 checks in five rounds, prompts for the parts AI can handle and a plan for the first 24 hours. You should need about 25 minutes for a small campaign. The final section reviews 13 tools, using product documentation and pricing information from December 2026.
 
-A mistake in an ad is a funny one, too. It isn't embarrassing in front of three people. You're *paying* to show it to 20,000.
+## What you need before you start
 
-So here's my list. 21 checks in five rounds, and you need about 25 minutes. I'll show you how to have an AI do the boring half, what you've got to do with your own thumb, and what to look at in the first 24 hours. The tools come after that.
+- **A paused campaign:** it shouldn't be able to spend money during the review.
+- **The approved brief:** budget, dates, locations, audience, offer and goal.
+- **The current facts:** price, conditions, stock or available appointments.
+- **A phone with mobile data:** test the page outside your office network.
+- **A payment method for a test order:** and a way to refund it.
+- **Some distance:** wait at least one hour after building the campaign, or ask a colleague to review it.
 
-## A campaign with seven mistakes in it
+If a second person helps, give them the brief and not an explanation of your settings. They'll notice differences more easily.
 
-**Wobble** is a pottery studio in Portland, Maine. On Saturdays there's a class for beginners, three hours, $65, eight seats. Beatriz runs it. (Both invented, and the bowls would've been crooked.)
+## Step 1: Check the budget and dates
 
-She's built a campaign for Instagram, and one for Google. They're both paused. And I've hidden seven mistakes in them, of the sort that happen to everybody. We'll find them on the way. You may count along.
+1. **Budget amount and type.** Read the number digit by digit and check whether it applies per day or to the entire period.
+2. **End date.** Confirm that it exists, or that the campaign is meant to run without one.
+3. **Total cost.** Add all campaigns and multiply daily budgets by the number of days. Google may spend up to twice the average daily budget on a single day, and Meta up to 75% more. Both balance this over a longer period.
+4. **Payment method and account.** Make sure that the campaign is in the correct ad account and that the card is valid.
 
-## Before you start: get away from it
+For example, a workshop provider wants to spend $200 before an event. A budget of $20 a day without an end date would reach $600 in a month, although the event has already taken place.
 
-Two rules that do half of the work.
+## Step 2: Check who will see the ads
 
-**Sleep, or at least lunch.** Never check right after building. An hour helps, a night's better.
+5. **Location on the map.** Open the map and look at the marked area. Many city names exist more than once, such as Portland in Oregon and Maine.
+6. **Presence or interest.** Google's default can include people who only show interest in a location. For a local business, choose the option for people in or regularly in the area.
+7. **Age and language.** Compare both settings with the brief. For housing, jobs and credit, check the special category and its restrictions.
+8. **Exclusions.** Exclude existing customers if the offer is only for new ones, and review negative keywords in search campaigns.
 
-**Someone else, if there's anybody.** They don't need to know anything about ads. "Click on this and tell me what I'm selling" is enough. If you're alone, then read everything out loud. You'll stumble over what your eyes skip.
+## Step 3: Check every text
 
-And everything has to be **paused** while you're checking. It sounds obvious. But a campaign that's already running "just so we can see it" is a campaign that's live.
+9. **Facts.** Compare prices, dates, times, addresses and conditions with the landing page and the brief.
+10. **Names and spelling.** Read brand and product names separately, because spell checkers often ignore them.
+11. **Claims.** Confirm that every promise has evidence and that the page supports it.
+12. **All versions.** Read each headline and description, including the combinations in responsive ads.
+13. **Automatic changes.** Check which text, image or music enhancements the platform may apply.
 
-## Round 1: The money (4 checks)
+Verify dates against a calendar as well. The ad and page may agree on "Saturday, March 14", although that date falls on a Sunday in 2027.
 
-I begin here, because these are the mistakes that cost the most.
+::: prompt Text and fact check
+Check an ad campaign before launch. Look for errors and don't rewrite the texts.
 
-1. **The budget, digit by digit.** Is it $15 or $150? Per day or in total? Read it out loud.
-2. **The end date.** Is there one? If not, is that on purpose?
-3. **The sum.** Add up all the campaigns, times the days. Is that a number you've said yes to? Google may spend double your daily budget on a good day, and Meta up to 75% more, although it evens out later.
-4. **The card.** Does the account have a valid one, and is it the right one?
+All ad texts: [paste headlines, main texts, descriptions and buttons].
+Landing page text: [paste].
+Approved facts: [price, dates with weekdays, times, address, conditions].
 
-*Beatriz:* the Instagram campaign has $20 a day and **no end date**. She wanted to spend $200 for the class in March. That's mistake number one. Nobody would've noticed until the statement came.
+1. Create a table with every number, date, location and promise. Show what the ad, the page and the approved facts say, and mark differences.
+2. Check that each weekday matches its date in [year].
+3. List spelling errors and names written in more than one way.
+4. Combine the headlines in random pairs. Mark pairs that repeat themselves or could be misunderstood.
+5. List claims that aren't supported by the page.
 
-## Round 2: Who sees it (4 checks)
-
-5. **The place.** Open the map and look at it. Don't read the name, *look* at the map.
-6. **The kind of place.** Google's standard setting includes people who are only *interested* in a place. For something you have to go to, choose "presence".
-7. **Age and language.** Are they what you think they are?
-8. **Who shouldn't see it.** People who've booked already, if you can exclude them. And for search ads, words you don't want.
-
-*Beatriz:* the map shows Portland. **Portland, Oregon.** That's number two, it's about 3,000 miles to the class. And on Google it's set to "interest", which is number three. Somebody in Texas who dreams of Maine would have cost her two dollars.
-
-Don't laugh. There are 30-something Springfields.
-
-## Round 3: What it says (5 checks)
-
-9. **Every fact, against the page.** Price, date, time, address. Put them next to each other.
-10. **Spelling, names first.** Your own name is the word you check the least.
-11. **Any promise you can't prove.** "The best class in Maine", says who?
-12. **Every version.** Not only the main text. All 15 headlines, and any mix of them, because Google puts them together as it likes.
-13. **What the machine adds.** Platforms offer automatic changes to texts, pictures and music. Look at which switches are on.
-
-This is where AI's really good. It isn't tired, and it hasn't seen the text 40 times.
-
-::: prompt Be the annoying proofreader
-You're checking an ad campaign before it goes live. You didn't write it, and you don't have to be nice.
-
-Here are all texts from the campaign: [paste headlines, texts, descriptions, buttons].
-Here's the text of the page it links to: [paste].
-Here's what's true: [price, dates with weekdays, times, address, what's included, seats].
-
-1. Make a table of every fact in the ads (numbers, dates, places, promises) with: what the ad says, what the page says, what's true. Mark each difference, and check if dates and weekdays fit together.
-2. List spelling mistakes, and every name that's written in two different ways.
-3. Take the headlines and read them in random pairs. Which pairs sound silly or say the same thing twice?
-4. Which sentence is a promise that isn't proven on the page?
-
-Only list problems. No compliments, and don't rewrite anything.
+If you can't verify something, write "check manually".
 :::
 
-*Beatriz:* the ad says **$65**, the page says **$70**, since she raised the price in January. Number four. And both say **"Saturday, March 14"**. They match, so all's well? No. In 2027, March 14 is a Sunday. The class is on the 13th. That's number five, and you only find it if you compare with a *calendar*, and not just the ad with the page.
+## Step 4: Test the path from the ad to the order
 
-::: chat Sample chat, invented for this post
-Claude: Headline 4, "Your first bowl in 3 hours", and description 2, "Bowls are ready after two weeks in the kiln". Together it sounds like you take it home the same day, and then you don't.
-Beatriz: People really do ask about that.
-Claude: Then I'd put "pick it up two weeks later" in a sentence of its own.
-Beatriz: Fine. But the bowl's crooked anyway.
-Claude: That isn't in the ad either.
+This part can't be delegated completely to an AI. Use your phone and follow the same path as a customer.
+
+14. **Every link.** Open buttons, sitelinks and other links from the ad preview.
+15. **The first screen.** The page should show the advertised product or offer without scrolling.
+16. **The complete order.** Buy, book or submit the form. A page can load correctly while a date is unavailable or a payment method fails.
+17. **Tracking.** Check that the conversion arrives once, with the right value and currency.
+18. **Confirmation.** Verify the thank-you page and the email.
+
+Double counting often happens when an event fires on the button and again on the confirmation page. The reported cost per sale is then only half of the real figure.
+
+## Step 5: Check the design in each placement
+
+19. **All formats.** Look at feed, story, reel and search previews. Text, faces and prices shouldn't be cut off or covered by buttons.
+20. **A real phone.** Send the preview to a device. Small text that is readable on a monitor may not be readable there.
+21. **Without sound.** Watch the first two seconds of each video. The product or message should still be clear.
+
+For Google Search, use the Ad Preview and Diagnosis tool in Google Ads. It shows the ad for a selected location and device without adding an impression.
+
+## The complete checklist to copy
+
+::: prompt Launch review with 21 checks
+Go through this launch checklist with me, one point at a time. Ask for the current setting or evidence and wait for my answer. "Should be fine" isn't enough.
+
+BUDGET: 1 amount and type. 2 end date. 3 total cost. 4 account and payment method.
+AUDIENCE: 5 location on the map. 6 presence or interest. 7 age, language and special category. 8 exclusions.
+TEXT: 9 facts match the page. 10 names and spelling. 11 claims supported. 12 all versions. 13 automatic changes.
+PATH: 14 all links on a phone. 15 offer visible on the first screen. 16 test order completed. 17 conversion counted once with the right value. 18 confirmation received.
+DESIGN: 19 all placements. 20 real phone. 21 first two seconds without sound.
+
+At the end, create three lists: confirmed, not checked, must be corrected. If the third list isn't empty, advise me not to launch.
 :::
 
-## Round 4: The path (5 checks)
+### If an AI created the campaign
 
-You can't hand this one to an AI completely. Take your **phone**, switch off the wifi, and be a customer.
+Ask the assistant to read the settings back from the ad account. Its summary may describe what it planned and not what was saved.
 
-14. **Each link, by tapping.** From the ad preview and not from your bookmarks. Buttons, sitelinks, all of them.
-15. **The page in three seconds.** Does it show what the ad promised, without scrolling?
-16. **The whole way to the end.** Book the class. With a real card, and refund yourself after.
-17. **The counting.** Did that booking arrive in the ad account? Once, and with the right amount?
-18. **The thank-you.** Does an email come? Does it say something useful?
+::: prompt Read the campaign from the account
+Read campaign [name] directly from the ad account. Don't use information from earlier in this conversation.
 
-*Beatriz:* the link works. The page loads. She picks Saturday, and the calendar says... **"No dates available."** The class for March isn't in the booking system yet. Number six, and no link checker in the world would've found it, because technically everything's fine.
-
-She adds the class, books it, pays. In the ad account the booking arrives **twice**. That's number seven. The event fires on the button and again on the thank-you page. Meta would've told her that her ads work twice as well as they do, and she'd have believed it. Of course she would.
-
-## Round 5: How it looks (3 checks)
-
-19. **Each placement in the preview.** Feed, Story, Reel. Is there a button on top of the price? Is a head cut off?
-20. **On a real phone.** Send yourself the preview. The screen on your desk is a liar.
-21. **Without sound, without patience.** Watch it once, on mute, and scroll away after two seconds. What did you get?
-
-For the Google side, there's a preview tool inside Google Ads. It shows what your ad looks like for a search, without counting as a view. It's better than googling yourself, since that messes with your numbers.
-
-## The whole list, to copy
-
-::: prompt 21 checks before I press the button
-Go through this list with me, one point after the other. Ask me, wait for my answer, and don't accept "should be fine". If I say that, ask how I know.
-
-MONEY: 1 budget, per day or total. 2 end date. 3 sum of all campaigns. 4 card.
-PEOPLE: 5 map. 6 presence or interest. 7 age and language. 8 who's excluded.
-WORDS: 9 facts match the page. 10 names and spelling. 11 promises with proof. 12 all versions. 13 automatic changes on or off.
-PATH: 14 every link on a phone. 15 page shows the promise. 16 bought something myself. 17 counted once, right amount. 18 thank-you email.
-LOOKS: 19 each placement. 20 on a real phone. 21 muted, two seconds.
-
-At the end, show me three lists: checked, not checked, must be fixed.
-If there's anything on the third one, tell me not to go live, even if I argue.
+List the status, goal, budget and budget type, start and end dates, locations, age, language, links and all ad texts. Write "not available" for settings you can't read. Don't change anything.
 :::
 
-I like that last line. At eleven at night you'll argue.
+Compare the result with the brief and check any unavailable settings in the ad platform.
 
-### If an AI built the campaign
+## Step 6: Monitor the first 24 hours
 
-Then check one more thing: **did it do what it says it did?** Ask it to read the campaign *back from the ad account*, and not from memory. "Show me what's in the account now: name, status, budget, places, dates, links, texts." Then you compare it with what you wanted.
+- **After about one hour:** check whether each ad is active, in review or rejected. Google reviews most ads within one business day. Avoid small edits, because a changed ad may need another review.
+- **On the same day:** compare spend with the budget and check that clicks come from the intended area. No spend at all also needs an explanation.
+- **On the next day:** compare conversions in the ad account with orders in your own system.
 
-An AI that tells you "All set, budget is $20!" is describing its plan. The account is what counts.
+One day isn't enough to judge performance. Use it only to confirm that the campaign works technically.
 
-## The first 24 hours
+::: prompt Check after 24 hours
+My campaign has been active for one day. Read the data without making changes.
 
-You press the button. Now you've got three appointments, and between them you don't look.
+1. Show the status of every campaign and ad and any review problems.
+2. Compare spend with the planned budget.
+3. Check that the links open.
+4. Compare tracked conversions with [number] actual orders.
+5. List anything you can't access.
 
-**After an hour or so:** Is it in review, is it running, or was it rejected? Google says that most ads are checked within one working day. If it's been more than two full days, look at the status. Edits send an ad back to the start of the line, so don't fix commas now.
-
-**The same evening:** Is it spending? Zero is as suspicious as all of it at once. Do the clicks come from the place on the map?
-
-**The next day:** Do visits and bookings show up in both places, in the ad account and in your own system? One booking in the calendar and one in the ad account is a good day.
-
-And what you *don't* look at is if it's "working". It's been a day. It's a baby.
-
-::: prompt A calm look after 24 hours
-My campaign has been live for one day. Only read, don't change anything.
-
-Tell me:
-1. Status of each campaign and ad. Is anything rejected, limited or still in review?
-2. Money spent compared to the daily budget.
-3. Where the clicks came from. Is anything outside of [place]?
-4. Did tracking record anything? How does that compare to [number of real bookings]?
-5. Any link that doesn't open?
-
-Don't judge results, one day is too short. If all five are fine, just say "Go to bed."
+Don't evaluate the performance yet.
 :::
 
-## 13 tools that look before you leap
+## Common problems
 
-No tool does all 21. Most do one round very well. I put them together from their documents and price pages, I didn't send Beatriz's seven mistakes through all of them. It'd make a nice competition, though.
+- **The ad stays in review:** check for policy notices and wait at least one full business day. Contact support if there's no decision after several days.
+- **The campaign is active but doesn't spend:** review the bid limit, audience size, schedule and payment status.
+- **Clicks arrive but no conversions:** complete another test order on the device type with the most clicks.
+- **The preview differs from the live ad:** check automatic enhancements and dynamic text.
+- **The review takes too long:** limit the full checklist to new campaigns. For small edits, repeat only the affected checks and the link test.
+
+## 13 tools for checking a campaign
+
+No single tool covers all 21 points. Choose one for the area where mistakes would cost you the most.
 
 ::: names
 :::
 
-## For money and settings
+## Tools for budgets and settings
 
 ::: tool googleadseditor
-best: Seeing all of your Google settings in one table
-how: Open the campaign offline and press the check button before you post it
-In the free Google Ads Editor you see budgets, places, dates and links in columns. A place that doesn't belong there stands out. Before anything goes online, it checks for mistakes, such as a headline that's too long or a field that's empty.
-+ Checks the rules before Google does
-+ Nothing's live until you post
-- Doesn't know that you meant Maine
-- Only for Google
-overall: Overall, perfect for round 1 and 2 if you're on Google.
+best: Reviewing many Google campaigns before they're posted
+Google Ads Editor is a free desktop program for creating and changing Google Ads campaigns. You work on a downloaded copy of the account and publish the changes when they're complete.
+The separate posting step makes it useful for a launch review. Sort all campaigns in one table and compare budgets, networks, locations, languages and final URLs. Unusual values are easier to see there than on individual settings pages. The check function reports technical errors, such as headlines that are too long, before you post. It won't recognize a wrong city or an outdated price, so you still need the brief for comparison.
+* **Bulk view:** displays settings from many campaigns together.
+* **Error check:** finds invalid or incomplete entries before publication.
+* **Export for review:** lets a colleague examine the changes.
++ **Unpublished by default:** mistakes can be corrected before they reach the account.
++ **Efficient for large launches:** filters and bulk edits reduce repeated work.
+- **Desktop installation:** the program has to be downloaded and updated.
+- **No content assessment:** technically valid mistakes aren't reported.
+overall: Google Ads Editor is a good review tool for large search accounts. For one small campaign, the normal settings pages are sufficient.
 :::
 
 ::: tool trueclicks
-best: A second pair of eyes on a Google account, for free
-how: Connect the account and read the list of warnings
-TrueClicks audits accounts with more than 150 checks and then keeps an eye on them. It tells you when a page doesn't load or conversions stop. So it's half for before and half for after.
-It's free as long as you spend under $50,000 a month. (Beatriz has some room left there.)
-+ Goes on checking after the launch
-+ Google and Microsoft in depth
-- Meta only gets simple alerts
-- Many of its tips are for bigger accounts
-overall: Overall, switch it on once and let it worry for you.
+best: Checking Google and Microsoft accounts against best practices
+TrueClicks audits, monitors and optimizes Google Ads and Microsoft Ads accounts. It's made for agencies, in-house teams and companies that want to assess the work of a service provider.
+More than 100 rules check account structure, settings, ads, budgets and tracking. The result is a score with prioritized recommendations, and some issues can be corrected in bulk. For a launch, use it to verify that the new campaign follows the same standards as the rest of the account. Many checks become more informative after the campaign has collected data. Access is free for up to $50,000 of monthly ad spend.
+* **Account score:** summarizes how well best practices are followed.
+* **Budget monitoring:** compares spend with the planned pace.
+* **Bulk fixes:** correct the same issue in several campaigns.
++ **Generous free tier:** most small and medium-sized accounts are below the limit.
++ **Prioritized findings:** important problems appear first.
+- **No social ad accounts:** Meta and TikTok need another check.
+- **Doesn't know your brief:** it can't tell whether an offer or location is the intended one.
+overall: TrueClicks is a valuable second opinion for search campaigns. It should complement a manual check of facts and dates.
 :::
 
 ::: tool adkit
-best: A draft that somebody else has to release
-how: The AI builds, a person reads, and only then it goes out
-AdKit has real drafts for nine ad platforms. You can set it so that the AI may only prepare them. The checking gets its own place that way, and it isn't something you do if there's time.
-Turn that setting on at the beginning, because it isn't by default. From $29 a month, billed for the year.
-+ Building and releasing are separated
-+ Works for several platforms
-- It doesn't check the content, you do
-- Trial, but no free plan
-overall: Overall, for teams with a history of "Who put that live?"
+best: Holding campaigns as drafts until a second person approves them
+AdKit connects Claude, ChatGPT and other AI agents to nine ad platforms. New campaigns and edits are saved as drafts in AdKit before they're published.
+The draft list shows the planned changes with values such as budget, audience and placement. A colleague can compare them with the brief and publish or reject each item. Set the agent's access to "Drafts only", since new projects may allow publishing. This creates a clear separation between building and approval. The person still needs to test the landing page and tracking. Plans start at $49 a month, or $29 on yearly billing, after a 7-day trial.
+* **Draft review:** lists new campaigns and edits with their key settings.
+* **Access levels:** limit the agent for each ad account.
+* **Team access:** lets another person complete the approval.
++ **Built-in second review:** the draft is available outside the original chat.
++ **Applies to several platforms:** the approval process stays the same.
+- **Setting needs attention:** drafts-only access should be activated at the beginning.
+- **No free plan:** you pay after the trial even for occasional launches.
+overall: AdKit suits teams that build campaigns with AI and want a separate approval step. If you create ads directly in each platform, it adds an unnecessary system.
 :::
 
 ::: tool mango
-best: Reading the campaign back in plain words
-how: "Show me what's really in the account, and compare it with this list"
-With Punchy Mango, you check from ChatGPT, Claude or Cursor (now Grok Build). It reads the campaign out of the ad account, for ten platforms, so you can put the 21 points right next to it. It finds broken links, rejected ads and problems with tracking. And what it builds itself is paused, one hundred percent of the time, until you've said yes.
-So it's good for rounds 1 to 3 and for the look after 24 hours. It can't book a class for you, though, and it can't tap on a phone. Round 4 is still yours. There's no approval by a second person either, since there are no team logins.
-+ All platforms in one conversation
-+ Its own campaigns never start by accident
-- Won't test the checkout
-- No second signature
-overall: Overall, a good reader for the list. The thumb has to be your own.
+best: Reading campaign settings back in plain language
+Punchy Mango is an AI agent for ad accounts on ten platforms and works in ChatGPT, Claude and Cursor (now Grok Build). It creates campaigns, checks accounts and makes ad images and videos.
+Its campaigns are always paused after creation, so there's time for the review. Ask it to read the budget, dates, links and texts from the account and compare them with your brief. It can also find broken links, rejected ads and tracking problems. After the launch, it checks spend and results when you ask. It can't show geographic results or place a test order, so check the location report in the ad platform and complete the purchase yourself.
+* **Account read-back:** retrieves the current campaign data for comparison.
+* **Technical check:** covers links, rejections and tracking.
+* **Approved corrections:** changes a budget or setting after your confirmation.
++ **Paused by default:** new campaigns can't start before you activate them.
++ **Budget protection:** a daily limit of $50 per account applies until you raise it.
+- **Not every setting is covered:** advanced options have to be checked in the ad platform.
+- **Uses tasks on Free:** the plan includes 15 a month for one ad account.
+overall: Punchy Mango is helpful for individuals who launch on several platforms and want the settings summarized. It supports the checklist but doesn't replace a customer test.
 :::
 
-## For the words
+## Tools for texts and approvals
 
 ::: tool grammarly
-best: Typos you've read 40 times
-how: Paste all headlines into one document and look at the red lines
-The free version finds spelling and grammar mistakes, nearly everywhere you type. It'll complain about short ad sentences. Ignore that, and look at the real mistakes.
-+ Free for this
-+ Works in the browser, so it's there already
-- Doesn't know that it's $70 now
-- Thinks "Wobble" is a mistake, maybe
-overall: Overall, two minutes for check number ten.
+best: Finding spelling and language errors in ad texts
+Grammarly checks spelling, grammar and tone in browsers, documents and many other text fields. It also offers rewriting functions and works for individuals and teams.
+Use it for check 10 after the content is final. The free version is enough to find typing errors in headlines, descriptions and landing pages. Ads often contain short sentence fragments, so you can ignore suggestions that change an intentional style. Grammarly doesn't know whether a price or date is correct. Pro costs $12 a month on yearly billing, or $30 month to month, and adds full sentence rewrites and brand tone functions.
+* **Spelling and grammar check:** marks errors while you write.
+* **Tone detection:** shows how the text may be perceived.
+* **Browser extension:** works directly in many ad and website forms.
++ **Free for the main purpose:** no upgrade is needed for spelling.
++ **Little setup:** it checks text where you already write.
+- **No fact checking:** it can't compare an ad with the approved offer.
+- **Unsuitable suggestions:** advertising language often breaks standard rules.
+overall: Grammarly is a useful final language check for every ad. Combine it with the fact-check prompt in step 3.
 :::
 
 ::: tool ziflow
-best: When three people have to say yes
-how: Upload the ad, they comment right on the picture, and you see who's missing
-Ziflow is made for approvals. Pictures, videos and pages go in, people write on them, and at the end there's a clear "approved" with a name.
-The free plan has one round. If you want two after each other, for example first design and then legal, it's $199 a month when you pay by the year.
-+ No more "I thought *you* checked it"
-+ Reviewers don't pay
-- From zero to $199 is a big step
-- Only looks at the ad, not at budget or place
-overall: Overall, for agencies and companies with a lawyer.
+best: Documented approvals with several reviewers
+Ziflow is an online proofing platform for images, videos, documents and websites. Reviewers place comments directly on the content, compare versions and record an approval.
+It's suitable when marketing, legal and a client have to approve an ad in a fixed order. ReviewAI can verify repeated checklist items such as required statements or brand rules. The free plan includes two users, unlimited reviewers and one workflow stage. Two consecutive approval stages require Standard at $199 a month on yearly billing. Ziflow reviews the creative material. It doesn't check budgets, targeting or conversion tracking in the ad account.
+* **Markup tools:** connect comments to a position or video time.
+* **Workflow stages:** forward content after the previous approval.
+* **Version comparison:** shows changes between two proofs.
++ **Clear responsibility:** each decision is linked to a person.
++ **Free external reviewers:** clients don't need a paid seat.
+- **Large step from the free plan:** multi-stage approval is costly for small teams.
+- **Creative only:** campaign settings need a separate review.
+overall: Ziflow fits agencies and regulated companies with formal approvals. Two people can usually manage with a shared document.
 :::
 
-## For the path
+## Tools for links and the customer path
 
 ::: tool drlinkcheck
-best: Pages that say "all okay" and aren't
-how: Give it your site, and look at the "soft errors"
-Some pages are gone but still tell the browser that everything's fine. Dr. Link Check looks for those, and it warns you about links to dangerous sites as well.
-A check by hand is free. If you want it done on its own, it starts at $13 a month.
-+ Finds what simple checkers miss
-+ Free for one look
-- It crawls your website and not your ads
-- Wouldn't have found the empty calendar
-overall: Overall, good to run a few days before, when there's time to repair things.
+best: Finding broken links on the landing page and website
+Dr. Link Check crawls websites and reports broken links, faulty redirects and links to harmful pages. It's an online service and doesn't connect to your ad account.
+Run it on the website before the launch to find problems behind the first page, for example a missing size guide or terms page. The soft error check also finds pages that display an error message but technically report a successful response. Enter an unlinked campaign page separately, because the crawler only follows links it can find. The free Lite plan covers one-time checks for two websites with up to 1,500 links each. Scheduled checks start at $13 a month.
+* **Soft 404 detection:** identifies error pages with an incorrect status.
+* **Malicious link check:** warns about dangerous destinations.
+* **CSV and PDF reports:** document the results for a developer.
++ **Useful free version:** sufficient for many small websites.
++ **Checks deeper pages:** it goes beyond the ad's destination URL.
+- **No campaign connection:** sitelinks and ad URLs aren't imported.
+- **Doesn't test functions:** forms, carts and calendars can still fail.
+overall: Use Dr. Link Check when an ad leads to a website with many pages. For Google Ads URLs, combine it with Google's own script.
 :::
 
 ::: tool googlelinkchecker
-best: Every link in a big Google account
-how: Copy Google's script into the account, once
-It's a free script by Google. It opens the links of your ads, keywords and sitelinks, writes a list, and sends you an email if something's broken. You need to copy some code, but Google explains each step.
-There's [a longer post on link checkers](/blog/best-tools-for-finding-broken-links-in-ads) if yours is the messy kind of account.
-+ Sitelinks are included
-+ Goes on working after the launch
-- Google Ads only
-- Not worth it for one ad
-overall: Overall, from about 20 links on, it's faster than your thumb.
+best: Checking all destination links in a Google Ads account
+Google Ads Link Checker is a free script from Google. It opens the URLs of ads, keywords and sitelinks, records the responses in a spreadsheet and can email you about errors.
+Copy the script into the account, connect the spreadsheet template and choose what to check. For this review, include paused items, because the new campaign isn't active yet. The documentation says most users normally exclude them. You can define valid response codes and add texts that indicate a hidden error. Schedule the script afterwards to find pages that fail during the campaign. Large accounts may need several runs, and the script saves its progress.
+* **Three URL types:** covers ads, keywords and sitelinks.
+* **Email reports:** can be sent after each run or complete analysis.
+* **Custom error texts:** help recognize pages with a misleading status.
++ **Based on the ad account:** you don't need to collect URLs manually.
++ **Free ongoing checks:** the schedule continues after launch.
+- **Google Ads only:** Meta and other platforms aren't included.
+- **Script setup:** beginners need time to follow the instructions.
+overall: Every larger Google Ads account can benefit from this script. For two or three links, a manual test takes less time.
 :::
 
 ::: tool checkly
-best: Having a robot book the class every morning
-how: Somebody writes the steps once, and it clicks through them every day
-With Checkly, a real browser goes the whole way. Open the page, choose Saturday, click on book. If the calendar's empty, you get a message. So this is the one that could have found mistake six.
-But the steps are written in code. The free plan has 1,000 browser runs a month.
-+ Tests the way and not only the door
-+ Also on the days after
-- You need someone who writes code
-- Has to be repaired when your page changes
-overall: Overall, for shops where a broken checkout costs real money in an hour.
+best: Testing bookings or checkouts automatically
+Checkly monitors websites and APIs from more than 20 locations. A browser check follows defined steps, such as selecting a product, adding it to the cart and opening the checkout.
+It addresses check 16. A link checker can confirm that a booking page loads, while Checkly can detect that no date is available. The tests are based on Playwright code, although an AI agent can help write them. Run them once before the launch and then on a schedule during the campaign. The free Hobby plan includes 1,000 browser runs a month. One run every hour uses about 720, so a higher frequency soon requires Starter at $24 a month on yearly billing.
+* **Browser checks:** simulate a customer's path through the site.
+* **Multiple locations:** show regional availability problems.
+* **Alerts:** send failures by email, Slack or webhook on all plans.
++ **Tests real functions:** it checks more than the server's response.
++ **Protects the running campaign:** problems can be found between manual checks.
+- **Requires code:** setup and changes need technical knowledge.
+- **Maintenance:** a redesign can cause a test to fail.
+overall: Checkly is suitable for companies with a developer and a business-critical checkout. Small campaigns can use a manual test order.
 :::
 
-## For the counting
+## Tools for tracking
 
 ::: tool metapixelhelper
-best: Finding the booking that counts twice
-how: Keep it open while you book, and count the "Purchase" events
-Meta's browser helper is called Meta Ads Data Advisor these days. It shows what each page sends to Meta. One booking, one event, with the right price. Beatriz would've seen two.
-+ Free, straight from Meta
-+ You see it while it's happening
-- Bad ratings from some users
-- Doesn't look at Google's tags
-overall: Overall, a must before each first campaign on Instagram.
+best: Verifying Meta events during a test purchase
+Meta Ads Data Advisor is the current name of Meta Pixel Helper. The free Chrome extension displays Meta events on a website, flags problems and can support the setup of the pixel and Conversions API.
+Keep it open during checks 16 and 17. Note the event name and value on each page. A Purchase event on the button and another on the confirmation page suggests double counting, unless both are browser and server versions with the same event ID. Then confirm the final result in Events Manager. Setup functions can make changes after your approval, but the review itself only needs the event display.
+* **Event display:** shows names and parameters on the current page.
+* **Error messages:** indicate missing or invalid information.
+* **Repair functions:** help correct supported integrations.
++ **Immediate result:** events appear while you complete the order.
++ **No subscription:** Meta provides the extension for free.
+- **One page at a time:** you have to follow the full path manually.
+- **Meta events only:** Google and TikTok need other tools.
+overall: Use this extension before every Meta campaign with a conversion goal. For Google conversions, continue with Tag Assistant.
 :::
 
 ::: tool tagassistant
-best: The same for Google
-how: Enter your page, book the class, and look at the list of events
-Google's Tag Assistant opens your page in a second window and writes down what gets sent. If something's off, you can send a link with the whole session to the person who built the page.
-+ Free
-+ Easy to share a problem
-- Google's tags only
-- Its words aren't Beatriz's words
-overall: Overall, together with Meta's helper you've got check 17 covered.
+best: Checking Google tags and consent settings
+Google Tag Assistant helps verify Google tags, Tag Manager containers and events. It opens your website in a debug session and records which tags fire as you move through the pages.
+Complete the same test order and check that the Google Ads conversion fires once. The tool also shows problems with consent settings, missing tags and untagged pages. You can export or share the session, which gives a developer the full sequence of events. Note that conversions may take several hours to appear in Google Ads reports, although Tag Assistant already displays them. The Chrome extension adds further functions but the web version is free as well.
+* **Live debugging:** displays events and data for each step.
+* **Tag coverage:** lists pages with and without a Google tag.
+* **Shareable sessions:** send technical evidence to another person.
++ **Official and free:** it supports the current Google tag formats.
++ **Clear event order:** duplicate and missing events are visible.
+- **Google products only:** other ad pixels aren't covered.
+- **Technical terms:** beginners may need support to interpret the result.
+overall: Tag Assistant belongs in every launch review for Google Ads. It verifies the tag, while Google Ads confirms the recorded conversion later.
 :::
 
-## For how it looks
+## Previews in the ad platforms
 
 ::: tool metaads
-best: Seeing your ad in all the places where it'll show up
-how: Open the preview, go through feed, Story and Reel, and send one to your phone
-Ads Manager shows a preview for every placement, and there's a switch that marks the areas where Meta puts its own buttons. That's also the place for check 13. Go through the automatic changes one by one.
-+ The preview is the real thing
-+ Free
-- The switches are spread over several places
-- You have to do it for each ad
-overall: Overall, nobody shows you Instagram better than Instagram.
+best: Checking every Facebook and Instagram placement
+Meta Ads Manager includes the final settings and previews for Facebook, Instagram and other Meta placements. There's no extra charge for its review functions.
+Open the ad and switch through feed, stories and reels. The safe zone display shows which parts remain visible around buttons and profile information. You can upload a different image for each format if important content is cut off. Then send the preview to your phone. Review the Advantage+ creative section at the same time, because active options can add music, change the image or combine texts. Check the audience map and lifetime budget before you publish.
+* **Placement previews:** show the ad in the selected formats.
+* **Safe zone guide:** marks areas covered by the interface.
+* **Creative options:** list the automatic changes and their status.
++ **Closest to the live ad:** the preview uses the actual campaign settings.
++ **Direct correction:** errors can be fixed on the same screen.
+- **Many combinations:** a dynamic ad can appear in more versions than you can review.
+- **Settings are distributed:** campaign, ad set and ad need separate checks.
+overall: Complete the final review of any Meta campaign in Ads Manager, even if another tool created it. It's the only place with all relevant settings.
 :::
 
 ::: tool googleads
-best: Looking at your search ad without hurting your numbers
-how: The preview and diagnosis tool, with the search and the place
-It's under Tools. You type in a search and a location, and you see the results page with your ad, or a reason why it isn't there. That's helpful on the first day, when you can't find yourself.
-The review status is next to each ad in your normal list of ads.
-+ Explains why an ad isn't showing
-+ Doesn't count as a view
-- Paused ads don't show up in it
-- Some of the reasons are hard to understand
-overall: Overall, much better than searching for yourself 20 times.
+best: Previewing search ads and diagnosing delivery
+Google Ads contains the settings, reviews and diagnostics for Google campaigns. Its Ad Preview and Diagnosis tool shows whether an ad appears for a selected search, language, location and device.
+Use it after approval to test important keywords without generating artificial impressions. If an ad doesn't appear, the tool gives a reason, such as budget, targeting or review status. Before the launch, read all headlines and descriptions in the ad editor, since responsive search ads can combine them in different ways. Check location options in the campaign settings, where presence and interest are defined.
+* **Ad preview:** displays the search result for chosen conditions.
+* **Delivery diagnosis:** explains why an ad isn't shown.
+* **Policy details:** list the reason for a rejection or limitation.
++ **No effect on statistics:** test searches don't count as impressions.
++ **Direct status information:** review decisions come from Google.
+- **Not all combinations are visible:** responsive ads can vary in each search.
+- **Default settings need attention:** location and network options may be broader than intended.
+overall: Use the preview and diagnosis functions for every new search campaign. They confirm delivery but don't verify the facts in your ad.
 :::
 
-## If you've only got ten minutes
+## If you have limited time
 
-- **Two things, whatever happens:** the budget with its end date, and one real booking on your phone.
-- **You've got a colleague:** give them the phone, say nothing, and watch their face.
-- **You're alone and tired:** the prompt with the 21 points. And then sleep.
-- **You run several platforms:** let Punchy Mango read all of it back to you.
-- **You're scared of links:** Google's script, or Dr. Link Check.
-- **You have a boss, a lawyer and a client:** Ziflow.
+- **You have five minutes:** check the budget with its end date, the location on the map and one complete order on a phone.
+- **You work alone:** use the 21-point prompt and review the campaign on the next day.
+- **You launch large Google campaigns:** use Google Ads Editor for settings and the Link Checker script for URLs.
+- **You build campaigns with AI:** choose AdKit for a separate draft review or Punchy Mango for paused campaigns and account checks.
+- **Several departments have to approve the ad:** use Ziflow.
+- **The checkout changes often:** ask a developer to set up Checkly.
 
-I think checking will soon be the bigger half of the job. An AI can build a campaign in two minutes now. It takes 25 to check it, and that feels unfair, like it takes longer to read the menu than to eat. But the building was never the dangerous part.
+You can find more options for destination URLs in our comparison of [tools for finding broken links in ads](/blog/best-tools-for-finding-broken-links-in-ads).
 
-So, did you find all seven? If you stopped at the map, you're in good company. Next time, check the flaps. Mustache optional.
+## FAQ
+
+### What should an ad campaign launch checklist include?
+
+It should cover the budget, dates, account, audience, exclusions, texts, links, checkout, conversion tracking and previews. Name one person who confirms each area. Keep the completed list, so you can trace errors later.
+
+### How long does ad review take?
+
+Google says most ads are reviewed within one business day. Other platforms use similar processes, but individual ads can take longer. Submit an important campaign several days before the planned start.
+
+### Can AI check a campaign before launch?
+
+AI is useful for comparing texts, dates and settings with a brief. It may not see every setting and can describe a planned value as if it were saved. Test links, orders and mobile previews yourself.
+
+### How do I know that conversion tracking works?
+
+Place a real test order and check the event in the browser tool of the ad platform. Then confirm that the ad account records one conversion with the correct value. Compare the first actual orders with your store on the next day.
+
+### Can I edit a campaign after it goes live?
+
+Yes, but some edits trigger a new review or affect the learning phase. Correct factual errors immediately. Collect smaller changes and apply them together once enough data is available.

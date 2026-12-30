@@ -3,331 +3,363 @@ title: How to set up ads for a seasonal sale
 keyword: seasonal sale ad campaign
 kind: How to
 live: 2027-02-21T03:41:00Z
-desc: Set up a seasonal sale ad campaign that starts and stops on time. A countdown plan, the budget math, three phases of ads, and 12 tools.
+desc: Set up a seasonal sale ad campaign with the right budget, start and end times, three phases of ads and a shutdown checklist. Includes prompts and 12 tools.
 ---
-You've met this ad. It says "LAST CHANCE, ENDS SUNDAY", and it's Wednesday. You click, and the shop's page is very calm about it and shows you the normal price.
+A seasonal sale leaves little time to correct mistakes. Ads need approval before the start, prices have to change on the website and in the ads at the same moment, and everything must return to normal when the sale ends.
 
-They probably didn't want to trick you. Someone set up a sale, was exhausted by Sunday night, and forgot about the fourth ad in the third campaign.
+Many problems occur at the end. An ad that still promises a discount after the sale costs money, disappoints visitors and can break the ad platform's rules.
 
-That's what a sale is like. The start gets all the love. There's a design, there's a countdown, there are discussions about the shade of red. And the end is one tired person with a phone who's trying to remember what they've switched on.
+This guide explains how to plan the dates, calculate the budget, prepare ads for each phase and shut the campaign down properly. It uses a ten-day sale as an example. The second part covers 12 tools and is based on the companies' product pages, help articles and prices from December 2026.
 
-So we're going to plan this from the back. First how it ends, then what it's allowed to cost, then the ads. You'll get a countdown that you can use for any season, some prompts, and 12 tools for the different bits.
+## What you need before you start
 
-## Forty boats and no room
+- **The exact start and end:** include the time and the time zone.
+- **Your costs per unit:** product, shipping, payment fees and expected returns.
+- **The available stock:** decide what happens if it sells out early.
+- **Access to the website, ad accounts and email tool:** all three show the offer.
+- **A responsible person and a deputy:** both should be available on the last evening.
+- **Results from the previous sale, if you have them:** orders by day and cost per order.
 
-**Soggy Bottom Boats** sells inflatable kayaks, online and from a barn near a lake. It's an invented shop with a very real problem. The warm season's nearly over, there are 40 kayaks left, and the barn is needed for something else.
+## Step 1: Plan the end of the sale first
 
-A kayak costs $340. Theo, the owner, wants to sell them for $249. He's got ten days and about $1,000 for ads.
+Write down the end as a complete time, for example Sunday, 11:59 pm Eastern. Then check the time zone of every ad account, because scheduled times follow the account and not your location. In an account set to Pacific time, that sale has to end at 8:59 pm.
 
-## Work out the end first
+Next, create a spreadsheet for every place where the offer appears. Use these columns:
 
-Write these down before you design anything:
+| Location | Sale content | Start | End | Restore to | Responsible |
+|---|---|---|---|---|---|
+| Product page | Price $90 | Fri 8:00 am | Sun 11:59 pm | $120 | Name |
+| Meta campaign | Three sale ads | Fri 9:00 am | Sun 11:59 pm | Regular campaign on | Name |
+| Website banner | Sale notice | Fri 8:00 am | Sun 11:59 pm | Remove | Name |
 
-1. **The last minute.** Not "Sunday". *Sunday, 11:59 pm, Eastern time.* Ad platforms use the time zone of your ad account. If yours was set up from another city, the sale ends at a funny hour.
-2. **What happens if you run out early.** Forty kayaks could be gone by day six. Do the ads stop? Do they switch to paddles?
-3. **Who turns it off.** One name. And a second name, for the case that the first one's on the lake.
-4. **Everything that has to be switched back.** Prices, banner, pop-up, the link in your profile, emails that go out by themselves, and each single ad.
+Add pop-ups, automatic emails, profile links, marketplace listings and Google promotion assets. Enter a new row whenever you place the offer somewhere. The list becomes your shutdown checklist.
 
-Number four's a list that you make *while you're building*. Every time you put the sale somewhere, you add a line. On the last evening you go through it from top to bottom. It's not genius, it's a grocery list. But nobody ever does it.
+## Step 2: Recalculate the maximum cost per sale
 
-## The math that spoils the mood
+A discount reduces your margin by more than the percentage in the ad. In this example, a product costs $60 including shipping and fees:
 
-A discount doesn't come out of the price. It comes out of what's *left*.
+| | Normal price | Sale price |
+|---|---|---|
+| Price | $120 | $90 |
+| Costs | $60 | $60 |
+| Left before ads | $60 | $30 |
 
-- Normal: $340, minus $190 for the boat and shipping. **$150 left.**
-- On sale: $249, minus the same $190. **$59 left.**
+The price falls by 25%, but the amount available for advertising and profit falls by 50%. A cost per sale of $40 is profitable at the normal price and loses $10 during the sale.
 
-The price went down by 27%. What's left went down by 61%. So an ad that was fine at $70 for one sale loses money in the sale. A lot of people keep their old cost target in a sale and wonder in October where the money went.
+With 60 units in stock and an ad budget of $900, you'd spend $15 per unit and keep $15. You'd also need to sell twice as many units as usual to earn the same amount before ads.
 
-For Theo it means this: $1,000 for 40 boats is $25 each. That leaves him $34 for every boat, and an empty barn. He can live with that. At $59 per sale he's doing it for fun.
+Consider alternatives to a lower price. A free accessory that costs you $8 but sells for $25 may be attractive to customers and leave you with $52 per order.
 
-::: prompt Do the sale math with me
-I'm planning a sale. Check if it makes sense.
+::: prompt Sale calculation
+Check the numbers for a planned sale.
 
-Normal price: [ ]. Sale price: [ ]. Cost per piece with shipping and fees: [ ]. Pieces in stock: [ ]. Ad budget: [ ].
+Normal price: [ ]. Sale price: [ ]. Cost per unit with shipping and fees: [ ]. Units in stock: [ ]. Ad budget: [ ].
 
-1. What's left per piece, before and in the sale?
-2. How many more pieces do I have to sell to earn the same as normally?
-3. The most I can pay in ads for one sale before I lose money.
-4. What if I offer something else and not a lower price, like a free paddle that costs me [ ]?
-5. If I sell everything after half the time, what happens with the rest of the budget?
+1. What's left per unit before ads, at the normal price and at the sale price?
+2. How many more units must I sell to earn the same total?
+3. What is the highest cost per sale before I lose money?
+4. Compare the discount with a free extra that costs me [ ].
+5. What should happen to the remaining budget if the stock sells out halfway through?
 
-Show every step. Round against me, not for me.
+Show each step and round costs up.
 :::
 
-Question four is my favorite. A paddle that costs Theo $14 looks like $45 to a customer. That's a better deal for everyone than another $45 off.
+## Step 3: Check that the offer is honest
 
-## Is the old price a real one?
+In the US, the FTC's guides on pricing require a crossed-out former price to be genuine. The product should have been offered at that price for a reasonable period. Raising the price briefly to advertise a larger discount is considered deceptive. In the EU, a price reduction generally has to show the lowest price of the previous 30 days.
 
-A quick word on honesty, because sales are where shops get in trouble.
+The same principle applies to deadlines and stock. Only write "3 left" if three units are left, and end the sale on the announced date. For campaigns in several countries, ask a local expert about additional rules.
 
-In the US, the FTC has a guide on this. A crossed-out price has to be a real one, which you really asked for, for a decent amount of time. Putting it up for a few days so you can cut it afterwards is the exact example they give for what's not okay. In the EU, a price reduction has to show the lowest price of the last 30 days.
+## Step 4: Prepare ads for three phases (10 days before)
 
-And the small dishonest things count, too. If it says "only 3 left", there should be three. If it says "ends Sunday", it ends on Sunday. A sale that gets "extended due to popular demand" each time isn't a sale. It's the price.
+One ad for the entire sale loses attention after a few days. Prepare separate ads for each phase:
 
-## The countdown
+1. **Start, days 1 to 3:** state the offer, the reason and the end date. Example: "Winter stock clearance: $90 instead of $120 until Sunday, March 14."
+2. **Middle, days 4 to 8:** answer common questions about size, delivery, use or returns. Mention the price at the end.
+3. **End, days 9 and 10:** state the deadline and the remaining stock, provided that both are correct.
 
-Here's the plan for a sale of ten days. For a bigger one, start everything earlier.
+Review your best ad from the past three months as well. It has already shown that customers understand the message, so a version with the sale price is a reasonable first ad.
 
-### 14 days before: look at last year
+::: prompt Ads for three sale phases
+Write ads for a sale of [product].
 
-What sold, on which days, from which ads? If you've got no last year, look at when people start searching for the topic, and when it drops.
+Normal price: [ ]. Sale price: [ ]. Start: [date, time, time zone]. End: [date, time, time zone].
+Reason for the sale: [ ]. Three questions customers ask before they buy: [ ].
 
-Also: which ad has worked in the last three months, without any sale? You'll need that one. **The best sale ad is often your best normal ad with a new price on it.** People already get it.
+Write three ads each for the start, middle and end.
+- Start: reason, price and end date.
+- Middle: answer one customer question per ad, then state the price and end date.
+- End: up to 12 words, with a placeholder for the remaining stock.
 
-### 10 days before: build three kinds of ads
-
-One ad for the whole sale gets old by day four. I'd make three, for three moods:
-
-1. **The start (days 1 to 3).** The news and the reason. *"40 kayaks, one barn, no room. $249 until Sunday the 14th."*
-2. **The middle (days 4 to 8).** This is the boring part, and most sales just go silent here. Don't repeat the discount, answer the doubts. *"Fits in a trunk. Ready in eight minutes. Still $249."*
-3. **The end (days 9 and 10).** Short, and true. *"Tomorrow it's $340 again. 6 left."*
-
-A reason makes such a difference. "End of season sale" sounds like everybody. "I need the barn" sounds like Theo.
-
-::: prompt Three phases, nine ads
-Write the ads for my sale.
-
-Product: [ ]. Normal price: [ ], sale price: [ ]. Starts: [date, time, zone]. Ends: [date, time, zone].
-The *real* reason for the sale: [ ].
-What people ask before they buy: [three doubts].
-
-Write three ads for each phase: start, middle, end.
-- Start: the reason and the price.
-- Middle: each ad answers one doubt. The price comes at the end.
-- End: under 12 words, only facts that are true on that day.
-
-Headline up to 40 characters, text up to 125. The end date is in every ad of the first two phases.
-Don't write "hurry", "don't miss out", "massive" or "biggest sale ever". No numbers that I haven't given you.
-At the end, make a list of all the places where a date or a price shows up, so I can check them.
+Headlines may have up to 40 characters and main texts up to 125. Use only the facts above and avoid exaggerated urgency.
+Finish with a table of every date and price you used, so I can check them.
 :::
 
-### 7 days before: page and tracking
+## Step 5: Prepare the page and the tracking (7 days before)
 
-The page has to show the same price and the same date as the ad. Google's rules want that as well: if an ad says "limited time offer", people have to find that offer on the page.
+The landing page must show the same price, conditions and end date as the ad. Google requires promoted offers to be available and easy to find on the page.
 
-It sounds logical, but there's a catch. The page can't show the sale price a week early. So prepare a hidden version, or plan the switch for the start time, and do the check right after it.
+Prepare the sale version without publishing it. Schedule the price change or assign a person to do it at a fixed time. Then place a test order and confirm that the purchase is recorded with the correct value.
 
-### 5 days before: build it, paused, and send it in
+## Step 6: Build and submit the campaigns (5 days before)
 
-Set up the campaigns now, with start and end dates, and leave them off. Ads get checked by the platforms before they run, and you don't want to wait for that on the first day. On Google that's often a day, but its help page tells you to hand them in several days before. Paused ones get checked as well, so that's no problem.
+Create the campaigns early and leave them paused, or schedule them for the start time. Google reviews most ads within one business day, but some take longer. Ads in paused campaigns can be reviewed as well.
 
-Put the **end date into the campaign itself**. It's one field. It would've saved the Wednesday people.
+Use these settings:
 
-For the budget, use a total for the entire campaign if the platform has it. At Meta that's called a lifetime budget, and it can't go over the total. So $1,000 is $1,000, even if you fall asleep.
+- **End date:** enter it in the campaign or ad set. Don't rely on switching it off manually.
+- **Start time:** set it about one hour after the website changes, so you can check the page first.
+- **Budget:** a lifetime budget on Meta limits the total for the entire period. Set $900 once and you won't need to monitor a daily amount.
+- **Budget distribution:** the first and last days are often the strongest. In the example, plan about $315 for days 1 to 3, $270 for days 4 to 8 and $315 for days 9 and 10.
+- **Names:** include "SALE" and the date in every campaign, ad set and ad. You can then find or pause them together.
 
-::: chat Sample chat, invented for this post
-Theo: Set up the kayak sale. $1,000, Friday to the Sunday after next.
-Claude: I can do that. Three questions first. Your ad account runs on Pacific time and the barn's on Eastern. Should the sale end at 11:59 pm your time?
-Theo: Eastern. Nobody told me it was on Pacific.
-Claude: Then the end time in the account is 8:59 pm. Second, your page still says $340. Will that change on Friday?
-Theo: At eight in the morning.
-Claude: Then I'd let the ads start at nine. An hour is good for checking. And third, who turns off the pop-up?
-Theo: ...There's a pop-up?
+On Google, you often don't need a new campaign. Add a promotion asset with the discount and dates to your existing search campaign. It appears with the ad during the selected period and stops afterwards.
+
+Google also offers seasonality adjustments for automated bidding. They're meant for large, short changes in the conversion rate and work best for events of one to seven days. For a moderate sale, leave bidding unchanged.
+
+## Step 7: Run the sale
+
+**First day:** open each ad's link on a phone and check the price, the date and the checkout. Confirm that orders are recorded.
+
+**During the sale:** compare the cost per sale with the limit from step 2 once a day. Avoid major edits to working ads, because Meta may restart its learning phase. Replace the first ads with the second phase according to plan.
+
+**When stock runs low:** pause the ads before the last units are sold, or direct them to a similar product that is available.
+
+**Last evening:** go through the spreadsheet from step 1 row by row. Then open the page in a private browser window and check the price up to the last step of the checkout.
+
+## Step 8: Evaluate the result
+
+::: prompt Sale review
+Evaluate my sale with these figures: [orders per day, revenue, ad spend, unit costs, returns so far] and the same number of days from [a normal period].
+
+1. Calculate the profit after product costs, discount and ads, and compare it with the normal period.
+2. Separate new and returning customers, if the data allows it.
+3. Compare the cost per sale for the start, middle and end phases.
+4. Check whether sales dropped in the weeks after the sale.
+5. List three changes for the next sale.
+
+State which conclusions are uncertain.
 :::
 
-### Day 1: check, and don't touch
+Repeat the fourth question after three to four weeks. A sale can move purchases forward without adding new ones, and that only becomes visible later.
 
-Open the page from the ad, on a phone. Price, date, add to cart. Then leave it.
+## Common problems
 
-I know it's hard. But big changes make Meta's system start learning again, and with ten days you don't have time for that. If you want to raise the budget for the busy days, plan it before. Meta lets you schedule a higher budget for a certain time.
+- **An ad is rejected shortly before the start:** correct the reported text or page and submit it again. Keep a neutral ad without unusual capital letters or punctuation as a backup.
+- **The ad and website show different prices:** pause the ad immediately, correct the page and check cached versions.
+- **The budget runs out early:** compare spend with your plan every day and reserve a fixed amount for the last two days.
+- **An ad continues after the sale:** use an end date and a second safeguard, such as an automated rule for all ads with "SALE" in the name.
+- **Customers who already bought see the final ads:** exclude recent buyers if your platform and customer data allow it.
 
-How should you split the money? I wouldn't do it evenly. The first days and the last days are the strong ones, because of the news and the fear of missing it. For Theo: $350 for days 1 to 3, $300 for the five days in the middle, $350 for the last two.
-
-### The last evening
-
-Go through your list. Every line. Then buy a kayak (up to the last step) and see what it costs.
-
-### The day after
-
-This is the best moment to learn something, because you still remember how it felt.
-
-::: prompt What did the sale really do?
-My sale is over. Here are the numbers: [orders per day and per ad, spend, returns so far] and the same days from [a normal period].
-
-1. How much did I earn after costs, discount and ads? How much would I've earned without a sale, roughly?
-2. How many buyers were new, and how many had bought before?
-3. Which phase did the most: start, middle or end?
-4. What dropped *after* the sale? Did people just buy earlier?
-5. Write a half-page note to myself for next year. Begin with the thing that I'd do differently.
-:::
-
-Number four hurts. Some sales don't bring you more orders, they only move them. If you sell nothing for three weeks afterwards, then you've sold next month's boats with a discount.
-
-## A word on Google's own sale helpers
-
-Two things there that hardly anybody uses:
-
-- **Promotion assets.** That's the little line under a search ad with the offer in it. You choose an occasion, an amount or percentage, and the dates. It appears and goes away on its own. Lovely.
-- **Seasonality adjustments.** They tell the automatic bidding "for these days, many more people than normal will buy". Google says they're for really big changes and for short events, best for one to seven days. If your sale's a small one, leave it alone. The bidding will notice by itself.
-
-## 12 tools for the ten days
-
-They're in the order of the countdown. What I know about them is from their pages and help articles, and not from ten sales of my own. Pick one or two from each part.
+## 12 tools for a seasonal sale campaign
 
 ::: names
 :::
 
-## Planning
+## Tools for planning
 
 ::: tool pinteresttrends
-best: Finding out when your season begins and ends
-how: Type "inflatable kayak" and look at where the curve drops
-Pinterest's trend tool is free and shows how a search moves over the year, for some topics with a look ahead. If the curve falls in the last week of August, then a sale in the middle of September is late.
-It works best for things that people dream about before they buy. Boats, yes. Printer ink, no.
-+ Shows you the week and not only the month
-+ Free
-- No exact numbers
-- It's how Pinterest people search, not everybody
-overall: Overall, look at it before you choose the date.
+best: Choosing the dates for products with seasonal demand
+Pinterest Trends shows how searches on Pinterest develop over the year. It's free and available on the web. Some functions require a Pinterest ad account.
+Enter your product category before you fix the dates. If interest falls sharply in early September, a clearance sale in late August has better conditions than one two weeks later. The related searches also show which words people use, which helps with ad texts and pins. The data is most useful for visual topics that people plan in advance, such as clothing, home, travel, food and celebrations.
+* **Trend curves:** display changes in search interest over time.
+* **Related searches:** suggest terms and styles connected to a topic.
+* **Forecasts for selected topics:** give an indication of future interest.
++ **Early signals:** many people use Pinterest to plan purchases.
++ **Suitable for stock planning:** you can also use the curves before ordering products.
+- **Relative values:** the curves don't provide exact search volumes.
+- **Pinterest users only:** demand on Google or in your store can differ.
+overall: Use Pinterest Trends for seasonal and visual products. For technical products or services, last year's own sales data is more useful.
 :::
 
 ::: tool googlesheets
-best: The list of everything that must be switched off
-how: Five columns: where, what, start, end, who
-Every ad, each banner and all the pop-ups get a line. On the last evening you tick them off. You can also do the math from above in there, and next year you copy the file.
-+ Free, and works on the phone in the barn
-+ Two people can tick at the same time
-- Doesn't switch off anything by itself
-- Only as good as your discipline
-overall: Overall, the most important tool here, and the dullest.
+best: Managing the schedule and shutdown checklist
+Google Sheets is an online spreadsheet that several people can edit at the same time. It's free with a personal Google account. Business plans with Workspace start at $7 per user on a yearly commitment.
+It covers three parts of this process: the margin calculation, the list of locations and the daily comparison of spend with the plan. Add a status column and mark each item at the start and end of the sale. Gemini in Sheets can create the table or write formulas from a description, but you should verify the first results by hand. Copy the file for the next sale to keep dates, budgets and notes.
+* **Shared editing:** shows current entries to everyone involved.
+* **Gemini in Sheets:** creates tables, formulas and explanations.
+* **Mobile and offline access:** lets you complete the checklist from a phone.
++ **Easy to adapt:** columns can follow your own process.
++ **No training required:** most teams already know spreadsheets.
+- **No automatic action:** it doesn't change prices or stop ads.
+- **Manual data:** spend has to be entered unless you add a connector.
+overall: A shared spreadsheet is sufficient for most small sales. Large teams may prefer a project management tool with reminders.
 :::
 
-## Making the ads
+## Tools for creating sale ads
 
 ::: tool superscale
-best: Finding out which doubts the middle ads should answer
-how: Reviews in, angles out, then pictures
-Superscale reads your reviews and looks at your competitors before it makes something. For days 4 to 8 that's useful, because reviews are full of doubts that turned out fine. "I thought it'd leak. It doesn't."
-Three free credits a day. Pro is €49 plus VAT.
-+ Ideas that aren't only "27% off"
-+ Can publish to Meta and Google
-- Check each price in the pictures yourself
-- Credits go fast with nine ads and videos
-overall: Overall, good for the middle, where sales get boring.
+best: Finding customer questions for the middle phase
+Superscale is an AI marketing tool that works in Claude, ChatGPT and Grok. It analyzes reviews, competitors and category ads, creates image and video ads and manages campaigns on Meta and Google.
+Its research is useful after the first sale days, when another ad with the same discount adds little. Reviews show which concerns customers had before buying and which benefits they noticed afterwards. Superscale can turn these points into several ads in your brand's style. You approve each one before publication. Compare all prices and dates with your spreadsheet. The free plan has three credits a day, and Pro costs €49 a month plus VAT for 100 credits.
+* **Review research:** identifies frequent questions and reasons to buy.
+* **Static and video ads:** adapt a message to feed, story and square formats.
+* **Campaign connection:** uses results from Meta and Google for the next ads.
++ **More than price-based messages:** ads can answer actual customer concerns.
++ **Clear approval step:** nothing is published automatically.
+- **Two ad platforms:** Pinterest, TikTok and others need separate work.
+- **Credit limit:** videos use much more of the allowance than images.
+overall: Superscale is a good choice for a brand that needs several different sale ads quickly. If your messages and photos are ready, a simpler design tool is enough.
 :::
 
 ::: tool confect
-best: Hundreds of products with a sale look
-how: A design with old price, new price and a date, on the entire catalog
-If you don't have one kayak but 900 products, nobody can make those ads by hand. Confect puts a frame, the prices and labels on the pictures from your product feed. You plan the sale design ahead, and afterwards the normal one comes back.
-From $299 a month, with a 30-day trial.
-+ Start and end can be planned
-+ Prices come from the feed, so they match
-- Much too big for Theo
-- A messy feed makes messy ads
-overall: Overall, for big shops a small rescue.
+best: Adding sale prices and labels to a large catalog
+Confect designs catalog ads for online stores. It takes images, names and prices from your product feed and applies layouts for Meta and other channels.
+It solves a specific sale problem: hundreds of products need a consistent design with the current price. You create one template, set start and end dates and schedule the return to the regular design. Because the price comes from the feed, you don't have to update each image. Check a sample of long names, missing images and products without a discount before the launch. Plans start at $299 a month for one market and up to 3,000 products.
+* **Catalog templates:** combine product photos, prices, labels and brand elements.
+* **Scheduled designs:** switch between regular and sale versions.
+* **Performance insights:** compare results by design.
++ **Suitable for large assortments:** one layout covers the full catalog.
++ **Lower risk of outdated creatives:** the design can change back automatically.
+- **Requires a clean feed:** wrong data appears in the ads.
+- **Too extensive for a few products:** the monthly fee needs a sizable catalog.
+overall: Confect suits stores with hundreds of sale products and an existing feed. For ten products or fewer, create individual ads.
 :::
 
 ::: tool mango
-best: Building the whole sale in a chat, and leaving it paused
-how: Dates, total budget, nine texts, and "don't start anything yet"
-Punchy Mango sits in ChatGPT, Claude or Cursor (now Grok Build) and is connected to your ad accounts, on up to ten platforms. It writes and builds the campaign, makes the pictures if you tell it to, and leaves everything new switched off. It asks before every change, too. During the ten days, you can ask "how many sales, and what did one cost?" and get an answer in a sentence.
-It has limits that matter for a sale. New campaigns get one ad set with one ad, and the other eight are added one after the other. It doesn't do catalogs. And it won't watch the clock for you like a rule would, so set the end date and do the last evening yourself.
-+ You see it all before it starts
-+ Finds ads whose link is broken
-- Nine ads take some patience
-- No catalog ads, no automatic rules
-overall: Overall, fine for a small sale with a few good ads. With 900 products you need something else.
+best: Preparing a small sale campaign and reviewing it before the start
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to ad accounts on up to ten platforms. It can write ads, produce images and videos and create campaigns from a chat.
+Give it the dates, total budget, page and sale texts and ask for a paused campaign. You check the draft before it reaches the platform. It adds one ad when it creates the campaign and further ads individually, so the three phases take several steps. During the sale, ask for spend, orders and cost per result for the last few days. It doesn't observe the campaign in the background. Set an end date and use a platform rule as a second safeguard.
+* **Link and rejection check:** finds technical problems before and during the sale.
+* **Creative production:** makes matching images in four ad formats.
+* **Approval before changes:** also applies to budget increases.
++ **Several platforms from one brief:** useful when you sell through more than one channel.
++ **Spending protection:** the daily limit per account starts at $50. Raise it on the website in time if your plan needs more.
+- **No catalog campaigns:** it isn't suitable for ads with hundreds of products.
+- **No automatic rules:** it can't stop an ad on its own when stock runs out.
+overall: Punchy Mango works well for a sale with a few products and several prepared ads. Larger stores should combine Confect with the platform's own tools.
 :::
 
-## Setting the clock
+## Tools for scheduling campaigns
 
 ::: tool googleads
-best: Ads for people who already want a kayak
-how: Your normal search campaign plus a promotion asset with dates
-You don't need a new campaign for the sale on Google. Add a promotion asset to the one that's running, with $91 off and the dates, and it shows up under the ad for that time. Your numbers from before stay as they are.
-Watch the capital letters. Google can reject "SALE!!!" and that isn't the week for a rejected ad.
-+ Appears and disappears by itself
-+ Keeps your old campaign calm
-- Only helps where people search
-- The offer has to be on the page as well
-overall: Overall, the least work for the most effect in this list.
+best: Reaching shoppers who already search for the product
+Google Ads shows your offer to people who search on Google, and it also covers Shopping, YouTube and other placements. Promotion assets add a discount and date to eligible ads.
+For a short sale, an asset is often better than a new campaign because the existing campaign keeps its history. Enter the discount, occasion and period, then check that the same offer is visible on the page. Texts with excessive punctuation or capital letters can be rejected. If you use Shopping ads, update the sale price in Merchant Center as well, so the feed and website match.
+* **Promotion assets:** display the offer with selected search ads.
+* **Scheduled dates:** control when the asset appears.
+* **Seasonality adjustments:** prepare automated bidding for a short, exceptional increase.
++ **Low effort:** existing keywords and ads can stay active.
++ **Clear purchase intent:** users are searching at that moment.
+- **Limited by demand:** the discount doesn't create new searches.
+- **Asset not always shown:** Google decides whether it appears with an ad.
+overall: Add promotion assets if you already run search campaigns. For products that people don't search for, prioritize Meta or Pinterest.
 :::
 
 ::: tool googleadseditor
-best: Changing 60 ads on one evening
-how: Prepare everything offline, post it on the first day, and do the opposite after
-If the sale price is in the headline of 60 ads, you don't want to click 60 times. In the free Editor you search, replace, look over it, and upload. Do the version for the day after right now, and save it. On Sunday night you'll thank yourself.
-+ Search and replace for ads
-+ Works offline
-- Changed ads go through review again
-- Looks like software from another time
-overall: Overall, if you've got lots of ads, there's nothing better for free.
+best: Changing many Google ads at the start and end
+Google Ads Editor is a free desktop application for bulk changes. You download an account, edit campaigns offline, review errors and post the changes together.
+It's useful when prices or dates appear in dozens of ads. Prepare one version for the sale and one for the period afterwards. At the scheduled time, import the file, check the proposed changes and post them. Edited ads are reviewed again, so it's safer to create separate sale ads in advance and only switch their status at the start. That also preserves your regular ads and their history.
+* **Find and replace:** updates texts and links across many ads.
+* **Import and export:** supports prepared tables and backups.
+* **Change review:** displays edits and errors before you post them.
++ **Fast for large accounts:** one operation can cover many campaigns.
++ **Offline preparation:** nothing changes until you publish it.
+- **Google only:** other platforms need their own process.
+- **Manual start:** somebody has to post the prepared version.
+overall: Google Ads Editor is the best free choice for accounts with many sale texts. With five ads, the normal interface is faster.
 :::
 
 ::: tool metaads
-best: Showing 40 kayaks to people near lakes
-how: A total budget, an end date, and more money planned for the last two days
-All that you need is in Ads Manager. A lifetime budget that can't be passed, start and end by the minute, and budget scheduling for the strong days.
-Changes sometimes need a while to come through. Meta talks about minutes, but up to some hours. So don't plan something for 11:58 pm.
-+ Stops by itself if you set it up that way
-+ Budget for busy days can be planned
-- Changing things in the middle costs learning time
-- You have to find the right box first
-overall: Overall, use the end date. Please. It's right there.
+best: Setting a fixed budget and end time for social ads
+Meta Ads Manager controls campaigns on Facebook, Instagram, Messenger and the Audience Network. It includes the scheduling functions required for a limited sale, without a software fee.
+Choose a lifetime budget, enter start and end times and create a separate group of ads for each phase. Budget scheduling can increase spending during planned high-demand periods. Meta distributes the budget according to opportunities, so daily spending won't be equal. Submit the ads several days early and avoid major edits during the sale. The interface also lets you disable automatic creative changes that could affect a price or date in the image.
+* **Lifetime budget:** defines the total for a period.
+* **Start and end time:** follows the time zone of the ad account.
+* **Budget scheduling:** plans temporary increases.
++ **Reliable end date:** the campaign stops without another action.
++ **Strong visual formats:** suitable for product and offer ads.
+- **Edits can affect learning:** short campaigns have little time to recover.
+- **Settings on several levels:** check both campaign and ad set schedules.
+overall: Meta Ads Manager is sufficient for most sales with a few products. Use a catalog design tool only when individual ads would take too much time.
 :::
 
-## Watching
+## Tools for monitoring and customer communication
 
 ::: tool metarules
-best: The seat belt
-how: "If one sale costs more than $59, tell me"
-Automated rules in Ads Manager are free. In a sale you want two of them. One sends you a message when the cost gets above your limit. The other turns off everything with "SALE" in its name on Monday at midnight, for the case that you forgot something.
-So put "SALE" in every name. It takes a second.
-+ Free, and works at night
-+ Catches the forgotten ad
-- Only for Meta
-- It has to be turned off again as well, by the way
-overall: Overall, ten minutes that would've prevented that Wednesday ad.
+best: Adding a free safeguard to Meta campaigns
+Meta's automated rules check campaigns, ad sets and ads and then send a notification, change a budget or switch an item on or off. They're part of Ads Manager and apply to the ad account.
+Create two rules before the sale. The first sends a notice when the cost per sale is above your calculated limit after a minimum amount of spend. The second pauses all active ads with "SALE" in their name shortly after the end. Test the name filter first so it doesn't include regular campaigns. Delete or disable both rules when the sale is over.
+* **Conditions:** combine cost, spend, results, time and names.
+* **Custom schedules:** define when a rule may run.
+* **Notifications:** inform you without changing the campaign.
++ **Independent of the end date:** protects against a missed setting.
++ **Covers the team's ads:** rules work at account level.
+- **Simple logic:** all conditions have to apply, and "or" isn't available in one rule.
+- **No stock data:** Meta's rule doesn't know when your product is sold out.
+overall: Every sale campaign on Meta should have at least one cost notice and one stop rule. Use Birch for more complex conditions or other platforms.
 :::
 
 ::: tool birch
-best: Shops with sales on several platforms at once
-how: The same stop rule for Meta, Google, TikTok and Snapchat
-Birch checks as often as every 15 minutes. In a sale, a day is a long time, so that's nice. You can also make rules that give more money to an ad when it does well.
-Rules start with the $99 plan.
-+ One set of rules for four platforms
-+ Fast enough for a short sale
-- $99 for ten days needs a good reason
-- Rules that react too fast kill good ads
-overall: Overall, for shops that have six sales a year and not one.
+best: Controlling a sale across several ad platforms
+Birch automates ads on Meta, Google, TikTok and Snapchat. It checks rules up to every 15 minutes and can pause ads, change budgets or notify the team.
+For a short sale, frequent checks are useful because a weak ad can use a significant part of the budget in one day. You can set the same maximum cost for several accounts and add a rule that increases the budget only after a minimum number of sales. Test all rules before the start. Pro, the first plan with automated rules, costs $99 a month for up to $10,000 of ad spend.
+* **Cross-account rules:** apply one condition to several campaigns.
+* **Nested logic:** combines cost, sales, time and performance trends.
+* **Slack notifications:** report actions to the responsible team.
++ **Four platforms:** one system covers the main paid social channels and Google.
++ **More precise than basic rules:** supports detailed conditions.
+- **Monthly subscription:** one small sale may not justify the price.
+- **Risk of early pauses:** very narrow limits don't leave enough time for data.
+overall: Birch is suitable for stores that run frequent promotions on several platforms. For one Meta campaign, the free rules are enough.
 :::
 
 ::: tool visualping
-best: Being told that the price on the page has changed
-how: It looks at the kayak page and sends an email when something's different
-Visualping compares pictures of a page. For a sale, I'd let it look at your own product page, so you see if the switch at eight in the morning worked, and the one at the end. Some also use it to watch what competitors do.
-Free for five pages, with 150 checks a month.
-+ Sees what customers see
-+ You get before and after as a picture
-- Checks on the free plan are rare
-- Tells you, but doesn't fix it
-overall: Overall, a small extra pair of eyes.
+best: Confirming that prices and banners changed on time
+Visualping monitors web pages and sends an alert when their appearance or text changes. The message includes a before-and-after image and an AI assessment of whether the change is important.
+Add your main product page, the sale page and a marketplace listing if you use one. The alerts show when the sale price appeared and whether it was removed. You can also observe competitors' offers. The free plan includes five pages, 150 checks a month and a maximum frequency of once an hour. For three pages over ten days, that allows about five checks a day for each page.
+* **Visual comparison:** highlights changed page elements.
+* **Text monitoring:** marks added and removed words.
+* **Change history:** documents earlier versions.
++ **Checks the public page:** you see what customers can see.
++ **Works for external websites:** including marketplaces and competitors.
+- **Limited free frequency:** changes aren't reported immediately.
+- **No correction:** a person still has to repair the page.
+overall: Visualping is a useful addition when several people or systems control your prices. For a single page, a manual check at the start and end is sufficient.
 :::
 
 ::: tool klaviyo
-best: Telling your old customers first
-how: One email the evening before, one on the last day, and nothing to the people who've bought
-Your own list costs you nearly nothing. Theo's old customers have friends with lakes. If ten kayaks go out by email, that's $250 less for ads. And it means that people who've bought already don't get "Last chance!".
-Free for up to 250 contacts, and then the price grows with the list.
-+ The cheapest sales in the whole sale
-+ Knows who's bought
-- Send four emails and they'll leave
-- Automatic emails have to be on your switch-off list too
-overall: Overall, begin here, and let the ads do the rest.
+best: Informing existing customers before you pay for ads
+Klaviyo sends email, text and other messages based on store and customer data. It includes segments, automated flows, templates and an AI marketing agent.
+Email reaches people who already know your store, so send the offer to them before or at the start of the ad campaign. For a ten-day sale, one message at the start and one before the end are often enough. Exclude people who bought during the sale from the second message. The free plan covers 250 active profiles and 500 emails a month, which would be used up by two messages to the full list.
+* **Customer segments:** separate buyers, inactive contacts and subscribers.
+* **Scheduled campaigns:** send messages at a set time.
+* **Abandoned cart flows:** remind visitors who didn't finish an order.
++ **Lower cost per message:** you don't pay for an ad click.
++ **Purchase data:** prevents unsuitable reminders after an order.
+- **Needs permission:** you can only use contacts who agreed to marketing.
+- **Grows with your list:** paid email plans begin at $20 a month.
+overall: Klaviyo is valuable for stores with an active customer list. If you have no subscribers yet, focus the sale budget on ads and collect sign-ups for the next one.
 :::
 
-## What fits your sale?
+## Which setup fits your sale?
 
-- **You've got 40 of one thing:** a sheet, an email, and Meta with an end date.
-- **People search for it:** a promotion asset in Google Ads, ten minutes.
-- **You want to talk it through and check it before it starts:** Punchy Mango, everything on pause.
-- **Hundreds of products:** Confect, and Google Ads Editor.
-- **You know that you'll forget something:** Meta's rules, with "SALE" in each name.
+- **One product with limited stock:** a spreadsheet, an email and Meta with an end date.
+- **A product people search for:** Google Ads with a promotion asset.
+- **Several channels and a small team:** Punchy Mango for the paused campaigns, plus rules in the ad platform.
+- **Hundreds of products:** Confect for catalog designs and Google Ads Editor for text changes.
+- **Frequent sales on several platforms:** Birch for monitoring and Klaviyo for customer messages.
 
-If your ads get tired in the middle of a longer sale, there's a post on [how to refresh them](/blog/how-to-refresh-tired-ads-with-ai).
+For a sale of more than two weeks, prepare replacements in advance. Our guide to [refreshing tired ads with AI](/blog/how-to-refresh-tired-ads-with-ai) explains how to recognize the right moment.
 
-I think platforms will soon ask "Is this a sale? When does it end?" and take care of the rest. Then only the real part will be left: a good reason, an honest price, and enough boats.
+## FAQ
 
-Until then it's a list and a tired person. Be nice to that person. Put the end date in.
+### How early should I set up ads for a seasonal sale?
+
+Begin about two weeks before a small sale and submit the ads at least five days before the start. For major shopping periods, plan four to six weeks because creative work, stock and approvals take longer. Prepare the shutdown list at the same time.
+
+### How much should I spend on ads for a sale?
+
+Multiply the available units by the maximum ad cost you can accept per unit. With 60 units and $15 per sale, the budget is $900. Reduce it if you expect many sales from email or regular customers.
+
+### Does a sale need its own campaign?
+
+On Meta, separate sale ads or a separate campaign make dates and costs easier to control. On Google Search, a promotion asset in an existing campaign is often enough. Create a new search campaign only if you need different keywords, budgets or pages.
+
+### Should regular ads be paused during a sale?
+
+Pause regular ads for the same product if they show a different price or lead to the sale page with the wrong message. Ads for other products can continue. Check whether both campaigns compete for the same audience and budget.
+
+### When should a sale ad stop?
+
+It should stop at the published end time or earlier if the product is sold out. Set the end in the campaign and confirm it manually. Leave a small margin, because status changes on ad platforms aren't always immediate.

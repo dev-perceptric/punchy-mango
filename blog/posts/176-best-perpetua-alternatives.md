@@ -3,263 +3,328 @@ title: 13 best Perpetua alternatives in 2027 for Amazon sellers
 keyword: perpetua alternatives
 kind: Alternatives
 live: 2027-02-22T20:26:00Z
-desc: Perpetua starts at $695 a month. Here are 13 Perpetua alternatives for Amazon ads, sorted by what you spend on ads, with the math worked out.
+desc: Compare 13 Perpetua alternatives for Amazon ads by features, automation, ad spend and price, with cost examples for small, medium and large sellers.
 ---
-If you found a lamp on the beach and a genie came out, you wouldn't say "please set the exact match bid for *yoga block* to $1.12".
+Perpetua helps Amazon and Walmart sellers advertise with less manual work. You select a business goal, and the software creates campaigns, adjusts bids and adds keywords.
 
-You'd say "I'd like to sell more, and still make money".
+Its published price starts at $695 a month. That can be reasonable for a brand with $10,000 in monthly ad spend, but it's difficult to justify at $1,500. Larger sellers face a different question, because the percentage added above $10,000 isn't published.
 
-That's the nicest thing about Perpetua. You tell it a goal for your Amazon products, like growth, profit or protecting your own name, and it makes the campaigns that go with it. It talks to you like you're the owner and not the mechanic.
+This article compares 13 alternatives for different account sizes. It covers automation, control, supported marketplaces and total cost, using product and pricing pages available in December 2026. Prices in euros are shown separately, since the dollar amount can differ.
 
-This genie does have an entry fee, though. It's $695 a month. If your ads cost $10,000 a month, fine. If they cost $1,500, then for every two dollars you give Amazon, you give your software almost one. No wish is that good.
+## What is Perpetua?
 
-So I've lined up 13 Perpetua alternatives by the only number that really decides this: **what you spend on ads each month**. The prices come from the companies' own pages, and I did the multiplication for you. I don't have a warehouse of yoga blocks and I haven't run any of these against each other.
+Perpetua is retail media software for brands, sellers and agencies. Instead of building each campaign manually, you create goals such as growth, profitability, brand defense or awareness and define a target ACOS and budget. ACOS is the share of ad sales spent on advertising.
 
-Three wishes, thirteen tools. Here we go.
+The software supports sponsored ads, display and video formats. It also reports total sales, organic rank and share of voice, depending on the plan. In the past, it [merged with Sellics](https://perpetua.io/sellics-joins-perpetua/), so former Sellics users may also be looking for a replacement.
 
-## Perpetua in short
+### Perpetua pricing
 
-It's software for ads on Amazon, Walmart and other marketplaces. Give it a goal and a target, and it builds campaigns, sets bids, picks up new keywords and blocks bad ones. A few years ago it joined up with [Sellics](https://perpetua.io/sellics-joins-perpetua/), which some of you will remember, so if you're looking for a Sellics alternative you're in the right place too.
+According to the [Perpetua pricing page](https://perpetua.io/pricing/), there are three plans:
 
-[The plans](https://perpetua.io/pricing/) go by ad spend:
+| Plan | Monthly ad spend | Price |
+|---|---|---|
+| Essentials | Up to $10,000 | $695 a month |
+| Growth | Over $10,000 | $695 a month plus a percentage of ad spend |
+| Premium | Over $500,000 | Custom |
 
-- **Essentials**, up to $10,000 a month: $695.
-- **Growth**, over $10,000: $695 *plus* a percentage. The page doesn't say which percentage.
-- **Premium**, over $500,000: a custom price.
+Essentials contains bid optimization, keyword harvesting, reporting and recommendations. Hourly optimization, hourly rank information and access to the client success team begin with Growth.
 
-And there's something in the small steps between those. The hourly data and bidding during the day start with Growth, and so does a real person from their client team. On Essentials you get chat, videos and a Slack group.
+## Why do sellers look for Perpetua alternatives?
 
-I think it's a good tool with a clear idea. People leave for three reasons that have nothing to do with quality: they're too small for $695, they want to know the percentage before they grow into it, or they'd like to see *why* a bid moved.
+- **High cost at low ad spend:** $695 equals about 17% of a $4,000 ad budget.
+- **Unpublished percentage:** growing accounts need a quote before they can calculate the total.
+- **Less manual control:** some advertisers prefer to define each bid rule themselves.
+- **Features by plan:** hourly data isn't included in Essentials.
+- **Additional requirements:** product research, eBay, profit accounting or a dedicated expert may be more important.
 
-## The math nobody puts in the ad
+These points don't make Perpetua a weak product. They show that its goal-based approach and price suit some accounts better than others.
 
-My example is Corkle, a made-up brand with nine products made of cork: yoga blocks, a mat, a massage ball. Here's what each tool would cost at two sizes, going by the public prices.
+## What should you compare?
 
-**Corkle at $4,000 a month in ads:**
-- Perpetua: $695, so 17% on top of the ads
-- Teikametrics: $149
-- Scale Insights: $98 for up to ten automated products
-- WisePPC: $85
-- m19 Autopilot: €49
+- **Total price at your ad spend:** include base fee, percentage and additional users.
+- **Method:** decide between automatic optimization, visible rules and individual approvals.
+- **Ad formats:** confirm support for Sponsored Products, Brands, Display and Amazon DSP.
+- **Business data:** margin, stock, organic rank and Buy Box status can improve decisions.
+- **Marketplaces:** check Walmart, eBay, TikTok Shop and each required country.
+- **Change history:** you should be able to see what was changed and why.
+- **Exit process:** ask what happens to campaigns and rules after cancellation.
 
-**Corkle at $20,000 a month:**
-- Perpetua: $695 plus the mystery percentage
-- m19 Professional: about €1,000
-- Atom11: $499
-- Teikametrics: $449
-- WisePPC: $245
+### Cost examples
 
-(I've treated dollars and euros as the same for m19 here, so it's a rough number.)
+| Tool | At $4,000 in monthly ad spend | At $20,000 in monthly ad spend |
+|---|---|---|
+| Perpetua | $695 | $695 plus an unpublished percentage |
+| Teikametrics | $149 | About $449 |
+| WisePPC | $85 | $245 |
+| Scale Insights | $98 for 10 automated products | Same price for 10 products |
+| m19 | €49 with Autopilot | €400 plus 3% of managed spend |
+| Atom11 | $499 | $499 |
 
-Neat, isn't it? The cheap one at the small size isn't always the cheap one at the big size.
+These calculations use the public prices and don't include taxes or optional services.
 
 ## 13 best Perpetua alternatives
 
 ::: names
 :::
 
-### You spend under $3,000 a month
+|| Alternative | Main strength | Entry price ||
+|---|---|---|
+| Amazon Ads console | Managing a few campaigns | Free |
+| m19 | Automatic Sponsored Products | €49 a month |
+| WisePPC | Profit and ad data together | $45 a month plus 1% of ad spend |
+| Scale Insights | Custom automation rules | $78 a month |
+| Teikametrics | Automated bidding with business data | $149 a month |
+| Ad Badger | Fixed fee and visible changes | $275 a month at $5,000 ad spend |
+| SellerApp | Guided optimization | Free, automation from $149 a month |
+| Helium 10 | Research, listings and ads | $359 a month with ad functions |
+| Atom11 | Stock and price signals | $499 a month |
+| BidX | Software with optional service | €495 a month plus percentage |
+| Adspert | Amazon and eBay | €99 a month plus commission |
+| Xnurta | Large retail media accounts | $1,000 a month |
+| Punchy Mango | Amazon beside other ad channels | Free, then $29 a month |
+
+## Alternatives for less than $3,000 in monthly ad spend
+
+A small account can often be managed with Amazon's own functions. Paid software should cost clearly less than the time or ad waste it saves.
 
 ::: tool amazonads
-best: Finding out if you need software at all
-how: One automatic campaign, a weekly look at the search terms, and a spreadsheet
-Perpetua's big promise is "goals, not campaigns". At this size you've got maybe four campaigns. You can do those by hand.
-Amazon's own console has automatic targeting, bids that move up and down on their own, budget rules and a report of every search that cost you money. Do that for two months. You'll learn which cork product people want, and any tool you buy after that will have something to work with.
-It'll cheerfully suggest higher bids than you'd like. Well, it would.
-+ No fee
-+ You learn how your own ads work
-+ All the ad types
-- Nobody does it for you
-- It doesn't know what your cork costs
-overall: Overall, the right answer more often than the software companies would like.
+best: Managing a small account without software costs
+The Amazon Ads console is Amazon's own interface for Sponsored Products, Sponsored Brands and Sponsored Display. It works for sellers and vendors and provides access to new functions without waiting for another provider's integration.
+For a few products, it can replace Perpetua's basic tasks with some manual work. Start with an automatic campaign, review the search term report and move successful terms to a manual campaign. Budget rules and dynamic bids automate part of the process. You still have to check irrelevant searches, bids and product margin. This becomes difficult with hundreds of keywords or several countries, but it's manageable for a small catalog.
+* **Automatic targeting:** collects search terms and matching products.
+* **Search term report:** shows which searches produced clicks and orders.
+* **Dynamic bidding:** adjusts bids based on Amazon's conversion estimate.
++ **No platform fee:** the full budget can be used for ads.
++ **Direct access:** all settings and original reports are available.
+- **Regular manual work:** new terms and exclusions need attention.
+- **Limited business context:** product costs aren't part of the main ad view.
+overall: The console is the right starting point for small catalogs. Move to software when repeated work takes several hours a week.
 :::
 
 ::: tool m19
-best: Real automation for the price of a dinner
-how: Autopilot on the yoga blocks, one target, and hands in my pockets
-m19's Autopilot is what I'd call Perpetua for small sellers. It finds keywords, sets up the campaigns and moves the bids, for €49 a month. The site even says they're happy if you forget about them.
-It has two limits. It only does Sponsored Products, and it's meant for people who spend less than €5,000. After that comes Professional, at €400 plus 3% of ad spend, with all ad types and Amazon's DSP. So at €20,000 you'd pay about €1,000. That's in Perpetua's neighborhood, except here you can see the percentage.
-+ As hands-off as Perpetua, for much less
-+ 30 days free without a card
-+ They tell you the 3%
-- A big step between the two plans
-- Autopilot doesn't do Sponsored Brands
-overall: Overall, the first one I'd look at if the $695 is what sent you here.
+best: Affordable automation for Sponsored Products
+m19 offers two Amazon advertising products that use the same bidding technology. Autopilot is intended for small sellers, while Professional covers all sponsored ad types and Amazon DSP.
+Autopilot is a direct alternative for sellers who like Perpetua's low level of manual work but don't need every ad format. It creates campaigns, finds keywords and changes bids according to your target. The plan costs €49 a month, covers one account and is recommended for less than €5,000 in monthly ad spend. Professional includes unlimited accounts and more control, but costs €400 plus 3% of managed spend. Calculate that upgrade before your account reaches the limit.
+* **Campaign automation:** creates and maintains Sponsored Products.
+* **Keyword discovery:** adds relevant targets from performance data.
+* **Professional reporting:** includes AMC and DSP data on the larger plan.
++ **Low-risk trial:** 30 days are free without a credit card.
++ **Published percentage:** larger sellers can calculate the cost.
+- **Limited ad formats:** Autopilot doesn't manage Sponsored Brands.
+- **Large price difference:** there is no intermediate plan.
+overall: m19 Autopilot is a strong choice for sellers who want automation without a high base fee. Advertisers who prefer detailed rules should compare Scale Insights.
 :::
 
 ::: tool wiseppc
-best: Sellers who aren't sure they're making money
-how: Asking "which cork product lost money last month, after everything?"
-Perpetua gets you to a target ACOS. WisePPC asks if that target even makes sense.
-It connects your ads *and* Seller Central, so it knows about fees, refunds and stock, and it shows the profit per product. You can ask it things from Claude, ChatGPT or Grok, and it proposes changes, like blocking nine searches that never sold anything. Those wait for your OK.
-It's $45 a month plus 1% of your ad spend. At $2,000 that's $65.
-+ Ads and profit in one place
-+ The price is easy to work out
-+ A free month, no card
-- You're still the one deciding
-- Only Amazon, while Perpetua does Walmart too
-overall: Overall, less magic than Perpetua, more bookkeeping, and at this size I'd take the bookkeeping.
+best: Connecting ad decisions with product profit
+WisePPC is a profit and advertising application for marketplace sellers. It connects Seller Central with Amazon Ads and also includes eBay and US Walmart data in its current plan.
+Perpetua focuses on achieving advertising goals. WisePPC first shows whether a product still earns money after fees, returns, product costs and ads. It can suggest negative keywords or other changes, which you review before they are applied. You can also ask questions through Claude, ChatGPT or Grok. The price is $45 a month plus 1% of Amazon ad spend, equal to $75 at $3,000. Sellers without ads only pay the $45 base price.
+* **Product-level profit:** combines sales, fees, ads and other costs.
+* **AI connection:** analyzes the account in an AI assistant.
+* **Approval settings:** define which actions an agent may perform.
++ **Transparent pricing:** the percentage is stated on the website.
++ **Free test:** all functions are available for 30 days without a card.
+- **Manual decisions:** it's less automatic than Perpetua.
+- **Variable fee:** software costs rise with ad spend.
+overall: WisePPC is suitable if you don't know which products are actually profitable. Sellers who want fully automatic bidding should choose another product.
 :::
 
-### Between $3,000 and $10,000
+## Alternatives for $3,000 to $10,000 in ad spend
 
-This is the size where Perpetua hurts the most, because you pay the full $695 and don't get the hourly features yet.
+At this level, automation can save considerable time, while Perpetua's base fee is still high in relation to the budget.
 
 ::: tool scaleinsights
-best: People who'd rather write the rules than make a wish
-how: Automating the two best sellers and doing the other seven by hand
-Scale Insights is the anti-genie. It does exactly what you wrote down, and it shows you the calculation before it happens. Raise this bid by 30% if that's true, but never over $1.80, and lower at night.
-You pay per product that you automate. $78 for five, $98 for ten, $178 for twenty. Your ad spend doesn't matter on those plans, so growing doesn't get punished.
-If Perpetua feels like a closed box, you'll love it. If you liked *not* having to think, you won't.
-+ You see the math for every bid
-+ Doesn't get pricier when you spend more
-+ Only pay for products you automate
-- You need to know what you're doing
-- Each country counts as its own product
-overall: Overall, the best one for control freaks (that's a compliment).
+best: Building precise rules for bids and keywords
+Scale Insights provides rule-based automation for Amazon campaigns. It supports Sponsored Products, Brands and Display and has more than 200 parameters for adjusting bids, budgets, placements and targets.
+It's almost the opposite of a goal-based system. You define when a bid changes, by how much and up to which limit. The software shows planned changes in advance, so you can test the rule before it affects a product. Plans depend on the number of automated products, not on ad spend. Five products cost $78 a month and ten cost $98. This is particularly economical if a few bestsellers account for most of the budget.
+* **Combined rules:** use several conditions and time periods.
+* **Change preview:** displays bids before they are updated.
+* **Schedules:** adjust campaigns by hour and day.
++ **High transparency:** you know the exact logic behind each action.
++ **Predictable cost:** a larger ad budget doesn't increase standard plans.
+- **Amazon knowledge needed:** incorrect rules can scale mistakes.
+- **Separate product counts:** the same item can use an allowance in each country.
+overall: Scale Insights is ideal for experienced sellers who want control. If you prefer a target and automatic decisions, Teikametrics is closer to Perpetua.
 :::
 
 ::: tool teikametrics
-best: Something close to Perpetua at a fifth of the entry price
-how: Putting in the cost of each product first, or the AI's guessing
-Teikametrics also takes the bidding off your hands. The AI looks at your margin, the season, what competitors do and how much you've got in stock. If there are only 11 massage balls left, it doesn't go and shout about them.
-It's $149 a month until $10,000 in ad spend, then 3% on what's above. For Corkle at $20,000, that makes $449. And it does Amazon, Walmart *and* TikTok Shop.
-+ Published percentage
-+ Knows your margin and stock
-+ TikTok Shop, which Perpetua doesn't list on its homepage
-- The percentage keeps growing with you
-- Garbage costs in, garbage bids out
-overall: Overall, the most direct swap on this list.
+best: Automatic optimization at a lower base price
+Teikametrics is an AI platform for ads, inventory, catalogs and market analysis. It supports Amazon and Walmart, with TikTok Shop as an additional marketplace.
+Its bidding uses product margin, season, competition and stock, which makes it one of the closest functional alternatives to Perpetua. Before you activate it, enter product costs and check the inventory data. With the Essentials plan, accounts with up to $10,000 in ad spend pay $149 a month. Above that level, Teikametrics adds 3% of the spend over $10,000. At $20,000, the total is about $449. DSP and other advanced channels require the larger plan.
+* **Automated bids:** use advertising and retail information.
+* **ARI Assistant:** answers questions about account data.
+* **Inventory functions:** connect stock levels with campaign decisions.
++ **Clear entry offer:** the main AI functions are available for $149.
++ **Marketplace coverage:** Amazon, Walmart and TikTok Shop are combined.
+- **Correct product data required:** missing costs can lead to unsuitable bids.
+- **Advanced ads cost more:** DSP isn't part of the first plan.
+overall: Teikametrics is the best general Perpetua alternative for many growing sellers. Choose a rule-based tool if you want to control every calculation yourself.
 :::
 
 ::: tool adbadger
-best: A flat bill and a clear reason for every bid
-how: Reading the change log for a week, just to see how it thinks
-Ad Badger has one goal and it's written all over the place: stop wasting money. It changes bids daily, moves winning searches into their own campaigns, and blocks the ones that only cost. There's a badger who tells you about it.
-Two things here are better than at Perpetua if you're the suspicious type. The price depends on your spend but it's a fixed number, $275 a month at $5,000 for example, and never a share. And you can look up why a bid moved.
-+ No percentage, ever
-+ Explains its changes
-+ You can use it from Claude and ChatGPT
-- Wants a card for the trial
-- Amazon only
-overall: Overall, honest software for people who hate waste more than they love growth.
+best: Reducing wasted spend for a fixed monthly fee
+Ad Badger is Amazon PPC software for bid changes, keyword harvesting and negative keywords. It also offers managed services and connections to Claude and ChatGPT.
+The software reviews targets daily and explains its changes. Successful search terms can move into their own campaigns, while unprofitable terms are excluded. This suits accounts with many search terms and a noticeable amount of ineffective spend. The fee depends on an ad spend tier but doesn't contain a direct percentage. For example, Starter costs $275 a month at $5,000 in ad spend. A free audit can help estimate the possible savings first.
+* **Daily bid optimization:** works toward a target ACOS.
+* **Negative keyword tool:** identifies searches without sufficient sales.
+* **Change explanations:** document the reason behind bid adjustments.
++ **Fixed monthly amount:** it's easier to budget than a percentage.
++ **AI access:** account data can be reviewed in Claude or ChatGPT.
+- **Amazon only:** other marketplaces require a separate solution.
+- **Card for the trial:** payment details are needed for the free 30 days.
+overall: Ad Badger is a good fit for medium-sized Amazon accounts with high search term volume. Compare the savings from its audit with the monthly fee.
 :::
 
 ::: tool sellerapp
-best: Suggestions you can approve one at a time
-how: "Balanced" for the mats, "aggressive" for the new massage ball
-SellerApp doesn't take over straight away. It shows you a problem and the fix, and you press the button, or you set limits and let it go on by itself. You choose a mood for it: aggressive, balanced or conservative. That's a bit like Perpetua's goals, only smaller.
-Look at the plans carefully. The automation is in Smart, which starts at $149 a month for three months and then goes to $250. The free plan and Pro don't have it.
-+ You can start for nothing
-+ Amazon, Walmart and Flipkart
-+ Learn by saying yes and no
-- Automation only from the third plan
-- The price after month three
-overall: Overall, a nice in-between if a fully automatic tool scares you.
+best: Learning optimization through recommendations
+SellerApp combines Amazon product research, listing analysis and advertising. It also supports Walmart and Flipkart and offers software as well as managed services.
+In contrast to a completely automatic system, it presents an issue, its financial effect and a proposed action. You can approve recommendations individually or automate them with limits. The campaign strategy can be set to aggressive, balanced or conservative. Freemium offers a first overview, but ad automation begins with Smart. That plan costs from $149 a month for the first three months and from $250 afterwards. Use the full price when you compare it with other tools.
+* **Prioritized recommendations:** show improvements and expected impact.
+* **Automation limits:** restrict bids and other changes.
+* **Product intelligence:** adds keyword and market information.
++ **Free entry:** you can review basic account data without payment.
++ **Suitable for learning:** each recommendation has a clear reason.
+- **Price increase after three months:** the introductory amount isn't permanent.
+- **No automation in Pro:** the plan name can create a different expectation.
+overall: SellerApp suits teams that want guidance before they transfer decisions to software. For immediate automation at a constant price, compare Teikametrics.
 :::
 
 ::: tool helium10
-best: Sellers who need more than ads
-how: Checking the ranking before touching the bid
-Sometimes the ads are fine. A rival got cheaper, or your photo is bad, or you slipped to page two for "cork yoga block". Perpetua's cheaper plan won't tell you that. Its hourly rank data comes with Growth.
-Helium 10 is a whole toolbox for that side: keywords, listings, rankings, stock, and an ad tool with rules and templates. The ads part needs the Diamond plan at $359 a month. Still about half of Perpetua's price, with a lot more in the box.
-+ Research, listings and ads together
-+ You can ask your data questions from an AI app
-+ Good value if you use five of its tools
-- The $129 plan has no ad automation
-- A lot of menus
-overall: Overall, for sellers whose problem might not be the ads.
+best: Improving products, listings and ads in one platform
+Helium 10 is a software suite for marketplace sellers. It includes product and keyword research, listing optimization, inventory, profit data and advertising functions for Amazon, with data for Walmart and TikTok as well.
+It's useful when weak ad performance has another cause, such as poor organic rank, an uncompetitive price or a listing without important keywords. You can investigate these points before changing bids. Ad functions and the AI connector are part of Diamond at $359 a month. Platinum at $129 covers research and basic operations but no ad automation. Compare the package with the separate tools you already pay for.
+* **Keyword research:** examines search volume and competitors.
+* **Listing tools:** improve product titles and descriptions.
+* **AI connector:** makes Helium 10 data available in Claude and ChatGPT.
++ **Broad product range:** it can replace several research subscriptions.
++ **Performance context:** paid and organic results can be examined together.
+- **Diamond required for ads:** Platinum isn't a direct Perpetua replacement.
+- **Extensive interface:** new users need time to select relevant modules.
+overall: Helium 10 is worthwhile if you need research and listings as much as ads. For PPC alone, a specialized tool offers a clearer price.
 :::
 
-### Over $10,000
+## Alternatives for more than $10,000 in ad spend
+
+Larger accounts should compare not only software functions, but also support, access rights and the documentation of changes.
 
 ::: tool atom11
-best: Bids that notice what's happening in the shop
-how: Pausing ads for a product when the stock is under two weeks
-[Atom11](https://www.atom11.co/) calls itself retail-aware. In normal words: if you're nearly sold out, or somebody else won the Buy Box, your ads for that product stop. Automatically. With an ordinary bid tool you'd be paying for clicks that end on somebody else's offer.
-They also want you to see the inside. You can compare how a keyword did before and after the automation touched it.
-The price goes in steps: $499 a month up to $50,000 in ad spend, then from $1,199. Their pricing page has a line I like: "You shouldn't pay us more for spending more on ads". At $20,000, that's cheaper than Perpetua before its percentage even starts.
-+ Reacts to stock, price and Buy Box
-+ As many teammates as you want
-+ Four weeks of guided onboarding
-- Hourly data starts at the $1,199 plan
-- Amazon is the whole world here
-overall: Overall, my favorite for a growing brand between $15,000 and $50,000.
+best: Connecting Amazon ads with stock, price and Buy Box data
+Atom11 is an Amazon advertising platform for brands and agencies. It describes its method as retail-aware because campaigns respond to more than advertising data.
+You can create a rule that reduces ads when stock is low, a competitor changes its price or another seller wins the Buy Box. That prevents spend on clicks that are less likely to produce your own sale. The Beginner plan costs $499 for up to $50,000 in monthly ad spend and includes unlimited users. Professional starts at $1,199 and adds Amazon Marketing Stream, which supplies more frequent performance data. The pricing uses tiers without an additional percentage.
+* **Retail signals:** include stock, price and Buy Box status.
+* **Rule-based automation:** controls bids, budgets and placements.
+* **Impact comparison:** shows performance before and after a change.
++ **Unlimited seats:** agencies and larger teams don't pay per person.
++ **Clear price tiers:** costs are stable within a spending range.
+- **Expensive for small sellers:** $499 is only slightly below Perpetua's base price.
+- **Hourly data in Professional:** Beginner doesn't include every signal.
+overall: Atom11 is a very good Perpetua alternative for brands that spend $15,000 to $50,000 on Amazon ads. Small accounts can start with a lower-priced tool.
 :::
 
 ::: tool bidx
-best: Starting alone and calling in a human later
-how: Self service for three months, then one honest talk about whether I'm keeping up
-BidX does the campaign building, the bids, the dayparting and the Amazon DSP. There's a newer part where AI agents point out decisions, and you approve them. Walmart is covered as well.
-What makes it different is that the same software comes in three sizes of help. Self service is €495 a month. For €1,995, an expert sets things up and gives you up to ten hours a month. For €4,995, a team does it. All of them add a percentage of ad spend, and as with Perpetua, the page doesn't say how much.
-Under €10,000 a month they point you to something smaller called Essentials.
-+ You can add people without changing tools
-+ English and German support
-+ They do a free audit first
-- Percentage not published
-- Billed in euros, with a demo before you can start
-overall: Overall, good if you suspect that you'll want help in half a year.
+best: Adding expert support without changing software
+BidX automates advertising on Amazon and Walmart, including sponsored ads and Amazon DSP. It offers the same platform as self-service software, supported software or a managed service.
+This is useful when a company can operate campaigns now but may need expert help later. BidX creates campaigns, adjusts bids and can suggest actions through AI agents for your approval. Self Service costs €495 a month plus a percentage of ad spend. The Managed Platform costs €1,995 and includes up to ten hours of expert support, while Managed Service starts at €4,995. The percentages aren't published, so request the total for your current and planned spend.
+* **Campaign Creator:** prepares structures for several ad formats.
+* **BidX Intelligence:** displays recommendations for approval.
+* **DSP functions:** extend campaigns to additional audiences.
++ **Flexible support:** you can add service without a software migration.
++ **Free audit:** BidX examines the account before a contract.
+- **Unclear total price:** the additional percentage requires a quote.
+- **High base fee:** self-service isn't aimed at small budgets.
+overall: BidX is suitable for brands that may outsource part of their Amazon advertising. If you only need software, Atom11's pricing is easier to compare.
 :::
 
 ::: tool adspert
-best: Sellers in Europe with eBay in the mix
-how: A profit goal for each product group, and no peeking for two weeks
-Perpetua's home is Amazon and Walmart. If you also sell on eBay, your list gets short quickly, and Adspert's on it. It sets bids for Amazon, eBay and Walmart on its own, toward a goal such as ACOS, and suggests keywords and products to target.
-The entry plan is €99 a month plus a share of the sales that come from ads. Google and Microsoft Ads need the €499 plan. Do the math with your own sales before you get excited about the 99.
-+ eBay
-+ A goal-based tool, like Perpetua
-+ 30 days free, no card
-- The share grows with your success
-- Google and Microsoft Ads are locked to a much pricier plan
-overall: Overall, for the seller with one foot on eBay.
+best: Managing bids on Amazon and eBay
+Adspert automates bids and keywords for Amazon, eBay and Walmart. Larger plans can also manage Google Ads and Microsoft Ads.
+It pursues a target such as ACOS and estimates how different goals may affect sales and cost. That makes the workflow familiar to Perpetua users. eBay support is an important advantage for sellers with several marketplaces. Essential costs €99 a month plus a percentage of optimized ad sales. The published commission starts at 1.7% and declines at higher sales levels. Google and Microsoft Ads require Scale from €499 plus commission. Use actual ad sales for the cost calculation, because the fee isn't based on Amazon ad spend.
+* **Goal simulation:** estimates the effect of an ACOS or ROAS target.
+* **Keyword harvesting:** proposes successful terms and products.
+* **Performance bidding:** updates bids automatically.
++ **eBay integration:** many Amazon tools don't support this marketplace.
++ **Free trial:** you can test it for 30 days without a card.
+- **Commission on sales:** higher revenue increases the software fee.
+- **Search channels cost more:** Google and Microsoft aren't available in Essential.
+overall: Adspert is the best choice on this list for sellers who combine Amazon and eBay. Amazon-only sellers should compare its commission with fixed-price products.
 :::
 
 ::: tool xnurta
-best: Big accounts that need a paper trail
-how: Loose limits on the best sellers, strict ones on everything new
-Xnurta runs bids, budgets and targeting without stopping, on Amazon, Walmart and the shops in Criteo's network. And every decision it makes can be looked up and explained. If there's a finance person in your life, you know why that's worth money.
-It starts at $1,000 a month, or 3% of ad spend. So Corkle isn't invited. A brand at $60,000 a month is, and there it's easier to compare with Perpetua than you'd think, because at least you know the 3%.
-+ Automation you can check
-+ Reaches lots of shops through Criteo
-+ Setup help included
-- $1,000 is the least you'll pay
-- Amazon's DSP is in the custom plan only
-overall: Overall, for when $695 sounds small and "trust the AI" sounds bad.
+best: Automating large accounts with documented decisions
+Xnurta is an AI platform for retail media on Amazon, Walmart and retailers in the Criteo network. It addresses large brands and agencies that manage extensive campaigns.
+The software changes bids, budgets and targeting within limits set by your team. A record explains individual decisions, which helps with internal reviews and agency reporting. In comparison with Perpetua, Criteo coverage is an additional option for brands sold by many retailers. Lead costs from $1,000 a month or 3% of ad spend and covers budgets of up to $80,000. Amazon DSP is included in the custom Enterprise and Agency plan.
+* **Continuous optimization:** adjusts campaigns without individual approvals.
+* **User-defined limits:** restrict automated actions.
+* **Retail media overview:** combines Amazon, Walmart and Criteo.
++ **Documented automation:** changes can be reviewed later.
++ **Broad retailer access:** Criteo extends the reach beyond marketplaces.
+- **Not for small accounts:** the minimum price is $1,000.
+- **DSP needs the top plan:** full-funnel brands require a quote.
+overall: Xnurta is a serious option for companies with a large retail media budget. For Amazon alone, Atom11 can provide a lower and more predictable cost.
 :::
 
-### And one for a very small job
+## Alternative for a small Amazon campaign within a wider ad plan
 
 ::: tool mango
-best: Making one simple Amazon campaign from a chat, next to your other ads
-how: Using it for the Instagram video of the cork mat, and only then for Amazon
-Punchy Mango is last on purpose. On Amazon it does one thing, and that's creating new Sponsored Products campaigns, with products, keywords or automatic targeting and one bid. They're paused until you say so. It reads your results and spots waste.
-It doesn't do what you'd buy Perpetua for. No bidding toward a goal, no search term report, no negative keywords, no Sponsored Brands, no Walmart. If Amazon is your business, pick one of the twelve above.
-So why's it here? Because some small brands do a bit of everything. It works in ChatGPT, Claude or Cursor (now Grok Build), on ten ad platforms, and makes pictures and videos too. If Amazon is 20% of your ads and Instagram is the rest, that's a different story.
-+ Free plan, then $29 a month flat
-+ Nothing starts without a yes
-+ Covers what you do outside of Amazon
-- Far too little for a serious Amazon seller
-- No negative keywords, and on Amazon that hurts
-overall: Overall, a helper for the other 80%, not a Perpetua replacement.
+best: Starting Amazon ads beside social and search campaigns
+Punchy Mango is an AI agent for advertising on ten platforms, including Amazon, Google, Meta and TikTok. It works inside ChatGPT, Claude and Cursor (now Grok Build) and can also create images and videos.
+On Amazon, it reads results and creates new Sponsored Products campaigns. You can use products, keywords or automatic targeting with one bid. Each campaign is paused and requires approval. It doesn't replace Perpetua's continuous optimization, because it has no automatic target ACOS bidding, search term reports or negative keywords. Sponsored Brands, DSP and Walmart aren't supported either. It's therefore suitable when Amazon is only a small part of a brand's advertising. The free plan includes 15 tasks a month, and Plus costs $29.
+* **Sponsored Products setup:** creates a basic campaign in a conversation.
+* **Cross-platform results:** compares spend and sales across ten ad networks.
+* **Ad creative:** produces material for channels outside Amazon.
++ **Low fixed price:** ad spend doesn't change the subscription.
++ **Controlled changes:** no campaign starts without your confirmation.
+- **Not a full Amazon PPC tool:** essential keyword functions are missing.
+- **No Walmart or eBay:** marketplace sellers need another product.
+overall: Punchy Mango suits brands that mainly advertise on social or search platforms and want to add a simple Amazon campaign. Dedicated Amazon sellers should choose one of the other tools.
 :::
 
-## So who gets the wish?
+## Which Perpetua alternative should you choose?
 
-Write down last month's ad spend. Then:
+- **Less than $3,000 in ad spend:** begin with the Amazon Ads console. Choose m19 Autopilot for automation or WisePPC for profit analysis.
+- **Between $3,000 and $10,000:** Teikametrics is closest to a goal-based system. Scale Insights gives you more control, and Ad Badger offers a fixed fee.
+- **Between $10,000 and $50,000:** compare Atom11 with Teikametrics. Choose BidX if expert support is important.
+- **More than $50,000:** request offers from Xnurta, Atom11 and Perpetua for the same ad spend.
+- **Amazon and eBay:** Adspert.
+- **Research and listings:** Helium 10.
 
-- **Under $3,000:** stay in Amazon's own console, or take **m19 Autopilot** if you want your evenings back. **WisePPC** if you're not sure about the profit.
-- **$3,000 to $10,000:** **Teikametrics** if you liked how Perpetua takes over. **Scale Insights** if you didn't. **Ad Badger** if you want a flat bill.
-- **$10,000 to $50,000:** **Atom11**, or **BidX** if you want a person nearby.
-- **More than that:** **Xnurta**, or stay with Perpetua and negotiate. You're big enough to ask about that percentage, and you should get the answer in the contract.
+For a broader overview that includes creative and research products, see our guide to [AI tools for Amazon Ads](/blog/best-ai-tools-for-amazon-ads).
 
-One warning for the move itself. Tools like this build their own campaigns, with their own names. Before you cancel, ask Perpetua what happens to the ones it made, and export everything. Then switch product by product. If all nine cork things change on the same day and sales drop, you'll never know why.
+### How to switch from Perpetua
 
-(For a wider look at the category, I also have a list of [AI tools for Amazon Ads](/blog/best-ai-tools-for-amazon-ads).)
+1. Export campaigns, keywords, negatives, targets and historical reports.
+2. Ask Perpetua what happens to campaigns and automation after cancellation.
+3. Connect the new software in a review or preview mode.
+4. Transfer a small group of products and disable the old automation for them.
+5. Compare ACOS, total sales and profit for at least two to four weeks.
+6. Move the remaining products in stages and cancel only when all rules are inactive.
 
-## About those goals
+Never let two systems change the same bids. Conflicting updates make the results impossible to assess.
 
-I think Perpetua was right about the goals, and everybody's going to end up there. Nobody wants to set 400 bids. But the next question is a better one: whose goal is it? Yours is profit. Amazon's is ad revenue. A software company that takes a percentage of your spend has a goal too, and it isn't cork.
+## When is Perpetua still the right choice?
 
-So wish carefully, and read what the genie charges.
+Perpetua remains suitable if you want to work with goals instead of individual rules, use Amazon as well as Walmart and spend enough to justify the base fee. Its Growth plan also combines hourly optimization with support from a client team.
 
-Now go and do that stretch you've been putting off.
+Before you switch, ask for the full percentage and a list of included services in writing. An existing setup that performs well may be worth more than a small saving on software.
+
+## FAQ
+
+### How much does Perpetua cost?
+
+Perpetua costs $695 a month for up to $10,000 in monthly ad spend. Above that amount, a percentage of ad spend is added, but the rate isn't published. Accounts over $500,000 receive a custom offer.
+
+### What is the cheapest Perpetua alternative?
+
+The Amazon Ads console is free, apart from the ads themselves. For automated Sponsored Products, m19 Autopilot costs €49 a month. WisePPC costs $45 plus 1% of ad spend but relies more on your approval.
+
+### Which alternative is most similar to Perpetua?
+
+Teikametrics is a close choice for growing sellers because it uses goals and automates bids across marketplaces. m19 offers a similar hands-off approach at a smaller scale. Xnurta is more suitable for large accounts.
+
+### Is there a Perpetua alternative without a percentage of ad spend?
+
+Yes. Scale Insights charges by automated products, Atom11 uses spending tiers, and Ad Badger has fixed fees based on account size. Check when you reach the next tier, because the monthly amount can still increase.
+
+### Do small Amazon sellers need PPC software?
+
+Not always. With a few products and less than $1,000 in monthly spend, the Amazon Ads console and a weekly review are often enough. Software becomes useful when search terms, bids and countries take too much time to manage manually.

@@ -3,355 +3,367 @@ title: How to launch ads for a new product
 keyword: launch ads for a new product
 kind: How to
 live: 2027-02-20T05:49:00Z
-desc: Launch ads for a new product nobody's searching for yet. The math, the page, the first three ads, a plan for the first 21 days, and 13 tools.
+desc: Launch ads for a new product step by step: break-even math, landing page, first three ads, budget, a 21-day plan and 13 tools to do the work.
 ---
-Every new product has the same first customer. It's your mother.
+Advertising a new product is harder than advertising one that already sells. You don't know yet which customers want it, which message explains it best or what an order will cost. The ad platform has no purchase history to learn from either.
 
-She'll buy two. She'll tell you it's wonderful. Then a friend orders, and somebody from your old job, and for about nine days it feels like it's working. On day ten, it's quiet.
+The first campaign should therefore answer a few specific questions at a cost you've set in advance. Profit usually comes later, once you know which message and audience work.
 
-That's when most people start advertising. A bit nervous, a bit too fast, with one picture and $50 a day. After a week they say either "ads don't work" or "it's going great", and usually there isn't enough data for either of those.
+This guide covers the preparation, the first campaign and the first 21 days, with prompts you can copy. It then reviews 13 tools in the order you'll need them, based on each company's website, documentation and pricing page, read in December 2026.
 
-Advertising something new is different from advertising something that already sells. You don't know who wants it. You don't know which sentence makes people get it. The ad platform doesn't know either, because nobody has bought anything yet. So the first weeks aren't for making money, sorry. They're for finding things out, at a price that you've picked before.
+## What you need before you start
 
-I'll walk you through the way I'd do it, from the math to day 21. At the end there are 13 tools, in the order in which you need them.
+- **Your unit costs:** production, packaging, shipping, payment fees and an estimate for returns.
+- **A page where people can buy or sign up:** it has to work on a phone and show the full price.
+- **A test budget you can afford to lose:** the example in this guide uses $350 over 14 days.
+- **An ad account in your business's name:** open it early, because identity and payment checks can delay a new account.
+- **Real photos or footage of the product:** AI tools can edit them, but they shouldn't invent how the product looks.
 
-## The tea that takes all night
+## Step 1: Work out your break-even cost per order
 
-**Slow Tuesday** makes big tea bags for cold water. In the evening you hang one into a bottle, put it in the fridge, and in the morning you've got a liter of iced tea. No kettle, no sugar, no waiting around. A box with 20 bags costs $24.
+Start with the amount left from one order before advertising. Here is an example for a product that sells for $30:
 
-Marisol started it, in a rented kitchen. She doesn't exist, and neither does the tea, but her problem is very real: nobody wakes up and types "tea bags for cold water overnight" into Google.
+- Production and packaging: $8
+- Shipping you pay: $5
+- Payment fees: about $1.20
+- **Left before ads: $15.80**
 
-## Step 1: Do the ugly math first
+If one new customer costs $15.80 in ads, you break even on the first order. That is a difficult target for a low-priced product on Facebook or Instagram, so compare your options before you spend:
 
-How much may one customer cost? Most people work that out in month three. Do it now, it's six lines.
+1. **Raise the order value.** A set of three for $78 costs $24 to make, about $7 to ship and $2.60 in fees. That leaves about $44 for advertising.
+2. **Plan for repeat orders.** If one in three customers buys a second single unit, each customer is worth about $5 more on average.
+3. **Review the price.** An increase of $4 adds almost $4 to the ad budget per order.
 
-- Price: $24
-- Tea, box, label: $6
-- Shipping, on average: $5
-- Card fees: $1
-- **Left: $12**
+::: prompt Break-even check
+Check the numbers for a new product before I advertise it.
 
-So a new customer may cost $12, and then Marisol has earned exactly nothing. For a small brand on Facebook, $12 for one order is hard. Not impossible, but hard.
+Price: [ ]. Cost to make and pack: [ ]. Shipping paid by us: [ ]. Payment fees: [ ]. Returns: [percentage or "unknown"].
 
-What now? She's got three levers, and she can pull them *before* she spends anything:
+1. Show line by line what is left from one order before ads.
+2. State the highest cost per new customer that still breaks even on the first order.
+3. Repeat the calculation for a set of three at [price], and for the case that 1 in 3 customers orders again within 60 days.
+4. Say which input is the least certain and how the result changes if it's 20% worse.
 
-1. **A bigger first order.** A set of three boxes for $59, with the shipping only paid once. Now about $33 is left.
-2. **The second order.** Twenty bags are gone in a month. If one in three people comes back, each customer is worth more.
-3. **A higher price.** Everybody's scared of that one.
-
-I'd advertise the set and not the single box. If your math doesn't work on paper, then ads only help you lose money in a more organized way.
-
-::: prompt Can I afford ads at all?
-Check my numbers before I advertise a new product.
-
-Price: [ ]. Cost to make: [ ]. Shipping I pay: [ ]. Fees: [ ]. Returns: [ % or "don't know" ].
-
-1. What's left from one order before ads? Show the math line by line.
-2. What may a new customer cost if I want to break even on the first order?
-3. The same for a set of three, and for the case that 1 in 3 people orders again within 60 days.
-4. Which number am I most likely wrong about?
-5. Tell me honestly if one-box ads make sense.
-
-Use only my numbers. If one's missing, ask.
+Use only my numbers. If one is missing, ask me for it.
 :::
 
-## Step 2: Sell it by hand, ten times
+## Step 2: Collect the words customers use
 
-Not to your mother.
+Before you write an ad, show the product to about ten people who fit your target group and don't know you personally. A market stall, a relevant online community or sample shipments all work.
 
-Go to a market, or write to people, or give away samples at the gym. You need ten strangers. And don't talk much. Listen for the moment when their face changes.
+Ask what they think it does, what they use today and what would stop them from buying. Write down their exact wording. Customers often name a different benefit from the one you planned to advertise, and their phrases are usually clearer than marketing copy.
 
-Marisol thought that people would like "no sugar". What strangers said was: "Wait, I just put it in the fridge and that's *it*?" It was about being lazy. (I'm making her up, but this happens all the time. The thing you're proud of isn't the thing they buy.)
+Then search for similar products in the Meta Ad Library and note which promises competitors repeat. You need a message that is true for your product and isn't already used by all of them.
 
-Write down the exact words. They're your first ad.
+## Step 3: Prepare the page and the tracking
 
-## Step 3: Get the page ready, then the tracking
+Open the product page on a phone and check these points:
 
-You'll pay for each visit, so walk down the path yourself first. On your phone, with one thumb, outside in the sun.
+- The first screen says what the product is in plain words.
+- The price and the shipping cost are visible before the checkout.
+- At least one photo shows the product in use.
+- A purchase takes less than a minute.
+- If you have no reviews yet, the page says that the product is new and explains your return policy. Never publish invented reviews.
 
-- Does the first screen say what it *is*? "Slow mornings, bottled" is lovely, and means nothing. "Iced tea that makes itself overnight" is better.
-- Is the price there, with shipping?
-- Is there one photo of the bag in the bottle, so people get it without reading?
-- Can you buy it in under a minute?
+Next, install the pixel or tag of the ad platform you'll use and place a test order. The purchase should arrive once, with the correct amount and currency. If it's missing or counted twice, fix that first, because the platform uses this event to find buyers. Our list of [conversion tracking checkers](/blog/best-conversion-tracking-checkers-for-ads) covers this in more detail.
 
-A new product has another problem: no reviews. Please don't write any yourself. Say what's true: "We're new. If you don't like it, write to us and you'll get your money back." That's stronger than five stars from "Jennifer S."
+## Step 4: Choose one platform
 
-Then the tracking. Install the pixel or tag of the platform that you'll use, and buy a box yourself. Does the order show up, once, with the right amount? If not, stop. An ad platform that can't see your orders is learning from nothing. The details are in [this list of tracking checkers](/blog/best-conversion-tracking-checkers-for-ads).
+A small budget split across three platforms produces too little data on each. Choose one based on a single question: do people already search for this kind of product?
 
-## Step 4: Pick one platform
+- **They search for it or for the problem it solves:** start with a Google Search campaign. Check the volume in Keyword Planner first.
+- **They don't search because the idea is new:** start where people can discover it, which usually means Facebook and Instagram, or TikTok if you can produce short videos.
 
-Yes, one. With little money, three platforms mean three times too little data.
+You can add a small search campaign for your brand name later, when people start to look for it.
 
-The question is simple. **Do people already search for it?**
+## Step 5: Create three ads with three different messages
 
-- **They do, maybe with other words:** start with Google Search. People who type "iced tea without sugar" have the problem right now.
-- **They don't, because it's new:** then you have to show it. Instagram and Facebook, or TikTok if you like filming.
+For the first test, the ads should differ in the reason to buy. Three colors of the same design teach you very little. Useful angles for a new product are:
 
-Slow Tuesday has to be shown. A bag, a bottle, a fridge light, a morning. That's Instagram. I'd add a very small search campaign for her own name later, when people start googling "that slow tea".
+1. **Convenience:** what becomes easier or faster.
+2. **Cost:** what the customer pays per use compared with their current solution. Check the calculation and state what you're comparing with.
+3. **Demonstration:** a short video that shows how the product works.
 
-## Step 5: Three ads with three different reasons
-
-Not three colors. Three *reasons to buy*. You don't know which one's right, so let strangers decide.
-
-1. **Lazy.** "Hang it in the bottle. Go to bed. That's the recipe."
-2. **Money.** "You're paying $5 for iced tea with ice in it. This is $1.20 a liter."
-3. **Strange.** A bottle in a dark fridge, all night, sped up. The water slowly turns red. "We work the night shift."
-
-Check your numbers in these. $24 divided by 20 bags is $1.20. Good. If the AI writes "80% cheaper", ask it, "than what?"
-
-::: prompt Three reasons, three ads
+::: prompt Three messages for a first test
 My new product: [what it is, price, how it works in one sentence].
-What ten strangers said, word for word: [paste].
+Comments from potential customers, word for word: [paste].
 
-Write three ads for Instagram. Each one uses a *different reason to buy*, not a different way to say the same thing.
-For each: the reason in one word, the first line (max. 40 characters), a text of up to 125 characters, and what we see in the first two seconds.
+Write three ads for [Instagram / TikTok / Google Search]. Each ad must use a different reason to buy.
+For each one, give me the reason in one word, a first line of up to 40 characters, a main text of up to 125 characters and a description of the image or the first two seconds of the video.
 
-One of the reasons has to come from the strangers. One has to surprise me.
-Don't write "new", "finally", "introducing" or "game changer".
-No reviews, no "loved by". We've got no customers yet.
+Base at least one ad on the customer comments. Don't mention reviews, sales numbers or customer satisfaction, because the product has just launched. Mark every claim I need to verify.
 :::
 
-"Introducing" is a word for companies. Nobody was waiting.
+## Step 6: Build a simple campaign early
 
-## Step 6: Build it small, and early
+Use these settings for the example product on Meta:
 
-Now the campaign. Keep it dull:
+- **Goal:** Sales, provided that the test purchase was recorded correctly.
+- **Structure:** one campaign with one ad set and three ads.
+- **Audience:** your country and adults, without narrow interests. The different messages show you who responds.
+- **Budget:** $25 a day for 14 days, or $350 in total.
+- **Status:** paused until a second person has checked the links, prices and texts.
 
-- One campaign with the goal **sales**, if your tracking works.
-- One audience, wide. Your country, adults. The three ads do the sorting.
-- A budget that you can lose. Let's say $25 a day for 14 days, so $350.
-- **Paused** when it's done, so you can look at it in peace.
+Submit the campaign several days before the launch date. Google says it reviews most ads within one business day, but some reviews take longer. A page that is still password-protected or unfinished can lead to a rejection.
 
-And don't build it on launch day. Ads get reviewed before they run. Google says that most are done within one working day, but it tells you to contact support only after a week. It also reviews ads that are paused, and it checks if your page is really finished. So send it in several days before, with a page that works.
+Decide the rule for day 14 now and write it down. For the $78 set with $44 left per order, it could be: continue below $44 per order, test new ads between $44 and $70, and stop above $70.
 
-By the way, a new ad account can be slow in the beginning. Sometimes you've got to confirm who you are, or the card gets checked. It's another reason for not doing it on Monday at 8:55.
+## Step 7: Follow a plan for the first 21 days
 
-## Step 7: The first 21 days
+**Days 1 and 2: check for errors.** Confirm that the ads are delivering, the links work and purchases are recorded. Answer comments. The cost per order isn't meaningful yet.
 
-This is where new products die. Not from bad ads, but from fingers. Somebody changes something on day two.
+**Days 3 to 7: don't make major changes.** Meta says its system needs roughly 50 results in the week after the last significant edit to leave the learning phase. A budget of $25 a day won't reach that number, but frequent edits would make the results even less stable.
 
-**Days 1 and 2: only look for mistakes.** Is it running? Does the link work? Do orders get counted? Are there rude comments that need an answer? Don't look at the cost per order. It's meaningless.
+**Day 8: find the weak step.** After about $175 of spend, there may be only a few orders. Look at the steps before the purchase:
 
-**Days 3 to 7: hands off.** Meta says that it takes roughly 50 results after your last big change until its system has learned enough. With $25 a day, Marisol won't get there this week. That's okay. But each big change starts it again.
+- *Few clicks:* the message or image isn't working. Compare the three ads.
+- *Clicks but few carts:* check the page, the price and whether the page matches the ad.
+- *Carts but few orders:* check shipping costs, payment methods and the checkout.
 
-**Day 8: look at the small signs.** You've spent about $175. That can be four orders, or none, so orders alone won't tell you a lot. Look at the steps before that. Do people stop at the ad? Do they click? Do they put it in the cart?
+**Day 14: apply your rule.** Compare the cost per order with the limits from step 6. If you have fewer than ten orders, treat the difference between ads as a tendency and not as proof.
 
-- *No clicks:* the ad's reason is wrong. Look at which of the three does best.
-- *Clicks, but nobody adds to the cart:* the page or the price.
-- *Carts, but no orders:* shipping cost, or the checkout's broken.
+**Days 15 to 21: change one thing.** Keep the strongest ad and replace the weakest one with a new version of the same successful message. Keep the audience and the budget unchanged so you can see the effect.
 
-**Day 14: decide.** You set the rule before, remember? For example: "If one order costs under $33 with the set, go on. If it's between $33 and $60, new ads. Above that, stop and talk to people again."
+::: prompt Review after 14 days
+Here are the results for each ad: [spend, impressions, clicks, carts, orders].
+My decision rule from before the launch: [paste].
 
-**Days 15 to 21: one new thing.** Keep the winner. Replace the worst of the three with a new version of the winner's *reason*. Not a new product, not a new platform, and no new logo.
+1. List the figures that are too small to support a conclusion.
+2. Show where most people drop out: ad, page or checkout.
+3. Apply my decision rule without changing it.
+4. Recommend one change for the next 7 days and say what it would tell us.
 
-::: prompt Read my first 14 days, carefully
-Here are the numbers for my new product: [spend, impressions, clicks, carts, orders for each ad].
-My rule before the start: [your rule].
-
-1. Which numbers are too small to say anything? Name them first.
-2. Where do we lose the most people: at the ad, on the page or in the checkout?
-3. According to my rule, what should I do? Don't bend it.
-4. One change for the next 7 days, only one. What would we learn from it?
-
-If you don't know, say "too early". I can take it.
+If the data doesn't support an answer, write "not enough data".
 :::
 
-::: chat Sample chat, invented for this post
-Marisol: "Strange" had three orders and "Lazy" had two. So the fridge video wins?
-Claude: Three against two is a coin toss. But "Lazy" got twice as many clicks for the same money, and that's based on hundreds of people.
-Marisol: So I turn off "Money"?
-Claude: That one I'd turn off, yes. It had no carts at all. Keep the other two.
-Marisol: My mother liked "Money".
-Claude: Your mother already has two boxes.
-:::
+## Common problems
 
-## What I wouldn't do
+- **The ads don't deliver:** check the review status, the payment method and the account verification. A very narrow audience can also be the cause.
+- **There are clicks but no orders:** compare the ad's promise with the page, then watch several recorded visits before you replace the ad.
+- **The platform reports more orders than your store:** the purchase event may fire twice. Use your store's order count for decisions.
+- **All three ads perform badly:** go back to the customer comments and test new messages before you increase the budget.
 
-- **A discount in the first week.** You'll never find out if people would've paid the full price.
-- **Boosting a post because it did well with friends.** They were being nice.
-- **Asking the AI who your audience is, and believing it.** It'll say "busy professionals, 25 to 45, who care about wellness". It says that about everybody.
-- **Six channels and a launch party.** The party you may keep.
+## 13 tools for launching a new product
 
-## 13 tools, in the order you'll need them
-
-You won't need all of them. With the first few and one from the campaign group, Marisol could start. I've read about their features and prices, and I've launched no tea with them. So see them as a shopping list, not as a ranking.
+The tools follow the order of the steps above. Most launches need one or two from each group.
 
 ::: names
 :::
 
-## Before the first dollar
+## Tools for market research and your store
 
 ::: tool metaadlibrary
-best: Seeing if anybody's already selling something like it
-how: Search for "iced tea" and "cold brew tea", and look at how long the ads have been running
-It's free, and it shows all the ads that are active right now on Facebook and Instagram, with the date they started. Somebody who's been paying for the same ad for five months probably isn't losing money.
-If nobody advertises anything like your product, that's either a gap or a warning. The strangers in step 2 will tell you which.
-+ Costs nothing
-+ Start dates are a nice hint
-- No sales numbers
-- Can discourage you for no good reason
-overall: Overall, one hour here saves you from the ad that everybody makes.
+best: Checking how competitors present similar products
+The Meta Ad Library is a public database of ads that are currently running on Facebook, Instagram and Meta's other apps. You can search by brand or keyword without an account. It covers images, videos and text, with the date each ad started.
+For a launch, use it in step 2. Search for your product category and for the problem you solve, then list the promises that appear repeatedly. An ad that has been active for several months is probably worth the money to its owner, although the library doesn't confirm that. If you find no comparable ads, the market may be open or the demand may be low, so confirm the interest with potential customers.
+* **Keyword and brand search:** finds active ads by company name or by words in the ad.
+* **Start dates:** show how long each ad has been running.
+* **Original creatives:** displays the complete ad.
++ **Free research:** no subscription, trial or login is needed.
++ **Current examples:** you see what competitors run now and not a selection from the past.
+- **No results for regular ads:** spend, clicks and sales aren't shown.
+- **Meta only:** you need other sources for Google and TikTok ads.
+overall: Every launch can benefit from an hour in the Ad Library. Use it to identify messages, not to predict sales.
 :::
 
 ::: tool keywordplanner
-best: Finding out if people search for it at all
-how: Three words for the product, three for the problem
-Type in "cold brew tea" and "iced tea no sugar". If there are searches, Google Search is an option for step 4. If you see almost nothing, you know you've got to show it to people.
-It's part of Google Ads, and it asks for billing details before it opens.
-+ Answers the big question in ten minutes
-+ Free
-- Rough ranges in small accounts
-- Knows nothing about products that nobody has heard of
-overall: Overall, more of a fork in the road than a research project.
+best: Finding out whether people already search for the product
+Keyword Planner is part of Google Ads and free to use with an account. It suggests related search terms, shows approximate monthly searches and estimates what a click may cost. It also forecasts clicks and conversions for a given budget.
+It answers the main question in step 4. Enter a few terms for your product and a few for the problem it solves, and select your country. Clear volume supports a search campaign, while almost no volume suggests starting on Instagram or TikTok. The click estimates also help with your break-even calculation: if a click costs $2 and one visitor in 50 buys, an order costs about $100. Accounts without active spending often see wide ranges and not exact figures.
+* **Discover new keywords:** suggests terms from words or from your website address.
+* **Bid estimates:** show the typical price range for a click.
+* **Forecasts:** estimate results for a keyword list and a budget.
++ **Google's own data:** no other provider is involved.
++ **Direct next step:** a finished plan can become a campaign in the same account.
+- **Billing details required:** the account has to be fully set up first.
+- **Little help for new categories:** it can't measure demand for something people don't know yet.
+overall: Keyword Planner is the right starting point for deciding between search and social ads. It's less useful for products without an established search term.
 :::
 
 ::: tool shopify
-best: A page and a checkout that work on a phone
-how: One product, one set, one page
-If you've got no shop yet, this is the boring, safe choice. Checkout, taxes, shipping, and free apps that connect it to Meta and Google. It'll also show you abandoned carts, and on day 8 you'll want to see those.
-From $39 a month, or $29 when you pay for the year, plus card fees.
-+ The checkout is a solved problem
-+ Tracking apps for the big platforms
-- Monthly costs before the first order
-- You can spend three weeks on choosing a theme
-overall: Overall, pick a plain theme and go on. Nobody buys tea because of a font.
+best: Setting up a store with a reliable mobile checkout
+Shopify is a commerce platform for online and in-person sales. It includes the store, checkout, payments, inventory and customer data, and its app store lists more than 21,000 apps. It suits founders who don't have a store and want to start without custom development.
+For a launch, you only need one product page, the set from step 1 as a second option and the free sales channel apps for Meta or Google, which also handle tracking. Shopify stores abandoned checkouts, so you can see on day 8 whether people leave at the shipping or payment step. Its order count is also the reference for checking what an ad platform reports. Basic costs $39 a month, or $29 on yearly billing, plus card fees from 2.9% and 30 cents per order.
+* **Shopify Checkout:** supports Shop Pay and common payment methods.
+* **Abandoned checkouts:** list incomplete orders with their history.
+* **Sidekick:** an AI assistant that helps with setup, reports and store content.
++ **Fast start:** themes and AI store creation reduce the setup time.
++ **Low-cost trial:** three free days, then $1 a month for three months.
+- **Fixed cost:** you pay the subscription before the first sale.
+- **App costs:** additional functions often need paid apps.
+overall: Choose Shopify if you're building a store for this product. If you already have a working store elsewhere, there's no need to move for a launch.
 :::
 
-## For the first three ads
+## Tools for the first ads
 
 ::: tool photoroom
-best: Clean photos from a rented kitchen
-how: The box in the morning light, cut out, on a calm background
-Take the photo with your phone. Photoroom removes the kitchen and gives you something tidy for the page, and AI backgrounds for the ads. Look closely at the box afterwards, because the text on it has to stay the same.
-Pro is $12.99 a month after a trial.
-+ Good enough for a start, in minutes
-+ Same look for page and ad
-- Everybody's using that beige background
-- It can't show how the product works
-overall: Overall, right for photo number one. For the fridge, you need a video.
+best: Preparing the first product and ad images from phone photos
+Photoroom is an AI photo and video editor for online sellers, available on the web and as a mobile app. It removes backgrounds, adds shadows, places products in new scenes and resizes images for stores, marketplaces and ads.
+Use it to create a consistent set for the product page and the first ads from the same photos. Start with a clean cut-out on a plain background, then produce one scene for each message. Compare the product with the original afterwards, especially labels and small text. Pro costs $12.99 a month for up to 1,000 exports. Video ads require the Max plan at $34.99, which is only worthwhile if you don't plan to film a demonstration yourself.
+* **Background Remover:** separates the product from its surroundings.
+* **Product Staging:** places the product in lifestyle scenes.
+* **Instant Resize:** adapts one design to different ad formats.
++ **No studio needed:** usable images can start with a phone photo.
++ **Consistent look:** the brand library stores colors, logos and layouts.
+- **Two separate limits:** exports and AI credits are counted individually.
+- **Limited explanation:** a still image often can't show how a new product works.
+overall: Photoroom is a practical choice for the image ads and product page. For a product that needs a demonstration, combine it with a video editor.
 :::
 
 ::: tool capcut
-best: Eight hours of fridge in ten seconds
-how: Phone in the fridge, time-lapse, three lines of text
-The "Strange" ad is a video that you film yourself. In CapCut you speed it up, put the lines on, and make a second version with another beginning.
-The basics are free. Don't use the songs from its library for ads without checking, because most of them aren't cleared for that.
-+ Free for simple videos
-+ Quick for a second version
-- Popular effects age fast
-- Your phone gets cold
-overall: Overall, all you need for the first months.
+best: Editing a short demonstration video
+CapCut is an editor for short videos that runs on phones, computers and in the browser. It covers cutting, text, captions, background removal and templates, and its paid plans add AI video, image and voice generation.
+A new product often needs a video that shows it in use, and basic editing is available for free. Film the demonstration on your phone, place the result or the most important movement in the first two seconds and add captions. Then duplicate the project and change only the opening to create a second version. Check the license before you use music or templates from the CapCut library in ads, because not all of them are cleared for commercial use. Pro costs $19.99 a month and includes 1,200 AI credits.
+* **Auto captions:** create subtitles that you can translate and style.
+* **Speed controls:** shorten long processes to a few seconds.
+* **EditPilot:** an AI assistant that helps arrange clips and captions.
++ **Free basic editor:** sufficient for a simple product demonstration.
++ **Works across devices:** you can start on a phone and finish on a computer.
+- **Paid features are mixed in:** some effects need Pro when you export.
+- **Music rights:** commercial use has to be checked for each track.
+overall: CapCut covers the video work for most first campaigns. Teams that want generated footage should compare the AI credit costs first.
 :::
 
-## For the campaign
+## Tools for building the campaign
 
 ::: tool metaads
-best: Showing it to people who aren't looking for it
-how: Goal sales, wide audience, three ads, $25 a day
-That's Facebook and Instagram at the source. For a product that has to be seen, I'd begin here. Meta's AI finds the people, and your three reasons help it do that.
-Check the switches for automatic improvements before you publish. They may change your picture or your text, and on day 8 you want to know what people have really seen.
-+ Finds people you'd never have thought of
-+ No fee on top of the ads
-- Learns slowly with a small budget
-- Many switches, and some are on by default
-overall: Overall, the natural start for new things that look good.
+best: Reaching people who don't know the product exists
+Meta Ads Manager is where you create and measure ads on Facebook, Instagram, Messenger and the Audience Network. It's the direct route to Meta's audience, and there's no fee beyond the ad spend.
+It suits products that need to be seen before people want them. Choose the Sales goal, connect your pixel and add the three ads from step 5 to one ad set. Meta then shifts delivery toward the ads that get better results, so the budget won't be split evenly. Before you publish, review the Advantage+ creative options. Some are active by default and can change the image or text, which makes it harder to say later which message worked.
+* **Sales campaigns:** optimize delivery for the purchase event you select.
+* **Advantage+ audience:** starts broad and adjusts targeting automatically.
+* **Learning status:** shows when an ad set is still collecting results.
++ **Suited to discovery:** people don't need to search for the product.
++ **No software cost:** the whole budget goes to the ads.
+- **Slow learning on small budgets:** few ad sets reach 50 results a week at $25 a day.
+- **Automatic creative changes:** you need to check and disable unwanted options.
+overall: Meta Ads Manager is the best first channel for visual products without search demand. If people already search for your product type, compare Google Ads first.
 :::
 
 ::: tool googleads
-best: Catching people who've got the problem already
-how: A tiny campaign for "iced tea without sugar", and later for your name
-On Google, you pay for people who are searching. For Slow Tuesday that's few, but they're serious. After some weeks, people will also type in your name, and it'd be a shame if a competitor's ad stood on top.
-Take a normal search campaign and not Performance Max. You'd like to see the words that people type.
-+ People with a real need
-+ You see their exact words
-- Doesn't help if nobody's searching
-- Clicks can cost more than your $12
-overall: Overall, second place for new things, first place for new versions of known things.
+best: Reaching people who already look for a solution
+Google Ads places ads on Google Search, YouTube, Shopping, Gmail and partner sites. Campaigns can aim for sales, leads, visits or awareness, and you pay for the ads without a platform fee.
+For a new version of a familiar product, a small Search campaign reaches people with an existing need. Begin with a short list of specific phrases and review the search terms report every few days, because it shows the wording people actually typed. That information also improves your product page. Search gives you more insight at this stage than Performance Max, which combines many placements. Google currently offers new advertisers credits after they reach a minimum spend, for example $500 after spending $500 within 60 days.
+* **Search terms report:** lists searches that triggered your ads.
+* **Exact and phrase match:** keep a small budget on relevant searches.
+* **Search campaigns:** show text ads for the keywords you choose.
++ **High intent:** visitors are actively looking for something similar.
++ **Useful market data:** search terms reveal how people describe the problem.
+- **Needs demand:** without searches, the campaign won't spend.
+- **Click costs:** expensive terms can exceed the margin of a low-priced product.
+overall: Google Ads is the right start when Keyword Planner shows clear demand. For an unfamiliar product, add it after social ads have created interest.
 :::
 
 ::: tool mango
-best: Marisol, who'd rather write a sentence than fill in a form
-how: "Sales campaign, three ads, $25 a day, paused", and then checking it
-Punchy Mango brings ten ad platforms into ChatGPT, Claude or Cursor (now Grok Build). You write what you want, it makes the pictures or a short video if you need them, at a price that it names first, and sets up the campaign. New ones are always paused. Nothing changes without your yes, and the daily limit for an account starts at $50, so a typo can't cost $2,500.
-On day 14 you can ask it for the numbers in the same chat.
-It won't do an A/B test in the technical sense, and the three ads are added one by one. There's no dashboard either. If you want to see graphs, you'll go to Meta. Free covers one ad account and 15 tasks a month.
-+ Paused first, always
-+ Pictures and campaign from one place
-- No graphs, only answers
-- 15 tasks are gone quickly in launch week
-overall: Overall, good for one person with one product, and a checklist next to the keyboard.
+best: Preparing creatives and a paused campaign in one chat
+Punchy Mango adds ad account management and creative production to ChatGPT, Claude or Cursor (now Grok Build). It works with ten platforms, including Meta, Google, TikTok, Pinterest and Reddit, and can produce images, videos and voiceovers.
+For a launch, you describe the product, goal and daily budget, and it prepares the campaign as a draft for your approval. It always creates campaigns paused, with one ad set and one ad. The second and third message are added one after the other. A daily limit of $50 per ad account applies from the start, which prevents a mistyped budget from becoming expensive. Later, you can ask for spend, results and cost per result by ad. Sales campaigns on Meta and TikTok need a working tracking tag.
+* **Campaign drafts:** show the settings before anything reaches the ad platform.
+* **Creative models:** 29 AI models with the price shown before generation.
+* **Tracking and link checks:** find problems that affect a new campaign.
++ **Safe first launch:** paused campaigns and a spending cap are standard.
++ **Fewer tools:** creative production and setup happen in the same conversation.
++ **Free plan:** one ad account, 15 tasks a month and $1 of creative credit once.
+- **No A/B tests or catalogs:** you compare ads manually and can't run catalog ads.
+- **Basic reporting:** click rate, frequency and audience breakdowns aren't included.
+overall: Punchy Mango suits founders who want to describe a campaign and check it before launch. Advertisers who want detailed control or charts should work in the ad platform.
 :::
 
 ::: tool adspirer
-best: New products that people do search for
-how: Look up the words and prices first, then build the campaign from that
-Adspirer works inside ChatGPT and other AI apps too. Its keyword research is the strong part, with what a click may cost, and that goes right into a paused Google campaign.
-So if step 4 sent you to Google, look here. 15 tasks a month are free.
-+ Research and building in one chat
-+ Meta, TikTok and LinkedIn are there too
-- Tasks are counted
-- For products that need showing, that strength doesn't help you much
-overall: Overall, for the "they already search" half of the world.
+best: Building a search campaign from keyword research
+Adspirer turns a written brief into ad campaigns and monitors them afterwards. It covers Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads, and you can work with it in ChatGPT, Claude, Slack or by email.
+Its strength for a launch is the link between research and setup. It takes search volumes and click prices from Keyword Planner, groups the terms, writes ads and creates a paused campaign. This shortens the preparation if step 4 pointed to Google. Give it your maximum cost per order so it can filter out terms you can't afford. The free plan has 15 tasks a month, and a complete campaign uses several of them. The next plan has 150.
+* **Keyword research:** returns volume, competition and click price estimates.
+* **Paused campaigns:** the full structure waits for your review.
+* **Wasted spend analysis:** finds keywords with cost and no conversions after the launch.
++ **Less manual setup:** one brief produces ad groups, keywords and copy.
++ **All six platforms on the free plan:** you can test the process without a card.
+- **Task limits:** revisions during launch week use the monthly allowance.
+- **Smaller advantage on social:** keyword data doesn't help products without search demand.
+overall: Adspirer is a strong choice when people already search for your type of product. For a visual social launch, prioritize a creative tool.
 :::
 
 ::: tool shown
-best: People who'd rather be in the kitchen
-how: Answer the questions, look at the ads, press go
-Shown writes the ads, makes the pictures, picks the audience and runs it, on Meta, Google and others. It says that you don't need experience.
-$29 a month after a free week. With your own ad accounts there's no extra fee, and with theirs, it's 20% on top of your budget.
-+ Very little work
-+ A week to look at it, without a card
-- You learn less about *why* something worked
-- And learning is the point of the first 21 days
-overall: Overall, okay if your time is worth more than the lesson.
+best: Founders who want the setup automated
+Shown is an advertising tool for small businesses without in-house experience. It writes the copy, creates images, selects targeting and publishes on Google, Microsoft, Meta, TikTok and X from its own dashboard.
+You enter information about the business and product, review the suggested campaigns and publish them. Shown then pauses keywords, tests new ads and suggests changes. That saves time, but the automation makes it harder to run the controlled three-message test in this guide, so note which ads it adds and when. Starter includes three campaigns and 30 creatives for $29 a month. Connect your own ad accounts, because using Shown's accounts adds a 20% fee to your media budget.
+* **Guided campaign creation:** turns business information into ads and targeting.
+* **Automatic optimization:** adjusts keywords and tests ads across channels.
+* **Shared dashboard:** compares results from all connected platforms.
++ **Little experience needed:** the product handles most settings.
++ **Trial without a card:** seven days to review the suggestions.
+- **Less insight:** it's harder to trace which decision improved the result.
+- **Fee on managed accounts:** 20% applies unless you use your own.
+overall: Shown fits founders who have no time to learn campaign management. If the main purpose of the launch is learning, a manual setup gives clearer answers.
 :::
 
-## For the days after
+## Tools for tracking and follow-up
 
 ::: tool metapixelhelper
-best: Checking that an order counts as one order
-how: Buy a box, and watch what gets sent
-Meta's helper for the browser is now called Meta Ads Data Advisor. It shows which events your page sends to Meta, and what's missing. Do it before day 1. If "Purchase" shows up twice, your numbers will look twice as good as they are.
-+ Free
-+ Shows mistakes right away
-- Technical words
-- One page at a time
-overall: Overall, five minutes that decide if day 14 means anything.
+best: Testing the purchase event before launch
+Meta Ads Data Advisor, formerly Meta Pixel Helper, is Meta's free Chrome extension. It shows which events a page sends to Meta and reports errors. The current version can also help configure the Meta Pixel and Conversions API.
+Open your store, view the product, add it to the cart and complete a test order. The extension should show one event for each step, and Purchase should include the right value and currency. Its setup functions support Google Tag Manager, Shopify, Salesforce and WooCommerce and need access to your Meta account. The basic check works without a login.
+* **Event list:** displays all Meta events on the current page.
+* **Problem detection:** marks broken events and missing parameters.
+* **Guided setup:** connects the pixel and server events on supported platforms.
++ **Direct check:** you see the event while you place the test order.
++ **Free and maintained by Meta:** version 5.18.1 was released in December 2026.
+- **Browser view only:** the basic check doesn't show whether server events arrived.
+- **Mixed ratings:** the extension scores 2.8 out of 5 in the Chrome Web Store.
+overall: Use it before every launch on Facebook or Instagram. Confirm the result in Events Manager if you also send server events.
 :::
 
 ::: tool clarity
-best: Seeing where strangers give up
-how: On day 8, watch ten visitors who came from your ad
-Microsoft Clarity records what people do on your page, and it's free. You'll see them scroll past the price, look for the shipping cost and leave. It's a bit like the market stand, only that nobody's polite.
-Put a line about it in your privacy notice.
-+ Free, without limits that matter here
-+ Better than guessing
-- Painful to watch
-- Shows where, not why
-overall: Overall, for small numbers it's worth more than any report.
+best: Understanding why visitors don't buy
+Microsoft Clarity records visits and creates heatmaps for websites and mobile apps. It's free without a paid tier and includes AI summaries of recordings and a chat for questions about your data.
+Install it before the launch, because it can't show earlier visits. On day 8, filter for visitors from your ads and watch ten to twenty recordings. Look for people who scroll back to find the price, tap on elements that aren't links or leave when shipping costs appear. With only a few orders, this gives you more direction than a comparison of conversion rates.
+* **Session recordings:** replay scrolling, clicks and page changes.
+* **Heatmaps:** show where visitors click and how far they scroll.
+* **AI summaries:** collect the main findings from several recordings.
++ **Useful with little traffic:** single visits can reveal a page problem.
++ **No cost:** there's no paid plan to upgrade to.
+- **No explanation of motives:** you see what people did and have to interpret it.
+- **Consent rules:** privacy requirements depend on your visitors' location.
+overall: Clarity is the first tool to add when clicks don't become orders. It doesn't replace conversations with customers.
 :::
 
 ::: tool klaviyo
-best: The second box
-how: An email on day 25, when the bags are nearly gone
-In step 1, a third of the people came back. That doesn't happen by itself. Klaviyo sees who bought and when, and sends the "You've got about three bags left" email on its own.
-It's free for up to 250 contacts.
-+ Changes your math from step 1
-+ Free at the start
-- Gets pricier as your list grows
-- Too many emails, and you're the annoying tea
-overall: Overall, not an ad tool, and it still decides if your ads are worth it.
+best: Generating repeat orders after the first sale
+Klaviyo is a customer platform for online stores with email, text messages, WhatsApp, push notifications and reviews. It connects to store data and sends messages based on what each customer viewed or bought.
+It affects the ad calculation from step 1 because a second order raises the amount you can pay for a new customer. For a launch, set up three automatic emails: a reminder for abandoned checkouts, a message with usage tips after delivery and a reorder reminder when the product should run out. The free plan covers 250 active profiles and 500 emails a month, which is enough for the first weeks. Email then starts at $20 a month and grows with your list.
+* **Automated flows:** react to carts, purchases and time since the last order.
+* **Segments:** separate first-time customers from repeat customers.
+* **Reviews:** collects product feedback, which a new product page still lacks.
++ **Improves customer value:** repeat orders don't need another paid click.
++ **Free for a small list:** no cost until you exceed 250 active profiles.
+- **Price increases with the list:** remove inactive contacts regularly.
+- **Not an acquisition tool:** it only works after people have signed up or bought.
+overall: Klaviyo is worth adding when customers can buy again. For a one-time purchase, abandoned checkout emails are the main benefit.
 :::
 
-## Where should you start?
+## Which tools should you start with?
 
-- **You don't know if anyone wants it:** ten strangers. No tool.
-- **People already search for something like it:** Keyword Planner, then Google Ads or Adspirer.
-- **It has to be seen:** a phone, CapCut, and Meta.
-- **You'd like to set it up by chatting and check it before it runs:** Punchy Mango.
-- **You don't want to learn any of this:** Shown.
-- **You've got orders, but no profit:** Klaviyo, and the set of three.
+- **You don't know whether there's demand:** Meta Ad Library, Keyword Planner and conversations with potential customers.
+- **People already search for the product type:** Google Ads, or Adspirer if you want help with research and setup.
+- **The product needs a demonstration:** CapCut for the video and Meta Ads Manager for the campaign.
+- **You want to prepare ads and campaigns in a chat:** Punchy Mango.
+- **You want to hand over the setup:** Shown, connected to your own ad accounts.
+- **You have orders but no profit:** a higher order value first, then Klaviyo for repeat orders.
 
-AI makes it easy to launch. You could launch a tea, a lamp and a hammock before lunch. So I think launching is going to count for less, and the 21 days after it for more. Whoever leaves the campaign alone until day 8 already has an advantage, and it doesn't cost a thing.
+## FAQ
 
-Hang the bag in the bottle. Go to bed. Look at it in the morning.
+### How much should I spend on ads for a new product?
+
+Work backward from your break-even cost per order. A test budget of eight to ten times that amount gives you a first indication, so a $44 limit means about $350 to $440. Treat it as research spending that may not return a profit.
+
+### Which platform is best for a new product?
+
+Google Search is usually better when people already look for the product type or the problem. Facebook, Instagram and TikTok suit products that people need to see first. Start with one and add a second when the first produces stable results.
+
+### How long does it take to know if the ads work?
+
+Plan for at least 14 days on a small budget. Click data can show clear differences within a week, while orders take longer. Avoid major changes in the first week.
+
+### Do I need reviews before I run ads?
+
+No, but you need to replace them with other information. Clear photos, a demonstration, shipping costs and a simple return policy answer many of the same questions. Ask your first customers for honest reviews as soon as they've used the product.

@@ -3,219 +3,260 @@ title: 11 best AI ad tools for Shopify stores in 2027
 keyword: ai ad tools for shopify
 kind: Best tools
 live: 2027-02-22T01:58:00Z
-desc: 11 AI ad tools for Shopify stores, picked by how many orders you get a month, so you don't pay for apps your shop isn't big enough to need yet.
+desc: Compare 11 AI ad tools for Shopify stores by order volume, with advice on creatives, feeds, tracking, profit and prices for small and growing shops.
 ---
-Open the Apps page of any Shopify store that's two years old and you'll find a small museum. There's the countdown timer from the first summer. The upsell thing nobody remembers installing. Three different apps that all say "pixel". Each was $19 a month, each was going to change everything, and together they cost more than the ads.
+Shopify stores can choose from thousands of marketing apps, and many of them promise better ads. The difficult part is deciding which ones a store needs at its current size.
 
-I think that's the real ad problem for Shopify stores. It isn't a lack of tools. The app store has thousands, and every one of them is sure it's for you, at any size, today.
+A store with ten orders a month usually needs good product images and a low-risk way to find customers. At 100 orders, profit and repeat purchases become more important. At 1,000 orders, incomplete tracking or an outdated product feed can cost more than the software that fixes it.
 
-It's not. A shop with ten orders a month doesn't need server-side tracking. A shop with a thousand orders shouldn't be setting up ads by feel. The right pile of apps depends on one number, and it's sitting on your home screen: orders per month.
+This guide compares 11 tools in that order. Each review explains what the product does for a Shopify store, what it costs and when it's too early to buy it. The comparison is based on company websites, help pages and app listings read in December 2026.
 
-So that's how I've set this up. 11 tools, in three stages: your first orders, around a hundred a month, and around a thousand. For each one I'll say when to get it and when to leave it alone, based on what the companies say about features and prices (I haven't run your shop, and I'm sorry about that).
+## What to look for in an ad tool for Shopify
 
-Go look at your number. I'll wait here with the countdown timer.
+- **Product data connection:** the tool should import titles, images, prices and stock from Shopify, so you don't maintain them twice.
+- **Profit data:** revenue alone doesn't show whether an order pays for its ads. Product, shipping and payment costs should be included.
+- **Pricing by growth:** many apps charge by orders, products or ad spend. Check the price for twice your current volume.
+- **Correct tracking:** avoid several apps that send the same purchase event. Duplicate conversions distort results and automated bidding.
+- **Clean removal:** ask whether an app leaves code in your theme after you uninstall it.
+- **Clear task:** two apps with the same main function rarely justify two subscriptions.
 
-## What Shopify stores need that others don't
+### How much should a Shopify store spend on ad tools?
 
-If you sell on Shopify, some of the annoying work is already done. Your products sit in a tidy list, the checkout is good, and most tools connect with two clicks. So you can be picky. I'd want an ad tool that:
+A practical limit is about 10% of the monthly ad budget for all marketing software. It's a planning rule and not a fixed standard:
 
-- **uses your product list** and doesn't make you type prices again
-- **knows the cost of an order**, because a $40 sale with $31 of costs isn't something to scale
-- **goes away cleanly**. Some apps leave code behind in your theme. Ask before you install.
-- **doesn't charge you for growing.** Lots of Shopify apps price by orders, so check what the plan costs at twice your size.
+| Store stage | Example ad spend | Software limit |
+|---|---|---|
+| First orders | $300 a month | $30 a month |
+| About 100 orders | $1,600 a month | $160 a month |
+| About 1,000 orders | $13,000 a month | $1,300 a month |
 
-## The app budget rule
-
-I use a simple limit. **All apps and ad tools together shouldn't cost more than 10% of what you spend on ads.** Until you spend $500 a month, that means close to nothing.
-
-Take a pretend store, Brinewell, which sells hot sauce made with pickle juice.
-
-- **Month 2:** 10 orders, $300 on ads. App budget: $30.
-- **Month 10:** 110 orders, $1,600 on ads. App budget: $160.
-- **Month 26:** 1,000 orders, $13,000 on ads. App budget: $1,300.
-
-Now a $149 app is absurd, tight, or a detail, and it's the same app. Hold every price below against your own line.
+A $149 app would therefore be too expensive in the first stage, but a small part of the budget in the third.
 
 ## 11 best AI ad tools for Shopify stores
 
 ::: names
 :::
 
-**Your first orders (0 to 50 a month)**
+| Tool | Best for | Starting price | Suitable from |
+|---|---|---|---|
+| Shop Campaigns | Paying per new customer | No fee before a sale | First orders |
+| Google Product Studio | Free product images | Free | First orders |
+| Zeely | Image and video ads | $59 a month | First orders with an ad budget |
+| Punchy Mango | Account checks and campaigns | Free, then $29 a month | First campaign |
+| TrueProfit | Net profit by product | $35 a month | About 100 orders |
+| Simprosys | Google and Microsoft feeds | $4.99 a month | First Shopping ads |
+| Klaviyo | Repeat purchases | Free, then $20 a month | First subscribers |
+| wetracked.io | Missing conversions | $49 a month | Higher ad spend |
+| Elevar | Server-side tracking | Free, then $225 a month | About 1,000 orders |
+| Cropink | Catalog ad designs | Free, then $119 a month, billed yearly | 25 or more products |
+| Lebesgue | Marketing analysis | Free, then $79 a month | First campaign |
+
+## Tools for a new Shopify store
+
+At this stage, keep fixed costs low and learn which products and messages attract customers.
 
 ::: tool shopcampaigns
-best: Ads that only cost money when somebody buys
-how: Setting what a new customer may cost, and leaving it for a month
-This one's from Shopify itself, and it's a strange deal in a good way. You say how much you're willing to pay for a new customer, on average. Shopify then shows your products in the Shop app and (if you allow it) in places like Google, Meta, Pinterest and ChatGPT. You pay when there's an order.
-No order, no bill. For Brinewell in month 2, that beats every clever ad strategy.
-You do need Shopify Payments, selling through the Shop checkout, and a business in a supported country. And read this twice: the fee [isn't refunded](https://www.shopify.com/blog/grow-with-shop-campaigns) if the customer later sends the order back.
-+ No budget at risk
-+ No ad accounts or pixels to set up
-+ You can set another price for returning customers
-- You don't control how the ads look
-- Not every store qualifies
-- You learn very little about why it worked
-overall: Overall, where I'd begin. Wrong for you if you want to build a brand look, because this isn't the place for it.
+best: Paying for ads only when a customer buys
+Shop Campaigns is Shopify's own advertising program. It promotes products in the Shop app, on shop.com and on optional external channels such as Meta, Google, Pinterest and ChatGPT. You don't need separate ad accounts or a pixel.
+You define the average amount you're willing to pay for a new customer and can use different values for returning ones. Shopify creates and places the ads and charges you after a sale. This limits the financial risk for a small store, but you receive little information about which message worked. Check the eligibility rules first, because the store has to use Shopify Payments, operate in a supported country and sell through Shop. The acquisition fee isn't refunded if the customer returns the order, so include returns in your limit.
+* **Cost per customer:** sets the average acquisition cost.
+* **Audience pricing:** separates new and existing buyers.
+* **External placements:** extends campaigns beyond the Shop app.
++ **No upfront budget:** impressions and clicks don't create a charge.
++ **Quick setup:** Shopify says new campaigns take less than two minutes on average.
++ **Integrated:** orders and customer data remain in Shopify.
+- **Limited creative control:** Shopify determines how the ads are produced.
+- **Fees after returns:** they aren't credited automatically.
+overall: Shop Campaigns is the best first option for eligible stores with little advertising experience. Add direct campaigns when you want to test messages and audiences yourself.
 :::
 
 ::: tool productstudio
-best: Better product photos for nothing
-how: One clean photo in, four settings out, keep the most boring one
-Google gives you this for free with a Merchant Center account, and there's a way to use it inside Shopify through Google's app. You put your bottle in front of a new background, or clean up the one it has.
-A bottle is the ideal customer here, by the way. Google says it works best with packaged things in the middle of the picture. Hands and people are not its thing, so nobody's going to be dipping a chip.
-Look closely at the label before you use a picture. "Brinewell" becoming "Brimewel" is funny once.
-+ Free
-+ Close to where your products already are
-+ You get several versions at once
-- Google still calls it experimental
-- No people, and no hands
-overall: Overall, the right price for month one. Fashion shops need something else.
+best: Creating product scenes without a software budget
+Google Product Studio is a set of free AI image tools in Google Merchant Center. It can also be used in Shopify through the Google & YouTube app. The functions include new backgrounds, background removal and resolution improvements.
+You choose a product, describe the setting and receive several versions. An accepted image can be used directly for the product or downloaded. It works best for packaged products placed clearly in the middle of the photo. Google's documentation excludes some subjects, including hands, wall art and light fixtures, and describes the feature as experimental. Keep a real photo as the main product image and use generated scenes as additional images or in ads.
+* **Scene generation:** places a product in a described environment.
+* **Background removal:** creates a neutral product image.
+* **Video creation:** animates photos in selected countries.
++ **Free with Merchant Center:** no image credits have to be purchased.
++ **Connected to products:** images can be added without a separate upload.
++ **Easy to operate:** no design experience is necessary.
+- **Restricted subjects:** it isn't suitable for every product category.
+- **Few brand controls:** fonts, layouts and complete ads need another tool.
+overall: Product Studio is a sensible first image tool for stores with physical products. If you need people, video ads or a fixed brand style, choose a paid product.
 :::
 
 ::: tool zeely
-best: Making the ad and starting it, when you're the whole company
-how: A month on the small plan, and as many versions as I can stand
-Zeely turns a product into picture and video ads and puts the campaign on Meta. It's made for a person with a shop and a phone. After a while it shows which ads earn their keep.
-The first plan is $59, which is over the app budget of a tiny store. I'd get it for one month when I want a bunch of ads, and then stop. The next plan is $375, and at this size you can pretend you never saw it.
-One warning. It offers to run ads through its own Meta partner account. Use yours. Your ad history belongs in your hands.
-+ From product to running ad in one place
-+ Plenty of credits for pictures and clips
-+ Points at the winners
-- Meta only
-- Nothing between $59 and $375
-- No free plan
-overall: Overall, good for one-person shops that hate design. If you like making your own stuff, save the $59.
+best: Producing social ads without a designer
+Zeely creates image ads, product videos and avatar clips from store and product information. It can publish simple Meta campaigns and is aimed at small sellers, creators and marketing teams.
+For a new Shopify store, its main value is the number of creative versions you can produce. Start with one product and compare a product demonstration, a customer problem and a clear offer. Check all generated claims against your product page. Create costs $59 a month for 1,000 credits, which Zeely estimates at about 500 images or 66 videos. A one-month subscription can be enough for a first set of ads. Bulk launching and connections for up to five ad accounts are part of Launch at $375.
+* **Product import:** uses existing store information for new ads.
+* **Video avatars:** present a script without filming a person.
+* **Reference ads:** provide layouts and structures to adapt.
++ **Images and video together:** one subscription covers the main social formats.
++ **Beginner-friendly:** templates reduce the need for prompts.
++ **Basic publishing included:** finished ads can go to Meta.
+- **High share of a small budget:** $59 exceeds the 10% rule below $590 in ad spend.
+- **Large upgrade step:** advanced launches cost $375 a month.
+overall: Zeely suits stores that have a budget for ads but no creative resources. If you already have usable photos, start with free image tools.
 :::
 
 ::: tool mango
-best: Keeping an eye on more than one platform for a flat price
-how: Asking on Mondays, "Which ad would you switch off first, and what makes you say that?"
-Punchy Mango puts your ad accounts into ChatGPT, Claude or Cursor (now Grok Build). It sees rejected ads, links to products you've renamed, tracking trouble and ads that spend without selling, and it can pause things or move money once you've agreed. New campaigns are made paused.
-What suits a small shop is the price. There's a free plan (one ad account, 15 tasks a month), then $29 for three accounts, and neither goes up when you get more orders or spend more on ads. For an app store crowd, that's almost exotic.
-Now what's missing. It isn't a Shopify app, so it doesn't see your stock, your margins or your real orders, only what the ad platforms report. It can't do catalog ads either. If you've got 300 products, that's a proper gap.
-+ $29 stays $29 when you grow
-+ Makes pictures and videos, with the price shown before
-+ Works with ten ad platforms
-- No catalog campaigns
-- Doesn't know your profit
-- New, without published customer results
-overall: Overall, nice for a shop with a few products and two platforms. Big catalogs should keep reading.
+best: Checking and running small campaigns from an AI chat
+Punchy Mango is an AI agent that connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, Google, TikTok, Pinterest and six other platforms and can create ad images and videos.
+You can ask it to look for rejected ads, broken product links, missing tracking and spend without sales. It then proposes a correction and waits for your approval. New campaigns are paused, and a daily spending limit applies to each ad account. There is no direct catalog campaign function. You can advertise a selected Shopify product with its page and images, but not a complete feed. Compare its results with Shopify orders, because it reads the figures from the ad platforms.
+* **Account check:** covers technical errors and ineffective spend.
+* **Creative production:** creates images, videos and voiceovers for individual products.
+* **Campaign drafts:** work across several platforms with the same approval process.
++ **Suitable free plan:** one ad account and 15 tasks a month cover a basic review.
++ **Protection against high budgets:** the account limit starts at $50 a day.
++ **No percentage of ad spend:** Plus has a flat price of $29 a month.
+- **No catalog or Shopping campaigns:** stores with many products need another tool.
+- **No profit calculation:** product costs and returns aren't included.
+overall: Punchy Mango is a good fit for store owners who promote a few products and want to approve each change. Feed-based advertisers should add Simprosys and use the ad platforms directly.
 :::
 
-**Around 100 orders a month**
+## Tools for a growing store
+
+With daily orders, small differences in margin and repeat purchases have a visible effect on the ad budget.
 
 ::: tool trueprofit
-best: Finding out whether the ads make money or just sales
-how: Entering what each product costs me, even the boring packaging
-Your ads dashboard says you got $4 back for every $1. Nice. Then there's the sauce, the bottle, the box, the shipping, the card fee and the ads themselves.
-TrueProfit subtracts all of that and shows what's left, in real time and per product. This is the first app I'd pay for, because it changes decisions. You'll find one product that you've been advertising proudly at a loss. There's always one.
-$35 a month covers 300 orders, and extra orders cost up to $0.30 each until a cap. So your busiest month is also your priciest one.
-+ Real profit, order by order
-+ Shows which products deserve ads
-+ You can ask it things from ChatGPT or Claude
-- Only as right as the costs you type in
-- The price follows your orders
-- Splitting sales by ad needs the $100 plan
-overall: Overall, more useful than most ad tools at this size. If you sell one thing with one cost, a sheet can do it.
+best: Finding products and ads that produce net profit
+TrueProfit is a profit analytics app for Shopify stores. It subtracts product, shipping, transaction, advertising and other costs from revenue and shows the result in real time.
+Ad platforms report revenue and return on ad spend, but they don't know every cost. TrueProfit can show that a product with a high return on ad spend earns less than another with a better margin. Enter accurate product and shipping costs first, since the analysis depends on them. Basic costs $35 a month for 300 orders. Marketing attribution by channel is included from Ultimate at $100 a month. Extra orders are charged individually up to a limit.
+* **Product profitability:** ranks items by net profit.
+* **Cost tracking:** combines ad spend, fees, shipping and product costs.
+* **AI connection:** answers questions through ChatGPT or Claude.
++ **Better budget decisions:** you can stop promoting products with weak margins.
++ **Real-time dashboard:** current results don't require a spreadsheet.
++ **Made for Shopify:** order data is imported directly.
+- **Depends on correct costs:** missing values make the profit appear too high.
+- **Attribution costs more:** the first plan doesn't include it.
+overall: TrueProfit is useful when a store advertises several products with different margins. With fewer than 50 orders a month, a spreadsheet can do the same calculation.
 :::
 
 ::: tool simprosys
-best: Getting your products onto Google without tears
-how: Fixing the red errors first, and worrying about titles later
-To run Shopping ads, Google needs your products in a very particular form. Miss a barcode and it sulks. Simprosys keeps that list in order for Google, Microsoft, Meta, Pinterest and more, and it puts the tracking tags in place.
-It can also start Performance Max campaigns, and there's an AI part that rewrites titles and descriptions for $1 per 25 products. For 60 sauces that's $3. I've paid more for one sauce.
-The base price is $4.99 a month for up to 500 products. It goes by products and not by orders, so a good month doesn't cost extra.
-+ Tiny price for a job you don't want
-+ One place for several platforms
-+ 21 days to try it
-- The screens are packed with settings
-- Doesn't run your campaigns for you
-overall: Overall, a must if Google is part of your plan. Skip it if you only advertise on social media.
+best: Sending Shopify products to Google at a low cost
+Simprosys Google Shopping Feed manages product data for more than 15 advertising platforms, including Google, Microsoft, Meta and Pinterest. It's available in the Shopify App Store.
+The app transfers products, prices, availability and required attributes and helps you correct errors. It can add server-side Google Analytics tracking and create Performance Max or Shopping campaigns. A Zombie SKU campaign can give products with little visibility a separate budget. AI feed optimization rewrites product information for a one-time fee of $1 per 25 products. The app costs $4.99 a month for up to 500 products, with higher tiers based on the number of products.
+* **Feed management:** adapts Shopify data to platform requirements.
+* **Bulk editing:** updates product attributes together.
+* **Shopify Markets support:** covers languages and currencies for international sales.
++ **Low and predictable price:** more orders don't increase the subscription.
++ **Several channels:** one feed setup supports different ad platforms.
++ **Long trial:** you have 21 days to correct the data.
+- **Extensive settings:** the initial configuration can be demanding.
+- **Limited creative work:** it improves product data but doesn't design ads.
+overall: Simprosys is a strong value for any Shopify store that wants to use Shopping ads. Stores that only run a few social ads don't need it yet.
 :::
 
 ::: tool klaviyo
-best: Selling the second bottle without paying for it
-how: Two automatic emails, abandoned cart and "running low?"
-Not an ad tool, and I'll defend it anyway. At 100 orders a month you're paying maybe $15 for each customer. If they come back because of an email, the second order is free. That does more for your ad math than any bid.
-Klaviyo knows your Shopify orders, has ready-made flows, and its AI helps with the writing. It's free up to 250 profiles and 500 emails a month. Then the price goes up with your list, so throw out the people who haven't opened anything since the countdown timer.
-+ Makes each ad customer worth more
-+ Ready-made flows for shops
-+ Free at the beginning
-- Gets expensive with a big list
-- You still need something to say
-overall: Overall, get it before the next ad tool. It's less useful if nobody ever needs your product twice.
-:::
-
-::: tool wetracked
-best: Ads Manager numbers that look like your order list
-how: Comparing one week of orders by hand before paying for anything
-Count the orders in Shopify for last week. Then count what Meta says. If Meta is missing a third, it's also learning from two thirds of your customers.
-wetracked.io follows orders in its own way and hands them to Meta, Google and TikTok. You don't get another dashboard, the numbers just get better where you already look. It's $49 a month for up to 500 orders, for as many as three stores.
-If the two numbers are close, please don't buy this. It's medicine, not a vitamin.
-+ Fixes the data at the place you use it
-+ Three stores on the first plan
-+ Two weeks free
-- One more app with "tracking" in the pitch
-- The homepage promises more accuracy than anyone can
-overall: Overall, right when there's a real gap. Pointless when there isn't.
-:::
-
-**Around 1,000 orders a month**
-
-::: tool elevar
-best: Tracking that a grown-up shop can rely on
-how: Moving to it once, properly, and deleting the other pixel apps
-Elevar does the same kind of job as the last one, with more plumbing. Events go through a server to 50+ destinations, and you see which ones arrived. When a sale goes missing, you can find out where.
-The first 100 orders a month are free. At a thousand you're on Core, $225 for up to 2,000 orders. In Brinewell's month 26 that's fine. In month 10 it would've eaten the whole app budget and then some.
-+ You can check each delivery
-+ Replaces several small apps
-+ Free to try at a small size
-- Big price steps
-- More than you need below a few hundred orders
-overall: Overall, for shops where one bad tracking week costs thousands. Everyone else is fine with less.
-:::
-
-::: tool cropink
-best: Product ads that don't look like a warehouse list
-how: One design for normal days, one for sales, and nothing else
-With a lot of products, most of your Meta ads come straight from the catalog. White background, name, price, the end. Cropink puts your design on all of them, with prices that update when your shop does.
-Start with the free plan. It handles 25 products, which could be your 25 best sellers, and those may be all you want to push anyway. Beyond that it's $119 a month, billed yearly, for up to 1,000 products.
-+ Hundreds of ads from one design
-+ Prices stay current
-+ A free plan that's good for testing
-- Yearly billing
-- Updates once a day on Starter
-- No help if you sell six things
-overall: Overall, great with a big catalog. Brinewell, with its nine sauces, can stay on free forever.
+best: Increasing the value of customers gained through ads
+Klaviyo combines customer data, email, text messages, reviews and automated campaigns. Its Shopify connection uses orders, product views and customer behavior to select recipients and messages.
+It doesn't replace ads, but it can improve their economics. If a customer costs $20 and only leaves $18 after the first order, a second purchase can make the campaign profitable. Begin with flows for new subscribers, abandoned checkouts and repeat purchases. You can also use customer segments to exclude recent buyers or to create audiences on ad platforms. The free plan includes 250 active profiles and 500 emails a month. Email plans start at $20.
+* **Automated flows:** send messages after a store event.
+* **Predictive data:** estimates future purchases and customer value.
+* **Audience segments:** group people by orders and behavior.
++ **Supports repeat sales:** you don't pay for another ad click.
++ **Deep store data:** product and order information can personalize messages.
++ **Free entry:** new stores can set up the main flows without a subscription.
+- **Price depends on the list:** inactive profiles should be removed.
+- **Consent required:** email and text messages need the customer's permission.
+overall: Klaviyo is a priority for Shopify stores with products that customers reorder. For a rarely purchased item, the return may be smaller.
 :::
 
 ::: tool lebesgue
-best: A second pair of eyes on Meta, Google and TikTok
-how: The free audit now, the paid plan when I've got real questions
-Lebesgue checks your ad accounts and compares them with what's happening in the shop. The audits are on the free plan, so there's no reason not to run one, whatever your size.
-The $79 plan adds how much a customer is worth over time and what your competitors are up to. At a thousand orders, that first one matters a lot. If people come back four times, you can afford a first sale that loses money, and your competitor can't work out how you do it.
-AI questions are rationed to ten a month on that plan. I'd use those up by Wednesday.
-+ Free audits on three platforms
-+ Looks at customers over time
-+ Speaks shop language
-- Ten questions a month, unless you pay $149
-- Its own pixel costs $749
-overall: Overall, start with the free part today. Pay once repeat customers are a real share of your sales.
+best: Combining ad audits with store performance
+Lebesgue evaluates marketing and store results together. It connects store, advertising and email data and includes Henri, an AI assistant for questions about results.
+The free plan offers store performance, profit tracking and automatic audits for Meta, Google and TikTok. That makes it useful before you hire an agency or buy a larger analytics product. Ultimate costs $79 a month and adds customer lifetime value, competitor information and ten Henri questions a month. Choose Ultimate AI at $149 only if you need more questions or its content functions. Compare the audit's advice with your margin and campaign goal before you apply it.
+* **Automated ad audits:** review campaigns on three platforms.
+* **Customer value analysis:** shows repeat purchases and retention.
+* **Competitor intelligence:** compares ads and market data.
++ **Useful free plan:** audits and basic profit data are included.
++ **Ecommerce focus:** recommendations consider the store and not only ads.
++ **Clear upgrade path:** most small stores can begin without paying.
+- **Few AI questions on Ultimate:** the limit is ten a month.
+- **Expensive tracking option:** Le Pixel costs $749 a month.
+overall: Lebesgue is a good diagnostic tool for stores of almost any size. TrueProfit is easier if net profit is the only question you need to answer.
 :::
 
-## What I'd install, and in what order
+## Tools for larger Shopify stores
 
-1. **Before the first ad:** Google Product Studio for photos, Shop Campaigns if you qualify.
-2. **First real ad budget:** Punchy Mango's free plan to spot trouble. Zeely for one month if you can't make ads yourself.
-3. **When orders come in daily:** TrueProfit. Then Klaviyo. Then Simprosys if you want to be on Google.
-4. **When Shopify and Meta disagree by a lot:** wetracked.io, and later Elevar in its place (not next to it).
-5. **When the catalog gets long:** Cropink.
-6. **Any time:** the free Lebesgue audit.
+These products become relevant when tracking gaps or manual catalog work affect a significant ad budget.
 
-Notice that nobody needs all 11. If you've got more than five of these, something from an earlier stage should've been let go.
+::: tool wetracked
+best: Returning missing Shopify sales to ad platforms
+wetracked.io corrects conversion data for Shopify and WooCommerce stores. It records store events with first-party tracking and sends them to Meta, Google, TikTok, Snapchat and other platforms.
+Its advantage is that corrected data appears in the ad managers you already use. Before you buy it, compare one week of Shopify orders with the purchases reported by your ad platforms and allow for overlapping attribution. A large gap can justify the product, while a small one doesn't. The company advertises 100% accuracy, but no tracking method can observe every customer journey. The Starter plan, at $49 a month, covers up to three stores with 500 orders in total.
+* **First-party event tracking:** records visits, carts and purchases.
+* **Data forwarding:** sends enriched events to ad platforms.
+* **Order attribution:** connects sales with campaigns and ads.
++ **No separate reporting routine:** results are visible in existing ad accounts.
++ **Several stores:** the first plan supports three.
++ **Quick installation:** the service doesn't require custom code.
+- **Overlap with existing tracking:** old purchase events must be disabled or deduplicated.
+- **Limited effect when data is complete:** it doesn't improve ads by itself.
+overall: wetracked.io is suitable for medium-sized stores with a confirmed tracking gap. If you need detailed event control and more destinations, compare Elevar.
+:::
 
-If you haven't started any ads yet and want the steps and not the shopping list, here's [how to run ads for a Shopify store with AI](/blog/how-to-run-ads-for-a-shopify-store-with-ai).
+::: tool elevar
+best: Managing server-side tracking for a high order volume
+Elevar is a server-side tracking platform and now part of Audiense. It sends Shopify events to more than 50 marketing and analytics destinations and also supports other stores through an API.
+You can see which events were accepted, rejected or incomplete. That helps larger teams find an error in one channel without checking every tag manually. Session enrichment can also recognize returning visitors and support email flows. The Base plan is free for 100 orders a month and two destinations. Core costs $225 for up to 2,000 orders. If your team lacks technical experience, installation is available for an additional one-time fee of $1,000.
+* **Server-side events:** reduce losses caused by browser restrictions.
+* **Delivery monitoring:** displays the status of transmitted data.
+* **50+ destinations:** support ad, analytics and email platforms.
++ **Transparent troubleshooting:** missing orders can be traced.
++ **Free test volume:** small stores can evaluate the system.
++ **Suitable for complex setups:** one event stream supplies several tools.
+- **High price after Base:** the next monthly plan costs $225.
+- **Technical decisions remain:** consent, old tags and event names need review.
+overall: Elevar is a good choice for established stores that use many marketing channels. For one or two ad platforms, wetracked.io costs less.
+:::
 
-I think Shopify will swallow a good part of this list over the next years. Shop Campaigns already takes away the ad account, the pixel and the targeting. That's great for month 2. It'll also mean that thousands of stores get the same ads made by the same machine, and the ones with a real taste and a weird idea will stand out more than ever. Pickle juice hot sauce suddenly looks like a strategy.
+::: tool cropink
+best: Improving catalog ads for many Shopify products
+Cropink adds branded layouts to product catalog ads. It imports data from Shopify, Meta, XML or CSV files and updates images when product information changes.
+Standard catalog ads often show the same white product image as every competitor. With Cropink, you can add prices, discounts, reviews or product features to a template and apply it to the whole range. It works after the feed is correct, so fix titles, prices and images first. The free plan covers 25 products, which is enough for a test with bestsellers. Starter costs about $119 a month on yearly billing for 1,000 products and updates every 24 hours.
+* **Dynamic templates:** insert current product data into the design.
+* **Conditional layouts:** show different elements for a sale or category.
+* **Automatic updates:** refresh ads after catalog changes.
++ **Efficient for large ranges:** one design covers hundreds of products.
++ **Real test on Free:** you can run a small product set.
++ **Consistent branding:** product ads use the same colors and structure.
+- **Daily updates on Starter:** short sales need a more frequent schedule.
+- **No solution for weak products or data:** the template uses what is in the feed.
+overall: Cropink is worthwhile for stores with a large catalog and active Meta campaigns. With fewer than 25 products, use the free plan or create individual ads.
+:::
 
-Now go and delete that countdown timer. It's been at "4 minutes left" since 2024.
+## Which tools should you install first?
+
+1. **Before the first campaign:** create additional product images in Product Studio and check whether you qualify for Shop Campaigns.
+2. **With the first ad budget:** use the free plans of Punchy Mango or Lebesgue to find errors. Add Zeely if you can't produce ads yourself.
+3. **With regular orders:** track net profit with TrueProfit and set up repeat purchase messages in Klaviyo.
+4. **When you start Shopping ads:** install Simprosys and correct the feed before you increase the budget.
+5. **When Shopify and ad platforms differ strongly:** choose either wetracked.io or Elevar. Don't use both for the same events.
+6. **When you advertise a large catalog:** add Cropink for branded product ads.
+
+Most stores need two to four of these products. Review all subscriptions every three months and remove tools whose task is already covered. If you want help with setup and campaign steps, read [how to run ads for a Shopify store with AI](/blog/how-to-run-ads-for-a-shopify-store-with-ai).
+
+## FAQ
+
+### What is the best free AI ad tool for Shopify?
+
+Google Product Studio is the best free option for images, and Lebesgue offers free audits for three ad platforms. Punchy Mango's free plan also creates campaigns and corrects problems, with a limit of 15 tasks a month. Shop Campaigns has no upfront cost but charges for customers it brings.
+
+### Which ad platform is best for a Shopify store?
+
+Google Shopping suits products that people already search for by name or type. Meta, TikTok and Pinterest are better for visual products that customers discover. Start with one channel and compare its cost per order with your margin.
+
+### Do I need server-side tracking for Shopify?
+
+Not at the beginning. Use Shopify's official channel apps, confirm that purchases arrive once and compare the results with your orders. Consider a separate service when a clear and continuing gap affects a meaningful ad budget.
+
+### Can AI run my Shopify ads automatically?
+
+Shop Campaigns automates most decisions, and Meta and Google also automate targeting and bids. Most independent tools still need your products, goal, budget and approval. Check margin, stock and claims yourself.
+
+### How many Shopify marketing apps are too many?
+
+There's no fixed number, but two apps shouldn't send the same events or perform the same main task. A combined cost above 10% of ad spend is a useful reason to review the list. Check your theme and tracking after every removal.

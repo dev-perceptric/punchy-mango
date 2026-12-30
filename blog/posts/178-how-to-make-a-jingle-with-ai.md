@@ -3,318 +3,402 @@ title: How to make a jingle with AI
 keyword: make a jingle with ai
 kind: How to
 live: 2027-02-23T17:38:00Z
-desc: Make a jingle with AI from ten words to a finished ad. How to write it, pick the right take, cut it to 15, 6 and 2 seconds, plus 12 tools.
+desc: Make a jingle with AI in seven steps, from the message and lyrics to music, editing and license checks. Includes example prompts and 12 tools compared.
 ---
-Somewhere in your head there's a mattress store. Or a car dealer, or a carpet place. They may have closed fifteen years ago, and you can still sing their phone number.
+AI music generators can turn a short text into a sung advertising track within minutes. That makes a custom jingle possible even for a small business without a studio or composer.
 
-You never bought a mattress there. You couldn't say what the store looked like. But if somebody wakes you up at four in the morning, you've got all seven digits, with the little "ba-dum" at the end.
+The main challenge is length. Most music tools are designed for complete songs, while an ad needs a clear message in 5 to 15 seconds. The business name must also be easy to understand, and the license has to cover the planned use.
 
-That's an unfair amount of space for some mattresses. And wouldn't it be nice to have it for your own business?
+This guide shows how to define the message, write short lyrics, generate suitable music and create versions for different ads. Afterwards, 12 tools are compared for lyrics, vocals, sound logos and editing. The plan limits and rights come from pricing pages, documentation and terms that were available in December 2026.
 
-Making a song is the easy part today. You type a sentence, wait a minute, and there's a stranger with a great voice singing about your company. The hard part is that it's usually a *song*. Three minutes, two verses, a bridge about your values. Nobody has ever hummed anybody's values.
+## What you need before you start
 
-So let's make something short that sticks. We'll write it, generate it, be mean to it, cut it into three sizes, and check if you're allowed to use it at all. After that come the tools, 12 of them.
+- **One message to remember:** usually the brand name, main service or phone number.
+- **A planned use:** social ads, podcasts, radio or a store can require different licenses.
+- **Two or three style references in words:** describe mood, instruments and period, not an artist.
+- **A text assistant and a music generator:** many combinations are possible without a subscription.
+- **An audio or video editor:** you'll need it to create shorter versions.
+- **Three to five test listeners:** at least some shouldn't know the business.
 
-## Our client smells like clean towels
+The example is a laundromat called "Suds on Fifth". It's open late every day and wants more people to remember its name.
 
-**Suds on Fifth** is a laundromat, on Fifth, with suds. I made it up. It's open until midnight, it has a coffee machine that sometimes works, and for $1.60 a pound somebody else washes and folds your stuff.
+## Step 1: Choose the message people should remember
 
-The owner's name is Bernadette. She wants two things: a jingle for her video ads, and people who stop calling it "that laundry place next to the tacos".
+A short jingle can only communicate one main point. Select it based on your current goal:
 
-I like the second goal. It tells us what has to be in the song. The name. That's it.
+- **The business is unknown:** repeat its name.
+- **The name is known but the service isn't:** connect the name with the service.
+- **Customers order by phone:** use a number that is easy to sing.
+- **A single feature is important:** mention the benefit in simple words.
 
-## Step 1: Choose what should stick
+For the example, the name is the main message and the late opening time provides context. The price, address and pickup service belong in the ad text or on screen.
 
-You get **one** thing. Not the name, the opening hours, the phone number and the coffee.
+## Step 2: Write 8 to 12 words
 
-- Nobody knows you? The name.
-- Everybody knows you, but not what you do? The thing you do.
-- People call to order? The number, as long as it's a nice one to sing.
+Read the brand name aloud and mark the stressed syllables. "SUDS on FIFTH" has two strong beats, which gives the melody a natural rhythm. The previous line should be equally short and lead to the name.
 
-Bernadette gets her name. And I'd add when you'd need it, because "open until midnight" is what makes her special. So the name's the hook, and the midnight thing is the way there.
+A possible text is:
 
-## Step 2: Write it on a napkin
+*"Need clean clothes tonight? Suds on Fifth."*
 
-If it doesn't fit on a napkin, it's too long. Eight to twelve words. The name is the last thing you hear, or it comes twice.
+It contains seven words, a clear situation and the name at the end. A rhyme can help, but it isn't required. An unnatural rhyme often makes the message less clear.
 
-Here's a trick for the rhythm, and you don't have to know anything about music. Say the name out loud and tap on the table with every syllable that you push. *SUDS on FIFTH.* Dum, da, dum. Wonderful, that's already a melody, more or less. Now the line before it needs the same swing.
-
-*"Socks at midnight? Been there. Suds on Fifth."*
-
-Eight words. There's a problem in it (no clean socks, late), some sympathy, and the name. It doesn't even rhyme, and I think that's okay. A good rhythm beats a bad rhyme. "Suds on Fifth, get a lift" is what happens if you force it.
-
-::: prompt Ten napkins
-Write ten jingle lines for a business.
+::: prompt Write ten short jingle texts
+Write ten jingle texts for a business.
 
 Name: Suds on Fifth (stress: SUDS on FIFTH)
-What it is: a laundromat, open until midnight
-The one thing that should stick: the name
+Business: laundromat, open late every day
+Main message: the name
 
-Rules:
-- 8 to 12 words each, the name is the last thing we hear
-- One small, real situation in each. No "quality", "service", "best" or "your one-stop".
-- Easy to sing: short words, open vowels, no three consonants in a row at the end of a line
-- Behind each line, write the stressed syllables in capitals
-- Only two of them may rhyme
+Requirements:
+- 7 to 12 words per version
+- The name comes last or appears twice
+- Use simple words with clear vowels
+- Mention one real customer situation
+- Avoid empty claims such as "best quality"
+- Only two versions should rhyme
+- Mark the stressed syllables in each version
 
-Then tell me which one a seven-year-old would repeat to annoy their parents.
+Select the three versions that are easiest to understand after hearing them once and explain why.
 :::
 
-The last question isn't a joke. That's the test.
+Sing or speak the best three versions yourself. If you need an extra breath before the name, shorten the text.
 
-## Step 3: Order the music like food
+## Step 3: Describe the music precisely
 
-"A catchy, happy jingle" is like telling a waiter "something tasty". You'll get what everybody gets.
+The instruction "catchy and happy" leaves most musical decisions to the model. ElevenLabs' music guide recommends describing the genre, mood, instruments, tempo and period or production style. The same information also works in most other music tools.
 
-ElevenLabs has a guide for its music model that puts this nicely. A prompt answers five questions: what style, what mood, which instruments, how fast, and from which era it should sound. For everything that you leave open, you get the most likely answer. So the most average one.
-
-Let's answer all five for Bernadette:
-
-::: prompt The order for the band
-Style: doo-wop, like a small street corner group
-Mood: friendly, a bit sleepy, winking
-Instruments: finger snaps, upright bass, a soft washing machine rhythm in the background. No drums, no guitar.
-Speed: 96 BPM
-Era: late 1950s, dry and close, as if they're standing in a tiled room
-
-Voices: one warm female lead, three men who answer her.
-Length: 12 seconds. Singing starts right away, no intro.
+::: prompt Create a 12-second jingle
+Style: doo-wop with a small vocal group
+Mood: friendly, relaxed, lightly humorous
+Instruments: finger snaps and upright bass. No drums and no guitar.
+Tempo: 96 BPM
+Production: late 1950s, dry and close
+Voices: one warm female lead and three supporting voices
+Length: 12 seconds
+Start: vocals begin immediately, no instrumental introduction
 
 Lyrics:
-Lead: Socks at midnight?
-Group: Been there.
-All, in harmony: Suds on Fifth.
+Lead: Need clean clothes tonight?
+All: Suds on Fifth.
 
-End on the word "Fifth". One snap after it, then silence.
+End clearly after the word "Fifth" with one snap. No fade-out and no additional verse.
 :::
 
-Look at the words "no intro". Without them you'll get eight seconds of nice snapping, and by then your ad's half over.
+Terms such as "no introduction" and "clear ending" are important. Otherwise, the melody may begin only after several seconds or continue after the message.
 
-And don't write "like the Beatles". Several tools forbid it. ElevenLabs' music terms don't allow names of artists, songwriters, songs or even record labels in a prompt. Describe the sound, and leave the names at home.
+Don't name artists, songs or record labels. ElevenLabs excludes them from its music prompts, and other tools have similar rules. Describe the musical characteristics instead.
 
-## Step 4: Make lots, and don't choose today
+If your tool only creates complete songs, separate the text with markers such as `[Intro]`, `[Chorus]` and `[End]`. Place the jingle in the chorus and cut that section later.
 
-Make ten. Change one thing each time: faster, only one voice, country and not doo-wop, the name twice.
+## Step 4: Generate variations and test the melody
 
-Then comes the part that everybody skips. **Close the laptop.**
+Create about ten versions, but only change one element at a time:
 
-A jingle isn't good because you like it right now. It's good if you still have it tomorrow. So play your three favorites to somebody, once, and don't explain anything. The next day you ask, "How did that laundry thing go?" If they hum it, you're done. If they say "it was nice", throw it out. Nice is what people say about curtains.
+1. Tempo: 90, 100 and 115 BPM.
+2. Voice: solo, group or a different vocal range.
+3. Style: for example, doo-wop, acoustic pop or country.
+4. Structure: name once at the end or at the beginning and end.
+5. Instrumentation: full arrangement or voice with one instrument.
 
-While you're waiting, check three small things:
+Shortlist three versions on the same day and test them the next day. Ask your listeners these questions after a single playback:
 
-- **Is the name clear?** Play it to somebody who's never heard of you, and let them write it down. "Suds on Fifth" could be "Suds and Fifth", or "Such a fish".
-- **Does it end?** A jingle needs a full stop. If it fades out, it's a song that got tired.
-- **Does it work small?** On a phone speaker there's no bass. What's left?
+- What is the company called?
+- What does it offer?
+- Can you repeat part of the melody?
+- Which word was difficult to understand?
 
-::: chat Sample chat, invented for this post
-You: My neighbor wrote down "Suds and Fits". What do I change?
-Claude: The F and the TH disappear when three voices sing together. Try the name with the lead only, and let the group come in with the snap. You can also write it as "Suds. On. Fifth." in the lyrics, so it's sung with small breaks.
-You: And if it still sounds like Fits?
-Claude: Then put the name on the screen at that moment. You should do that anyway.
-:::
+Then ask again after one day without playing the jingle. A melody that people like but don't remember isn't the best choice for an ad.
 
-## Step 5: Cut it into three sizes
+### Correct unclear vocals
 
-One jingle isn't one file. You'll want:
+If listeners hear "Suds and Fifth" or another name, simplify the arrangement. Let one singer perform the name, add short pauses and reduce the instruments at that point. You can also write the name phonetically in the lyrics. Test the final file on a phone speaker, because low bass notes are hardly audible there.
 
-1. **The whole thing, 10 to 15 seconds.** For an ad where the jingle *is* the ad.
-2. **The name only, 3 to 5 seconds.** "Suds on Fifth", plus snap. It goes at the end of every other video.
-3. **The snap, 1 to 2 seconds.** Three notes without words. That's the ba-dum.
+## Step 5: Edit three lengths
 
-You don't have to generate those again. Cut them out of the long one, so it's the same voice and the same key. Any video editor can do that. Zoom in and cut in the silence just before the breath. And let the last note ring out, because a chopped note sounds like a mistake.
+Create all versions from the same final track so voice, key and rhythm remain consistent:
 
-If your tool can split voice and music, save both. The version without singing goes under your next video, and it still sounds like you.
+| Version | Length | Use |
+|---|---|---|
+| Full jingle | 10 to 15 seconds | Social video, podcast or radio ad |
+| Brand line | 3 to 5 seconds | Last scene of an ad |
+| Sound logo | 1 to 2 seconds | Animated logo or short transition |
 
-## Step 6: Put it in an ad where people hear it
+1. Import the highest-quality file into your editor.
+2. Place the first cut directly before the voice or beat.
+3. Keep the complete final note, including its natural decay.
+4. Add a very short fade if the cut produces a click.
+5. Match the volume of all versions.
+6. Export WAV for further editing and MP3 or AAC for direct use.
 
-Here's an uncomfortable fact. A lot of people scroll with the sound off. For a jingle that's... not ideal.
+If the generator offers stems, save the vocals and instruments separately. The instrumental version can run below a spoken offer while keeping the same musical identity.
 
-Two things help. Show the words while they're sung, big, one after the other, a bit like karaoke. Then even silent people get the rhythm. And use the jingle where sound is normal: TikTok, YouTube, podcasts, the radio.
+## Step 6: Combine the jingle with a video ad
 
-Then **don't change it**. Really, for months. You'll be sick of it after two weeks, because you hear it every day. Your customers have heard it one and a half times by then. The mattress people used theirs for years, and look what they've done to you.
+Don't rely on sound alone. Show the business name when it's sung and display short lyrics in time with the rhythm. This keeps the ad understandable for viewers without audio.
 
-## Before anybody hums it: the paperwork
+The jingle can have different functions:
 
-I've read the license pages and terms, and this is where it gets surprising. "Commercial use" means something else in every tool.
+- **It carries the entire ad:** the picture follows the rhythm of the song.
+- **It closes the ad:** spoken text presents the offer, and the brand line follows.
+- **It connects a series:** each video uses the same sound logo.
 
-- **Free plans mostly don't count.** Suno's terms say that songs from the free plan are for personal use, and you can only use commercially what you've downloaded on a paid plan. There are exceptions, and they're in the list below.
-- **Some plans aren't for companies.** In the ElevenLabs music terms, the plans up to Pro are marked "For Individual Use Only". Companies with fewer than ten people are named from the Scale plan on, and that's $299 a month. It's an easy one to miss.
-- **Online isn't radio.** ElevenLabs excludes film, TV and radio on its normal plans. Loudly excludes TV, outdoor and cinema, and it also doesn't allow its music as part of a logo or trademark. So your ba-dum can't become a registered sound with that one.
-- **It might not be only yours.** Whether there's a copyright on a song made by AI depends on the country and on how much of it *you* did. Write the words yourself. That part is definitely yours.
-- **TikTok asks.** If you upload your own music in a business post, you confirm that you have the rights. So keep the receipt, the license and the date in one folder.
+Keep the spoken and sung messages separate. If a voiceover and vocals play together, neither is easy to understand. Use the selected version for several months before you replace it, since recognition develops through repetition.
 
-I'm not a lawyer. If this sound's going to be with you for ten years, ask one.
+## Step 7: Check rights and platform rules
 
-## 12 tools for your ten words
+"Commercial use" doesn't mean the same thing in every plan. Check these points before publication:
 
-They're sorted by what you need them for. I read their pages, I didn't make twelve versions of Suds on Fifth. If you're mostly here to compare generators, there's a separate list of [the best AI jingle generators](/blog/best-ai-jingle-generators).
+- **Company use:** ElevenLabs lists its music plans up to Pro for individual use. Small companies are named from Scale, which costs $299 a month.
+- **Paid advertising:** Suno only includes commercial rights for eligible downloads made with a paid subscription.
+- **Offline media:** ElevenLabs and Loudly exclude television or radio uses from their standard terms.
+- **Logo or trademark:** Loudly doesn't allow its music to become part of a trademark.
+- **Client work:** agencies may need a more expensive license.
+- **Copyright protection:** the legal status of AI-generated music depends on the country and human contribution.
+
+Write the final lyrics yourself and document your changes. Save the prompt, invoice, license, creation date and original file. For a national campaign or a long-term sound logo, ask a lawyer to review the rights.
+
+TikTok also asks businesses to confirm that they own or have licensed the music they upload. A downloaded file without documentation isn't sufficient proof.
+
+## Common problems with AI jingles
+
+- **The song has a long introduction:** request "vocals start at second 0" or cut the chorus.
+- **The name appears too late:** use it in the first line and again at the end.
+- **The melody sounds generic:** remove two instruments and define a specific period and rhythm.
+- **The result ends suddenly:** request a final chord or regenerate only the ending.
+- **A good song has one bad line:** use section editing or replace the lyrics while keeping the melody.
+- **Every version sounds different:** save the seed, reference audio or model settings if the tool supports them.
+
+## 12 tools to make a jingle with AI
+
+You may need three functions: text, music and editing. The list is therefore divided by task. For a comparison that only covers generators, see our guide to the [best AI jingle generators](/blog/best-ai-jingle-generators).
 
 ::: names
 :::
 
-## For the words
+|| Jingle tool | Main use | Price from ||
+|---|---|---|
+| Claude | Lyrics and prompts | Free |
+| Suno | Full vocals and section editing | $10 a month for commercial use |
+| ElevenLabs | Exact length and structure | From $6 a month for individuals |
+| Punchy Mango | Music within an ad workflow | From $0.15 per song |
+| Google Flow Music | Changing voice, style or language | Free, then $8 a month |
+| Mubert | Short sung tracks | $39 a month for own ads |
+| MusicHero.ai | One licensed song | $9.99 per song |
+| Treblo | Unlimited drafts | Free |
+| Loudly | Agency projects | $24 a month, billed yearly |
+| Stable Audio | Sound logos and effects | Free |
+| AI Jingle Maker | Spoken or custom sung jingles | $29 for one sung jingle |
+| CapCut | Cutting and adding lyrics to video | Free |
+
+## Tool for lyrics and music prompts
 
 ::: tool claude
-best: Getting from forty bad lines to one good one
-how: The napkin prompt, and then "less cute, please", four times
-A language model is good at lots of tries and at counting syllables, most of the time. It's not so good at knowing what's funny. So let it write ten, steal half a line from number three and half from number eight, and finish it yourself.
-You can also have it write the order for the band, in the form your music tool likes.
-Claude's free plan is enough for that.
-+ Endless patience
-+ Can explain why a line is hard to sing
-- Loves rhymes that nobody needs
-- Doesn't sing
-overall: Overall, a good partner for the napkin, and you hold the pen.
+best: Developing and shortening the jingle text
+Claude helps with the text part of the project. It can create text variations, mark the rhythm and turn a musical idea into a detailed prompt for another tool.
+Use it for steps 2 and 3. Provide the correct stress of the name, one customer situation and a strict word limit. Then ask for a comparison of clarity, rhythm and pronunciation. Combining the first half of one suggestion with the end of another often works better than accepting a finished version. Free includes usage limits but is sufficient for a jingle. Pro costs $20 a month if you also use Claude for larger projects.
+* **Lyric variations:** creates several structures for the same message.
+* **Syllable analysis:** helps compare lines and stresses.
+* **Music prompts:** converts notes into genre, tempo and arrangement.
++ **Flexible revisions:** you can change individual words or the tone.
++ **No cost for a small project:** the free plan covers the text work.
+- **No music generation:** a second tool has to create the audio.
+- **Rhythm needs a listening test:** counted syllables don't guarantee a singable line.
+overall: Claude is a good starting point if you only have a business name and an idea. If your lyrics are complete, go directly to a music tool.
 :::
 
-## For the singing
+## Tools for sung jingles
 
 ::: tool suno
-best: Voices that sound like a real band
-how: Custom lyrics, the doo-wop order, and then replacing the one bad line
-You can hand your own lyrics to Suno, choose the voice, and redo a part without losing the rest. That's perfect when only the name is mumbled.
-It wants to make full songs, so you'll do some cutting. Pro is $10 a month, with commercial use for what you download, 20 songs a month. One month is enough for one jingle. What you've downloaded in that time stays usable.
-+ A lot of control over the singing
-+ $10, once
-- Nothing for ads on the free plan
-- It loves verses
-overall: Overall, my first try for anything with voices.
+best: Realistic vocals with editable song sections
+Suno is an AI music platform for songs with voices and instruments. You can provide lyrics, define a style, exclude elements and edit individual sections.
+Enter the short text as custom lyrics and request an immediate vocal start. If only the business name is unclear, replace that section without rebuilding the complete track. Suno still tends to create full songs, so plan to cut the best passage. Neither downloads nor commercial rights are available on Free. Pro costs $10 a month and allows 20 song downloads. According to the terms, eligible songs downloaded during the subscription can be used commercially afterwards.
+* **Custom lyrics:** uses your exact text and structure.
+* **Section replacement:** corrects a weak line or passage.
+* **Stem separation:** provides vocals and instruments as separate parts.
++ **Natural vocal sound:** suitable for a wide range of musical styles.
++ **One-month use possible:** a small project doesn't need an annual contract.
+- **Song-oriented results:** short formats usually need editing.
+- **Different rights for remixes:** they are limited to personal use.
+overall: Suno is the best general choice for a jingle with expressive vocals. If the exact duration is more important, compare ElevenLabs and Mubert.
 :::
 
 ::: tool elevenlabs
-best: Asking for exactly 12 seconds
-how: Length, speed and "singing starts right away" in the prompt
-In its music tool you can write the length, the BPM and even when the lyrics should begin, and there's a guide with lots of examples. For short things that's a big help.
-Now the license. Free can't be downloaded. From Starter, at $6 a month, all commercial use online and offline is allowed except film, TV, radio and big games. But the plans up to Pro are for individuals only. If Bernadette's laundromat is a company, she should ask them first.
-+ Very exact with time
-+ Written rules, in a table
-- The table isn't friendly to small companies
-- No radio
-overall: Overall, great control, and please read the table before you pay.
+best: Controlling the duration and arrangement
+ElevenLabs is an audio platform for music, speech and sound effects. Its music model can follow detailed instructions for sections, tempo, instruments, vocals and length.
+This makes it suitable for a 12-second track with a defined beginning and ending. You can request an instrumental version as well and create additional effects in the same account. Starter costs $6 a month and includes commercial music rights for certain uses. However, the published music terms describe plans up to Pro as intended for individuals. Companies should confirm the correct license before they pay, and radio, film and television need separate terms.
+* **Exact timing:** supports a specified track duration.
+* **Structured prompts:** define the start, sections and ending.
+* **Sound effects:** creates additional audio for an ad.
++ **Good format control:** less editing may be necessary.
++ **Extensive documentation:** examples explain how to describe music.
+- **Complex license table:** the inexpensive plan doesn't suit every company.
+- **No broadcast use in standard plans:** radio campaigns need another agreement.
+overall: ElevenLabs is a strong option for precise online jingles. Companies should select it only after they have confirmed the license for their size and channel.
 :::
 
 ::: tool mango
-best: Ordering a jingle in the chat where the ad gets made
-how: The band order goes in, the price comes back, you say yes
-Punchy Mango makes songs with or without singing, from $0.15 each. If the length has to be exact, there's a model for that, and it costs more. You work in ChatGPT, Claude or Cursor (now Grok Build), so the napkin and the song are in the same conversation. Then it can build the campaign around it, and that one waits on pause until you've had a look.
-You can't cut there, though. No wave to zoom into and no splitting of voice and music, so step 5 happens somewhere else. And on rights it says that what you make is yours as far as the law and the terms of the AI model allow. That's fair, but it means you should ask which model made your song.
-+ You pay per song and not per month
-+ The lyrics are already in the chat
-- Cutting it to size needs another program
-- The rights depend on the model
-overall: Overall, good for quick tries at a few cents, less so for the final polish.
+best: Creating a jingle while preparing the ad campaign
+Punchy Mango adds media production and advertising functions to ChatGPT, Claude and Cursor (now Grok Build). It connects to ten advertising platforms and offers several AI models for music, images, video and voice.
+You can develop the lyrics in the conversation, receive a price and generate several music versions. Songs start at about $0.15, while a model with exact length costs more. The finished ad can then be added to a paused campaign that you approve separately. Punchy Mango doesn't provide an audio editor or stem separation, so the short versions from step 5 have to be created elsewhere. Also check the terms of the selected music model.
+* **Vocal and instrumental music:** supports different ad concepts.
+* **Exact-length model:** creates tracks for a defined placement.
+* **Campaign tools:** connect the finished ad with a supported platform.
++ **Pay per version:** music doesn't require an additional monthly plan.
++ **Shared context:** offer, script and lyrics remain in one place.
+- **No waveform editing:** cuts and fades need another application.
+- **Model-dependent rights:** there isn't one identical license for every result.
+overall: Punchy Mango is suitable for fast online campaigns with several creative formats. For a complex musical arrangement, use a dedicated music platform.
 :::
 
 ::: tool flowmusic
-best: "The same, but as country, please"
-how: Keeping the tune and swapping the singer
-Google Flow Music is a chat with a producer. You say what's wrong and it changes it. You can keep the melody and change the voice, the style or the language. "Suds on Fifth" in Spanish, with the same ba-dum? That's a good reason to try it.
-The free plan has daily credits and lets you download. Google's terms say that it doesn't claim ownership of what you make. I couldn't find a line that says "you may use this in ads", though.
-+ Changes one thing and keeps the rest
-+ You can split the vocals from the music
-- No clear yes for advertising
-- Thinks in songs, not in seconds
-overall: Overall, lovely for trying things out. For the final one, I'd want it in writing.
+best: Adapting one melody for another voice or language
+Google Flow Music, formerly Producer.ai, is a conversational music studio based on Google's Lyria model. You describe changes in a chat and can work with songs, vocals, instruments and music videos.
+Its replacement functions are useful once the melody works. You can change the singer, language, genre or lyrics while keeping other characteristics. This can produce an English and a Spanish version with a related sound. The free plan provides daily credits and downloads. Paid plans begin at $8 a month. Google says that it doesn't claim ownership of created content, but the reviewed pages don't contain a specific, comprehensive advertising license.
+* **Voice replacement:** changes the singer within a track.
+* **Language and lyric replacement:** adapts the message for another audience.
+* **Stem split:** separates vocals and instruments.
++ **Iterative process:** changes are described in a conversation.
++ **Generous free access:** several drafts can be downloaded.
+- **Advertising rights need clarification:** save the applicable terms.
+- **Focus on full songs:** a short format still has to be prepared.
+overall: Flow Music is a good choice for multilingual ideas and detailed variations. For a company jingle with a clearly documented license, compare MusicHero.ai or Mubert.
 :::
 
 ::: tool mubert
-best: A sung 15 seconds without any cutting
-how: Picking the short model and typing the napkin
-Mubert has a model for singing that starts at 15 seconds. So you don't need to look for the good part in a three-minute song.
-For your own digital ads you need Pro, $39 a month. Creator is cheaper, but its page talks about projects that don't make money, and about promoting posts in some cases. If you make jingles for clients, that's Ultra.
-+ Short from the beginning
-+ A certificate with each track
-- $39 for a single jingle
-- You can't release it as a song on Spotify (in case it's a hit)
-overall: Overall, the best fit in length, if the price is okay for you.
+best: Generating a sung track from 15 seconds
+Mubert is an audio studio for music, voices, stems and sound editing. It offers several music models and an API for applications.
+The jingle page includes a vocal model for tracks from 15 seconds. That's useful for social ads because you don't need to extract a short chorus from a complete song. The Pro plan costs $39 a month and covers advertising for your own business. Creator is cheaper but intended for non-commercial use. Agencies that create jingles for clients need Ultra at $89 a month. Already published content can remain online after cancellation under Mubert's terms.
+* **Short vocal format:** creates music close to the final ad length.
+* **Track Editor:** changes the structure and individual parts.
+* **License certificate:** documents the use of a track.
++ **Less cutting:** the beginning and end are planned for a short duration.
++ **Separate client plan:** agency rights are defined.
+- **Expensive for one project:** commercial use starts with Pro.
+- **Release limits:** the music isn't intended for normal streaming distribution.
+overall: Mubert is worthwhile if you need short tracks regularly. For a single jingle, a one-time license is more economical.
 :::
 
 ::: tool musichero
-best: Paying once, for one song
-how: Making ten for free, sleeping on it, unlocking the winner
-MusicHero.ai fits step 4 almost too well. You can make about ten songs a day for free and only pay for the one that your neighbor hums. A single song with a commercial license costs $9.99.
-Its license counts advertisements as commercial use, and what you've made as a paying customer stays yours to use after you leave. Careful, there's a button for $2.99 as well, and that's for personal use.
-+ No subscription
-+ Try first, pay later
-- Two buttons that look too similar
-- Not much about radio
-overall: Overall, the right deal for a business that needs one jingle per decade.
+best: Paying once for a single jingle
+MusicHero.ai is a browser-based music generator for songs, instrumentals and lyrics. It creates two versions per request and also separates vocals from uploaded audio.
+The pricing fits a business with a single project. You can test about ten songs with the daily free credits and pay only for the preferred version. A one-time purchase for $9.99 includes a Standard Commercial License and a PDF certificate. The cheaper $2.99 download is limited to personal use, while the $19.99 option adds an extended license and stems. Check whether the standard license includes your planned radio or client use.
+* **Custom mode:** accepts lyrics and a musical style.
+* **Single-song license:** provides commercial rights without a subscription.
+* **Lyrics generator:** creates structured text ideas.
++ **Low one-time cost:** you pay after selecting a result.
++ **Documented rights:** the certificate can be stored with the campaign.
+- **Several download options:** the lowest price is unsuitable for ads.
+- **Limited timing control:** the final song may have to be shortened.
+overall: MusicHero.ai is the best value for a small business that needs one jingle. Teams with frequent music production should calculate a subscription instead.
 :::
 
 ::: tool treblo
-best: Making a hundred silly versions
-how: Doo-wop, reggae, opera, sea shanty, all for free
-Treblo doesn't limit how many songs you make, and it lets you download them. The company says it doesn't restrict what you do with the songs, on the free plan too.
-That's perfect for finding out what you want. If you hear in ten minutes that a sea shanty is a mistake, you've saved ten dollars.
-+ No limits, no credits to count
-+ Relaxed rules
-- You sit through ads
-- Nothing for short pieces
-overall: Overall, a playground with a surprisingly generous license.
+best: Testing many musical ideas for free
+Treblo, formerly Sonauto, is an AI song generator with unlimited free creations. It produces songs with lyrics in many genres and offers downloads in several formats.
+It's suitable for the early test phase. Generate the same text as acoustic pop, country, electronic music or doo-wop and let listeners identify the clearest direction. According to the provider, it doesn't place usage restrictions on songs created with the free plan. Pro costs $9.99 a month and removes ads and waiting times. The website doesn't guarantee that every AI song has copyright protection, so document your own lyrics and edits.
+* **Unlimited songs:** no monthly credit balance is required.
+* **Style tags:** combine genre, mood, voice and instruments.
+* **Song variations:** adapt an existing idea with beta functions.
++ **Free experiments:** you can compare very different concepts.
++ **Permissive usage terms:** commercial projects aren't generally excluded.
+- **Long song structure:** a short jingle needs editing.
+- **Advertising on Free:** the website contains ads and a queue.
+overall: Treblo is ideal for exploring styles before you pay for a final production. If a detailed license certificate is required, choose another service.
 :::
 
 ::: tool loudly
-best: Agencies with ten Bernadettes
-how: One sung version, one without words, one certificate for the client
-If you make jingles for other people, look at Loudly's Pro plan. Its license names advertising with a paid campaign behind it, and work for clients. The cheaper Personal plan doesn't have that.
-Pro is $24 a month when you pay for the year.
-+ Clients are covered
-+ Sung or instrumental
-- No TV, no outdoor, no cinema
-- Can't become part of a trademark
-overall: Overall, sensible for agencies, not for a sound you want to protect.
+best: Producing online jingles for clients
+Loudly is an AI music platform for instrumentals and songs with vocals. It includes text prompts, style controls, stems, a creative agent and an API.
+For an agency, the distinction between its licenses is important. Personal covers your own social channels, but paid digital campaigns and client projects require Pro. That plan costs $24 a month with yearly billing and provides documentation for tracks. The standard rights don't include television, cinema or outdoor advertising. Loudly music also can't form part of a registered trademark, so it isn't suitable for every permanent sound logo.
+* **Vocal and instrumental versions:** create related audio for a campaign.
+* **Genre and tempo controls:** adjust the music without a long prompt.
+* **License certificate:** can be shared with a client.
++ **Client work included:** Pro names this use explicitly.
++ **Reasonable agency price:** several projects can use one plan.
+- **No trademark use:** this limits long-term brand applications.
+- **Traditional media excluded:** wider campaigns need an individual license.
+overall: Loudly is a good option for agencies with regular digital ads. A company that wants to protect a permanent audio logo should choose another solution.
 :::
 
-## For the ba-dum and the spoken kind
+## Tools for sound logos and custom jingles
 
 ::: tool stableaudio
-best: The three notes without words
-how: "Two finger snaps and one bass note, dry room, 2 seconds"
-Stable Audio makes music and sounds from a description, and you set the length. I'd use it for the short sound at the end. Or for a washing machine that rumbles in rhythm.
-All plans have a commercial license, and that includes the free one. The page says that you own what you make. Companies with more than a million dollars a year should ask about the bigger license.
-+ Free, and still allowed in ads
-+ Sounds as well as music
-- Not the tool for singing your name
-- The sound won't be in the same key by itself, so listen to both
-overall: Overall, my pick for the last two seconds of every video.
+best: Creating a short sound logo or background effect
+Stable Audio by Stability AI creates music, sounds and variations from text or reference audio. You can specify a duration and generate very short as well as longer tracks.
+Use it for the one- to two-second version, such as two finger snaps with a bass note, or for a rhythmic sound that fits the business. It isn't the right choice for a clearly sung company name. The free plan includes 50 credits a month, equal to about 12 tracks, and a commercial license. Solo costs $12 a month with 660 credits. Companies with more than $1 million in annual revenue should contact Stability AI about an enterprise license.
+* **Duration control:** creates very short audio files.
+* **Audio reference:** develops a variation from an existing sound.
+* **Music and effects:** covers melodies and ambient recordings.
++ **Commercial use on Free:** suitable companies can start without payment.
++ **Unlimited downloads:** credits are used for generation.
+- **Not intended for vocals:** the brand name needs another tool.
+- **Consistency requires editing:** key and tempo have to match the main jingle.
+overall: Stable Audio is a strong addition for sound logos and effects. Use Suno, Mubert or ElevenLabs for the sung part.
 :::
 
 ::: tool aijinglemaker
-best: A voice that says the name over music, or a human who fixes it all
-how: 125 characters, one voice, one music bed, done
-AI Jingle Maker is the only one here that was made for jingles. The quick kind is spoken, with music under it, like on the radio. If you want it sung, you order it for $29, and a real person mixes it.
-Packs start at $39 and the credits don't run out.
-+ Radio and ads are allowed
-+ Somebody with ears checks the sung ones
-- The instant ones don't sing
-- Sounds a bit like a radio station, because it's for them
-overall: Overall, if steps 2 to 5 sounded like work, give them your napkin.
+best: Ordering a finished jingle with little production work
+AI Jingle Maker creates spoken station IDs, promos and advertising audio. It mixes text, more than 100 voices, music and effects and also offers custom sung jingles from a production team.
+The automatic version is useful for a spoken business name with music in the background. If you want vocals, submit the lyrics and style as an order. One sung jingle costs $29 and is delivered within 24 hours, while five cost $79. The self-service starter pack costs $39 once for 100 voiceover credits that don't expire. The website includes commercial use in ads, radio and podcasts.
+* **Automatic mix:** combines voice, music and effects.
+* **Custom vocals:** are produced from your brief.
+* **Agent mode:** selects text, voice and music after a short briefing.
++ **Radio use included:** suitable for local stations and podcasts.
++ **No subscription:** you buy credits or a finished production once.
+- **Automatic versions are spoken:** singing requires an order.
+- **Radio-oriented style:** a modern social sound needs a detailed brief.
+overall: AI Jingle Maker is the easiest choice if you want to delegate the audio work. For many quick sung variations, a music generator is more flexible.
 :::
 
-## For the scissors
+## Tool for editing the final jingle
 
 ::: tool capcut
-best: Making three sizes and putting the words on the screen
-how: Cut before the breath, let the last note ring, add big captions
-You need something to cut with, and CapCut is fine for that. Put the song on the timeline, split it, and save each part. For the karaoke words, add text and move each word to its beat.
-The free version can do all of this. Only use *your* song in there, because the sounds from its library are often not cleared for ads.
-+ Free for simple cuts
-+ Song, video and words in one place
-- Not a real music program
-- Easy to add a sound that you can't use
-overall: Overall, scissors. Good ones.
+best: Creating short versions with visible lyrics
+CapCut is a video editing app with audio tracks, captions, text animation and format templates. It runs on mobile devices, computers and in the browser.
+It covers steps 5 and 6 without professional music software. Import the licensed jingle, cut the complete track, brand line and sound logo, then place each version in the matching video. You can align individual words with the rhythm and export the ad for social platforms. The basic functions are free, and Pro costs $19.99 a month. Don't add music from the CapCut library without checking its commercial license.
+* **Audio trimming:** creates several lengths from one file.
+* **Animated text:** displays lyrics at the correct time.
+* **Fade and volume controls:** prevent abrupt transitions.
++ **Audio and video together:** you can judge the complete ad.
++ **Free entry:** Pro isn't necessary for basic cuts.
+- **Limited sound design:** detailed mastering needs an audio workstation.
+- **Library licenses differ:** included music isn't automatically usable in ads.
+overall: CapCut is a practical choice for social ads. Professional radio productions should use dedicated audio software.
 :::
 
-## Pick your band
+## Which jingle tool should you choose?
 
-- **You need exactly one jingle:** MusicHero.ai, or Suno for a month.
-- **It has to be 15 seconds:** Mubert.
-- **You don't know what you want yet:** Treblo, all evening.
-- **You want it in two languages:** Google Flow Music, and ask about ads.
-- **You only need a sound at the end:** Stable Audio.
-- **It's going into a campaign this afternoon:** Punchy Mango, and cut it in CapCut.
-- **It's going on the radio:** AI Jingle Maker, or a musician from your town. They'd love to do it.
+- **One commercial song at a fixed price:** MusicHero.ai.
+- **Expressive vocals and later corrections:** Suno.
+- **A format close to 15 seconds:** Mubert or ElevenLabs.
+- **Many ideas without a budget:** Treblo.
+- **Several languages:** Google Flow Music, after a license check.
+- **Client projects for digital ads:** Loudly Pro.
+- **A short sound without words:** Stable Audio.
+- **An online campaign from the same chat:** Punchy Mango with CapCut for editing.
+- **Radio or a finished custom order:** AI Jingle Maker.
 
-Soon every small shop could have its own song, and I'm a bit worried about that. Imagine the street. But most of them will be three minutes long and rhyme "care" with "share". Yours will be eight words with a snap at the end.
+A simple starting combination is Claude for the text, Treblo for style tests and a licensed music generator for the final version. Compare the rights before the test so that you don't choose a melody you can't use.
 
-And someday, somebody who never washed a sock at your place will sing it at four in the morning. Sorry in advance.
+## FAQ
+
+### Can I make a jingle with AI for free?
+
+Yes. You can write the text with Claude's free plan and generate music with Treblo or Stable Audio, whose free offers allow more use than most competitors. For a permanent company jingle, read the current license and save a copy.
+
+### How long should an advertising jingle be?
+
+A full jingle usually needs 10 to 15 seconds, and a brand line needs 3 to 5 seconds. A sound logo can be as short as one or two seconds. Create all lengths from the same track to improve recognition.
+
+### Can an AI jingle be used on the radio?
+
+Only if the license includes broadcast use. AI Jingle Maker names radio directly, while ElevenLabs excludes it from its standard music plans. Ask the provider for written confirmation if the terms aren't clear.
+
+### Who owns an AI-generated jingle?
+
+The provider may assign its rights to you, but copyright protection depends on national law and your creative contribution. Similar output for another user can't always be excluded. A lawyer should review the sound before you register it as a brand element.
+
+### What makes a jingle easy to remember?
+
+A short text, natural rhythm and clear name are more important than a complex melody. Use the message several times across the campaign and don't change the sound too often. Test memory after one day and not only immediate preference.
