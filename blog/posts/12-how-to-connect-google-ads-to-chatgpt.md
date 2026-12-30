@@ -3,78 +3,93 @@ title: How to connect Google Ads to ChatGPT
 keyword: connect google ads to chatgpt
 kind: How to
 live: 2026-12-30T02:45:00Z
-desc: Three ways to connect Google Ads to ChatGPT, which ChatGPT plan you need, what to do when it won't connect, and 13 tools sorted by setup.
+desc: Three ways to connect Google Ads to ChatGPT, the plan and access you need, how to test the connection, common fixes and 13 tools sorted by setup.
 ---
-Connecting Google Ads to ChatGPT takes about two minutes. Unless you pick the wrong way to do it, and then it takes your whole afternoon.
+There are three ways to connect Google Ads to ChatGPT: install a plugin from the directory, add a custom server by its address, or run Google's own server. The first takes a few minutes, while the last requires technical knowledge.
 
-What usually happens is this. You find a guide, it says "click Add custom MCP server", and that button isn't there. So you try another browser. Then you start wondering if it's you.
+Problems often begin with a guide that describes only one method. If it tells you to select "Add custom MCP server" and the option isn't there, your ChatGPT plan or workspace settings may not allow it.
 
-It's probably not you. There are three different ways to connect the two, and one of them depends on which ChatGPT plan you have. Most guides skip that part.
+This guide explains the requirements, all three methods, a test for the connection and the most common errors. It then sorts 13 tools by installation method, according to their setup instructions from December 2026. If you're already connected, continue with [how to run Google Ads from ChatGPT](/blog/how-to-run-google-ads-from-chatgpt).
 
-So this post is only about the connecting. I'll go over what you need, the three ways to do it, how to check that it worked, and what to do when it didn't. Then I'll go through 13 tools, sorted by how you install them.
+## What you need before starting
 
-If you're already connected and want to know what to ask, I have a separate guide on [how to run Google Ads from ChatGPT](/blog/how-to-run-google-ads-from-chatgpt).
+### Access to Google Ads
 
-Okay, let's do this.
+Open Google Ads, select **Admin** and then **Access and security**, and check your access level:
 
-## What you need first
+- **Admin or Standard:** a connected tool can read data and make changes, depending on its own permissions.
+- **Read-only:** the tool can create reports but can't edit campaigns.
 
-Two things, and it's worth checking both before you sign up for anything.
+The connection uses the rights of the Google login you choose. If ChatGPT should only answer questions, a read-only user is a simple and effective safeguard.
 
-**The right access in Google Ads.** Open Google Ads and check which access level your login has. If you have Standard or Admin, you can edit campaigns. If you have Read-only, you can look at everything and change nothing.
+### A suitable ChatGPT plan
 
-A connected tool works with the Google login you give it. So if you only want ChatGPT to answer questions, signing in with a read-only user is a simple way to keep it that way. If you want it to make changes, you'll need Standard or Admin.
+| Method | ChatGPT plan | Technical effort |
+|---|---|---|
+| Plugin from the directory | Every plan can open the directory; check the individual tool | Low |
+| Custom MCP server | Intended for Business, Enterprise and Edu on the web | Low to medium |
+| Google's own server | Same as a custom server | High |
 
-**A ChatGPT plan that fits the way you connect.** If you install a plugin from ChatGPT's own directory, you're usually fine. Adspirer, for example, says its plugin works on every ChatGPT plan, even Free.
+The companies describe access for other paid plans differently. Superscale and groas state that Pro can only read through a custom server, while TrueClicks lists paid plans including Plus. The most reliable check is your own account: open chatgpt.com/plugins on a computer, select the plus button and look for **Add custom MCP server**.
 
-If you want to add a server by pasting its address, it gets messy. OpenAI's help page says it's for Business, Enterprise and Edu, on the web only. Superscale and groas say the same, and add that Pro can only read. TrueClicks says paid plans, including Plus. Pipeboard has the most practical answer: if your account shows the button, you can use it.
+MCP, short for Model Context Protocol, is the standard ChatGPT uses to communicate with these tools. You don't need programming skills for the first two methods.
 
-So go to chatgpt.com/plugins, click the plus, and look for "Add custom MCP server". If it's there, you have all three options. If it isn't, use the directory.
+### Information to have ready
 
-(MCP is just the standard that lets AI apps talk to other tools. You won't need to know more than that.)
+- The Google login that opens your Google Ads account
+- The customer ID, a ten-digit number at the top of Google Ads
+- An account with the tool you want to connect, or an email address to create one
+- At work, the name of the person who manages ChatGPT plugins
 
-## Option 1: Install a plugin from ChatGPT's directory
+## Method 1: Install a plugin from the directory
 
-This is the easy one, and it's where I'd start. OpenAI used to call these apps, so don't worry if a guide says "app" and your screen says "plugin".
+This is the best method for most users. ChatGPT previously called plugins "apps", so older instructions may use that name.
 
-1. **Open ChatGPT in a browser** and click Plugins in the sidebar.
-2. **Search for the tool** and open its page. Check the full name, because some companies have more than one listing.
-3. **Click "Install plugin"** and sign in. Most let you make a free account right there.
-4. **Connect Google Ads.** You sign in on Google's page and choose the account. The tool never sees your Google password.
-5. **Finish every screen.** Some tools have a sign-in and then a second page with an Authorize button. If you close the tab after the first one, nothing gets connected.
-6. **Start a new chat,** type @ and pick the plugin.
+1. Open ChatGPT in a browser and select **Plugins** in the sidebar.
+2. Search for the tool and open its page. Compare the full name with the company's website, because similar listings can exist.
+3. Select **Install plugin** and sign in or create an account.
+4. Connect Google Ads. You enter your password only on Google's sign-in page, and then choose the ad account.
+5. Complete every screen. Some tools ask you to sign in and then to select **Authorize** on a second page. The connection isn't finished if you close the window earlier.
+6. Start a new chat, type `@` and select the plugin.
 
-If you use ChatGPT at work, your admin decides which plugins you can install. If the button is missing, that's who to ask.
+Some tools require you to connect Google Ads on their own website first. This applies to Windsor.ai and Supermetrics, for example.
 
-## Option 2: Paste the tool's address
+In a company workspace, the administrator decides which plugins are available. If the installation button is missing, ask that person to approve the plugin.
 
-Some tools aren't in the directory, so you add them yourself. It sounds technical and it really isn't.
+## Method 2: Add a custom MCP server
 
-1. **Go to chatgpt.com/plugins on a computer.** This isn't in the phone app.
-2. **Click the plus, then "Add custom MCP server".**
-3. **Give it a name and paste the server URL** from the tool's website. Copy the whole thing, including the `/mcp` at the end if there is one.
-4. **Set authentication to OAuth.** That's the normal "sign in with your account" kind of login.
-5. **Read the warning,** select "I understand and want to continue", and click "Create as a plugin".
-6. **Install it.** This is the step people miss. Creating it and installing it are two different things.
-7. **Sign in, connect Google Ads,** and start a new chat with @ and the name.
+Use this method for tools that aren't in the directory.
 
-Take the warning seriously. ChatGPT shows it for every server you add by hand, and it's a good moment to check that you copied the address from the company's real website.
+1. Open chatgpt.com/plugins on a computer. The option isn't available in the mobile app.
+2. Select the plus button and **Add custom MCP server**.
+3. Enter a name and the complete server URL from the tool's official website. Copy the entire address, including an ending such as `/mcp`.
+4. Set the authentication to **OAuth**. This lets you sign in on a web page instead of copying an access key.
+5. Read the security notice, check **I understand and want to continue** and select **Create as a plugin**.
+6. Install the plugin. Creating and installing are separate steps.
+7. Sign in to the tool and connect Google Ads.
+8. Open a new chat and select the plugin with `@`.
 
-## Option 3: Run Google's own server
+The notice appears because ChatGPT doesn't review servers that you add yourself. Check the spelling of the domain and make sure that the address comes from the provider.
 
-Google has a free, open-source server for Google Ads. If you're a developer, this might be all you need.
+## Method 3: Run Google's own server
 
-You'll need a Google Cloud project with the Google Ads API turned on, plus the right access level for real accounts. Then you run the server. On your own computer that means Python, and to use it with ChatGPT you'd put it online, for example on Google Cloud Run.
+Google offers a free, open source MCP server for Google Ads. It's intended for developers and requires:
 
-One bit of good news here. Google got rid of developer tokens in September 2026, so if an older guide tells you to apply for one, you can skip that part.
+1. A Google Cloud project with the Google Ads API enabled.
+2. API access for real accounts. Check whether your project has Explorer, Basic or Standard access.
+3. Python 3.11 or later.
+4. A server that ChatGPT can reach online, for example on Google Cloud Run, with a sign-in configured.
+5. The custom server option in ChatGPT, where you enter the address of your deployment.
 
-But if you've read this far and you're thinking "what's a Cloud project", go back to option 1. You're not missing much.
+A developer token is no longer necessary. Google ended these tokens on September 9, 2026, so older instructions may contain an outdated step.
 
-## Check that it worked
+If you don't already work with Google Cloud, choose one of the first two methods. A hosted tool handles API access, updates and sign-in for you.
 
-Don't ask it to do anything yet. Send this first:
+## Test the connection
 
-::: prompt First message to send after connecting
+Send a read-only request before you discuss results or changes:
+
+::: prompt Test a new Google Ads connection
 Use only the [name of the tool] plugin for this. Don't search the web and don't change anything.
 
 1. List every Google Ads account you can see, with its name and ID.
@@ -84,242 +99,282 @@ Use only the [name of the tool] plugin for this. Don't search the web and don't 
 If any of this fails, show me the exact error.
 :::
 
-Now open Google Ads and compare the spend. Use the same dates, and check the time zone if it's a little off.
+Compare three details with Google Ads: the customer ID, yesterday's spend and the seven-day total. Use the same dates and time zone.
 
-The third question is my favorite. It's nice to know if ChatGPT can spend your money before you find out by accident.
+Don't rely only on the answer to the third question. Check the permission settings in the tool and your role in Google Ads as well, because the assistant may not know every restriction.
 
-## If it doesn't connect
+## Set permissions before the first real task
 
-Here's what goes wrong most, and what to try:
+- **In Google Ads:** use a read-only login if you only need reports.
+- **In the connected tool:** select read-only or drafts where available, and choose only the accounts you need.
+- **In ChatGPT:** keep the setting that asks before an action. Don't grant standing permission for edits.
+- **In your account:** note your current daily budgets, so you can compare them later.
 
-- **There's no "Add custom MCP server" button.** You're on your phone, your plan doesn't include it, or your admin turned it off. Use a plugin from the directory.
-- **ChatGPT acts like the plugin isn't there.** Start a new chat, type @ and pick it. Pipeboard and AdKit both suggest this, and it's the easiest fix to try.
-- **It gives you general advice.** It's answering from memory. Tell it to use the plugin, by name.
-- **You signed in but it finds no accounts.** You probably used a different Google login than the one with your ads. It happens to everyone with three Gmail accounts.
-- **It worked last month and now it doesn't.** Sign-ins expire. AdKit's docs say theirs runs out after 90 days without use. Remove the plugin, add it back and sign in again.
-- **Tools fail halfway.** Check that you don't have the same tool installed twice. Two copies confuse ChatGPT.
+## Common problems and how to fix them
 
-If none of that helps, uninstall it, start over and don't rush the sign-in screens. It fixes more than you'd think.
+- **"Add custom MCP server" isn't visible.** You may be using the mobile app or a plan without this function, or the administrator has disabled it. Install a directory plugin instead.
+- **ChatGPT doesn't use the plugin.** Begin a new chat and select it with `@`. An older conversation may not load a plugin that was added later.
+- **You receive general advice instead of account data.** Name the plugin in the request and ask ChatGPT not to search the web.
+- **The tool finds no ad accounts.** You're probably signed in with a different Google login. Disconnect, use a private browser window and select the correct one.
+- **Only a manager account appears.** Choose the client account below it, or enter its customer ID.
+- **The connection worked before but has stopped.** The sign-in may have expired. Remove the plugin, install it again and authorize it. AdKit, for example, ends connections after 90 days without use.
+- **Actions fail repeatedly.** Check whether the same tool is installed twice, for example as a directory plugin and a custom server. Remove one version.
+- **Reports work but changes don't.** Compare your Google Ads role, the tool's permission and the limits of your ChatGPT plan.
 
-## How to disconnect it
+If the problem continues, copy the exact error message and contact the tool's support. Include the time of the request, but never a password or access key.
 
-You should know how to do this before you need it.
+## How to disconnect Google Ads from ChatGPT
 
-Uninstall the plugin in ChatGPT, and then remove your ad account inside the tool. After that, open your Google Account, go to the page with your linked apps, find the tool and remove its access. That last one is how you make sure, because it takes the key back on Google's side.
+Uninstalling the plugin doesn't always end the tool's access to Google. Complete all three steps:
 
-Do this whenever you finish a free trial. I'd bet you'll find an old tool in that list that you forgot about.
+1. Uninstall the plugin in ChatGPT.
+2. Remove the Google Ads account in the tool, and cancel the subscription if you no longer need it.
+3. Open your Google Account, go to the page for linked apps and services, select the tool and remove its access.
 
-Okay, let's get to the tools.
+Do this after an unsuccessful trial and when an employee or agency that set up the connection leaves.
 
 ## 13 tools that connect Google Ads to ChatGPT
-
-I went through the setup guides for each of these, and I'll tell you what they say. I haven't installed all 13 on a live account.
 
 ::: names
 :::
 
-## In ChatGPT's plugins directory
+## Tools in the ChatGPT directory
 
-You can search for these seven and install them.
+These seven use method 1, so you don't need to enter a server address.
 
 ::: tool adspirer
-best: The quickest setup if you also want to build campaigns
-how: Connecting it and asking for keyword ideas right away
-Adspirer has a reviewed plugin in ChatGPT and says it works on every ChatGPT plan, even the free one. You install it, sign in, and new accounts connect their first ad platform on the way.
-But watch the name. There are two, and the one that shows up first in search is the old one, where some tools don't work. The one you want is called Adspirer Advertising Agents. (They say this themselves in their docs, so I'm not being mean.)
-Once you're in, it does keyword research with real click prices and builds search campaigns for you.
-+ Works on every ChatGPT plan
-+ You connect Google Ads while you sign up
-+ 15 free tasks a month
-- Easy to install the wrong plugin
-- 15 tasks don't last long
-overall: Overall, this is the first one I'd try. Just read the name twice.
+best: A quick connection on any ChatGPT plan
+Adspirer is an AI agent for Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. Its plugin works with every ChatGPT plan, including the free one. Marketers and business owners mainly use it to research and create campaigns.
+Search the directory for "Adspirer Advertising Agents". An older listing with a similar name also exists, and the company advises using the newer one. During registration, you connect the first ad account and then authorize ChatGPT. The free plan includes 15 tasks a month without a card, enough to test the connection and create a small campaign. Reports count as well, so combine several questions in one request.
+* **Guided registration:** connects the ad platform during setup.
+* **Google Ads tools:** cover reports, keywords and campaign creation.
+* **Paused campaigns:** allow a check in Google Ads before launch.
++ **No workspace plan required:** suitable for personal ChatGPT accounts.
++ **Free test:** the connection can be used without payment details.
++ **More than reporting:** the same plugin can build campaigns.
+- **Two similar listings:** selecting the older one can cause missing functions.
+- **Small free allowance:** regular use needs a paid plan.
+overall: Adspirer is the best starting point if custom servers aren't available to you. For many daily reports, Windsor.ai is less restrictive.
 :::
 
 ::: tool paidsync
-best: Connecting Google Ads and your analytics together
-how: Asking where my money went in the last 30 days
-PaidSync is in the directory too, so there's nothing to paste. You can even skip making an account first, because the sign-in screen does that for you.
-Besides Google Ads, the same connection covers Google Analytics, Tag Manager, Search Console and Merchant Center. If you've ever tried to get two Google products to agree with each other, you'll see why that's useful.
-After you install it, keep ChatGPT's permission on "Always ask". Their guide recommends that for anything that changes your account.
-+ Nothing to paste
-+ Covers most of Google's marketing tools
-+ 100 free tasks a month
-- The next plan is $99 a month
-- You get more careful approvals in its own app
-overall: Overall, it has the best free allowance of the easy ones.
+best: Connecting Google Ads together with Google's measurement tools
+PaidSync is an ads agent for 14 marketing platforms. Its Google coverage includes Ads, Analytics, Tag Manager, Search Console and Merchant Center. It's available in ChatGPT's directory and through its own app. It can read results and also prepare changes to campaigns, keywords and budgets.
+You can create an account during installation and then connect the Google services one by one. This is useful for conversion problems, because ChatGPT can examine the website data as well as the campaign. After authorization, select only the accounts it should see. The provider advises leaving ChatGPT's permission on "Always ask". According to its current price page, Free includes 30 tasks a month and Plus includes 150 for $25.
+* **Google data in one connection:** joins ads, tracking and product data.
+* **Account selection:** excludes accounts that aren't needed.
+* **Manager account support:** gives access to several clients.
++ **No address to enter:** installation happens in the directory.
++ **Several Google logins:** accounts from different users can be connected.
++ **Preview of changes:** actions can be checked before they're applied.
+- **Approval is stronger in its app:** ChatGPT depends more on the permission dialog.
+- **Limited number of tasks:** larger audits may need a paid plan.
+overall: PaidSync is a good choice if you want to examine campaigns and tracking together. For a single simple report, it offers more than necessary.
 :::
 
 ::: tool opusg
-best: People who want clear limits from the first minute
-how: Sending "Connect my Google Ads account" and following along
-With Opus Growth you install the plugin, type @, pick it and write "Connect my Google Ads account". It gives you the Google sign-in and you choose the account. That's a really nice way to do it, because you never leave the chat for long.
-It also won't let a budget jump by more than 50% in one step, which is comforting when you've been connected for four minutes.
-+ You connect from inside the chat
-+ Limits on budget changes
-+ Trial without a card
-- No free plan after 7 days
-- One account per platform on the $49 plan
-overall: Overall, it's a very smooth start, especially for a small account.
+best: Connecting Google Ads directly from the conversation
+Opus Growth provides a ChatGPT plugin for ads, analytics and SEO data. It covers Google Ads and nine other ad platforms and is aimed at small companies, consultants and agencies. Analytics, Search Console and Tag Manager can be added to the same connection later.
+After installation, select it with `@` and write "Connect my Google Ads account". You receive a Google sign-in link that remains valid for one hour, and then choose the account. If you work with a manager account, select the client account underneath. The seven-day trial includes all functions and doesn't require a card. Afterwards, Pro costs $49 a month for one account per platform.
+* **Connection by chat:** starts the Google sign-in with a message.
+* **Search and tracking data:** can be connected in the same way.
+* **Change preview:** compares old and new values.
++ **Clear access instructions:** the guide explains which Google role is needed.
++ **Budget caps from the start:** large increases are blocked.
++ **Hosted in the EU:** relevant for some data protection requirements.
+- **No free plan:** the connection ends after the trial without a subscription.
+- **Client accounts may need Agency:** Pro is limited to one Google account.
+overall: Opus Growth is a good option for a small business that wants regular search analysis after the setup. Occasional users will find less expensive reporting tools.
 :::
 
 ::: tool adkit
-best: Choosing how much ChatGPT is allowed to do
-how: Setting it to read-only for the first week
-AdKit is an approved plugin, and if your work blocks it, there's a manual way too. Connect your ad accounts in AdKit first, then install it in ChatGPT.
-Before you ask it anything, open the agent permissions in AdKit. New projects let the agent publish when you tell it to. You can switch that to read-only or drafts only.
-Their troubleshooting page is also really good. A few of the fixes above come from it.
-+ Read-only and drafts-only settings
-+ Clear help when something breaks
-+ Nine ad platforms with one connection
-- 7-day trial, and then your card gets charged
-- You have to change the permission yourself
-overall: Overall, go with AdKit if you want to decide exactly what ChatGPT can touch.
+best: Restricting ChatGPT to reading or drafts
+AdKit is an ads platform with a connection for ChatGPT, Claude and other AI agents. It supports Google and eight additional platforms. Brands and agencies use its shared workspace for ads, drafts and research.
+Create an AdKit account, connect Google Ads there and then install the plugin. On the authorization page, complete both screens. Next, open the agent permissions and choose read-only or draft only, since a new project can also publish. The documentation includes a separate method for companies that block directory plugins. Unused connections expire after 90 days, which is useful for security but can surprise infrequent users.
+* **Four permission levels:** range from disabled to publishing.
+* **Draft storage:** keeps proposed changes outside ChatGPT.
+* **Troubleshooting guide:** covers sign-in and plugin problems.
++ **Precise access control:** the level can be defined before the first request.
++ **Alternative setup:** helps when the directory version is blocked.
++ **Team access:** unlimited members can share a project.
+- **Default permission is broad:** it has to be adjusted.
+- **Card required:** the trial becomes a paid plan after seven days.
+overall: AdKit is recommended if controlling ChatGPT's access is a priority. Users who only need a free data connection should choose another option.
 :::
 
 ::: tool windsor
-best: Only asking questions, for free
-how: Connecting one account and asking about last week
-Windsor.ai is in the directory as a plugin. You connect Google Ads on their site first, then add the plugin and start asking.
-The free plan gives you one source and one account once the 30-day trial is over. If you have one Google Ads account and you just want to ask about it, that's all you need.
-It can make changes too, after you confirm each one. But I'd get it for the answers.
-+ Free for one account
-+ Simple to install
-+ 350+ other sources if you need them
-- You won't get much advice
-- The trial is bigger than the free plan you end up with
-overall: Overall, it's the cheapest way to find out if you even like doing this.
+best: Asking questions about one Google Ads account at low cost
+Windsor.ai is a data platform with more than 350 connectors. It provides ChatGPT plugins, including one for Google Ads data, and can send the same information to spreadsheets or warehouses. Its users are analysts, small businesses and agencies.
+Connect Google Ads on the Windsor.ai website first and then authorize the ChatGPT plugin. A 30-day trial starts with broader access. The free plan that follows contains one source, one account and 30 days of history. That's enough for weekly questions, but not for a comparison with last year. Write actions are switched off initially, so a new connection can only read.
+* **Google Ads connector:** makes campaign data available in ChatGPT.
+* **Data exports:** can supply a spreadsheet at the same time.
+* **Separate write setting:** must be enabled before edits.
++ **Permanent free option:** suitable for one small account.
++ **Safe initial setup:** read access is the default.
++ **Simple extension:** more sources can be added later.
+- **Free history is short:** only the last 30 days are available.
+- **No specialized Google Ads advice:** ChatGPT has to interpret the data.
+overall: Windsor.ai is the best low-cost option for reports. For search term management or campaign creation, use a specialized ads tool.
 :::
 
 ::: tool supermetrics
-best: Companies that already have an account
-how: Asking the question my boss will ask on Monday
-Supermetrics has its own plugin. You connect your data sources there, add the plugin and ask away.
-If your company already uses it for reports, check with whoever manages it, because Google Ads might be connected already. In that case you're done in a minute.
-+ Uses the sources you've already connected
-+ Good for reports and summaries
-+ 14-day trial
-- From $44 a month, paid yearly
-- Two sources and one user on Starter
-overall: Overall, great if it's already there. I wouldn't buy it just for this.
+best: Companies with existing Supermetrics connections
+Supermetrics supplies marketing data to spreadsheets, dashboards, warehouses and AI assistants. Its ChatGPT plugin is intended for companies and agencies that already organize reporting through the platform. It supports a long list of advertising and analytics sources, with Google Ads among the most common.
+Before you connect Google Ads again, ask your administrator whether it already exists as a source. In that case, you may only need to authorize ChatGPT. New users connect the source on the Supermetrics website and then install the plugin. Reports are available first, while campaign changes require separate activation. The 14-day trial needs no card, but Starter is limited to two sources, two accounts per source and one user.
+* **Existing data sources:** can be reused in ChatGPT.
+* **Reporting integration:** maintains the same definitions as dashboards.
+* **Managed permissions:** control which actions are allowed.
++ **Short setup for customers:** previous Google authorizations can be used.
++ **Suitable for organizations:** administrators can manage access.
++ **Test without payment details:** 14 days are available.
+- **Expensive for one connection:** Starter costs $44 a month, billed yearly.
+- **Low limits on Starter:** several accounts quickly require Growth.
+overall: Supermetrics makes sense if your company already pays for it. For a new, simple Google Ads connection, Windsor.ai is usually more economical.
 :::
 
 ::: tool optmyzr
-best: PPC people who want ChatGPT to suggest and not touch
-how: Asking what changed in the account before the numbers dropped
-Optmyzr is in the ChatGPT directory and you sign in with your Optmyzr account. No API key.
-Anything ChatGPT wants to change becomes a request that a person has to approve in Optmyzr. And it can read Google's change history, so you can ask what your team did right before things got better or worse. I love that question. It can start a few arguments, though.
-+ Changes always need a person
-+ Can read the change history
-+ No API key for ChatGPT
-- You need a paid plan
-- Too much if you have one campaign
-overall: Overall, it's the serious option for people who do this all day.
+best: PPC teams that want controlled requests from ChatGPT
+Optmyzr is a professional PPC platform for Google, Microsoft, Amazon and other ad networks. Its ChatGPT plugin is available in the directory and uses the existing Optmyzr login. Agencies and in-house specialists are the main audience.
+If Google Ads is already connected to Optmyzr, you install the plugin and sign in without an API key. ChatGPT can analyze results and the change history. Proposed edits become requests, which an authorized person approves and applies in Optmyzr. The available functions depend on the MCP level of your plan. This connection is a useful extension for customers but too extensive for someone who only wants to ask a few questions.
+* **Single sign-in:** uses your Optmyzr account.
+* **Account history:** helps to relate performance to earlier edits.
+* **Request system:** separates analysis from execution.
++ **Strong team permissions:** roles remain valid in the ChatGPT process.
++ **No key management:** technical credentials aren't copied.
++ **14-day trial:** the platform and plugin can be evaluated.
+- **Paid platform required:** the plugin isn't a separate free product.
+- **Designed for professionals:** setup of rules and roles takes time.
+overall: Optmyzr is the right connection for teams that already manage PPC in the platform. Others should start with a simpler plugin.
 :::
 
-## Paste the address yourself
+## Tools with a custom server address
 
-For these five you'll need the "Add custom MCP server" button.
+These five use method 2. Check that the custom option is available before you create an account.
 
 ::: tool pipeboard
-best: A connection that can't change anything
-how: Adding the read-only address first and the normal one later
-Pipeboard has separate addresses for Google Ads and Meta Ads, so you add the one you need. You sign in to Pipeboard, connect Google Ads there, and paste the address into ChatGPT.
-There's a neat trick in their guide. If you add `?read_only=true` to the end of the address, everything that creates, edits, pauses or deletes gets hidden and refused. So you're safe because of the address and not because you remembered a setting.
-+ A read-only address
-+ Very detailed Google Ads control when you want it
-+ Free plan with two ad accounts
-- You need the custom server button
-- Google and Meta are two separate plugins
-- 30 runs a week on the free plan
-overall: Overall, this is my favorite setup for people who are nervous about it.
+best: A connection that's technically limited to reading
+Pipeboard connects AI assistants to 11 ad platforms, among them Google Ads. It's a hosted service for agencies, advertisers and developers who want detailed access to account settings. It covers campaigns, keywords, bids, assets and reports, and works with ChatGPT, Claude and other assistants.
+Connect Google Ads in Pipeboard and copy the address from its ChatGPT instructions. One address now covers all platforms, and separate addresses for individual platforms are also available. Add `?read_only=true` to remove every function that creates, edits or deletes. Keep the slash before the question mark if the original address contains one. After a successful test, you can replace it with the standard address. Your ChatGPT plan has to support custom servers.
+* **Read-only address:** blocks changes at the connection level.
+* **Combined server:** offers all connected platforms through one address.
+* **Detailed tools:** support advanced Google Ads work after the test.
++ **Easy security test:** editing tools aren't visible to ChatGPT.
++ **Two accounts on Free:** allows a test with Google and another platform.
++ **Detailed setup help:** documentation includes frequent connection errors.
+- **No simple directory installation:** the server option is required.
+- **30 weekly runs on Free:** a request can use more than one.
+overall: Pipeboard is a very good choice for a careful technical test and later detailed work. Users without access to custom servers should choose Adspirer or Windsor.ai.
 :::
 
 ::: tool mango
-best: Google Ads plus nine other ad platforms with one address
-how: Connecting Google first and adding Meta a week later
-Punchy Mango isn't in ChatGPT's directory, so you paste `https://punchymango.com/mcp` as the server URL and sign in with your email and a 6-digit code. Then you ask ChatGPT to connect Google Ads, and it gives you a link.
-You only do that once. If you add Meta or TikTok later, it's the same plugin.
-The catch is the one from the beginning of this post. If your ChatGPT plan doesn't show the custom server button, or only lets you read, you won't get the full thing there. You could use it from Claude instead, or go with Adspirer.
-+ One address for ten ad platforms
-+ No password to make up
-+ Every change waits for your yes
-- Not in the plugins directory
-- Can't add negative keywords
-- Only makes search campaigns on Google
-overall: Overall, it's a good pick if Google isn't the only place you advertise and your ChatGPT plan allows it.
+best: Connecting Google Ads and later adding other ad platforms
+Punchy Mango works with ChatGPT, Claude and Cursor (now Grok Build). One server address provides access to ten ad platforms and AI creative models. It's designed for small businesses that want to manage ads in a conversation.
+Add `https://punchymango.com/mcp` as a custom server and sign in with an email address and 6-digit code. Then ask ChatGPT to connect Google Ads and follow the sign-in link. If you later add Meta or TikTok, you use the same plugin. It isn't listed in the ChatGPT directory. If your plan doesn't support custom servers, you can add the address in Claude, including on the free plan.
+* **Shared server address:** covers every supported ad platform.
+* **Email code sign-in:** doesn't require a new password.
+* **Confirmed actions:** wait for approval before they're sent.
++ **Simple expansion:** additional platforms don't need another ChatGPT plugin.
++ **Free account:** includes one ad account and 15 tasks a month.
++ **Spending protection:** starts with a daily limit of $50 per account.
+- **Dependent on ChatGPT's custom option:** not available to every user.
+- **Limited Google functions:** search campaigns only, without negative keywords.
+- **Basic reporting:** impressions and click-through rate aren't included.
+overall: Punchy Mango is a suitable connection for small businesses that plan to manage several platforms. Google Ads specialists need a connection with more search functions.
 :::
 
 ::: tool superscale
-best: Connecting Google Ads when you also need ads made
-how: Giving it my website first, then the ad account
-Superscale's setup page is probably the clearest one I read. It shows each ChatGPT screen and tells you which plans can add it.
-You paste the address, sign in, and start by giving it your website so it learns your logo and colors. When it wants to edit something in Google Ads, you get a card with a Publish button.
-+ Really clear instructions
-+ A button for every change
-+ First five ads are free
-- Business, Enterprise or Edu in ChatGPT for the full version
-- Asking about your ads uses credits
-overall: Overall, it's worth it if you need the creative side as well.
+best: Connecting Google Ads and creating image or video ads
+Superscale creates and publishes ads for Google and Meta. It connects to ChatGPT, Claude and Grok and also provides its own app. Brands and agencies use it when they regularly need new creatives. It can also read Google search terms and prepare negative keywords.
+Add `https://mcp.superscale.ai/mcp`, sign in and provide your website so the agent can create a brand profile. Next, connect Google Ads. The first synchronization starts with recent data, and older periods may appear later. If the login can only read, a change card displays a request to reconnect with editing access. Full functionality in ChatGPT is intended for Business, Enterprise and Edu.
+* **Brand setup:** reads logo, colors and content from your website.
+* **Google Ads synchronization:** makes campaign data available to the agent.
+* **Change cards:** require an active publish decision.
++ **Clear setup guide:** explains the individual ChatGPT screens.
++ **Permission problems are visible:** the card shows when access is insufficient.
++ **Free daily credits:** allow an initial evaluation.
+- **Delayed history:** a long-term report may not be complete on the first day.
+- **Credits for questions:** analysis isn't free after the daily allowance.
+overall: Superscale is worthwhile if creatives are part of the project. For a pure data connection to search campaigns, choose Windsor.ai or TrueClicks.
 :::
 
 ::: tool trueclicks
-best: Google Ads accounts that need a check-up
-how: Asking for broken landing pages first
-You add TrueClicks as a custom connector. It checks your account by itself, more than 150 things, and ChatGPT reads the results. So you're not relying on ChatGPT to do the math.
-It's free up to $50,000 a month in ad spend, and the connection is included in that. For Google Ads changes, it does a dry run and waits for you.
-+ Free for most small accounts
-+ The checks are already done when you ask
-+ Finds landing pages that don't work
-- You have to add it by hand in ChatGPT
-- Made for Google and Microsoft more than Meta
-overall: Overall, it's a lot of tool for zero dollars.
+best: Connecting ChatGPT to completed Google Ads audits
+TrueClicks monitors Google and Microsoft Ads with more than 150 checks. Its MCP connection makes findings and performance data available in ChatGPT. Freelancers, agencies and advertisers can use it as a quality control system.
+First connect Google Ads to TrueClicks and wait for the initial audit. Then activate developer mode in ChatGPT and add the custom connector according to the company's guide. It names Plus, Pro, Business, Enterprise and Edu as suitable plans. Ask ChatGPT to show the findings with the highest potential effect. Google Ads changes require a dry run and confirmation. The connection is included in the free plan for monthly ad spend up to $50,000.
+* **Audit access:** lets ChatGPT read completed checks.
+* **Landing page checks:** report links with errors.
+* **Test before change:** shows the expected Google Ads edit.
++ **No cost for most small accounts:** AI access isn't a paid extra.
++ **Consistent findings:** calculations are performed before the conversation.
++ **Unlimited search accounts:** connect several clients within the spend limit.
+- **Manual installation:** the tool isn't a simple directory plugin in ChatGPT.
+- **First audit takes time:** results aren't available immediately after sign-in.
+overall: TrueClicks is a strong free option for advertisers who want an audit as well as a connection. It isn't intended for creating new campaigns.
 :::
 
 ::: tool groas
-best: Trying it once without a monthly bill
-how: Putting in $10 and asking for one check
-groas works with a pasted address and a sign-in. It's read-only until you say otherwise, which is a good default to have.
-Their page is also honest about ChatGPT: full use, with changes, is for Business and Enterprise or Edu plans, and on Business only an admin can add it. If that's not you, you can still use it from Claude.
-There's no subscription. $10 gets you 100 credits, and you see what a job costs before it runs.
-+ Read-only to begin with
-+ No subscription
-+ Shows the cost first
-- Limited on personal ChatGPT plans
-- No free plan
-overall: Overall, it's a fair way to try this without another monthly charge.
+best: A prepaid connection that begins as read-only
+groas is an AI agent for Google Ads and several other platforms. It's used through ChatGPT or Claude and charges credits for each job. Advertisers can request audits, optimize campaigns or use autopilot. It covers Microsoft, Meta, Snapchat, LinkedIn and ChatGPT Ads as well.
+Add the server address and choose the permission during sign-in. If you don't allow changes, groas only reads. To enable editing later, disconnect and sign in again. The company limits full ChatGPT use to Business, Enterprise and Edu, and only administrators can add it to a Business workspace. You need a payment card, but there's no subscription: $10 buys 100 credits, and each job displays its cost first.
+* **Permission during sign-in:** separates reading from editing.
+* **Cost preview:** shows the credits for a task.
+* **Google Ads audits:** analyze searches, bids and campaigns.
++ **No recurring charge:** suitable for a single investigation.
++ **Restricted by default:** edits need a deliberate choice.
++ **Unlimited accounts:** clients can be added without a higher plan.
+- **Changing access takes extra steps:** you have to reconnect.
+- **Restricted on personal plans:** changes aren't available there.
+overall: groas is a reasonable choice for occasional audits with prepaid credits. If you want to use the connection every day, compare its expected cost with a flat plan.
 :::
 
-## Set it up yourself
+## Google's own server
 
-And then there's this one.
+This tool uses method 3 and is only suitable for technical users.
 
 ::: tool googlemcp
-best: Developers who don't want a company in the middle
-how: Running it on Cloud Run for my own team
-Google's server is free, and your data goes from Google Ads to your own server to ChatGPT. Nobody else is involved. If your company is strict about that, it might be your only option.
-It can answer very detailed questions, and it can add negative keywords, labels and assets. It can't change campaigns, budgets or bids.
-You'll set up a Cloud project, a sign-in and a server that's online. The guide is good, but it's written for developers.
-+ Free
-+ No other company sees your data
-+ You can make it read-only
-- You host and update it yourself
-- No changes to campaigns or budgets
-overall: Overall, it's the right choice for a small group of people, and they already know who they are.
+best: Developers who want to operate the connection themselves
+Google's Ads MCP server is free, open source and based on the Google Ads API. It gives compatible AI assistants detailed access to campaign data. Developers and companies with their own cloud environment are the intended users.
+For ChatGPT, you deploy the server at an accessible address, configure a sign-in and add it as a custom server. No additional advertising tool processes the data, although ChatGPT still receives the information used in the conversation. The server is at version 0.0.7, so plan for updates. It can add assets, labels and negative keywords after confirmation, or run entirely read-only.
+* **Google Ads queries:** provide flexible, detailed reports.
+* **Controlled small edits:** use a proposal and confirmation.
+* **Cloud deployment:** can run on Google Cloud Run.
++ **Full control over hosting:** your team manages access and location.
++ **No product subscription:** only possible infrastructure costs apply.
++ **Open source:** the code can be reviewed and adapted.
+- **Demanding setup:** Cloud, Python and OAuth knowledge are necessary.
+- **Your team is responsible:** updates and errors aren't handled by a hosted service.
+- **No campaign management:** budgets, bids and campaign status can't be changed.
+overall: Google's server is appropriate for technical teams with specific security or data requirements. For all other users, a hosted connection is faster and easier to maintain.
 :::
 
-## So which way should you connect?
+## Which connection should you choose?
 
-Start with the button. Open chatgpt.com/plugins and see what your plan lets you do.
+- **You have a personal ChatGPT plan:** use Adspirer for campaigns or Windsor.ai for reports.
+- **You want the lowest risk:** choose a read-only Google login, Pipeboard's read-only address or AdKit's read-only setting.
+- **You want a free audit:** connect TrueClicks if your plan supports it.
+- **You want to add several platforms:** Punchy Mango and Pipeboard use one address, while PaidSync is available as a plugin.
+- **Your company already uses a data or PPC platform:** begin with its Supermetrics or Optmyzr plugin.
 
-- **If you don't have the custom server button,** go with **Adspirer** to build campaigns, **PaidSync** for the free tasks, or **Windsor.ai** if you only have questions.
-- **If you do have it,** **Pipeboard** with the read-only address is a really safe first step. **Punchy Mango** makes sense if you'll add more platforms.
-- **If you want the most control over permissions,** pick **AdKit**.
-- **If you spend most of your money on Google,** add **TrueClicks**. It's free, so why not.
-- **If you're a developer,** use **Google's own server**.
+Install one tool at first. Several active Google Ads connections can produce different figures and make it unclear which one carried out a change.
 
-Connect one tool, not four. When something looks wrong, you want to know which one did it.
+## FAQ
 
-I think this whole post will be shorter in a year. ChatGPT's apps already got renamed to plugins, and I wouldn't be surprised if the plan rules change too. If your screen looks different from what I described, trust your screen.
+### Is there a free way to connect Google Ads to ChatGPT?
 
-And once you see your own numbers show up in the chat, ask it which campaign it would turn off first. That's when it gets fun.
+Yes. Adspirer, PaidSync and Windsor.ai have directory plugins with free options, each with limits. TrueClicks is free below its ad spend threshold, but needs a ChatGPT plan that supports custom connections.
+
+### Does ChatGPT see my Google password?
+
+No. You sign in on Google's page and grant the tool specific access. You can review or remove that access in your Google Account at any time.
+
+### Why can't I find the custom MCP server option?
+
+The usual reasons are the ChatGPT plan, the mobile app or a workspace restriction. Open the plugins page on a computer first. If the option is still missing, ask your administrator or use a directory plugin.
+
+### Can I connect more than one Google Ads account?
+
+Many tools allow this, but their limits differ. Some charge by account, while others include unlimited accounts. Always state the account name or customer ID in your request to avoid a change in the wrong one.
+
+### Is it safe to connect a client's account?
+
+Ask the client for permission and check the tool's data terms first. Use separate access, connect only the necessary account and begin with read-only rights. Remove the connection when the project ends.

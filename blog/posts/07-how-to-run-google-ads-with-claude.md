@@ -3,35 +3,36 @@ title: How to run Google Ads with Claude
 keyword: run google ads with claude
 kind: How to
 date: 2026-12-29
-desc: How to connect Claude to Google Ads, audit your account and fix what's wasting money, plus the 12 best tools for it.
+desc: Connect Claude to Google Ads, analyze search terms, audit 90 days of data and make approved changes. With step-by-step instructions, prompts and 12 tools.
 ---
-Claude is really good at reading long, boring things. And a Google Ads account is about as long and boring as it gets.
+Claude is well suited to the analytical side of Google Ads. It can work through long search term reports, compare campaigns against a target cost and explain its reasoning, tasks that take considerable time in the Google Ads interface.
 
-You can hand it a year of search terms and it'll go through every single one, even the ones on page nine that no human has ever looked at. Then it tells you what you've been paying for, and that's usually when it gets interesting.
+There are several ways to give it the data. You can upload a report without any setup, add a hosted connector with a Google sign-in, or run Google's own server. The right choice depends on whether Claude should only analyze the account or also change it.
 
-A lot of people get stuck on the setup though. You look it up and suddenly you're reading about MCP servers, Python and API tokens, and you just wanted to know why your ads got expensive.
+This guide starts with an analysis that needs no connection, then covers the connector, a full account audit and approved changes. The last part compares 12 tools for Claude, based on their public documentation and plans in December 2026.
 
-You don't need any of that. There's an easy way that takes about five minutes, and I'll go over it here. I'll also give you a prompt for auditing your account, show you what Claude gets wrong, and go over 12 tools you can use.
+## Three ways to use Claude with Google Ads
 
-Okay, let's dive in.
+| Method | Setup | What Claude can do | Suitable for |
+|---|---|---|---|
+| Upload a report | None | Analyze the file you provide | A first test or a single question |
+| Hosted connector | About five minutes | Read live data and, with many tools, make changes | Most businesses |
+| Google's MCP server | Python and a Google Cloud project | Run detailed queries and make a few small changes | Developers |
 
-## Can Claude run Google Ads?
+An MCP server is the service that gives Claude access to outside software. "Connector" is the name Claude uses for this type of connection.
 
-Yes, once you connect it. Claude can't see your account by default. You add a connector, sign in with Google, and then it can read your campaigns and (depending on the tool) make changes.
+## What you need before starting
 
-There are three ways to do it:
+- **A Claude account.** One custom connector can be added on the free plan. Large reports reach its usage limit quickly, so regular work may need a paid plan.
+- **Access to Google Ads.** Read-only access is sufficient for an audit. Changes require Standard or Admin access.
+- **The value of a customer.** Estimate the profit from a typical customer and the most you're willing to pay to get one.
+- **A list of what you don't sell.** Claude needs this to identify unsuitable search terms.
 
-- **Upload a file:** Download a report from Google Ads and drop it in the chat. No setup at all, but you have to make the changes yourself.
-- **Use a ready-made connector:** You paste a link in Claude and sign in. This is what I'd recommend for most people.
-- **Use Google's own server:** It's free, but you have to run it yourself with Python and a Google Cloud project.
+## Step 1: Analyze a search terms report without connecting anything
 
-You can add a custom connector on Claude's free plan, so you can try all of this without paying. You'll hit the message limit pretty fast with big reports, though.
+In Google Ads, open **Campaigns**, then **Insights and reports** and **Search terms**. Choose the last 90 days, add the cost and conversions columns and download the report as a CSV file. Upload it to Claude with this prompt:
 
-## Try this before you connect anything
-
-Go to Google Ads, download your search terms report, and give it to Claude with this prompt:
-
-::: prompt Prompt for reading a search terms report
+::: prompt Analyze a search terms report
 This is a Google Ads search terms report for [business]. We sell [what] in [where]. We don't sell [things people confuse you with].
 
 Sort the search terms into three groups:
@@ -44,26 +45,31 @@ For group 2, add up the cost, and suggest negative keywords. Prefer a few short 
 Show the total I could have saved.
 :::
 
-I love the third group. If you sell new laptops, you should block the word "used". If you sell both, you really shouldn't. Claude has no way of knowing that, so make it ask you.
+The third group prevents wrong assumptions. A store that sells only new laptops can exclude "used", but a store that sells both can't, and the report doesn't show the difference. Answer Claude's questions before you add any negative keywords.
 
-## How to connect Google Ads to Claude
+Google hides some search terms with little activity, so the costs in the report may be lower than the campaign total.
 
-I'll show you with Punchy Mango. The other connectors on the list work the same way, just with a different link.
+## Step 2: Connect Claude to Google Ads
 
-1. **Go to claude.ai/customize/connectors.**
-2. **Click Add, then "Add custom connector".** Paste `https://punchymango.com/mcp` and continue.
-3. **Give it a name and pick OAuth.** That just means you sign in on a page and don't have to copy any secret keys.
-4. **Click Connect** and sign in with your email and the six numbers you get.
-5. **Turn it on in your chat.** Start a new chat, click the plus button, open Connectors and make sure it's switched on. If Claude says it can't see your ads, it's almost always this.
-6. **Ask Claude to connect Google Ads.** Click the link, sign in with Google and pick your account.
+If your tool appears in Claude's connector directory, select it there and sign in. For a tool with its own address, follow these steps. The example uses Punchy Mango:
 
-If you're on a Team plan, an owner has to add the connector first.
+1. Open claude.ai/customize/connectors.
+2. Select **Add**, then **Add custom connector**.
+3. Paste `https://punchymango.com/mcp` and select **Continue**.
+4. Enter a name and choose OAuth as the sign-in method. You don't need to copy an API key.
+5. Select **Connect** and sign in with your email address and the 6-digit code.
+6. Start a new chat, select the plus button, open **Connectors** and switch the connector on.
+7. Ask Claude to connect Google Ads. Open the link, sign in to Google and choose the account.
 
-## How to audit your Google Ads with Claude
+On a Team plan, an owner has to add the connector to the workspace before members can use it.
 
-Now for the good part. Before you let it change anything, ask for an audit:
+Finish with a check: ask for last week's spend by campaign and compare it with Google Ads for the same dates.
 
-::: prompt Prompt for a Google Ads audit
+## Step 3: Audit the account
+
+An audit should come before any change. This prompt gives Claude the business information that the account doesn't contain:
+
+::: prompt Audit a Google Ads account
 Look at my Google Ads account for the last 90 days. Don't change anything.
 
 About us: we sell [what] to [whom]. A new customer is worth about [amount]. I'm happy to pay up to [amount] for one.
@@ -78,215 +84,281 @@ Tell me:
 Put the five most expensive problems first, with the amount next to each. Say how sure you are.
 :::
 
-Tell it what a customer is worth. Without that, Claude has no idea if €41 is a great price or a disaster.
+The amount per customer is the most important input. A cost of $45 per lead may be excellent for a law firm and too high for a cleaning service. Without this figure, Claude can only compare campaigns with each other.
 
-Let's say you run a language school in Porto. You spend €50 a day on three campaigns. The audit says "Evening courses" brings in students for €41 each, and "Online courses" costs €190 each. Your third campaign, "Learn Portuguese free", got 400 clicks and zero students. (When you say the name out loud, you can kind of see why.)
+Point 5 shows the limits of the connection. Depending on the tool, Claude may not see search terms, Quality Score, bid strategies or change history. Check those areas in Google Ads or use a tool that covers them.
 
-So you'd go:
+## Step 4: Verify the main findings
+
+Before you act on the audit, confirm three things:
+
+1. **Volume:** ask how many clicks and conversions support each finding. Be careful with campaigns that have fewer than 100 clicks.
+2. **Tracking:** check under **Goals** in Google Ads which conversion actions are primary. A newsletter signup shouldn't count the same as a purchase.
+3. **Context:** consider sales by phone, repeat customers and seasonal changes that aren't in the data.
+
+A direct follow-up question often helps: "Which campaign would you pause first at my target cost, and what evidence would change your mind?" It leads to a clear recommendation and names the uncertainty.
+
+## Step 5: Approve specific changes
+
+Give Claude the action, the campaign and the new value. If you agree with only part of a proposal, say so.
 
 ::: chat Sample chat with made-up numbers
-You: Pause “Learn Portuguese free”. Move its €12 a day to “Evening courses”.
-Mango: Two changes are ready. 1. Pause the campaign “Learn Portuguese free”. 2. Raise “Evening courses” from €25 to €37 a day. That’s inside your daily limit. Nothing is sent until you say yes. Shall I send both?
-You: Send the first one. For the second, make it €30. I only have six places left.
-Mango: I’ve paused “Learn Portuguese free”. The budget is now ready at €30 a day. Shall I send it?
+You: Pause the campaign "Free lessons" and move its $12 a day to "Evening courses".
+Mango: Two changes are ready. 1. Pause "Free lessons". 2. Raise "Evening courses" from $25 to $37 a day. This is within your daily limit. Nothing has been sent. Do you want to send both?
+You: Send the first one. Change the second to $30, because the course has only six places left.
+Mango: "Free lessons" is paused. The budget change to $30 a day is ready. Do you want to send it?
 :::
 
-You know there are only six places left in the class. Claude doesn't. This is why I'd always want a tool that asks first.
+In this example, the limited number of places is a fact only the business knows. Approval lets you add that information before a change goes live.
 
-## What Claude gets wrong
+When Claude asks for permission to use a tool, choose the one-time option for anything that edits the account. Standing permission is reasonable for read-only actions.
 
-It's great at this, but keep a few things in mind:
+## Step 6: Repeat the review
 
-- **It's too polite.** Ask it "which campaign would you kill if this was your money?" and you'll get a much better answer.
-- **It writes a lot.** Ask for the top five.
-- **It can be too confident about exact match.** Google shows your ads for close variations too, so exact isn't really exact anymore.
-- **It can't see your competitors.** If someone new showed up in May and doubled the price of your clicks, it won't know.
-- **It believes your tracking.** If you count newsletter signups as sales, it'll get you a lot of newsletter signups.
+Use a fixed schedule, so results remain comparable:
 
-Alright, let's get into the tools.
+- **Every week:** review spend, broken links, rejected ads and new search terms.
+- **Every month:** compare campaigns with your target cost and decide on budgets.
+- **Every quarter:** repeat the full audit from step 3 and review the conversion setup.
 
-## 12 best tools for running Google Ads with Claude
+Keep a short list of approved changes with the date and reason. Paste it into the next session, or save it in a Claude project, so the assistant can relate a change in results to an earlier decision.
 
-Here are the best tools that connect Claude to Google Ads. I went through their docs, features and prices, and I haven't tested all 12 on a live account:
+## Common problems and how to fix them
+
+- **Claude says it can't access the account.** The connector isn't switched on in this chat. Open the plus menu and check **Connectors**.
+- **The wrong account appears.** You signed in with another Google login, or a manager account contains several clients. Name the account in your request.
+- **The answer is too long.** Ask for the five most important points in a table with cost, evidence and suggested action.
+- **Claude expects exact match to show only identical searches.** Google also includes close variants with the same meaning, so exact match keywords need search term reviews too.
+- **It can't explain a rise in click prices.** New competitors aren't visible in standard campaign data. Look at auction insights in Google Ads.
+
+## Tools for running Google Ads with Claude
 
 ::: names
 :::
 
+### For editing and building campaigns
+
+Each of these connects to Claude and can change campaigns.
+
 ::: tool mango
-best: Letting Claude suggest while you decide
-how: The audit prompt every Friday, then yes or no to each fix
-Punchy Mango connects Claude to Google and nine other ad platforms. It looks at up to 90 days, finds waste, broken links, rejected ads and tracking problems, and gets the fixes ready for you.
-It can also build a search campaign with keywords and ads, and it leaves it paused. And there's a daily limit on your account that Claude can't change, no matter how nicely it asks.
-It doesn't do negative keywords, so use the search terms prompt from earlier for that. If Google is the only place you advertise, one of the Google specialists below will probably take you further.
-+ Asks before every change
-+ Daily limit Claude can't raise
-+ Also works with Meta, TikTok and others
-- No negative keywords
-- Only search campaigns on Google
-overall: Overall, it's a really good fit if you run ads in more than one place and want to stay in control.
-:::
-
-::: tool googlemcp
-best: People who already use Claude Code
-how: Asking weirdly specific questions about my data
-This is Google's own MCP server. It's free, and since Claude writes the queries, you can ask stuff like "show me cost by hour for campaigns with a target CPA" and get a real answer.
-You run it on your own computer, so your data goes from Google to you with no other company in between. But you need Python and a Google Cloud project, and it's still early (it was on version 0.0.7 when I checked).
-It can add negative keywords but it can't create campaigns or change budgets.
-+ Free and official
-+ Super precise answers
-+ Can add negative keywords
-- Technical setup
-- Can't touch budgets or build campaigns
-overall: Overall, if you already live in a terminal, this is a no-brainer.
-:::
-
-::: tool ryze
-best: Running lots of Google accounts for one price
-how: Asking which client is wasting the most this week
-Ryze AI has a Claude connector on every plan, and $89 a month covers unlimited ad accounts. It's quick at spotting junk websites, bad hours and searches like "jobs", and it puts a dollar amount on each one.
-If you only have one small account, the free tools here can find a lot of the same things.
-+ Unlimited accounts
-+ Shows what each problem costs
-+ You approve the changes
-- No free plan
-- Runs on credits
-overall: Overall, great for freelancers and a bit much for one account.
+best: Small accounts that need clear approvals and advertise on other platforms too
+Punchy Mango is a connector for Claude, ChatGPT and Cursor (now Grok Build) that manages ads on ten platforms. Small businesses can use it to review Google campaigns, change budgets and set up new search ads without working in Google Ads.
+The connector has a simple approval process: Claude presents the change, and nothing is sent until you agree. It can carry out most of the audit in step 3, including campaign costs, rejected ads, broken links and tracking problems. It can't perform step 1, because it doesn't access search terms, and it can't add negative keywords. If search is your main channel, combine the CSV method with this connector or choose Opus Growth.
+* **90-day reports:** compare spend, results and cost per result by campaign and ad.
+* **Search campaign creation:** prepares keywords and ads in a paused campaign.
+* **Budget and status changes:** apply after confirmation in the chat.
++ **Works on Claude Free:** it can be the one custom connector the plan allows.
++ **Daily cap outside Claude:** the limit can only be raised by you on the website.
++ **Same process on ten platforms:** useful if Google isn't your only channel.
+- **No keyword analysis:** search terms, negatives and Quality Score aren't available.
+- **No edits to live ad text on Google:** a new ad has to be created.
+- **No automatic checks:** Claude has to be asked.
+overall: Punchy Mango is a good fit for owners who want supervised changes and simple reports. Advertisers with large keyword accounts need a more specialized connector.
 :::
 
 ::: tool adspirer
-best: Building new search campaigns
-how: Starting from a blank account
-Adspirer is in Claude's directory, so you don't even have to paste a link. It looks up real keyword data, writes the ads and builds the campaign for you, paused.
-If your account is old and messy, I'd get an audit first and use Adspirer after.
-+ Really easy to add
-+ Keyword research included
-+ 15 free tasks a month
-- Tasks run out
-- Lower prices need yearly billing
-overall: Overall, it's the best starting point if you're new to Google Ads.
-:::
-
-::: tool synter
-best: Free audits
-how: Getting a second opinion before I change anything big
-Synter has an official Claude plugin and a free read-only server with 120 tools. You can run reports, find wasted spend and plan campaigns on Google and 30+ other platforms, and you don't pay for any of it.
-You only pay when you want it to make changes, and that starts at $20 a month.
-+ Free reports and audits
-+ Official Claude plugin
-+ 30+ platforms
-- So many tools that you have to be specific
-- Changes need a paid plan
-overall: Overall, there's no reason not to have this one connected.
+best: Building a complete campaign from a brief in Claude
+Adspirer is an ads agent for Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. It connects to Claude and ChatGPT and can also be reached by Slack and email. It's designed for marketers, agencies and owners who create campaigns regularly.
+Its process has a fixed order: check the account, research keywords, write and validate the ads, then create the campaign. This makes it more reliable for new campaigns than asking Claude to invent keywords. Set limits in your brief, for example three ad groups and 20 keywords, because a small budget can't support a large structure. The free plan's 15 tasks cover about one campaign and a few reports.
+* **Researched keyword lists:** include volume and click costs.
+* **Validated ad copy:** checks length and format before creation.
+* **Waste analysis:** finds costly search terms and adds negatives.
++ **Covers every major Google format:** from Search to Demand Gen.
++ **Saved preferences:** remembers targets and brand instructions.
++ **Paused campaigns:** give you time to check settings.
+- **Counted usage:** audits with many reports can use the allowance quickly.
+- **Monthly price is higher:** Plus costs $49 without a yearly commitment.
+overall: Choose Adspirer if your main goal is launching new search campaigns with Claude. For frequent analysis, Opus Growth or Pipeboard is more economical.
 :::
 
 ::: tool pipeboard
-best: Google Ads nerds
-how: Changing ad schedules by typing one sentence
-Pipeboard gives Claude a huge list of things it can do in Google Ads. Bids, assets, keywords, schedules, all of it.
-It works really well with Claude, because Claude does the thinking and Pipeboard does the clicking. You can start with a read-only key if you're nervous.
-+ Deep access to Google Ads
-+ Read-only option
-+ Unlimited use on paid plans
-- Doesn't give you suggestions
-- Small free plan
-overall: Overall, I'd pick it if you know exactly what you want to change.
-:::
-
-::: tool markifact
-best: Automating the same Google Ads job every week
-how: Turning my Friday audit into something that runs itself
-Markifact works inside Claude and also by itself on a schedule. It has a ready-made Google Ads audit with more than 40 checks, it can add negative keywords, and it'll ask for your approval in Slack.
-So you can figure out what you want with Claude, then turn it into a workflow and stop thinking about it.
-+ Runs on a schedule
-+ Audit template included
-+ Approvals in Slack
-- $79 a month
-- Takes an afternoon to learn
-overall: Overall, it's the next step once you're doing the same thing in Claude every week.
-:::
-
-::: tool windsor
-best: Cheap and clean data
-how: Comparing Google's conversions with my store's orders
-Windsor.ai is a native Claude connector. For $19 a month you can plug in Google Ads, Analytics and your store and ask Claude about all three.
-It can pause campaigns and change budgets now too. But it won't tell you what's wrong unless you ask the right question.
-+ Low price
-+ Combines ads and analytics
-+ Easy to connect
-- Three sources on Basic
-- No suggestions
-overall: Overall, it's the one I'd get if I didn't trust my numbers.
+best: Specialists who want Claude to reach detailed account settings
+Pipeboard is a hosted server that connects Claude to Google Ads and ten more platforms. Its functions include campaigns, bids, keywords, assets, schedules and reporting. Agencies, technical marketers and developers are the main users.
+It works best with precise instructions. You name the account, the campaign and the intended result, and Claude selects the tool. For an audit, connect it with `?read_only=true` at the end of the address, then replace the connection when you're ready to edit. The free plan includes 30 runs a week. Since an audit requires several runs, it may take a large part of that allowance.
+* **Broad settings access:** covers schedules, assets and bids.
+* **Read-only connection:** prevents any change during an audit.
+* **Google Analytics data:** can be added without an account slot.
++ **No run limit from Pro:** suitable for detailed, repeated analysis.
++ **Several accounts:** each request identifies the account it applies to.
++ **Read-only tokens:** let colleagues analyze without editing.
+- **No optimization logic of its own:** Claude and you provide the judgment.
+- **Higher plan for bulk edits:** Premium costs $99 a month.
+overall: Pipeboard is a strong connector for people with solid Google Ads knowledge. It gives beginners too little direction.
 :::
 
 ::: tool opusg
-best: Cleaning up search terms every week
-how: The search terms prompt, but without downloading anything
-Opus Growth reads your search terms right in Claude, suggests what to block, tells you what it left alone, and waits for you.
-For a small Google account, I think this is the most valuable thing AI can do. It handles campaigns, bids and budgets as well.
-+ Really good at negative keywords
-+ Previews everything
-+ Connects to Search Console and analytics
-- No free plan after the 7-day trial
-- One Google account on the $49 plan
-overall: Overall, if Google is most of your budget, start here.
+best: Search term reviews and negative keywords inside Claude
+Opus Growth is listed in Claude's directory and connects Google Ads with Analytics, Search Console, Tag Manager and several other ad platforms. It's intended for smaller companies, consultants and agencies. One connection covers ten ad platforms, although this guide only needs its Google functions.
+It performs step 1 with live data, so you don't have to export a report. Claude groups the terms, suggests negative keywords with reasons and lists uncertain cases separately. After your approval, they're added to the account. It can also read impression share, bid strategies and the last 29 days of change history, which fills most of the gaps from step 3. With a manager account, choose the specific client while you set it up.
+* **Live search terms:** can be reviewed and excluded from the chat.
+* **Change history:** helps relate a drop in results to an edit.
+* **Experiments:** creates and evaluates Google Ads tests.
++ **Directory listing:** no server address is needed.
++ **Capped budget increases:** at most 50% in one step.
++ **Unlimited questions:** no credits or tasks for ad management.
+- **Costs $49 after the trial:** there's no free version.
+- **One Google account on Pro:** freelancers with several clients need Agency.
+overall: Opus Growth is the most suitable option for search-focused accounts in this guide. Advertisers who also need images and videos will require another tool.
 :::
 
+::: tool ryze
+best: Managing many Google accounts with regular audits
+Ryze AI is an AI agent that audits and optimizes Google, Meta, TikTok, LinkedIn and Microsoft ads. It has its own app and a connector for Claude. Freelancers, agencies and companies with several accounts are its main audience.
+The service examines accounts independently, so you can ask Claude about findings that already exist. Google audits include missing negative keywords, unsuitable placements, weak hours and Quality Scores, each with an estimated amount. Changes require approval. When you connect Claude, you choose which workspaces it can access, which keeps clients separate. The plan has a flat price, but the audits use its monthly credits.
+* **Automatic Google audits:** run without a request in Claude.
+* **Estimated impact:** ranks fixes by potential savings.
+* **Workspace selection:** limits Claude to certain clients.
++ **Unlimited ad accounts:** included in the $89 plan.
++ **Before-and-after view:** makes proposals easier to assess.
++ **Reversible edits:** approved changes can be undone.
+- **Subscription or trial required:** the Claude connector isn't free.
+- **Limited workspaces:** the first plan has three.
+overall: Ryze AI is a sensible choice if you manage several accounts and want recurring audits. For one account, the prompt in step 3 with a cheaper connector is enough.
+:::
+
+::: tool synter
+best: Free analysis in Claude with the option to add more channels
+Synter provides plugins for Claude, Grok and several coding tools and connects more than 30 ad platforms. An open source, read-only server is free. The paid product adds campaign creation and management and is aimed at technical marketers.
+For Google Ads, the free version is sufficient for reports, waste analysis and conversion checks. Claude can plan a campaign with it, but you have to create the campaign yourself. Solo, at $20 a month, adds changes that you approve one at a time. Compared with Google's own server, Synter's plugin is easier to install and supports other platforms as well.
+* **Read-only server:** 120 tools for reports and diagnostics.
+* **Campaign drafts:** remain paused until approved on paid plans.
+* **Conversion audit:** checks whether tracking is complete.
++ **Free without expiry:** useful for analysis on a small budget.
++ **Low price for editing:** the first paid plan costs less than most alternatives.
++ **Open source option:** its functions can be reviewed.
+- **Paid trial requires a card:** cancel it if you only need reading.
+- **Credits apply to additional work:** creatives and heavy use reduce the balance.
+overall: Synter is a good free starting point for analysis and an inexpensive upgrade for changes. Non-technical users may prefer a connector with simpler documentation.
+:::
+
+::: tool markifact
+best: Scheduled Google Ads audits with approval by message
+Markifact is an automation platform for marketing with agents, workflows and an MCP connection for Claude. It works with 14 ad platforms and many business tools. Marketing teams and agencies use it to standardize recurring work.
+You can explore the account in Claude and then build a workflow for the review in step 6. The Google Ads audit template contains more than 40 checks and can deliver its findings as slides or a message. In Claude, choose individual approval for write actions, because Markifact follows the permissions of the app. In its own workflows, approval can be sent to Slack, WhatsApp or email.
+* **Audit template:** more than 40 checks for Google Ads.
+* **Scheduled workflows:** run weekly or monthly without a prompt.
+* **Report output:** creates slides, sheets and messages.
++ **Reusable process:** the same review works for many accounts.
++ **Paused creation:** new campaigns aren't active immediately.
++ **Read-only accounts:** can be defined in the connection.
+- **Credit-based:** each report and change uses at least one.
+- **Too extensive for occasional use:** Pro starts at $79 a month.
+overall: Markifact is recommended when an audit should run regularly without manual work. A single owner with one account can use the prompts in this guide instead.
+:::
+
+### For audits and monitoring
+
+These products check accounts with fixed rules, and Claude explains or processes the findings.
+
 ::: tool trueclicks
-best: A professional audit for free
-how: Running it once a month and having Claude explain the results
-TrueClicks checks your Google and Microsoft accounts against more than 100 best practices and gives you a score. And it's free if you spend less than $50,000 a month. Yes, fifty thousand. I had to read that twice.
-It's made for agencies, so it uses a lot of PPC words. But it has an MCP connection, so you can just ask Claude what they mean.
-+ Free for most people reading this
-+ Scores every account
-+ Can fix things in bulk
-- Made for professionals
-- $249 a month if you go over the limit
-overall: Overall, it's kind of crazy that this is free.
+best: Free automated audits below $50,000 in monthly ad spend
+TrueClicks monitors Google and Microsoft Ads accounts with more than 150 automated checks and also reads Meta performance data. It's listed in Claude's directory and used by agencies, freelancers and in-house teams. Its web app shows scores, alerts and budgets, and the Claude connection uses the same data.
+The checks are carried out by code, and Claude interprets the results. This is more consistent than asking an assistant to look for every issue from the beginning. You can ask which search terms wasted the most or which landing pages have errors. Google Ads changes run as a test first and need approval. All functions are free as long as the connected accounts spend no more than $50,000 a month in total.
+* **150+ checks:** cover settings, keywords, ads, budgets and landing pages.
+* **Bulk fixes:** correct a repeated issue in several places.
+* **Alerts and budget tracking:** report unusual developments.
++ **Full free plan:** unlimited Google and Microsoft accounts are included.
++ **Consistent results:** the same checks run every time.
++ **Claude directory listing:** installation takes a few steps.
+- **Sharp price change above the limit:** the next level costs $249 a month.
+- **Same email domain for a team:** external freelancers can't easily join.
+- **No campaign building from a brief:** its focus is quality control.
+overall: TrueClicks is the best free addition for Google Ads users of any skill level. For creating campaigns, combine it with Adspirer or another builder.
 :::
 
 ::: tool adalysis
-best: Agencies that only do Google and Microsoft
-how: Letting it watch for problems and asking Claude about the alerts
-Adalysis runs more than 100 checks on your account all day, forecasts budgets and helps you test ads against each other. It has an MCP server for Google Ads too.
-It's $149 a month with unlimited accounts and users. For an agency that's cheap. For a language school spending €50 a day, it'd be about a tenth of the ad budget.
-+ Great alerts and ad testing
-+ Unlimited accounts and users
-+ 30-day trial
-- Too much for one small account
-- Only Google and Microsoft
-overall: Overall, this is a serious tool for people who take search seriously.
+best: Agencies that need detailed search audits and ad testing
+Adalysis is an optimization platform mainly for Google and Microsoft Ads, with support for Meta and LinkedIn added recently. It runs over 100 checks daily and includes ad tests, Quality Score tracking and budget tools. The typical user is an agency or an experienced PPC manager.
+Claude can access Google Ads data through the Adalysis MCP server, while testing and automation take place in the platform. This is useful if you want to discuss a complex account but keep control in a professional interface. The rule engine can correct certain alerts automatically and logs each action. All plans include unlimited accounts and users, and the price depends on total ad spend.
+* **Automated ad testing:** compares ads in every ad group.
+* **Quality Score history:** shows how components develop over time.
+* **Search term analysis:** uses n-grams to find recurring words.
++ **Every feature in every plan:** higher prices only reflect ad spend.
++ **Unlimited users and accounts:** practical for agencies.
++ **30-day trial:** long enough for a full monthly review.
+- **AI connection limited to Google:** other platforms are managed in the app.
+- **Starts at $149 a month:** too expensive for most small accounts.
+overall: Adalysis suits professionals who need detailed control over search campaigns. Smaller advertisers should try TrueClicks first.
+:::
+
+### For data and technical setups
+
+Use these if Claude should mainly read data, or if you prefer to run the connection yourself.
+
+::: tool googlemcp
+best: Claude Code and Claude Desktop users with technical experience
+Google's MCP server for Google Ads is free and open source. It runs on your own computer or cloud service and gives Claude direct access through the Google Ads API. It's intended for developers and analysts.
+For local use, you need Python 3.11 or later and a Google Cloud project with the Google Ads API and a suitable access level. Developer tokens are no longer required. Claude can then answer specific questions, such as which campaigns lost impressions to budget by week. The server can add negative keywords, labels and assets after confirmation, but no campaigns, budgets or bids. You can disable all edits in the configuration.
+* **Detailed reporting:** queries almost all Google Ads fields.
+* **Confirmed small changes:** include negatives and shared lists.
+* **Keyword conflict warnings:** flag negatives that would block active keywords.
++ **Maintained by Google:** there's no additional ad software in between.
++ **Free of charge:** no accounts, tasks or seats are counted.
++ **Can run locally:** the server doesn't have to be public for desktop use.
+- **Not available with a simple web sign-in:** you have to install and maintain it.
+- **Limited editing:** campaign management isn't included.
+overall: Google's server is the best choice for technical users who want precise data. Business owners without this background should use a hosted connector.
+:::
+
+::: tool windsor
+best: Asking Claude about Google Ads and business data together
+Windsor.ai connects over 350 data sources to Claude, spreadsheets and data warehouses. Its Claude connector is ready to use, and the company addresses analysts, agencies and small marketing teams. It can report on Google Ads alongside other channels, your store and your CRM.
+It answers questions that Google Ads alone can't, for example how leads from each campaign developed in the CRM. Up to ten years of history make seasonal comparisons possible on suitable plans. Windsor.ai can also pause campaigns or change budgets, but some of these actions may run without another question if Claude has standing permission. Set the permission to ask each time.
+* **Cross-source questions:** combine ads, CRM, store and analytics.
+* **Long data history:** supports year-over-year analysis.
+* **Other destinations:** send the same data to Google Sheets or BigQuery.
++ **Inexpensive for several accounts:** Basic allows 75.
++ **No limit on users:** analysts and managers can share access.
++ **Trial of 30 days:** covers a complete reporting period.
+- **Three sources on Basic:** more connections raise the price to $99.
+- **Limited campaign functions:** detailed Google settings aren't covered.
+overall: Windsor.ai is the right choice when the question goes beyond ad metrics. It isn't the tool for detailed campaign editing.
 :::
 
 ::: tool coupler
-best: Finding out which clicks became customers
-how: Matching campaigns with deals in the CRM
-Coupler.io puts your Google Ads data next to your CRM and your invoices, and lets Claude ask questions about it. So you might find out that the campaign with the cheapest leads brings in people who never buy.
-It can't make changes to your ads yet (it said coming soon when I looked). So you find the problem here and fix it somewhere else.
-+ 400+ apps
-+ Ads next to real revenue
-+ Free for one account
-- Can't change ads yet
-- 15 accounts is $132 a month
-overall: Overall, it's really useful if your sales take weeks to close.
+best: Reliable calculations with ad spend and revenue
+Coupler.io combines data from more than 400 applications and makes it available to Claude, spreadsheets and dashboards. It's a no-code product for teams that need regular reports from advertising, CRM and accounting data. Data can be sent to a sheet, a dashboard or Claude from the same setup.
+Claude turns your question into a query, and Coupler.io calculates the result from a stored data set. This suits step 4, where campaign figures need to be compared with real orders or deals. Since Claude reads a copy, it can't change a campaign. The company lists actions for Google Ads as coming soon. Answers are only as current as the last refresh, which is manual on the free plan.
+* **Prepared data sets:** join Google Ads with CRM or accounting data.
+* **Query-based answers:** reduce calculation errors by the assistant.
+* **Automatic refresh:** available on paid plans.
++ **No risk to live campaigns:** the connection is for reading.
++ **Large app catalog:** includes QuickBooks, Xero and HubSpot.
++ **Unlimited users from Active:** suitable for larger teams.
+- **Data can be outdated:** check the last refresh before making a decision.
+- **Few accounts on Starter:** three for $32 a month.
+overall: Coupler.io is worth considering if revenue data is spread over several systems. To act on findings, you need a second tool or Google Ads itself.
 :::
 
-## Which tool should you use?
+## Which tool should you choose?
 
-Here's how I'd break it down:
+- **You only want an audit:** use TrueClicks, Synter's free server or the CSV method.
+- **You want to block unsuitable searches:** choose Opus Growth.
+- **You're building a first campaign:** use Adspirer.
+- **You run small campaigns on several platforms:** Punchy Mango covers them in one connector.
+- **You manage many clients:** compare Ryze AI, Adalysis and Markifact.
+- **You're a developer:** Google's server gives you the most direct access.
 
-- Go with **Punchy Mango** if you want Claude to suggest things and wait for you, on Google and other platforms.
-- **Google's own server** if you use Claude Code.
-- **Adspirer** if you're building your first campaign.
-- **Opus Growth** if you want to stop paying for bad searches.
-- **TrueClicks** and **Synter** if you want to spend nothing.
-- **Ryze AI** if you have a bunch of accounts.
-- **Markifact** if you want to automate it.
-- **Adalysis** if you're an agency.
-- **Windsor.ai** or **Coupler.io** if you need better numbers.
-- **Pipeboard** if you want every setting.
+For the equivalent process in OpenAI's assistant, read [how to run Google Ads from ChatGPT](/blog/how-to-run-google-ads-from-chatgpt).
 
-But try the search terms prompt first. It's free, there's nothing to connect, and you'll know in about ten minutes if you've been paying for people looking for free stuff.
+## FAQ
 
-I also wrote about [how to run Google Ads from ChatGPT](/blog/how-to-run-google-ads-from-chatgpt) if that's what you use. The steps are a bit different.
+### Can Claude access my Google Ads account directly?
 
-Good luck, and don't be too hard on yourself when you see page nine.
+Not by default. You add a connector and sign in with Google, or upload exported reports. The connector and your Google Ads role determine whether Claude can only read or also make changes.
+
+### Does this work with Claude's free plan?
+
+Yes. The free plan allows one custom connector, and file uploads are possible too. The message limit is the main restriction, particularly with long reports or several accounts.
+
+### Is Claude better than ChatGPT for Google Ads?
+
+Both can analyze reports and use connected tools. The connector, the quality of the data and your instructions have more influence than the assistant. Choose the one your team already uses and whose plan supports the connection you need.
+
+### Can Claude add negative keywords?
+
+Yes, with a connector that supports them. Opus Growth, Adspirer, PaidSync and Google's own server are examples. Review each suggestion for searches it might block unintentionally before you approve it.
+
+### How do I disconnect Claude from Google Ads?
+
+Remove the connector in Claude's settings, then disconnect the ad account in the tool itself. Finally, open the connections page of your Google Account and remove the tool's access. The first step alone doesn't always end the tool's connection to Google.

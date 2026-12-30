@@ -3,267 +3,324 @@ title: 14 best AI paid social tools in 2027
 keyword: ai paid social tools
 kind: Best tools
 date: 2026-12-29
-desc: 14 AI tools for paid social, what each one is best for, and which ones make ads, launch them or tell you what worked.
+desc: Compare 14 AI paid social tools for creating ads, launching campaigns and analyzing creatives on Meta, TikTok, LinkedIn, Pinterest and Snapchat.
 ---
-The most annoying thing about paid social is that nothing lasts.
+Paid social campaigns need new ads more often than most other channels. An ad that performs well for several weeks can lose its effect once the audience has seen it repeatedly, and the next version has to be ready by then.
 
-You make a great ad, it works for three weeks, and then one morning it's dead. So you make another one. And another one. And at some point you're googling "AI paid social tools" at 11pm because you can't look at one more video of your own product.
+AI tools can help at different points of this cycle. Some generate images and videos, some launch and manage campaigns, and others analyze which creative elements worked. A tool from the wrong category won't solve your problem, even if it's good at its job.
 
-The good news is there are a ton of AI tools for this now. The bad news is there are a ton of AI tools for this now. They all promise you "winning ads", and it's really hard to tell what they do.
-
-After going through a lot of their websites and docs, I think it's actually pretty simple. Every paid social tool does at least one of three things:
-
-- It makes ads
-- It launches and manages them
-- It tells you which ones worked and why
-
-Not many do all three well. And the mistake I see coming is buying the wrong kind. If you don't know why your last ten ads failed, a tool that makes 500 more isn't going to save you.
-
-So for each of the 14 tools here, I'll tell you which job it does. I haven't run campaigns through every one of them, so go try the two or three that fit you. Most of them have a trial.
-
-Okay, let's go over them.
+This guide groups 14 AI paid social tools by the task they perform best. It compares supported platforms, features, limits and prices, as described on the companies' websites and pricing pages in December 2026.
 
 ## What are AI paid social tools?
 
-AI paid social tools help you run ads on Facebook, Instagram, TikTok, LinkedIn, Pinterest, Snapchat and Reddit. I'm only talking about ads here. Tools that schedule your regular posts are a different thing, even if they show up in the same search.
+AI paid social tools support advertising on networks such as Facebook, Instagram, TikTok, LinkedIn, Pinterest, Snapchat and Reddit. They're different from social media schedulers, which publish unpaid posts.
 
-And the reason everybody wants them is that the platforms changed. Meta and TikTok pick the audience for you now, mostly by looking at your ad. So the more different ads you have, the more different people you reach. Which means you need a lot of ads.
+Their importance has increased because platforms like Meta and TikTok now choose much of the audience automatically. Advertisers have less influence through detailed targeting and more through the number and variety of their ads.
 
-## What to look for in an AI paid social tool
+The tools cover three tasks:
 
-- **The job you need done:** Making, launching or understanding. Pick the one that hurts.
-- **Your platforms:** A lot of these are Meta first, and TikTok is just a logo on the homepage.
-- **How it counts:** Credits, generations, ad spend, brands. Figure out what 20 ads a month would cost you.
-- **Whether the ads look like you:** Test it with a real product and a real customer review. You'll know in ten minutes.
-- **Who hits publish:** Make sure it's you, at least in the beginning.
+- **Create:** produce images, videos and ad copy.
+- **Launch and manage:** build campaigns, adjust budgets and pause weak ads.
+- **Analyze:** compare hooks, formats and messages to plan the next ads.
 
-## 14 best AI paid social tools in 2027
+## What to look for
 
-Here are the best AI tools for paid social:
+- **Your current bottleneck:** if you launch fewer than five new ads a month, focus on creation. If you launch many but can't explain the results, focus on analysis.
+- **Native platform support:** check whether the tool can publish to your platform or only exports a file in the right size.
+- **Cost per usable ad:** credits and generations include unsuccessful attempts. Estimate how many versions you need for one finished ad.
+- **Brand control:** test the output with a real product, your logo and a genuine customer review.
+- **Publishing rights:** decide who approves an ad and whether the tool can enforce this.
+
+## 14 best AI paid social tools
 
 ::: names
 :::
 
-Alright, let's go through them one by one.
+| Tool | Main task | Publishes to | Starting price |
+|---|---|---|---|
+| Creatify | Create | Meta, TikTok, Snapchat, LinkedIn, Reddit and others | Free, then $15 a month |
+| Pencil | Create | Facebook, Instagram, TikTok, YouTube, LinkedIn | $14 a month |
+| Omneky | Create | Nine channels | $29 a month |
+| Atria | Research and create | Meta | $39 a month, billed yearly |
+| Punchy Mango | Create and launch | Six social platforms | Free, then $29 a month |
+| AdStellar | Create, launch and manage | Meta | $500 a month |
+| AdAmigo.ai | Manage | Meta | $99 a month |
+| Madgicx | Manage | Meta | $45 a month |
+| Birch | Manage by rule | Meta, TikTok, Snapchat | $99 a month for rules |
+| Meta's ads MCP server | Manage | Meta | No price listed |
+| AdEspresso | Test | Facebook and Instagram | $49 a month |
+| Motion | Analyze | Reads Meta, TikTok, YouTube and LinkedIn | On request |
+| Hunch | Catalog and local ads | Meta and Snapchat, with TikTok feeds | On request |
+| Smartly | Enterprise production and buying | Major social platforms | On request |
 
-::: tool mango
-best: Making an ad and launching it from the same chat
-how: Asking for a TikTok video, picking the one I like and putting it in a paused campaign
-**Makes and launches.** Punchy Mango is an AI agent for paid ads that you use in ChatGPT, Claude or Cursor. You ask for an image or a video, pick from 29 AI models with the price shown first, and it goes into a campaign that stays paused until you're ready.
-It works with Meta, TikTok, LinkedIn, Pinterest, Snapchat and Reddit, and it does Google, Microsoft, Amazon and Apple as well. After that it'll check on your ads and suggest what to pause or where to put more budget.
-It's light on the "why did this work" part. You can ask it how your ads are doing, but it won't group them by hook or show you a nice wall of thumbnails. That's what Motion is for.
-+ Images, video, voice and music in one place
-+ Six social platforms and four others
-+ Nothing goes live without your OK
-+ Free plan
-- No creative reports
-- No catalog ads
-- One login per account
-overall: Overall, it's a really good pick for small teams that do everything themselves.
-:::
+## Tools for creating social ads
 
-::: tool madgicx
-best: Stores that spend most of their budget on Meta
-how: Looking at tired ads every Monday and replacing the worst one
-**Launches and explains.** Madgicx manages your Facebook and Instagram ads with AI. It finds waste, tells you what to scale, and helps you turn ideas from the Ad Library into new ads for your brand.
-You also get your Shopify and Klaviyo numbers in the same place, so it feels pretty complete if you're a store on one platform.
-Just know that TikTok is only there as numbers on a dashboard. You can't run it from Madgicx.
-+ A bit of all three jobs for Meta
-+ Store data included
-+ 7-day trial
-- Only runs Meta
-- Price goes up with your ad spend
-- Better at images than video
-overall: Overall, it's one of the best options for Meta-only stores.
-:::
-
-::: tool birch
-best: Launching lots of ads and letting rules watch them
-how: A Google Sheet full of ads and one good rule
-**Launches and manages.** Birch (formerly Revealbot) does two things, and it does them really well. It launches big batches of ads to Meta, TikTok and Snapchat from a Google Sheet or Drive folder. And it runs rules on them as often as every 15 minutes.
-So you could say "if an ad is in my top ten for cost per sale, raise the budget by 20%". The AI writes the rule for you and you check it before it runs.
-You need the $99 plan for that. I keep saying this, but the $49 plan has no automated rules.
-+ Bulk launches from a sheet
-+ Rules that run day and night
-+ Works with Snapchat too
-- Doesn't make ads
-- Rules start at $99
-overall: Overall, if you launch new ads every week, this will save you hours.
-:::
-
-::: tool adstellar
-best: Testing hundreds of ads on Meta
-how: Only with a big budget and a lot of products
-**Makes and launches.** AdStellar creates image ads, video ads and AI presenter clips, launches them on Meta in bulk and then stops the ones that don't work. You can run it from Slack.
-There's one plan and it starts at $500 a month, with unlimited people and ad accounts. So at least you don't have to compare anything.
-If you test five ads a week, Creatify will get you there for a lot less.
-+ From product link to live ads
-+ Hundreds of versions at once
-+ Unlimited teammates
-- $500 a month
-- Only Meta
-- You need the budget to test all those ads
-overall: Overall, it's a beast if you spend a lot, and overkill if you don't.
-:::
-
-::: tool smartly
-best: Big brands in lots of countries
-how: Changing one price and having it update everywhere
-**All three, for big companies.** Smartly makes versions of your ads for every country, product and size, buys the media on the big social platforms and reports on all of it.
-Forrester named it a Leader in creative advertising technology in 2026. And if a price changes in Norway, it changes in every Norwegian ad. That's the kind of problem it solves.
-If you don't have that kind of problem, be happy and move on.
-+ Handles thousands of versions
-+ Social, display and TV
-+ Controls for large teams
-- No public pricing
-- Takes weeks to get going
-overall: Overall, it's a great enterprise tool and I wouldn't touch it as a small business.
-:::
-
-::: tool motion
-best: Finding out why an ad worked
-how: Comparing every hook from the last three months
-**Explains.** Motion shows your ads next to their results, as actual pictures. You can group them by hook, format or angle, and see things like "ads that start with a question do better than ads that start with our logo".
-I think that's the most useful thing you can learn about your ads. And designers love it because they finally get to see what happens to their work.
-It covers Meta, TikTok, YouTube and LinkedIn. There's a free plan coming, but it was still a waitlist when I checked, and for the other plans you have to talk to sales.
-+ The best creative reports on this list
-+ AI tags every ad for you
-+ Unlimited seats on paid plans
-- No public pricing
-- Doesn't launch ads
-- You need a good number of ads first
-overall: Overall, if you make a lot of ads and never know why some of them hit, get a demo.
-:::
-
-::: tool atria
-best: Getting ideas when you're stuck
-how: Building a board of ads I wish I'd made
-**Ideas and making.** Atria has a huge library of ads from other brands. You save the ones you like, ask its AI strategist Raya for a plan, and make your own version.
-The $39 plan doesn't connect to your ad account. For that you need Core at $129, and then Raya can look at your results and you can launch up to 25 ads a month to Meta.
-Use it to understand why an ad works. If you copy the market leader too closely, people will just think it's their ad.
-+ Endless inspiration
-+ Goes from idea to ad
-+ Raya can learn from your results on Core
-- Ad accounts start at $129
-- 25 launches a month on Core
-overall: Overall, it's the best cure for a blank page.
-:::
+These products reduce the time and cost of producing new images and videos.
 
 ::: tool creatify
-best: Cheap video ads from a product link
-how: Making five versions and rewriting the first line of each one
-**Makes, and launches too.** Creatify turns a product link into a video with a script, a voice and an AI presenter. It has an agent called Max now that can research competitors, launch on Meta, Google and TikTok, and improve your ads.
-It starts at $15 a month. You can have something to test in a few minutes, and that's hard to beat.
-Don't use the first version it gives you though. Rewrite the opening line yourself, since that's what people decide on.
-+ Really fast video ads
-+ Lots of AI presenters
-+ Cheap to start
-- 55 credits don't last long
-- One ad account on Standard
-- Not everyone likes AI presenters
-overall: Overall, this is the easiest way to find out if video works for you.
+best: Short product videos with AI presenters
+Creatify turns a product page or image into short video ads. It includes script writing, voices in more than 75 languages, templates and AI actors. Online stores, app marketers and agencies use it to produce ads without filming.
+For social campaigns, you can create several openings for the same product and compare them on TikTok or Reels. The included agent, Max, can launch approved ads on Meta, TikTok, Snapchat, LinkedIn, Reddit and other channels. Standard provides 55 credits, equal to 11 presenter videos of 15 seconds by Creatify's own calculation. Regular testing therefore usually needs Pro, with 280 credits for $55. Combine generated scenes with real product footage when customers need to see how something works.
+* **URL to video:** collects product details and proposes a script.
+* **AI actors:** 300 on Standard and up to 1,500 on higher plans.
+* **Max agent:** researches, launches and reviews ads with approval cards.
++ **Specific output estimates:** the pricing page lists results per credit amount.
++ **Many languages:** one concept can be adapted for several markets.
++ **Affordable first test:** paid plans begin at $15.
+- **Small Standard allowance:** revisions count against the credits.
+- **Presenter style isn't suitable for every brand:** some products need authentic footage.
+- **Few ad accounts:** one on Standard and two on Pro.
+overall: Creatify is the best value here for short product videos. Brands that need complex storytelling or full design control should use it only for early tests.
 :::
 
 ::: tool pencil
-best: Trying lots of AI models in one place
-how: Making the same ad with three models and picking the best one
-**Makes.** Pencil gives you models from OpenAI, Google, Adobe, Runway and others in one tool. So when a new one comes out next month (and it will), you don't need another subscription.
-It can also launch and track on Facebook, Instagram, TikTok, YouTube and LinkedIn.
-The funny thing is that the website is all about big companies and legal teams, and then the first plan is $14 a month. I'm not complaining.
-+ Lots of models in one plan
-+ Starts at $14 a month
-+ Good controls for bigger teams
-- 50 generations on Core
-- Won't tell you what to make
-overall: Overall, it's a great deal if you already know what kind of ad you want.
+best: Testing several AI models from one workspace
+Pencil generates ad images, videos and copy with models from OpenAI, Google, Adobe, Runway, Stability and others. It serves individuals, agencies and large companies, with stronger governance on custom plans. The two smaller plans can be bought online without a sales call.
+Access to several models allows you to compare styles for the same brief without separate subscriptions. Finished ads can be published and tracked on Facebook, Instagram, TikTok, YouTube, LinkedIn and Google Display. A performance score helps you decide which version to test first, although only live results can confirm it. Core includes 50 generations a month. Each attempt counts, including copy, so a few concepts can use most of the allowance.
+* **Multiple AI models:** available for image, video and text.
+* **Performance scores:** estimate the potential of a version.
+* **Publishing and tracking:** connect creatives with results.
++ **Low monthly price:** Core costs $14.
++ **Wide social support:** includes LinkedIn and YouTube.
++ **Data protection:** SOC 2 compliance and a commitment not to train models on customer content.
+- **Limited generations:** 50 on Core and 250 on Growth.
+- **Little strategic support:** you need to provide the concept.
+- **Rights should be checked:** Core terms give you a license to the output, not full ownership.
+overall: Pencil suits marketers who have clear concepts and want to compare models. If you need help finding an angle, choose Atria instead.
 :::
 
 ::: tool omneky
-best: Lots of ads that all stay on brand
-how: Turning one winner into every size for every platform
-**Makes and launches.** Omneky takes your logo, fonts and colors and makes image, video and avatar ads in every size. It launches on nine channels, including Meta, TikTok, LinkedIn, Reddit, Pinterest and X. You can use it inside Claude, ChatGPT and Slack.
-It sits somewhere between Creatify, which is all about video, and Smartly, which is made for huge teams.
-+ Always looks like your brand
-+ Nine channels
-+ Starts at $29 a month
-- One high-quality image is 7 credits
-- Watermark during the trial
-- Basic reports
-overall: Overall, a good middle option if brand consistency matters to you.
+best: Consistent brand ads in many sizes
+Omneky creates image and video ads and distributes them to nine channels, including Meta, TikTok, LinkedIn, Reddit, Pinterest and X. It derives a brand profile from your website and applies it to every ad. The main audience is marketing teams with several channels.
+Social campaigns often require the same idea in square, vertical and horizontal formats. Omneky supports 14 image ratios, so fewer manual adjustments are needed. It also ranks creatives and works with ChatGPT, Claude and Slack. An HD image uses 7 credits, and a resize uses between 2 and 5. On Lite, with 200 credits, plan about four concepts with several sizes each. Avatars and longer videos are included from Standard.
+* **Brand profile:** defines logo, colors, fonts and tone.
+* **Resize function:** adapts images to 14 formats.
+* **Creative AI Score:** ranks versions before publication.
++ **Broad distribution:** includes Pinterest, Reddit and X.
++ **Consistent design:** useful when several people produce ads.
++ **Predictable image costs:** the credit list is public.
+- **Limited Lite plan:** one brand and no avatar videos.
+- **Watermark in the trial:** a live test needs a paid plan.
+overall: Omneky is a good choice for brands with strict design rules and several social channels. Creatify is less expensive if you mainly need product videos.
 :::
 
-::: tool hunch
-best: Stores with thousands of products
-how: Turning a boring product feed into ads people would look at
-**Makes and launches from a catalog.** Hunch takes your product feed and turns it into designed ads for Meta, Snapchat and TikTok, with the right price on each one. It can change them by city or time of day too. One customer on their site uses it for more than 4,000 locations.
-You know those catalog ads that are just a gray shoe on a white background? This is how you stop making those.
-+ Great looking catalog ads
-+ Changes by place and time
-+ Results for each product
-- No public pricing
-- Makes no sense without a big catalog
-overall: Overall, if you have 40 products, skip it. If you have 4,000, book the demo.
+::: tool atria
+best: Creative teams that plan ads from research
+Atria combines a searchable ad library with AI analysis and production. Its strategist, Raya, identifies patterns and proposes briefs. The product is aimed at creative strategists, agencies and brands with a regular production schedule.
+You collect successful ads on boards, analyze their structure and create your own variation. When ad accounts are connected, your own results become part of the research. This makes Atria more strategic than Creatify or Pencil, but it requires a higher plan. Maker at $39 only covers creation. Core at $129 adds five ad accounts, five seats and 25 Meta launches a month, all with yearly billing.
+* **Ad library:** provides filters, boards and competitor tracking.
+* **Creative breakdowns:** explain the structure of a video or text.
+* **Ad Maker:** produces new images and videos from a reference.
++ **Clear source of ideas:** concepts are based on existing ads and results.
++ **Team plan:** designers and strategists share the same material.
++ **Direct Meta launches:** available from Core.
+- **Significant price step:** ad account data starts at $129.
+- **Launches limited to Meta:** other channels need manual uploads.
+overall: Atria is recommended for teams with a weekly creative process. A small company with a few ads a month won't use the research functions enough.
+:::
+
+## Tools that create and launch
+
+These combine production with campaign management, so an ad doesn't need to move between products.
+
+::: tool mango
+best: Small teams that want to create and publish ads on several social networks
+Punchy Mango works in ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos and voice and manages campaigns on Meta, TikTok, LinkedIn, Pinterest, Snapchat and Reddit, as well as on search and marketplace platforms. It's intended for small businesses without a separate creative team.
+You describe an ad, choose a model based on the displayed price and review the result. The ad is then placed in a paused campaign and waits for approval. TikTok requires a video, and Pinterest campaigns are limited to traffic, awareness and engagement. The method is efficient for a few ads at a time. It isn't made for large tests, since ads are added individually and there's no template editor, brand board or creative report.
+* **29 generation models:** cover images, video and voice.
+* **Social campaign setup:** includes budgets, countries, ages and interests.
+* **Lead forms:** can be created for Meta and LinkedIn.
++ **One process for creation and launch:** no export or upload is necessary.
++ **Costs are visible in advance:** each image or clip has a displayed price.
++ **Free entry:** one ad account and $1 of generation credit.
+- **No visual editor:** changes have to be described in words.
+- **No creative analysis:** it can't group results by hook or format.
+- **Four aspect ratios:** 2:3 for Pinterest isn't available.
+overall: Punchy Mango is suitable for a small number of ads on several networks. Teams with many creatives should combine a production tool with Motion or Birch.
+:::
+
+::: tool adstellar
+best: High-volume creative testing on Meta
+AdStellar is an AI platform for producing, launching and optimizing Meta ads. It creates images, videos and presenter-style content and uses earlier results to select elements for new campaigns. Larger online stores and agencies are the main audience.
+It reports which headlines, images and audiences performed best across campaigns, then combines them into new ads. The launch tool can create dozens of combinations at once. This speed requires a matching media budget, because each version needs enough impressions and conversions. The subscription includes 250,000 credits, and an AI image uses about 100. Unlimited seats and ad accounts are useful for agencies with several established clients.
+* **Element ranking:** compares headlines, texts, images and audiences.
+* **Bulk launcher:** creates combinations and publishes them together.
+* **Slack agent:** accepts tasks and reports results.
++ **Learns from account history:** successful elements can be reused.
++ **Complete Meta process:** production, launch and scaling are connected.
++ **No seat or account fees:** the price covers the entire team.
+- **Entry price of $500:** too high for small advertisers.
+- **Meta only:** TikTok and LinkedIn aren't supported for launches.
+- **Weak basis for new accounts:** there's no history to learn from.
+overall: AdStellar is a good fit for Meta advertisers that already test many ads each month. Smaller budgets are better served by Creatify and a management tool.
+:::
+
+## Tools for managing social campaigns
+
+If you already have enough creatives, these products help with budgets, tests and daily control.
+
+::: tool adamigo
+best: Regular optimization of Meta accounts with optional automation
+AdAmigo.ai is an AI agent for Meta and Google Ads. For social advertising, it covers Facebook, Instagram and other Meta placements. It proposes actions, creates ad variations and can launch several ads together. The product is aimed at online stores, app companies and agencies that manage active accounts.
+Each day, the agent recommends changes such as moving budget, testing an audience or replacing an ad. It explains the reason and expected effect. After approval, it carries out the action. The Unlimited plan can automate this and includes about 40 creatives a month. Entry is limited to workspaces with less than $2,000 in monthly spend. TikTok is announced, but until it's available the product covers only one social ecosystem.
+* **Action list:** updates recommendations every day.
+* **Creative variations:** develop new ads from account data.
+* **Feedback memory:** considers accepted and rejected suggestions.
++ **Transparent recommendations:** contain a reason and estimated impact.
++ **Automation is optional:** approval can stay on for sensitive actions.
++ **Search can be added:** Google Ads is part of the same product.
+- **No TikTok campaigns yet:** it's listed as coming soon.
+- **Large price difference:** the second plan costs $349.
+overall: AdAmigo.ai is useful for Meta advertisers who want regular guidance. A brand focused on TikTok or LinkedIn needs a different tool.
+:::
+
+::: tool madgicx
+best: Detailed optimization of Facebook and Instagram ads
+Madgicx combines Meta campaign management with AI recommendations, automation, creative generation and reports. It's designed for online stores and agencies and connects with Shopify, Klaviyo and other data sources. Google Ads and TikTok results can be displayed for comparison.
+It addresses the whole life of a Meta ad: find an idea in the Ad Library, create a version, launch it into an ad set and detect fatigue later. Audience and placement analysis helps with budget decisions. Compared with AdStellar, it's less focused on mass production and more on ongoing account management. The basic price depends on ad spend, and detailed creative insights cost an additional $79 a month.
+* **AI Marketer:** lists priorities for the account.
+* **Fatigue analysis:** detects ads and audiences with declining results.
+* **Ad launcher:** publishes several creatives together.
++ **Covers analysis and action:** recommendations can be applied directly.
++ **Accessible for small stores:** $45 below $1,000 in ad spend.
++ **Store and email data:** gives context for Meta's results.
+- **TikTok can't be managed:** only its data appears in the dashboard.
+- **Several paid add-ons:** compare the total and not only the base price.
+overall: Madgicx is a good central tool for stores that rely on Meta. Social teams with a balanced channel mix should consider Birch or Smartly.
+:::
+
+::: tool birch
+best: Rule-based control for Meta, TikTok and Snapchat
+Birch automates campaign management on Meta, Google, TikTok and Snapchat. It was called Revealbot until its rebrand. Performance marketers and agencies use it for rules, bulk launches and alerts. It covers search as well as social, but most of its launch functions are made for social ads.
+You can reduce the budget of an ad when cost per purchase exceeds a limit, or restart it later when results improve. Checks run as often as every 15 minutes. The Stage feature creates many ads from Google Drive and Sheets on Meta, TikTok and Snapchat, which makes it more useful for multi-network teams than Madgicx. Birch doesn't create the ads. Pro is the first plan with automated rules and covers up to $10,000 in monthly spend.
+* **Rule builder:** combines metrics, periods and actions.
+* **Stage:** launches ads in bulk from existing files.
+* **Birch AI:** helps to write rules and analyze accounts.
++ **Works outside office hours:** rules respond without a person.
++ **Same logic on several networks:** TikTok and Snapchat are included.
++ **Safe testing:** a dry run shows the effect before activation.
+- **Rules cost at least $99:** the $49 plan doesn't contain them.
+- **Dependent on good thresholds:** it doesn't decide what a sale is worth.
+overall: Birch is the strongest option here for transparent automation across social platforms. It works best for teams that already know their target costs.
 :::
 
 ::: tool metamcp
-best: Technical people who want direct access to Meta
-how: Building campaigns from Claude without paying for a tool
-**Launches and manages.** Meta's own MCP server connects AI apps to your ad account. It can build campaigns, handle audiences and catalogs and run tests, and you can set rules for what AI is allowed to do.
-I couldn't find a price for it anywhere on Meta's pages. It's still rolling out, so you might have to wait for your account to get it.
-+ Official, and it goes deep
-+ Rules live in your Meta account
-+ Works with several AI apps
-- Not on every account yet
-- Only Meta
-- Doesn't make ads
-overall: Overall, if you're technical, try this before you pay for anything else.
+best: Technical teams that manage Meta ads with their own AI assistant
+Meta's ads MCP server lets compatible AI agents work with Facebook and Instagram campaigns. It offers reports, campaign editing, catalogs, signal diagnostics and tests. The service comes directly from Meta and mainly addresses developers.
+You can ask an assistant to analyze a campaign, create an ad set or investigate a product feed. It doesn't have a visual dashboard or an integrated creative studio, so the quality of the process depends on the assistant you use. A particular advantage for social teams is access to A/B tests and conversion lift studies. Not all accounts have been enabled yet, and the documentation doesn't mention a price.
+* **Campaign editing:** covers campaigns, ad sets and ads.
+* **Catalog diagnosis:** identifies problems in product data.
+* **Lift studies:** measure additional conversions through a control group.
++ **Official source:** new Meta functions don't depend on another provider.
++ **Advanced measurement:** supports real experiments.
++ **Flexible use:** works with different AI agents.
+- **Facebook and Instagram only:** other networks need separate tools.
+- **Not beginner-friendly:** the setup assumes technical knowledge.
+overall: Meta's server is a valuable component for technical teams. It isn't an alternative to a complete paid social platform.
 :::
 
 ::: tool adespresso
-best: Simple split tests on Facebook and Instagram
-how: Testing one thing at a time until I really know what works
-**Launches and compares.** AdEspresso takes your images and texts, makes every combination, runs them against each other and shows you a winner.
-There's barely any AI in it, and I almost left it off for that reason. But a clean test teaches you more than most AI suggestions do, so it stays.
-+ Really easy split tests
-+ Clients can approve ads
-+ 14-day trial
-- Not much AI
-- Only Facebook and Instagram
-- $49 plan stops at $1,000 in monthly ad spend
-overall: Overall, it's old school, and I kind of respect it.
+best: Learning from simple split tests
+AdEspresso is a campaign tool for Facebook and Instagram with a focus on ad variations and tests. It has existed for many years and is used by small businesses and agencies. AI functions play only a minor role.
+You enter several texts, images and audiences, and the tool creates the combinations. Reports show which individual element performed best. This is easier to follow than an automated system such as AdStellar, but you have to provide each idea and image. Keep tests small, because every additional variation needs budget. Plus includes campaign approval by clients or colleagues, a useful function for agencies.
+* **Combination builder:** creates ads from separate elements.
+* **Element reports:** compare images, headlines and audiences.
+* **Approval requests:** collect feedback before launch on Plus.
++ **Clear learning effect:** you see which element made a difference.
++ **Up to 15 seats:** included in the $99 plan.
++ **Unlimited spend on Plus:** the price doesn't increase with the budget.
+- **Little current AI:** no creative generation or autonomous agent.
+- **Only Meta's networks:** TikTok and LinkedIn aren't available.
+- **Starter limit:** maximum ad spend of $1,000 a month.
+overall: AdEspresso remains suitable for structured tests on Meta. Teams that expect creative production or recommendations should choose another product.
 :::
 
-::: tool adamigo
-best: Letting AI handle Meta from start to finish
-how: Approving the new ads and letting it deal with budgets
-**All three.** AdAmigo.ai looks at your best ads, makes new ones in the same style, launches them and moves the budget around. On the Unlimited plan it can do some of that without asking you.
-Doing all three jobs for Meta and Google is pretty rare for a tool this size. TikTok is supposed to come later.
-You pay per brand. It's $99 if you spend under $2,000 a month and $349 if you spend more. So five bigger brands would be $1,745 a month.
-+ Covers the whole process
-+ Can work on its own
-+ Remembers old tests
-- Gets expensive with more brands
-- No TikTok yet
-overall: Overall, it's a great choice for one brand that wants to spend less time on ads.
+## Tools for creative analysis
+
+Analysis becomes useful once you have enough ads to compare groups instead of single results.
+
+::: tool motion
+best: Understanding why some creatives perform better than others
+Motion is a creative analytics platform for Meta, TikTok, YouTube and LinkedIn. It displays ads next to their results and labels them with AI. Creative strategists, designers and media buyers use it to plan new ads together.
+You can compare opening scenes, formats, people, products or messages across many ads. Frame-by-frame analysis shows where viewers stop watching, and data from Northbeam or Google Analytics can be added. Motion also offers Runneth, an agent that can research, create and launch ads, so it's no longer a pure reporting tool. The Professional and Enterprise plans have individual prices. A free Community version was available only through a waitlist in December 2026.
+* **Visual reports:** show the ad itself together with its metrics.
+* **AI tagging:** groups ads by hook, format and theme.
+* **Inspiration library:** contains more than 31 million ads.
+* **Runneth agent:** supports research, production and launch.
++ **Detailed creative insight:** more than 200 metrics can be compared.
++ **Accessible for designers:** results don't have to be read from ad names.
++ **Unlimited seats:** included in the paid plans.
+- **No public price for the main plans:** a sales conversation is necessary.
+- **Needs enough data:** a comparison of five or ten ads has limited value.
+overall: Motion is the best specialist in this guide for creative analysis. It becomes worthwhile when you test ads every month and need to explain the results.
 :::
 
-## Which AI paid social tool should you use?
+## Tools for catalogs and global campaigns
 
-Start by counting how many new ads you launched in the last 30 days.
+These platforms create ads from data and are intended for companies with many products, locations or markets.
 
-If it's less than five, making ads is your problem. If it's more than 20 and you couldn't tell me what you learned from them, you need something that explains. And if you're just tired of all the clicking, you need something that launches.
+::: tool hunch
+best: Catalog and location-based ads with individual designs
+Hunch creates ads from product feeds and other structured data. It publishes directly to Meta and Snapchat, prepares feeds for TikTok and is aimed at retailers, travel companies, marketplaces and brands with many locations. Feeds, online stores and spreadsheets can all serve as the source of an ad.
+A design template takes the current name, price and image from the feed. You can create different versions by product group, city or time and turn catalog items into short videos. Designers can import Figma or Photoshop files. One customer on its website covers more than 4,000 locations. The method depends on complete and accurate data, because an error in the feed can appear in many ads. Prices are available after a demo.
+* **Feed templates:** design product ads with current data.
+* **Catalog video:** creates product videos automatically.
+* **Smart Sets:** group products by performance or other criteria.
++ **More design freedom than standard catalog ads:** brand elements remain visible.
++ **Local variations:** prices, stores and messages can differ by city.
++ **Snapchat support:** useful for catalog advertisers beyond Meta.
+- **Requires maintained data:** weak feeds lead to weak ads.
+- **No price information online:** smaller teams can't compare costs quickly.
+overall: Hunch is a good solution for hundreds of products or locations. A store with a small catalog can design its ads individually.
+:::
 
-Here's how I'd break it down:
+::: tool smartly
+best: Enterprise teams that manage social ads in many markets
+Smartly combines creative automation, campaign management and measurement for social media, display and connected TV. It's used by large brands and agencies with international teams. It consists of connected areas for creative, media and intelligence, which can support the full campaign process.
+Compared with Hunch, it covers more channels and a larger part of the media process. Templates and feeds adapt ads by product, language and market. Teams can launch campaigns, distribute budgets with predictive models and use the results for new creatives. Such a system needs defined approvals, clean data and training. It makes sense when the same campaign has to be produced hundreds of times, not when a team is still looking for its first effective concept.
+* **Creative automation:** produces versions from templates and data.
+* **Cross-channel buying:** manages social, display and TV campaigns.
+* **Intelligence reports:** connect creative elements with performance.
++ **Suitable for complex organizations:** supports markets, brands and approvals.
++ **High production volume:** updates can apply to many ads.
++ **24/7 support:** available for global teams.
+- **Quote-based price:** no public plans or trial.
+- **Long introduction:** data, templates and processes have to be prepared.
+overall: Smartly is the most extensive option for global social advertising. Small and mid-size teams can cover the same tasks with two simpler tools.
+:::
 
-- **To make ads:** Go with Creatify for video, Pencil for trying different models, or Omneky if you're strict about your brand.
-- **To make and launch them:** Punchy Mango if you want to approve everything in a chat, AdAmigo.ai if you want it to run more on its own, or AdStellar if you have a big budget.
-- **To launch and manage:** Birch for rules, Madgicx for Meta stores, or Meta's own server if you're technical.
-- **To understand what worked:** Motion, or AdEspresso if you like simple tests.
-- **For ideas:** Atria.
-- **For big catalogs or big companies:** Hunch and Smartly.
+## How to build your paid social stack
 
-And you don't need one tool that does everything. If you spend $10,000 a month, something like Creatify Pro ($55) to make ads and Birch Pro ($99) to watch them costs you about $154. I think that beats most all-in-one tools at that price, and you can swap out one half whenever something better comes along.
+One product rarely covers all three tasks equally well. These combinations are practical starting points:
 
-Because something better will come along. This space changes every few months. What doesn't change is that the best ads come from your customers, so whatever tool you pick, feed it real reviews and real photos.
+- **Small business:** Punchy Mango for simple creation and launch, or Creatify for video with the platform's own ad manager.
+- **Online store on Meta:** Madgicx for management and Creatify for additional videos.
+- **Growing performance team:** Birch for rules, Motion for analysis and a creative tool of your choice.
+- **Creative agency:** Atria for research and Pencil or Omneky for production.
+- **Large catalog or global brand:** Hunch or Smartly.
 
-Now go make an ad. You've got about three weeks before you need the next one.
+As a cost example, Creatify Pro for $55 and Birch Pro for $99 total $154 a month. This covers video production and automated rules for up to $10,000 in monthly ad spend.
+
+Begin with the task that currently limits your results. Add a second product only when you know which information or capacity is still missing.
+
+## FAQ
+
+### Which AI tool is best for TikTok ads?
+
+Creatify is a good choice for vertical product videos, and Birch supports bulk launches and rules on TikTok. Hunch is better for product feeds. Check campaign support, since TikTok's API requires Smart+ for most new sales, lead and app campaigns from January 1, 2027.
+
+### How many new ads do you need each month?
+
+There's no fixed number. A small account can start with three to five different concepts a month, while larger accounts may test dozens. Each concept should receive enough budget for a useful comparison.
+
+### Are AI-generated ads allowed on Facebook and TikTok?
+
+Yes, but they have to follow the same policies as other ads, and platforms may label or require disclosure of AI-generated content. Avoid invented testimonials, misleading demonstrations and people who appear without permission.
+
+### Can AI tools predict which ad will win?
+
+Scores can help to sort versions, but they're estimates. Audience, offer, timing and budget influence the result as well. Use the score to choose what to test first, then decide with real performance data.
+
+### Is one all-in-one tool better than several specialists?
+
+An all-in-one product reduces manual transfers and is easier to manage. Specialists usually offer more depth in their area. Compare the total price and the time needed for exports, approvals and reporting.
