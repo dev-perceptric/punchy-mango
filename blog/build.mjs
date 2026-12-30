@@ -5,13 +5,13 @@ import { join } from 'node:path';
 import { TOOLS } from './tools.mjs';
 
 const HERE = import.meta.dirname; const SITE = 'https://punchymango.com';
-const curly = (s) => s.replace(/(?<![\w’])'(?=\w)/g, '‘').replace(/'/g, '’').replace(/(^|[\s(\[])"/g, '$1“').replace(/"/g, '”');
+const curly = (s) => s.replace(/(?<![\w’])'(?=\w)/g, '‘').replace(/'/g, '’').replace(/(^\**|[\s(\[]\**)"/g, '$1“').replace(/"/g, '”');
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*|`/g, '');
+const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*+|`/g, '');
 const idOf = (s) => plain(s).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const inline = (s) => esc(curly(s))
   .replace(/`([^`]+)`/g, '<code>$1</code>')
-  .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(?=\S)([^*]*[^*\s])\*/g, '<em>$1</em>')
   .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, text, to) => `<a href="${to}"${/^https?:/.test(to) ? ' rel="nofollow noopener" target="_blank"' : ''}>${text}</a>`);
 const dayOf = (d, month = 'long') => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month, day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const items = (lines, mark) => lines.map((l) => `<li>${inline(l.replace(mark, ''))}</li>`).join('');
@@ -54,7 +54,8 @@ const render = (body) => {
       html.push(`<div class="tb" tabindex="0" role="group" aria-label="Table"><table><thead><tr>${rows[0].map((c) => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map((r) => `<tr>${r.map((c, k) => (k ? `<td>${c}</td>` : `<th scope="row">${c}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>`);
     } else if (line.startsWith('- ')) html.push(`<ul>${items(take((l) => l.startsWith('- ')), /^- /)}</ul>`);
     else if (/^\d+\. /.test(line)) html.push(`<ol>${items(take((l) => /^\d+\. /.test(l)), /^\d+\. /)}</ol>`);
-    else html.push(`<p>${inline(take((l) => l.trim() && !/^(#{2,3} |\||- |\d+\. |::: )/.test(l)).join(' '))}</p>`);
+    else if (line.startsWith('>')) html.push(`<blockquote>${render(take((l) => l.startsWith('>')).map((l) => l.replace(/^> ?/, '')).join('\n')).html}</blockquote>`);
+    else html.push(`<p>${inline(take((l) => l.trim() && !/^(>|#{2,3} |\||- |\d+\. |::: )/.test(l)).join(' '))}</p>`);
   }
   const names = `<ul>${tools.map((id) => `<li><a href="#${id}">${esc(TOOLS[id].name)}</a></li>`).join('')}</ul>`;
   return { html: html.join('\n').replace('<names>', names), jump, tools };

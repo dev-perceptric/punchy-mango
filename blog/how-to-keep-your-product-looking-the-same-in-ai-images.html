@@ -37,7 +37,7 @@
 <p>It’s called the Ninepatch, from a brand that I invented for this. A backpack sewn from nine squares of old canvas, each in another color. The middle one is always mustard yellow. One strap buckle is brass, the other one’s black, because the founder ran out of brass once and people liked it. $120.</p>
 <p>Nine colors in a certain order, and a “mistake” that’s on purpose. An AI will want to tidy that up so badly.</p>
 <h2 id="why-it-changes-at-all">Why it changes at all</h2>
-<p>You don’t need theory, just this one idea. The AI doesn’t *move* your product into a new picture. It looks at it and paints it again, from scratch, every time. What it remembers well, comes out well. What it isn’t sure about, it fills in with what backpacks normally look like.</p>
+<p>You don’t need theory, just this one idea. The AI doesn’t <em>move</em> your product into a new picture. It looks at it and paints it again, from scratch, every time. What it remembers well, comes out well. What it isn’t sure about, it fills in with what backpacks normally look like.</p>
 <p>So all changes go in one direction: <b>toward average</b>. Two buckles become the same. A crooked seam gets straight. Your odd mustard patch turns into a pleasant beige.</p>
 <p>Which means that the special things about your product are the first to go. They’re also why people pay $120.</p>
 <p>OpenAI is open about it in its own guide. It says the model can sometimes struggle to keep brand elements the same over several pictures. So it isn’t you, and it isn’t your prompt.</p>
@@ -45,10 +45,10 @@
 <p>Most people upload one photo. Then they wonder why the back of the backpack looks like a different company made it.</p>
 <p>Make a small folder instead. For the Ninepatch, I’d put in six:</p>
 <ol><li><b>Front, straight on.</b> All nine patches, flat light.</li><li><b>Front corner.</b> So it understands how deep it is.</li><li><b>Side and back.</b> Straps, both buckles.</li><li><b>Close-up of the two buckles.</b> One brass, one black. Next to each other.</li><li><b>Someone wearing it.</b> For the size. Otherwise you’ll get a backpack for a giant.</li><li><b>A color chart.</b> Nine squares of plain color in the right order, with the names under them. You can make it in five minutes.</li></ol>
-<p>Number six is my favorite. A photo has light and shadow on it, so the AI has to guess which yellow is *the* yellow. The chart tells it.</p>
+<p>Number six is my favorite. A photo has light and shadow on it, so the AI has to guess which yellow is <em>the</em> yellow. The chart tells it.</p>
 <p>Take them all in the same light, with a plain background. And how many can you use? It depends on the tool. By their own docs, Google’s Nano Banana takes up to 14 pictures (up to ten of them objects), and FLUX 3 up to ten. Ideogram’s newest model takes five. More isn’t automatically better. Six clear ones beat fourteen blurry ones.</p>
 <h2 id="step-2-write-the-id-card">Step 2: Write the ID card</h2>
-<p>This is a short text that goes into every prompt, word for word. It has two parts: what it *is*, and what people always get wrong.</p>
+<p>This is a short text that goes into every prompt, word for word. It has two parts: what it <em>is</em>, and what people always get wrong.</p>
 <div class="prompt"><div><b>Write an ID card for my product</b><button type="button" data-copy>Copy text</button></div><pre>Here are six photos of one product. Write its ID card.
 
 Part 1, five short lines: type, shape and size, material, colors in order (row by row, left to right), hardware.
@@ -57,11 +57,11 @@ Part 3, &quot;Never add&quot;: things that similar products often have and this 
 
 Maximum 90 words in total. Plain words and no advertising language.
 Ask me about anything that you can't see clearly. Don't guess.</pre></div>
-<p>For the Ninepatch, part 2 says: *left buckle brass, right buckle black. Middle patch always mustard. Seams don’t line up perfectly.* And part 3: *no logo, no side pockets, no zipper on the front.*</p>
+<p>For the Ninepatch, part 2 says: <em>left buckle brass, right buckle black. Middle patch always mustard. Seams don’t line up perfectly.</em> And part 3: <em>no logo, no side pockets, no zipper on the front.</em></p>
 <p>I think part 3 does more than the rest. Backpacks have side pockets. It’s what backpacks do. If you don’t forbid them, they’ll grow.</p>
 <h2 id="step-3-always-go-back-to-the-original">Step 3: Always go back to the original</h2>
 <p>Here’s the rule that ends the telephone game.</p>
-<p><b>Never make a picture from a picture.</b> Each new image starts from the reference kit, not from the last good result. Even if the last one is gorgeous. *Especially* then.</p>
+<p><b>Never make a picture from a picture.</b> Each new image starts from the reference kit, not from the last good result. Even if the last one is gorgeous. <em>Especially</em> then.</p>
 <p>I know why people do it. You’ve got a great scene in a train station, and you only want it to rain. So you say “now make it rain” and keep going, eight messages deep. Each round, the product gets painted again.</p>
 <p>If you really want to keep the scene, then give both: the scene as one picture, and the kit again next to it.</p>
 <div class="prompt"><div><b>New scene, same product</b><button type="button" data-copy>Copy text</button></div><pre>Images 1 to 6 are my product. They're the truth. Image 7 is only for the place and the light.
@@ -80,7 +80,7 @@ Nine patches in the right order, one brass buckle, one black buckle.
 <ul><li><b>New background, same angle.</b> Nearly always works.</li><li><b>New light.</b> Watch the colors. In evening light, mustard may look orange, and that’s okay. It’s not okay at noon.</li><li><b>Someone holding or wearing it.</b> Hands cover things, and then the AI invents what’s behind.</li><li><b>New angle.</b> That’s the hard one. Only ask for angles that are in your kit. If you haven’t photographed the bottom, don’t ask for the bottom.</li></ul>
 <h3 id="the-cheat-that-works-every-time">The cheat that works every time</h3>
 <p>If the product must be exact, don’t let the AI paint it at all.</p>
-<p>Cut the backpack out of a *real* photo. Let the AI make only the empty scene, with the light from the same side. Then lay the cutout on top and add a shadow. Your product is now a photo, so it’s 100% right, because it’s the real one.</p>
+<p>Cut the backpack out of a <em>real</em> photo. Let the AI make only the empty scene, with the light from the same side. Then lay the cutout on top and add a shadow. Your product is now a photo, so it’s 100% right, because it’s the real one.</p>
 <p>It doesn’t work for a person wearing it. But for shelves, benches, tables and floors, it’s what I’d use for the most important ads.</p>
 <div class="prompt"><div><b>An empty stage for a real cutout</b><button type="button" data-copy>Copy text</button></div><pre>Make a scene without any product in it.
 
@@ -115,7 +115,7 @@ Count, don't estimate. If something's hidden behind a hand or cut off, write &qu
 <ul><li><b>Product page and Shopping ads:</b> exact. Use real photos.</li><li><b>Ads where the product is big:</b> as exact as you can. This is where people make up their mind.</li><li><b>Ads where it’s small, in a scene:</b> colors and shape have to be right. Nobody counts seams at 60 pixels.</li><li><b>A drawing or a joke picture:</b> relax.</li></ul>
 <p>The line that I wouldn’t cross: if a customer could order because of something that isn’t there, it’s wrong. A side pocket for the water bottle, for example. “I bought it for the pocket” is a fair complaint.</p>
 <h2 id="13-tools-that-try-to-keep-it-the-same">13 tools that try to keep it the same</h2>
-<p>I went through what each company says about references, limits and prices. I haven’t made the Ninepatch in all of them, and I’d be careful with anybody who tells you that one of them *always* gets it right. Give your two favorites the same kit and the same prompt, and count.</p>
+<p>I went through what each company says about references, limits and prices. I haven’t made the Ninepatch in all of them, and I’d be careful with anybody who tells you that one of them <em>always</em> gets it right. Give your two favorites the same kit and the same prompt, and count.</p>
 <ul><li><a href="#gemini">Gemini (Nano Banana 3)</a></li><li><a href="#gptimage">GPT Image (OpenAI)</a></li><li><a href="#flux">FLUX (Black Forest Labs)</a></li><li><a href="#ideogram">Ideogram</a></li><li><a href="#krea">Krea</a></li><li><a href="#openart">OpenArt</a></li><li><a href="#comfy">Comfy</a></li><li><a href="#flair">Flair</a></li><li><a href="#claid">Claid</a></li><li><a href="#photoroom">Photoroom</a></li><li><a href="#figmaweave">Figma Weave</a></li><li><a href="#runway">Runway</a></li><li><a href="#mango">Punchy Mango</a></li></ul>
 <h2 id="upload-references-and-ask">Upload references and ask</h2>
 <section class="tool" id="gemini"><h3><img src="/blog/img/logos/gemini.webp" alt="" width="36" height="36" loading="lazy">1. Gemini (Nano Banana 3)</h3>

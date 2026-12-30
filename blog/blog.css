@@ -58,6 +58,7 @@ header nav a:hover,header nav a[aria-current]{text-decoration:underline;text-dec
 article{min-width:0;max-width:740px;overflow-wrap:break-word}
 article>p,.tool>p{margin-top:18px;text-wrap:pretty}article>p:first-child{margin-top:0}
 article b{color:var(--ink);font-weight:600}
+article em{font-style:italic}article blockquote{margin:18px 0 22px;padding:4px 0 4px 20px;border-left:4px solid var(--deep)}article blockquote p+p{margin-top:8px}
 article p a,article li a,.tb a{text-decoration:underline;text-decoration-color:var(--deep);text-decoration-thickness:2px;text-underline-offset:3px}
 article h2{margin-top:64px;font-size:clamp(28px,3.4vw,36px);font-weight:600;letter-spacing:-.045em;line-height:1.12}
 article h3{margin-top:40px;font-size:24px;font-weight:600;letter-spacing:-.035em;line-height:1.2}

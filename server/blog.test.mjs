@@ -20,6 +20,8 @@ test('the blog, its posts, pictures and sitemap are on the web, and its sources 
     assert.equal(res.status, 200, slug); assert.match(res.headers.get('content-type'), /text\/html/);
     assert.ok(front.includes(`href="/blog/${slug}"`) && map.includes(`/blog/${slug}<`), `${slug} is listed`);
     assert.ok(html.match(/<section class="tool"/g).length >= 11, `${slug} has 11 tools or more`);
+    const said = html.replace(/<(script|style|pre|code)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, '');
+    assert.doesNotMatch(said, /\*\S[^*\n]{0,80}\*|^\s*&gt; /m, `${slug} shows its marks`);
     const ids = new Set([...html.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]));
     for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.has(id), `${slug} #${id}`);
     for (const [, src] of html.matchAll(/(?:src|href)="(\/(?:blog\/(?:img|blog\.)|fonts|logo)[^"]*)"/g)) seen.add(src);

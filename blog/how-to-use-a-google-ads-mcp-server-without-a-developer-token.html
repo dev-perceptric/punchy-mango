@@ -38,7 +38,7 @@
 <p>Now the approval belongs to a <b>Google Cloud project</b>. That’s the thing in Google’s developer console that a program signs in with. Google looks at which project is calling, and what that project is allowed to do. That’s all.</p>
 <p>Here’s what it means in practice, from <a href="https://developers.google.com/google-ads/api/docs/api-policy/developer-token" rel="nofollow noopener" target="_blank">Google’s own page about it</a>:</p>
 <ul><li><b>New users don’t need a token,</b> and they don’t need a manager account either.</li><li><b>Old software that still sends one keeps working.</b> Google ignores it. In some future version, sending one will cause an error, so developers should take it out at some point.</li><li><b>Existing access moved over by itself</b> to the Cloud projects that had been using the token in the 90 days before.</li><li><b>There’s one exception.</b> Google’s App Conversion Tracking API still uses a developer token. If you’re here to ask ChatGPT about your campaigns, that’s not you.</li></ul>
-<p>So the question isn’t “how do I get a token?” any more. It’s <b>”whose Cloud project am I using?”</b> And there are only two answers: somebody else’s, or your own.</p>
+<p>So the question isn’t “how do I get a token?” any more. It’s <b>“whose Cloud project am I using?”</b> And there are only two answers: somebody else’s, or your own.</p>
 <h2 id="way-1-use-a-tool-that-brings-its-own-access">Way 1: Use a tool that brings its own access</h2>
 <p>This is the right one for nearly everyone. A company runs the MCP server, its project has Google’s approval, and you just sign in. (An MCP server is what lets ChatGPT or Claude get to your ad account.)</p>
 <p>You need three things, and none of them are technical:</p>

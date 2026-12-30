@@ -38,7 +38,7 @@
 <p>Keep that last sentence in mind. It’ll come back.</p>
 <h2 id="minutes-0-to-15-do-the-sales-exist">Minutes 0 to 15: Do the sales exist?</h2>
 <p>Open your shop and Ads Manager next to each other. Same dates, same time zone. Compare the number of orders.</p>
-<p>They’ll never match exactly. Meta counts people who saw or clicked an ad and bought later, and you can choose the window for that in the ad set. A shop just counts orders. So a gap is normal. But if Meta says it sold *more than you sold in total*, something’s broken.</p>
+<p>They’ll never match exactly. Meta counts people who saw or clicked an ad and bought later, and you can choose the window for that in the ad set. A shop just counts orders. So a gap is normal. But if Meta says it sold <em>more than you sold in total</em>, something’s broken.</p>
 <p>The usual reason is counting double. A lot of shops send each purchase twice, once from the browser with the pixel and once from the server with the Conversions API. That’s fine, and Meta even likes it. But both have to carry the same event name and the same event ID, so Meta can see that it’s one sale. If the ID is missing on one side, every pair of socks gets sold twice.</p>
 <p>Here’s how you look:</p>
 <ol><li><b>Open Events Manager</b> and choose your data source.</li><li><b>Go to Test events,</b> enter your website’s address and open it from there.</li><li><b>Buy something.</b> Really, all the way to the thank-you page. (You can refund yourself.)</li><li><b>Watch the purchase come in.</b> You should see the browser and the server version, with one of them marked as deduplicated.</li></ol>
@@ -87,7 +87,7 @@ Don't tell me to turn off an ad with fewer than [number] clicks.</pre></div>
 <h2 id="the-mistake-that-ai-makes-in-every-facebook-audit">The mistake that AI makes in every Facebook audit</h2>
 <p>It’ll look at your results by placement and say: “Instagram Stories costs $19 per sale and Feed costs $14. Turn off Stories.”</p>
 <p>Sounds smart. Often it’s wrong.</p>
-<p>Meta spreads your budget to get the most sales in total. The $14 is an average. The *next* sale in Feed might have cost $25, and that’s why some of the money went to Stories. If you turn off Stories, that money goes to Feed and buys the expensive sales. It’s called the breakdown effect, and Meta has a help page about it.</p>
+<p>Meta spreads your budget to get the most sales in total. The $14 is an average. The <em>next</em> sale in Feed might have cost $25, and that’s why some of the money went to Stories. If you turn off Stories, that money goes to Feed and buys the expensive sales. It’s called the breakdown effect, and Meta has a help page about it.</p>
 <p>So put this into your prompt, word for word if you like: “Don’t suggest turning off a placement, age group or gender because its average cost is higher.”</p>
 <h2 id="minutes-40-to-50-the-stuff-that-got-switched-on">Minutes 40 to 50: The stuff that got switched on</h2>
 <p>Open one of your busy ads and look at what Meta is allowed to do with it. Advantage+ creative can touch up pictures, add backgrounds, change the text for different people and so on. Some of it can be on by default, and you’re able to turn each one off.</p>
