@@ -3,233 +3,279 @@ title: 11 best AI TikTok ad generators in 2027
 keyword: ai tiktok ad generator
 kind: Best tools
 live: 2027-02-04T02:09:00Z
-desc: 11 AI TikTok ad generators, sorted by where your idea comes from. Real prices, the free one from TikTok, what has to be labeled, and what each gets wrong.
+desc: Compare 11 AI TikTok ad generators by input, video type, publishing options, watermarks and price, and learn TikTok's rules for music and AI labels.
 ---
-A TikTok ad has a sad little life. It's born on a Monday, it does great until Thursday, and by the next weekend everybody's seen it and nobody cares.
+TikTok ads wear out quickly. A video that performs well this week may need a replacement soon, so advertisers need a steady supply of new openings, versions and formats.
 
-So the real question isn't "which AI makes a good TikTok?" It's "which AI helps me make the *next* one, and the one after that, without me losing my mind?"
+AI TikTok ad generators shorten that work. Many of them use the same video models in the background, which means the picture quality alone won't help you decide. The larger differences are in what you start with, how much you can edit, and whether the tool also publishes the ad.
 
-I've been reading price pages for a good while now, and I keep seeing the same split. The tools aren't really different in the video they make, since many of them use the same models underneath. They're different in where the *idea* comes from. Some start with your product page. Some with a trend. Some with an ad that already worked. And one starts with whatever you've got on your phone.
+This guide compares 11 tools and explains TikTok's requirements for music and AI-generated content. The information comes from the providers' product and pricing pages, as published in December 2026.
 
-That's how I've put these 11 in order. Pick the one that has the part you're missing.
+## What is an AI TikTok ad generator?
 
-## What a TikTok ad needs from a tool
+It's a tool that turns a product page, photo, text, existing ad or raw recording into a vertical video for TikTok. Depending on the product, it writes the script, generates scenes or presenters, adds voice, captions and music, and sends the result to TikTok.
 
-Not much, but it needs all of it:
+Look for these capabilities:
 
-- **Upright video, 9:16.** Everything here can do that.
-- **Something in the first second or two.** Not a logo. I'm begging you.
-- **Sound that's allowed.** A business can't grab the song of the week. TikTok has a Commercial Music Library for that, or you use sound that the tool made and that you've got the rights for.
-- **A label when it's AI.** If there's a realistic person, voice or scene in it that isn't real, TikTok wants it labeled.
-- **Speed.** Five versions by lunch, or you'll be tired of your ad before your viewers are.
+- **Vertical output:** 9:16 video that leaves room for TikTok's buttons and caption.
+- **Several openings:** the first two seconds decide whether people continue watching, so you should be able to change them without rebuilding the ad.
+- **Commercially cleared sound:** business accounts can't use every popular song in an ad.
+- **Editing:** you need to correct text, cuts and product details.
+- **Export without a watermark:** some free plans add one.
+- **Publishing:** a direct connection to TikTok Ads Manager saves an upload.
 
-And one thing for the technical side. Since the start of 2027, tools that connect to TikTok through its official door can only make *new* sales, app and lead campaigns as Smart+, which is TikTok's automatic type (search campaigns are different). So if a tool says "launches on TikTok" and you see "Smart+", that's why.
+## TikTok's rules to know first
 
-## The test: a sweater shaver
+- **AI label:** TikTok requires a label on AI-generated content that shows realistic people, voices or scenes. TikTok's own Symphony tools add it automatically. With other tools, check it when you upload.
+- **Music:** use TikTok's Commercial Music Library or sound for which your tool grants commercial rights.
+- **Testimonials:** an AI presenter can explain or demonstrate a product. It must not pretend to be a customer who bought it.
+- **Campaign type:** since January 1, 2027, tools that connect through TikTok's Marketing API create new sales, lead and app campaigns as Smart+, except for search campaigns. Campaigns for traffic, reach or video views can still be set up manually.
 
-I need something with a satisfying before and after. Here: a little machine that shaves the fuzzy balls off your sweater. $22, charges by USB, makes a noise like an angry bee.
-
-It's pure TikTok. You watch it eat the fuzz, you can't look away, and three days later you own one.
-
-::: prompt Five openings for the sweater shaver
-Product: a USB sweater shaver, $22. It removes the little fuzz balls from wool.
-What's true: it takes a few minutes per sweater, you empty a small container, it's a bit loud.
-
-Write 5 openings for a TikTok ad, 2 seconds each. For each one: what we see, what we hear, 5 words on the screen at most.
-- one starts with the container full of fuzz
-- one starts with the sound only
-- one starts with a person being caught in an old sweater
-- one looks like a mistake
-- one is completely silent
-No claims like "looks new forever". No fake customers.
-:::
-
-Please film the real shave with your phone, whatever you use for the rest. An AI makes any sweater perfect. People want to see *yours* do it.
-
-All 11 at once:
+## 11 best AI TikTok ad generators in 2027
 
 ::: names
 :::
 
-Everything I say about them is from their own pages. I haven't made the sweater ad eleven times, so take the "how" lines as my plan and not as a diary.
+| Tool | Best for | Starting price | You start with |
+|---|---|---|---|
+| TikTok Symphony | Free TikTok-only ads | Free | Link, text or existing ad |
+| Pippit | TikTok Shop sellers | Free, then $168 a year | Link, photos or a trend |
+| Creatify | Product and presenter ads | $15 a month | Product link or photo |
+| Revid | Trend-based channels | $39 a month | Existing viral videos |
+| Zebracat | Automated organic posts | $39 a month | Website, script or photo |
+| AdsTurbo | Versions of a proven ad | $8.90 for a credit pack | Finished ad |
+| Predis.ai | Ads plus competitor research | $45 a month | Link, text or image |
+| TopView | Access to many models | $36 a month | Text, photos or a reference |
+| Punchy Mango | Video and campaign in a chat | Free, then $29 a month | Text or image |
+| CapCut | Manual editing | Free, then $19.99 a month | Your own recordings |
+| invideo | Editing long recordings | $20 a month | Footage, script or text |
 
-## Start from your product page
+## For ads from a product page
+
+These tools need little more than a link or photo and suit online stores.
 
 ::: tool tiktoksymphony
-best: Zero dollars, made by the people who own the place
-how: Pasting the shop link and looking for one opening that I hadn't thought of
-Symphony Creative Studio is TikTok's own, and it's free with a TikTok for Business account. Give it a link and it makes videos with a script, music and a presenter if you want one. It can also freshen up an old ad with a new start.
-AI content gets its label by itself, and the video can go right over to Ads Manager. Both save you a step that people forget.
-The videos are... polite. You can feel that nobody was in danger of being fired for a joke.
-+ Costs nothing
-+ Label and music are sorted out
-- Hard to look different with it
-- Only for TikTok, so don't expect a Pinterest version
-overall: Overall, always do this one first. It's free, and you'll know what "average" looks like.
+best: Advertisers who want a free tool that follows TikTok's rules
+Symphony Creative Studio is TikTok's own AI tool for ad videos. It's free with a TikTok for Business account and generates videos with scripts, licensed music and optional AI presenters.
+You enter a product link or a short description and receive several drafts. It can also add a new opening or different music to an existing ad, which is a quick way to test whether the first seconds are the weak point. The AI label is added automatically, and finished videos can be sent to TikTok Ads Manager. The drafts tend to follow common patterns, so revise the script and add your own recordings where possible.
+* **Link to video:** creates several versions from a product page.
+* **New openings:** replaces the first seconds of an existing ad.
+* **AI presenters:** speak the script in the finished video.
++ **Free of charge:** you don't need an additional subscription.
++ **Compliance included:** the label and business music are handled for you.
++ **Direct transfer:** no download and upload between tools.
+- **Made for TikTok:** other ad platforms need a different tool.
+- **Generic drafts:** competitors can produce very similar ads.
+overall: Symphony is the logical first step for every TikTok advertiser. Move to a paid tool when you need a more distinctive style or videos for other platforms.
 :::
 
 ::: tool pippit
-best: Shops that sell inside TikTok
-how: Product link in, video out, scheduled for Tuesday
-Pippit belongs to the same family as TikTok and CapCut, and it lists TikTok Shop, TikTok Ads and TikTok Live on its homepage. You can turn a link, a file or some photos into a video, or show it a trending video and ask for the same mood with your product.
-Free gets you some credits every day. Starter is listed at $168 for a year, and takes off the watermark. It's often on sale, so don't pay the big number without looking twice.
-It has clips and music that are cleared for business use, and it can post for you and show how things did.
-+ Knows TikTok's shop side
-+ Try it daily for free
-- Yearly payment is what the page pushes
-- Watermark until you pay
-overall: Overall, if TikTok Shop is your main street, open this door first.
+best: TikTok Shop sellers who need product videos and posts
+Pippit is a marketing content tool from the company group behind CapCut and TikTok. It turns links, photos and files into videos and images, and also covers avatars, posters and scheduled publishing.
+For TikTok, you can refer to a trending video and ask Pippit to use its structure for your product with new content. It also connects to TikTok Shop and other marketplaces, so it can create videos for many product listings. The library contains clips and music cleared for business use. Free users receive daily credits, but exports have a watermark. The Starter plan is listed at $168 a year and is often on sale.
+* **Trend reference:** adopts the script structure and mood of a sample video.
+* **Batch creation:** produces videos from several product listings.
+* **Photo avatars:** three are free and speak more than 30 languages.
++ **Close to TikTok's store functions:** suited to sellers with many products.
++ **Cleared media:** reduces the work of checking music rights.
++ **Regular free credits:** you can test it over several days.
+- **Annual billing:** the pricing page focuses on yearly plans.
+- **Watermark on the free version:** you need a paid plan for clean ads.
+overall: Pippit fits stores that publish and sell on TikTok every week. For a single campaign, Symphony is cheaper.
 :::
 
 ::: tool creatify
-best: From one product photo to an ad that's ready to launch
-how: Photo of the shaver, one line of text, three shots back
-Creatify's product video tool takes a single photo, plans the shots, shows you a first frame and then makes the clip. It has 300 AI actors on the small plan and lots of templates, and the finished thing can be launched to TikTok or Meta from there.
-Standard is $15 a month with 55 credits. By its own table that's seven clips of 5 seconds with Kling 4.0, or 11 presenter videos of 15 seconds. So it's a handful, and not a factory.
-There's a template style called "UGC review". Be careful there. A made-up person can show your shaver, but can't review it.
-+ $15 is an easy start
-+ It launches, too
-- 55 credits are gone in a weekend
-- You'll want Pro ($55) if it works
-overall: Overall, the best balance of price and result for one product.
+best: Turning one product link into presenter and product videos
+Creatify specializes in AI-made video ads. It creates scripts, product scenes and presenter videos and can launch them on TikTok, Meta and Google. An AI agent called Max also researches competitors and monitors results.
+You paste a product link, check the script and select an actor and a template. The product video function starts with a single photo and shows the first frame before it renders the clip, so you can stop a faulty scene early. The $15 Standard plan includes 55 credits. According to Creatify's own table, that covers about seven 5-second Kling 4.0 clips or 11 presenter videos of 15 seconds.
+* **URL to video:** writes a script and assembles a video from a product page.
+* **AI actors:** the Standard plan includes 300, and Pro raises that to 1,500.
+* **Ad templates:** more than 200 formats for different messages.
+* **Direct launch:** sends finished ads to connected ad accounts.
++ **Low entry price:** a complete presenter ad is possible for $15.
++ **Preview before rendering:** helps you avoid wasted credits.
++ **Approval required:** Max doesn't change campaigns without your confirmation.
+- **Few credits on Standard:** regular testing requires Pro for $55.
+- **Template names need care:** a "UGC review" with an AI actor isn't a real review.
+overall: Creatify is a good all-round option for small stores that need a few TikTok ads a month. High-volume testing is cheaper with AdsTurbo once you have a successful ad.
 :::
 
-## Start from a trend
+## For ideas from trends
+
+Both products were developed for organic channels. They're useful if you publish regularly and turn the best posts into ads.
 
 ::: tool revid
-best: People who also post, and don't only advertise
-how: Looking up what "satisfying" videos are doing this week, then making mine
-Revid collects videos that went well, more than three million of them, and explains why they worked. Then you make your own version. It can post to TikTok for you, look at the numbers and keep going by itself.
-Hobby is $39 a month. The publishing and the statistics come with Growth, which is listed at $99 but is often sold for much less.
-Think of it as a machine for a channel. The ads are a side effect: whatever does well as a normal post, you put money behind.
-+ Ideas from real videos and not from a list of tips
-+ It learns from your own posts
-- Built for creators more than for shops
-- "Viral" is a word, not a feature
-overall: Overall, good if you want to grow an account *and* sell something.
+best: Brands that build a TikTok channel and promote its best videos
+Revid creates short videos from text, links, audio or existing content. It also analyzes successful videos, publishes to TikTok, Instagram, YouTube and X, and evaluates the results of your own posts.
+Its database contains more than three million viral videos. You choose one, see how it's structured and create a version with your own subject. That gives you tested formats without copying the content. The Hobby plan at $39 a month is limited to creation. Publishing, statistics and automatic workflows start with Growth, listed at $99 and often discounted. Revid doesn't manage ad campaigns, so you promote a video separately in TikTok.
+* **Viral video database:** explains the structure of successful posts.
+* **Auto-Mode:** creates and publishes a series on schedule.
+* **Post statistics:** show which formats work for your channel.
++ **Research included:** you find ideas and create videos in one tool.
++ **Broad input options:** articles, scripts, music and links work as a source.
++ **Useful before paid ads:** organic results show which topic deserves a budget.
+- **Growth needed for publishing:** the cheaper plan covers only production.
+- **Creator focus:** product accuracy and ad accounts play a smaller role.
+overall: Revid suits brands that take organic TikTok seriously. If you only need ads for a product, choose Creatify or Symphony.
 :::
 
 ::: tool zebracat
-best: Letting something else run the channel for a while
-how: Giving it the website and checking its three ideas each Monday
-Zebracat does the same loop, find, make, post, learn, but it starts with your website. It looks at your niche, picks videos that work, makes yours and puts it on TikTok, Instagram or YouTube.
-Cat Mode (yes, the plans are cats) is $39 a month for 15 videos and one brand. Super Cat is $99 for 40, and you can have a digital copy of yourself.
-I'd never leave a brand on autopilot. Watch each video before it goes out. One wrong claim about wool and you've got 200 knitters in the comments, and they're *not* gentle people.
-+ Fifteen videos are enough for a calm start
-+ The plans have names I can remember
-- Autopilot needs a grown-up in the car
-- The cheaper plan is for one brand
-overall: Overall, helpful for people who never get around to posting.
+best: Producing a fixed number of short videos each month
+Zebracat generates complete videos with scenes, voiceover, captions and music. It starts from a website, script, idea or photo and can publish to TikTok, Instagram and YouTube.
+It selects a video model for each scene, shows current trends in your niche and tracks the performance of your posts. In contrast to Revid, its plans state a number of videos: Cat Mode costs $39 a month for 15 and Super Cat $99 for 40. That makes planning simple if you post three or four times a week. Review each video before it's published, because the script may contain a claim about your product that isn't correct.
+* **Complete videos:** combines scenes, speech, text and sound.
+* **Trend feed:** shows what is currently popular in your area.
+* **Automatic publishing:** posts to three platforms.
++ **Easy to budget:** you know how many videos are included.
++ **Little preparation:** a website or script is sufficient.
++ **Access to current models:** available from the first plan.
+- **One brand on Cat Mode:** agencies need a higher plan.
+- **No ad management:** campaigns must be set up in TikTok.
+overall: Zebracat is useful for small brands that want regular posts with limited effort. It's less suitable when each frame has to show a product exactly.
 :::
 
-## Start from an ad that already works
+## For new versions of existing ads
+
+Use these tools when you already know what works or want to see what competitors do.
 
 ::: tool adsturbo
-best: Twenty versions of one good ad
-how: Same bee noise, same ending, other sweaters
-You've got one ad that's doing well. AdsTurbo's Video Mashup keeps the voice and changes the pictures, up to 100 times, for about 30 cents each. That's precisely the medicine for the sad Thursday.
-It also has a tool to rebuild somebody else's ad with your product. Learn from the timing, and leave their faces, their jokes and their music alone.
-You can buy a credit pack without a plan, $8.90 for 500 when I looked, and it's good for two years. The Creator plan is $39 a month.
-+ Makes a good ad last longer
-+ No monthly plan necessary
-- It's only as good as the first ad
-- 100 versions of a weak ad are 100 weak ads
-overall: Overall, the second tool you buy, and never the first.
+best: Extending the life of a successful video ad
+AdsTurbo is an AI video engine for performance marketers. It generates new ads, analyzes existing ones and rebuilds the structure of an ad for another product. It also offers more than 300 AI actors.
+Its Video Mashup is the most relevant function here. It keeps the voiceover of a successful ad and replaces the visuals, for up to 100 versions at around $0.30 each. Because it reuses your footage, the cost is far below that of newly generated scenes. Start with about five clearly different versions. Credit packs cost $8.90 for 500 credits, remain valid for two years and don't require the $39 monthly Creator plan.
+* **Video Mashup:** creates versions from one ad or a set of talking clips.
+* **Ad breakdowns:** show the timing and structure of existing ads.
+* **Video generator:** offers 16 models for new scenes.
++ **Low cost per version:** suited to frequent creative tests.
++ **No subscription required:** credit packs are open to all users.
++ **Failed videos are refunded:** technical errors don't use up credits.
+- **Needs a good original:** weak ads don't improve through new cuts.
+- **Copying risk:** never reuse another brand's faces, music or footage.
+overall: AdsTurbo is the best value once you have a proven ad. Without one, begin with Symphony or Creatify.
 :::
 
 ::: tool predis
-best: Seeing what the other sweater people are up to
-how: Checking three competitors, then making an answer
-Predis.ai can look through your competitors' posts and show what got attention. Core comes with 60 of those checks a month. Then it makes videos, UGC-style clips and pictures from a line of text or your product.
-Core's normal price is $45, and I saw it at $32. You get 1,300 credits, one brand, and publishing to 10 channels, but no automatic posting. Three free days to start, with a card.
-It's a bit of everything, and more a social media tool than an ad machine.
-+ Competitors and creation in one place
-+ Also does the boring everyday posts
-- Three days are short, so plan them
-- Automatic posting costs extra (the next plan)
-overall: Overall, for one person who does all of the social media alone.
+best: Small teams that want competitor research and content creation together
+Predis.ai creates video ads, UGC-style clips, images and social posts from a product link, a photo or text. It also schedules content and reports how it performed.
+For TikTok ads, its competitor analysis is a useful starting point. You select accounts, look at the content that received the most response and use the findings for your own script. Core includes 60 of these checks a month, 1,300 credits, one brand and publishing to 10 channels. The regular price is $45 a month, although it's often reduced. The trial lasts three days and requires a card, so prepare your product material before you start it.
+* **Competitor analysis:** compares topics and formats of other accounts.
+* **Product link to ad:** writes the script and adds a voiceover.
+* **Brand kit:** applies your logo, colors and fonts.
++ **Research and production linked:** findings lead directly to a new draft.
++ **Covers daily posts:** one tool for ads and organic content.
++ **Many languages:** voiceovers can be adapted for other markets.
+- **Short trial:** three days are hardly enough for a proper test.
+- **Automatic posting costs more:** it isn't part of Core.
+overall: Predis.ai suits small teams that manage social media and simple ads together. Specialists who only need ad versions will get more from AdsTurbo.
 :::
 
-## Start from a wild idea
+## For generated scenes and campaigns
 
 ::: tool topview
-best: The shot that you can't film
-how: A sheep, looking at the shaver, a bit worried
-Sometimes you need two seconds of something impossible. TopView has nearly all the well-known video models, plus talking avatars and product clips, so you can try the sheep three times with three models.
-Plus is $36 a month with 100 credits. They count that as 142 seconds with Seedance 2.5. Paying for the whole year brings that down a lot, and there seems to be a sale for each season.
-Use it for the opening, then cut to your real sweater. The joke gets them in, and the proof sells the thing.
-+ Models for each kind of madness
-+ It tells you the seconds, so you can plan
-- Prices that change like the weather
-- Easy to spend credits on fun
-overall: Overall, great for hooks. The rest of the ad you'd better film.
+best: Trying several video models for one opening scene
+TopView is a broad AI video platform. It offers current video and image models, talking avatars, product clips and a function that recreates the style of a reference video.
+It's helpful when a scene can't be filmed, for example an unusual setting or a complex camera movement. You can enter the same prompt in several models and use the best result for the first two seconds, followed by real footage of the product. The Plus plan costs $36 a month and includes 100 credits. TopView translates that into 142 seconds of Seedance 2.5 video, which makes the cost easier to estimate. Yearly plans are much cheaper, but discounts change often.
+* **Model selection:** includes Seedance, Kling, Muse Video and others.
+* **Product avatars:** show an AI person with your product.
+* **Video remake:** transfers a style or structure to new content.
++ **Wide choice:** you can compare models without several subscriptions.
++ **Cost shown in seconds:** useful for planning a batch.
++ **Suitable for effects:** creates scenes that would be expensive to film.
+- **Changing offers:** compare the regular price and the billing period.
+- **Failed attempts cost credits:** complex scenes often need several tries.
+overall: TopView is a good addition for advertisers who need striking openings. For simple product demonstrations, a phone recording is cheaper and more credible.
 :::
 
 ::: tool mango
-best: Going from the sheep to a paused TikTok campaign
-how: One chat for the clip, the caption, the budget and the yes
-Punchy Mango works in ChatGPT, Claude and Cursor (now Grok Build). You ask for the clip there, it says the price (from $0.30 for 5 seconds), and you decide. It makes the voice, the bee noise or a small song as well.
-Then it can build the TikTok campaign. Sales and leads go in as Smart+, and for traffic, reach or video views you have the normal kinds. It's paused at the beginning, and there's a daily limit of $50 per ad account until you raise it yourself. Later you ask how it's going, and it tells you.
-It won't find trends for you, and it has no templates. TikTok ads need a finished video, and there's no editor in it, so you'd put your real shave and the sheep together in CapCut first.
-+ One place from idea to results
-+ Nothing is spent without your yes
-- No trend library
-- Cutting happens somewhere else
-overall: Overall, for people who find Ads Manager scarier than making the video.
+best: Making a clip and preparing the TikTok campaign in one conversation
+Punchy Mango is an agent for paid advertising inside ChatGPT, Claude and Cursor (now Grok Build). It manages ads on TikTok and nine other platforms and generates images, video, voice and music.
+You describe the scene, and it states the price before it starts, from $0.30 for a five-second clip. With the finished video, it can create a paused TikTok campaign: sales and lead campaigns as Smart+, or traffic, reach and video views. You approve the campaign before it's created and can later ask for results by ad. It has no video editor and no trend library. If you want to combine generated scenes with your own footage, do that in CapCut first.
+* **Clip generation:** offers several video models with a price per clip.
+* **TikTok campaign setup:** creates one ad group with one ad and adds more later.
+* **Results in the chat:** shows spend, clicks and cost per result.
++ **Fewer transfers:** the finished video goes directly into the campaign.
++ **Pay per clip:** creative costs are visible before you confirm.
++ **Protected budget:** new campaigns are paused, with a daily limit per ad account.
+- **No editing timeline:** cuts and captions need another tool.
+- **No templates or trends:** you have to bring the idea.
+- **Tracking required for sales:** a TikTok pixel must be installed.
+overall: Punchy Mango suits small advertisers who want production and campaign setup in one place. Creative teams that need templates or detailed editing should choose Creatify or CapCut.
 :::
 
-## Start from your phone
+## For your own recordings
+
+Real product footage is often the most convincing part of a TikTok ad. These tools help you finish it.
 
 ::: tool capcut
-best: Your own ten seconds of proof
-how: One long take of the fuzz, cut into five ads
-I nearly left it out because everybody already knows it. But CapCut is still where most good TikTok ads are finished. You cut, you caption, you add the text, you copy the project and change the start.
-Free is enough for that. Pro is $19.99 a month with 1,200 AI credits, and now has video models in it too.
-If you only take one thing out of this post: real shave, real sound, big text, CapCut. You'd be ahead of a lot of people with expensive subscriptions.
-+ Free, quick, on your phone
-+ Copying a project takes a second
-- You're the one with the ideas
-- Its trendy templates are everywhere
-overall: Overall, whatever else you choose from this list, have this next to it.
+best: Editing real footage into TikTok ads for little money
+CapCut is a video and photo editor for phone, desktop and browser. It provides cutting, captions, effects, background removal and synthetic voices in more than 40 languages, along with AI models for new clips.
+You film the product, cut the scenes and add text and captions in a vertical project. To test openings, copy the project and replace only the first two seconds. The free version is sufficient for this. Pro costs $19.99 a month and includes 1,200 AI credits, while CapCut shows the final price after you sign in. Its regular music library isn't automatically cleared for ads, so use TikTok's commercial library.
+* **Automatic captions:** create, translate and style on-screen text.
+* **Project copies:** make it easy to produce several openings.
+* **AI video models:** generate extra scenes on paid plans.
++ **Full control:** you decide on every cut and caption.
++ **Good free version:** enough for short product ads.
++ **Works on all devices:** projects can be edited on a phone or computer.
+- **Manual work:** it won't plan the ad for you.
+- **Mixed free and paid features:** check which effects need Pro before you finish.
+overall: CapCut is the best addition to almost every tool in this list. Choose it on its own if you can film the product and have time to edit.
 :::
 
 ::: tool invideo
-best: Four minutes of messy filming, and no patience
-how: "Find every moment where fuzz comes off, and make 15 seconds out of it"
-invideo turned into an editor that you talk to. You upload what you've filmed, it watches it and remembers what's where, and then you say what you want. It does the cut on a real timeline, and you can take over.
-Starter is $20 a month with 400 credits for one person. It has the lighter helper and not all of the models. Plus is $60.
-For a 10-second ad that's a big machine. For somebody who films long and hates cutting, it's a relief.
-+ You describe the edit, you don't do it
-+ Still a proper timeline underneath
-- Starter leaves out the better models
-- The website is full of countdowns
-overall: Overall, for messy filmers. I know who I am.
+best: Cutting longer recordings by describing the edit
+invideo is an AI-assisted video editor with a multitrack timeline. Its agent reviews uploaded footage, remembers what each clip contains and follows written editing instructions. It also generates scenes with current video models.
+This helps when you have several minutes of product footage and need a short ad. You describe the desired sequence, let the agent make the first cut and adjust details on the timeline. Timeline editing doesn't use credits and is included in every plan. Starter costs $20 a month for one person with 400 credits. A five-second Seedance 2.6 clip at 720p uses about 59 of them, so the plan suits editing more than generating.
+* **Footage search:** finds scenes by description.
+* **Written instructions:** apply one change to many clips.
+* **Team editing:** lets several people work on a project at once.
++ **Saves cutting time:** particularly with long, unsorted recordings.
++ **Manual control remains:** you can take over at any frame.
++ **Editing without credit costs:** revisions of your own footage don't add up.
+- **Generated scenes are expensive:** 400 credits are used quickly.
+- **More than some ads need:** a simple 10-second cut is faster in CapCut.
+overall: invideo is a good fit for teams with a lot of footage and little time for editing. For short clips from a phone, CapCut is sufficient.
 :::
 
-## A week with the shaver
+## How to choose a TikTok ad generator
 
-If I had to do it with little money, my week would go like this:
+- **Start with your material:** use Symphony or Creatify for a product page, AdsTurbo for a successful ad, and CapCut or invideo for your own footage.
+- **Calculate the cost per usable video:** divide the plan price by the number of videos you'd publish, and allow for failed attempts.
+- **Check the product in every frame:** logos, shapes and proportions can change in generated scenes.
+- **Combine AI with real footage:** a generated opening followed by a real demonstration is a practical test.
+- **Test openings before formats:** keep the rest of the ad the same so that you can explain the result.
 
-- **Monday:** film the shave. One sweater, one table, good light. Record the noise up close.
-- **Tuesday:** put the shop link into **Symphony** and steal one idea. Cut three versions in **CapCut**.
-- **Wednesday:** put them online with a small budget each. A video views or traffic campaign is fine for finding out which opening stops people.
-- **The Monday after:** throw away the worst two. Make five new openings for the best one, with **AdsTurbo** or by hand.
+A useful first test needs only three versions. This prompt works in most AI assistants:
 
-And repeat. It's not glamorous, but neither is fuzz.
+::: prompt Five openings for a TikTok ad
+Product: [name, price and what it does].
+Facts I can prove: [list].
+Audience: [who buys it].
 
-If you haven't done the campaign side before, there's a full walk-through in [how to create TikTok ads with AI](/blog/how-to-create-tiktok-ads-with-ai).
+Write five openings for a TikTok ad, two seconds each. For each one, describe the picture, the sound and the on-screen text with no more than five words.
 
-## The short answer
+Use five different approaches: the result, the problem, a close-up of the product, a question and a demonstration without speech.
+Don't invent claims, reviews or customers.
+:::
 
-- **No budget:** **Symphony** plus **CapCut**.
-- **You sell on TikTok Shop:** **Pippit**.
-- **One product, one photo, $15:** **Creatify**.
-- **You want a channel too:** **Revid** or **Zebracat**.
-- **You have a winner that's getting tired:** **AdsTurbo**.
-- **You need something impossible:** **TopView**.
-- **You want the campaign done in a chat:** **Punchy Mango**.
-- **You've got lots of raw video:** **invideo**.
+For the campaign settings, budget and approval, continue with our guide to [creating TikTok ads with AI](/blog/how-to-create-tiktok-ads-with-ai).
 
-My bet: TikTok ads will split in two. The machine-made ones will get cheaper until they're like flyers under a windshield wiper. And the ones with a real sweater, a real table and a slightly annoying noise will do better *because* of that.
+## FAQ
 
-So go and find your ugliest sweater. It's about to become famous, at least until Thursday.
+### What is the best free AI TikTok ad generator?
+
+TikTok Symphony is the most complete free option, because it includes scripts, music and AI labels for TikTok ads. CapCut's free version is better if you want to edit your own footage. Pippit offers daily free credits, but adds a watermark.
+
+### Are AI-generated ads allowed on TikTok?
+
+Yes, if they follow TikTok's advertising policies. Realistic AI-generated people, voices and scenes must be labeled. Misleading claims and invented customer reviews aren't allowed, whether or not AI was used.
+
+### Can I use any TikTok sound in an ad?
+
+No. Many popular sounds are licensed for personal use only. For ads, use the Commercial Music Library, your own recordings or music with a license that covers advertising.
+
+### What is a good length for a TikTok ad?
+
+There's no single ideal length. A simple product demonstration often works in 10 to 20 seconds. Show the product or the result at the beginning and remove every scene that doesn't add information.
+
+### Can AI tools publish directly to TikTok Ads Manager?
+
+Some can. Symphony transfers videos directly, Creatify launches ads, and Punchy Mango creates paused campaigns. Revid and Zebracat publish organic posts, which you can then promote in TikTok.

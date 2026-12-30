@@ -3,314 +3,372 @@ title: How to fix Google Ads with clicks but no conversions
 keyword: google ads clicks but no conversions
 kind: How to
 live: 2027-02-05T08:26:00Z
-desc: Google Ads clicks but no conversions? Question five suspects in the right order, from a silent tag to the wrong searches, with prompts to copy and 12 tools.
+desc: Google Ads clicks but no conversions? Check tracking, search terms, landing page, offer and invalid clicks in the right order, and compare 12 tools.
 ---
-A click on Google is a strange thing to waste. Somebody had a question, typed it in, read your ad, and decided that you're the answer. And then nothing.
+People who click a Google search ad have already typed in what they're looking for. If many of them click and nobody buys, calls or fills in a form, there's usually a specific cause that you can find.
 
-With ads on social media, I get it. People were looking at a friend's baby and you got in the way. But on Google they came looking for *you*, more or less. So when 90 people click and nobody calls, something specific went wrong, and it's nearly always something you can find.
+The most common causes are missing conversion tracking, searches that don't match your offer, a landing page that doesn't continue the ad's message, and an offer that is weaker or less clear than the competition's. Invalid clicks are possible too, but they're rarely the first explanation.
 
-I like to treat it as a small crime story. There are five suspects. One of them did it, sometimes two of them did it together, and the one that everybody accuses first (the ad!) is usually innocent.
+This guide goes through these causes in order, beginning with the checks that are quick and free. You'll find the exact menus in Google Ads, prompts for the analysis and a comparison of 12 tools by the problem they solve. Features and prices reflect the providers' own pages and help articles in December 2026.
 
-I'll go through the suspects in the order I'd question them, starting with the one that takes ten minutes and costs nothing to check. For each one there's a way to tell if it's guilty, and what to do about it. Then you'll get 12 tools, with a note on which suspect they're good at catching.
+## What you need before you start
 
-Nobody leaves the room.
+- **Access to Google Ads** with permission to view conversions and search terms.
+- **The actual number of inquiries or orders** from your phone, inbox, booking system or store.
+- **Your conversion rate from earlier periods,** if available.
+- **A phone and a computer** to test the page and forms.
 
-## The victim
+Don't change bids, keywords or ads until you've completed Step 2. If tracking is the problem, the campaign may already be working.
 
-Tidewater Awnings makes custom awnings for porches and shop fronts in Norfolk, Virginia. (Not a real company, I needed a victim.) A job is worth about $3,200. Their clicks cost $9.40 on average, and since the new campaign started they've paid for 96 of them.
+## Step 1: Check whether you have enough clicks
 
-That's $902. According to Google Ads, there hasn't been one conversion.
+The number of clicks you need depends on your normal conversion rate. If 4% of your visitors usually make contact, the chance of seeing no conversion after 96 clicks is about 2%. After 20 clicks, it's 44%, so the result means very little.
 
-Is 96 clicks enough to be suspicious? If the site normally turned 4 out of 100 visitors into a request, you'd have about a 2% chance of seeing none at all by now. So yes. If you've had 20 clicks, though, there isn't a crime yet. Come back later.
+As a guide, wait for at least 50 to 100 relevant clicks if you expect a conversion rate of 3% to 5%. For expensive products with longer decisions, use a longer period and also count smaller steps such as price list downloads.
 
-## Suspect 1: The tag that didn't write it down
+This guide uses the following example: a local company installs custom awnings. An order is worth about $3,200. The campaign has received 96 clicks at an average of $9.40, for a total of $902, and Google Ads shows no conversions.
 
-Start here, always. Maybe people did call, and Google just never heard about it.
+## Step 2: Check your conversion tracking
 
-First ask the humans. Did the phone ring more? Is there a form inbox that nobody opens? At more companies than you'd think, the requests go to the email address of someone who left in 2024.
+Ask your team first whether calls, emails or orders have increased. Also check spam folders and form addresses that belong to former employees. Then test the setup:
 
-Then ask Google:
+1. In Google Ads, open **Goals** and select **Summary**.
+2. Choose **All conversions** in the drop-down menu.
+3. Look at the tracking status. "Unverified", "Tag inactive" and "Needs attention" require action.
+4. Move the cursor over the status and click **Troubleshoot**. Tag Assistant opens and asks for your website address.
+5. Complete a conversion as a customer would, for example by sending the form and waiting for the confirmation page.
+6. Click **Finish**. If the test was successful, the status should update within about 30 minutes.
 
-1. **Open Goals** in Google Ads and go to **Summary**.
-2. **Choose All conversions** in the dropdown.
-3. **Look at the tracking status.** "Unverified", "Tag inactive" and "Needs attention" are the ones that should worry you.
-4. **Hover over the status and click Troubleshoot.** Tag Assistant opens and asks for your website.
-5. **Do what a customer does.** Fill in the form, get to the thank-you page.
-6. **Click Finish.** If it worked, the status in Google Ads should follow in about half an hour.
+"No recent conversions" doesn't necessarily mean that something is broken. A working tag shows this status when nobody has converted recently.
 
-"No recent conversions" is a different animal. It can mean that the tag is fine and nobody has converted. After your own test, a healthy tag will show exactly that until a real customer comes along.
+Check whether every important action is tracked. If the awning company only counts forms while most customers call, the campaign appears unsuccessful even when it generates calls.
 
-Also check that you're counting the thing you want. For Tidewater, that's a form *and* a phone call. If only the form is tracked, and everyone over 60 prefers to call, Google thinks the campaign is a failure while the phone's ringing.
+**If this is the cause:** repair the tracking and leave the campaign unchanged until you have new data.
 
-**Guilty if:** you have real requests that Google doesn't know about.
+## Step 3: Review the search terms
 
-**Then:** fix the tag, and don't change one single thing in the campaign. It may have been working all along.
+Open **Campaigns > Insights and reports > Search terms**. This report shows what people actually searched for, while your keyword list only shows what you're bidding on.
 
-## Suspect 2: The search that meant something else
+Sort the clicks into three groups: people who want your offer now, people who are still researching, and people who want something else. This prompt helps with longer lists:
 
-If the tag's innocent, look at who came. Go to **Campaigns**, then **Insights and reports**, then **Search terms**.
+::: prompt Classify my search terms
+Here are the search terms for my last [96] clicks, with clicks and cost: [paste the report or name the connected account].
 
-You aren't hunting for savings this time (I've done that in [how to find wasted spend in Google Ads](/blog/how-to-find-wasted-spend-in-google-ads)). You want to know one thing: how many of these people could have become a customer *at all*?
+I offer [product or service] in [area], from about [price].
 
-::: prompt Would they have bought from me?
-These are the searches behind my last [96] clicks: [connected account, or paste the search terms report with clicks and cost].
+Assign each search term to one group:
+- READY: the person wants what I offer now
+- RESEARCH: the person is collecting information or ideas
+- NOT RELEVANT: the person wants a different product, a repair, a part, a job or a much cheaper version
 
-I sell [custom-made awnings with installation, in Norfolk and 40 miles around, from about $1,500].
+Show the number of clicks and the cost per group. Quote five search terms from each group so that I can check your decision.
 
-Put each search in one group:
-READY: they want what I sell, now
-EARLY: they want it someday, or they're reading up on it
-WRONG: they want something else (a cheap ready-made one, a repair, a part, a job, a tent)
-
-Give me the number of clicks per group, not the number of searches.
-Then answer: if only the READY clicks count, did I have enough of them to expect a request?
-Quote five searches from each group so I can check you.
+Then calculate whether the READY clicks alone are enough to expect a conversion at a rate of [4%].
 :::
 
-In our story, the 96 clicks turn into 31 ready ones. The rest is "retractable awning Home Depot", "RV awning fabric replacement", "awning ideas for small porch". Nice people. They'd never have called.
+In the example, only 31 of the 96 clicks came from people looking for an installer. The others searched for ready-made products, spare parts, fabric for camping vehicles or design ideas. With 31 relevant clicks, no conversion isn't unusual yet.
 
-So the campaign didn't fail 96 times. It failed 31 times, which is a much smaller crime, and not even a proven one.
+**If this is the cause:**
 
-**Guilty if:** fewer than half of your clicks were ready to buy.
+- Add irrelevant words as negative keywords.
+- Use phrase or exact match for expensive keywords.
+- Give more budget to searches with buying intent, such as "installer", "quote", "cost", "near me" and "custom".
+- Check your location setting so that ads only reach people in your service area.
+- Review the bid strategy. "Maximize clicks" aims for clicks. Once tracking works and conversions come in, a conversion-based strategy is usually more suitable.
 
-**Then:** block the wrong ones, tighten the match types, and put money on the words that only a buyer uses. "Cost", "near me", "installer", "quote", "custom".
+If your main goal is to lower costs, our guide to [finding wasted spend in Google Ads](/blog/how-to-find-wasted-spend-in-google-ads) covers further places to look.
 
-One more thing to look at here is what you've asked Google for. If your campaign is set to bring as many *clicks* as possible, it's doing a great job. You got clicks. Once your tracking works and you've got some conversions, a goal that's about conversions makes more sense.
+## Step 4: Compare the landing page with the ad
 
-## Suspect 3: The page that talks about itself
+Click through from the ad on a phone. Within a few seconds, a visitor should recognize the service, the area and the next step.
 
-The right people came. What did they see?
+If the ad promises "Custom awnings, free quote" and leads to a homepage with a company history, the visitor has to search again. Google Ads provides two indicators:
 
-Open the ad's link on your phone and pretend you've got water dripping onto your porch. Can you see within five seconds that these people make awnings, that they work in your town, and what to do next?
+- **Landing pages report:** under **Insights and reports**, it shows clicks per page and the mobile-friendly click rate. A value below 100% points to problems on phones.
+- **Landing page experience:** add this column to the keywords table under Quality Score. "Below average" means that other advertisers for the same search perform better.
 
-Tidewater's ad says "Custom awnings in Norfolk, free quote". The click goes to the homepage. The homepage says "Family values since 1987", with a photo of the family. It's a lovely photo. There isn't an awning in it.
+**If this is the cause:** create one page per service. Repeat the main message of the ad in the headline, show the relevant service, add a clickable phone number and limit the form to the information you need for a first response. Name, contact details and a short description are often sufficient. Don't ask for measurements that customers can't know yet.
 
-Google has two hints for you:
+## Step 5: Compare your offer with the competition
 
-- **Landing pages.** Under Insights & reports, you'll see each page with its clicks, and a mobile-friendly click rate. Less than 100% means that Google's test didn't pass every time.
-- **Landing Page Exp.** It's a column in the keywords table, under Quality score. "Below average" means that others who show up for the same search do this better.
+Search for your service and read three competing ads and pages. Compare price information, response time, service area, guarantee, reviews and examples of completed work.
 
-And count your form fields. Tidewater asks for the width, the depth, the type of wall, and a photo. The customer doesn't *know* the depth. That's why they need Tidewater.
+If competitors state "from $1,500" and "quote within 24 hours" while your page only says "contact us", people may choose the clearer offer. A realistic price range also reduces unsuitable inquiries.
 
-**Guilty if:** the promise in the ad isn't the first thing on the page.
+::: prompt Compare my offer with competitors
+My keyword: [keyword]
+My ad and landing page: [paste the text]
+Three competing ads and pages: [paste text or links]
 
-**Then:** make one page per service, with the words from the ad on top, a phone number you can tap, and a form with three fields. Name, phone, "what do you need?"
+Read them from the position of [a homeowner who wants to request two quotes].
 
-## Suspect 4: The offer nobody wanted
-
-This one gets away with it all the time, because it's not a marketing problem and nobody wants to say it in the meeting.
-
-Search for your own service and look at the other ads. If three competitors say "quote within 24 hours" and "starting at $1,500", and you say "contact us for more information", then you've lost and the page has nothing to do with it.
-
-People want to know roughly what it costs. If you don't tell them, many will leave and not ask. A range is enough. "Most porch awnings are between $1,900 and $4,500, installed" does two jobs. It calms down the right people and it sends away the wrong ones, before they fill in a form.
-
-::: prompt Compare my offer with the others
-I'm bidding on [custom awnings Norfolk]. Here's my ad text and my page: [paste both].
-Here are the ads and pages of three competitors who show up for the same search: [paste or link].
-
-Pretend you're [a homeowner with a leaking porch who has 10 minutes]. Which one do you contact first, and why?
-
-Then list what they tell me that I don't: price, time, area, guarantee, photos of real work, reviews.
-For each missing thing, write the sentence I could add if it's true for my business. Leave a blank where you'd need a fact from me. Don't make up numbers.
+1. Which provider would this person contact first, and why?
+2. Create a table with price, response time, area, guarantee, examples of work and reviews.
+3. List what's missing on my page.
+4. Write a suitable sentence for each missing point. Leave a placeholder where you need a fact from me. Don't invent figures.
 :::
 
-**Guilty if:** you wouldn't pick yourself.
+**If this is the cause:** improve the offer before you increase the budget. More clicks won't make an unclear offer more convincing.
 
-## Suspect 5: The visitor who wasn't a visitor
+## Step 6: Look for invalid clicks
 
-Bots, a competitor with a grudge, somebody's nephew. Everyone wants it to be this one, because then it's no one's fault.
+Google filters clicks that it recognizes as invalid and doesn't charge for them. Add the columns for invalid clicks to your campaign table to see the number.
 
-It does happen. But Google already filters out clicks that it finds invalid, and you don't pay for those. You can add columns for invalid clicks to your campaign table and see how many were caught.
+Further investigation makes sense if there's a clear pattern, for example repeated clicks at short intervals from the same network that end immediately. You can then exclude individual IP addresses or use a protection tool. A lack of conversions alone isn't evidence of click fraud.
 
-Real reasons to be suspicious are many clicks within a few minutes, from the same place, that stay for zero seconds, again and again. In that case you can exclude an address or use a blocking tool.
+## Step 7: Correct the causes in a sensible order
 
-**Guilty if:** you can show a pattern. Not if you have a feeling.
+Several causes can occur together. In the example, calls weren't tracked, two thirds of the clicks were unsuitable, and the page didn't match the ad. A useful order is:
 
-## The verdict for Tidewater
+1. **Tracking,** because you can't measure any improvement without it.
+2. **Search terms,** since this doesn't change what suitable visitors see.
+3. **Landing page,** as a separate change after the first two.
+4. **Offer,** if suitable visitors understand the page and still don't respond.
 
-Let's put it together. The tag was half guilty, since calls weren't being tracked. Two thirds of the clicks were the wrong searches. And the 31 good visitors landed on a family photo.
+After each larger change, wait for about the same number of relevant clicks as before. Changing the page and the bid strategy on the same day makes it impossible to explain the result.
 
-So which do you fix first?
+## Common problems and fixes
 
-::: chat Sample chat with made-up numbers
-You: I’ve got three guilty ones. Can I do all of it today?
-Claude: I’d do two today. Track the calls, because you can’t judge anything without that. And block the RV, parts and store searches. That doesn’t change what the good visitors see.
-You: And the page?
-Claude: Next week, on its own. If requests come in now, you’ll want to know if it was the calls being counted or the page being better. Put the awning photo on top, and cut the form down to three fields.
-You: Fine. The family photo stays though, my mother is in it.
-Claude: Then let’s move it down to “About us”. She’ll look great there.
-:::
+- **The test conversion doesn't appear:** check cookie consent, ad blockers and whether the confirmation page has a new address.
+- **Conversions appear in Google Analytics but not in Google Ads:** check that both accounts are linked and that the key event was imported.
+- **The search terms report shows little data:** Google withholds searches with low volume. Extend the date range.
+- **Form submissions are spam:** add protection to the form and don't count unverified leads as conversions.
+- **Conversions start after the change but quality is poor:** record which leads became customers and use this information for bidding.
 
-Counting first, then the searches, then the page, then the offer. Give each about the same number of *ready* clicks as before, and don't judge it earlier because it's Friday and you're impatient.
-
-## 12 tools and who they catch
-
-I've matched each of them with a suspect. That's based on what the companies say about their own tools, and I haven't solved a real case with any of them.
+## 12 tools for finding the cause
 
 ::: names
 :::
 
-## For the tag
+| Tool | Best for | Starting price | Cause it helps with |
+|---|---|---|---|
+| Google Ads | Direct checks | Free | Tracking, searches, page |
+| AdLoop | Comparing ads with Analytics | Free, then $39 a month | Tracking |
+| CallRail | Phone inquiries | $55 a month | Tracking, offer |
+| TrueClicks | Account audit | Free up to $50,000 in ad spend | Settings, broken pages |
+| Keyword Planner | Better keywords | Free | Searches |
+| groas | One-time analysis | $10 credit | Searches |
+| Karooya | Recurring negative keywords | $300 for 6 months | Searches |
+| Microsoft Clarity | Visitor recordings | Free | Page |
+| Google Analytics | Comparing channels | Free | Page or searches |
+| Webflow | New landing pages | $15 a month, billed yearly | Page |
+| Punchy Mango | First check in a chat | Free, then $29 a month | Links and tracking |
+| ClickCease | Suspicious traffic | $149 a month | Invalid clicks |
+
+## Tools for conversion tracking
 
 ::: tool googleads
-best: Suspects 1 to 3, straight from the source
-how: Tag Assistant first, then search terms, then landing pages
-The status check, the searches, the landing page report, the invalid clicks: they're all in here. If I could only use one thing for this case, it would be this one.
-It won't connect the clues for you. You'll see "Tag inactive" on one screen and 96 clicks on another, and nobody taps you on the shoulder.
-+ Can test your tag live
-+ Free to look around in
-- The evidence is on five different screens
-- Says nothing about your offer
-overall: Overall, start the investigation here.
+best: Checking tags, searches and pages without extra software
+Google Ads contains most of the data needed for this analysis. It includes conversion diagnostics, search terms, landing page reports, Quality Score and columns for invalid clicks. The interface is free, and you only pay for ads.
+Begin with the conversion summary and Tag Assistant, then continue with search terms and landing pages. The information is spread across several menus and isn't combined into one diagnosis. An inactive tag, for example, isn't automatically mentioned next to a campaign without conversions. Work through the steps in this guide so that you don't treat a symptom as the cause.
+* **Tag diagnostics:** test whether a conversion is recorded.
+* **Search terms report:** shows real searches, clicks and costs.
+* **Invalid click columns:** display traffic that Google filtered.
++ **Original data:** no export or connection required.
++ **Immediate correction:** negative keywords and settings can be changed directly.
++ **Live test:** Tag Assistant follows your own conversion.
+- **Separate reports:** you have to connect the findings yourself.
+- **No view of your offer:** competitor prices and content aren't compared.
+overall: Google Ads is sufficient for the first three checks. Use additional tools if calls are important or page behavior remains unclear.
 :::
 
 ::: tool adloop
-best: Finding out if the tag died or the customers did
-how: "Conversions stopped on the 4th. Did the tag stop firing, or did people stop buying?"
-AdLoop reads Google Ads, Analytics and Tag Manager together, so it can tell the difference between no customers and no counting. That's suspect 1, solved from a chat.
-It also knows how many of your clicks came from people who are really in your area. For a company that has to drive to the porch, that matters.
-+ Looks at tracking and ads at the same time
-+ Free for one Google account
-- Not made for social ads
-- Daily and monthly limits on the free plan
-overall: Overall, the best detective for the first question.
+best: Distinguishing missing sales from missing data
+AdLoop connects Google Ads, Google Analytics and Tag Manager with Claude and ChatGPT. It also supports Reddit and Microsoft Ads and lets you prepare campaign changes with a preview.
+You can ask whether conversions fell because the tag stopped working or because fewer people completed the form. AdLoop compares the sources and can show how many clicks came from people who were actually in your service area. Before it adds a negative keyword, it checks whether this would block an active keyword. The free plan includes one ad account per platform and 250 operations a month. Tracking alerts by email are part of Pro for $39.
+* **Combined analysis:** compares ad, website and tag data.
+* **Location check:** separates people in an area from those interested in it.
+* **Change preview:** requires a confirmation click.
++ **Suitable for unclear tracking errors:** several sources are checked together.
++ **Protection from keyword conflicts:** warns before a useful keyword is blocked.
++ **Free entry:** one account can be reviewed without payment.
+- **No Meta or TikTok:** social campaigns need another tool.
+- **Limited operations:** the free allowance isn't meant for daily work.
+overall: AdLoop is a good choice if Google Ads and Analytics contradict each other. For a simple tag error, Tag Assistant is enough.
 :::
 
 ::: tool callrail
-best: Businesses where the good customers call
-how: A tracking number on the awning page, and an hour of listening on Friday
-If your customers phone you, a form-only setup will always look like a failure. CallRail gives your ads their own number, so you see which calls came from Google. You can listen to them as well.
-Listening is the real treat. Ten calls will tell you more about suspect 4 than any report. "Do you do RVs?" "How much is it, roughly?" There's your missing sentence.
-From $55 a month with five numbers and 250 minutes.
-+ Counts the customers that Google misses
-+ You hear what people ask for
-- Another bill each month
-- Check the rules on recording calls where you live
-overall: Overall, for anyone with a van and a phone, this could close the case.
+best: Service businesses that receive most inquiries by phone
+CallRail assigns separate phone numbers to advertising sources and records which campaign led to a call. It also supports text messages, forms, transcriptions and conversation analysis, depending on the plan.
+For a company such as the awning installer, this closes a large gap in Step 2. You see which ads generate calls and can transfer the conversions to Google Ads. The conversations also reveal frequent questions about price, area or services, which helps with Step 5. The Lead Tracking plan costs $55 a month, or $50 billed yearly, with five numbers and 250 minutes. Inform callers about recordings where the law requires it.
+* **Call tracking:** connects a call with the source and campaign.
+* **Transcripts:** make conversations searchable.
+* **Form tracking:** is available from the next plan.
++ **Measures offline demand:** phone inquiries become visible.
++ **Insights into customer questions:** useful for pages and ad texts.
++ **Trial without a card:** 14 days to compare calls and clicks.
+- **Limited minutes:** higher call volume increases the cost.
+- **Little use for online stores:** purchases are measured in other ways.
+overall: CallRail is a sensible investment if a phone call is your most important conversion. Businesses with only a few calls a month can start with a manual list.
 :::
 
-## For the searches
+## Tools for searches and account settings
 
 ::: tool trueclicks
-best: A quick look at everything that could be wrong
-how: Connecting it while I'm still drinking my coffee
-With more than 150 checks on Google and Microsoft Ads, TrueClicks sees things you'd walk past, like broken landing pages. It's free under $50,000 a month in ad spend, and it can answer questions through ChatGPT or Claude.
-+ Nothing to pay for a company this size
-+ Good at finding the boring reasons
-- It can't tell that your homepage has the wrong photo
-- You'll have to ignore half of the list
-overall: Overall, a solid assistant for the detective.
+best: Finding overlooked errors in the whole account
+TrueClicks audits and monitors Google, Microsoft and Meta accounts. It runs more than 150 checks on settings, keywords, budgets and pages, and its results can be used in ChatGPT or Claude.
+It's useful if the first steps don't reveal a clear reason. The audit can find landing pages with errors, conflicts with negative keywords or campaigns limited by budget. It doesn't evaluate whether the text on a working page is convincing. The software is free up to $50,000 in monthly ad spend. Prioritize findings that affect tracking, reach or relevant searches, since not every recommendation is connected with missing conversions.
+* **Automated account checks:** cover common errors and settings.
+* **Landing page status:** finds pages that can't be reached.
+* **AI Assistant:** answers questions with account data.
++ **Broad overview:** detects problems outside your usual reports.
++ **Free for small accounts:** no reduced trial is needed.
++ **Continuous monitoring:** new errors are reported later as well.
+- **Many recommendations:** you have to decide which ones matter.
+- **Professional terms:** beginners may need explanations.
+overall: TrueClicks is a strong second opinion for active search accounts. For a campaign with a few keywords, the manual check is quicker.
 :::
 
 ::: tool keywordplanner
-best: Finding out what ready buyers type
-how: Comparing "awning ideas" with "awning installer near me"
-Once you've sorted the clicks, you need better words. Google's Keyword Planner shows how often people search for something and what a click might cost, for your own area.
-A word with 40 searches a month where everybody's ready beats one with 2,000 where everybody's dreaming.
-+ Free with a Google Ads account
-+ Works for a single city
-- Doesn't know who's ready and who isn't, that's your job
-- Shows ranges unless you're spending
-overall: Overall, an old tool that's still useful for the right ten minutes.
+best: Finding search phrases with clearer buying intent
+Google Keyword Planner is part of Google Ads. It suggests keywords and shows estimated search volume, competition, costs and forecasts for a selected area. You need an account with billing information, but there's no separate fee.
+After Step 3, enter the phrases used by suitable visitors and look for close alternatives. Compare, for example, "awning ideas" with "awning installer near me". The second phrase probably has fewer searches but a clearer intent. The tool doesn't evaluate this intent for you. Without active spend, it often shows wide ranges, so use the numbers to compare terms and not as an exact forecast.
+* **Keyword ideas:** starts from terms or a website.
+* **Local data:** shows demand for a city or region.
+* **Forecast:** estimates clicks and costs for a selected budget.
++ **Data directly from Google:** suitable for planning search campaigns.
++ **Free research:** no additional subscription.
++ **Short path to the campaign:** selected keywords can be added.
+- **No assessment of intent:** you need to sort the terms.
+- **Wide ranges:** exact values are limited for new accounts.
+overall: Keyword Planner helps when your clicks come from the wrong searches. It doesn't explain why visitors with the right intent leave your page.
 :::
 
 ::: tool groas
-best: Asking the awkward questions about one account
-how: $10 of credit, and my "would they have bought" prompt
-groas is all about Google Ads. It starts with reading only, tells you the price of a job in advance, and can block searches or change bids when you allow it.
-It's a good match for a case like this, where you've got one problem, one account, and no wish to subscribe to anything.
-+ Pay once and leave
-+ Knows Google Ads in depth
-- Doesn't see your page the way a person does
-- You can't be sure how many credits a long talk needs
-overall: Overall, like hiring a private detective for an afternoon.
+best: Paying for one detailed Google Ads analysis
+groas is an AI agent for ads, SEO and websites that you use through Claude, ChatGPT or other assistants. It works with Google, Microsoft, Meta, Snapchat, LinkedIn and ChatGPT ads and has no monthly fee.
+You can have it review the search terms, block irrelevant ones and suggest changes to keywords or bids. The cost is shown before each task and paid from credits, starting at $10 for 100. This suits a single account with a specific problem. Set clear limits before you activate Autopilot, which can change the account continuously. A longer conversation can require several paid tasks.
+* **Search term analysis:** finds costs without conversions.
+* **Direct changes:** adds negative keywords and adjusts campaigns.
+* **Change history:** lets you undo supported edits.
++ **No subscription:** practical for an occasional audit.
++ **Cost before each task:** prevents unexpected charges.
++ **Detailed search functions:** covers much more than reports.
+- **Variable total cost:** depends on the number of tasks.
+- **Account focus:** the visitor's impression of your page needs a separate test.
+overall: groas is a good option for a focused correction in a Google Ads account. If you want permanent monitoring at a fixed price, compare AdLoop or TrueClicks.
 :::
 
 ::: tool karooya
-best: When suspect 2 keeps coming back
-how: A look at the word groups on the first of each month
-You'll block "RV" and in March somebody searches for "camper". Karooya groups your search terms by word, points out the ones that never lead to anything, and sends the negatives to Google in one click.
-It costs $300 for half a year, up to $10,000 a month in spend.
-+ Stops a repeat offender
-+ Takes minutes, not evenings
-- A single-purpose tool
-- For $900 of spend, do it by hand
-overall: Overall, right for accounts with lots of searches, and too early for Tidewater.
+best: Accounts with new irrelevant searches every month
+Karooya offers a tool for negative keywords in Google and Microsoft Ads. It examines search terms by single words and phrases and shows the cost and conversions of each pattern.
+This reveals patterns that remain hidden in a long list. If ten different searches with "replacement" each cost a small amount, you can block the common word. Karooya also checks previous conversions so that useful terms aren't excluded. For accounts with up to $10,000 in monthly spend, six months cost $300 (reduced from $600), paid in advance. In the example with $902 in spend, manual sorting would be more economical.
+* **Phrase analysis:** groups costs across many search terms.
+* **Negative keyword suggestions:** can be applied at different levels.
+* **Change log:** documents who blocked a term.
++ **Saves time in large reports:** patterns appear without spreadsheet work.
++ **Considers conversions:** reduces the risk of blocking good searches.
++ **Reversible changes:** exclusions can be removed again.
+- **Six-month payment:** there's no monthly plan.
+- **Single purpose:** tracking and landing pages aren't covered.
+overall: Karooya suits larger search accounts with many varied terms. Smaller advertisers can use the prompt from Step 3.
 :::
 
-## For the page
+## Tools for the landing page
 
 ::: tool clarity
-best: Seeing what the 31 good visitors did
-how: Watching only visits that came from the ad and landed on a phone
-Clarity records visits and draws heatmaps of where people tap, for free. For suspect 3 it's the security camera.
-You might see them scroll past the family, look for a price, and leave. You might also see that the "Send" button is hidden behind the cookie banner. It's always something like that.
-+ Real behavior and not theories
-+ Costs nothing at any size
-- Doesn't record the past
-- Needs a line in your privacy policy
-overall: Overall, if the searches are fine, open this next.
+best: Seeing where suitable visitors stop
+Microsoft Clarity records website sessions and creates heatmaps free of charge. It shows clicks, scrolling, repeated taps and abandoned forms on computers and phones.
+Filter the recordings by Google Ads visitors and the relevant landing page. You may find that people look for a price, can't use the form or don't see the button because of a cookie notice. Limit the analysis to visitors with suitable search terms where possible, because the behavior of unsuitable visitors leads to wrong conclusions. Clarity needs to be installed before the visits you want to analyze.
+* **Recordings:** follow individual visits to a page.
+* **Click and scroll heatmaps:** show which content is used.
+* **AI summaries:** identify recurring problems.
++ **Direct view of behavior:** supplements click and conversion rates.
++ **No usage fee:** traffic isn't limited.
++ **Useful for forms:** shows fields that cause people to leave.
+- **Doesn't work backwards:** old visits can't be analyzed.
+- **Consent and privacy:** configuration and policy must be adapted.
+overall: Clarity is the first tool to install when tracking and searches are in order. It can't improve a page by itself, but it shows where to begin.
 :::
 
 ::: tool googleanalytics
-best: Comparing ad visitors with everyone else
-how: Checking if people from normal Google results send the form
-If visitors from unpaid search fill in your form and visitors from ads don't, the page isn't guilty. The searches are. If nobody fills it in, it's the page or the form.
-It's a simple cross-check, and it's free.
-+ Can clear an innocent suspect
-+ You can get an email when form requests drop to zero
-- Takes a while to set up properly
-- Easy to get lost in
-overall: Overall, a good witness, if you ask it short questions.
+best: Comparing Google Ads visitors with other visitors
+Google Analytics measures visits, events and conversion paths on websites and in apps. The standard version is free and can be linked with Google Ads.
+Compare the conversion rate of paid search visitors with that of visitors from organic Google results on the same page. If organic visitors make contact and paid visitors don't, the ads probably attract other searches or regions. If neither group converts, the page or form deserves attention. You can also set up an alert for a drop in form submissions. The comparison requires correctly configured key events and enough visits in each group.
+* **Channel comparison:** evaluates paid and unpaid visitors.
+* **Funnel exploration:** shows losses between page, form and confirmation.
+* **DebugView:** checks events during your own test.
++ **Narrows down the cause:** helps to separate a traffic problem from a page problem.
++ **Free integration:** works directly with Google Ads.
++ **Custom alerts:** can report unusual declines.
+- **Setup required:** wrong events lead to wrong conclusions.
+- **Complex reports:** occasional users need a clear question.
+overall: Google Analytics is useful for businesses with several traffic sources. If nearly all visitors come from ads, start with Clarity.
 :::
 
 ::: tool webflow
-best: Making one page per service without calling a developer
-how: Copying the service page, new headline, three fields, done
-Most small companies send ads to their homepage because making a page is annoying. In Webflow you build it yourself, and if you connect it to Claude, you can even ask for the changes in a chat.
-You can start for free, and Basic is $15 a month if you pay by the year.
-+ Quick to make a page for each ad
-+ You're not waiting for anybody
-- Only makes sense if your site's there, or you want to move
-- A pretty page with a weak offer is still weak
-overall: Overall, whatever your site runs on, get to the point where you can make a page in an hour.
+best: Building a separate page for each advertised service
+Webflow is a visual website platform with hosting, content management and AI functions. Marketing teams can design and publish pages without a developer, and the platform can be connected to Claude.
+For Step 4, you can duplicate an existing service page and adapt the headline, content and form to an ad group. This makes it easier to separate different services. The free plan is for trying the platform, with two pages and 50 form submissions. Basic costs $15 a month, billed yearly, for simple websites. Moving an entire website just for one landing page usually isn't worthwhile if your current system can create one.
+* **Visual editor:** changes layout, text and forms.
+* **Reusable elements:** keep similar service pages consistent.
+* **AI support:** creates and edits first versions.
++ **Faster page tests:** marketing doesn't have to wait for development.
++ **Good control over design:** no fixed page structure is required.
++ **Free test environment:** you can evaluate the editor first.
+- **Learning effort:** the editor offers many technical options.
+- **No solution for a weak offer:** price, service and proof must come from you.
+overall: Webflow is suitable if your website is already there or a new site is planned. Otherwise, build the landing page in your existing system.
 :::
 
-## For everything together
+## Tools for quick checks and invalid clicks
 
 ::: tool mango
-best: Checking links, tracking and rejected ads before you blame a person
-how: "I've got 96 clicks and no conversions. Check the link, the tracking and the ads, and don't change anything yet"
-Punchy Mango looks for tracking problems, links that don't work and ads that were rejected, and it can prepare the fix for your yes. Once you've got a better page, it can build a new search campaign for it and leave it paused.
-But suspect 2 walks right past it. It can't show you search terms, and it can't add negative keywords or change how you bid. In this case, that's where most of the money went.
-+ A quick check of the simple reasons
-+ Works for your other ad platforms, too
-- No search terms, so it misses the main suspect here
-- Can't change the words in a Google ad that's already running
-overall: Overall, fine for the first ten minutes, and then you'd need someone else for the rest.
+best: Checking links, tracking and ad status in plain language
+Punchy Mango brings paid ads into ChatGPT, Claude and Cursor (now Grok Build). It connects to Google Ads and nine other ad platforms, analyzes results and prepares changes for approval.
+For a campaign without conversions, it can look for tracking problems, faulty links, rejected ads and spend without results. After you've created a better page, it can also prepare a new, paused search campaign for it. It covers only part of this guide, however. It doesn't show search terms, add negative keywords or change bid strategies, and it can't edit the text of a live Google ad. You'll need Google Ads, groas or AdLoop for Step 3.
+* **Account check:** combines several basic causes in one request.
+* **Campaign creation:** sets up a new Google search campaign.
+* **Results overview:** compares spend, clicks and cost per result.
++ **Easy for beginners:** findings are explained in the chat.
++ **No changes without approval:** suitable for a first review.
++ **Several platforms:** the same check works outside Google.
+- **No search term analysis:** a frequent main cause remains unanswered.
+- **Few Google functions:** detailed optimization isn't possible.
+overall: Punchy Mango is suitable for a quick first check across accounts. For a detailed Google search diagnosis, choose a specialized tool.
 :::
 
 ::: tool clickcease
-best: Suspect 5, if you've got proof
-how: The free week, only to look, before I block anyone
-ClickCease checks every visitor and stops the fake ones from clicking again. It also spots fake form entries, which is a different headache that you may have later.
-At $149 a month, it has to save you 16 of Tidewater's clicks each month to be worth it. If you aren't sure that you've got 16 fake ones, you don't need it yet.
-+ Runs day and night
-+ Covers Meta and Microsoft in the same price
-- Doesn't help with real people who don't call
-- Costs the same if you find nothing
-overall: Overall, the last tool to try, not the first.
+best: Advertisers with evidence of repeated fake clicks
+ClickCease checks website visits and blocks suspicious sources from seeing or clicking ads again. It supports Google, Meta and Microsoft Ads and also marks fake leads in forms.
+It's only relevant after Step 6 has shown a pattern. The software evaluates each visit with numerous tests and creates a separate overview of bots and AI agents. The price is $149 a month for up to 10,000 website visits. At $9.40 per click, it would have to prevent about 16 paid invalid clicks a month to cover its cost. Use the seven-day trial to compare its findings with the invalid clicks that Google already filters.
+* **Automatic blocking:** excludes sources that appear fraudulent.
+* **Lead check:** identifies suspicious form entries.
+* **Traffic analysis:** separates people, bots and AI agents.
++ **Continuous protection:** reacts without manual IP lists.
++ **Several ad platforms:** included in the same product.
++ **Evidence for decisions:** reports show the type of traffic.
+- **High cost for small campaigns:** savings must justify the fee.
+- **Doesn't convince real visitors:** page and offer remain unchanged.
+overall: ClickCease can be worthwhile with expensive clicks and proven abuse. Without a clear pattern, check tracking and search terms first.
 :::
 
-## Who did it?
+## Which tool should you use first?
 
-- **You've got requests that Google doesn't show:** the tag. **Google Ads** and Tag Assistant, **CallRail** for phone calls, **AdLoop** if it's complicated.
-- **You read the searches and laughed:** suspect 2. **groas** for one session, **Karooya** if it keeps happening.
-- **The searches are good and the page is quiet:** **Clarity** first, then a new page.
-- **Everything looks fine:** it's the offer. No tool will tell you. Ask three people who didn't buy.
+- **You have more inquiries than Google shows:** Google Ads and Tag Assistant. Add CallRail for calls or AdLoop for conflicting data.
+- **Search terms don't match your offer:** the manual report and Keyword Planner. Use groas for a single analysis and Karooya for recurring work.
+- **The searches are suitable:** Clarity, then an improved page in Webflow or your current system.
+- **You don't know where to begin:** TrueClicks for a full audit or Punchy Mango for a simple first check.
+- **You can prove suspicious traffic:** ClickCease.
 
-I expect that AI will get very good at the first three suspects. You'll ask "why isn't anyone calling?", and it'll check the tag, read the searches and look at the page in under a minute.
+## FAQ
 
-The fourth will stay a human thing for a while. Somebody has to stand in front of the boss and say "we should put the price on the website."
+### Why does Google Ads show clicks but no conversions?
 
-I hope it goes well. Case closed.
+Either conversions aren't recorded, or visitors don't complete the desired action. Test the tag first. Then review search terms, the landing page and the offer. With very few clicks, the result can also be chance.
+
+### How many clicks are needed before you pause a campaign?
+
+It depends on your usual conversion rate. At 4%, 96 clicks without a conversion are unusual, while 20 clicks aren't. Pause sooner if the search terms are clearly irrelevant or the page doesn't work.
+
+### Can low Quality Score prevent conversions?
+
+Quality Score doesn't directly affect a visitor's decision. A low landing page or ad relevance rating can, however, point to a mismatch between search, ad and page. Improving that match can help both costs and conversions.
+
+### Should I switch from Maximize clicks to Maximize conversions?
+
+Only when conversion tracking works and some conversions have been recorded. Otherwise, the strategy has little useful data. After the change, avoid other major edits until enough results are available.
+
+### How do I know if competitors are clicking my ads?
+
+Look for repeated, short visits from the same network and compare them with Google's invalid click columns. A single report without conversions doesn't prove abuse. If the pattern continues, contact Google or test a protection tool.

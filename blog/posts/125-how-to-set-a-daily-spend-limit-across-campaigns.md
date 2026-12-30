@@ -3,304 +3,364 @@ title: How to set a daily spend limit across campaigns
 keyword: daily spend limit across campaigns
 kind: How to
 live: 2027-02-04T20:19:00Z
-desc: Set one daily spend limit across campaigns on Google, Meta and more. The worst-day math, shared budgets step by step, and 12 tools that hold the line.
+desc: Set a daily spend limit across campaigns on Google, Meta and Microsoft. Calculate your maximum day, use shared budgets, and compare 12 budget tools.
 ---
-"I don't want to spend more than $100 a day on ads. In total. Everything together."
+Many advertisers think in one number, for example no more than $100 a day for all ads. Ad platforms don't offer that setting. Google has an average daily budget that several campaigns can share. Meta has a limit for the whole account, but it isn't daily. Neither knows what you spend on the other.
 
-That's about the most normal sentence a business owner can say. And there's no box on any ad platform where you can type it in.
+You can still control the total by combining several smaller limits. For that, you need to know how much each platform may spend on a busy day, because a daily budget isn't a fixed maximum.
 
-There are boxes for one campaign. There's a box for a whole account, on Meta, but it isn't daily. There's a shared box on Google, but it's an average. And nobody has a box for Google plus Meta, because why would Google help you spend less on Meta or the other way round?
+This guide explains how to calculate your highest possible day, set up shared budgets and account limits, and manage increases without raising the total. It then compares 12 tools by the type of limit they provide, based on their documentation and pricing pages from December 2026.
 
-So you have to build that limit yourself, out of three or four smaller ones. It's not hard. It takes about half an hour and a bit of multiplication, and most of the work is finding out what your worst day could look like *right now*. (It's worse than you think. It was for my example, and I picked the numbers.)
+## What you need before you start
 
-Here's the plan. We'll work out the worst day, decide what kind of limit you want, set it up on Google and Meta, and then put something on top that watches the sum. I'll finish with 12 tools, sorted by how firmly they hold.
+- **Admin access** to your Google Ads and Meta ad accounts. Meta's account limit can't be set with a lower role.
+- **A list of all campaigns,** paused ones included.
+- **A decision about the total:** the amount per day and the amount per month.
+- **About 30 minutes,** ideally in the evening, because changes during the day can distort the first day's spend.
 
-If you're mostly worried about an AI agent going wild, I've written about [stopping an agent from overspending](/blog/how-to-stop-an-ai-agent-from-overspending-on-ads). This one's about the total, whoever is pressing the buttons.
+## Average or maximum: decide which limit you need
 
-## Five small campaigns, one big surprise
+- **An average daily limit:** spend varies from day to day, but the monthly total stays close to plan. This is how platforms work by default, and it suits most businesses.
+- **A maximum daily limit:** no day may exceed the amount. This matters if cash flow or an internal rule depends on it. You'll need to plan lower budgets or use a tool that pauses campaigns.
 
-Slow Drip is a coffee roaster in Duluth that sells beans online. It doesn't exist, but it does have a budget: $100 a day, tops.
+If your main concern is the monthly bill, choose the average. A strict daily maximum lowers your usual spend, because you have to leave room for busy days.
 
-These are its campaigns:
+## Step 1: Calculate your highest possible day
 
-- Google, "coffee subscription": $25 a day
-- Google, "fresh roasted beans": $20
-- Google, own brand name: $15
-- Meta, new customers: $25
-- Meta, people who visited the shop: $15
+Google can spend up to twice the average daily budget on one day for most campaigns. Over a month, it doesn't charge more than 30.4 times the daily budget. Meta can exceed a daily budget by up to 75% on one day and stays within seven times the daily budget from Sunday to Saturday.
 
-That adds up to $100. Perfect! Everybody goes home.
+Here's an example with five campaigns and a planned total of $100 a day:
 
-Now the multiplication. On most campaigns, Google may spend up to **twice** the daily budget on a single day. Meta may go up to **75% over**. So on a day when everything's busy at once:
+| Campaign | Daily budget | Highest possible day |
+|---|---|---|
+| Google: main product | $25 | $50 |
+| Google: general searches | $20 | $40 |
+| Google: brand name | $15 | $30 |
+| Meta: new customers | $25 | $43.75 |
+| Meta: website visitors | $15 | $26.25 |
+| **Total** | **$100** | **$190** |
 
-- Google: $60 x 2 = $120
-- Meta: $40 x 1.75 = $70
+All budgets are set correctly, yet spend could reach $190 on a single day.
 
-**The worst day is $190.** Nothing broke, and no one made a mistake. It evens out later, since Google won't charge more than 30.4 times the daily budget in a month, and Meta stays within seven times the budget from Sunday to Saturday. But if you've got $100 in mind and you see $190, you won't feel evened out.
+For a strict maximum without additional software, calculate backwards. Daily budgets of $30 on Google and $22 on Meta result in a highest possible day of $60 plus $38.50, or $98.50. The usual daily spend would then be only about $52.
 
-::: prompt What's my worst day?
-List every active campaign I have, on every platform you can see. For each: platform, daily budget (or total budget with dates), and who controls it: the campaign, the ad sets or a shared budget.
+::: prompt Calculate my highest possible day
+List every campaign you can see on every connected platform. For each one, show the platform, status, daily or total budget, and whether the budget belongs to the campaign, the ad sets or a shared budget.
 
-Then work out:
-1. The sum of all daily budgets.
-2. The most that could be spent on ONE day. Use 2x the daily budget for Google and 1.75x for Meta. For other platforms, look up their current rule and tell me the source.
-3. The most for a full month.
-4. Paused campaigns that would push the total over [$100] if somebody switched them on.
+Then calculate:
+1. The sum of all active daily budgets.
+2. The highest possible spend on one day. Use 2x the daily budget for Google and 1.75x for Meta. For other platforms, look up the current rule and name the source.
+3. The highest possible spend for one month.
+4. The paused campaigns that would raise the total above [$100] if someone activated them.
 
-Tell me which campaigns you can't see. Don't change anything.
+Tell me which accounts or campaigns you can't see. Don't change anything.
 :::
 
-Number 4 is my favorite. The Christmas campaign from last year is still in there with $80 a day, one click away from being alive.
+## Step 2: Set up a shared budget in Google Ads
 
-## Which kind of limit do you mean?
+A shared budget replaces several campaign budgets with one amount:
 
-Before you set anything, choose one of these. People often say "limit" and mean different things, and then they argue.
+1. In Google Ads, click **Tools** and open **Budgets and bidding**.
+2. Select **Shared budgets** and click the plus button.
+3. Enter a name and the daily amount, for example $60.
+4. Select the campaigns and save.
+5. Open the shared budget again and check the amount. According to Google's help page, the budget of a campaign you add is included in the shared amount, so the total may be higher than you entered.
 
-**An average of $100.** Some days are $140, some are $70, and the month ends at about $3,000. This is what the platforms are made for. If your worry is the monthly bill, choose this and sleep well.
+Keep these points in mind:
 
-**A ceiling of $100.** No day goes over it, ever. You might need this if the cash comes in daily, or if there's a boss who checks daily. You'll pay for it with a lower average, because you have to leave room.
+- **Don't switch during the day.** Google starts counting again for the shared budget, so the campaigns could spend twice on the first day. Late evening is a better time.
+- **Not every campaign qualifies.** Search, Shopping, Display and Video campaigns can share a budget. Performance Max campaigns and campaigns with a total budget can't.
+- **Strong campaigns take more.** Google moves unused money to campaigns with more demand. If your brand campaign needs a guaranteed amount, leave it outside and subtract it from the shared budget.
+- **Continue to calculate with twice the amount.** A shared budget is also an average.
 
-For a ceiling without any extra tool, plan it backwards. Say Slow Drip sets Google to $30 in total and Meta to $22. The worst day is $60 plus $38.50, so **$98.50**. That holds. But on a normal day you'll spend about $52, which is half of what you wanted.
+In Microsoft Advertising, you'll find the same function under **Tools > Shared budgets**. Check it after importing campaigns from Google, because the budgets are imported too and increase your total.
 
-That's the price of a hard promise on soft platforms. If it's too much, use an average budget and let a tool pull the brake. We'll get to that.
+## Step 3: Limit your Meta account
 
-## Step 1: Give Google one shared budget
+First, reduce the number of separate budgets. With an Advantage+ campaign budget, the campaign holds one amount and distributes it across its ad sets.
 
-Three Google campaigns with three budgets are three chances to lose track. A shared budget turns them into one number.
+Then add an account spending limit:
 
-1. **In Google Ads, click the Tools icon** and open **Budgets and bidding**.
-2. **Click Shared budgets,** then the plus button.
-3. **Name it and set the amount.** For Slow Drip, that's $60.
-4. **Add the campaigns** and save.
-5. **Look at the amount again.** Really. Google's help page says that when you add a campaign to a shared budget, that campaign's budget gets added to the shared amount too. You wanted $60, and it could say something else now.
+1. Open Meta's **Payment settings**.
+2. Find **Account spending limit** and set an amount.
+3. Choose a monthly reset if your account offers it.
+4. Wait about 15 minutes until the limit applies.
 
-A few things to know before you do it.
+When the account reaches the amount, all ads pause. This is a running total and not a daily limit. With a daily plan of $40, a 31-day month costs $1,240, so $1,300 would be a sensible monthly limit. The function isn't available for prepaid accounts.
 
-**Don't do it in the middle of the day.** If you switch at 4 pm, Google starts counting from zero, as if the campaigns hadn't spent anything yet. So on your first day of being careful, you could pay twice. Do it in the evening or right after midnight.
+## Step 4: Define a rule for increases
 
-**It doesn't work for everything.** Search, Shopping, Display and Video can share. Performance Max can't, and neither can campaigns with a total budget.
+Limits often fail later, when a campaign performs well and someone raises its budget without looking at the total. Use a simple rule: if one budget goes up, another goes down by the same amount, unless the total is raised deliberately.
 
-**The strong one eats first.** Your brand campaign and your subscription campaign now drink from the same cup. That's usually good, since the money goes where there's demand. If one campaign must have its $15, leave it out and subtract it from the shared amount.
+If an AI assistant prepares your changes, give it that rule:
 
-And for the worst day, I'd still count double. The help page calls a shared budget one average daily budget, and I didn't find a separate rule for busy days.
+::: prompt Keep the total unchanged
+My daily total across all platforms is [$100]. It only changes if I write "raise the total".
 
-(Microsoft Advertising has shared budgets as well, under Tools. Same idea.)
-
-## Step 2: Put a floor under Meta
-
-On Meta, a campaign can hold the budget for all of its ad sets. It's called Advantage+ campaign budget. If you use that, you have one number per campaign and not one per ad set, which makes your list a lot shorter. Slow Drip needs two.
-
-Then set the **account spending limit**. In Ads Manager, go to **Payment settings**, find the section with that name and set an amount. When the account reaches it, all ads pause. It needs an account admin, it takes about 15 minutes to start working, and it's not available if you pay from prepaid funds.
-
-It isn't a daily limit. It's a running total. For some accounts, Meta offers to reset it on the 1st of every month, so look if you've got that option. If you do, it's a nice monthly wall: 31 days at $40 is $1,240, so I'd set $1,300.
-
-So Meta gives you a soft daily number and a hard monthly one. Together that's decent.
-
-## Step 3: Decide who's allowed to raise it
-
-Now both platforms are fine, and the sum is $100. It'll stay like that until somebody has a good week.
-
-"The subscription ads are flying, let's add $20." Nobody looks at the total when things are flying. So write down one rule: **the total stays the same**. If something goes up, something else goes down.
-
-::: prompt Swap, don't add
-My daily total is [$100] over all platforms. It doesn't go up unless I write the words "raise the total".
-
-When I ask you to raise a campaign:
-1. Show me the total now and the total after.
-2. If the new total is above [$100], don't prepare the raise by itself. Tell me which campaign you'd lower, by how much, and why that one.
-3. Write the worst day before and after, with the 2x and 1.75x rule.
-4. Prepare both changes together, the lower one first, and wait for my yes.
+When I ask you to increase a campaign budget:
+1. Show the current total and the new total.
+2. If the new total exceeds [$100], don't prepare the increase on its own. Suggest which campaign to reduce, by how much and why.
+3. Show the highest possible day before and after, using 2x for Google and 1.75x for Meta.
+4. Prepare the reduction first and the increase second. Wait for my approval.
 :::
 
-::: chat Sample chat with made-up numbers
-You: The subscription campaign is doing great, add $15 please.
-Claude: The total is $100 now and would be $115. To stay at $100, I’d take $10 from “people who visited the shop” and $5 from the brand campaign. The visitors one has shown its ads to the same 900 people over and over this week.
-You: Do that. What does it do to the worst day?
-Claude: It goes from $190 to $192.50, because $10 moves from Meta to Google, and Google has more room on busy days. Lower first, then raise?
-You: Yes, in that order.
-:::
+Pay attention to the third point. If you move $10 from Meta to Google, the daily total remains the same, but the highest possible day rises by $2.50.
 
-See the small thing at the end? The total didn't change and the worst day did. I wouldn't have thought of that.
+An instruction in a chat isn't a technical limit. If agents have access to your accounts, read our guide to [preventing an AI agent from overspending on ads](/blog/how-to-stop-an-ai-agent-from-overspending-on-ads).
 
-## Step 4: Check the sum, not the campaigns
+## Step 5: Check actual spend across platforms
 
-Once a week, add up what was really spent yesterday on all platforms. Write one number. That's it.
+Once a week, add up yesterday's spend from all platforms and compare it with your limit. Once a month, repeat the calculation from Step 1, since new campaigns change the result.
 
-You could do it with rules, too. Google's automated rules can email you when a campaign has spent more than a certain amount by noon. But a rule looks at each campaign by itself, and Google says that it can take up to two hours after the set time to run. So it's a decent alarm clock, and it won't guard your total.
+Google's automated rules can send an email when a campaign has spent more than a set amount. They look at campaigns individually and can start up to two hours after the scheduled time, so they're suitable as a reminder and not as protection for your total.
 
-For that you need something that sees everything. Which brings us to the list.
+## Common problems and fixes
 
-## 12 tools that can hold a daily line
+- **A campaign spent more than its daily budget:** this is normal within the limits described in Step 1. Check the weekly or monthly total before you change anything.
+- **Meta ads stopped without a visible reason:** check whether the account spending limit has been reached.
+- **Spend rose although nobody changed a budget:** look for activated campaigns, imported campaigns and ad set budgets that weren't on your list.
+- **A shared budget starves one campaign:** remove it from the group and give it its own amount.
+- **The total is right but a tool reports a different number:** compare time zones and the time of the last update.
 
-I read the help pages about budgets for each one and paid attention to one question: *does it know about the total?* I haven't run any of them on a live budget, so try yours with a small number first.
+## 12 tools for controlling daily spend
+
+The tools differ in what they do when a limit is reached. Some pause campaigns, some prevent the change, and others only report it.
 
 ::: names
 :::
 
-## Close to a real daily stop
+| Tool | Best for | Starting price | What happens at the limit |
+|---|---|---|---|
+| Adalysis | Daily stop on Google | $149 a month | Campaigns pause until the next day |
+| Adpulse | One budget over several platforms | $33 a month | Budgets adjust, ads can be paused |
+| Optmyzr | Budget cycles for many accounts | By ad spend | Campaigns pause until the next cycle |
+| NinjaCat | Large agencies | On request | Budgets adjust, alerts are sent |
+| Birch | Custom rules | $99 a month for rules | Your rule pauses or lowers budgets |
+| Punchy Mango | Budget cap for chat-based changes | Free, then $29 a month | The change is stopped |
+| Synter | Caps for teams and agents | Caps on higher plans | The change is stopped |
+| Opus Growth | Limits on single increases | $49 a month | Large increases are refused |
+| TrueClicks | Forecasts | Free up to $50,000 in ad spend | You see a warning |
+| Google Ads | Shared budgets | Free | Monthly average is kept |
+| Meta Ads Manager | Account limit | Free | All ads pause |
+| Microsoft Advertising | Shared budgets | Free | Campaigns pause for the day |
+
+## Tools that react to actual spend
 
 ::: tool adalysis
-best: A true daily stop on a shared Google budget
-how: A shared budget of $60 with the daily stop switched on
-This is the closest thing I found to the missing box. Adalysis has a feature called Daily stop. It checks twice an hour, and if a campaign goes past its daily budget, it's paused until just after midnight. If several campaigns share a budget, it treats them as a group and pauses them all.
-So step 1 plus this gives you something very near to a real daily ceiling for Google. For Meta it has a monthly version that pauses everything at a percentage you choose.
-From $149 a month, or $126 by the year.
-+ Understands shared budgets
-+ Starts everything again by itself
-- For $100 a day, it's an expensive guard
-- Twice an hour means a few dollars can still slip over
-overall: Overall, the best fit for the question in the title, if your budget is big enough to pay for it.
+best: A real daily stop for Google campaigns and shared budgets
+Adalysis is a PPC management platform for auditing, testing, monitoring and budgeting. It focuses on Google and Microsoft Ads and also supports Meta and LinkedIn. Every plan includes all functions, accounts and users.
+Its Daily stop feature comes closest to a daily maximum. It checks spend twice an hour, pauses a campaign that exceeds its daily budget and activates it again at the start of the next day. Campaigns in a shared budget are treated as one group, so you can combine it with Step 2. For Meta, there's a monthly stop at a percentage you set. Small overruns remain possible between two checks. The price starts at $149 a month, which is high for an account that spends $100 a day.
+* **Daily stop:** pauses and restarts campaigns automatically.
+* **Budget groups:** track related campaigns against one target.
+* **Auto manage:** adjusts daily budgets to reach a spend target.
++ **Works with shared budgets:** the limit applies to the group.
++ **Three levels of control:** alerts, pauses or full automation.
++ **Long trial:** 30 days cover a complete budget month.
+- **Expensive for small budgets:** the entry price covers up to $50,000 in spend.
+- **Strongest on search platforms:** there's no combined daily stop for Google and Meta.
+overall: Adalysis is the best choice if a strict daily limit on Google matters and your ad spend justifies the price. Smaller advertisers should start with a shared budget.
 :::
 
 ::: tool adpulse
-best: One target over several platforms
-how: $3,000 a month for Google and Meta together, with the protection on
-Adpulse thinks in monthly amounts and moves the daily budgets so you land there. It can do that for a group of campaigns, or for nine ad platforms on one screen. You can set a threshold where it steps in.
-The starting price is $33 a month for up to $3,000 in ad spend, so Slow Drip would just about fit.
-+ Sees the sum and not only the parts
-+ Fair price at the low end
-- Changes budgets by itself, which you need to be okay with
-- A monthly target with daily steps isn't a daily ceiling
-overall: Overall, my pick for a small business with two or three platforms.
+best: Managing one budget across Google, Meta and other platforms
+Adpulse is a campaign management platform for agencies and advertisers. It covers Google, Meta, Microsoft, TikTok, LinkedIn, Amazon, Pinterest, Reddit and ChatGPT Ads, with an unlimited number of users.
+You create a budget for a group of campaigns and choose a daily, weekly, monthly or custom schedule. AutoPacing adjusts the campaign budgets, and AutoProtect acts when spend reaches your threshold. Data is updated hourly. Unlike Adalysis, Adpulse can include several platforms in the same budget, which matches the idea of one total. Prices start at $33 a month for up to $3,000 in monthly ad spend, so the example with $100 a day fits into the first level.
+* **Cross-platform budgets:** combine campaigns from different ad networks.
+* **AutoPacing:** distributes the remaining amount over the scheduled days.
+* **AutoProtect:** limits overspending at a defined threshold.
++ **Sees the total:** the only low-cost option here for several platforms.
++ **Flexible schedules:** suitable for monthly budgets and short promotions.
++ **All functions included:** the price depends only on ad spend.
+- **Changes budgets automatically:** you have to accept its adjustments.
+- **Hourly data:** short peaks can pass before it reacts.
+overall: Adpulse is the best match for advertisers with one budget and several platforms. If you only use Google, a free shared budget may be enough.
 :::
 
 ::: tool optmyzr
-best: Budgets for a whole group of campaigns or clients
-how: One monthly number for each client, and a stop at the end
-Optmyzr can stop campaigns when the budget for the period is used up and start them again in the next one. The period can begin on any day you like.
-It's built for people who look after lots of accounts. You'll find rules, reports and approvals around it, and a price that depends on your ad spend.
-+ Deals with odd budget periods
-+ Shows who raised what
-- Takes a while to learn
-- No simple price to look up
-overall: Overall, for agencies, yes. For coffee beans, no.
+best: Teams that manage budget periods for many accounts
+Optmyzr is a PPC platform for Google, Microsoft, Meta, Amazon, LinkedIn and Yahoo Japan. It offers audits, a rule engine, reports and budget tools for individual accounts and account groups.
+It works with budget cycles instead of a simple daily limit. You enter the amount and the start day, and Optmyzr can stop campaigns when the amount is used up and reactivate them in the next cycle. You can also set an alert for campaigns that spend more than a certain amount in one day. The price depends on ad spend, and yearly billing costs 30% less. The range of functions makes sense for agencies, but it takes time to set up.
+* **Cross-account pacing:** monitors several accounts against one target.
+* **Spend alerts:** report unusual daily spend by email or Slack.
+* **Rule Engine:** applies your own conditions to budgets and bids.
++ **Free choice of budget periods:** useful when clients don't bill by calendar month.
++ **Forecasts:** show expected spend before the period ends.
++ **Traceable changes:** the team sees who adjusted what.
+- **No fixed low entry price:** small advertisers may pay for unused functions.
+- **Learning curve:** the budget tools are one part of a large platform.
+overall: Optmyzr fits agencies and in-house teams with many accounts. For five campaigns, it's more complex than the task requires.
 :::
 
 ::: tool ninjacat
-best: Agencies with a finance department
-how: A demo, with my ugliest month as the example
-NinjaCat spreads a budget evenly over a period and holds the spend at the target. You also get alerts, notes for your colleagues and reports in the same system.
-There's no price on the website, you have to talk to them.
-+ Pacing and reports live together
-+ Custom periods
-- A sales call before you see anything
-- Way too big for five campaigns
-overall: Overall, think about it when you've got more budgets than fingers and toes.
+best: Agencies that combine budget pacing with client reporting
+NinjaCat is a marketing performance platform for agencies and companies with many locations or clients. It connects advertising, analytics and offline data and provides reports, budget management and AI agents.
+Automated pacing changes daily budgets so that spend is distributed evenly over the period. You can define the length of a budget cycle, plan future amounts and assign alerts to team members. Notes and tags document why a budget was changed. It's designed for control across a large client base and not for a quick daily limit in one account. Prices are only available after a sales conversation.
+* **Budget pacing:** adjusts daily amounts to meet the target.
+* **Flexible alerts:** report spend, clicks, conversions and cost per result.
+* **Recommendations:** estimate the effect of a budget change.
++ **Budgets and reports in one system:** less manual data transfer.
++ **Built for teamwork:** tasks and notes stay with the campaign.
++ **Custom cycles:** adapt to individual client agreements.
+- **No public price:** a quick comparison isn't possible.
+- **Too extensive for small accounts:** setup only pays off with scale.
+overall: NinjaCat is a candidate for agencies that want to standardize budgets and reports. Individual advertisers should choose Adpulse or a platform limit.
 :::
 
 ::: tool birch
-best: Building your own brake out of rules
-how: "If spend today is above $45, pause until tomorrow", one for each campaign
-Birch checks as often as every 15 minutes, on Meta, TikTok, Snapchat and Google. You write the rule and it does the pausing, even at night. There's a preview, so you can see what a rule would've done.
-You'll set your number for each campaign and do the adding up yourself.
-Rules start with the $99 plan.
-+ Quick
-+ Works on Meta, where a daily stop is hard to find
-- The total is still your homework
-- Two rules can get in each other's way
-overall: Overall, good for people who like to build the machine themselves.
+best: Defining your own spending brakes, especially on Meta
+Birch, previously known as Revealbot, runs automated rules on Meta, Google, TikTok and Snapchat. It's designed for performance teams that want fixed, transparent conditions.
+You can create a rule such as "if today's spend exceeds $45, pause the campaign until tomorrow". Birch checks it every 15 minutes, day and night, and a preview shows which campaigns the rule would affect. This gives Meta campaigns a daily stop that Ads Manager doesn't offer. The limits apply to the campaigns or groups named in the rule, so you still divide the overall amount yourself. Automated rules require the Pro plan at $99 a month.
+* **Spend conditions:** react to today's cost or a comparison period.
+* **Automatic restart:** a second rule can activate campaigns the next day.
+* **Slack notices:** inform the team about each action.
++ **Short check interval:** reacts faster than a daily manual review.
++ **Dry run:** you can test a rule without changing ads.
++ **Four platforms:** the same method works beyond Meta.
+- **No shared total:** you have to set amounts per platform.
+- **Rules can conflict:** document which rule controls which campaign.
+overall: Birch is suitable if you need an automatic stop on Meta or TikTok. With a very small ad budget, $99 a month is out of proportion.
 :::
 
-## They won't let the plan go over
+## Tools that limit planned budgets
+
+These tools check a change before it reaches the ad platform. They don't monitor spend during the day.
 
 ::: tool mango
-best: A daily cap on each ad account that your AI can't move
-how: $60 for the Google account, $40 for the Meta one, set once on the website
-In Punchy Mango you set a daily limit for each ad account. If a change would bring that account's budgets above it, the change is stopped. It starts at $50 and only you can raise it, on the website and never in the chat.
-With one account per platform, that comes very close to my "swap, don't add" rule.
-Know what it is, though. It limits the budgets you *plan*, not the money that's spent. Google can still have a double day. And if you raise something directly in Ads Manager, it won't stop you. It also has no limit for all accounts added up, so splitting the $100 is up to you.
-+ Set up in a minute
-+ Same limit for ten ad platforms, whichever one you add next
-- Doesn't slow down or pause anything during the day
-- Two platforms means two limits to keep in your head
-overall: Overall, a good lock on the plan, and you'll want something else for the spending.
+best: Limiting budgets that an AI assistant is allowed to set
+Punchy Mango handles paid ads through a chat in ChatGPT, Claude or Cursor (now Grok Build). It creates and changes campaigns on ten platforms, and each change requires your approval.
+Every ad account has a daily limit that starts at $50. If a change would raise the account's planned budgets above it, the change is stopped. Only you can increase the limit, on the website, so an instruction in the chat has no effect. To plan $100 a day, you could set $60 for Google and $40 for Meta. The limit refers to budgets and not to actual spend. Google can still exceed a daily budget on a busy day, and changes made directly in Ads Manager aren't blocked.
+* **Limit per ad account:** applies to new campaigns and budget increases.
+* **Approval step:** shows each change before it's sent.
+* **Spend reports:** list results by campaign for up to 90 days.
++ **Active from the start:** no rules have to be created.
++ **Protected from the AI:** the assistant can't raise the amount.
++ **Same principle on ten platforms:** useful when you add a channel.
+- **No combined total:** you divide the amount between accounts yourself.
+- **No live monitoring:** it doesn't pause campaigns when spend rises.
+overall: Punchy Mango suits small businesses that change budgets through an AI chat. If you need a stop based on actual spend, add a platform limit or use Adalysis.
 :::
 
 ::: tool synter
-best: Teams where several people and agents can raise budgets
-how: One cap, and warnings in Slack on the way there
-Synter checks a change against your spending cap before it's sent off. Over the cap means no. It tells you in Slack or by email when you're getting close, and says clearly that these messages don't stop anything.
-There's a free version that only reads and plans, and caps belong to the bigger plans.
-+ The cap comes before the change
-+ Many ad platforms
-- The useful part isn't in the cheap plan
-- More than a one-person shop needs
-overall: Overall, the grown-up version for a team.
+best: Teams in which several people and agents change budgets
+Synter manages campaigns on more than 30 ad platforms and can be used in its own app, Claude, Cursor and other AI tools. It's aimed at growth teams, agencies and developers.
+Before a change is sent, Synter compares it with the spending cap you've set and rejects it if it's too high. Notifications in Slack or by email can announce, for example, that 80% has been reached. The documentation states clearly that these messages don't pause ads. The free server reads data and prepares drafts. The Solo plan costs $20 a month, but caps are part of the higher plans, so check the feature list before you decide.
+* **Spending cap:** is checked before a change goes live.
+* **Alerts:** inform the team as spend approaches the limit.
+* **Approval workflow:** holds campaigns until a person confirms.
++ **Broad platform coverage:** includes connected TV and programmatic.
++ **Clear separation:** the documentation explains what is blocked and what is only reported.
++ **Free analysis:** you can review spend without a subscription.
+- **Not on the cheapest plan:** the relevant limit costs more.
+- **No emergency stop from alerts:** someone has to act.
+overall: Synter is a good option for teams with several platforms and shared responsibility. A single advertiser with two platforms needs less.
 :::
 
 ::: tool opusg
-best: Keeping one excited evening from doubling your day
-how: Leaving its limits as they are and writing my total into the first message
-Opus Growth doesn't let a budget go up by more than half in one step, or more than double within 24 hours. You can't set your $100 there. But the total can't jump far in one evening either.
-$49 a month with a 7-day trial, and no card needed for that.
-+ Works without any setup
-+ Protects you from typos
-- Doesn't know your total
-- Small steps every day still add up
-overall: Overall, a speed bump and not a wall. Speed bumps are useful too.
+best: Preventing sudden large budget increases
+Opus Growth connects ad accounts, analytics and website tools with ChatGPT, Claude and other assistants. It supports ten ad platforms and shows a preview before it changes anything.
+Two limits are built in: a budget can't increase by more than 50% in one step or more than double within 24 hours. This protects you from typing errors and from an agent that reacts too strongly to good results. You can't enter a total of your own, however. Several small increases over a week could still exceed your plan, so include the total in your instructions and check it regularly. The Pro plan costs $49 a month for one account per platform.
+* **Increase limits:** apply without additional settings.
+* **Change preview:** compares the old and new budget.
+* **Period comparison:** shows where spend has grown.
++ **Protection from input errors:** an extra zero is refused.
++ **No setup:** the limits are always active.
++ **Card-free trial:** seven days for testing.
+- **No individual limit:** the $100 total can't be stored.
+- **Gradual growth isn't stopped:** repeated small steps remain possible.
+overall: Opus Growth offers useful basic protection if you already want to manage ads through a chat. It doesn't replace a daily or monthly limit.
 :::
 
-## They show you the sum
+## Tools that show the total
 
 ::: tool trueclicks
-best: Knowing by the 10th where the month will end
-how: The $3,000 as a target, one look on Mondays
-TrueClicks compares what you've spent with what you planned and shows where you'll land. Google, Microsoft and Meta are covered for this.
-Nothing gets paused. But it's free below $50,000 a month, and step 4 from above does itself.
-+ Free for nearly everybody reading this
-+ Looks ahead and not only back
-- You still have to do something about it
-- Doesn't cover TikTok or Pinterest
-overall: Overall, the best thing you can add for zero dollars.
+best: Seeing early whether the month will exceed the plan
+TrueClicks monitors Google, Microsoft and Meta accounts for agencies and advertisers. It runs more than 150 checks, tracks budgets and prioritizes problems. Accounts with up to $50,000 in monthly ad spend can use it free of charge.
+For Step 5, you enter the monthly target and see how current spend compares with it. The forecast shows whether you'll finish above or below the amount, so you can still correct the budgets. Nothing is paused automatically. That makes TrueClicks a control instrument for an average limit and not for a strict daily maximum. It doesn't include TikTok, Pinterest and other smaller platforms.
+* **Budget pacing:** compares actual spend with the target.
+* **Shared dashboard:** shows all accounts in one view.
+* **MCP connection:** lets Claude or ChatGPT read the results.
++ **Free for most small advertisers:** all important budget information is included.
++ **Looks ahead:** forecasts are more useful than yesterday's cost alone.
++ **Low risk:** it doesn't change your campaigns by itself.
+- **No automatic stop:** you have to react yourself.
+- **Three platforms:** other channels must be added manually.
+overall: TrueClicks is a good free addition to shared budgets and an account limit. Choose Adpulse if the tool should also adjust the budgets.
 :::
 
-## The platforms themselves
+## Built-in limits on the ad platforms
 
 ::: tool googleads
-best: One number for all your search campaigns
-how: Shared budget at 11 pm, then checking the amount twice
-Shared budgets are free and they're the cleanest way to stop counting campaigns. Google also spends what one campaign leaves over on another one.
-Just remember what happens at midday, and what happens to the amount when you add a campaign.
-+ No extra tool
-+ Money moves to where people are searching
-- An average, never a ceiling
-- Not for Performance Max
-overall: Overall, do this first. Everything else gets easier.
+best: Combining several Google campaigns under one average budget
+Google Ads provides campaign budgets, shared budgets, automated rules and spend forecasts at no additional cost. It's the source of the settings that third-party tools control.
+A shared budget is the simplest way to reduce several search campaigns to one number. Google distributes the money according to demand, so an amount that one campaign doesn't use can go to another. The daily maximum remains twice the average. If you also set a rule that notifies you above a certain spend, you'll notice busy days sooner. Performance Max has to be planned separately, because it can't use a shared budget.
+* **Shared budgets:** combine suitable campaigns.
+* **Automated rules:** send a message or pause campaigns under set conditions.
+* **Budget report:** displays spend and the expected monthly amount.
++ **No additional provider:** settings apply directly.
++ **Better use of the budget:** unused amounts are redistributed.
++ **Fixed monthly protection:** charges stay within 30.4 times the daily budget.
+- **No strict day limit:** double spend is possible.
+- **Google only:** Meta and other platforms aren't considered.
+overall: Every advertiser with several search campaigns should consider a shared budget first. Add another tool only if the average isn't sufficient.
 :::
 
 ::: tool metaads
-best: A hard stop for the month
-how: An account limit a little above my monthly plan
-You can't get a firm daily ceiling out of Ads Manager. But with campaign budgets and the account spending limit you get a soft day and a hard total, and it covers ads that anybody made with any tool.
-+ Stops everything, no matter who started it
-+ Free
-- Ads stop without much drama, so you may not notice
-- Prepaid accounts can't use it
-overall: Overall, set it once and put a reminder on the 25th.
+best: A final stop for the whole Meta account
+Meta Ads Manager includes daily and lifetime budgets, campaign budgets and an account spending limit for Facebook and Instagram ads. All of these are free.
+The account limit covers every campaign, no matter which person or tool created it. This is a benefit compared with third-party limits, which often control only their own changes. It isn't designed for single days, though, so you combine it with campaign budgets as described in Step 3. Set it slightly above the planned monthly amount. If it's too low, all ads stop, including successful ones, until an administrator changes or resets it.
+* **Account spending limit:** pauses all ads at a total amount.
+* **Campaign budget:** distributes one amount over several ad sets.
+* **Lifetime budget:** defines a fixed total for a period.
++ **Covers every ad:** external tools can't bypass it.
++ **Quick setup:** one amount in the payment settings.
++ **Suitable for fixed promotions:** lifetime budgets have a clear end.
+- **Not a daily limit:** a single day can still be expensive.
+- **Stops everything:** successful campaigns pause as well.
+overall: Use the account limit as basic protection, even if you add another tool. For a daily stop, you'll need rules in Birch or a similar product.
 :::
 
 ::: tool microsoftads
-best: The same trick for Bing
-how: One shared budget for everything I've got there
-If you've copied your Google campaigns to Microsoft, they came with their own budgets. So your $60 is quietly $120 now. Put them in one shared budget with a small number.
-It's under Tools, then Shared budgets.
-+ One daily amount for the account's campaigns
-+ Free
-- Yet another place to add up
-- Doesn't accept Performance Max campaigns for sharing
-overall: Overall, five minutes, and very often forgotten.
+best: Keeping imported search campaigns within one amount
+With Microsoft Advertising, your ads appear on Bing, Yahoo, DuckDuckGo and partner websites. Campaigns can be imported from Google Ads, and the platform offers individual and shared daily budgets.
+Imported campaigns bring their Google budgets with them. A plan of $60 a day on Google can therefore become a second $60 on Microsoft. After the import, open **Tools > Shared budgets**, combine the campaigns and enter a smaller amount that fits your total. When a daily budget has been used up, the ads pause for the day. Performance Max can't be part of a shared budget here either, so plan its amount separately.
+* **Shared budgets:** set one amount for several campaigns.
+* **Google import:** transfers campaigns and allows changes beforehand.
+* **Budget settings:** can be adjusted for each campaign.
++ **Simple basic protection:** no additional software required.
++ **Familiar structure:** Google Ads users will find similar settings.
++ **Separate amount:** test a second search network with limited risk.
+- **Easy to overlook:** regular imports can change budgets again.
+- **Separate total:** you need to add the spend to your overview yourself.
+overall: Microsoft's shared budget is sufficient for most smaller accounts. Review the import settings to make sure that it stays in place.
 :::
 
-## Which way would I go?
+## Which option should you choose?
 
-- **Spending under $100 a day:** a **Google** shared budget, a **Meta** account limit and **TrueClicks**. All free.
-- **You need a real daily ceiling on Google:** **Adalysis**.
-- **You've got one monthly number and three platforms:** **Adpulse**.
-- **You change your budgets from a chat:** **Punchy Mango** for a cap on each account, **Synter** if you're a team.
-- **You want it stopped at 3 am on Meta:** **Birch**.
+- **You spend up to about $100 a day:** use a shared budget on Google, an account limit on Meta and TrueClicks for monitoring. None of them costs anything at this level of spend.
+- **You need a strict daily maximum on Google:** Adalysis.
+- **You have one budget for several platforms:** Adpulse.
+- **You need an automatic daily stop on Meta or TikTok:** Birch.
+- **You change budgets through an AI assistant:** Punchy Mango for limits per account, or Synter for teams.
+- **You manage many clients:** Optmyzr or NinjaCat.
 
-Whatever you choose, do the worst-day math once a month. New campaigns sneak in like cats.
+## FAQ
 
-I don't think the platforms will ever give us the box. A real ceiling costs them money on their best days. So it's going to be outside tools that add it all up, and I expect more of them to do this over the next year.
+### Can I set one daily budget for all Google Ads campaigns?
 
-Until then, it's you, five campaigns and a calculator. What did yours say?
+You can use a shared budget for Search, Shopping, Display and Video campaigns. Performance Max and campaigns with a total budget need their own amounts. The shared budget is an average, so spend can be higher on individual days.
+
+### Does Meta have a daily spending limit for the whole ad account?
+
+No. The account spending limit is a total amount, with a monthly reset in some accounts. For individual days, you can set campaign or ad set budgets or use an external tool with rules.
+
+### Why did Google spend twice my daily budget?
+
+Google balances days with high and low demand and may spend up to twice the average daily budget on most campaigns. Your monthly charge is limited to 30.4 times the daily budget.
+
+### Can one tool limit Google and Meta spend together?
+
+Adpulse can manage a common budget for both. Optmyzr and NinjaCat also support pacing across platforms. Check whether the tool pauses ads at the limit or only changes budgets and sends a notification.
+
+### Is it better to use daily or lifetime budgets?
+
+Daily budgets suit campaigns that run continuously. A lifetime or total budget is better for a promotion with a fixed end date and amount. It limits the overall cost but may distribute spend unevenly between days.

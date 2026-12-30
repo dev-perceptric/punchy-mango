@@ -3,232 +3,281 @@ title: 11 best AI Reels ad makers in 2027
 keyword: ai reels ad maker
 kind: Best tools
 live: 2027-02-04T13:57:00Z
-desc: 11 AI Reels ad makers sorted by the time you've got, from ten minutes to a whole afternoon. Prices, watermarks, Meta's own rules and which music is allowed.
+desc: Compare 11 AI Reels ad makers for phone footage, talking videos and photos, with Meta's format and music rules, prices and export limits.
 ---
-Most advice about Reels ads assumes that you've got a content day. Lights, a plan, snacks, somebody called Jonas who does "the b-roll".
+A good Reels ad doesn't need a studio, but it does need editing. Raw phone footage has pauses, unclear sound and no captions, and a longer recording has to be reduced to 10 or 20 seconds in vertical format.
 
-I don't know anybody with a content day. I know people with ten minutes before the kids come home.
+AI Reels ad makers take over parts of that work. Some write captions and remove silences, some find the best moments in a long recording, and others create a video from photos or text. Which one suits you depends mainly on the material you already have.
 
-And time is what these tools really sell. They all end with the same thing, an upright video with words on it. But one needs you for ten minutes and one for an afternoon, and if you choose the wrong one, you'll have a subscription and no ad. (A classic combination, like gym memberships in spring.)
+This guide compares 11 tools by starting point: short phone clips, talking videos, long recordings, or no footage at all. It also summarizes the rules that apply to ads but not to ordinary Reels. Prices and functions were taken from the providers' websites in December 2026.
 
-So here are 11 AI Reels ad makers, sorted by the clock. Look at how much time you honestly have, go to that part, ignore the rest.
+## Requirements for Reels ads
 
-## What makes a Reels ad different from a Reel
+A Reel that works on your profile can't always be used as an ad. According to Meta's ad guide, the following applies:
 
-A normal Reel can wander. It can be a joke, or your dog. A Reels ad gets a button, a budget and a few rules. These come from Meta's own ad guide:
+- **Format:** 9:16. Meta recommends 1440 x 2560 pixels as an MP4 or MOV file.
+- **Length:** up to 15 minutes is possible, but most product ads need less than 20 seconds.
+- **Primary text:** about 44 characters are visible before the text is shortened.
+- **Music:** licensed songs aren't allowed. Use your own sound or Meta's free Sound Collection.
+- **Unsupported elements:** GIFs, face effects from the app and product tags.
+- **Safe zone:** Instagram places buttons and text over the lower part of the video. Keep faces, prices and captions near the center.
 
-- **Shape:** 9:16. Meta recommends 1440 x 2560 pixels, as MP4 or MOV.
-- **Length:** up to 15 minutes, which is a funny number. I'd stay under 20 seconds.
-- **The words next to it:** around 44 characters are shown before it gets cut. That's shorter than this sentence is.
-- **Music:** no licensed songs. Use your own sound, or Meta's free Sound Collection.
-- **Not allowed in it:** GIFs, face effects from the app, product tags.
-- **Space:** Instagram puts its own buttons over your video, mostly at the bottom. Keep words and faces in the middle.
+## What to look for in a Reels ad maker
 
-The music rule is the one that hurts. That song you used in your normal Reel, the one that everybody's using? You can't take it along into the ad. Plan for real sound from the beginning.
+- **Automatic captions:** many people watch without sound. Check how easily you can correct names and prices.
+- **Reframing:** the tool should keep the important person or object visible when it changes horizontal video to vertical.
+- **Audio cleanup:** useful for recordings in shops, kitchens or workshops.
+- **Watermark-free export:** a free plan with a watermark isn't suitable for ads.
+- **Quick versions:** you should be able to replace the opening and keep the rest.
+- **Phone or computer:** choose the device on which you actually edit.
 
-## The mozzarella
-
-For this post I run a cheese-making class. Saturday mornings, four hours, $65, ten people, and you go home with a ball of mozzarella that you've stretched yourself.
-
-What a gift for a Reels ad! Hot, shiny, stretchy, with a wet *slap* on the table. You don't need a hook. You need to not ruin it.
-
-::: prompt A 15-second Reels ad plan for a class
-Product: a cheese-making class, Saturday mornings, 4 hours, $65, 10 seats, you take home what you make.
-What I have: my phone, my hands, a pot, and 20 minutes before the class starts.
-
-Plan a 15-second upright video with 4 shots. For each shot: seconds, what the camera sees, what we hear.
-Shot 1 has to work without sound and without words.
-Put all text in the middle of the picture, never at the bottom. 6 words at a time, maximum.
-No music. Only sounds from the kitchen.
-Then write 3 versions of the text next to the ad, 44 characters or less.
-Don't invent reviews, numbers or awards.
-:::
-
-One more note before the names. I've got the prices and the features from each company's own site. I haven't run a cheese class through 11 apps, and nobody should.
+## 11 best AI Reels ad makers in 2027
 
 ::: names
 :::
 
-## You have ten minutes
+| Tool | Best for | Starting price without a watermark | Best starting material |
+|---|---|---|---|
+| Edits | Free editing for Instagram | Free | Short phone clips |
+| InShot | Mobile editing with sound cleanup | Price shown in the app | Short phone clips |
+| Mojo | Animated templates | $14.99 a month | Photos and text |
+| Submagic | Captions for talking videos | $19 a month | One speaker |
+| Klap | Clips from long videos | $14.50 a month, billed yearly | Long recordings |
+| VEED | Branded browser editing | $13 a month, billed yearly | Clips and scripts |
+| Kapwing | Editing in a team | $24 a month | Horizontal or shared footage |
+| Descript | Editing by transcript | $24 a month | Interviews and speech |
+| Punchy Mango | Missing shots and campaign setup | Pay per clip | Text or images |
+| Captions | Editing by instruction | $29.99 a month | Raw talking footage |
+| Meta Ads Manager | Final checks | Free | Finished video |
 
-Something's filmed already, or there's a photo. It has to be online today.
+## For short phone clips and photos
+
+These tools suit simple ads that you want to finish on the day you film them.
 
 ::: tool edits
-best: The fastest clean video for nothing
-how: Three clips, trimmed on the bus, one line of text
-Edits is made by Instagram. Free, on iPhone, Android and Mac, and what you export has no watermark. For ten minutes, that's hard to beat.
-Trim, add captions, done. It has a few AI tricks, like making a photo move. And because it's connected with your account, you can see how your older Reels did, which tells you more about your next ad than any trend report.
-Watch your fingers when it offers you songs. For the ad, stay with the slap.
-+ Free without a catch in the corner
-+ Shows what worked for *you*
-- It won't come up with an idea
-- The songs in it aren't for ads
-overall: Overall, I'd start here on any day of the week.
+best: Businesses that film on a phone and need a free editor
+Edits is Instagram's own video app for iPhone, Android and Mac. It covers recording, cutting, captions, green screen and publishing, and exports high-quality video without a watermark.
+You sign in with your Instagram account, arrange the clips on a timeline and correct the automatic captions. The app also shows how your earlier Reels performed, which helps you choose an opening for the ad. It can animate a photo with AI, but it doesn't write a concept or build a complete ad. Be careful with the songs it offers: they're intended for posts, so an ad needs your own sound or music from the Sound Collection.
+* **Multi-track timeline:** edits clips, text and sound separately.
+* **Performance insights:** show which of your Reels held attention.
+* **Image animation:** adds movement to a still photo.
++ **Free without a watermark:** the exported file can be used for ads.
++ **Made for the format:** vertical video and Instagram publishing are standard.
++ **Mac version:** longer projects are easier on a large screen.
+- **No ad templates:** you have to plan the message yourself.
+- **Music isn't automatically suitable for ads:** check it before you promote the Reel.
+overall: Edits is the best first choice for most small businesses that can film their own product. Choose a paid tool only when a specific step takes you too long.
 :::
 
 ::: tool inshot
-best: A phone editor that isn't from Meta
-how: Automatic captions, and the silences out of my explanation
-InShot has been on phones forever, and it's quietly picked up AI. It writes the captions, cuts out the silent parts, makes a shaky clip calmer and cleans up a voice. If you stand next to a boiling pot and talk, you need that last one.
-The app is free to download, on iPhone and Android, with things to buy inside. Their website doesn't show the prices, so look in the app before you fall in love with a paid effect.
-It has effects called "dizzy" and "glitter". Your cheese needs neither.
-+ Good at rescuing sound and shaky hands
-+ Nothing to learn, really
-- Prices are only visible in the app
-- Made for fun videos, so no help with ads
-overall: Overall, a good second choice if Edits annoys you.
+best: Repairing sound and shaky footage on a phone
+InShot is a mobile video and photo editor for iPhone, iPad and Android. It combines cutting, transitions, stickers and effects with AI functions for captions, background removal and audio.
+Its strength for Reels ads is quick correction. You can stabilize a clip, reduce background noise around a voice, remove silent sections and create captions in several languages. This is useful for demonstrations filmed in a busy shop. Compared with Edits, it isn't tied to Instagram and offers more effects. The website doesn't state prices for the paid functions, so check the app before you build an ad around one of them.
+* **Automatic captions:** can be created and edited in several languages.
+* **Audio tools:** isolate voices and remove silence.
+* **Stabilization:** reduces camera shake.
++ **Good for imperfect recordings:** you may not have to film again.
++ **Short learning time:** designed for touch control.
++ **Independent of one network:** files can be used elsewhere.
+- **Unclear costs:** prices appear only inside the app.
+- **No advertising functions:** it doesn't suggest messages or versions.
+overall: InShot is a practical alternative to Edits if you often need audio and image correction. It offers little to teams that work on computers.
 :::
 
 ::: tool mojo
-best: No video at all, only two photos and a date
-how: Picture of the cheese, "Saturday, 10 am, $65", moving words
-Mojo's templates turn a photo and some words into something that moves. For a class, that's sometimes enough: what, when, how much.
-There's a free version. Pro is $14.99 a month, and a lot cheaper if you pay for the year. The plan with AI videos is $24.99, with 50 of them a month and no watermark.
-Please change the font. Everybody leaves the font.
-+ Looks finished in a few minutes
-+ Works with photos only
-- You can spot a template from across the room
-- AI video is on the more expensive plan
-overall: Overall, for dates and offers. For the stretch, film it.
+best: Turning photos, a date and an offer into an animated ad
+Mojo is a mobile app with animated templates for Stories, Reels and other social formats. It was designed for small businesses and creators that need finished layouts and have little video material.
+You select a template, replace the photos and enter the text. That works well for events, openings, menus and sales, where date, place and price matter more than a demonstration. Pro costs $14.99 a month, or $4.99 billed yearly, and includes all templates and your brand settings. The plan with AI video costs $24.99 a month and includes 50 videos. Watermark removal is listed there, so test the export before you choose a cheaper yearly plan.
+* **Animated templates:** arrange photos and text with movement.
+* **Brand settings:** store your logo, fonts and colors.
+* **AI videos:** available in the higher plan.
++ **No footage required:** two good photos are sufficient.
++ **Low yearly price:** considerably cheaper than monthly payment.
++ **Quick changes:** the same design can be reused with a new date.
+- **Recognizable style:** many businesses use the same templates.
+- **Limited product demonstration:** text layouts don't show how something works.
+overall: Mojo suits local offers and events. If customers need to see the product in use, film a short clip and edit it in Edits.
 :::
 
-## You have an hour
+## For talking videos and longer recordings
 
-You've got material, but it's too long, too messy, or somebody talks too much. (It's me. I'm somebody.)
+If someone explains, demonstrates or reviews something on camera, these tools save the most time.
 
 ::: tool submagic
-best: Someone explaining something into the camera
-how: Me with the hot curd, 90 seconds down to 20
-Submagic takes a talking video and does the boring part. Pauses out, captions in, some extra pictures on top. Its AI editor listens to what you want changed, so you can say "less yellow" and mean it.
-Starter is $19 a month. You get 15 videos with captions, each up to two minutes. For ads that's plenty.
-Turn the effects down. When each word jumps, nobody's looking at the cheese any more.
-+ Saves the most tedious half hour
-+ Captions in lots of languages
-- Its style is well known by now
-- Not useful if nobody talks
-overall: Overall, if you explain things for a living, this one earns its $19.
+best: Adding captions and pace to a video with one speaker
+Submagic turns raw talking videos into short clips with captions, cuts, extra footage, music and sound effects. It's aimed at creators, coaches and businesses that publish frequently.
+After the upload, Submagic transcribes the speech in one of 118 languages, times each word and applies a caption style. Its AI editor Iris removes silences and accepts changes in a chat, for example a calmer color or fewer images. Starter costs $19 a month and covers 15 captioned videos of up to two minutes, but only two edited by Iris. For ads, reduce the default effects so that the offer remains easy to read.
+* **Word-by-word captions:** follow the speaker's timing.
+* **Iris:** edits a clip from written instructions.
+* **Long-video clipping:** finds short sections in longer recordings.
++ **Fast captioning:** little manual timing is needed.
++ **Broad language support:** useful for ads in several countries.
++ **Clear video allowance:** 15 clips are enough for most small advertisers.
+- **Little use without speech:** product shots benefit less.
+- **Few Iris edits on Starter:** frequent use requires Pro at $39.
+overall: Submagic is a good choice if you regularly explain something to the camera. For an occasional clip, the captions in Edits are sufficient.
 :::
 
 ::: tool klap
-best: One long recording that's lying around
-how: Uploading the whole Saturday class and seeing what it finds
-Say somebody filmed a complete class. Four hours, wrong shape, and somewhere in there a woman screams with joy because her cheese stretches. Klap goes through long videos, cuts out the good moments, makes them upright and puts captions on. It keeps the important thing in the picture when it crops.
-Your first video is free, without a card. Then it's $14.50 a month, paid by the year, for 100 clips.
-Ask the woman before you put her in an ad. A class isn't a casting.
-+ The first try costs nothing
-+ Turns one video into a month of tests
-- You can only get out what's been filmed
-- The cheap price means paying for the year
-overall: Overall, good for everybody who films talks, classes or streams anyway.
-:::
-
-::: tool veed
-best: Working in the browser, with a brand look
-how: Same colors, same font, new date each week
-VEED does the usual things well: subtitles, cleaner sound, cuts. It also has an AI Reel generator that starts from a text. For the class I wouldn't use that, because AI mozzarella looks like chewing gum. But for an accountant? Sure.
-What I like is the repeating part. Make one ad, save the look, and next week you change the date and one clip.
-Creator is $13 a month for one person, billed for the year.
-+ No download, any computer
-+ Quick if you make the same ad each week
-- Monthly price only looks small because it's yearly
-- Made for video in general, not for ads
-overall: Overall, nice for weekly offers.
-:::
-
-::: tool kapwing
-best: Two people who edit the same video
-how: My sister corrects the captions while I look for the slap
-Kapwing is an editor for teams. It lives in the browser, you send a link, and the other one can work on it. It changes the shape to upright without cutting off heads, writes subtitles and finds the pauses.
-Free leaves a watermark on what you export, so an ad needs Pro, at $24 a month.
-You can also type what you want and it builds a video. I'd use that for a rough idea, and then replace everything with real clips.
-+ Easy to work on together
-+ Good at changing sideways video into upright
-- Watermark on Free
-- Alone, you'd pay for things you don't need
-overall: Overall, good for small teams, unnecessary for one person with a pot.
+best: Finding ad moments in webinars, classes and interviews
+Klap turns long videos into vertical clips for Reels, TikTok and Shorts. It analyzes the content, selects sections, changes the layout and adds captions.
+You provide a recording or a video link and receive several clips with a score. The AI Reframe function recognizes speakers, split screens and screen recordings and adapts the crop. Treat the score as a sorting aid and judge each clip by its message, because interesting content isn't automatically good advertising. The first video is free. After that, the Basic plan costs $14.50 a month, billed yearly, for 100 clips. Get permission from everyone who can be recognized before you use a clip in an ad.
+* **Automatic selection:** finds possible highlights in long recordings.
+* **AI Reframe:** adjusts different video layouts to 9:16.
+* **Captions:** are added to each clip.
++ **Uses existing material:** no additional filming required.
++ **Many test options:** 100 clips a month on the first plan.
++ **Free first video:** shows whether your recordings are suitable.
+- **Depends on the source:** missing demonstrations can't be added.
+- **Yearly payment for the low price:** $174 is due in advance.
+overall: Klap makes sense for businesses with many hours of recordings. If you film short clips specifically for ads, you don't need it.
 :::
 
 ::: tool descript
-best: Finding one good sentence
-how: Reading the transcript of the class and cutting by deleting words
-You edit the text, and the video follows. That's Descript. If a student said something lovely at 10:42, you search for the word "stretchy" and there it is.
-One hour of video a month is free. Hobbyist, at $24, gives you ten hours and takes away the watermark.
-It's a computer thing, not a phone thing. And with fast cuts to a beat, others are better.
-+ You can search in your own videos
-+ Feels like editing an email
-- Slow for videos without words
-- An hour a month is one class, not even
-overall: Overall, for people with interviews, podcasts or chatty students.
-:::
-
-## You have an afternoon, but nothing to film
-
-::: tool mango
-best: A missing shot, a voice, and the campaign
-how: One 5-second clip of milk being poured, then a paused campaign
-There's always a shot you forgot. With Punchy Mango you write in ChatGPT, Claude or Cursor (now Grok Build): "milk goes into a steel pot, close, morning light, upright, 5 seconds". From $0.30, and you hear the price before it starts. A spoken line begins at a cent.
-What's different from the editors here is the second half. It can make the campaign on Meta with your finished video, for the towns around you, and leave it paused until you've looked at it and said yes.
-Now the gap in the middle: it doesn't cut. You make the clip here, put it together in Edits, and bring it back. I find that okay. You might find it annoying.
-And don't use an invented clip for the cheese itself. People are paying to make *that* cheese.
-+ Fills holes without a new subscription
-+ Can set up the ad, not only the video
-- No editing, no captions
-- Two apps for one ad
-overall: Overall, for people who want help with the ad after the video as well.
+best: Cutting a clear statement out of an interview
+Descript edits video and audio through a transcript. If you delete a sentence in the text, it disappears from the video. It also records video, improves sound and offers an AI co-editor called Underlord.
+For a Reels ad, search the transcript for a term, such as a product name or a benefit, and build the clip around that sentence. You can remove filler words and repeated takes, then change the layout to vertical. This gives you more precise control than Klap's automatic selection. You can process one hour of media a month for free. Hobbyist costs $24 a month for ten hours and exports in 1080p without a watermark.
+* **Text-based editing:** cuts video by changing the transcript.
+* **Studio Sound:** improves speech recordings.
+* **Underlord:** prepares a first cut according to your goal.
++ **Searchable footage:** useful statements are found quickly.
++ **Exact control over speech:** suited to customer interviews.
++ **Generous media allowance:** ten hours cover many short ads.
+- **Weak for silent footage:** the transcript offers no advantage there.
+- **Computer-based work:** it's less convenient for quick phone edits.
+overall: Descript is the best option for interviews and testimonials recorded with real customers. For fast product cuts, use a normal timeline editor.
 :::
 
 ::: tool captions
-best: Giving the whole job to an AI editor
-how: Sending the raw clips, reading its plan, and going to buy milk
-Captions works like an assistant. You tell it what you want, it makes a plan with a price, and starts when you agree. Later you can say "same again, for the pasta class".
-There are 200 credits to try it, but you can't export with those. Max costs $29.99 a month and includes two seats.
-You'll still spend the afternoon, only with giving opinions. Some people love that.
-+ Repeats your style without a template
-+ You know the credits before it begins
-- You can't take anything with you for free
-- You need to be good at saying what you want
-overall: Overall, right if you make a new ad every week and hate every minute of it.
+best: Leaving the first cut to an AI editor
+Captions is an AI agent for video and design work on phone and computer. It plans, edits and revises content based on instructions, and remembers your colors, fonts and pacing for later projects.
+You upload footage and describe the ad. Captions shows a plan with the credits required, and starts after you confirm. You can then change the result by chat or by hand. Recurring formats are easy to repeat, for example a weekly offer in the same style. You can test it with up to 200 credits, but exporting requires a subscription. The first paid plan, Max, provides 500 credits and two seats for $29.99 a month.
+* **Edit with AI:** creates a first cut from your footage and brief.
+* **Style memory:** reuses the look of your earlier projects.
+* **Scheduled work:** prepares recurring edits.
++ **Cost shown in advance:** you approve the credits for each task.
++ **Little editing knowledge required:** instructions replace most cuts.
++ **Two seats on Max:** a colleague can take part.
+- **No free export:** you can only judge the result in the app.
+- **Variable credit use:** the number of ads per month is hard to predict.
+overall: Captions suits busy teams that can describe their style clearly. If you want to control each cut, Descript or VEED is a better choice.
 :::
 
-## You're already in Ads Manager
+## For teams and regular campaigns
+
+::: tool veed
+best: Repeating a branded ad format in the browser
+VEED is an online video editor for businesses. It offers subtitles, audio cleanup, brand settings, AI presenters and video generation without software installation.
+For recurring Reels ads, create one project with your colors, logo and caption style. The next version then only needs a new clip, price or date. VEED can also generate a Reel from text, which is more suitable for services than for products that customers want to see. Creator costs $13 per user a month, billed yearly, and includes 6,000 credits for the whole year. Pro costs $23 and adds 4K export.
+* **Brand kit:** stores colors, fonts and logos.
+* **Subtitles:** are created and styled automatically.
+* **Eye contact and noise correction:** improve talking videos.
++ **Consistent series:** existing projects can be updated quickly.
++ **Works on any computer:** only a browser is needed.
++ **Strong speech functions:** subtitles and audio are handled together.
+- **Yearly credits:** heavy use early in the year leaves little for later.
+- **General video tool:** campaign goals and ad results aren't included.
+overall: VEED is suitable for companies that publish similar video ads every month. For a single Reel, a free app is enough.
+:::
+
+::: tool kapwing
+best: Two or more people editing the same ad
+Kapwing is a browser-based editor with shared workspaces. It includes automatic subtitles, resizing, silence removal and AI generation, and can be connected to ChatGPT and Claude.
+A colleague can open the project through a link, correct the text or replace a clip without sending files back and forth. When you change a horizontal video to 9:16, Kapwing can follow the speaker so that the person remains visible. The free plan is limited to 720p and four minutes and adds a watermark. Pro costs $24 a month, or $16 billed yearly, with 4K export and 1,000 AI credits.
+* **Shared projects:** let a team edit and comment.
+* **Speaker-focused resizing:** adapts video to several formats.
+* **Smart Cut:** removes silent sections.
++ **Easy handover:** useful for a marketer and an external editor.
++ **Several formats from one project:** Reels, feed and YouTube versions.
++ **High subtitle allowance:** 1,000 minutes a month on Pro.
+- **Free plan unsuitable for ads:** exports show a watermark.
+- **Extra cost for individuals:** collaboration is its main advantage.
+overall: Kapwing is a good fit for small marketing teams. If you work alone on short clips, choose Edits or VEED.
+:::
+
+## For missing footage and publishing
+
+::: tool mango
+best: Adding a missing shot or voice and preparing the Meta campaign
+Punchy Mango is an ad agent for ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos, voices and music and manages ads on Meta and nine other platforms.
+It complements the editors in this guide. You describe a scene that you didn't film, confirm the price and download the clip, which costs from $0.30 for five seconds. After you've put everything together elsewhere, you can use the finished video for a Meta campaign. The agent sets the area, budget and text and creates the campaign paused, once you approve it. It can't cut clips or add captions, so an editor is still necessary.
+* **Vertical video generation:** produces 9:16 clips from text or a photo.
+* **Voiceovers:** turn a short script into speech.
+* **Campaign setup:** prepares the ad set, ad and location.
++ **No extra video subscription:** you pay for each generated clip.
++ **Approval at two points:** before generation and before anything is sent to Meta.
++ **Results in the same chat:** you can check spend and cost per result later.
+- **No editing functions:** cuts, captions and safe zones are handled elsewhere.
+- **AI scenes aren't proof:** use real footage for the product itself.
+overall: Punchy Mango is useful for advertisers who have most of the footage and also want help with the campaign. It isn't a replacement for a video editor.
+:::
 
 ::: tool metaads
-best: Small fixes at the last minute
-how: Checking the free space, saying no to two "improvements"
-Meta's Ads Manager has a switch that shows you the safe zone over your video, so you see right away if your date is hiding behind a button. Use it every time. It's free, and it takes four seconds.
-Then there are the Advantage+ creative tools. They can change things on your ad: text, music, pictures. Some may be switched on already, and you can switch them off. Ones that use AI are marked.
-Read that list slowly. I don't want music over my slap, and I don't want a new background behind my hands.
-+ Free, and the last check before you pay
-+ Shows where Instagram covers your video
-- Some changes may be on before you've chosen them
-- It improves an ad, it doesn't make one
-overall: Overall, not a video maker, but the place where good Reels get rescued. Or ruined.
+best: Checking the finished video before you publish
+Meta Ads Manager is where Reels ads are uploaded, reviewed and published. It's free and also offers Advantage+ creative functions that change text, music, backgrounds and formats.
+Before you publish, open the Reels preview and activate the safe zone display. It shows whether Instagram's buttons cover a price or face. You can then use a separate version for Reels and another for the feed. Review the Advantage+ settings one by one, because some may be active by default. Turn off music or visual changes that don't fit your ad. Meta marks functions that use AI and may add an "AI info" label to the ad.
+* **Placement preview:** displays the ad as a Reel, Story and feed post.
+* **Safe zone display:** marks areas covered by the interface.
+* **Advantage+ creative:** produces variations of text and media.
++ **Prevents common errors:** you see covered text before you pay for views.
++ **No additional account:** it's part of the normal publishing process.
++ **Different media per placement:** Reels don't have to use the feed version.
+- **Not a full editor:** major changes require another tool.
+- **Automatic changes:** you need to check what Meta may alter.
+overall: Every Reels ad goes through Ads Manager or a connected tool, so use its preview as the final check. Create the video itself in one of the other tools.
 :::
 
-## Two versions are enough
+## How to plan a Reels ad before you edit
 
-People tell you to test ten. For a class with ten seats, that's silly. I'd make two:
+A clear plan saves more time than an additional tool. For a local class, product or service, four shots are usually enough: the result, the process, a detail and the offer. This prompt creates a shot list:
 
-1. **The slap.** Hands, stretch, sound, date, price.
-2. **The face.** Somebody sees their cheese stretch for the first time, and laughs. With permission.
+::: prompt Shot list for a 15-second Reels ad
+Offer: [product or service, price, place and date].
+Available: [phone, person, location and existing footage].
 
-Same text, same area, $5 to $10 a day for each. After a week, look at the bookings and not at the likes. A thousand people will like cheese. You need ten of them on a Saturday.
+Plan a 15-second vertical video with four shots. For each shot, list the length, what the camera shows, the sound and the on-screen text.
 
-And if you've used AI people or a realistic AI scene, say so. Meta can put an "AI info" note on it by itself, and it looks nicer if you were first.
+Requirements:
+- The first shot must be understandable without sound.
+- Use no more than six words of text at a time and place them near the center.
+- Don't use licensed music.
+- Don't invent reviews, figures or awards.
 
-For the short-lived cousin, with the disappearing pictures, there's a separate list of [Instagram Story ad makers](/blog/best-ai-instagram-story-ad-makers).
+Then write three primary texts with no more than 44 characters each.
+:::
 
-## So, what does your clock say?
+Create two versions with different opening shots and keep everything else the same. Run both with the same audience and budget for about a week, then compare bookings or sales. Likes are a weak basis for the decision.
 
-- **Ten minutes, and it's filmed:** **Edits**. Or **InShot**.
-- **Ten minutes, only photos:** **Mojo**.
-- **An hour, and you talk:** **Submagic**, or **Descript** if it's long.
-- **An hour, and there's a huge recording:** **Klap**.
-- **An hour every week:** **VEED**, or **Kapwing** with a partner.
-- **An afternoon, and something's missing:** **Punchy Mango**.
-- **An afternoon, and you'd rather not:** **Captions**.
-- **Four seconds:** the safe zone switch in **Meta's Ads Manager**.
+## Which Reels ad maker should you choose?
 
-My guess is that editing will disappear first. You'll film, say two sentences, and get the ad. What won't disappear is the twenty minutes with the hot curd, because somebody has to be there when it stretches.
+- **You have short phone clips:** Edits, or InShot for poor sound.
+- **You only have photos:** Mojo.
+- **You speak to the camera:** Submagic for quick captions, Captions for a complete first cut.
+- **You have long recordings:** Klap for automatic selection, Descript for exact control.
+- **You repeat a format every week:** VEED, or Kapwing if several people edit.
+- **One shot is missing, or you need the campaign too:** Punchy Mango.
+- **The video is finished:** check it in Meta Ads Manager.
 
-So put the phone on something stable. Wash your hands first. And record the slap, twice.
+Stories have a different length and a more temporary character. For those, see our comparison of [Instagram Story ad makers](/blog/best-ai-instagram-story-ad-makers).
+
+## FAQ
+
+### What is the best free Reels ad maker?
+
+Edits is the strongest free option, because it exports without a watermark and was built for Instagram. Meta Ads Manager adds free previews and simple variations. Free plans from Kapwing and Descript are better suited to testing.
+
+### Can I use trending audio in a Reels ad?
+
+Usually not. Popular songs are licensed for personal or organic use, and Meta doesn't allow licensed music in Reels ads. Use original sound, a voiceover or the Meta Sound Collection.
+
+### How long should a Reels ad be?
+
+For a simple offer, plan 10 to 20 seconds. Longer videos can work for products that need an explanation. Check where viewers stop watching and shorten the part before that point.
+
+### Can AI create a Reels ad without any footage?
+
+Yes. Mojo works with photos, VEED can start from a script, and Punchy Mango generates clips from text. For physical products, include at least one real photo or recording so that buyers see what they'll receive.
+
+### Do AI-generated Reels ads need a label?
+
+Meta may add an "AI info" label when an ad was created or changed significantly with AI. Disclose realistic AI-generated people and scenes, and follow the advertising rules in your country.

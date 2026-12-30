@@ -3,242 +3,315 @@ title: 13 best Skai alternatives in 2027, for big and not so big brands
 keyword: skai alternatives
 kind: Alternatives
 live: 2027-02-04T22:36:00Z
-desc: Skai (once called Kenshoo) covers retail, search and social ads, from $114,000 a year. Here are 13 Skai alternatives, sorted by the part you need most.
+desc: Compare 13 Skai alternatives for retail media, paid search, social and smaller budgets, with pricing, coverage and the main limits of each platform.
 ---
-I have to hand it to Skai: they put the price on the website.
+Skai brings retail media, paid search and paid social into one platform. That breadth is useful for large consumer brands, but it comes with a yearly contract that starts at $114,000.
 
-It's $114,000 a year. That's the smallest plan. I nearly dropped my tea, but then I thought, good. At least you know. Most companies in this corner of the market say "let's talk" and find out how nice your shoes are first.
+Whether this is a fair price depends on how much of the platform you use. A brand that spends $4 million a year on Amazon, Walmart, Google and Meta pays less than 3% of its ad spend. At $1 million, the same plan costs more than 11%. If most of your budget goes to one area, a specialized product may do that part better for less.
 
-And for the right company it's not even a crazy number. If you spend $4 million a year on ads across Amazon, Walmart, Google and Instagram, that's under 3% to have it all run from one place. If you spend $1 million, though, it's more than 11%. Same tool, same price, completely different deal.
+This guide groups 13 Skai alternatives by their main use: retail media, cross-channel campaigns, paid search and smaller programs. The facts come from the vendors' public product and pricing pages, checked in December 2026. Many vendors in this category only quote prices individually.
 
-So the question behind most searches for Skai alternatives is, I think, "which part of this do we really use?" That's how I've grouped the 13 below: retail media, the big cross-channel suites, search only, and a few for the smaller brand in the family. My information comes from the companies' own pages. Nobody gave me a demo, and nobody bought me lunch.
+## What is Skai?
 
-Let's walk through it.
+Skai, [founded in 2006 as Kenshoo](https://skai.io/about/), is an omnichannel marketing platform for brands and agencies. It covers the planning, buying, optimization and measurement of campaigns on retail media networks, search engines and social platforms.
 
-## What Skai does, in one minute
+Its main strengths are:
 
-You might know it as Kenshoo. That's [the name it started with](https://skai.io/about/) in 2006, and the footer still says Kenshoo, Ltd.
+- **Retail media coverage:** campaigns on more than 100 retail media networks and commerce platforms, including Amazon, Walmart and Instacart.
+- **Channels in one place:** the effect of search and social can be viewed together with retail results.
+- **Celeste AI:** an assistant that explains performance and recommends next steps.
+- **Agent connections:** other AI agents can work with Skai's data and campaign functions.
+- **Public pricing:** unusual among enterprise platforms.
 
-Skai is one place to run ads on online shops, search engines and social platforms. It's strongest where those meet: a brand that sells cereal on Amazon, Walmart and Instacart, advertises on all three, and wants to know if the Instagram ads helped. There's an AI called Celeste, tools to look at your product pages and stock, and something called Agent Connect that lets outside AI agents work with the data.
+### Skai pricing
 
-[The plans](https://skai.io/pricing/) go by yearly ad spend: Standard covers up to $4 million, Advanced ($276,000) up to $10 million, Enterprise ($504,000) up to $20 million. It keeps going from there. You can look at the deal again after three months, which is generous for this kind of contract.
+[Skai's plans](https://skai.io/pricing/) depend on yearly ad spend:
 
-## Why companies shop around anyway
+- Standard: $114,000 a year for up to $4 million
+- Advanced: $276,000 a year for up to $10 million
+- Enterprise: $504,000 a year for up to $20 million
 
-- **They're under the line.** The first plan is priced for millions. Skai says it itself: smaller programs should go to one of its reseller partners.
-- **They only need one corner.** If nine out of ten dollars go to Amazon, you're paying for a lot of house around one room.
-- **They want something from a higher floor.** Search term analysis and competitor insights, for example, come with Advanced and not with Standard.
-- **They need ads made.** Skai plans, buys and measures. For 600 versions of a banner you'd look elsewhere.
+Larger programs receive a custom plan. You can review the commitment after the first three months.
 
-None of this makes it a bad tool. It makes it a big one.
+## Why companies look for an alternative
 
-## 13 Skai alternatives, by what you need
+- **Ad spend below the target size:** Skai refers smaller programs to reseller partners.
+- **One dominant channel:** a brand that spends 90% of its budget on Amazon pays for functions it rarely needs.
+- **Functions on higher plans:** search term analysis and competitive insights begin with Advanced, for example.
+- **Creative production:** Skai focuses on media. Brands that need hundreds of ad versions require a second product.
+- **Internal resources:** the platform needs specialists who use it regularly.
 
-The full list, before the details:
+Skai remains a strong choice if you spend several million dollars across retail, search and social and want one team to manage all of it. In that case, renegotiating the contract may bring more than a migration.
+
+## What to compare
+
+- **Networks you use today:** ask for functions by retailer. "Supported" may mean full campaign management or only reporting.
+- **Pricing model:** fixed fee, minimum fee or percentage of ad spend. Calculate the cost for 12 months, including expected growth.
+- **Service:** some vendors provide software, while others include strategists who work in your account.
+- **Data export:** clarify whether you can take your campaign history with you if you leave.
+- **Automation controls:** check approvals, limits and logs for changes made by AI.
+
+## 13 best Skai alternatives in 2027
 
 ::: names
 :::
 
-### If retail media is the main thing
+| Platform | Best for | Starting price | Main area |
+|---|---|---|---|
+| Pacvue | Large retail media programs | On request | Retail media, 100+ retailers |
+| CommerceIQ | Digital shelf and retail ads | On request | Retail operations |
+| Quartile | Software with a managed service | On request | Marketplaces, search, social |
+| Perpetua | Goal-based marketplace ads | $695 a month | Amazon, Walmart |
+| Teikametrics | Profit-based bidding | $149 a month | Amazon, Walmart, TikTok Shop |
+| Xnurta | Documented AI decisions | $1,000 a month | Amazon, Walmart, Criteo |
+| Smartly | Creative and paid social at scale | On request | Social, display, video |
+| Pixis | AI-run brand campaigns | On request | Social and search |
+| Fluency | Many locations or accounts | On request | Search, social, programmatic |
+| Search Ads 360 | Enterprise paid search | On request | Search engines |
+| Optmyzr | Hands-on search teams | By ad spend | Search and shopping |
+| Synter | Many channels through an AI chat | $20 a month | 30+ ad platforms |
+| Punchy Mango | Small side brands and tests | Free, then $29 a month | Ten ad platforms |
+
+## Alternatives for retail media
 
 ::: tool pacvue
-best: The closest thing to a straight swap
-how: Putting the same three retailers in front of both sales teams and comparing answers
-If Skai has an obvious rival, it's Pacvue. It covers over 100 retailers, handles bids, budgets and rules, helps you with Amazon's data clean room, and can even chase money that retailers owe you. That last one's a bit of a secret weapon. Skai's own pages don't lead with it.
-Pacvue leans harder on commerce, Skai is broader with search and social. So ask yourself where the money is.
-+ A huge number of retailers
-+ Wins back lost revenue, not only clicks
-+ Has an AI agent, and can connect to others
-- No prices on the site
-- Paid search on Google isn't its home turf
-overall: Overall, the first call I'd make if you mostly sell through retailers.
+best: Brands and agencies with campaigns at many retailers
+Pacvue is a commerce media platform that combines advertising, sales data and market information across more than 100 retailers. It's one of the most direct alternatives to Skai's retail media product and is used by brands and agencies.
+Teams can plan budgets across retailers, automate bids by rule and measure results in one view. Pacvue also identifies and recovers revenue that was lost through operational errors, which goes beyond media management. Skai is the broader option for companies whose Google and social campaigns are as important as retail. Ask both vendors to demonstrate the same three retailers, because functions differ by network.
+* **Cross-retailer planning:** compares and distributes budgets.
+* **Rule-based optimization:** adjusts bids and budgets according to your conditions.
+* **Revenue recovery:** finds missing payments and incorrect deductions.
+* **Pacvue Agent:** answers questions and supports planning.
++ **Extensive retail coverage:** suitable for international and multi-retailer brands.
++ **Media linked with sales:** teams see more than advertising metrics.
++ **Market data:** category and competitor changes are part of the platform.
+- **No public pricing:** you need a demo and an individual quote.
+- **Search engines aren't the focus:** large Google programs may need another tool.
+overall: Pacvue should be on the shortlist of every brand that uses Skai mainly for retail media. It's less convincing as a central tool for Google and Meta.
 :::
 
 ::: tool commerceiq
-best: Brands whose problem is the shelf and not the ad
-how: Asking why sales dropped, and seeing if it says "you're out of stock"
-You can win every auction and still lose the sale, because the product is sold out or the picture is wrong. CommerceIQ starts from there. It tracks over 1,450 retailers and lets the state of the digital shelf decide how much to bid.
-Skai looks at shelves as well, as a separate product. At CommerceIQ, content, sales and ads belong to one story, with their people working next to yours.
-+ Doesn't advertise what you can't deliver
-+ Covers product pages and content as well
-+ Experts come with it
-- Demo only, so no idea of cost up front
-- Not where you'd run Google or LinkedIn ads
-overall: Overall, stronger than Skai if your e-commerce team and ad team keep blaming each other.
+best: Brands that lose sales through stock, content or availability problems
+CommerceIQ is an AI platform for retail and e-commerce teams. It monitors product pages, availability, prices and rankings at more than 1,450 retailers and connects this information with advertising and sales planning.
+The approach differs from Skai's media focus. If a product is unavailable or its page contains an error, higher bids won't solve the problem. CommerceIQ uses these signals to correct content and adapt advertising. The company also provides engineers and retail specialists who help set up its agents. It's therefore a project for several departments and not a simple change of advertising software.
+* **Digital shelf monitoring:** detects content, availability and ranking problems.
+* **Content management:** compares product pages with approved information.
+* **Shelf-aware bidding:** considers product availability in advertising.
++ **Addresses the cause:** connects ad performance with the retail page.
++ **Very broad monitoring:** covers more retailers than most media platforms.
++ **Implementation support:** specialists work with your team.
+- **Demo required:** costs aren't published.
+- **Limited scope outside retail:** search and social need separate tools.
+overall: CommerceIQ suits brands for which retail operations are the larger problem. If your team only wants better bids, Pacvue or Xnurta is more direct.
 :::
 
 ::: tool quartile
-best: Companies who'd rather have it done
-how: Judging the people as much as the software
-With Skai you get a platform and need a team to steer it. Quartile brings part of that team. Their software adjusts bids by the hour on the big marketplaces, and dedicated people plan with you.
-They've also started with ads in ChatGPT, which is an interesting place to be early.
-+ Fewer specialists to hire
-+ Moves with the market all day
-+ Marketplaces and more
-- No public price
-- You depend on how good "your" person is
-overall: Overall, a fair option when the headcount is the bottleneck.
+best: Companies that want experts as well as automation
+Quartile combines advertising software with a dedicated account team. It manages campaigns on marketplaces such as Amazon and Walmart and also covers Google, Meta, Microsoft and ads in ChatGPT.
+The software adjusts bids during the day and uses a detailed structure with one keyword, product and match type per campaign. The account team plans strategy and reviews opportunities with you. With Skai, more of that work remains with your own specialists, even though success support is included. Before you sign, clarify who works on your account, how often you meet and which decisions need your approval.
+* **Hourly optimization:** reacts to demand and competition.
+* **Dedicated team:** supports planning, analysis and expansion.
+* **Cross-channel use of data:** applies marketplace insights to search and social.
++ **Less specialist work in-house:** useful for lean teams.
++ **Coverage beyond marketplaces:** search and social are available.
++ **Suitable for several company sizes:** there are offers for small and large brands.
+- **No price list:** the service scope must be negotiated.
+- **Results depend on the team:** quality can vary between contacts.
+overall: Quartile is a good alternative if Skai would leave you with too much operational work. Companies with experienced buyers may prefer more control.
 :::
 
 ::: tool perpetua
-best: Mid-size brands that think in goals
-how: One goal per product group, looked at once a week
-Perpetua asks what you want (growth, profit, protecting your name) and builds the campaigns for it. There's much less to configure than in Skai, and much less you *can* configure.
-It starts at $695 a month for up to $10,000 in ad spend. Above that there's a percentage they don't publish, so get that in writing.
-+ You could be running this month, not this quarter
-+ Good for Amazon and Walmart
-+ A public starting price
-- No social or search engines like Skai has
-- The percentage is a question mark
-overall: Overall, for the brand that got a Skai quote and quietly closed the tab.
+best: Mid-sized sellers that manage ads by goal
+Perpetua automates advertising on Amazon, Walmart and other marketplaces. You choose a goal, such as growth, profitability or brand defense, and the software creates and optimizes the campaigns.
+There are fewer settings than in Skai, which reduces the training required but also limits individual adjustments. The Essentials plan costs $695 a month for up to $10,000 in monthly ad spend. Above this amount, Perpetua adds a percentage that isn't stated on the website. The higher tier includes hourly data, competitor search terms and access to the success team with check-ins after three and six weeks.
+* **Goal-based campaigns:** translate a target into keywords, bids and budgets.
+* **Market intelligence:** reports share of voice and organic rankings.
+* **Amazon Marketing Stream:** supports optimization during the day.
++ **Short setup:** much less complex than an enterprise platform.
++ **Published entry price:** small programs can estimate their cost.
++ **Growth path:** larger customers receive support and custom reports.
+- **Unclear percentage:** request it in writing before you compare offers.
+- **Marketplace focus:** Google and paid social aren't replaced.
+overall: Perpetua fits marketplace brands that want simple goals and a quick start. Teams that need detailed control should compare Pacvue.
 :::
 
 ::: tool teikametrics
-best: Brands that watch margins like a hawk
-how: Loading real costs first, because it's only as smart as those
-Teikametrics bids with your margin and stock in mind, on Amazon, Walmart and TikTok Shop. It's a good example of doing three places properly instead of three hundred.
-You pay $149 a month plus 3% of what you spend over $10,000. Funny thing: at the very top of a Skai plan, the percentage comes out about the same. At the bottom it's a different planet.
-+ Profit before clicks
-+ TikTok Shop is in there
-+ Small brands can afford it
-- Three marketplaces is all
-- Over $100,000 a month you need to talk to them
-overall: Overall, better value than Skai for as long as those three are your world.
+best: Marketplace sellers that optimize for profit
+Teikametrics manages ads, product listings and inventory on Amazon, Walmart and TikTok Shop. It's available as self-service software for smaller sellers and with managed services for larger companies.
+Its AI considers margin, stock, season and competition when it sets bids. Enter complete product costs first, since missing data leads to wrong decisions. The price is $149 a month for up to $10,000 in monthly ad spend. Between $10,000 and $100,000, there's an additional fee of 3% on the amount above $10,000. At $50,000, that results in $1,349 a month, a fraction of Skai's lowest plan.
+* **Profit-based advertising:** uses margins and not only revenue.
+* **Listing optimization:** improves titles and descriptions.
+* **Inventory signals:** help to avoid advertising items with little stock.
++ **Accessible price:** practical for sellers below Skai's target size.
++ **TikTok Shop support:** one system for three important marketplaces.
++ **Clear calculation:** the percentage is public.
+- **Three marketplaces:** other retailers need separate management.
+- **Rising variable fee:** the cost grows with ad spend.
+overall: Teikametrics is a good choice for growing sellers on its three platforms. It isn't designed for brands with a wide retail network.
 :::
 
 ::: tool xnurta
-best: Teams that must explain each decision upstairs
-how: Taking its decision log to the Monday meeting
-Xnurta covers Amazon, Walmart and the many shops in Criteo's network. The AI moves bids and budgets inside your limits and writes down what it did and why. For a finance team that's gold.
-Plans begin at $1,000 a month or 3% of spend. Amazon's DSP is only in the enterprise version.
-+ Shows its reasoning
-+ Reaches a lot of retailers through Criteo
-+ Costs follow your size
-- Retail only, so no replacement for Skai's search side
-- You move up a plan for DSP
-overall: Overall, a serious retail tool without a six-figure hello.
+best: Teams that must be able to explain automated decisions
+Xnurta is a retail media platform for brands and agencies. It handles bids, budgets and targeting on Amazon and Walmart and supports sponsored ads at more than 235 retailers through Criteo.
+You define goals and limits, and the platform makes daily optimization decisions within them. It documents the reason for its actions, so a manager can review why spend was moved. The Lead plan costs from $1,000 a month or 3% of ad spend and is intended for up to $80,000 in monthly spend. Larger programs, Amazon DSP and a dedicated success team are covered by custom plans.
+* **AI optimization:** changes bids, budgets and targeting continuously.
+* **Decision history:** explains automated actions.
+* **Dayparting rules:** control delivery by time of day.
++ **Transparent automation:** supports internal reviews.
++ **Public starting price:** easier to plan than most enterprise tools.
++ **Onboarding included:** the first plan contains personal support.
+- **Retail media only:** Google and social campaigns stay elsewhere.
+- **DSP on the higher plan:** display programs require a quote.
+overall: Xnurta is worth considering if you want automation but need clear documentation. For broader sales and shelf functions, look at Pacvue or CommerceIQ.
 :::
 
-### If you want everything in one place
+## Alternatives for cross-channel campaigns
 
 ::: tool smartly
-best: Brands where the creative is the hard part
-how: One template, eleven countries, no late nights
-Skai knows where your money should go. Smartly knows what the ad should look like when it gets there. It makes thousands of versions of an ad from a template and buys the space on the big social platforms, plus places like Amazon and YouTube.
-So they overlap in the middle, and lean to different sides. A sportswear brand with a new drop every week would love Smartly. A brand of dishwasher tablets with 40 retailers would love Skai.
-+ Solves the "600 banners" problem
-+ Strong on social
-+ People to help you, if you want them
-- No prices to look at
-- Much less about retail shelves and search
-overall: Overall, pick it over Skai if your designers are the ones working weekends. There's more in [the best Smartly alternatives](/blog/best-smartly-alternatives).
+best: Global brands with high demand for ad versions
+Smartly combines creative production, media buying and measurement for large advertisers. It covers major social platforms, display, video and connected TV and connects campaigns with product feeds and data sheets.
+A template can produce versions for many products, languages and formats. If a price or image changes in the source document, the affected ads can be updated automatically. This is the main difference from Skai, which provides more depth in retail and search. Smartly also offers predictive budget allocation and reports on reach across channels. You'll need a structured product feed and clear brand templates to benefit from it.
+* **Dynamic creative production:** builds ad versions from templates and data.
+* **Budget allocation:** distributes spend by expected performance.
+* **Cross-channel measurement:** reports reach, frequency and attention.
++ **Creative and media connected:** fewer handovers between teams.
++ **Efficient for many markets:** changes can be applied centrally.
++ **Broad video coverage:** social platforms and connected TV.
+- **Custom pricing:** there's no public entry plan.
+- **Retail and search less developed:** not a complete replacement for Skai.
+overall: Smartly suits brands that use Skai for social and struggle to produce enough ads. See our [Smartly alternatives](/blog/best-smartly-alternatives) if creative scale is your main topic.
 :::
 
 ::: tool pixis
-best: Letting AI run campaigns inside a fence
-how: Asking what it did last night before asking what it'll do today
-Pixis is split in three: one part makes ads, one runs the campaigns, and one checks if chatbots mention your brand. The part that runs campaigns can pause, scale and shift budget between them within your guardrails, and keeps a log.
-Skai has Celeste for this kind of work. The difference is the starting point. Skai is a platform that got an AI. Pixis feels like an AI that got a platform.
-+ Ads and media from one company
-+ Limits you set yourself
-+ Watches AI search too
-- You only get in through a demo
-- Retail media isn't its strong side
-overall: Overall, interesting for consumer brands that sell on their own site.
+best: Consumer brands that want AI to operate within approved limits
+Pixis provides AI products for creative production, campaign management and visibility in AI search. Its campaign product, Prism, connects ad platforms with other data and works through a conversation.
+You can ask why performance changed, simulate a plan and approve actions. Within your guardrails, Prism pauses weak campaigns and shifts budgets, and it keeps a record of what it did. Adroom, the creative product, produces ads in your brand style. Skai offers comparable assistance through Celeste but has more functions for retailers. Pixis is more suitable when most of your spend goes to social and search.
+* **Prism:** analyzes, plans and changes campaigns.
+* **Adroom:** creates brand-specific images and videos.
+* **AI search tracking:** shows how your brand appears in chatbots.
++ **Creative and optimization together:** one vendor covers both tasks.
++ **Controlled automation:** approvals and limits define its scope.
++ **Learns brand context:** earlier results are considered.
+- **No public prices:** evaluation begins with a demo.
+- **Limited retail media depth:** marketplace brands need another platform.
+overall: Pixis is an option for brands that want to delegate routine campaign work to AI. Companies focused on Amazon or Walmart should look at the retail group.
 :::
 
 ::: tool fluency
-best: One brand with hundreds of locations
-how: Letting the plan build the campaigns, and checking the exceptions
-Picture a chain with 300 dealers, each with its own budget, stock and phone number. Fluency turns approved plans into campaigns for all of them, watches the pacing, and writes into the big ad platforms and DSPs. The company says it handles $3 billion a year this way.
-Skai is about depth per brand. This is about doing the same thing well, 300 times.
-+ Made for scale and repetition
-+ Guardrails and alerts for big teams
-+ Reports across channels
-- No public price, demo first
-- Overkill for one brand with one shop
-overall: Overall, the odd one out here, and exactly right for franchises, car dealers and the agencies behind them.
+best: Dealer networks, franchises and agencies with hundreds of accounts
+Fluency automates the creation, management and reporting of campaigns across search, social, display and programmatic platforms. It's built for organizations that repeat the same process for many locations or clients.
+Approved plans, inventory and customer data flow into templates, from which Fluency builds local campaigns. Agents then monitor budgets and performance according to your rules. According to the company, the platform handles more than $3 billion in yearly media spend. Skai offers more depth for one brand at many retailers, while Fluency ensures consistency across many separate accounts.
+* **Automated campaign creation:** uses approved data and templates.
+* **Budget pacing:** monitors spend across accounts and platforms.
+* **Guardrails:** apply company rules to every campaign.
++ **Efficient repetition:** new locations follow an existing structure.
++ **Fewer launch errors:** data doesn't have to be copied manually.
++ **Broad activation:** includes search, social and DSPs.
+- **Setup effort:** templates and data connections need preparation.
+- **Little benefit for one account:** the strength lies in volume.
+overall: Fluency is the right alternative for decentralized organizations. A single consumer brand will usually need more channel depth and less repetition.
 :::
 
-### If it's really just search
+## Alternatives for paid search
 
 ::: tool searchads360
-best: Large search programs that live in Google's world
-how: Testing one country before moving the rest
-Search Ads 360 is Google's tool for running search ads on several engines at once, with one bidding strategy across them. If your company already uses Google's bigger marketing suite, it slots right in.
-A warning for people coming from Skai: it wants to be the boss. Changes your team makes directly in Microsoft Ads can get overwritten. And there's no Walmart or Instacart world in here like Skai's.
-+ Bids in the moment of the search
-+ Several search engines, one plan
-+ Fits with the rest of Google's stack
-- You have to go through sales
-- A tool from Google for judging Google. You see the issue
-overall: Overall, sensible for search-heavy companies, as long as somebody else holds the ruler.
+best: Large search programs that use other Google enterprise products
+Search Ads 360 is Google's enterprise platform for managing search campaigns. It supports Google and other search engines, including Microsoft Advertising, and integrates with Analytics 360 and Display & Video 360.
+Teams can apply common bid strategies, use the same conversion tags and compare results across engines. It replaces the search part of Skai but not its retail media functions. Pay attention to responsibility for changes: edits made directly in Microsoft Advertising may be overwritten when Search Ads 360 manages the campaign. Test the migration with one country or business unit first.
+* **Cross-engine bidding:** applies one strategy to several search engines.
+* **Shared conversion tags:** connect search with display and video.
+* **Bulk management:** handles large accounts and frequent changes.
++ **Integration with Google's platform:** useful for existing enterprise customers.
++ **Built for scale:** suitable for many markets and accounts.
++ **Current auction data:** supports automated bidding.
+- **Sales contact required:** Google doesn't publish a price.
+- **Not vendor-neutral:** Google operates the tool and sells much of the media.
+overall: Search Ads 360 is a logical replacement if you mainly use Skai for search and already work with Google's enterprise products. For a smaller budget, Optmyzr is more accessible.
 :::
 
 ::: tool optmyzr
-best: Search teams who want the control and not the contract
-how: Writing down our bidding habits as rules, then letting them run
-Optmyzr covers Google, Microsoft, Amazon and more with rules you write yourself, budget pacing, audits, and tools for shopping campaigns. There's no shelf, no 200 retailers, no Celeste.
-But a strong search person with Optmyzr can get remarkably far, for hundreds of dollars a month and not tens of thousands. The price follows your spend, and the enterprise version runs rules every hour.
-+ Try it for 14 days without a meeting
-+ Rules in detail, as strict as you like
-+ Yearly billing takes 30% off
-- Retail media stops at Amazon
-- Someone needs to build and own those rules
-overall: Overall, where I'd go if I opened our Skai account and found that we only used the search tab.
+best: Search specialists who want to control their own automation
+Optmyzr supports PPC teams on Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Japan. It offers audits, optimization suggestions, rules, shopping campaigns, reports and budget monitoring.
+Your team translates its own bidding and quality rules into the Rule Engine and decides which changes run automatically. That takes more preparation than an AI-managed platform, but the logic remains visible. Pricing follows ad spend and is reduced by 30% with yearly billing. You can test it for 14 days without a card, which is a major difference from the sales process of enterprise platforms.
+* **Rule Engine:** builds individual optimization logic.
+* **Shopping management:** structures product campaigns from a feed.
+* **AI and MCP access:** provides account analysis in assistants such as Claude.
++ **Low entry barrier:** no yearly enterprise contract is required.
++ **Strong search functions:** covers audits, keywords, ads and budgets.
++ **Full visibility:** teams decide on the rules.
+- **Retail support is narrow:** Amazon is included, but not a broad retailer network.
+- **Requires expertise:** poor rules lead to poor changes.
+overall: Optmyzr is the best alternative for experienced teams whose Skai use is mostly search. It isn't a solution for retail planning across many networks.
 :::
 
-### If you're the small brand in a big family
+## Alternatives for smaller programs
+
+These two aren't enterprise suites. They suit a small brand, a new market or a limited test that doesn't justify a separate platform contract.
 
 ::: tool synter
-best: Teams that want lots of channels through a chat
-how: Having it draft the plan, and reading every line before saying yes
-Synter works with more than 30 ad platforms, including TV, programmatic and Amazon's DSP. That's a list you'd normally pay a lot for. You talk to it, it makes a plan first, and new campaigns start paused.
-The free version reads and drafts. Team costs $149 a month, and the one with Autopilot is $500. It's young, and it doesn't come with a customer success manager and a slide deck.
-+ Channels that usually need a big contract
-+ Free, open-source way in
-+ Plans before it touches anything
-- Not the same depth in retail as Skai
-- You're the grown-up in the room
-overall: Overall, a clever experiment for a team with $20,000 a month and big ideas.
+best: Small teams that need access to many channels
+Synter connects AI assistants and its own campaign workspace to more than 30 ad platforms. They include search, social, connected TV, programmatic platforms and Amazon DSP.
+You enter a brief, review the media plan and approve the campaigns, which are created paused. The free server is limited to reading data and preparing drafts. Solo costs $20 a month, Team $149 and Scale, with continuous Autopilot, $500. That gives you unusual channel access at a low fixed price. In return, you don't receive the retailer data, forecasting and personal support of an enterprise platform.
+* **Media planning:** develops budgets and channels from a brief.
+* **Campaign IDE:** creates and edits campaigns across platforms.
+* **CRM connections:** compare ad results with sales data.
++ **Affordable access to TV and programmatic:** suitable for smaller tests.
++ **Risk-free analysis:** the free version doesn't change campaigns.
++ **Approval before launch:** a person reviews the plan.
+- **Different depth by platform:** verify the functions you need.
+- **Usage costs:** creative and AI work can require additional credits.
+overall: Synter is interesting for teams that need Skai's variety of channels but not its enterprise functions. Retail specialists will miss detailed shelf and category data.
 :::
 
 ::: tool mango
-best: The new little brand nobody has a budget for yet
-how: "How did our ads do this week, and what would you fix first?"
-Let me be clear about size here. Punchy Mango doesn't replace Skai for a company with 40 retailers. No digital shelf, no Walmart, no forecasts, no team logins. On Amazon it makes Sponsored Products campaigns, and that's where it stops.
-But big companies have small corners. A side brand, a test in a new country, a founder's pet project. For that, you can add it to ChatGPT, Claude or Cursor (now Grok Build), ask about ten ad platforms in plain words, and have it make ads and paused campaigns. Everything waits for your OK, and there's a daily limit on what it can spend.
-A whole year of the $29 plan is $348. In Skai money, that's about a day.
-+ Works in the AI app the team uses already
-+ The price doesn't move when your budget does
-+ Set up during a coffee break
-- Nowhere near an enterprise platform
-- One person per login
-overall: Overall, right for the small sister brand, wrong for headquarters.
+best: A side brand or market test without a dedicated media team
+Punchy Mango adds ad management to ChatGPT, Claude or Cursor (now Grok Build). It connects to ten ad platforms, among them Google, Meta, TikTok and Amazon, and produces images, videos and voiceovers.
+It's far smaller in scope than Skai. A product manager can check results, create a paused campaign and approve budget changes in a chat. On Amazon, it creates Sponsored Products campaigns only, and Walmart, Instacart and other retailers aren't supported. The Plus plan costs $29 a month for three ad accounts and doesn't increase with ad spend. This makes it suitable for a pilot project alongside your main platform.
+* **Ad management in a chat:** reports results and prepares changes.
+* **Creative production:** shows the price of each image or video first.
+* **Approval and daily limit:** protect every connected ad account.
++ **Minimal introduction:** no separate campaign interface has to be learned.
++ **Fixed monthly fee:** independent of the test budget.
++ **Ads and campaigns together:** useful without a creative team.
+- **No enterprise functions:** forecasts, team roles and dashboards are missing.
+- **Limited retail media:** there's no digital shelf or multi-retailer planning.
+- **Short data history:** results are available for up to 90 days.
+overall: Punchy Mango can support a small brand or test, but it can't replace a full Skai program. For marketplace sellers, Teikametrics is the better low-cost option.
 :::
 
-## How I'd make the decision
+## Which Skai alternative should you choose?
 
-Get one spreadsheet, and write down three numbers per channel: what you spend, how many people touch it, and how often you open Skai for it. (You'll find one row that makes everybody go quiet.)
+Start with a table of your channels. For each one, enter the yearly spend, the number of people who work on it and how often they use Skai. The result usually shows whether you need a replacement for the entire platform.
 
-**Most of it in retail?** Call Pacvue and CommerceIQ, and invite Xnurta to keep them honest.
+- **Most of your spend is retail media:** compare Pacvue and CommerceIQ, and add Xnurta if transparent AI decisions are important.
+- **You want an external team:** Quartile.
+- **You're a marketplace seller with a smaller budget:** Teikametrics or Perpetua.
+- **Social and creative volume dominate:** Smartly, or Pixis for AI-led management.
+- **You manage many locations:** Fluency.
+- **You mainly use paid search:** Search Ads 360 for Google enterprise customers, Optmyzr for hands-on teams.
+- **You have a small additional program:** Synter or Punchy Mango.
+- **You spend millions across all areas:** stay with Skai or combine two specialists, but compare the total cost and workload.
 
-**Most of it in social?** Smartly.
+Run a pilot with one retailer or country before a full migration. Keep the old campaigns documented, export historical data and define in advance which metrics must match.
 
-**Most of it in search?** Optmyzr for control, or Search Ads 360 if you're deep into Google anyway.
+## FAQ
 
-**Spread everywhere, over $4 million?** Then stay and negotiate, maybe. That's the customer Skai was built for.
+### How much does Skai cost?
 
-**Under a million?** Perpetua or Teikametrics for marketplaces, and one of the chat tools for the rest.
+The published price starts at $114,000 a year for up to $4 million in yearly ad spend. Advanced costs $276,000 for up to $10 million, and Enterprise costs $504,000 for up to $20 million.
 
-And ask every vendor the same boring question: "Can we take our history with us if we go?" The answer tells you more than the demo.
+### Is Skai the same as Kenshoo?
 
-## One more thought, about agents
+Yes. Kenshoo was founded in 2006 and later changed its name to Skai. The company still offers search and social management but now places more emphasis on retail media and AI.
 
-Two years ago, the value of a platform like this was the screen. All channels in one place, one login. Now Skai itself opens its data to outside AI agents, and so do several others here. The screen matters a little less each month.
+### What is the closest alternative to Skai?
 
-What stays valuable is what's underneath: clean numbers from all those retailers, and someone who'll fix it when one of them breaks. I'd pay for that. I'd pay less and less for tabs.
+For retail media, it's Pacvue. For creative and social campaigns, Smartly is closer, and for search it's Search Ads 360. No product in this list matches every part of Skai equally well.
 
-So when you compare, don't fall for the prettiest dashboard. Ask who has your data straight.
+### Which Skai alternative is suitable for a small business?
 
-Best of luck with it, and may your procurement department be kind.
+Teikametrics starts at $149 a month for marketplace sellers. Optmyzr suits smaller search teams. For simple campaigns on several ad platforms, Synter and Punchy Mango cost less than $50 a month to start.
+
+### How long does it take to switch from Skai?
+
+That depends on the number of retailers, accounts and data connections. Ask the new vendor for a written migration plan, and schedule the change outside your peak season. Running both platforms for a short period makes it easier to compare data.

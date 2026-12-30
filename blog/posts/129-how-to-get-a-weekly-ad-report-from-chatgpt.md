@@ -3,310 +3,393 @@ title: How to get a weekly ad report from ChatGPT
 keyword: weekly ad report chatgpt
 kind: How to
 live: 2027-02-06T07:58:00Z
-desc: Get a weekly ad report from ChatGPT that writes itself. Connect your ads, test the prompt, schedule it, plus 13 tools and what to do when a task skips the data.
+desc: Set up a weekly ad report in ChatGPT with a data plugin, a reusable prompt and a scheduled task, then compare 13 tools that supply the numbers.
 ---
-Every weekly ad report I've ever seen has the same life story. In week one it has charts and a color code. In week three it's a table. In week six someone writes "same as last week, more or less" and by week eight it's gone, and nobody asks where it went.
+ChatGPT can turn your advertising data into a short weekly report and run the task on a schedule. It needs access to your ad accounts first, because it can't see your campaign results on its own.
 
-The report isn't hard. It's just boring, and it comes back every seven days. That makes it a perfect job for ChatGPT, which doesn't get bored and can run a task on a schedule now.
+The setup has three parts: a plugin that provides the data, a prompt that defines the report, and a scheduled task. The order is important. If you schedule a vague request before you've checked the numbers, you may receive a report with the wrong dates or metrics every week.
 
-But there's a trap. If you only tell ChatGPT "send me a weekly report about my ads", it'll happily agree, and it has no idea what's in your ad account. You need three things in a row: a connection to your ads, a prompt that gives you the same report every time, and *then* the schedule. Most people start with the third one.
+This guide explains each step, contains a complete report prompt and shows how to check the results. The second part compares 13 tools that connect ad data with ChatGPT or send reports themselves. We used the vendors' product and price pages and OpenAI's help articles, as published in December 2026.
 
-We'll do them in the right order. It should take you around 40 minutes, once. Below that are 13 tools that can bring the numbers in, including a few that skip ChatGPT and just send you the report.
+## What you need for a weekly ad report
 
-## Who's the report for?
+- **A ChatGPT account.** Scheduled tasks are available on free and paid plans with different limits.
+- **A plugin for your ad platforms.** ChatGPT used to call these connections apps or connectors.
+- **Access to the ad accounts,** ideally with read permission only.
+- **A defined conversion,** such as a purchase, new subscription or qualified lead.
+- **About 40 minutes** for the first setup and test.
 
-I'll use Juniper Row, a houseplant subscription. One plant a month, $29, in a box with holes in it. I invented them, plants included.
+As an example, we use a small subscription business that spends $420 a week on Google and Meta. It gains about 16 new subscribers a week.
 
-They run Google and Meta ads for about $420 a week. Two people work there. Ines does the ads and Ola does everything else, like watering 600 plants. Ola's the reader.
+## Step 1: Decide who reads the report
 
-And Ola has exactly two questions. *Is it working? Do I have to do anything?*
+A business owner needs different information from a media buyer. Write down the reader and the two or three questions the report must answer. Typical examples are:
 
-So before you connect anything, write down who reads your report and what they'd ask you in the hallway. That's your table of contents. If a number doesn't answer one of those questions, it stays out, even if it's a really good number and you're proud of it.
+- Did we reach our target for cost per new customer?
+- What changed compared with the previous weeks?
+- Is there anything we need to do?
 
-## Get your ads into ChatGPT
+Leave out metrics that don't help to answer these questions. Clicks and impressions are useful for a specialist but often only distract an owner.
 
-ChatGPT reads your ad account through a plugin. (They used to be called apps, and before that connectors. I've stopped getting attached.)
+## Step 2: Connect your ad accounts to ChatGPT
 
-1. **Open Plugins** in the sidebar of ChatGPT.
-2. **Search for a tool** that reads your ad platforms. There's a list further down.
-3. **Install it and sign in,** then connect your ad accounts. Some tools do that part on their own website.
-4. **Set the permission to read only.** Go to **Settings**, then **Plugins**, and open the plugin's permission. "Allow read-only tools" means that it can look at things without asking, and has to ask before it changes anything.
+1. Open **Plugins** in the ChatGPT sidebar.
+2. Search for a tool that supports your ad platforms.
+3. Install the plugin, sign in and connect the ad accounts. With some providers, you do this on their website.
+4. Open **Settings > Plugins**, select the plugin and set the permission to **Allow read-only tools**.
 
-Number 4 matters more here than in a normal chat. A scheduled task that needs your approval stops and waits. If you've picked "Always ask", your report could be sitting there on Monday morning asking you if it may please read the report.
+With this setting, ChatGPT can read data without asking each time but needs your permission for changes. It's important for scheduled reports, since a task that waits for approval doesn't finish. If "Always ask" is selected, the report may stop before it reads the first account.
 
-For a longer version of this part, I've got a post on [connecting Google Ads to ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt).
+For Google Ads, our guide to [connecting Google Ads to ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt) explains the connection in more detail.
 
-## Write the report once, by hand
+## Step 3: Create the report in a normal chat
 
-Now open a normal chat. Don't schedule anything yet. You're writing a recipe, and you want to taste it first.
+Run the report manually before you schedule it. This lets you correct the structure and metrics. Copy the prompt and replace the parts in brackets:
 
-::: prompt My weekly ad report
-Use @[name of plugin]. Read my [Google Ads and Meta Ads] accounts.
+::: prompt Weekly ad report
+Use @[plugin name] to read my [Google Ads and Meta Ads] accounts.
 
-Period: the last full week, Monday to Sunday. Compare it with the week before and with the average of the 4 weeks before that. Write the exact dates at the top.
+PERIOD
+Use the last complete week, Monday to Sunday. Compare it with the week before and with the average of the four weeks before that. State the exact dates.
 
-Write it for [Ola], who doesn't know ad words. Under 200 words, in this order:
+READER
+Write for [the business owner], who doesn't use advertising terms. Maximum 200 words.
 
-1. ONE SENTENCE: was it a good week, a normal week or a bad week?
-2. THREE NUMBERS, for each platform and in total: money spent, [new subscribers], cost per [new subscriber].
-3. WHAT CHANGED: only things that moved by more than 20% AND have at least [10] sales behind them. If nothing did, write "Nothing worth talking about."
-4. TO DO: at most two things, with who does it. "Nothing" is a good answer.
+STRUCTURE
+1. Summary: one sentence that rates the week as good, normal or weak compared with our target of [$30] per [new subscriber].
+2. Results: a table with spend, [new subscribers] and cost per [new subscriber] for each platform and in total.
+3. Changes: only mention a change if it's larger than 20% and based on at least [10] conversions. Otherwise write "No significant changes".
+4. Next steps: a maximum of two actions with the person responsible. "No action needed" is a valid answer.
 
-Rules:
-- If you can't read an account, say so in the first line and stop. Never estimate or use older numbers.
-- Google and Meta may both count the same sale. Remind me of that in one short line next to the total.
-- Don't change anything in my accounts.
+RULES
+- If an account can't be read, say so in the first line and stop. Don't estimate or use old data.
+- Use [purchases] as the conversion, not other actions.
+- Add a note that Google and Meta may both count the same conversion.
+- Don't change anything in the accounts.
 :::
 
-The most important line is the one about not being able to read an account. An AI that can't reach your data may still want to be helpful. You'd rather have a report that says "I couldn't open Meta" than a lovely one about nothing.
+Two of these rules are especially important. The instruction to stop when data is missing prevents a report based on assumptions. The minimum number of conversions prevents normal variation from looking like a trend. With 16 subscribers a week, a decline to 13 doesn't have to mean anything.
 
-And I'm quite attached to "Nothing worth talking about". Small accounts jump around. Juniper Row gets around 16 new subscribers a week, so going from 16 to 13 isn't a crisis. It's a Tuesday. If your report explains every jump, you'll spend your life fixing weather.
+## Step 4: Compare the numbers with the ad platforms
 
-## Check it with a boring method
+Open Google Ads and Meta Ads Manager, set the same dates and compare spend and conversions. If the numbers differ, check the following:
 
-Before you trust it, open Google Ads and Ads Manager, choose the same dates, and compare spend and conversions by hand. Once.
+- **Period:** "last week" can begin on Sunday or Monday or refer to the last seven days.
+- **Time zone:** the ad account may use another time zone.
+- **Conversion:** Meta's Results column can show started checkouts instead of purchases.
+- **Current day:** partial days shouldn't be included.
+- **Delayed conversions:** a purchase on Wednesday may be assigned to an ad click on Sunday.
 
-If they don't match, it's usually one of these:
+Suppose ChatGPT reports $57 per purchase on Meta, while Ads Manager shows $41. In one case, four purchases are divided into $228. In the other, the Results column counts six started checkouts for $246 and includes today. Both calculations are correct but measure different things. Add the exact conversion and "complete days only" to the prompt.
 
-- **The dates.** "Last week" can start on Sunday or Monday, or mean the last seven days.
-- **The time zone** of the ad account isn't yours.
-- **What counts.** Meta's "results" could be add-to-carts. Say exactly which conversion you mean.
-- **Late sales.** Someone clicks on Sunday and buys on Wednesday, and the sale gets added to Sunday later. So last week always looks a little worse on Monday morning than it'll look on Friday.
+Because of delayed conversions, Tuesday is often a better reporting day than Monday.
 
-The last one is why I'd send the report on **Tuesday**. Everyone wants it on Monday. Monday's too early, and nobody reads anything on Monday anyway.
+## Step 5: Schedule the weekly report
 
-::: chat Sample chat with made-up numbers
-You: You say $57 per new subscriber on Meta. Ads Manager says $41.
-ChatGPT: I counted purchases. Which column are you looking at?
-You: Results. Oh. That’s set to “initiate checkout”.
-ChatGPT: Then both are right, and they’re answering different questions. 4 people paid and 6 started to pay, with $228 and $246 in the two date ranges. Your range includes today. Shall I always use purchases and full days?
-You: Yes. Put it in the prompt so we never talk about this again.
+When the report has been correct in two manual tests, create a task. You can ask for it in the chat with "Run this report every Tuesday at 8 a.m.", or set it up yourself:
+
+1. Click **Scheduled** in the sidebar of the web version.
+2. Select **New task**.
+3. Paste the full prompt including the plugin name. Don't refer to "the prompt above".
+4. Choose a weekly schedule, the day and the time.
+5. Under **Settings > Notifications**, select push notification, email or both.
+
+According to OpenAI's help page, these limits apply:
+
+- **Number of active tasks:** three on Free and Go, five on Plus, ten on Business and 15 on Pro.
+- **Start time:** free users select a part of the day. Paid users can set a time, but the task may start a few minutes earlier or later.
+- **Usage:** every run counts toward the normal allowance of your plan.
+- **Automatic pause:** a task can be paused if you don't view its results for a longer period. Archiving or deleting the chat can also stop it.
+- **Project files:** scheduled tasks can't use them. Put your targets directly in the prompt.
+
+### Test whether your plugin works in scheduled tasks
+
+OpenAI states that tasks can use supported apps and names Gmail, Slack and GitHub as examples. It doesn't publish a list of supported advertising plugins. Schedule a test for ten minutes later, close the chat and check the result.
+
+If ChatGPT can't access the account during the test, you have two alternatives. Send the saved prompt manually once a week, or use a reporting tool that sends scheduled reports without ChatGPT.
+
+## Step 6: Record changes and check their effect
+
+A report is more useful if it takes your decisions into account. Keep a short log in the same chat:
+
+::: prompt Change log for the report
+Add this entry to our change log with today's date:
+[Platform, campaign, change and reason]
+
+In each weekly report, check all entries that are 14 to 21 days old. For each one, show:
+- the change
+- spend, conversions and cost per conversion in the 14 days before
+- the same metrics in the 14 days after
+- your assessment: better, worse or not enough data
+
+Use "not enough data" if either period has fewer than [20] conversions. Mention other changes that happened at the same time.
 :::
 
-## Put it on the calendar
+When you create the scheduled task, choose to continue in the same chat if this option is available. Otherwise, add the current log to the prompt.
 
-If the report was right twice, schedule it. You can simply write "do this every Tuesday at 8 am" in the same chat, or do it by hand:
+## Common problems and fixes
 
-1. **Click Scheduled** in the sidebar on the web.
-2. **Click New task.**
-3. **Paste the full prompt,** with the plugin's name in it. Not "the report from before".
-4. **Choose weekly, Tuesday, and a time.**
-5. **Look at the notifications.** Under **Settings**, then **Notifications**, you can get a push, an email or both when it's done.
+- **The report contains only general advice:** the plugin wasn't used. Put its name with the @ symbol in the first line.
+- **The task didn't run:** open Scheduled and check whether it's paused or waiting for approval.
+- **The dates are wrong:** specify the first and last day of the reporting week and the time zone.
+- **The report gets longer:** repeat the word limit and define the exact sections.
+- **Too many changes are reported:** raise the threshold from 20% to 30% or increase the minimum number of conversions.
+- **An account is missing:** renew the sign-in at the plugin provider and repeat the manual test.
 
-Some small print from OpenAI's help page that you'd otherwise find out the hard way:
-
-- **How many you can have.** Three active tasks on Free and Go, five on Plus, ten on Business, 15 on Pro.
-- **When it runs.** On Free you choose a part of the day, like the morning. With a paid plan you choose the time, and it may start a few minutes before or after.
-- **It uses up your allowance.** Each run counts like you'd asked it yourself.
-- **It can stop by itself.** If you don't look at a task for long enough, it may get paused. The same goes if you archive or delete its chat.
-- **Files in a project are out of reach.** So don't put your targets in a project file and hope. Write them in the prompt.
-
-One thing that I can't promise you. OpenAI says that scheduled tasks can use supported apps, and names Gmail, Slack and GitHub as examples. It doesn't say which *ad* plugins are supported. So schedule a test for ten minutes from now, close the tab and see what you get. If it says "I couldn't read your account", you've just been saved by your own rule.
-
-In that case you've got two ways out. Open the chat on Tuesday and send the prompt yourself (15 seconds, honestly not a tragedy). Or let one of the tools below send the report without ChatGPT.
-
-## Give it a memory
-
-After a month, you'll want to know if that thing you did in week two helped. ChatGPT only knows if you tell it, so I'd keep a tiny diary in the same chat. One line for each change.
-
-::: prompt The Friday line
-Add this to our log, with today's date: [what I changed, on which platform, why].
-
-In every weekly report from now on:
-- Check the log for changes that are 14 to 21 days old.
-- For each one, write one line: what I changed, the numbers for the 2 weeks before, the numbers for the 2 weeks after, and "better", "worse" or "can't tell".
-- Use "can't tell" if there are fewer than [20] sales on either side.
-:::
-
-When you make the task, choose to use the same chat for every run, if you see that option. Then the log and the reports live in one place.
-
-## 13 tools to get the numbers from
-
-I read what each company writes about its own connection and reports. I haven't run a weekly report through any of the 13, so do the ten-minute test with yours.
+## 13 tools for weekly ad reports with ChatGPT
 
 ::: names
 :::
 
-## Plugins that mostly read
+| Tool | Best for | Starting price | Reporting method |
+|---|---|---|---|
+| Windsor.ai | One ad platform at no cost | Free, then $23 a month | ChatGPT plugin |
+| HYPD | Market data next to results | Free, then $19.99 a month | ChatGPT connection |
+| Supermetrics | Existing reporting teams | $44 a month, billed yearly | ChatGPT, dashboards, sheets |
+| Data Bloo | Read-only access | Free, then $24.99 a month, billed yearly | ChatGPT, dashboards, slides |
+| InsightfulPipe | Detailed AI permissions | $29.99 a month | ChatGPT connection |
+| PaidSync | Reports plus corrections | Free, then $25 a month | ChatGPT and own app |
+| Adspirer | Reports plus new campaigns | Free, then $49 a month | ChatGPT plugin |
+| Punchy Mango | Results and simple account checks | Free, then $29 a month | Chat on request |
+| Swydo | Scheduled client reports | $62 a month, billed yearly | Email, PDF, dashboard |
+| Porter Metrics | Free dashboard for several platforms | Free, then $15 per account | Dashboard and chat |
+| Two Minute Reports | Google Sheets | $97 a month | Sheets and dashboard |
+| Coupler.io | Ads combined with sales data | Free, then $32 a month | Sheets, dashboards, chat |
+| Adzooma | Finished reports without prompts | Free, weekly from $69 a month | Automatic report |
+
+## Tools that supply data to ChatGPT
 
 ::: tool windsor
-best: One ad platform and no budget for reports
-how: Google only, free, every Tuesday
-Windsor.ai has a plugin that brings your ad data into ChatGPT, and even smaller ones for just Google Ads or just Facebook Ads. After a 30-day trial, the free plan has one source with one account.
-Juniper Row has two platforms, so it'd be $19 a month for three sources. That's still less than one plant.
-+ Free if you're on one platform
-+ Hundreds of sources for later
-- It brings numbers, the thinking is up to your prompt
-- You connect everything on their site first
-overall: Overall, the first one I'd try for this.
+best: A free report for one ad platform
+Windsor.ai connects more than 350 marketing and business data sources with ChatGPT, Claude and reporting tools. It was originally built for data analysis and can now also change campaigns on several ad platforms.
+For this guide, it's a simple data source for the report prompt. After a 30-day trial, the free plan retains one source and one account, which is sufficient for a business that only uses Google or Meta. The example business needs two platforms and therefore Basic for $23 a month, or $19 billed yearly. Windsor.ai supplies the figures but few recommendations, so the prompt has to define targets and thresholds.
+* **ChatGPT plugin:** reads connected sources in a chat.
+* **Combined sources:** adds store, analytics or CRM data.
+* **Scheduled synchronization:** updates dashboards and sheets.
++ **Permanent free plan:** practical for one weekly report.
++ **Many data sources:** the report can grow later.
++ **Inexpensive first paid plan:** includes three sources.
+- **Limited guidance:** you need to interpret the figures.
+- **Separate account setup:** sources are connected on its website.
+overall: Windsor.ai is the best starting point if you know which numbers you need. For automatic recommendations, compare PaidSync.
 :::
 
 ::: tool hypd
-best: A report that also knows what the competitors do
-how: One extra line at the end, "did anything change in the market?"
-HYPD starts out read-only, which is what you want for something that runs while you're asleep. It covers Google, Meta, Microsoft and LinkedIn, plus Analytics and Search Console, and it adds keyword data and competitors' ads.
-The free plan has one account and a limit for each day. A weekly report doesn't need much.
-+ Can't change anything unless you switch it on
-+ Explains a bad week better than your own numbers can
-- One account for free, then $19.99 a month for three
-- No TikTok or Pinterest in the plugin's listing
-overall: Overall, a good pick for the "why" part of the report.
+best: Explaining results with keyword and competitor data
+HYPD connects ad accounts and marketing data with ChatGPT and Claude. It supports Google, Meta, Microsoft and LinkedIn Ads as well as Analytics and Search Console. The service is hosted in the EU and also serves agencies.
+Accounts are read-only until the owner permits changes, which suits a recurring report. In addition to your own results, HYPD can provide search trends, keywords and competitor ads. This can help to explain why costs increased in a particular week. The free plan covers one account with limited use, while Starter includes three accounts for $19.99 a month. Check that all of your platforms are supported before you connect them.
+* **Market information:** adds search and competitor data.
+* **Client profiles:** save goals and context for each account.
+* **Approval log:** documents permitted changes.
++ **Secure default setting:** new accounts start with read access.
++ **More context for changes:** goes beyond platform metrics.
++ **Suitable for several accounts:** plans extend to agencies.
+- **One account for free:** two platforms require a paid plan.
+- **Daily usage limits:** detailed research consumes the allowance faster.
+overall: HYPD is a good choice if the report should also consider the market. For a simple list of spend and sales, Windsor.ai is enough.
 :::
 
 ::: tool supermetrics
-best: Companies where Supermetrics is already there
-how: The same definitions as in the finance report, finally
-If your company has it, somebody has already decided what counts as a conversion. Use that. Nothing ruins a meeting like two reports with two numbers.
-Its plugin has access to the sources in your account. It can change campaigns now as well, so keep it on read only.
-From $44 a month, paid yearly, for two sources.
-+ One truth for the whole company
-+ Lots of sources
-- One user on the smallest plan
-- Too much money for only this
-overall: Overall, great if it's paid for already.
+best: Companies that already use the same data in dashboards
+Supermetrics transfers marketing data to spreadsheets, dashboards, data warehouses and AI assistants. Many companies use it for central reporting. Supermetrics Studio also creates dashboards from a description and can make selected campaign changes.
+The advantage for a ChatGPT report is consistency. If the company has already defined revenue, new customers and conversions in Supermetrics, the chat can work with the same data. Starter costs from $44 a month with yearly billing and includes two sources and one user. Growth, with seven sources and two users, costs from $177. Keep the ChatGPT permission on read-only, since the connection can do more than report.
+* **Data transformation:** standardizes names, currencies and metrics.
+* **Many destinations:** supplies ChatGPT, sheets and dashboards.
+* **Studio:** builds reports from a prompt.
++ **Consistent definitions:** reduces differences between departments.
++ **Established data connections:** covers major marketing platforms.
++ **Trial without a card:** 14 days for a comparison.
+- **Small first plan:** only one user is included.
+- **Price increases with sources:** expensive for a single weekly report.
+overall: Supermetrics makes sense if your company already uses it or needs a shared data source. A small business will find cheaper alternatives.
 :::
 
 ::: tool databloo
-best: Reading and nothing else, ever
-how: Asking for the week as a one-page summary
-Data Bloo can only read. That isn't a setting, it's how it's made. It works with ChatGPT and Claude, and can make summaries, dashboards and slides out of your numbers.
-One account's free. Up to ten accounts cost $24.99 a month when you pay yearly.
-+ Safe to schedule
-+ Slides, if somebody insists on slides
-- Free is one account and one user
-- Won't help you with the to-do part
-overall: Overall, for careful people, very comfortable.
+best: Reporting without permission to change campaigns
+Data Bloo provides marketing connectors and templates for reports. It works with Claude and ChatGPT and can prepare dashboards, summaries and presentations. The connection only reads data.
+This makes it suitable for a scheduled task or for team members who shouldn't edit campaigns. You can use the weekly prompt in ChatGPT and present the same data in a dashboard. You can use one account with one user free of charge. A plan for up to ten accounts costs $24.99 a month with yearly billing and can be tried for 14 days. For recommendations or repairs, you need to work directly in the ad platform.
+* **Read-only connector:** no campaign can be changed.
+* **AI presentations:** turn results into slides.
+* **Report templates:** prepare common marketing dashboards.
++ **Low operational risk:** suitable for wider access.
++ **All connectors included:** paid plans don't separate sources.
++ **Clear account-based price:** easy to calculate.
+- **Small free plan:** covers only one platform account.
+- **No corrections:** the to-do list must be completed elsewhere.
+overall: Data Bloo is suitable if access must remain strictly limited to reports. Choose PaidSync or Adspirer if you also want to implement recommendations.
 :::
 
 ::: tool insightfulpipe
-best: Switching off everything except reading
-how: All write actions off, for both accounts, before the first run
-InsightfulPipe lets you decide per action what an AI may do. So you can be sure the Tuesday robot only looks. If you'd like it to pause things in your daytime chats, you can turn that on later.
-Starter is $29.99 a month for eight accounts.
-+ A real switch, and not a promise in a prompt
-+ Eight accounts are plenty
-- Long lists of actions
-- No free plan, only a trial
-overall: Overall, the control freak's choice (I say that with love).
+best: Setting permissions for every account and action
+With InsightfulPipe, ChatGPT, Claude or Gemini can work with your marketing accounts. You decide which AI functions are available for each account and team member. It supports advertising, store, email and analytics platforms.
+For the weekly report, you can switch off every write action. If the same connection is later used for optimization, individual actions can be enabled again. This is more precise than an instruction in the prompt. Starter costs $29.99 a month for one user and eight accounts, or $239.88 a year. The configuration takes longer than a simple reporting plugin because you have to review a larger list of actions.
+* **Action permissions:** control what the AI can execute.
+* **Account groups:** separate brands and team members.
+* **Research functions:** add competitor and market information.
++ **Strong access control:** useful for sensitive accounts.
++ **Eight accounts on the first plan:** sufficient for many businesses.
++ **Same functions on every plan:** differences are mainly in limits.
+- **No permanent free plan:** only a trial is available.
+- **More configuration:** permissions need to be checked carefully.
+overall: InsightfulPipe suits businesses that want detailed technical control over AI access. If you never need write access, Data Bloo is simpler.
 :::
 
-## Plugins that read and then help you fix it
+## Tools for reports and campaign changes
 
 ::: tool paidsync
-best: A free report on more than one platform
-how: Four or five tasks each Tuesday, and the rest for repairs
-PaidSync has 100 free tasks a month over 14 platforms. A weekly report for Google and Meta should fit in there with lots of room to spare.
-When the report says "to do: pause this ad", you can do it in the same chat, after you've read the report with open eyes.
-+ Both platforms for free
-+ Google Analytics is included
-- After free comes $99 a month
-- It can change things, so check your permission
-overall: Overall, the best free deal for Juniper Row.
+best: Turning a report into prioritized corrections
+PaidSync analyzes advertising accounts and ranks problems by their estimated effect on spend. It covers 14 ad platforms and works in its own app as well as in ChatGPT and Claude. The target group includes business owners, marketers and agencies.
+After the report, you can review a suggestion and approve it in the same chat. PaidSync later compares results before and after the change, similar to Step 6. The free plan has 30 tasks a month and one brand. Reports for two platforms can use a large part of it, depending on the number of questions. Plus offers 150 tasks for $25 a month. Restrict the scheduled task to reading and make corrections in a separate chat.
+* **Prioritized findings:** sorts problems by possible savings.
+* **Approval cards:** show changes before they're made.
+* **Result checks:** compare periods before and after an edit.
++ **Report and correction connected:** no manual transfer is required.
++ **Many platforms on every plan:** free users can also compare them.
++ **Low-cost Plus plan:** suited to one small brand.
+- **Task limits:** complex reports can require several tasks.
+- **Estimated savings:** treat them as an indication and not as a guarantee.
+overall: PaidSync is a good choice for small businesses that want specific next steps. If you only need figures, Windsor.ai offers a simpler model.
 :::
 
 ::: tool adspirer
-best: Reports with a plan for next week
-how: Asking for the report, then "draft the two things from the to-do list"
-Adspirer covers Google, Meta, TikTok, LinkedIn and more, and works on every ChatGPT plan. You've got 15 free tasks a month. Two platforms every week would use up at least eight.
-Look for "Adspirer Advertising Agents" in the directory. There's an older one with a similar name.
-+ Works with a free ChatGPT account
-+ Strong when the report turns into work
-- 15 tasks are gone quickly
-- Plus is $40 a month when paid yearly
-overall: Overall, better if you also build campaigns, a bit much for only reporting.
+best: Using the weekly report to plan the next campaign
+Adspirer manages campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You use it in assistants such as ChatGPT and Claude, and it can create, monitor and improve campaigns after approval.
+A practical process is to run the report first and then ask for a draft of the agreed next steps. The connection covers more campaign creation functions than a pure data tool. Free users have 15 tasks a month. A report for two platforms every week uses at least eight, so little remains for other work. Plus includes 150 tasks for $49 a month, or $40 billed yearly. In the ChatGPT directory, select "Adspirer Advertising Agents".
+* **Performance reports:** collect results from connected platforms.
+* **Campaign creation:** develops keywords, ads and budgets.
+* **Budget pacing:** checks spend during the month.
++ **Broad follow-up functions:** can implement new campaign ideas.
++ **Free test:** no credit card is needed.
++ **Approval for important changes:** campaigns don't start unexpectedly.
+- **Small free allowance:** not enough for frequent analysis.
+- **More than a reporting tool:** the functions exceed the needs of passive readers.
+overall: Adspirer is worthwhile if reports regularly lead to new campaigns. For a weekly summary alone, the task-based price is less attractive.
 :::
 
 ::: tool mango
-best: Finding out what's broken next to what's good
-how: The weekly prompt, plus "any rejected ads or links that don't work?"
-In a chat, Punchy Mango can show how your campaigns did on ten platforms over the last 90 days, and point at waste, broken links and rejected ads. If you want something fixed, it prepares that and waits for your yes.
-For a weekly report it has gaps. Results stop at campaign, ad set and ad, so "which age group?" stays a mystery. It has no dashboard and no report by email. You need a Business, Enterprise or Edu plan to add it to ChatGPT by its link.
-And if you're on the free plan and don't use it for 14 days, it disconnects your ad accounts. A weekly report would keep it awake.
-+ Finds problems that numbers don't show
-+ One platform or ten, same prompt
-- No results by age, place or keyword
-- One ad account for free, so not both of Juniper Row's
-overall: Overall, good for the to-do part, and too thin if you love details.
+best: Combining weekly results with a basic account check
+Punchy Mango supports ten ad platforms, including Google, Meta, TikTok and LinkedIn. It works in ChatGPT, Claude and Cursor (now Grok Build), reports campaign results and can prepare corrections for your approval.
+The chat shows spend, results and cost per result for periods of up to 90 days. You can also ask for rejected ads, faulty links or tracking problems. Data by age, location or keyword isn't available, and there's no email report or dashboard. To add the connection by link in ChatGPT, you need a Business, Enterprise or Edu plan. The free version covers one ad account and disconnects it after 14 days without use. The example business would need Plus for $29 a month.
+* **Results across platforms:** uses the same basic metrics.
+* **Problem check:** looks for technical and delivery errors.
+* **Approved changes:** can pause ads or adjust budgets.
++ **Results and errors in one request:** useful for small teams.
++ **Unlimited tasks on Plus:** weekly questions don't use credits.
++ **Plain language:** no reporting interface has to be learned.
+- **Limited report detail:** audience and keyword analysis is missing.
+- **No own scheduler:** recurring delivery depends on the chat platform.
+overall: Punchy Mango suits owners who want a short overview and a check for problems. For detailed or client-ready reports, choose Swydo.
 :::
 
-## Reports that don't need ChatGPT
+## Tools that send or display reports without ChatGPT
 
 ::: tool swydo
-best: Sending clients a report that looks like one
-how: Tuesday at nine, with two sentences from me on top
-Swydo makes branded reports from more than 40 sources and sends them on a schedule. That's a scheduler that was built for reports, so it won't wonder if your plugin is supported.
-There's also a $26 plan for asking about your data in ChatGPT or Claude. Scheduled reports are in Pro, from $62 a month paid yearly.
-+ Reliable for paying clients
-+ You can do both, chat and report
-- A lot for two people and some plants
-- Two plans that are easy to mix up
-overall: Overall, for agencies this is the serious answer.
+best: Reliable weekly reports for clients
+Swydo is reporting and monitoring software for agencies. It combines data from more than 40 marketing sources in branded reports and dashboards. It can also make the data available in ChatGPT and Claude.
+Reports are sent on a defined schedule as a dashboard or PDF. This avoids the question of whether a ChatGPT task supports your plugin. You can add your own summary before the client receives the report. Scheduled reporting is part of Pro, which costs from $62 a month with yearly billing for ten data sources. Connect starts at $26 but is intended only for AI access and doesn't include the reporting functions.
+* **Report scheduling:** sends finished documents automatically.
+* **Templates and branding:** adapt the report to your agency.
+* **Goals and monitoring:** show deviations from targets.
++ **Independent of ChatGPT:** designed for recurring delivery.
++ **Professional presentation:** suitable for clients and management.
++ **Several sources in one document:** ads, analytics and social data.
+- **High price for a small internal report:** many functions remain unused.
+- **Two different plans:** Connect and Pro shouldn't be confused.
+overall: Swydo is the best choice in this list for agencies with fixed reporting dates. A business owner with two ad accounts can start with ChatGPT or Porter.
 :::
 
 ::: tool porter
-best: A free live page that you can always open
-how: A page with Ola's three numbers, bookmarked on her phone
-Porter Metrics puts Google, Meta and others in one report, and you can also ask about them from ChatGPT. Three accounts are free, with 30 days of history.
-Thirty days is a problem for my prompt, though. "The 4 weeks before that" needs 35 to 42 days. Change it to three weeks, or pay $15 per account.
-+ Two platforms, zero dollars
-+ Numbers don't depend on a chat
-- Short memory on the free plan
-- Their guide asks for a paid ChatGPT plan
-overall: Overall, a nice safety net under your scheduled task.
+best: A free dashboard with several ad platforms
+Porter Metrics creates marketing reports in dashboards, Google Sheets and AI chats. It connects more than 40 sources and offers templates for common ad platforms. The product is useful for businesses that want to check results at any time.
+The free plan includes three connected accounts, enough for Google Ads, Meta Ads and Analytics. It only stores 30 days of history, however. The prompt in Step 3 needs up to 42 days, so reduce the comparison to the previous two or three weeks. Paid use costs $15 per account a month, or $12.50 billed yearly, and removes the history limit.
+* **Dashboard templates:** present the most important marketing data.
+* **AI connection:** answers questions about the same accounts.
+* **Data blending:** combines several sources in one table.
++ **Several platforms free of charge:** suitable for a small business.
++ **Permanent overview:** readers don't have to wait for a report.
++ **Simple price per account:** easy to expand.
+- **Short free history:** longer comparisons need a paid account.
+- **Costs per connection:** many accounts increase the total.
+overall: Porter Metrics is a good alternative to a written weekly message. If your readers prefer a fixed document by email, compare Swydo.
 :::
 
 ::: tool twominutereports
-best: People who live in Google Sheets
-how: The sheet refreshes early on Tuesday, and I read it with coffee
-Two Minute Reports fills a Google Sheet or a dashboard on a schedule, and it has a connection to ChatGPT as well. If your report has looked like a spreadsheet since 2015 and everyone's happy, keep it and let this fill it in.
-It's $97 a month, or $81 if you pay for the year.
-+ Your old sheet can stay
-+ Very detailed data
-- Expensive for a small business
-- No free plan
-overall: Overall, for people who make lots of reports. Ines makes one.
+best: Teams that already report in Google Sheets
+Two Minute Reports imports marketing data into Google Sheets and dashboards. It includes templates, automatic updates and an AI assistant and can also be connected with ChatGPT. Agencies are the main target group.
+You can keep an existing weekly spreadsheet and only automate the data import. Your own formulas, targets and comments remain visible, which makes unusual results easier to explain. ChatGPT is optional for the written summary. The entry plan costs $97 a month, or $81 billed yearly, and includes up to three accounts for each connector. All users are included, but there's no free plan after the 14-day trial.
+* **Scheduled updates:** refresh sheets without manual exports.
+* **AI dashboards:** create a visual report from a description.
+* **Report delivery:** sends results to selected recipients.
++ **Flexible calculations:** Google Sheets supports your own formulas.
++ **Unlimited users:** useful for larger teams.
++ **Existing reports can remain:** no new format is necessary.
+- **High entry price:** not economical for one short report.
+- **Requires spreadsheet maintenance:** formulas and structure remain your task.
+overall: Two Minute Reports suits agencies with established Google Sheets reports. If you're starting from zero, a ChatGPT summary or Porter dashboard is quicker.
 :::
 
 ::: tool coupler
-best: A small table you refresh yourself
-how: Seven days, all campaigns, one click on Tuesday
-Coupler.io moves data from over 400 apps into sheets, dashboards or an AI chat. On the free plan you've got one account and you press the refresh button yourself.
-So it's not automatic for free. It's a very small chore instead of a small chore. Starter's $32 a month with three accounts.
-+ Connects with nearly everything
-+ Great when ads have to meet sales data
-- Free plan doesn't refresh by itself
-- It takes a while to set up the first time
-overall: Overall, worth it if your report has more in it than ads.
+best: Comparing ad spend with actual sales
+Coupler.io connects more than 400 business applications with spreadsheets, dashboards, databases and AI assistants. Marketing data can be combined with orders, CRM contacts or invoices.
+For the weekly report, this allows you to compare the conversions reported by Google and Meta with sales in your store. That addresses the double counting described in Step 3. The free plan covers one account and must be refreshed manually. Starter costs $32 a month and includes three accounts and one user. The first setup takes longer because you have to define how sales and advertising data are related.
+* **Data blending:** connects campaigns with business results.
+* **Automatic refresh:** keeps reports current on paid plans.
+* **AI access:** lets ChatGPT analyze prepared datasets.
++ **Large choice of sources:** includes finance and sales software.
++ **Better control of ad data:** compares it with completed orders.
++ **Flexible output:** works with different reporting tools.
+- **No automatic refresh for free:** the weekly process remains manual.
+- **Careful preparation needed:** wrong links between data distort the result.
+overall: Coupler.io is useful if reported conversions and actual sales often differ. For ad platform data alone, a simpler connector is sufficient.
 :::
 
 ::: tool adzooma
-best: People who don't want to write any prompt at all
-how: Letting the free monthly report come in, and seeing if I miss the weekly one
-Adzooma looks at Google, Microsoft and Facebook ads and writes the report itself. It's monthly for free, and weekly on Silver at $69 a month.
-I put it last because it isn't yours. You can't tell it about Ola. But a finished report that comes is better than a perfect one that you never set up.
-+ No setup worth mentioning
-+ Alerts, too
-- Weekly costs $69
-- Same report for everybody
-overall: Overall, the lazy choice, and sometimes that's the right one.
+best: Receiving a standard report without a prompt
+Adzooma monitors Google, Microsoft and Facebook campaigns. It evaluates accounts, suggests improvements and creates performance reports. The product is aimed at small businesses and agencies that prefer a finished structure.
+You connect the ad accounts and receive the report without defining sections or schedules in ChatGPT. The free plan allows unlimited ad accounts but only provides monthly reports and three alerts. Weekly reports begin with Silver for $69 a month, and Gold adds daily reports for $179. You have less influence on wording, thresholds and context than with the prompt in this guide.
+* **Performance reports:** are generated automatically.
+* **Opportunity list:** suggests possible account improvements.
+* **PPC alerts:** report selected changes in performance.
++ **Very little preparation:** suitable for beginners.
++ **Many accounts for free:** useful for a monthly overview.
++ **Warnings between reports:** important changes are noticed sooner.
+- **Expensive weekly plan:** monthly reporting is the only free frequency.
+- **Limited individualization:** the report follows a standard format.
+overall: Adzooma is practical if you want a finished overview and can accept a monthly schedule. For an individual weekly report, ChatGPT offers more control.
 :::
 
-## When Tuesday's report is strange
+## Which tool should you choose?
 
-- **It's empty or very general.** The plugin wasn't used. Put its name in the first line, with the @.
-- **It didn't come.** Open Scheduled and see if the task is paused or waiting for an approval.
-- **The numbers look like last week's.** Check the dates at the top. That's why they're there.
-- **It gets longer every week.** They do that. Remind it about the 200 words.
-- **Everything is "significant".** Raise the 20% to 30%.
+- **One ad account and no budget:** Windsor.ai.
+- **Google and Meta at no cost:** PaidSync in ChatGPT, or Porter Metrics as a dashboard.
+- **Strict read-only access:** Data Bloo. Choose InsightfulPipe if some actions may be needed later.
+- **Reports with market data:** HYPD.
+- **Client reports on a fixed date:** Swydo.
+- **An existing Google Sheets process:** Two Minute Reports.
+- **Ads and sales in one report:** Coupler.io.
+- **Campaign changes after the report:** Adspirer or PaidSync.
+- **Basic results and error checks:** Punchy Mango.
 
-## My pick for you
+Start with the manual prompt and your most important platform. Add a second source only when the first report is correct.
 
-- **One ad platform:** **Windsor.ai** on the free plan.
-- **Google and Meta, and no money for it:** **PaidSync**.
-- **You want to be sure nothing changes:** **Data Bloo** or **InsightfulPipe**.
-- **A client pays you for it:** **Swydo**, and keep ChatGPT for your own questions.
-- **You keep forgetting to look at your ads at all:** **Adzooma**.
+## FAQ
 
-I think the weekly report as we know it will go away. If you can ask at any moment, why wait for Tuesday? What stays is the short message that says "hey, look at this one thing". So get your prompt used to writing that, and to being quiet in the weeks when there isn't one.
+### Can ChatGPT send me a weekly Google Ads report?
 
-Say hi to your Ola from me.
+Yes, if a plugin gives it access to Google Ads and works in scheduled tasks. Test the plugin with a one-time task first. You can receive the result as a push notification or email.
+
+### Do you need ChatGPT Plus for scheduled reports?
+
+No. According to OpenAI, Free and Go users can have three active tasks. Plus increases the number to five and lets you choose an exact time. Some third-party plugins may require a paid ChatGPT plan.
+
+### Which metrics belong in a weekly ad report?
+
+For most small businesses, spend, conversions and cost per conversion are enough, compared with a target and previous weeks. Add revenue or return on ad spend for online stores. Other metrics should explain a relevant change.
+
+### Can ChatGPT read a CSV file for the report?
+
+Yes. You can export the data from the ad platform and upload it to a chat. This works without a plugin, but you need to export a new file every week, and a scheduled task can't do that for you.
+
+### Is it safe to connect an ad account to ChatGPT?
+
+Limit the connection to read access, use a reputable provider and only connect the accounts needed. Review who can use the ChatGPT account, and remove permissions that are no longer required. Company data may also be subject to internal privacy rules.
