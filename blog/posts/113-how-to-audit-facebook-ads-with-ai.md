@@ -211,6 +211,7 @@ For an audit, it provides a separate record that you can compare with Meta. This
 + **Useful beyond Meta:** suitable for a mixed media budget.
 - **Implementation effort:** tracking changes need careful validation.
 - **High cost for a simple error:** fix the Pixel and Conversions API first.
+- **Recent security incident:** in November 2026, an intruder reached RedTrack's logs, which held ad network tokens, according to its [notice to customers](https://www.privacyaffairs.com/redtrack-data-breach/). Clarify the current protection first.
 overall: RedTrack is worthwhile when several channels need consistent attribution. A store that only uses Meta usually doesn't need it for one audit.
 :::
 

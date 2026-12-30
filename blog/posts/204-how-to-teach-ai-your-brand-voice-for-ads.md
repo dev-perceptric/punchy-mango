@@ -3,333 +3,366 @@ title: How to teach AI your brand voice for ads
 keyword: teach ai brand voice ads
 kind: How to
 live: 2027-03-04T03:24:00Z
-desc: Teach AI your brand voice for ads with one page, not forty. Collect real sentences, turn them into rules, test it blind, and pick from 12 tools.
+desc: Teach AI your brand voice in seven steps: collect examples, write a one-page voice file, adapt it to ad formats and test it. Plus 12 tools compared.
 ---
-My aunt is friendly. So is a golden retriever. They'd write very different ads for paint.
+Most ads written with AI sound alike because the instructions behind them are alike. "Friendly but professional" describes thousands of companies, so an assistant that receives only those words falls back on its usual phrases.
 
-I mention it because "friendly, but professional" seems to be the brand voice of every company on earth. Banks have it, airlines have it, and so does the place where I get my keys copied. Type those words into an AI, and it'll nod and write exactly what it would have written anyway. Friendly isn't an instruction.
+AI copies a voice from examples and from rules that can be checked. If you give it real sentences, a list of words to avoid and a few before-and-after pairs, the drafts need far less editing.
 
-An AI learns a voice the way a new colleague does. Not from the adjectives in the brand book, but from sitting next to someone for a week and hearing what they say, what they'd never say, and what makes them roll their eyes. The nice part is that an AI only needs about an hour of that, if you prepare it.
+This guide explains how to build a one-page voice file, adapt it to the limited space of an ad, test the result and store the file where your AI app reads it. At the end, you'll find 12 tools for the different stages. The descriptions rely on what each company published on its website and in its documentation in December 2026.
 
-So that's the plan for this post. You'll collect real sentences, turn them into a one-page voice file, test it so you can't cheat, and then use it for ads, where there's a lot less room than in an email. After that I've got 12 tools that can store a voice, check it, or use it.
+## What you need before you start
 
-Let's find out what you sound like.
+- **Access to old texts:** customer emails, product pages, posts, packaging and invoices. Around 25 sentences are enough.
+- **An AI assistant:** the prompts below work in Claude, ChatGPT or a similar app.
+- **A list of facts:** prices, delivery times, guarantees and claims you're allowed to make.
+- **One person who decides:** someone has to say whether a sentence sounds like the company. If three people vote, the result is usually a compromise.
 
-## A paint company with twelve colors
+The examples in this guide use a made-up paint company that sells twelve colors online at $58 a can.
 
-**Twelve Coats** sells wall paint. Twelve colors, that's the whole range, $58 a can. Their competitors have 3,000. The company is invented, and I'm slightly in love with it.
+## Step 1: Collect real sentences
 
-They've got a voice, even if nobody ever wrote it down. It's in the names. One of the whites is called "White". The gray is "Honestly, Gray". On the website it says: "We have twelve colors. If you need a thirteenth, we recommend our competitors, they're lovely."
+Don't begin with the brand book or the slogans. Look for places where somebody wrote quickly and answered a real question:
 
-Now they'd like to run ads and have an AI help. The first try came back with "Transform your space with our curated palette of premium hues."
+- replies to customer emails, especially to complaints
+- social posts that did well
+- product descriptions, packaging and order confirmations
+- the founder's own explanation of the product, written down from a call or voice message
 
-You see the problem.
+Choose 20 sentences that represent the company well. Then choose 5 published sentences that don't. The second group matters as much as the first, because it shows the AI where the voice ends.
 
-## Collect 20 sentences, and leave the slogans at home
+For the paint company, a good example from a delivery email could be: "Your paint is still in Ohio. We're sending a new can today." A bad one could be: "We apologize for any inconvenience this may have caused." Both deal with the same problem, and the difference between them is exactly what the AI has to learn.
 
-Don't start with the brand book. Look for places where somebody wrote quickly and wasn't trying:
+Remove names, addresses and order numbers before you paste anything into an AI tool.
 
-- answers to customer emails, especially to the annoying ones
-- a post that did well for no clear reason
-- text on the packaging, the invoice, the 404 page
-- how the founder explains it in a voice message
+## Step 2: Turn the examples into rules
 
-Pick 20 sentences that make you think "yep, that's us". Then pick 5 that went out and *weren't* you. Those are at least as useful. A voice has edges, and you only see an edge from both sides.
+Ask the assistant to describe what it sees, and forbid general adjectives. Words such as "bold" or "authentic" can't be checked. "Sentences are shorter than 12 words" can.
 
-For Twelve Coats, one of the good ones would be this, from an email about a late delivery: "Your paint's in Ohio. We don't know why either. New one's leaving today."
-
-And one of the bad ones: "We apologize for any inconvenience this may have caused."
-
-## Let the AI describe it, then argue
-
-::: prompt What do I sound like?
-Below are 20 sentences that sound like us, and 5 that we published but that DON'T sound like us.
+::: prompt Describe our voice
+Below are 20 sentences that sound like our company and 5 published sentences that don't.
 
 GOOD: [paste]
 BAD: [paste]
 
-Describe our voice so that a stranger could copy it. Rules for your answer:
-- No adjectives like friendly, bold, authentic, playful, professional.
-- Only things that can be checked: sentence length, which words, what we joke about, what we never joke about, how we give bad news, how we say a price.
-- For each rule, quote one GOOD sentence that proves it.
-- Then list 5 things the BAD sentences do that the GOOD ones never do.
+Describe the voice so that a new colleague could copy it.
+- Don't use adjectives such as friendly, bold, authentic or professional.
+- Only write rules that can be checked: sentence length, word choice, how we give bad news, how we state a price, when we use humor.
+- Quote one GOOD sentence as evidence for each rule.
+- List 5 things the BAD sentences do that the GOOD ones don't.
 
-Finally: where are you unsure? Ask me up to 5 questions.
+Then ask me up to 5 questions about anything that's unclear.
 :::
 
-You'll get rules like "Bad news comes in the first four words" or "Jokes are about us, never about the customer". That second one is worth a lot. It's precisely the thing that a new person gets wrong in week one.
+Read each rule critically. If the assistant claims that you never use exclamation marks, but you do in birthday emails, correct it.
 
-Now argue with it. If it says "never uses exclamation marks" and you know that you do, on birthdays, tell it. A rule you don't agree with will make you mad in every single ad.
+## Step 3: Write a one-page voice file
 
-## The one-page voice file
+Keep the file to one page. A short file is easier to maintain, and people actually read it. Use these seven sections:
 
-I'd keep it to one page. If it's 40 pages, neither the AI nor your colleagues will take it seriously. This is what's in there:
+1. **Speaker:** who is talking and to whom. Example: "The two owners, talking to people who paint their own home."
+2. **Six rules:** the most reliable ones from step 2, written as instructions.
+3. **Words we use:** for example can, wall, color, two coats.
+4. **Words we avoid:** for example curated, premium, transform, palette, discover.
+5. **Five before-and-after pairs:** a typical advertising sentence and your version of it.
+6. **Facts:** price, coverage, delivery and what the product doesn't do.
+7. **Exceptions:** topics that need a neutral tone, such as allergies, refunds and accidents.
 
-1. **Who's talking.** "Two people who like paint and hate choosing."
-2. **Six rules that you can check.** The ones from above.
-3. **Words we use.** Can, wall, twelve, fine, honestly.
-4. **Words we never use.** Curated, hue, elevate, transform, premium, palette.
-5. **Five before-and-afters.** This one does most of the work.
-6. **Facts that must be right.** Price, coverage, delivery, what's *not* in the paint.
-7. **When to switch it off.** No jokes about allergies, refunds or accidents.
+The before-and-after pairs have the greatest effect, because the AI sees what was changed. For the paint company:
 
-Number 5 looks like this:
+| Typical ad sentence | The company's version |
+|---|---|
+| Our premium formula ensures exceptional coverage. | Two coats cover most walls. |
+| Discover our curated palette of modern hues. | We have twelve colors. |
+| Enjoy fast and reliable shipping. | Order by noon and it ships today. |
 
-- **Not us:** "Our premium formula ensures exceptional coverage."
-- **Us:** "Two coats. Sometimes one, if your wall is in a good mood."
+::: prompt Create the voice file
+Turn the results of this chat into a voice file of no more than one page.
 
-Five of those pairs teach more than any description. The AI sees what changed, and it copies the change.
+Use these headings: Speaker / Six rules / Words we use / Words we avoid / Five before-and-after pairs / Facts / Exceptions.
 
-::: prompt Write my voice file
-Turn everything from this chat into a voice file. One page, no more.
-
-Use these headings: Who's talking / Six rules / Words we use / Words we never use / Five before-and-afters / Facts / When we don't joke.
-
-For the five pairs, take a typical ad sentence about [paint] as "Not us" and write ours next to it. I'll correct them, so leave room.
-
-Write the rules as orders ("Say the price in the first two lines"), not as descriptions ("The brand is transparent").
+Write rules as instructions, for example "State the price in the first two lines". For the five pairs, take a typical advertising sentence about [product] and rewrite it in our voice. Mark every fact you're not sure about with [CHECK].
 :::
 
-## Ads are the hardest place for a voice
+Correct the pairs by hand. If the AI wrote them and you accept them without changes, the file teaches the AI its own style.
 
-In an email, you've got time to be charming. In an ad you've got 30 characters on Google, or two sentences on Facebook. Most voices disappear when you squeeze them that hard.
+## Step 4: Adapt the voice to each ad format
 
-So decide what survives. For each place, I'd write one line into the file:
+A voice that works in an email may not fit into an ad. A headline in Google's responsive search ads holds 30 characters and a description 90. LinkedIn recommends about 150 characters of intro text before it's shortened. Decide what remains of your voice in each format and add one line per channel to the file:
 
-- **Google headline (30 characters):** only one thing fits. For Twelve Coats it's dryness. "We Have Twelve Colors" (21). "One White. It's Called White" (28).
-- **Facebook text (Meta suggests 50 to 150 characters):** the joke and the fact. "3,000 shades of white is a cry for help. We have one."
-- **LinkedIn, for painters who buy in bulk:** half the humor, all the numbers.
-- **Video:** the voice is a person now. How would she say it with a brush in her hand?
+- **Google Search headline:** one fact in plain words, no humor. "Wall Paint in 12 Colors" has 23 characters.
+- **Meta primary text:** the main point in the first 125 characters, because longer text can be cut off. The voice shows in the word choice, and the price appears early.
+- **LinkedIn:** the same rules, with more numbers and less humor for professional buyers.
+- **Video script:** spoken sentences. Read them aloud and remove anything a person wouldn't say.
 
-There's also a trap here. A voice isn't a reason to buy. "Honestly, Gray" makes me smile, but somebody still has to tell me it's $58 and that it ships tomorrow. If all of your ads are witty and none of them says what it costs, the voice has taken over.
+Check that every ad still contains a reason to buy. A text can match your voice and leave out the price or the problem the product solves.
 
-## Test it blind
+## Step 5: Test the result without knowing the author
 
-You can't judge this yourself anymore, because you've been staring at it for an hour. So do a small test with your team, or with a customer who likes you.
+After an hour with the file, you'll have trouble judging it. Use a small blind test instead:
 
-Take three real sentences from the company and three from the AI, mix them, and ask: which ones did we write?
+1. Take three real sentences from your company and three from the AI on similar topics.
+2. Mix them and remove any hints about the source.
+3. Ask three colleagues or loyal customers which sentences the company wrote.
+4. Ask what gave the others away.
 
-- **If they find all three AI lines,** the file is missing something. Ask how they knew. "It's always three things in a row" is a typical answer, and that's a new rule for the file.
-- **If they're guessing,** you're done.
-- **If they like the AI ones better,** well. That's a different meeting.
+If people identify all the AI sentences, their reasons are your missing rules. A common answer is that AI lists three things in a row or ends with a general statement. Add this to the file and repeat the test. If people can only guess, the file is good enough to use.
 
-::: prompt Be the grumpy founder
-Here's our voice file: [paste or attach].
-Here are 8 ads: [paste].
+You can also have the assistant review its own ads:
 
-You're the founder. You've been doing this for 11 years and you hate it when we sound like everyone else.
+::: prompt Review ads against the voice file
+Here's our voice file: [paste or attach]
+Here are 8 ads: [paste]
 
-For each ad, say: keep, fix or bin.
-- For fix: quote the exact words that aren't us, name the rule, and rewrite only those words.
-- For bin: one sentence why.
+Check each ad against the file and mark it keep, fix or delete.
+- For fix, quote the exact words that break a rule, name the rule and rewrite only those words.
+- For delete, give the reason in one sentence.
+- List every claim that isn't in the Facts section.
 
-Don't be nice about it. If all 8 are fine, I don't believe you.
+Don't change ads that already follow the rules.
 :::
 
-## Where to put the file
+## Step 6: Store the file where the AI reads it
 
-The file only helps if the AI reads it each time. Pasting it in every chat gets old by Wednesday.
+A voice file only works if it's part of every request. There are three common options:
 
-In Claude, you can put it in a project, and each chat in there knows it. Or you can make it a skill, which is a small folder with instructions that Claude loads by itself when it fits. Both work on the free plan, too. Other chat apps have something similar, and tools like Jasper or Copy.ai have a place for a brand voice built in.
+- **A project in your AI app:** in Claude, add the file to a project and every chat in that project can use it.
+- **A skill:** Claude can load a set of instructions by itself when a task matches. This suits teams that write ads in different projects.
+- **A shared document:** keep the file in a tool such as Notion and connect it to the AI app. Everyone then works with the same version.
 
-If you've got the file in a document tool such as Notion, your AI app can read it from there through a connection. I like that for teams, because there's one file, and not seven versions on seven laptops.
+Dedicated writing platforms have a separate field for brand voice. Paste the rules and pairs there, not only a description. Whichever option you choose, keep one master copy with a date, so that nobody works with an old version.
 
-Then use it for real:
+## Step 7: Keep the file up to date
 
-::: chat Sample chat, as invented as the paint
-You: Three Facebook ads for the white, in our voice. Then make a paused campaign with the best one.
-Claude: 1: “3,000 shades of white is a cry for help. We have one.” 2: “It’s white. You’ll like it. $58.” 3: “Discover the white that transforms any room.”
-You: Number 3?!
-Claude: You’re right, “discover” and “transforms” are both on the never list. That one slipped through. How about: “Your walls won’t be ‘alabaster mist’. They’ll be white.”
-You: Better. Take 1. And add “discover” to the list, in capitals.
-:::
+Set a reminder every three months. Add one good sentence that a person on your team wrote recently, and remove an example that no longer fits. Update the facts whenever a price or delivery time changes.
 
-It'll slip. It always slips after a while, and more in long chats. When that happens, don't correct the ad only. Add the word to the file, so it's the last time.
+Between those reviews, correct the file and not only the ad. If a word you never use appears in a draft, add it to the list of words to avoid.
 
-## Keep it alive
+## Common problems and fixes
 
-A voice changes. You hire someone funny, you get older, you start selling to painters. So go back to the file every three months, for 20 minutes.
+- **The ads still sound generic:** the file probably contains descriptions without examples. Add more before-and-after pairs.
+- **The voice disappears in long chats:** start a new chat in the same project, or ask the assistant to read the file again before it continues.
+- **Every ad has the same structure:** the AI copies the pairs too closely. Use pairs with different sentence lengths and arguments.
+- **The AI invents facts:** tell it to use only the Facts section and to mark missing information.
 
-Put in the best new sentence that a human wrote, and take out one pair that feels stale. And watch what the AI does to your people. If your team begins to write like the AI that was trained to write like your team, everything gets a bit flatter each month, like a photocopy of a photocopy. One real sentence per quarter keeps it sharp.
-
-## 12 tools that can hold or check a voice
-
-I grouped them by the job. What I say about them comes from their websites, their help pages and what they charge. I haven't taught all 12 of them to sound like a paint company.
+## 12 tools for building, using and checking a brand voice
 
 ::: names
 :::
 
-## Find the voice
+## Tools for finding your voice
 
 ::: tool notebooklm
-best: Digging through years of old emails and posts
-how: "Show me every joke about ourselves"
-Do you have hundreds of old texts? Then don't read them all. Put them into Gemini Notebook (NotebookLM was its old name), ask your question, and it answers with quotes from your own files.
-It's great for the collecting part, since it shows where each sentence came from.
-+ Finds your best sentences, with the source
-+ Free for up to 50 sources in a notebook
-- Finds what's there, and won't make a voice for you
-- Clean out private things before you upload
-overall: Overall, the right place to start if you've been around for a while.
+best: Finding typical sentences in a large collection of old texts
+Gemini Notebook, called NotebookLM until recently, is Google's research assistant for your own documents. You upload files or add links, ask questions, and get answers that are based on those sources.
+For a brand voice, it shortens step 1. Put support replies, newsletters and posts into one notebook and ask how the company explains a delay, or which expressions come up again and again. Each answer points to the place in the source, so you can copy the original sentence and not a summary. A free notebook holds up to 50 sources.
+* **Cited answers:** link each finding to the passage it came from.
+* **Mixed sources:** combines documents, websites and pasted text in one notebook.
+* **Source summaries:** give an overview before you ask detailed questions.
++ **Real wording:** you collect sentences your team wrote, with proof of where they appeared.
++ **No cost to start:** the free version is sufficient for a small archive.
++ **Clear data policy:** Google says individual uploads aren't used for training unless you share feedback.
+- **Analysis only:** you'll write the ads in another tool.
+- **Preparation needed:** personal details must be removed before you upload customer emails.
+overall: Use Gemini Notebook if you have hundreds of old texts and don't know where to start. With only a few pages of material, you can paste them directly into Claude.
 :::
 
 ::: tool pomelli
-best: A first guess from your website alone
-how: Typing in my address and seeing what it thinks we sound like
-Pomelli is a free experiment by Google. It reads your website and makes a profile of your business from it, with your look and your tone, and builds small campaigns on that.
-I'd use it as a mirror. If its description of you is bland, then your website is bland, and no AI is going to fix that later.
-+ Costs nothing for now
-+ Words and pictures from the same profile
-- Only sees the site, and not your funny emails
-- Not available in every country
-overall: Overall, ten minutes well spent, even if you don't like the answer.
+best: A quick outside view of how your website sounds
+Pomelli is an experiment from Google Labs, made for small businesses. It reads your website, builds a profile with your colors, fonts, images and tone, and uses that profile to suggest campaign ideas and visuals you can download.
+In this process, its profile is most useful as a check. Enter your address and compare Pomelli's description of your tone with the rules you wrote in step 2. A description that fits any company in your industry means that the voice isn't visible on your website yet. Update the site first, because other tools, such as Holo, also learn from it.
+* **Brand profile:** summarizes tone and visual identity from a web address.
+* **Campaign suggestions:** offers themes that match the profile.
+* **Matching visuals:** creates images in your colors with short texts.
++ **Fast:** you don't have to prepare documents or write a prompt.
++ **Free for now:** there's no charge while it's a Labs experiment.
++ **Text and design together:** both follow one profile.
+- **Limited source:** it only sees what's on the website.
+- **Uncertain availability:** Google offers it in selected countries and can change it at any time.
+overall: Pomelli is a useful first look for small companies without brand guidelines.
 :::
 
-## Use the voice
+## Tools for writing in your voice
 
 ::: tool claude
-best: The file, the arguing and the writing in one place
-how: A project called "Twelve Coats", with the voice file and the facts
-All the prompts in this post work here. The project keeps your file, and if you turn it into a skill, Claude picks it up when you ask for an ad, without being told.
-It takes before-and-after pairs really well. And if a line slips through and you point at it, it doesn't sulk.
-+ Projects and skills, on the free plan as well
-+ You can have it play the grumpy founder
-- Forgets itself in very long chats
-- The file is yours to maintain
-overall: Overall, all that most small companies need.
+best: Developing the voice file and writing ads with it
+Claude is a general AI assistant from Anthropic for the web, desktop and phone. It reads files, writes and edits text, and connects to other apps.
+Claude covers steps 2 to 6. You can discuss each rule, have it create the voice file and save the result in a project. If you work across several projects, turn the file into a skill, which Claude loads when a request matches. You can also correct single words and explain why, which works better than choosing from a list of tones. Unlike Jasper, Claude doesn't enforce rules across a company. Every person has to use the right project or skill.
+* **Projects:** keep the voice file, facts and earlier ads together.
+* **Skills:** store the instructions once for use in different chats.
+* **Detailed feedback:** revises one sentence without rewriting the whole ad.
++ **Complete process in one app:** analysis, file, drafts and review.
++ **Flexible rules:** you decide what the voice file contains and how strict it is.
++ **Free plan available:** you can finish a first version before paying.
+- **Rules can fade:** in long chats, words from your avoid list may return.
+- **Usage limits:** the free plan can stop you in the middle of a longer session.
+overall: Claude is the best starting point for individuals and small teams. Larger marketing departments that need central control should compare it with Jasper.
 :::
 
 ::: tool jasper
-best: A marketing team that needs one voice in many hands
-how: Uploading the voice file and the list of forbidden words
-Jasper takes this topic more seriously than anybody else here. Voice, style rules, product facts and audiences live in one layer, and everything it writes goes through that. It can check a text against your style guide before it goes out.
-On Pro, you get two brand voices, for $69 a month, or $59 if you commit to a year. The paint company needs one. An agency needs more, and that's a call with sales.
-+ Rules apply to everybody, also to the new intern
-+ Keeps product claims to what you approved
-- For one person, it's a lot of money for a file
-- Two voices are the limit on Pro
-overall: Overall, the professional answer for teams of five and up.
+best: Marketing teams that need the same rules for every writer
+Jasper is an AI platform for marketing departments. It produces campaign texts, articles and localized content, and offers agents for recurring marketing work. Brand information is stored centrally in a layer called Jasper IQ.
+That layer holds the brand voice, style guide, audience profiles and product knowledge, and Jasper applies it to each output. You could enter the rules from your voice file under style, the facts under product knowledge and the examples under Brand Voice. The Pro plan costs $69 a month, or $59 when billed yearly, and includes one seat and two brand voices. More brands or users mean the Business plan, which has a custom price.
+* **Brand Voice:** learns from sample texts and applies the style to new content.
+* **Style guide:** stores spelling, terms and formatting rules.
+* **Product knowledge:** gives every writer the same approved facts.
++ **Central control:** rules don't depend on each person's prompt.
++ **Fewer factual errors:** approved product information is part of each request.
++ **Localization:** supports content in 27 languages under one set of brand rules.
+- **High price for one user:** a general assistant with a voice file costs less.
+- **Two voices on Pro:** agencies with several clients will need Business.
+overall: Jasper is worth the price when several people write for one brand and consistency is a recurring problem. For a single writer, it's more system than necessary.
 :::
 
 ::: tool copyai
-best: Five colleagues, one bill
-how: Pasting 20 good sentences and pressing "Analyze Brand Voice"
-In Copy.ai you paste examples, it analyzes them, and you get a description that you can edit. After that, you choose the voice when you write.
-The Chat plan is $29 a month for five seats. I'd ask them first if the brand voice feature is in there the way you want it, since the company mostly talks to big sales teams now.
-+ Learns from examples, and you may correct the result
-+ Cheap for five people
-- Its heart is with large customers these days
-- Its own samples sound pretty generic, so bring good ones
-overall: Overall, fair for small teams that write a lot.
+best: Teams of up to five who want to share one brand voice
+Copy.ai is an AI platform for marketing and sales. Large companies use it for account research, outreach and content processes. Smaller teams can use the Chat plan, which gives access to models from OpenAI, Anthropic and Google.
+To set up a voice, you paste example texts, let Copy.ai analyze them and edit the description it produces. Facts go into the Infobase, a shared library that you can refer to in a request. The Chat plan costs $29 a month for five seats, so a small team pays less than with Jasper. Confirm before buying that Brand Voice is included in the plan to the extent you need, because the website mainly describes the enterprise offer.
+* **Brand Voice analysis:** creates an editable description from your samples.
+* **Infobase:** stores product details and company information.
+* **Choice of models:** lets you compare how different models handle the same voice.
++ **Low cost per person:** five people work with one plan.
++ **Editable result:** you can correct the analysis before the team uses it.
++ **Unlimited words in chat:** long drafting sessions don't raise the bill.
+- **Enterprise focus:** advanced functions require a conversation with sales.
+- **No ad checks:** character limits and ad policies remain your responsibility.
+overall: Copy.ai suits small teams that want a shared voice without a price per seat. If you work alone, choose an assistant such as Claude.
 :::
 
 ::: tool hyperwrite
-best: Writing it yourself with a little push
-how: One persona for the shop, one for the emails to painters
-HyperWrite finishes your sentences while you type, in the browser. You set up personas, so the suggestions sound more like you.
-It's a different way of doing this. The AI doesn't write the ad. It leans over your shoulder. For a voice like Twelve Coats, that might even be better, because you stay the one who's funny.
-Premium has three personas at $16 a month, billed yearly.
-+ You keep the pen
-+ Helps in the moment and not afterwards
-- Knows no ad formats and doesn't count characters
-- 250 messages a month on Premium
-overall: Overall, for people who like writing and get stuck halfway.
+best: People who write the ads themselves and want suggestions
+HyperWrite helps you write in its own document editor or, through a Chrome extension, on other websites. It completes sentences while you type, rewrites passages and offers a large library of small writing tools for different tasks.
+Its approach differs from the rest of this list. You remain the writer, and the AI suggests how a sentence could continue. You can create personas with your personal style, for example one for customers and one for trade buyers. Premium costs $16 a month when billed yearly and includes 250 AI messages and three personas.
+* **Autocomplete:** suggests the next words in the browser.
+* **Personas:** store different writing styles for different readers.
+* **Rewrite tools:** shorten or rephrase a selected passage.
++ **You keep control:** each sentence starts with your own words.
++ **Works where you write:** the extension supports text fields in Chrome.
++ **Several styles:** Ultra raises the limit to ten personas.
+- **No ad formats:** it doesn't check platform limits.
+- **Message limit:** 250 a month can be tight for daily work on Premium.
+overall: HyperWrite fits people who like to write but lose time on individual sentences. If you need 30 variations by the end of the day, Jasper or Claude is faster.
 :::
 
 ::: tool holo
-best: A daily stream of drafts to say no to
-how: Rejecting ten in a row until it gets the joke
-Holo reads your site and makes ads, posts and emails that you approve with a tap. Your voice comes from your website and from what you reject.
-It's a good test of whether your voice can be learned from the outside. It isn't built around a file that you control, though.
-There's no free trial. And its terms allow it to train on what you put in, for good. Read that before you upload the secret 13th color.
-+ Same tone in ads, posts and emails
-+ Hardly any writing for you
-- No trial
-- You give away more than a voice
-overall: Overall, for owners who'd rather judge than write.
+best: Owners who prefer to approve drafts instead of writing them
+Holo is an AI marketing tool for founders and small companies. You enter your website, and it plans and creates ads, social posts, emails and blog articles in more than 99 languages. You review the drafts in a workspace.
+Holo calls its brand profile DNA. It learns from your existing website and content, and then applies the style to new drafts. Judge the result with the blind test from step 5. Starter is listed at $20.33 a month with 125 creations, and discounts are common. There's no free trial, and the terms allow Holo to use submitted content for training.
+* **Brand DNA:** derives style and visual identity from your website.
+* **Workspace:** collects finished drafts for approval, editing or a new attempt.
+* **Several channels:** uses the same style for ads, posts, emails and articles.
++ **Little preparation:** a web address is enough to begin.
++ **Regular output:** suggestions appear without a new prompt.
++ **Consistent across channels:** one profile covers paid and organic content.
+- **No trial:** you have to pay before you can judge the voice.
+- **Less control:** the learned style isn't a file that you can edit rule by rule and take elsewhere.
+overall: Holo is suitable for owners who have no time to write and a website that already sounds right. Companies with strict brand rules need a tool with more control.
 :::
 
-## Check the voice
+## Tools for checking the voice
 
 ::: tool grammarly
-best: Catching "curated" before a customer does
-how: The never list as a style rule that shows up for everyone
-Your team doesn't only write in one app. Grammarly sits in the browser, the email and the documents, so your rules can go where people write. It has a style guide that you can fill with your own terms, and a way to say which tones fit you.
-It's called Pro for teams, at $12 a person and month on a yearly plan. The free version is for spelling and for a general feel for the tone.
-+ Goes along to wherever people type
-+ Simple rules get followed
-- Better at forbidding words than at being funny
-- Will try to put a verb into "Two coats."
-overall: Overall, a good fence. It won't plant the garden.
+best: Applying spelling, terms and tone rules wherever people write
+Grammarly checks spelling, grammar, clarity and tone in browsers, documents and email programs. It serves individual writers as well as teams.
+Use it for the parts of the voice file that can be checked automatically. A team can add its own style rules or upload a style guide, and suggestions then appear while people type. This works for product names, banned words and preferred spelling. The free plan covers spelling and tone detection. Pro costs $12 per person a month when billed yearly, or $30 month to month.
+* **Style guide:** suggests your approved terms in place of others.
+* **Brand tones:** show whether a text matches the tone you selected.
+* **Clarity suggestions:** shorten long or complicated sentences.
++ **Automatic reminders:** writers don't have to look up each rule.
++ **Covers more than ads:** support and sales follow the same rules.
++ **Useful free version:** finds mistakes in finished ads at no cost.
+- **Conventional suggestions:** short, informal ad lines may be flagged.
+- **Doesn't create the voice:** you need to define the rules first.
+overall: Grammarly is a good second line of defense for teams with fixed terms. It should follow your voice file and not decide it.
 :::
 
 ::: tool anyword
-best: Checking if your voice also sells
-how: Our dry version against the normal one, for the same ad
-Here's an uncomfortable question. What if "premium hues" works better? Anyword predicts which of two texts should do better for your audience, based on lots of A/B tests.
-If your version loses by a lot, look again. Maybe the joke hides the price. If it loses by a little, I'd still go with yours. People remember you by it, and no prediction can see that.
-It also connects to Claude or ChatGPT.
-+ A hard number in a soft discussion
-+ Runs next to where you write
-- The most common style often scores well
-- Learning from your own ads costs extra
-overall: Overall, a good devil's advocate at $49 a month.
+best: Checking whether your own style is likely to perform
+Anyword is a copywriting platform with performance predictions. It scores texts by channel, audience and goal, based on data from A/B tests. It works in its own editor or inside assistants such as Claude and ChatGPT.
+After you've written an ad in your voice, compare it with a conventional version. If your version scores much lower, check whether the benefit, price or next step is missing. If the difference is small, you can keep the more distinctive text. Anyword states an accuracy of 82% for choosing the better of two versions, which is the company's own figure. Starter costs $49 a month and includes one brand voice, one seat and 50 predictions.
+* **Performance prediction:** estimates which version will do better for an audience.
+* **Personas:** adapt the text to the concerns of different customer groups.
+* **Improvement function:** rewrites a weak passage and scores it again.
++ **Useful in discussions:** a score gives your team something besides taste.
++ **Works inside AI apps:** you can score text where you write it.
++ **Unlimited writing:** only the predictions are limited.
+- **May favor common styles:** a high score isn't proof that the text sounds like you.
+- **Own data costs extra:** learning from your past campaigns requires the Business plan.
+overall: Anyword is helpful if you publish enough ads to compare versions regularly.
 :::
 
-## Share the voice
+## Tools for storing and publishing
 
 ::: tool notion
-best: One file that everyone and every AI reads
-how: A page called "How we talk", with a date on it
-Put the page in Notion, connect Notion with your AI app, and tell it to read "How we talk" before it writes. You update one page, and from then on everybody uses the new version.
-A plain document does nearly the same. It's the connection that makes it nice.
-+ One place for people and for AI
-+ Free for one person
-- An AI only looks if you tell it to
-- Pages multiply when nobody's in charge
-overall: Overall, the shelf for the file. Choose somebody who dusts it.
+best: Keeping one current voice file for people and AI tools
+Notion combines documents, databases and project pages in one workspace. Teams use it as an internal knowledge base, and AI apps such as Claude and ChatGPT can read its pages through Notion MCP.
+Create one page for the voice file and link it from your campaign templates. When a rule changes, you edit that page and the next AI request reads the new version, as long as you tell the assistant to open it first. The free plan is made for individuals, and Plus costs $10 per seat a month.
+* **Page history and comments:** show how a rule developed and why.
+* **Notion MCP:** lets connected AI apps read and update selected content.
+* **Databases:** organize approved ads by channel, product and date.
++ **One source for everyone:** people and AI use the same page.
++ **Works with several assistants:** you can change the AI app and keep the file.
++ **Free for one person:** enough for a founder or freelancer.
+- **Not automatic:** the assistant must be told to read the page.
+- **Needs an owner:** outdated pages are copied into new ads.
+overall: Notion is a practical home for the voice file if your team already uses it. A single user can store the file directly in a Claude project.
 :::
 
 ::: tool figma
-best: When your voice is also a look
-how: A template with the paint can, big letters and lots of empty wall
-A dry sentence in a loud design isn't dry anymore. So give the words a frame that fits: one font, one background, plenty of space.
-In Figma that's one template, and then your sentence goes in. An assistant like Claude can look into your files if you connect it.
-+ The look stays the same, whoever makes the ad
-+ The free plan covers a small shop
-- Takes a bit of practice
-- Has no opinion about your words
-overall: Overall, the second half of a voice, and most people forget it.
+best: Giving the text a consistent visual frame
+Figma is a design tool that runs in the browser. Designers and marketers use it for layouts, templates and shared component libraries, including ad images in different formats.
+A voice also depends on how the words look. Calm, factual copy loses its effect in a crowded layout with several badges. Create one template per ad format with your font, text sizes and maximum number of lines. The free plan is enough for a few templates, and a full seat on Professional costs $16 a month.
+* **Text styles:** define fonts and sizes once for every template.
+* **Components:** update a logo or button in all ads together.
+* **Shared files:** let writers and designers comment on the same layout.
++ **Consistent appearance:** ads look related even when different people make them.
++ **Exact text:** no spelling errors caused by image generation.
++ **Free entry:** small companies can begin without a paid seat.
+- **Design knowledge required:** someone has to build the first templates.
+- **No opinion on copy:** it doesn't check tone or claims.
+overall: Figma completes a brand voice for teams that make their own ad images. If you only run text ads, you can leave it out.
 :::
-
-## Run ads with it
 
 ::: tool mango
-best: Keeping the voice until the ad is really in the account
-how: Writing in the project with my voice file, then "make it, paused"
-A lot of voices get lost in the last ten minutes. The good text is in a document, the ad manager suggests "Shop premium paint now", you're tired, you click okay.
-Since Punchy Mango works in your own ChatGPT, Claude or Cursor (now Grok Build), the ad's built from the same chat that knows your voice. You see the text, you say yes, and it's created paused.
-It doesn't have a voice feature of its own. If your chat has no file, your ads will sound like everyone's. And once a Google ad is live, it can't edit the text anymore, so get that right before.
-+ The approved sentence is the one that gets published
-+ Works for Meta, Google, LinkedIn and seven others
-+ A free plan for one account, with 15 tasks
-- Has no voice memory, that's your AI app's job
-- No logins for teammates
-overall: Overall, a good last step, as long as you did the first ones.
+best: Moving an approved text into a campaign without rewriting it
+Punchy Mango is an agent for managing and creating ads from ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and can also generate images, video and voiceovers.
+Because it runs in your AI app, it can use the voice file you saved there. You write and correct the ad in the chat, approve the final text, and Punchy Mango creates a paused campaign with it. It has no brand voice function of its own. Without a file in your project, it depends on whatever you write in the prompt.
+* **Campaign creation from the chat:** uses the approved text for a new paused campaign.
+* **Approval before each change:** shows what will be sent to the ad platform.
+* **Image and voice models:** produce matching creatives and display the price first.
++ **No copy and paste:** the approved wording is what goes into the ad.
++ **Several channels:** one voice file can serve ten ad platforms.
++ **Free to try:** 15 tasks a month with one connected ad account.
+- **No stored voice:** the rules have to come from your AI app.
+- **Live Google ads can't be reworded:** check the text before you create the campaign.
+overall: Punchy Mango is a sensible last step for small teams that already write in ChatGPT or Claude. For managing brand rules across a department, Jasper is the better fit.
 :::
 
-## Which one do you need?
+## Which tools do you need?
 
-Honestly? A page and a chat app. **Claude** plus your one-page file does 80% of this, for free or for $20 a month. (The 80 is my gut and not a study.)
+- **You work alone:** Claude and a one-page file cover most of the process.
+- **You have a large archive:** begin with Gemini Notebook to find good examples.
+- **You have no guidelines:** use Pomelli for a first description and correct it.
+- **Several people write ads:** choose Jasper for central control or Copy.ai for a lower price, and add Grammarly for fixed terms.
+- **You prefer writing yourself:** HyperWrite supports you while you type. If you'd rather approve finished drafts, look at Holo.
+- **You publish from an AI app:** Punchy Mango turns approved texts into paused campaigns.
 
-- **You've no idea what you sound like:** **Gemini Notebook** for old texts, **Pomelli** for the website.
-- **Many people write for you:** **Jasper**, or **Copy.ai** on a budget, and **Grammarly** as the fence.
-- **You love writing but you're slow:** **HyperWrite**.
-- **You'd rather approve than write:** **Holo**.
-- **Your ads lose the voice on the way out:** **Punchy Mango**.
+Start with the voice file before you pay for a platform. Every tool in this list works better with clear rules and examples, and you can take the file with you if you change tools. If you're still choosing a writing tool, see our comparison of the [best AI ad copy generators](/blog/best-ai-ad-copy-generators).
 
-And once you know how you talk, have a look at [the best AI ad copy generators](/blog/best-ai-ad-copy-generators), sorted by what they're good at.
+## FAQ
 
-What I find funny is that AI has made brand voice important again. For years, it was a PDF that nobody opened. Now everybody has the same machine, with the same "discover" and "transform" in it, and the PDF is the only difference between you and the company next door.
+### How many examples does AI need to learn a brand voice?
 
-So write the page. Keep it short, keep it honest, and put "White" in there. It's a great name for a white.
+About 20 good sentences and 5 bad ones are enough for a first file. Variety matters more than quantity. Include different situations, such as a product description, a complaint and a price.
+
+### Can ChatGPT or Claude remember my brand voice?
+
+Yes, if you store it. In Claude, use a project or a skill, and in ChatGPT, use a project or custom instructions. Don't rely on an earlier chat, because a new conversation may not include it.
+
+### Should I train my own AI model on my texts?
+
+For most companies, that isn't necessary. Current assistants follow a short file with rules and examples well, and you can change it within minutes. A custom model is only worth considering with a very large content volume and technical support.
+
+### Is it safe to upload customer emails to an AI tool?
+
+Remove names, contact details and order information first. Then check the tool's data settings and terms, since some companies use submitted content for training. For confidential material, use a business plan with a clear data agreement.

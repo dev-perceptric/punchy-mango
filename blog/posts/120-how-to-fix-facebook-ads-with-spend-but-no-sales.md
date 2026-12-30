@@ -343,6 +343,7 @@ Consider it when Step 1 shows orders that Meta doesn't recognize and the standar
 + **No share of ad spend:** plans differ by users, events and limits.
 - **Setup work:** domains, links and events have to be configured.
 - **High entry price:** small accounts won't recover the cost.
+- **Recent security incident:** access tokens for ad networks were in the logs an attacker reached in November 2026, RedTrack [wrote to customers](https://www.privacyaffairs.com/redtrack-data-breach/). Check its latest statement before you sign up.
 overall: RedTrack fits advertisers with several channels and a proven tracking gap. It isn't a remedy for a store that has no orders.
 :::
 

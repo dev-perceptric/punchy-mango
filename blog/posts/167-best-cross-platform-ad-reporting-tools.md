@@ -245,6 +245,7 @@ One attribution model is applied to all channels, so you can compare Meta, Googl
 + **Automation:** rules can pause unprofitable campaigns.
 - **Technical setup:** tracking links and events need careful testing.
 - **High price for small budgets:** the benefit must exceed the subscription.
+- **Recent security incident:** RedTrack reported an attack in November 2026 that reached stored [API keys and ad tokens](https://www.privacyaffairs.com/redtrack-data-breach/). It says the keys were replaced. Confirm the current status.
 overall: RedTrack is suitable for advertisers with high spend on several channels. For small budgets, Google Analytics and a simple cost calculation are sufficient.
 :::
 

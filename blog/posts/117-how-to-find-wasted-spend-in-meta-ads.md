@@ -320,6 +320,7 @@ Before you pause a large campaign, compare Meta's purchases with RedTrack's data
 + **Several channels:** useful for a complete customer journey.
 - **Time-consuming setup:** incorrect integration creates new errors.
 - **Too expensive for many small stores:** the fee may exceed the savings.
+- **Recent security incident:** RedTrack [informed customers](https://www.privacyaffairs.com/redtrack-data-breach/) of unauthorized access to its logs in November 2026, including advertising tokens. Request an update before linking Meta.
 overall: RedTrack suits larger advertisers with unreliable or conflicting reports. It isn't the first tool for finding an expired Meta ad.
 :::
 

@@ -3,220 +3,280 @@ title: 12 best AI ad tools for fashion brands in 2027
 keyword: ai ads for fashion brands
 kind: Best tools
 live: 2027-03-06T02:21:00Z
-desc: Clothes come back when the photo lied. 12 AI ad tools for fashion brands for fit, sizes, big catalogs and seasons, with returns counted in the ad math.
+desc: Compare 12 AI ad tools for fashion brands, covering model photos, trends, size advice, returns, product feeds, catalog ads and campaigns.
 ---
-A jumpsuit goes out on Monday and comes home on Friday, slightly wrinkled, with a note that says "looked different online".
+Fashion ads have a problem that ad platforms don't show. A customer orders a jumpsuit because of a photo, finds that the fit is different and sends it back. The dashboard still counts the sale.
 
-Your ad dashboard counted that as a sale. It's still counting it. As far as Meta knows, the jumpsuit is living happily in Denver.
+AI can make this better or worse. It can produce model photos within minutes, but it can also make every item look as if it fits perfectly. The most useful tools help a brand show products accurately, recommend the right size and avoid ads for sizes that are sold out.
 
-If you sell clothes, this is what's special about your ads. People buy a photo and receive an object, and in between there's a body that the photo knew nothing about. Now add AI, which can put any piece of clothing on any person in ten seconds and make it fit *perfectly*. Every time. On everyone. You can see where this is going.
+This guide compares 12 tools for trend research, model images, size advice, returns, catalogs and campaigns. It's based on product pages, documentation and pricing information that the companies published by December 2026.
 
-So here are 12 tools for fashion brands, and I looked at all of them with the return parcel in mind. Will it help the right person buy the right size, or will it only help you sell more parcels? What's here comes from their own pages and prices, plus Google's rules for clothing data.
+## Measure the cost per kept order
 
-## The number to look at is "kept"
+A normal cost per sale ignores returns. For fashion, calculate the cost per item that customers keep:
 
-Our brand is called **Plum & Pocket**, it's invented, and it makes a linen jumpsuit with very big pockets for **$95**.
+**Ad spend ÷ (orders minus returns) = cost per kept order**
 
-- You spend **$2,400** on ads and sell **100**. That's **$24** an order. Lovely.
-- **30** come back.
-- So 70 people kept one, and the ads really cost **$34.29** for each of them. Plus 30 return labels, and 30 jumpsuits that need ironing.
+In this example, a brand spends $2,400 and receives 100 orders for a $95 jumpsuit. The cost per order is $24. If 30 items are returned, 70 remain, and the cost rises to $34.29. Return shipping and processing come on top.
 
-Now imagine two photos. Photo A gets orders for $21, and 40% come back, so that's **$35** per kept jumpsuit. Photo B costs $26 an order and 20% come back. **$32.50.**
+| | Cost per order | Return rate | Cost per kept order |
+|---|---|---|---|
+| Photo A | $21 | 40% | $35.00 |
+| Photo B | $26 | 20% | $32.50 |
 
-Your ad account loves A. You should run B.
+Photo A looks better in the ad account, while photo B brings in cheaper kept orders. Compare ads with return data from your store before you increase a budget.
 
-The numbers are only an example. But do yours before anything else, one line for each product.
+## What to look for in fashion ad tools
 
-## What a picture may do to a body
+- **Garment accuracy:** color, length, buttons, seams, pockets and prints must match the actual product.
+- **Fit information:** an AI model shows style but doesn't prove how the fabric fits a certain body.
+- **Consistent models:** one collection should have a uniform look across ads and product pages.
+- **Variant data:** ads need current information about sizes, colors and stock.
+- **Return reasons:** customer feedback should influence photos and ad texts.
+- **Seasonal timing:** trend data helps you prepare before demand peaks.
 
-There's no platform rule that says "show the real fit" in those words. But ads have to match the product, and TikTok says that quite directly: what arrives has to look like what the ad showed. My own rules for AI models would be:
-
-1. **Use it for the look, not for the fit.** Color, style, mood, yes. "This is how it sits on the hip" needs a person.
-2. **Shoot one real person per product**, wearing a size you name. "Ana is 5'6 and wears a 10" is worth more than eight perfect pictures.
-3. **Check the boring parts.** Buttons, pocket height, seams, the length. AI loves to shorten a sleeve.
-4. **Label it.** More and more places want AI people in ads to be marked, and Google and TikTok both have a setting for that.
-5. **Leave the customer's body out of the copy.** Meta's rules on personal attributes and body image are strict. Talk about the pockets.
+Use AI images responsibly. Photograph at least one real person in each important product, state the person's height and size, and label AI models where a platform requires it. Avoid ad texts that comment on the viewer's body, because Meta restricts negative references to personal characteristics.
 
 ## 12 best AI ad tools for fashion brands
 
 ::: names
 :::
 
-## Before it's sewn
+| Tool | Best for | Starting price | Main benefit |
+|---|---|---|---|
+| Pinterest Trends | Season planning | Free | Shows search interest over time |
+| The New Black | Design concepts | $15 a month | Visuals before production |
+| FASHN AI | Small collections | $19 a month | Consistent model images |
+| Uwear | Complete ranges | $19 a month, or per credit | Uniform production |
+| OnModel | Supplier photos | No public price | Different models |
+| Lens Studio | Virtual try-on | Free | Interactive Snapchat ads |
+| Kiwi Sizing | Size advice | Free, then $7.99 a month | Fewer wrong sizes |
+| Loop | Returns and exchanges | $340 a month, or free if eligible | Return reasons |
+| DataFeedWatch | Product feeds | $64 a month | Correct sizes and stock |
+| Cropink | Catalog design | Free for 25 products | Branded catalog ads |
+| Nosto | Store personalization | On request | Relevant products after a click |
+| Punchy Mango | Small product launches | Free, Plus $29 a month | Campaigns from a chat |
+
+## Planning a collection
 
 ::: tool pinteresttrends
-best: Knowing the season before the season
-how: Checking when "linen jumpsuit" starts to climb, and counting back eight weeks
-Clothes are a calendar business. By the time everyone wants linen, it's too late to photograph linen.
-Pinterest people plan ahead, so their searches start early. The free Trends page shows you the curve for a style, a color or a fabric over the year, and for some searches a guess at what comes next.
-I'd use it for the words too. You may call it "ecru wide-leg one-piece". They call it "white jumpsuit".
-+ Free
-+ Shows when to start
-- Tells you what's coming and not what'll sell from *your* shop
-- Works better for looks than for basics
-overall: Overall, look at it at the start of each season. It takes 15 minutes.
+best: Deciding when to photograph and advertise a seasonal style
+Pinterest Trends is a free research tool that shows how interest in search terms changes over the year. You can compare styles, colors, fabrics and occasions. Some functions need a Pinterest ad account.
+For fashion, timing is the main benefit. If searches for linen dresses rise in March, photos and campaigns need to be ready before then. Compare several names for the same item as well, because customers may search for "white jumpsuit" while your product is called "ecru linen one-piece". Use the more common term in ad texts and product titles. The curves represent Pinterest users only, so confirm important decisions with your own sales data.
+* **Seasonal curves:** show when interest starts, peaks and falls.
+* **Term comparison:** displays several styles or colors in one chart.
+* **Forecasts:** estimate the next development for selected topics.
++ **Free research:** no subscription is required.
++ **Good for visual products:** users often search for complete looks and colors.
++ **Better wording:** you learn which descriptions people use.
+- **Relative data:** a rising curve doesn't state how many items you'll sell.
+- **Less helpful for basics:** plain socks and underwear show fewer trend signals.
+overall: Pinterest Trends should be part of every seasonal plan. It can't replace sales history or merchandising experience.
 :::
 
 ::: tool thenewblack
-best: Showing an idea before you make 300 of it
-how: Two pocket sizes as pictures, a small ad for each, and a waitlist
-The New Black is for designing. You start from a sketch or a sentence, change the fabric, the color or the collar, and get pictures of clothing that doesn't exist yet.
-For ads that's interesting *if you're honest*. Show two designs, say "we're deciding which one to make", and let people sign up. You learn something before you've paid a factory.
-Never sell it as finished. And never forget that a sewing machine has to be able to make the thing. AI has no respect for zippers.
-+ Cheap way to test a taste
-+ Also puts existing clothes on models
-- Pictures of things you can't make
-- Needs somebody who knows clothes
-overall: Overall, for brands with their own designs. Resellers can skip it.
+best: Visualizing new designs before a sample is made
+The New Black is an AI design studio for clothing. Designers can start with a sketch, fabric or description and develop garments, patterns, model photos, videos and technical documents.
+Before you order production, you can create two versions of a jacket and ask customers which one they prefer. An ad can lead to a waitlist if it clearly says that the product is still a concept. Don't accept payment for an item that may never be made in that form. A designer also has to check whether the construction is possible. Starter costs $15 a month with 200 credits, and Pro includes 500 credits and a second seat for $35.
+* **Sketch to image:** turns a drawing into a realistic garment.
+* **Product to model:** presents a design or existing item on an AI model.
+* **Tech packs:** help prepare information for production.
++ **Early customer feedback:** you can compare ideas before paying for samples.
++ **From design to marketing:** one garment can be used in several workflows.
++ **Low entry price:** suitable for small design teams.
+- **Technical limits:** an attractive image may be difficult to sew.
+- **Little value for resellers:** existing products need fewer design functions.
+overall: The New Black is a good choice for brands that develop their own collections. Stores that only sell other labels should invest in product photos and data.
 :::
 
-## On a person
+## Creating model images
 
 ::: tool fashn
-best: Small brands who want good on-model pictures from flat photos
-how: The jumpsuit in four colors, after a real shoot of the first one
-FASHN works like a chat. "Put this on a model, studio, soft light." Then you change things until it's right. You can keep the same model for the whole collection, which makes a small shop look like it has a plan.
-The clever use is colors. Shoot the plum one on a real human, and let AI do sand, olive and black. The fit is real because the first photo was, more or less, and you've saved three shoots.
-$19 a month to begin with, or pay per credit through its API if you have a developer.
-+ Easy to correct things
-+ Same face through a collection
-- Folds can be too perfect
-- Credits go faster than you'd think
-overall: Overall, the first one I'd try for a brand with under 50 pieces.
+best: Small collections with a consistent look
+FASHN AI creates fashion photos and videos through a conversational agent. You upload a garment, describe the model and scene, and correct details in further messages.
+It can reduce the number of shoots for color variations. Photograph the first jumpsuit on a real person, then create images for the other colors and compare each with the actual fabric. You can reuse the same model for all products, so the collection looks consistent. The agent requires less setup than a production system such as Uwear. Basic costs $19 a month with 250 credits, and new users can test the tool with 10 free credits.
+* **Conversational editing:** changes pose, background or styling step by step.
+* **Reusable models:** keep one person across several looks.
+* **Virtual try-on API:** connects image creation with your own application.
++ **Suitable for small teams:** you don't need special design software.
++ **Images and video:** a selected photo can become a short clip.
++ **Credits roll over:** unused credits can accumulate for up to three months' worth.
+- **Fit can look too perfect:** generated folds don't prove the real cut.
+- **Several attempts may be needed:** plan more credits than final images.
+overall: FASHN AI is a strong starting point for brands with a small range. For large collections with fixed production rules, compare Uwear.
 :::
 
 ::: tool uwear
-best: Whole collections in one go
-how: Sending 80 supplier photos through the same light and the same background
-Uwear is more of a factory. You set the art direction once and it does the entire range: front, back, detail, on a model.
-What I appreciate is the way it lets you try. Three of your own products first, no card. And you don't need a plan, because you can pay per credit. A photo is around 38 cents that way.
-It's strict about pictures of real people without permission, and it should be.
-+ One style for everything
-+ Pay only when you've got a collection
-- 80 pictures still need 80 looks from you
-- The same style everywhere gets boring in ads
-overall: Overall, for shops with a drop every few weeks.
+best: Processing complete collections with one art direction
+Uwear produces on-model photos and videos for fashion brands and retailers. Its workflows are designed for larger product numbers and turn different supplier photos into a consistent style.
+You define models, light, framing and quality criteria once and apply them to a collection. An AI reviewer checks results against the garment and can request another version. Automations can start when new products are uploaded. You can test three products without a card. Starter costs $19 a month with 200 credits, but the credits per photo depend on model and resolution, so calculate the price for your preferred quality.
+* **Art direction settings:** define a repeatable style.
+* **AI quality review:** compares the image with product and instructions.
+* **Outfit combinations:** show several garments together on one model.
++ **Consistent product range:** photos from different suppliers match.
++ **Flexible volume:** use a subscription or buy credits as needed.
++ **Commercial workflow:** all plans include API and MCP access.
+- **Preparation required:** a poor art direction affects the entire batch.
+- **Quality samples are still necessary:** inspect details that customers complain about.
+overall: Uwear suits stores that add many garments each month. If you release only a few items per season, FASHN AI is easier to manage.
 :::
 
 ::: tool onmodel
-best: Shops that sell the same supplier photos as everybody else
-how: Changing the models so they look like the people who buy from me
-OnModel swaps the person in a photo and leaves the clothes alone. It can also add a head where the supplier cut it off, which sounds worse than it is.
-The reason to do it is age. If your customers are 50 and every picture shows a 22-year-old, half of them think it's not for them. Now you can fix that in an afternoon.
-But careful. A new model on the same picture means the same fit on a different body, and that's not how fabric works. I'd add real measurements under each one.
-+ Does thousands at once
-+ Fixes the "not for me" problem
-- Fit is the weak spot
-- No prices on the site that I could find
-overall: Overall, good for shops that don't make their own clothes.
+best: Changing the person in existing supplier photos
+OnModel is an image tool for clothing stores. It replaces models, changes backgrounds, adds faces to cropped images and processes many photos. You can use a web app or install it in Shopify.
+Many stores use the same images from a supplier. OnModel lets you adapt the model's age, skin tone and appearance to your customers while keeping the garment. That can make ads more relevant, for example if a store sells mainly to women over 50. The original fit doesn't change with the model, however. Publish measurements and customer photos so that buyers don't mistake the new body for fit advice.
+* **Model swap:** changes the person without a new shoot.
+* **Face generation:** completes photos where the head was cropped.
+* **Bulk processing:** edits images for an entire store.
++ **Uses available material:** you don't need new product photos.
++ **More suitable representation:** models can reflect different customer groups.
++ **Shopify option:** product images can be processed near the store.
+- **No fit evidence:** the garment wasn't worn by the displayed person.
+- **No public price on the main website:** check the app before you plan a large batch.
+overall: OnModel is useful for resellers with standard supplier photos. Brands with their own samples should create at least some original model photography.
 :::
 
 ::: tool lensstudio
-best: Trying it on with a phone camera
-how: A Snapchat Lens for a hat or sunglasses before I'd try it with a jumpsuit
-Snapchat lets people see things on themselves through the camera, and Snap's own program for building that is free. Accessories are the easy ones: glasses, hats, bags. Whole outfits are harder.
-Your audience has to be on Snapchat, so think of younger people. But an ad you can wear for ten seconds is a lot more fun than an ad you scroll past.
-There's AI in it to help with the building. You'll still need a patient afternoon, or a patient cousin.
-+ People play with it
-+ No cost for the tool
-- Work to build
-- It shows the look and not the fit
-overall: Overall, for accessories and for brands under 30. (The customers, not the brand.)
+best: Letting Snapchat users try on accessories
+Lens Studio is Snap's development tool for augmented reality. It runs on macOS and Windows and creates Lenses for Snapchat, Snap's glasses and apps that use Camera Kit.
+A Lens can place sunglasses, a hat or another accessory on the user in the camera view. This gives people a more active impression than a photo. AI can help build the experience, and templates provide face and body tracking. Complete outfits are more difficult, because fabric and individual fit are hard to simulate. The software is free, but you still need 3D assets, testing time and, for paid distribution, a Snapchat campaign.
+* **Face and body tracking:** attaches a digital item to the user.
+* **Lens Studio AI:** builds components from written instructions.
+* **Live preview:** tests the result on a phone.
++ **Interactive ad format:** users can see an accessory on themselves.
++ **No license fee:** the development tool is free.
++ **Good for younger audiences:** Snapchat users already know Lenses.
+- **Technical effort:** 3D models and interaction need careful work.
+- **Not a size tool:** it shows appearance and not the correct fit.
+overall: Lens Studio is worth testing for eyewear, hats and similar accessories. Clothing brands with few resources should improve photos and size information first.
 :::
 
-## The size
+## Reducing wrong sizes and returns
 
 ::: tool kiwisizing
-best: The cheapest way to get fewer returns
-how: One proper size chart per cut, and a link to it in the ad
-Not an ad tool. It's here because it does more for your ad budget than most ad tools could. Kiwi puts size charts in a Shopify store and can recommend a size when somebody answers a few questions.
-Go back to photo A and photo B. If a better chart gets returns from 30% to 24%, the ads for each kept jumpsuit fall from $34 to under $32, and you haven't touched the ads.
-It's free for three charts, and that's enough to test it on your three best sellers.
-+ Costs almost nothing
-+ Helps every ad at once
-- Shopify only
-- You have to measure your own clothes, properly
-overall: Overall, do this one today.
+best: Affordable size charts and recommendations on Shopify
+Kiwi Sizing adds size charts and a size recommender to Shopify stores. More than 16,000 brands use the app, according to the company.
+It improves the page after an ad click. Customers can enter details and receive a suggestion based on machine learning. In the earlier example, a reduction of the return rate from 30% to 24% would lower the ad cost per kept jumpsuit from $34.29 to $31.58, without a cheaper click. That result is an assumption, so measure your own return rate before and after the change. The free plan supports three size charts, and Premium offers up to 10 for $7.99 a month.
+* **Size recommender:** suggests a size from customer information.
+* **Custom charts:** match measurements to each cut.
+* **Unit conversion:** switches between inches and centimeters.
++ **Helps every channel:** better size information works for ads and organic visits.
++ **Low test cost:** three charts are available for free.
++ **Quick setup:** templates provide the basic structure.
+- **Shopify only:** other store systems need another app.
+- **Accurate measurements required:** copied supplier charts can contain errors.
+overall: Kiwi Sizing is one of the first tools a small Shopify fashion store should consider. It can't correct an ad that shows the garment in a misleading way.
 :::
 
 ::: tool loop
-best: Finding out why things came back
-how: Reading the reasons for the jumpsuit and changing the ad to match
-When someone returns something, Loop asks why and offers another size before it offers the money. The size swap saves the sale. The reason saves the next one.
-If "too long" shows up 40 times, write "made for 5'7 and up" in the ad. You'll get fewer clicks from short people, and they'll thank you.
-It's free for some stores that qualify, and otherwise it's $340 a month, on a yearly contract. For 12 returns a month, use a spreadsheet and a pencil.
-+ Swaps instead of refunds
-+ Honest feedback for your photos
-- Serious price
-- Somebody has to read the reasons
-overall: Overall, from about a hundred returns a month.
+best: Turning return reasons into better product information
+Loop manages returns, exchanges, tracking and order changes for online stores. It started with Shopify and is now available for other platforms as well.
+When a customer returns an item, Loop asks for a reason and can offer another size or store credit before a refund. This information is useful for ads. If many customers say that trousers are too long, add the model's height and the inseam to the ad or product page. If the color is the problem, correct the photo. Returns starts at $340 a month for up to 1,000 returns a year on an annual contract. Eligible brands can use the Checkout+ offer without a software fee.
+* **Exchange flow:** suggests another size or product.
+* **Return analytics:** groups reasons by item.
+* **Fraud detection:** identifies suspicious return behavior.
++ **Keeps more revenue:** an exchange can replace a refund.
++ **Direct product feedback:** customers explain what didn't match.
++ **Less support work:** shoppers manage standard returns themselves.
+- **High price for small stores:** a few monthly returns can be reviewed manually.
+- **Insights require action:** someone has to change photos, texts or sizes.
+overall: Loop fits brands with regular return volume and several people in operations. Smaller stores can begin with a simple return form and Kiwi Sizing.
 :::
 
-## A thousand products, five sizes each
+## Managing a large catalog
 
 ::: tool datafeedwatch
-best: Not paying for clicks on a size that's gone
-how: Leaving out products where only XS and XXL are left
-This one's a quiet budget killer in fashion. The jumpsuit is "in stock", so Google keeps showing it. In reality there's one left, in XS. Ninety percent of the people who click can't buy it.
-DataFeedWatch sits between your shop and the ad platforms. It can filter products like that, clean up titles, and make sure each size and color goes out as its own item, which is how Google wants clothes to be sent.
-It takes an evening to understand and then it runs by itself.
-+ Stops ads for broken size runs
-+ Better titles for search
-- Dry work
-- Only worth it with a real catalog
-overall: Overall, if you've got over 200 products, this comes before any new creative.
+best: Excluding incomplete size ranges from product ads
+DataFeedWatch prepares product data for more than 2,000 shopping channels and AI assistants. It adjusts titles, categories, images and attributes and publishes the feed to platforms such as Google, Meta and TikTok.
+A jumpsuit can remain "in stock" although only XS is available. If the ad reaches customers of all sizes, most can't buy it. In DataFeedWatch, you can create a rule that excludes products with too few sizes or labels them for a lower budget. AI can also find missing color and size information. The Shop plan is listed at $64 a month and Merchant at $84, and the final price depends on products and feeds.
+* **Feed rules:** exclude, label or edit products by condition.
+* **AI attributes:** fill in missing size, color and category data.
+* **Feed review:** identifies errors before a channel rejects products.
++ **Less wasted traffic:** unavailable variants can be removed from ads.
++ **Large channel choice:** one product source serves many platforms.
++ **No code required:** most rules are created in the interface.
+- **Learning time:** complex size and stock rules need testing.
+- **Too much for a small range:** the store's normal integration may be enough.
+overall: DataFeedWatch is a priority for fashion stores with several hundred products and frequent stock changes. Its creative functions are less important than its data rules.
 :::
 
 ::: tool cropink
-best: Catalog ads that look like your brand
-how: A frame with "S to 3XL" on it, for everything that has all sizes
-Catalog ads pull the photo from your shop, so 600 products turn into 600 little white squares. Cropink puts your design around them and fills in the price, the sale, or a badge.
-For clothes I'd put useful things there. The size range. The fabric. "Has pockets" is a badge I'd personally click on.
-You can try it with 25 products for free. After that it's $119 a month, paid for the year.
-+ One design for the entire shop
-+ Prices stay up to date
-- Doesn't fix a bad photo, it only frames it
-- A jump from free to $119
-overall: Overall, for shops with hundreds of pieces. With 20, design them yourself.
+best: Giving catalog ads a recognizable brand design
+Cropink combines product feeds with design templates. It adds logos, prices, promotions and product information to images for catalog ads and updates them when feed data changes.
+Fashion catalogs often show rows of similar products on white backgrounds. A template can add useful details, for example fabric, available size range or a sale price. Create different templates for collections, but keep the garment visible. The free plan covers 25 products. Starter costs about $119 a month billed yearly for up to 1,000 products and refreshes data once a day, which may be too slow for short sales.
+* **Dynamic templates:** insert current feed data into each image.
+* **Several designs:** test different layouts for the same catalog.
+* **Store connections:** import products from Shopify, Meta, XML or CSV.
++ **One design for many items:** new products don't need manual editing.
++ **Useful information in the ad:** price and size range can be visible before the click.
++ **Free test:** 25 products are enough for one collection.
+- **Weak source photos remain visible:** a template doesn't improve the garment image.
+- **Large step to the paid plan:** there's no low-cost option between 25 and 1,000 products.
+overall: Cropink is a good fit for stores that already run catalog ads. For 20 products, manual design in a general tool is more economical.
 :::
 
 ::: tool nosto
-best: Showing people their size after the click
-how: Sending an ad for linen to a page that starts with what's left in her size
-The ad worked and she's in your shop. Now she sees 48 things, and 30 of them aren't there in a 14. Nosto remembers sizes and tastes and sorts the page for each visitor, with search and recommendations that follow.
-It's made for big shops and priced that way, with a demo and no trial. A small store can do a tiny version: a "still in your size" collection, by hand, linked from the ad.
-+ Wastes fewer clicks
-+ Works for all your traffic and not just ads
-- Not for small shops
-- Takes time to set up
-overall: Overall, for brands with thousands of visitors a day.
+best: Showing relevant products and sizes to each visitor
+Nosto is a commerce experience platform for search, recommendations, merchandising, content and testing. More than 1,500 brands use it to personalize online stores.
+It improves the visit that follows an ad. If a person clicks on linen dresses, the category can prioritize suitable products and use known preferences or sizes. This can reduce the effort of searching through unavailable items. Unlike Kiwi, Nosto doesn't focus on calculating a clothing size. It coordinates product discovery across the store. Prices depend on the selected modules, revenue and traffic, and qualified merchants can arrange a proof of concept.
+* **Personalized category pages:** adapt product order to visitor behavior.
+* **AI search:** interprets the intent behind a query.
+* **Product recommendations:** suggest matching or similar items.
++ **Works for all traffic:** paid and organic visitors benefit.
++ **Better use of a large catalog:** relevant products are easier to find.
++ **Testing included in the platform:** you can compare different experiences.
+- **No self-service trial:** evaluation starts with a sales conversation.
+- **Needs sufficient traffic:** small stores have too little behavior data and budget.
+overall: Nosto is suited to established retailers with a large assortment. A small brand can create manual collections by size or occasion.
 :::
 
-## The campaigns
+## Launching campaigns
 
 ::: tool mango
-best: Drops with a few hero pieces
-how: Three ads for the jumpsuit on Meta and Pinterest, planned on Sunday, switched on by me on Monday
-The big con first: Punchy Mango doesn't do catalogs. If most of your sales come from ads that show 600 products to 600 kinds of people, you need Meta's or Google's own tools for that part.
-But a drop isn't 600 products. It's one jumpsuit, three good pictures and a date. You describe that in ChatGPT, Claude or Cursor (now Grok Build), and it builds the campaigns on each platform, paused, and waits. If something sells out, you say "stop the plum one" and confirm it.
-$29 a month, or free with one ad account and 15 tasks. It doesn't go up in a big season.
-+ Same drop on several platforms at once
-+ Doesn't start anything without you
-- No catalog ads
-- Knows sales, not returns
-overall: Overall, for small brands with drops. Not for a department store.
+best: Product launches with a few important styles
+Punchy Mango prepares ads and campaigns in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms, including Meta, Pinterest, TikTok, Snapchat and Google, and creates images, videos and voiceovers.
+For a launch with three or four products, you can describe the audience, budget, date and approved photos in one conversation. Punchy Mango creates paused campaigns, and you approve them before they start. It also reports spend and results across platforms. It doesn't support product catalogs or customer lists, so it isn't suitable for dynamic ads with hundreds of garments. Return data isn't available either. Compare its cost per sale with your store before you raise a budget.
+* **Launch preparation:** builds one campaign after another from a brief.
+* **Image and video creation:** produces extra visuals and states the price first.
+* **Approval process:** requires your consent for every ad change.
++ **Several platforms in one chat:** useful for a coordinated release.
++ **Price independent of ad spend:** seasonal budgets don't change the $29 fee.
++ **Clear budget control:** a daily limit applies to each ad account.
+- **No catalog campaigns:** large stores need the ad platforms or a feed tool.
+- **No return analysis:** kept orders have to be calculated separately.
+overall: Punchy Mango is an option for small labels that release individual products or limited collections. Retailers with large catalogs should prioritize DataFeedWatch and Cropink.
 :::
 
-## What I'd do, by size of closet
+## Which tools fit your catalog size?
 
-**Under 30 pieces.** One real shoot with one real person, **FASHN** for the other colors, **Kiwi** for the size chart, and **Punchy Mango** or the platforms themselves for the ads. That's under $60 a month without the ads.
+**Fewer than 30 products:** use one real shoot, FASHN AI for approved color variations and Kiwi Sizing for measurements. Manage campaigns on the ad platform or through Punchy Mango.
 
-**30 to 300 pieces.** Add **Uwear** when a collection arrives and **Cropink** when catalog ads start to matter.
+**30 to 300 products:** Uwear can standardize new collections. Add Cropink if catalog ads become an important channel, and check return reasons every month.
 
-**More than 300.** Your problem is data. **DataFeedWatch** first, then **Loop**, then **Nosto** if the traffic is there. Pretty pictures come fourth, and I know that's no fun.
+**More than 300 products:** start with DataFeedWatch, because wrong stock and size data affect every catalog ad. Loop and Nosto are the next candidates when return volume and traffic justify them.
 
-For the pictures themselves, I've compared more tools in a post about [AI product photo generators](/blog/best-ai-product-photo-generators-for-ads).
+**Own designs:** The New Black helps you visualize concepts, and Pinterest Trends supports the calendar. **Accessories:** Lens Studio can create a try-on experience.
 
-I'd love to see where this goes in a few years. Right now AI puts your clothes on a perfect stranger. The interesting version puts them on *you*, with your shoulders and your short legs, and says "honestly, get the 12". A shop that dares to do that will sell fewer jumpsuits and have hardly any of them come home.
+For more image tools, compare our list of [AI product photo generators for ads](/blog/best-ai-product-photo-generators-for-ads).
 
-Mine would be the plum one, please. For the pockets.
+## FAQ
+
+### Can I use AI fashion models in ads?
+
+Yes, if you have the rights to the product images and follow each platform's rules on AI labels. Check that the garment is accurate. Don't present an AI person as a customer or as proof of fit.
+
+### Which AI tool is best for clothing product photos?
+
+FASHN AI is suitable for small collections and conversational edits. Uwear is better for large batches with fixed quality rules. OnModel helps when you want to change people in existing supplier photos.
+
+### How can better ads reduce fashion returns?
+
+Show the garment on a real person, state height and size, and mention details such as length or fabric. Use return reasons to correct unclear images. Reliable size advice on the product page is at least as important as the ad.
+
+### Which ad platform works best for a fashion brand?
+
+Meta is a common first choice for product sales, Google Shopping reaches people who search for specific items, and Pinterest supports planned purchases. TikTok suits styles that can be shown in motion. The result depends on product, audience and available creative.
+
+### Do small fashion brands need catalog ads?
+
+Not always. With fewer than about 20 products, individual ads give you more control over message and image. Catalog ads become useful when products, sizes and prices change too often for manual updates.

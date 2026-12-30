@@ -123,6 +123,7 @@ Its Stop Rules pause campaigns or ads when they meet a defined condition. For ex
 + **Useful for complex sources:** affiliate offers and traffic networks are supported.
 - **Setup takes time:** tracking links and events must be tested.
 - **High cost for small accounts:** the subscription may exceed the saving.
+- **Recent security incident:** a [customer notice](https://www.privacyaffairs.com/redtrack-data-breach/) from November 2026 describes an attack on RedTrack's logs, which contained ad network tokens. Ask for the investigation's results.
 overall: RedTrack is worth considering if you manage many ads and need reliable profit data. A small account can use free platform rules instead.
 :::
 

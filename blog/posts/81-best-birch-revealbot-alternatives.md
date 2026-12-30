@@ -155,6 +155,7 @@ Its Stop Rules can pause ads that spend money without producing tracked sales. T
 + **No percentage of ad spend:** the base fee is easier to plan.
 - **Tracking setup required:** you have to configure links, store and events.
 - **Scaling costs extra:** normal plans mainly stop weak ads.
+- **Recent security incident:** RedTrack [told customers](https://www.privacyaffairs.com/redtrack-data-breach/) in November 2026 that an attacker had reached logs with ad platform tokens. Ask what has changed before you connect an account.
 overall: RedTrack is worthwhile if incorrect conversion data is the actual problem. If your current data is reliable, a pure rule tool is easier to use.
 :::
 
