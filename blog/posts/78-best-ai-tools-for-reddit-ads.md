@@ -158,7 +158,7 @@ overall: Overall, go here for the first campaign, even if you use something else
 
 ::: tool mango
 best: Launching and checking by chat, for one or two people
-how: "Which communities cost me money last month without a sale?" on a Monday morning
+how: "Which Reddit ads cost me money last month without a sale?" on a Monday morning
 You talk to Punchy Mango through Claude, ChatGPT or Cursor (now Grok Build). For Reddit it builds campaigns for sales, leads, traffic or views. You see the full plan first, including the words, and it only goes ahead after you've agreed. What it makes is paused.
 I like that order on this platform more than on any other, because you get a moment to read your headline again and hear it in the voice of a stranger.
 It's also good for a check-up. It goes through the last 90 days and comes back with dead links, rejected ads and campaigns that cost money and brought nobody.
