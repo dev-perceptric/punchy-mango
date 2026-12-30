@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to check Google Ads conversion tracking</title>
+<meta name="description" content="What each tracking status in Google Ads really means, how to test forms and calls with Tag Assistant, what a green light hides, and 13 tools.">
+<link rel="canonical" href="https://punchymango.com/blog/how-to-check-google-ads-conversion-tracking">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2027-03-14T02:30:00Z">
+<meta property="og:site_name" content="Punchy Mango">
+<meta property="og:url" content="https://punchymango.com/blog/how-to-check-google-ads-conversion-tracking">
+<meta property="og:title" content="How to check Google Ads conversion tracking">
+<meta property="og:description" content="What each tracking status in Google Ads really means, how to test forms and calls with Tag Assistant, what a green light hides, and 13 tools.">
+<meta property="og:image" content="https://punchymango.com/blog/img/covers/how-to-check-google-ads-conversion-tracking.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fffefb">
+<link rel="icon" href="/logo/favicon.svg">
+<link rel="preload" href="/fonts/commissioner-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/blog/blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to check Google Ads conversion tracking","description":"What each tracking status in Google Ads really means, how to test forms and calls with Tag Assistant, what a green light hides, and 13 tools.","datePublished":"2027-03-14T02:30:00Z","dateModified":"2027-03-14T02:30:00Z","image":"https://punchymango.com/blog/img/covers/how-to-check-google-ads-conversion-tracking.jpg","mainEntityOfPage":"https://punchymango.com/blog/how-to-check-google-ads-conversion-tracking","author":{"@type":"Organization","name":"Punchy Mango","url":"https://punchymango.com"},"publisher":{"@type":"Organization","name":"Punchy Mango","url":"https://punchymango.com"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header><div class="r"><a class="logo" href="/"><img src="/logo/wordmark.svg" alt="Punchy Mango" width="265" height="32"></a><nav aria-label="Main"><a href="/#connect">Product</a><a href="/#jobs">What it does</a><a href="/#pricing">Pricing</a><a href="/blog">Blog</a></nav><a class="btn" href="/start">Get Started</a></div></header>
+<main id="main">
+<section class="hero"><div class="r"><div class="lead"><div><nav class="crumb" aria-label="Breadcrumb"><a href="/blog">Blog</a> / <span>How to</span></nav><h1>How to check Google Ads conversion tracking</h1></div>
+<div class="by"><p>By the Punchy Mango team</p><p><time datetime="2027-03-14">March 14, 2027</time> · 13 min read</p><p class="try">Your ads, run from ChatGPT or Claude. <a class="btn" href="/start">Start free</a></p></div></div><img class="cover" src="/blog/img/covers/how-to-check-google-ads-conversion-tracking.webp" width="1600" height="840" alt="" fetchpriority="high"></div></section>
+<div class="r body"><aside class="jump"><details open><summary>Jump to</summary><ol><li><a href="#a-driving-school-with-too-many-students">A driving school with too many students</a></li><li><a href="#the-dictionary">The dictionary</a></li><li><a href="#test-the-form">Test the form</a></li><li><a href="#test-the-phone">Test the phone</a></li><li><a href="#five-questions-that-the-green-light-doesnt-answer">Five questions that the green light doesn't answer</a></li><li><a href="#after-youve-changed-something">After you've changed something</a></li><li><a href="#13-tools-for-the-check">13 tools for the check</a></li><li><a href="#the-free-ones-from-google">The free ones from Google</a></li><li class="sub"><a href="#googleads">1. Google Ads</a></li><li class="sub"><a href="#tagassistant">2. Google Tag Assistant</a></li><li class="sub"><a href="#googleanalytics">3. Google Analytics</a></li><li><a href="#for-the-phone">For the phone</a></li><li class="sub"><a href="#callrail">4. CallRail</a></li><li><a href="#for-bookings-that-come-later">For bookings that come later</a></li><li class="sub"><a href="#zapier">5. Zapier</a></li><li class="sub"><a href="#hubspot">6. HubSpot</a></li><li><a href="#for-shops">For shops</a></li><li class="sub"><a href="#elevar">7. Elevar</a></li><li class="sub"><a href="#stape">8. Stape</a></li><li><a href="#for-people-with-an-ai-app">For people with an AI app</a></li><li class="sub"><a href="#adloop">9. AdLoop</a></li><li class="sub"><a href="#mango">10. Punchy Mango</a></li><li><a href="#for-keeping-watch">For keeping watch</a></li><li class="sub"><a href="#trueclicks">11. TrueClicks</a></li><li class="sub"><a href="#trackingplan">12. Trackingplan</a></li><li class="sub"><a href="#omnibug">13. Omnibug</a></li><li><a href="#the-short-version-for-the-fridge">The short version, for the fridge</a></li><li><a href="#related">Related posts</a></li></ol></details></aside>
+<article>
+<p>Google Ads has a small dictionary that nobody hands you.</p>
+<p>“Unverified” doesn’t mean that Google doubts your honesty. “No recent conversions” can mean that everything’s fine. “Recording conversions” sounds like the finish line, and it’s possible that it’s recording complete nonsense. And “Tag inactive” is the one you should worry about, though it’s the one that sounds like a nap.</p>
+<p>If you’ve ever stared at that column and thought “so... is it working or not?”, this is your post.</p>
+<p>I’ll translate all six status messages first. Then we test one form and one phone number with Google’s own test tool, which takes about 15 minutes. And then there’s the part I care about most: five questions that a green light doesn’t answer. That’s where the money gets lost, because Google’s automatic bidding believes whatever you count. Tell it that opening the contact page is a customer, and it’ll bring you hundreds of people who love opening contact pages.</p>
+<p>At the end there are two prompts and 13 tools. The status messages and steps come from Google’s help pages, as they are today.</p>
+<p>Seat belt on, mirrors, let’s go.</p>
+<h2 id="a-driving-school-with-too-many-students">A driving school with too many students</h2>
+<p><b>Left Turn</b> is a driving school with three cars. Its ads cost $45 a day, and one customer is worth around $600. I’ve invented the school, along with Rosa, who runs it.</p>
+<p>Google Ads says 52 conversions last month. Rosa has 11 new students. She’d love to know who the other 41 are.</p>
+<h2 id="the-dictionary">The dictionary</h2>
+<p>Open <b>Goals</b>, then <b>Summary</b>. In the <b>Conversions</b> dropdown, choose <b>All conversions</b>. There’s a column called <b>Tracking status</b>, and here’s what it’s telling you:</p>
+<ul><li><b>Unverified:</b> Google hasn’t seen the tag yet. If you set it up an hour ago, wait. If it was last week, something’s missing.</li><li><b>No recent conversions:</b> The tag’s there, Google has seen it, and nobody has converted in the last seven days. For a school with two bookings a month, that’s Tuesday. For a busy shop, it’s a fire.</li><li><b>Recording conversions:</b> It’s counting. What it’s counting is another question.</li><li><b>Tag inactive:</b> Google can’t find the tag anymore, and nothing came in for a week. Someone has changed the website.</li><li><b>Needs attention:</b> There’s a problem with the setup. Hover over it.</li><li><b>Removed:</b> Somebody switched it off.</li></ul>
+<p>Always hover. When the tag went missing, the little window shows you when it was last seen. Then ask what happened on the website that day. The usual answer is “the new design”.</p>
+<h2 id="test-the-form">Test the form</h2>
+<p>Google’s test tool is <b>Tag Assistant</b>. You start it from the same place:</p>
+<ol><li>Hover over the status and click <b>Troubleshoot</b>.</li><li>Enter the page where people land. Not the thank-you page! You want to walk the whole road.</li><li>Your site opens in a second window that’s connected to the tool.</li><li>Fill in the form like a new student. Write TEST as the name, so Rosa doesn’t call you.</li><li>Go back to the first window and look for your conversion.</li><li>Click <b>Finish</b>.</li></ol>
+<p>After about 30 minutes, the status in Google Ads changes. It might say “No recent conversions” after a successful test. That’s okay. The tag’s confirmed, and it’s waiting for a real person.</p>
+<p>If you manage your tags with Google Tag Manager, test the live version. It has happened to better people than us that everything worked in the preview and nobody ever pressed <b>Publish</b>.</p>
+<p>And if you don’t see the conversion:</p>
+<ul><li>Is Google’s basic tag on each page, also on the thank-you page?</li><li>Does the form show a thank-you message without a new page? Then a setup that waits for a page address will wait forever.</li><li>Is the form from another service, on another domain?</li></ul>
+<h2 id="test-the-phone">Test the phone</h2>
+<p>Forms are the easy half. For Rosa, two out of three students call.</p>
+<p>A call from an ad only counts if it’s long enough, and you choose how long. If it says 60 seconds, then a 40-second “do you teach on Saturdays?” isn’t counted, and that’s probably right.</p>
+<ul><li>Open the call conversion and look at the <b>minimum call length</b>.</li><li>Check that call reporting is on for the account.</li><li>Call through the ad and talk for longer than the limit. (Your own ad costs you a click. Once is fine.)</li><li>Look tomorrow, not in five minutes.</li></ul>
+<p>One thing that confuses everybody: Google books a conversion on the day of the click, and not of the call. If somebody clicked on Monday and booked on Friday, Monday’s number goes up. So last week isn’t finished yet, and it’ll look better in a few days.</p>
+<h2 id="five-questions-that-the-green-light-doesnt-answer">Five questions that the green light doesn’t answer</h2>
+<p>Rosa’s form says “Recording conversions”. So do four other things in her list. That’s the whole mystery, and we’ll solve it now.</p>
+<p><b>1. What’s being counted?</b></p>
+<p>Read the list aloud. “Booked a trial lesson.” Good. “Clicked on phone number.” Hm. “Visited the prices page.” That’s not a student, that’s a parent with a calculator.</p>
+<p><b>2. Which ones does Google aim for?</b></p>
+<p>Each conversion is <b>primary</b> or <b>secondary</b>. Primary ones go into the “Conversions” column, and automatic bidding goes after them. Secondary ones are only there for you to look at.</p>
+<p>Rosa’s prices page was primary. 29 of the 52 came from there. She sets it to secondary and leaves booking and long calls as primary.</p>
+<p><b>3. Every or one?</b></p>
+<p>Under <b>Count</b>, there’s a choice. <b>Every</b> is for shops: three orders are three sales. <b>One</b> is for leads: if a nervous 17-year-old sends the form three times, it’s one student. Rosa’s form was on “Every”.</p>
+<p><b>4. Is it counted twice?</b></p>
+<p>This happens when the website has Google’s tag in a plugin, and again in Tag Manager. Google calls it double tagging. Or the same booking gets counted by Google Ads directly, and it’s imported from Google Analytics. Pick one and make the other one secondary.</p>
+<p>A hint: if your conversion rate looks incredible, don’t believe it. It can even go over 100%, when each click counts several times.</p>
+<p><b>5. What’s a customer worth?</b></p>
+<p>If you sell different things, one fixed value for all of them teaches Google that a $15 theory book is as good as a full course. For different values, the tag has to pass on the real amount. If you’ve got leads, a careful estimate is better than nothing.</p>
+<p>After the cleanup, Left Turn had 14 conversions for that month. 11 students, two who thought about it, and one wrong number who talked for a very long time.</p>
+<div class="prompt"><div><b>Clean up my conversion list</b><button type="button" data-copy>Copy text</button></div><pre>Here are all conversion actions from my Google Ads account: [paste the table: name, source, status, primary or secondary, count, value, conversions in the last 30 days].
+
+My business: [what you sell]. A real customer does this: [e.g. books a trial lesson or calls for more than a minute]. Real customers last month: [number].
+
+1. For each action: is it a customer, a good sign, or noise?
+2. Which ones could be counting the same thing twice?
+3. Suggest primary or secondary, and &quot;every&quot; or &quot;one&quot;, with a reason in half a sentence.
+4. How many conversions would last month have had with your suggestion? Compare it with my real number.
+
+Change nothing. If you're unsure about one, ask me what it means.</pre></div>
+<h2 id="after-youve-changed-something">After you’ve changed something</h2>
+<p>Go slowly here. If you use automatic bidding, it has been learning from the old numbers. When 52 becomes 14, it’ll need time to understand its new world. Google says you should judge results over one or two conversion cycles, so the time that people normally take from click to booking. For Rosa that’s about two weeks.</p>
+<p>If you’ve set a target cost, it won’t fit anymore either. $26 per “conversion” was a fantasy. $96 for a real student is the truth, and with $600 per student it’s a really good one.</p>
+<p>So change the counting first, then adjust the target, and leave everything else alone for those two weeks.</p>
+<div class="prompt"><div><b>A monthly check in five minutes</b><button type="button" data-copy>Copy text</button></div><pre>Compare these two lists for last month.
+
+Google Ads, per conversion action: [paste: name, conversions, status, last seen].
+My own list: [bookings, orders or calls, with date and &quot;came from&quot; if known].
+
+Tell me in at most 8 lines:
+- where the two numbers are far apart, and in which direction
+- any action that suddenly went to zero, or doubled
+- any day with a strange jump
+- one thing I should test by hand this week
+
+Remember that Google books conversions on the day of the click, and that the last days aren't complete.</pre></div>
+<h2 id="13-tools-for-the-check">13 tools for the check</h2>
+<p>The first two are all that Rosa needed. The rest are for shops, for agencies, or for people who never want to do this by hand again. I’ve read about them and haven’t tested them on real students.</p>
+<ul><li><a href="#googleads">Google Ads</a></li><li><a href="#tagassistant">Google Tag Assistant</a></li><li><a href="#googleanalytics">Google Analytics</a></li><li><a href="#callrail">CallRail</a></li><li><a href="#zapier">Zapier</a></li><li><a href="#hubspot">HubSpot</a></li><li><a href="#elevar">Elevar</a></li><li><a href="#stape">Stape</a></li><li><a href="#adloop">AdLoop</a></li><li><a href="#mango">Punchy Mango</a></li><li><a href="#trueclicks">TrueClicks</a></li><li><a href="#trackingplan">Trackingplan</a></li><li><a href="#omnibug">Omnibug</a></li></ul>
+<h2 id="the-free-ones-from-google">The free ones from Google</h2>
+<section class="tool" id="googleads"><h3><img src="/blog/img/logos/googleads.webp" alt="" width="36" height="36" loading="lazy">1. Google Ads</h3>
+<figure><a href="https://business.google.com/us/google-ads/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>business.google.com</em></span><img src="/blog/img/shots/googleads.webp" width="1440" height="900" alt="Google Ads’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> The status, and the settings behind it</li><li><b>Pricing:</b> Free to use, you pay for the ads</li><li><b>How I’d use it:</b> Goals, Summary, All conversions, on the first of each month</li></ul>
+<p>Everything from the dictionary and the five questions is in here. Open each conversion once and read its settings. It takes ten minutes, and hardly anyone has ever done it.</p>
+<div class="pc"><div><h4>What I like about Google Ads</h4><ul class="pros"><li>Shows when a tag was last seen</li><li>The primary switch is worth more than most tools</li></ul></div><div><h4>Some cons with Google Ads</h4><ul class="cons"><li>“Recording” says nothing about sense</li><li>The settings have moved around a lot</li></ul></div></div>
+<p>Overall, this is where the 41 ghosts were hiding.</p>
+<h4>Google Ads pricing</h4><ul class="price"><li>No monthly fee</li><li>You pay Google for the ads you run</li><li>New advertisers can get ad credit after they reach a spending minimum</li></ul></section>
+<section class="tool" id="tagassistant"><h3><img src="/blog/img/logos/tagassistant.webp" alt="" width="36" height="36" loading="lazy">2. Google Tag Assistant</h3>
+<figure><a href="https://support.google.com/tagassistant/answer/10039345" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>tagassistant.google.com</em></span><img src="/blog/img/shots/tagassistant.webp" width="1440" height="900" alt="Google Tag Assistant’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Walking the road from ad to thank-you page</li><li><b>Pricing:</b> Free</li><li><b>How I’d use it:</b> One test booking after every change to the website</li></ul>
+<p>You click through your site, and it writes down which Google tags reacted. If you need help, share the session with somebody who knows more.</p>
+<p>It’s a bit technical. You can ignore nearly all of it and just look for the name of your conversion.</p>
+<div class="pc"><div><h4>What I like about Google Tag Assistant</h4><ul class="pros"><li>Shows exactly where the road ends</li><li>Costs nothing</li></ul></div><div><h4>Some cons with Google Tag Assistant</h4><ul class="cons"><li>No idea about Meta or TikTok</li><li>One visit at a time</li></ul></div></div>
+<p>Overall, the test drive.</p>
+<h4>Google Tag Assistant pricing</h4><ul class="price"><li>Free</li></ul></section>
+<section class="tool" id="googleanalytics"><h3><img src="/blog/img/logos/googleanalytics.webp" alt="" width="36" height="36" loading="lazy">3. Google Analytics</h3>
+<figure><a href="https://business.google.com/us/google-analytics/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>business.google.com</em></span><img src="/blog/img/shots/googleanalytics.webp" width="1440" height="900" alt="Google Analytics’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Seeing what happens before the form</li><li><b>Pricing:</b> Free</li><li><b>How I’d use it:</b> DebugView during the test, then the numbers a day later</li></ul>
+<p>In Analytics you can follow your own test visit live, step by step. That’s helpful when the form counts and the numbers still look odd.</p>
+<p>If you import from here, remember question 4 and don’t count it in two places.</p>
+<div class="pc"><div><h4>What I like about Google Analytics</h4><ul class="pros"><li>Shows people who began and gave up</li><li>Free</li></ul></div><div><h4>Some cons with Google Analytics</h4><ul class="cons"><li>Counts differently from Google Ads, so they won’t be equal</li><li>Imports can take a day or two</li></ul></div></div>
+<p>Overall, useful as a witness, dangerous as a second counter.</p>
+<h4>Google Analytics pricing</h4><ul class="price"><li>Free to use</li><li>There’s a paid Analytics 360 for big companies</li></ul></section>
+<h2 id="for-the-phone">For the phone</h2>
+<section class="tool" id="callrail"><h3><img src="/blog/img/logos/callrail.webp" alt="" width="36" height="36" loading="lazy">4. CallRail</h3>
+<figure><a href="https://www.callrail.com/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>callrail.com</em></span><img src="/blog/img/shots/callrail.webp" width="1440" height="900" alt="CallRail’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Finding out what the calls were about</li><li><b>Pricing:</b> 14-day free trial, then from $55/month</li><li><b>How I’d use it:</b> Marking each call “student” or “not”, for one month</li></ul>
+<p>Google knows how long a call was. CallRail also knows which keyword it came from, and can record it or write down what was said. So “a long wrong number” stops being a customer.</p>
+<p>The first plan’s $55 with 250 minutes. You have to tell callers about recordings.</p>
+<div class="pc"><div><h4>What I like about CallRail</h4><ul class="pros"><li>Good and bad calls become different numbers</li><li>You hear how your own office sounds</li></ul></div><div><h4>Some cons with CallRail</h4><ul class="cons"><li>250 minutes are gone fast with chatty teenagers</li><li>Someone has to do the marking</li></ul></div></div>
+<p>Overall, a must if most customers call.</p>
+<h4>CallRail pricing</h4><ul class="price"><li>Lead Tracking: $55/month, or $50 billed yearly, with 5 numbers and 250 minutes</li><li>Higher plans add forms, call summaries and automatic tagging</li><li>Voice Assist: from $95/month on top</li><li>14-day free trial, no card needed</li></ul><p class="more">You can view the CallRail pricing details <a href="https://www.callrail.com/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<h2 id="for-bookings-that-come-later">For bookings that come later</h2>
+<section class="tool" id="zapier"><h3><img src="/blog/img/logos/zapier.webp" alt="" width="36" height="36" loading="lazy">5. Zapier</h3>
+<figure><a href="https://zapier.com/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>zapier.com</em></span><img src="/blog/img/shots/zapier.webp" width="1440" height="900" alt="Zapier’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Telling Google who became a real customer</li><li><b>Pricing:</b> Free plan available, Professional from $19.99/month billed yearly</li><li><b>How I’d use it:</b> New row “paid the first lesson” goes back to Google Ads</li></ul>
+<p>A form isn’t a student yet. When Rosa ticks “paid” in her list, Zapier can pass that on, and Google learns to look for people who pay.</p>
+<p>There’s a free plan for small numbers.</p>
+<div class="pc"><div><h4>What I like about Zapier</h4><ul class="pros"><li>Teaches bidding the difference</li><li>No code</li></ul></div><div><h4>Some cons with Zapier</h4><ul class="cons"><li>Fails silently if someone renames a column</li><li>You need to keep the click ID from the form</li></ul></div></div>
+<p>Overall, the step after this post, if you’ve got leads.</p>
+<h4>Zapier pricing</h4><ul class="price"><li>Free: $0</li><li>Professional: from $19.99/month billed yearly</li><li>Team: from $69/month billed yearly</li><li>Enterprise: custom price</li></ul><p class="more">You can view the Zapier pricing details <a href="https://zapier.com/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="hubspot"><h3><img src="/blog/img/logos/hubspot.webp" alt="" width="36" height="36" loading="lazy">6. HubSpot</h3>
+<figure><a href="https://www.hubspot.com/products/marketing" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>hubspot.com</em></span><img src="/blog/img/shots/hubspot.webp" width="1440" height="900" alt="HubSpot’s page about its marketing software" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Following a lead from click to contract</li><li><b>Pricing:</b> Free tools for up to 2 users</li><li><b>How I’d use it:</b> One field called “became a customer”, and somebody who fills it in</li></ul>
+<p>If three people answer the phone, a paper list won’t last. HubSpot keeps contacts and their source together, free for two users.</p>
+<p>It won’t check your tags. It gives you the honest number to compare them with.</p>
+<div class="pc"><div><h4>What I like about HubSpot</h4><ul class="pros"><li>The truth for question 1</li><li>Free for a small office</li></ul></div><div><h4>Some cons with HubSpot</h4><ul class="cons"><li>As good as the discipline of the people using it</li><li>Big plans cost big money</li></ul></div></div>
+<p>Overall, a good home for “real customers last month”.</p>
+<h4>HubSpot pricing</h4><ul class="price"><li>Free: $0, up to 2 users</li><li>Starter: from $20/month per seat</li><li>Professional: from $800/month billed yearly, plus a $3,000 setup fee</li><li>Enterprise: from $3,600/month, plus a $7,000 setup fee</li></ul><p class="more">You can view the HubSpot pricing details <a href="https://www.hubspot.com/pricing/marketing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<h2 id="for-shops">For shops</h2>
+<section class="tool" id="elevar"><h3><img src="/blog/img/logos/elevar.webp" alt="" width="36" height="36" loading="lazy">7. Elevar</h3>
+<figure><a href="https://www.audiense.com/products/audiense-online/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>audiense.com</em></span><img src="/blog/img/shots/elevar.webp" width="1440" height="900" alt="The Elevar page on Audiense’s website" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Order values that have to be right</li><li><b>Pricing:</b> Free up to 100 orders, then from $225/month</li><li><b>How I’d use it:</b> Looking up five orders and what Google received</li></ul>
+<p>For a shop, question 5 is the big one. Elevar sends orders to Google and others from a server, with the real amounts, and logs what arrived.</p>
+<p>Free up to 100 orders a month, then $225.</p>
+<div class="pc"><div><h4>What I like about Elevar</h4><ul class="pros"><li>You can look up a single order</li><li>Less gets lost in the browser</li></ul></div><div><h4>Some cons with Elevar</h4><ul class="cons"><li>Not for a driving school</li><li>Quite a jump in price</li></ul></div></div>
+<p>Overall, good for growing Shopify stores.</p>
+<h4>Elevar pricing</h4><ul class="price"><li>Base: $0, 100 orders a month and 2 destinations</li><li>Core: $225/month, 2,000 orders</li><li>Advanced: $650/month, 10,000 orders</li><li>Premium: $1,250/month, 30,000 orders</li><li>Elite: custom price</li></ul><p class="more">You can view the Elevar pricing details <a href="https://www.audiense.com/products/audiense-online/pricing/" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="stape"><h3><img src="/blog/img/logos/stape.webp" alt="" width="36" height="36" loading="lazy">8. Stape</h3>
+<figure><a href="https://stape.io/website-tracking-checker" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>stape.io</em></span><img src="/blog/img/shots/stape.webp" width="1440" height="900" alt="Stape’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Moving Google’s tags to a server</li><li><b>Pricing:</b> The checker is free, hosting from $0</li><li><b>How I’d use it:</b> The free check first, and hosting only if there’s a gap</li></ul>
+<p>If many of your visitors block scripts, some conversions never get counted. Stape hosts Tag Manager on a server, so more of them do.</p>
+<p>Small sites can start for $0, and Pro is $20 a month.</p>
+<div class="pc"><div><h4>What I like about Stape</h4><ul class="pros"><li>Cheap for what it does</li><li>Quick free check</li></ul></div><div><h4>Some cons with Stape</h4><ul class="cons"><li>You need to know Tag Manager, or someone who does</li><li>Not a fix for wrong settings</li></ul></div></div>
+<p>Overall, a second step. Clean up first.</p>
+<h4>Stape pricing</h4><ul class="price"><li>Website tracking checker: free</li><li>Server hosting, Free: $0, up to 10,000 requests</li><li>Pro: $20/month, or $17 billed yearly</li><li>Business: $100/month, or $83 billed yearly</li><li>Enterprise: $200/month, or $167 billed yearly</li></ul><p class="more">You can view the Stape pricing details <a href="https://stape.io/price" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<h2 id="for-people-with-an-ai-app">For people with an AI app</h2>
+<section class="tool" id="adloop"><h3><img src="/blog/img/logos/adloop.webp" alt="" width="36" height="36" loading="lazy">9. AdLoop</h3>
+<figure><a href="https://getadloop.com/en" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>getadloop.com</em></span><img src="/blog/img/shots/adloop.webp" width="1440" height="900" alt="AdLoop’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Google Ads, Analytics and Tag Manager in one question</li><li><b>Pricing:</b> Free plan available, Pro is $39/month</li><li><b>How I’d use it:</b> “Is the booking counted in both Ads and Analytics?”</li></ul>
+<p>Question 4 is annoying to answer by hand, because you need to look in three places. AdLoop connects all three to your AI app and can compare them.</p>
+<p>One account per platform is free, with 250 operations a month.</p>
+<div class="pc"><div><h4>What I like about AdLoop</h4><ul class="pros"><li>Looks at the tags and the numbers together</li><li>Shows you a change before it’s made</li></ul></div><div><h4>Some cons with AdLoop</h4><ul class="cons"><li>Setup takes a while</li><li>Not for TikTok or Pinterest</li></ul></div></div>
+<p>Overall, the best AI helper here if you live in Google’s world.</p>
+<h4>AdLoop pricing</h4><ul class="price"><li>Free: $0, 1 ad account on each platform, 250 ad operations a month</li><li>Pro: $39/month, no monthly or daily limit in normal use</li><li>Agency: $129/month, unlimited clients</li><li>Yearly billing gives you two months free</li></ul><p class="more">You can view the AdLoop pricing details <a href="https://getadloop.com/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="mango"><h3><img src="/blog/img/logos/mango.webp" alt="" width="36" height="36" loading="lazy">10. Punchy Mango</h3>
+<figure><a href="/"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>punchymango.com</em></span><img src="/blog/img/shots/mango.webp" width="1440" height="900" alt="Punchy Mango’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Noticing tracking trouble while you check the ads</li><li><b>Pricing:</b> Free plan available, Plus is $29/month</li><li><b>How I’d use it:</b> “Which of my campaigns spend money without any conversions being recorded?”</li></ul>
+<p>Punchy Mango reads your ad accounts in ChatGPT, Claude or Cursor (now Grok Build), and tracking problems are one of the things it looks for. That’s good for the first alarm: money going out, nothing coming in.</p>
+<p>It doesn’t open Tag Manager, and it can’t change your conversion settings. For the five questions you’ll still go to Google Ads.</p>
+<div class="pc"><div><h4>What I like about Punchy Mango</h4><ul class="pros"><li>Same question for ten ad platforms</li><li>A small free plan</li></ul></div><div><h4>Some cons with Punchy Mango</h4><ul class="cons"><li>Finds the symptom, not the broken plugin</li><li>Search campaigns only on Google</li></ul></div></div>
+<p>Overall, fine as a regular check, and not the tool for the repair.</p>
+<h4>Punchy Mango pricing</h4><ul class="price"><li>Free: $0, 1 ad account, 15 tasks a month and $1 of credit for making ads</li><li>Plus: $29/month, 3 ad accounts, unlimited tasks</li><li>Pro: $99/month, 10 ad accounts, unlimited tasks</li><li>Agency: $199/month, 25 ad accounts, unlimited tasks</li></ul><p class="more">You can view the Punchy Mango pricing details <a href="/#pricing">here</a>.</p></section>
+<h2 id="for-keeping-watch">For keeping watch</h2>
+<section class="tool" id="trueclicks"><h3><img src="/blog/img/logos/trueclicks.webp" alt="" width="36" height="36" loading="lazy">11. TrueClicks</h3>
+<figure><a href="https://www.trueclicks.com/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>trueclicks.com</em></span><img src="/blog/img/shots/trueclicks.webp" width="1440" height="900" alt="TrueClicks’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> A free audit with tracking in it</li><li><b>Pricing:</b> Free up to $50,000 a month in ad spend</li><li><b>How I’d use it:</b> Reading the tracking section first, before all the rest</li></ul>
+<p>It checks a Google Ads account for more than 150 things, and it’s free up to $50,000 a month in ad spend. If the tracking is wrong, everything else on its list is based on sand, so start there.</p>
+<div class="pc"><div><h4>What I like about TrueClicks</h4><ul class="pros"><li>Free for nearly everyone</li><li>Runs again by itself</li></ul></div><div><h4>Some cons with TrueClicks</h4><ul class="cons"><li>Can’t know what a real customer is for you</li><li>Won’t make a test booking for you</li></ul></div></div>
+<p>Overall, the easiest safety net.</p>
+<h4>TrueClicks pricing</h4><ul class="price"><li>Free: up to $50,000 a month in ad spend</li><li>$249/month for up to $100,000</li><li>$349/month for up to $200,000</li><li>30-day free trial at any spend</li></ul><p class="more">You can view the TrueClicks pricing details <a href="https://www.trueclicks.com/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="trackingplan"><h3><img src="/blog/img/logos/trackingplan.webp" alt="" width="36" height="36" loading="lazy">12. Trackingplan</h3>
+<figure><a href="https://www.trackingplan.com/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>trackingplan.com</em></span><img src="/blog/img/shots/trackingplan.webp" width="1440" height="900" alt="Trackingplan’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Websites that change every week</li><li><b>Pricing:</b> From €89/month, free trial</li><li><b>How I’d use it:</b> An alert when the booking event stops</li></ul>
+<p>If a developer changes the site on a normal Thursday, you want to hear about it that day, and not when Google’s status turns grey a week later. Trackingplan watches real visits and reports what’s different.</p>
+<p>From €89 a month.</p>
+<div class="pc"><div><h4>What I like about Trackingplan</h4><ul class="pros"><li>Faster than the status column</li><li>Watches other platforms, too</li></ul></div><div><h4>Some cons with Trackingplan</h4><ul class="cons"><li>Not worth it for three cars</li><li>Needs time to learn what’s normal</li></ul></div></div>
+<p>Overall, for teams that ship a lot.</p>
+<h4>Trackingplan pricing</h4><ul class="price"><li>Starter: €89/month, 300,000 sessions and up to 5 sites</li><li>Growth: €699/month, 1 million sessions and 20 sites</li><li>Enterprise: from €2,000/month</li></ul><p class="more">You can view the Trackingplan pricing details <a href="https://www.trackingplan.com/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="omnibug"><h3><img src="/blog/img/logos/omnibug.webp" alt="" width="36" height="36" loading="lazy">13. Omnibug</h3>
+<figure><a href="https://omnibug.io/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>omnibug.io</em></span><img src="/blog/img/shots/omnibug.webp" width="1440" height="900" alt="Omnibug’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Finding the second tag</li><li><b>Pricing:</b> Free and open source</li><li><b>How I’d use it:</b> One test booking, and then counting Google’s lines</li></ul>
+<p>Double tagging is easy to see when you look at the raw messages. Omnibug lists them in your browser as you click. Two conversion lines for one booking, and you’ve found it.</p>
+<p>Free and open source, for Chrome, Firefox and Edge.</p>
+<div class="pc"><div><h4>What I like about Omnibug</h4><ul class="pros"><li>Shows everything that goes out</li><li>No account needed</li></ul></div><div><h4>Some cons with Omnibug</h4><ul class="cons"><li>You have to interpret it yourself</li><li>Lives in the developer tools</li></ul></div></div>
+<p>Overall, a magnifying glass for question 4.</p>
+<h4>Omnibug pricing</h4><ul class="price"><li>Free, and open source</li></ul></section>
+<h2 id="the-short-version-for-the-fridge">The short version, for the fridge</h2>
+<p>Read the status. Test one form and one call. Answer the five questions. Compare with real customers. That’s an hour, and I’d do it before spending another dollar.</p>
+<ul><li><b>You only do one thing today:</b> look at which conversions are <b>primary</b>, in <b>Google Ads</b>.</li><li><b>The website is new:</b> <b>Tag Assistant</b>, this afternoon.</li><li><b>Most people call:</b> <b>CallRail</b>, or at least a sensible minimum call length.</li><li><b>You’d like a free guard:</b> <b>TrueClicks</b>.</li><li><b>You ask an AI anyway:</b> <b>AdLoop</b> for Google, <b>Punchy Mango</b> if you’ve got several platforms.</li></ul>
+<p>And if tracking turns out to be fine and nobody books, the problem’s somewhere else. Then <a href="/blog/how-to-fix-google-ads-with-clicks-but-no-conversions">clicks without conversions</a> is the next thing to read.</p>
+<p>The bidding does more and more of the driving these days. I’m fairly relaxed about that. But a car that drives itself still goes to the address you typed in, and lots of accounts have a typo in there.</p>
+<p>Rosa’s got 14 on her screen now, and 11 in her cars. She can live with the other three.</p>
+<section class="join"><h2 id="try-it">Try it on your own ads</h2><p>Connect one ad account, ask what’s going wrong, and see what comes back. Nothing changes until you say yes.</p><ol><li><b>Add Punchy Mango to ChatGPT or Claude.</b> You paste one link and sign in with your email.</li><li><b>Connect an ad account.</b> You sign in on the ad platform’s own page.</li><li><b>Ask it to check your ads.</b> It lists the problems and suggests fixes.</li></ol><a class="btn" href="/start">Start free</a><small>One ad account and 15 tasks a month. No card needed.</small></section>
+</article></div>
+<section class="r related" id="related"><h2>Related posts</h2><ul class="cards"><li><a href="/blog/best-pacvue-alternatives"><img src="/blog/img/covers/best-pacvue-alternatives.webp" width="1600" height="840" alt="" loading="lazy" decoding="async"><div><small><time datetime="2027-02-26">Feb 26, 2027</time> · 13 min read</small><h2>12 best Pacvue alternatives in 2027 for retail media teams</h2><p>12 Pacvue alternatives for brands that advertise in many shops at once, from full suites to data-only tools, and what to ask before the first demo.</p><span class="tag">12 tools</span></div></a></li><li><a href="/blog/best-ai-ad-tools-for-b2b-lead-generation"><img src="/blog/img/covers/best-ai-ad-tools-for-b2b-lead-generation.webp" width="1600" height="840" alt="" loading="lazy" decoding="async"><div><small><time datetime="2027-02-27">Feb 27, 2027</time> · 13 min read</small><h2>12 best AI ad tools for B2B lead generation in 2027</h2><p>12 AI ad tools for B2B lead generation, from finding the right companies to booking the call, with prices and who should skip each one.</p><span class="tag">12 tools</span></div></a></li><li><a href="/blog/best-ai-ad-tools-for-local-businesses"><img src="/blog/img/covers/best-ai-ad-tools-for-local-businesses.webp" width="1600" height="840" alt="" loading="lazy" decoding="async"><div><small><time datetime="2027-02-28">Feb 28, 2027</time> · 13 min read</small><h2>12 best AI ad tools for local businesses in 2027</h2><p>How far will people travel for what you sell? That picks your ads. 12 AI ad tools for local businesses, from $3 a day next door to streaming TV.</p><span class="tag">12 tools</span></div></a></li></ul></section>
+</main>
+<footer><div class="r"><img src="/logo/wordmark.svg" alt="Punchy Mango" width="199" height="24"><p>The friendly agent that runs your paid ads. Other names and logos belong to their owners.</p><nav aria-label="Footer"><a href="/">Home</a><a href="/blog">Blog</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refunds">Refunds</a><a href="mailto:support@punchymango.com">Contact</a></nav></div></footer>
+<script src="/blog/blog.js" defer></script>
+</body>
+</html>

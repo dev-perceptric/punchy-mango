@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to check if your Meta pixel works</title>
+<meta name="description" content="Check your Meta pixel by shopping in your own store. What should fire at each step, how to spot a double purchase, and 12 tools for the repair.">
+<link rel="canonical" href="https://punchymango.com/blog/how-to-check-if-your-meta-pixel-works">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2027-03-13T09:51:00Z">
+<meta property="og:site_name" content="Punchy Mango">
+<meta property="og:url" content="https://punchymango.com/blog/how-to-check-if-your-meta-pixel-works">
+<meta property="og:title" content="How to check if your Meta pixel works">
+<meta property="og:description" content="Check your Meta pixel by shopping in your own store. What should fire at each step, how to spot a double purchase, and 12 tools for the repair.">
+<meta property="og:image" content="https://punchymango.com/blog/img/covers/how-to-check-if-your-meta-pixel-works.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fffefb">
+<link rel="icon" href="/logo/favicon.svg">
+<link rel="preload" href="/fonts/commissioner-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/blog/blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to check if your Meta pixel works","description":"Check your Meta pixel by shopping in your own store. What should fire at each step, how to spot a double purchase, and 12 tools for the repair.","datePublished":"2027-03-13T09:51:00Z","dateModified":"2027-03-13T09:51:00Z","image":"https://punchymango.com/blog/img/covers/how-to-check-if-your-meta-pixel-works.jpg","mainEntityOfPage":"https://punchymango.com/blog/how-to-check-if-your-meta-pixel-works","author":{"@type":"Organization","name":"Punchy Mango","url":"https://punchymango.com"},"publisher":{"@type":"Organization","name":"Punchy Mango","url":"https://punchymango.com"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header><div class="r"><a class="logo" href="/"><img src="/logo/wordmark.svg" alt="Punchy Mango" width="265" height="32"></a><nav aria-label="Main"><a href="/#connect">Product</a><a href="/#jobs">What it does</a><a href="/#pricing">Pricing</a><a href="/blog">Blog</a></nav><a class="btn" href="/start">Get Started</a></div></header>
+<main id="main">
+<section class="hero"><div class="r"><div class="lead"><div><nav class="crumb" aria-label="Breadcrumb"><a href="/blog">Blog</a> / <span>How to</span></nav><h1>How to check if your Meta pixel works</h1></div>
+<div class="by"><p>By the Punchy Mango team</p><p><time datetime="2027-03-13">March 13, 2027</time> · 13 min read</p><p class="try">Your ads, run from ChatGPT or Claude. <a class="btn" href="/start">Start free</a></p></div></div><img class="cover" src="/blog/img/covers/how-to-check-if-your-meta-pixel-works.webp" width="1600" height="840" alt="" fetchpriority="high"></div></section>
+<div class="r body"><aside class="jump"><details open><summary>Jump to</summary><ol><li><a href="#the-shop-moss-in-a-jar">The shop: moss in a jar</a></li><li><a href="#before-you-leave-the-house">Before you leave the house</a></li><li><a href="#stop-1-the-front-door">Stop 1: The front door</a></li><li><a href="#stop-2-the-shelf">Stop 2: The shelf</a></li><li><a href="#stop-3-the-cart">Stop 3: The cart</a></li><li><a href="#stop-4-the-counter">Stop 4: The counter</a></li><li><a href="#stop-5-the-receipt">Stop 5: The receipt</a></li><li><a href="#the-part-that-the-extension-cant-see">The part that the extension can't see</a></li><li><a href="#three-more-tabs-then-youre-free">Three more tabs, then you're free</a></li><li><a href="#12-tools-for-the-pixel">12 tools for the pixel</a></li><li><a href="#for-the-shopping-trip">For the shopping trip</a></li><li class="sub"><a href="#metapixelhelper">1. Meta Ads Data Advisor</a></li><li class="sub"><a href="#metaads">2. Meta Ads Manager</a></li><li class="sub"><a href="#omnibug">3. Omnibug</a></li><li><a href="#for-a-second-opinion">For a second opinion</a></li><li class="sub"><a href="#stape">4. Stape</a></li><li class="sub"><a href="#mango">5. Punchy Mango</a></li><li class="sub"><a href="#metamcp">6. Meta Ads MCP server</a></li><li><a href="#for-the-repair">For the repair</a></li><li class="sub"><a href="#shopify">7. Shopify</a></li><li class="sub"><a href="#elevar">8. Elevar</a></li><li class="sub"><a href="#wetracked">9. wetracked.io</a></li><li><a href="#for-keeping-an-eye-on-it">For keeping an eye on it</a></li><li class="sub"><a href="#trackingplan">10. Trackingplan</a></li><li class="sub"><a href="#observepoint">11. ObservePoint</a></li><li class="sub"><a href="#redtrack">12. RedTrack</a></li><li><a href="#so-does-it-work">So, does it work?</a></li><li><a href="#related">Related posts</a></li></ol></details></aside>
+<article>
+<p>Go shopping. In your own shop, right now, with your own money.</p>
+<p>Look at a product, put it in the cart, type in your address, pay. While you’re doing that, a tiny browser extension sits in the corner and tells you what Meta got to hear about it. When you’re finished, you know more about your pixel than any dashboard could tell you. You also have a parcel on the way, which is nice.</p>
+<p>I like this method because the usual question is so vague. “Is my pixel working?” Working how? It can be installed and silent on the one page that counts. It can be so enthusiastic that it reports each sale twice. It can tell Meta that somebody bought something, and forget to mention that it cost $58.</p>
+<p>All three show up as “Active” somewhere.</p>
+<p>So in this post we walk through a shop from the front door to the thank-you page, with five stops. At each stop I’ll tell you what Meta should hear, what it often hears, and what to do. After that come the invisible parts (sales sent from a server), a prompt for your developer, and 12 tools. The details are from Meta’s help pages, read today.</p>
+<p>Got your card? Good. Bring a bag.</p>
+<h2 id="the-shop-moss-in-a-jar">The shop: moss in a jar</h2>
+<p><b>Mossy &amp; Sons</b> sells kits for tiny gardens in glass jars. $58. There’s no such shop, there aren’t any sons, and I still know exactly what the shop window looks like.</p>
+<p>They spend $70 a day on Facebook ads. According to Meta, they sold 31 kits last week. According to the tape gun, they packed 17.</p>
+<h2 id="before-you-leave-the-house">Before you leave the house</h2>
+<p>Install Meta’s extension. Many people know it as the Pixel Helper, but these days it’s called <b>Meta Ads Data Advisor</b>. It works in Chrome and Edge.</p>
+<p>Then:</p>
+<ol><li>Turn off your ad blocker for your own site. It’d block the pixel, and you’d be hunting a ghost.</li><li>Accept the cookies on your site, like a customer who’s in a hurry.</li><li>Click the extension’s icon. If it finds a pixel, you’ll see its ID and a list of events.</li><li>Compare the ID with the one in <b>Events Manager</b>. (More than one ID? Write them all down. We’ll need that.)</li></ol>
+<p>An “event” is just a message to Meta: someone did this. Meta has standard names for them, and it’s picky about the spelling. <code>ViewContent</code> is a standard event. <code>viewcontent</code> isn’t, and it’ll be counted as something you invented.</p>
+<h2 id="stop-1-the-front-door">Stop 1: The front door</h2>
+<p><b>Meta should hear:</b> <code>PageView</code>. Once.</p>
+<p>That one’s part of the basic code, so it should show up on every page. If nothing comes at all, the code isn’t on this page. Try three others: a product, a blog post, the cart. Shops often have one page that was built by somebody else with some other tool, and that’s the one without a pixel.</p>
+<p>And it’s usually the landing page. Of course it is.</p>
+<h2 id="stop-2-the-shelf">Stop 2: The shelf</h2>
+<p><b>Meta should hear:</b> <code>PageView</code> and <code>ViewContent</code>.</p>
+<p>Open the kit. Click on <code>ViewContent</code> in the extension and look inside. You’d like to see a value, a currency and some ID for the product.</p>
+<p>What you often see is <code>Purchase</code>. On a product page! That happens when someone pasted the purchase code into the basic code, and now everybody who looks at moss has “bought” some. Meta’s own guide is clear that each standard event belongs only on the page where it happens.</p>
+<h2 id="stop-3-the-cart">Stop 3: The cart</h2>
+<p><b>Meta should hear:</b> <code>AddToCart</code>, at the moment when you click.</p>
+<p>Don’t panic if the extension is slow here. Meta says that clicks on buttons can be missed by it, since no new page is loading. Before you call it broken, check it with the test view that comes further down.</p>
+<p>Now click the button a second time. Two clicks, two events. That’s right. One click with two events isn’t.</p>
+<h2 id="stop-4-the-counter">Stop 4: The counter</h2>
+<p><b>Meta should hear:</b> <code>InitiateCheckout</code>.</p>
+<p>This is where many shops change to a different address, something like a checkout page on another domain. If the pixel goes quiet here, that’s the reason. In most shop systems you connect Meta through the official app and not by pasting code, and then the checkout is included.</p>
+<p>While you’re here, look at what else gets sent along. Meta doesn’t want health or financial details at all, nor anything about children.</p>
+<h2 id="stop-5-the-receipt">Stop 5: The receipt</h2>
+<p><b>Meta should hear:</b> <code>Purchase</code>. Once. With the amount and the currency.</p>
+<p>Pay. Look at the thank-you page. Then look at the extension, and count.</p>
+<p>At Mossy &amp; Sons, it’s there. Value 58, USD. Beautiful. And right below it there’s another one.</p>
+<p>One came from the shop’s official Meta app. The other one came from a piece of code that a freelancer had put in two years ago. Both were doing their job. That’s why 17 parcels looked like 31 sales. (Not 34, because a few people blocked one of the two. Real life is never neat.)</p>
+<p>Two last tests while you’re here:</p>
+<ul><li><b>Reload the thank-you page.</b> If that sends another purchase, everyone who checks their order number twice is two customers.</li><li><b>Buy the second-cheapest thing.</b> If the value’s 58 again, somebody typed the number in by hand.</li></ul>
+<p>Then refund yourself. Keep the moss.</p>
+<div class="prompt"><div><b>Read my shopping trip</b><button type="button" data-copy>Copy text</button></div><pre>I checked my Meta pixel by buying something in my own shop. Here's what the browser extension showed at each step:
+
+Home page: [events, with values]
+Product page: [events]
+Add to cart: [events]
+Checkout: [events]
+Thank-you page: [events, values, currency]
+Pixel IDs that I saw: [list]
+My shop system and the apps or plugins that might send data to Meta: [list]
+
+1. For each step: right, missing, twice, or in the wrong place?
+2. For each problem: the most likely cause, and how I could check it without changing anything.
+3. Which one hurts my ads the most? Start with that.
+
+If you need to know something I haven't told you, ask me first.</pre></div>
+<h2 id="the-part-that-the-extension-cant-see">The part that the extension can’t see</h2>
+<p>Many shops send sales to Meta in two ways. The browser does it (that’s the pixel), and the shop’s server does it as well. Meta calls the second one the <b>Conversions API</b>. It’s a good thing, because browsers lose some of the messages.</p>
+<p>But now each sale arrives twice, on purpose. Meta has to understand that both are the same sale. It does so when both have the same event name and the same <b>event ID</b>. Then it keeps one of them.</p>
+<p>You check that in <b>Events Manager</b>:</p>
+<ol><li>Open your data source and go to the <b>Test events</b> tab.</li><li>Type in your website and go shopping again. (I know. You’ll have a lot of moss.)</li><li>Watch the purchase come in. You’d like to see one from the browser, one from the server, and one of them marked as dropped or deduplicated.</li></ol>
+<p>Test entries are gone after 24 hours, so take a screenshot.</p>
+<p>If you have the official app for Shopify or WooCommerce, it often takes care of the ID by itself. The trouble starts when a second source gets added. An app plus Google Tag Manager, or an app plus old code. Turn off one of them. Don’t try to teach them to get along.</p>
+<h2 id="three-more-tabs-then-youre-free">Three more tabs, then you’re free</h2>
+<ul><li><b>Diagnostics:</b> Meta lists problems that it found itself. Not every line’s an emergency. Begin with anything that mentions “Purchase”.</li><li><b>Overview:</b> Click on the purchase event. There’s a score called <b>event match quality</b>, from 1 to 10. It tells you how well Meta can connect a sale to a person. Meta generally recommends 6 or more.</li><li><b>History:</b> Who changed what, and when. If the numbers jumped on the 14th, look at the 13th.</li></ul>
+<p>And then compare. Count last week’s orders in your shop, and the purchases in Events Manager. They’ll never match exactly, as some people block tracking. A bit less in Meta is normal. More in Meta never is.</p>
+<p>Don’t compare it with Ads Manager, though. Ads Manager only counts the sales that it connects to an ad. Events Manager counts everybody.</p>
+<div class="prompt"><div><b>A message to my developer</b><button type="button" data-copy>Copy text</button></div><pre>Write a short, friendly message to the person who runs our website.
+
+What we found: [e.g. two Purchase events on the thank-you page, one from the Shopify app, one from old code in the theme].
+What we'd like: one Purchase per order, with the real amount and the currency. If the browser and the server both send it, they need the same event ID.
+What they shouldn't touch: [e.g. the app itself, Google's tags].
+
+Add a list of 4 checks that we'll do together afterwards. No blame, max. 150 words.</pre></div>
+<h2 id="12-tools-for-the-pixel">12 tools for the pixel</h2>
+<p>You need exactly two of these for the shopping trip, and both are free. The others watch, repair, or explain. I haven’t run them on a jar shop or any other, I’ve read their pages.</p>
+<ul><li><a href="#metapixelhelper">Meta Ads Data Advisor</a></li><li><a href="#metaads">Meta Ads Manager</a></li><li><a href="#omnibug">Omnibug</a></li><li><a href="#stape">Stape</a></li><li><a href="#mango">Punchy Mango</a></li><li><a href="#metamcp">Meta Ads MCP server</a></li><li><a href="#shopify">Shopify</a></li><li><a href="#elevar">Elevar</a></li><li><a href="#wetracked">wetracked.io</a></li><li><a href="#trackingplan">Trackingplan</a></li><li><a href="#observepoint">ObservePoint</a></li><li><a href="#redtrack">RedTrack</a></li></ul>
+<h2 id="for-the-shopping-trip">For the shopping trip</h2>
+<section class="tool" id="metapixelhelper"><h3><img src="/blog/img/logos/metapixelhelper.webp" alt="" width="36" height="36" loading="lazy">1. Meta Ads Data Advisor</h3>
+<figure><a href="https://chromewebstore.google.com/detail/meta-ads-data-advisor/fdgfkebogiimcoedlicjlajpkdmockpc" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>developers.facebook.com</em></span><img src="/blog/img/shots/metapixelhelper.webp" width="1440" height="900" alt="Meta Ads Data Advisor in the Chrome Web Store" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Seeing what your page says to Meta</li><li><b>Pricing:</b> Free</li><li><b>How I’d use it:</b> Open in the corner, from the front door to the receipt</li></ul>
+<p>This is the little helper from the five stops. It reads each page, lists the events and marks problems. It also shows you two pixels if there are two.</p>
+<p>Its number on the icon is the number of events. If it says 9 on a page with moss and nothing else, get curious.</p>
+<div class="pc"><div><h4>What I like about Meta Ads Data Advisor</h4><ul class="pros"><li>Free, and nothing to connect</li><li>You learn how tracking works while you use it</li></ul></div><div><h4>Some cons with Meta Ads Data Advisor</h4><ul class="cons"><li>Can miss clicks on buttons</li><li>Sees the browser, not the server</li></ul></div></div>
+<p>Overall, install it before you do anything else in this post.</p>
+<h4>Meta Ads Data Advisor pricing</h4><ul class="price"><li>Free browser extension</li></ul></section>
+<section class="tool" id="metaads"><h3><img src="/blog/img/logos/metaads.webp" alt="" width="36" height="36" loading="lazy">2. Meta Ads Manager</h3>
+<figure><a href="https://www.facebook.com/business/tools/ads-manager" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>facebook.com</em></span><img src="/blog/img/shots/metaads.webp" width="1440" height="900" alt="Meta Ads Manager’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Checking that browser and server agree</li><li><b>Pricing:</b> Free to use, you pay for the ads</li><li><b>How I’d use it:</b> The Test events tab, on a second screen</li></ul>
+<p>Events Manager belongs to Meta’s ad tools, and it’s the only place that shows what really arrived. Everything else shows what was sent.</p>
+<p>Give yourself ten minutes to find your way around. I’d bookmark the page with the purchase event.</p>
+<div class="pc"><div><h4>What I like about Meta Ads Manager</h4><ul class="pros"><li>Shows both roads to Meta</li><li>The history tab ends a lot of arguments</li></ul></div><div><h4>Some cons with Meta Ads Manager</h4><ul class="cons"><li>The menus move</li><li>Warnings about small things look as serious as big ones</li></ul></div></div>
+<p>Overall, the referee. If it isn’t here, it didn’t happen.</p>
+<h4>Meta Ads Manager pricing</h4><ul class="price"><li>No monthly fee</li><li>You pay Meta for the ads you run</li></ul></section>
+<section class="tool" id="omnibug"><h3><img src="/blog/img/logos/omnibug.webp" alt="" width="36" height="36" loading="lazy">3. Omnibug</h3>
+<figure><a href="https://omnibug.io/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>omnibug.io</em></span><img src="/blog/img/shots/omnibug.webp" width="1440" height="900" alt="Omnibug’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Shops with more than Meta</li><li><b>Pricing:</b> Free and open source</li><li><b>How I’d use it:</b> The same shopping trip, all platforms at once</li></ul>
+<p>If you advertise on Google and TikTok as well, you’d have to take three trips with three helpers. Omnibug lists what goes out to all of them.</p>
+<p>It sits in the developer tools of your browser. That looks scary for about four minutes.</p>
+<div class="pc"><div><h4>What I like about Omnibug</h4><ul class="pros"><li>One trip is enough</li><li>Free, and you can export the list</li></ul></div><div><h4>Some cons with Omnibug</h4><ul class="cons"><li>Doesn’t say if something’s wrong</li><li>Nothing for Safari</li></ul></div></div>
+<p>Overall, nice for the slightly nerdy.</p>
+<h4>Omnibug pricing</h4><ul class="price"><li>Free, and open source</li></ul></section>
+<h2 id="for-a-second-opinion">For a second opinion</h2>
+<section class="tool" id="stape"><h3><img src="/blog/img/logos/stape.webp" alt="" width="36" height="36" loading="lazy">4. Stape</h3>
+<figure><a href="https://stape.io/website-tracking-checker" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>stape.io</em></span><img src="/blog/img/shots/stape.webp" width="1440" height="900" alt="Stape’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> A quick score without installing anything</li><li><b>Pricing:</b> The checker is free, hosting from $0</li><li><b>How I’d use it:</b> Typing in the address, before and after the repair</li></ul>
+<p>Stape’s checker looks at your site and gives it points from 0 to 100. It’s a fast way to hear if you’ve got server tracking at all.</p>
+<p>It’ll likely recommend server tracking. They sell server tracking. You see how it is.</p>
+<div class="pc"><div><h4>What I like about Stape</h4><ul class="pros"><li>Takes a minute</li><li>Also offers the hosting, with a free start</li></ul></div><div><h4>Some cons with Stape</h4><ul class="cons"><li>Can’t buy moss for you, so it doesn’t test the sale</li><li>A low score isn’t always a problem</li></ul></div></div>
+<p>Overall, a decent thermometer.</p>
+<h4>Stape pricing</h4><ul class="price"><li>Website tracking checker: free</li><li>Server hosting, Free: $0, up to 10,000 requests</li><li>Pro: $20/month, or $17 billed yearly</li><li>Business: $100/month, or $83 billed yearly</li><li>Enterprise: $200/month, or $167 billed yearly</li></ul><p class="more">You can view the Stape pricing details <a href="https://stape.io/price" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="mango"><h3><img src="/blog/img/logos/mango.webp" alt="" width="36" height="36" loading="lazy">5. Punchy Mango</h3>
+<figure><a href="/"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>punchymango.com</em></span><img src="/blog/img/shots/mango.webp" width="1440" height="900" alt="Punchy Mango’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Checking the tracking next to the ads</li><li><b>Pricing:</b> Free plan available, Plus is $29/month</li><li><b>How I’d use it:</b> “Do my Meta sales campaigns get purchase events, and is anything off?”</li></ul>
+<p>Punchy Mango looks for tracking problems when it reads your ad account, along with rejected ads, dead links and wasted money. You talk to it in ChatGPT, Claude or Cursor (now Grok Build).</p>
+<p>It sees what the ad platform sees. So it can notice that purchases stopped or never came. It can’t click through your checkout, and it won’t fix the code on your website.</p>
+<div class="pc"><div><h4>What I like about Punchy Mango</h4><ul class="pros"><li>Finds out if a problem costs you ad money</li><li>Covers nine other platforms’ tags in the same chat</li></ul></div><div><h4>Some cons with Punchy Mango</h4><ul class="cons"><li>Not a replacement for the shopping trip</li><li>You have to ask, it doesn’t keep watch</li></ul></div></div>
+<p>Overall, a sensible monthly question, after you’ve done the trip once.</p>
+<h4>Punchy Mango pricing</h4><ul class="price"><li>Free: $0, 1 ad account, 15 tasks a month and $1 of credit for making ads</li><li>Plus: $29/month, 3 ad accounts, unlimited tasks</li><li>Pro: $99/month, 10 ad accounts, unlimited tasks</li><li>Agency: $199/month, 25 ad accounts, unlimited tasks</li></ul><p class="more">You can view the Punchy Mango pricing details <a href="/#pricing">here</a>.</p></section>
+<section class="tool" id="metamcp"><h3><img src="/blog/img/logos/metamcp.webp" alt="" width="36" height="36" loading="lazy">6. Meta Ads MCP server</h3>
+<figure><a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>developers.facebook.com</em></span><img src="/blog/img/shots/metamcp.webp" width="1440" height="900" alt="Meta’s page about its Ads MCP server" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Asking Meta’s connection about the numbers</li><li><b>Pricing:</b> No price listed</li><li><b>How I’d use it:</b> “How many purchases came in per day over the last 14 days?”</li></ul>
+<p>Meta’s own server for AI apps can read your data and look at your tracking. Fourteen numbers in a row show you a jump faster than a chart does.</p>
+<p>Some accounts have it, some are still waiting.</p>
+<div class="pc"><div><h4>What I like about Meta Ads MCP server</h4><ul class="pros"><li>Data straight from Meta</li><li>Good for “when did it start?”</li></ul></div><div><h4>Some cons with Meta Ads MCP server</h4><ul class="cons"><li>Rolling out slowly</li><li>Won’t tell you which plugin did it</li></ul></div></div>
+<p>Overall, try it if it’s already in your account.</p>
+<h4>Meta Ads MCP server pricing</h4><ul class="price"><li>Meta doesn’t list a price for it</li></ul></section>
+<h2 id="for-the-repair">For the repair</h2>
+<section class="tool" id="shopify"><h3><img src="/blog/img/logos/shopify.webp" alt="" width="36" height="36" loading="lazy">7. Shopify</h3>
+<figure><a href="https://www.shopify.com/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>shopify.com</em></span><img src="/blog/img/shots/shopify.webp" width="1440" height="900" alt="Shopify’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Getting rid of double tracking</li><li><b>Pricing:</b> Free trial, then from $29/month billed yearly</li><li><b>How I’d use it:</b> Meta’s app on, old code out of the theme</li></ul>
+<p>On Shopify, the cleanest setup is the official Meta app and nothing else. It covers the checkout, and it can send from browser and server with matching IDs.</p>
+<p>Afterwards, search the theme for old pixel code. Make a copy of the theme first, please.</p>
+<div class="pc"><div><h4>What I like about Shopify</h4><ul class="pros"><li>No code to paste</li><li>Your order list is the truth to compare with</li></ul></div><div><h4>Some cons with Shopify</h4><ul class="cons"><li>Doesn’t warn you if old code is still there</li><li>Each extra tracking app makes it messier</li></ul></div></div>
+<p>Overall, one app is better than three.</p>
+<h4>Shopify pricing</h4><ul class="price"><li>Basic: $39/month, or $29 billed yearly</li><li>Grow: $105/month, or $79 billed yearly</li><li>Advanced: $399/month, or $299 billed yearly</li></ul><p class="more">You can view the Shopify pricing details <a href="https://www.shopify.com/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="elevar"><h3><img src="/blog/img/logos/elevar.webp" alt="" width="36" height="36" loading="lazy">8. Elevar</h3>
+<figure><a href="https://www.audiense.com/products/audiense-online/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>audiense.com</em></span><img src="/blog/img/shots/elevar.webp" width="1440" height="900" alt="The Elevar page on Audiense’s website" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Shops that want to see each delivery</li><li><b>Pricing:</b> Free up to 100 orders, then from $225/month</li><li><b>How I’d use it:</b> The free plan first, with Meta and Google as the two places</li></ul>
+<p>Elevar takes over the sending and shows you what arrived and what got refused. So the question “did order 1048 reach Meta?” has an answer.</p>
+<p>A hundred orders a month are free. After that it gets serious, with $225 for the next real plan.</p>
+<div class="pc"><div><h4>What I like about Elevar</h4><ul class="pros"><li>An answer for each order</li><li>Sends to many platforms</li></ul></div><div><h4>Some cons with Elevar</h4><ul class="cons"><li>Expensive for a middle-sized shop</li><li>Best at home on Shopify</li></ul></div></div>
+<p>Overall, for shops where one lost sale in five would hurt.</p>
+<h4>Elevar pricing</h4><ul class="price"><li>Base: $0, 100 orders a month and 2 destinations</li><li>Core: $225/month, 2,000 orders</li><li>Advanced: $650/month, 10,000 orders</li><li>Premium: $1,250/month, 30,000 orders</li><li>Elite: custom price</li></ul><p class="more">You can view the Elevar pricing details <a href="https://www.audiense.com/products/audiense-online/pricing/" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="wetracked"><h3><img src="/blog/img/logos/wetracked.webp" alt="" width="36" height="36" loading="lazy">9. wetracked.io</h3>
+<figure><a href="https://www.wetracked.io/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>wetracked.io</em></span><img src="/blog/img/shots/wetracked.webp" width="1440" height="900" alt="wetracked.io’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Meta seeing far fewer sales than you pack</li><li><b>Pricing:</b> 14-day free trial, then from $49/month</li><li><b>How I’d use it:</b> Comparing 14 days with it and 14 days before</li></ul>
+<p>This one’s for the opposite problem. You packed 40 and Meta knows about 25. wetracked.io follows the orders itself and passes them on.</p>
+<p>From $49 a month, and you get two weeks to find out if it changes anything.</p>
+<div class="pc"><div><h4>What I like about wetracked.io</h4><ul class="pros"><li>Fills in what browsers lose</li><li>Works for Google and TikTok too</li></ul></div><div><h4>Some cons with wetracked.io</h4><ul class="cons"><li>Wrong medicine for double counting</li><li>Another app with access to your orders</li></ul></div></div>
+<p>Overall, only if you’ve counted and there’s a real gap.</p>
+<h4>wetracked.io pricing</h4><ul class="price"><li>Starter: $49/month, up to 500 orders, 3 stores</li><li>Business: $149/month, up to 3,000 orders</li><li>Scale-up: $249/month, up to 7,500 orders</li><li>14-day free trial</li></ul><p class="more">You can view the wetracked.io pricing details <a href="https://www.wetracked.io/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<h2 id="for-keeping-an-eye-on-it">For keeping an eye on it</h2>
+<section class="tool" id="trackingplan"><h3><img src="/blog/img/logos/trackingplan.webp" alt="" width="36" height="36" loading="lazy">10. Trackingplan</h3>
+<figure><a href="https://www.trackingplan.com/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>trackingplan.com</em></span><img src="/blog/img/shots/trackingplan.webp" width="1440" height="900" alt="Trackingplan’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Hearing about it on the day it breaks</li><li><b>Pricing:</b> From €89/month, free trial</li><li><b>How I’d use it:</b> Watching the purchase event and its value</li></ul>
+<p>You won’t go shopping every day. Trackingplan watches what real visitors trigger, learns what’s normal, and writes to you when the purchase event goes missing or loses its amount.</p>
+<p>At €89 a month, it has to protect more than $70 a day in ads.</p>
+<div class="pc"><div><h4>What I like about Trackingplan</h4><ul class="pros"><li>Works with real visits</li><li>Notices strange values, too</li></ul></div><div><h4>Some cons with Trackingplan</h4><ul class="cons"><li>Big step to the next plan</li><li>Alerts need a week to calm down</li></ul></div></div>
+<p>Overall, sensible from a few thousand a month in ad spend.</p>
+<h4>Trackingplan pricing</h4><ul class="price"><li>Starter: €89/month, 300,000 sessions and up to 5 sites</li><li>Growth: €699/month, 1 million sessions and 20 sites</li><li>Enterprise: from €2,000/month</li></ul><p class="more">You can view the Trackingplan pricing details <a href="https://www.trackingplan.com/pricing" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="observepoint"><h3><img src="/blog/img/logos/observepoint.webp" alt="" width="36" height="36" loading="lazy">11. ObservePoint</h3>
+<figure><a href="https://www.observepoint.com/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>observepoint.com</em></span><img src="/blog/img/shots/observepoint.webp" width="1440" height="900" alt="ObservePoint’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Large sites with hundreds of pages</li><li><b>Pricing:</b> Custom pricing, free trial</li><li><b>How I’d use it:</b> One scan that lists every page without a pixel</li></ul>
+<p>It goes through a whole site and notes the tags on each page. That’s stop 1 of our trip, for 800 pages.</p>
+<p>Prices are on request, which tells you who it’s for.</p>
+<div class="pc"><div><h4>What I like about ObservePoint</h4><ul class="pros"><li>Finds the page that everybody forgot</li><li>Looks at cookie consent as well</li></ul></div><div><h4>Some cons with ObservePoint</h4><ul class="cons"><li>Much too big for a small shop</li><li>You have to talk to sales</li></ul></div></div>
+<p>Overall, for companies with a “digital team”.</p>
+<h4>ObservePoint pricing</h4><ul class="price"><li>No public prices, a calculator and a quote</li><li>Free trial, no card needed</li></ul><p class="more">You can view the ObservePoint pricing details <a href="https://www.observepoint.com/pricing/" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<section class="tool" id="redtrack"><h3><img src="/blog/img/logos/redtrack.webp" alt="" width="36" height="36" loading="lazy">12. RedTrack</h3>
+<figure><a href="https://www.redtrack.io/" rel="nofollow noopener" target="_blank"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>redtrack.io</em></span><img src="/blog/img/shots/redtrack.webp" width="1440" height="900" alt="RedTrack’s homepage" loading="lazy" decoding="async"></a></figure>
+<ul class="facts"><li><b>Best for:</b> Counting sales yourself, across channels</li><li><b>Pricing:</b> 14-day free trial, then from $141/month billed yearly</li><li><b>How I’d use it:</b> Its count in one column, Meta’s in the next</li></ul>
+<p>If you don’t trust anybody’s count anymore, keep your own. RedTrack records clicks and sales on its own servers and can tell Meta about them.</p>
+<p>$169 a month, or $141 if you pay for the year.</p>
+<div class="pc"><div><h4>What I like about RedTrack</h4><ul class="pros"><li>One count for all channels</li><li>Two weeks to try it</li></ul></div><div><h4>Some cons with RedTrack</h4><ul class="cons"><li>A project, not an extension</li><li>Adds one more number to argue about</li></ul></div></div>
+<p>Overall, for people who advertise in many places and want one truth.</p>
+<h4>RedTrack pricing</h4><ul class="price"><li>Solo: $169/month, or $141 billed yearly, 1 user, with Stop Rules</li><li>Team: $399/month, or $333 billed yearly, 5 users</li><li>Enterprise: $999/month, or $833 billed yearly, with Scale Rules and Ads Manager</li><li>Separate prices for online stores. 14-day free trial, no card needed</li></ul><p class="more">You can view the RedTrack pricing details <a href="https://www.redtrack.io/pricing/" rel="nofollow noopener" target="_blank">here</a>.</p></section>
+<h2 id="so-does-it-work">So, does it work?</h2>
+<p>If you heard five messages at five stops, each once, with the right amount: yes. Close the laptop.</p>
+<ul><li><b>You’ve got a small shop:</b> the <b>Data Advisor</b> and <b>Events Manager</b>. That’s $0.</li><li><b>There are two purchases:</b> find the second source. No tool needed, only patience.</li><li><b>Purchases are missing:</b> the official app first, then <b>Elevar</b> or <b>wetracked.io</b>.</li><li><b>You keep forgetting to check:</b> <b>Trackingplan</b>, or a monthly question to <b>Punchy Mango</b>.</li><li><b>You’ve got ads on other platforms, too:</b> <b>Omnibug</b>, and <a href="/blog/best-conversion-tracking-checkers-for-ads">the longer list of tracking checkers</a>.</li></ul>
+<p>After the fix, your reports will look worse. Mossy &amp; Sons went from 31 sales to 17 overnight, and the owner said she’d liked the old number better. Sure. But the ads were now learning from real customers, and she could finally see which one brought them.</p>
+<p>I think pixels in the browser will matter less each year, and the messages from the server more. The shopping trip will stay the same. Someone has to walk in, buy something, and see what gets said about them.</p>
+<p>Enjoy your moss.</p>
+<section class="join"><h2 id="try-it">Try it on your own ads</h2><p>Connect one ad account, ask what’s going wrong, and see what comes back. Nothing changes until you say yes.</p><ol><li><b>Add Punchy Mango to ChatGPT or Claude.</b> You paste one link and sign in with your email.</li><li><b>Connect an ad account.</b> You sign in on the ad platform’s own page.</li><li><b>Ask it to check your ads.</b> It lists the problems and suggests fixes.</li></ol><a class="btn" href="/start">Start free</a><small>One ad account and 15 tasks a month. No card needed.</small></section>
+</article></div>
+<section class="r related" id="related"><h2>Related posts</h2><ul class="cards"><li><a href="/blog/best-ai-ad-tools-for-freelance-media-buyers"><img src="/blog/img/covers/best-ai-ad-tools-for-freelance-media-buyers.webp" width="1600" height="840" alt="" loading="lazy" decoding="async"><div><small><time datetime="2027-02-26">Feb 26, 2027</time> · 12 min read</small><h2>11 best AI ad tools for freelance media buyers in 2027</h2><p>11 tools for freelance media buyers, picked by which unpaid hour they give back, with real prices and what a full kit costs with five clients.</p><span class="tag">11 tools</span></div></a></li><li><a href="/blog/best-pacvue-alternatives"><img src="/blog/img/covers/best-pacvue-alternatives.webp" width="1600" height="840" alt="" loading="lazy" decoding="async"><div><small><time datetime="2027-02-26">Feb 26, 2027</time> · 13 min read</small><h2>12 best Pacvue alternatives in 2027 for retail media teams</h2><p>12 Pacvue alternatives for brands that advertise in many shops at once, from full suites to data-only tools, and what to ask before the first demo.</p><span class="tag">12 tools</span></div></a></li><li><a href="/blog/best-ai-ad-tools-for-b2b-lead-generation"><img src="/blog/img/covers/best-ai-ad-tools-for-b2b-lead-generation.webp" width="1600" height="840" alt="" loading="lazy" decoding="async"><div><small><time datetime="2027-02-27">Feb 27, 2027</time> · 13 min read</small><h2>12 best AI ad tools for B2B lead generation in 2027</h2><p>12 AI ad tools for B2B lead generation, from finding the right companies to booking the call, with prices and who should skip each one.</p><span class="tag">12 tools</span></div></a></li></ul></section>
+</main>
+<footer><div class="r"><img src="/logo/wordmark.svg" alt="Punchy Mango" width="199" height="24"><p>The friendly agent that runs your paid ads. Other names and logos belong to their owners.</p><nav aria-label="Footer"><a href="/">Home</a><a href="/blog">Blog</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refunds">Refunds</a><a href="mailto:support@punchymango.com">Contact</a></nav></div></footer>
+<script src="/blog/blog.js" defer></script>
+</body>
+</html>
