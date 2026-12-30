@@ -3,328 +3,404 @@ title: How to audit Google Ads with AI
 keyword: audit google ads with ai
 kind: How to
 live: 2027-01-31T15:17:00Z
-desc: A Google Ads audit you can do in an afternoon, in the right order, with prompts to copy, a fix list to approve, and 12 tools that find what you'd miss.
+desc: Audit Google Ads with AI in six steps, from conversion tracking to an approved fix list, with prompts to copy and 12 audit tools compared.
 ---
-Any AI will find you 40 problems in a Google Ads account. It's very proud of all 40.
+AI can read a Google Ads account in minutes and return a long list of possible problems. That list isn't an audit yet. You still need to know whether the underlying data is correct, which problems cost money and which recommendation fits your business.
 
-Four of them matter. Maybe five. The rest is stuff like "this ad group has only two headlines about price", and if you spend your afternoon on that, you've polished the doorknob of a house with a hole in the roof.
+The order matters. If conversion tracking is wrong, every later conclusion about campaigns, keywords and bids can be wrong as well.
 
-So the skill in an AI audit isn't finding things. It's putting them in order, and getting from "that's a problem" to a fix that somebody has approved.
+This guide takes you through a Google Ads audit in six steps: preparation, conversions, spend, settings, ads and landing pages, and a prioritized fix list. It includes prompts for an AI assistant and then compares 12 tools, based on their websites and documentation from December 2026.
 
-That's how I've set this up. First the numbers that everything else depends on, then the money, then the small stuff. At the end you'll have one short list with a yes or a no next to each line. I've put the prompts in, and there are 12 tools at the bottom that are good at different parts of it.
+## What you need before you start
 
-Set aside an afternoon. And let's agree on one rule: today we look, and we don't fix anything until the end.
+- **An AI assistant with access to Google Ads:** use a connector from the list below, or export the reports and upload them. If you haven't connected your account, follow our guide to [running Google Ads with Claude](/blog/how-to-run-google-ads-with-claude).
+- **Read-only access:** in Google Ads, open **Admin** and then **Access and security** to add a user or review access levels. An audit doesn't require permission to edit.
+- **At least 30 days of data:** use 90 days if the account has few conversions.
+- **Your actual sales or leads:** take the number from your store, CRM, calendar or invoices.
+- **Business information:** note the service area, profit margins, important products and terms you don't want to appear for.
 
-## The account on the table
+The examples below use a local repair company that spends $3,000 a month. Google Ads reports 61 conversions, while the company's calendar shows 19 real jobs from Google. The numbers are illustrative.
 
-I need an account to pick on, so I made one up. Simmer repairs hot tubs in and around Spokane. Two vans, four people, $3,000 a month in Google Ads. They get calls and form requests. Lately it feels like fewer good ones, and nobody can say why.
+## Step 1: Define the scope and rules
 
-(If you own a hot tub repair company in Spokane, I'm sorry. This isn't about you.)
+Tell the assistant what the account is supposed to achieve and which sources it may use. Without this, it will apply general best practices that may not suit you.
 
-## Before the AI sees anything, write down one number
+::: prompt Set up the audit
+Audit Google Ads account [ID] in read-only mode. Don't make or schedule any changes.
 
-How many real jobs did you get from Google last month? Not from the ads screen. From your calendar, your invoices, whatever you've got.
+Business: [what you sell and where]
+Goal: [sales, calls or qualified leads]
+Target cost per sale or lead: [amount]
+Real sales or leads in the last 30 days according to our records: [number]
+Terms or products that matter to us: [list]
 
-Simmer had 19.
-
-Keep it on a piece of paper. An AI that audits an account only knows what the account says about itself, and accounts lie. They don't mean to. They just count whatever somebody told them to count in 2023.
-
-You'll also want read-only access for this part. In Google Ads, that's under Admin and then Access and security. An audit that can't change anything is one that you can run without holding your breath.
-
-## Part 1: Is the counting right?
-
-Everything else is built on this. If the conversions are wrong, then the cost per lead is wrong, the bidding is learning the wrong lesson, and the AI's "top campaign" could be your worst one.
-
-::: prompt Check the conversions first
-Only read, don't change anything.
-
-List every conversion action in this Google Ads account. For each one:
-- its name, and what the customer did when it counts
-- is it primary or secondary?
-- does it count every time, or once per click?
-- how many did it record in the last 30 days, and when was the last one?
-
-Then tell me:
-1. Which of these aren't a real lead, like a page view or a click on a button?
-2. Could the same lead be counted twice, for example by a Google Ads tag and an imported Analytics event?
-3. Is there an action that suddenly stopped or doubled?
-
-Put a [CHECK] next to anything you're guessing.
+Before you begin, list the reports you can access, the date range and any data you can't see. In every answer, separate facts from assumptions.
 :::
 
-A bit of background, because the words are confusing. **Primary** actions show up in the "Conversions" column and Google's bidding goes after them. **Secondary** ones are only for watching. So a page view set to primary means you're paying Google to find people who like looking at pages.
+Check the last part of the answer carefully. Some connectors can't read search terms, change history or conversion settings. You'll have to review those areas in Google Ads.
 
-At Simmer the ads screen says 61 conversions. The paper says 19. It turns out that "visited the contact page" is primary. There's your first finding, and it's worth more than the other 39 together.
+## Step 2: Check conversion tracking
 
-While you're there, look at auto-tagging in the account settings. If it's off, it gets hard to connect a click with what happened afterwards.
+Open **Goals**, **Conversions** and **Summary** in Google Ads. Each conversion action should represent something you want the campaign to generate.
 
-## Part 2: Where did the money go?
+The most important setting is whether an action is primary or secondary. Primary actions appear in the Conversions column and can be used for bidding. Secondary actions are for observation. If a page view is a primary action, automated bidding may look for visitors who open that page instead of people who buy or call.
 
-Now the spend. You want it cut in four ways, and you want them next to each other.
+::: prompt Audit conversion actions
+List every conversion action in this account with:
 
-::: prompt Follow the money
-Use the last 90 days. Only read.
+- its name, source and category
+- primary or secondary status
+- whether it counts one or every conversion per click
+- conversions in the last 30 days and the most recent conversion date
 
-1. Campaigns by spend, with real leads and cost per lead. Leave out the conversion actions we just called not real.
-2. The 30 search terms that cost the most. Mark each one: wants to buy, wants to learn, wants something else.
-3. Spend by hour and day of the week, next to leads.
-4. Spend by place. Did we pay for clicks from people outside our area?
+Then identify actions that don't represent a sale or qualified lead, possible duplicates from Google Ads and Google Analytics, and actions that suddenly stopped or increased.
 
-End with one sentence for each: "about $X in 90 days went to ___".
+Mark uncertain findings with [CHECK]. Read only.
 :::
 
-**The search terms** are usually the best twenty minutes of the whole day. "Hot tub repair near me" is a customer. "How to fix hot tub error code" is a person with a screwdriver. "Hot tub hotels" is somebody planning a nice weekend, and Simmer paid for the click.
+Review these points yourself:
 
-You'll find them yourself under Campaigns, then Insights and reports, then Search terms. Google leaves out terms that very few people searched for, so the list never adds up to your total spend. That's normal, and a good AI should tell you so.
+- **Counting:** a purchase usually counts every time, while a lead form should count once per click.
+- **Duplicates:** a Google Ads tag and an imported Analytics event may record the same action.
+- **Auto-tagging:** open **Admin** and **Account settings** and confirm that it's on. It helps connect a click with later activity.
+- **Actual results:** compare reported conversions with your records. Small differences are normal. A result of 61 against 19 needs an explanation.
 
-**The place** is a sneaky one. Google's default location setting reaches people who are in your area *or* have shown interest in it. For a hotel that's great. For two vans it means somebody in Florida, reading about Spokane.
+In the example, "visited the contact page" was set as a primary action. This has to be corrected before you judge the bidding strategy or cost per lead.
 
-## Part 3: Who switched that on?
+## Step 3: Find out where the money goes
 
-Accounts pick up settings like a coat picks up cat hair. Nobody remembers doing it.
+Now divide spend by campaign, search term, time and location. Ask the assistant to exclude conversion actions that you identified as unsuitable.
 
-Go through these with your AI, or by hand, since it's only a few screens:
+::: prompt Analyze spend
+Use the last 90 days and count only these conversion actions: [names].
 
-- **Auto-apply.** Google can apply some of its own recommendations without asking. On the Recommendations page there's a place to see which types are on, and a history of what's been done. It can include new keywords, so look.
-- **Search partners.** On by default for search campaigns.
-- **Location options.** See above.
-- **Old bid targets.** A target that made sense at $90 per lead when a repair cost $400.
-- **Users.** Who's still in there? Your old agency? An intern called Brad?
+Show:
+1. Campaigns by spend, conversions and cost per conversion.
+2. The 30 search terms with the highest spend. Classify each as purchase intent, information, competitor, job search or irrelevant.
+3. Spend and conversions by day and hour.
+4. Spend by user location, including clicks from outside our service area.
 
-Then ask about the past. The change history goes back up to two years and shows who did what.
-
-::: prompt What changed before it got worse
-Our leads got worse around [month]. Look at the change history from four weeks before that until two weeks after.
-
-List every change in order: date, who or what made it, old value, new value.
-Mark the ones that Google made automatically.
-Then tell me the two most likely suspects, and how sure you are. If the timing doesn't fit, say so.
+For each table, name the largest possible problem and the spend affected. Don't recommend a change if there's too little data.
 :::
 
-Be careful with this one. A change that happened before a drop isn't automatically the reason. It could've been the weather. (With hot tubs, it's really often the weather.)
+### Search terms
 
-## Part 4: The page and the ad
+In Google Ads, you'll find them under **Campaigns**, **Insights and reports** and **Search terms**. The report shows what people searched for, while the keyword report shows what you chose to target. Google leaves out terms with low search activity for privacy reasons, so the visible costs won't add up to total spend.
 
-Now you may look at the ads. Are any rejected? Do the links work? Does the ad promise something that the page doesn't mention?
+Look for groups of irrelevant searches, such as jobs, free instructions or products you don't sell. Before adding a negative keyword, check that it doesn't block useful searches. The word "parts" may be irrelevant for one repair company and profitable for another.
 
-Do this part on your phone and with your thumb. Search for your service, find the page, fill in the form. I'd put money on you finding something in the first three minutes. A form with 11 fields, a phone number that isn't clickable, a chat bubble sitting on top of the send button.
+### Locations
 
-No ads tool sees that chat bubble. That's why there's a website recorder in the list below.
+Open the campaign settings and review the location options. Google's default setting includes people in your target area and people who have shown interest in it. A local service often needs the presence option, which limits ads to people who are in the area or regularly there. A hotel may prefer the broader setting.
 
-## About that optimization score
+## Step 4: Review settings and change history
 
-Google gives you a number from 0 to 100% and it looks exactly like a school grade.
+Some settings affect results without appearing in a performance report. Review the following:
 
-It isn't one. It's an estimate of how well the account is set up to do what Google thinks it can do, and it also moves when you *dismiss* a recommendation. So you can raise it by saying "no thanks". I find that quite relaxing.
+- **Auto-apply:** on the **Recommendations** page, open the auto-apply settings and see which changes Google may make without asking.
+- **Networks:** check whether Search campaigns include search partners or the Display Network, and compare their results.
+- **Bid targets:** a target from last year may no longer match your margins or conversion value.
+- **Budgets:** identify profitable campaigns that are limited and weak campaigns that aren't.
+- **User access:** remove former employees and agencies that no longer need access.
 
-Use the recommendations as ideas. If an AI audit starts with "your optimization score is 71%, let's get it to 100", it has misunderstood who it's working for.
+If performance changed at a certain time, use the change history. Google keeps up to two years.
 
-## Part 5: From 40 problems to a list with five lines
+::: prompt Investigate a performance change
+Performance changed around [date]. Review the change history from four weeks before until two weeks after that date.
 
-This is where most audits die. You get a beautiful 14-page document, everyone says wow, and in June the hotel weekend people are still clicking.
+List each relevant change with the date, user, old value and new value. Mark automatic changes by Google. Compare the timing with clicks, conversion rate and conversions.
 
-::: prompt Turn it into a fix list
-Take everything we found and make a table with a maximum of 7 rows, sorted by money.
-
-Columns:
-- What's wrong, in one plain sentence
-- About how much it costs per month (write "unknown" if you can't say)
-- The exact fix, with the old value and the new value
-- Can it be undone, and how?
-- What could go wrong
-- Do it in: chat / Google Ads / website
-
-Don't change anything. I'll answer each row with yes or no.
+Name the two most plausible causes and explain what supports or contradicts them. Don't assume that a change caused the result because it happened first.
 :::
 
-::: chat Sample chat with made-up numbers
-Claude: Row 1: "Visited contact page" is a primary conversion. Fix: set it to secondary. Row 2: about $210 a month on searches for hotels and parts. Fix: six negative keywords. Row 3: ads also reach people interested in Spokane. Fix: change to presence only.
-You: Row 1 yes. Row 2 yes, but not the word "parts", we sell some. Row 3 yes, next Monday.
-Claude: Got it. Row 1 changes what the bidding learns from, so expect one or two uneven weeks. I'd leave the bid target alone until it settles.
+## Step 5: Check ads and landing pages
+
+Start with technical errors, because they're easy to confirm:
+
+- Are any ads or assets disapproved?
+- Do all final URLs work and lead to the right page?
+- Does the page show the product, service and price mentioned in the ad?
+- Is the form or checkout usable on a phone?
+- Is the phone number clickable?
+- Is a chat window or cookie notice covering an important button?
+
+Complete the form or start a purchase yourself. An ad platform rarely shows why visitors leave, but session recordings and heatmaps can help.
+
+::: prompt Compare ad and landing page
+Compare this ad with its landing page: [URL].
+
+Check whether the headline, offer, price, location and call to action match. List information that a visitor needs before contacting us or buying. Then give me the three most important changes, with a suggested wording for each.
+
+Say clearly if you can't open the page or see its mobile version.
 :::
 
-See what happened in row 2? The AI wanted to block "parts". It's a sensible idea, and it would've cost Simmer a bit of business, because it can't know what's on the shelf in the garage. That's why you're the one with the yes.
+## Step 6: Create a prioritized fix list
 
-And spread it out. If you change the counting, the keywords and the location in the same hour, you'll never know which one helped. Start with the counting, wait, then the money.
+A useful audit ends with a small number of decisions. Sort findings by financial effect, confidence and effort.
 
-Write the date next to every yes. In three months you do this again, and it'll take an hour.
+::: prompt Create the fix list
+Combine the confirmed findings in a table with no more than seven rows.
 
-## 12 tools for the audit
+Include:
+- the problem in one sentence
+- the evidence and affected spend
+- the exact change, with the old and new value
+- the main risk
+- how to undo it
+- where to make the change
+- the date when we should review the result
 
-I've sorted them by what they're good at. The facts come from the companies' websites and guides. The opinions are mine, and I haven't let all twelve loose on the same account to see who wins.
+Put unconfirmed findings in a separate list. Don't change anything. I'll approve or reject each row.
+:::
+
+For the example account, the result could look like this:
+
+| Finding | Evidence | Change | Decision |
+|---|---|---|---|
+| Page view counts as a lead | 61 reported conversions, 19 jobs | Set the action to secondary | Approve first |
+| Irrelevant searches | About $210 a month | Add selected negative keywords | Approve after review |
+| Clicks from outside the area | Location report | Change to presence only | Schedule separately |
+| Old bid target | Based on last year's prices | Recalculate after tracking is stable | Wait |
+
+Make tracking corrections first, then allow automated bidding time to adjust. If you change conversion actions, bids, locations and keywords on the same day, you won't be able to identify which one affected the result. Record the date of each change and review it after two to four weeks, depending on conversion volume.
+
+## Common audit problems
+
+- **The AI and Google Ads show different totals:** compare the date range, time zone, conversion column and account ID. Recent conversions may also be reported later.
+- **The assistant returns too many findings:** ask for confirmed issues above a minimum spend and limit the answer to seven.
+- **Every suggestion increases the budget:** set the target cost first and require evidence that extra spend would remain profitable.
+- **The optimization score is treated as a grade:** this score estimates how well the account is set up according to Google. Dismissing recommendations also changes it, so don't use 100% as the goal.
+- **There isn't enough data:** extend the date range and focus on tracking, search terms, settings and landing pages. Avoid conclusions based on one or two conversions.
+
+## 12 tools for a Google Ads audit
+
+The tools below differ in the part of the audit they cover. Some run fixed checks, some answer questions and others help you verify or carry out the work.
 
 ::: names
 :::
 
-## Finds the problems for you
+| Tool | Best for | Starting price | Can make changes |
+|---|---|---|---|
+| TrueClicks | Complete automated audit | Free up to $50,000 monthly ad spend | Yes |
+| Adalysis | Recurring specialist audits | $149 a month | Yes |
+| Adzooma | Beginners | Free, then $69 a month | Yes |
+| Opteo | Prepared improvements | $129 a month | Yes |
+| groas | One-time audit by chat | $10 for 100 credits | Yes |
+| NotFair | Reviewing later results | Free, then $99 a month | Yes |
+| Punchy Mango | Errors across several platforms | Free, then $29 a month | With approval |
+| Google Ads MCP server | Direct data access | Free | A few types |
+| Optmyzr | Change history and teams | Based on ad spend | Yes |
+| Google Ads | Manual verification | Free | Yes |
+| Google Ads Editor | Bulk corrections | Free | Yes |
+| Microsoft Clarity | Landing page behavior | Free | No |
+
+## Tools with automated checks
+
+These products apply predefined rules, which makes their findings easier to compare from month to month.
 
 ::: tool trueclicks
-best: A full check without paying anything
-how: Starting here, and bringing its top ten into the chat
-There are more than 150 checks, they run by themselves, and you see what fails. Up to $50,000 a month in ad spend it's free, so Simmer could use it until they own a hundred vans.
-You can also ask about the results from ChatGPT or Claude. The checking is done by code and the AI only explains it, and that's the right way around for math.
-Fixes in Google Ads go through a dry run before they're real.
-+ Everything included for free
-+ Finds dead landing pages
-- Lots of checks means lots of small stuff to ignore
-- It isn't really made for Meta
-overall: Overall, the obvious first step, and for some accounts the only one.
+best: Covering most of the audit before you open the account
+TrueClicks audits and monitors Google and Microsoft Ads. It's designed for agencies and in-house teams, but its free plan makes it accessible to smaller advertisers with a total monthly spend of up to $50,000. Findings are available in the product and through Claude, ChatGPT or Copilot.
+For this process, use it to cover steps 3 to 5. It runs more than 150 checks, including wasted word patterns, negative keyword conflicts, limited budgets and broken landing pages. The AI connection reads those results instead of calculating everything again. That makes answers more consistent than a prompt over raw data. You should still compare conversions with your own records, because software can't know how many leads became customers.
+* **Audit rules:** show which campaigns fail each check.
+* **Search term patterns:** group repeated words that generate cost.
+* **URL checks:** detect landing pages that return errors.
++ **Broad coverage for free:** all audit features are included below the spend limit.
++ **Preview in AI apps:** Google Ads changes wait for approval.
+- **Many low-priority findings:** you need to filter by spend and importance.
+- **Specialist terminology:** beginners may need help interpreting results.
+overall: TrueClicks is the most complete starting point for a Google Ads audit. Add your own conversion and landing page review before you act on its findings.
 :::
 
 ::: tool adalysis
-best: People who audit accounts every week
-how: Letting it repair broken links by itself and nothing else
-Adalysis has over 100 checks, and for a lot of them you can choose what should happen when something fails. It fixes it, writes it down, and you can take it back.
-So your audit slowly turns into a thing that runs in the background. I think that's the grown-up version of what we're doing today.
-It costs $149 a month up to $50,000 in spend, with everything in it. 30 days are free, which happens to be enough for one really good audit.
-+ Checks can fix themselves, with an undo
-+ Very strong on ad tests
-- A lot of money for one small account
-- The screens take some getting used to
-overall: Overall, great for freelancers and agencies, and too much for two vans.
+best: Consultants and agencies that audit accounts continuously
+Adalysis analyzes and optimizes paid search accounts, mainly on Google and Microsoft Ads. It includes prebuilt audits, search term analysis, Quality Score tools, budget controls and ad testing. It's intended for people who manage campaigns every week.
+You can adjust more than 100 checks to your own thresholds and decide what happens when one fails. A broken URL can trigger an alert, while a routine correction may run automatically. Begin with alerts only and compare several findings before allowing actions. The $149 plan includes every feature and unlimited accounts up to $50,000 in monthly spend. The 30-day trial is long enough for a thorough audit and one follow-up.
+* **Custom checks:** apply your standards to every account.
+* **Root cause analysis:** examines the metrics behind a performance change.
+* **N-gram reports:** find costly words within search terms.
++ **Depth in paid search:** covers details that general marketing tools omit.
++ **Correction in the same product:** findings can become controlled actions.
+- **High price for one small account:** the subscription starts at $149.
+- **Setup required:** default thresholds may not match your goals.
+overall: Adalysis fits professionals who want to turn an audit into a recurring process. For an annual check, use the trial or a free tool.
 :::
 
 ::: tool adzooma
-best: Getting a grade and a few tips without learning anything
-how: Connecting it before lunch and reading it after
-Connect Google, Microsoft or Facebook ads to Adzooma, and you get a score and some things to improve. The free plan makes one report a month and lets you set three alerts.
-It's simple. You'll outgrow it if you like details, and you'll be thankful if you don't.
-Some of the tips are hidden until you pay, so don't take the free list as the whole truth.
-+ Free and quick to read
-+ Covers three platforms
-- Not everything shows up on the free plan
-- Suggestions stay on the surface
-overall: Overall, a check-up for people who'd never do a check-up.
+best: A first overview in accessible language
+Adzooma audits Google, Microsoft and Meta Ads and shows an account score with suggested improvements. It also includes alerts, budget tracking and basic website reports. It suits owners and small teams without a search specialist.
+Use the first report to identify areas for closer review. The free plan updates it every month, connects unlimited ad accounts and includes three alerts. It displays only a limited number of opportunities, so an empty category doesn't prove that no problem exists. Silver shows the full list and provides weekly reports for $69 a month.
+* **Account score:** gives an overview of performance and setup.
+* **Prioritized suggestions:** orders fixes by urgency and effect.
+* **Performance alerts:** report issues such as stopped spend.
++ **Quick to understand:** useful for a first conversation about an account.
++ **Several platforms:** Google results can be compared with Meta and Microsoft.
+- **Restricted findings:** the full list requires a paid plan.
+- **Limited investigation:** a score doesn't explain every cause.
+overall: Adzooma is a reasonable first check for inexperienced advertisers. Use a specialist tool if the account has a large budget or complex search campaigns.
 :::
 
 ::: tool opteo
-best: Going from problem to fix in one click
-how: Ten suggestions on Friday, with a reason for every no
-What I've called the fix list is basically Opteo's whole product. It studies the account, and gives you prepared changes with the evidence next to each one. You press the button or you don't.
-You'll still want to do part 1 by hand. A suggestion based on wrong conversions is a wrong suggestion, only faster.
-$129 a month gets you ten accounts and $25,000 in spend.
-+ The evidence is right there
-+ Hardly any time between seeing and fixing
-- Too expensive for a yearly check
-- Clicking yes gets a little too comfortable
-overall: Overall, the best fit if the audit isn't your problem, but doing something about it is.
+best: Applying audit recommendations one by one
+Opteo is a performance marketing platform for Google, Meta, Microsoft, LinkedIn and TikTok Ads. Its Improvements feature analyzes accounts every day and prepares changes, while an AI agent answers questions and performs larger tasks.
+It's strongest in step 6 of this guide. Each improvement includes supporting data and an action that you can edit, approve or reject. Examples include excluding a weak location, changing a bid or adding negative keywords. Correct conversion tracking first, because Opteo evaluates performance against your targets. Basic costs $129 a month for 10 accounts and up to $25,000 in monthly ad spend.
+* **Daily improvements:** prepares changes from recent account data.
+* **Spend preview:** shows where money could move after an exclusion.
+* **Agent:** investigates a recommendation and reads the change history.
++ **Fast implementation:** evidence and correction appear together.
++ **Individual decisions:** you don't have to accept a complete package.
+- **Expensive for a one-time audit:** it makes more sense with weekly use.
+- **Risk of routine approvals:** you still need to judge each suggestion.
+overall: Opteo is a good choice if findings remain unresolved because nobody has time to implement them. It doesn't replace the conversion check in step 2.
 :::
 
-## Answers your questions
+## Tools for questions and approved changes
 
-::: tool mango
-best: Finding tracking and link problems, then approving the fix in the same chat
-how: Parts 1, 4 and 5 here, and the search terms somewhere else
-Ask Punchy Mango what's wrong and it looks through up to 90 days for rejected ads, broken links, tracking that doesn't work and money that goes nowhere. Then it lines up the changes, and each one waits until you've said yes.
-I have to be clear about the gap, because this is a Google audit. There's no search terms report, no way to add negative keywords, and bid strategies are off the table. So part 2 needs TrueClicks, groas or the Google Ads screen.
-If you also run Facebook or Microsoft ads, the same chat can go through those afterwards. There the gap matters a lot less.
-+ Explains problems in normal words
-+ Every fix is a yes or a no
-+ Free to try with one account and 15 tasks a month
-- Blind to search terms
-- Can't rewrite an ad that's already live on Google
-overall: Overall, half of this audit, done nicely. Bring a second tool for the other half.
-:::
+With these products, the audit takes place in an AI assistant. The quality of the result depends on your instructions and on the data the tool can read.
 
 ::: tool groas
-best: One serious audit without a subscription
-how: Buying $10 of credit and asking the hard question about brand searches
-groas lives and breathes Google Ads. It begins in read-only mode, tells you what a job will cost before it runs, and there's no monthly fee, so you can pay for an audit and leave.
-When you're ready for the fixes, it can block bad searches and change bids, and most things can be undone.
-Ask it how much of your "success" is people who typed in your own name. It's a rude question and you should know the answer.
-+ You pay per job
-+ Goes deep on Google
-- Guessing the total cost ahead of time is tricky
-- On personal ChatGPT plans it's limited
-overall: Overall, the one I'd pick for a one-time deep look.
+best: A detailed audit without a monthly subscription
+groas connects AI assistants to advertising, SEO and competitor data. It works with Google, Microsoft, Meta and other platforms, and can report on accounts, make changes or run on autopilot if you allow it.
+For a single audit, the pricing is practical: $10 buys 100 credits, and each job displays its cost before it starts. Ask it to separate branded and non-branded searches, because people looking for your company name can make overall performance appear better than it is. It can also block irrelevant terms and adjust bids. Keep autopilot off during the audit and approve corrections separately.
+* **Search term analysis:** finds queries with cost and no conversions.
+* **Competitor data:** collects rival ads and landing pages.
+* **Change log:** records actions and supports undo for many edits.
++ **Pay per task:** suitable for occasional, detailed work.
++ **Cost shown first:** you can decide whether an analysis is worth it.
+- **Card required:** you must add one even to connect and look around.
+- **Autopilot needs care:** it can make changes according to your rules.
+overall: groas is a good option for a one-time Google Ads audit with an AI assistant. If you audit frequently, compare the credit cost with a fixed subscription.
 :::
 
 ::: tool notfair
-best: Checking later if the fix did anything
-how: Asking about my five changes again in three weeks
-Everybody audits. Almost nobody comes back. NotFair looks at a change afterwards and tells you if things got better, and on Google Ads it can undo it if they didn't.
-You approve each change in the chat. The free plan has 300 operations a month and two ad accounts, which covers an account like Simmer's.
-+ Goes back to old decisions
-+ The free plan is big enough for an audit
-- After that it's $99 a month
-- Two people asking all day will run through 300
-overall: Overall, strong at the step that everyone skips.
+best: Checking whether an approved change improved results
+NotFair is a connector for managing ads and search data in AI assistants. It covers Google, Microsoft, Meta, LinkedIn, Reddit, TikTok, X and ChatGPT Ads. It can diagnose accounts, prepare changes and work with analytics data.
+Its particular value comes after the audit. NotFair can review a change and compare the result, and supported Google Ads edits can be undone. Add a review date to each item in your fix list and ask about it then. The free plan includes every feature without a limit for seven days, followed by 300 operations a month and two ad accounts. That allowance is sufficient for many small, monthly audits.
+* **Search term and keyword reports:** provide evidence for negative keywords.
+* **Batch operations:** prepares several related edits together.
+* **Change history:** keeps a record for later evaluation.
++ **Useful free plan:** no credit card is needed.
++ **Approval before changes:** edits are previewed in the assistant.
+- **Large price step:** monthly billing for Growth is $99.
+- **Few accounts for free:** agencies will need the paid plan.
+overall: NotFair suits advertisers who want to document and review their decisions. It's less useful if you want a standard audit report without asking questions.
+:::
+
+::: tool mango
+best: Finding errors in Google and other ad accounts with one request
+Punchy Mango works inside ChatGPT, Claude and Cursor (now Grok Build). It manages paid ads on ten platforms and also creates images and videos. Its account check covers rejected ads, broken links, tracking problems and spend without results.
+For Google Ads, it can support steps 2, 5 and 6. It explains what it finds, prepares a correction and waits for your approval. It reads up to 90 days of campaign, ad group and ad results. The important gap is step 3: search term reports, negative keywords and bid strategies aren't available. Combine it with TrueClicks or the Google Ads interface for those parts.
+* **Error check:** covers ads, links and tracking in one review.
+* **Correction proposals:** show the change before it's sent.
+* **Several platforms:** applies the same process to Meta, Microsoft and others.
++ **Mandatory confirmation:** the assistant can't apply a fix by itself.
++ **Free access:** covers one ad account and 15 tasks a month.
+- **No search term data:** an important source of wasted Google spend is missing.
+- **No edits to live Google ad text:** you have to make those changes elsewhere.
+- **No scheduled checks:** the audit begins when you ask for it.
+overall: Punchy Mango is helpful for businesses that need a simple check across several channels. It isn't sufficient as the only tool for a full Google Ads audit.
 :::
 
 ::: tool googlemcp
-best: Developers who want the raw data and nobody in between
-how: Asking my AI for a list of every conversion action with its settings
-This is Google's own free server. It answers extremely detailed questions, because it can read nearly everything in the account. No checks, no opinions, no score.
-It can add negative keywords, and you can test that with a dry run. It can't edit campaigns or budgets, so for an audit it's pretty safe.
-You'll need a Cloud project and somebody who enjoys setting those up.
-+ Free, and straight from Google
-+ Nothing goes through another company
-- You have to know what to ask
-- Setup is a job for a developer
-overall: Overall, a wonderful flashlight. You still have to know where the hole in the roof is.
+best: Technical users who want detailed data directly from Google
+The Google Ads MCP server is an open source connection between AI assistants and the Google Ads API. It can retrieve and analyze account data, manage labels and negative keywords, create assets and upload videos. You host it yourself.
+It gives you access to details that are useful in steps 2 to 4, such as conversion settings and search terms. There are no prepared audit rules, so the assistant needs precise prompts. You can configure read-only mode, which is appropriate here. Setup requires Python, authentication and a Google Cloud project. The server can't change campaign budgets or structure, and supported edits use a propose-and-confirm process.
+* **Account queries:** retrieve specific fields and date ranges.
+* **Read-only configuration:** removes write access during the audit.
+* **Negative keyword tools:** support approved search term changes.
++ **Direct connection:** no third-party ad platform processes the data.
++ **No subscription:** the software is free.
+- **Developer setup:** authentication is the difficult part.
+- **No recommendations:** you have to define what counts as a problem.
+overall: Google's MCP server suits developers and experienced analysts. Other users will complete the audit faster with a hosted tool.
 :::
 
 ::: tool optmyzr
-best: Finding out who changed what in a busy account
-how: Starting with "what happened in the two weeks before the drop?"
-Optmyzr can read the change history and put it next to the results, so it's the best match for part 3. You can use it from ChatGPT too.
-Fixes become requests that somebody has to approve. In a team of six that's gold. For Simmer it would be one guy approving himself.
-Prices go by ad spend, and there are 14 days to try it without a card.
-+ Good at the "why did it drop?" question
-+ Proper approvals for teams
-- You need to look up your price with a slider
-- Made for people whose job title includes PPC
-overall: Overall, for accounts where more than two people have the password.
+best: Investigating changes in accounts managed by a team
+Optmyzr is a PPC management platform for Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Ads. It includes audits, reports, budget tools, rules and AI assistance.
+It's particularly relevant for step 4. Its AI connection compares periods, breaks down a metric and reads the account's change history. If several people edit campaigns, you can check what happened before a decline. Suggested corrections become change requests that a person reviews. Pricing depends on monthly ad spend, and yearly billing reduces it by 30%. The 14-day trial doesn't require a credit card.
+* **PPC Investigator:** shows which factors influenced a metric.
+* **Account audits:** apply reusable checks and templates.
+* **Change requests:** separate a recommendation from its approval.
++ **Strong explanation of changes:** connects results with account history.
++ **Suitable for teams:** proposals can be reviewed before use.
+- **No simple starting price:** you need to select an ad spend level.
+- **Large feature set:** occasional users may find it difficult to learn.
+overall: Optmyzr is a strong choice when multiple people manage a complex account. Small businesses usually need fewer features and a clearer entry price.
 :::
 
-## Fixes and double checks
+## Tools for verification and implementation
+
+Use these free products to confirm findings, apply large corrections and examine the website.
 
 ::: tool googleads
-best: Seeing it with your own eyes
-how: Search terms, conversion summary, auto-apply, in that order
-Google Ads has every number that the others are reading. For the places I've named above, the screens are fine and they're free.
-There's Ask Advisor too, an AI helper that's still in beta. It's handy for "where do I find...". For "should I spend more?", remember who you're asking.
-+ Nothing to connect
-+ All the settings, including the ones tools can't see
-- Its advice leans toward more
-- You can click for an hour without getting anywhere
-overall: Overall, do at least part 1 in here. It sticks better.
+best: Verifying every important finding at the source
+Google Ads is both the account you're auditing and the final reference for its data. It contains search terms, conversion settings, change history, recommendations and policy status. An AI helper called Ask Advisor is available in beta for questions and navigation.
+Even if you use another product, open the conversion summary, search terms and auto-apply settings yourself. This shows whether the connector has read the correct account and period. Treat Google's recommendations as options. Several of them involve broader targeting or higher budgets, and they may not reflect your margins.
+* **Conversion summary:** shows primary actions and recent activity.
+* **Change history:** records edits for up to two years.
+* **Recommendations:** identifies setup changes and automated actions.
++ **Complete account settings:** some options aren't available through connectors.
++ **No extra cost:** every advertiser can use it.
+- **Time-consuming:** information is spread across many screens.
+- **Google's perspective:** recommendations don't include your business costs.
+overall: Use Google Ads to confirm every important finding. For repeated audits, an automated tool saves time.
 :::
 
 ::: tool googleadseditor
-best: Fixing 60 things without 60 clicks
-how: Having the AI write a spreadsheet, and importing it as proposed changes
-If your list includes "change the link on 60 ads", don't do that in a chat and please don't do it by hand. In Google Ads Editor you import the file, see old next to new, and post it when it looks right.
-Until you post, nothing has changed. So it's a safe place to look at a fix the size of a phone book.
-+ Free
-+ Great for big, boring repairs
-- It's a program you install, with a learning curve
-- Finds errors, not bad ideas
-overall: Overall, the toolbox for after the audit.
+best: Reviewing and applying large numbers of corrections
+Google Ads Editor is a free desktop application for editing campaigns offline. You download one or more accounts, make individual or bulk changes, check for errors and then post them. It's suitable for agencies and advertisers with many campaigns.
+Its role begins after the fix list is approved. If an audit finds 60 outdated URLs, an AI assistant can prepare a file for import, and Editor shows the proposed changes before you post them. Download the latest account version first so that you don't overwrite recent work. Editor finds technical errors, but it won't tell you whether a new bid or keyword is a good decision.
+* **Bulk editing:** changes URLs, bids, keywords and ad text together.
+* **Import files:** accepts prepared spreadsheets.
+* **Error check:** identifies invalid entries before upload.
++ **Efficient for large corrections:** avoids repetitive work in the browser.
++ **Clear review stage:** proposed changes aren't live.
+- **Installation required:** it's a separate desktop program.
+- **No strategic audit:** you need to know what should change.
+overall: Google Ads Editor is the best option for implementing a long, approved fix list. It isn't a tool for discovering why performance is weak.
 :::
 
 ::: tool clarity
-best: The part of the audit that isn't in Google Ads
-how: Five recordings of people on phones who didn't fill in the form
-Clarity records what visitors do on your site and makes heatmaps, and Microsoft gives it away. If 200 people clicked and 6 filled in the form, this is where you'll see the other 194 giving up.
-It's also a mood killer. Watching a stranger tap a button four times that isn't a button hurts a little.
-+ Free, and there's no bigger plan to sell you
-+ Finds problems that no ads tool can
-- Starts recording on the day you install it, not before
-- You'll have to mention it in your privacy notice
-overall: Overall, install it today, even if the audit is next month.
+best: Finding landing page problems that ad reports can't show
+Microsoft Clarity is a free behavior analytics tool for websites and apps. It records sessions, creates heatmaps and summarizes patterns with AI. It has no traffic limit.
+It supports step 5 when many people click but few complete a form or purchase. Filter for mobile visitors on the landing page and look for repeated clicks, short scroll depth or buttons that don't respond. Install it before the audit if possible, because it can only record new visits. You also need to update your privacy information and, depending on the country, obtain consent.
+* **Session recordings:** show how individual visitors use a page.
+* **Heatmaps:** display clicks and scroll depth.
+* **Rage and dead clicks:** highlight elements that cause problems.
++ **Explains behavior after the click:** complements Google Ads data.
++ **No paid tier:** all features are included.
+- **No historical data:** recording starts after installation.
+- **No ad optimization:** it doesn't evaluate keywords or bids.
+overall: Clarity is a valuable addition if your account receives clicks but few conversions. Use it with, not instead of, a Google Ads audit tool.
 :::
 
-## Which one would I start with?
+## Which audit tool should you use?
 
-- **You want it free and today:** **TrueClicks** plus the **Google Ads** screens.
-- **You'd rather ask questions than read reports:** **groas** for Google only, **Punchy Mango** if you've got other platforms and can handle search terms yourself.
-- **You find things and never fix them:** **Opteo**.
-- **You do this for clients:** **Adalysis**, or **Optmyzr** if several people touch the accounts.
-- **People click and don't call:** **Clarity**, before anything else.
+- **For a free full check:** start with TrueClicks and verify the results in Google Ads.
+- **For an audit in a chat:** choose groas for detailed Google work or NotFair if you want to follow up on changes.
+- **For several ad platforms:** use Punchy Mango for errors and approvals, with a separate source for search terms.
+- **For regular client work:** compare Adalysis and Optmyzr. Adalysis publishes a simpler starting price, while Optmyzr offers stronger team workflows.
+- **For a weak landing page:** add Clarity before changing keywords or bids.
 
-If you haven't connected your account to an AI yet, [how to run Google Ads with Claude](/blog/how-to-run-google-ads-with-claude) has the setup.
+## FAQ
 
-My guess is that the "find 40 problems" part becomes worthless pretty soon, because everyone can do it for free. What stays valuable is somebody who says "these three, in this order, and leave the rest."
+### How long does a Google Ads audit with AI take?
 
-That can be you. You've got the piece of paper with the 19 on it, and none of the tools do.
+Plan two to four hours for the first audit of a small account. Most of that time goes into checking conversions, search terms and landing pages. Later audits are faster because the business information, prompts and earlier decisions already exist.
+
+### How often should I audit Google Ads?
+
+A full audit every three months is suitable for many accounts. Check conversions, spend, search terms and disapproved ads more often, usually once a week.
+
+### Can ChatGPT audit a Google Ads account without a connector?
+
+Yes, if you export reports and upload them. Include campaigns, search terms, conversion actions and change history, and remove personal data. ChatGPT won't see settings that aren't in the files, so its answer will be incomplete.
+
+### Is an AI audit accurate?
+
+It can identify patterns quickly, but it may misunderstand your goals or treat incorrect conversion data as reliable. Fixed rule checks are more consistent than calculations by a chat model. Confirm each important finding in Google Ads before making a change.
+
+### Should I let AI apply the audit recommendations?
+
+Begin with read-only access and approve changes individually. Automatic actions can be appropriate for narrow, reversible tasks once you've checked the rule over several weeks. Budgets, bidding, conversion settings and broad negative keywords should continue to need human review.

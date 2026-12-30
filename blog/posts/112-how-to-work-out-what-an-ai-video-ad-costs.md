@@ -3,322 +3,377 @@ title: How to work out what an AI video ad costs
 keyword: ai video ad cost
 kind: How to
 live: 2027-02-01T03:46:00Z
-desc: Work out what an AI video ad costs before you pay. One formula, a worked example with real prices, the costs people forget, and 12 tools sorted by how they bill.
+desc: Calculate what an AI video ad costs with one formula, a worked example, a list of hidden costs and 12 tools compared by how they charge.
 ---
-My grandmother could tell you what a cake costs. Flour, eggs, butter, a bit of gas for the oven. She'd do it in her head, to the cent, while you were eating it.
+The price of an AI video tool rarely tells you the price of an ad. Plans are sold by credits, and each model, resolution and clip length uses a different amount. Failed attempts also cost money, even though they never appear in the finished video.
 
-Ask somebody what their AI video ad cost, and they'll say "well, I've got a plan". That's not an answer! That's like saying the cake cost "a supermarket".
+You can still estimate the cost before you subscribe. You need the length of the ad, a realistic number of attempts and the price of one second of video.
 
-I think you should know the number. Not because AI video is expensive, since it mostly isn't. But if you know that one ad costs you $3, you'll happily make five and throw away four. And if it's $40, you'll think a bit longer about the script. Both are good. Not knowing is the bad one.
+This guide explains the calculation in seven steps and applies it to a 15-second product ad. It then compares 12 tools by the way they charge. All prices are normal monthly prices from the companies' websites in December 2026, without temporary discounts.
 
-So here's the recipe. It's one line of math, six ingredients, an example from start to finish, and then 12 tools sorted by how they send you the bill. You'll need a calculator, or a grandmother.
+## The formula for AI video ad costs
 
-## The recipe
+**Generation cost = seconds in the ad x attempts per shot x price per second**
 
-One finished ad costs:
+**Total cost = generation cost + images, voice and sound + editing + your time**
 
-**(seconds of video x tries x price per second) + pictures + voice + sound + a share of the monthly plan + your time**
+As a rough guide, a 15-second ad made from AI clips costs between $0 and $20 in tool usage. With an AI presenter, it can be less, because one attempt often covers the entire script. A video with a real creator usually costs $100 or more.
 
-That's all. The rest of this post is about finding the numbers, because the tools don't hand them to you.
+## What you need before you start
 
-If somebody asks you for a quick answer: a 15-second ad made of a few AI clips is somewhere between nothing and $20 in tools. A real person in it brings you to $100 and more. The big difference isn't the tool. It's how many tries you need.
+- **A short script or shot list:** without it, you can't estimate the number of seconds.
+- **The price page of the tool:** look for the monthly price, included credits and credits per clip.
+- **The model you want to use:** costs within one tool can differ by a factor of eight.
+- **The number of ads you make each month:** this determines whether a subscription is worthwhile.
 
-## The cake: a changing robe for cold swimmers
+The example in this guide is a 15-second ad for a $49 hooded towel. It has three five-second shots: a person leaving the water, a close-up of the towel and a relaxed final scene. One voice line and background sound are added.
 
-I need a product, so let's sell a changing robe. You know, those huge towels with a hood that people wear on a beach at 7 in the morning, when they've been in cold water and want everybody to know. $49.
+## Step 1: Count the seconds you'll generate
 
-The ad is 15 seconds. Three shots of five seconds each:
+Multiply the finished length by the expected attempts. Three attempts per shot are a sensible starting point. Plan more if hands hold the product, if text has to remain readable or if a person performs several actions.
 
-1. Feet running out of grey water.
-2. The robe goes over a wet head.
-3. A steaming cup, a happy face inside a hood.
+For the example:
 
-Plus one voice line and the sound of waves.
+3 shots x 5 seconds x 3 attempts = **45 seconds**
 
-## Step 1: count the seconds you'll *make*
+This figure is more useful than the 15 seconds in the final ad. Write down how many attempts you actually need for the first two or three projects, then replace the estimate with your own average.
 
-It's not 15. That's the mistake that everybody makes, me too.
+## Step 2: Convert credits into a price per second
 
-You make each shot more than once. In the first one, there's an extra foot. In the second, the robe turns into a curtain. I plan three tries for each shot, and more if hands touch the product.
+Use two calculations:
 
-3 shots x 5 seconds x 3 tries = **45 seconds**
+1. **Price per credit:** monthly price divided by included credits.
+2. **Price per second:** price per credit multiplied by credits per second.
 
-So that's the real size of your cake. Write it down, because everything else gets multiplied with it.
+Runway Standard costs $15 and includes 625 credits, so one credit costs 2.4 cents. According to Runway, those credits produce 52 seconds with Gen-4.5. That equals 12 credits, or about $0.29, per second.
 
-## Step 2: turn credits into cents
+45 seconds x $0.29 = **about $13**
 
-Credits are like casino chips. They're there so that you forget it's money. Changing them back takes two steps:
+If the price page doesn't list credits per second, open the generator on a free account. Select the model, length and resolution. Many tools display the credit cost next to the button before you start.
 
-1. **Price of the plan, divided by its credits.** Runway Standard is $15 for 625 credits, so 2.4 cents each.
-2. **Times the credits for one second.** Runway says that those 625 credits are 52 seconds of its Gen-4.5 model. So one second is 12 credits, or about 29 cents.
+## Step 3: Add images, voice and sound
 
-45 seconds x $0.29 = **about $13**.
+These items usually cost much less than video, but some require a separate subscription:
 
-Do it with the *normal* monthly price, and not with the one that has a red line through it. And do it for the model you'll really use. One plan can give you ten times more seconds with a small model than with the famous one.
+- **Starting images:** a generated product scene often costs between 2 and 10 cents.
+- **Voiceover:** a 15-second script contains about 40 words. It costs a few cents with a usage-based service.
+- **Sound:** some video models generate audio with the clip. Otherwise, add a sound effect or music track.
+- **Captions and editing:** a free editor may be sufficient, although some effects require a paid plan.
 
-If the price page doesn't say how many credits a second takes, sign up for free, choose the model, and look at the button before you press it. It nearly always says it there.
+For the example, $1 is a cautious allowance for the starting images, voice and sound.
 
-## Step 3: add the small things
+## Step 4: Check for hidden costs
 
-They're really small, but you'll want them in the list:
+- **Watermarks:** if a free plan adds a logo, calculate with the first plan that removes it.
+- **Commercial rights:** an ad is commercial use. Some free plans only allow personal projects.
+- **Expired credits:** if you make one ad on a $29 plan and unused credits expire, that ad effectively costs $29.
+- **Annual billing:** a price shown as $14 a month may require one payment of $168.
+- **Resolution:** 1080p can cost several times as much as 720p.
+- **Model access:** the cheapest plan may exclude the model shown in the advertising.
+- **Introductory prices:** use the renewal price if you plan to stay for more than one month.
 
-- **Pictures.** Many clips start from a picture. A few cents each.
-- **Voice.** One line for 15 seconds is around 40 words. Cents, or part of a small plan.
-- **Sound.** Waves, steps, a cup on a stone. Cents again. Some video models make sound together with the clip.
-- **Captions and cutting.** Free in several apps.
+## Step 5: Include your working time
 
-For the robe, I'd write down one dollar for all of that, and I'd probably be too high.
+Record the time spent on the script, generation, selection and editing. If a first ad takes two hours and you value your time at $30 an hour, labor adds $60. That's much more than the generation cost.
 
-## Step 4: find the hidden eggs
+A more expensive tool can therefore be cheaper overall if it creates captions, voice and the final edit in one process. The comparison should include repeated work, because later versions are often faster.
 
-Now the costs that aren't on the first page:
+## Step 6: Calculate two prices per ad
 
-- **The watermark.** If the free plan leaves a logo, then "free" means "the price of the next plan".
-- **The license.** Some free plans don't allow commercial use, and an ad is commercial. Look for that word.
-- **Credits that go away.** With a lot of plans, what you don't use is gone at the end of the month. If you make one ad a month on a $29 plan, that ad costs $29.
-- **Yearly plans shown as monthly.** "$14 a month" can be one payment of $168.
-- **Bigger pictures.** 1080p can cost much more than 720p. For a test on a phone, 720p is fine.
+Subscriptions need two calculations:
 
-The third one is the biggest egg of all. A plan's only cheap if you eat the whole cake.
+- **At full use:** the cost if you use all included credits.
+- **At your actual volume:** the monthly price divided by the number of ads you publish.
 
-## Step 5: put a price on your evening
+Suppose a $30 plan covers five ads. At full use, each costs $6. If you make two a month, each costs $15. Pay-as-you-go may then be cheaper even if its price per second is higher.
 
-Nobody does this, so I'll be annoying about it.
+::: prompt Calculate my AI video ad cost
+Calculate the cost of an AI video ad before I subscribe.
 
-You'll need maybe two hours for your first ad. If your time is worth $30 an hour to you, that's $60, and suddenly the difference between a $3 tool and a $13 tool is a joke. A tool that costs $10 more and saves you an hour is the cheap one.
+Ad: [length] seconds with [number] shots
+Attempts per shot: [number]
+Tool and plan: [name, normal monthly price, included credits]
+Model: [name, resolution, credits or price per second]
+Extra costs: [images, voice, music, editing]
+Ads per month: [number]
+My hourly rate: [amount]
 
-It gets better, though. The third ad takes you 40 minutes.
+Show each calculation:
+1. total seconds generated
+2. price per second
+3. tool cost for one ad at full use
+4. tool cost at my actual monthly volume
+5. total including my time
 
-## Step 6: compare it with what the ad will spend
-
-And that's the number that puts everything in its place. If you run the robe ad for $20 a day, two weeks are $280. The video was $5 or $15.
-
-So don't save on the wrong end. Two dollars more for a clip where the robe doesn't look like a curtain are the best two dollars in the whole budget.
-
-::: prompt Work out what my video ad will cost
-I want to make a video ad with AI. Work out what it costs before I pay for anything.
-
-The ad: 15 seconds, 3 shots of 5 seconds, one voice line of 40 words, wave sounds. For a $49 changing robe.
-Tries: 3 for each shot.
-Tool and plan: [name, monthly price, credits in the plan]
-Model: [name, credits or price per second, resolution]
-How many ads I'll make each month: [number]
-
-Show me the math in simple steps:
-1. seconds I'll really make
-2. price per second in dollars
-3. price for one finished ad, if I use the whole plan
-4. price for one finished ad, if I only make the number of ads I wrote above
-If a number is missing, ask me. Don't guess any prices.
+If a figure is missing, ask me. Don't estimate a price without saying so.
 :::
 
-Numbers 3 and 4 are the interesting ones. The first is what the company would like you to see. The second is your life.
+## Step 7: Compare production cost with media spend
 
-## The same robe, in seven kitchens
+If the example ad runs at $20 a day for two weeks, media spend is $280. A difference of $5 or $10 in production matters less than whether the product is shown clearly. For a $30 campaign, the same difference is significant.
 
-Here are the 45 seconds with numbers from the companies' own pages (end of December 2026, normal monthly prices, rounded):
+Decide how many ads the budget can test before you produce them. Ten versions aren't useful if there's only enough spend to give two of them a fair number of clicks.
 
-- **Google Flow:** $0, if you spread it over three days
-- **HeyGen:** under $2 of a $29 plan, with its own simple model
-- **WaveSpeedAI:** $2.25 with HappyWan, $3.60 with Seedance 2.6 Flash, $17 with the full Seedance 2.6
-- **Punchy Mango:** $2.70 with its cheapest model
-- **Hailuo:** about $5 of a $15 plan, at 768p
-- **Runway:** about $13 of a $15 plan, with Gen-4.5
-- **Creatify:** about $19 with Kling 4.0, so more than one month of the small plan
+## The example ad compared across seven tools
 
-Look at WaveSpeedAI for a second. Same shop, same 45 seconds, and one's almost eight times the price of the other. **The model matters more than the tool.** If you only remember one thing from here, take that one. (And the eggs.)
+These figures cover 45 seconds of generated video, without voice, editing or working time.
 
-These numbers aren't from a race. I've read the price pages and done the math, and I haven't made the robe ad in seven places.
+| Tool and model | Calculation | Generation cost |
+|---|---|---|
+| Google Flow, fast model at 720p | 135 credits, spread over three days | $0 |
+| HeyGen, HeyGen Video at 768p | 9 clips x 4 credits | About $1.74 of a $29 plan |
+| WaveSpeedAI, HappyWan | 45 x $0.05 | $2.25 |
+| Punchy Mango, lowest-cost model | 9 clips x $0.30 | $2.70 |
+| Hailuo, 768p | 45 x about $0.105 | About $4.70 of a $14.99 plan |
+| Runway, Gen-4.5 | 45 x about $0.29 | About $13 of a $15 plan |
+| Creatify, Kling 4.0 | 9 clips x about $2.14 | About $19, above the $15 plan |
 
-## 12 tools, sorted by how they bill you
+The model often matters more than the provider. On WaveSpeedAI, the same 45 seconds cost $2.25 with HappyWan and $17.10 with the full Seedance 2.6 model.
+
+## How to reduce the cost
+
+1. **Test at low resolution:** generate the final version at higher quality only after the movement works.
+2. **Start with an image:** an approved first frame reduces unusable attempts.
+3. **Use shorter shots:** two controlled five-second clips are often easier to repeat than one long scene.
+4. **Film one shot yourself:** a phone recording of the real product reduces generation cost and improves accuracy.
+
+Common mistakes are comparing plans with different resolutions, ignoring failed attempts and paying for two subscriptions that include the same editor. Repeat the calculation when a tool changes its credit table.
+
+## 12 tools and how they charge
+
+The selection covers free allowances, credit plans, usage-based prices, a voice service and a creator service.
 
 ::: names
 :::
 
-### Free, up to a point
+| Tool | Best for | Starting price | Billing unit |
+|---|---|---|---|
+| Google Flow | Learning and tests | Free | Daily credits |
+| CapCut | Editing | Free | Monthly plan and credits |
+| Runway | Clearly stated output | $15 a month | Monthly credits |
+| Hailuo AI | Many simple clips | $14.99 a month | Monthly credits |
+| Kling AI | Realistic motion | $10 a month | Monthly credits |
+| Higgsfield | Several current models | $19 a month | Monthly credits |
+| HeyGen | Presenters and clips | $29 a month | Monthly credits |
+| Creatify | Complete presenter ads | $15 a month | Monthly credits |
+| WaveSpeedAI | Exact usage costs | Pay per use | Seconds |
+| Punchy Mango | Occasional ads in a chat | Free, then $29 a month | Price per creation |
+| ElevenLabs | Voiceover | Free, $6 for commercial use | Monthly credits |
+| Icon | Real people | $1,000 for six ads | Finished ads |
+
+## Tools with a useful free option
+
+These two let you test the process or complete the edit without another subscription.
 
 ::: tool flow
-best: Paying with patience
-how: Three clips every evening, for three evenings
-With Google Flow you get 50 credits a day. The fast model takes 3 credits a second in 720p. So a five-second clip is 15, and you get three of them each day. The nine clips for the robe are done by Wednesday if you begin on Monday.
-**Your formula:** seconds x 3 credits, divided by 50. That's the number of days.
-If you can't wait, $4.99 a month brings 200 more credits.
-+ The math is easy, because it says the price per second
-+ $0 is a good price for learning
-- Your patience is part of the price
-- Slow if you need lots of tries
-overall: Overall, the best place to find out how many tries *you* need.
+best: Finding out how many attempts you need without paying
+Google Flow is Google's creative studio for images and videos. It creates clips with models such as Gemini Omni and Veo, supports starting images and generates audio. It's suitable for testing scenes, although it doesn't include a dedicated ad builder.
+Free users receive 50 credits a day. The fast model uses 3 credits per second at 720p, so a five-second clip costs 15 and three clips fit into one day. The example's nine attempts therefore take three days without a charge. If you need results sooner, Google AI Plus adds 200 monthly credits for $4.99. Your calculation is seconds multiplied by 3, divided by the credits available.
+* **Credit rate by second:** makes a cost estimate simple.
+* **Low-resolution drafts:** 360p uses 1 credit per second.
+* **Image to video:** starts from an approved product scene.
++ **Repeated free allowance:** you can learn over several days.
++ **Sound included:** suitable models create audio with the clip.
+- **Time replaces cost:** daily limits slow down a project.
+- **No credit savings:** unused daily credits expire.
+overall: Google Flow is the best place to measure your own average number of attempts. For an urgent ad, use a paid plan or a usage-based service.
 :::
 
 ::: tool capcut
-best: Making the cutting part cost nothing
-how: Three clips, one voice line, waves, done
-Every recipe needs an oven. CapCut puts the clips together, adds captions and the price, and Free is enough for it.
-Pro is $19.99 a month, and has 1,200 credits for AI things. If you already pay for that, check what you can make with it before you buy a second plan. A lot of people pay twice.
-**Your formula:** zero, unless you use the AI part.
-+ Takes the editing off your bill
-+ Runs on your phone
-- The best AI bits belong to Pro
-- It's easy to add a paid effect without noticing
-overall: Overall, put a zero in your list and move on.
+best: Keeping editing costs low
+CapCut is a photo and video editor for web, desktop and mobile. It covers cutting, captions, templates, voice and AI generation. Beginners can assemble a social video with the free tools, while Pro and Ultra add premium features and credits.
+In this calculation, CapCut can reduce editing to $0. Import the selected clips, add captions, sound and the final offer, then export. If you want to generate video too, Pro costs $19.99 and includes 1,200 credits. CapCut states that they cover up to 240 seconds at 720p with Seedance 2.0 Mini, or about $0.08 per second. Check the price after signing in, because the public page describes its figures as a reference.
+* **Timeline editor:** combines AI clips with your own footage.
+* **Automatic captions:** transcribe and style speech.
+* **AI models:** create images and video in the same project.
++ **Free basic editing:** no second editor is needed for simple ads.
++ **Clear seconds on paid plans:** examples are shown for a specific model.
+- **Premium elements:** one paid effect can require Pro at export.
+- **Final price depends on the account:** region and offers can change it.
+overall: CapCut is a good default editor when you want to control production costs. Don't buy Pro until you know which paid feature you need.
 :::
 
-### Credits every month
+## Monthly credit plans
+
+These plans are economical when you use most of the allowance. Calculate the cost of your chosen model before you compare monthly prices.
 
 ::: tool runway
-best: A price page you can calculate with
-how: One robe ad a month, and not two
-I've used Runway for the example above because it tells you the seconds. 52 of them with Gen-4.5 on the $15 plan. For our 45 that just fits, with nothing left over for a bad day.
-**Your formula:** 29 cents x seconds. And if you make only one ad a month, $15 flat.
-Free gives you 125 credits, but only once. Good for one look.
-+ Seconds are written down
-+ Different models for drafts and for the final
-- Only one ad fits into the small plan
-- Pro is $35, so the second ad is expensive
-overall: Overall, fair, and tight. Do your drafts with a smaller model.
+best: Estimating output before subscribing
+Runway is a video and image generation platform for marketers, creative teams and filmmakers. It offers its own models and third-party models, along with video editing, audio and ad creation. Paid plans remove watermarks.
+Its price page converts credits into seconds, which makes step 2 easier. Standard costs $15 and covers 52 seconds with Gen-4.5 or 104 with Gen-4 Turbo. The 45 seconds in the example almost use the entire Gen-4.5 allowance. A better approach is to create drafts with Turbo and only the selected shots with Gen-4.5. If one project needs more credits, you can't buy a top-up on Standard and would have to move to Pro.
+* **Output examples:** list seconds for several models.
+* **Reference images:** guide the look of a product.
+* **Audio tools:** create voice, music and effects from the same credits.
++ **Transparent estimate:** few extra calculations are needed.
++ **Draft and final models:** you can reserve credits for the best shots.
+- **One example ad per month:** Standard has little spare capacity.
+- **Credits don't roll over on Standard:** unused value is lost.
+overall: Runway suits people who need creative control and one or two short projects a month. High-volume testing requires a larger plan or a cheaper model.
 :::
 
 ::: tool hailuo
-best: Lots of seconds for a small plan
-how: All nine clips in 768p, and the best three again in 2K
-Hailuo writes it on the plan: $14.99, 1,000 credits, roughly 143 seconds in 768p or 84 in 2K. That's 10 cents or 18 cents a second. So the robe fits in there three times.
-Careful, there are even lower prices per second on the page. They belong to the yearly plan.
-**Your formula:** 10 cents x seconds for tries, 18 cents for the good ones.
-+ Around three ads in the small plan
-+ You see seconds before you buy
-- No logo-free videos without paying
-- You're choosing one family of models
-overall: Overall, a lot of cake for $15.
+best: Generating many product shots on a small monthly plan
+Hailuo AI is the video application for MiniMax models. It creates video from text, images and other references and also offers image generation. It's a practical option for people who need individual clips and don't require an advertising workflow.
+Standard costs $14.99 for 1,000 credits. Hailuo estimates about 143 seconds at 768p or 84 seconds at 2K. That's roughly $0.10 or $0.18 per second. The example uses less than a third of the 768p allowance, so you could make about three similar ads. Use the lower resolution for drafts and generate only the final clips at 2K. The yearly plan is cheaper per second but requires a longer commitment.
+* **768p and 2K output:** supports different draft and final settings.
+* **Reference material:** guides a person, product or style.
+* **Image creation:** prepares a starting frame.
++ **Large monthly output:** suitable for several attempts.
++ **Seconds shown with the plan:** the value is easy to compare.
+- **Mainly one model family:** you can't compare many providers.
+- **No ad editing workflow:** voice, captions and offer need another tool.
+overall: Hailuo AI offers good value for several short clips a month. It isn't the best choice for one ad every few months.
 :::
 
 ::: tool kling
-best: Practicing the "look at the button" trick
-how: One clip, then counting what's gone
-Kling makes some of the prettiest water, and we've got a lot of water. Standard is listed at $10 a month with 660 credits, with commercial use and without the watermark. The first month is usually cheaper, so look at the small text under it to see what comes after.
-Its plan table tells you about credits, but not clearly how many seconds you'll get. So make one clip, look at the credits, and do the math from there.
-**Your formula:** 1.5 cents x the credits on the button x number of clips.
-+ Small first step
-+ Paid plans are okay for ads
-- You need to test to know the price
-- First-month offers hide the normal price
-overall: Overall, great clips, and some homework.
+best: Short scenes where realistic movement is important
+Kling AI is a video and image generation platform with text, image and multi-shot controls. It can create people, product scenes and video with sound. The service is used by creators, marketers and film teams.
+Standard is listed at $10 a month and includes 660 credits, or about 1.5 cents per credit. The plan information doesn't clearly convert those credits into seconds for every setting. Enter the model, duration and resolution in the generator and note the displayed cost before you start. Then multiply it by the number of attempts. Use the regular monthly price in the calculation, because first-month offers are common. Paid membership allows commercial use and removes the watermark.
+* **Text and image input:** starts from a prompt or product picture.
+* **Multi-shot generation:** creates connected scenes.
+* **Generated audio:** includes speech and sound with suitable models.
++ **Low entry price:** Standard is suitable for an initial project.
++ **Commercial use on paid plans:** the output can be used in ads.
+- **Unclear output per plan:** you need to check settings individually.
+- **Promotional pricing:** the first payment may not match the renewal.
+overall: Kling AI is worth testing for scenes with visible action. Runway or Hailuo is easier if you need a cost estimate before signing up.
 :::
 
 ::: tool higgsfield
-best: Learning why "from $19" isn't the whole story
-how: Checking first if my model's in the plan
-$19 a month gets you 270 credits, so 7 cents for each credit. But Starter only has selected models. If you want one that isn't included, your real price is Plus: $59 with 1,200 credits.
-That's a cost people see too late. They buy the plan for a model they saw in an ad, and it lives one floor higher.
-**Your formula:** find the model, find the *plan* it's in, then divide.
-+ A huge choice of models, all in one shop
-+ Credits get cheaper on Plus (5 cents)
-- The small plan can be the wrong plan
-- Lots of offers on one page
-overall: Overall, fine, if you read before you click.
+best: Access to several video models under one subscription
+Higgsfield is an AI creative suite with many image and video models, camera presets and tools for product marketing. It adds new models quickly and also works through Claude and ChatGPT. It suits creators who choose different models for different scenes.
+The entry price needs careful checking. Starter costs $19 a month and includes 270 credits, or about 7 cents each, but only selected models. Plus costs $59 for 1,200 credits, which lowers the credit price to about 5 cents. Find the required model first, confirm which plan includes it and check the credits for your clip. If the model isn't in Starter, calculate with $59 from the beginning.
+* **Model library:** compares several video systems.
+* **Camera presets:** apply movements without a detailed prompt.
+* **Marketing tools:** create versions from product images.
++ **Flexible model choice:** useful for mixed creative projects.
++ **Lower credit price on Plus:** regular users get more value.
+- **Limited Starter plan:** current premium models may be excluded.
+- **Unused credits expire:** irregular use raises the effective cost.
+overall: Higgsfield is suitable for frequent creators who use several models. For one inexpensive clip, a pay-per-use service is easier to calculate.
 :::
 
 ::: tool heygen
-best: Talking videos, and simple clips in the same plan
-how: A swimmer who explains why hoods matter
-Look at the difference within one plan. On Creator ($29, 600 credits) a five-second clip with HeyGen's own video model takes 4 credits. With Seedance 2.6 it takes 25. So you get 150 clips or 24.
-For the robe that's $1.74 or almost $11 for the same number of tries.
-**Your formula:** 4.8 cents x the credits for each clip x clips.
-Free videos are for personal use, by its terms, so don't count on $0.
-+ Clear credits for each model
-+ Presenter and clips from one plan
-- Too much for only one ad a month
-- The best models eat the credits
-overall: Overall, good value if you make several each month.
+best: Combining presenter videos and generated scenes
+HeyGen creates videos with AI avatars and also provides its own and third-party video models. It includes a studio, translations, voices and an agent that can build a video from a description. Its main users are marketing, training and communication teams.
+Creator costs $29 a month with 600 credits. HeyGen lists credits per clip, so two models can be compared directly. A five-second HeyGen Video clip at 768p uses 4 credits, while one with Seedance 2.6 at 720p uses 25. For the example's nine clips, that means $1.74 or about $10.90 in credit value. Calculate with the full $29 if this is your only project that month. Unused credits roll over for one month.
+* **Avatar videos:** turn a script into a presenter clip.
+* **Model table:** shows clips available per month.
+* **Studio editor:** combines scenes, text and voice.
++ **Clear model costs:** the price page includes output examples.
++ **Two production styles:** presenters and product scenes use one plan.
+- **High price for one ad:** the full fee applies even with low use.
+- **Free plan isn't a production option:** videos have a watermark and limits.
+overall: HeyGen is good value if you regularly make presenter ads and additional scenes. A single product clip costs less with usage-based billing.
 :::
-
-### By the finished thing
 
 ::: tool creatify
-best: Counting in ads and not in seconds
-how: A presenter version, because it's cheaper here than the waves
-Creatify has a table called "what a month of credits makes", and I'd like to shake somebody's hand for that. On the $15 plan it's seven clips of five seconds with Kling 4.0, or 11 presenter videos of 15 seconds.
-So one clip is about $2.14, and one whole presenter video is $1.36! For our nine clips it's the wrong tool, and for somebody who talks it's a good one.
-**Your formula:** $15 divided by the number in the table.
-+ They've done the math for you
-+ It also launches the ad
-- Three tries for each shot don't fit in the small plan
-- One video at a time
-overall: Overall, use it for what's cheap in it.
+best: Calculating by finished presenter ad
+Creatify is an advertising platform that turns product links, scripts and images into video ads. It includes AI actors, templates, editing and campaign publishing. It addresses online stores and agencies that produce ads regularly.
+Its price page states what the monthly credits produce. Standard costs $15 and covers eleven 15-second avatar videos, or $1.36 each. The same plan covers only seven five-second Kling 4.0 clips, or $2.14 each. The better value therefore depends on the format. For the example with three attempts per scene, Standard isn't enough. If you can explain the product with an actor, one 15-second avatar video is much cheaper.
+* **Output table:** converts plans into videos and images.
+* **Product link input:** prepares script and visual material.
+* **Ad templates:** complete the edit with less manual work.
++ **Price per finished format:** easy to use in an advertising budget.
++ **Low-cost presenter ads:** suitable for testing several scripts.
+- **Generated scenes are more expensive:** several attempts exceed Standard.
+- **One generation at a time:** the smallest plan slows larger batches.
+overall: Creatify is economical when a presenter carries the ad. For several cinematic product shots, choose a general video model.
 :::
 
-### Pay for what you make
+## Pay-as-you-go tools
+
+Usage-based prices avoid unused subscription credits. They're often better for occasional projects.
 
 ::: tool wavespeed
-best: Knowing the price per second
-how: Tries with HappyWan, the final with something bigger
-WaveSpeedAI is mostly for developers, but it's got a page where you can click, too. Each model has a price per second. HappyWan is $0.05, Seedance 2.6 Flash $0.08, and the full Seedance 2.6 $0.38.
-No plan, so there's no unused cake in the fridge.
-**Your formula:** seconds x price. That's really all of it.
-+ The simplest bill on this list
-+ Cheap tries, expensive final, same place
-- Looks like a tool for programmers
-- No help with the ad itself
-overall: Overall, for people who like clear numbers more than pretty buttons.
+best: Calculating the exact cost by second
+WaveSpeedAI provides more than 1,000 image, video, audio and language models through a website and an API. Developers can integrate the models, while creators can also use them in a browser or desktop app. There's no monthly fee.
+Video prices are listed per second, so step 2 is already done. HappyWan costs $0.05, Seedance 2.6 Flash $0.08 and the full Seedance 2.6 $0.38 at their normal starting rates. The final price can increase with resolution and settings. Generate drafts with an inexpensive model and compare one final version. Failed video tasks are refunded, but an unsuitable result from a completed task still costs money.
+* **Per-second prices:** displayed on the model page.
+* **Model comparison:** gives access to many providers from one balance.
+* **Browser generator:** works without programming.
++ **No subscription:** you pay nothing in a month without production.
++ **Simple budget:** duration and price are the main inputs.
+- **Technical presentation:** the large model list can be difficult for beginners.
+- **No complete ad process:** scripts, captions and campaign setup are separate.
+overall: WaveSpeedAI is the clearest option for people who want to pay only for generated seconds. Choose a presenter or ad platform if you need more guidance.
 :::
 
 ::: tool mango
-best: Hearing the price before each step
-how: "What would nine clips cost with the three cheapest models?"
-In Punchy Mango the sum happens in the chat. You add it to ChatGPT, Claude or Cursor (now Grok Build), ask for a clip, and it says what this one costs. Then you say yes or no. A five-second clip begins at $0.30, a picture at $0.02, a voice line at $0.01.
-For the robe that's $2.70 for the clips and a few cents for the rest. Take a bigger model and it's more. If a clip fails, you get the credit back. If it only looks ugly, you don't, so your tries still count.
-Credit that you buy ($10 is the smallest amount) doesn't run out. The credit that's part of a monthly plan does.
-**Your formula:** ask, and add it up.
-+ No surprise after you've pressed the button
-+ Picture, clip, voice and waves on one bill
-- $10 is the least you can buy
-- Cutting it together costs you time in another app
-overall: Overall, handy if you make one or two ads now and then, and hate math.
+best: Seeing the total before creating an occasional ad
+Punchy Mango adds image, video, voice, music and advertising tools to ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms and is aimed at small teams that want to create and prepare ads in one conversation.
+You can ask for the cost of several models before you generate. A five-second clip starts at $0.30, a picture at $0.02 and a voice line at about $0.01. The nine attempts in the example would cost $2.70 with the lowest-cost model. Failed creations are credited back, while a completed clip you don't like still counts. Purchased credit starts at $10 and doesn't expire, but monthly plan credit does. Final editing requires another program.
+* **Price confirmation:** appears before every creation.
+* **29 AI models:** cover pictures, video and audio.
+* **Campaign setup:** can place the result in a paused ad.
++ **Suitable for irregular use:** purchased credit remains available.
++ **One balance for several elements:** image, voice and clip are easy to add up.
+- **Minimum purchase:** you need to buy at least $10.
+- **No video editor:** cutting and captions add time elsewhere.
+overall: Punchy Mango fits occasional ads that will also be launched from a chat. For large video volumes, compare the per-second price with WaveSpeedAI or Hailuo.
 :::
+
+## Voice and human production
+
+A voice service adds little to the total. A creator service changes the calculation completely, because it includes filming and editing.
 
 ::: tool elevenlabs
-best: Adding a voice without thinking about it
-how: One dry line: "You'll be cold. Then you won't."
-Voice is the salt in this recipe. You need it, and it costs next to nothing. The free plan from ElevenLabs has 10,000 credits, but no commercial license. Starter's $6 a month with 30,000 credits, and there you can use it in ads.
-**Your formula:** $6, divided by the number of ads you make this month.
-If your video tool already has voices, you don't need a second plan.
-+ A tiny part of the total
-+ License from $6
-- Free isn't for ads
-- One more subscription to forget about
-overall: Overall, don't optimize this one. Your time is worth more.
+best: Adding a professional voiceover at a predictable cost
+ElevenLabs creates speech, dubbing, sound effects, music and other media. It offers prepared voices, voice cloning and controls for delivery. Marketers can produce a voiceover without recording it and revise individual lines later.
+The free plan includes 10,000 credits a month but no commercial license. Starter costs $6, provides 30,000 credits and includes commercial use. A short ad script uses only a small part of that allowance. If you make three ads in a month, the voice subscription adds $2 to each. Check first whether your video tool already includes suitable voices or generated speech, because a second subscription may be unnecessary.
+* **Text to speech:** creates several readings of the same script.
+* **Voice cloning:** reproduces your own voice with permission.
+* **Sound and music:** add audio outside the voiceover.
++ **Low cost per ad:** Starter covers many short scripts.
++ **Commercial license from $6:** suitable for paid advertising.
+- **Free plan isn't for ads:** commercial rights are missing.
+- **Additional subscription:** integrated voices may be sufficient.
+overall: ElevenLabs is worthwhile when voice quality matters or you make several ads a month. For one simple clip, start with the voice included in your video tool.
 :::
-
-### By the person
 
 ::: tool icon
-best: Knowing what AI is being compared with
-how: Two real swimmers, really cold
-It's good to have the other price in your head. Icon makes six UGC ads with two real people for $1,000, scripts and editing included. That's $167 for each ad. You pay when you've seen the scripts, and it takes 12 to 16 days.
-**Your formula:** $1,000 divided by six, plus zero evenings.
-That's more than ten times what the clips cost. But a real person who's shaking and laughing under a robe? No model does that yet. And only a real customer can say that they love it.
-+ No tries, no credits, no extra feet
-+ You keep the raw film
-- $1,000 is the smallest order
-- Two weeks, so not for this weekend
-overall: Overall, do the math per *good* ad, and it's not as crazy as it looks.
+best: Comparing AI production with real creator ads
+Icon produces ads filmed by people. Its service covers creator selection, product shipping, scripts, coaching, filming and editing. It's intended for brands that want finished UGC ads without organizing each step themselves.
+Six ads cost $1,000, or about $167 each. The package includes three concepts from each of two creators, unlimited human revisions, raw footage and full usage rights. You review six scripts before payment, and delivery takes 12 to 16 days after the product arrives. The price is higher than AI generation, but it replaces most of your working time and shows the actual product. Check the renewal terms, because the offer is presented as a monthly service.
+* **Managed production:** a creative director coordinates the project.
+* **Script review:** you see all concepts before you're charged.
+* **Raw footage:** allows your team to create additional cuts.
++ **Finished ads:** filming, sound and captions are included.
++ **Real product use:** creators can show fit, size and handling.
++ **Refund offer:** Icon states that dissatisfied customers receive a full refund.
+- **High minimum order:** six ads are too many for some first tests.
+- **Longer production time:** it isn't suitable for an urgent campaign.
+overall: Icon makes sense when authentic demonstrations justify a higher production budget. Use AI clips when you still need to find the right message.
 :::
 
-## Three ways to pay less
+## Which billing model should you choose?
 
-1. **Do your tries small.** Low resolution, cheap model. Only the final one gets the good flour.
-2. **Start from a picture.** If the first frame is right, you need fewer tries. A picture costs cents, and a clip doesn't.
-3. **Film one shot yourself.** Feet on wet stones, that's you, a phone and 20 seconds. It takes a third off the bill, and it's the shot that people believe.
+- **You're learning:** use Google Flow and record how many attempts you need.
+- **You make an ad only occasionally:** choose WaveSpeedAI or Punchy Mango, because unused monthly credits don't affect the calculation.
+- **You make several clips every month:** compare Hailuo and Runway for your preferred quality.
+- **You use AI presenters:** calculate a finished video with Creatify or HeyGen.
+- **You need real customers or demonstrations:** include Icon or another creator service in the comparison.
 
-If you want to see what the tools can do and not only what they charge, I've compared them in [the best AI video ad generators](/blog/best-ai-video-ad-generators).
+For features and output quality beyond price, see our comparison of the [best AI video ad generators](/blog/best-ai-video-ad-generators).
 
-## Which kind of bill suits you?
+## FAQ
 
-- **You're learning:** pay with patience, in **Flow**.
-- **One ad, now and then:** pay for what you use, with **WaveSpeedAI** or **Punchy Mango**.
-- **Three ads a month:** a small plan with many seconds, like **Hailuo**.
-- **People who talk:** **Creatify** or **HeyGen**, because the presenter is the cheap part there.
-- **You need a real swimmer:** **Icon**, or a friend, some hot tea and an apology.
+### How much does a 30-second AI video ad cost?
 
-These prices will be wrong at some point, and I'd guess that they'll be too high. Seconds keep getting cheaper. The formula stays the same, though, so keep that and swap the numbers.
+With 30 finished seconds and three attempts per shot, you generate about 90 seconds. At $0.10 per second, that costs $9, and at $0.29 it costs about $26. Add voice, editing and your working time.
 
-My grandmother never bought a cake, by the way. She said she knew what was in it.
+### Can I make an AI video ad for free?
+
+Yes, if you stay within a free allowance and export without a watermark. Google Flow and CapCut are a practical combination. Check the commercial terms of every voice, image and video tool you use.
+
+### Is AI video cheaper than hiring a creator?
+
+The direct cost is usually much lower. A creator can still offer better value when viewers need to see real use, fit or results. Compare the cost of publishable ads, not the cost of individual clips.
+
+### Are unused AI video credits refunded?
+
+Usually not. Some plans carry credits over for one month, while others let them expire. Failed generations may be refunded automatically, but a completed result that you dislike generally isn't.
+
+### How many attempts should I budget for each clip?
+
+Three is reasonable for a simple product shot. Budget four or more for hands, complex movement or a product with small text. Track your real average, because the tool, prompt and starting image have a large influence.
