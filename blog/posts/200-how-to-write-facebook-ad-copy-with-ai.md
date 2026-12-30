@@ -3,323 +3,384 @@ title: How to write Facebook ad copy with AI
 keyword: write facebook ad copy with ai
 kind: How to
 live: 2027-03-03T05:44:00Z
-desc: Write Facebook ad copy with AI in one sitting. Interview yourself, draft badly, cut hard, and check Meta's rules. Prompts to copy and 12 tools.
+desc: Write Facebook ad copy with AI in seven steps, from customer details and first drafts to editing, Meta's rules and launch, with prompts and 12 tools.
 ---
-Tell me about your product. No, don't type it. Say it out loud, to me, like I'm sitting across the table with a coffee.
+"Write a Facebook ad for my product" gives an AI assistant almost nothing to work with. It fills the gaps with phrases that could describe any company, and the result sounds like an ad people have already ignored.
 
-Did you hear that? You probably said something decent just then. "So it's this mat, right, and my washing machine used to *walk* across the kitchen..." There was a story in it, and a small sound effect.
+A better process begins with an interview. The assistant asks about customers, failed alternatives and doubts, and it starts to write only after it has specific answers. You then select an idea, shorten it and check it against Meta's advertising standards.
 
-And then you open a chat window and type "write a Facebook ad for an anti-vibration mat". All of it's gone. The kitchen, the walking, the sound effect. The AI does its best with nine words, and out comes "Say goodbye to noisy laundry days!" with a little broom emoji.
+This guide explains the process in seven steps and includes prompts you can copy. Allow about an hour for the first product. The second half compares 12 tools, using the providers' published features and prices as of December 2026.
 
-I think that's the main problem with writing Facebook ads with AI. It isn't that the AI can't write. We don't tell it what we know, and we don't notice that we didn't.
+## What you need before you start
 
-So this post works more like an interview. The AI asks, you answer, and it only starts writing when it knows something. Then we cut, check Meta's rules, and get the thing into a paused campaign. You'll need about an hour, and I'll add 12 tools that can help along the way.
+- **Product facts:** price, contents, delivery time, returns and important limitations.
+- **Customer language:** reviews, emails, comments or notes from calls.
+- **The landing page text:** you'll use it to check that the ad and page agree.
+- **An image or video:** copy and visual should share the message, so choose them together.
+- **Permission for quotes:** ask customers before you publish their words.
 
-Got your coffee? Good.
+The example used here is a set of four rubber pads that stop a washing machine from moving during the spin cycle. It costs $32.
 
-## The washing machine that walks
+## Step 1: Let the AI interview you
 
-We'll do this with **Hushmat**. It's a set of four rubber feet that go under a washing machine so it stays put in the spin cycle. $32. The company is my invention. The wandering washing machines are real.
+Most people explain their product more clearly in a conversation than in a written brief. Ask the assistant to take the role of interviewer and prevent it from drafting too early. Voice input is useful here, because spoken answers tend to contain more natural wording.
 
-Two people run it. They've sold a few hundred sets, and they've got emails from customers, some of which are better than any ad.
+::: prompt Interview me before you write
+You're a copywriter who doesn't know my product: [four rubber pads that stop a washing machine from moving, $32].
 
-## Minute 0 to 15: Let the AI ask the questions
+Don't write an ad yet. Ask me one question at a time and wait for each answer. Find out:
+- what happens on the day someone decides to buy
+- what they tried before and why it failed
+- what they find embarrassing or frustrating about the problem
+- what surprises them after they start using the product
+- why a sensible person might decide against it
 
-This is the step that everyone skips. Turn the roles around.
-
-::: prompt Interview me first
-You're a copywriter who's never heard of my product. Your job right now is NOT to write. Your job is to ask.
-
-Ask me one question at a time about [Hushmat, rubber feet that stop a washing machine from moving, $32]. Wait for my answer before the next one.
-
-I want you to find out:
-- what someone's day looks like right before they buy this
-- what they tried first, and why it didn't work
-- what they were embarrassed about
-- what surprised them after they got it
-- the reason why a sensible person would NOT buy it
-
-If my answer sounds like a brochure, say "that's a brochure" and ask again.
-Stop after 10 questions and give me my best sentences back, word for word.
+If an answer sounds like general marketing, ask for a specific example.
+Stop after 10 questions. Then list my most useful sentences without changing the wording.
 :::
 
-Use the voice button for your answers if you can. People talk in better ads than they type.
-
-Here's what I'd expect from ten minutes of that, for Hushmat:
+For the pads, useful answers could be:
 
 - "My neighbor thought I was moving furniture at night."
-- "I put a folded towel under it. The towel moved too."
-- "It took me longer to open the box than to put them in."
-- "I felt stupid that I'd lived with it for four years."
+- "The folded towel underneath moved too."
+- "It took me longer to open the box than to install them."
+- "We lived with it for four years."
 
-I haven't written a word of advertising yet, and there are already three ads in there.
+Each sentence contains a situation, and each could lead to a separate ad. Save the answers in a document so you can use them again next month.
 
-## Minute 15 to 25: Bad drafts, on purpose
+## Step 2: Choose different angles
 
-Now it may write. But ask for *different* ads, and not for polished ones. Polishing too early is how you get ten nice versions of a weak idea.
+An angle is the reason a person should pay attention. Changing a few words isn't a new angle. Select three to five from this list:
 
-::: prompt Six rough drafts, six ways in
-Use only my sentences from the interview and these facts: [price, what's in the box, delivery, returns].
+- **Situation:** the moment when the problem becomes noticeable.
+- **Failed alternative:** what people try before they look for a product.
+- **Cost of waiting:** what happens if they leave the problem unresolved.
+- **Plain offer:** the product, what it does and its price.
+- **Customer quote:** an exact statement used with permission.
+- **Objection:** a common reason not to buy, answered with facts.
 
-Write 6 rough Facebook ads. Each one starts in a different place:
-1. The neighbor
-2. The failed trick (the towel)
-3. The four years of doing nothing
-4. The plain facts and the price, like a note on a fridge
-5. A customer email, quoted exactly: [paste one, with permission]
-6. The best reason NOT to buy, and an honest answer to it
+The last angle is especially useful for a skeptical audience. "If your washing machine stays in place, you don't need these" is specific and tells the right people to continue reading.
 
-First line of each: max. 60 characters.
-Whole text: max. 40 words.
-No emojis, no exclamation marks, no "say goodbye to".
-Don't smooth out my sentences. If something sounds odd, leave it odd.
+## Step 3: Create rough drafts
+
+Ask for a range of ideas before you improve the language. If you polish too early, you may end up with ten similar versions of one weak idea.
+
+::: prompt Draft six Facebook ads
+Use only my interview answers and these facts: [price, contents, delivery, returns].
+
+Write 6 Facebook ads, each with a different angle:
+1. The neighbor's reaction
+2. The failed towel solution
+3. Living with the problem for four years
+4. The plain facts and price
+5. This customer quote, word for word: [quote used with permission]
+6. A reason not to buy, with a factual answer
+
+For each ad, provide:
+- a first line of no more than 60 characters
+- primary text of no more than 40 words
+- a headline of no more than 27 characters
+
+Don't use emojis, exclamation marks or phrases such as "say goodbye to". Keep my original wording even if it's informal. Mark any missing fact instead of adding one.
 :::
 
-Number 6 is underrated. "If your washing machine stands perfectly still, you don't need these." I'd trust a company that writes that.
+Choose two or three drafts. A practical criterion is whether a competitor could use the same sentence without changing it. If so, the sentence needs a more specific detail.
 
-## Minute 25 to 40: Cut
+## Step 4: Shorten the text
 
-For ads in the Facebook feed, Meta recommends 50 to 150 characters for the main text and 27 for the headline. You're allowed to write more. But that's what it thinks people will read, and I'd believe it.
+For feed ads, Meta recommends 50 to 150 characters of primary text and a headline of up to 27 characters. More text is possible, but people may have to select "See more" to read it. Put the essential information first.
 
-So take your favorite draft and make it shorter in three rounds:
+Edit in three rounds:
 
-**Round 1, the warm-up goes.** Nearly every first draft clears its throat for one sentence. Delete the first line and see if anyone would miss it.
+1. **Remove the introduction.** Delete the first sentence and check whether the ad still makes sense.
+2. **Remove known information.** Someone with a moving washing machine doesn't need an explanation of vibration.
+3. **Keep one idea.** If the text covers noise, floor protection and easy installation, divide it into separate ads.
 
-**Round 2, the explanation goes.** You don't need to explain vibration. They have the machine. They know.
+**First draft, 197 characters:** "Does your washing machine shake and move around? My neighbor actually thought I was moving furniture at night. That's why we created these four rubber feet, which keep it in place and reduce noise."
 
-**Round 3, one thought stays.** If there's an "and" in the middle, you've got two ads.
+**Edited version, 132 characters:** "My neighbor thought I was moving furniture at night. It was the washing machine. Four rubber pads fixed it, and it took two minutes."
 
-Here's the neighbor ad on its way down:
+**Headline, 20 characters:** "Set of four for $32."
 
-- **Draft:** "Does your washing machine shake and move around? My neighbor actually thought I was moving furniture at night. That's why we created Hushmat, four rubber feet that keep it in place and reduce noise." (over 190 characters)
-- **After round 1 and 2:** "My neighbor thought I was moving furniture at night. It was the washing machine. Four rubber feet fixed it, and it took two minutes." (about 130)
-- **Headline:** "Four feet. $32." (15)
+The second version keeps the situation and removes the explanation. Only use a statement such as "it took two minutes" if it's true for normal installation. If the text is written in the first person, it must come from a real customer or the owner.
 
-I like that the product comes in the third sentence. By then you want to know.
+## Step 5: Check claims and Meta's rules
 
-## Minute 40 to 50: Check what you're not allowed to say
+Meta doesn't allow ads that state or imply knowledge of a person's private characteristics. These include health, age, religion, ethnicity and financial situation. The word "you" is allowed, but combining it with a personal attribute can cause a rejection.
 
-Meta has a rule that catches a lot of friendly small companies. Your ad can't suggest that you *know* something personal about the reader. Things like health, age, religion, money problems.
+| Risky wording | Better wording |
+|---|---|
+| Do you have diabetes? | New diabetes treatment available |
+| Over 70 and unable to move your washing machine? | Keep your washing machine in place without lifting it |
+| In debt again? | Information about debt advice |
 
-Meta's own examples are quite clear. "Do you have diabetes?" isn't allowed, and "New diabetes treatment available" is. The word "you" is fine. "You" plus a personal attribute isn't.
+Also examine numbers, comparisons and promises. "Reduces noise by 80%" needs a reliable measurement. A statement the AI added on its own must be removed, even if it sounds reasonable.
 
-Hushmat is pretty safe there. But imagine they'd like to reach older people who can't push the machine back anymore. "Over 70 and tired of pushing it back?" is a problem. "Nobody should have to push a washing machine back" is fine, and it's the nicer sentence as well.
+::: prompt Check the final ads
+Review these Facebook ads: [paste ads].
+Compare them with this landing page: [paste text].
 
-::: prompt Look for trouble
-Here are my final ads: [paste].
+List only problems:
+1. Wording that suggests a personal characteristic of the reader
+2. Claims that need evidence, and the evidence required
+3. Differences between the ad and the landing page
+4. Facts I didn't provide
+5. Sentences that a competitor could use without a change
 
-Check each one, line by line:
-1. Does it say or suggest something personal about the reader (health, age, money, religion, body, family)? Quote the words.
-2. Is there a claim I'd have to prove? List what proof I'd need.
-3. Is there anything on my page that says it differently? Here's the page text: [paste].
-4. Is anything in here that I never told you?
-
-Don't rewrite. Just show me the spots.
+Quote the exact words for each problem. Don't rewrite the ads yet.
 :::
 
-Question 4 finds the inventions. "Reduces noise by up to 80%" has a way of sneaking in when nobody's looking.
+This check reduces risk but doesn't replace Meta's review or legal advice for regulated products.
 
-## Minute 50 to 60: Put it together
+## Step 6: Combine the text with the visual
 
-An ad on Facebook has a few places for text, and they should share the work. The main text tells the little story, the headline says what it is and what it costs, and the picture shows the thing that the words can't.
+Give each element a separate purpose:
 
-For the neighbor ad, I'd use a phone video from the hallway. Closed door, night light, *rumble rumble rumble*. No text needed.
+- **Visual:** shows the problem or product in use.
+- **Primary text:** adds the situation, proof or answer to a doubt.
+- **Headline:** names the product, benefit or price.
+- **Button:** describes the next action, usually "Shop now" for a store.
 
-Then add your second and third draft as separate ads, all paused, and look at them the next morning. Things look different after breakfast.
+For the neighbor ad, a short phone video of the machine moving can explain the problem without text on screen. The primary text then provides the story, and the headline gives the price. If all three say "less vibration", two of them add little.
 
-::: chat Sample chat, washing machine included, all invented
-You: Three ads: the neighbor, the towel, the fridge note. Same video for all. $20 a day, sales, US only.
-Mango: Your site has the Meta tag, so a sales campaign works. I’d set it up with the neighbor ad first and add the other two after that. Everything stays paused.
-You: Is $20 enough for three ads?
-Mango: It’s tight. If a sale costs you around $15, that’s one or two a day for all three together. Two ads would give you an answer sooner.
-You: Then without the fridge note. My partner will be sad.
+Preview every placement in Ads Manager. Check whether the text is cut off and whether automatic enhancements have changed the wording or image.
+
+## Step 7: Launch and learn from the response
+
+Start with two clearly different ads in one paused campaign. Review the page, audience, budget, link and tracking before you turn it on. For a sales campaign, the Meta pixel has to record purchases.
+
+Don't choose a winner after a few clicks. If one sale costs around $15, a budget of $20 a day produces only one or two sales daily, and several ads would have to share them. Two ads provide a clearer comparison than six.
+
+When you have enough purchases, compare cost per result first. Click-through rate is helpful for diagnosis: a low rate suggests a problem with the visual, opening or audience. Many clicks and few purchases point to the landing page, offer or a mismatch with the ad.
+
+Also collect comments. Questions such as "Does this work on tiles?" show which information is missing.
+
+::: prompt Prepare the next round
+Here are my ads, their spend, clicks, purchases and cost per purchase: [paste].
+Here are comments and customer questions from the same period: [paste without names].
+
+1. Tell me which differences are based on enough purchases and which are uncertain.
+2. Group the comments by question or objection.
+3. Suggest 3 new angles that weren't covered by the existing ads.
+4. For each angle, quote the comment or figure that supports it.
 :::
 
-## When it's running: let the comments write the next one
+## Typical problems
 
-After a week, read what people say under the ad. Somebody will ask "does it work on tiles?", and somebody else will tag their husband without a word.
+- **The copy sounds artificial:** return to the interview answers and restore the original wording.
+- **All versions say the same thing:** ask for new angles, not more variations.
+- **The ad is rejected:** look for personal attributes, unproven claims and differences from the landing page.
+- **Clicks are inexpensive but sales are rare:** state the price or limitation in the ad so that expectations are clear.
+- **A good ad declines:** retain the message and change the first line or visual before you replace the complete idea.
 
-Collect it. Then go back to that interview chat and say: "Here's what 40 strangers said. What didn't we talk about?" Your second hour will go faster than the first, and the ads will be better, because now the AI's heard from people who aren't you.
-
-## 12 tools for each part of the hour
-
-I've put these in the order in which you'd need them. I put my notes together from what each company publishes. I haven't written the Hushmat ad in all of them, although I was tempted.
+## 12 tools for writing Facebook ads
 
 ::: names
 :::
 
-## For the interview
+## Finding ideas and customer language
 
 ::: tool claude
-best: Being asked good questions
-how: The interview prompt, with my phone's microphone on
-Claude is patient, and it really does wait with the writing when you tell it to. That's rarer than you'd think.
-Save the answers in a project. Next month you won't have to tell the towel story again.
-It costs nothing to begin with. If you do a lot in one afternoon, you may hit the limit of the free plan.
-+ Tells you when an answer is a brochure, if you ask it to
-+ Keeps your odd sentences odd
-- The free plan has limits by the hour and by the week
-- Likes you too much, so ask it to be tough
-overall: Overall, if you use one tool from this post, use this one.
+best: Conducting the interview and developing drafts
+Claude is a general AI assistant for writing, research and document analysis. It's available on the web, desktop and mobile and can keep project material for later conversations.
+It handles the main work in this guide: asking questions one at a time, preserving useful sentences, creating angles and reviewing the final text. Voice input can make the interview quicker. Put facts, approved claims and strong examples in a project, so the next ad doesn't begin without context. The free plan is enough to start, although usage is limited by the hour and week.
+* **Guided interview:** follows a sequence and requests examples.
+* **Project knowledge:** keeps reviews and product facts available.
+* **Critical review:** checks a draft against the landing page.
++ **Follows style rules well:** informal phrases can remain unchanged.
++ **Useful for the complete process:** you don't need separate writing templates.
+- **Can be too positive:** ask directly for weaknesses.
+- **No ad performance score:** real results still have to come from Meta.
+overall: Claude is the best starting point for one person or a small company. Add specialist software only when you have a particular bottleneck.
 :::
 
 ::: tool commentguard
-best: Having the raw words from under your ads
-how: Once a month, everything people wrote, sorted by question
-CommentGuard is made for managing comments on your Facebook and Instagram ads. It hides the nasty ones and helps you answer the rest.
-For us it's a source. All the questions, tags and complaints are in one inbox, so you don't have to click through 14 ads.
-It's from $29 a month after a week for free. With two ads and nine comments, just read them on your phone.
-+ Your next ad is in there somewhere
-+ Keeps the comment section friendly while you sleep
-- Not a writing tool
-- No point in it before you get comments
-overall: Overall, lovely once your ads get noticed.
+best: Turning ad comments into new copy angles
+CommentGuard manages comments and messages on Facebook and Instagram pages and ads. It brings them into one inbox, hides spam and unwanted comments, and helps with replies.
+For copywriting, the inbox is a source of questions, objections and natural language. Review it once a month, group similar comments and use the most common question in a new ad. The Starter plan costs $29 a month for up to 5,000 comments and includes unlimited pages and team members. It's helpful only when your ads receive a regular volume of comments.
+* **Shared inbox:** combines comments from several pages and ads.
+* **Automatic moderation:** hides spam, links or selected terms.
+* **AI replies:** creates drafts or responds under your rules.
++ **Real customer wording:** ideas come from responses to existing ads.
++ **Protects active ads:** harmful comments can be hidden quickly.
+- **Doesn't create campaigns:** use another tool for writing and launch.
+- **Little value with few comments:** the native inbox may be enough.
+overall: CommentGuard suits active accounts with frequent comments. New advertisers can read them manually and copy useful phrases into a document.
 :::
-
-## For the drafts
 
 ::: tool foreplay
-best: Seeing how others get from a story to a product
-how: Saving ten ads from companies that sell boring household things
-Look at people who make mops, filters and drain covers interesting. Foreplay lets you save ads from Meta, TikTok and LinkedIn and keeps them, even after the brand has taken them down.
-Read them for the build: where does the product first show up? In which sentence is the price?
-There's a free week, and then it's $49 a month for one person.
-+ A folder of good examples that doesn't vanish
-+ Has a tool for briefs, if someone else films for you
-- Too easy to copy what you admire
-- Costly if you look twice a year
-overall: Overall, good for people who learn from examples.
-:::
-
-::: tool jasper
-best: Teams where five people write ads
-how: One voice, one set of facts, many rows
-At Jasper you store how you talk and what's true about your products, and everyone who writes starts from that. For ad copy, there's a grid where each line is one version for one audience.
-Hushmat doesn't need it. A company with 90 products and four markets might.
-Pro is $69 a month for one seat, or $59 if you pay by the year.
-+ New people sound like you from their first day
-+ Made for lots of versions
-- A real price for a small shop
-- Won't find the walking washing machine by itself
-overall: Overall, for teams. If you're alone, a chat app does it.
-:::
-
-::: tool anyword
-best: A second opinion when you like all six
-how: Scoring six first lines, then ignoring the score for one of them
-Anyword gives each version a prediction of how well it might do. It's built on test data, and you choose the platform and the audience first.
-I'd take the top two, plus the one that made my partner laugh. A machine that has read a million ads knows what's normal. It can't know that yours is the funny one.
-50 predictions a month are part of the $49 plan.
-+ Helps you to stop discussing
-+ Writes versions as well
-- If it should learn from your old ads, that's a custom plan
-- Tends to like what's been done before
-overall: Overall, a useful referee. Keep the right to overrule it.
-:::
-
-::: tool grammarly
-best: Not misspelling "machine" in front of 40,000 people
-how: One last look before it goes in
-The free version checks spelling and shows how your text comes across. That's enough here.
-It'll underline "Four feet. $32." because there's no verb in it. Leave it. You're not writing an essay.
-+ Works in almost every text box
-+ Free for this job
-- Wants to tidy up your best line
-- Monthly billing on Pro is $30, against $12 by the year
-overall: Overall, a seat belt. You hope that it does nothing.
-:::
-
-## For cutting
-
-::: tool wordtune
-best: That one sentence that's almost there
-how: Clicking "shorten" until it hurts, then going one step back
-You select a sentence, and Wordtune shows other ways to say it, shorter or longer, more casual or more formal.
-It's at its best in round 2 and 3 above, when you know what you want to say and there are still nine words too many.
-Ten rewrites a day are free.
-+ Fast, for one line at a time
-+ Good company if English is your second language
-- Doesn't understand the ad, just the sentence
-- Can grind the character out of a line
-overall: Overall, tweezers. Don't build a house with them.
+best: Studying how strong ads develop an argument
+Foreplay is a creative research platform for saving, organizing and analyzing ads. It works with ads from Meta, TikTok, LinkedIn and other sources and includes shared boards and briefs.
+Save examples from companies with similar price points or everyday products. Then compare where each ad introduces the product, evidence and price. This helps you learn a structure without copying the wording. Saved ads remain available after an advertiser removes them. Basic costs $49 a month for one user, while competitor analysis and reports require higher plans.
+* **Swipe file:** saves ads in searchable collections.
+* **Discovery:** searches a large database by topic and brand.
+* **Briefs:** turns references into instructions for creators.
++ **Permanent collection:** examples don't disappear from your boards.
++ **Good for teamwork:** writers and designers use the same references.
+- **Costly for occasional research:** Meta Ad Library is free.
+- **No direct proof of sales:** an active ad isn't necessarily profitable.
+overall: Foreplay is worthwhile for teams that create ads every week. For a few searches a year, use Meta Ad Library.
 :::
 
 ::: tool metaadlibrary
-best: Checking that your line isn't everybody's line
-how: Searching "washing machine" and reading only the first sentences
-Meta's library shows you ads that are active right now. It's free, and you don't need an account.
-Read 20 first lines about your topic. If six of them say "say goodbye to", then you know what not to say.
-+ Quick and free
-+ Shows what your readers have seen already
-- No numbers on what sold
-- Search results can be messy
-overall: Overall, look here after your own drafts and not before.
+best: Checking which phrases a market already uses
+Meta Ad Library is a free public database of active ads on Facebook, Instagram and other Meta services. You can search by advertiser or keyword without a paid tool.
+Use it after the first draft to prevent other ads from determining your ideas too early. Read about 20 opening lines in your category and note repeated phrases, offers and claims. If your headline appears several times, choose a more specific detail. The library usually doesn't show performance for commercial ads, so popularity and success can't be inferred from repetition alone.
+* **Keyword search:** finds ads across a category.
+* **Page search:** shows a competitor's current ads.
+* **Start date:** indicates how long an ad has been active.
++ **Free official source:** no subscription or browser extension is necessary.
++ **Current overview:** you see messages customers may already know.
+- **No sales data:** results remain unknown.
+- **Imprecise search:** irrelevant ads can appear.
+overall: Meta Ad Library is useful in every copy process. It shows what to avoid as clearly as what others are testing.
 :::
 
-## For getting it into the account
+## Writing, scoring and editing
+
+::: tool jasper
+best: Consistent ad copy across a marketing team
+Jasper is an AI content platform for marketing teams. It stores brand voice, product knowledge and guidelines, and it provides tools to create content in larger batches.
+Several people can use the same facts and tone, even if they write for different products or audiences. In a grid, each row can represent an audience and each column a text element, such as primary text or headline. The Pro plan costs $69 a month or $59 with yearly billing for one seat and includes two brand voices. Larger teams need a Business contract.
+* **Brand Voice:** applies stored examples and rules.
+* **Grid:** produces many variations in a structured table.
+* **Knowledge base:** provides approved product information.
++ **Consistent wording:** new team members begin with common guidelines.
++ **Efficient for large catalogs:** repeated tasks can be processed together.
+- **High price for one writer:** a chat assistant covers the basic work.
+- **Needs good source material:** brand settings can't create customer insight.
+overall: Jasper is suitable for companies with several writers, products or markets. A small store with one offer will see little advantage.
+:::
+
+::: tool anyword
+best: Comparing drafts before spending on a test
+Anyword creates marketing copy and predicts how versions may perform for a channel and audience. Its models use A/B test data, and it also offers connections to assistants such as Claude and ChatGPT.
+Use the score to reduce a large group of drafts, not to select one winner. Submit versions with different angles, keep two or three and test them in Meta. Unusual but specific wording may receive a lower prediction because it differs from established patterns. Starter includes 50 performance predictions for $49 a month and unlimited copy generation.
+* **Performance prediction:** compares versions for a selected audience.
+* **Copy improvement:** suggests changes to weaker drafts.
+* **Brand voice:** stores one style on the Starter plan.
++ **Quick first filter:** useful when a team can't agree.
++ **Generation and scoring together:** drafts don't have to be moved.
+- **Prediction isn't a result:** your offer and visual also influence sales.
+- **Learning from your own ads costs more:** this is a Business feature.
+overall: Anyword helps teams that produce many variations each month. With only two drafts, a Meta test provides more relevant information.
+:::
+
+::: tool grammarly
+best: Preventing errors in the final version
+Grammarly checks spelling, grammar and tone in browsers, documents and many applications. Its free plan includes basic corrections and 100 AI prompts.
+Run the complete ad through it after editing, including headline and link description. The tone check can show whether a sentence appears more formal or forceful than intended. Don't accept every suggestion automatically. A short phrase such as "Four pads. $32." is grammatically incomplete but clear in an ad. Pro adds full sentence rewrites and more AI prompts for $12 a month with yearly billing or $30 monthly.
+* **Spelling and grammar:** identifies errors while you write.
+* **Tone detection:** describes how a passage may sound.
+* **Sentence rewrites:** provides alternatives on the Pro plan.
++ **Works where you write:** the browser extension supports many text fields.
++ **Free plan is sufficient:** short ads rarely need more.
+- **Prefers formal sentences:** suggestions may weaken advertising language.
+- **Expensive month to month:** Pro costs much less with yearly billing.
+overall: Grammarly is a useful last check for every advertiser. It won't improve an unclear offer or a weak angle.
+:::
+
+::: tool wordtune
+best: Shortening one sentence at a time
+Wordtune is an AI writing assistant that suggests alternative versions of a selected sentence. You can make text shorter, longer, more formal or more casual.
+It fits step 4, when the idea is already clear but one line is too long. Compare several suggestions and check that the price, condition and original meaning remain unchanged. Because it concentrates on sentences, it won't notice that the headline repeats the image. The free plan provides ten rewrites a day. Advanced includes 30 and costs $6.99 a month with yearly billing.
+* **Rewrite suggestions:** display several alternatives together.
+* **Shorten function:** reduces a line without a new prompt.
+* **Tone options:** switch between casual and formal wording.
++ **Fast for small edits:** there's no need for a detailed instruction.
++ **Useful for non-native speakers:** suggestions improve natural phrasing.
+- **No understanding of the full ad:** review the context yourself.
+- **Can remove character:** repeated rewriting may produce standard language.
+overall: Wordtune is a convenient editing tool, particularly on the free plan. It shouldn't be used to develop the original message.
+:::
+
+## Launching and testing
 
 ::: tool metaads
-best: Several versions of the text in one ad
-how: The same video with two main texts and two headlines
-In Ads Manager you can add more than one version of your text, and Meta chooses what to show to whom. That's a nice way to keep the neighbor *and* the towel.
-Its own AI will offer to write more for you. Read what it adds and look at which automatic changes are switched on, because some of them touch your picture and your words.
-+ No extra cost
-+ Text versions without building more ads
-- The suggestions sound like suggestions
-- You won't learn as clearly which line did it
-overall: Overall, it's where the ad lives. Be the boss of its settings.
+best: Publishing and comparing different text options
+Meta Ads Manager is the official tool for creating and managing ads on Facebook and Instagram. It's free to use, and you pay only for advertising.
+You can add several primary texts and headlines to one ad and let Meta select combinations. For a clearer comparison between two angles, use separate ads or the built-in A/B test. Ads Manager also generates text suggestions. Review each one and check the active enhancements, because some can adjust your visual or combine text in ways you didn't plan.
+* **Multiple text options:** add variations within one ad.
+* **A/B tests:** compare ads with separate audiences.
+* **Placement previews:** show where text will be shortened.
++ **Complete controls:** all official settings and reports are available.
++ **No software fee:** text suggestions and tests are included.
+- **Combined texts are harder to evaluate:** the exact cause of a result may remain unclear.
+- **Many default settings:** automatic changes need attention.
+overall: Ads Manager is the required final step for most advertisers. It's sufficient for launching a small number of ads each month.
 :::
 
 ::: tool mango
-best: Writing and building in the same conversation
-how: Saying "use draft 1 and 2" and getting a paused campaign
-Your chat app knows the interview, so it makes sense to build the ad from there. Punchy Mango takes the words, adds the picture or video, and creates the Facebook campaign as paused, after you've agreed to it. If you don't have a video, it can make one. The price shows first.
-For a sales campaign, there has to be a Meta tag on your site. The first version has a single ad in it, and you add more from there.
-It doesn't score your lines and it doesn't run A/B tests. If you're still arguing about the first sentence, this can't settle it.
-+ No copying from tab to tab
-+ You say yes to each change
-+ Free for one account, 15 tasks a month
-- No help in choosing the better line
-- Text only gets as good as your chat
-overall: Overall, the short way from a good draft to a real ad.
+best: Moving finished copy into a paused campaign
+Punchy Mango is an AI ad agent used in ChatGPT, Claude or Cursor (now Grok Build). It creates ads, builds campaigns and reports results for Meta and nine other platforms.
+After you approve a draft in the chat, it can combine the text with an existing visual or generate a new one at a stated price. It then creates a paused Meta campaign with one ad, and you can add further versions individually. This removes copying between applications. It doesn't predict which copy will perform best and can't set up Meta A/B tests.
+* **Campaign creation:** uses your text, audience and budget.
+* **Image and video generation:** supplies a visual if you don't have one.
+* **Results by ad:** compares cost and purchases after launch.
++ **Direct route from draft to ad:** context stays in the same conversation.
++ **Approval for each change:** nothing is edited without confirmation.
+- **No copy scoring:** use judgment or a separate tool to select drafts.
+- **Ads are added individually:** large batches take longer.
+overall: Punchy Mango is useful if you already write in a chat assistant and find Ads Manager inconvenient. For bulk uploads, Ads Uploader is more suitable.
 :::
 
 ::: tool adsuploader
-best: Thirty text versions that are already written
-how: A folder with videos and one pasted list of texts
-Some people don't have a writing problem. They've got 30 ads in a folder and a sore wrist. Ads Uploader puts them into Meta in bulk, with the settings copied from an ad that you've already got.
-You can also run it from ChatGPT or Claude. Check the permissions first, since launching is allowed from the start.
-+ Saves an afternoon of clicking
-+ A free week, no card
-- Meta only
-- Doesn't care if the copy is good
-overall: Overall, for volume. Two ads by hand are quicker.
+best: Launching a large number of finished versions
+Ads Uploader is a bulk creation tool for Meta ads. It imports creatives from a computer, Google Drive, Dropbox or Frame.io and applies settings from an existing ad.
+It becomes relevant when you've approved 20 or more combinations and manual entry takes too long. Texts, images and formats can be assigned in one batch, including separate files for square and vertical placements. You can also use it through an AI agent. Solo costs $59 a month or $44 with yearly billing and includes unlimited ad accounts.
+* **Bulk launch:** creates many ads from one setup.
+* **Settings templates:** copy the configuration of an existing ad.
+* **Format matching:** assigns files to appropriate placements.
++ **Considerable time savings:** especially with many text and image combinations.
++ **No spend-based fee:** the price stays the same as budgets increase.
+- **No quality control for copy:** errors can be repeated across all ads.
+- **Unnecessary for small tests:** two ads are quicker to create manually.
+overall: Ads Uploader is a good choice for agencies and high-volume stores. Finalize and check the text before importing it.
 :::
 
 ::: tool adespresso
-best: Letting Facebook users end an argument
-how: Neighbor against towel, everything else the same
-AdEspresso builds split tests for Facebook and Instagram from the pieces you give it. You can also let a client or a partner approve an ad before it runs.
-It's an older tool and it shows a little. Starter is $49 a month, with a limit of $1,000 in ad spend, and you get 14 days to try it.
-+ Clear tests with few clicks
-+ Approval step for the skeptical partner
-- Not much AI in it
-- Meta's own A/B test is free
-overall: Overall, okay if you test all the time. Otherwise, use Meta's.
+best: Structured split tests with client approval
+AdEspresso manages and tests Facebook and Instagram ads. It creates combinations from text, visuals and audiences and reports their results in a simpler view than many native tools.
+Use it to compare two angles with the same image, audience and offer. An approval function on the Plus plan is helpful when a client or partner has to check the copy first. Starter costs $49 a month and allows up to $1,000 in monthly ad spend. Plus removes the spend limit and costs $99. A 14-day trial is available.
+* **Split tests:** combine selected headlines, texts and images.
+* **Campaign approval:** lets clients confirm ads on Plus.
+* **Scheduled reports:** send regular result summaries.
++ **Easy comparison:** it's clear which element is being tested.
++ **Suitable for client work:** view-only access and approval are available.
+- **Spend cap on Starter:** growing accounts have to upgrade.
+- **Limited AI features:** writing assistance isn't its main strength.
+overall: AdEspresso fits agencies and advertisers that test regularly. If you run only a few tests a year, use Meta's free option.
 :::
 
-## What would I take?
+## How to choose
 
-For one product and one hour: **Claude** for the interview, your own red pen, and **Ads Manager**.
+- **One product and a small budget:** Claude, Grammarly's free plan and Ads Manager are enough.
+- **No reliable customer language:** begin with interviews and reviews, and use CommentGuard after comments start to arrive.
+- **Several writers:** choose Jasper if a shared voice and structured production justify the seat price.
+- **Too many drafts:** use Anyword to narrow the list and test the best options in Meta.
+- **Slow campaign setup:** Punchy Mango suits individual campaigns created by chat, while Ads Uploader is better for large batches.
+- **Client approval:** compare AdEspresso Plus with your existing approval process.
 
-- **You hate the clicking part:** **Punchy Mango**.
-- **You can't decide:** **Anyword** for a guess, **AdEspresso** for an answer.
-- **You write as a team:** **Jasper**.
-- **You have far too many versions:** **Ads Uploader**.
-- **You have no idea what people think:** **CommentGuard**, or your own thumbs.
+If you mainly need software that produces text variations, see our review of the [best AI Facebook ad copy generators](/blog/best-ai-facebook-ad-copy-generators).
 
-There's also a list with other tools that are only about this kind of text, in [the best AI Facebook ad copy generators](/blog/best-ai-facebook-ad-copy-generators).
+## FAQ
 
-If you only keep one thing from this hour, keep the interview. You can throw away the drafts, change the tool, and even change the product. The neighbor, the towel and the four years are yours, and no other company can paste them into a chat.
+### Can ChatGPT or Claude write good Facebook ads?
 
-So say it out loud once more. What did it do to your kitchen?
+Yes, if you provide specific customer information, verified facts and clear length limits. A person should select the idea, check every claim and make the final edit.
+
+### How long should Facebook ad copy be?
+
+For feed ads, 50 to 150 characters of primary text is a useful starting point. Products that require explanation can use longer copy, but the first lines should make sense on their own.
+
+### How many versions of the copy do you need?
+
+Start with two or three different angles. More versions need more budget before you can compare purchases reliably.
+
+### Does Facebook penalize AI-written copy?
+
+Text isn't rejected simply because AI wrote it. Meta reviews the ad's content, so misleading claims and references to personal characteristics can cause problems regardless of the author.
+
+### Should Facebook ad copy include emojis?
+
+Emojis aren't required. Use them only if they fit your brand and improve readability, for example as a visual separator. Don't use them in place of a clear message.

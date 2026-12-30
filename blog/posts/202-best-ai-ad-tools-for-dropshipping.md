@@ -3,224 +3,276 @@ title: 12 best AI ad tools for dropshipping in 2027
 keyword: ai ad tools for dropshipping
 kind: Best tools
 live: 2027-03-03T22:24:00Z
-desc: 12 AI ad tools for dropshipping, sorted by what can go wrong between the click and the package. With real prices, refund math and the shipping rules that matter.
+desc: Compare 12 AI ad tools for dropshipping by product research, suppliers, creatives, campaigns, reviews and profit, with prices, limits and platform rules.
 ---
-Order your own product. That's tip number one, and it costs about twenty bucks.
+Dropshipping reduces the cost of starting a store, but it also gives you less control over product quality and delivery. An ad can produce an order on the first day and a refund three weeks later.
 
-I know, nobody wants to hear it. You came for the AI that finds a winner on Monday and makes ads by Tuesday. Those tools exist, they're on this page, and some are pretty good.
+The right set of tools therefore covers more than ad creation. You need to assess demand, choose a reliable supplier, produce original images and videos, control the test budget and calculate profit after refunds.
 
-But dropshipping has one weird feature that no other kind of shop has: you're advertising something you've never touched. You haven't seen the box. You don't know if the lamp smells like a tire. Your customer finds out before you do, two weeks later, and then she writes it under your ad where everybody can see it.
+The 12 tools below cover each of these areas. The information comes from the companies' websites and pricing pages and from the advertising policies from Meta, Google and TikTok, as of December 2026. Promotional prices aren't used for the comparison.
 
-So the sale is the easy half. The hard half is slow, and it starts after the money arrives.
+## What to look for
 
-I sorted this list by that delay. First the tools for picking something, then the ones for getting it to a door, then the ads, and then the part where people have opinions. It's all from reading: the tools' own sites, their price pages, and the ad platforms' rules. I don't run a dropshipping store, and I'm not going to show you a screenshot of one.
+- **Evidence of demand:** estimates over several weeks are more useful than one ad with many views.
+- **Reliable fulfillment:** delivery time, tracking, stock and returns affect customers and ad accounts.
+- **Original creative:** your own sample produces better evidence than supplier images used by many stores.
+- **Limited fixed costs:** several $49 subscriptions can use a new store's entire test budget.
+- **Profit calculation:** product cost, shipping, payment fees, refunds and apps must be included.
 
-## Do the refund math before the ad math
+## Calculate your maximum ad cost
 
-Our example is a store I made up, **Nook & Nebula**. It sells a lamp that throws a galaxy on your ceiling.
+Consider a lamp that sells for $44. The supplier charges $15 with shipping, and payment processing costs about $1.60. Before advertising, $27.40 remains.
 
-- The lamp sells for **$44**.
-- The supplier takes **$15**, shipping included.
-- Card fees are about **$1.60**.
+Now include refunds. If 8% of buyers receive their money back and the supplier doesn't reimburse you, each order loses an average of $3.52. The amount available for ads and profit falls to $23.88. At a refund rate of 20%, it drops to $18.60.
 
-That leaves roughly **$27**. Most people stop here and tell the ad platform an order may cost $27.
+These figures don't yet include subscriptions, replacements or customer support. If your target profit is $6 per order, an ad cost of about $18 is the limit in the first case and less than $13 in the second.
 
-Now say 8 out of 100 people want their money back. You refund $44 each time, and you don't get the $15 back either. Spread over all orders that's another **$3.50**. You're at **$23.90**, before a single lost package or an app subscription.
+## Platform rules that affect dropshipping stores
 
-If refunds go to 20 out of 100, you're under $19. Same ad, same lamp. That's why a slow supplier can ruin a perfectly good campaign.
+- **TikTok** considers the experience after a sale. Delivery outside the advertised period, missing tracking updates, unclear refund rules and products that differ from the ad can lead to restrictions.
+- **Google** can suspend Merchant Center accounts for misrepresentation. State the shipping origin, handling time and total delivery time accurately.
+- **Meta** collects purchase feedback. Repeated complaints can reduce ad delivery and eventually prevent a page from advertising.
+- **Copyright** also applies to viral clips and supplier material. Use an image or video only if you have permission for advertising.
+- **Reviews and testimonials** must be real. An AI actor can explain a product but can't pretend to be a customer.
 
-## The rules that catch dropshippers
-
-These aren't written against dropshipping. They just happen to describe it.
-
-- **TikTok** has rules for what comes *after* the sale. It doesn't accept missing the shipping time you advertised, packages without tracking updates, or a product that looks different from the ad. You need a clear refund policy too.
-- **Google** can suspend a Merchant Center account without a warning for misrepresentation. Hiding where products really ship from is on the list. So is a big "3-day delivery" with ten days of handling in small letters.
-- **Meta** lets buyers rate how a purchase went. Lots of bad feedback can mean fewer people see your ads, and in the end no ads at all. When Meta launched this, it named the two biggest complaints: wrong shipping times and products that weren't as shown.
-- **Pictures and videos belong to somebody.** Meta doesn't allow ads that use other people's work without the right to. That viral video of the lamp on TikTok was filmed by a person.
-
-So write "arrives in 9 to 14 days" if that's the truth. You'll lose some orders. They're the ones that were going to come back anyway.
+A delivery statement such as "Arrives in 9 to 14 days" may reduce the conversion rate. It also prevents orders from people who need the product sooner and would probably complain.
 
 ## 12 best AI ad tools for dropshipping
 
 ::: names
 :::
 
-## Picking the thing
+| Tool | Best for | Regular starting price | Area |
+|---|---|---|---|
+| Meta Ad Library | Checking active ads | Free | Research |
+| WinningHunter | Ads and store research | $49 a month | Research |
+| Dropship.io | Store and sales tracking | $39 a month | Research |
+| Zendrop | US stock and fulfillment | Free, then $49 a month | Supplier |
+| AutoDS | Many products and suppliers | $26.90 a month | Automation |
+| Photoroom | Images from a product sample | $12.99 a month | Creative |
+| Creatify | Video drafts from product links | $15 a month | Creative |
+| Meta Ads Manager | Facebook and Instagram sales | Ad spend only | Campaigns |
+| Punchy Mango | Small product tests by chat | Free, then $29 a month | Campaigns |
+| CommentGuard | Shipping questions and spam | $29 a month | Support |
+| Loox | Photo and video reviews | Free, then $49.99 a month | Reviews |
+| TrueProfit | Net profit for Shopify | $35 a month | Reporting |
+
+## Product research
 
 ::: tool metaadlibrary
-best: Checking if ten others are already selling your lamp
-how: Typing "galaxy projector" and counting shops with the same video
-Do this one before you pay for any research tool. It's Meta's public page of running ads, and it's free.
-You'll see quickly if a product is taken. When seven stores use the same clip with the same song, you aren't early. You're number eight, and the price is the only thing left to compete on.
-Look for what nobody says. Every galaxy lamp ad is about "vibes". Is there one about a kid who's scared of the dark? That's an angle, and it cost nothing.
-+ Free, no account
-+ Shows how crowded it is
-- You can't see what sells
-- No sorting by "actually making money"
-overall: Overall, always first.
+best: Assessing competition without a subscription
+Meta Ad Library is a public database of ads on Facebook, Instagram and other Meta services. It's free and allows searches by advertiser, keyword and country.
+Enter the product name and several descriptions of its purpose. Count how many stores sell it, compare their prices and note whether they use the same supplier video. A large number of similar ads indicates demand, but also price pressure. Look for a buyer group or question that existing ads don't address. The library generally provides no sales data for commercial ads, so continue with a cost calculation before you order a sample.
+* **Active ads:** show current messages, images and offers.
+* **Advertiser pages:** reveal how many versions a store is running.
+* **Start dates:** help you distinguish new campaigns from longer-running ads.
++ **No cost:** it's suitable for the first check of every product.
++ **Direct source:** ads come from Meta's own database.
+- **No revenue information:** many ads don't prove a profitable product.
+- **Manual comparison:** there's no complete store analysis.
+overall: Begin with Meta Ad Library before paying for research. It can exclude overcrowded products in a few minutes.
 :::
 
 ::: tool winninghunter
-best: Seeing which ads other stores keep paying for
-how: Uploading a photo of the lamp and seeing who runs it
-WinningHunter searches ads from Meta, TikTok, Pinterest and Google and connects them to stores, with guesses at their sales. Its Magic AI takes a product and shows who's selling it and how full the category is.
-There's a connection for AI assistants too, so you could ask Claude about a store.
-Everybody else with $49 sees the same winners, though. I'd use it to say *no* to products. It's much better at that than at making you rich.
-+ Four ad platforms in one search
-+ Shows the crowd before you join it
-- Sales numbers are estimates
-- Extra teammates cost $20 each
-overall: Overall, worth a month when you're choosing. You don't need it all year.
+best: Connecting ads with the stores behind them
+WinningHunter is an e-commerce research platform with ads from Meta, TikTok, Pinterest and Google. It also tracks stores, products, funnels and estimated revenue.
+For product selection, start with an image or keyword and find stores that sell the same item. Compare how long their ads have been running, whether new creatives appear and how sales estimates develop. An AI analysis function is included, with 50 uses a month on Basic. That plan costs $49 when billed monthly and covers one user. Discounts are common, but the regular price is a safer basis for your budget.
+* **Cross-platform ad search:** compares creatives from four networks.
+* **Store tracking:** follows products, revenue estimates and campaigns.
+* **AI connections:** make research available in Claude, ChatGPT and other assistants.
++ **Broad product view:** ads and store data are in the same place.
++ **Useful for rejecting products:** competition becomes visible early.
+- **Estimates aren't accounting data:** don't use them to forecast your profit.
+- **The same discoveries reach other users:** popular products can become crowded.
+overall: WinningHunter is a strong choice if ad research is your priority. One month may be sufficient until you need to select another product.
 :::
 
 ::: tool dropshipio
-best: Following a few stores over time
-how: Tracking three lamp shops for a week and seeing if sales hold up
-Dropship.io does a similar job from the other side: the shops. You paste in a Shopify or TikTok Shop store, and it estimates sales per day. You can also search with a photo.
-A product that sells well for a week and then falls off a cliff is a trend you've missed. One that sells a bit every day is a business. This shows you the difference, more or less.
-The cheapest plan is $39, and you get three days to look around.
-+ Shows sales over time
-+ Covers TikTok Shop
-- Credits per month, so don't click everything
-- You don't need this *and* WinningHunter
-overall: Overall, pick it over WinningHunter if you care about shops more than about ads.
+best: Monitoring store and product sales over time
+Dropship.io provides research data for Shopify stores, TikTok Shop products and Meta ads. Users can search products, monitor stores and estimate daily sales.
+Track several stores for at least a week before you make a decision. Stable estimates across different days are more informative than a sudden peak after one video. Visual search can also identify similar products under other names. Basic costs $39 a month and includes 5,000 credits, ten tracked stores and 25 products. The three-day trial is enough to check whether your category is covered, but not to evaluate a trend.
+* **Sales tracker:** displays daily estimates for selected stores.
+* **Product database:** filters items by category, price and sales.
+* **Visual search:** finds products from an image.
++ **Good for trends over time:** short peaks are easier to recognize.
++ **TikTok Shop included:** research isn't limited to Shopify.
+- **Credit limits:** extensive searches use the monthly allowance.
+- **Overlap with WinningHunter:** a new store rarely needs both.
+overall: Choose Dropship.io if store performance matters more to you than ad examples. Treat all revenue figures as estimates.
 :::
 
-## Getting it to a door
+## Suppliers and fulfillment
 
 ::: tool zendrop
-best: Knowing who ships it and from where
-how: Ordering one lamp to my own address and timing it
-Zendrop has suppliers, a catalog of over a million products, and some stock that ships from inside the US. It sends out orders for you and can build you a store with AI to start with.
-I'd care about that US stock more than the AI store. A lamp that travels five days is allowed to say five days in the ad. Suddenly you've got a selling point, and it's true.
-Automatic order handling isn't in the free plan, so you'd need Pro for $49 when orders come in daily.
-+ US products for quicker delivery
-+ Free plan to look and order samples
-- Lots of "winning product" talk
-- The free plan means more work by hand
-overall: Overall, the one I'd start with for US customers.
+best: Selling products with US stock and automated orders
+Zendrop is a dropshipping platform with product sourcing, fulfillment and store tools. It offers more than one million products, including selected items stored in the United States.
+Filter for local stock before you compare advertising ideas. Faster delivery can be a genuine selling point and may reduce support requests, but verify the time with a sample order. The free plan provides limited access and lets you explore the catalog. Automated order handling is a paid feature. Pro normally costs $49 a month, while Plus costs $79. Zendrop often advertises lower annual offers.
+* **US products:** shorten delivery to American customers.
+* **Order fulfillment:** sends orders and tracking information.
+* **AI store builder:** creates a first store and product selection.
++ **Free access:** product and supplier research can begin without a plan.
++ **One supplier process:** sourcing and fulfillment are connected.
+- **Automation requires payment:** the free plan involves more manual work.
+- **"Winning product" lists are shared:** popularity can create competition.
+overall: Zendrop is a sensible first option for stores focused on US customers. Check stock and delivery for each item, not only for the platform.
 :::
 
 ::: tool autods
-best: Stores with many products and changing prices
-how: Letting it hide the lamp when the supplier runs out
-AutoDS keeps your store in line with your suppliers. It imports products, updates prices and stock, and orders for you if you pay for that part. It also has an AI video ad maker and tools for finding products.
-The stock check is what saves your ads. Few things are sadder than paying for clicks to a product that sold out on Thursday.
-Add up the extras before you subscribe. $26.90 is the entry, automatic ordering is $9.90 on top, and the product finder is another $14.97.
-+ Works with several places to sell and lots of suppliers
-+ Watches price and stock while you sleep
-- Add-ons pile up
-- The homepage promises a lot of money to a lot of people
-overall: Overall, for stores with 50 or more products. For one lamp, it's too much.
+best: Managing many products across several suppliers
+AutoDS automates product imports, prices, stock and orders for online stores and marketplaces. It supports suppliers such as AliExpress, Amazon and Walmart and sales channels including Shopify and eBay.
+For advertising, stock and price monitoring are especially important. They help prevent you from paying for traffic to an unavailable product or one with a lower margin after a supplier increase. Import costs $26.90 a month for up to 200 products. Automatic ordering is an additional $9.90, and other functions may also cost extra. A three-day trial costs about $1.
+* **Stock and price updates:** adjust products when supplier data changes.
+* **Bulk import:** adds listings from different sources.
+* **AI content tools:** improve titles, descriptions and product videos.
++ **Broad integration:** stores aren't tied to one supplier.
++ **Useful at higher volume:** repeated changes are automated.
+- **Additional modules:** calculate the total monthly price in advance.
+- **Too complex for one product:** manual checks may take less time.
+overall: AutoDS suits established stores with dozens of products. A new store with one or two offers can start with Zendrop.
 :::
 
-## Making the ads
+## Images and videos
 
 ::: tool photoroom
-best: Your own photos from your own sample
-how: Shooting the lamp in my bedroom and cleaning up the background
-Remember the sample? This is what it's for. Take twenty photos, clean them up here, and you've got pictures that none of the other seven stores have.
-You can change the room and it still counts as your lamp. Don't make the galaxy brighter than it is. That's the moment when the ad and the package become two different products, and TikTok has a rule about exactly this.
-+ Cheap, and quick to learn
-+ Makes one sample go a long way
-- You do need the sample
-- AI rooms can look a bit too perfect
-overall: Overall, the best $12.99 in a dropshipping budget.
+best: Producing original images from a sample order
+Photoroom is an AI product photo editor for mobile and web. It removes backgrounds, creates scenes and shadows, resizes images and processes several photos together.
+Order the product and photograph its actual color, size, controls and packaging. You can then prepare clean images for the store and different backgrounds for ads. This gives you material that competitors can't obtain from the supplier. Don't use AI to make a lamp brighter, larger or better equipped than it is. The Pro plan includes 1,000 exports for $12.99 a month, and video requires Max at $34.99.
+* **Background removal:** isolates the product from a simple photo.
+* **AI scenes:** place the item in a suitable room.
+* **Batch editing:** applies one format to several images.
++ **Low cost for original content:** a phone and one sample are sufficient.
++ **Consistent product pages:** size and background can be standardized.
+- **Generated scenes need checks:** proportions and product details can change.
+- **Video isn't included in Pro:** a higher plan is necessary.
+overall: Photoroom offers good value as soon as you have a sample. Without original photos, its main advantage for dropshipping is lost.
 :::
 
 ::: tool creatify
-best: Several video ideas for one product, quickly
-how: Three videos with my own clips in them, and none with a fake customer
-Creatify turns a product page into short videos with a script and a voice. For testing products that's handy, since most products fail and you don't want to pay $300 for a video of a flop.
-Feed it your own clips and not the supplier's. The supplier's are in everybody's ads already.
-And please, no AI actor who says "I bought this for my daughter". She didn't. In the US, made-up testimonials are illegal, also when an AI says them.
-+ $15 to start
-+ Good for testing ideas before spending real money
-- With supplier photos you get a supplier video
-- Credits vanish fast when you test a lot
-overall: Overall, great for tests. Film the winner yourself.
+best: Testing several video angles before a larger production
+Creatify turns product links, images and scripts into video ads. It provides AI actors, voices, templates and several video generation models.
+Upload your own clips and create versions that focus on different uses or buyer questions. This is less expensive than commissioning a creator for every product you test. Standard starts at $15 a month with 55 credits and removes the watermark. Plan the number of videos carefully, because long or complex outputs use credits quickly. AI presenters may describe verified functions, but they mustn't claim to have bought or used the product.
+* **Product link import:** collects images and information from the store.
+* **Script variations:** creates different openings and offers.
+* **AI presenters:** explain a product without filming a person.
++ **Fast product tests:** several concepts can be ready on the same day.
++ **Affordable entry plan:** suitable for a small number of videos.
+- **Supplier images remain generic:** weak source material leads to similar ads.
+- **Limited credits:** frequent product changes increase the cost.
+overall: Creatify is useful in the test phase. Once a product sells reliably, add real demonstrations and customer videos.
 :::
 
+## Campaigns
+
 ::: tool metaads
-best: Impulse buys that nobody searches for
-how: One campaign, four different videos, and the real delivery time in the text
-Nobody wakes up and searches for a galaxy lamp. They see one at 11 pm and want it. That's Meta's whole talent, and its AI is good at finding night owls with a ceiling.
-Give it a sales goal and a few really different ads, and then wait. A new product needs some orders before the numbers mean anything. Turning it off after $18 tells you nothing.
-+ Finds buyers you couldn't describe
-+ No monthly fee
-- Unhappy customers can cost you reach
-- Tempts you to copy whoever is on top
-overall: Overall, where most dropshipping stores should put the first $200.
+best: Testing products people don't actively search for
+Meta Ads Manager creates campaigns for Facebook and Instagram. It's particularly relevant for visual products that customers discover while browsing.
+Use a sales objective with purchase tracking and test a few clearly different ads. Meta can find potential buyers from broad targeting, but it needs enough conversion data. Don't judge a $44 product after $18 in ad spend. At the same time, define a maximum test cost before launch. Include the correct delivery time in the ad or prominently on the product page, because poor feedback can affect future delivery.
+* **Sales campaigns:** optimize for purchases in your store.
+* **Broad targeting:** uses conversion signals to find buyers.
+* **Creative testing:** compares different demonstrations and offers.
++ **Good for impulse purchases:** images and videos can create demand.
++ **No software fee:** the complete platform is available to every advertiser.
+- **Sensitive to customer feedback:** fulfillment problems can reduce reach.
+- **Requires a sufficient test budget:** individual sales aren't a stable result.
+overall: Meta is a suitable first channel for many consumer products. If people already search for the exact item, compare it with Google Shopping.
 :::
 
 ::: tool mango
-best: Testing products without a tool bill that grows
-how: One paused campaign per product, and an evening question about which one to stop
-You connect Punchy Mango to ChatGPT, Claude or Cursor (now Grok Build) and say what you want. It writes the campaign, makes pictures or video if you ask, and leaves everything switched off until you agree. It also finds rejected ads and broken links, which in this business happens a lot.
-The daily limit starts at $50 for each ad account, and only you can raise it. I'd like that at 1 am with a "winning product" on the screen.
-It costs $0 for one ad account or $29 a month, no matter what you spend on ads.
-+ Your ads and your question in one chat
-+ Paused by default, so no accidents
-- Doesn't know your supplier or your refunds
-- No catalogs, so 200 products is the wrong job for it
-overall: Overall, good for testing one to five products. Bigger catalogs need something else.
+best: Running a few controlled product tests from one chat
+Punchy Mango brings ad management into ChatGPT, Claude or Cursor (now Grok Build). It creates ads, sets up campaigns and analyzes results on ten advertising platforms.
+For a store with one to five products, you can describe the offer, choose or generate a visual and create a paused campaign. The agent can later compare spend, purchases and cost by ad and identify broken links or rejected ads. The daily limit begins at $50 for each account, and only the owner can raise it. Punchy Mango doesn't support product catalogs and doesn't know supplier costs or refunds.
+* **Campaign preparation:** combines product link, creative and budget.
+* **Ad generation:** creates images and videos at a price shown in advance.
+* **Account checks:** find tracking problems, waste and inactive links.
++ **Fixed subscription:** software cost doesn't rise with ad spend.
++ **Controlled launch:** you confirm every campaign and change.
+- **No catalog ads:** large product ranges need another tool.
+- **No net profit data:** add refunds and product costs separately.
+overall: Punchy Mango suits small stores that want to test a limited number of products. For larger catalogs, use Meta or Google directly.
 :::
 
-## When the box arrives
+## Support, reviews and profit
 
 ::: tool commentguard
-best: "Where is my order???" under your best ad
-how: Hiding spam and answering every shipping question in public
-This is the tool on the list most people skip and then need on a Sunday. It watches the comments on your Facebook and Instagram ads, hides junk, and can answer questions with things you've taught it.
-Teach it the delivery time first. It's what most of the questions will be about.
-Don't set it to hide the word "scam" and go to bed. If five people write that, they aren't the problem. Read them, fix it, reply.
-+ Catches things at 3 am
-+ Can answer the same question 40 times without sighing
-- Tempting to use as a broom
-- $29 a month on top of everything else
-overall: Overall, get it when one ad has more than 50 comments.
+best: Answering delivery questions under ads
+CommentGuard manages comments and messages on Facebook and Instagram. It hides spam and unwanted content, collects conversations in one inbox and creates AI replies.
+Dropshipping ads often receive questions about delivery, returns and authenticity. Add approved answers and current shipping information, so the replies remain accurate. Don't automatically hide every complaint. Several comments about late packages can indicate that the campaign should be paused until the supplier has solved the problem. Starter costs $29 a month for up to 5,000 comments and includes unlimited pages and team members.
+* **AI replies:** answer repeated questions from your information.
+* **Moderation rules:** hide spam and selected words.
+* **Shared inbox:** assigns comments and messages to team members.
++ **Consistent answers:** customers receive the same delivery information.
++ **Early warning:** product problems become visible in the inbox.
+- **Can hide valid criticism:** moderation rules need regular review.
+- **Limited need at launch:** a few comments can be managed manually.
+overall: CommentGuard becomes useful when active ads receive questions every day. The shipping problem behind the comments still has to be solved.
 :::
 
 ::: tool loox
-best: Photos from people who really own the lamp
-how: Asking for a picture five days after delivery and never before
-Loox asks your buyers for reviews with photos and videos. It can wait until the package has arrived, and for a dropshipping store that's important. Ask too soon and you'll collect stars for a box that's still on a ship.
-Those pictures are the best ad material you'll ever get. A crooked photo of a real ceiling beats every render. (Ask people before you put their photo in an ad.)
-The free plan covers small stores, and video reviews start at $49.99.
-+ Times the request by delivery
-+ Free plan for a small store
-- The next step up is a big one
-- It can't fix a bad product, only show it
-overall: Overall, install it on day one, even with three orders.
+best: Collecting photos and videos from actual customers
+Loox is a review app for Shopify stores. It requests photo and video reviews, displays them on product pages and offers referral and discount functions.
+Set the request to follow delivery, not the order date. This is important when shipping takes one or two weeks, because an early request creates additional complaints. Customer photos can show actual size and use and can support later ads if the person gives permission. The Beginner plan is free, while Convert costs $49.99 a month. Check order limits and review functions in the Shopify App Store before you choose a plan.
+* **Automatic requests:** contact buyers at a suitable time.
+* **Photo and video reviews:** show the product in real use.
+* **Store widgets:** display reviews in different page sections.
++ **Credible content:** real buyers provide evidence for future customers.
++ **Free starting plan:** a new store can collect reviews from the first orders.
+- **Large step to Convert:** advanced functions cost $49.99 a month.
+- **Reviews expose problems:** weak quality or delivery will be visible.
+overall: Loox should be installed early on a Shopify store. Publish balanced reviews and don't offer incentives for positive ratings.
 :::
 
 ::: tool trueprofit
-best: Finding out what's left
-how: Looking at net profit per product, once a week, with refunds in it
-TrueProfit takes your Shopify sales and subtracts everything: product, shipping, fees, ads. What remains is a number that's smaller than you'd like.
-You need that number. Meta says the lamp makes money, your bank account disagrees, and this tells you who's right. (It's the bank.)
-It starts at $35 a month for 300 orders. Under a hundred orders I'd use a spreadsheet and keep the $35.
-+ Everything is subtracted, not only ads
-+ Two weeks to try it
-- Shopify stores only
-- More orders cost extra
-overall: Overall, not in month one. Absolutely in month four.
+best: Measuring profit after ads and operating costs
+TrueProfit is a profit analytics app for Shopify. It combines revenue with product costs, shipping, transaction fees, ad spend and custom expenses.
+This closes the gap between an advertising report and the store's bank balance. Review net profit by product and include refunds, app fees and replacement orders. A campaign with a return of 2.5 can still lose money if the margin is low. Basic costs $35 a month for 300 orders and $0.30 for each additional order. Advanced costs $60 for 600 orders and includes a more detailed profit and loss report.
+* **Automatic cost tracking:** imports orders and ad spending.
+* **Product profitability:** compares items after their direct costs.
+* **Real-time dashboard:** shows revenue, expenses and net profit.
++ **Relevant decision metric:** scaling is based on profit instead of sales.
++ **Suitable for several ad channels:** costs appear in one overview.
+- **Shopify only:** stores on other systems need an alternative.
+- **Additional order fees:** strong growth increases the price.
+overall: TrueProfit is worthwhile once manual calculations become unreliable or time-consuming. A spreadsheet is enough for the first orders.
 :::
 
-## A first month with $400
+## How to choose
 
-This is how I'd split it for the lamp.
+### If you haven't selected a product
 
-1. **$20** for a sample, before anything else. If it's ugly, stop here. Congratulations, you've saved $380.
-2. **$49** for one month of WinningHunter *or* $39 for Dropship.io, or **$0** with the Ad Library if you already know what you want.
-3. **$13** for Photoroom and an afternoon in a dark bedroom.
-4. **$300** for ads on one platform, over two weeks.
-5. The rest stays there for refunds. There will be refunds.
+Start with Meta Ad Library. Then choose WinningHunter for ad research or Dropship.io for store tracking, and use the subscription for one month. Order a sample before you build the campaign.
 
-The rest can wait. **Zendrop** and **Loox** have free plans that will do for now, and **Punchy Mango** has one too if you'd like to run the test from a chat. **AutoDS**, **CommentGuard** and **TrueProfit** come when there's something to automate, answer and count.
+### If you're testing one product with $400
 
-If you're on Shopify and want the whole first month step by step, I've written about [running ads for a Shopify store with AI](/blog/how-to-run-ads-for-a-shopify-store-with-ai).
+A possible allocation is $20 for a sample, $39 to $49 for research, $13 for product images and $300 for ads on one platform. Keep the remainder for refunds. Use free plans for fulfillment and reviews until regular orders arrive.
 
-I think the classic version of dropshipping, with a supplier video and a made-up countdown, is running out of road. AI made it free for everybody, so it's worth nothing now. What's left is a person who ordered the lamp, turned it on, and can say what it's like.
+### If you already have regular orders
 
-Which costs twenty bucks. I did mention that.
+Add TrueProfit to calculate the actual margin, and use CommentGuard if questions take too much time. Zendrop can automate fulfillment, while AutoDS is better suited to a larger range from several suppliers.
+
+### If you prefer campaign management by chat
+
+Punchy Mango can prepare a few product campaigns and compare their results. Use Ads Manager for catalogs, detailed audiences and A/B tests.
+
+For a complete setup process, read our guide to [running ads for a Shopify store with AI](/blog/how-to-run-ads-for-a-shopify-store-with-ai).
+
+## FAQ
+
+### What is the best AI tool for dropshipping ads?
+
+There isn't one tool for the complete process. A small store can combine Meta Ad Library for research, Photoroom for original images and Meta Ads Manager for campaigns. Additional tools become useful when order volume grows.
+
+### Which ad platform is best for dropshipping?
+
+Meta and TikTok suit visual products that people discover while browsing. Google is more appropriate if customers already search for the product. Start with one channel to keep the test budget concentrated.
+
+### How much does it cost to test a dropshipping product?
+
+A limited first test may require around $300 for ads and additional money for a sample, creative tools and refunds. Higher-priced products need more, because each purchase costs more to generate.
+
+### Can you use supplier videos in ads?
+
+Only if the supplier has the rights and allows you to use them for advertising. Even with permission, original footage is preferable because other stores may use the same video.
+
+### Are AI-generated testimonials allowed?
+
+A fictional person can't be presented as a real customer. Use AI presenters to explain facts, and collect testimonials from actual buyers.

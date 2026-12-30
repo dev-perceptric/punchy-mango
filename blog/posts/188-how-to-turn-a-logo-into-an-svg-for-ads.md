@@ -3,354 +3,402 @@ title: How to turn a logo into an SVG for ads
 keyword: turn logo into svg
 kind: How to
 live: 2027-02-26T20:48:00Z
-desc: Turn a small, fuzzy logo into a clean SVG, check it, and export the PNGs that Google, Meta and the others really accept. With prompts and 13 tools.
+desc: Turn a small JPG or PNG logo into a clean SVG, correct the shapes and lettering, and export files for Google and social ads. Includes prompts and 13 tools.
 ---
-There's a file on your computer called *logo_final_small.jpg*. It's 300 pixels wide. It came out of an email signature, and it's the only one you've got.
+A small logo from a website or email signature may look acceptable on a phone and still become blurry in an ad. Enlarging the JPG only makes its compressed edges more visible.
 
-The person who made it moved to Portugal in 2019.
+An SVG solves this by storing the logo as shapes, lines and colors. It can be scaled to any size without losing sharpness. Most ad platforms ask for JPG or PNG files, however, so the SVG serves as the master from which you export every required version.
 
-On a phone it looks okay. Then an ad platform asks for 1200 x 1200, you stretch it, and your logo turns into something you'd see through a shower door.
+This guide shows how to find or create that master, correct a traced logo and prepare the right files for ads. It also compares 13 tools. Format and price information was taken from official product pages and platform help pages in December 2026.
 
-An SVG fixes that for good. It isn't made of pixels. It's a set of instructions, like "draw a circle here, orange, this big", so the computer can redraw it at any size, for a tiny icon or for the side of a truck.
+## What you need before you start
 
-Before we start, I have to tell you something slightly annoying: you probably can't upload the SVG to your ads. I went through the image specs of Google, Meta, LinkedIn, Pinterest, Snapchat and Reddit, and they ask for JPG or PNG (Reddit takes WebP too, and LinkedIn takes GIF). So why bother? Because the SVG is the *master*. You make it once, and every PNG you'll ever need comes out of it, sharp.
+- **The best available logo:** a large PNG, PDF or original design file is better than a screenshot.
+- **The brand colors:** use the exact hex codes if you have them.
+- **The name of the font:** it saves you from tracing text.
+- **A vector editor:** Inkscape, Affinity or Figma can open and correct the SVG.
+- **Permission to change the file:** if an agency owns the logo, clarify the usage rights first.
 
-So here's the plan. We trace the logo, clean it up, find the mistakes, and export a small set of files that ad platforms accept. Then 13 tools, and more than half of them cost nothing.
+The example in this guide is a logo for a garden service: a dark green leaf with a thin orange stem in a circle, and the company name beside it. It contains curves, narrow lines, openings and letters.
 
-## A snail with a sofa
+## Step 1: Look for an original vector file
 
-Our patient is the logo of Slowpoke Moving, a moving company I've just invented. It's a snail, seen from the side. Instead of a shell it carries a small house, and there's a sofa tied to the roof. Two colors: dark green and orange. Under it, the name in round letters.
+An original is more accurate than any trace. Before you convert the image, check these places:
 
-It's a good test, because it has everything that goes wrong. A spiral. Thin antennae. Letters. And that sofa, which is about eleven pixels wide in the only file they have.
+1. Search old emails and shared folders for files ending in **.svg**, **.ai**, **.eps** or **.pdf**.
+2. Ask the designer who created the logo.
+3. Contact a print shop that has produced signs, clothing or business cards for you.
+4. Open old invoices, brochures and presentations as PDF. Zoom to 800%. Edges that remain sharp may be vector shapes.
 
-## First, look for the real one
+Open a vector PDF in Inkscape, Affinity or another compatible editor and copy the logo. If this gives you clean paths, continue with Step 6.
 
-I know you want to start tracing. Give it ten minutes first, because the best SVG is the one that already exists.
+## Step 2: Clean the image before tracing
 
-- **Search your email** for files ending in .ai, .eps, .svg or .pdf, from the year the logo was made.
-- **Ask whoever printed something for you.** Truck lettering, T-shirts, business cards. Print shops ask for vector files, and they often keep them.
-- **Open your old PDFs.** An invoice or a menu can have the logo in it as a real vector. Zoom to 800%. If the edge stays sharp, it's in there, and an editor like Inkscape or Affinity can take it out.
-- **Write to the designer.** Portugal has internet.
+Tracing software follows the pixels it receives. Gray compression marks and shadows can become extra shapes.
 
-If you find it, you can skip half of this post. Go straight to the exports.
+1. Crop the image closely, but leave a small margin.
+2. Replace a photographed or textured background with plain white.
+3. Increase contrast and remove gray marks around the edges.
+4. Reduce the logo to its real colors.
+5. Enlarge a very small image to at least 1,000 pixels on the longer side, then check that the shapes haven't changed.
 
-## Get the best bad picture you can
+::: prompt Clean a logo image before tracing
+The attached image is our existing company logo. Create a clean version for vector tracing at 2000 x 2000 pixels.
 
-Tracing copies what it sees. If it sees gray fuzz, you get gray fuzz, in high quality.
-
-So pick the largest version you own, even if it's a photo of a sign. Then clean it before you trace it:
-
-1. **Crop it** close to the edge.
-2. **Make the background plain white.** No shadow, no paper texture.
-3. **Get rid of JPG dirt.** Those are the little gray crumbs around letters.
-4. **Make it bigger** if it's under about 1,000 pixels. An AI enlarger can do that, but watch what it does to letters.
-
-::: prompt Clean my logo before tracing
-This is my company logo. It's small and has JPG noise around the edges.
-
-Make a clean, flat version at 2000 x 2000 pixels:
-- exactly two colors: dark green #1F4D3A and orange #F08A24, on pure white
-- hard edges, no gradients, no shadows, no texture
-- the same shapes in the same places. Don't redraw it nicer, don't add details, don't straighten anything.
-
-If a part is too blurry to know what it is, leave it as it is and tell me which part.
+Use only dark green #1F4D3A and orange #F08A24 on a pure white background.
+Keep every shape, opening, proportion and position unchanged. Use hard edges without gradients, shadows or texture.
+Don't improve or redesign the logo. If a detail is too unclear to identify, leave it unchanged and describe where it is.
 :::
 
-The last line is for the sofa. If you don't write it, the AI will make a decision about the sofa. It might decide that it's a suitcase.
+Compare the cleaned file with the original before you continue. An image model may complete a missing detail incorrectly.
 
-## Trace it
+## Step 3: Trace the symbol
 
-This is the easy bit. You upload, and a few seconds later you have shapes.
+Upload the cleaned image to a tracing tool. The names differ, but these settings matter most:
 
-The settings have different names in every tool, but there are really only three that matter for a logo:
+- **Number of colors:** enter only the colors in the logo, plus white if necessary. A two-color logo doesn't need 16 shades.
+- **Speckle filter:** increase it until small dirt disappears. Stop before thin lines are removed.
+- **Detail:** use enough to preserve the design, but not every irregular pixel edge.
+- **Corners and curves:** smooth settings suit a leaf or circle. Sharper settings suit squares and pointed symbols.
+- **Layer method:** "cutout" shapes sit next to each other, while "stacked" shapes overlap. Stacked layers often avoid thin gaps between colors.
 
-- **Colors.** Put in the real number. The snail has two plus white, so I'd allow three. If you leave it open, you may get fourteen greens, because every blurry edge counts as its own color.
-- **Detail, or speckles.** Turn it down until the crumbs are gone, and stop before the antennae go too.
-- **Corners and curves.** Smoother for the spiral, sharper for the roof. You can't always have both, so choose the one that hurts less. The other one you fix by hand.
+::: prompt Trace the existing logo
+Convert the attached logo to SVG.
 
-And one warning about AI chats. You can ask an image model for "an SVG of my logo", but some of them *draw a new one* that looks similar. For a logo, similar is wrong. You want a trace of yours.
-
-::: prompt Trace, don't redraw
-Turn the attached logo into an SVG.
-
-This is a trace, so follow the shapes that are there. Don't invent a new design.
-Colors: only #1F4D3A and #F08A24. Transparent background, not a white box.
-Keep the holes open: the windows of the house and the insides of the letters.
-Afterwards, tell me how many separate shapes there are and how many colors.
+Trace the visible shapes accurately. Don't create a new or similar design.
+Use only #1F4D3A and #F08A24. Make the background transparent and keep openings transparent.
+After the conversion, report the number of colors and paths and describe any detail that couldn't be traced clearly.
 :::
 
-For a simple two-color logo, I'd expect a couple dozen shapes. If it says 900, something traced the dirt.
+If an AI assistant generates a new interpretation, use a dedicated tracing tool. A logo that is only similar isn't suitable as a master file.
 
-## The letters need different treatment
+## Step 4: Replace traced letters with real type
 
-Here's what I'd do differently from most guides. I wouldn't trace the name at all.
+Automatic tracing often makes letters uneven. The edges can become wavy, and the inside of letters such as "o" or "e" may close.
 
-Letters are what people look at most, and traced letters always go a little wobbly. An "o" gets a flat spot. A "g" loses its waist. You can't say what's wrong, it just looks like a photocopy.
+1. Identify the font, using old design files if possible.
+2. Check that the license permits commercial use.
+3. Type the name again and match size, weight and letter spacing.
+4. Place it over the original logo at 50% transparency.
+5. Convert the finished text to outlines. In many editors, the command is **Convert to path**, **Convert to curves** or **Create outlines**.
 
-So find out which font it is and type it again. Then turn the text into shapes ("convert to path" or "outline" in most editors), so it looks the same on a computer that doesn't have the font.
+::: prompt Identify the logo font
+Look at the company name in the attached logo. Suggest five fonts that could match, beginning with the closest one.
 
-::: prompt Which font is this?
-Look at the words in this logo: "Slowpoke Moving".
-
-Name five fonts that could be it, the most likely one first. For each, say which letter fits and which letter doesn't.
-Look closely at the g, the k and the w.
-Tell me honestly if it looks drawn by hand, because then I'll trace it after all.
+For each font, name two letters that match and one letter that differs. Say clearly if the lettering appears custom-made. Don't claim certainty if the image resolution is too low.
 :::
 
-Check the license of the font too, if you're going to install it. Many are free for business use, and some really aren't.
+Trace the letters only if they were drawn individually or no suitable font can be found. Then correct their curves by hand.
 
-## Zoom in and look for trouble
+## Step 5: Inspect the SVG
 
-Open the SVG in any editor, go to 800%, and take five minutes for this. It's a bit like checking an apartment before you sign.
+Open the file in a vector editor and zoom to 800%. Check the following points:
 
-- **Holes.** Are the windows of the house see-through, or filled with white? White looks fine on white. On an orange ad you'd get white windows, and white insides in every "o".
-- **Hairlines.** Sometimes there's a very thin gap between two colors that touch.
-- **The background.** Is there a big white rectangle at the very back? Click on the corner. If something gets selected, delete it.
-- **Hidden pictures.** Some "converters" only wrap your JPG in an SVG file. If it goes blurry when you zoom, you've been had.
-- **Crowded points.** A clean circle needs only a few points. If yours has sixty, simplify the path.
+- **Transparent openings:** place a bright color behind the logo. White areas become visible if they should have been open.
+- **Hidden background:** click outside the symbol and delete any white rectangle.
+- **Thin gaps:** look for lines between two shapes that should touch.
+- **Unnecessary points:** simplify jagged curves carefully. A smooth circle needs only a few points.
+- **Embedded pixels:** some files have an SVG extension but only contain a PNG or JPG. If the image becomes blurry when enlarged, it wasn't converted.
+- **Exact colors:** remove small variations of the same green or orange.
 
-Then put it over the old picture at half transparency. If the snail has lost weight, you'll see it here.
+Finally, put the SVG over the original at half transparency. Narrow stems, corners and gaps reveal differences most clearly.
 
-## Make four versions, not one
+## Step 6: Prepare four logo versions
 
-Now the master is ready, and you can do the part that ads are asking for. I'd save these as SVG first:
+Save these versions as separate SVG files:
 
-1. **Full logo:** snail and name.
-2. **Only the snail.** For squares and circles. At the size of a fingernail nobody can read "Slowpoke Moving" anyway.
-3. **Wide:** snail on the left, name on the right.
-4. **One color.** All dark green, or all white, for busy photos.
+1. **Complete logo:** symbol and company name.
+2. **Symbol only:** for profile images and square placements.
+3. **Wide logo:** symbol on the left and name on the right.
+4. **Single-color logo:** one dark and one white version for different backgrounds.
 
-Don't make the spiral thinner to fit it into the small one. If the antennae disappear at 48 pixels, make a version of the snail with thicker antennae. Big brands do that all the time and nobody tells you.
+Test the symbol at 48 x 48 pixels. If a thin line disappears, create a simplified small version with a slightly thicker line. Keep the original for larger uses.
 
-## Export what the platforms want
+## Step 7: Export files for ad platforms
 
-Here's what I found in the help pages:
+| Use | Recommended file | Important detail |
+|---|---|---|
+| Google, square logo | 1200 x 1200 PNG | Leave space around the symbol |
+| Google Performance Max, wide logo | 1200 x 300 PNG | Optional format |
+| Google Demand Gen | Square PNG | Check the 150 KB file limit |
+| Meta image ads | Square profile image | The page profile appears with the ad |
+| LinkedIn, Pinterest, Reddit and Snapchat | Square profile image | Requirements differ by account |
 
-- **Google** wants a square logo, 1200 x 1200 recommended, and for Performance Max an optional wide one at 1200 x 300. Those can be up to 5 MB. For Demand Gen campaigns the logo may only have 150 KB, so check that number before you upload.
-- **Meta** has no logo slot in a normal image ad. It shows your page's profile picture, so that's where the snail goes.
-- **LinkedIn, Pinterest, Reddit and Snapchat** also show a profile or a brand name next to the ad. Same thing: give them the square one.
+Google allows larger logo files in several campaign types, but its Demand Gen specification lists a much smaller limit. Read the requirement next to the upload field, since it can change.
 
-And there's a trap that I hadn't thought about. Google says that a logo with a transparent background may be put on white, and it tells you to avoid mostly white logos on transparent. So if you upload the lovely white version, you've uploaded nothing. White snail, white wall.
+Be careful with transparent white logos. Google may place them on white, which makes them invisible. A dark logo on a solid white background is the safer file. Avoid adding a logo to every image as well. Google advises against overlaid logos in display images, because the ad can show the logo separately.
 
-For Google I'd upload the snail in green on a solid background. Google's display guide also says to stay away from extra flair and colorful backgrounds behind a logo, so white is the boring and correct choice.
+::: prompt Export logo files for ads
+Create these PNG files from the attached SVG:
 
-::: prompt Export list from my SVG
-From the attached SVG, make these PNG files:
+- logo-square-1200.png: symbol only, 1200 x 1200, white background, 10% margin
+- logo-wide-1200x300.png: symbol and name, white background
+- logo-square-transparent.png: dark symbol, 1200 x 1200, transparent
+- logo-white-transparent.png: white version, 2000 pixels wide, for dark photos
 
-- slowpoke-square-1200.png: only the snail, 1200 x 1200, white background, about 10% empty space on each side
-- slowpoke-wide-1200x300.png: snail and name, white background
-- slowpoke-square-clear-1200.png: only the snail, transparent
-- slowpoke-white-clear-2000.png: one-color white, transparent, for dark photos
-
-Sharp edges, exact hex colors #1F4D3A and #F08A24. Tell me the size of each file in KB.
+Keep the shapes and hex colors unchanged. Report the dimensions and file size of every export.
 :::
 
-One more thing: please don't paste the logo into the corner of every picture. For its display ads, Google asks you not to lay a logo over the image at all, because it can end up in the ad twice. If the logo is on a real thing in the photo, that's allowed. So for Slowpoke: photograph the truck.
+Upload one file as a test and open the ad preview. Check that the logo is centered, visible and not cropped to a circle in an important area.
 
-::: chat Sample chat, invented for this post
-You: I put the white logo into Google Ads and the preview is empty.
-Claude: The file is white on transparent, and Google can place it on a white background. It's there, you just can't see it.
-You: Should I put a green square behind it?
-Claude: I'd use the green snail on white instead, and keep the white version for dark photos and for the truck.
-:::
+## Step 8: Organize the final files
 
-## Put it somewhere you'll find it
+Create one folder for the master SVGs, PNG exports, font information and color codes. Give each file a descriptive name. Share the folder with a second person and keep a backup, so the vector file doesn't have to be recreated.
 
-Make a folder with the word *logo* in it, and put the SVG, the four versions, the PNGs and a text file with the two hex codes inside. Send it to one other person.
+## 13 tools for creating and preparing an SVG logo
 
-I'm only half joking about the second part. The next time this happens, *you* might be the one in Portugal.
-
-## 13 tools for getting from JPG to SVG
-
-What you read here comes from their own pages and manuals. I haven't put the snail through all of them. But nearly every one lets you try before you pay, so you can run your own logo through three of them in ten minutes and keep the best one.
+Dedicated converters are fastest for a simple logo. Editors take more time, but let you repair paths, replace letters and export several versions.
 
 ::: names
 :::
 
-## Upload, wait, done
+| Tool | Best for | Price | Main function |
+|---|---|---|---|
+| Vectorizer.AI | Accurate automatic conversion | Free preview, $9.99 a month to download | Tracing |
+| Vector Magic | Correcting a trace visually | Free preview, $9.95 a month or $295 once | Tracing |
+| Recraft | Logo variations and illustrations | Free, business use from $12 a month | Generation and tracing |
+| Kittl | Merchandise and typography | Free, then $19 a month | Design |
+| Punchy Mango | Conversion before ad creation | Free, then $29 a month | Conversion in chat |
+| VTracer | Free multicolor tracing | Free | Tracing |
+| SVGcode | Free simple tracing | Free | Tracing |
+| Inkscape | Tracing and path correction | Free | Vector editing |
+| Photopea | Cleaning the original image | Free | Photo editing |
+| Affinity | Complete logo work on a desktop | Free for individuals | Vector editing |
+| Linearity Curve | Work on an iPad | Free plan, Pro from $10 a month | Vector editing |
+| Figma | Versions and PNG exports | Free, with limits | Design and export |
+| SVGOMG | Smaller SVG files for websites | Free | Optimization |
+
+## Online converters and design tools
 
 ::: tool vectorizer
-best: A clean result from a bad file, without knowing anything
-how: The 300-pixel snail, untouched, just to see how far it gets
-Vectorizer.AI doesn't only follow the outline. It recognizes circles, stars and rounded rectangles and puts in real ones. For a logo that's a big difference, because a logo usually *is* circles and rectangles.
-It takes PNG, JPG, GIF, BMP and WebP, and you get SVG, PDF, EPS or DXF. You can look at the whole result for free, zoom in, compare it with the original and change the palette.
-Only the download costs money, $9.99 a month. There isn't a price for a single file. So get everything traced in the same month: the logo, the old stamp, your cousin's band.
-+ You see it before you pay
-+ Real shapes and few points
-+ You can choose which corners stay sharp
-- You start a subscription for one logo
-- You'll have to remember to cancel it
-overall: Overall, the first one I'd upload a really bad file to.
+best: Turning a low-resolution logo into precise shapes
+Vectorizer.AI is an online converter for PNG, JPG, GIF, BMP and WebP images. It produces SVG, PDF, EPS and DXF files. The software recognizes geometric shapes, smooth curves and sharp corners.
+This is useful for logos, since a circle can become an actual circle and not an irregular outline with many points. Upload the image, limit the palette and compare the full preview with the original. You can view results without paying. Downloading requires the $9.99 monthly plan, which includes unlimited web conversions. For the example logo, correct the lettering in another editor after the symbol has been converted.
+* **Shape recognition:** fits circles, stars and rounded rectangles.
+* **Palette control:** combines unwanted color variations.
+* **Shared edges:** avoid narrow gaps between neighboring areas.
++ **Accurate basis for editing:** clean paths require less correction.
++ **Complete preview:** the result can be inspected before payment.
++ **Several export formats:** useful for print and digital files.
+- **No single-file price:** a download requires a subscription.
+- **Lettering still needs attention:** automatic curves don't replace the original font.
+overall: Vectorizer.AI is the best first choice for a poor but recognizable logo. For occasional conversion without a subscription, use VTracer.
 :::
 
 ::: tool vectormagic
-best: Fixing the trace yourself, without learning to draw
-how: Joining the two halves of an antenna with the pixel editor
-Vector Magic picks the settings for you and then lets you correct it. The nice idea is how you correct it. You don't push points around, you paint pixels. If a line is broken, you color in the gap and it traces it again.
-Online it's $9.95 a month, and you can preview without paying. Pictures can be up to 2 megapixels there, which is plenty for our problem. There's also a desktop version for $295, one payment, that does many files at once and saves AI files.
-+ Repairs that anybody can do
-+ You can buy it once and keep it
-- The desktop price is only worth it if you do this a lot
-- SVG, EPS and PDF online, the other formats are desktop only
-overall: Overall, good if the trace is 95% right and the last 5% drives you crazy.
+best: Repairing broken areas during the conversion
+Vector Magic converts JPG, PNG, BMP and GIF images to vector files. It's available in a browser and as a desktop application. The online edition creates SVG, EPS and PDF, while the desktop edition also exports AI and DXF.
+The program selects suitable settings automatically and lets you adjust the result. You can correct missing connections or incorrect areas before the image is traced again. This helps with compressed logos where a thin line has been interrupted. Online files are limited to two megapixels, which is sufficient for most small logos. Unlimited online use costs $9.95 a month. The desktop license is a one-time $295 purchase.
+* **Automatic analysis:** suggests trace settings.
+* **Pixel correction:** repairs shapes before vectorization.
+* **Side-by-side view:** compares the bitmap with the vector.
++ **Easy correction process:** no Bézier skills are required for basic repairs.
++ **Permanent license available:** useful for frequent conversions.
++ **Suitable for print exports:** EPS and PDF are included.
+- **Expensive desktop edition:** hard to justify for one logo.
+- **Limited design functions:** new logo versions need another editor.
+overall: Choose Vector Magic if an automatic trace is nearly correct and you want to repair it. Inkscape is free but takes more practice.
 :::
 
 ::: tool recraft
-best: Tracing it, and then making more things in the same style
-how: The snail first, and then a snail with a piano and a snail in the rain
-Recraft has an SVG converter on its website. You drop in a PNG, JPG or WebP of up to 5 MB, look at before and after, and sign in to download.
-What it has over the first two is what happens next. You can bring down the number of colors, recolor everything, or have it draw new vector pictures from a sentence.
-Mind the plan, though. The free one is for personal use, and commercial rights start with Basic at $12 a month. A logo for a company is about as commercial as it gets.
-+ Traces and draws in one place
-+ Reducing colors is one step
-- Free isn't for business
-- Tempting to "improve" the logo while you're there
-overall: Overall, the pick if you need a small family of drawings and not only one file.
+best: Creating additional graphics that match the logo
+Recraft is an AI design platform for images, vector graphics and mockups. It can convert raster images and generate editable SVG artwork. An MCP connection makes selected functions available in AI assistants.
+For an existing logo, use the vectorizer and avoid creating a new interpretation. Recraft becomes more valuable once the original is ready. You can produce icons, patterns or illustrations with a similar style for landing pages and ads. The free plan doesn't include commercial rights, so a business should begin with Basic at $12 a month. Compare the new paths with the source, especially if small details or custom lettering are present.
+* **Image vectorization:** turns raster artwork into paths.
+* **Vector generation:** creates new icons and illustrations.
+* **Style consistency:** helps related graphics share a visual style.
++ **Useful after conversion:** one tool supports further brand graphics.
++ **Editable output:** SVG files can be corrected elsewhere.
++ **AI connection:** suitable for teams that work in chat applications.
+- **Business use requires payment:** Free is intended for personal work.
+- **Risk of redesign:** generation prompts can change an existing logo.
+overall: Recraft is a good option when you need a family of vector graphics. A dedicated tracer is more direct for one existing logo.
 :::
 
 ::: tool kittl
-best: Making a T-shirt and a sticker out of the snail the same afternoon
-how: The trace, then the name in a curve above it
-Kittl is a design tool in the browser, with templates, mockups and a lot of lettering. A vectorizer and vector editing are part of it, and some of the image models it offers make vectors directly.
-So it's more than you need for one conversion. But if you've got the crew shirts to do as well, you can see the logo on a shirt without printing a shirt.
-The free plan comes with 100 AI tokens, one time. Pro is $19 a month.
-+ Really good with type
-+ Mockups included
-- A whole design tool for a small job
-- The free tokens don't come back
-overall: Overall, for people who'll keep going after the logo is done.
+best: Using the finished logo on products and promotional designs
+Kittl is a browser-based design platform for logos, clothing, packaging and social graphics. It includes an AI vectorizer, text effects, templates and product mockups. The editor is focused on typography and illustration.
+After converting the symbol, you can rebuild the text and create a wide, stacked or single-color version. Mockups help you review readability on a shirt, sticker or package. This is practical when an ad campaign includes merchandise. For the conversion alone, the platform offers more than necessary. The free plan contains 100 AI tokens once. Pro costs $19 month to month and includes a monthly allowance.
+* **Vectorizer:** converts simple raster artwork within the editor.
+* **Typography tools:** provide detailed control over lettering.
+* **Mockups:** show the design on products.
++ **Good for new logo layouts:** text and symbol can be combined easily.
++ **Broad template choice:** helps with stickers, clothing and posters.
++ **No installation:** projects are available online.
+- **Limited free AI use:** tokens aren't renewed each month.
+- **More than a converter:** the interface takes time to learn.
+overall: Kittl suits brands that will create merchandise from the logo. Use a smaller tool if you only need an SVG.
 :::
 
 ::: tool mango
-best: Getting the SVG in the same chat where the ads are
-how: The "trace, don't redraw" prompt, then the four versions
-Turning a logo into an SVG is one of the small jobs that Punchy Mango can do, next to cutting out backgrounds and sharpening. You ask for it in ChatGPT, Claude or Cursor (now Grok Build), it tells you the price, and you say yes or no.
-I like it for the boring reason that the logo is where the ads get made afterwards. You can ask for a picture of the truck next and put it in a paused campaign.
-But you can't touch anything. If one antenna is crooked, there's no point you could grab. You'd open the file in Inkscape or Figma and do it there.
-+ No separate subscription for one file
-+ You know the cost before it starts
-- No editor, not even a small one
-- You have to check the result somewhere else
-overall: Overall, handy if you're in that chat anyway. As a pure tracing tool, the first two give you more to look at.
+best: Preparing a simple logo file before creating an ad
+Punchy Mango is an AI agent for advertising that works in ChatGPT, Claude and Cursor (now Grok Build). It can convert images to SVG and also create ads, edit photos and prepare campaigns on ten platforms.
+You attach the cleaned logo and request an SVG with the correct colors. The conversion costs $0.06, and the price is shown before you approve it. Afterward, you can use the logo while preparing an image for a paused campaign. There's no visual path editor, so inspect the SVG in Inkscape or Figma. If the lettering is inaccurate, replace it there before you create further files.
+* **SVG conversion:** turns simple artwork into scalable shapes.
+* **Image preparation:** can sharpen a small source or remove its background.
+* **Connected ad work:** uses the approved file in later creatives.
++ **Low individual cost:** suitable for one simple conversion.
++ **No file handover:** logo and ad can be prepared in the same chat.
++ **Price approval:** you decide before the conversion begins.
+- **No manual points:** curves can't be corrected directly.
+- **Separate inspection required:** a chat preview isn't sufficient.
+overall: Punchy Mango is convenient if you already use it for ads. For a complex logo, choose a dedicated converter with a detailed preview.
 :::
 
-## Free, and it runs on your side of the internet
+## Free tracing and editing tools
 
 ::: tool vtracer
-best: Colored logos, for nothing
-how: Three sliders, and stopping when the crumbs are gone
-VTracer is free, open source and has a small web app. You drop the picture in and pull at the sliders: how much detail, how big a speckle has to be before it counts, how smooth the curves are.
-You watch the result change while you pull. I think that's the best way to understand what tracing does, even if you use something else in the end.
-Then you save the SVG. It's a tool by developers, so there's no cheerful robot and no help button either.
-+ Free, with no account
-+ You see every change right away
-- No editing afterwards
-- The words on the sliders need some guessing
-overall: Overall, what I'd try before paying anybody.
+best: Converting a multicolor logo without an account
+VTracer is an open-source image-to-vector tool from Vision Cortex. Its web version opens an image, displays the trace and saves an SVG. It supports color and black-and-white artwork.
+The live settings make it easy to compare detail and simplicity. For the garden logo, reduce color precision, increase Filter Speckle gradually and choose Spline for smooth curves. Switch between Stacked and Cutout to see how adjacent shapes are created. If the result has too many layers, clean the source and repeat the trace. VTracer doesn't let you correct individual paths, so finish the file in Inkscape or Affinity.
+* **Color clustering:** groups similar colors into shapes.
+* **Curve modes:** offer pixel, polygon and spline results.
+* **Speckle filter:** removes small unwanted areas.
++ **No cost or account:** suitable for quick comparisons.
++ **Immediate preview:** every setting changes the visible trace.
++ **Open-source code:** developers can use it in their own process.
+- **Technical labels:** beginners need to compare settings.
+- **No path editor:** corrections happen in another program.
+overall: VTracer is the best free starting point for a logo with several colors. SVGcode is simpler for basic artwork.
 :::
 
 ::: tool svgcode
-best: A quick trace without installing or signing up
-how: One color, for the version on the invoice
-SVGcode is a little web app by a developer who built it on top of Potrace, a tracing program that has been around forever. Open the picture, choose color or monochrome, suppress the speckles, save or copy the SVG.
-It cleans up the file as well, so there's less junk in it. For a logo with one color it's all you need.
-+ Free, and open in five seconds
-+ Color and one-color modes
-- Looks like a control panel
-- With a fuzzy file you'll fiddle for a while
-overall: Overall, a very good free tool that hardly anybody knows.
+best: Creating a quick SVG from a simple one-color logo
+SVGcode is a free web app that converts raster images to SVG. It uses the Potrace engine and offers color and monochrome modes. Images can be opened, dragged into the browser or pasted from the clipboard.
+For a black or dark symbol on white, use monochrome mode and adjust the threshold until the shape is complete. Speckle suppression can remove marks from a scan or JPG. Save the SVG and inspect its paths before use. Color logos are possible, but more shades create more layers. The tool is most effective when the source is already clean and has clear contrast.
+* **Monochrome mode:** produces compact single-color artwork.
+* **Color channels:** control how shades are separated.
+* **SVG optimization:** reduces unnecessary code.
++ **Fast access:** no installation or registration is necessary.
++ **Good for scanned symbols:** contrast can be adjusted.
++ **Copy or download:** useful for designers and developers.
+- **No detailed repairs:** a vector editor is still needed.
+- **Weak results from blurry color images:** clean the source first.
+overall: SVGcode is a useful free option for simple symbols. For multicolor logos or poor sources, compare VTracer and Vectorizer.AI.
 :::
 
 ::: tool inkscape
-best: Tracing and repairing in one free program
-how: Path, Trace Bitmap, and then the node tool for the spiral
-Inkscape is a complete drawing program for vectors, free and open source. You import the picture, go to Path and then Trace Bitmap, and play with the settings while the preview updates.
-Their own guide is refreshingly honest about it. It says that you'll be disappointed if you expect a 100% faithful copy, and that it's ideal for dark shapes on a light background. With colors, you get one object per color, stacked on top of each other.
-A snail in two colors is fine. A sunset isn't.
-+ Free forever, for Windows, Mac and Linux
-+ You can fix every single point
-- Your first hour will be confusing
-- Colored logos arrive as a pile of layers
-overall: Overall, the one that can do everything, if you give it a Sunday.
+best: Tracing, correcting and exporting a logo in free software
+Inkscape is an open-source vector editor for Windows, Mac and Linux. Its Trace Bitmap function converts images into paths. The program also includes precise shape, text and node tools.
+Import the cleaned image, select it and open **Path > Trace Bitmap**. Use a single scan for one color or multiple scans for a color logo. Then move the trace away from the original and correct paths with the node tool. Inkscape's documentation explains that a trace isn't an exact copy, so a careful comparison is important. It can also remove the background, convert text to paths and export PNG files.
+* **Trace Bitmap:** supports brightness, edges and several colors.
+* **Node editing:** changes individual curves and corners.
+* **PNG export:** creates exact pixel dimensions.
++ **Complete free workflow:** conversion and correction use one program.
++ **Full control over paths:** suitable for damaged logos.
++ **Long-term access:** files don't depend on a subscription.
+- **Requires practice:** node editing is difficult at first.
+- **Layered color results:** stacked paths may need cleanup.
+overall: Inkscape is the best free choice for a careful logo repair. If you only need a quick conversion, begin with an online tracer.
 :::
 
 ::: tool photopea
-best: Cleaning the fuzzy picture before you trace it
-how: Levels until the gray crumbs are white, then a crop
-Photopea is a photo editor that works like the big expensive one, but in a browser tab. Your files stay on your own computer, because it doesn't upload them.
-I'd use it for step one: contrast up, dirt away, white background. It has a chapter about turning bitmaps into vectors in its manual too, and it opens AI, EPS, PDF and SVG files. So if you find an old file with a strange ending, throw it in here first and see what's inside.
-+ Opens almost any old file
-+ Free, nothing to install
-- Lots of menus
-- As a tracing tool it isn't the obvious choice
-overall: Overall, the bench where you clean things before the real work.
+best: Improving a small logo before tracing
+Photopea is a free image editor that runs in the browser. It opens common image files as well as SVG, PDF, AI, EPS and PSD documents. Files are processed on your device.
+Use Levels to increase contrast, paint over compression marks and replace the background with white. Set exact brand colors, then export a clean PNG for tracing. Photopea can also help you inspect an old AI or PDF file that another program won't open. It includes vector functions, but Inkscape and Affinity offer a more suitable workspace for extensive path correction.
+* **Levels and selections:** separate a logo from its background.
+* **Broad file support:** opens many old design formats.
+* **Layers and paths:** support basic vector work.
++ **No installation:** useful for occasional preparation.
++ **Local processing:** logo files aren't uploaded.
++ **Free commercial-grade tools:** precise image cleanup is possible.
+- **Many menu options:** new users need clear instructions.
+- **Not the best tracing workspace:** use a dedicated tool for conversion.
+overall: Photopea is ideal for the preparation step. Combine it with VTracer or Inkscape for the actual SVG.
 :::
 
-## Where you fix it and keep it
+## Design applications for corrections and exports
 
 ::: tool affinity
-best: A real design program for zero dollars
-how: Image Trace, then typing the name again in the right font
-Affinity does vectors, photos and layout, and it's free for individuals on Mac, Windows and iPad. (They write "seriously" next to it, so I guess people keep asking.)
-Its Image Trace turns a flat picture into editable curves. After that you're already in a proper editor, so you can swap the letters, fix the roof and export all the sizes.
-The AI tools in it need a paid Canva plan. For this job you don't need them.
-+ Trace, repair and export in one app
-+ You can work on the photo and the vector together
-- You have to install it
-- It's a professional tool, and it feels like one
-overall: Overall, if you want to own one program for your brand, make it this one.
+best: Rebuilding a logo in a professional desktop application
+Affinity combines vector drawing, photo editing and page layout. It's free for individuals on Mac, Windows and iPad. Paid access is mainly relevant for organizations and Canva's additional AI functions.
+Image Trace creates editable curves from a simple picture. You can place those curves over the original, rebuild the circle with an actual shape and replace the company name with text. The same document can contain square and wide versions with separate export settings. This is a good route when the source is damaged and more than a quick conversion is required. Keep a copy of the editable text before you convert it to curves.
+* **Image Trace:** creates a base for manual correction.
+* **Vector and pixel tools:** clean and rebuild within one file.
+* **Artboards:** organize all logo versions.
++ **Free for individual designers:** no monthly plan is needed for core functions.
++ **Full desktop features:** suited to precise brand work.
++ **Common design imports:** old AI files can be opened in many cases.
+- **More complex than a converter:** installation and practice are needed.
+- **AI functions aren't free:** they require a paid Canva plan.
+overall: Affinity is an excellent choice if you'll maintain the logo yourself. For a single automatic trace, it takes longer than Vectorizer.AI.
 :::
 
 ::: tool linearity
-best: Doing it on an iPad, with a pencil
-how: Basic Shapes mode, because a logo isn't a photo
-Linearity Curve used to be called Vectornator. Its Auto Trace has four modes: photo, sketch, illustration and basic shapes. That's smart, because a snail logo and a holiday photo need opposite things. There are sliders for detail and for color.
-There's a free plan. Pro, at $10 a month, adds more export options and unlimited use.
-+ A mode that fits simple logos
-+ Nice if your logo began as a drawing on paper
-- Check what the free plan lets you export
-- The company talks mostly about its AI design tool now
-overall: Overall, for people who'd rather draw than click.
+best: Converting and correcting a drawn logo on an iPad
+Linearity Curve, formerly Vectornator, is a vector design application for Apple devices. It includes Auto Trace, drawing tools, shape operations and text. Linearity's wider platform also creates AI-based marketing designs.
+Auto Trace has different modes for photos, sketches, illustrations and basic shapes. For a flat logo, begin with basic shapes and reduce the number of colors. Then use the Apple Pencil or touch controls to correct the paths. This suits logos that began as a hand drawing. The free version is enough to evaluate the process, while Pro at $10 a month adds advanced exports and unlimited use of Curve and Move.
+* **Auto Trace modes:** match the conversion to the source image.
+* **Touch and pencil input:** allow direct drawing on an iPad.
+* **Shape tools:** combine and subtract clean geometry.
++ **Comfortable for illustrators:** corrections feel closer to drawing.
++ **SVG support:** files can be used in other vector editors.
++ **Affordable Pro plan:** animation is included as well.
+- **Limited device choice:** Curve is mainly relevant for Apple users.
+- **Export conditions vary:** check the free plan before starting a large project.
+overall: Linearity Curve suits logos drawn on paper or an iPad. Windows users should choose Affinity or Inkscape.
 :::
 
 ::: tool figma
-best: The four versions and all of the exports
-how: One page, four frames, and every size with one button
-Once you've got an SVG, drag it into Figma. It becomes shapes that you can edit. Make a frame of 1200 x 1200 and one of 1200 x 300, put the snail in, and export both as PNG.
-Next year, when some platform wants a new size, you'll open the same file and add a frame. It's free for that.
-+ Exact sizes, again and again
-+ Easy to share with whoever does your ads
-- Not where I'd do the trace
-- One more account
-overall: Overall, the cupboard where the logo should live.
+best: Managing logo versions and exporting exact sizes
+Figma is an online design application that imports SVG files as editable vector layers. It's widely used by marketing and product teams. Components make it possible to reuse a master logo across several designs.
+Once the trace is clean, create frames for 1200 x 1200 and 1200 x 300 pixels. Add the correct spacing, check the symbol at small sizes and set PNG or SVG exports. Colleagues can comment on the same file. Figma isn't primarily a tracing application, so complete the conversion elsewhere. The free Starter plan is suitable for a small collection of logo files.
+* **Editable SVG imports:** retain shapes and colors.
+* **Components:** update repeated logos from a master.
+* **Export presets:** save several formats and scales.
++ **Reliable size control:** useful for ad platform requirements.
++ **Simple collaboration:** designers and marketers use one source.
++ **Easy additions:** a new frame can be created when requirements change.
+- **Tracing needs another tool:** it isn't the best starting point for a JPG.
+- **Online account required:** files are organized in Figma's workspace.
+overall: Figma is a good place to maintain and export the finished logo. Use a converter first if your only source is a pixel image.
 :::
 
 ::: tool svgomg
-best: Making the finished file small and tidy
-how: Only for the website, and with a copy of the original next to it
-SVGs from tracing tools carry junk: comments, hidden layers, numbers with nine decimals. SVGOMG throws it out. You drag in the file, watch it shrink, and check that the picture still looks the same.
-Ads don't need this, since you upload a PNG there. But the same logo sits on top of your landing page, and there every bit helps.
-Leave the number precision alone, or go down one step at a time. If you overdo it, your spiral gets corners.
-+ Free, open source, instant
-+ Shows before and after
-- Does nothing for the ad itself
-- Easy to go too far
-overall: Overall, a one-minute job at the very end.
+best: Reducing the size of the final SVG
+SVGOMG is a free browser interface for the SVGO optimization tool. It removes comments, editor data, hidden elements and unnecessary code from an SVG. It doesn't trace images or change a JPG into vector shapes.
+Open the finished logo, enable one optimization at a time and compare it with the original view. Reducing decimal places can make the file smaller, but may also change curves. Keep a separate unoptimized master for future edits. The result is mainly useful on landing pages, because most ad platforms receive PNG or JPG. Check the logo in several browsers after you publish it on a website.
+* **Code cleanup:** removes unnecessary editor information.
+* **Precision settings:** control the detail of coordinates.
+* **Original comparison:** makes visible changes easier to detect.
++ **Free and quick:** no registration is needed.
++ **Useful for website speed:** reduces a repeated page element.
++ **Detailed control:** each optimization can be switched on or off.
+- **No benefit for PNG uploads:** ads don't use the SVG code directly.
+- **Possible visual changes:** strong optimization can distort details.
+overall: Use SVGOMG as an optional final step for website files. It isn't needed for the ad export itself.
 :::
 
-## So, which three would I open?
+## Which tool should you use?
 
-- **You never want to think about this again:** Vectorizer.AI for a month, download, cancel.
-- **You don't want to pay:** Photopea to clean, VTracer to trace, Affinity to repair.
-- **Your logo has one color:** SVGcode, and you're done before the coffee is.
-- **It was drawn on a napkin:** Linearity Curve.
-- **You want new drawings that match:** Recraft, on a paid plan.
-- **You're in the middle of making ads in a chat:** Punchy Mango, and then a careful look in Figma.
+- **You want a quick, accurate conversion:** start with Vectorizer.AI.
+- **You don't want to pay:** clean in Photopea, trace in VTracer and correct in Inkscape.
+- **The logo has one color:** try SVGcode first.
+- **You need to repair the shape:** choose Vector Magic or Affinity.
+- **The original was drawn by hand:** use Linearity Curve on an iPad.
+- **You'll create matching illustrations:** choose Recraft on a commercial plan.
+- **You're preparing an ad in chat:** use Punchy Mango for a simple logo, then inspect it in a vector editor.
 
-If the logo is so broken that nothing works, ask a designer to redraw it. For a snail with a sofa, that's a small job, and you can say "please send me the SVG *and* the font name" before you pay.
+If important details can't be recognized, ask a designer to rebuild the logo. Request the SVG, single-color versions, font name and color codes. For the ad images themselves, see our comparison of [AI image generators for ads](/blog/best-ai-image-generators-for-ads).
 
-And once it's sharp, you'll want pictures to go with it. I compared [the AI image generators for ads](/blog/best-ai-image-generators-for-ads) in another post.
+## FAQ
 
-I hope that ad platforms start to accept SVGs one day. It would make a lot of sense. Until then, you've got a folder, four versions and two hex codes, and that's more than most companies ten times your size can find on a Monday morning.
+### Can I convert a JPG logo to SVG for free?
 
-Now send a copy to someone. You know why.
+Yes. VTracer, SVGcode and Inkscape can create an SVG without a paid plan. Clean the JPG first and correct the result in Inkscape or Affinity.
+
+### Is renaming a PNG to SVG enough?
+
+No. Renaming only changes the file extension. A true conversion replaces pixels with vector paths. Some files also contain a PNG inside an SVG document, which still becomes blurry when enlarged.
+
+### Can I upload an SVG to Google or Meta ads?
+
+Use PNG or JPG for the ad upload. Keep the SVG as the master and export the size shown in the current specifications.
+
+### Why does my traced logo have too many colors?
+
+Blurry edges contain many shades. The tracing tool may turn each one into a separate shape. Reduce the source to its real colors and lower the color setting before you trace it again.
+
+### Should I use a transparent logo in ads?
+
+A transparent logo is useful when the background is known. For Google ads, a dark logo on white is often safer, because the platform may display the file on different backgrounds. Always check the preview.

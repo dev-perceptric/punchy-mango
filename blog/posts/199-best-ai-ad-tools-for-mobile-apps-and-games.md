@@ -3,224 +3,272 @@ title: 12 best AI ad tools for mobile apps and games in 2027
 keyword: ai ad tools for mobile apps
 kind: Best tools
 live: 2027-03-02T20:43:00Z
-desc: Installs are easy to buy, players aren't. 12 AI ad tools for mobile apps and games, from the ad to the install to the people still there on day seven.
+desc: Compare 12 AI ad tools for mobile apps and games, from playable ads and app campaigns to attribution and revenue, with prices and limits.
 ---
-You know the ad where a king is trapped in a room, lava is coming, and somebody pulls the wrong pin?
+An install is the easiest result to buy in app marketing and one of the least informative. What decides whether a campaign pays is how many people still use the app after a week and how much they spend.
 
-Now picture somebody downloading it. There's no lava. There's a candy-matching game with a king in the corner who occasionally looks worried.
+AI has made it inexpensive to produce large numbers of videos and playable ads. That helps with testing, but it also makes it easy to promote an experience the app doesn't offer. Those ads can lower the cost per install and reduce retention at the same time.
 
-It works, of course. That's why there are so many of them. But look at it from the other side, as the company that paid for that install. The person opens the app, looks for the lava for about forty seconds, and deletes it. The company bought a download and got somebody grumpy.
+This guide reviews 12 tools in the order they're used: creating and analyzing ads, buying installs, and measuring what happens afterwards. It draws on the companies' websites, documentation and pricing pages and on Google's advertising rules, as of December 2026.
 
-That's the trap with advertising apps. Installs are the number everybody shows you, and they're the least interesting one. What matters is who's still there after a week. AI has made it super cheap to produce a hundred ads, including ninety-nine about a game you didn't make.
+## What to look for
 
-So I went through the tools with that in mind, in the order a player meets you: the ad, the store, and then the week after. I've read the companies' sites and docs, and Google's rules. I haven't launched an app with these.
+- **Relevant ad formats:** games benefit from playables and gameplay video. Other apps usually need screen recordings and short explanations.
+- **Optimization beyond installs:** networks should be able to optimize for an in-app action, a purchase or return on ad spend.
+- **Independent attribution:** several networks can claim the same install, so a neutral measurement tool becomes important with the second channel.
+- **Creative volume:** app ads wear out quickly. Check how many finished assets a plan allows.
+- **Total cost:** compare subscriptions, usage fees and minimum budgets.
 
-Mind the lava.
+## Calculate the value of an install first
 
-## The one number to know first
+Here's an example for a puzzle game:
 
-Let me invent a puzzle game, **Lantern Lane**. You light up a little town, one street at a time.
+- An install costs $1.60, so 100 installs cost $160.
+- Of 100 new users, 12 are still active after seven days.
+- An active user generates about $9 over time.
 
-- An install costs **$1.60**.
-- Out of 100 people who install, **12** still play after a week.
-- A player who gets that far brings in about **$9** over time, from ads and small purchases.
+The campaign brings in $108 for $160 of ad spend. A cheaper install won't necessarily solve this. If a more accurate ad raises the install price to $1.80 but retains 22 users, the same 100 installs cost $180 and generate $198.
 
-So 100 installs cost $160 and bring in $108. That's a loss, and the dashboard will still show you a green arrow because installs got cheaper.
+Decide which metric represents a valuable user before you choose a campaign goal. It could be a completed level, a trial or a first purchase.
 
-You can fix it from two ends. Cheaper installs, or people who stay. A different ad often does the second one for free, because an ad that shows the real game sends away the people who'd have deleted it. Clicks go down. Day seven goes up. Everybody panics for three days, and then the math is better.
+## Rules for app ads
 
-The numbers are made up, but do it with yours before you hand anything to an AI. "Get me installs" is a wish it'll grant.
+- **Google Play** prohibits deceptive promotion, including misleading text or images that lead to an install. Developers are responsible for the actions of their ad networks and affiliates.
+- **Google Ads** requires app ads to represent the app clearly, and people must be able to close a full-screen ad within five seconds.
+- **AI disclosure:** Google's guidance for App campaigns names the EU, California and New York among the places where certain AI-generated ads need a label. Google Ads has a setting for this.
 
-## What the stores think about lava
-
-- **Google Play** says you can't benefit from promotion that's deceptive, and one of its don'ts is misleading text or images in an ad to get a download. You're also responsible for what your ad networks and affiliates do. "The agency made it" doesn't help.
-- **Google Ads** wants app ads to be clear about what the app does, and people have to be able to close the ad within five seconds.
-- **AI labels.** Google's guide for app campaigns lists places, among them the EU, California and New York, where certain AI-made ads need a label. There's a setting for it in Google Ads.
-
-A decent test: could you record the ad on your own phone, in the real app, without cheating? If not, you've made a trailer for somebody else's game.
+A practical test is to record the advertised scene in the actual app. If that isn't possible, revise the ad.
 
 ## 12 best AI ad tools for mobile apps and games
 
 ::: names
 :::
 
-## The ad
+| Tool | Best for | Starting price | Stage |
+|---|---|---|---|
+| PlayableMaker | Playable ads without code | €159 a month | Creative |
+| Sett | High-volume game creatives | Price after a demo | Creative |
+| TikTok Symphony | Short videos for everyday apps | Free | Creative |
+| Segwise | Creative analysis | Price after a demo | Analysis |
+| Sensor Tower | Market and competitor research | Free account, paid by quote | Research |
+| Google App campaigns | Android installs | Ad spend only | Buying |
+| Apple Ads | App Store searches | Ad spend only | Buying |
+| Meta Ads Manager | Apps that need explaining | Ad spend only | Buying |
+| Unity Ads | Reaching mobile gamers | Ad spend only | Buying |
+| Punchy Mango | A simple App Store campaign | Free, then $29 a month | Setup |
+| RevenueCat | Subscription revenue | Free up to $2,500 a month | Measurement |
+| Singular | Attribution across networks | Free up to 15,000 conversions | Measurement |
+
+## Creating and analyzing ads
 
 ::: tool playablemaker
-best: Letting people play ten seconds before they install
-how: One real level of Lantern Lane, shortened, with nothing added
-A playable is an ad you can touch. For a game it's the most honest format there is, as long as the level is real. Someone who enjoyed ten seconds of it knows what they're getting.
-PlayableMaker builds them without code. You drag things together, start from a template, turn a gameplay video into something people can tap, or describe it to its AI. There's a connection for ChatGPT and Claude as well.
-The price is in euros and it's a real one. €159 a month after a trial with two exports, and AI credits on top.
-+ Exports for lots of ad networks
-+ You can keep editing what the AI made
-- Too much for an app that isn't a game
-- Templates tempt you to make somebody else's level
-overall: Overall, the first creative tool I'd try for a casual game.
+best: Producing playable ads without a developer
+PlayableMaker is a builder for interactive ads that people can try before they install a game. It offers a drag-and-drop editor, templates, a video converter and an AI generator, along with an MCP connection for ChatGPT and Claude.
+Choose a short, real part of the game with one clear action and end with the install button. You can start from a gameplay video and add interactive areas or describe the concept to the AI, then adjust the result. Starter costs €159 a month and includes 7,500 AI credits, which the company estimates at two to seven playables, plus 60 exports. The trial includes two exports but no AI credits.
+* **Video editor:** converts gameplay footage into an interactive ad.
+* **Network exports:** supports 15 ad networks, up to three per export on Starter.
+* **Localization:** creates versions in several languages.
++ **No code required:** marketers can build and update playables.
++ **Accurate preview of gameplay:** players understand the mechanic before installing.
+- **High entry price:** it's difficult to justify for occasional ads.
+- **Limited AI allowance:** complex versions need additional credits.
+overall: PlayableMaker is the best starting point for casual game teams that need regular playables. Most non-gaming apps should invest in video first.
 :::
 
 ::: tool sett
-best: Game studios that need thirty ideas a month
-how: Asking for concepts from the real core loop and rejecting anything with a king in it
-Sett has AI agents that study your game, look at your ad results, and then build playables and videos from scratch. Sett's own team runs the agents, and you approve what comes out. So it's a bit like hiring a small studio that doesn't sleep.
-Its homepage swears. I found it charming, your finance person might not.
-The reason to pay for this is speed. If your ads get old in two weeks, you need new ones faster than two designers can draw. If you're two people with one game, you don't have that problem yet. Your problem is the tutorial.
-+ Made for mobile games and nothing else
-+ Uses results, so it isn't guessing
-- No price on the site
-- Overkill below a serious budget
-overall: Overall, for studios that already spend a lot and run out of ideas.
+best: Game studios that need new concepts every week
+Sett creates playable and video ads for mobile games with AI agents. It's aimed at user acquisition teams that test large numbers of concepts and need replacements before existing ads decline.
+The system analyzes the game and previous ad performance, then develops ideas and complete creatives. Sett's team operates the process, and you review the output. This differs from PlayableMaker, where your own team builds the ads. Before a demo, collect retention or revenue data by creative, because click data alone can favor misleading concepts. Prices aren't published.
+* **Concept development:** adapts ideas to the mechanics of your game.
+* **Playable production:** creates interactive ads and variations.
+* **Performance feedback:** uses results to plan the next round.
++ **Specialized in games:** creatives reflect genre and gameplay.
++ **Less internal production:** your team can focus on selection and testing.
+- **No public pricing:** smaller studios can't judge the cost in advance.
+- **Needs a testing budget:** many concepts have value only if they receive enough traffic.
+overall: Sett is appropriate for studios with substantial acquisition spending and a constant need for creatives. Smaller teams should start with PlayableMaker.
 :::
 
 ::: tool tiktoksymphony
-best: Apps that look good when a person holds the phone
-how: A screen recording plus a fresh opening line, three versions
-Not every app is a game. If you've got a habit tracker or a budgeting app, the best ad is often somebody talking while you see the screen. TikTok's free studio can make videos, avatars and new openings, and it puts the AI label on for you.
-Skip the avatar who says "this app changed my life". She's never had a life. A voice that explains one feature is fine.
-A detail for 2027: other tools can only create new app campaigns on TikTok as Smart+ ones now, where TikTok's AI picks most of the settings.
-+ Free with a business account
-+ The label is taken care of
-- Looks like TikTok, so it's odd everywhere else
-- Pushes you toward avatars
-overall: Overall, good for apps that solve a small everyday thing.
+best: Short product videos for non-gaming apps
+TikTok Symphony is TikTok's collection of generative AI tools for advertisers. Symphony Creative Studio is available without a separate fee to users with a TikTok for Business account.
+A clear use is an app that solves an everyday task. Combine a screen recording with a voiceover, demonstrate one function and test several openings. Symphony can also produce avatar videos and translations and adds an AI label. Avoid personal testimonials from avatars, because no real customer made the statement. From January 1, 2027, new app promotion campaigns created through TikTok's Marketing API must be Smart+, so third-party tools offer fewer manual settings.
+* **Video generation:** creates ads from app information or existing assets.
+* **Hook variations:** changes the opening of a video.
+* **Translation and dubbing:** adapts an ad to other markets.
++ **No tool subscription:** you can test formats before buying software.
++ **Automatic disclosure:** AI labels are part of the workflow.
+- **TikTok-specific style:** videos may need changes for other networks.
+- **Avatar-led templates:** some are unsuitable for demonstrating an interface.
+overall: Symphony is a good free option for consumer apps on TikTok. Games need real gameplay or playables in addition.
 :::
 
 ::: tool segwise
-best: Finding out which part of the ad did it
-how: Checking if real gameplay beats the cute intro
-You've run 80 ads. Four worked. Why? Was it the town, the music, the hand that points at things?
-Segwise tags every video, picture and playable, down to single details, and puts them next to the results. It also looks at what your competitors run, notices when an ad gets tired, and makes new versions from what it learned.
-I like it for the lava question. You can finally compare ads that show the game with ads that don't, by who stayed and not by who clicked, if your measurement is connected.
-+ Looks inside the ad
-+ Covers playables, which many don't
-- Needs lots of ads before it can say anything
-- Demo first, no price
-overall: Overall, useful from the day you can't remember all your ads anymore.
+best: Learning which creative elements lead to valuable users
+Segwise analyzes images, videos and playable ads across networks and attribution tools. It tags elements such as hooks, characters, scenes and calls to action and relates them to performance.
+For an app team, the useful question isn't only which ad won but which element should be used again. You can compare gameplay with cinematic openings by day-7 return, if attribution data is connected. The tool also detects declining creatives, monitors competitors and generates new versions. It needs a sufficient number of ads and conversions to find dependable patterns, and prices are provided in a demo.
+* **Creative tagging:** describes visual, audio and message elements.
+* **Cross-network view:** groups the same asset across channels.
+* **Fatigue alerts:** apply rules you define to declining ads.
++ **Supports playables:** many creative analytics tools cover only video and images.
++ **Connected to app metrics:** results can include retention and return on spend.
+- **Limited value at low volume:** a few ads can be compared manually.
+- **No published price:** a sales conversation is required.
+overall: Segwise suits teams with dozens of active creatives and several networks. Introduce attribution first if you can't measure retention by ad.
 :::
 
 ::: tool sensortower
-best: Seeing what the other games are paying to show
-how: An hour of looking at rivals before I draw anything
-Sensor Tower collects data on apps, downloads and ads across the market. People use it to see who's growing, where, and what their ads look like.
-For Lantern Lane I'd look at five other cozy games and write down what they *all* do. Then I'd do something else. If everybody shows a lonely grandma who needs a house, leave grandma alone.
-These are estimates, made from samples and models. Good for direction, not for your business plan.
-You can sign up for free, and the serious part is priced through sales.
-+ The big picture of a whole category
-+ Free account to look around
-- The full version is a company purchase
-- Copying what you see is too easy
-overall: Overall, start with the free part. Studios will want more.
+best: Researching competitors and app categories
+Sensor Tower provides market data on app downloads, revenue, usage and advertising. Developers, publishers and investors use it to compare apps and follow market changes.
+Use it before production to identify competitors' networks, creative formats and active markets. Look for patterns across several apps and decide where your ad can be different. The figures come from consumer panels, app store data and models. They're estimates and shouldn't be treated as the competitor's actual accounts. A free account gives you a first impression, while complete access is priced by quote.
+* **App performance data:** estimates downloads, revenue and active users.
+* **Advertising insights:** show networks, creatives and share of voice.
+* **Keyword data:** compares App Store and Google Play visibility.
++ **Broad market view:** app and advertising data are available together.
++ **Free account:** basic research can begin without a contract.
+- **Expensive category of software:** full access is designed for companies.
+- **Estimated data:** small apps may have less reliable figures.
+overall: Sensor Tower is valuable for studios entering a competitive category. Independent developers can use the free account and public ad libraries.
 :::
 
-## The install
+## Buying installs
 
 ::: tool googleappcampaigns
-best: One campaign on Search, Play, YouTube and thousands of apps
-how: Installs for the first weeks, then switching to people who finish level five
-You give Google some text, pictures, videos, a budget and a bid. It mixes them and shows them where it thinks people will install. You don't pick keywords or placements. It's the least work of all the networks here.
-Look at the goal, though. You can ask for installs, or for people who do something inside the app, like buy or finish a level. The second is what you really want, and it needs enough of those people to learn from. So begin with installs, but don't live there.
-There's also a version for apps that aren't out yet, so you can collect sign-ups before launch.
-+ Huge reach with little setup
-+ Can aim at actions and not only downloads
-- You can't see much of what it does
-- Give it weak videos and you get weak ads
-overall: Overall, the default start for Android.
+best: Reaching Android users across Google's services
+Google App campaigns promote an app on Search, Google Play, YouTube, Discover and partner apps from one campaign. You provide text, images, videos, a budget and a target bid.
+Google's AI combines the assets and chooses placements. Start with an install goal if you have little data, then test optimization for an in-app action that indicates real use. The action has to occur often enough for the system to learn. You receive less control over keywords and placements than in other Google campaigns, so asset quality and conversion tracking matter more.
+* **Several campaign goals:** include installs, engagement and pre-registration.
+* **Automatic ad creation:** combines your text, images and video.
+* **In-app actions:** guide delivery toward valuable events.
++ **Large reach from one setup:** no separate campaigns are needed for each service.
++ **Strong Android connection:** ads appear directly on Google Play.
+- **Limited transparency:** you can't manage every placement or search.
+- **Depends on event data:** weak tracking leads to poor optimization.
+overall: Google App campaigns are the standard first channel for Android. For an iPhone-only app, begin with Apple Ads.
 :::
 
 ::: tool appleads
-best: iPhone people who are already searching
-how: My own app's name first, then the words people use for games like it
-On the App Store, the ad is your store page. So there's nothing to fake, which I find relaxing. People type a word, see your app on top and tap.
-Bids and keywords are up to you, or you let Apple's automatic mode do it with a target price per install.
-It doesn't create interest in something people haven't thought of. Nobody searches for "a game where you light up a street". They do search for "cozy puzzle".
-+ The people are already in the store
-+ Your real screenshots are the ad
-- Limited by how many people search
-- Apple counts downloads and not whether anyone stayed
-overall: Overall, small and good. Most iPhone apps should have a bit of it running.
+best: Capturing searches in the App Store
+Apple Ads places apps in search results, on the Search and Today tabs and on product pages. People see the ads where they can install the app immediately.
+Search results are the usual starting point. Create separate groups for your brand, generic terms and competitors, and compare installs with later in-app value. You can manage bids and keywords manually or use automatic matching and conversion-focused bidding. The store listing is the ad's foundation, so improve the screenshots before you raise the budget. Apple also offers a $100 credit to new advertisers.
+* **Keyword campaigns:** respond to specific App Store searches.
+* **Custom product pages:** match screenshots to a search theme.
+* **Automatic options:** suggest terms and support a cost target.
++ **High intent:** people are already looking for an app.
++ **Truthful format:** the ad uses your approved store content.
+- **Limited search volume:** new types of apps may have few relevant terms.
+- **Needs further measurement:** installs alone don't show retention.
+overall: Apple Ads belongs in most iPhone app strategies, even with a small budget. It's less effective for creating interest in an unfamiliar product.
 :::
 
 ::: tool metaads
-best: Apps that need explaining before anyone wants them
-how: Three videos of the real app, one campaign, and a week of not touching it
-Meta is where people aren't looking for an app, and that's fine if yours is a new idea. Its app campaigns can chase installs or actions inside the app, and its AI picks the audience.
-It wants a lot of different ads, not one ad in five colors. And as always here, go through the automatic picture and text changes before you publish. An "improved" screenshot with buttons your app doesn't have is the lava king all over again.
-+ Good for apps with a story
-+ Learns quickly if you feed it different ideas
-- Counting is messy on iPhones
-- Ads wear out fast
-overall: Overall, number two or three after search, or number one if nobody knows your kind of app exists.
+best: Explaining an app to people who aren't searching for it
+Meta Ads Manager runs app campaigns on Facebook, Instagram and the Audience Network. It supports optimization for installs, in-app events and value.
+Meta suits apps that become clear through a short demonstration. Create several distinct concepts, such as the problem, a complete task and a user's result, instead of small design changes. The system will usually favor a few ads, so evaluate them by later events in your measurement tool. Check automatic enhancements, because a changed screenshot may show functions that don't exist in your app.
+* **App promotion campaigns:** support new users and engagement.
+* **Broad targeting:** finds audiences from conversion signals.
+* **Video formats:** cover feed, Stories and Reels.
++ **Creates demand:** useful for categories people don't search for.
++ **Extensive creative testing:** different messages can run together.
+- **iOS measurement is limited:** results may be delayed or aggregated.
+- **Constant demand for assets:** strong ads can wear out quickly.
+overall: Meta is a good second channel after search, and often the first for a new app idea. Allow enough budget for creative tests.
 :::
 
 ::: tool unityads
-best: Reaching people who are playing something right now
-how: A return target instead of an install target, once there's enough data
-Unity Ads shows up inside other games, often as a video you watch for extra coins. The audience is people who play mobile games, by definition. For Lantern Lane that's hard to beat. For a tax app, less so.
-Its AI model is called Vector, and you can run campaigns that aim for a return on what you spend, for events in the app, or just to compare two sets of creatives fairly. I like that last one, since most networks pick a favorite after an hour.
-Unity's docs say daily budgets can go a bit over sometimes, so keep a margin.
-+ Real gamers
-+ A proper way to test ads against each other
-- Not for most apps outside games
-- Lots of new words to learn
-overall: Overall, the network I'd add when a game works on Google and Meta.
+best: Reaching people while they play mobile games
+Unity Ads places video, playable and display ads in mobile apps, particularly games. Its AI model, Vector, selects audiences and bids for user acquisition campaigns.
+You can optimize for installs, retention, events or return on ad spend. The creative testing campaign is especially useful, because it gives creative packs equal exposure. Many other systems move budget to an early favorite. Follow the dashboard's minimum budget recommendations and leave a margin, since daily spending can exceed the setting on individual days. An attribution partner is important for event and revenue goals.
+* **ROAS campaigns:** work toward a target return.
+* **Creative testing:** compares packs under similar conditions.
+* **Rewarded video inventory:** reaches players between sessions.
++ **Relevant audience for games:** ads appear where people already play.
++ **Fair creative comparison:** exposure isn't concentrated on one asset.
+- **Specialized network:** results for non-gaming apps can be weaker.
+- **Technical preparation:** event goals need correct attribution data.
+overall: Unity Ads is a sensible expansion for games that already have working creatives and tracking. It isn't the first channel for a small utility app.
 :::
 
 ::: tool mango
-best: A small app with one App Store campaign and a website
-how: Setting up the search campaign in a chat, and asking about it every Friday
-I'll begin with what it can't do, since that's most of this page. Punchy Mango can't make install campaigns on Google, Meta or TikTok. If installs from those are your plan, use the networks themselves.
-What it does do: from ChatGPT, Claude or Cursor (now Grok Build), it can make a simple App Store search campaign with your app, your keywords and one bid. It's created paused and you say yes first. It also makes pictures and videos with 29 AI models and shows the price before each one, which is handy for ads you upload elsewhere.
-It's free for one ad account, then $29 a month. That stays the same when your spending grows, and most app tools don't work that way.
-+ Quick for a first App Store campaign
-+ A spending limit per day that the AI can't raise
-- No app install campaigns outside the App Store
-- Doesn't know who came back on day seven
-overall: Overall, fine for an indie with a tiny budget. A game studio needs other tools.
+best: Setting up a basic App Store search campaign by chat
+Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms, including Apple Ads, and creates images, video and voiceovers.
+For mobile apps, its campaign features are limited. It can create an App Store search campaign with an app, keywords and one bid, which is paused until you turn it on. It can't create install campaigns on Google, Meta or TikTok. You can still use it to generate video or image assets, with the price shown first, and upload them to those networks yourself. It targets whole countries, which is normally sufficient for the App Store.
+* **Apple campaign setup:** combines keywords, bid and budget for approval.
+* **Creative generation:** offers 29 models for different formats.
+* **Spend check:** compares cost and results for existing campaigns.
++ **Low effort for a first campaign:** no detailed knowledge of Apple Ads is needed.
++ **Protected budget:** only the owner can raise the daily account limit.
+- **No other install campaigns:** larger acquisition programs need the networks directly.
+- **No retention or revenue data:** use an attribution tool for those figures.
+overall: Punchy Mango is suitable for an independent developer with a small App Store budget. Game studios and multi-network teams need more specialized tools.
 :::
 
-## The week after
+## Measuring what happens after the install
 
 ::: tool revenuecat
-best: Subscription apps that want to know who pays
-how: Looking at trials that turned into payments, by campaign
-If you sell a subscription, RevenueCat probably already handles it. It can also show your income by where people came from, so you see that one campaign brings lots of trials and another brings people who pay in month three.
-Those are often two different campaigns. It's annoying every time.
-It's free until your app makes $2,500 a month, then 1%.
-+ Follows people for months
-+ Free while you're small
-- Doesn't change anything in your ads
-- Not much use for a game that lives from ads
-overall: Overall, for paid apps, set this up before the first campaign.
+best: Measuring trials, subscriptions and payments
+RevenueCat manages in-app purchases and subscriptions on iOS, Android and the web. It also provides revenue analytics, paywalls and experiments.
+For advertising, it shows whether installs become trials, paying customers and renewals. Connect an attribution source to compare these events by campaign. A channel that produces inexpensive trials may have a low renewal rate, which a network dashboard doesn't reveal. The full product is free up to $2,500 in monthly tracked revenue. Above that, RevenueCat charges 1% of the tracked revenue, with no separate plan for individual features.
+* **Subscription analytics:** follow trials, renewals and cancellations.
+* **Paywall tests:** compare offers and page designs.
+* **Integrations:** send purchase events to marketing and analytics tools.
++ **Measures real revenue:** useful for optimizing beyond installs.
++ **Free for small apps:** the fee begins with meaningful income.
+- **Requires integration:** a developer has to add the SDK.
+- **Limited use without purchases:** ad-funded games need other analytics.
+overall: RevenueCat should be set up before paid acquisition for a subscription app. For games with mainly ad revenue, start with Singular.
 :::
 
 ::: tool singular
-best: Counting every install once, for free at the start
-how: Comparing cost and day-seven income for each network in one table
-When you run three networks, all three will claim the same player. Somebody neutral has to count. That's what Singular does, together with cost, income, fraud checks and reports on which creative worked.
-What made me pick it for this list is the free plan: up to 15,000 paid conversions, no card. After that it's $0.05 for each one. For a small game, 15,000 is a long time.
-You'll need to put its code in your app, so plan a developer's day.
-+ A generous free start
-+ Cost and income in the same place
-- Needs work in the app
-- Not needed as long as you're on one network
-overall: Overall, install it before your second network and you'll save yourself an argument.
+best: Comparing installs and value across several networks
+Singular is a mobile measurement partner and marketing analytics platform. It combines attribution, campaign costs, creative reports, fraud prevention and deep links.
+Add it before you launch on a second network. Google, Meta and Unity may each claim the same user, while Singular applies one method to all channels. You can then compare cost, retention and revenue in the same report. The free plan covers 15,000 paid conversions and doesn't require a card. Growth costs $0.05 per conversion. Plan developer time for the SDK and test the main events before you spend the media budget.
+* **Attribution:** assigns installs and events to a source.
+* **Cost aggregation:** imports spending from advertising partners.
+* **SKAdNetwork support:** helps evaluate campaigns on iOS.
++ **Neutral comparison:** the ad networks don't measure themselves.
++ **Useful free allowance:** many small apps can start without cost.
+- **Technical setup:** incorrect events lead to incorrect decisions.
+- **Usage costs increase:** calculate the fee at your planned volume.
+overall: Singular is the best foundation for multi-network advertising. With Apple Ads as the only channel, you can postpone it for a short time.
 :::
 
-## What I'd do for Lantern Lane
+## How to choose
 
-With **$1,000** for the first month, I'd keep the cast small.
+### A new game with a small budget
 
-1. **Singular** in the app before anything else, on the free plan.
-2. One **PlayableMaker** playable of a real level, and three screen recordings.
-3. **Google App campaigns** for Android and a bit of **Apple Ads** for iPhone.
-4. On day 14, I'd look at who stayed. Not before.
+Install Singular, create one playable of a real level in PlayableMaker and record several gameplay videos. Run Google App campaigns for Android or Apple Ads for iPhone. Compare users after 7 and 14 days before you add Unity Ads or Meta.
 
-If it works, **Unity Ads** comes next, then **Meta**. **Segwise** when there are more than 50 ads, and **Sett** when the team can't keep up.
+### A subscription app
 
-If it's a **subscription app** instead, swap the playable for **TikTok Symphony** or your own voice over a screen recording, and use **RevenueCat**. And if you're one person who only wants a small App Store campaign, **Punchy Mango** or Apple's own screen will do.
+Use RevenueCat and an attribution connection from the beginning. Start with App Store searches or Google App campaigns, and test demonstration videos in Meta or TikTok Symphony.
 
-For that iPhone part, I've got a longer list of [AI tools for Apple Search Ads](/blog/best-ai-tools-for-apple-search-ads).
+### A studio with several active networks
 
-I have a hope for this whole category. When everybody can make a hundred fake ads in an afternoon, fake ads stop being special. Then the thing that stands out is a real game that looks fun for ten seconds. That part, no AI can do for you.
+Combine Singular for attribution with Segwise for creative analysis. Consider Sett if production can't keep pace with creative fatigue.
 
-And if you do make the one with the lava, please put the lava in it. People have been waiting for years.
+### An independent developer
+
+Use the networks' free tools and one measurement plan. Punchy Mango can prepare a simple App Store campaign if you prefer to work in a chat. Our guide to [AI tools for Apple Search Ads](/blog/best-ai-tools-for-apple-search-ads) covers that channel in more depth.
+
+## FAQ
+
+### What is the best ad platform for a mobile app?
+
+Google App campaigns are a common first choice for Android, and Apple Ads is the natural choice for iPhone searches. Meta is often stronger when people need to see an explanation. Games can add Unity Ads after the first successful tests.
+
+### How much budget does an app campaign need?
+
+There's no fixed amount that works for every app. Google's guidance for install campaigns suggests a daily budget of at least 50 times the target cost per install. Smaller App Store search campaigns can start with much less.
+
+### Are playable ads worth the cost?
+
+They can be valuable for games with a mechanic people understand within seconds. For a utility or finance app, a clear screen recording is less expensive and usually explains more.
+
+### Can I use AI-generated gameplay in an ad?
+
+The ad must represent the app truthfully. Use AI for backgrounds, editing, translation or voiceovers, and keep the gameplay real. Add an AI label where a law or platform requires one.
+
+### Do I need a mobile measurement partner?
+
+You can begin with a single network's own reports. Add an attribution provider when you use a second network or optimize for later in-app events.

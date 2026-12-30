@@ -3,232 +3,291 @@ title: 13 best AI ad tools for real estate agents in 2027
 keyword: ai ads for real estate agents
 kind: Best tools
 live: 2027-03-01T23:46:00Z
-desc: Housing ads have their own rules on age, ZIP codes and photos. 13 AI ad tools for real estate agents, sorted by how much trouble they can save you.
+desc: Compare 13 AI ad tools for real estate agents by price, housing ad rules and use, from listing text and staging to campaigns and follow-up.
 ---
-"Perfect for young families."
+Real estate agents can use AI at every stage of advertising: writing the listing, staging photos, running campaigns and answering leads. Housing ads, however, are subject to stricter rules than most other ads, and general AI tools don't always account for them.
 
-You've seen that line in a thousand listings, and if you ask an AI to write you a real estate ad, there's a good chance it'll offer you something close to it. It sounds friendly. It also says who you'd like to live there, and in the US, a housing ad isn't allowed to do that.
+An assistant may suggest a phrase such as "perfect for young families", an audience of women aged 28 to 40 or a targeted ZIP code. For a home in the US, each of these can violate housing law or a platform's advertising policy.
 
-I bring it up because real estate is one of the few businesses where a normal, well-meant ad can be a legal problem. And most AI tools were built for people who sell leggings.
+This guide explains the main rules, lists the features to look for and reviews 13 tools. It's based on the platforms' policies and the companies' websites as of December 2026. It isn't legal advice, so follow the requirements of your broker, state and MLS.
 
-They'll suggest aiming at women from 28 to 40. Not allowed for housing. They'll suggest one good ZIP code. Also not allowed. They'll put a sofa in the living room and quietly remove the water stain above it, and in California you now have to tell people about the sofa. (The stain is a whole other conversation.)
+## Rules for housing ads
 
-So I didn't sort this list by features. I sorted it by the four moments where an agent can use AI: the words, the pictures, the ads, and the phone call afterwards. In each one I'll say where the trouble is.
+### What you can say
 
-I'm not a lawyer or an agent. This comes from reading the platforms' policies, the law itself and these companies' websites. Your broker's compliance person outranks me by a mile.
+The Fair Housing Act prohibits ads that indicate a preference based on race, color, religion, sex, disability, familial status or national origin. Describe the property and not the person who should live there. "Three bedrooms, fenced yard, 400 feet from the school" is a description of a home. "Ideal for families" describes a preferred buyer.
 
-Let's start with the rules, because they decide the tools.
+### Who you can target
 
-## The rules, without the legal voice
+- **Meta:** housing campaigns must use the special ad category. Age, gender, ZIP code, exclusion and lookalike options are limited or unavailable, and location circles have a larger minimum size.
+- **Google:** in the US and Canada, housing ads can't be targeted by age, gender, parental status, marital status or ZIP code. Cities and a radius are permitted.
+- **TikTok:** targeting is limited to people aged 18 and over, without gender or ZIP code selection.
 
-**What you can say.** The Fair Housing Act forbids any ad for a home that shows a preference based on race, color, religion, sex, disability, family status or national origin. The trick that works: describe the house, never the person. "Three bedrooms, fenced yard, 400 feet from the school" is about a house.
+### What you can show
 
-**Who you can aim at.** On Meta, you have to mark the campaign as housing. Then age, gender, ZIP codes, exclusions and lookalike audiences are limited or gone, and a pin on the map gets a bigger circle around it. Google doesn't allow age, gender, parental status, marital status or ZIP codes for housing in the US and Canada. A radius or a city is okay. TikTok says 18 and up, no gender, no ZIP codes.
+Since January 1, 2026, California has required a clear disclosure when a listing photo was edited to add, remove or change elements of the property. On your own website, the original image or a link to it must be available as well. Cropping, straightening and brightness corrections aren't covered. Many MLSs have their own rules for virtual staging, so check them in every state.
 
-**What you can show.** Since January 1, 2026, California wants a clear note on or next to a listing picture when something in the property was added, removed or changed with editing software or AI. On your own website, the original has to be there too, or a link to it. Brightness, cropping and straightening don't count. If you're somewhere else, ask your MLS, since many have rules of their own.
+## What to look for
 
-None of this is a reason to skip ads. When nobody can target narrowly, the better ad wins. That's you, hopefully.
+- **Housing compliance:** fair-housing checks for text, and support for the special ad category in campaign tools.
+- **Accurate images:** staging should leave walls, windows and permanent features unchanged.
+- **Costs that fit your volume:** a pay-per-photo service can cost less than a subscription if you have few listings.
+- **Lead ownership:** confirm that you keep the contacts if you cancel.
+- **Fast follow-up:** ad spend has little value if inquiries wait until the next day.
 
 ## 13 best AI ad tools for real estate agents
 
 ::: names
 :::
 
-## The words
+| Tool | Best for | Starting price |
+|---|---|---|
+| Claude | Checking wording | Free, then $20 a month |
+| ListingAI | Marketing one listing | First listing free, then $36 a month |
+| Virtual Staging AI | Regular staging | $16 a month, billed yearly |
+| BoxBrownie | Occasional edits by people | $1.60 per photo |
+| AutoReel | Videos from photos | Free, then $41 a month |
+| Meta Ads Manager | Listing and lead ads | Free, plus ad spend |
+| Google Ads | Homeowners planning to sell | Free, plus ad spend |
+| Opus Growth | Campaigns by chat | $49 a month |
+| Punchy Mango | Creatives and small campaigns | Free, then $29 a month |
+| Real Geeks | Managed ads with public prices | $399 a month plus $500 setup |
+| Ylopo | Teams with large databases | Price after a demo |
+| Luxury Presence | Personal brands | Price after a call |
+| Follow Up Boss | Lead follow-up | $58 per user a month, billed yearly |
+
+## Listing text
 
 ::: tool claude
-best: Finding the sentence that would get you in trouble
-how: Pasting in my listing text and asking which words describe a buyer and not a building
-You can have any chat app write a listing. I'd rather use it as the grumpy person who reads it afterwards.
-Try this: "Here's my ad for a home in the US. List every word that says or hints who should live here. Suggest a version that only describes the property." It'll catch "bachelor pad", "empty nesters" and "walking distance to church", and it'll explain why. That's a great habit, also for the captions you write in a hurry.
-It isn't legal advice, and it can miss things or be too careful. But it reads faster than you do at 11 pm.
-+ Free to start
-+ Explains instead of only correcting
-- It can write the bad sentence as easily as it finds one
-- Knows nothing about your local MLS rules
-overall: Overall, a good second pair of eyes. The first pair is still yours.
+best: Reviewing listing and ad copy before publication
+Claude is a general-purpose AI assistant for writing and analysis, available on the web, desktop and mobile. It isn't designed for real estate, but it can apply a detailed checklist to any text you provide.
+Use it as a reviewer after the first draft. Paste the listing, state that it's a housing ad in the US and ask for every word that describes or implies a preferred resident. Then request an alternative that refers only to the property. It can flag terms such as "bachelor pad" or "empty nesters" and explain the concern. Store your MLS rules in a project so the review includes them. A human still has to make the final decision.
+* **Text review:** explains why a phrase may be a problem.
+* **Format conversion:** turns one approved description into ads, captions and emails.
+* **Projects:** keep brokerage guidelines and past listings together.
++ **Explains its suggestions:** you learn which wording to avoid.
++ **Free plan available:** occasional reviews need no subscription.
+- **Can create the same problem:** its own drafts need checking too.
+- **No built-in MLS knowledge:** you have to provide local rules.
+overall: Claude is a useful second check for agents who write their own ads. ListingAI is quicker if you want a tool made for property descriptions.
 :::
 
 ::: tool listingai
-best: Solo agents who want everything for one listing in one place
-how: Text, flyer and a short video for the same house on a Thursday evening
-ListingAI was made for agents, and you notice it in one small thing: the descriptions go through a fair-housing check. That's built in, on the free plan as well.
-From one listing it makes the text, staged rooms, a video, social posts, a flyer and a small website. It also puts the home on its own site and shows you who liked it.
-The free plan covers your first listing with every tool. After that it's $36 a month, tax included. If you sell four homes a year, take it for the months you need it.
-+ Fair-housing check on the text
-+ One listing goes in, a lot comes out
-- It doesn't run your ads
-- It wants to be your customer list too, and you may have one
-overall: Overall, the best value here for one agent with a handful of listings.
+best: Solo agents who need all materials for a listing
+ListingAI is a marketing platform and CRM made for real estate agents. From one property, it creates descriptions, staged photos, videos, social posts, flyers and a listing website.
+Its descriptions go through a built-in fair-housing check, which the free plan also includes. You enter the property details, review the text and generate the other materials with your branding. The listing is also published on JustListings.com, the company's own site, while you still post to the MLS yourself. All tools are free for the first listing. Pro costs $36 a month, tax included, with 300 photo credits and 25 video scenes.
+* **Description generator:** writes MLS-ready text and checks fair-housing wording.
+* **Listing website:** creates a page and QR code for each property.
+* **Photo tools:** include virtual staging and image editing.
+* **Buyer feedback:** shows who liked a listing through its free buyer tool.
++ **Complete set from one input:** text, images and video stay consistent.
++ **Specific to housing:** compliance is part of the writing step.
++ **Low cost:** monthly billing suits agents with irregular listings.
+- **No ad management:** you publish campaigns elsewhere.
+- **Overlaps with a CRM:** you may already pay for contact management.
+overall: ListingAI offers the best value for individual agents with a few active listings. Agents who only need staging should compare the specialists below.
 :::
 
-## The pictures
+## Photos and video
 
 ::: tool virtualstagingai
-best: Empty rooms, tonight
-how: Living room and main bedroom only, with the note already typed on the picture
-An empty room looks smaller than it is, and nobody can explain why. This tool puts furniture in it in about 15 seconds, in 50-something styles, and you can redo it until the sofa makes sense.
-It also removes furniture. That's more delicate. Taking out the seller's giant recliner is helpful, but what's behind it? If the AI guesses the wall, you're showing a wall that nobody has seen.
-The company says it leaves the room itself alone. I'd still compare windows, sockets and doors with the original, and keep that original in the same folder. You'll need both.
-+ Cheap per photo, from about 50 cents to $2.70
-+ No waiting
-- The small plan is only six photos a month
-- Billed for the year
-overall: Overall, great for vacant homes, as long as "virtually staged" is written on it.
+best: Staging vacant rooms quickly
+Virtual Staging AI adds furniture to photos of empty rooms and removes existing furniture. It offers more than 50 design styles and was developed at the Harvard Innovation Lab.
+Upload a room, select a style and receive a result in about 15 seconds. You can regenerate it without extra cost until the furniture fits the room. The company says its AI leaves the layout untouched, but compare windows, doors, outlets and flooring with the original anyway. Removing furniture carries more risk, because the AI has to invent the area behind it. Save the original and label the edited image. Basic includes six photos a month for $16, billed yearly.
+* **Virtual staging:** furnishes living rooms, bedrooms and other spaces.
+* **Furniture removal:** clears a room before new furniture is added.
+* **Unlimited regeneration:** creates alternatives within the same photo allowance.
++ **Low cost per image:** between about $0.50 and $2.70, depending on the plan.
++ **Immediate results:** suitable for same-day listings.
+- **Yearly billing for the listed prices:** it's less flexible than pay-per-photo.
+- **Six photos on Basic:** two larger homes can exceed the limit.
+overall: Virtual Staging AI suits agents who stage vacant homes every month. For a few rooms a year, BoxBrownie is the simpler purchase.
 :::
 
 ::: tool boxbrownie
-best: One important listing, edited by a person
-how: Ordering two staged rooms and a day-to-dusk photo, and nothing else for the rest of the year
-Not everything has to be AI. BoxBrownie has human editors. You upload a photo, pay for that photo, and get it back in up to 48 hours. $24 for a staged room, $1.60 to fix the light, $4 for the sunset version.
-Why bother, when a machine does it in seconds? Because you can write "please don't touch the radiator" and somebody won't touch the radiator. Changes are included.
-The label still applies, by the way. California's rule doesn't care if a person or an AI added the sofa.
-+ No subscription
-+ You can explain what you want
-- Costs far more per staged room than AI
-- Up to two days
-overall: Overall, if you list three homes a year, this is cheaper than any subscription on this page.
+best: Occasional photo edits by human editors
+BoxBrownie is an online editing service for property marketing. Its editors handle photo enhancement, virtual staging, item removal, floor plans, renders and virtual tours.
+You order each edit separately. Improving a photo costs $1.60, converting a daytime image to dusk costs $4 and staging a room costs $24. Standard edits are returned within 24 hours and staging within 48. Written instructions are the main advantage over an automatic tool: you can ask the editor to keep a radiator or fireplace exactly as it is and request corrections. Staged images still need a disclosure where the law or MLS requires one, no matter who made them.
+* **Image enhancement:** corrects light, color and perspective.
+* **Item removal:** clears small objects for $4 to $8.
+* **Floor plan redraws:** creates 2D and 3D plans from a sketch.
++ **No subscription:** costs arise only with an active listing.
++ **Specific instructions:** a person can follow detailed requests.
++ **Corrections included:** standard edits are revised at no charge.
+- **Expensive for many rooms:** ten staged rooms cost $240.
+- **Slower than AI:** plan up to two days before publication.
+overall: BoxBrownie is the best option for agents with few listings or important properties. High-volume agents will save money with Virtual Staging AI.
 :::
 
 ::: tool autoreel
-best: Turning listing photos into a video for Reels
-how: Eight photos in walking order, from the front door to the garden
-You've already paid for the photos. AutoReel makes a moving video out of them, upright for phones or wide, with captions, music and your logo. You can pull the photos in from Realtor.com too.
-Walking order matters. If the video jumps from the kitchen to the roof to the bathroom, people feel lost, and they keep scrolling.
-The camera movement is invented, though. AI can imagine a corner of the room that no photo showed. Watch it once with the seller next to you. They'll spot a wrong corner in half a second.
-+ Uses photos you already have
-+ Staging and photo edits are included
-- 20 videos a year on the first plan
-- It can't replace a real walk-through
-overall: Overall, nice for agents who hate being on camera. (You know who you are.)
+best: Turning existing listing photos into short videos
+AutoReel creates property videos from still photos in vertical or horizontal format. It's used by agents, brokers and real estate media companies.
+Upload the photos or import them from Realtor.com, arrange them in the order of a walk through the house and choose captions, music and branding. The video is ready in minutes and can be used in Reels, TikTok or an ad. AI camera movement may show areas that weren't visible in the photo, so check each scene against the property. Essential costs $41 a month, or $30 on yearly billing, but includes only 20 videos a year.
+* **Photo-to-video:** adds motion and transitions to still images.
+* **AutoReel Studio:** edits text, logos and individual clips.
+* **Included photo edits:** 100 edits and stagings a year on Essential.
++ **No filming required:** the listing photos are sufficient.
++ **Quick production:** a video can be published with the listing.
++ **Credits carry over:** unused videos stay available for a year.
+- **Annual allowance:** extra videos cost $20 each on Essential.
+- **Generated movement:** scenes can misrepresent the space if unchecked.
+overall: AutoReel is practical for agents who have good photos and no video. It doesn't replace a filmed tour for buyers from other regions.
 :::
 
-## The ads
+## Running the ads
 
 ::: tool metaads
-best: Selling the next listing with this one
-how: Housing category on, a wide area, and the price in the first line
-Meta's Ads Manager is free and it's where the housing setting lives. When you create the campaign, you pick housing as a special category. If you forget, the ad can be rejected, and it's not a great look for a licensed professional either.
-Once it's on, a lot of targeting disappears. Don't fight it. Put the filter in the ad instead: the price, the town, the number of bedrooms. People who can't afford it will move on by themselves, and that's free.
-Also turn off anything that changes your photo automatically. You've just read why.
-+ Free, and the rules are built in
-+ Lead forms work without a website
-- The widened area can include towns you don't work in
-- Leads from a form are often just curious
-overall: Overall, every agent who advertises should know this screen, even if another tool does the work.
+best: Promoting listings and collecting leads on Facebook and Instagram
+Meta Ads Manager is the free platform for creating campaigns on Facebook, Instagram and Messenger. It provides the housing category, lead forms and location targeting in one place.
+Select housing under special ad categories when you create the campaign. The remaining targeting is broad, so let the ad qualify people: state the price, town, number of bedrooms and viewing date. A lead form can ask about the time frame and whether the person has an agent. Turn off automatic image changes, because an altered photo may require a disclosure or misrepresent the property.
+* **Special ad category:** applies the targeting limits for housing.
+* **Instant forms:** collect contact details without a website.
+* **Carousel ads:** show several rooms or listings in one ad.
++ **Strong visual formats:** suited to property photos and video.
++ **No platform fee:** you pay only for advertising.
+- **Wide locations:** ads may reach towns outside your area.
+- **Variable lead quality:** forms are easy to submit without serious intent.
+overall: Every agent who advertises on Facebook should understand Ads Manager, even if another product prepares the campaign. Use Google when you want to reach people who are already searching.
 :::
 
 ::: tool googleads
-best: Sellers who are quietly checking what their home is worth
-how: A small search campaign on "sell my house" plus the town
-Buyers look at portals. Sellers often start with a search, alone, at night, before they've told anybody. That's why I'd use Google for sellers.
-Pick the city or a distance around a point. Leave age, gender and parental status open and don't add ZIP codes, because for housing those aren't allowed. Google can block the ad for it.
-These clicks aren't cheap, since every agent and every "we buy houses" sign wants the same people. Start with a few words and a page that answers one question.
-+ Reaches people with a real reason
-+ No design needed
-- You're bidding against big portals
-- Setup takes a quiet afternoon
-overall: Overall, better for listings you'd like to get than for listings you have.
+best: Reaching homeowners who are considering a sale
+Google Ads places text ads in search results and also covers YouTube, Maps and display sites. Agents can use it for seller leads, buyer searches and their own name.
+Seller campaigns are often the clearest use. Target phrases such as "sell my house" or "home value" with your city, and send visitors to a page that offers one specific service. Don't use age, gender, parental status or ZIP codes for housing ads in the US and Canada. Click prices can be high because portals, investors and other agents compete for the same terms. Begin with a small keyword group and add negative keywords for rentals and jobs.
+* **Search campaigns:** respond to a stated need.
+* **Radius and city targeting:** limits the area within housing rules.
+* **Call assets:** allow people to phone directly from the ad.
++ **Clear intent:** the search shows what the person wants.
++ **No images needed:** useful between listings.
+- **Competitive terms:** a small budget may buy few clicks.
+- **Regular maintenance:** search terms need frequent review.
+overall: Google Ads is well suited to winning new sellers. For promoting an individual home, Meta usually offers better formats.
 :::
 
 ::: tool opusg
-best: Doing it from ChatGPT or Claude without forgetting the housing box
-how: Previewing the ad in every placement before anybody sees it
-Opus Growth connects your ad accounts to an AI chat. What earns it a place in this post is that it has you declare the special category when you set up a campaign on Meta, and housing is one of them. The tool asks, so you don't have to remember.
-It shows a preview, it can read which searches your Google money went to, and budgets can only go up by half in one step.
-It starts at $49 a month after a week for free. No agent-specific stuff, so no listings feed and no staging.
-+ Asks about the category
-+ Covers Google searches and Meta in one place
-- No permanent free plan
-- You bring the pictures
-overall: Overall, my pick here if you want to run ads by chat and worry about the rules.
+best: Managing Google and Meta campaigns from an AI assistant
+Opus Growth is an MCP server that connects ad accounts, analytics and other marketing tools to ChatGPT, Claude, Cursor and Grok. It's a general advertising product and not a real estate service.
+For housing campaigns on Meta, it asks you to declare the special ad category during setup, which reduces the risk of forgetting it. It then shows a preview and applies changes after you confirm. On Google, you can review the search terms that used your budget and add negative keywords from the chat. Pro costs $49 a month with one account per platform and unlimited use. You need to supply the photos and check the wording.
+* **Special category prompt:** covers housing during Meta campaign setup.
+* **Search term review:** finds irrelevant Google searches.
+* **Budget protection:** limits a single increase to 50%.
++ **Google and Meta together:** seller and listing campaigns share one report.
++ **Confirmation before changes:** you see a preview first.
++ **Flat price:** the fee doesn't depend on ad spend.
+- **No property features:** there's no listing feed or staging.
+- **No permanent free plan:** the trial lasts 7 days.
+overall: Opus Growth is a good match for agents who are comfortable with ChatGPT or Claude and run both main platforms. Agents who want full service should consider Real Geeks.
 :::
 
 ::: tool mango
-best: Agents who want an ad and a small campaign out of one chat
-how: "This is a housing ad. Make it on Meta, paused", then a look in Ads Manager before I turn it on
-Punchy Mango works in ChatGPT, Claude or Cursor (now Grok Build). It makes the picture or the video, builds a paused campaign on Meta, Google or others, and can create a Meta lead form and show you who signed up. The plans are flat, so spending more in spring doesn't cost you more, and there's a free one with one ad account.
-It can mark an ad as housing on Meta, TikTok and Reddit, and then it won't let you pick ages. On the other platforms it can't mark it, so set those campaigns up there yourself. It's your AI app that passes the word on, so say "this is a housing ad" in your first sentence. New campaigns are always switched off, and that gives you time to open Ads Manager and see that the setting's really on.
-Don't let it draw houses, either. Real photos only.
-+ Everything waits for your yes
-+ Sees rejected ads and tells you why
-- Can't mark housing ads on Google or LinkedIn
-- Can't use a catalog of listings or a customer list
-overall: Overall, good for small Meta campaigns, as long as you say "housing" and check it before you switch it on.
+best: Creating an ad and a small campaign in the same chat
+Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It creates images and videos, sets up campaigns on ten platforms and reports the results.
+It can mark ads as housing on Meta, TikTok and Reddit, and then age selection is disabled. State clearly in the first message that it's a housing ad and check the category before launch. It can also create a Meta lead form and list the people who completed it. Two steps remain manual: it targets whole countries only, so set the town or radius in the ad platform before you turn on the paused campaign. Housing ads on Google and LinkedIn have to be configured there too.
+* **Housing category:** available on Meta, TikTok and Reddit.
+* **Lead forms:** creates Meta forms and shows the entries.
+* **Creative tools:** prepares videos and graphics from your real photos.
++ **Approval required:** every campaign and change waits for your confirmation.
++ **Low entry cost:** one ad account is free, and Plus costs $29 a month.
++ **Review time before launch:** new campaigns are always paused.
+- **No local targeting:** an agent has to set the service area manually.
+- **No listing catalogs or customer lists:** larger retargeting campaigns need another tool.
+- **Limited housing support:** the category can't be set on every platform.
+overall: Punchy Mango works for agents who run occasional Meta campaigns and need help with creative. If local setup should happen in one step, use Ads Manager.
 :::
 
-## The ones that do all of it for you
+## Managed marketing platforms
+
+These companies combine a website, lead generation and follow-up. They cost considerably more than software you operate yourself.
 
 ::: tool realgeeks
-best: Agents who want a price before the phone call
-how: The base plan plus one Facebook package for six months, and then an honest look
-Most companies in this group won't tell you what they cost. Real Geeks prints it. The platform is $399 a month with a website, a customer list and two users, plus $500 to set it up. Then you add ads: $299 a month for Facebook and Instagram, or $599 for Google and Bing.
-It says a package brings roughly 20 to 40 buyer leads a month. A lead is a name and a phone number, though. It isn't a client. AI text messages keep them warm, and they're included with any package.
-Do the sum with your own commission. At about $700 a month plus the setup, you need one extra closing a year, maybe two.
-+ Clear prices
-+ People run the ads for you
-- You're in for at least six months
-- It's a lot to pay in a slow winter
-overall: Overall, the first one I'd call, because I'd already know the number.
+best: Agents who want managed ads with published prices
+Real Geeks provides an IDX website, CRM and AI tools for agents and teams. Its staff can also run advertising on Facebook, Instagram, Google and Bing.
+The platform costs $399 a month for two users plus a $500 setup fee. Ad packages are added separately: $299 a month for Facebook and Instagram, or $599 for buyer ads on Google and Bing. With the Facebook package, six months cost $4,688 including setup. Compare that with your average commission and expected conversion rate. A lead is a contact and not yet a client, so your response time affects the outcome.
+* **IDX website:** lets visitors search current listings.
+* **Managed campaigns:** buyer and seller packages are run for you.
+* **AI texting:** stays in contact with leads from an ad package.
+* **AI Connect:** edits your site through ChatGPT or Claude.
++ **Transparent pricing:** you can calculate the total before a sales call.
++ **Complete process:** site, leads and CRM are connected.
+- **Six-month minimum:** the commitment continues in slow periods.
+- **High cost for beginners:** a new agent may wait months for a closing.
+overall: Real Geeks is a clear option for established agents who want a complete system. If you already have a good website and CRM, managing ads separately costs less.
 :::
 
 ::: tool ylopo
-best: Teams with thousands of old contacts in a list
-how: Letting its AI talk to people who signed up two years ago
-Ylopo runs your ads, builds the home search site, and has AI agents that text and call leads until someone's ready to talk. Then it passes the live call to you.
-The company itself says that a list with 5,000 people makes it a different deal than starting from zero, and I believe that. Most agents have a graveyard of old leads, and nobody's going to call them all.
-Call one of its AI voices before you sign. Your name is on that conversation.
-+ Doesn't get tired after two tries
-+ You keep the leads
-- No price until you've had a demo
-- A new agent with an empty list won't get much out of it
-overall: Overall, for teams with a big list and no time.
+best: Teams with thousands of older contacts
+Ylopo is a digital marketing platform for agents and teams. It generates leads, provides a branded home-search website and uses AI agents to contact and qualify people.
+The AI sends texts and makes calls, then transfers interested buyers or sellers to a person. It works with your existing CRM, and Ylopo states that the leads belong to you. The size of your database matters, since old contacts are a large part of the potential value. Pricing is shown in a demo and depends on your market and contact list. Listen to the AI voice before you agree, because it speaks on behalf of your business.
+* **AI voice and text:** contacts leads repeatedly and records their plans.
+* **Live transfers:** connects qualified people to an available agent.
+* **Lead campaigns:** advertises for buyers and sellers.
++ **Uses existing contacts:** results don't depend only on new ads.
++ **Works alongside a CRM:** you don't have to replace your system.
+- **No public price:** comparison requires a sales meeting.
+- **Limited value without a database:** new agents have fewer contacts to reactivate.
+overall: Ylopo fits teams that have more leads than they can call. Solo agents with a short list should improve manual follow-up first.
 :::
 
 ::: tool luxurypresence
-best: Agents who sell their own name first
-how: Only looking at it if the website is embarrassing me
-This is a website company at heart, with very good-looking agent sites, and it adds articles, a customer list with AI, and managed ads. The ads come in from the second plan up.
-If you sell expensive homes, sellers will look you up before they call. An ugly site costs you a listing, and you'll never know about it.
-If you sell starter homes and most of your work comes from people you know, this is a beautiful suit for gardening.
-+ Looks expensive in the right way
-+ Ads, site and follow-up by one company
-- Prices aren't public
-- More than a new agent needs
-overall: Overall, when the brand is the product.
+best: Agents whose personal brand wins listings
+Luxury Presence offers websites, search optimization, content, advertising and an AI CRM for real estate professionals. Its design focus attracts agents and teams in higher price segments.
+The company builds a branded website and can manage marketing around it. Ads are included from the Brand plan, the second of four levels. Sellers often research an agent before they make contact, so the website and presentation tools support listing appointments as well as campaigns. Prices are given after a call. Ask which services are done by the company, which are software only and how long the contract runs.
+* **Agent websites:** combine property search and personal branding.
+* **Managed advertising:** promotes listings and the agent.
+* **AI lead nurturing:** follows up from the integrated CRM.
+* **Presentations:** creates branded material for sellers.
++ **Strong visual presentation:** appropriate for high-value listings.
++ **Broad service:** website, search and ads come from one provider.
+- **Prices aren't published:** you can't compare plans in advance.
+- **More than many agents need:** referral-based businesses may not recover the cost.
+overall: Luxury Presence is worth evaluating if your brand and website influence large commissions. For straightforward lead generation, compare Real Geeks first.
 :::
 
-## The phone call
+## Lead follow-up
 
 ::: tool followupboss
-best: Not losing the lead you just paid for
-how: Every lead from every ad in one list, and a reminder until I've called
-This isn't an ad tool. I put it in because it decides if the ads were worth it.
-Follow Up Boss collects leads from your website, your ads and the portals, tells you who to call, and writes a summary and a suggested message with AI. For an agent alone it's $58 a month, billed yearly, and calling from the app is extra.
-A new lead who hears from you while they're still on the sofa is a conversation. The same lead on Thursday is a voicemail.
-+ Works with nearly any source of leads
-+ Two free weeks without a card
-- It doesn't bring in a single lead
-- Pro is priced for a team of ten
-overall: Overall, before you double your ad budget, find out how fast you call back.
+best: Responding to every lead on time
+Follow Up Boss is a CRM for real estate agents and teams. It collects leads from more than 250 sources, including websites, portals and ads.
+It doesn't create or place ads, but it affects their return. New inquiries are assigned automatically, reminders show who needs a call and reports compare lead sources. AI features summarize conversations and suggest messages and tasks. Some of them use call data, so the company recommends adding calling, which costs another $33 per user on Grow. The base price is $58 per user a month, billed yearly.
+* **Lead routing:** sends inquiries to the right agent.
+* **Smart Lists:** show which contacts need attention.
+* **Source reports:** compare results from different campaigns.
++ **Many integrations:** existing websites and lead sources can stay in place.
++ **14-day trial:** no card is required.
+- **No lead generation:** it needs other marketing to supply contacts.
+- **Pro is built for teams:** the $416 plan includes ten users.
+overall: Follow Up Boss is the right investment if leads are being missed or answered late. An agent with a few inquiries a month can use a spreadsheet and calendar.
 :::
 
-## Which ones would I get?
+## How to choose
 
-**First year, few listings.** The free plan of **ListingAI**, **Claude** for checking the words, and one small campaign in **Ads Manager**. Close to nothing in tools.
+- **New agent with few listings:** use ListingAI's free listing, check the text in Claude and run one small Meta campaign.
+- **Solo agent with regular listings:** add Virtual Staging AI, or order from BoxBrownie when needed.
+- **Agent who prefers to work in a chat:** choose Opus Growth for Google and Meta management, or Punchy Mango if you need creatives as well.
+- **Agent who wants advertising handled:** compare Real Geeks' published prices with Luxury Presence.
+- **Team with a large database:** ask Ylopo for a demo and calculate the cost per closing.
+- **Leads arrive but don't become appointments:** fix follow-up with Follow Up Boss before increasing the budget.
 
-**A solo agent with steady work.** Add **Virtual Staging AI** for empty homes, or **BoxBrownie** if it's only a few times a year. **Opus Growth** if you want to run ads by chat, or **Punchy Mango** if you'd like the ads made too and you'll check the category yourself.
+Before any housing ad goes live, check four things: the wording describes only the property, the housing category is set, the location follows the platform's rules and edited photos are labeled. Our guide to [creating a Facebook ad campaign with AI](/blog/how-to-create-a-facebook-ad-campaign-with-ai) explains the campaign setup itself.
 
-**You don't want to see an ad screen, ever.** **Real Geeks**, because the price is on the website.
+## FAQ
 
-**A team with a big old list.** **Ylopo**, and compare it with Real Geeks before you sign.
+### Can real estate agents use AI for ads?
 
-**Your name is the brand.** **Luxury Presence**.
+Yes. The same housing, advertising and MLS rules apply as for any other ad. The agent or broker remains responsible for the wording, targeting and images.
 
-**Leads come in and go cold.** Stop buying more. Get **Follow Up Boss**.
+### Is virtual staging legal?
 
-For the ads themselves, my guide on [how to create a Facebook ad campaign with AI](/blog/how-to-create-a-facebook-ad-campaign-with-ai) goes through the setup screen by screen.
+Virtual staging is generally permitted if it doesn't mislead buyers. California requires a disclosure and access to the original image, and many MLSs have similar requirements. Don't use it to hide defects or change permanent features.
 
-I expect the photo rules to spread. California went first, and buyers everywhere are getting tired of driving to a house and finding a different one. The agents who show the empty room next to the staged one will look like the honest ones, because they are.
+### Can I target ZIP codes in real estate ads?
 
-Now go read your current listing out loud. If there's a person in it, take them out.
+Not for housing ads on Meta, TikTok or Google in the US. Use a city or a permitted radius, and state the location in the ad so people can judge whether it's relevant.
+
+### Which platform is best for real estate leads?
+
+Google is well suited to people who are actively searching, especially homeowners who want to sell. Meta is better for showing properties and building local recognition. Many agents start with one and add the other when follow-up works reliably.
+
+### How much does real estate advertising software cost?
+
+Individual tools start at no cost and commonly run from $16 to $60 a month. Managed platforms cost several hundred dollars a month. The ad budget is additional in nearly all cases.

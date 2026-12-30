@@ -3,230 +3,283 @@ title: 12 best AI ad tools for local businesses in 2027
 keyword: ai ad tools for local business
 kind: Best tools
 live: 2027-02-28T08:09:00Z
-desc: How far will people travel for what you sell? That picks your ads. 12 AI ad tools for local businesses, from $3 a day next door to streaming TV.
+desc: Compare 12 AI ad tools for local businesses by service area, budget and goal, from Google profiles and neighborhood ads to calls, reviews and leads.
 ---
-How far would somebody drive for you?
+A local business can only serve customers within a certain distance. Ads shown outside that area waste money, even if they receive many clicks. Missed calls and weak reviews can also reduce the value of a well-targeted campaign.
 
-I don't mean that in a deep way. I mean in minutes. For a spare key, it's about six. For swimming lessons that a nervous five-year-old actually likes, it's twenty-five, every single Tuesday, in the rain. For a wedding dress, people will cross two counties and bring their mother.
+The right software therefore depends on more than the advertising platform. A locksmith needs to be found in an urgent moment, while a swim school has to collect inquiries from families in a wider area. A bridal shop may attract customers from an entire region.
 
-That number decides more about your ads than any AI does. It tells you which platform makes sense, how big the circle on the map should be, and whether you're looking for people who need you today or people who should remember you in April.
+This guide compares 12 tools for local visibility, paid campaigns, ad creation and customer response. Features, prices and restrictions come from the providers' public pages and help documents, reviewed in December 2026.
 
-And yet most local ad advice starts with "set up a Facebook campaign". For the key place, that's a waste of a perfectly good fifty dollars.
+## Define your service area first
 
-So I've sorted this list by distance. First the tools for the streets around you, then your town, then the whole region. After that come a few that don't make ads at all, but decide what happens when the ad worked and somebody calls while you're holding a drill.
+Look at your last 20 to 50 customers and note their postal codes. The area that contains about 80% of them is a practical starting point for ads.
 
-I read the companies' own pages for all of this. I don't own a shop, and I haven't run these against each other.
+| Example | Typical decision | Suitable first channels |
+|---|---|---|
+| Locksmith, up to 5 miles | Immediate need | Google profile, Local Services Ads |
+| Swim school, up to 15 miles | Comparison and registration | Search ads, Facebook, Nextdoor |
+| Bridal shop, up to 50 miles | Planned appointment | Instagram, search ads, streaming TV |
 
-Alright, get your map out.
+Adjust the radius for traffic, competition and the value of a customer. People may travel 40 minutes for a specialist, but not for a routine purchase.
 
-## Find your circle first
+## What to look for in a local ad tool
 
-Ask your last twenty customers where they came from. A postcode is enough. Then draw the circle that holds sixteen of them, and ignore the four who drove an hour because their sister recommended you.
+- **Location controls:** a radius, postal codes or selected neighborhoods should be available.
+- **A price that suits the budget:** a $399 subscription is difficult to justify if you spend $300 on ads.
+- **Calls and appointments:** clicks alone don't show whether a local campaign works.
+- **Easy pauses:** seasonal businesses need to stop or reduce ads quickly.
+- **Simple setup:** the owner or a small office team should be able to maintain it.
+- **Accurate visuals:** AI-generated pictures shouldn't show premises, staff or services that don't exist.
 
-That's your ad area. Three examples I made up:
+### Set a sensible cost limit
 
-- **A key and shoe repair shop.** 2 miles. Everyone's in a hurry, and nobody plans ahead.
-- **A swim school.** 10 miles. Parents ask other parents, compare two or three places, and stay for years.
-- **A bridal shop.** 50 miles. One visit, booked weeks ahead, and a lot of looking at pictures before that.
-
-Now look at what an ad can cost. The swim school makes maybe $900 a year from one child, so paying $60 for a trial lesson is fine. The key shop earns $9 on a key. It can't pay for ads the way the swim school can, and it shouldn't try. It should be easy to find, and that's mostly free.
-
-## What I looked for
-
-- **Can you keep the area small?** Showing ads to people two towns over is the classic way to lose money locally.
-- **Is the price flat?** Some tools take a cut or charge more when you spend more. With a $400 budget you want a small, boring bill that stays the same.
-- **Can you quit in February?** Lots of local businesses have a dead month.
-- **Does it need a marketing person?** You don't have one. You have a cousin.
+Work with gross profit and not only revenue. If a new swim student generates $300 in gross profit over the year, a $60 acquisition cost may be acceptable. If one in three inquiries becomes a customer, each inquiry can cost up to $20. For a locksmith job with $45 gross profit, the limit is much lower.
 
 ## 12 best AI ad tools for local businesses
 
 ::: names
 :::
 
-## The streets around you
+| Tool | Best for | Starting price | What it handles |
+|---|---|---|---|
+| Google Business Profile | Visibility in Search and Maps | Free | Local profile |
+| Local Services Ads | Requests for eligible services | Price per lead | Lead ads |
+| Nextdoor Ads | Nearby households | About $3 a day | Neighborhood ads |
+| Yelp Ads | Customers comparing providers | About $5 a day | Directory ads |
+| Punchy Mango | Google and social ads by chat | Free, then $29 a month | Campaigns and creatives |
+| Pomelli | Branded ad images | Free experiment | Creative generation |
+| Vibe.co | Regional streaming TV | $15 to $35 per 1,000 impressions | TV ads |
+| Waymark | Broadcast-style videos | Quote | Video creation |
+| LeadSync | Immediate lead notifications | $24 a month | Lead delivery |
+| CallRail | Calls by ad source | $55 a month | Call tracking |
+| NiceJob | More customer reviews | $95 a month | Reputation |
+| Podium | Fast replies and bookings | $399 a month | Customer communication |
+
+## Local search and neighborhood advertising
 
 ::: tool googlebusiness
-best: Every local business, before any ad at all
-how: Fixing the hours, then adding a photo of the entrance so people stop driving past
-For the key shop, this might be the whole marketing plan. Someone's locked out, they search on their phone, and Google shows three places on a map. Being one of those three is worth more than any campaign you could buy.
-It's a free page with your hours, phone, photos and reviews. There isn't much AI to learn here. The job is keeping it true. If you close early on Fridays, say so, because the person who found a locked door writes the review you'll be reading for years.
-Do put up a photo of the front door from the street. It sounds silly until you've watched a customer walk past your shop three times.
-+ Free, and it's where people look first
-+ Works for any size of circle
-- You can't buy your way up with it
-- Strangers can suggest changes, so look in now and then
-overall: Overall, if this page is wrong, stop reading and fix it. The other eleven can wait.
+best: Building a reliable presence before you pay for ads
+Google Business Profile manages how a local company appears in Google Search and Maps. It displays opening hours, contact details, photos, services, updates and reviews. It's free for eligible businesses that serve customers at a location or within a service area.
+For urgent and nearby searches, a complete profile is often the first information a customer sees. Choose the correct primary category, confirm your service area and update holiday hours. Add recent photos of the entrance, team and actual work. Reviews also give people context before they click an ad. The profile can support Google campaigns, but there's no way to pay for a higher organic position.
+* **Search and Maps information:** shows directions, calls and website links.
+* **Customer reviews:** collect public feedback and allow responses.
+* **Posts and photos:** announce offers and current changes.
++ **No subscription:** useful for every advertising budget.
++ **Direct contact:** people can call or request directions immediately.
++ **Continuous visibility:** the profile remains active when ads are paused.
+- **Limited control over ranking:** distance and competition also matter.
+- **Regular maintenance needed:** old hours or photos reduce trust.
+overall: Complete this profile before you choose a paid tool. It isn't a replacement for ads when you need more demand at short notice.
+:::
+
+::: tool localservices
+best: Receiving calls and messages for eligible local services
+Local Services Ads is a Google format for service providers. It appears for relevant local searches and sends calls, messages or booking requests. Advertisers pay for valid leads and not for each click.
+A locksmith, cleaner or repair company can select its services, area and average weekly budget. Google uses the profile, reviews and availability to match requests. The lead model makes it easier to compare costs with completed jobs. Eligibility depends on category and location, and some businesses must complete a verification process. Answer inquiries quickly, because poor responsiveness can affect visibility and wastes requests you may already have paid for.
+* **Lead-based billing:** charges for valid customer contacts.
+* **Service and area selection:** limits requests to work you accept.
+* **Verified badge:** shows completed checks in eligible categories.
++ **Easy to understand:** each inquiry can be compared with a booked job.
++ **Little creative work:** the business profile provides most of the ad.
++ **High intent:** people usually have a current need.
+- **Limited categories:** retail shops may not qualify.
+- **Fast response required:** missed calls reduce the return.
+overall: Local Services Ads is the first paid option to check for urgent services. If your category isn't available, use a regular Google Search campaign.
 :::
 
 ::: tool nextdoor
-best: Ads that only make sense to the neighbors
-how: $5 a day for one month, with a photo of the owner and the street in the background
-Nextdoor is where people ask "does anyone know a good plumber?" and argue about leaf blowers. You can advertise in there, and the whole thing is built around neighborhoods.
-You make a free business page, pick a goal such as website visits or messages, add a headline and a photo, and choose how far around your address it should show. Nextdoor's own guide suggests $3, $5 or $10 a day, which I find refreshingly honest for an ad company.
-Watch how the payment works. You're charged upfront, your daily budget times the number of days, for up to 31 days. So $10 a day is $310 on your card today, and not $10.
-+ Small budgets are normal here
-+ People are already asking for recommendations
-+ The page alone is useful
-- Paid upfront
-- Neighbors comment, and they don't hold back
-- Not much use if your customers are twenty-two and rent
-overall: Overall, my first paid ad for anything within ten minutes of home.
-:::
-
-## Your town
-
-::: tool localservices
-best: Services where the customer wants a quote today
-how: Turning on just the two job types that pay well
-This is Google's box of local providers above the normal results. You pay for a lead, meaning a call, a message or a booking, and not for a click. For somebody who's never bought an ad, that's a very easy deal to understand.
-There's a catch for shops, though. It's made for *services*. The swim school might find a category in its area, the key shop perhaps as a locksmith, and the bridal shop almost certainly won't. Google checks businesses before some of them get its Verified badge, and that badge isn't offered in auto, beauty and dining at the moment.
-Also, answer your phone. Google says that ignoring calls and messages can hurt where your ad shows up.
-+ You pay for contacts and not for curiosity
-+ Hardly anything to set up creatively
-- Only certain services, in certain places
-- No good if you can't pick up during the day
-overall: Overall, check if your trade is in there. If it is, start here and leave Facebook for later.
+best: Reaching households in selected neighborhoods
+Nextdoor is a neighborhood network where residents share news, questions and recommendations. Businesses can create a free page and run paid ads to nearby users. The platform is available in 11 countries.
+It suits services based on trust, such as home repair, gardening, childcare or lessons. Use a real photo, mention the area you serve and make a concrete offer. Nextdoor's budgeting guide has suggested daily amounts of $3, $5 or $10. Recommended monthly plans can be charged in advance for 31 days, so $10 a day may lead to an immediate $310 payment. Check the renewal setting before you confirm the campaign.
+* **Neighborhood targeting:** selects areas around the business.
+* **Business page:** displays recommendations and contact details.
+* **Several goals:** supports website visits, messages and local awareness.
++ **Low daily entry:** suitable for a limited first campaign.
++ **Relevant context:** residents often ask for local recommendations.
++ **Useful without ads:** a free page can collect customer feedback.
+- **Upfront payment:** a monthly campaign uses more cash at the start.
+- **Uneven activity:** user numbers differ between neighborhoods.
+overall: Nextdoor is a good test for businesses with a small service area. Compare local activity first and use another channel if your target customers rarely use it.
 :::
 
 ::: tool yelpads
-best: Places people compare by their stars
-how: Turning it on for the two weeks before swim courses begin
-On Yelp, people have already decided to buy something. They're only choosing who from. An ad puts you above the results and even on your competitors' pages, which is a little rude and quite effective.
-Yelp says you can start at about $5 a day on average. You pick an area and keywords, you choose whether the button should call you, message you or open the map, and Yelp's software can choose the best photo and text by itself if you let it.
-But think about the order of things. If you've got 3.1 stars, an ad is a spotlight on 3.1 stars.
-+ Reaches people who are ready to choose
-+ You can pause whenever you like
-+ Control over area and keywords
-- Useless with weak or few reviews
-- In some towns, hardly anybody opens it
-overall: Overall, search for your own category on Yelp first. If the page looks alive, try it for a month.
+best: Appearing while customers compare local providers
+Yelp is a local business directory with reviews, photos and quote requests. Its paid ads can appear in search results and on competitor pages. A basic business page is free, and advertisers can edit or pause paid campaigns.
+The platform is most relevant when customers already compare several providers, for example restaurants, movers or home services. Set the area, choose suitable keywords and select calls, messages or website visits as the desired action. Yelp can choose photos and text automatically, or you can control them. An ad doesn't solve a weak profile, so answer reviews and update your information before you begin with an average budget of $5 a day.
+* **Search placements:** show the company near relevant categories.
+* **Ad goals:** direct customers to calls, messages or the website.
+* **Automatic creative selection:** tests profile photos and text.
++ **Clear purchase interest:** visitors are actively comparing options.
++ **Flexible budget:** campaigns can be changed or paused.
++ **Free profile tools:** basic business information can be managed first.
+- **Strong dependence on reviews:** a poor rating reduces response.
+- **Regional differences:** Yelp has more activity in some cities than others.
+overall: Yelp Ads is useful if your category has many active local listings and your reviews are good. Check your competitors' pages before you invest.
 :::
 
+## Tools for campaigns and creative
+
 ::: tool mango
-best: One owner who does both Google and Facebook in the evening
-how: Asking for a small Google search campaign with the town's name in the keywords, then reading it before I say yes
-This is an ad agent you use inside ChatGPT, Claude or Cursor (now Grok Build). You type "make me an ad for the beginner swim course, $15 a day" and it prepares the campaign. It's made switched off, and changes wait for your yes.
-For a local business I like two boring things about it. It's a flat price that doesn't grow with your ads: free for one ad account and 15 tasks a month, or $29. And there's a daily spending limit that begins at $50. The swim school is never going to notice that limit, until the night somebody types $150 instead of $15.
-It isn't a local specialist. It has no reviews, no map listing and no phone tracking, and it won't show your results by town. It also can't add negative keywords, so somebody searching "swimming pool repair" could cost you a click until you block that word yourself in Google Ads.
-+ Google, Facebook, Instagram and eight more in one chat
-+ Finds broken links and rejected ads
-+ Free plan is enough to try a real campaign
-- No results by place
-- On Google, only search campaigns
-- You still have to check the map area yourself
-overall: Overall, good for the person who'd advertise in two places if it didn't mean learning two websites.
+best: Managing a small Google and social campaign without several dashboards
+Punchy Mango lets you run ads on Google, Facebook, Instagram and eight other channels by writing to ChatGPT, Claude or Cursor (now Grok Build). The agent can also produce ad images, videos and voiceovers.
+A swim school could describe a trial lesson and a daily budget in one message. The agent prepares Google Search or Facebook ads as a paused campaign. It targets whole countries only, so set your town or radius in Google Ads or Ads Manager before you switch the campaign on. Later, it can find broken links, rejected ads or campaigns without results. It doesn't report performance by location or manage negative keywords. For a very small search budget, review search terms directly in Google Ads.
+* **Campaign drafts:** prepare ads from a written business goal.
+* **Creative tools:** adapt photos and create short videos.
+* **Spending limit:** restricts each account's daily budget.
++ **Free first test:** one account and 15 tasks a month are included.
++ **Plain-language control:** no detailed platform knowledge is needed at the start.
++ **Fixed software price:** ad spend doesn't increase the subscription.
+- **No town or radius targeting:** you add the local area in the ad platform.
+- **Limited local analysis:** no calls, reviews or results by town.
+- **Search control is basic:** search terms and negatives require Google Ads.
+overall: Punchy Mango suits owners who run small campaigns on two or more platforms. If you mainly need emergency calls, begin with Local Services Ads.
 :::
 
 ::: tool pomelli
-best: Making your ads look like they come from the same shop
-how: Feeding it my website, then swapping its pictures for my own
-Most small local businesses have one good photo, a logo from 2011 and a color that's slightly different on every flyer.
-Google Labs has a free experiment that helps with that. Pomelli reads your website, works out your colors, fonts and tone, and suggests campaigns with finished pictures. The bridal shop could have a "book your fitting" set by lunch.
-What I'd never do is let it invent the place. When someone drives forty minutes because of a sunny room with tall windows, that room had better exist. Use its layouts and your real shop.
-+ No cost at the moment
-+ Great for people who freeze in front of a blank page
-- It only makes the ads, you run them elsewhere
-- Being an experiment, it can change
-- Needs a website to learn from
-overall: Overall, an afternoon with this and your phone camera beats most template packs.
+best: Creating a consistent set of ads from an existing website
+Pomelli is a free Google Labs experiment for branded marketing content. It analyzes a website and creates a business profile with colors, fonts, images and tone. It then suggests campaign ideas and editable assets.
+A bridal shop can use it to prepare appointment ads in the same style as its website. Replace generic pictures with photos of the actual showroom and dresses. Local businesses should also check every price, opening time and service before publishing. Pomelli doesn't run the ads, so you download the files and upload them to the chosen platform. As an experimental product, its availability and functions may change.
+* **Brand analysis:** collects visual information from the website.
+* **Campaign suggestions:** offer themes based on the business.
+* **Editable designs:** let you change text and images.
++ **No current cost:** useful when there's no design budget.
++ **Consistent appearance:** colors and tone match existing material.
++ **Quick first ideas:** a blank design file isn't necessary.
+- **Website required:** poor source content limits the result.
+- **No campaign controls:** targeting and budgets are managed elsewhere.
+overall: Pomelli is a helpful free starting point for local ad design. It isn't a replacement for real photos or campaign management.
 :::
-
-::: tool leadsync
-best: Swim-school-type businesses that collect sign-ups on Facebook
-how: A text to whoever is at the front desk the minute a form comes in
-If your ad has a form ("book a free trial lesson"), the answers go to Meta and sit there. Quietly. Nobody rings a bell.
-LeadSync rings the bell. It sends each new lead to your phone, inbox or customer list within about a minute, and can reply to the parent straight away. It handles Google, TikTok and LinkedIn leads too.
-Plans start at $24 a month with two sources, and each Facebook page counts as one.
-+ Quick to set up, and it does one job
-+ Can tell Meta which leads turned out good
-- Pointless if people just call or walk in
-- Another subscription next to your ads
-overall: Overall, get it when you run forms and don't sit at a computer. Skip it if you're the key shop.
-:::
-
-## The whole region
 
 ::: tool vibeco
-best: Being on TV without knowing anybody at the TV station
-how: One month in a handful of zip codes, with a real person from the shop on screen
-Streaming TV used to be for car brands. Vibe.co sells it like a social ad: you choose zip codes, a city or a distance, you pick a budget, and your spot runs in apps like Hulu and Disney+. Its studio can build the spot from your website or your Google profile.
-There's no subscription. You pay $15 to $35 for a thousand impressions. For the bridal shop that's interesting, since 50 miles is a lot of households and a wedding dress looks better on a big screen than on a phone.
-For the key shop it's madness. You'd be paying to entertain people who won't lose their keys for another three years.
-+ Local areas, down to zip codes
-+ No contract and no platform fee
-- Most of its website talks to online stores, not to shops with a door
-- Nobody clicks on a television, so it's hard to know what worked
-- Plan for weeks of running, not a weekend
-overall: Overall, only for businesses with a big circle and an expensive sale. For those, it's great fun.
+best: Advertising a high-value offer to households in a wider region
+Vibe.co is a self-service platform for streaming TV ads. Businesses choose locations, audiences and a budget, then run videos in connected TV apps. Its creative functions can prepare a spot from business information.
+A bridal shop or furniture store with a wide service area can use TV to build awareness. Select cities, postal codes or a radius that customers will realistically travel. Vibe lists costs of $15 to $35 per 1,000 impressions and doesn't add a platform fee. A budget of $1,000 therefore buys about 28,600 to 66,700 impressions. Plan several weeks and measure website visits, inquiries and appointments in addition to views.
+* **Local targeting:** limits ads to selected regions.
+* **Streaming inventory:** reaches viewers on connected televisions.
+* **Creative studio:** helps prepare a video for the campaign.
++ **No long contract:** a small regional test is possible.
++ **Transparent media price:** the expected cost range is public.
++ **Strong visual format:** useful for homes, events and higher-value products.
+- **Indirect response:** viewers rarely act immediately on the TV.
+- **Unsuitable for urgent services:** most viewers have no current need.
+overall: Consider Vibe.co if you serve a large area and have enough margin for awareness advertising. A neighborhood shop should improve search and local ads first.
 :::
 
 ::: tool waymark
-best: Getting the TV spot made when a local station is selling you the airtime
-how: Asking the station's salesperson if they already have it
-Waymark also builds TV ads from a website, with a script, a voice and your pictures. The difference is who it's for. It's sold to TV stations, media companies and agencies, who use it to make spots for local shops like yours.
-So you probably won't buy it. But if a sales rep from your local channel calls, ask what they use for the ad. It might save you the "production fee" line on the quote.
-There's no price on the site.
-+ Made for broadcast, voice included
-+ One spot can be recut in other lengths and languages
-- You have to talk to sales
-- Not meant for a single small business
-overall: Overall, a good name to know, and the wrong thing to sign up for by yourself.
+best: Producing local TV and video ads through a media partner
+Waymark creates video ads from business information with AI. It can collect images and brand details from a website, write a script and add a voice. The product is mainly offered to media companies, broadcasters, agencies and sales teams.
+A local business will usually encounter Waymark through a TV station or advertising partner. This can reduce the time needed for a first video before airtime is purchased. Review the script carefully and supply current photos of the premises and service. The Starter option allows users to explore video drafts, while team plans require a consultation. Ask your media partner whether production, revisions and usage rights are included in its offer.
+* **Website-based videos:** build a draft from existing business content.
+* **AI voice and script:** prepare a complete first version.
+* **Different formats:** support broadcast and digital campaigns.
++ **Fast video drafts:** a concept can be reviewed before a larger order.
++ **Useful for media partnerships:** production and airtime can be coordinated.
++ **Editable scripts:** offers and local details can be changed.
+- **Not focused on one shop:** the main customers are media teams.
+- **Unclear direct price:** relevant plans require contact with sales.
+overall: Waymark is worth discussing with a station or agency that sells you airtime. For direct access as a small business, Vibe.co is the clearer option.
 :::
 
-## When the phone rings
+## Tools for inquiries, calls and reviews
+
+::: tool leadsync
+best: Sending social and Google leads to your phone immediately
+LeadSync transfers leads from Facebook, Instagram, Google, LinkedIn and TikTok to email, messaging and customer systems. It doesn't create ads. Its purpose is to reduce the time between a submitted form and the first response.
+A swim school could notify the office when a parent requests a trial lesson and send an automatic confirmation. According to the provider, most leads arrive within a minute. Business costs $24 a month and includes two lead sources and 1,500 leads. Write a short response with the next step, then assign one person to call. A fast notification has little value if nobody acts on it.
+* **Instant alerts:** arrive by email, SMS or WhatsApp.
+* **Automatic replies:** confirm that the request was received.
+* **Integrations:** pass data to spreadsheets, Jobber and other tools.
++ **Clear purpose:** one common problem is solved with limited setup.
++ **Several ad platforms:** leads can be handled in one process.
++ **Affordable entry plan:** suitable for a small office.
+- **Requires lead forms:** direct calls and walk-ins aren't covered.
+- **Few sources in Business:** several pages may need a higher plan.
+overall: LeadSync is useful for businesses that collect requests through forms and can't check ad accounts all day. It isn't necessary if every customer calls directly.
+:::
 
 ::: tool callrail
-best: Finding out which ad is making the phone ring
-how: One number on the Google page, another on the flyer
-Local businesses get calls, and ad platforms count clicks. Between those two there's a hole, and a lot of money falls into it.
-CallRail gives every source its own phone number that rings on your normal phone. After a month you know that Nextdoor brought nine calls and the bus shelter brought none. It also writes down and sums up what was said. If you record calls, tell people, since many places require it.
-From $55 a month, it's more than some of you spend on ads. In that case, ask every caller "how did you find us?" and keep a list by the till. That's free, and you'll learn most of the same things.
-+ Real calls instead of guesses
-+ The 14-day trial doesn't ask for a card
-- Too much for a tiny budget
-- Does nothing for people who just walk in
-overall: Overall, worth it from about $500 a month in ads.
+best: Finding out which local ads produce phone calls
+CallRail provides call tracking, call routing and conversation analysis. You assign different phone numbers to campaigns, websites or offline ads, while calls continue to your normal line. Higher plans include form tracking and call summaries.
+This is important for services where customers prefer the phone. You can compare Google, Nextdoor and print ads by actual conversations. Listen for services requested, locations outside your area and missed appointments. The entry plan, Lead Tracking, includes five numbers and 250 minutes for $55 a month. Recording calls can require notice or consent, so check the rules for your location before you activate it.
+* **Separate tracking numbers:** connect calls with marketing sources.
+* **Call analysis:** transcribes and classifies conversations.
+* **Routing rules:** send calls to the right person or location.
++ **Better budget decisions:** calls become part of ad measurement.
++ **Online and offline tracking:** printed ads can receive their own number.
++ **Free trial:** setup can be checked for 14 days without a card.
+- **Significant fixed cost:** often too much for a $200 monthly ad budget.
+- **No walk-in tracking:** other customer sources need a separate record.
+overall: CallRail is a strong choice when calls are your main conversion. With few calls, ask customers how they found you and record the answer.
 :::
 
 ::: tool nicejob
-best: Turning happy customers into the reviews your ads need
-how: Letting it ask every parent after the third lesson
-Remember the stars problem? This is the repair kit. NiceJob asks your customers for a review by itself, connects to things like Jobber, Square and QuickBooks so it knows when a job is done, and on the bigger plan it answers reviews with AI and gets back in touch with old customers.
-The company's pitch is literally that you'll get found "without ads". I wouldn't go that far. But an ad for a place with 140 reviews is cheaper than an ad for a place with six, because more people who see it will call.
-+ Runs by itself after you've connected it
-+ Flat price
-- $95 a month is a lot if you have eight customers a month
-- It can't fix whatever people are complaining about
-overall: Overall, more useful than doubling your ad budget if you've got fewer than 30 reviews.
+best: Requesting reviews after completed jobs
+NiceJob is a reputation and referral platform for service businesses. It sends review requests by SMS and email and can publish positive feedback on a website or social channels. Pro adds AI replies, referral campaigns and messages to past customers.
+Reviews influence whether someone calls after seeing a Google listing or ad. A connection with Jobber, ServiceTitan, Housecall Pro or another system can send a request when a job is finished. Ask all customers in a consistent way and never offer a reward for positive feedback. Starter costs $95 a month. Compare that with the time needed to send the same request manually to a few customers.
+* **Automatic review requests:** begin after a completed job.
+* **Website widgets:** display recent customer feedback.
+* **AI review responses:** draft replies on the Pro plan.
++ **Regular new feedback:** requests don't depend on memory.
++ **Useful integrations:** service software can start the process.
++ **No long contract:** the plan can be ended when it isn't needed.
+- **Expensive for low volume:** a few monthly jobs can be handled by email.
+- **No solution for poor service:** negative feedback needs a real response.
+overall: NiceJob suits service companies with regular completed jobs and too few reviews. A shop with limited customer numbers can start with a simple message and link.
 :::
 
 ::: tool podium
-best: Busy places that lose customers because nobody answered
-how: Having it answer after 6 pm and take the booking
-Podium puts calls, texts, chat and social messages into one inbox, and sells an "AI Employee" on top that answers leads day and night, asks the right questions and books them into your calendar. You can write rules for when a person has to take over.
-It starts at $399 a month, and the AI Employee is extra. That's a serious bill for a small shop. For a dental clinic or a tire place where one lost customer is $800, it might pay for itself in a week.
-I'd call it myself at 9 pm before I signed anything. If it annoys you, it'll annoy them.
-+ Answers when you can't
-+ One inbox for everything
-- Expensive for a one-person business
-- You have to talk to sales to find out the full price
-overall: Overall, for local businesses with a front desk and too many calls. Not for a man with a key machine.
+best: Answering many calls and messages for a busy local team
+Podium is a customer communication platform for local companies. It combines calls, text messages, website chat, social messages and reviews. An optional AI Employee can answer inquiries, qualify leads and book appointments.
+It addresses missed demand after an ad has worked. A dental clinic or vehicle dealer can answer common questions outside business hours and forward complex requests to the team. Test the assistant with prices, emergencies and unclear questions before customers use it. Core starts at $399 a month, and the AI Employee has a separate quote. Calculate the value of missed inquiries before you book a demo.
+* **Shared inbox:** collects messages from several channels.
+* **AI Employee:** responds, qualifies and schedules appointments.
+* **Review management:** requests and answers customer feedback.
++ **Available outside office hours:** inquiries receive a response without delay.
++ **Useful for teams:** conversations and responsibility are visible.
++ **Local industry options:** workflows are offered for several sectors.
+- **High starting price:** unsuitable for most one-person businesses.
+- **Additional AI cost:** the public Core price doesn't cover every function.
+overall: Podium is worth considering if you receive many inquiries and regularly miss them. A smaller business should start with better call forwarding or a basic booking tool.
 :::
 
-## So, what's in your circle?
+## How to choose for your type of business
 
-**Two miles, small sale.** **Google Business Profile**, **Nextdoor** at $5 a day, and a list by the till. You're done, and you've spent $155.
+- **Urgent service in a small area:** complete your Google profile and check Local Services Ads. Use CallRail once call volume justifies it.
+- **Neighborhood business with a limited budget:** combine the Google profile with a small Nextdoor test and track customers manually.
+- **Classes, treatments or recurring services:** test one Google Search and one Facebook campaign. Punchy Mango can prepare both, while LeadSync sends form requests to your office.
+- **Regional shop with a high-value product:** create strong images, advertise on Instagram and consider Vibe.co after direct channels work.
+- **Good demand but missed calls:** measure the problem first. Then compare CallRail for tracking with Podium for automatic responses.
+- **Few or old reviews:** improve service feedback and test NiceJob before you increase the ad budget.
 
-**Ten miles, customers who come back.** Look for your trade in **Local Services Ads** first. If it isn't there, use **Punchy Mango** for a small search campaign and one Facebook campaign, with **LeadSync** if you collect sign-ups. Add **NiceJob** when your reviews are thin.
+Start with one paid channel and run it long enough to collect useful inquiries. Our guide to [running ads for a local business with AI](/blog/how-to-run-ads-for-a-local-business-with-ai) contains a practical campaign plan.
 
-**Fifty miles, one big sale.** Pictures first, so **Pomelli** and a good camera. Then Instagram. Then **Vibe.co**, once you can afford to not know exactly what it did.
+## Common local advertising mistakes
 
-**You keep missing calls.** **CallRail** to see how many, **Podium** if the number scares you.
+- **The radius is too large:** compare inquiry locations every week and exclude areas you don't serve.
+- **The ad runs when nobody can answer:** use a schedule or offer online booking outside business hours.
+- **Every service appears in one ad:** promote the service with clear demand and enough margin.
+- **Only clicks are measured:** record calls, appointments, completed jobs and revenue.
+- **AI images are misleading:** use actual rooms, staff and products wherever customers will expect them.
 
-And **Yelp** depends completely on your town, so go and look.
+## FAQ
 
-If you want a full plan with a first month in it, week by week, I wrote about [how to run ads for a local business with AI](/blog/how-to-run-ads-for-a-local-business-with-ai).
+### What is the best advertising platform for a local business?
 
-I think local is where AI ads will feel the least like AI. Nobody around the corner cares how the picture was made. They care that you're open, that the sign is where the map says it is, and that somebody waves when they come in.
+For urgent services, Google Search or Local Services Ads is usually the best first test. Facebook and Instagram suit visual offers, events and classes. Nextdoor can work well for neighborhood services.
 
-So go and ask those twenty people where they came from. I bet at least one of them lives somewhere that surprises you.
+### How much should a small local business spend on ads?
+
+Begin with an amount that can produce several inquiries at a realistic lead cost. If a lead costs $25, a $250 test may produce about ten. Set the maximum from customer value and closing rate, not from a general percentage.
+
+### Can AI manage ads for a local business?
+
+AI can create campaigns, write copy, identify problems and answer inquiries. The owner should confirm the service area, prices, budgets and customer quality. Automated changes shouldn't run without clear limits.
+
+### How can I track customers who visit in person?
+
+Ask how they found you, use a separate offer code or connect appointments with the ad source. Compare weekly visitors before and during a campaign, and consider holidays and weather in the evaluation.
+
+### Do local businesses need a website for ads?
+
+It helps, but calls, messages and platform lead forms can also work. A clear Google Business Profile and an accurate service page provide useful information before someone makes contact.

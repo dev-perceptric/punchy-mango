@@ -3,229 +3,282 @@ title: 12 best AI ad tools for restaurants in 2027
 keyword: ai ads for restaurants
 kind: Best tools
 live: 2027-02-28T22:13:00Z
-desc: Fill the slow Tuesday, not the full Saturday. 12 AI ad tools for restaurants, what they cost, and what delivery apps say about AI food photos.
+desc: Compare 12 AI ad tools for restaurants, covering food photos, local ads, delivery app ads and repeat visits, with prices, limits and margin examples.
 ---
-Nobody needs help on Saturday.
+Restaurant advertising has two constraints that most ad tools ignore. Capacity is fixed, so an ad that brings guests on a full Saturday adds little. And the product is served in front of the customer, so a photo that improves on the real dish leads to complaints and poor reviews.
 
-On Saturday, every restaurant is a genius. There's a queue, the kitchen is yelling, and somebody's uncle is standing at the bar asking if it'll be much longer. An ad on that day would only make the queue angrier.
+AI can help with both. It can improve the light in a phone photo, plan a campaign for slow weekdays, answer reviews and bring previous guests back. It can also change a dish beyond recognition or spend your budget on evenings that were already booked.
 
-Then it's Tuesday. Same food, same rent, same cook. Four tables.
+This guide covers 12 tools for restaurants: photo and video tools, local advertising, ads inside delivery apps, and systems for direct orders and repeat visits. The information comes from each company's website and pricing page, together with the photo rules of the delivery apps, as of December 2026.
 
-I think that's the whole question with restaurant ads, and hardly any tool asks it. They'll offer to "bring in more guests". Great! On which day? Because ads that run all week mostly buy you people for the evenings when you're turning people away.
+## What to look for in a restaurant ad tool
 
-The other thing that's special about your business is that everyone finds out within an hour if you lied. If I order a dumpling because of a photo and the real one is half the size, I'm holding the proof. AI makes that very easy to mess up. It'll happily add a prawn.
+- **Control over days and times:** you should be able to advertise for quiet shifts and pause when the dining room is full.
+- **Accurate food images:** the tool should improve light and background without changing the portion, the ingredients or the plate.
+- **Local reach:** most guests live or work nearby. Check how small an area the tool can target.
+- **A link to orders or bookings:** a click isn't a visit. Point-of-sale and reservation systems show what a campaign brought in.
+- **A price that suits your margin:** some tools charge a monthly fee, some charge per click and some take a share of each order.
 
-So this list has two rules. It has to help on a slow day, and it has to leave the food alone. I read the companies' pages and the delivery apps' photo rules for it. I haven't run a restaurant with these tools (or any tools).
+## Work out what an extra table is worth
 
-Hungry? Me too. Let's go.
+The most you can pay for a guest depends on how the order reaches you. Take an example: a table of two spends $60 and the ingredients cost $20. Rent and staff are paid either way on a quiet evening.
 
-## What an extra Tuesday table is worth
+- **In the dining room:** the extra table contributes $40 before advertising.
+- **Through a delivery app with a 25% fee:** the app keeps $15, so the same order contributes $25.
 
-Say there's a dumpling place called Little Anise. Fourteen tables, and it's made up, like its numbers. Two people spend **$62**. The ingredients are about **$19**. The cook and the lights are paid for either way.
+An ad that costs $15 per customer leaves $25 in the first case and $10 in the second. Do this calculation separately for dine-in and delivery, and use the results as your maximum cost per customer on each channel.
 
-So on a Tuesday, one more table brings in roughly **$43**. You could spend $15 on ads to get it and still be happy.
+## What delivery apps say about AI food photos
 
-Now the same $62 through a delivery app that keeps 25%. That's $15.50 gone. Take off the ingredients and you've got **$27.50**. An ad that costs $15 per order looks very different now.
+Check these rules before you pay for a photo tool, because a rejected image leaves a dish without a picture.
 
-Do this sum for your own place, once for the table and once for the bag. They're two businesses in one kitchen, and they can't pay the same for a customer.
+DoorDash lists the reasons it rejects menu photos in its help center. One of them is an image that looks artificial or AI-generated, or that AI has altered so much that it no longer represents the dish. It also asks for horizontal photos in 16:9, with at least 80% of the item visible in the frame.
 
-## What the apps say about AI food photos
+Uber Eats requires photos that show the item accurately, one item at a time, and you need the rights to use them.
 
-This one surprised me, so look at it before you buy a photo tool.
-
-DoorDash's help page lists reasons why a menu photo gets rejected. One of them is an image that looks artificial or AI-generated, or that's changed so much by AI that it doesn't represent the real dish anymore. It also wants at least 80% of the item in the frame, so people can judge the portion, and photos in landscape, 16:9.
-
-Uber Eats says photos have to show the item accurately, one item at a time, and that you need the rights to them.
-
-The way I'd put it: AI can change the table, the light and the background. The plate is off limits. Same number of dumplings, same size, same green stuff on top.
+A safe working rule follows from this: use AI for the light, the table and the background, and leave the food as it was served. Compare every edited photo with the original before you upload it.
 
 ## 12 best AI ad tools for restaurants
 
 ::: names
 :::
 
-## Pictures of food that exists
+| Tool | Best for | Starting price | Job |
+|---|---|---|---|
+| MenuPhotoAI | Accurate menu photos | 5 free photos, then $39 a month | Photos |
+| FoodShot | One style across the menu | $15 a month | Photos and posters |
+| Edits | Short kitchen videos | Free | Video |
+| Meta Ads Manager | Local offers on slow days | Free, plus ad spend | Social ads |
+| Punchy Mango | Ads made and set up in a chat | Free, then $29 a month | Social and search ads |
+| Yelp Ads | Guests who are choosing now | About $5 a day | Search on Yelp |
+| Marqii | Correct menus and hours everywhere | $90 a month per location | Listings |
+| DoorDash ads | Paying per order | No monthly fee | Delivery ads |
+| Uber Eats ads | Cities where Uber Eats leads | No monthly fee | Delivery ads |
+| Owner | Direct online orders | $249 a month plus 5% per order | Website and ordering |
+| Toast Marketing | Restaurants on Toast | Price on request | Email, text and social |
+| SevenRooms | Reservations and regulars | Price on request | Guest marketing |
+
+## Photos and video of your food
+
+Good images improve every other channel on this list, so start here. All three tools work from your own pictures or clips.
 
 ::: tool menuphotoai
-best: Making a phone photo look good without changing the dish
-how: Photographing six Tuesday specials at 3 pm by the window, and fixing them all in one go
-This was started by two food photographers, and their line is "We never generate fake images". You upload a photo of a real plate and get back the same plate with better light and a nicer background. There's a mode for delivery apps and one that puts your headline on top for an ad.
-You can buy 25 photos once for $49. I love that. Most restaurants need new photos twice a year, and a subscription is just a small leak in the bank account.
-Still, put the result next to the original and count. I'd do that with any AI, including one that promises.
-+ Built around the real dish
-+ One-time packs, and five free tries
-+ Sizes for delivery apps
-- Photos only, no campaigns
-- A dark photo with the flash on stays a problem
-overall: Overall, my first pick for the food itself.
+best: Improving phone photos without changing the dish
+MenuPhotoAI turns a phone photo of a real dish into a menu image. It was started by two food photographers who worked with restaurants across Europe, and its stated policy is to enhance the food you upload and never generate dishes. The output is meant for delivery apps, menus, websites and social posts.
+You upload a photo, choose a style and receive the edited version in under two minutes. There are separate modes for menus, for delivery apps and for ads, where your headline is placed on the image. Two changes per photo are included. Most restaurants only renew photos when the menu changes, so the one-time packs may suit you better than a subscription: 25 photos cost $49 and 50 cost $65.
+* **Delivery mode:** eight styles prepared for Uber Eats and DoorDash.
+* **Ad mode:** adds your headline to a finished promotional image.
+* **Style match:** applies the look of one photo to the others.
++ **Built around the real plate:** this fits the accuracy rules of the delivery apps.
++ **No subscription required:** packs of 25, 50 or 100 photos can be bought once.
++ **Free trial of the result:** the first five photos need no card.
+- **Images only:** you publish menus and ads yourself.
+- **Dependent on the original:** a dark or badly framed photo limits what can be improved.
+overall: MenuPhotoAI is the best starting point for menu and delivery photos. If you mainly want posters or stronger restyling, consider FoodShot.
 :::
 
 ::: tool foodshot
-best: Restaurants that want one look for the whole menu
-how: Saving my best old photo as the style, and running everything else through it
-FoodShot has over 200 styles, and you can save one of your own photos as the reference, so that dish number 40 has the same light and angle as dish number one. There's a poster mode for things like "Two for one on Tuesdays" too.
-It can do more than MenuPhotoAI, and that's the bit to be careful with. It lets you swap the plate, add props and type in changes. A different bowl is fine on a poster. It isn't fine on the menu, if yours are white and chipped.
-$15 a month gets you about 25 pictures.
-+ Cheap to start
-+ Keeps a menu consistent
-+ High resolution for print
-- Lots of ways to go too far
-- No free plan on the pricing page
-overall: Overall, better than the one above for posters and brand style, a little riskier for the menu.
+best: One consistent look for the menu, posters and social posts
+FoodShot is an AI photo studio for restaurants, cafés, bars and hotels, available on the web and as an app. You upload a photo of a dish and restyle it with one of more than 200 looks, or describe the change you want in words.
+It offers more creative control than MenuPhotoAI. You can choose the background and plate separately, save an existing photo as the reference for every new dish, and place the result in a poster template with a headline, price and hours. That control needs care. Changing the plate is fine for a window poster, but a menu photo should match what arrives at the table. Starter costs $15 a month for about 25 pictures, and unused credits don't carry over to the next month.
+* **My Styles:** repeats the light, angle and mood of a photo you already like.
+* **Compose:** combines your food with a selected surface and plate.
+* **Poster mode:** creates designs for specials, with support for your own template.
++ **Low monthly price:** $15 is the lowest subscription among the photo tools here.
++ **Consistency:** a new dish can match photos taken months earlier.
++ **Useful for promotions:** posters and photos come from the same upload.
+- **Easy to over-edit:** plates, props and lighting can all be changed by prompt.
+- **No free plan listed:** you pay before you can judge the result on your own food.
+overall: FoodShot suits restaurants that publish posters and social posts regularly. For delivery menus, use its lighter edits and check them against the dish.
 :::
 
 ::: tool edits
-best: Ten seconds of video from the kitchen
-how: Filming the folding, the steam and the first bite, then cutting it on the bus
-A dumpling being folded is better advertising than anything I could write. You've got that happening forty times an hour, two meters away from your phone.
-Edits is Instagram's free video app. You trim, add text and captions, and there's no watermark. No AI food, no invented kitchen. Just your cook's hands.
-Ask the cook first, though. And don't use a popular song in something you're going to pay to promote, because the rules for ads are stricter than for normal posts.
-+ Free
-+ The realest thing you can show
-- Somebody has to film, and it's always busy when it looks good
-- It won't put money behind the video for you
-overall: Overall, one honest clip a week is plenty.
+best: Short, real videos from the kitchen
+Edits is Instagram's free video app for iOS, Android and Mac. It covers the whole process from filming to editing and exporting, and you sign in with an Instagram account.
+For a restaurant, footage of preparation, service and finished plates is usually more convincing than generated video, and it avoids any question about accuracy. Film a dish in three or four short clips, trim them on the timeline, add the offer as text and export without a watermark. You can publish to Instagram or use the file in an ad. Trending music that is allowed in a normal post may not be licensed for advertising, so use original sound or music cleared for commercial use.
+* **Timeline editor:** cuts and arranges clips precisely on a phone or Mac.
+* **Text and effects:** adds on-screen text, green screen and automatic enhancement.
+* **Image animation:** uses AI to add movement to a still photo.
++ **No cost:** the app and watermark-free exports are free.
++ **Real footage:** guests see your kitchen and your portions.
+- **Filming takes time:** someone has to record during service.
+- **No ad management:** you still set up targeting and budget in Ads Manager.
+overall: Edits is enough for most restaurants that can film a few clips a week. It isn't a design tool, so use FoodShot for posters.
 :::
 
-## Ads for people who live nearby
+## Reaching people nearby
+
+These four products help potential guests find you, through social ads, search results or accurate listings.
 
 ::: tool metaads
-best: Showing the Tuesday offer to the neighborhood
-how: Running it Sunday evening until Tuesday at six, and never on a Friday
-Facebook and Instagram are where people see food when they're not looking for it. Meta's own Ads Manager is free to use, and you pick a small area around your address.
-Meta's AI can also change your ad. It can brighten a picture, add music, or make up new versions of the background. For shoes, whatever. For food, I'd go through that list and turn off everything that touches the picture.
-One detail that matters for you: check which days your ad runs. If you just press go, it'll run on Saturday as well, and Saturday will look like it worked.
-+ No tool to pay for
-+ Small areas and short campaigns work
-- The automatic picture changes need a look every time
-- Full of buttons you'll never use
-overall: Overall, one offer, one photo, two days a week. You don't need more than that.
+best: Promoting a specific offer in a small area
+Meta Ads Manager is the free tool for running ads on Facebook, Instagram, Messenger and the Audience Network. There's no subscription, and you pay Meta for the ads.
+It lets you target a radius around your address, which matters more to a restaurant than detailed interests. A simple setup is one campaign per offer, with a start and end date that match the days you want to fill, for example a Tuesday menu advertised from Sunday to Tuesday. Meta's Advantage+ creative options can brighten images, extend backgrounds, add music or write text variations. Review that list for each ad and switch off anything that changes the food. The mobile app is enough to pause an ad when bookings are full.
+* **Local targeting:** limits delivery to an area around the restaurant.
+* **Scheduling:** sets the dates on which a campaign runs.
+* **Advantage+ creative:** generates text options and adapts images to placements.
++ **No software cost:** the whole budget goes to advertising.
++ **Precise area:** you can avoid paying for people who live too far away.
+- **Many settings:** the interface is built for advertisers of every size.
+- **No visit data by default:** you have to compare with your own covers and orders.
+overall: Meta Ads Manager should be the first paid channel for most restaurants with a clear offer. If you dislike working in the interface, Punchy Mango can prepare campaigns from a chat.
 :::
 
 ::: tool mango
-best: Making the ad and the campaign between lunch and dinner
-how: "Traffic ad for the Tuesday menu, $12 a day, use this photo, don't change the food"
-Punchy Mango is an agent you add to ChatGPT, Claude or Cursor (now Grok Build). It can make a picture or a short video, write the ad, and set up the campaign on Facebook, Instagram, TikTok, Google and others. It prepares everything switched off, and you say yes before anything changes.
-The part that fits a restaurant is the price. It's free for one ad account and 15 tasks a month, and then $29 flat, so a busy December doesn't cost more. A delivery app's cut grows with every order. This doesn't.
-It can't tell a table from a click. There's no link to your reservations or your register, so on Wednesday you'll be counting covers yourself. And I wouldn't ask it to *make* food pictures from nothing. Give it yours.
-+ Works in a chat, on a break
-+ A daily limit you can't cross by accident
-- Doesn't know how many people came
-- No teammate logins, so your manager can't use it separately
-- Google campaigns are search only
-overall: Overall, handy for an owner with ten minutes. Not for a group with twelve locations.
+best: Owners who want to create an ad and its campaign from a chat
+Punchy Mango is an AI agent for paid ads that you add to ChatGPT, Claude or Cursor (now Grok Build). It can create images and short videos, write the ad and set up campaigns on ten platforms, among them Facebook, Instagram, TikTok and Google.
+You describe the offer, supply your own dish photo and state the daily budget. The agent prepares the campaign, waits for your approval and creates it paused. There's one important limitation for restaurants: it targets whole countries only, with no city, radius or postcode setting. Open the paused campaign in the ad platform, set the area around your restaurant and only then switch it on. The free plan covers one ad account and 15 tasks a month, which is enough to test a single offer.
+* **Campaign setup by chat:** prepares the text, image, link and budget for review.
+* **Creative production:** makes images, video and voiceovers, with the price shown first.
+* **Account check:** looks for rejected ads, broken links and spend without results.
+* **Daily limit:** starts at $50 per ad account and can only be raised by the owner.
++ **Every change needs approval:** nothing is published or edited without a yes.
++ **Flat price:** Plus costs $29 a month regardless of orders or ad spend.
++ **Several channels in one chat:** you can compare spend and results across platforms.
+- **No local targeting:** the area must be set by hand in the ad platform.
+- **No booking or register data:** it can't tell you how many people came.
+overall: Punchy Mango is useful for an owner who needs help creating ads and is willing to set the area manually. Restaurants that want all local settings in one place should use Ads Manager directly.
 :::
 
 ::: tool yelpads
-best: Being the answer to "dumplings near me, open now"
-how: Turning ads on for the slow days, off for the full ones
-People on Yelp have already decided they're eating out. You pay per day, about $5 at the low end, and you can pause it whenever you want, which is exactly the Tuesday thing I've been going on about.
-Yelp also has an AI that answers the phone now, called Yelp Host. It takes reservations, waitlist requests and takeout orders, and it answers "do you have parking?" so your server doesn't have to. That's a separate product, free for up to 30 days.
-If your last ten reviews are bad, fix that first. The ad brings people straight to them.
-+ Hungry people, right now
-+ Easy to pause
-- Your competitors do the same on your page
-- Depends a lot on the city
-overall: Overall, good in a big city, and a shrug in a small town.
+best: Reaching people who are deciding where to eat
+Yelp Ads places your restaurant above and below search results on Yelp and on competitors' pages. A business page is free, and ads start at around $5 a day on average. Yelp says it has more than 74 million visitors a month.
+The audience differs from social media, since people on Yelp are already looking for a place. You target by location and keyword, choose the button in the ad (call, message, website or directions) and let Yelp select photos and text or do it yourself. The budget can be changed or paused at any time, so you can run ads for quieter days and stop them when you're full. Read your recent reviews first, because the ad leads directly to them.
+* **Search placement:** appears around results and on competing restaurants' pages.
+* **Location and keyword targeting:** limits the ad to relevant searches nearby.
+* **AI optimization:** selects the photo and text if you allow it.
++ **High intent:** people are comparing restaurants when they see the ad.
++ **Flexible budget:** you can edit, pause or cancel at any time.
+- **Reviews decide the outcome:** a low rating reduces the value of each click.
+- **Uneven demand:** usage varies by city, so check how active your category is.
+overall: Yelp Ads is worth a one-month test in cities where people use Yelp to choose restaurants. Improve weak reviews before you spend money on it.
 :::
 
 ::: tool marqii
-best: Making sure Google knows about the new menu
-how: Changing the Tuesday hours once instead of in 70 places
-Before anybody clicks an ad, they check if you're open and what a plate costs. Marqii keeps your hours, menu and details the same on more than 70 sites, including Google and Yelp. On bigger plans it helps answer reviews with AI.
-It's also turned into a tool for being found by AI. If somebody asks ChatGPT for "a cheap dumpling place with vegan options", something has to be able to read your menu. A photo of a chalkboard doesn't help.
-It's $90 a month for each location, on a yearly contract.
-+ One change goes everywhere
-+ Your menu becomes readable for search and AI
-- A yearly contract is a lot for one small place
-- You can do Google and Yelp by hand for free
-overall: Overall, for three or more locations. With one, an hour every season does the job.
+best: Groups that need correct menus, hours and reviews on every site
+Marqii manages the information guests check before they visit. It keeps hours, menus and business details consistent on more than 70 sites, including Google and Yelp, and connects to common point-of-sale and ordering systems.
+It isn't an ad platform, but it affects how well ads work, because many people look up the menu after seeing one. Marqii publishes menus as structured data in place of PDFs, so search engines and AI assistants can read dishes and prices. Higher plans add review responses written with AI, and Growth starts at $145 a month. Prices apply per location on a yearly contract, beginning at $90 a month for listings and menus.
+* **Listings sync:** updates hours and contact details on all connected sites.
+* **Menu updates:** takes changes from your point-of-sale system.
+* **Review tools:** collects reviews in one dashboard and drafts replies.
++ **One source for all sites:** a change of hours is entered once.
++ **Readable menus:** search engines and assistants can use the text.
+- **Yearly contract:** it's a long commitment for a single restaurant.
+- **Cost per location:** five locations on Base cost $450 a month.
+overall: Marqii makes sense from about three locations. With one restaurant, updating Google and Yelp by hand is free and manageable.
 :::
 
-## Ads inside the delivery apps
+## Ads inside delivery apps
+
+These ads reach people who are ready to order. The commission still applies, so use your delivery margin and not the dine-in figure.
 
 ::: tool doordashads
-best: Paying only when an order really comes in
-how: New customers only, with a maximum per order that I worked out before
-DoorDash calls these Sponsored Listings, and I like the deal. You don't pay for a look or a click, you pay when the ad leads to an order. You set a weekly budget and the most you'd give for one, or let DoorDash choose.
-Set it yourself, at least at first. Remember the $27.50? Automatic bidding doesn't know about your $27.50.
-You can choose new customers, regulars or people who haven't ordered in six months. I'd never pay for regulars. They were coming anyway. Also look at "Expanded Ad Reach" in the settings, which shows your ad on places like Facebook and Instagram too.
-+ No order, no cost
-+ You can aim at new customers only
-- On top of the commission you already pay
-- The customer stays DoorDash's customer
-overall: Overall, the fairest ad model on this page, if your margin can carry it.
+best: Paying only for confirmed orders
+DoorDash sells ads to restaurants as Sponsored Listings. They appear on the homepage and in relevant search results in the DoorDash app. The service is available to merchants already selling on DoorDash.
+You're charged when an order is placed through the ad and not for views or clicks. You set an average weekly budget and either a maximum cost per order or automatic bidding. Set the maximum yourself at first, based on your own margin calculation. You can also target new customers, existing ones or people who haven't ordered in six months. Choosing new customers avoids paying for guests who would have ordered anyway. Check the setting for expanded reach too, which can show the ad outside DoorDash, for example on Facebook and Instagram.
+* **Pay-per-order billing:** views and clicks are free.
+* **Audience selection:** separates new, current and lapsed customers.
+* **Bid limit:** sets the most you'll pay for one order.
++ **Lower risk than clicks:** you don't pay when nobody orders.
++ **Quick setup:** campaigns are created in the Merchant Portal.
+- **Added to the commission:** both costs come out of the same order.
+- **DoorDash merchants only:** you have to join the marketplace first.
+overall: DoorDash has the safest billing model on this list for a restaurant with enough delivery margin. If an order leaves you only a few dollars, work on prices or direct ordering first.
 :::
 
 ::: tool ubereatsads
-best: Cities where Uber Eats is the bigger app
-how: A tiny weekly budget and a lower delivery fee on slow nights
-Uber Eats works differently, and people mix the two up. Here you're charged for every click, whether they order or not. So a bad menu photo costs you twice. Once when nobody orders, and once on the bill.
-You set a weekly budget and choose everyone or new customers only. Uber's own guide also suggests a $0 delivery fee on slower nights. For Little Anise, I'd try that before any ad.
-One thing in the fine print: on its most expensive plan, with a 30% fee, Uber matches up to $100 a month of what you spend on ads.
-+ Offers for slow nights are easy
-+ You control the weekly budget
-- Clicks cost money even if they order somewhere else
-- Fees of 20% to 30% come first
-overall: Overall, get the photos and the menu right first, then test it with small money.
+best: Cities where Uber Eats has more customers
+Uber Eats lets restaurants promote their listing inside its app. Ads are an addition to the marketplace, where most US cities have three plans with fees of 20%, 25% or 30% per delivery order.
+The main difference from DoorDash is the billing. You pay for each click, whether or not the person orders, so your photos, prices and rating have a direct effect on the cost per order. You set a weekly budget and choose between all customers and new customers. For slow evenings, compare an ad with an offer such as a reduced delivery fee, which Uber also recommends in its own guide. On the Premium plan with the 30% fee, Uber matches up to $100 a month of ad spending.
+* **Sponsored placement:** raises your listing where customers browse.
+* **New-customer targeting:** excludes people who already order from you.
+* **Offers:** discounts and lower delivery fees can support quiet days.
++ **Ad credit on Premium:** matching covers up to $1,200 a year.
++ **Offers as an alternative:** you can test demand without paying per click.
+- **Clicks cost money without an order:** a weak listing makes ads expensive.
+- **Ads need the right plan:** Uber's pricing page lists ads and offers from the Plus plan.
+overall: Uber Eats ads work best for restaurants with strong photos, good ratings and a small test budget. If both apps are equally popular locally, start with DoorDash's pay-per-order model.
 :::
 
-## Bringing them back without the app
+## Direct orders and repeat visits
+
+The final group reduces how often you need to pay for the same guest.
 
 ::: tool ownercom
-best: Getting delivery customers to order from you directly
-how: A card in every bag with my own website on it
-Owner builds your website, online ordering and app, and uses AI to get more people from Google onto it, plus automatic messages for people who ordered once. The point of it all is that the next order comes to you, and not through an app that keeps a quarter.
-There are two prices. $249 a month plus 5% on each order, or a flat $499. The flat one starts to make sense at around $5,000 a month in online orders. That's where 5% makes up the difference, and Owner says the same.
-If you do nine deliveries a week, this is a very shiny website.
-+ Customers and their emails become yours
-+ You can choose a flat price
-- A serious monthly bill
-- You're moving your whole online ordering
-overall: Overall, for places that already sell a lot online and are tired of the commission.
+best: Moving regular delivery customers to your own ordering
+Owner provides a restaurant website, online ordering, a branded app, loyalty rewards and automated marketing in one subscription. Its purpose is to increase orders that come directly to the restaurant.
+The website is built to rank in Google for local food searches, and email and text campaigns go to people who have ordered before. Owner handles the move from your current system. There are two prices: $249 a month plus 5% of each order, or $499 a month without a restaurant fee. The two cost the same at $5,000 a month in online sales, so choose the flat rate above that level. Contracts are month to month.
+* **Website with search pages:** creates pages intended to rank for local dishes and catering.
+* **Online ordering and app:** takes orders under your own brand.
+* **Automated campaigns:** sends email and text messages to past customers.
++ **You keep the customer data:** guests can be contacted again without a delivery app.
++ **Predictable option:** the flat plan has no restaurant fee per order.
+- **High fixed cost:** $249 is hard to recover with few online orders.
+- **A full replacement:** your website and ordering system both move.
+overall: Owner fits restaurants with steady online demand that want to depend less on delivery apps. With a handful of delivery orders a week, the subscription is too expensive.
 :::
 
 ::: tool toast
-best: Restaurants that already have Toast at the counter
-how: Letting it find my slow days and write the email for them
-Finally, a tool that says "slow days" on its website. If you use Toast's register, it knows who came, what they ate and when you're empty. Its AI assistant can plan a month of emails, texts and posts around that, and you read them before they go out.
-There's a bigger package, Toast IQ Grow, that adds a real marketing person and runs ads on Google, Facebook and Instagram. Toast says it takes no fee from the ad money.
-You can't have any of it without the register. And I couldn't find a public price for the marketing part.
-+ Uses what you really sold
-+ Written around slow days and holidays
-- Only with Toast
-- You have to ask what it costs
-overall: Overall, if there's already a Toast on your counter, ask about this before you pay for another tool.
+best: Restaurants that already use Toast at the register
+Toast Marketing adds email, text and social campaigns to the Toast point-of-sale system. It uses real guest and order data, so campaigns can be based on visits and spending.
+Its AI assistant reads your menu, upcoming holidays and historically slow days, and then suggests a month of campaigns. You review, edit and send each one. Automated messages can welcome new guests or contact people who haven't returned. Toast IQ Grow is a larger package that adds a marketing specialist and ads on Google, Facebook and Instagram, and Toast says it takes no fee from the ad budget. Point-of-sale plans start at $69 a month, but the marketing products are quoted individually.
+* **Slow-day planning:** proposes campaigns for periods with fewer guests.
+* **Automated triggers:** sends messages after a first visit or a long absence.
+* **Subscriber growth:** invites guests to sign up during checkout.
++ **Based on actual sales:** no separate customer list is needed.
++ **Suggestions stay editable:** drafts wait for your review.
++ **Managed ads available:** the Grow package covers paid campaigns as well.
+- **Toast customers only:** changing registers just for marketing isn't sensible.
+- **No public marketing price:** you need a sales conversation to compare the cost.
+overall: Toast Marketing is the first product to ask about if you already run Toast. With another register, look for marketing features in that system or use Owner for online orders.
 :::
 
 ::: tool sevenrooms
-best: Places with reservations and regulars
-how: One message to the people who liked wine and haven't been in for 60 days
-SevenRooms handles bookings and remembers your guests. It comes with 13 ready automated emails, from a welcome to a "we haven't seen you", and it can pick groups like people who always come on Tuesdays. That's better than an ad, honestly. Those people like you already.
-It belongs to DoorDash these days. Depending on how you feel about delivery apps, that's either practical or a small sigh.
-No prices on the site, and it's made for proper restaurants and groups, not for a counter with four stools.
-+ Knows guests and not just orders
-+ Shows how many bookings an email brought
-- Demo first, price later
-- Not for walk-in places
-overall: Overall, great for a dining room that takes bookings. A dumpling bar doesn't need it.
+best: Table-service restaurants with reservations and regular guests
+SevenRooms is a reservation and guest management platform for restaurants, hotels and venues. It combines bookings, waitlists, table management and guest profiles, and it's owned by DoorDash.
+Its marketing works from visit history. You can group guests by how recently they came, how often they visit or what they order, and send automated emails to each group. That suits a quiet weekday, because an invitation to guests who already know the restaurant usually costs less than reaching strangers with ads. Reports show the bookings and revenue linked to a message. Starter, Growth and Premium are all quoted on request, and email and text marketing are listed as add-ons.
+* **Guest profiles:** collects visits, preferences and notes from bookings.
+* **Automated emails:** follow up after visits and invite inactive guests.
+* **Direct reservations:** takes bookings from your website, Google and Facebook without cover fees.
++ **Detailed segments:** messages can match a guest's habits.
++ **Measurable bookings:** you can see which campaign filled seats.
+- **No public prices:** comparing it requires a demo.
+- **Little use for walk-in places:** its data comes from reservations.
+overall: SevenRooms is a strong option for restaurants and groups that rely on bookings. Counter-service and takeout businesses will get more from Toast or Owner.
 :::
 
-## Where would I put Little Anise's money?
+## How to choose
 
-I'd give it $300 a month, and I'd start with things that cost nothing.
+- **You have few good photos:** begin with a one-time pack from MenuPhotoAI and record some clips in Edits.
+- **You need guests on quiet weekdays:** run one offer in Meta Ads Manager with a small radius and fixed dates.
+- **You want help producing ads:** use Punchy Mango or FoodShot, then set the area in the ad platform.
+- **You sell mainly through delivery apps:** try DoorDash ads for new customers with your own maximum per order.
+- **You pay a lot in commission:** compare your monthly fees with the price of Owner.
+- **You know your guests by name:** Toast or SevenRooms can bring them back without buying another ad.
+- **You run several locations:** check Marqii before you increase ad spending, so that hours and menus are right.
 
-1. **Photos.** One pack from **MenuPhotoAI**, and a clip in **Edits**.
-2. **Tuesday.** One Facebook and Instagram campaign from Sunday to Tuesday. In **Ads Manager**, or through **Punchy Mango** if I'd rather type than click.
-3. **Delivery.** New customers only on **DoorDash**, with my own maximum.
-4. **The second visit.** A card in the bag. Then **Toast**, if that's my register, or **Owner** once online orders go past $5,000 a month.
+An example budget of $300 a month could start with $50 for photos in the first month and $250 for one weekday campaign. Judge it by comparing the same weekday over at least six weeks. Weather and events change a single evening too much to draw a conclusion.
 
-If you take bookings, swap number four for **SevenRooms**. If you have several places, add **Marqii**. **FoodShot** is there when you want posters, **Yelp** if your city uses it, and **Uber Eats** only after you've done the math on clicks.
+For other local channels, such as Google's Local Services and phone tracking, see our guide to [AI ad tools for local businesses](/blog/best-ai-ad-tools-for-local-businesses). If you also sell packaged products, our comparison of [AI product photo generators](/blog/best-ai-product-photo-generators-for-ads) covers suitable image tools.
 
-And give it six Tuesdays before you judge. One rainy one proves nothing.
+## FAQ
 
-I wrote more about picture tools in my list of [AI product photo generators for ads](/blog/best-ai-product-photo-generators-for-ads), if you sell sauce in jars as well.
+### Can I use AI-generated photos on a restaurant menu?
 
-I'm pretty sure that people will ask an AI where to eat more and more, and it'll answer with whatever it can read about you. So write the menu down properly. With prices. In words.
+Use AI to improve a photo of the real dish, not to invent one. DoorDash may reject images that look artificial or no longer represent the item, and Uber Eats requires accurate photos. Keep the portion, ingredients and plate unchanged.
 
-Now, somebody please open a dumpling place near me. I'll come on a Tuesday.
+### How much should a restaurant spend on ads?
+
+Start from your margin and not from a fixed percentage. If an extra table contributes $40, an ad cost of $10 to $15 per table leaves a profit. Test one offer with a budget you can afford to lose, then increase it only if the covers on those days rise.
+
+### Are ads on DoorDash or Uber Eats better?
+
+They bill differently. DoorDash charges for orders placed through the ad, while Uber Eats charges for clicks. DoorDash carries less risk for a new advertiser, but the better choice depends on which app people in your area use.
+
+### What is the cheapest way to advertise a restaurant?
+
+Complete your free Google and Yelp listings, post real clips made in Edits and contact guests who have agreed to receive messages. After that, a small Meta campaign for one offer has no software cost.
+
+### How do I know whether an ad brought guests in?
+
+Use something you can count, such as an offer code, a separate booking link or a set menu sold only through the ad. Then compare covers and sales with the same weekday in earlier weeks. Reservation and point-of-sale systems can record this automatically.

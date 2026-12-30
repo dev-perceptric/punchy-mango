@@ -3,323 +3,375 @@ title: How to remove the background from product photos for ads
 keyword: remove background product photo ads
 kind: How to
 live: 2027-02-25T22:00:00Z
-desc: Cut a product out of its photo without losing the fine edges, give it a real shadow, and know when Google wants a background after all. With 12 tools.
+desc: Remove a product photo background step by step, fix halos and fine edges, add realistic shadows, meet ad platform rules and compare 12 tools.
 ---
-Removing a background takes about three seconds now. You drop in a photo, you blink, the kitchen's gone.
+Most photo tools can remove a background in a few seconds. The result still often looks wrong in an ad: a light line surrounds the product, small parts are missing, or it appears to float because the shadow is gone.
 
-Then you put the product on a nice orange square and it looks like a sticker somebody peeled off a truck. There's a gray line around it. It floats. A piece of the kitchen is still visible through the handle.
+These problems usually come from the original photo or from steps that were skipped after the automatic cut. Another common mistake is using a cutout where the ad platform prefers a real scene.
 
-So the button isn't the hard part. The hard part is what happens in the ten minutes before it and the ten minutes after it, and that's what this post is about. I'll take one difficult product through all of it: the photo, the cut, the edges, the shadow, and which kind of ad needs which file. At the end there are 12 tools, some free, one with actual humans.
+This guide explains how to take a suitable photo, make and check the cutout, repair the edges, add a shadow and choose the right version for each platform. It then compares 12 tools, based on the features, documentation and prices the companies published as of December 2026.
 
-And there's a twist in the middle, because for some ads Google would rather you *didn't* do this.
+## What you need before you start
 
-## A broom, of all things
+- **The original photo:** use the largest file available and not a compressed copy from a website or chat.
+- **A background removal tool:** a simple one is enough for solid shapes. Hair, fur, glass and fibers need edge controls.
+- **A PNG or WebP export:** JPG files can't store transparency.
+- **The placement list:** Shopping ads, display ads and social ads have different image requirements.
+- **Ten minutes for checking:** most visible mistakes can be corrected quickly.
 
-Dustworth makes brooms by hand. Wooden handle, natural straw, tied with red thread, and a leather loop at the top to hang it up. $54. You could sweep with it, but people mostly put it on the wall and get compliments. I made the company up, before you go looking for it.
+The example product is a woven basket with a handle. It has thin fibers, small gaps and an opening, so it shows more difficulties than a box or bottle.
 
-I chose a broom because it's nearly the worst thing you can cut out. There are hundreds of thin straws with air between them, a small hole in the loop, and a pale handle that hides in front of any pale wall. If you can do a broom, you can do a mug.
+## Step 1: Take a photo that's easy to cut out
 
-## Take the photo with the cut in mind
+Software has to decide where the product ends. A clear original improves every later step.
 
-A good cutout is mostly decided here. The software has to guess where the product ends, so make it easy to guess.
+1. **Create contrast.** Place a light product in front of a medium or dark neutral surface. Avoid bright colors, because they reflect onto the edges.
+2. **Add distance.** Keep three feet or more between the product and the wall, so its shadow doesn't merge with the outline.
+3. **Light both sides.** Even light makes the edges easier to recognize.
+4. **Keep the full product sharp.** Move back slightly and zoom in if the front and back can't be in focus together.
+5. **Leave space around it.** Don't let handles or fibers touch the frame.
 
-- **Contrast.** Pale straw goes in front of something dark or strongly colored. Not black velvet and not neon, because strong colors shine back onto the edges. A plain gray-blue sheet is fine.
-- **Distance.** Put the product a big step away from the wall. Its own shadow on the wall is the thing that confuses software the most.
-- **Light from two sides.** Bright edges are clear edges.
-- **Sharp all the way.** If the ends of the straw are blurry, no tool can find them. Go back a bit, zoom in a bit.
-- **The real size.** Shoot larger than you need. You can always throw pixels away.
+Retake the photo if part of the product is blurred or has the same color as the background. A few minutes here often save a longer repair.
 
-For the broom I'd hang it on a thread from a door frame, with a dark bedsheet two steps behind it. The thread you can erase. A hand around the handle you can't.
+## Step 2: Remove the background without changing the product
 
-## Press the button, then don't trust it
+Start with the automatic function in your tool. In a simple editor, upload the image, choose **Remove background** and export a transparent PNG.
 
-Now do the three-second thing, with any tool below. I'd start with the plainest request possible.
+In an AI assistant, be more specific. Some image models redraw the product, which can change its shape, color or material.
 
-::: prompt Cut it out and change nothing else
-Remove the background from this photo of a broom.
+::: prompt Create a transparent cutout
+Remove the background from the attached photo of a woven basket.
 
-Keep every single straw, also the loose ones at the ends. Keep the leather loop, and make the hole in the loop see-through.
-Don't smooth, sharpen, recolor or repair the product. Don't fill gaps between the straws.
-Transparent background, PNG, same size as the original.
-No shadow for now.
+Keep all visible fibers, the handle and the original shape. Make the openings between the handle and basket transparent.
+Don't redraw, smooth, sharpen, recolor or repair the product.
+Return a transparent PNG with the same dimensions as the original. Don't add a shadow.
 :::
 
-"Don't repair" is there for a reason. Some AI tools don't cut your photo. They paint a new picture of your product without a background, and it'll be a lovely broom with slightly different straw. For an ad where people can order the thing, you want the cut and not the painting.
+To confirm that the product wasn't redrawn, place the cutout exactly over the original in an editor and switch the top layer on and off. The product shouldn't move or change.
 
-An easy way to find out which one you got: put both pictures on top of each other and switch between them. In a real cut, nothing moves.
+## Step 3: Check the cutout on three backgrounds
 
-## The check that takes one minute
+A transparent image can look clean in the editor and show errors in the finished design. Place it on three solid backgrounds:
 
-Put the cutout on three backgrounds: black, white and a loud color. You'll see something different on each one.
+- **Black:** reveals a light outline around the product.
+- **White:** shows dark remains and pieces of the old shadow.
+- **A bright color:** makes missed areas inside handles, gaps and holes visible.
 
-- **On black** you see bright leftovers, the famous white line.
-- **On white** you see dark ones, and bits of the shadow.
-- **On pink** you see all the places where the old background is still shining through. Look inside the loop!
+View the image at 100% and then at the size of a phone screen. Correct errors that are visible at normal size first. An AI assistant can help you make a list:
 
-Then look at the thin parts. Did the loose straws survive, or did the broom get a haircut?
+::: prompt Inspect a product cutout
+Image A is the original product photo. Image B is the cutout on a bright background.
 
-::: prompt Check my cutout
-Picture A is the original photo. Picture B is the cutout, on a pink background so you can see the edges.
+Compare them and list:
+1. Product parts that are missing in B.
+2. Remains of the original background, including inside openings.
+3. Light or dark lines along the edges.
+4. Shapes or details in B that don't exist in A.
 
-Go around the outline and list:
-1. parts of the product that are missing in B
-2. pieces of the old background that are still there, also inside holes and gaps
-3. edges with a light or dark line
-4. anything in B that isn't in A
-
-For each one, say where it is ("lower left, about a third up") and if you'd see it on a phone.
-Don't fix anything yet.
+Describe the position of each problem and say whether it would be noticeable on a phone. Don't change the image.
 :::
 
-The question about the phone matters. One missing straw at 1080 pixels is nobody's problem. A halo around the whole thing is.
+## Step 4: Repair the edges
 
-### Fixing the three classics
+**Light or dark outline.** Use a function called edge, shift, contract or refine. Move the edge inward by one or two pixels, then check it again. A larger value can remove details.
 
-**The halo.** Nearly every tool has something called edge, feather, shift or contract. Move the edge inwards by one or two pixels. It's the first thing to try, and usually the last.
+**Color from the old background.** Look for "decontaminate colors", "remove color cast" or a similar option. Without one, reduce the saturation along the affected edge only.
 
-**The color on the edges.** If the straw looks bluish at the ends, that's the bedsheet. Look for "color decontaminate" or "remove color cast", or lower the saturation just along the edge.
+**Hair, fur and fibers.** Use a hair brush or refine-edge tool. These functions create partly transparent pixels, which a hard cut can't do.
 
-**The straw.** Hair, fur, brushes and straw need a tool that can make a pixel *half* see-through. Those are called hair tools or refine edge. If yours only cuts hard, take another one for this photo.
+**Holes and handles.** Zoom in and remove the background from each opening separately. Automatic tools often miss small enclosed areas.
 
-## Give it a floor
+**Glass and other transparent material.** The old background is visible through the object. Take a new photo against white or a neutral color if the original background is distracting.
 
-Here's why cutouts look fake: nothing in the world stands somewhere without a shadow.
+## Step 5: Add a realistic shadow
 
-There are two shadows, and you need both. A thin dark one right where the product touches the ground. And a big soft one that goes away from the light. Most tools have a button that adds the second one and forgets the first.
+A product standing on a surface needs two shadows. The contact shadow is narrow and dark and sits directly below the object. The cast shadow is wider, softer and falls away from the light source.
 
-::: prompt A shadow that makes sense
-Place this cutout on a flat, warm gray background, #D9D2C7. The broom leans against a wall that you can't see, with its straw on the floor.
+::: prompt Add a natural shadow
+Place the attached basket cutout on a plain, warm gray surface, #D9D2C7.
 
-The light in the photo comes from the upper left. So:
-- a dark, thin contact shadow where the straw touches the floor
-- a soft shadow falling to the lower right, getting lighter with distance
-Shadows in a dark brown tone, not pure black.
-Don't change the broom itself. 4:5, with space on the right for a line of text.
+In the product photo, light comes from the upper left. Add a narrow contact shadow where the basket touches the surface and a soft cast shadow toward the lower right. The cast shadow should become lighter with distance. Use dark brown tones and not pure black.
+Don't change the basket. Use a 4:5 format and leave space at the top for a headline.
 :::
 
-Check that the light on the product and the shadow agree with each other. If the broom's bright side is on the left and the shadow also falls to the left, people won't know what's wrong. They'll just trust it a little less.
+Compare the light direction on the product with the shadow. If they disagree, move the shadow. Mirroring the product can create new errors in labels, stitching or asymmetrical shapes.
 
-## Now the twist: does your ad even want this?
+## Step 6: Choose the right background for the ad
 
-Not every ad does, and I'd decide it by where the ad runs.
+| Placement | Recommended image | What to check |
+|---|---|---|
+| Google Shopping | Product on a plain background | No promotional text, borders or added logos |
+| Amazon main image | Product on pure white | Current category rules in Seller Central |
+| Google responsive display ads | Photo in a real setting | Avoid a product on a digital background |
+| Meta and Pinterest | Color background or lifestyle scene | Clear product at phone size |
+| TikTok | Video | Use the cutout only as one element |
 
-**Shopping ads and catalogs: yes.** This is what a cutout was made for. Google's rules for the main product image say no text, no logos on top, no "sale" stickers and no borders. From January 31, 2027 it has to be at least 500 x 500 pixels, and Google recommends about 1500 x 1500. The broom on a plain background, big, done.
+Google Merchant Center will require images of at least 500 x 500 pixels from January 31, 2027. Google recommends about 1500 x 1500. For Amazon, white is commonly specified as RGB 255, 255, 255, with the product filling about 85% of the image. Check both platforms before you process a large catalog, because requirements can vary by category.
 
-**Amazon: yes, and strictly.** On its own seller forum, the main image is described as pure white, RGB 255, with the product filling about 85% of the picture. Off-white isn't white there. Look at the current rule in Seller Central before you do 200 of them.
+Google's advice for responsive display ads is different. It recommends against placing products over digital backgrounds, including plain white. Use a photo with a real surface and natural shadows there.
 
-**Google display ads: careful.** I found this in their guide for responsive display ads, and it surprised me. Google recommends *against* showing a product over a digital background, "including an all-white background". It'd rather see a photo in a real place with natural shadows. So there the broom belongs on a real wall.
+## Step 7: Place the product in a new scene
 
-**Facebook, Instagram, Pinterest: it depends on the idea.** A cutout on a strong color is great for one clear message. A broom on a kitchen wall is better for "I want that in my home". Try both. They're really two different ads.
+If a lifestyle image suits the placement, use the approved cutout as the reference.
 
-**TikTok: no.** It wants a video, and a cutout sliding from left to right isn't one.
+::: prompt Create a realistic product scene
+Use the attached basket exactly as shown. Keep its shape, weave, handle and color unchanged.
 
-So think of the cutout as an *ingredient*. You need it for the catalog, for the picture with the price, and as the thing you hand to an AI that puts it in a scene. The finished ad is often something else.
-
-## Put it back somewhere nice
-
-If you've got the clean cutout, a new background is easy. And you can be much more specific than "in a kitchen".
-
-::: prompt A real place for the broom
-Use the attached cutout. Keep it exactly like it is: number of straws, red thread, leather loop, color of the wood.
-
-It hangs from a small black nail on an old plaster wall, in a hallway. Next to it, a yellow raincoat on a hook, only half in the picture. Daylight from a door on the left. A real shadow of the broom on the wall, falling to the right.
-Slightly untidy. No text. 4:5.
+Place it on a light wooden bench in a simple hallway. Daylight comes from a window on the left, and the basket casts a soft shadow to the right. A folded gray blanket is partly visible in the background.
+Don't add text, labels or extra products. Use a 4:5 vertical format.
 :::
 
-Meta may put "AI info" on an ad with an AI-made background, and Google's product feed wants AI pictures to keep the data inside the file that says so. Don't strip that out. It's a small label and not a crime.
+Compare size, proportions and material with the real product before you publish. AI-generated or edited images can receive a label on some platforms. Google also asks merchants to preserve the metadata that identifies AI-generated images in a product feed.
 
-::: chat Sample chat, invented for this post
-You: The broom looks pasted on. I can't say why.
-Claude: Two things. The wall is lit from the left, but the bright side of the handle is on the right. And there's no shadow behind the straw, so it seems to hover.
-You: Flip the broom?
-Claude: That fixes the light. Check the red thread first, it's knotted on one side only. If people notice the knot, move the light in the scene and leave the broom alone.
-:::
+## Step 8: Process several products consistently
 
-## If you've got sixty products
+1. Test one simple product, one average product and the most difficult one.
+2. Save the crop, margin, background and shadow settings that work for all three.
+3. Process a small batch and view the results together in a grid.
+4. Correct products that differ in size, color or position.
+5. Name files by product, version and format, such as *basket-natural-cutout.png* and *basket-natural-hallway-4x5.jpg*.
+6. Keep the originals and transparent versions.
 
-Do three first. One easy, one normal, and the worst one you have. Look at them on pink. If those are fine, run the rest with the same settings, and then look at all of them in one big grid. You don't check sixty pictures one by one. You look for the one that's different.
+## 12 tools for removing product photo backgrounds
 
-And name the files like a person who'll need them again: *broom-red-cutout.png*, *broom-red-hallway-4x5.jpg*. Keep the originals. A better cutting tool comes along every few months, and it'll want the original.
-
-## 12 tools that take the background away
-
-What follows comes from what each company says about its own tool, and I haven't sent the broom through all twelve. So I can tell you what they cost and what they're good for on paper. Who's best with straw, you'll have to find out with your own straw. Most let you try for free.
+Free tests are useful here, because edge quality depends strongly on the product. Try the most difficult photo you have.
 
 ::: names
 :::
 
-## The quick ones
+| Tool | Best for | Starting price | Edge correction |
+|---|---|---|---|
+| Pixelcut | Quick single images | Free, then $10 a month | Refine brush |
+| Photoroom | Regular product photography | $12.99 a month | Editor tools |
+| Claid | Cutouts plus light correction | $9 a month | Mostly automatic |
+| Clipping Magic | Hair, fur and fibers | $3.99 a month | Hair brush and scalpel |
+| Photopea | Free manual work | Free | Refine Edge and masks |
+| Affinity | Detailed layouts and shadows | Free | Manual masks |
+| Pebblely | New product scenes | $9 a month | Limited |
+| Product Studio | Google Shopping images | Free | Limited |
+| Punchy Mango | Cutout and ad in one chat | Free, then $29 a month | Written instructions |
+| Figma | Work inside an ad design | Free, with limits | Basic |
+| Bria | Automated catalog work | $0.018 an image | API options |
+| Soona | New professional photos | $149 a booking | Studio editing |
+
+## Tools for quick cutouts
 
 ::: tool pixelcut
-best: One photo, right now, without an account
-how: The hanging broom, then the Refine brush along the ends
-Pixelcut lets you remove a background on its website without signing up, and there's no watermark on the result. It takes JPG, PNG and HEIC, up to 50 MB, so a photo straight from an iPhone works.
-If the edge is wrong, there's a brush called Refine. Their page shows fur, jewelry and thin glasses frames as examples, which is at least the right neighborhood for a broom.
-For bigger jobs it can do up to 10,000 pictures in a batch, they say. For ads I'd go with Pro at $10 a month, because that's where the commercial license is listed.
-+ No sign-up for a quick one
-+ Takes iPhone photos as they are
-+ A brush for fixing edges
-- For business, plan on paying
-- Lots of other AI tools want your attention
-overall: Overall, I'd start here to see how hard my photo really is.
+best: Removing the background from one photo without an account
+Pixelcut is an AI image and video platform for online sellers. It includes background removal, resizing, shadows, retouching and AI product scenes. The web tool accepts JPG, PNG and HEIC files, so iPhone photos can be uploaded directly.
+For a quick test, upload the image and use the Refine brush where the automatic edge is wrong. Free exports don't carry a watermark. For commercial ads, compare the license terms, because the commercial license is listed under Pro. That plan costs $10 a month and includes unlimited background removal and 1,000 batch exports. Photoroom offers more functions for a consistent store catalog, while Pixelcut is faster to try.
+* **Refine brush:** adds or removes areas along the edge.
+* **Shadow generation:** gives the cutout a surface.
+* **Batch editing:** processes several product photos on paid plans.
++ **Quick access:** a simple test doesn't require registration.
++ **HEIC support:** phone photos don't need conversion.
++ **Clean free export:** quality can be checked without a logo on the file.
+- **License on Pro:** business users should plan for the subscription.
+- **Many AI functions use credits:** product scenes and videos can add costs.
+overall: Pixelcut is a good first test for individual photos. For difficult hair or fiber edges, Clipping Magic provides more control.
 :::
 
 ::: tool photoroom
-best: Doing it on the phone, right after taking the picture
-how: Photo in the hallway, cut, warm gray, export, next broom
-Photoroom takes your photo, removes what's behind it and offers you transparent, white or a color. You can save as PNG, JPEG or WebP. And then it goes on: AI backgrounds that try to match the light and angle of the photo, staging, even ironing for clothes.
-That's why shops like it. The cut is step one of five, and all five are in the same app.
-There's a free trial, and then Pro from $12.99 a month.
-+ Very quick, also in batches
-+ The next step is already there
-- Easy to end up with the same look as everyone else
-- 4K pictures aren't in the small plan
-overall: Overall, the most comfortable way for a shop with new products every week.
+best: Editing new product photos every week
+Photoroom is an ecommerce image editor for the web, iOS and Android. It removes backgrounds and offers templates, retouching, AI scenes, resizing and catalog functions. Images can be exported with transparency or a new background.
+It covers most steps in this guide in one place. Take the photo on a phone, remove the background, add a preset shadow and save the store's usual layout. Batch editing then applies it to similar products. Pro costs $12.99 a month with 1,000 exports. Adjustable AI shadows and 4K output require a higher plan, so check these if you work on large or premium images.
+* **Batch Edit:** applies backgrounds and layouts to groups of photos.
+* **Brand library:** saves colors, logos and image styles.
+* **AI Backgrounds:** build a matching scene behind the product.
++ **Mobile and desktop access:** editing can start where the photo was taken.
++ **Consistent catalog style:** products share size, background and layout.
++ **Direct resizing:** prepares several ad formats.
+- **No permanent free plan listed:** paid use begins after the trial.
+- **Advanced output costs more:** 4K isn't included in Pro.
+overall: Photoroom suits stores that add products regularly. For a one-time image, a free editor is sufficient.
 :::
 
 ::: tool claid
-best: Photos that also need better light
-how: The cutout and the light in the same go
-Claid does only product photography, and it says it's trained to leave logos, labels and shapes alone. You can remove the background, fix dark pictures and make small ones larger.
-If your photos come from five different suppliers, that combination is worth more than a perfect edge, because they'll look like one shop afterwards.
-50 free credits, then from $9 a month.
-+ Cut, light and size in one place
-+ Made for products and nothing else
-- No fun extras
-- A few photos a year don't need a plan
-overall: Overall, good for making a messy pile of photos look related.
+best: Correcting supplier photos with different light and quality
+Claid is an AI photo suite for product and fashion images. It removes backgrounds, increases resolution, corrects light and color and creates product scenes. You can use it on the web or integrate its API.
+It's most useful when a store receives images from several suppliers. A workflow can remove the background, brighten a dark photo and give each product the same margins. Claid says that its models are designed to preserve labels, textures and shapes, but compare a sample with the originals. Essentials costs $9 a month for 500 credits. Different operations use different amounts, so calculate a typical image before you start a large batch.
+* **Light and color correction:** improves dark or faded photos.
+* **Upscaling:** raises the resolution of small files.
+* **Combined workflows:** apply several edits in one process.
++ **Made for product images:** functions address common catalog problems.
++ **Low monthly entry price:** 500 credits are included for $9.
++ **API available:** an online store can automate the process.
+- **Less manual edge control:** complex outlines may need another editor.
+- **Credits vary by function:** scenes cost more than basic edits.
+overall: Claid is a good choice when background removal is only one part of a photo repair. It isn't the best option for careful manual cutouts.
 :::
 
-## The ones for difficult edges
+## Tools for difficult edges
 
 ::: tool clippingmagic
-best: Hair, straw, fur, and people who want to have the last word
-how: Auto-Clip first, then the hair tool on the lower third of the broom
-Clipping Magic cuts automatically, and then hands you the tools: keep, remove, a hair brush and a scalpel for places where the product and the background have the same color.
-There's also a cleaner for color cast, so that's the blue bedsheet solved. And it makes shadows: oval, drop, cast, and reflections.
-The hair tool works from clean backgrounds that are clearly different in color, they say. In other words, hang up the dark sheet.
-You can edit for free, and pay when you download. $3.99 a month gets you 15 pictures.
-+ The most control of all the quick tools
-+ Downloading the same picture again is free
-- No price for just one picture
-- Fees aren't refunded
-overall: Overall, this is where I'd take the broom.
+best: Keeping hair, fur and thin fibers
+Clipping Magic specializes in background removal. It combines an automatic cut with manual tools for keeping or removing areas. The browser editor also includes crop, color cast correction and shadow functions.
+For the woven basket, begin with the automatic version, use the Hair tool along loose fibers and apply the scalpel where the product and background have similar colors. The live preview shows how the edge changes. You can upload and edit without paying, but downloads need a subscription. Light costs $3.99 a month for 15 images. Standard provides 100 images and bulk clipping for $7.99.
+* **Hair tool:** creates partly transparent details.
+* **Scalpel:** separates areas with little contrast.
+* **Shadow options:** include drop, cast and reflection effects.
++ **Precise correction:** combines automatic and manual work.
++ **Low-cost plans:** suited to small product ranges.
++ **Credits roll over:** unused monthly credits can be kept up to a limit.
+- **No clean free download:** trial images contain a watermark.
+- **Few design functions:** finished ad layouts need another program.
+overall: Choose Clipping Magic when automatic tools damage fine edges. For simple bottles or boxes, a broader image editor offers better value.
 :::
 
 ::: tool photopea
-best: Free, careful work by hand
-how: Select, Refine Edge, and painting the straw gray
-Photopea is a full photo editor in a browser tab. It has a one-click background removal, but the good thing is called Refine Edge. You paint the product white, the background black and the difficult part gray, and it works out how see-through the gray part should be.
-Their manual uses a glass of water, trees, hair and fur as examples, and explains why a simple mask fails on blurry edges. Ten minutes of reading, and you'll understand cutouts better than most people who sell them.
-Your photo doesn't get uploaded, by the way. It all happens on your computer.
-+ Free, with a real edge tool
-+ Files stay with you
-- One photo at a time
-- You need patience and a mouse
-overall: Overall, the best free option for one really important picture.
+best: Detailed background removal without a subscription
+Photopea is a free browser-based photo editor. It includes layers, masks, selections, color correction and one-click background removal. It works with PSD, PNG, JPG and many other formats.
+For precise edges, create a selection and open Refine Edge. You mark areas as product, background or uncertain, and the tool calculates transparency in the uncertain part. This works for hair, fur and fibers. Use a layer mask so that you can restore missing parts later. Files stay on your computer, which is helpful for products that haven't been released. The process takes more time than an automatic service and is done image by image.
+* **Refine Edge:** handles soft and partly transparent outlines.
+* **Layer masks:** hide the background without deleting it.
+* **Color tools:** correct tint along the product edge.
++ **Professional controls at no cost:** no monthly plan is needed.
++ **Private processing:** images aren't uploaded for editing.
++ **Editable PSD files:** a designer can continue the work.
+- **Requires practice:** selections and masks aren't self-explanatory.
+- **Inefficient for catalogs:** it doesn't replace a batch tool.
+overall: Photopea is the best free option for a small number of important photos. Stores with hundreds of products should automate the work.
 :::
 
 ::: tool affinity
-best: Building the whole ad around the cutout
-how: Cutout, two shadows on two layers, one line of text
-Affinity is a design program for photos, vectors and layouts, free for individuals. You'd use it after the cut, or do the cut by hand in it with a mask. Automatic AI tools need a paid Canva plan.
-I'd take it for the shadows. Two layers, one small and dark, one big and soft, and you can change them next week without starting over.
-+ Free, and you keep every layer
-+ Text stays real text
-- No one-click cut in the free version that I could find
-- Has to be installed and learned
-overall: Overall, for the picture that will run for half a year.
+best: Combining a cutout, shadows and typography in one design
+Affinity is a desktop design application for photo editing, vector graphics and page layout. Individuals can use it at no cost on Mac, Windows and iPad. AI functions are connected to a paid Canva plan.
+You can create the cutout with selection tools and masks, then build the complete ad in the same document. Put the contact and cast shadows on separate layers to adjust their strength and direction. Text and vector elements remain editable. The free version is therefore useful for finishing and precise manual work, but it isn't the quickest background remover. Import a PNG from another service if speed matters.
+* **Pixel tools:** provide selections, brushes and masks.
+* **Layer effects:** give detailed control over shadows and color.
+* **Layout tools:** create several ad formats in one file.
++ **Free professional application:** suitable for regular design work.
++ **Non-destructive editing:** changes can be adjusted later.
++ **Offline work:** large files don't depend on a browser.
+- **AI removal needs Canva:** the free version relies on manual selection.
+- **More to learn:** it's a complete design program.
+overall: Affinity suits designers who want full control over an important ad. Beginners who only need a transparent PNG should use a specialist tool.
 :::
 
-## The ones that give you a new place as well
+## Tools that also create a new scene
 
 ::: tool pebblely
-best: From cutout to scene with two clicks
-how: One of the wall templates, and nothing with water
-Pebblely removes the background and puts the product somewhere new. There are over 100 templates to start from, or you describe the place yourself.
-It likes things that stand on something. Many of the scenes are stones, silk and tables, and a broom on silk is a strange evening. So write your own sentence for anything tall.
-From $9 a month for 30 pictures. The $19 plan has 200 and makes many at once.
-+ Hardly anything to learn
-+ Simple price per picture
-- Made for small, standing things
-- You can't correct a single straw
-overall: Overall, better for a candle than for a broom, and really good for a candle.
+best: Placing small packaged products in simple scenes
+Pebblely is an AI product photo generator. It removes the original background and places the item in a new environment. You can choose from ready-made themes or write a description.
+It works best when the product stands on a clear surface, such as cosmetics, candles, jars or packaged food. Upload the photo, adjust the size and position, and generate several backgrounds. Lite costs $9 a month for 30 images. Bulk generation starts with Basic, which includes 200 images for $19. For products with openings or fibers, prepare the cutout in another program first, because Pebblely has little manual edge correction.
+* **Background themes:** provide more than 40 starting points on Lite.
+* **Custom prompts:** describe materials, colors and light.
+* **Bulk generation:** applies scenes to several products on Basic and Pro.
++ **Easy to learn:** a photo, a theme and a position are enough.
++ **Clear monthly limits:** plans count finished images.
++ **Useful for seasonal variations:** one product photo can support several themes.
+- **Limited edge editing:** defects need another tool.
+- **Not suited to every shape:** large, tall or hanging products can be difficult.
+overall: Pebblely is a good option for small shops with packaged goods. It isn't intended for precise background removal alone.
 :::
 
 ::: tool productstudio
-best: Shops that are on Google anyway
-how: Clean cut for the listing, and one scene to try
-If you've got a Merchant Center account, Product Studio is included. It can take backgrounds away, make pictures larger and build scenes, and Google suggests it on the same page where it explains the image rules.
-You also find it in the Google & YouTube app on Shopify. So the picture goes back to the product without a detour over your desktop.
-+ Costs nothing
-+ Follows the rules it was made for
-- You need Merchant Center
-- Little control over edges
-overall: Overall, look here first if your ad is a Shopping ad.
+best: Improving images for products in Google Merchant Center
+Product Studio is a set of AI tools within Google Merchant Center. It removes backgrounds, creates scenes, increases image resolution and can generate videos in selected countries. It's also available through the Google & YouTube app on Shopify.
+You can edit an image where the product data is already managed. For Shopping ads, remove a distracting background, check the product and save the new image to the listing. Google notes that results can vary and that product details need review. The scene function works best with items centered in the frame. Use another editor if you need to paint edges or place text.
+* **Background removal:** prepares a plain product image.
+* **Resolution increase:** improves small source images.
+* **Scene creation:** offers several versions from a text prompt.
++ **No additional price:** a Merchant Center account is free too.
++ **Close to the product feed:** fewer files need to be moved.
++ **Shopify access:** store owners can use a familiar workspace.
+- **Requires a Google product setup:** it isn't a general photo editor.
+- **Little manual control:** fine fibers are difficult to correct.
+overall: Try Product Studio first if the image is for Google Shopping. For social ads or complex products, use a more flexible editor.
 :::
 
 ::: tool mango
-best: When the cutout is on its way into an ad
-how: Cut, check on pink, one scene, and a paused campaign with it
-Punchy Mango cuts out backgrounds from ChatGPT, Claude or Cursor (now Grok Build). It starts at $0.03 a picture, and you hear the price before. From there you can ask for the hallway scene, and then for a Meta or Pinterest campaign that stays paused until you've looked at it.
-But there's no brush. You can't point at the lower left straw and say "that one". If the first cut isn't clean, you'll describe the problem in words, or take the photo to Clipping Magic. It also won't do sixty products in one go.
-+ A few cents, no plan needed for that
-+ The scene and the ad happen in the same chat
-- No way to paint on the edge
-- One picture after the other
-overall: Overall, fine for clean shapes and a single ad. Not my choice for hair and straw.
+best: Preparing a cutout, scene and paused ad in one conversation
+Punchy Mango is used inside ChatGPT, Claude or Cursor (now Grok Build) and is mainly built for advertising. In addition to managing campaigns on ten platforms, it edits and generates images, videos and audio.
+Send the product photo, request a cutout and review it on a contrasting background. A cutout costs $0.03, shown before the work starts. You can then create a scene in 1:1, 4:5, 9:16 or 16:9 and prepare a campaign. Every campaign stays paused until you review it. There's no brush for correcting individual fibers, and photos are handled one at a time. Repair complex outlines in Photopea or Clipping Magic first.
+* **Background removal:** creates a transparent product file.
+* **Sharpening:** doubles image size for $0.24.
+* **Ad setup:** uses the approved image in a new campaign.
++ **Low cost per cutout:** suitable for occasional work.
++ **Fewer handovers:** the image and campaign stay in one chat.
++ **Approval at each stage:** you check the result before launch.
+- **No manual edge editor:** corrections depend on written requests.
+- **Not made for catalogs:** there's no batch process for product photos.
+overall: Punchy Mango is useful when a simple cutout is part of making an ad. For catalog photography or fine edges, choose a specialist.
 :::
 
-## For teams and for developers
+## Tools for teams and larger projects
 
 ::: tool figma
-best: Cutting out right inside the ad layout
-how: Three brooms in a row, selected together, one click
-In Figma you select one or several pictures and choose Remove background. That's it. The cutout is already in your design, next to the text and the price.
-It uses Figma's AI credits, and on the free plan the image tools only work in Figma Design. Perfectly okay for some ads.
-+ Several pictures at once
-+ No exporting and importing
-- No special tool for fine edges
-- Credits are shared with everything else that's AI in there
-overall: Overall, very practical if your ads are made in Figma already.
+best: Removing a background without leaving the ad layout
+Figma is a collaborative design platform. Its image tools can remove backgrounds directly within a design file, where text, logos and other formats are already prepared. Several selected images can be processed together.
+Select the photo, choose Remove background and place the result behind or in front of other elements. That saves an export when a team already builds ads in Figma. The function uses AI credits, and availability depends on the plan. Fine-edge correction is limited. If the outline of the basket shows errors, repair the PNG in Photopea and replace the image in the existing layout.
+* **Remove background:** creates a cutout within the canvas.
+* **Multiple selection:** edits several placed images.
+* **Shared design files:** let teammates review the ad in context.
++ **Fits existing workflows:** no additional image app for simple shapes.
++ **Immediate visual check:** the cutout appears in the final layout.
++ **Easy format changes:** the same image can be reused in several frames.
+- **Uses shared AI credits:** other functions draw on the same allowance.
+- **Not a retouching program:** hair and fibers need specialist tools.
+overall: Figma is efficient for teams that already design their ads there. It isn't a reason to change tools if background removal is your only need.
 :::
 
 ::: tool bria
-best: Companies that have to ask legal first
-how: The API for the cut, then packshots with a shadow
-Bria trains its models only on licensed pictures, and says so loudly. You get background removal, packshots, shadows and product scenes through an API, and there's a plugin for Figma.
-The first 100 pictures are free. After that you pay per picture, from $0.018.
-You wouldn't open an account here for three brooms. You'd do it because you have 3,000 and a lawyer.
-+ Clean story about training data
-+ Cheap for each picture
-- Made for developers
-- No friendly editor
-overall: Overall, serious and a bit dry. Some companies need exactly that.
+best: Automated image processing with documented training data
+Bria is a visual AI platform for companies and developers. Its models are trained on licensed material, and its APIs cover background removal, scene generation, enhancement and image extension. A Figma integration is also available.
+A development team can connect it to a product database and process new images automatically. Background removal costs $0.018 per image on the pay-as-you-go plan. Guided removal costs $0.025. For 3,000 standard images, the basic removal cost would be $54, before development and quality checks. The first 100 generations are free. Bria is therefore more relevant to large catalogs than to a store owner with a few photos.
+* **Background removal API:** processes images within another system.
+* **Product shots and shadows:** prepare catalog visuals.
+* **Content attribution:** provides information about licensed training sources.
++ **Predictable unit price:** large batches are easy to calculate.
++ **Focus on commercial rights:** relevant for companies with legal requirements.
++ **Free technical test:** no payment card is needed for the first generations.
+- **Developer-oriented:** integration requires technical work.
+- **Limited throughput on Free:** 10 requests a minute are allowed.
+overall: Bria is suited to companies with large catalogs and strict licensing rules. Small stores will find Photoroom easier to use.
 :::
 
 ::: tool soona
-best: Getting a photo that doesn't need rescuing
-how: One booking, three angles, plain background
-And sometimes the photo is just bad, and no button helps. Soona has real studios. You send in the broom, watch the shoot online, and say what you'd like.
-A booking is $149, plus $39 for each photo you keep. Three good pictures of your best seller come to $266. You'll use them for years, and every AI tool on this list works better with them.
-+ Photographers who know how to light an edge
-+ You keep the license
-- Real money and real shipping
-- Slower than three seconds
-overall: Overall, worth it for the one product that pays your rent.
+best: Replacing a photo that can't be repaired well
+Soona provides professional product photography and video from studios in the United States. You plan a shoot online, send the product and approve images during the live session. AI editing tools are also included in its platform.
+This is the better route when the original is blurred, badly lit or missing important details. Photographers can prepare clear edges, controlled reflections and several angles from the beginning. A booking without membership costs $149, and each selected photo costs $39. Three photos would cost $266 before models, styling or shipping. Those originals can then be used for cutouts and many later ads.
+* **Live shoot review:** lets you comment while photos are taken.
+* **Studio and lifestyle photos:** cover catalog and social needs.
+* **Editing services:** prepare the selected files.
++ **New source material:** solves problems that software can only hide.
++ **Real product and light:** important for glass, metal and detailed materials.
++ **Pay per selected photo:** you don't have to buy every shot.
+- **Higher cost:** it makes sense for products with regular sales.
+- **More time required:** shipping and booking take longer than an edit.
+overall: Consider Soona for main products that you'll advertise repeatedly. For a usable existing photo, start with a background removal tool.
 :::
 
-## What I'd do with your photo
+## Which tool fits your photo?
 
-- **One product, simple shape:** Pixelcut, and you're done in a minute.
-- **New products all the time:** Photoroom, or Claid if the light is bad.
-- **Hair, fur, straw, lace:** Clipping Magic, or Photopea if you've got time and no budget.
-- **It's for Shopping ads:** Product Studio.
-- **It's for one ad on Instagram, tonight:** Punchy Mango, if the edges are clean.
-- **Nothing works:** take the photo again. I'm serious. A dark bedsheet is the best tool in this post.
+- **A simple shape and one image:** use Pixelcut or Photopea.
+- **New products every week:** use Photoroom, or Claid if light and quality also vary.
+- **Hair, fur, fibers or lace:** start with Clipping Magic.
+- **Google Shopping:** try Product Studio within Merchant Center.
+- **An ad prepared in a chat:** Punchy Mango can combine a cutout with the campaign.
+- **Thousands of images:** compare Bria's API with Photoroom's batch functions.
+- **A poor original:** retake the photo or book a studio.
 
-If you'd like to build whole scenes with your product next, there's a longer post on [making product photos for ads with AI](/blog/how-to-make-product-photos-for-ads-with-ai).
+For complete scenes after the cutout, read our guide to [making product photos for ads with AI](/blog/how-to-make-product-photos-for-ads-with-ai).
 
-Cutting things out used to be a job. People sat in rooms and did it for days, with a little pen tool, and they were good at it. That job is a button now, and what's left over is taste. Where does it stand, where does the light come from, should it be cut out at all?
+## FAQ
 
-So look inside the loop. There's always a bit of kitchen left in there.
+### How can I remove a background without losing quality?
+
+Use the original high-resolution photo and export a PNG in the same dimensions. Avoid repeated saving as JPG. Check that the tool doesn't reduce the size on its free plan.
+
+### Why does my cutout have a white line around it?
+
+The edge still contains pixels from the old background. Move the edge inward by one or two pixels and use color decontamination if it's available. Check the result on a dark background before you export it.
+
+### Should product ads use a white background?
+
+It depends on the placement. A plain background is appropriate for product listings and Shopping ads. Lifestyle scenes are often better for display and social ads, where people need to understand the product's use or size.
+
+### What file format should I use for a transparent background?
+
+PNG is the safest choice because most editors support it. WebP also supports transparency and creates smaller files. Use JPG only after you've placed the product on its final background.
+
+### Can AI background removal change the product?
+
+A normal cutout should keep the original pixels. Generative models may redraw the item, so compare labels, shape, color and material with the source image. Don't publish a version that shows features the customer won't receive.

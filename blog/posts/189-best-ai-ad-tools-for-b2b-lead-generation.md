@@ -3,240 +3,289 @@ title: 12 best AI ad tools for B2B lead generation in 2027
 keyword: ai b2b lead generation ads
 kind: Best tools
 live: 2027-02-27T04:11:00Z
-desc: 12 AI ad tools for B2B lead generation, from finding the right companies to booking the call, with prices and who should skip each one.
+desc: Compare 12 AI ad tools for B2B lead generation, from audience building and campaigns to website visitors, booked meetings and revenue reports.
 ---
-Somewhere in your CRM there's a lead called "asdf asdf", phone number 123456, who works at "test".
+A low cost per lead doesn't mean much if the contacts are students, competitors or people without a current need. In B2B, the useful measure is how many suitable companies start a sales conversation.
 
-You paid $87 for him.
+That result depends on several steps. You have to reach the right roles, make a relevant offer, qualify responses and contact interested buyers quickly. No single tool in this category handles every step equally well.
 
-He's the easy one, because at least you can laugh and delete him. Harder is the polite student who downloaded your guide for a paper. Or the consultant who collects PDFs. Or the perfectly real manager from a perfectly good company who filled in the form on a phone, half asleep, and has no memory of it when your salesperson calls on Thursday. All of them count as leads. The ad platform is proud of every one.
+This guide compares 12 AI ad tools for B2B lead generation by the stage they support. It's based on public documentation and prices from December 2026. Several enterprise products only provide quotes, which is noted in the table.
 
-I think B2B lead generation goes wrong because the ad and the sale are looking at different things. An ad gets one person to fill in one form. A sale happens when five or six people in a company agree on something, and most of them never saw the form. The user wants it. The boss pays for it. IT hates it. Someone called Bernd from purchasing appears at the very end.
+## What makes a good B2B lead?
 
-So I picked these 12 tools by the people they help you with: finding the right companies, reaching the person who cares, catching those who don't fill in anything, and getting to a real conversation before it goes cold. All of it is based on what the companies say on their sites. A lot of them don't say what they cost, and I'll tell you each time that happens.
+Marketing and sales should agree on a definition before the campaign starts. Three questions are usually sufficient:
 
-Come in. Bernd's already here.
+1. **Does the company fit?** Check industry, size, country and technical requirements.
+2. **Is the person involved in the decision?** This can be a user, department manager, finance contact or technical reviewer.
+3. **Is there a current reason to talk?** Look for a project, problem, deadline or request for a price.
 
-## What's a good lead, then?
+Record the answers in your CRM. A contact that meets only one condition shouldn't count the same as a qualified opportunity.
 
-Agree on this with sales before you spend a dollar. I'd use three questions:
+## Why cost per lead can be misleading
 
-- **Right company?** Size, industry, country.
-- **Right person?** Could they start it, pay for it, or stop it?
-- **Right now?** Is there a reason they'd want to talk this quarter?
+Consider two campaigns for a warehouse software provider. Both spend $4,000:
 
-One yes is a name. Two is a lead. Three is a phone call today. Write down which of them your form can find out, and stop treating names as leads in your reports.
+| Result | Free checklist | Price request |
+|---|---|---|
+| Leads | 80 | 14 |
+| Cost per lead | $50 | $286 |
+| Sales conversations | 4 | 9 |
+| Cost per conversation | $1,000 | $444 |
+| Customers | 0 | 2 |
 
-## Cheap leads are the expensive ones
+The checklist looks more efficient in the ad account. The price request produces cheaper conversations and actual customers. This is why campaign data should be connected with lead quality and sales results.
 
-Here's a company I've invented, Quietline, which sells soundproof phone booths to offices. An order is worth about $24,000. It ran two campaigns, $4,000 each:
+## What to look for in a B2B ad tool
 
-1. **Free guide, "10 ideas for calmer offices".** 80 leads at $50. Sales reached 30. Four wanted to talk. No orders.
-2. **"Get a price for your floor plan".** 14 leads at $286. Sales reached 12. Nine wanted to talk. Two orders.
-
-Cost per lead says campaign 1 is almost six times better. Cost per *conversation* says $1,000 against $444. And cost per order says $2,000 against, well, infinity.
-
-So before you buy a tool to get more leads, count your conversations. If you've got plenty of leads and no conversations, more leads are the last thing you need. Look at the end of this list, not at the start.
+- **Targeting data:** company size, role, seniority or existing CRM lists are more useful than general interests.
+- **Lead qualification:** the process should separate suitable companies from irrelevant contacts.
+- **CRM connection:** sales stages need to flow back into campaign evaluation.
+- **Speed:** interested people should receive an answer or meeting option without delay.
+- **Realistic minimum:** a platform for hundreds of target accounts may be too complex for ten leads a month.
+- **Privacy:** confirm that contact data may be used for advertising in the relevant countries.
 
 ## 12 best AI ad tools for B2B lead generation
 
 ::: names
 :::
 
-**Finding the right companies**
+| Tool | Best for | Starting price | Stage |
+|---|---|---|---|
+| LinkedIn Ads | Job and company targeting | Ad spend only | Reach |
+| Microsoft Ads | Search on work computers | Ad spend only | Demand capture |
+| Apollo | Contact and company data | Free, then $49 a seat, billed yearly | Audience research |
+| Primer | Matching B2B lists on ad platforms | Free, paid plans by quote | Audience activation |
+| Demandbase | Account-based programs | Quote | Targeting and sales |
+| Influ2 | Ads to named contacts | Quote | Open opportunities |
+| Jumon | Cross-channel account management | Free, then $79 a month, billed yearly | Campaign management |
+| Metadata | Automated B2B experiments | Quote | Campaigns and revenue |
+| Punchy Mango | Lead campaigns for small teams | Free, then $29 a month | Setup and creatives |
+| Leadfeeder | Companies that visit without a form | Free, then $79 a month, billed yearly | Website intent |
+| Chili Piper | Immediate meeting booking | $1,250 a month | Lead handling |
+| HockeyStack | Attribution across long sales cycles | Quote | Measurement |
 
-::: tool apollo
-best: Building the list of who you'd like to reach
-how: 300 companies, two job titles each, and an hour of deleting
-Apollo is a giant address book for business, with over 240 million contacts by its own count. You can filter by industry, size, job title and a lot more, and export the ones that fit. That list can become an ad audience on LinkedIn or elsewhere, or a call list, or both.
-Be strict. If Quietline picks "offices with 50 to 500 people, facility manager or head of HR", it gets a list. If it picks "businesses", it gets the phone book.
-There's a free plan with 900 credits, and paid ones start at $49 per seat a month, billed yearly. Read up on the rules for contacting people in your country, because having an address isn't permission.
-+ Enormous database with good filters
-+ Free to begin
-+ Useful for sales, too
-- Some contacts will be out of date
-- Tempts you into mass emails
-- Doesn't run ads
-overall: Overall, a good start if you know who you want. If you sell to anyone with a pulse, you don't need a list.
-:::
-
-::: tool primer
-best: Making the platforms recognize the people on your list
-how: Testing one list both ways, uploaded plainly and through Primer
-You upload 2,000 work emails to an ad platform, and it finds a sad little part of them, because people don't use their work email for Instagram. Primer fills in what's missing, so more of your list turns into an actual audience. It also takes out customers and lost causes automatically, so you stop advertising to people who've already signed.
-That second thing is worth more than it sounds. Nothing says "we don't know you" like an ad for the thing you've bought.
-You can look around for free, but sending audiences out needs a paid plan, and the price isn't shown.
-+ Bigger audiences from the same list
-+ Keeps itself up to date
-+ Can hold a group back, to see if ads matter
-- Price only on request
-- Small lists aren't enough
-overall: Overall, for teams with a good list and a decent budget. Under a thousand contacts, it's not worth the trouble.
-:::
-
-::: tool demandbase
-best: Large sales teams with a list of named companies
-how: Only with sales in the room from the first demo on
-Demandbase turns it around. You don't wait for leads. You decide on the companies, and it watches which of them start to show interest, shows ads to the people there, and tells sales when it's getting warm.
-It takes the committee seriously, too, since it looks at groups of buyers and not at a single form. Bernd included.
-It's a big program with a quote at the end of a form. The most common way for this to fail, I'd guess, is that marketing buys it and sales never opens it.
-+ Thinks in companies, not in clicks
-+ One picture for both teams
-+ Ads on the web, on social and on TV
-- No public price
-- Months, not days, until it runs well
-overall: Overall, for companies with a real sales department and big contracts. Quietline would be buying a cruise ship to cross a pond.
-:::
-
-**Reaching the person who cares**
+## Platforms for reaching B2B buyers
 
 ::: tool linkedinads
-best: Choosing people by their job
-how: One job title group, one offer, and a form with a question that takes thought
-It's the only big place where people keep their own job title up to date. For that, you'll pay a lot per click, and in B2B it's often still worth it.
-LinkedIn's own Campaign Manager has AI that drafts ads, suggests an audience from your page, and finds people similar to those who've already filled in your form.
-The forms fill themselves in with the person's profile. That's the convenient bit and the asdf problem at once, because it's so easy that people don't notice they did it. Add one question they have to type. "How many phone calls happen in your open office each day?" You'll get fewer leads, and they'll remember you.
-+ Targeting by title, company and seniority
-+ No monthly fee
-+ Lead forms and AI included
-- Expensive clicks
-- AI texts that sound like LinkedIn
-overall: Overall, the default for B2B with a clear job title. If your deal is worth $300, the math won't work.
+best: Reaching people by role, seniority and company
+LinkedIn Ads is the professional network's own advertising platform. It offers targeting by job, industry, company, skills and seniority. Formats include sponsored posts, video, messages and Lead Gen Forms.
+For the warehouse software example, you could reach operations and logistics managers at companies with 200 to 1,000 employees. Prefilled forms make it easy to respond on a phone, but can also attract weak leads. Add one relevant question, such as the number of warehouse locations, to qualify the response. LinkedIn's AI can suggest audiences and create ad drafts. There's no software fee, although professional targeting often results in higher click costs than consumer networks.
+* **Company and role targeting:** narrows the audience to likely buyers.
+* **Lead Gen Forms:** collect profile information without a landing page.
+* **Matched Audiences:** use company lists, contacts and website visitors.
++ **Relevant professional data:** useful for clearly defined target groups.
++ **Several funnel stages:** suitable for awareness and direct offers.
++ **Native reporting:** shows companies and roles that respond.
+- **High cost for small contracts:** margins must support the clicks.
+- **Prefilled data has limits:** form submissions still need qualification.
+overall: LinkedIn is the first platform to consider if job title and company matter. For active product searches, use Google or Microsoft as well.
 :::
 
 ::: tool microsoftads
-best: Office workers who search on the computer they were given
-how: Copying my Google search campaign, then raising bids for the right industries
-Lots of company laptops come with Edge and Bing, and nobody changes them. So a part of your buyers is searching there, on a weekday, at a desk. I like those people.
-There's a B2B extra that's easy to miss. Microsoft owns LinkedIn, and lets you aim by [company, industry or job function](https://about.ads.microsoft.com/en/tools/performance/audience-targeting) from people's LinkedIn profiles. So a search for "office phone booth" from somebody in facility management can be worth a higher bid.
-Expect less volume than on Google. For Quietline it might be five good leads a month. At $24,000 an order, five is a party.
-+ LinkedIn data without LinkedIn's prices
-+ Easy import from Google
-+ No subscription
-- Not many searches in small niches
-- Profile targeting isn't offered in every country
-overall: Overall, the most overlooked channel in B2B. If you've no Google campaign to copy, set that up first.
+best: Capturing business searches at a desk
+Microsoft Ads places campaigns on Bing, partner search engines and other Microsoft properties. Its interface supports Google Ads imports and Copilot assistance. Search ads are charged by click without a platform subscription.
+The network is relevant for B2B because Edge and Bing are common on company computers. Microsoft also offers [LinkedIn profile targeting](https://about.ads.microsoft.com/en/tools/performance/audience-targeting) by company, industry and job function in supported markets. You can bid more for a search such as "warehouse management system price" when it comes from a relevant industry. Search volume is usually lower than on Google, so begin with terms that show a clear buying intention.
+* **Search campaigns:** reach people while they compare solutions.
+* **Professional profile data:** adjusts bids for selected audiences.
+* **Google import:** transfers an existing campaign structure.
++ **Clear intent:** the search term reveals the current need.
++ **Useful addition to Google:** existing ads can be adapted.
++ **No fixed software cost:** small tests are possible.
+- **Lower volume in niches:** some search terms receive few impressions.
+- **Regional limits:** professional targeting isn't available everywhere.
+overall: Microsoft Ads is a good second search channel for B2B. Build a well-structured Google campaign first if you don't have one.
+:::
+
+## Tools for audience and account data
+
+::: tool apollo
+best: Finding companies and contacts that match your target profile
+Apollo is a sales platform with a database of more than 240 million contacts and 30 million companies. Users can filter by role, company size, industry and other attributes. The platform also supports email sequences, calls and sales workflows.
+For advertising, use it to define and size the target group before you create a campaign. An exported company or contact list can support matched audiences, if your legal basis and the platform rules allow it. The same data helps sales research a lead after an ad response. Free includes 900 credits. Paid plans begin at $49 per seat a month with yearly billing.
+* **Detailed filters:** combine company and contact criteria.
+* **Buying signals:** include job changes, funding and website activity.
+* **CRM connections:** keep contact information available to sales.
++ **One source for marketing and sales:** target definitions become more consistent.
++ **Free test:** data coverage can be checked before payment.
++ **Useful after the click:** reps can qualify and follow up in the same system.
+- **Not an ad manager:** campaigns run on other platforms.
+- **Contact data can be outdated:** check important records before use.
+overall: Apollo is a strong starting point for teams with a clear customer profile. It doesn't replace consent, a relevant offer or a campaign tool.
+:::
+
+::: tool primer
+best: Turning a B2B customer profile into larger ad audiences
+Primer is an audience platform for paid B2B acquisition. It combines company data, contact information and campaign results. Users can create target groups, inspect their contents and send them to supported ad platforms on a paid plan.
+It addresses a common problem with uploaded business lists: work email addresses often don't match the accounts people use on social networks. Additional identifiers can increase the match rate. You can also exclude customers or unsuitable leads and update segments automatically. Primer's Free plan is limited to planning, because audience activation requires payment. Ask for expected match rates in your target countries before you agree to a contract.
+* **Audience enrichment:** adds information for better matching.
+* **Automatic updates:** change segments as companies or deals change.
+* **Campaign analysis:** examines audiences together with results.
++ **Less waste from exclusions:** existing customers can be removed.
++ **Useful across channels:** the same target group can support several campaigns.
++ **Audience inspection:** teams can review who is included.
+- **Paid prices aren't public:** a comparison requires a sales call.
+- **Needs enough companies:** very small lists remain too narrow.
+overall: Primer suits teams with a proven B2B profile and a substantial ad budget. A first campaign can begin with the native LinkedIn filters.
+:::
+
+::: tool demandbase
+best: Coordinating marketing and sales for a list of target accounts
+Demandbase is an account-based go-to-market platform. It combines company data, intent signals, advertising and sales information. The product is intended for organizations that sell complex solutions to several people within a company.
+Marketing can choose target accounts, monitor their interest and coordinate ads by sales stage. Sales receives information about active companies and buying groups. In the warehouse example, separate messages could reach operations, IT and finance while the sales team follows the same account. This process needs agreed definitions, regular maintenance and a sufficient number of valuable accounts. The price depends on the modules and is provided after a request.
+* **Intent and engagement data:** show which companies become active.
+* **Buying groups:** consider several people involved in one decision.
+* **Account-based ads:** coordinate messages across channels.
++ **Shared view for both teams:** marketing and sales work with the same accounts.
++ **Suitable for complex purchases:** more than one contact is considered.
++ **Broad platform:** advertising and measurement are connected.
+- **Demanding implementation:** processes and CRM data must be reliable.
+- **No public price:** small teams can't assess the cost in advance.
+overall: Demandbase fits companies with a dedicated sales team and high-value accounts. It's too extensive for a simple lead form campaign.
 :::
 
 ::: tool influ2
-best: Showing ads to named people, not to "decision makers"
-how: The 40 people in our open deals, and nobody else
-With Influ2 you name the contacts and it shows the ads to them, and then tells you who looked. So once Quietline is talking with a company, the head of IT can see an ad about fire safety and cables, and the CFO one about cost, while your salesperson talks to HR.
-That's the closest an ad gets to working on the committee.
-It can be creepy in the wrong hands. Use what you learn to decide *when* to call, and never mention it. And there's no price on the site, so you'll be talking to someone.
-+ Ads for each role in a deal
-+ Tells sales who's paying attention
-+ Doesn't waste money on strangers
-- No public price
-- Needs a list of names you already have
-overall: Overall, for closing big deals and not for finding new ones. With low prices and quick decisions, it's too much.
+best: Supporting existing sales opportunities with contact-level ads
+Influ2 is an advertising platform for known business contacts. It uses CRM data to select named people and shows them relevant ads across channels. The platform also reports engagement at the contact level.
+Its main use begins after a company has shown interest. A technical reviewer can receive information about integrations, while a finance manager sees an ad about total cost. Sales can then prioritize contacts who respond. This is different from finding unknown leads with a broad campaign. Use the signals carefully and don't tell people that their individual ad activity was observed. Review privacy requirements before you upload contact data.
+* **Contact-level targeting:** selects individual decision-makers.
+* **Journey rules:** change the message by sales stage.
+* **Engagement signals:** help sales plan the next contact.
++ **Relevant messages by role:** supports buying committees.
++ **CRM-based audiences:** campaigns follow actual opportunities.
++ **Clear focus:** spend is limited to selected people.
+- **Needs known contacts:** it isn't a first source of leads.
+- **Quote only:** no entry price is available.
+overall: Influ2 is useful for high-value deals with several decision-makers. For new customer discovery, start with LinkedIn or search ads.
 :::
 
-**Running the campaigns**
+## Tools for campaign management
 
 ::: tool jumon
-best: B2B teams on LinkedIn, Google, Reddit and friends
-how: The nightly check on, and changes only with approval
-Jumon connects six ad platforms to your AI app, and the choice of platforms tells you who it's for. You can ask which campaigns brought leads and what each cost, over all of them, and make changes after an approval.
-What I'd switch on first is the nightly look through the accounts. It messages your team when something's off, and it isn't able to change anything during it, which is how I like my night staff.
-You can start with one account per platform for free, with 15 changes a week. Paid is $79 a month, billed yearly, for 25 accounts.
-+ Fits the usual B2B channels
-+ Watches at night without touching
-+ Shared rules for a team
-- Tight limit on changes in the free plan
-- Yearly billing for that price
-overall: Overall, a good middle ground for small B2B marketing teams. If you only use LinkedIn, its own manager is enough.
+best: Managing LinkedIn, search and social from an AI chat
+Jumon connects LinkedIn, Google, Reddit, Meta and Microsoft Ads as well as Google Analytics 4 with Claude and other AI clients. It can read data, prepare campaigns and make approved changes. Shared workspaces support small marketing teams.
+Use it to compare cost and lead volume by channel, review audience settings or build a new campaign draft. For B2B, the combination of LinkedIn and search is more relevant than a tool focused only on Meta. The free plan includes one account per platform and 15 changes a week after an initial allowance. Starter provides 25 connected accounts and unlimited approved changes for $948 a year, or $79 a month.
+* **Cross-channel analysis:** answers questions over connected accounts.
+* **Campaign creation:** includes LinkedIn and Google workflows.
+* **Change history:** records what the AI edited.
++ **Suitable platform mix:** covers the main B2B ad channels.
++ **Useful free test:** reading data isn't limited.
++ **Team access:** several people can work with one connection.
+- **No sales attribution by itself:** connect lead quality from the CRM separately.
+- **Weekly free limit:** larger campaign builds need a paid plan.
+overall: Jumon is a practical choice for B2B teams that run several channels and already use an AI assistant. If you only use LinkedIn, Campaign Manager may be sufficient.
 :::
 
 ::: tool metadata
-best: Letting software build and test many B2B campaigns
-how: Only with a CRM that's in order, and a clear definition of a good lead
-Metadata makes audiences, ads and landing pages, runs campaigns on up to 12 channels, and looks at your CRM to see which ones led to deals. So it can move money to the campaign with two orders, and not to the one with 80 PDFs.
-That's exactly the mistake from the sum above, solved by a machine. If your CRM is honest. If your salespeople write "will call back" on everything, it learns "will call back".
-There's no price on the site, just a demo.
-+ Judges campaigns by deals
-+ Audience, ad and page fit together
-+ People still approve the goals and budgets
-- Price only after a call
-- Too much below a serious monthly budget
-overall: Overall, for B2B teams that run a lot of campaigns and have a tidy CRM. For your first campaign, no.
+best: Testing audiences, offers and ads against sales results
+Metadata, or metadata.io, automates B2B campaigns across up to 12 channels. It can build audiences, ad creatives and landing pages, then manage budgets and optimization. Integrations with systems such as Salesforce and HubSpot provide sales data.
+The value comes from testing several combinations and judging them by opportunities or revenue. A campaign with fewer leads can receive more budget if more of them become deals. That requires reliable CRM stages and enough volume for comparison. Your team defines goals, budgets and approval rules. Pricing depends on channels, managed ad spend and the selected scope, so request a complete annual estimate.
+* **Audience and creative experiments:** test several campaign combinations.
+* **Automated budget control:** uses performance to adjust campaigns.
+* **CRM integration:** connects media data with pipeline.
++ **Optimization beyond form fills:** lead quality can influence decisions.
++ **Complete campaign process:** audiences, ads and pages belong to one product.
++ **Configurable approval:** important changes can remain under human control.
+- **Needs sufficient data:** occasional deals don't provide enough evidence.
+- **Unclear budget at first:** no standard prices are published.
+overall: Metadata suits established B2B programs with several campaigns and clean CRM data. For a first offer, use a simpler setup.
 :::
 
 ::: tool mango
-best: Small B2B teams that want a lead campaign up this week
-how: "Make a lead campaign on LinkedIn with a form, paused, and ask one question they need to type"
-Punchy Mango lets you do it from a chat in Claude, ChatGPT or Cursor (now Grok Build). It can set up lead campaigns on Meta, LinkedIn, TikTok, Google Search and Reddit, always paused, and it makes the forms itself on Meta and LinkedIn. You can also see who signed up through those two without logging in there.
-A funny detail. The LinkedIn forms it makes can't fill themselves in from the profile. You'll get fewer entries because of that. But remember asdf. People who type their own name usually mean it.
-It doesn't know what became of a lead, because it isn't connected to your CRM. It can't upload your list from Apollo either. So who's good and who isn't, that's still a chat with sales.
-+ Campaign and form from one message
-+ Finds forms and ads that were rejected or have dead links
-+ $29 a month for three ad accounts, however much you spend on ads
-- No customer lists or company lists
-- Stops at the lead, and doesn't see the deal
-- New, with no published results from customers
-overall: Overall, good for a one-person marketing team with a clear offer. For work with target accounts, look further up.
+best: Launching a small lead campaign with ads and forms
+Punchy Mango is an AI agent for paid ads on ten platforms. It works through ChatGPT, Claude and Cursor (now Grok Build), and can create campaign drafts, images, videos and voiceovers. Every change requires confirmation.
+A small team can prepare a lead campaign for Meta, LinkedIn, TikTok, Google Search or Reddit in one chat. The tool can create lead forms on Meta and LinkedIn and show their submissions. LinkedIn forms made this way don't fill in profile data automatically. This may reduce completions, but gives prospects more time to consider their answers. You need to assess quality and record sales results in your own CRM.
+* **Campaign preparation:** creates the ad, copy and paused structure.
+* **Lead access:** displays submissions from Meta and LinkedIn forms.
+* **Account checks:** finds rejected ads, broken forms and tracking problems.
++ **Low entry cost:** useful before you invest in a B2B platform.
++ **Creative included:** no separate design tool is required for a simple test.
++ **Clear cost control:** daily limits and approvals apply to each account.
+- **No contact list upload:** account-based campaigns need another tool.
+- **No CRM or revenue data:** it can't identify the best leads automatically.
+overall: Punchy Mango fits small teams with a clear offer and simple targeting. Companies with a defined account list should prefer Primer, Demandbase or LinkedIn's native tools.
 :::
 
-**The ones who never fill in the form**
+## Tools for website visitors, meetings and measurement
 
 ::: tool leadfeeder
-best: Seeing which companies looked and left
-how: A weekly list for sales, with the pages they read
-Most visitors don't fill in anything. Leadfeeder recognizes the company behind a visit (not the person) and shows what they looked at. If somebody at a 200-person insurance firm has read your price page three times since Monday, that's worth more than ten downloads.
-From the $79 plan on, billed yearly, it also shows which Google and LinkedIn ads brought in companies that fit. So you can judge a campaign by who came, even when nobody left a name.
-The free plan has the last 100 companies and seven days. It's enough to see if it recognizes anybody.
-+ Makes the silent visitors visible
-+ Judges ads by the quality of companies
-+ 14 days of the full thing without a card
-- Can't recognize everyone, least of all people at home
-- You get a company, and still have to find the person
-overall: Overall, for sites with at least some hundred visitors a week. With 30, you'd be looking at your own colleagues.
+best: Identifying interested companies that don't submit a form
+Leadfeeder identifies companies behind some B2B website visits. It shows pages viewed, engagement and company characteristics. Paid plans also include reports for Google and LinkedIn ad campaigns.
+This is useful for long sales cycles, where many visitors research before they contact a supplier. You can filter companies by size or industry, notify sales and compare which campaigns attract suitable accounts. It doesn't reveal every visitor or automatically identify the person. The free Lite plan shows up to 100 companies and seven days of history. Discover starts at $79 a month with yearly billing and includes the ad reports.
+* **Company identification:** connects visits with firm data.
+* **Fit filters:** separate target accounts from irrelevant traffic.
+* **Alerts and CRM sync:** pass active companies to sales.
++ **Uses existing traffic:** visitors without form data become more useful.
++ **Better campaign evaluation:** company quality complements lead counts.
++ **Free permanent plan:** identification can be tested on your site.
+- **Incomplete recognition:** remote workers and small companies may be missing.
+- **Contact research remains:** a company visit isn't a personal request.
+overall: Leadfeeder is a good addition for B2B websites with regular traffic. It provides little value if only a few people visit each week.
 :::
 
-**Getting to the conversation**
-
 ::: tool chilipiper
-best: Booking the call while they're still on the page
-how: Right after the form, "pick a time", and only for the leads that fit
-Think about what usually happens. Someone fills in your form at 10:04. Someone else sees it at 15:30, writes at 16:00, and suggests Thursday. By then they've talked to two others.
-With Chili Piper, a fitting lead sees the calendar of the right salesperson immediately and picks a slot. The ones that don't fit get a friendly thank-you. For campaign 2, that could be the whole difference between nine conversations and twelve.
-It starts at $1,250 a month, for 15 seats. For three salespeople that's silly, and a simple booking link after the form does most of it.
-+ No gap between interest and meeting
-+ Sends each lead to the right person
-+ Sorts out the asdfs before sales sees them
-- $1,250 a month at least
-- Needs rules, and somebody to maintain them
-overall: Overall, for sales teams of ten or more with lots of leads. Everybody else: booking link, today.
+best: Booking qualified leads before they leave the page
+Chili Piper routes inbound leads and books meetings. After a person submits a form, it checks the information, selects a responsible salesperson and displays an available calendar. It works with website forms and LinkedIn Lead Gen Forms.
+This reduces the delay between an ad response and the first conversation. A lead from a target company can book immediately, while an unsuitable contact receives another message. The rules can consider company size, location or an existing account owner. The platform is intended for larger sales teams, with Growth starting at $1,250 a month for 15 seats. Smaller companies can test a normal booking link first.
+* **Form scheduling:** connects qualification with the calendar.
+* **Lead routing:** assigns contacts by territory, segment or owner.
+* **Follow-up:** contacts people who didn't finish a booking.
++ **Faster response:** no manual email exchange is needed.
++ **Better assignment:** leads reach the responsible person.
++ **Filters poor inquiries:** sales can focus on suitable companies.
+- **High minimum price:** difficult to justify for a small team.
+- **Rules need maintenance:** territories and teams change over time.
+overall: Chili Piper is valuable for sales organizations with many inbound leads. A team with one or two salespeople should use a simpler calendar tool.
 :::
 
 ::: tool hockeystack
-best: Finding out what all of it led to
-how: One question per quarter, "what did our last ten customers see first?"
-At the end of the year, somebody will ask what the ads did. HockeyStack collects ads, website, calls, events and the CRM, and shows the way a company took until it signed. It can also compare companies that saw your ads with others that didn't.
-You might learn that campaign 1 wasn't worthless. Maybe the consultant who collects PDFs forwarded one to someone. Maybe not. At least you'd know, and you wouldn't have to argue.
-There's a demo in place of a price, and you need enough deals for a pattern.
-+ Shows the whole committee's journey
-+ Includes calls and events
-+ Settles arguments with sales
-- No public price
-- A handful of deals a year is too few
-overall: Overall, for companies with several channels and a long sale. If you close five deals a year, phone the five and ask.
+best: Connecting ads with a long B2B customer journey
+HockeyStack is a B2B attribution platform. It combines ad, website, sales, event and CRM data to show how accounts moved toward a purchase. Reports can compare attribution models and accounts that did or didn't see a campaign.
+A checklist download might appear unsuccessful after one month but still contribute to a later deal. HockeyStack places these interactions on one timeline. That helps marketing explain the role of early contacts without crediting every sale to the last click. The method needs consistent account data and enough completed deals. Prices are provided after a demo, and setup support is part of the offer.
+* **Account timeline:** shows interactions before and after a lead.
+* **Multi-touch attribution:** compares several ways to assign credit.
+* **Lift reports:** compare exposed with unexposed companies.
++ **Suited to long decisions:** early and late contacts are considered.
++ **Common data for teams:** marketing and sales can discuss the same account.
++ **No SQL needed for reports:** users can create their own views.
+- **Requires sufficient deals:** a small sample produces weak conclusions.
+- **No campaign creation:** it measures activity and doesn't replace ad tools.
+overall: HockeyStack fits companies with several channels and a long sales process. If you close only a few deals a year, begin with structured customer interviews and CRM notes.
 :::
 
-## Who should take what?
+## Recommended setups by company stage
 
-**You've never run a B2B ad.** LinkedIn or Microsoft directly, one offer with a price in it, and a booking link. Punchy Mango or Jumon if you want help with the setup. That's nearly free apart from the ads.
+- **First B2B campaign:** use one direct offer on LinkedIn or search, a short qualification form and a booking link. Jumon or Punchy Mango can help with the setup.
+- **Many leads but few conversations:** review the offer and form before you increase the budget. A price request or assessment usually shows more intent than a general download.
+- **Defined list of target accounts:** combine Apollo or your CRM data with Primer or LinkedIn. Add Influ2 when opportunities are open.
+- **Large inbound sales team:** use Chili Piper for faster routing and measure the show rate.
+- **Several channels and long sales cycles:** compare Metadata for campaign optimization with HockeyStack for measurement.
 
-**You get lots of leads that go nowhere.** Don't buy anything for the top. Change the offer first, and add a question to the form. Then Leadfeeder, to see who's looking without saying so.
+Read our guide to [running B2B lead generation ads with AI](/blog/how-to-run-b2b-lead-generation-ads-with-ai) for the campaign steps.
 
-**You know exactly which 300 companies you want.** Apollo for the names, Primer for the match, Influ2 once deals are open.
+## How to choose
 
-**You've got ten salespeople or more.** Chili Piper. Then Metadata or Demandbase, depending on whether marketing or sales is louder.
+Calculate where most potential customers are lost. If suitable people never see the ads, improve targeting. If they click but don't respond, change the landing page and offer. If they submit a form but never speak to sales, improve qualification and response time.
 
-**Your CFO has asked twice.** HockeyStack.
+Buy one tool for the weakest stage and agree on a measure before the test. Useful examples are cost per qualified lead, booked meetings, attendance rate and cost per sales opportunity. Avoid adding attribution software until your CRM stages are complete, since incomplete data also produces incomplete reports.
 
-When you're ready to build, the steps are in [how to run B2B lead generation ads with AI](/blog/how-to-run-b2b-lead-generation-ads-with-ai).
+## FAQ
 
-What I expect is that forms will matter less. People ask an AI for "three suppliers of phone booths with prices" now, and it reads your site without filling in a thing. So put the price range on your page, even if your competitor doesn't. The leads that come after that will have done half of the committee's work already.
+### What is the best platform for B2B lead generation ads?
 
-And if one of them is called asdf, give him my regards. I think he's in everyone's CRM by now.
+LinkedIn is the strongest choice for targeting roles and companies. Google and Microsoft are better when buyers already search for a solution. Many B2B companies use one platform for reach and one for active demand.
+
+### How can AI improve B2B lead generation?
+
+AI can suggest audiences, create ad variations, qualify responses and find patterns across campaign data. A person should still define the target customer and confirm that leads turn into valid opportunities.
+
+### What is a good cost per lead in B2B?
+
+There's no useful universal value. Compare the lead cost with the qualification rate, close rate and expected contract value. A $300 lead can be inexpensive if it regularly becomes a high-value customer.
+
+### Are LinkedIn Lead Gen Forms better than landing pages?
+
+They're easier to submit because LinkedIn can prefill contact details. A landing page provides more information and may qualify visitors better. Test both with the same offer and compare sales conversations, not only submissions.
+
+### How quickly should sales contact a B2B lead?
+
+Contact a direct price or demo request as soon as possible on the same business day. If that isn't realistic, show a calendar after the form so the person can choose a time immediately.

@@ -3,258 +3,318 @@ title: 13 best Quartile alternatives in 2027
 keyword: quartile alternatives
 kind: Alternatives
 live: 2027-02-24T11:25:00Z
-desc: Quartile sells you software and a team in one contract. 13 Quartile alternatives, sorted by which part of that you want to replace, people or machine.
+desc: Compare 13 Quartile alternatives for Amazon, Walmart and Google ads: managed services, self-service software and data tools, with prices and contract tips.
 ---
-Some companies send you a password. Quartile sends you a person.
+Quartile combines advertising software for marketplaces with a dedicated team that manages the account. For a brand that sells on Amazon and Walmart and doesn't employ its own specialists, that saves several hires.
 
-That's rare, and I like it. You sign up for an ad platform, and it turns out that there are people in it. They look at your account, make plans, and nudge you when something's off, while the software underneath changes your bids every hour. For a brand that sells on Amazon and doesn't want to hire three specialists, it's a really comfortable package.
+It's sold as one package, though. Some brands want the software without the service. Others have hired their own media buyers, want published prices, or have a problem with listings and stock that better bids can't solve.
 
-But a package is a package. You can't buy half of it. And if you're reading this, you probably know which half you're unhappy with. Maybe the people are great and you'd like to see more of the machine. Or the machine's fine, and you've got your own people now.
+This guide compares 13 Quartile alternatives, grouped by the part of the service they replace. It draws on the companies' product pages, price pages and contract terms as they stood in December 2026.
 
-So this list isn't "13 tools like Quartile". It's four piles, depending on what you're trying to replace. I've read product pages, price pages and one very long contract for it. I haven't been a customer of any of these, and I won't pretend that I've met anybody's account manager.
+## What is Quartile?
 
-Let's unpack the box.
+Quartile is a retail media platform with a managed service. The company says it has more than 5,300 customers in over 32 countries and manages over $2 billion in retail ad spend a year. Its offer has four parts:
 
-## What's in the Quartile box
+- **Automation:** the software adjusts bids, placements and budgets, with changes to bids and placements by the hour on marketplaces.
+- **Dedicated support:** every customer gets a team that plans strategy and reviews the account.
+- **Channel coverage:** Amazon Ads and Amazon DSP, Walmart, Instacart, Criteo's retail network, Google, Microsoft, Meta and ads in ChatGPT.
+- **Additional services:** Amazon SEO, listing optimization and promotions.
 
-- **The software.** Bids that react to live data, and placements adjusted by the hour.
-- **The people.** Every customer gets a dedicated team, says [their homepage](https://www.quartile.com/).
-- **The channels.** Amazon's ads and DSP, Walmart, Instacart, shops in Criteo's network, Google, Microsoft, Meta, and ads in ChatGPT.
-- **The extras.** Lately they also do Amazon SEO and listings, promotions, and sending people from Google to your Amazon page.
+Its marketplace structure can use one keyword, one product and one match type per campaign, or keep the structure you already have.
 
-It's been around since 2018 and says it works with more than 5,300 brands. The Google part came from [buying a company called Sidecar](https://www.quartile.com/about-us) in 2021. So if you came here because you used to be a Sidecar customer, hello, you've come to the right place.
+### Quartile pricing and contract terms
 
-## Read this part before you sign (or leave)
+Quartile doesn't publish prices, so you need a quote. Its [terms and conditions](https://www.quartile.com/legal/terms-and-conditions) are public, however. The version available in December 2026 contained these points:
 
-There are no prices on the site. But the [terms](https://www.quartile.com/legal/terms-and-conditions) are public, and I think everybody should know three things from them. They're the version I read at the end of December 2026, and your own order form can say something different.
+- The standard contract runs for one year and renews for another year.
+- Notice of non-renewal is due in writing 60 days before the end of the term.
+- A 60-day evaluation period applies at the start. To leave during it, you use the termination function in your account, and the contract then ends 30 days later.
 
-1. **The contract runs for a year** and renews by itself for another one.
-2. **If you don't want to renew, you have to say so in writing 60 days before.**
-3. **There's a 60-day evaluation period at the start.** To leave in that time you click a termination button inside your account. An email doesn't count. Then it ends 30 days later.
+Your own order form may contain different conditions, and it takes priority in practice. Check it before you act on these dates.
 
-I don't find any of that shocking. Plenty of companies do it, and few of them give you a way out in the first two months. But it does mean that the date matters. Look yours up today, put it in your calendar, and *then* go shopping.
+## Why brands look for an alternative
 
-My example for the rest is Puddle Dog, a pretend company that makes raincoats for dogs. Fourteen sizes, from dachshund to Great Dane. It spends $25,000 a month: most on Amazon, some on Walmart, a bit on Google.
+- **No separate software plan:** a team with its own specialists may pay for service it doesn't use.
+- **No public price:** it's hard to judge the cost before a sales call.
+- **Annual commitment:** a one-year term is a long decision for a brand with changing budgets.
+- **Different priorities:** automated product pricing, wider retailer coverage or better listing control may matter more than bids.
+- **Google in one package with marketplaces:** some companies prefer a search specialist for that part.
 
-## The 13 best Quartile alternatives
+Quartile remains a sound choice if you sell on several marketplaces, have no media buyer and are satisfied with your account team. In that case, ask for a performance review before you compare vendors.
+
+## What to compare
+
+- **Who does the work:** establish whether a specialist, your team or the software makes each decision.
+- **Fee model:** flat fees, percentages of ad spend and prices based on sales behave differently as you grow.
+- **Marketplaces and ad types:** confirm Walmart, Instacart and Amazon DSP individually.
+- **Link to stock and price:** ads for products that are nearly sold out waste money, whatever the bid.
+- **Exit terms:** ask who keeps the campaign structure and the historical data.
+
+## 13 best Quartile alternatives in 2027
 
 ::: names
 :::
 
-### You want to keep the people
+| Tool | Best for | Starting price | Who runs the ads |
+|---|---|---|---|
+| AiHello | Amazon specialist plus software | $199 a month per marketplace plus 2% of spend | You or an AiHello expert |
+| SellerMetrics | Full Amazon account management | Custom | Agency |
+| WebFX | Google, social and Amazon together | From $750 a month for PPC | Agency |
+| Trellis | Ads and prices under your own rules | Custom, based on sales | Your team with automation |
+| Feedvisor | Competitive pricing on Amazon | Custom | Your team with automation |
+| Perpetua | Goal-based campaigns | $695 a month | Your team with automation |
+| Pacvue | More than 100 retailers | Custom | Your team |
+| BrightBid | Google with optional specialists | Custom, 14-day trial | You or BrightBid |
+| Optmyzr | An in-house Google Ads manager | Based on ad spend | Your team |
+| groas | Pay-as-you-go search and ChatGPT ads | $10 for 100 credits | AI agent, or a managed team |
+| AMALYTIX | Listing and stock monitoring | Custom, 14-day trial | Doesn't run ads |
+| DataDoe | Amazon data in an AI assistant | $97 a month | Your team through AI |
+| Punchy Mango | Small campaigns outside marketplaces | Free, then $29 a month | You approve each change |
+
+## Managed services
+
+These companies provide people as well as software, so they're the closest match to Quartile's model.
 
 ::: tool aihello
-best: Amazon brands who want a specialist *and* the software
-how: Asking for the name of the person before I ask for the price
-AiHello calls it "Done For You". You work one on one with an Amazon specialist who sets up the automation for your account, and you talk every two weeks about what happened. That's close to how Quartile describes itself, only smaller and more focused on Amazon.
-You can also have it without the human. Auto-pilot is $199 a month for each marketplace plus 2% of ad spend. For Puddle Dog's Amazon ads, let's say $18,000, that's $559. The version with an expert has no public price.
-+ Same idea as Quartile, with a price on the small version
-+ A call every two weeks is part of the plan
-+ Can handle repricing too, for $10 a month per product
-- Amazon first, so Google and Meta need another home
-- You'll have to ask what the expert version costs
-overall: Overall, the closest match if Amazon is most of your business.
+best: Amazon brands that want a specialist and automation from one company
+AiHello automates Amazon advertising and offers a "Done For You" service with an Amazon Ads specialist. The specialist designs and adjusts the automation for your account. Repricing, budgeting and inventory rules are available next to the advertising features.
+The managed version resembles Quartile's setup but concentrates on Amazon. A call every two weeks reviews results and the next steps. You can also use the software alone. Auto-pilot costs $199 a month for each marketplace plus 2% of ad spend, so a brand spending $18,000 a month in one marketplace would pay $559. That published formula gives you a useful figure for negotiations. The expert-managed version requires a quote.
+* **Auto-pilot:** adjusts Amazon PPC campaigns for each connected marketplace.
+* **Repricing:** tests product prices within a minimum and maximum you set.
+* **Inventory rules:** connect stock levels with advertising decisions.
++ **Software or service:** you can start with one and change later.
++ **Published entry price:** the cost of Auto-pilot is easy to calculate.
++ **Regular reviews:** a fixed call every two weeks is part of the managed service.
+- **Focused on Amazon:** Google and Meta campaigns need another provider.
+- **Fees grow with spend:** the 2% applies in addition to the base price.
+- **Charges per product:** repricing and budgeting cost $10 a month each for every SKU.
+overall: AiHello is the closest replacement for brands that sell mainly on Amazon. Multichannel retailers will miss Quartile's wider coverage.
 :::
 
 ::: tool sellermetrics
-best: Handing over the whole Amazon shop
-how: A free consultation, with three awkward questions prepared
-SellerMetrics is an agency that also has its own bidding software. It was started by sellers, and it does ads, DSP, listings, stock and account trouble, for Amazon and Walmart. It'll run Google and Meta ads to your Amazon page as well.
-With Quartile, the software comes first and the team is around it. Here I'd say it's the other way round. For Puddle Dog that could be nice, because somebody has to deal with "wrong size, dog is offended" returns too.
-There's no price online. I couldn't find how long you're tied in either, so ask that.
-+ Does the shop, not only the ads
-+ Both Amazon and Walmart
-+ The first talk is free
-- No public prices
-- An agency is as good as the person you get
-overall: Overall, for people who'd like to stop logging in to Seller Central.
+best: Outsourcing advertising, listings and account management together
+SellerMetrics is an agency for Amazon and Walmart sellers. It was founded by sellers and uses its own bid optimization software. Services include Amazon PPC and DSP, SEO, listing work, inventory management, product launches and Vendor Central management.
+Quartile starts with advertising and adds services around it. SellerMetrics covers the operational side of the store as well, which helps when poor ad results come from weak listings or stock gaps. It can also run Google and Meta ads that send shoppers to Amazon. The engagement begins with a free consultation. Ask which services are included, who will manage your account and how long the contract lasts, because the website doesn't answer those questions.
+* **PPC management:** covers account structure, search terms and bids.
+* **Product launches:** combine listing work, reviews and ranking campaigns.
+* **External traffic:** brings visitors to Amazon from Google and Meta.
++ **Broad scope:** one agency can fix the ad and the product page.
++ **Two marketplaces:** Amazon and Walmart are both supported.
++ **Own technology:** bids don't depend on manual work alone.
+- **No published prices:** a comparison requires a quote.
+- **Dependence on the assigned team:** quality can vary between account managers.
+overall: SellerMetrics suits sellers who want to hand over most of the work on Amazon. Teams that only need better bidding should choose software.
 :::
 
 ::: tool webfx
-best: Google, Meta and Amazon ads with one agency
-how: Taking their printed prices to every other sales call
-WebFX is a big, classic American agency. It covers search, social, Amazon and even ads in ChatGPT, so on channels it can keep up with Quartile.
-What it hasn't got is one marketplace machine behind everything that changes bids by the hour. What it *has* got is numbers on the website. Management starts at $750 a month, and their page says fees are typically 10% to 20% of ad spend. So for $25,000, you'd be somewhere around $2,500 to $5,000.
-Even if you never call them, that's a useful figure to hold next to Quartile's quote.
-+ You know the price range before you talk to anyone
-+ Nearly every channel
-+ Lots of specialists
-- Not a marketplace company at heart
-- You're one of many clients
-overall: Overall, good if Amazon is only one of your worries.
+best: Companies for which Amazon is one channel among several
+WebFX is a US digital marketing agency with services for search, social media, SEO, web design and conversion optimization. Its PPC service covers Google, Microsoft, Facebook, LinkedIn, Amazon and ChatGPT ads.
+It matches Quartile on search and social channels, but it isn't a marketplace platform. Hourly bid automation across retailers isn't the focus. Its advantage is price transparency. PPC services start at $750 a month, and the agency's own guide puts typical management fees at 10% to 20% of ad spend. For an example budget of $25,000 a month, that range equals $2,500 to $5,000. You can use this as a reference when you evaluate a quote from Quartile.
+* **Cross-channel management:** one agency plans search, social and marketplace ads.
+* **Landing page testing:** offered separately for $1,800 a month.
+* **Revenue reporting:** connects campaigns with leads and sales.
++ **Clear price indications:** you can estimate fees before the first call.
++ **Related services:** SEO and website work come from the same company.
++ **Useful outside retail:** lead generation campaigns are covered as well.
+- **Less marketplace depth:** retail media isn't its main specialization.
+- **Costly for small accounts:** the minimum fee is high for a budget under $5,000.
+overall: WebFX is worth a quote if Google and social ads matter as much as Amazon. Marketplace-first brands should compare AiHello or SellerMetrics.
 :::
 
-### You have the people, you want a better machine
+## Marketplace software for in-house teams
+
+Choose from this group if you have somebody who will manage the strategy and work with the software every week.
 
 ::: tool trellis
-best: Teams that want to set the rules themselves
-how: Limits on price and bids for the small sizes, and a look at the log each Friday
-At Quartile, somebody asks you what you want and goes and does it. At Trellis, *you* write down how you want it done, and the software keeps doing it.
-It runs ads and prices on Amazon and Walmart around the clock, inside limits you've set. Then there's a second part, Qore, that turns your weekly routines into workflows. It suggests a change with the reason, you approve, and later you can let it go on its own.
-Prices for dog raincoats go up when it rains. Somebody should automate that, and with Trellis it could be you.
-+ Ads and product prices in one system
-+ Every change has a reason next to it
-+ Your own rules, not somebody's best practice
-- You need a person with time for it
-- Price only on request, based on your sales
-overall: Overall, for brands that have outgrown being looked after.
+best: Automating Amazon and Walmart ads and prices by your own rules
+Trellis manages advertising, product pricing and retail health for brands and agencies on Amazon and Walmart. It also connects data from Shopify, TikTok and Google. The automation is called Qinetix, and a workflow product named Qore handles recurring tasks.
+With Quartile, you discuss a goal with an account team. In Trellis, your team sets goals, rules and limits directly, and the software changes bids, keywords, budgets and prices within them. Qore can check for problems such as ads running on a product that's out of stock. It covers Sponsored Products, Sponsored Brands, display and Amazon DSP. The price is a fixed monthly amount based on marketplace sales, and you request it through a quote.
+* **Ad automation:** collects search terms and shifts bids toward those that convert.
+* **Dynamic pricing:** reacts to demand, competitors and stock for each SKU.
+* **Workflow system:** turns repeated checks and reports into scheduled jobs.
++ **Prices and ads connected:** both can be adjusted for the same margin target.
++ **Control stays with you:** limits are set by your team.
++ **No percentage of ad spend:** the fee is fixed for a given sales volume.
+- **Needs an owner:** someone has to define and review the rules.
+- **Quote required:** there's no public price list.
+overall: Trellis fits brands that have outgrown a managed service and want to define the logic themselves. Without an experienced marketplace manager, choose AiHello's expert service.
 :::
 
 ::: tool feedvisor
-best: Bigger Amazon brands who fight over price all day
-how: Watching what it does on ten products before it gets the other 200
-Feedvisor's platform is called Agentis now, and it looks at ads, prices and competitors as one thing. If a rival runs out of stock, it can bid higher for the top spot. If your stock is low, it stops the ads. If somebody ends a sale, it can raise your price by two dollars.
-Quartile will also move your bids quickly. The price part is the difference, and on Amazon that's sometimes the more important half.
-It's demo only, and the site is written for brands with a real team.
-+ Bids, prices and rivals in one brain
-+ Reacts to what others do
-+ Mentions Walmart as well as Amazon
-- Nothing to try without a call
-- Automatic prices need a brave boss
-overall: Overall, worth a demo if you lose sales on price and not on ads.
+best: Larger Amazon brands that compete strongly on price
+Feedvisor offers Agentis, a platform for brands on Amazon that combines advertising, dynamic pricing and market intelligence. It tracks competitors by price, promotions, rank, reviews, estimated sales, ad position and Buy Box share.
+Its strength compared with Quartile is the direct link between competitor activity and action. The website shows examples such as raising a top-of-search bid when a rival is out of stock, pausing ads for items with low inventory and raising a price after a competitor's promotion ends. Set clear price limits before you allow such changes. You can only evaluate it through a live demo, which the company tailors to your category and products.
+* **Sponsored ads optimization:** responds to demand, competitors and inventory.
+* **ProductSphere:** identifies relevant competitors for each product.
+* **Keyword discovery:** looks for search terms that add new sales.
++ **Combined view of profit:** ad cost and selling price are optimized together.
++ **Detailed competitor data:** goes beyond ad position.
++ **DSP and Amazon Marketing Cloud signals:** included in the analysis.
+- **Demo only:** there's no trial or self-service plan.
+- **Primarily Amazon:** Walmart is mentioned, but it isn't the main focus.
+overall: Feedvisor deserves a demo if competitors' prices decide whether you win the sale. It's less relevant for brands with fixed retail prices.
 :::
 
 ::: tool perpetua
-best: Goals instead of meetings
-how: One goal for "protect our name", another for "win new dogs"
-With Perpetua, you type in what you'd tell your Quartile person: grow this, protect that, stay under 20% ACOS. It creates and runs the campaigns for it.
-You'll know what you're getting into, more or less. It's $695 a month up to $10,000 in ad spend, then a percentage on top that they don't publish. From that second level on, you also get people from their client team, check-ins after three and six months, and reviews if you ask.
-So there's some human in it. Just less than at Quartile.
-+ Easy to understand on day one
-+ Amazon, Walmart and other marketplaces
-+ A starting price in public
-- That unnamed percentage
-- I didn't see Google or Meta on its pages
-overall: Overall, Quartile for people who don't need the calls. (There's more on it in [the best Perpetua alternatives](/blog/best-perpetua-alternatives).)
+best: Brands that want to set goals and avoid campaign setup
+Perpetua automates retail media campaigns on Amazon, Walmart and other marketplaces from goals you define. You enter a goal such as growth, profitability or brand defense, together with a target ACoS and daily budget. The system then creates and optimizes the campaigns.
+It replaces much of Quartile's daily work without the same level of personal service. Essentials costs $695 a month for up to $10,000 in monthly ad spend and includes chat support. Above that, the Growth plan adds an unpublished percentage of ad spend. It also adds hourly optimization, access to a client success team, check-ins after three and six weeks and business reviews on request. Our comparison of [Perpetua alternatives](/blog/best-perpetua-alternatives) covers its limits in more detail.
+* **Goal-based setup:** creates branded, unbranded and competitor campaigns.
+* **Keyword harvesting:** moves successful search terms into targeted campaigns.
+* **Share of voice reports:** show paid and organic positions by the hour on Growth.
++ **Known starting price:** you can plan before a sales conversation.
++ **Quick start:** less structure needs to be built manually.
++ **Service grows with the plan:** a dedicated team is part of Premium.
+- **Unclear cost above $10,000:** request the percentage in writing.
+- **Marketplaces only:** its plans don't list Google or Meta campaigns.
+overall: Perpetua is a good option for brands that want Quartile's automation with fewer meetings. It's too expensive for very small Amazon budgets.
 :::
 
 ::: tool pacvue
-best: Brands in many shops with their own media team
-how: Only if somebody on the team would use it every day
-Pacvue goes wider than Quartile, with over 100 retailers, and deeper into the business side. It shows your sales and market share, and it can chase money that Amazon wrongly kept. ChatGPT ads are in there too.
-But it's a cockpit. Quartile brings the pilot, Pacvue expects that you've got one. A team of four at a mid-size brand will enjoy it. Puddle Dog has one person for marketing, and her name is Joanne, and she's busy.
-+ Hardly a shop it doesn't cover
-+ Gets lost money back
-+ Works with your own AI apps
-- You steer it yourself
-- No prices, and sold to large brands
-overall: Overall, a step up in size, not a swap.
+best: Established brands selling through many retailers
+Pacvue is enterprise software for retail media and commerce operations. It covers advertising on more than 100 retailers, along with sales analysis, market share data and recovery of lost revenue. Pacvue Agent and Pacvue Prism add AI for reports, analysis and actions.
+It extends further than Quartile into planning and commercial operations. A media team can compare retailers, move budgets and apply shared rules. The recovery module identifies amounts lost through operational problems and automates claims. In return, your team has to operate the platform. Quartile includes the people who make decisions, while Pacvue is designed for companies that already employ them. Prices are available after a demo.
+* **Cross-retailer planning:** compares budgets and performance in one place.
+* **Revenue recovery:** finds and claims money lost through inefficiencies.
+* **Amazon Marketing Cloud tools:** help build queries, audiences and reports.
++ **Very wide retailer coverage:** suited to brands beyond Amazon and Walmart.
++ **Advertising and commerce data:** campaign results can be read next to sales.
++ **Governed automation:** teams can standardize rules across accounts.
+- **Demands more staff time:** it isn't a full replacement for an account team.
+- **Enterprise sales process:** there's no public price or self-service entry.
+overall: Pacvue is the logical step for a larger brand with an in-house retail media team. A smaller company that wants less work shouldn't choose it.
 :::
 
-### You want to split off the Google part
+## Alternatives for the Google part
 
-You don't have to replace everything with one thing. If Quartile's marketplace side works for you and the Google side doesn't (or the reverse), move just that.
+You can keep a marketplace provider and move only search campaigns. These products cover that half of the job.
 
 ::: tool brightbid
-best: Google Search with a human nearby
-how: Giving it only the search campaigns, as a trial
-BrightBid does for search what Quartile does for marketplaces. There's software, there are specialists, and you can take either or both. It checks your account daily and has a smart trick for your brand name: when nobody's bidding against you, it stops paying for it.
-You can try the software for two weeks. That's a much smaller promise than a year.
-+ Software, people, or a mix
-+ Two weeks for free
-+ Watches what rivals do on your name
-- Nothing for Amazon
-- You need to ask for a quote
-overall: Overall, a good second half if Amazon stays where it is.
+best: Google Ads software with the option of specialist support
+BrightBid is a company based in Sweden and Norway that combines an advertising platform with an agency. It focuses on Google Search, Shopping and Performance Max and also works with Meta, Microsoft and TikTok.
+You can use the software yourself, have specialists manage the campaigns, or combine both. That flexibility separates it from Quartile's fixed package. The self-service version checks the account daily, suggests keywords, distributes budgets and reports anomalies. An optional function reduces spending on your own brand name when no competitor is bidding on it. The 14-day trial lets you evaluate the platform before you discuss a contract.
+* **Brighty:** an AI assistant that explains changes and proposes improvements.
+* **Keyword Autopilot:** adjusts keywords automatically.
+* **Infringement Detector:** reports unauthorized use of your brand name as an add-on.
++ **Flexible service level:** specialists are optional.
++ **Trial available:** Quartile doesn't offer a self-service test.
++ **Brand search savings:** addresses a common source of unnecessary spend.
+- **No Amazon Ads:** marketplace campaigns need a separate solution.
+- **No price list:** you need to book a call.
+overall: BrightBid is a good second provider if your marketplace setup works and Google doesn't. It can't replace Quartile completely.
 :::
 
 ::: tool optmyzr
-best: Having your own PPC person do it
-how: Letting Joanne's new colleague run Google and Microsoft with a set of rules
-If you've hired somebody for Google Ads, give them a good workshop. Optmyzr has reports, audits, budget tools and a rule builder for things like "if a product costs $80 and sells nothing, tell me". It works with Google and Microsoft, Shopping ads and Performance Max included, and it does Amazon and Meta too, with fewer tools.
-No account manager and no strategy call. The price goes by ad spend, and there's a 14-day trial.
-+ Built for people who know the job
-+ Rules in your own words, nearly
-+ No year-long marriage to begin with
-- Useless without somebody to use it
-- Amazon isn't its strongest side
-overall: Overall, for the day you bring Google in-house.
+best: Bringing Google and Microsoft Ads in-house
+Optmyzr is a PPC management platform for agencies and marketing teams. It's strongest for Google and Microsoft and also supports Amazon, Meta, LinkedIn and Yahoo Japan. The product includes audits, reports, alerts, bid tools and an AI assistant called Sidekick.
+It assumes that you have a person who knows paid search. That person can build rules for repeated work, for example to flag products with $80 in cost and no sales. Changes can be reviewed before they're applied. Optmyzr's MCP connection also lets you investigate performance or build campaigns from Claude and ChatGPT. The price depends on monthly ad spend and starts at $209 a month with yearly billing.
+* **Rule Engine:** automates conditions and actions across accounts.
+* **Performance Max and Shopping tools:** analyze products, feeds and placements.
+* **Budget monitoring:** sends alerts when spend or results deviate.
++ **Transparent control:** your specialist decides which logic applies.
++ **Detailed search features:** more depth than a general retail platform.
++ **Trial without a card:** 14 days to test it on real accounts.
+- **No management service:** you still need an experienced operator.
+- **Amazon is secondary:** marketplace brands will find fewer tools there.
+overall: Optmyzr is a strong choice once you've hired a Google Ads manager. It adds little value for a team without PPC knowledge.
 :::
 
 ::: tool groas
-best: Google and ChatGPT ads without a contract
-how: $10 of credit, one campaign, a cost limit, and patience
-Quartile is proud of its results with ads in ChatGPT. If that's the bit you'd miss, groas is one of the few small tools that does it as well, along with Google, Bing and Meta. You use it from Claude or ChatGPT and pay per job.
-There's an autopilot that works around the clock inside your limits. And if you miss having people, they've got a managed service too, from $3,000 a month.
-+ ChatGPT ads for a small budget
-+ No subscription
-+ You can switch autonomy on for one campaign
-- No Amazon, no Walmart
-- Hard to predict the monthly bill
-overall: Overall, a cheap experiment for the new channels.
+best: Testing search and ChatGPT ads without a subscription
+groas gives an AI assistant such as Claude or ChatGPT the ability to run ads and SEO tasks. The supported ad channels are Google, Bing, Meta, Snapchat, LinkedIn and ChatGPT. A managed service with a senior team is available from $3,000 a month.
+ChatGPT ads are one of Quartile's newer channels, and groas offers a smaller way to try them. You buy credits, with $10 for 100, and pay for individual jobs. The price appears before work begins. You can approve tasks yourself or switch on autonomous mode with rules such as a maximum cost per lead. For marketplace products, keep in mind that Amazon and Walmart ads aren't part of the platform.
+* **Search term cleanup:** finds and blocks queries without sales.
+* **Autonomous mode:** adjusts bids, budgets and keywords within your rules.
+* **Competitor research:** collects ads, landing pages and offers.
++ **No monthly fee:** you can stop at any time without losing a subscription.
++ **Reversible changes:** supported edits are logged and can be undone.
++ **No limits on seats or accounts:** the whole team can use it.
+- **Doesn't cover marketplaces:** it only replaces Quartile's search and social work.
+- **Variable cost:** a busy month is difficult to budget.
+overall: groas is useful for a controlled test in Google or ChatGPT ads. Use it next to a marketplace tool and not as the only replacement.
 :::
 
-### You want the shop fixed, not the bids
+## Listings, stock and data
+
+These products help you find out whether advertising is really the problem.
 
 ::: tool amalytix
-best: Knowing that something broke before a customer does
-how: Alerts for the ten best sellers, straight to Slack
-Quartile's newer services are about listings and Amazon SEO, and there's a reason for that. A great bid on a broken page is wasted.
-AMALYTIX checks your Amazon products every day. If a bullet point disappears, a title gets overwritten, the stock's running out or someone else has the Buy Box, you get a message. On the bigger plan, it can put your saved text back by itself. An AI agent suggests improvements, and you approve them.
-It isn't an ad tool, even if it does read your ad data. I'd put it next to one.
-+ Notices what people forget to check
-+ Can repair listings automatically
-+ 14 days free, no card
-- Won't manage your bids
-- I didn't find prices on the pages I read
-overall: Overall, the cheap insurance under whatever ad tool you choose.
+best: Detecting listing, Buy Box and stock problems early
+AMALYTIX monitors Amazon accounts for sellers, vendors and agencies. It compares product content with a saved version every day and checks the Buy Box, stock, search visibility and account health. Sales, catalog and ad data are combined in one platform.
+It addresses a gap that bid software can't close. If a bullet point disappears or a title is overwritten, conversion may fall even though the campaign hasn't changed. AMALYTIX sends an alert by email or Slack. On the Scale plan, a workflow can return your saved content to Amazon. The AI agent explains changes in revenue and prepares listing improvements, which you approve. Use it with an advertising tool, because it isn't a bid manager.
+* **Content monitoring:** detects altered titles, images and bullet points.
+* **Stock and Buy Box alerts:** show products that shouldn't receive more traffic.
+* **AI agent:** answers account questions and drafts corrections.
++ **Daily checks:** cover the whole catalog without manual work.
++ **Automatic repair:** workflows can restore content according to your rules.
++ **Seller and vendor support:** both account types are covered.
+- **Not an advertising platform:** campaigns still need separate management.
+- **No public price list:** the trial is free, but you need to ask about costs.
+overall: Add AMALYTIX if listings change often or ads run on unavailable products. It complements the other tools and doesn't compete with them.
 :::
 
 ::: tool datadoe
-best: Doing the analysis yourself, with Claude or ChatGPT
-how: "Which raincoats are advertised, and nearly sold out?"
-A lot of what a dedicated team does is answer questions. Why did Tuesday drop? Which size loses money? DataDoe puts your Amazon orders, fees, stock and ads into one database, and then you can ask those questions to the AI app you already use.
-It can also *do* things, like pausing a campaign or changing a price, once you've allowed that kind of action. It's $97 a month for one seat, with 14 days to try.
-That's not a team. It's more like a very fast intern who's read everything.
-+ Answers from your real numbers
-+ Seller and Vendor Central
-+ A fraction of a managed service
-- Nobody calls you when you *don't* ask
-- 2,000 AI tokens a month, so check what that means for you
-overall: Overall, great if you've got curiosity and one free morning a week.
+best: Analyzing an Amazon business with Claude or ChatGPT
+DataDoe stores Seller Central, Vendor Central and Amazon Ads data in one structured database. AI assistants and automation tools can then query orders, fees, stock, returns and campaigns. It provides access to more than 130 Amazon data tables.
+A Quartile team answers questions about profit and performance for you. With DataDoe, someone on your team asks them directly, such as which advertised products lost money after fees. The assistant can also update listings, prices and ads once you enable actions. The plan costs $97 a month with one seat, unlimited Amazon accounts and 2,000 AI tokens a month. New customers may receive more tokens at first, so plan with the regular amount.
+* **Profit analysis:** combines settlements, fees, ad cost and your unit costs.
+* **Write access:** sends approved types of changes to Amazon.
+* **Prepared skills:** guide the assistant through common reports.
++ **Low fixed price:** the number of Amazon accounts doesn't matter.
++ **Up to two years of history:** loaded with the first sync.
++ **Works with several assistants:** the data isn't tied to one AI company.
+- **You have to ask:** it doesn't replace proactive advice from a specialist.
+- **One seat included:** larger teams should clarify access first.
+overall: DataDoe is a practical choice for sellers who are comfortable analyzing data with AI. Brands that want someone else to run the ads need a managed service.
 :::
 
-### The small one for the edges
+## Small campaigns on other platforms
 
 ::: tool mango
-best: The little campaigns nobody at the agency has time for
-how: "Make a paused Pinterest campaign for the dachshund coat, $10 a day"
-Punchy Mango works from the chat you've already got open, so ChatGPT, Claude or Cursor (now Grok Build). It reaches ten ad platforms, spots waste and broken links, makes pictures and videos, and leaves every new campaign paused until you've said yes.
-Let me be very clear about Amazon, because that's why you're here. It can create new Sponsored Products campaigns with one bid and read the results. That's all. There's no hourly bidding, no DSP, no negative keywords, no Walmart, and no person. Next to Quartile that's a bicycle next to a bus.
-But buses don't stop everywhere. For Pinterest, Reddit or TikTok on $300 a month, a team would be too expensive and a bicycle is fine.
-+ Many platforms that Quartile doesn't do
-+ Flat price from $29 a month, with a free plan
-+ Makes the ads as well
-- Can't take over marketplace ads in any serious way
-- No logins for a team
-overall: Overall, something to have on the side, never instead.
+best: Small tests on channels that a managed provider doesn't cover
+With Punchy Mango, you manage ads from a chat in ChatGPT, Claude or Cursor (now Grok Build). The agent supports Amazon, Google, Meta, Microsoft, TikTok, LinkedIn, Pinterest, Snapchat, Reddit and Apple. It also creates images, videos and voiceovers.
+Its Amazon functions are basic compared with Quartile's. It reads results and creates new Sponsored Products campaigns with products, keywords or automatic targeting and a single bid. There's no DSP, hourly bidding or Walmart support. The better use is a small campaign outside the marketplaces, for example $10 a day on Pinterest or Reddit. You approve the setup, it's created paused, and a daily limit of $50 per ad account applies until you raise it.
+* **Campaign creation:** prepares paused campaigns from a written request.
+* **Ad production:** makes creatives and shows the cost beforehand.
+* **Account checks:** identify rejected ads, broken links and wasted spend.
++ **Channels beyond Quartile's list:** includes Pinterest, Snapchat, Reddit and Apple.
++ **Flat price:** paid plans start at $29 a month, regardless of ad spend.
++ **Approval for every change:** nothing runs without your decision.
+- **Not a marketplace solution:** larger Amazon accounts need dedicated software.
+- **No team logins:** colleagues can't have separate access.
+- **No negative keywords:** search campaigns need extra work elsewhere.
+overall: Punchy Mango can supplement a marketplace tool for low-budget tests. It isn't a direct Quartile replacement.
 :::
 
-## Which pile are you in?
+## Which Quartile alternative should you choose?
 
-- **"I liked our person."** AiHello for Amazon only, SellerMetrics for the whole shop, WebFX for everything outside of it.
-- **"I want to see what it's doing."** Trellis. The reason is written next to each change.
-- **"We never needed the calls."** Perpetua.
-- **"We've grown."** Pacvue, or Feedvisor if price is the battlefield.
-- **"Amazon's fine, Google isn't."** BrightBid with help, Optmyzr without.
-- **"I'm not sure the ads are the problem."** AMALYTIX and DataDoe, for a month, before you change anything else.
+- **You want to keep a dedicated person:** choose AiHello for Amazon, SellerMetrics for wider store operations or WebFX if Google and social lead your budget.
+- **You have an in-house marketplace manager:** compare Trellis for custom rules with Perpetua for faster setup.
+- **You compete on price:** request demos from Feedvisor and Trellis.
+- **You sell through many retailers:** Pacvue has the broadest coverage here.
+- **You only want to replace Google management:** choose BrightBid with optional service or Optmyzr for your own specialist.
+- **You don't know why sales fell:** use the trials of AMALYTIX and DataDoe before you change your ad provider.
 
-If I were Joanne, I'd do it backwards. First the calendar entry with the notice date. Then AMALYTIX or DataDoe for a few weeks to see what's really wrong. And only then a call with two of the others, with real questions.
+Check your notice date first, then schedule demos at least two months earlier. Ask each provider who will work on your account, how many other accounts that person manages and what remains in your Amazon account if you leave. Export your campaign and search term reports before the contract ends.
 
-## Three questions for the replacement
+## FAQ
 
-Take these to every demo. They work on Quartile, too, if you'd like to give them a chance first:
+### How much does Quartile cost?
 
-1. *Who exactly will look at our account, and how many others do they have?*
-2. *If we leave, who owns the campaigns, and what's left in our account?*
-3. *Show me a week when it went badly. What did you change?*
+Quartile doesn't publish its prices. The fee depends on your account and is part of a quote. For comparison, Perpetua starts at $695 a month, and AiHello's software costs $199 a month per marketplace plus 2% of ad spend.
 
-Good companies like the third one. The others change the subject.
+### Is there a cheaper alternative to Quartile?
 
-## Software with a pulse
+Software without a managed service usually costs less. AiHello's Auto-pilot and DataDoe have the lowest published prices for Amazon sellers on this list. Include the working hours of your own team, because Quartile's fee also covers people.
 
-Everybody's saying AI will make the people in these companies unnecessary. I'm not so sure. The hourly bids, yes, those are gone and nobody's crying. But when a competitor copies your raincoat and sells it for $9, you don't want a chart. You want somebody to say "okay, here's what we do."
+### Can I cancel Quartile early?
 
-What I do expect is that you'll be able to buy the two separately, more and more. A machine from one company, two hours of a smart person from another.
+The public terms describe a 60-day evaluation period at the start and a one-year contract after that. Your order form may differ. Ask Quartile to confirm the end date and notice procedure for your contract in writing.
 
-Give the dog a treat from me. And look up that date.
+### Which alternative supports both Amazon and Walmart?
+
+Trellis, Perpetua, Pacvue and SellerMetrics all work with both marketplaces. Feedvisor also mentions Walmart, although its platform is mainly presented for Amazon. Confirm the ad formats you need during the demo.
+
+### Should Amazon and Google Ads be managed by the same provider?
+
+One provider makes sense if Google campaigns send shoppers to your Amazon listings, because the results depend on each other. If Google leads to your own store, a search specialist may be the better choice. In both cases, compare performance with the same margin target.
