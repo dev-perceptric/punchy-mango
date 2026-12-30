@@ -18,16 +18,17 @@ const items = (lines, mark) => lines.map((l) => `<li>${inline(l.replace(mark, ''
 
 const toolCard = (id, n, lines) => {
   const t = TOOLS[id]; if (!t) throw new Error(`No tool called ${id} in tools.mjs`);
-  const said = (key) => lines.find((l) => l.startsWith(`${key}: `))?.slice(key.length + 2); const pros = lines.filter((l) => l.startsWith('+ ')); const cons = lines.filter((l) => l.startsWith('- '));
-  const text = lines.filter((l) => l && !/^([+-]|best:|how:|overall:) /.test(l));
+  const said = (key) => lines.find((l) => l.startsWith(`${key}: `))?.slice(key.length + 2); const pros = lines.filter((l) => l.startsWith('+ ')); const cons = lines.filter((l) => l.startsWith('- ')); const does = lines.filter((l) => l.startsWith('* '));
+  const text = lines.filter((l) => l && !/^([+*-]|best:|how:|overall:) /.test(l));
   const out = id === 'mango' ? '' : ' rel="nofollow noopener" target="_blank"'; const what = t.shot ?? `${t.name}’s homepage`;
-  if (!said('best') || !said('how') || !said('overall')) throw new Error(`${id} needs best, how and overall`);
+  if (!said('best') || !said('overall')) throw new Error(`${id} needs best and overall`);
+  const full = does.length > 0; // The fuller review: what it does, then pros and cons with a name each. Posts without it keep the older words.
   return `<section class="tool" id="${id}"><h3><img src="/blog/img/logos/${id}.webp" alt="" width="36" height="36" loading="lazy">${n}. ${esc(t.name)}</h3>
 <figure><a href="${t.url}"${out}><span class="bar" aria-hidden="true"><i></i><i></i><i></i><em>${t.site}</em></span><img src="/blog/img/shots/${id}.webp" width="1440" height="900" alt="${esc(what)}" loading="lazy" decoding="async"></a></figure>
-<ul class="facts"><li><b>Best for:</b> ${inline(said('best'))}</li><li><b>Pricing:</b> ${esc(t.start)}</li><li><b>How I’d use it:</b> ${inline(said('how'))}</li></ul>
-${text.map((p) => `<p>${inline(p)}</p>`).join('\n')}
-<div class="pc"><div><h4>What I like about ${esc(t.name)}</h4><ul class="pros">${items(pros, /^\+ /)}</ul></div><div><h4>Some cons with ${esc(t.name)}</h4><ul class="cons">${items(cons, /^- /)}</ul></div></div>
-<p>${inline(said('overall'))}</p>
+<ul class="facts"><li><b>Best for:</b> ${inline(said('best'))}</li><li><b>Pricing:</b> ${esc(t.start)}</li>${said('how') ? `<li><b>How I’d use it:</b> ${inline(said('how'))}</li>` : ''}</ul>
+${text.map((p) => `<p>${inline(p)}</p>`).join('\n')}${full ? `\n<h4>Key features of ${esc(t.name)}</h4><ul class="does">${items(does, /^\* /)}</ul>` : ''}
+<div class="pc"><div><h4>${full ? 'Pros' : `What I like about ${esc(t.name)}`}</h4><ul class="pros">${items(pros, /^\+ /)}</ul></div><div><h4>${full ? 'Cons' : `Some cons with ${esc(t.name)}`}</h4><ul class="cons">${items(cons, /^- /)}</ul></div></div>
+<p>${full ? '<b>Verdict:</b> ' : ''}${inline(said('overall'))}</p>
 <h4>${esc(t.name)} pricing</h4><ul class="price">${items(t.price, /^$/)}</ul>${t.plans ? `<p class="more">You can view the ${esc(t.name)} pricing details <a href="${t.plans}"${out}>here</a>.</p>` : ''}</section>`;
 };
 

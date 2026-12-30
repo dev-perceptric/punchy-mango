@@ -78,11 +78,11 @@ figure{margin-top:20px}figure a{display:block;overflow:hidden;border-radius:14px
 .pc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.pc>div{padding:18px 20px;border-radius:14px;background:#fff;box-shadow:var(--lift)}
 h4{font-size:16px;font-weight:600;color:var(--ink)}.pc h4{margin-bottom:10px}.tool>h4{margin-top:24px}
 .facts{margin-top:22px;padding:16px 20px;border-radius:14px;background:var(--off);display:grid;gap:6px;font-size:16.5px}.more{font-size:16px;margin-top:10px!important}
-.pros,.cons,.price{display:grid;gap:8px;font-size:16px;line-height:1.45}.price{margin-top:10px}
-.pros li,.cons li,.price li{position:relative;padding-left:26px}
+.pros,.cons,.price,.does{display:grid;gap:8px;font-size:16px;line-height:1.45}.does{margin-top:10px}.price{margin-top:10px}
+.pros li,.cons li,.price li,.does li{position:relative;padding-left:26px}
 .pros li::before{content:"";position:absolute;left:0;top:.2em;width:17px;height:17px;border-radius:5px;background:var(--mango) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 6 9 17l-5-5' fill='none' stroke='%23130f0c' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/11px no-repeat}
 .cons li::before{content:"";position:absolute;left:3px;top:.66em;width:11px;height:2px;background:#b9ab8b}
-.price li::before{content:"";position:absolute;left:4px;top:.55em;width:7px;height:7px;border-radius:2px;background:var(--mango)}
+.price li::before,.does li::before{content:"";position:absolute;left:4px;top:.55em;width:7px;height:7px;border-radius:2px;background:var(--mango)}
 
 .prompt{margin-top:24px;border-radius:14px;background:#fff;box-shadow:var(--lift);overflow:hidden}.prompt>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 10px 10px 18px;background:var(--off);font-size:15.5px}
 .prompt button{min-height:36px;padding:0 14px;border:1px solid #e2d6b4;border-radius:99px;background:#fff;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer;white-space:nowrap}
