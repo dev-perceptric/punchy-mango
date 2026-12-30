@@ -102,7 +102,7 @@ how: Starting a new product with a researched search campaign and an Amazon one 
 PaidSync is at its best when there's already something in the account to fix. Adspirer is at its best when there's nothing there yet.
 It does keyword research, builds the campaign and parks it as paused. Agents can look at things on a schedule and leave you recommendations. It also makes client dashboards with your logo on them.
 On volume, PaidSync wins easily. Its free plan has 100 tasks and Adspirer's has 15 calls. At $99 it's 1,000 against 600. Adspirer has a $49 plan in the middle, with 150 calls.
-You'd give up Microsoft, Reddit, Pinterest, Snapchat and X, so check your accounts first.
+You'd give up Reddit, Pinterest, Snapchat and X, so check your accounts first.
 + Good at building campaigns
 + Amazon Ads
 + A $49 plan exists

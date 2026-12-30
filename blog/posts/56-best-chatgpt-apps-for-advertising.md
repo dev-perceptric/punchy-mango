@@ -143,13 +143,13 @@ overall: Overall, best when several people argue about the same numbers.
 ::: tool adspirer
 best: Launching on many platforms, including Amazon and Walmart
 how: One product, a Google campaign and an Amazon campaign, both paused
-Adspirer covers a wide field. Google, Meta, LinkedIn, TikTok and Microsoft, sure. But also Amazon, Walmart and ChatGPT Ads. For a brand that sells on marketplaces, that's rare in one plugin.
+Adspirer covers a wide field. Google, Meta, LinkedIn and TikTok, sure. But also Amazon and ChatGPT Ads, plus Walmart as a beta. For a brand that sells on marketplaces, that's rare in one plugin.
 New campaigns are paused. It can look at what competitors run and send you reports on a schedule, too.
-Reports for Microsoft aren't ready yet, so you can build there and then not see how it went. A little odd. And each thing you do costs a task, with 15 free ones a month.
+Its docs mention Microsoft campaigns too, but the homepage counts six platforms and that isn't one of them. So ask first if you need it. And each thing you do costs a task, with 15 free ones a month.
 + Marketplaces and normal ad platforms together
 + Everything starts paused
 + Scheduled reports
-- No Microsoft reports yet
+- Microsoft isn't on its main list
 - 15 tasks are gone after one afternoon
 overall: Overall, my pick for brands on Amazon and Walmart.
 :::

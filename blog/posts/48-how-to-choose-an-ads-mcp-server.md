@@ -146,7 +146,7 @@ The thing to calculate is tasks. The free plan has 15 a month and Plus has 150. 
 + Simple to install
 + New campaigns wait, paused
 - You pay by the number of tasks
-- No Pinterest, Reddit or Microsoft
+- No Pinterest or Reddit
 overall: Overall, right if launching is your bottleneck. For daily questions, take one that doesn't count them.
 :::
 

@@ -199,7 +199,7 @@ how: Sending clients a daily brief without writing one
 Two things Opus Growth says it doesn't have are scheduled agents and scheduled reports. Adspirer has both. Agents run daily or weekly, and it can send performance briefs as PDFs.
 It's also one of the best at putting together a new Google campaign from research to ads. And it does Amazon.
 You pay for that in calls. $49 a month is unlimited with Opus Growth, and 150 calls with Adspirer. If you're chatty, that's brutal. There's a free plan, but it's 15 calls.
-No Microsoft, Reddit, Pinterest, Snapchat or Apple, and it's clear about not doing websites.
+No Reddit, Pinterest, Snapchat or Apple, and it's clear about not doing websites.
 + Scheduled agents and PDF briefs
 + Very good on Google Ads
 + Amazon
