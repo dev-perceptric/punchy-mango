@@ -3,293 +3,401 @@ title: How to make a radio ad with AI
 keyword: make a radio ad with ai
 kind: How to
 live: 2027-04-04T06:36:00Z
-desc: Write, voice and mix a 30-second radio ad with AI. A 75-word script, the music rights most people miss, what stations ask for, and 12 tools.
+desc: Learn how to make a radio ad with AI, from a 65-word script to voice, music, mixing and broadcast rights, with prompts and 12 useful tools.
 ---
-Your listener is doing 65 on the highway, with one hand on the wheel and the other in a bag of chips.
+You can produce a radio ad with AI in a few hours. You need a short script, a suitable voice, a simple mix and a file that meets the station's requirements. Software can help with every step.
 
-She can't click. She can't scroll back. She can't write anything down, and she's not looking at your logo, because there isn't one. You've got 30 seconds, and she'll remember one thing. *If* you're lucky.
+The most important work is still the message. Listeners can't see your logo or read a sentence twice, so a 30-second spot should communicate one benefit and one brand name clearly.
 
-I like radio ads for exactly that reason. All the tricks are gone. You can't hide a weak idea behind a nice video.
+This guide shows how to write, record, mix and check a radio ad. It also covers music rights, which are easy to overlook because many standard licenses exclude broadcasting. At the end, you'll find 12 tools for production and digital audio advertising. Prices and conditions come from provider websites and documentation, read in December 2026.
 
-And they've become easy to make. The script, the voice, a door that slams, some music, all of that used to mean a studio and somebody named Rick. Now you can do it at the kitchen table for a few dollars. The hard part's the same as in 1955, though: saying one thing so clearly that somebody with a mouth full of chips gets it.
+## What you need before you start
 
-So that's how I've built this. First the one thing, then a script you can count, then the voice and the mix, and then the paperwork. (There's a trap with AI music and radio. Please don't skip that bit.) At the end are 12 tools, including two real ways to get on the air for around $250.
+- **A booked or planned length:** 30 seconds is common, but stations may also sell 15 or 60 seconds.
+- **One main message:** for example, a fast service, a local location or a limited offer.
+- **A clear next step:** visit a store, enter a short web address or search for a name.
+- **Technical requirements:** file type, loudness, exact duration and delivery date.
+- **Proof for claims:** prices, guarantees and comparative statements must be correct.
+- **Usage rights:** voice, music and sound effects need to be licensed for the planned channel.
 
-By the way, everything here works for podcasts and Spotify as well.
+If you want to advertise on a radio station, contact it before production. Ask whether it creates ads for customers and whether this service is included. A station may also check the script for legal and editorial requirements.
 
-## First, talk to the station
+## Step 1: Choose one message
 
-Do this *before* you make anything. Call the station and ask three questions:
+List all possible benefits, then select the one that matters most to a new customer. Put the other points on your website.
 
-1. How long are the spots you sell? Usually it's 15, 30 or 60 seconds, and 30 means 30.0.
-2. What file do you need, and how loud?
-3. Do you make ads yourselves, and is it included?
+As an example, take a tire shop that offers winter tires, brake service, Saturday hours and tire changes without an appointment. "Change your tires without an appointment" is a clear radio message. A complete list of services would be hard to remember.
 
-That last one can save you this whole post. Some stations have people who write and record ads for their customers. Get their offer. Then make your own anyway, so you've got something to compare it with. If you're buying streaming ads, the rules are on the website, and I'll get to those.
+Write the message as one sentence:
 
-## The one thing
+> Drivers can come to Miller Tires without an appointment and usually leave within an hour.
 
-Our advertiser is **Gus**. He's got a tire shop on Route 9 called **Gus Has Tires**. I made him up, though I'd love to buy tires from him.
+This is only an example. In a real ad, the time has to match the shop's actual service.
 
-Gus wants to say that he's been there for 31 years, that he does brakes, that there's free coffee, that he's open on Saturdays, that it's across from the old cinema, and that winter tires are 15% off.
+Also decide how people should find the business. A distinctive name and a well-known street are easier to remember than a phone number. If you use a web address, read it aloud and ask someone to type it. Change it if the spelling isn't clear.
 
-Pick one, Gus.
+## Step 2: Write a script of 60 to 65 words
 
-I'd go with this: *you can come without an appointment, and you're out in an hour.* That's the thing people hate about tires. The rest can be true without being in the ad.
+At a normal speaking pace, 30 seconds hold around 75 words. Spotify recommends no more than 65, which is also a sensible limit for radio because it leaves time for pauses and sound.
 
-## Write 75 words, then remove ten
+Use this structure:
 
-People speak around two and a half words per second. So 30 seconds is about 75 words, and that's with someone talking a bit quickly. Spotify asks for no more than 65 in 30 seconds. I'd take the 65. You need air for the sounds.
+1. **0 to 5 seconds:** introduce the situation or problem.
+2. **5 to 20 seconds:** explain the main benefit.
+3. **20 to 27 seconds:** state the name and location or web address.
+4. **27 to 30 seconds:** repeat the name.
 
-A shape that works:
+Here's an example with about 50 words:
 
-- **0 to 5 seconds:** a place or a sound, so the ear wakes up
-- **5 to 20:** the one thing
-- **20 to 27:** the name, and how to find you
-- **27 to 30:** the name again
+> Need new tires but don't want to wait for an appointment? At Miller Tires, you can come in when it suits you. We'll check the size, change your tires and usually have you back on the road within an hour. Miller Tires, on Lake Street, across from the train station. Miller Tires.
 
-Here's Gus:
+The script names the company three times. That would be too much on a poster, but it helps in audio because listeners may miss the first mention.
 
-> *(Hold music. It goes on a little too long.)*
-> **Voice:** You're on hold with a tire shop.
-> *(Click. The music stops.)*
-> **Voice:** At Gus Has Tires, nobody's on hold, because nobody makes appointments. You drive in. We put on tires. You drive out. About an hour.
-> If you're wondering whether Gus has your size... look at the sign.
-> Gus Has Tires. Route 9, across from the old cinema.
-> Gus. Has. Tires.
-
-That's just under 60 words, and the name's in there two times plus once in slow motion. In a video you'd never do that. On the radio you must. Nobody can look it up later if they don't know who it was.
-
-Some rules for writing for ears:
-
-- **No phone numbers.** Nobody has ever remembered one. A place or a simple web address is better.
-- **Web address test.** Say it to a friend and have them type it. If they ask "with a K?", change it.
-- **Short sentences.** The listener can't re-read.
-- **No legal text that takes 12 seconds.** If your offer needs that much explaining, choose another offer.
-
-::: prompt Write a radio ad that works without eyes
+::: prompt Write three radio scripts
 Write three 30-second radio ads for [business].
-The one thing people should remember: [one sentence].
-How they find us: [place or web address].
 
-Rules: 65 words at most, and count them. Our name at least three times, and the last words are our name. Start with a sound or a place. No phone number. No "conveniently located", "for all your needs" or "don't miss out". Put sounds in brackets.
+Main message: [one sentence]
+Audience and region: [details]
+How people can find us: [location, web address or search term]
+Facts and conditions: [price, dates, limits]
 
-Then act as a driver who heard it once. Tell me what you remember. If it isn't our name and the one thing, rewrite it.
+Rules:
+- 65 words maximum. Show the word count.
+- Use short sentences and natural spoken language.
+- Mention the brand name at least twice and end with it.
+- Use no phone number and no unsupported claims.
+- Put sound instructions in brackets.
+- Use a different opening for each script.
+
+Mark every statement that I need to verify.
 :::
 
-## Cast a voice that isn't "radio voice"
+Read each version aloud with a timer. Word count alone isn't enough, because numbers, long names and pauses take additional time.
 
-You know the one. Deep, excited, sounds like he's selling a monster truck to a stadium.
+::: prompt Check a script from the listener's perspective
+Imagine you heard this radio ad once while driving: [script].
 
-AI voices do that perfectly, so everyone's going to use it. Gus should sound like a guy who's wiping his hands on a rag. When you look for a voice, type *how* the person is feeling: "dry, a bit tired, friendly, not selling anything".
+1. Which company was it for?
+2. What was the main benefit?
+3. What should the listener do next?
+4. Which words or sentences are difficult to understand without seeing them?
 
-Make it say the whole thing five times. Then listen for the name. AI voices sometimes run over exactly the word you care about most. Write "Gus. Has. Tires." with periods, and it'll slow down.
+Then suggest corrections. Don't add new facts and keep the script under 65 words.
+:::
 
-You could also record the real Gus on his phone, in his car with the engine off. (A parked car is a great little studio.) I'd try that first, honestly.
+## Step 3: Create or record the voice
 
-## Mix it for a car, not for headphones
+Describe the speaking style and not only the age or gender. "Calm, friendly and conversational, with a short pause before the company name" gives a voice tool more information than "professional male voice".
 
-You need three layers: the voice, one or two sounds, and maybe music.
+Proceed as follows:
 
-The voice wins. Always. Then test it like this: play it on your phone, in the kitchen, with the tap running. Did you get the name? Good. If you didn't, turn the music down. Then turn it down again.
+1. Paste the final script into the voice generator.
+2. Choose two or three voices and generate a short sample with your company name.
+3. Correct the pronunciation. Many tools support phonetic spelling, punctuation or a pronunciation dictionary.
+4. Generate the full script several times.
+5. Choose the version that is easiest to understand, even if another voice has more character.
+6. Export the voice as WAV if the plan supports it.
 
-Don't use sirens, honking or squealing brakes. People are driving. Nobody ever bought tires from the man who gave them a heart attack. And please no fake ringing phones, either.
+A recording by the owner can be equally suitable for a local business. Use a quiet room with carpet or curtains, keep the microphone close and record several takes. Then remove mistakes and noise in an audio editor.
 
-## The trap: your music license may not cover radio
+Never copy the voice of a presenter, celebrity or employee without written permission. A paid AI plan doesn't give you rights to another person's identity. Our comparison of [AI voice generators for ads](/blog/best-ai-voice-generators-for-ads) explains more options.
 
-This one surprised me, so I read it twice.
+## Step 4: Add sound effects and music
 
-The [terms for ElevenLabs' music](https://elevenlabs.io/music-terms) allow commercial use on its normal plans *except* for film, TV and radio, plus a few other things. For radio you'd need their enterprise deal. That's about the *songs*, and not about their voices.
+A radio spot doesn't automatically need music. A clean voice with one relevant sound can be easier to understand. For the tire shop, the short sound of a garage door or tool could establish the place.
 
-Epidemic Sound is similar. Its everyday plans cover ads on the internet, and radio shows up in the higher, by-quote part.
+If you use music, choose an instrumental track without a dominant melody during the text. Shorten it to the exact length and leave a clear ending. Avoid sirens, car horns and screeching brakes, because the audience may be driving.
 
-Some that do mention radio:
+See [how to add sound effects to ads with AI](/blog/how-to-add-sound-effects-to-ads-with-ai) for a more detailed workflow.
 
-- **SOUNDRAW** lists radio and TV among the things you may do on all plans, as long as the project's your own.
-- **AI Jingle Maker** names radio and ads on its site.
-- **Narakeet** says anyone who's bought minutes can use its voices on the radio without paying more.
+## Step 5: Check broadcast rights
 
-So read the page for the plan you're on, look for the word "radio" or "broadcast", and save a copy. If you can't find it, write to them. Or leave out the music. Gus's ad has hold music that stops, and that's enough.
+"Royalty-free" or "commercial use" doesn't always include radio. Before you complete the mix, look for the words "radio", "broadcast" and "advertising" in the license.
 
-Does an AI voice need a label? That depends on the country and on how real it's pretending to be. Ask the station. They've got their own rules and they've heard the question before. And never copy a real person's voice without a written yes. Not the local weatherman's, either.
+These examples show the differences:
 
-## The file you hand over
+- **ElevenLabs Music:** its [music terms](https://elevenlabs.io/music-terms) exclude film, TV and radio on the standard plans. A custom agreement is required. This rule concerns the music product and not all voice generation.
+- **SOUNDRAW:** its [license page](https://soundraw.io/license) lists radio, TV and client work for all plans. It also says to ask about video content you don't own, including ads. Agencies should therefore request confirmation for unusual cases.
+- **AI Jingle Maker:** the provider names radio and ads as permitted uses.
+- **Narakeet:** a paid account includes [commercial use](https://www.narakeet.com/docs/usage-rights-copyright/) without ongoing voice royalties and names radio and broadcasting as permitted uses. Material from the free account is only for personal and evaluation purposes.
 
-If you're buying on Spotify, [its page](https://ads.spotify.com/en-US/ad-specs/) wants this: up to 30 seconds, MP3, WAV or OGG, 44.1 kHz, stereo, with an average loudness of about -16 LUFS. You'll also need a square image of at least 600 x 600 pixels, since there *is* a screen.
+Save the license, invoice and creation date with the project. Ask the station if your country requires a report to a music rights organization or a disclosure for AI voices. The answers can differ by market.
 
-Broadcast stations have their own numbers. Your editor can export all of this, and if "LUFS" means nothing to you, that's normal. Send the station a WAV and ask if it's okay.
+## Step 6: Mix the ad
 
-## 12 tools for making a radio ad with AI
+Use separate tracks for voice, sound effects and music. This allows you to correct one element without affecting the others.
 
-I'm going by their own pages and licenses here. No tires were sold.
+1. Place the voice on the first track and remove long gaps.
+2. Position the sound effect where it supports the text.
+3. Add music at a low level.
+4. Reduce the music further during the brand name and offer.
+5. Check that the last word doesn't end abruptly.
+6. Export a full-quality version and save the project file.
+
+Listen on headphones, a phone speaker and in a parked car. If you can't understand the company name on every device, lower the music or choose another voice take. You should also test a mono version, since some speakers combine both channels.
+
+## Step 7: Export the correct file
+
+Use the station's instructions for a broadcast spot. They take priority over general recommendations. A 30-second booking usually means that the file must be exactly 30 seconds long.
+
+For music ads on Spotify, the [current specifications](https://ads.spotify.com/en-US/ad-specs/audio-ad-specs/) are:
+
+| Setting | Requirement |
+|---|---|
+| Maximum length | 30 seconds |
+| File type | MP3, WAV or OGG |
+| File size | Up to 50 MB |
+| Sample rate | 44.1 kHz |
+| Loudness | -16 LUFS, with a tolerance of 1.5 LUFS |
+| Channels | Stereo |
+
+LUFS describes the average perceived loudness of the complete file. Many editors include a loudness preset or meter. Don't use the Spotify value for a radio station unless it gives you the same requirement.
+
+Name the file with the company, version, length and date, for example `miller-tires_no-appointment_30s_2027-04.wav`. Ask the station to confirm that it passed the technical check.
+
+## Step 8: Measure the result
+
+A radio ad can lead to visits, searches and calls without a click. Choose a method before the first broadcast:
+
+- **Separate web address:** use a short page that isn't linked elsewhere.
+- **Simple offer code:** ask customers to mention a word at checkout.
+- **Customer question:** record how each new customer heard about you.
+- **Regional comparison:** compare sales in a region with radio with a similar region without it.
+- **Digital audio data:** check listeners, completed plays and clicks in the ad platform.
+
+Leave the message in place long enough for repeated contact. If you change the script, station and offer at the same time, you won't know which change affected the result.
+
+## Common problems and solutions
+
+- **The voice sounds unnatural:** use shorter sentences, add punctuation and generate individual sections again.
+- **The spot is too long:** remove a benefit instead of increasing the speech speed.
+- **The brand name isn't clear:** correct the pronunciation and leave a short pause before and after it.
+- **The music is distracting:** remove drums or use music only at the beginning and end.
+- **The station rejects the file:** compare duration, loudness, sample rate and format with its instructions.
+- **The rights aren't clear:** replace the track or ask the provider for written confirmation.
+
+## 12 useful tools for AI radio ads
 
 ::: names
 :::
 
-### The whole ad in one place
+### Tools for complete audio ads
 
 ::: tool adthos
-best: Making and changing lots of audio ads
-how: One script, then a version for each town Gus's nephew has a shop in
-Adthos is made for this and only this. It helps with the script, has over 23,500 voices, and puts voice, sound and music together into a finished audio ad. Radio companies are its customers, and you can tell.
-The free plan is for testing and personal use. For a real ad you need Creator, $49 a month, billed yearly. That's a lot for one spot, and little for thirty.
-+ Built by people who know radio
-+ Good at many versions of one ad
-- Yearly payment for one small shop
-- So many voices that you'll be there all night
-overall: Overall, the most fitting tool here if you make more than a few ads a year.
+best: Producing audio ads and versions regularly
+Adthos is an AI audio platform for advertisers, broadcasters and content teams. It combines script writing, more than 23,500 voices, music, sound effects and editing. Teams can also comment on and approve projects.
+It covers the full radio workflow and can insert data to create regional versions. This makes sense if one campaign needs different store names, prices or weather messages. The Creator plan includes commercial rights and 5,000 credits a month for $49, billed yearly. Starter is free but limited to testing and personal use. A company with only one spot may prefer a tool with monthly payment.
+* **Audio studio:** arranges voice, music and effects.
+* **Dynamic versions:** adapts selected information in a master ad.
+* **Voice library:** compares voices from several providers.
++ **Focused on professional audio:** suitable for radio production.
++ **Good for regional campaigns:** variants don't have to be recorded separately.
++ **Approval functions:** teams can review work in one place.
+- **Yearly commitment for Creator:** expensive for a single ad.
+- **Large feature range:** beginners need time to learn it.
+overall: Adthos is the strongest choice for frequent radio campaigns. For one simple spot, Wondercraft or AudioGo requires less investment.
 :::
 
 ::: tool wondercraft
-best: One ad with sound, voice and music
-how: Hold music on one track, Gus on another, a click between them
-Wondercraft gives you a timeline, voices, music and effects. You can hear if the click comes too early and move it. That's all you need for a 30-second ad.
-Creator is $21 a month, paid yearly, with full commercial rights. I'd still ask them about radio by name.
-+ You finish everything in one window
-+ Cheaper than a tool for stations
-- The website's more about video now
-- Radio isn't mentioned as clearly as I'd like
-overall: Overall, my pick for the first one.
+best: Combining a voice, music and effects without a studio
+Wondercraft is an online studio for AI audio and video. It includes voice generation, a timeline, music and sound effects. The editor is suitable for marketers who don't use professional audio software.
+For a radio ad, you can place each element at the right moment and adjust its volume. The free plan has 150 credits for a first draft. Creator includes 1,000 credits and full commercial rights for $21 a month with yearly billing. The website doesn't explain radio use as clearly as SOUNDRAW does for music, so ask for confirmation before broadcast.
+* **Timeline:** controls the order and overlap of sounds.
+* **AI voices:** produce several versions of the same script.
+* **Built-in audio library:** reduces the need for separate tools.
++ **Complete simple production:** no external mixing program is necessary.
++ **Understandable interface:** suitable for short projects.
++ **Commercial paid plan:** covers professional publication in general.
+- **Limited broadcast detail:** radio use should be confirmed.
+- **Credits instead of fixed ads:** several drafts reduce the allowance.
+overall: Wondercraft is our recommendation for a first self-produced spot. Teams with regular regional versions should compare Adthos.
 :::
 
 ::: tool aijinglemaker
-best: A little tune with your name at the end
-how: "Gus Has Tires", sung once, three seconds
-For $29, a person makes you a sung jingle with an AI voice, within a day. The spoken ones you can put together yourself, with credit packs from $39.
-A sung name is old-fashioned, and it still works. I bet there's a carpet store from your childhood that you could sing right now.
-+ Radio and ads are named as allowed uses
-+ No subscription
-- Not for a full 30-second story
-- The style leans toward DJs
-overall: Overall, a cheap way to get stuck in people's heads.
+best: Creating short jingles and spoken station promos
+AI Jingle Maker creates radio jingles, station IDs and short audio promos. It mixes an AI voice with intros, music and effects and exports MP3 and WAV. The service also works through ChatGPT and Claude.
+Use it for a recognizable brand ending or a simple promo of up to 30 seconds. The starter pack costs $39 once for 100 voiceover credits, and different mixes of the same voiceover don't use additional credits. A sung jingle is a separate service for $29. The style is closer to station branding than to dialogue or storytelling.
+* **Agent mode:** selects voice and sounds from a description.
+* **Sound library:** contains more than 1,000 effects and music elements.
+* **Speech guidance:** uses recordings or pauses to control timing.
++ **One-time payment:** credits don't expire.
++ **Radio use is named:** the intended channel is clear.
++ **Finished mix included:** voice and music come in one file.
+- **Limited for longer stories:** its main focus is short branding audio.
+- **Sung jingles are extra:** they aren't covered by normal credits.
+overall: AI Jingle Maker is a good addition for a memorable ending. Use another studio when the ad needs several scenes or speakers.
 :::
 
-### The words
+### Tools for scripts and voices
 
 ::: tool claude
-best: The script, and a driver who only half listened
-how: "You heard this once, in traffic. What was the name?"
-Give Claude the one thing and the word limit, and get five scripts. It's good at dialogue and at small jokes. Then ask it to be the driver.
-It can't count seconds by ear, and it often writes too long. Read each script aloud with a timer. Always out loud.
-+ Many ideas in a minute
-+ Free for this
-- Writes for eyes unless you stop it
-- You need to time it yourself
-overall: Overall, all the writing help you need.
+best: Writing, shortening and checking the script
+Claude is an AI assistant for writing and analysis. It runs in a browser and in desktop and mobile apps. For radio ads, it's useful before the voice recording begins.
+You can ask for several concepts, dialogue versions and a review from the listener's perspective. Give it verified product information and a maximum word count. The free version is sufficient for individual scripts, and Pro costs $20 a month. Claude can't judge the actual duration from the text alone, so a spoken test remains necessary. Use a separate product for the final voice and mix.
+* **Several concepts:** compares different openings and tones.
+* **Script review:** identifies long sentences and unclear terms.
+* **Localization:** prepares versions for different regions.
++ **Fast revisions:** changes only take a short instruction.
++ **Useful for approvals:** can list claims that require evidence.
++ **Free starting point:** no audio subscription is needed.
+- **No finished radio file:** production takes place elsewhere.
+- **Facts need checking:** generated claims can be wrong.
+overall: Claude is suitable for writing and editing, regardless of the voice tool. It doesn't replace legal approval or a spoken timing test.
 :::
 
-### The voice
-
 ::: tool elevenlabs
-best: A voice that sounds like it's got oil on its hands
-how: "Dry, friendly, mid-fifties, not selling", five takes
-ElevenLabs is the one I'd use for acting. You can direct the mood, and it's good at pauses. Starter costs $6 a month and includes commercial use for the voice.
-Just don't take the music from here for radio without reading the terms I mentioned.
-+ Listens to direction
-+ Six dollars
-- Its music isn't meant for radio on normal plans
-- Free plan is non-commercial
-overall: Overall, the best actor on this page that isn't one.
+best: Generating expressive AI voices
+ElevenLabs offers speech, voice cloning, sound effects, music and audio editing. The voice generator supports many languages and speaking styles. It's used by advertisers, creators and developers.
+For a radio script, you can generate several emotional versions and control pauses and pronunciation. Starter costs $6 a month, includes 30,000 credits and allows commercial use of voices. Don't combine it automatically with ElevenLabs Music, as the standard music terms exclude radio. For the final ad, use music from a source with broadcast rights or leave it out.
+* **Expressive speech:** responds to instructions on tone and emotion.
+* **Voice library:** provides many accents and characters.
+* **Sound generation:** creates short effects from text.
++ **Natural variation:** useful for dialogue and character voices.
++ **Low entry cost:** suitable for a small production.
++ **Many languages:** supports regional versions.
+- **Different rights by product:** music and voice terms must be checked separately.
+- **No commercial use on Free:** the free account is for evaluation.
+overall: ElevenLabs is a very good source for expressive voices. If clear standard narration is enough, Narakeet is easier to budget.
 :::
 
 ::: tool narakeet
-best: A clear voice, and no worries about rights
-how: Paying $6 once and being done
-Narakeet sells minutes: $6 for 30, no subscription. And its help pages say in plain words that paid audio can be used on the radio. I wish everybody wrote like that.
-The voices are neat and friendly. They won't win a prize for drama.
-+ Radio's allowed, in writing
-+ You pay once
-- Less acting
-- You need another tool to mix it
-overall: Overall, perfect for "we're open on Saturday".
+best: Buying occasional AI narration without a subscription
+Narakeet converts text to speech and creates narrated videos. It has about 1,000 voices in 100 languages. Users buy minutes instead of a monthly plan.
+Thirty minutes cost $6 once, which is enough for many versions of a short radio script. Upload or enter the text, choose a voice and export the audio. You can set pauses and pronunciation, but there's less emotional control than in ElevenLabs. Commercial accounts can use the voices without ongoing royalties. Buy a package before you generate the final ad, because free material isn't licensed for business use.
+* **Text control:** adjusts pauses, speed and pronunciation.
+* **Script files:** convert longer texts or several parts.
+* **Subtitle import:** aligns speech with existing timestamps.
++ **Radio is allowed:** the rights page says so for all paid accounts.
++ **Clear for simple information:** suitable for hours, prices and directions.
++ **Broad language selection:** useful for local versions.
+- **Separate mixing needed:** music and effects belong in an editor.
+- **Less expressive delivery:** not ideal for dialogue.
+overall: Narakeet suits occasional, informative ads. Choose ElevenLabs or a voice actor if the performance is central to the concept.
 :::
 
 ::: tool bunnystudio
-best: A person, for the ad that'll run all year
-how: One actor, two takes, one of them as Gus's grumpy brother
-If the same 30 seconds are going to play 400 times, pay a human. Bunny Studio has thousands of voice actors, projects from $25, and most 30-second spots cost more than that.
-Tell them it's for radio when you order. The price can depend on where it runs.
-+ A real performance
-+ Changes are included
-- Costs more than all the AI here together
-- Takes hours or a day
-overall: Overall, good money for an ad that has to last.
+best: Hiring a professional voice for a long campaign
+Bunny Studio is a marketplace with more than 13,000 human voice actors. It also offers finished audio ads with script and post-production. The company works without AI voices.
+You can book a specific person, receive proposals or use a faster assignment service. Prices start at $25, but the total depends on script, voice and project. The site includes full buyout rights and revisions within 30 days. State that the recording is for radio and name the region and duration in the brief. This gives the actor and platform all relevant information.
+* **Voice selection:** filters talent and provides samples.
+* **Audio ad service:** combines writing, voice and production.
+* **Quality check:** reviews projects before delivery.
++ **Human performance:** suitable for humor, emotion and characters.
++ **Rights included:** the site states a full buyout.
++ **Fast service:** median voice delivery is under an hour.
+- **Higher cost than AI speech:** several voices increase the budget.
+- **External coordination:** requires a clear brief and feedback.
+overall: Bunny Studio is worth the cost for an important or long-running campaign. AI voices are more economical for frequent small changes.
 :::
 
-### Music and mixing
+### Tools for music and editing
 
 ::: tool soundraw
-best: Music with radio in the license
-how: Something small and dusty, no drums, ending on second 30
-In SOUNDRAW you choose a mood and a length, then shape the track until there's room for the voice. Creator is $16.99 a month for companies with fewer than ten people.
-It names radio and TV as okay for your own projects. If you make ads for *other* businesses, ask them first.
-+ You decide when it goes quiet
-+ Clear about radio
-- Instrumental only
-- Agencies need to check
-overall: Overall, the music pick for Gus, if he wants any.
+best: Creating instrumental background music
+SOUNDRAW generates music by mood, genre and length. The models are trained on music from its internal team. Users can then change instruments, energy and structure in a mixer.
+This control is helpful for spoken ads. You can reduce energy during the message and set the ending at 30 seconds. Creator costs $16.99 a month and is intended for individuals and companies with fewer than ten employees. Its license page names radio, TV and client work, but you should clarify cases in which you don't own the advertised content. Larger organizations need an enterprise quote.
+* **Length setting:** creates a track for the booked duration.
+* **Energy control:** makes selected sections quieter.
+* **Instrument mixer:** removes elements that compete with speech.
++ **Relevant license information:** broadcast channels are mentioned.
++ **Unlimited generation:** compares many tracks before choosing one.
++ **Easy adaptation:** no composition skills required.
+- **Instrumental focus:** it doesn't produce the complete ad.
+- **Employee limit:** Creator isn't intended for larger companies.
+overall: SOUNDRAW is a practical music source for small companies. Check the license again if you work for clients or outside standard broadcast use.
 :::
 
 ::: tool descript
-best: Turning a real recording into 30 seconds
-how: Letting Gus talk for ten minutes, and cutting the text
-Remember the parked car? Record Gus there, drop it into Descript, and delete sentences like in a document. It cleans up the sound, too.
-You get an hour a month for free, and Hobbyist is $24, or $16 billed yearly.
-+ Makes a normal person sound prepared
-+ Cutting by text is quick
-- No sound library to brag about
-- You need Gus to be interesting (he is)
-overall: Overall, my favorite way to do this if the owner can talk.
+best: Editing a recorded voice through its transcript
+Descript is an audio and video editor that turns recordings into text. You can remove spoken passages by deleting words in the transcript. It also cleans speech and supports several tracks.
+It's especially useful if an owner or customer speaks in the ad. Record several answers, select the best sentences and shorten them to 30 seconds. The free plan includes one hour of media a month. Hobbyist costs $24 a month, or $16 with yearly billing, for ten hours and 400 AI credits. Add licensed music separately if the built-in material doesn't fit.
+* **Text editing:** cuts speech without selecting waveforms.
+* **Studio Sound:** reduces noise and echo.
+* **Multitrack editing:** combines voice, music and effects.
++ **Good for real recordings:** corrects mistakes and long pauses.
++ **Fast revisions:** the transcript makes passages easy to find.
++ **Free test available:** enough for a short ad project.
+- **Less focused on radio:** technical settings require attention.
+- **AI limits:** advanced functions use credits.
+overall: Descript is a good choice for authentic voices and interviews. Adthos offers a more complete workflow for generated radio ads.
 :::
 
-### Getting it on the air
+### Platforms for digital audio advertising
 
 ::: tool audiogo
-best: Real audio ads without calling a station
-how: Two ZIP codes around Route 9, $250, the free voice as a backup
-AudioGo sells ads on streaming radio and podcasts, with names like Pandora, SoundCloud and iHeartRadio, in the US and Canada. You choose the area, write a script, and it makes the ad: free with a computer voice, or $10 with a voice actor. Ten dollars!
-Campaigns start at $250, and there's no monthly fee.
-+ The $10 ad might be the best deal in this post
-+ Targets by ZIP code
-- US and Canada only
-- Digital radio, so not the station in Gus's shop
-overall: Overall, how I'd test the idea before buying airtime.
+best: Booking streaming radio and podcast ads directly
+AudioGo is a self-service advertising platform for the United States and Canada. Campaigns can appear on services such as Pandora, SoundCloud and iHeartRadio, as well as podcasts and digital radio stations. Targeting includes regions and ZIP codes.
+You can upload your finished spot or have one produced. An ad with a synthetic voice is free, while a recording with a human voice costs $10. The minimum campaign budget is $250 in the US and $300 CAD in Canada. This offers a comparatively simple test before you book airtime with a station. AudioGo reaches digital listeners and not all people who receive a station over the air.
+* **ZIP code targeting:** limits campaigns to a service area.
+* **Ad creation:** offers synthetic and human voices.
+* **Reporting:** shows delivery and responses during the campaign.
++ **Low production costs:** useful for a first audio test.
++ **Self-service booking:** no negotiation with each publisher.
++ **Wide range of publishers:** covers music, podcasts and digital radio.
+- **Limited countries:** only the US and Canada are available.
+- **Not traditional airtime:** station campaigns are still booked elsewhere.
+overall: AudioGo is a good option for testing a regional message in North America. For broadcast radio, contact your local station.
 :::
 
 ::: tool spotifyads
-best: Trying a script on music listeners
-how: Same ad, one city, two weeks
-Spotify's Ads Manager starts at $250 too, and in the US and Canada it can write the script and read it for you at no extra cost.
-Its listeners have a screen nearby, so a few might even tap. Don't count on it.
-+ Free script and voice in some countries
-+ You can see how many listened to the end
-- 65 words, and that's strict
-- Younger crowd than local radio
-overall: Overall, good practice, with real listeners.
+best: Testing an audio ad with music and podcast listeners
+Spotify Ads Manager lets companies create campaigns for audio, video and podcasts. Targeting covers factors such as location, age, interests and listening context. The minimum budget is $250.
+In supported countries, including the US and Canada, the platform can help create a script and voiceover without an extra charge. Upload your own version if you want the same ad on radio and Spotify. The recommended 65-word limit helps keep the message concise. Unlike radio, the ad can display a company name, image and button, so clicks are available as an additional signal.
+* **AI production:** creates script and voice in supported markets.
+* **Audience settings:** select location and listening context.
+* **Campaign reports:** measure reach, completion and clicks.
++ **Clear file requirements:** technical preparation is documented.
++ **Additional visual contact:** a click can lead to the website.
++ **Moderate minimum:** suitable for a limited test.
+- **Different audience from local radio:** results aren't directly transferable.
+- **Regional availability:** ad formats and AI functions vary.
+overall: Spotify is useful for testing audio with a defined audience. Don't treat its results as an exact forecast for radio.
 :::
 
 ::: tool mango
-best: Making the parts in the chat where you write the script
-how: "Read this in a dry voice, three versions, and one click sound. Price first, please"
-Inside ChatGPT, Claude or Cursor (now Grok Build), Punchy Mango can make a voice line, a sound effect or a short song, and shows you the price beforehand. A line of voice starts at one cent and a jingle at 15.
-You then need an editor to put them together. It doesn't sell radio or Spotify ads either, so the finished file goes out by hand. And check the rights for broadcast before you use a song from it. Its terms leave that to the makers of the AI models.
-+ Very cheap for trying things out
-+ The script and the sounds are in one chat
-- No mixing
-- Can't get you on the air
-overall: Overall, a sketchbook. For the finished spot, use something above.
+best: Preparing individual voice, music or sound elements in a chat
+Punchy Mango connects ad creation and campaign work with ChatGPT, Claude and Cursor (now Grok Build). Its creative models can produce voice lines, songs and sound effects. The price appears before each generation.
+You can develop a script and request a voice sample in the same conversation. Voice starts at one cent, music at 15 cents and sound effects at one cent. The elements must then be mixed in another program. Check the rights of the selected model for radio, since the platform doesn't provide a general broadcast clearance. It also can't book radio or Spotify campaigns.
+* **Voice generation:** creates samples for different scripts.
+* **Sound effects:** produces short clips of 1 to 30 seconds.
+* **Music generation:** supplies an idea or short track.
++ **Low cost for drafts:** compare several elements before production.
++ **Direct script changes:** text and audio stay in one conversation.
++ **Price control:** no generation starts with an unknown cost.
+- **No audio mixing:** a separate editor is required.
+- **No booking for radio:** the finished file has to be delivered manually.
+overall: Punchy Mango is suitable for drafts and individual sounds. Wondercraft or Adthos is a better choice for the complete spot.
 :::
 
-## If you only do three things
+## Which tools should you use?
 
-1. Say **one** thing.
-2. Say the **name** three times, and end with it.
-3. Play it once to somebody who's **cooking**, and ask who it was from.
+- **One local ad:** use Claude for the script and Wondercraft for production.
+- **Regular regional versions:** choose Adthos.
+- **A natural human performance:** hire a voice through Bunny Studio.
+- **A recording from the business owner:** edit it with Descript.
+- **A simple digital test:** book a small AudioGo campaign.
+- **A short audio logo:** use AI Jingle Maker.
 
-For one ad, I'd take **Claude**, **ElevenLabs** or a parked car, and **Wondercraft** to put it together. If you'd rather not touch any software, let **AudioGo** make it for $10. If radio's going to be your thing, **Adthos**. And if the ad has to live for a year, pay the human at **Bunny Studio**.
+Compare the complete cost, including music rights and revisions. A free voice isn't an advantage if the plan excludes business use.
 
-How do you know if it worked? You ask people. "How did you hear about us?" is still the best radio statistic there is. Or give them something small to say, like "I'm not on hold", for a free air freshener.
+## FAQ
 
-I think audio will get stranger and better from here. Soon a spot can mention the rain that's falling outside your window right now. I'm not sure I want that. But I'd listen to Gus any day.
+### How many words fit into a 30-second radio ad?
 
-Gus. Has. Tires.
+About 60 to 65 words are a good target. The limit depends on names, numbers and speaking speed. Always read the final script aloud and leave time for sound effects.
+
+### Can I use an AI voice in a radio commercial?
+
+Yes, if the provider permits commercial use and the voice doesn't imitate someone without consent. Ask the station about its rules and check whether an AI disclosure is required in your country.
+
+### How much does it cost to make a radio ad with AI?
+
+A simple voice can cost less than $10, while complete audio platforms start at about $20 to $50 a month. Human voices, broadcast music and airtime increase the total. Some stations include production with a booking.
+
+### Can I use AI music on the radio?
+
+Only if the license covers broadcasting. ElevenLabs Music excludes radio on standard plans, while SOUNDRAW lists it as a permitted use. Save the applicable terms when you create the track.
+
+### Is a Spotify ad the same as a radio ad?
+
+Both use audio, but delivery and measurement differ. Spotify can target defined audiences and show a clickable display. A radio station reaches everyone listening in its broadcast area and may require a different file.

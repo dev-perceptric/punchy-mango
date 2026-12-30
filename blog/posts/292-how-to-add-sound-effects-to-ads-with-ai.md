@@ -3,296 +3,335 @@ title: How to add sound effects to ads with AI
 keyword: add sound effects to ads ai
 kind: How to
 live: 2027-04-03T12:37:00Z
-desc: Add sound effects to a video ad in six steps. A cue sheet, prompts, levels, the phone speaker check, and which licenses allow ads, plus 12 tools.
+desc: Add AI sound effects to a video ad in six steps, with a cue sheet, prompts, mixing levels and checks. Includes licensing rules for ads and 12 tools.
 ---
-Slam.
+Sound effects can make a product feel real. A lid clicks shut, a zipper closes or a machine starts, and the viewer understands what happened before anyone explains it. In a short ad, that saves time.
 
-You know that sound. It's 2 a.m., somebody has just used the bathroom, and the toilet lid has dropped onto the bowl like a car door.
+Effects can also distract. If every cut has a whoosh and every movement has a noise, nothing stands out and the voice becomes harder to follow. The work is mostly about choosing a few sounds, placing them accurately and keeping the rest quiet.
 
-There. One word, and you've got a room, a time of day and a small feeling of anger. That's what a sound effect does in an ad. It puts people somewhere before anyone's explained anything.
+This guide shows how to plan, generate, place and mix sound effects for a video ad. It then explains which licenses cover advertising and compares 12 tools, based on their websites and license information from December 2026. If you only need help choosing a generator, see our comparison of [AI sound effect generators for ads](/blog/best-ai-sound-effect-generators-for-ads).
 
-Most of us add sounds the other way around, though. The video's finished, it feels a bit empty, and so we throw in a whoosh. And another whoosh, because the first one looked lonely. At the end there are 11 whooshes, and the ad sounds like a ninja film about face cream.
+## What you need before you start
 
-I'd like to show you a calmer way. You decide what people need to hear *before* you open any tool, you make three or four sounds with AI, put them in the exact right place, and then you turn most things down. It takes about an hour for a 15-second ad, and I've put 12 tools at the end that can help with one part or another.
+- **A finished picture edit:** add sound once the cuts are final. Every later change moves the effects out of place.
+- **A video editor with several audio tracks:** CapCut, Descript and VEED are covered below.
+- **A sound source:** a generator, a library or your own recordings.
+- **A license for commercial use:** check it before you download the final files.
+- **A phone and headphones:** you'll need both for the final checks.
 
-This is the "how do I actually do it" post. If you're still looking for the generator itself, there's a [list of AI sound effect generators](/blog/best-ai-sound-effect-generators-for-ads), too.
+There are two ways to use AI. **Text to sound** creates an effect from a written description and gives you control over single sounds. **Video to sound** analyzes the picture and adds effects where something moves. Text works better for one important product sound, video for many small movements.
 
-## Our ad: the quietest product in the world
+The steps use a 15-second ad for a suitcase with quiet wheels as an example.
 
-I've invented **Hush Lid**, a toilet seat that closes by itself, slowly, without a sound. $39. The whole selling point is that you hear *nothing*. A fun problem for a sound post.
+## Step 1: Write a cue sheet
 
-The ad's 15 seconds long:
+A cue sheet lists every sound with its time. Watch the ad without audio and note each moment that needs one:
 
-- **0 to 2:** dark hallway, a door handle, light under the door
-- **2 to 4:** the old lid drops
-- **4 to 6:** a dog lifts its head, a light goes on upstairs
-- **6 to 10:** same hallway, new seat, the lid sinks down
-- **10 to 15:** the product, the price, "Hush Lid. You're welcome, everyone."
+| Time | Picture | Sound |
+|---|---|---|
+| 0.0 to 3.0 s | An old suitcase rolls over paving stones | Loud, hard wheels |
+| 3.0 s | The owner stops | Wheels stop suddenly |
+| 4.0 s | The new suitcase closes | Zipper and latch click |
+| 5.0 to 10.0 s | The new suitcase rolls over the same stones | Very soft rolling, quiet street |
+| 12.0 s | Price and product name | No effect |
 
-No voice at all. So the sounds have to tell the story.
+Then remove everything that only repeats what the picture already makes clear. For a 15-second ad, three or four effects are usually enough.
 
-## Step 1: Watch it on mute and write a cue sheet
+## Step 2: Choose the main sound
 
-A cue sheet is a list with times. Film people make long ones. Yours fits on a sticky note.
+One effect should carry the message. In this example, it's the noise of the old wheels, because it demonstrates the problem that the new suitcase solves. For a drink, it could be the can opening. For an app, it could be the notification that confirms a payment.
 
-Watch the ad without sound, and write down each moment where your ear *expects* something:
+The main sound should belong to the problem or to the product. Avoid using it for a logo animation, since that adds volume but no information. All other effects support it and are mixed lower.
 
-- 0.8 s: door handle click
-- 1.0 s onwards: night, a fridge humming far away
-- 3.1 s: SLAM
-- 4.5 s: dog tag jingle
-- 5.4 s: light switch
-- 6 to 10 s: nothing
-- 10.2 s: tiny soft "tup"
+## Step 3: Generate the effects
 
-Seven things. Now cross out what doesn't help the story. The light switch can go, since you can see the light. The fridge is nice but it's quiet anyway.
+A useful prompt describes four things: the objects, the place, the length and the ending. "Suitcase sound" leaves too much open. This version is clearer:
 
-That leaves the handle, the slam, the dog, the silence and the "tup".
-
-## Step 2: Choose your one loud sound
-
-Every ad gets *one*. Here it's the slam, of course. Everything else exists to make it bigger.
-
-In an ad for a knife it's the cut. For a candle it's the match. For an app it might be the ping when the money arrives. If you can't say which one it is, you'll have five medium sounds fighting each other, and the viewer hears mush.
-
-A rule I like: the loud one should be the moment that the product fixes, or the moment it does its thing. Never the logo. Nobody has ever wanted to hear your logo.
-
-## Step 3: Make the sounds
-
-You can write what you want and get a file (text to sound), or give your video to a tool that adds sounds where things move (video to sound). For four sounds, write them. You'll have more control.
-
-Describe three things: *what* hits *what*, *where* you are, and *how it ends*.
-
-"Toilet lid sound" is a bad one. This is a good one:
-
-> "Heavy plastic toilet lid dropping onto a ceramic bowl. Small tiled bathroom at night. One hit, with a short echo. No other sounds."
-
-The echo tells people it's a bathroom. The "no other sounds" part stops the AI from adding birds. (They love birds.)
-
-::: prompt Turn my video into a cue sheet and sound prompts
-Here's my ad, second by second:
-[0 to 2: ...]
-[2 to 4: ...]
-
-It lasts [X] seconds, and it [has / doesn't have] a voiceover from [second] to [second].
-
-1. List each moment where a viewer expects a sound, with the time.
-2. Tell me which one should be the loudest, and why.
-3. Cross out everything that only repeats what we see. Leave no more than four.
-4. For each one left, write a prompt for a sound generator: what hits what, in what room, how it ends, how many seconds, and "no music, no other sounds".
-5. Tell me where there should be silence.
+::: prompt Main sound effect
+Hard plastic suitcase wheels rolling fast over uneven paving stones on a quiet street. Close perspective, outdoors, daytime. Steady rolling for three seconds, then a sudden stop. No voices, no music, no birds, no traffic.
 :::
 
-Make four versions of the loud one and one or two of the rest. Listen to them *with* the picture. A slam that's amazing on its own can be comically large on a small lid.
+The place influences the echo, and the exclusions stop the model from adding a background you'd have to remove. Create at least four versions of the main sound and two of the others. Judge them together with the picture, because an effect that sounds impressive alone may be too large for the scene.
 
-## Step 4: Put them on the frame
+You can also let an AI assistant prepare the list:
 
-Now into your video editor. Each sound gets its own track.
+::: prompt Cue sheet and sound prompts
+Here is my ad, second by second: [describe each shot with its time].
+Length: [X] seconds. The voice-over runs from second [X] to second [X].
 
-Zoom in until you can see single frames. Sound files nearly always have a bit of air at the start, so if you put the file at 3.1 seconds, the slam comes at 3.2 and it looks like a bad dub. Cut off the air. The peak of the wave belongs on the frame where the lid touches.
+1. List the moments where a sound would help the viewer understand the ad.
+2. Choose the most important one and explain why.
+3. Reduce the list to a maximum of four sounds.
+4. Write a prompt for each sound with the objects, place, length and ending. Exclude music, voices and background noise.
+5. Mark the seconds that should have no effects.
+:::
 
-If it still feels wrong, move it one frame *later* and not earlier. We're used to seeing things before we hear them. A sound that comes before its picture feels broken.
+## Step 4: Place each sound on the correct frame
 
-## Step 5: Turn it down, and leave a hole
+1. Put every effect on its own track.
+2. Zoom in until you can see individual frames.
+3. Remove the silence at the beginning of the file. Generated effects often start slightly late.
+4. Align the loudest point of the sound with the moment of contact, for example when the latch closes.
+5. Play the section at normal speed. If it feels early, move the sound one frame later.
+6. Add a very short fade at the end so that it doesn't cut off abruptly.
 
-Here's an order that works for me on paper, from loud to quiet:
+At 30 frames per second, one frame lasts about 0.03 seconds. A shift of three or four frames is already noticeable for clicks and impacts.
 
-1. The voice, if there is one
-2. The one big sound, for a moment
-3. The small sounds
+## Step 5: Set the volume
+
+Start with the voice at a comfortable level and mix everything else below it. This order works for most ads:
+
+1. Voice-over
+2. Main sound effect, for a short moment
+3. Smaller effects
 4. Music
-5. The room
+5. Background atmosphere
 
-Then listen once and lower everything except number one. You can do that nearly every time.
+As a starting point, set music about 15 to 20 decibels below the voice and adjust it by ear. Lower the music briefly when the main effect plays. Don't place an important effect under a product name or price.
 
-The hole's the part I like most. Look at seconds 6 to 10 in our ad. After a slam like that, people wait for the next one. The lid goes down... down... and there's nothing. Turn the music off there as well. *Silence only works if something loud came before it.*
+Leave some quiet sections as well. In the example, the soft rolling between seconds 5 and 10 is convincing because the first scene was loud. Constant sound would remove that contrast.
 
-And don't make the whole ad louder to get attention. The people who jump will close the app.
+## Step 6: Check the ad before you publish it
 
-## Step 6: Three checks before you publish
+- **Phone speaker:** small speakers reproduce deep sounds poorly. If an impact disappears, choose a version with more high and middle frequencies.
+- **Headphones:** listen for clicks, noise and hard cuts.
+- **Low volume:** the voice should still be easy to understand.
+- **No sound:** the message must also work with captions and pictures, because many social media users watch on mute.
+- **Exported file:** check the final file and not only the project. Audio can shift or become too loud during export.
 
-**The phone speaker.** Not headphones. A phone can hardly play deep sounds, so your lovely low boom disappears. If the slam sounds like a pencil, add some of the "clack" at the top.
+## Which licenses allow sound effects in ads?
 
-**Next to someone.** Play it on a sofa beside another person. If you reach for the volume button, it's too loud.
+"Royalty-free" doesn't always mean that paid advertising is included. This was the situation on the providers' pages in December 2026:
 
-**On mute.** Lots of people will never hear any of this. Does the ad still make sense? For Hush Lid, I'd put a big *SLAM* on the screen at second three, and a tiny *"tup"* at second ten. It's funnier than the sound, to be honest.
+| Source | Use in ads |
+|---|---|
+| ElevenLabs | Paid plans, from Starter |
+| Stable Audio | All plans, including free. Companies with more than $1 million in annual revenue should contact Stability AI |
+| Mirelo | Paid plans or purchased credits, not the free plan |
+| Krotos Studio | Ad rights are listed from Pro |
+| Freesound | Depends on each file. CC0 is the simplest, NonCommercial excludes ads |
+| Epidemic Sound | Pro or a business plan for digital ads |
+| Libraries inside editors and social apps | Check every platform on which the ad will run |
 
-## Are you allowed to use it in an ad?
+Save the license page, your invoice and the original file with the project. If a platform questions the audio later, you can show where it came from.
 
-You need permission for a sound just as you do for a picture, and "free" and "free for ads" are two different things. I read the license pages at the end of December 2026. The short version:
+## Common problems
 
-- **ElevenLabs:** the free plan isn't for commercial use. A paid plan is.
-- **Stable Audio:** commercial use is included on all plans, also the free one.
-- **Mirelo:** not on the free plan.
-- **Krotos:** its site puts the rights for ads in the Pro plan and up.
-- **Freesound:** each file has its own license. CC0 is the easy one. If it says NonCommercial, leave it.
-- **Sounds inside an editor or a social app:** check for every place you want to run it. They're often cleared for one app only.
+- **The generator adds music or voices:** name them as exclusions and shorten the description.
+- **The effect sounds artificial:** search a library for a real recording, or combine two quiet layers.
+- **The ad sounds overloaded:** mute all effects and add them back one by one. Stop when the message is clear.
+- **The sound and picture drift apart:** check that the project and the recording use the same frame rate.
+- **The voice is difficult to understand:** lower music and atmosphere before you raise the voice.
 
-Save the page as a PDF on the day you make the ad, and keep it next to the file. It takes a minute, and you'll never regret it.
-
-## 12 tools for sound effects in ads
-
-Some make the sounds, some place them, and some do a bit of both.
+## 12 tools for adding sound effects to ads
 
 ::: names
 :::
 
-### To make the sound
+## Creating and finding sounds
 
 ::: tool elevenlabs
-best: The one loud sound
-how: Four takes of the slam, with the bathroom in the description
-You type what you hear in your head and get an effect of up to 30 seconds. It listens well to details like the room and how something ends. For Hush Lid, all four sounds would come from here.
-Starter's $6 a month, and that's also where the license for ads begins.
-+ Follows a detailed description
-+ Voice and music in the same account, if you need them
-- The free plan isn't for ads
-- You put it into the video yourself
-overall: Overall, where I'd start for most ads.
+best: Generating a specific product sound from a description
+ElevenLabs is an AI audio platform with sound effects, voices, music and dubbing. The effects can be created from text or selected from a library. It suits marketers who want speech and effects from the same provider.
+For Step 3, enter the object, place and ending and choose the length, up to 30 seconds. It returns several versions, so you can compare them with the picture. The result is a file that you place in an editor yourself. Compared with Mirelo, you decide on each sound individually, which is an advantage for short ads. You need Starter at $6 a month to use the results commercially.
+* **Text to sound:** follows details about materials, distance and room.
+* **Effects library:** offers finished sounds as a starting point.
+* **Speech and music:** can be created in the same account.
++ **Precise descriptions:** well suited to one important effect.
++ **Low monthly cost:** effects and voice-over share one plan.
++ **Several results:** the comparison is part of the process.
+- **No commercial rights for free:** test files can't go into an ad.
+- **No picture reference:** you set the timing manually.
+overall: ElevenLabs is the best general choice for ads with a few clearly defined effects. For a video with many small movements, Mirelo saves more time.
 :::
 
 ::: tool stableaudio
-best: Sounds for an ad when there's zero budget
-how: The night hum, 15 seconds, no birds
-Stable Audio makes music and effects from text, and you may use them commercially even if you never pay. That's rare. You get 50 credits a month for free.
-I'd use it for the *background*, like a room, a street or rain, because it's good at things that go on for a while.
-+ Commercial license on the free plan
-+ You set the length
-- Fewer tricks for tiny, precise hits
-- Companies that earn over a million a year should ask about a license
-overall: Overall, the honest free option.
+best: Background atmosphere without a production budget
+Stable Audio, from Stability AI, generates music and sound from text or an audio reference. You can define the length, and tracks can run for several minutes. It's intended for creators and companies that need licensed audio.
+It's particularly useful for continuous sounds such as rain, a train station, an office or the quiet street in our example. You can create a background that lasts exactly as long as the scene. The free plan contains 50 credits a month, about 12 tracks, and also includes a commercial license. Short and precise impacts may need more attempts than in a specialized generator. The company states that its training material is licensed.
+* **Length setting:** generates audio to match the scene.
+* **Audio reference:** uses a sound as the basis for a new version.
+* **Music and effects:** created with the same credits.
++ **Commercial use on the free plan:** unusual among audio generators.
++ **Unlimited downloads:** available on every plan.
++ **Good for longer beds:** reduces the need to repeat a short file.
+- **No video analysis:** placement remains manual.
+- **Revenue condition:** larger companies need to ask about a license.
+overall: Stable Audio is the most economical source for atmosphere and simple music. For a detailed product click, compare the result with ElevenLabs.
 :::
 
 ::: tool mirelo
-best: A video with 20 small movements
-how: Uploading the clip, and then deleting half of what comes back
-Mirelo watches the video and adds sound where something happens. If your ad is a busy one, with hands, bags and doors, that saves an evening.
-It doesn't know which sound is your *big* one, though. So let it do the small stuff and make the main one yourself. Creator is $20 a month.
-+ Gets the timing without any zooming
-+ Leaves an existing voice in place
-- The free plan has a watermark
-- Adds more than you need
-overall: Overall, a good assistant with no sense of drama.
+best: Adding many synchronized effects to an existing video
+Mirelo creates sound effects from video. It recognizes movements and events and adds steps, impacts and background sounds at matching points. It works in the browser, through an API, in ChatGPT and Claude, and as a plugin for editors such as Premiere.
+Upload the finished cut to combine Steps 3 and 4. Mirelo can keep dialogue, remove music that's already part of an AI video and maintain a consistent sound across several clips. Review the result critically, because it may add effects to movements you'd prefer to leave silent. Creator costs $20 a month for 20,000 credits. The free plan adds a watermark and doesn't allow commercial use.
+* **Video to sound:** synchronizes effects with the picture.
+* **Dialogue protection:** retains speech while replacing other audio.
+* **Clips up to 10 minutes:** processes a complete edit.
++ **Saves placement time:** useful for scenes with many actions.
++ **Repairs AI video audio:** removes unwanted music from generated clips.
++ **Stereo movement:** follows the direction of the action.
+- **Less control over the main effect:** you may need to replace it separately.
+- **Paid use for ads:** the free result is only a preview.
+overall: Mirelo is a strong option for silent AI videos and detailed product demonstrations. For three effects, a text generator is simpler and cheaper.
 :::
 
 ::: tool krotos
-best: Performing a sound with your hand
-how: Following the slow lid with the mouse and hearing that silence is better
-In Krotos Studio you *play* the sound while you watch the picture. Drag, tap, and the cloth or the footstep follows. For movements with changing speed, that's better than any prompt.
-The plan with rights for ads is Pro, listed at $49.99 a month, paid for a year. Look for a sale.
-+ You feel the timing instead of measuring it
-+ Works with Premiere and DaVinci
-- Expensive for one ad
-- An app you need to learn
-overall: Overall, for people who'll do this every week.
+best: Performing movement sounds in real time
+Krotos Studio is sound design software for Mac and Windows. You play footsteps, fabric, impacts, vehicles or atmosphere with a mouse, keyboard or MIDI controller. It can be connected to Premiere Pro and DaVinci Resolve.
+The method is useful when speed and intensity change during a shot. For the suitcase, you could follow the rolling movement while the video plays, instead of generating many versions. Video to Sound can also analyze a clip. The Studio plan is described for social and client work, while the license for ads is listed from Pro at $49.99 a month, billed yearly. Sales are frequent, so confirm the renewal price.
+* **Live performance:** changes a sound with your movement.
+* **Sound library:** includes more than 33,000 WAV files on Studio.
+* **Editor plugins:** transfer effects to the timeline.
++ **Natural variation:** movements don't sound like a repeated sample.
++ **Professional control:** single layers can be adjusted.
++ **Full trial:** five days to test the software.
+- **High price for occasional use:** ad rights require the more expensive plan.
+- **Installation and practice:** it takes longer to learn than a web generator.
+overall: Krotos Studio suits editors who design sound regularly. A marketer with one ad a month will be faster with ElevenLabs.
 :::
 
 ::: tool freesound
-best: A sound that has to be real
-how: Searching "toilet lid", filter on CC0, not telling anyone what I'm doing
-Somebody has recorded their toilet lid. I'm sure of it. Freesound is a huge library of sounds from normal people, free with an account.
-Set the filter to CC0 first, then listen. The other way around ends in heartbreak.
-+ Free and real
-+ Things that no AI would think of
-- A different license on every file
-- Some recordings are awful
-overall: Overall, worth ten minutes before you generate anything.
+best: Finding real recordings of everyday objects
+Freesound is a collaborative database of audio recordings. Its users upload nature sounds, machines, rooms, instruments and everyday objects. An account is free, and the project began at the Universitat Pompeu Fabra in Barcelona.
+Use it if a generated sound isn't convincing or you need a real location. Search for the object, then filter by license before you listen. CC0 files can be used without naming the author. Attribution requires a credit, which is difficult in a short ad, and NonCommercial files aren't suitable. Quality varies because contributors use different equipment, so listen for wind, noise and echo.
+* **License filter:** separates CC0 from restricted files.
+* **Detailed descriptions:** often name the object, place and equipment.
+* **Collections:** group sounds for a project.
++ **Real recordings:** helpful for unusual materials and places.
++ **Free of charge:** no plan or credits.
++ **Large variety:** covers sounds missing from commercial libraries.
+- **Individual licenses:** every file needs a check and a record.
+- **Uneven quality:** some files require cleaning.
+overall: Freesound is a valuable source if you check the license carefully. Agencies that prefer one standard contract should use Epidemic Sound.
 :::
 
 ::: tool epidemicsound
-best: Clean recordings with the paperwork done
-how: Three real lids, pick one, never think about the license again
-Epidemic Sound has around 250,000 effects next to its music. They're recorded, and tidy, and they're cut without air at the front.
-For ads you need Pro ($16.99 a month, billed yearly) or a business plan. Creator only covers posts you boost on your own channels.
-+ One license for sounds and music
-+ Stays covered for what you published while paying
-- Ads aren't in the cheapest plan
-- You search, and don't invent
-overall: Overall, the safe choice for someone who makes ads all year.
+best: Professional recordings under one advertising license
+Epidemic Sound offers over 250,000 sound effects and variations as well as 55,000 music tracks. The files are prepared for video production and can be searched by category. Plans exist for creators, professionals and companies.
+Instead of writing a prompt, you compare finished recordings and download the best one. That's efficient for common sounds such as doors, switches, cloth or city streets. Studio can also suggest music and effects for an uploaded video. For digital ads, choose Pro at $16.99 a month with yearly billing or a business plan. Creator permits boosted posts but not every type of paid ad.
+* **Effect categories:** make common sounds easy to find.
+* **Studio:** adds a first soundtrack along the video.
+* **Plugins:** connect the library with Adobe and DaVinci Resolve.
++ **Consistent quality:** less cleaning than with a community library.
++ **One license for effects and music:** simplifies records.
++ **Coverage continues:** published work stays licensed after cancellation.
+- **No completely new sounds:** you depend on the catalog.
+- **Advertising requires Pro:** the cheapest plan can be misleading.
+overall: Epidemic Sound is a reliable solution for teams that produce ads all year. If you only need one effect, Freesound or a generator costs less.
 :::
 
-### To put it in the right place
+## Editing and mixing
 
 ::: tool capcut
-best: Doing all of it on a phone
-how: Four sound tracks, zoomed in, slam on the frame
-CapCut's free version has everything for steps four and five: several tracks, volume for each, cutting, and big text for the people on mute.
-It has its own sound library too. I'd bring my own files. Its sounds aren't automatically cleared for ads on every platform.
-+ Free and quick
-+ Text and sound in one place
-- Careful with the built-in sounds
-- Small screens make small cuts hard
-overall: Overall, enough for 90% of ads.
+best: Placing a few effects quickly on a phone or computer
+CapCut is a free video editor with additional paid AI functions. It runs on mobile devices, desktop computers and the web. Many social media teams already use it for cutting and captions.
+Import your effects and place each one on a separate audio track. Zoom into the timeline, trim the start and adjust the volume. You can add text for people who watch on mute in the same project. The free editor is sufficient for Steps 4 and 5. CapCut also has its own sound library, but the permissions can differ by use and platform. For paid ads, files with a separate commercial license are the safer option.
+* **Multiple audio tracks:** separate voice, music and effects.
+* **Volume points:** lower music during speech.
+* **Automatic captions:** support viewers without sound.
++ **No cost for basic editing:** AI plans aren't required.
++ **Available on phones:** useful for quick corrections.
++ **Fast export:** creates the common social formats.
+- **Unclear rights for some library sounds:** check before advertising.
+- **Precise work is harder on a small screen:** use the desktop version for impacts.
+overall: CapCut covers the needs of most short ads. Editors who require detailed audio repair should use specialized software.
 :::
 
 ::: tool descript
-best: Ads where somebody talks the entire time
-how: Sounds in the gaps between sentences, never on top
-In Descript you see the words as text, so you see the pauses too. Those are where effects belong. Click into the gap, drop the sound, done.
-Free gives you an hour of video a month. Hobbyist is $24, or $16 billed yearly.
-+ Pauses are easy to find
-+ Removes "um" while you're there
-- Fine frame work isn't its strength
-- More than you need without talking
-overall: Overall, great for founder videos.
+best: Adding effects between spoken sentences
+Descript edits recordings through their transcript. It's designed for interviews, podcasts, demonstrations and other videos in which speech leads the story.
+Because you see the words, it's easy to find pauses for an effect. Place a click after the sentence that describes it, or remove a pause that slows the ad down. Studio Sound reduces room noise before you add music. The timeline allows further adjustments, but editing single frames is less convenient than in a traditional video editor. The free plan covers one media hour a month, and Hobbyist removes the watermark.
+* **Transcript editing:** cuts speech and picture together.
+* **Studio Sound:** improves recordings with noise and echo.
+* **Layers and timeline:** place additional audio under the speech.
++ **Protects clarity:** effects can be placed around the voice.
++ **Quick cleanup:** filler words and long pauses are easy to remove.
++ **Collaborative review:** colleagues comment directly in the project.
+- **Not designed for complex impacts:** fast action needs another editor.
+- **Media limit:** long recordings use the monthly hours.
+overall: Descript is a good choice for founder videos and testimonials with two or three effects. For ads without speech, use CapCut.
 :::
 
 ::: tool veed
-best: Editing in the browser, with someone else watching
-how: Sending the link, asking "too loud?"
-VEED is a simple editor in the browser. Add your sound files, move them, change volume, add captions. Creator is $13 a month, paid yearly.
-It's the captions I'd use it for here. *[SLAM]* in big letters is half of this ad.
-+ Nothing to install
-+ Good captions
-- Not as exact as a desktop editor
-- The low prices are for a year
-overall: Overall, for quick ads with words on the screen.
+best: Reviewing captions and sound together in a browser
+VEED is an online editor for marketing and social video. It includes subtitles, audio cleaning, brand templates, avatars and generative models. You don't have to install anything.
+Upload the video, add the effect files and adjust their position and volume. The strength of VEED is the combination with captions. You can display a sound such as "click" as text when it supports the message for people on mute. A review link makes it easy to ask colleagues whether an effect is too loud. On yearly billing, Creator is $13 a month for each user. For very accurate placement, a desktop timeline gives more control.
+* **Subtitle editor:** adjusts words, timing and style.
+* **Noise removal:** cleans the original recording.
+* **Share links:** collect feedback before export.
++ **Accessible from any computer:** no powerful device is needed.
++ **Good for silent viewing:** text and sound are planned together.
++ **Simple layout:** suitable for occasional editors.
+- **Less precise audio work:** advanced mixing options are limited.
+- **Yearly price:** month-to-month billing costs more.
+overall: VEED is useful for teams that review short captioned ads together. If sound design is the main task, combine it with a specialized generator.
 :::
 
-### To make sound and picture together
+## Producing sound with video or complete audio ads
 
 ::: tool flow
-best: A new scene that already has sound
-how: "Dark hallway, a door handle turns, only the sound of the handle"
-Google Flow makes video clips, and some of its models make the sound at the same time. If you haven't filmed yet, this can save you step three for the small sounds.
-It's hard to change only the sound afterwards. So if the picture's perfect and the slam is weak, you'll still end up in an editor.
-+ 50 free credits a day
-+ Sound fits the movement
-- You can't easily fix one without the other
-- Adults only, and it varies by country
-overall: Overall, for the small sounds in made-up scenes.
+best: Generated scenes that need matching natural sound
+Google Flow generates video and images with Google's AI models. Veo 3.1 can produce audio together with the picture, including effects and atmosphere. A Google account is required.
+If a scene hasn't been produced yet, describe the desired sound in the video prompt. For example, request a suitcase zipper as the only audible sound. The timing usually matches better than with a separate file. However, picture and sound come from the same generation, so changing one can affect the other. For the central product sound, record or generate a separate effect and replace the original. The free tier offers 50 credits a day.
+* **Native audio:** creates sound while generating the video.
+* **Written clip edits:** change parts of an existing scene.
+* **Clip extension:** continues a shot on paid plans.
++ **Synchronized result:** no manual placement for simple scenes.
++ **Free experiments:** daily credits renew automatically.
++ **Useful for atmosphere:** rooms and movement sound connected.
+- **Limited separate control:** a good picture may have the wrong sound.
+- **Regional and age limits:** users must be at least 18.
+overall: Flow makes sense for new AI scenes with simple background sound. For finished footage, use Mirelo or a text generator.
 :::
 
 ::: tool wondercraft
-best: Audio ads, with no picture
-how: Slam, two seconds of quiet, a voice: "Never again."
-Wondercraft has a timeline for voices, music and effects. For a podcast ad you'd do the whole thing here and leave with one file.
-Creator is $21 a month if you pay for the year, with full commercial rights.
-+ Everything for an audio ad in one place
-+ You hear the mix while you build it
-- Not where you'd cut a video
-- 150 free credits go quickly
-overall: Overall, for the version of this ad that goes on the radio.
+best: Producing a complete audio ad with speech, music and effects
+Wondercraft is an AI studio for video and audio content. It combines voices, music, effects, images and avatars with an editable timeline. Its customers use it for training, promotion, podcasts and advertising.
+It fits this guide if you want to turn the video idea into a podcast or streaming audio ad. You can write or import the script, create several speakers and place effects between sentences. Without pictures, the first sound has to identify the situation, so test whether listeners understand it immediately. The free plan includes 150 credits. Creator costs $21 a month, billed yearly, and provides commercial rights.
+* **Audio timeline:** arranges speech, music and effects.
+* **Several voices:** supports dialogue in one ad.
+* **Script generation:** creates a draft from notes or documents.
++ **Complete audio production:** no separate mixing program is required.
++ **Commercial rights on Creator:** suitable for paid campaigns.
++ **Easy script changes:** update a voice without booking a speaker.
+- **Not a precise film editor:** frame-level effects belong elsewhere.
+- **Few free credits:** enough for a short evaluation only.
+overall: Wondercraft is a good option for podcast and radio versions. If the final ad is a video with existing footage, choose CapCut or Mirelo.
 :::
 
 ::: tool mango
-best: Making the sounds, the video and the campaign in one chat
-how: "Four versions of this slam, two seconds each. Tell me what they cost first"
-Punchy Mango can make sound effects from 1 to 30 seconds long inside ChatGPT, Claude or Cursor (which has become Grok Build). It tells you the price first, and a short effect starts at a cent. It also makes music, voices and videos, and then sets up the campaign, paused.
-What's missing is step four. It has no timeline, so it can't put your slam on a certain frame. Make the sound there and place it in CapCut.
-+ A few cents for a handful of tries
-+ Sound, video and ad campaign from one place
-- No editor
-- You can't nudge anything by a frame
-overall: Overall, good for making, no good for placing.
+best: Creating effects and the related social campaign in a chat
+Punchy Mango is used from ChatGPT, Claude or Cursor (now Grok Build). It manages ads on ten platforms and generates images, video, speech, music and sound effects.
+You can describe an effect of 1 to 30 seconds and see its price before production. Short effects start at $0.01. That makes it affordable to create several versions of the main sound. The files still have to be aligned in a video editor, since there's no timeline. After you export the finished ad, you can upload it and have a paused campaign prepared for platforms such as Meta or TikTok. Sending it to the platform requires your approval.
+* **Sound generation:** creates single effects from a prompt.
+* **Music and voice-over:** available in the same conversation.
+* **Campaign preparation:** uses the finished video in a new, paused ad.
++ **Visible cost:** you know the price of each attempt.
++ **Combined workflow:** production files and campaign setup stay together.
++ **Free account for testing:** includes $1 of creative credit once.
+- **No audio placement:** another editor is required.
+- **No video to sound:** effects aren't matched to movements automatically.
+overall: Punchy Mango is practical if you need a few effects and will run the ad on social platforms. For synchronized sound across a full video, use Mirelo.
 :::
 
-## The sound of nothing
+## FAQ
 
-If you've got one hour today: **ElevenLabs** for the sound, **CapCut** to put it in place. If you've got no money, **Stable Audio** and **Freesound** with the CC0 filter. If there are lots of little movements, **Mirelo**. And if it's going to be a weekly thing, look at **Krotos** or **Epidemic Sound**.
+### How many sound effects should a 15-second ad have?
 
-I expect video tools to add sound by themselves everywhere soon. Every door will click and every step will step. That'll make most ads sound fuller, and I think it'll make them all sound the same. Knowing what to *leave out* will be the interesting part.
+Three or four are enough for most product ads. Choose one main sound and use the others only where they help viewers understand an action. A calm ad may need just one.
 
-So go through your last ad and find the one sound that matters. Delete the whooshes. All of them. Yes, that one, too.
+### Can I use AI sound effects in commercial ads?
 
-Tup.
+Yes, if the provider's license includes commercial use. The required plan varies: Stable Audio allows it for free, while ElevenLabs requires a paid plan. Keep a copy of the terms that applied when you created the file.
+
+### Is there AI that adds sound effects to a finished video by itself?
+
+Yes. Mirelo analyzes an uploaded video and places effects along the action. Krotos Studio also offers a Video to Sound function. Check the result for unnecessary sounds and replace the most important effect if it isn't convincing.
+
+### Should ads work without sound effects?
+
+Yes. The offer should be understandable through picture and text, since many people watch social videos on mute. Sound should strengthen the message for everyone who has audio switched on.
+
+### Do I have to label AI-generated sound effects?
+
+A generated click or background noise usually isn't treated like a realistic fake voice or person, but rules differ by platform and country. Check the current policy and use the label setting if the audio could mislead viewers about a real event.

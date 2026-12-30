@@ -3,243 +3,301 @@ title: 12 best ad fatigue detection tools in 2027
 keyword: ad fatigue detection tool
 kind: Best tools
 live: 2027-04-06T06:20:00Z
-desc: 12 ad fatigue detection tools, sorted by when they warn you. Free signals in Meta and TikTok, alerts by Slack, rules you set, with prices and limits.
+desc: Compare 12 ad fatigue detection tools by signals, alerts, platforms and price, including free options in Meta and TikTok and dedicated software.
 ---
-An alarm clock that rings at noon isn't broken. It's very precise. It's only useless.
+Ad fatigue detection tools help you find creatives that are losing performance because people have seen them too often. The earlier you notice the change, the more time you have to prepare a replacement.
 
-I kept thinking about that while I read about ad fatigue tools. Nearly all of them can tell you that an ad is worn out. The numbers dropped, the cost doubled, here's a nice red badge. Thank you. I noticed. My bank noticed, too.
+Not every tool detects fatigue in the same way. Meta compares cost per result with earlier ads. Segwise follows trends that you define. Other products analyze creative patterns or let you build your own rules.
 
-What you want is something that rings *early*, when the ad has started to slide and there's still time to make the next one. So "can it detect fatigue?" was the wrong question for this list. I looked at three others. What does it compare the ad with? Does it come to me, or do I have to go and look? And what happens then?
+This guide compares 12 options, starting with free functions in ad platforms. It explains which signals they use, how alerts work and which team they suit. The descriptions use product documentation, company websites and price lists from December 2026.
 
-You'd be surprised how much is free, by the way. Meta has a warning built in, TikTok can swap out tired videos by itself, and a lot of people pay for a tool before they've ever looked at that column.
+## What is ad fatigue?
 
-Here are 12, starting with the free ones. I've gone through what the companies write about their detection, and I've noted when they're vague about it. I haven't worn out ads on purpose to see who rings first (although it'd be a great way to lose money).
+Ad fatigue occurs when repeated exposure makes an ad less effective. It often appears in this order:
 
-Snooze button off, please.
+1. **Frequency increases:** the same people see the ad more often.
+2. **Engagement declines:** click-through rate or video watch time falls.
+3. **Traffic becomes more expensive:** cost per click rises.
+4. **Results decline:** cost per lead or sale increases.
 
-## What does "tired" look like in numbers?
+The pattern isn't identical for every campaign. A high frequency alone doesn't prove fatigue, and a lower conversion rate can come from the landing page. A useful detector therefore combines several metrics and compares them over time.
 
-An ad's tired when the same people have seen it enough. Usually you'll see it in this order:
+For example, an ad starts with a click-through rate of 2.0%. It falls to 1.9%, 1.7% and 1.5% over the following weeks, while the cost per sale remains at $21. In week six, the cost increases to $34. A trend alert for click-through rate could warn you several weeks before a cost alert.
 
-1. **People see it more often.** Frequency goes up.
-2. **Fewer of them click.** Your click rate goes down, a bit each day.
-3. **It gets more expensive.** Cost per click first, then cost per sale.
+## What to look for in an ad fatigue detection tool
 
-So a tool that only watches number three rings at noon. A tool that watches one and two can ring at seven.
+- **Comparison period:** the tool should compare an ad with its own previous performance.
+- **Several signals:** frequency, clicks, conversion rate and cost provide more context than one number.
+- **Trend length:** alerts based on several consecutive days reduce false alarms.
+- **Creative grouping:** the same image or video can appear in several ad sets.
+- **Notification channel:** email and Slack are more useful than a warning in an unopened dashboard.
+- **Clear reasoning:** the report should show which metric triggered the alert.
+- **Replacement process:** some tools also suggest or create a new version.
+- **Platform coverage:** a Meta label doesn't monitor TikTok or Google.
 
-My example is **Up, Please**, a lamp that wakes you with light, $69. (Made up. I still use a phone that screams.) Their best ad had a click rate of 2.0% in the first two weeks. Then 1.9, 1.7, 1.5. The cost per sale stayed at $21 the entire time, and went to $34 in week six.
+Software can't always separate fatigue from seasonality, a changed budget or a tracking error. Keep a review step before you pause a profitable ad automatically.
 
-Anyone looking at sales says it happened in week six. It really started in week three.
+::: prompt Find a useful fatigue alert
+Here are the daily results of one ad: [date, spend, frequency, click-through rate, cost per click, conversions, cost per conversion].
 
-## What I'd check before choosing one
+1. Calculate a baseline from its first two stable weeks.
+2. Identify the first metric that stayed outside this range for at least three days.
+3. Identify when cost per conversion increased.
+4. Check whether budget, audience or landing page changes could explain the pattern: [list changes].
+5. Suggest one alert rule. State when it would have triggered and how many false alerts it would have produced.
 
-- **Compared with what?** The best answer is "with this ad's own good days". An average of all your ads says little, and an average of other companies says nothing.
-- **How many days in a row?** One bad Tuesday isn't fatigue. Look for a tool where you can set "three days running".
-- **Does it know the difference between tired and broken?** If the click rate's fine and sales stop, it's your page or your tracking. No new video will fix that.
-- **Does it see the same picture in all your campaigns?** People don't care that it's three ad sets. They've seen the lamp.
-- **Where does the message land?** An alert in a dashboard you don't open is a diary.
-
-And be honest about size. If you've got four ads, you can check them in two minutes on Monday. From about 30, you can't.
-
-::: prompt Set the alarm to the right time
-Here are the daily numbers for my ad since it started: [paste date, spend, how often people saw it, click rate, cost per click, sales].
-
-1. What was normal for this ad in its best two weeks?
-2. On which day did the first number leave that range and stay out for three days or more?
-3. On which day did the cost per sale get worse?
-4. How many days lie between the two? That's my warning time.
-5. Suggest one alert rule that would've rung on the first date. How many false alarms would it have given me before that?
-
-If there isn't enough data to say, tell me so.
+If the data isn't sufficient, explain what is missing.
 :::
 
-I love question five. An alarm that rings every day gets switched off by the second week.
-
-## The 12 best ad fatigue detection tools
+## 12 best ad fatigue detection tools
 
 ::: names
 :::
 
-### Free, and already in your account
+| Tool | Detection method | Alert | Price |
+|---|---|---|---|
+| Meta Ads Manager | Compares cost and creative exposure | Delivery status | Free |
+| Meta automated rules | Your own limits | Notification or action | Free |
+| TikTok Ads Manager | Signals in Smart Creative | Automatic rotation | Free |
+| Google Sheets | Your own formula | Colored status | Free |
+| Segwise | Custom trend rules | Email and Slack | On request |
+| GoMarble | AI analysis of ad performance | Reports and Slack | From $139 a month |
+| Hawky | Frequency and click trends | Fatigue alert | On request |
+| Madgicx | Fatigue function for Meta | Dashboard | From $45 a month |
+| Birch | Rules and fatigue reports | Message or action | Rules from $99 a month |
+| n8n | Your own workflow | Any connected channel | From $20 a month billed yearly |
+| Motion | Creative comparisons | No fatigue alarm found | On request |
+| Punchy Mango | Results on request | None | Free, then $29 a month |
+
+## Free tools in ad platforms and spreadsheets
 
 ::: tool metaads
-best: The official opinion on your Facebook and Instagram ads
-how: The Delivery column, every Monday, before opening anything else
-Meta puts it right in Ads Manager. **Creative limited** means that this ad's cost per result is higher than your past ads, but not yet twice as high. **Creative fatigue** means twice or more. It looks at how often people have seen the picture or video lately, also in other campaigns from your Page.
-It can even warn you *before* you publish, when you're reusing a picture that's likely to wear out in the first week.
-**When it rings:** "limited" is your morning alarm. "Fatigue" is noon.
-+ Free, and it knows things no outside tool can see
-+ Counts the same picture across campaigns
-- You have to go and look
-- It measures cost, so it's rarely the earliest sign
-overall: Overall, look at this for a month before you buy anything.
+best: Checking fatigue on Facebook and Instagram at no extra cost
+Meta Ads Manager includes fatigue information in the Delivery column. It's available to advertisers who run campaigns on Meta's networks. The status takes into account whether people have seen the same image or video repeatedly.
+**Creative limited** means that cost per result is higher than for past ads. **Creative fatigue** indicates that the cost is at least twice as high. Meta can also recognize the same creative across several ads and may warn you during campaign creation. This makes it more informative than frequency in a single ad set. The warning is partly based on cost, however, so a decline in clicks can appear earlier.
+* **Creative status:** shows limited and fatigued ads.
+* **Column comparison:** adds frequency, clicks and cost for two periods.
+* **Recommendations:** suggest replacing or changing the creative.
++ **Uses platform exposure data:** external tools don't have the same view.
++ **No setup required:** the status appears in the existing account.
++ **Useful across campaigns:** repeated media can be recognized.
+- **Not always an early signal:** results may already be more expensive.
+- **Manual check needed:** users have to open the account and add columns.
+overall: Meta Ads Manager should be the first fatigue check for every Meta advertiser. Teams with several platforms need a second system.
 :::
 
 ::: tool metarules
-best: Turning Meta's numbers into a message on your phone
-how: "Tell me if people have seen it more than 3 times and it costs over $28 a sale." Only tell, don't pause
-Automated rules are free and sit in the same place. You choose the numbers and the days, and Meta sends you a notification or pauses the ad.
-It's happiest with fixed numbers, though. I didn't find a simple way to say "15% less than its own first two weeks" in Meta's help. You'd work that out for each ad and type it in.
-**When it rings:** whenever you say.
-+ Comes to you
-+ No extra cost
-- You have to know what was normal for this ad
-- Meta only
-overall: Overall, five minutes that replace a lot of checking.
+best: Receiving an alert when Meta results cross a limit
+Meta's automated rules monitor campaigns, ad sets and ads against conditions that you choose. They can send a notification, change a budget or pause an ad. The function is part of Ads Manager.
+For fatigue, create a rule with frequency and cost per result, for example a frequency above 3 and a cost above $28 over the last seven days. Start with a notification and not an automatic pause. The rule uses fixed values, so you need to calculate a sensible limit for each group of ads. It's less precise than a product that compares every ad with its own baseline.
+* **Combined conditions:** check frequency and results together.
+* **Adjustable period:** evaluates several days or weeks.
+* **Action choice:** sends a message or changes delivery.
++ **Free monitoring:** useful before you buy separate software.
++ **Works between account checks:** no manual report is necessary.
++ **Quick setup:** suitable for one simple rule.
+- **Fixed thresholds:** normal performance must be known in advance.
+- **Limited to Meta:** other ad networks need their own rules.
+overall: Meta rules are sufficient for many small accounts. Choose Segwise or Birch if you need more flexible trend conditions.
 :::
 
 ::: tool tiktokads
-best: Letting tired videos replace themselves
-how: Five really different videos in Smart Creative, and then hands off
-TikTok's Smart Creative watches your videos in their first days. Those that show signs of fatigue get paused, and others from the waiting list take their place. So it doesn't tell you much, it just deals with it.
-That only works if there *is* a waiting list. With two videos, it's got nothing to swap in.
-**When it rings:** it doesn't. It acts.
-+ Budget moves to fresh videos by itself
-+ Free
-- You see less of why
-- Eats videos, so keep making them
-overall: Overall, the most hands-off option on this page.
+best: Rotating TikTok creatives automatically
+TikTok Ads Manager includes Smart Creative and Smart+ functions for eligible campaigns. They distribute the budget between several creatives. TikTok states that the automation can detect early signs of fatigue and refresh the active media.
+You provide different videos, text and images, and the system changes delivery according to performance. This is more automatic than a warning because it can respond directly. It works only if there are enough suitable replacements. The interface gives you less control over the exact fatigue rule than a tool such as Segwise, so check which version received the budget.
+* **Creative rotation:** replaces media that lose performance.
+* **Budget distribution:** moves delivery toward stronger versions.
+* **Combination reports:** help identify successful assets.
++ **No separate subscription:** part of the advertising platform.
++ **Fast reaction:** useful for formats with a short creative life.
++ **Less manual work:** the system can switch between supplied videos.
+- **Requires several real alternatives:** small text changes provide little variety.
+- **Limited transparency:** users can't define every signal.
+overall: TikTok's automation is a good choice for accounts with regular video production. Use a rule-based product if you need to approve each replacement.
 :::
 
 ::: tool googlesheets
-best: Learning what fatigue looks like in *your* account
-how: One row per ad and week, click rate now divided by click rate at the start
-A sheet needs only one formula to compare each ad with its own beginning. Color the cell orange under 80%.
-You need to paste in numbers once a week. That's annoying, and it also means that you've looked at them.
-**When it rings:** on the day you fill it in.
-+ Compares with the ad's own good days
-+ Free, for every platform
-- It's you who does the work
-- Useless when you're on vacation
-overall: Overall, my first step for less than 20 ads.
+best: Comparing each ad with its own baseline
+Google Sheets can calculate fatigue indicators for any advertising platform. It's suitable for small teams that export weekly results or already use a data connector. The basic version is free with a Google account.
+Create one row for each ad and week. Store the average click-through rate from the first stable period and divide the current value by this baseline. Conditional formatting can mark results below 80% as a warning. This is more individual than a general industry benchmark. The quality of the detection depends on the baseline, sufficient data and consistent updates.
+* **Custom formulas:** calculate the change from the initial value.
+* **Conditional formatting:** makes critical ads visible.
+* **Shared notes:** document budget and landing page changes.
++ **Full transparency:** every calculation can be checked.
++ **Independent of the ad network:** use the same model for all channels.
++ **Low cost:** no detection software is necessary.
+- **Manual data entry:** updates take time without a connector.
+- **No immediate warning:** changes between checks can be missed.
+overall: A sheet is suitable for fewer than about 20 important ads. Larger accounts benefit from automatic data collection and alerts.
 :::
 
-### Made to watch your ads
+## Dedicated creative analysis tools
 
 ::: tool segwise
-best: Setting your own rule across several ad networks
-how: Click rate down 5% for three days in a row, message in Slack
-Segwise has what I'd want: custom fatigue rules. Its own example is an email and a Slack alert when the click rate falls 5% three days running. That's an early rule, not a noon one.
-It also tags what's *in* the ads. So it can tell you that it's not this video that's tired, it's every video that starts with a person yawning.
-There are no prices on the site, you book a demo.
-**When it rings:** early, if your rule is early.
-+ Rules by trend, not only by limit
-+ Tells you which *idea* is worn out
-- Demo before you know the price
-- Made for people with many ads
-overall: Overall, the closest to a real detector here.
+best: Applying individual fatigue rules across several networks
+Segwise is a creative analytics platform for performance marketing teams, with a strong focus on apps, games and ecommerce. It connects advertising networks and attribution data. The software also tags creative elements and develops new versions.
+Its fatigue tracking checks ads every day against conditions you set. You can define, for example, a 5% fall in click-through rate for three consecutive days, or combine it with an increase in CPM. Alerts arrive by email and Slack. This is one of the clearest published detection methods in this comparison. The product offers a demo, but the pricing page doesn't provide a public amount.
+* **Trend criteria:** combine up to five conditions.
+* **Network comparison:** checks each channel separately or together.
+* **Creative tags:** reveal whether a complete theme is losing strength.
++ **Transparent rules:** teams decide what counts as fatigue.
++ **Early warnings possible:** clicks and CPM can be monitored before sales fall.
++ **Direct next step:** data can inform a new creative.
+- **Cost not visible in advance:** a sales conversation is needed.
+- **Designed for larger creative volumes:** a few ads don't justify the setup.
+overall: Segwise is our recommendation for teams with many creatives and several networks. Small Meta accounts should start with the free tools.
 :::
 
 ::: tool gomarble
-best: A message in Slack with a reason in it
-how: Letting it watch for a month, and checking each alarm by hand
-GoMarble has a "Creative Fatigue Monitor" that keeps an eye on active ads and tells you in Slack before things drop sharply, going by its site. You can also ask it straight out which ads are getting tired and why.
-Copilot is $139 a month for five accounts and can only read. The version with agents that make changes is $399, so ask which plan includes the monitor.
-**When it rings:** before the big drop, they say.
-+ Explains, and doesn't only flag
-+ Several accounts on the first plan
-- $139 for a small shop is a lot
-- Not clear at first sight which plan does what
-overall: Overall, good for agencies that have to explain a bad week.
+best: Understanding why an advertising account is losing performance
+GoMarble provides AI agents for paid media analysis and campaign work. It connects advertising platforms with reports, Slack and other marketing tools. Agencies and in-house teams can ask questions or schedule regular reviews.
+An agent can analyze frequency, CPM, CPC, click-through rate and return to assess creative fatigue. It then places the change in context, for example by showing whether prospecting ads or search campaigns caused the decline. Copilot costs $139 a month for five ad accounts and one user but can't edit campaigns. Operator costs $399 and allows changes with approval. Confirm that the required fatigue agent is available in your plan during the seven-day trial.
+* **Scheduled analysis:** sends regular performance reports.
+* **Root cause explanations:** connect several metrics.
+* **Creative review:** compares ads and suggests a next test.
++ **More context than a status:** helps distinguish fatigue from other causes.
++ **Suitable for client communication:** findings can be used in reports.
++ **Changes require approval:** Operator adds actions with user control.
+- **High price for one small account:** Copilot starts above many reporting tools.
+- **AI usage limits:** plans include a monthly credit allowance.
+overall: GoMarble suits agencies that need an explanation as well as a warning. For precise fixed trend rules, Segwise is easier to assess.
 :::
 
 ::: tool hawky
-best: From tired ad to new version in one place
-how: Reading the reason for each alarm before agreeing with it
-Hawky has an agent that looks for fatigue, and another that makes a new version of the ad. In between, you can argue with it, which its site suggests you do every Monday. I like that sentence more than I should.
-No public prices, but 14 days for free and unlimited users.
-**When it rings:** before performance drops, they say. Use the trial to check that with an ad you know.
-+ Shows why it thinks an ad is tired
-+ Leads right to the next ad
-- You need to talk to them about the price
-- The agents are in the highest of three levels
-overall: Overall, for teams that make new ads every week anyway.
+best: Connecting fatigue alerts with new creative production
+Hawky is a performance marketing platform with creative analysis and AI agents. It supports Meta, Google and TikTok advertising. The company offers three service levels with unlimited users.
+The software looks for rising frequency and falling click-through rate, then suggests which ads to pause. Creative analysis also shows which hooks, offers or visual elements are losing performance. An agent can use this information to produce a new version. The most automated functions are part of Auto-pilot. Prices aren't published, but a 14-day trial lets you compare Hawky's warnings with known cases in your account.
+* **Fatigue alerts:** identify ads with a declining trend.
+* **Element analysis:** evaluates hook, person, offer and format.
+* **Creative agent:** prepares the next version.
++ **Detection and replacement connected:** reduces the time to a new test.
++ **Reason shown for each ad:** supports a manual decision.
++ **Unlimited users:** creative and media teams can share the system.
+- **Individual pricing:** compare it only after an offer.
+- **Plan differences:** not every agent is available on the first level.
+overall: Hawky is suited to teams that produce new creatives every week. If you already have a production process, Segwise may be sufficient.
 :::
 
 ::: tool madgicx
-best: Shops that put nearly everything into Meta
-how: Its fatigue detector next to Meta's own label, for two weeks
-Madgicx lists an "Ad Fatigue detector" among its features, next to a lot of other help for Meta ads. From $45 a month if you spend under $1,000, and it climbs with your spend.
-I couldn't find an exact description of how it decides. So ask, or compare it with the Delivery column yourself.
-**When it rings:** they don't say clearly.
-+ A public price that starts low
-+ Many other tools in the same plan
-- Vague about the how
-- Meta is where it lives, others are for looking
-overall: Overall, makes sense if you want the rest of it, too.
+best: Combining fatigue checks with Meta optimization
+Madgicx is a platform for managing and improving Meta ads. It brings together analytics, automation, creative generation and account recommendations. Shopify, Google Ads and TikTok data can appear in reports.
+The company lists ad fatigue detection as one of its functions. However, the public pages we read don't explain the exact threshold or comparison period. During the seven-day trial, compare its findings with the Delivery column and a simple trend report. Pro Complete starts at $45 a month for less than $1,000 in monthly ad spend, and the price increases with your budget.
+* **Creative overview:** compares ads and performance data.
+* **Meta recommendations:** suggest budgets and changes.
+* **AI ad creation:** develops replacement ideas.
++ **Broad Meta toolset:** several optimization tasks share one subscription.
++ **Published starting price:** costs can be estimated by spend.
++ **Creative and analysis together:** the next test can start in the platform.
+- **Detection method isn't fully documented:** test the alerts before relying on them.
+- **Primary focus on Meta:** other networks are mainly included in reporting.
+overall: Madgicx is worthwhile if you also need its automation and creative functions. For fatigue detection alone, the method at Segwise is clearer.
 :::
 
-### Build your own alarm
+## Tools for individual rules and workflows
 
 ::: tool birch
-best: "If this and that, then do this", every 15 minutes
-how: Two rules. An early one that sends a message, a late one that cuts the budget
-In Birch you put together rules from the numbers in your ad account and decide what happens: a message, a pause, a smaller budget. It runs on Meta, Google, TikTok and Snapchat.
-There's no "fatigue" button that I could find. You need to know which numbers you're worried about. Rules come with Pro, $99 a month.
-**When it rings:** exactly when you tell it to.
-+ Can act as well as warn
-+ Works on four platforms
-- You have to come up with the rule
-- The $49 plan has no rules
-overall: Overall, for people who already know their numbers.
+best: Turning a fatigue signal into a campaign action
+Birch is an automation platform for Meta, Google, TikTok and Snapchat ads that was previously called Revealbot. Users define conditions, schedules and actions. The platform also offers reports and AI routines.
+You can create an early alert based on frequency and click-through rate, then add a second rule that lowers the budget after cost rises. Its workspace includes a view for fatigued ads, and the Creative fatigue watcher routine ranks ads that need replacement. You need the Pro plan for automated rules, at $99 a month for accounts with up to $10,000 in ad spend. Essential costs less but doesn't include these rules.
+* **Custom conditions:** combine metrics and periods.
+* **Automatic actions:** send alerts, pause ads or change budgets.
+* **Creative fatigue routine:** prioritizes replacements.
++ **Flexible reaction:** warnings and actions can be separated.
++ **Several platforms:** one system covers four major networks.
++ **Frequent checks:** useful for higher daily budgets.
+- **Rules need careful testing:** an incorrect condition can pause good ads.
+- **Pro plan required:** the lowest price doesn't cover automation.
+overall: Birch is a good choice for experienced media buyers who want a rule to trigger an action. Beginners should start with notifications only.
 :::
 
 ::: tool n8n
-best: People who enjoy building the clock
-how: Every morning: get the numbers, compare with week one, send me the worst three
-With n8n you connect your ad account, a table and Slack, and build the comparison that you want. It can remember what was normal for each ad, and it can ask an AI to write one sentence about it.
-$20 a month, billed yearly. Plus a Saturday.
-**When it rings:** 7 a.m., if that's when you wake up.
-+ Compares with anything you like
-+ Costs very little
-- You fix it when it breaks
-- Not for people who hate settings
-overall: Overall, the best alarm for one kind of person.
+best: Building a detection process around your own data
+n8n connects applications and automates workflows. It can retrieve ad data, calculate changes, use an AI model and send a message. The company offers a cloud service and self-hosting.
+Set the workflow to run every morning, store each ad's baseline in a table and compare the latest results. If the values cross your limit for three days, send the ad name and calculation to Slack. The cloud plan costs $20 a month with yearly billing for 2,500 executions. n8n is more adaptable than a prepared detector, but you have to maintain the API connections and error handling.
+* **Scheduled workflow:** checks data without a manual export.
+* **Custom logic:** uses formulas, conditions or code.
+* **AI summary:** explains the most important changes.
++ **Any suitable metric:** detection isn't limited to a predefined score.
++ **Several notification options:** use Slack, email or another app.
++ **Low software cost:** unlimited steps belong to each execution.
+- **Technical knowledge needed:** incorrect data can remain unnoticed.
+- **No prepared fatigue model:** baseline and rules are your responsibility.
+overall: n8n is appropriate for technical teams with special requirements. Marketing teams without developer support should choose a dedicated product.
 :::
 
-### They help with the "why"
-
 ::: tool motion
-best: Seeing that five tired ads are really one tired idea
-how: Grouping by the first three seconds, and looking at the last 60 days
-Motion shows your ads next to their results, sorted by hook, style and theme. I didn't find an automatic alarm for fatigue in what they publish. But it's good at the question after the alarm: is it this ad, or is everyone sick of sunrise shots?
-The price for the main plan is custom.
-**When it rings:** it doesn't, as far as I can see.
-+ Makes patterns visible
-+ Your whole team can look
-- You have to go and look
-- Not a detector
-overall: Overall, a good partner for one of the tools above.
+best: Analyzing patterns behind declining creatives
+Motion is a creative analytics platform for ads on Meta, TikTok, YouTube and LinkedIn. It groups ads by visual style, hook, format and other characteristics. Teams use it to plan creative tests.
+This helps after you suspect fatigue. You can compare whether one video is declining or whether several ads with the same message show the same trend. Motion then provides a basis for the next creative brief. We found no specific automatic fatigue alarm in its public documentation, so it shouldn't be your only monitoring tool. The Professional plan has custom pricing and unlimited seats.
+* **AI tagging:** groups creatives by content.
+* **Visual reports:** show media beside performance.
+* **Frame analysis:** connects video moments with viewer response.
++ **Better replacement decisions:** shows which ideas are already overused.
++ **Easy team review:** reports are understandable for designers.
++ **Detailed creative comparison:** goes beyond campaign metrics.
+- **No published fatigue alert:** checks depend on the user.
+- **Custom price:** direct comparison requires a sales contact.
+overall: Motion is useful for explaining and replacing declining ads. Combine it with a separate alert if early detection is the main goal.
 :::
 
 ::: tool mango
-best: Asking about all platforms at once, on a day you choose
-how: "What did each ad cost per sale over the last 90 days, and over the last 14? Only show me"
-Punchy Mango reads up to 90 days from ten ad platforms and answers in a chat in ChatGPT, Claude or Cursor (now Grok Build). It can tell you which ads cost more per sale than they used to, make a new picture or video, and set it up, paused, after you've said yes.
-But it's *not* an alarm. It never watches in the background and it won't write to you. If you don't ask, you won't know. In a list about detection, that's a big minus.
-**When it rings:** never. You have to call it.
-+ One question for all your platforms
-+ The next ad can come from the same chat
-- Doesn't watch anything by itself
-- No click rates or frequency, and nothing older than 90 days
-overall: Overall, for the Monday check, together with Meta's free alarm.
+best: Reviewing cost changes on demand
+Punchy Mango brings account analysis and ad creation into ChatGPT, Claude and Cursor (now Grok Build). Ten advertising platforms are supported. You can request results for up to 90 days and prepare a new campaign with approval.
+Compare the last 14 days with an earlier period to find ads with a higher cost per result. The product can then create another image or video. It doesn't show frequency or click-through rate, and it doesn't monitor accounts in the background. This makes it unsuitable as an early fatigue detector. The answer also depends on enough results in both periods.
+* **Cross-platform check:** compares cost and results in one request.
+* **Creative production:** develops a replacement in the chat.
+* **Approval process:** prevents changes without confirmation.
++ **Simple questions:** no dashboard configuration is necessary.
++ **Fast next step:** analysis can lead directly to a new draft.
++ **Free starting plan:** supports occasional checks.
+- **No automatic alerts:** users have to start every analysis.
+- **Missing early metrics:** frequency and click-through rate aren't available.
+overall: Punchy Mango is suitable for a manual cost review and a new creative. Use Meta rules, Segwise or Birch for actual fatigue alerts.
 :::
 
-## Which alarm clock would I buy?
+## How to set up a useful fatigue alert
 
-None, in the first month. I'd use the **Delivery column** and one **Meta rule** that sends a message. If that's enough, you've saved a few thousand dollars a year.
+1. **Choose a stable baseline.** Exclude the first days if delivery is still changing.
+2. **Select one early metric.** Click-through rate is often suitable for image ads, while watch time can help with video.
+3. **Add a result metric.** Cost per lead or purchase shows whether the decline affects your goal.
+4. **Set a duration.** Require several consecutive days or a complete week.
+5. **Define a minimum volume.** Don't trigger an alert after a few impressions.
+6. **Begin with a notification.** Check at least several alerts before you allow automatic pauses.
+7. **Prepare the reaction.** Name the replacement creative and the person who reviews it.
 
-After that:
+An example rule could be: notify the team if click-through rate stays 20% below the ad's baseline for seven days and the ad has received enough impressions. The percentage is a starting value. Adjust it after you compare alerts with actual cost changes.
 
-- **More than 30 ads on several networks:** **Segwise**.
-- **An agency with questions from clients:** **GoMarble**.
-- **You want the new version as well:** **Hawky**, or **Madgicx** if it's all Meta.
-- **You know your numbers:** **Birch**.
-- **Mostly TikTok:** let **Smart Creative** do it and feed it videos.
-- **A few ads on many platforms:** a **sheet**, or ask **Punchy Mango** on Mondays.
+## Which ad fatigue detection tool should you choose?
 
-An alarm only helps if there's something to do after it rings. Up, Please needs two more ads in the drawer, finished, before week three. Otherwise it just finds out about the problem earlier and worries for longer. If your drawer's empty, start with [refreshing tired ads with AI](/blog/how-to-refresh-tired-ads-with-ai).
+- **You only advertise on Meta:** start with the Delivery column and an automated rule.
+- **You run many TikTok videos:** use Smart Creative or Smart+ where available.
+- **You need cross-network trend alerts:** choose Segwise.
+- **You want explanations for clients:** consider GoMarble.
+- **You want detection and new creatives:** compare Hawky and Madgicx.
+- **You need automatic budget rules:** choose Birch.
+- **You have fewer than 20 important ads:** use a spreadsheet.
+- **You want to analyze repeated creative ideas:** add Motion.
 
-I think detection will be free everywhere before long. The platforms have the best data, and it's in their interest that ads don't bore people. What's left for you is having the next idea ready.
+Run a new tool next to your manual review for two or three weeks. Record which alerts were useful and whether they arrived before the cost increased. Once you find a tired ad, follow our guide to [refreshing ads with AI](/blog/how-to-refresh-tired-ads-with-ai).
 
-Set it for seven. Not for noon.
+## FAQ
+
+### What's the best free ad fatigue detection tool?
+
+For Facebook and Instagram, start with Meta Ads Manager and automated rules. Google Sheets works across platforms if you update the data regularly. TikTok advertisers can also use automatic creative rotation in eligible campaigns.
+
+### Which metric shows ad fatigue first?
+
+Frequency and click-through rate often change before cost per sale. The first reliable signal depends on the format, audience and data volume. Use at least two metrics instead of relying on frequency alone.
+
+### Can AI detect ad fatigue automatically?
+
+Yes. Products such as Segwise, Hawky and Birch can check trends or identify ads that need replacement. The rules still need testing, because seasonality and tracking problems can look similar.
+
+### How is fatigue different from a bad ad?
+
+A fatigued ad performed well before and declined after repeated delivery. A bad ad often has weak results from the beginning. Check its history and frequency before you decide on the cause.
+
+### Should a tool pause fatigued ads automatically?
+
+Begin with alerts. Automatic pauses can be useful for clear rules and high ad volume, but they need minimum data and an exception process. Otherwise, a short-term change may stop a profitable ad.
