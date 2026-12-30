@@ -3,324 +3,345 @@ title: How to connect TikTok Ads to ChatGPT or Claude
 keyword: connect tiktok ads to chatgpt
 kind: How to
 live: 2027-01-02T06:21:00Z
-desc: TikTok has its own AI connection, with a 30-day catch. How to set it up, what changed on January 1, Spark codes, minimum budgets, and 11 tools compared.
+desc: Connect TikTok Ads to ChatGPT or Claude with TikTok's official server, choose the right role, avoid campaign errors and compare 11 connection tools.
 ---
-TikTok did something nice for once. It built its own connection for ChatGPT and Claude, opened it to everybody, and didn't make us fill in a form.
+TikTok offers an official connection for AI assistants. With it, ChatGPT or Claude can read reports, analyze videos and create campaigns in your TikTok ad account.
 
-So this could've been a very short post. Add TikTok's connection, sign in, done, go film something.
+The basic setup is quick, but TikTok has requirements that can cause errors later. The authorization expires after 30 days, budgets have minimums, and new sales, app and lead campaigns made through outside tools now have to use Smart+.
 
-But then I read the rest of the docs. Your login stops working every 30 days. There are two addresses, and one of them hands your AI about 400 tools in one go. And TikTok's rules for which campaigns an outside tool can create are different in 2027, so a lot of guides out there are already old.
+This guide covers the setup in both apps, the access levels, the campaign rules and useful prompts. It then compares 11 ways to connect TikTok Ads. The information is based on TikTok's documentation and each provider's TikTok page, read in the final days of 2026.
 
-In this post I'll show you how to add TikTok's own connection, which role you need, what that rule change means, and what I'd ask first. After that come 11 tools, starting with TikTok's.
+## What you need before you start
 
-Phone down, laptop open. Let's go.
+- **A TikTok for Business login:** it must have access to the ad account. You don't need a developer account for TikTok's official connection.
+- **An AI plan that supports it:** TikTok's guide lists Claude Pro or Max, and ChatGPT Plus, Pro, Business, Enterprise or Edu. OpenAI's help page is stricter about adding servers manually and limits it to workspace plans.
+- **A suitable role:** Analyst for reports or Operator for changes.
+- **Ready videos:** you need them if you want to create ads.
 
-## Start with TikTok's own connection
+TikTok notes that some functions depend on your region.
 
-It's called the TikTok for Business MCP Server. (MCP is the standard that lets an AI app use other tools. That's all the theory you're getting.)
+## Step 1: Choose your TikTok role
 
-TikTok announced it in May 2026. You don't need a developer account or an app of your own, just a TikTok for Business login that can open your ad account. TikTok also says that some features depend on your region.
+The AI receives the rights of the login you connect. TikTok ad accounts have three roles:
 
-**In Claude,** go to Customize, then Connectors, and search for TikTok. The listing is called TikTok for Business. Click Connect and sign in. TikTok's guide asks for a Pro or Max plan here.
+- **Analyst:** views campaigns and reports without editing them.
+- **Operator:** creates and edits campaigns, ads and audiences.
+- **Admin:** also manages settings, payments and users.
 
-The directory version leaves a few things out, mostly money ones like transactions and the budget change log. If you need those, add TikTok's address by hand as a custom connector.
+Connect an Analyst login if you only need analysis. TikTok will reject every change, whatever you ask the AI to do. Use Operator to create ads, and avoid Admin.
 
-**In ChatGPT,** use the website and not the phone app:
+If your ad account belongs to a Business Center, check both levels of access. Membership in the Business Center doesn't automatically include the ad account. This is a common reason why a connection works but shows no accounts.
 
-1. Go to Settings, then Security and login, and turn on **Developer mode**.
-2. Open **Plugins** and press the plus.
-3. Give it a name and paste one of the two addresses below.
-4. Tick the box that says you understand, and create it.
-5. Sign in with TikTok for Business.
+## Step 2: Connect TikTok Ads to Claude
 
-TikTok lists Plus, Pro, Business, Enterprise and Edu for this. OpenAI's own help page is stricter about who can add a server by hand, so if the plus isn't there, it's your plan. I wrote down the plugin steps in more detail in [the Google Ads version of this guide](/blog/how-to-connect-google-ads-to-chatgpt), and they're the same buttons.
+1. Go to **Customize** in Claude and select **Connectors**.
+2. Search for **TikTok for Business**.
+3. Click **Connect** and sign in with TikTok for Business.
+4. Review the permissions and select the ad account if asked.
+5. Open the connector's settings and have Claude ask before it uses any tool that writes.
+6. Start a new chat and turn the connector on in the plus menu.
 
-### Which address should you paste?
+The directory version leaves out some functions, mainly those related to transactions and the budget change log. If you need them, add one of the server addresses below as a custom connector.
 
-- **The full one:** `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-flat`. Every tool loads at the start, around 400 of them.
-- **The layered one:** `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer`. It starts with about 40 and fetches the others when they're needed.
+## Step 3: Connect TikTok Ads to ChatGPT
 
-I'd take the layered one. An AI with 400 tools is a bit like me with a 40-page menu. It'll order something, but I wouldn't bet on it being the right thing.
+Use ChatGPT in a browser for the setup:
 
-### The 30-day thing
+1. Open **Settings** and then **Security and login**, and turn on **Developer mode**.
+2. Open **Plugins** and click the plus sign.
+3. Enter a name and paste the server address.
+4. Confirm the notice about custom servers and create the plugin.
+5. Sign in with TikTok for Business and approve the access.
+6. Keep the setting that asks for confirmation before changes.
 
-TikTok's permission lasts 30 days. Then you sign in again, with the same account.
+If you don't see the plus sign, your plan or workspace settings don't allow custom servers. Workspace members may need to ask an administrator. The same menus are explained in more detail in our guide to [connecting Google Ads to ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt).
 
-If you check your ads by hand it's a small annoyance. But say you set up a report that runs by itself every Monday. In week five it just stops. Put a reminder in your calendar on day 28 and you'll never think about it again.
+### Which server address should you use?
 
-## Check your role before you blame the tool
+| Version | Address | Tools at the start |
+|---|---|---|
+| Layered | `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer` | About 40 |
+| Flat | `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-flat` | About 400 |
 
-TikTok has three roles on an ad account:
+Choose the layered version in most cases. It loads additional tools when they're needed, which makes it easier for the AI to select the right one. The flat version is intended for setups that require the complete list from the beginning.
 
-- **Analyst** can look at everything and change nothing.
-- **Operator** can create and edit ads and audiences, and read reports.
-- **Admin** can do all of it, plus settings, money and people.
+## Step 4: Test the connection
 
-If you only want answers, connect with an Analyst login. No clever prompt can get around that, because TikTok itself says no.
+Start with a request that only reads data:
 
-If you want it to build ads, Operator is enough. I'd keep Admin away from robots, and maybe from a few humans too.
+::: prompt TikTok connection test
+List the TikTok ad accounts you can access, with their ID, currency and time zone.
 
-Your account might also sit inside a Business Center, which has its own Admin and Standard roles. Being in the Business Center doesn't always mean you've been given the ad account. So when a tool connects fine and then finds zero accounts, that's the first place I'd look.
+For [ad account], show yesterday's spend, impressions, clicks and conversions, and name the active campaigns.
 
-## What changed on January 1, 2027
+Tell me whether you can edit this account or only read it. Don't change anything.
+:::
 
-This is the part most guides haven't caught up with.
+Compare the numbers with TikTok Ads Manager and use the same date and time zone. Then add a reminder to sign in again before the 30 days end. This is particularly important for scheduled reports, because they stop when the authorization expires.
 
-TikTok has two ways of building campaigns. In the older manual one, you choose everything yourself. In Smart+, you give TikTok the videos, the budget and the goal, and it works out a lot of the rest.
+## TikTok campaign rules to know in 2027
 
-Since January 1, outside tools can't create or copy manual campaigns for **sales, app promotion or lead generation**. They have to use the newer Smart+ setup. Search campaigns are the exception.
+### Smart+ is required for some goals
 
-If you only want traffic, reach or video views, nothing changes. You can still build those by hand.
+TikTok has manual campaigns, in which you choose most settings, and Smart+ campaigns, which automate targeting, placements and creative selection.
 
-This goes for every tool in this post, because they all go through TikTok's same door. So if you ask for a manual sales campaign with five neat ad groups and get an error, the tool isn't broken.
+Since January 1, 2027, TikTok's Marketing API doesn't accept new or copied manual campaigns for **sales, app promotion or lead generation**. Search campaigns are an exception. Traffic, reach and video view campaigns can still be created manually.
 
-What you need to check is whether your tool can make Smart+ campaigns. TikTok's own server, Pipeboard, Markifact, Opus Growth, Composio and Punchy Mango all do. I couldn't find Smart+ on the TikTok pages of Adspirer, AdKit or PaidSync, so ask them before you pay for a sales campaign.
+The rule affects all outside tools, because they use the same API. TikTok's own server, Pipeboard, Markifact, Opus Growth, Composio and Punchy Mango state that they support Smart+. We found no mention of it on the TikTok pages of Adspirer, AdKit and PaidSync, so ask these providers if you plan a sales, app or lead campaign.
 
-Do I love it? Not completely. You're handing more of the choices to TikTok. But it does make your job in the chat simpler, since what you really bring now is the video, the offer and the number you're willing to pay for a sale.
+### Minimum budgets
 
-## The minimum budgets (tell your AI!)
-
-TikTok doesn't do tiny tests. These are its floors:
-
-- The campaign budget has to be **more than $50**.
+- A campaign budget must be more than **$50**.
 - An ad group needs at least **$20 a day**.
-- With a lifetime budget, it's $20 times the number of days. A 31-day ad group needs $620.
-- Once an ad group is live, you can't switch it between daily and lifetime.
+- A lifetime budget must equal at least $20 for each day. A 31-day ad group needs $620.
+- You can't change an active ad group from a daily to a lifetime budget, or the reverse.
 
-So "test five audiences with $10 each" will fail, and it won't matter how politely you ask.
+With $600 for one month, you can fund one ad group for 30 days. A test with five audiences at $10 a day each would be rejected.
 
-Say you've got $600 for the month. That's one ad group at $20 a day for 30 days, and nothing left over. I'd much rather see you run one good test like that than five starving ones.
+### Permission for Spark Ads
 
-## Spark Ads need a code, and codes expire
+Spark Ads promote an existing TikTok post and keep its likes and comments. If the video belongs to a creator, you need a video code. The creator generates it in the post's settings for 7, 30, 60 or 365 days. Agree on the period before the campaign begins, because the ad depends on this permission. You can link your own TikTok account instead of using a code.
 
-Spark Ads are my favorite thing on TikTok. You take a normal post, yours or a creator's, and put money behind it. The likes and comments stay on the post.
+## Step 5: Use prompts designed for TikTok
 
-But you need permission. For a creator's video, they open the post's settings and make a **video code**, good for 7, 30, 60 or 365 days. Then you paste that code to your tool. For your own account you can link it instead.
+This request compares videos and separates different types of conversions:
 
-Ask creators for 365 days. If they're not into it, ask for 60. A 7-day code on a video that's just starting to work is a sad way to spend a Tuesday.
+::: prompt Weekly TikTok review
+For [ad account], compare the last 7 complete days with the 7 days before.
 
-::: prompt Find the posts worth paying for
-Look at the organic posts on the TikTok account linked to [ad account] from the last 60 days.
+1. Rank the videos by spend. Show the 2-second view rate, 6-second view rate, click rate and cost per purchase.
+2. Mark videos where frequency increased and the click rate fell.
+3. Separate purchases after a click from purchases after a view.
+4. Show spend and purchases by placement, with Pangle listed separately.
 
-Give me the five with the best watch time and shares for the views they got. For each one, tell me:
-- what happens in the first two seconds
-- if we have permission to run it as a Spark Ad, and when that runs out
-- which product or page it would fit
-
-Don't create anything yet.
+Name the video I should replace first and explain why. Don't change anything.
 :::
 
-## Questions that only make sense on TikTok
+A low 2-second view rate points to a weak opening. If people leave between two and six seconds, the opening works but the next part needs editing. Pangle is TikTok's network of external apps, so its results can differ from ads shown in TikTok.
 
-You can ask about spend and clicks anywhere. These are the ones I'd save for here.
+You can also search your organic posts for possible Spark Ads:
 
-**"Which videos lose people in the first two seconds?"** TikTok counts 2-second and 6-second views, so you can see if a video fails at the start or in the middle. Those are two different problems. A bad start needs a new opening, and a bad middle needs an edit.
+::: prompt Find posts for Spark Ads
+Review the organic posts on the TikTok account linked to [ad account] from the last 60 days.
 
-**"How much went to Pangle?"** That's TikTok's network of other apps. If you left placements on automatic, some of your money could be going there, and you should know what it bought.
+List the five with the best watch time and share rate. For each one, tell me what happens in the first two seconds, whether we have permission to use it as a Spark Ad and which product it fits.
 
-**"Which ads are getting tired?"** Look for frequency going up while the click rate goes down.
-
-**"How many of these sales came from a view and not a click?"** A sale after someone only watched your ad still counts in the total. I'm not saying it's fake. I'd just like to see the two apart.
-
-::: prompt My Monday TikTok check
-For [ad account], compare the last 7 full days with the 7 days before.
-
-1. Rank the videos by spend. Show 2-second view rate, 6-second view rate, click rate and cost per purchase.
-2. Mark any video where frequency went up and click rate went down.
-3. Split purchases into after a click and after a view only.
-4. Show spend and purchases by placement, with Pangle on its own line.
-
-Then tell me the one video I should replace first, and why. Don't change anything.
+Don't create an ad yet.
 :::
 
-One warning about dates. TikTok gives a sale to the day the ad was seen, and not the day someone bought. So yesterday always looks worse than it'll look next week. Don't let your AI pause something because of one bad day.
+TikTok assigns a conversion to the day of the ad interaction and not the day of the purchase. Yesterday's results can therefore improve during the following days. Use complete periods and don't pause an ad because of a single day.
 
-## Turn on the "ask me first" setting
+## Common problems and fixes
 
-TikTok's own page talks about AI agents running campaigns without a human at every step. I couldn't find an approval step on its side, so the asking has to happen in ChatGPT or Claude.
+- **No ad accounts appear:** check your role in the ad account as well as in the Business Center.
+- **The connection stops after a month:** sign in again with the same TikTok login.
+- **A manual sales campaign fails:** create a Smart+ campaign, or choose a goal that still allows manual setup.
+- **The budget is rejected:** compare it with the campaign and ad group minimums.
+- **A Spark Ad can't be created:** ask the creator for a new code and check its expiry date.
+- **ChatGPT has no option to add the server:** use a workspace plan or a tool from ChatGPT's plugin directory.
+- **The AI selects unsuitable functions:** change from the flat to the layered address, and describe the task more precisely.
+- **Changes happen without a question:** review the permissions in ChatGPT or Claude. TikTok's documentation doesn't mention a separate approval step in its server. For tools with their own controls, see our list of [AI ad tools with human approval](/blog/best-ai-ad-tools-with-human-approval-built-in).
 
-In Claude, open the connector and set everything that writes to ask every time. In ChatGPT, keep it on asking for changes. Some tools below have their own approval step too, and if that's what you care about, there's a [list of tools with human approval built in](/blog/best-ai-ad-tools-with-human-approval-built-in).
-
-## 11 ways to connect TikTok Ads
-
-I'm going by each company's own TikTok page here, and I read them in the last days of December. I didn't run TikTok campaigns through all eleven.
+## 11 ways to connect TikTok Ads to ChatGPT or Claude
 
 ::: names
 :::
 
-## The one from TikTok
+## TikTok's official connection
 
 ::: tool tiktokmcp
-best: Anyone who only advertises on TikTok
-how: On the layered address, with a reminder for day 28
-TikTok for Business MCP server is the official one, and it goes deeper than anyone else can. Campaigns, Smart+, audiences, creative tools, Business Center, reports, all of it.
-Say you run a small skincare shop and TikTok is your only channel. I honestly can't think of a good reason to put another company in between.
-What it doesn't have is a safety net of its own. There's no draft folder and no daily limit that belongs to the tool. It's you, your AI and a very long list of tools.
-+ TikTok builds it and keeps it up to date
-+ The widest set of tools for TikTok
-+ In Claude's directory
-- You sign in again every 30 days
-- TikTok only, so no comparing with Meta or Google
-overall: Overall, try this one first. You'll know in ten minutes if you need something more.
+best: Businesses that only advertise on TikTok
+The TikTok for Business MCP server connects TikTok's advertising functions directly to AI assistants. It covers campaigns, Smart+, creatives, audiences, catalogs, reports and Business Center, and has a verified listing in Claude's directory.
+You sign in with your TikTok login and don't need another provider. New functions usually reach the official server first, and it offers the largest set of TikTok tools in this comparison. There's no draft area or spending limit of its own, so the confirmation settings in your AI app are important. The authorization has to be renewed every 30 days, and other ad platforms aren't included.
+* **Complete campaign access:** supports manual, Smart+ and Spark campaigns.
+* **Detailed reporting:** includes video, audience and placement data.
+* **Two server versions:** adjust how many tools the AI loads.
++ **Direct connection:** no additional company has access to the account.
++ **No price listed:** TikTok doesn't mention a fee.
+- **Monthly sign-in:** interrupts scheduled reports if you forget it.
+- **No guidance:** you need to know TikTok's campaign structure.
+overall: Start with the official server if TikTok is your main channel. Consider another tool if you need drafts, spending limits or several platforms.
 :::
 
-## For making and launching the ads
+## Tools for creating TikTok campaigns
 
 ::: tool markifact
 best: Turning organic posts into Spark Ads
-how: "Take my three best posts and make them ads, paused"
-Markifact is a connector for a lot of marketing tools, and its TikTok side was clearly made by someone who's bought ads there. It lists the organic posts on your account, so you can pick one and promote it from the chat.
-It also searches TikTok's Ads Library, finds commercial music, and builds Smart+ and Search campaigns. Anything that writes waits for your OK.
-The first paid plan is $79 a month though, and it runs on credits. That's a lot if TikTok is a side thing for you.
-+ Goes from organic post to ad in one chat
-+ Looks through competitor ads as well
-+ Every change stops for approval
-- It costs $79 a month once you've used up the trial
-- You have to keep an eye on credits
-overall: Overall, it's the one I'd choose for Spark Ads if the price is okay for you.
+Markifact is an automation and MCP platform for marketing teams. It connects TikTok with other ad channels, analytics, spreadsheets and messaging tools, and works in ChatGPT, Claude and its own agents.
+It can list the organic posts on a connected account, so you can choose one and promote it from the chat. It also searches TikTok's ad library and commercial music, and creates Smart+ and Search campaigns. Actions that write data wait for approval. The Pro plan costs $79 a month and includes 3,000 credits, which is more than a small TikTok account usually needs.
+* **Spark Ads workflow:** connects organic posts with paid campaigns.
+* **Ad library research:** finds competitors' TikTok ads.
+* **Scheduled workflows:** send results to email, Slack or a spreadsheet.
++ **Broad TikTok functions:** covers research, creation and reports.
++ **Approval for changes:** reduces accidental launches.
+- **High entry price:** less suitable for occasional campaigns.
+- **Credit system:** each report or change uses at least one.
+overall: Markifact is the strongest option here for regular Spark Ads. If you only need basic reports, the official server is sufficient.
 :::
 
 ::: tool adspirer
-best: Getting your video checked before TikTok rejects it
-how: As a second pair of eyes on specs and hooks
-Adspirer is an ads plugin for ChatGPT and Claude with 37 tools for TikTok. Before it creates anything, it checks that the video is vertical, between 5 and 60 seconds, and an MP4 or MOV file.
-Its way of spotting a tired ad is smart too. It watches the hook rate, meaning how many people stay past the start, because on TikTok that usually drops before the clicks do.
-If building a campaign fails halfway, it cleans up what it already made. You'll love that if you've ever found three empty campaigns called "test final 2".
-+ Catches bad video files early
-+ Cleans up after itself when something fails
-+ Has a free plan
-- 15 free tasks go quickly
-- No word about Smart+ on its TikTok page
-overall: Overall, I'd use it if you make your own videos and keep getting errors.
+best: Checking videos before campaign creation
+Adspirer is an AI agent for advertising that works in ChatGPT, Claude and Slack. It supports TikTok along with Google, Meta, LinkedIn, Amazon and ChatGPT Ads.
+Before it creates a TikTok ad, it checks whether the video is vertical, between 5 and 60 seconds long and saved as MP4 or MOV. It also monitors the hook rate, which shows how many people continue watching after the opening. If campaign creation fails partway through, it removes the incomplete elements. Its TikTok page doesn't mention Smart+, so confirm that your campaign goal is supported.
+* **Video validation:** finds format problems before upload.
+* **Creative fatigue analysis:** uses hook rate and performance trends.
+* **Automatic cleanup:** removes parts of failed campaigns.
++ **Fewer technical errors:** useful if you produce your own videos.
++ **Available in ChatGPT's directory:** avoids a manual server setup.
+- **Few free tasks:** 15 a month allow only limited testing.
+- **Unclear Smart+ support:** ask before planning a sales campaign.
+overall: Adspirer is useful for advertisers who want technical checks and guided campaign creation. Clarify the Smart+ question before you pay.
 :::
 
 ::: tool opusg
-best: Small accounts that want limits on the budget
-how: Letting it raise budgets, since it can't go crazy
-Opus Growth is a hosted connection for ads and marketing. Everything it makes on TikTok is paused, and because TikTok switches new ads on by default, it pauses the ad right after creating it. I like that they thought of that.
-You can't raise a budget by more than 50% in one go, or by more than 100% in a day. Say your AI misreads "bump it a little". The damage has a ceiling.
-It handles Spark Ads, video, carousels, Smart+ and leads from TikTok's instant forms. Its data is kept in the EU, if your lawyer cares about that. Lawyers usually do.
-+ Real caps on budget changes
-+ New ads don't start by accident
-+ You can read form leads in the chat
-- One ad account per platform on the $49 plan
-- Only a trial, no free plan
-overall: Overall, it's a careful choice for one shop with one account.
+best: Limiting budget increases by the AI
+Opus Growth is a hosted connection for ten ad platforms, analytics and website tools. For TikTok, it provides reports, campaign creation and access to leads from instant forms.
+New campaigns and ads are created in a paused state. TikTok activates new ads by default, so Opus Growth pauses each ad immediately after creating it. A budget can't rise by more than 50% in one step or 100% in a day, which limits the effect of a misunderstood instruction. It supports Spark Ads, videos, carousels and Smart+. Pro costs $49 a month and includes one TikTok account.
+* **Budget safeguards:** restrict single and daily increases.
+* **Smart+ campaigns:** support goals that require automation.
+* **Lead access:** retrieves submissions from TikTok forms.
++ **Protection against early delivery:** ads stay paused until you activate them.
++ **EU hosting:** relevant for companies with European data requirements.
+- **Trial only:** after 7 days, you need a subscription.
+- **One account on Pro:** agencies need a higher plan.
+overall: Opus Growth is a good choice for one business that wants sales campaigns with firm budget controls. It doesn't create videos.
 :::
 
 ::: tool adkit
-best: People who want a proper draft to look at
-how: Giving it three videos and one sentence about who they're for
-AdKit is an ads tool that puts every change from your AI into a drafts page. You open the draft, read it and approve it there. For each ad account you can choose read only, drafts only or full access.
-On TikTok it can use a video from your library or a post you've already published, then add the text, button and landing page.
-A draft you can see is different from an AI telling you what it's about to do, and I think it's better. You notice the wrong link when it's sitting there on the screen.
-+ Drafts live outside the chat
-+ Access is set per ad account
-+ The sign-up is quick, with no API keys
-- Ask about Smart+ first, its TikTok page doesn't mention it
-- The $29 plan is one account per platform, billed yearly
-overall: Overall, go for it if you want to look at things before they happen.
+best: Reviewing TikTok ads in a separate draft area
+AdKit is an advertising workspace with connections to nine platforms and to AI assistants such as ChatGPT and Claude. It also provides competitor tracking and a creative library.
+For TikTok, you can use a library video or an existing post and add the text, button and landing page. The result appears as a draft in AdKit, where you can see the full ad before publication. Set each account to drafts only if the AI shouldn't publish. The TikTok page doesn't describe Smart+ campaigns, so confirm support for sales, apps and leads.
+* **Visual drafts:** show the video, text and link together.
+* **Permissions by account:** offer read-only, draft and publishing access.
+* **Existing TikTok posts:** can be selected for ads.
++ **Clear review process:** helpful when another person approves ads.
++ **Simple sign-in:** no API keys are needed.
+- **Smart+ isn't documented:** this may exclude common campaign goals.
+- **Publishing enabled at first:** adjust the permission after setup.
+overall: AdKit fits teams that want to review complete ads outside the chat. For Smart+ sales campaigns, verify its functions or use another tool.
 :::
 
 ::: tool mango
-best: When you have TikTok ideas and no video yet
-how: Asking for three videos from one product page, then a paused traffic campaign
-Punchy Mango is a connection for ChatGPT, Claude and Cursor (now Grok Build) that covers ten ad platforms, TikTok too. It can make the video as well, with a voice if you want one, and it shows you the price before it makes anything.
-Say you sell dog beds and all you have is four photos on a white background. You could go from that to a video and a paused campaign without leaving the chat. That's the reason I'd pick it here.
-Sales and lead campaigns come out as Smart+, so TikTok's rule change isn't a problem. You need a TikTok tag on your site that already counts sales, and it tells you if it doesn't. App campaigns aren't there. Every change needs a yes from you, and there's a daily limit for the account that starts at $50.
-+ Makes the video and the campaign in one place
-+ A spending limit only you can raise
-+ Works the same way on nine other platforms
-- No app campaigns
-- No A/B tests or customer list audiences
-overall: Overall, it's for people whose real problem is the video. For testing lots of versions, use one of the others.
+best: Creating the video and campaign together
+Punchy Mango is an AI agent for ads on TikTok and nine other platforms. It works in ChatGPT, Claude and Cursor (now Grok Build), and includes AI image, video and voice generation.
+You can start with product photos or a website, create a vertical video in the chat and prepare a paused campaign with it. The generation price appears before you confirm. Sales and lead campaigns use Smart+, while traffic and video view campaigns are also available. Sales campaigns need a TikTok tag that already records purchases, and the tool tells you if it's missing. App campaigns aren't supported.
+* **Video generation:** offers product clips, voice and AI presenters.
+* **Smart+ campaigns:** cover sales and lead goals.
+* **Daily limit:** begins at $50 per ad account and can only be raised by you.
++ **No finished video required:** reduces the work before a first campaign.
++ **Approval for each action:** new campaigns also remain paused.
+- **No customer lists or A/B tests:** limited for advanced TikTok teams.
+- **No Spark Ad research:** Markifact is better for organic posts.
+overall: Punchy Mango suits small businesses that need a video as well as a campaign. Teams that already have many videos should choose a tool with better testing functions.
 :::
 
-## For the odd jobs
+## A connection for technical and administrative tasks
 
 ::: tool composio
-best: Appeals, Spark codes and other small chores
-how: Next to my other apps, for the boring parts
-Composio connects ChatGPT and Claude to more than 2,000 apps, and TikTok Ads is one of them. It doesn't feel like an ads product, since it's really a big box of actions.
-But some of those actions are hard to find elsewhere. It can send an appeal for a rejected ad, apply a Spark code and check if you're allowed to use a song.
-There's nobody holding your hand, and it won't tell you what a good hook rate is. You'll need to know what you want.
-+ Big free plan, 10,000 calls a month
-+ Can appeal rejected ads
-+ The rest of your apps are in there too
-- Not made for advertisers in particular
-- You should set your own approval rules
-overall: Overall, it's a nice extra for tinkerers, and a strange first choice for everybody else.
+best: Ad appeals and actions across many apps
+Composio gives AI assistants access to more than 2,000 applications, including TikTok Ads. It's a general connection platform and isn't designed specifically for marketers.
+Its TikTok functions include campaign and Smart+ actions, appeals for rejected ads, Spark code authorization and checks of music rights. You can combine these with other apps, for example to report a rejected ad in Slack. You choose which actions the AI may use in each app. Since it offers little advertising advice, you need to know which TikTok function solves your problem.
+* **Appeal requests:** submit rejected ads for another review.
+* **Spark authorization:** applies a creator's code.
+* **Links between apps:** supports processes with email, chat or spreadsheets.
++ **Large free plan:** includes 10,000 tool calls a month.
++ **Specialized actions:** covers tasks that other tools often omit.
+- **No campaign guidance:** it doesn't recommend a strategy.
+- **Careful permissions required:** each connected app adds access.
+overall: Composio is a useful addition for technical users who want to automate administrative work. It isn't the easiest first connection for campaign analysis.
 :::
 
-## For answers only
+## Reporting-only connections
 
 ::: tool twominutereports
-best: Finding out why a video works
-how: One long question about hooks, tired ads and Pangle
-Two Minute Reports is a reporting tool that reads over 460 TikTok fields and can't change your ads. You get how much of each video people watched, purchases after a view or a click, Pangle and app installs.
-If you're the kind of person who builds the same custom report every single Monday, this would save you that hour.
-It costs a bit more than the others, from $81 a month billed yearly. So I wouldn't buy it for one small account.
-+ Very detailed video numbers
-+ Can't break anything
-+ As many teammates as you like
-- Expensive for a single advertiser
-- You make the changes somewhere else
-overall: Overall, it's for people who love a good breakdown.
+best: Detailed TikTok video analysis
+Two Minute Reports is a marketing reporting platform for agencies and brands. It connects data to dashboards, Google Sheets, Google's reporting tool and AI assistants.
+Its TikTok connection includes more than 460 fields, such as video watch time, conversions after a view or click, Pangle results and app installs. ChatGPT or Claude can answer questions with this data but can't edit campaigns. You can turn the same data into a recurring report. Prices start at $97 a month, or $81 a month with yearly billing, with three accounts per connector.
+* **Video metrics:** show where viewers stop watching.
+* **Conversion details:** separate view-based and click-based results.
+* **Automated reports:** update dashboards, spreadsheets and presentations.
++ **Read-only by design:** no risk of accidental campaign changes.
++ **Unlimited seats:** suitable for teams and clients.
+- **Expensive for one account:** the official server provides basic reports.
+- **No optimization actions:** changes require another tool.
+overall: Two Minute Reports fits teams that regularly analyze video performance in depth. A single advertiser should first check whether TikTok's own reports are enough.
 :::
 
 ::: tool swydo
-best: Agencies with a client call at ten
-how: Asking for last month's story, per client
-Swydo is a client reporting tool, and its connection lets ChatGPT or Claude read the TikTok numbers of every client you've added. You can ask which ads held people longest, then turn the answer into an email.
-It covers more than 41 platforms with one connection. So "how did TikTok do next to Meta for this client" is a normal question here.
-It only reads. For an agency I'd see that as a plus, because nobody on the team can pause a client's ads by accident.
-+ All your clients in one connection
-+ Answers are easy to send to people
-+ Unlimited users
-- No changes to campaigns
-- Overkill if you only have your own account
-overall: Overall, it's good for the talking part of agency work.
+best: Agency reports for several clients
+Swydo helps marketing agencies create client reports and monitor results. It combines more than 41 integrations, including TikTok, Meta, Google Ads and Analytics.
+With its MCP connector, ChatGPT or Claude can answer questions about any client you've added to Swydo. You can compare TikTok with other channels and turn the answer into a client summary. The connection only reads campaign data. The Connect plan starts at $26 a month with yearly billing and focuses on AI access. Pro adds branded reports, dashboards, goals and alerts from $62 a month.
+* **Client structure:** keeps accounts and results organized.
+* **Cross-channel questions:** compare TikTok with search and social ads.
+* **Reports and alerts:** available on the Pro plan.
++ **Unlimited clients and users:** you pay by data source.
++ **Lower price for AI access:** Connect doesn't require the full reporting suite.
+- **No campaign editing:** changes are made elsewhere.
+- **Little benefit for one account:** its strengths are in client reporting.
+overall: Swydo is a practical choice for agencies that discuss TikTok results with clients. Use a separate tool for campaign work.
 :::
 
-## For TikTok next to everything else
+## Connections for TikTok and other ad platforms
 
 ::: tool pipeboard
-best: Running TikTok and Meta from the same login
-how: Uploading videos straight from a Drive folder
-Pipeboard gives your AI 93 TikTok tools, and nine ad platforms on one account. It has a page comparing itself with TikTok's own server, and it's pretty fair. It says that if you only do TikTok, the official one is a good fit.
-What you get here is no fixed 30-day renewal, videos uploaded from Google Drive or Dropbox, and help with Spark Ads and TikTok Shop campaigns.
-Each platform has its own address, so you'll paste one for TikTok and another for Meta. It takes a minute, no big deal.
-+ You don't have to sign in again every month
-+ Reads videos from Drive and Dropbox
-+ Free plan with 2 accounts
-- 30 runs a week is tight on the free plan
-- One address per platform
-overall: Overall, take this one when TikTok is one of several channels.
+best: Experienced advertisers with several channels
+Pipeboard connects AI assistants to 11 ad platforms. Its TikTok server has 93 tools for reports, campaigns, Smart+, Spark Ads and TikTok Shop.
+Pipeboard maintains the connection without the official server's fixed 30-day renewal, which helps with recurring analysis. It imports videos from Google Drive and Dropbox. You can add a separate address for TikTok or use the combined one for all platforms. Its own comparison recommends TikTok's server for advertisers who use no other channel. The free plan includes two ad accounts and 30 runs a week.
+* **TikTok campaign tools:** cover Smart+, Spark Ads and Shop campaigns.
+* **Cloud video import:** avoids manual uploads.
+* **Read-only address:** removes editing functions for analysis.
++ **No fixed monthly sign-in:** more suitable for automated work.
++ **Consistent use across channels:** compare TikTok with Meta or Google.
+- **Technical requests:** you need to describe the campaign structure.
+- **Small free allowance:** detailed questions can use several runs.
+overall: Pipeboard is the best general option for advertisers who manage TikTok with other platforms. Beginners may prefer Opus Growth or Punchy Mango.
 :::
 
 ::: tool paidsync
-best: Trying changes without making them
-how: Reading the test run, then saying yes
-PaidSync is one connection for 14 marketing platforms. When you ask it to create something on TikTok, it does a test run first and shows you what would happen. Then you confirm, and it still comes out paused.
-Pausing, enabling and changing a campaign budget all need a clear confirmation as well. It's a lot of yes-clicking, and with money I'm fine with that.
-You get 100 tasks a month for free, which is plenty for checking in a few times a week.
-+ Test run before anything is created
-+ 100 free tasks a month
-+ Keeps a record of every change
-- The jump to the paid plan is $99
-- I couldn't find Smart+ on its TikTok page
-overall: Overall, it's a calm way to start if changes make you nervous.
+best: Previewing TikTok changes before they happen
+PaidSync is an AI agent for analyzing and managing 14 marketing platforms. It's available in its own app, ChatGPT and Claude.
+When you ask it to create a TikTok campaign, it first runs a check without making changes and shows the planned result. After you confirm, the campaign is created paused. Activating, pausing and changing budgets also require confirmation. A log records completed changes. At no cost, you can use 30 tasks a month. Its TikTok page doesn't mention Smart+, so ask about sales, app and lead campaigns.
+* **Test run:** identifies missing or invalid settings.
+* **Prioritized analysis:** ranks problems by their possible savings.
+* **Change log:** documents what was changed and when.
++ **Careful editing process:** each important action is confirmed.
++ **Useful across channels:** compares TikTok with other platforms.
+- **Smart+ support isn't stated:** this limits certainty for sales campaigns.
+- **Task limits:** Plus includes 150 tasks for $25 a month.
+overall: PaidSync is suitable for users who want recommendations and a clear preview. If you need confirmed Smart+ support, choose Pipeboard, Markifact or Opus Growth.
 :::
 
-## So which one do you connect?
+## Which TikTok connection should you choose?
 
-- **Go with TikTok's own server if** TikTok is your main channel. It's the obvious start.
-- **Go with Pipeboard if** you also run Meta or Google and hate signing in again.
-- **Go with Markifact if** your best ads begin as normal posts.
-- **Go with Punchy Mango if** you don't have videos yet and want to go from the idea to a paused campaign in one chat.
-- **Go with Opus Growth if** you want sales campaigns with a cap on budget changes.
-- **Go with Swydo or Two Minute Reports if** nobody should touch the ads, only read them.
+- **TikTok is your only ad platform:** use the official server.
+- **You manage several platforms:** choose Pipeboard.
+- **You promote organic or creator posts:** choose Markifact.
+- **You want limits on budget increases:** choose Opus Growth.
+- **You need a video and a campaign:** choose Punchy Mango.
+- **You want a visual draft:** choose AdKit after confirming your campaign type.
+- **You only need reports:** choose Two Minute Reports for detailed video data or Swydo for client accounts.
+- **You need appeals or links to other apps:** choose Composio.
 
-I think TikTok will keep taking the settings away from us and giving them to Smart+. So the video is what's left, and that's a good thing to be spending your time on.
+Begin with an Analyst login and one ad account. After you've compared several reports with TikTok Ads Manager, decide whether the AI needs permission to make changes.
 
-Now go ask which of your videos loses people in two seconds. It's probably the one that starts with your logo.
+## FAQ
+
+### Does TikTok have an official connection for ChatGPT and Claude?
+
+Yes. TikTok announced its MCP server for businesses in May 2026. Claude lists it in its directory, and ChatGPT users with a suitable plan can add the server address manually.
+
+### Is TikTok's MCP server free?
+
+TikTok doesn't list a price for it. You still pay for your ads and, if needed, your ChatGPT or Claude plan.
+
+### Can ChatGPT create TikTok ads?
+
+It can if you connect a tool with writing access and use a login with the Operator role. For sales, app promotion and lead generation, the tool must support Smart+. ChatGPT also needs a finished video or a tool that creates one.
+
+### Why does my TikTok connection stop working?
+
+Authorization for the official server expires after 30 days. Sign in again to restore it. If that doesn't help, check whether your role or access to the ad account has changed.
+
+### Can I keep using manual TikTok campaigns?
+
+Yes, for goals such as traffic, reach and video views. Through the API, new manual campaigns for sales, app promotion and leads are limited to Search campaigns. Check TikTok's current rules in Ads Manager before you plan a launch.
