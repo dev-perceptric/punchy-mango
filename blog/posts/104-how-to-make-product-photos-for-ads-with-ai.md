@@ -261,7 +261,7 @@ overall: Overall, do it once for your best product.
 ::: tool mango
 best: Going from the slipper photo to a paused ad without exporting anything
 how: The 60-word paragraph pasted in, two scenes, and one of them in an ad
-Punchy Mango is a chat thing, inside ChatGPT, Claude or Cursor (now Grok Build). You add up to ten reference photos, and one of its picture models is there to keep your product the same. The price is shown first, and it's cents. Cutting out and sharpening start at $0.03.
+Punchy Mango is a chat thing, inside ChatGPT, Claude or Cursor (now Grok Build). You add up to ten reference photos, and one of its picture models is there to keep your product the same. The price is shown first, and it's cents. Cutting out costs $0.03, and sharpening about $0.24.
 When you like the photo, ask it to put it in a campaign on Meta, Pinterest or somewhere else. It stays paused until you've had a look.
 If you've got a whole shelf of products, this isn't it. There's no batch mode, no themes and no catalog ads. One thing at a time, by typing.
 + The next step is right there

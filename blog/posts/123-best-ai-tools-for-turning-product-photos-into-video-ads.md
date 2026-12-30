@@ -124,7 +124,7 @@ overall: Overall, for stores with a full shelf and new things every week.
 best: A few clips a month and the ad that goes with them
 how: Dropping the photo into the chat and asking for the slide, the hand and the train
 Punchy Mango sits in ChatGPT, Claude or Cursor (now Grok Build). You drop in the photo, say what should happen, and choose a video model, or let the chat suggest one. A five-second clip starts at $0.30, and better models cost more. You hear the price before you pay it.
-What I'd use it for is trying the same photo with three models and keeping the one that got the fox right. You can sharpen the photo or cut it out first, for a few cents.
+What I'd use it for is trying the same photo with three models and keeping the one that got the fox right. You can cut the photo out first for a few cents, or sharpen it for about a quarter.
 After that it can build a paused campaign with the clip on Meta, TikTok, Pinterest and others. Not on Google, where it only does search campaigns.
 You can't draw on the picture or move things with the mouse. You explain it in words, and if you're bad at that, it's going to be a long evening.
 + Same photo, several models, no extra accounts
