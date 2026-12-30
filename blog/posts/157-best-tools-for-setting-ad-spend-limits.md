@@ -3,249 +3,285 @@ title: 12 best tools for setting ad spend limits in 2027
 keyword: ad spend limit tool
 kind: Best tools
 live: 2027-02-16T01:18:00Z
-desc: 12 tools for capping your ad spend, from free limits in Meta and Google to software that pauses everything and cards that simply say no.
+desc: Compare 12 tools for setting ad spend limits, from free platform limits to pacing software and virtual cards, and see what happens when each limit is reached.
 ---
-The strictest spending limit I know isn't in an ad tool. It's a credit card with $500 on it.
+A daily budget isn't a fixed limit on any major ad platform. Google can spend up to twice the average daily budget on a busy day, and Meta can go 75% over. Neither knows what you spend on the other, and neither protects you from a budget that someone typed wrong.
 
-It doesn't care about "average daily budgets". It doesn't "optimize for better opportunities". You reach $500, and it says no. Rude, simple, done.
+If you need to be sure that ads won't cost more than a certain amount, you need an additional limit. The options range from free account settings to software that pauses campaigns and payment cards that decline a charge.
 
-Everything on the ad side is softer than that, and a lot of people find out the hard way. You type $50 a day into Google and see $97 on Thursday. That's allowed. It's in the help pages, you just didn't read them, because who does.
+This guide compares 12 tools for setting ad spend limits and explains what each one does when the limit is reached. The comparison is based on help pages, documentation and pricing pages, read in December 2026.
 
-So when people ask me for a "spend limit", I always want to ask back: how hard should it be? A nudge? A brake? Or a wall? Because all three exist, they come from totally different companies, and the best setup I can think of uses two of them together.
+## Three types of spend limits
 
-This list goes from the softest to the hardest. Twelve tools, some of them free, and four aren't about ads at all. I went through the help pages and price lists to see what each limit really does when you hit it, since that's the only question that counts.
+Products use the word "limit" for very different things. Before you choose, decide which type you need:
 
-Buckle up. (Sorry. I had to.)
+- **Alert:** a message tells you that spending is ahead of plan. Ads continue until a person reacts.
+- **Automatic stop:** the tool lowers budgets or pauses campaigns once an amount is reached. Software that checks hourly can still let some extra spend through.
+- **Payment block:** a card declines the charge. This works regardless of who caused the spending, but it can also leave you with an unpaid balance on the platform.
 
-## Nudge, brake or wall?
+## What to look for
 
-Three words, so we don't talk past each other:
+- **Scope:** some limits cover one campaign, others an ad account, and a few cover several platforms together.
+- **Period:** monthly limits match most budgets better than daily ones. Check whether the limit resets automatically.
+- **Who can change it:** a limit doesn't protect you from a person who's allowed to raise it.
+- **What happens afterwards:** find out whether campaigns restart by themselves and which campaign types aren't covered.
+- **Cost:** a $129 tool makes little sense for a $1,000 budget, when platform settings and a card cost nothing.
 
-**A nudge** tells you. You get an email that says "you're at 80%". The ads continue. Great if you read your email, useless on a boat.
-
-**A brake** does something. It lowers the budgets or pauses the campaigns when a number is reached. It checks every hour or so, which means there can be an hour's worth of extra spend.
-
-**A wall** can't be talked to. The money's gone, or the card declines. Nothing gets through, and nothing's friendly about it either.
-
-And watch out for the word "daily". On most campaigns, Google can spend up to twice your daily budget on one day, and Meta up to 75% more. They even it out over the month or the week. So a daily budget is a nudge with good manners.
-
-## The Bounce House problem
-
-Say you run Castle & Sons, and you rent out bounce houses in Boise. (You don't. Nobody does, I invented it.) In a good summer month you put $1,500 into ads, and $1,500 is also exactly what you've got.
-
-What could go wrong?
-
-- A nephew who "helps with the ads" adds a zero.
-- An old campaign from last summer wakes up.
-- An AI app is a bit too enthusiastic about scaling.
-- You go over by $400 on a rainy week when nobody rents a bounce house.
-
-A daily budget doesn't stop any of these. You need something that knows the total, and something that still works when *you* are the one making the mistake.
+As an example, take a business with $1,500 a month for ads. A daily budget of $50 fits that plan, but it doesn't help if an old campaign is reactivated or $50 becomes $500. An account limit or a card does.
 
 ## 12 best tools for setting ad spend limits
 
 ::: names
 :::
 
-**On the ad platforms, for free**
+| Tool | Type of limit | Scope | Starting price |
+|---|---|---|---|
+| Meta Ads Manager | Automatic stop | One Meta ad account | Free |
+| Google Ads | Monthly maximum per budget | Campaigns in a shared budget | Free |
+| Microsoft Advertising | Daily stop | Campaigns in a shared budget | Free |
+| TrueClicks | Alert | Google, Microsoft and Meta | Free up to $50,000 in monthly spend |
+| Opteo | Automatic stop | One Google Ads account | $129 a month |
+| Adpulse | Pacing and automatic stop | Nine platforms | $33 a month |
+| AdLoop | Cap on AI changes | Google, Microsoft, Reddit | Free |
+| Punchy Mango | Cap on AI changes | Ten platforms | Free |
+| Privacy | Payment block | One card | Free |
+| Mercury | Payment block | Business account | Free |
+| Ramp | Payment block | Company cards | Free |
+| Brex | Payment block | Company cards | Free |
+
+## Free limits on the ad platforms
+
+Set these first. They cost nothing and are applied by the platform that charges you.
 
 ::: tool metaads
-best: A real stop for everything on Facebook and Instagram
-how: Setting the account limit once, and then forgetting where the menu is
-Of all the big platforms, Meta has the best free brake. It's called the account spending limit, and it hides in the payment settings. You enter an amount, and when your whole ad account has spent that much, all ads pause.
-It's not a daily limit. It counts up until it's reached. Some accounts get the option to reset it on the first of each month, and if you see that, take it.
-So for Castle & Sons it would be $1,500 with a monthly reset. The nephew can add as many zeros as he likes.
-+ Free
-+ Covers all campaigns, also the forgotten ones
-+ Pauses, and doesn't just warn you
-- Only for Meta
-- The monthly reset isn't there for everyone
-- An admin can change it, so it won't stop an admin
-overall: Overall, do it today. It takes less time than reading this paragraph again.
+best: Stopping all Facebook and Instagram ads at a fixed amount
+Meta Ads Manager is the standard tool for running ads on Facebook, Instagram, Messenger and the Audience Network. In addition to campaign budgets, it offers a spending limit for the entire ad account.
+You set the limit in the payment settings. When the account has spent the amount, all of its ads pause, including campaigns that someone else created. It's a running total and not a daily limit. Some accounts can have it reset automatically at the start of each month. If yours can't, you need to reset it by hand. In the $1,500 example, a limit slightly above Meta's planned share is a sensible safeguard. It isn't available for prepaid accounts.
+* **Account spending limit:** pauses every ad in the account at the chosen amount.
+* **Campaign spending limit:** caps the total for a single campaign.
+* **Campaign budgets:** spread one amount across several ad sets.
++ **A real stop:** ads pause without anyone having to react.
++ **Covers forgotten campaigns:** reactivated or duplicated campaigns count as well.
++ **No cost:** the function is part of the ad account.
+- **Admins can change it:** it doesn't protect you from a colleague with full access.
+- **Monthly reset not guaranteed:** the option doesn't appear in every account.
+- **Meta only:** other platforms need their own limit.
+overall: Every Meta advertiser should set this limit. It's the most effective free option in this guide, as long as you remember the reset.
 :::
 
 ::: tool googleads
-best: Turning five budgets into one
-how: Putting all search campaigns into a shared budget, and adding up the month
-Google works with an average daily budget for each campaign. In a month, it won't charge you more than 30.4 times that amount. That's a promise, and it's a good one, but only for this one budget.
-The trick is a shared budget. Several campaigns draw from the same pot, so there's one number to watch and not five. It works for Search, Shopping, Display and Video, and it doesn't for Performance Max.
-What most of us don't get is a simple box that says "this account stops at $1,500". For that you'll need something further down this list.
-+ Free
-+ The monthly maximum is reliable
-+ One shared number for many campaigns
-- Can double on a busy day
-- No Performance Max in a shared budget
-- No simple stop for the whole account
-overall: Overall, a good base, and you'll want a brake on top.
+best: Replacing several Google budgets with one amount
+Google Ads is the platform for ads on Google Search, YouTube, Shopping, Maps and partner sites. It works with an average daily budget for each campaign and also lets several campaigns share one budget.
+On most campaigns, Google can spend twice the average daily budget on one day. Over a month, it won't charge more than 30.4 times that budget, so $50 a day means a maximum of $1,520. Shared budgets extend this logic to a group of Search, Shopping, Display and Video campaigns, but Performance Max is excluded. Most accounts have no single setting that stops all campaigns at a monthly amount, which is why products such as Opteo offer one.
+* **Shared budgets:** let several campaigns use one daily amount.
+* **Monthly spending limit:** restricts charges to 30.4 times the daily budget.
+* **Automated rules:** can pause campaigns when a condition you set is met.
++ **Reliable monthly maximum:** Google doesn't charge for spend above it.
++ **Fewer numbers to monitor:** one shared budget can replace five separate ones.
++ **Works without extra software:** you find it under Budgets and bidding.
+- **High daily variation:** one day can cost twice the planned amount.
+- **Incomplete coverage:** Performance Max campaigns need their own budget.
+overall: Shared budgets are a good basis for planning. If you need a hard stop for the whole account, add Opteo, Adpulse or a card.
 :::
 
 ::: tool microsoftads
-best: The same trick for Bing
-how: One shared budget for everything, because it's a small account anyway
-Microsoft Advertising has daily budgets and shared budgets, like Google. When you reach the daily one, the campaign's ads pause for that day.
-The thing to watch for is the import. Lots of people copy their campaigns over from Google, and the budgets come along. So you've planned $1,500, and now you've got a second $1,500 on Bing that nobody decided on. You can change the budgets in the import settings before it runs.
-+ Free
-+ Shared budgets for several campaigns
-+ Budgets can be adjusted during the import
-- Imported budgets surprise people
-- Nothing for the total across platforms
-- Easy to forget that it's running
-overall: Overall, fine for its own yard. Just look at the number after you import.
+best: Keeping a small Bing account under one budget
+Microsoft Advertising shows ads on Bing, Yahoo, DuckDuckGo and other partner sites. Many companies use it as a second search channel and import their existing campaigns from Google.
+That import is also the most common budgeting mistake. Google budgets are copied along with the campaigns, so a $1,500 plan can turn into two budgets of $1,500. Adjust the amounts in the import settings before you run it, or place all campaigns in one shared budget under Tools. When a daily budget is reached, ads for those campaigns stop for the rest of the day. Performance Max campaigns can't be part of a shared budget.
+* **Shared budgets:** cover several campaigns with one amount.
+* **Import settings:** change budgets before Google campaigns are copied.
+* **Daily budgets:** stop a campaign once its amount is used.
++ **Familiar logic:** budgets work much as they do in Google Ads.
++ **Correction before launch:** imported amounts can be reduced in advance.
+- **Easy to overlook:** a small second account is checked less often.
+- **No combined total:** Google spend isn't taken into account.
+overall: Use one small shared budget and check it after each import. For a combined view with Google, TrueClicks or Adpulse is more suitable.
 :::
 
-**Software that watches the sum**
+## Software that monitors or stops spend
+
+These products look at a monthly total across campaigns, and in some cases across platforms.
 
 ::: tool trueclicks
-best: A free nudge that knows the month
-how: One target for Google, Microsoft and Meta together
-TrueClicks is mostly an audit tool, but it has budget monitoring that I'd use for its own sake. You set a target for any period you want, across several accounts and platforms. Each day it recalculates where you'll end up, and tells you if you're drifting away from it.
-It also says by how much you should change your daily budget to land where you want. That saves you the math on the 19th of the month.
-Notice that it tells you. It doesn't pull a handbrake.
-+ Free up to $50,000 a month in spend
-+ One target over three platforms
-+ Tells you the exact correction
-- A warning and not a stop
-- Checks once a day
-- You'd be getting a whole audit tool for it
-overall: Overall, the best nudge, and it costs nothing for most of us.
+best: Early warnings about a monthly budget across several platforms
+TrueClicks is auditing and monitoring software for PPC teams. It scores Google and Microsoft Ads accounts against more than 100 best practices and also tracks budgets, including those on Meta.
+You enter a target for any period and choose the accounts it applies to. TrueClicks recalculates daily where spending will end up and shows how far you need to raise or lower daily budgets to reach the target. It doesn't pause anything because of a budget, so somebody has to act on the alert. It's free for companies that spend up to $50,000 a month on ads.
+* **Budget targets:** combine accounts and platforms for a chosen period.
+* **Month-end forecast:** updates every day.
+* **Correction amount:** states the necessary change to the daily budget.
++ **Free for most small advertisers:** the limit is based on ad spend and not on features.
++ **Combines three platforms:** Google, Microsoft and Meta count toward one target.
++ **Concrete advice:** you see the new amount and don't have to calculate it.
+- **No automatic stop:** spending continues if nobody responds.
+- **Daily updates only:** a sudden mistake can go unnoticed for hours.
+overall: TrueClicks is the best free option for keeping a monthly plan on track. Combine it with a platform limit or a card to cover sudden errors.
 :::
 
 ::: tool opteo
-best: A brake for a whole Google Ads account
-how: $1,500 in the monthly box, zero percent over, and the switch on
-This is the box that Google doesn't give you. In Opteo you enter a monthly budget for the account and turn on a setting called "Pause spend when over budget". It checks every hour. When the account goes over, it pauses the running campaigns, puts a label on them, and turns them on again when the new month starts.
-I love how clear their help page is about the holes. It's for Google only. Video, experiment and Local Services campaigns are never paused. And if you cancel your subscription while things are paused, they stay paused until you turn them on yourself.
-+ A true monthly stop for an account
-+ Turns everything back on by itself
-+ Warns you days before
-- From $129 a month
-- Google only for this feature
-- Not every type of campaign gets paused
-overall: Overall, the best brake on this list if Google is where your money goes.
+best: Pausing a whole Google Ads account at a monthly amount
+Opteo is optimization software for Google, Meta, Microsoft, LinkedIn and TikTok Ads. It's mainly used by agencies and experienced advertisers who review suggested improvements and apply them with one click.
+For Google Ads, it includes the account-wide stop that Google itself lacks. You enter a monthly budget and turn on "Pause spend when over budget". Opteo checks every hour, pauses the active campaigns when the budget is exceeded, labels them and reactivates them at the start of the next month. Video, experiment and Local Services campaigns are never paused. If you cancel Opteo while campaigns are paused, you have to turn them on again yourself.
+* **Automatic pause:** stops eligible campaigns when the account is over budget.
+* **Budget alerts:** warn you when an account is likely to overspend or underspend.
+* **Month-end projection:** shows where spending is heading.
++ **Applies to the account:** new campaigns are included without a separate setting.
++ **Restarts automatically:** nobody has to remember the first of the month.
++ **Clearly documented:** the help page names the campaigns it doesn't cover.
+- **Google only for this feature:** Meta and the other platforms aren't paused.
+- **Price:** Basic costs $129 a month for 10 accounts and up to $25,000 in ad spend.
+overall: Opteo is the best choice for agencies and larger Google advertisers that need a monthly stop. For a single small account, the price is hard to justify.
 :::
 
 ::: tool adpulse
-best: One limit for ads on lots of platforms
-how: Spending the $1,500 evenly first, with a stop at the end as a backup
-Adpulse puts budgets from Google, Meta, TikTok, Microsoft, LinkedIn and others in one place. AutoPacing changes the daily budgets, so you don't run dry on the 20th. AutoProtect is the brake, a threshold for spending that you set yourself.
-I think that's the right combination. If the pacing works, you never reach the brake. It's like a car that also steers.
-Numbers update every hour. So it isn't a wall, but it's a lot closer than a daily budget.
-+ Covers nine platforms
-+ Pacing and stopping in one
-+ From $33 a month
-- It changes budgets by itself, so set it up with care
-- The price grows with your spend
-- Up to an hour of delay
-overall: Overall, my pick for people who advertise in three or more places.
+best: Pacing and stopping spend on several platforms
+Adpulse is a paid media platform for agencies and in-house teams. It combines budgets, reports and optimization suggestions for Google, Meta, TikTok, Microsoft, LinkedIn, Amazon, Pinterest, Reddit and ChatGPT ads.
+Its budget features work on two levels. AutoPacing adjusts daily budgets within a minimum and maximum that you set, so the month ends close to the plan. AutoProtect acts as a safeguard at a threshold you define. Together they reduce the chance that campaigns stop abruptly near the end of the month. Data is updated hourly, so a small overrun remains possible. You can also divide a budget into child budgets, for example by platform or by funnel stage.
+* **AutoPacing:** changes daily budgets to match a monthly amount.
+* **AutoProtect:** intervenes when spending reaches your threshold.
+* **Child budgets:** split the total into up to three tiers.
++ **Broadest coverage of ad platforms:** one budget can include several channels.
++ **Prevention and stop in one tool:** corrections begin before the limit is reached.
++ **Unlimited users:** included at every price level.
+- **Automatic changes:** incorrect limits lead to incorrect budgets, so check the setup.
+- **Price depends on ad spend:** $33 a month covers $3,000 in spend and rises from there.
+overall: Adpulse is the strongest option for advertisers on three or more platforms. If you only use Google, Opteo offers a simpler account-wide pause.
 :::
 
-**Limits for your AI**
+## Limits for AI assistants
+
+These limits apply to the changes an AI prepares. They don't restrict what a person does in the ad platform.
 
 ::: tool adloop
-best: A cap that the chat can't talk its way around
-how: Setting the highest daily budget in the dashboard, far away from the AI
-If you let an AI app work on your ads, there's a new question. What if it misunderstands you? "Make it 50" can go wrong in a few ways.
-AdLoop has a budget cap that sits in its own dashboard. No daily budget can be set above it, whatever anybody types into the chat. Each change also needs a click on a card, and you unlock real changes once before anything is possible at all.
-It works for Google, Microsoft and Reddit ads. There's nothing for Meta.
-+ The cap is outside the conversation
-+ Every change is logged
-+ Free for one account per platform
-- Limits what the AI sets, and not what you do in Google Ads
-- No Meta or TikTok
-- 250 operations a month for free
-overall: Overall, the careful choice for Google with an AI app.
+best: Capping the budgets an AI can set on Google, Microsoft and Reddit
+AdLoop connects Google Ads, Microsoft Advertising, Reddit Ads, Google Analytics and Tag Manager to Claude, ChatGPT and other AI apps. It's intended for people who want to create and edit campaigns from the chat.
+You set the highest permitted daily budget in AdLoop's own dashboard. The AI can't set a budget above it, whatever the prompt says. Changes also have to be unlocked once in the dashboard, and in Claude and ChatGPT each one is confirmed on a card. By default, typing "yes" isn't enough. Since the cap applies to individual budgets, several campaigns can still add up to more than your total.
+* **Daily budget cap:** is stored outside the conversation.
+* **Test run:** Google checks a change before it can be applied.
+* **Change history:** lists every edit with its date and values.
++ **Independent of the prompt:** a misunderstood instruction can't exceed the cap.
++ **Two separate safeguards:** the budget limit and the confirmation card.
++ **Free plan:** one account per platform and 250 operations a month.
+- **No Meta or TikTok:** paid social is only covered through Reddit.
+- **No monthly total:** existing campaigns continue at their current budgets.
+overall: AdLoop is a careful choice for search advertisers who let an AI edit campaigns. It doesn't replace an account limit on the platform.
 :::
 
 ::: tool mango
-best: A daily limit for the AI on ten platforms
-how: Leaving it at $50 until the AI has earned my trust
-Punchy Mango gives every ad account a daily limit for what your AI app can set up, and it starts at $50. Going higher is up to you, and the AI can't do it on your behalf.
-It applies in ChatGPT, Claude or Cursor (now Grok Build), and it covers Meta, Google, TikTok and seven more. On top of that, new campaigns start paused and each change waits for your yes. So "make it 50" shows up as a sentence that you can read first.
-It's a limit on the chat. If the nephew opens Ads Manager and types $500, he can. For him, you need Meta's own limit from above, or the card from below.
-+ Starts low, without any setup
-+ The AI has no way to raise it
-+ Free plan with 15 tasks a month
-- Doesn't cover changes made somewhere else
-- Per ad account, and not one total for all of them
-- No automatic pacing over the month
-overall: Overall, the right limit for one specific worry, which is the AI. Combine it.
+best: A daily cap for AI changes on ten ad platforms
+Punchy Mango is an AI agent for creating and managing ads from ChatGPT, Claude and Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple.
+Each ad account has a daily spending limit that starts at $50. The AI can't raise it. You do that yourself on the website. Each change also needs approval, and new campaigns are created paused, so a wrong budget is visible before it has any effect. The limit doesn't apply to changes made directly in Ads Manager and doesn't add up several ad accounts. For a business with $1,500 a month, the default matches the plan almost exactly.
+* **Limit per ad account:** active from the start, without setup.
+* **Approval step:** shows the new budget before it's sent.
+* **Spend check:** finds campaigns that cost money without results.
++ **Safe default:** you raise the limit when you need more, and not the other way around.
++ **Wide platform coverage:** the same rule applies on ten platforms.
++ **Protected setting:** no instruction in the chat can change it.
+- **Only covers its own changes:** other users and tools aren't restricted.
+- **No pacing:** it doesn't distribute a monthly budget or send alerts.
+overall: Punchy Mango is suitable if your main concern is an AI assistant that sets budgets. Add a platform limit for everything that happens outside the chat.
 :::
 
-**The wall: cards that say no**
+## Cards that block a payment
 
-Before you do this, one warning. A declined card is ugly. Your ads stop, you may still owe the platform money, and some platforms get grumpy with accounts that don't pay. So think of the card as an emergency wall, a little higher than your real budget. Not as a daily tool.
+A card limit is a last safeguard and shouldn't be your normal budget control. If a payment fails, the platform stops your ads and may restrict the account until you've paid the balance. Set the card limit somewhat above your real budget, for example $1,650 for a plan of $1,500.
 
 ::: tool privacycards
-best: One person who needs a hard limit today
-how: One card only for Meta, with a monthly limit of $1,600
-Privacy gives you virtual cards for paying online. You can put a limit on each card, for a month, a year or in total. A card can also lock to the first shop that charges it, so your "Meta card" won't work anywhere else.
-The free plan includes 12 new cards a month, and limits are part of it. For Castle & Sons, I'd do a Google card and a Meta card, and that's all.
-It's for people in the US. And test it with a small amount first, because not every platform likes every card.
-+ Limits on the free plan
-+ Pause a card with one tap
-+ Locked to one company
-- Made for persons more than for companies
-- 3% on foreign payments on the first two plans
-- A declined payment can block your ad account for a while
-overall: Overall, the quickest wall you can build.
+best: Individuals in the US who want a hard limit without a business account
+Privacy provides virtual payment cards for online purchases. Each card has its own number, locks to the first merchant that charges it and can have a spending limit.
+You could create one card for Meta and another for Google, each with a monthly maximum. If a charge exceeds the limit, Privacy declines it automatically. Cards can be paused or closed at any time without affecting the others. The free plan includes up to 12 new cards a month and spending limits. The service is open to US citizens and legal residents with a US checking account. Try a small charge first, because not every platform accepts every virtual card.
+* **Limit per card:** set a maximum by month, year or in total.
+* **Merchant lock:** a card number can't be used by another company.
+* **Pause function:** stops new charges immediately.
++ **Free limits:** you don't need a paid plan for the main function.
++ **Quick start:** no company registration is needed.
++ **Clear separation:** one card for each platform keeps costs easy to follow.
+- **US residents only:** businesses elsewhere need another provider.
+- **Foreign transaction fee:** 3% on the Personal and Plus plans.
+- **Payment failures have consequences:** a decline can interrupt your ads.
+overall: Privacy is the simplest payment block for freelancers and very small US businesses. Companies with several employees should compare Ramp or Brex.
 :::
 
 ::: tool mercury
-best: Small companies that want the limit in their bank
-how: A virtual card called "ads, all of them", with the budget on it
-Mercury is a business account for US companies, and it lets you create virtual cards for any purpose. Its homepage even gives "ad spend" as an example, so you won't be the first.
-You make budgets for specific purposes and see the spending as it happens. No extra software and no extra login, if you bank there already. And that's the "if" here. Nobody should change banks because of a bounce house campaign.
-+ $0 a month for the basic account
-+ Cards and budgets are included
-+ You see every charge at once
-- You'd have to move your banking there
-- Only for registered businesses
-- Knows the bill, and not which ad caused it
-overall: Overall, perfect if you already have it. Too much if you don't.
+best: Small US companies that want card limits in their business account
+Mercury is a financial technology company that offers business banking, cards, invoicing and expense management. Banking services are provided by partner banks. Its website names ad spend as one use for virtual cards.
+You can create a card only for advertising and give it a limit. All charges appear in the same account as your other business transactions, which makes the monthly review easier. Permissions determine who can use or change a card. The basic plan has no monthly fee. The effort is in opening and moving a business account, so the ad limit alone isn't a sufficient reason to switch.
+* **Virtual cards:** separate cards for advertising or for each platform.
+* **Card limits and permissions:** control amounts and access.
+* **Accounting connections:** sync with QuickBooks, Xero or NetSuite.
++ **No extra tool for customers:** existing Mercury users can start immediately.
++ **No monthly fee:** cards and expense management are part of the basic plan.
++ **Everything in one account:** ad costs appear next to other expenses.
+- **Requires a business account:** individuals can't use this route.
+- **No campaign data:** you see the charge but not what caused it.
+overall: Mercury is a practical solution for companies that already bank there. Others will find Privacy or Ramp easier to add.
 :::
 
 ::: tool ramp
-best: Teams where several people buy ads
-how: One card per person and platform, each with its own ceiling
-With one advertiser, a limit is a number. With six, it's politics. Ramp gives out as many cards as you like, with rules about who can spend how much and where. It mentions ad spending as a use for its cards, and its example is a marketing card with $10,000 on it.
-Live budgets, where you see plan against reality, are part of the Plus plan. That's $15 for each person, plus a fee for the platform.
-For three people it's a bit serious. For thirty, it's exactly serious enough.
-+ Free plan with unlimited cards
-+ Rules by person, team and vendor
-+ Alerts before a budget runs out
-- The best budget features cost extra
-- Made for finance teams, and it feels like it
-- Setting up a company account takes a while
-overall: Overall, for companies where "who spent that?" is a common sentence.
+best: Companies where several people buy ads
+Ramp combines corporate cards with expense management, accounts payable and procurement. It's designed for registered companies and applies spending policies at the time of purchase.
+For advertising, you can issue a card to each person, platform or client and define the amount and permitted vendor. That's useful for agencies and larger marketing teams, because an overrun on one card doesn't affect the others. The free plan includes unlimited cards with controls. Live budgets, which compare planned and actual spend, are part of Plus at $15 per person a month plus a platform fee.
+* **Card rules:** restrict spending by amount, vendor or team.
+* **Live budgets:** track plan against actual spend on Plus.
+* **Automatic coding:** assigns receipts and transactions for accounting.
++ **Unlimited cards on Free:** suitable for many platforms or clients.
++ **Clear responsibility:** each card belongs to a person or purpose.
++ **Useful beyond ads:** the same system covers other company spending.
+- **Company application required:** setup takes longer than for a personal card.
+- **Best budget features cost extra:** the total grows with each user.
+overall: Ramp fits teams that need rules for many buyers and vendors. For one person with two ad accounts, it's more than necessary.
 :::
 
 ::: tool brex
-best: Companies that advertise in several countries
-how: Vendor cards with an end date for each campaign
-Brex is close to Ramp, with a stronger foot abroad. It has cards and payments for lots of countries, and you can issue a card for a single vendor, with controls and an expiry date.
-The expiry date is my favorite part. A summer campaign gets a card that dies on September 1st. Last year's bounce house ads can't come back from the dead, because there's nobody to pay for them.
-+ Cards for one vendor, with a date
-+ Good for payments in several currencies
-+ The basic plan is $0
-- More than a small business needs
-- Live budgets are in the $12 per person plan
-- You need to get accepted as a company first
-overall: Overall, a good wall for bigger teams with a passport.
+best: Companies that pay for ads in several countries
+Brex offers corporate cards, business accounts, travel and expense management in more than 120 countries. It serves startups as well as larger international companies.
+You can issue vendor-specific cards for ad platforms with limits and an expiry date. The date is helpful for seasonal campaigns: if an old campaign is reactivated after the end date, the card no longer pays for it. Managers can set budgets by department and track use in real time, although live budgets and additional approval levels belong to the Premium plan at $12 per person a month. Companies have to apply before they can use the cards.
+* **Vendor cards:** limit a card to one platform.
+* **Expiry dates:** end payment for temporary campaigns.
+* **Department budgets:** give managers control over their teams' spending.
++ **International use:** designed for companies in several countries.
++ **Good for seasonal ads:** the end date works without a reminder.
++ **Free basic plan:** Essentials has no monthly fee.
+- **Approval as a customer:** not every small business will qualify.
+- **Live budgets on Premium:** the free plan offers less oversight.
+overall: Brex is a good option for international teams and time-limited campaigns. US-based teams should compare its rules and prices with Ramp.
 :::
 
-## The setup I'd build for $1,500
+## How to combine spend limits
 
-You don't need all of this. Here's what I'd do for Castle & Sons, on a rainy afternoon:
+One limit is rarely enough. For the example with $1,500 a month, this setup costs nothing:
 
-1. **Meta's account limit** at its share of the money. Free.
-2. **A shared budget in Google.** Also free.
-3. **TrueClicks** for the nudge, so nobody's surprised on the 25th. Free at this size.
-4. **A card** with $1,650 on it. The wall, just above the budget.
+1. **Set Meta's account spending limit** at Meta's share of the budget, plus a small reserve.
+2. **Create a shared budget in Google Ads** for all eligible campaigns.
+3. **Track the total in TrueClicks** so you know early if spending is ahead of plan.
+4. **Pay with a separate card** that has a limit of about $1,650.
 
-If you use an AI app for your ads, add **Punchy Mango** or **AdLoop**, whichever covers your platforms. If you spend a lot on Google, **Opteo** is worth the $129. If you're all over the place, get **Adpulse**.
+Then add a paid or specialized tool only if you need it:
 
-Want the numbers behind it, like how to work out your worst possible day? That's in [how to set a daily spend limit across campaigns](/blog/how-to-set-a-daily-spend-limit-across-campaigns).
+- **Large Google budgets or many client accounts:** Opteo for the automatic monthly pause.
+- **Three or more ad platforms:** Adpulse for pacing and stopping.
+- **AI assistants with access to your accounts:** AdLoop for search campaigns, or Punchy Mango for paid social and other platforms.
+- **Several media buyers:** Ramp, or Brex for international teams.
 
-I do wonder why there's still no box for this. One field, on every platform, that says "never more than this, and I mean it". My guess is that everyone at those companies knows how useful it would be, and also what it would do to a Thursday.
+To calculate how much your campaigns could spend on their busiest day, use our guide to [setting a daily spend limit across campaigns](/blog/how-to-set-a-daily-spend-limit-across-campaigns).
 
-Until then: one brake, one wall. And talk to the nephew.
+## FAQ
+
+### Can I set a hard limit on Google Ads spending?
+
+Google limits monthly charges to 30.4 times the average daily budget of each campaign. Most accounts have no setting that stops all campaigns at a fixed monthly total. For that, use a tool such as Opteo, an automated rule or a payment card with a limit.
+
+### Why did my ads spend more than the daily budget?
+
+Daily budgets are averages. Google can spend up to twice the amount on one day, and Meta up to 75% more, and both even it out over a longer period. Check the monthly total on Google and the weekly total on Meta before you change the budget.
+
+### What happens if my card declines an ad platform's charge?
+
+Your ads usually stop, and you still owe the amount already spent. The account may stay restricted until the balance is paid. That's why a card limit should be slightly higher than your planned budget.
+
+### Can one tool limit my spending on all platforms?
+
+Adpulse covers nine platforms and can pace and stop spend across them. A payment card also works for all platforms if you use the same card everywhere, but it can't tell them apart. The platforms' own limits only apply to themselves.
+
+### Do I need a spend limit if I check my ads every day?
+
+Yes, at least the free ones. A wrong budget or a reactivated campaign can spend a lot between two checks. Meta's account limit and a Google shared budget take only a few minutes to set up.

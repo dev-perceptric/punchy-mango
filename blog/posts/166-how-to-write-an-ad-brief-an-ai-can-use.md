@@ -3,336 +3,432 @@ title: How to write an ad brief an AI can use
 keyword: ad brief for ai
 kind: How to
 live: 2027-02-19T04:25:00Z
-desc: Write a one-page ad brief that an AI can really work with. What goes in, what to leave out, a brief to copy, a read-back test, and 12 tools.
+desc: Learn how to write a one-page ad brief for AI in eight steps, with a template, prompts for testing it and 12 tools for research, writing and campaign setup.
 ---
-Ask a taxi driver to take you "somewhere nice" and you'll get a tour.
+AI can write an ad in a few seconds, but the result often sounds as if it could belong to any company. In many cases, the problem isn't the AI model. The instructions don't explain who should buy the product, why they need it and which claims are allowed.
 
-That's how most of us talk to AI about ads. "Make a Facebook ad for my lamp. Make it engaging." And off it goes, full of energy, to somewhere nice. You get "Illuminate your world". You sigh, you type "more creative", and now it says "Unleash your inner glow".
+A good ad brief provides this information on one page. You can use it for texts, images, videos and campaign setup, and you don't have to explain your product again in every chat.
 
-It isn't stupid. It just doesn't know where you live.
+This guide shows you how to write an ad brief for AI in eight steps. It includes a template, prompts for creating and testing the brief and 12 tools for individual tasks. Product information and prices come from the companies' websites, read in December 2026.
 
-A person who works with you for a week would've picked up a hundred small things. Who buys the lamp. What they complain about. Why you never say "luxury". An AI in a new chat knows none of that, and the worst part is that it won't tell you. It fills the holes with whatever usually goes there.
+## What is an ad brief for AI?
 
-A brief is how you fill the holes first. And it's not a 14-page document with a "brand essence" on page three. It's one page. In this post, we'll write one together, test it, and hand it to an AI. Then there are 12 tools for the different parts, because a brief is only as good as what you know.
+An ad brief is a short document that describes the audience, message, evidence, limits and format of an ad. A person may ask questions when something is missing. AI often fills gaps with general assumptions, so a brief for AI has to be more specific.
 
-## The lamp
+Here's an example that isn't sufficient:
 
-**Halftone** is a small reading lamp that you clip onto a book. Warm light, it weighs as much as a letter, and it's bright on the page and dark everywhere else. $39. I've invented it, together with the company, so please don't look for it.
+*"Create an engaging ad for our reading lamp. Target group: people aged 25 to 65 who like books. The tone should be warm, modern and premium. Emphasize the high quality."*
 
-Here's the brief that the founder, Ines, would send on a busy Tuesday:
+You could replace "reading lamp" with "candle" or "armchair" and use the same text. A useful brief contains information that only applies to your product. The following example is for a clip-on reading lamp that costs $39.
 
-*"Ad for our reading lamp. Target group: book lovers, 25 to 65. Tone: warm, modern, premium. Please make it engaging and emphasize the high quality. Budget is limited."*
+## What you need before you start
 
-Read it again and look for something that's *only* true for Halftone.
+- **Product information:** price, functions, measurements and the correct link.
+- **Customer language:** reviews, support messages or notes from sales calls.
+- **Evidence:** test results, certificates or other sources for your claims.
+- **Business figures:** the profit per sale and the maximum cost you can accept for an order.
+- **An AI assistant:** Claude, ChatGPT or another tool. A free plan is enough for the brief.
 
-There's nothing. You could sell a candle with it. That's the test for a brief, by the way. **Swap the product. If the brief still works, it isn't one.**
+Remove names, addresses and other personal information before you upload customer messages.
 
-## The eight lines
+## Step 1: Describe one person in one situation
 
-I've read lots of brief templates, and most are too long because they try to make everybody in a company happy. An AI doesn't need to feel included. It needs eight things.
+Age and interests help with targeting, but they don't tell the AI what the ad should be about. Describe a specific situation in which someone needs the product.
 
-### 1. One person, at one moment
+- **Too general:** "Book lovers aged 25 to 65."
+- **Better:** "Someone who wants to continue reading in bed while their partner is already asleep."
 
-Not "book lovers". *Somebody who wants to read one more chapter, next to a person who has to get up at six.*
+The second version provides a scene, a problem and a reason to buy. If you have several different audiences, write a separate brief for each one.
 
-You can see that. You can film it. "25 to 65" you can only type into a field.
+## Step 2: Explain what the person does now
 
-### 2. What they do now
+Your competitor isn't always another product. People may use an inconvenient solution or accept the problem. For the lamp, alternatives include a phone flashlight, a bright bedside lamp or reading on a phone.
 
-This is my favorite line, and it's missing nearly everywhere. What do people use *instead* of you?
+This information helps the AI compare the current situation with the improvement. Reviews and emails often mention what customers used before and what bothered them about it.
 
-For Halftone: the phone's flashlight, held between chin and shoulder. Or they read on the phone, and an hour later they've bought shoes. Or they go to the bathroom and read there. So the competitor isn't another lamp. It's a bathroom.
+## Step 3: Choose one main message
 
-### 3. The one thing they should remember
+Write down the one thing people should remember after seeing the ad. For the example, it could be, "You can continue reading without lighting up the whole room."
 
-One. If there's an "and" in it, you've got two.
+Weight, battery life and color options are additional facts. If all of them are equally important, the AI tends to create a list of features. Use separate ads if you want to test several messages.
 
-*"You can keep reading and nobody wakes up."* Hm. Is that two? No, I think it's one thought. But "it's light, warm, rechargeable and comes in four colors" is four ads.
+## Step 4: Add evidence and its source
 
-### 4. Why they should believe it
+List the facts that support the message, and state where each number comes from:
 
-Facts, with where they come from. The light falls on 20 centimeters. It weighs 28 grams. The battery lasts for 40 hours *(our own test, lowest level)*.
+- The light covers an area of about 20 centimeters, according to a measurement by the company.
+- The lamp weighs 28 grams, according to the product specifications.
+- The battery lasts 40 hours on the lowest setting, according to an internal test.
 
-Write the source right next to it. If there isn't one, take it out. An AI will repeat a number happily, and it'll make it sound better too. "Up to 40 hours" becomes "weeks of reading".
+Include conditions such as "on the lowest setting" in the brief. Otherwise, the AI may turn a limited fact into a general promise. Leave out claims you can't prove.
 
-### 5. What we never say
+## Step 5: Define what the ad must not say
 
-Words, claims and jokes that are off the table. For Ines:
+A list of exclusions prevents repeated corrections. It can contain:
 
-- No "helps you sleep better". That's a health claim, and she's got no proof.
-- No "eye-friendly", for the same reason.
-- No "luxury", "illuminate", "elevate" and no "perfect gift for".
-- No jokes about marriages. Her customers sent her enough of them.
+- **Unsupported claims:** no statements about health, such as better eyesight.
+- **Unsuitable words:** no "luxury", "revolutionary" or "perfect gift".
+- **Business limits:** no discounts or free products.
+- **Legal requirements:** no protected names, competitor claims or promises that need approval.
 
-This line does a lot. With an AI, telling it what *not* to do is half of the job, since it always runs to the same places first.
+Keep this list updated. If the same unwanted phrase appears in several drafts, add it here.
 
-### 6. What has to be in there
+## Step 6: State what has to be included
 
-The price, the name, a link, a legal sentence if you need one. Short. If ten things are mandatory, there's no ad left.
+Mandatory information usually includes the product name, price, destination page and call to action. Regulated industries may also need a legal notice.
 
-### 7. The shape
+Keep the list short. If an ad has to contain ten details, there's little space for the main message. Information that isn't necessary for the decision can appear on the landing page.
 
-Which platform, how many versions, what sizes, how many characters. "Three ads for Instagram, 4:5, headline under 40 characters, text under 125."
+## Step 7: Specify the format
 
-Without this line you'll get a nice essay.
+The AI needs to know what it should deliver. State the platform, number of versions, image size and text limits. For example:
 
-### 8. What a good result is
+- Three different ads for Facebook and Instagram.
+- Images in 4:5 format.
+- A headline with up to 40 characters.
+- Main text with up to 125 characters.
+- One sentence that describes the image.
 
-What should happen, and what can it cost? *"An order. She earns $17 on a lamp before ads, so more than $17 per order is a loss."*
+Ask for three different ideas and not three wordings of the same idea. This gives you a more useful test.
 
-Ines didn't want to write that down. "The AI doesn't need our margins." But it does, or it'll suggest a $5 discount that eats a third of it. You don't have to give your real numbers to every tool. A line like "no discounts" is enough. But *you* should know them.
+## Step 8: Define the goal and cost limit
 
-## The whole thing, to copy
+Explain what should happen after the click and how much it may cost. If the lamp earns $17 per order before advertising, a cost above $17 leads to a loss on the first purchase. A target below that amount leaves some profit.
+
+You don't have to give confidential margins to every AI tool. In that case, provide only the target cost per order and conditions such as "no discounts".
+
+## Ad brief template for AI
+
+Copy this template and replace the example with your own information:
 
 ::: prompt One-page ad brief
-**Product:** Halftone, a clip-on reading lamp, $39
-**1. Person and moment:** Wants to read one more chapter in bed. The person next to them gets up at six.
-**2. What they do now:** Phone flashlight under the chin. Or they read on the phone and end up shopping. Or they sit in the bathroom.
-**3. The one thing:** You can keep reading and nobody wakes up.
-**4. Proof:** Light covers about 20 cm (measured). 28 grams (weighed). 40 hours per charge on the lowest level (own test, always say "on low").
-**5. Never:** Health claims (sleep, eyes). The words luxury, illuminate, elevate, perfect gift. Jokes about bad marriages. Discounts.
-**6. Must be in it:** Name, $39, link to the lamp's page.
-**7. Shape:** Three different ads for Instagram and Facebook. Headline up to 40 characters, text up to 125, and one sentence on what the picture shows.
-**8. Good result:** Orders. More than $17 for one order is a loss.
-**If something's missing:** Ask me. Don't make it up.
+**Product:** Clip-on reading lamp, $39
+
+**1. Person and situation:** Someone wants to continue reading in bed while their partner is already asleep.
+
+**2. Current solution:** They use a phone flashlight, a bright bedside lamp or read on their phone.
+
+**3. Main message:** You can continue reading without lighting up the whole room.
+
+**4. Evidence:** The light covers about 20 cm (company measurement). The lamp weighs 28 grams (specifications). The battery lasts 40 hours on the lowest setting (internal test; always mention the setting).
+
+**5. Not allowed:** Health claims, discounts and the words luxury, revolutionary and perfect gift.
+
+**6. Required:** Product name, $39 price and link to the product page.
+
+**7. Format:** Three different ads for Facebook and Instagram. Headline up to 40 characters, main text up to 125 characters and one sentence describing a 4:5 image.
+
+**8. Goal:** Orders with a maximum advertising cost of $17 each.
+
+If information is missing or unclear, ask me before you write. Don't invent facts, reviews or numbers.
 :::
 
-That's about 170 words. You can write it in 20 minutes. Fine, 40, because you'll be stuck at number three.
+If you don't know how to answer some of the points, let the AI interview you first.
 
-And the last line isn't decoration. It's the sentence that turns an eager guesser into somebody useful.
+::: prompt Create the brief through an interview
+I need a one-page ad brief. Interview me before you write anything.
 
-## Stuck? Let it interview you
+Ask one question at a time about the customer's situation, their current solution, the main message, evidence, claims to avoid, required information, format and goal.
 
-If you look at the empty page and nothing comes, turn it around.
+If an answer could apply to any company, ask for a more specific example. If I mention a number, ask for its source.
 
-::: prompt Interview me for my brief
-You're going to write an ad for me, but not yet. First, interview me.
-
-Ask one question at a time and wait. You need: the person and the moment, what they do today, the one thing to remember, proof with its source, what we never say, what has to be in it, the format, and what a good result is.
-
-If my answer is something that any company could say, tell me "that's a candle" and ask again.
-If I give you a number, ask where it comes from.
-After eight or nine questions, show me the brief on one page, in my own words. Mark anything that you added yourself.
+When you have enough information, write the brief in clear language. Mark every assumption so I can confirm or remove it.
 :::
 
-"That's a candle" is a surprisingly painful thing to be told by a computer. It helps.
+## How to test the brief
 
-## Test it before you use it
+Test the document before you request finished ads. Open a new chat, because the AI may otherwise use information from your previous conversation that isn't in the brief.
 
-Engineers test things before they build on them. With a brief, that takes five minutes.
+::: prompt Find gaps in the ad brief
+Read this ad brief, but don't write any ads yet.
 
-**The read-back.** Open a new chat without any history. Paste the brief, but don't ask for ads. Ask this:
-
-::: prompt Read it back to me
-Here's an ad brief. Don't write any ads.
-
-1. Tell me in three sentences who this is for and what they should remember.
-2. List everything that you'd have to guess.
-3. Which line could stand in the brief of a competitor without a change?
-4. Which two lines contradict each other, if any?
-5. What's the first cliché you'd have used if I hadn't stopped you?
+1. Summarize the customer, problem and main message in three sentences.
+2. List all information you would have to guess.
+3. Show which lines could also apply to a competitor.
+4. Identify contradictions and claims without a source.
+5. Suggest up to five questions I should answer.
 :::
 
-Question two is worth the whole exercise. The list of guesses is the list of what's wrong with your ads.
+Add the missing answers to the document and not only to the chat. You can also give the brief to a colleague who doesn't know the product. If they describe the same situation and message as you, it's clear enough.
 
-::: chat Sample chat, invented for this post
-Claude: I'd have to guess: whether it's for paper books only or also for e-readers, if the clip damages thin pages, and how it's charged.
-Ines: Does that matter for an ad?
-Claude: The clip does, I think. Somebody who loves books will ask that before they ask about the light.
-Ines: ...We get that email every week.
-Claude: Then it may belong in line 4.
+## How to turn the brief into ads
+
+1. **Ask for ideas.** Request five short concepts and choose the most suitable ones.
+2. **Write the texts.** Check every fact and character limit.
+3. **Create images or videos.** Provide original product photos and mention details that mustn't change.
+4. **Compare the result with the brief.** Remove unsupported claims and additional messages.
+5. **Set up the campaign.** State the ad account, page, location, budget and landing page.
+6. **Review before launch.** Keep the campaign paused until everything has been approved.
+
+If you use an AI assistant connected to an ad account, also define which actions it may perform. This prompt is suitable for campaign setup:
+
+::: prompt Prepare the campaign from the brief
+Use the ad brief below to prepare one campaign. Ask me which ad account and page to use.
+
+Budget: $20 a day. Location: United States. Create everything as paused.
+
+Show the complete settings, texts, image description and destination link first. Wait for my approval before you make any changes. Tell me if a requirement in the brief can't be implemented.
+
+[Paste the brief]
 :::
 
-**The swap.** Give the same brief to a second AI. If both come back with ads about the same moment, in different words, your brief is good. If one writes about insomnia and the other about camping, it's too open.
+Our guide to [connecting Meta Ads to ChatGPT](/blog/how-to-connect-meta-ads-to-chatgpt) explains the technical setup.
 
-**The human.** Give it to somebody who doesn't know your product. "What would you draw?" If they draw a bed with two people and one small light, you can start.
+After about two weeks, add the results to the brief. Record which message received the most orders, what an order cost and which comments were frequent. This gives the next brief a better foundation.
 
-## From the brief to ads that run
+## Common problems
 
-Now it gets easy.
+### The ads still sound generic
 
-Ask for ideas first, one sentence each, and pick. Then the texts. Then the pictures. If you ask for all of it in one go, you'll get three ads that look like brothers.
+Check steps 1 to 3. Replace broad audience descriptions with a situation and use original customer phrases. An example text you like is also more helpful than words such as "modern" or "friendly".
 
-When something's wrong, **fix the brief and not the ad**. "Too cheesy" in the chat helps you once. "No sentences that could be on a mug" in line 5 helps you every time.
+### The AI invents facts
 
-If you use an AI that's connected to your ad account (here's [how that works with ChatGPT](/blog/how-to-connect-meta-ads-to-chatgpt), for example), add three lines for the machine: which account and page, the daily budget with a number, and "create everything paused". The brief says what the ad's about. These three say what the AI may touch.
+State clearly that only the listed evidence is allowed and ask for missing information. Compare every number, review and product feature with the source before publication.
 
-And after two weeks, write the result under the brief. *"The bathroom one got the most orders. Nobody cared about the grams."* The next brief starts there. After a year you'll have a small stack of pages that knows your customers better than any persona ever did.
+### All versions are similar
 
-### What I'd leave out
+Request different customer situations or reasons to buy. Define one idea for each ad and avoid asking for "three variations", because this often only changes the wording.
 
-- **The company's history.** Unless someone buys *because* of it.
-- **Adjectives for the tone.** "Warm, modern, premium" means nothing. Paste two sentences that you like instead, and one that you hate. That's enough.
-- **Twelve target groups.** Twelve groups are twelve briefs.
-- **"Be creative."** It's trying.
+### The AI ignores part of the brief
 
-## 12 tools that help with the eight lines
+Shorten the document and place the most important restrictions in a separate list. Start a new chat if the conversation has become long, and have the AI check its own draft against each point.
 
-A brief has no app of its own that you'd need. A piece of paper works. But some of the lines need research, and others need somebody who does something with them afterwards. I went by what these tools say about themselves on their pages, and I'll tell you which line each one's good for.
+## 12 tools for writing and using an ad brief
+
+You don't need special software for the document itself. The following tools can help you research information, manage briefs or turn them into ads.
 
 ::: names
 :::
 
-## For finding out what's true
+| Tool | Used for | Starting price |
+|---|---|---|
+| Gemini Notebook | Analyzing customer messages | Free |
+| Meta Ad Library | Researching common ad messages | Free |
+| Google Keyword Planner | Finding customer search terms | Free |
+| Foreplay | Collecting examples and creating briefs | $49 a month |
+| Atria | Analyzing ad concepts | $59 a month, $39 billed yearly |
+| Claude | Interviews, testing and copy | Free, then $20 a month |
+| Notion | Storing briefs and results | Free |
+| Jasper | Shared brand rules | $69 a month |
+| Pomelli | Creating a brand profile from a website | Free |
+| Punchy Mango | Turning a brief into a paused campaign | Free, then $29 a month |
+| Superscale | Customer research and ad creation | Free, then €49 a month |
+| AdKit | Draft and approval process | $49 a month, $29 billed yearly |
+
+## Tools for research
 
 ::: tool notebooklm
-best: Lines 1 and 2, from your own emails
-how: Upload 50 customer emails, ask "what did they use before?"
-You've got the answers already, they're only spread over two years of email. Gemini Notebook, which was called NotebookLM, reads your documents, answers from them and shows you where it says that.
-Take out names and addresses first. Then ask for exact quotes and not for summaries. A summary turns "I read in the bathtub, without water" into "customers use alternative locations".
-+ Answers with the source next to it
-+ 50 sources in one notebook for free
-- If you've got no emails, it can't help
-- Your cleaning up takes longer than its reading
-overall: Overall, the best start if you've been selling for a while.
+best: Finding customer situations and phrases in your own documents
+Gemini Notebook, formerly NotebookLM, is Google's tool for working with your own sources. It can analyze reviews, emails, interviews and product documents and refers to the relevant passages.
+For an ad brief, upload anonymized customer messages and ask which solutions people used before, what they were concerned about and why they bought. Request exact quotes, since summaries often remove the useful wording. You can also check whether a product claim is supported by a document. A notebook can contain up to 50 sources without a paid plan.
+* **Source references:** show where a customer statement appears.
+* **Questions across documents:** compare many reviews and interviews.
+* **Document summaries:** give you an overview before detailed questions.
++ **Real customer language:** useful for the situation and main message.
++ **Easy verification:** quotes can be checked in the source.
++ **Free entry:** sufficient for most small businesses.
+- **Depends on your material:** new companies may not have enough feedback.
+- **Data preparation required:** personal details should be removed first.
+overall: Gemini Notebook is the best starting point if you already have customer feedback. New companies should conduct a few short interviews first.
 :::
 
 ::: tool metaadlibrary
-best: Line 5, by reading what everybody else says
-how: Search for "reading light" and write down each word that comes twice
-Meta's library shows all ads that are running now, for free. Go through 20 of them from companies like yours. What they all say goes on the "never" list.
-You'll find "perfect gift for book lovers" about eleven times, I'd bet.
-+ Free, no account needed
-+ Makes your list of clichés for you
-- Doesn't show which ads sell
-- You can lose an afternoon in there
-overall: Overall, 20 minutes that make every brief better.
+best: Identifying overused messages in your category
+Meta Ad Library is a public database of active ads on Meta's platforms. Anyone can search by company or keyword without paying for a tool.
+Look at about 20 ads from similar companies and record repeated phrases, offers and image ideas. Add the most common ones to the exclusions in step 5, or decide how your message should differ. The start date can indicate that an ad has been running for a long time. It isn't proof of success, because the library doesn't display sales for commercial ads.
+* **Keyword and advertiser search:** finds current ads in your category.
+* **Creative preview:** displays text, images and videos.
+* **Start date:** shows how long an ad has been active.
++ **Free market overview:** no subscription is needed.
++ **Current examples:** reflects what companies are showing now.
++ **Useful for exclusions:** repeated wording becomes visible quickly.
+- **No performance data:** you don't know which ad produces sales.
+- **Limited organization:** examples have to be saved elsewhere.
+overall: The library should be part of every brief for Facebook or Instagram. Use it to find differences and don't copy existing ads.
 :::
 
 ::: tool keywordplanner
-best: Finding out which words people really use
-how: "Book light", "reading lamp", "clip on light", and which one gets searched
-Ines says "reading lamp". Maybe her customers type "book light". Google's planner tells you roughly, and gives you more words around it. The winner goes into line 6, or at least into the headline for search ads.
-You need a Google Ads account with billing set up, and small accounts only see rough ranges.
-+ Real words from real searches
-+ Free
-- It has the charm of a parking ticket
-- Tells you what, never why
-overall: Overall, useful for one line, but that line's in every ad.
+best: Choosing the product name people actually search for
+Google Keyword Planner is a free research tool in Google Ads. It suggests search terms and provides estimated volume and bids.
+It can help with a small but important part of the brief: the language customers use. Compare terms such as "book light", "reading lamp" and "clip-on light". The most frequent suitable term can appear in the headline and product description. The data is especially helpful for search ads. It doesn't explain the motivation behind a search, so combine it with reviews. You need an account with billing information.
+* **Keyword suggestions:** expand your list of product terms.
+* **Search estimates:** compare demand for different wording.
+* **Forecasts:** estimate clicks and costs for selected keywords.
++ **Direct source:** the data comes from Google.
++ **Helpful for headlines:** shows common wording.
++ **No separate fee:** included in Google Ads.
+- **Broad ranges:** small accounts often don't see exact volumes.
+- **No customer insights:** reasons and concerns are missing.
+overall: Keyword Planner is important for Google Ads and useful for product naming. It's less relevant if the ad only runs on visual platforms.
 :::
 
 ::: tool foreplay
-best: Showing what you mean instead of describing it
-how: Three saved ads in the brief, with one sentence under each
-"Quiet and a bit funny" can mean anything. An ad that you like shows it. With Foreplay you save ads from Meta, TikTok and LinkedIn in folders, and it has its own tool for briefs, with storyboards for whoever films it.
-It's $49 a month for one person, after a free week.
-+ Examples and brief in one place
-+ Good for people who shoot videos for you
-- Much more than you need for one page
-- You start to copy faster than you think
-overall: Overall, for teams that write a brief every week.
+best: Adding visual examples to briefs for designers and creators
+Foreplay is a creative workflow tool for marketing teams. You can save ads from Meta, TikTok and LinkedIn, organize them and use them in a brief.
+A saved example explains a camera angle or text style more clearly than an adjective. Add two or three references and state exactly what the creator should learn from each one. The brief function also includes AI assistance and storyboards for videos. This makes it suitable for people as well as AI tools. Basic costs $49 a month for one user after a seven-day trial.
+* **Swipe file:** stores and categorizes ad examples.
+* **Brief builder:** combines instructions, references and scenes.
+* **Browser extension:** saves ads during research.
++ **Clear visual direction:** reduces misunderstandings about style.
++ **Good for video:** scenes can be planned individually.
++ **Research remains available:** saved ads don't disappear with the campaign.
+- **Costly for occasional briefs:** a document is sufficient for simple ads.
+- **Risk of imitation:** examples need clear instructions.
+overall: Foreplay is a good choice for teams that brief creators every week. A small company with a few ads can save examples in Notion.
 :::
 
 ::: tool atria
-best: Finding out why an ad you admire works
-how: Take one good ad apart, and move its structure to line 3
-Atria has a library of ads too, and its AI explains what an ad does, second by second or line by line. That's helpful if you only know "I like this one".
-For writing, the small plan at $39 will do. Following brands and connecting your ad account starts with the $129 one.
-+ Explains and doesn't only collect
-+ Goes on to scripts and texts
-- The interesting parts cost more
-- Borrow the idea, never the sentence
-overall: Overall, a good teacher if you make ads all the time.
+best: Understanding the structure of successful ad concepts
+Atria combines an ad library, creative analysis and AI tools for texts, images and videos. It's intended for brands and agencies that develop ads regularly.
+Select an ad and analyze its hook, structure and message. You can then describe the useful principle in your brief, for example "show the inconvenient current solution first". The AI can also create scripts based on this information. Maker costs $59 a month, or $39 billed yearly, but doesn't include ad accounts. Core, at $219 a month or $129 billed yearly, connects them.
+* **Ad library:** search for concepts by brand or topic.
+* **Creative breakdown:** explains structure and message.
+* **Script generation:** develops new ideas from selected examples.
++ **Research and writing together:** a concept can become a script directly.
++ **More detail than a collection:** explains why an ad may work.
++ **Suitable for frequent production:** many ideas can be developed.
+- **Ad account needs a higher plan:** own results aren't available in Maker.
+- **Credits are limited:** intensive use can become expensive.
+overall: Atria is helpful for teams that need new concepts continuously. For a single brief, Meta Ad Library and Claude cost less.
 :::
 
-## For writing and keeping it
+## Tools for writing and managing briefs
 
 ::: tool claude
-best: The interview, the read-back and the ads
-how: The brief goes into a project, and each new chat begins with it
-All the prompts above work here. If you save the brief in a project, you don't have to paste it again. Claude is also good at saying what's missing when you ask for that, and that's what we want.
-The free plan is enough to begin with. Pro is $20 a month.
-+ Asks good questions if you let it
-+ Projects keep brief and results together
-- Without line 5 it writes like everyone
-- Long chats get forgetful, so begin a new one for each brief
-overall: Overall, a patient partner. The opinions have to come from you.
+best: Developing, checking and using the brief in one conversation
+Claude is an AI assistant for writing, analysis and work with documents. It can ask questions, identify unclear instructions and create ad concepts from the finished brief.
+Save the brief and product information in a project so that new chats can use them. Begin with the interview prompt, test the result in a fresh chat and then request several concepts. Claude can also compare the final ads with every point in the document. Give it your exclusions and evidence, because it doesn't automatically know which claims are correct. A free plan is available, and Pro costs $20 a month.
+* **Projects:** keep instructions, facts and examples together.
+* **Document analysis:** reads reviews, product information and reports.
+* **Connectors:** link Claude with suitable external tools.
++ **Good at follow-up questions:** useful for finding missing information.
++ **Reusable context:** the brief doesn't have to be entered each time.
++ **Free start:** enough for a one-page brief.
+- **Facts need checking:** incorrect assumptions can sound convincing.
+- **Usage limits:** long documents and chats use more capacity.
+overall: Claude is the most versatile tool here for creating and testing a brief. You still have to provide the customer knowledge and evidence.
 :::
 
 ::: tool notion
-best: The stack of old briefs
-how: One page for each brief, and the result underneath
-After five briefs you'll want to know what you wrote in the first one. A Notion page with the eight lines as a template is quick to copy, and you can connect it to your AI app so that it reads the page itself.
-For one person it's free.
-+ A template that takes two minutes to set up
-+ People and AIs read the same page
-- Tempts you to add a ninth line. And a tenth.
-- A folder with documents does it too
-overall: Overall, nice to have from the third brief on.
+best: Keeping all briefs, versions and results in one place
+Notion combines documents, databases and project management. It's suitable for individuals and teams that want to use one standard template.
+Create a page with the eight points and copy it for each campaign. A database can contain the product, platform, date, status and result, which makes earlier briefs easy to find. Through its AI connection, assistants such as Claude or ChatGPT can read the information. Decide which version is current and record all later changes, because outdated prices or claims will otherwise appear in new ads.
+* **Templates:** create every brief with the same structure.
+* **Databases:** filter documents by product or campaign.
+* **AI connection:** makes selected pages available to assistants.
++ **Free for individuals:** simple brief management needs no subscription.
++ **Easy collaboration:** comments and approvals stay with the document.
++ **Results next to the brief:** supports learning from earlier campaigns.
+- **Not made for ads:** there are no character checks or previews.
+- **Needs maintenance:** old information has to be removed.
+overall: Notion is a practical choice as soon as you manage several briefs. If you only have one product, a normal document is sufficient.
 :::
 
 ::: tool jasper
-best: Companies where eleven people write briefs
-how: Brand facts and forbidden words are saved once, for everybody
-In Jasper, lines 4 and 5 live in the system. The voice, the product facts and the style rules are applied to everything it writes, so nobody can forget them.
-Pro is $69 a month, or $59 when you pay by the year, for one seat and two brand voices.
-+ The "never" list is always switched on
-+ Made for lots of texts
-- Expensive for one lamp
-- Line 1 is still up to you
-overall: Overall, for marketing teams, not for Ines.
+best: Applying the same brand rules across a marketing team
+Jasper is an AI content platform for marketing departments. It stores brand voice, company knowledge and style rules and uses them for different content formats.
+This is useful if many people write briefs and ads. Product facts and prohibited wording don't have to be copied into every document. A team can create several versions for channels or audiences while the basic rules stay the same. The individual customer situation and main message still need to be defined for each campaign. Pro costs $69 a month, or $59 billed yearly, for one seat and two brand voices.
+* **Brand Voice:** applies a defined writing style.
+* **Company knowledge:** provides approved product information.
+* **Content workflows:** create several versions from one briefing.
++ **Consistent wording:** useful for teams with many products.
++ **Fewer repeated instructions:** rules are stored centrally.
++ **Large content volume:** supports more than ad text.
+- **High price per person:** too expensive for occasional ads.
+- **Preparation required:** brand information has to be complete and current.
+overall: Jasper is suitable for marketing teams with established brand guidelines. Small businesses can keep the same information in a Claude project.
 :::
 
-## For turning it into ads
+## Tools for creating ads and campaigns
 
 ::: tool pomelli
-best: Getting a rough brief from your website
-how: Paste the link and check what it thinks you are
-Google's Pomelli reads your site and writes down what your brand looks and sounds like, and it suggests small campaigns. It's a free experiment from Google Labs.
-I'd read its result like a mirror. If it says "warm, modern, premium" about you, then you know what your website says.
-+ Free and fast
-+ Has pictures ready as well
-- Only knows your website
-- Not available everywhere, and it may change
-overall: Overall, a first draft for people who don't have one.
+best: Getting a first brand description from your website
+Pomelli is an experiment from Google Labs that creates marketing content for small businesses. It analyzes a website and develops a profile with colors, fonts, images and tone.
+Use this profile as raw material for the brief. Check whether the description matches how you want to present your company and replace general words with specific examples. Pomelli can also suggest campaigns and create images based on the profile. It only knows the information on your website, so customer problems, margins and unsupported claims have to be added by you.
+* **Brand profile:** summarizes the visual and written style.
+* **Campaign ideas:** suggests subjects based on your website.
+* **Image creation:** produces matching content for different channels.
++ **Fast first draft:** only a website address is needed.
++ **Free experiment:** no paid plan is currently required.
++ **Shows unclear positioning:** general website texts become noticeable.
+- **Limited knowledge:** information outside the website is missing.
+- **Restricted availability:** the experiment isn't offered in every country.
+overall: Pomelli is a useful first step if you don't have brand guidelines. It doesn't replace the customer and evidence sections of the brief.
 :::
 
 ::: tool mango
-best: Handing over the brief and getting a paused campaign back
-how: The eight lines, plus account, budget and "paused"
-Punchy Mango connects your ad accounts with ChatGPT, Claude or Cursor (now Grok Build). You paste the brief there, the AI writes the ads, makes the pictures if you like, with the price shown before, and sets up the campaign. New campaigns always start paused, and every change waits for your yes. So you compare it with the brief first, line by line.
-It'll also tell you what ran before, up to 90 days back, and that can fill line 8.
-But it has no place for briefs. There's no template and no archive, so the page lives in your chat or your notes. And a new campaign comes with one ad. The second and third one from line 7 get added one after the other.
-+ From the page to the ad account without copying
-+ Nothing goes live by itself
-- Doesn't store or manage briefs
-- Three ads take three steps
-overall: Overall, good for the last meter. The thinking happens before.
+best: Turning the finished brief into a campaign for review
+Punchy Mango is an advertising agent that connects ChatGPT, Claude or Cursor (now Grok Build) with ten ad platforms. It creates ads, sets up campaigns and analyzes results.
+Paste the brief into the chat and add the account, budget and country. The agent can write the text, generate an image or video after showing the price and prepare the campaign. New campaigns are paused and contain one ad set and one ad, so you can compare every detail with the brief before launch. Further ads have to be added afterward. The product has no separate area for storing briefs.
+* **Campaign setup:** implements an approved plan on the ad platform.
+* **Creative generation:** offers 29 AI models with prices before use.
+* **Performance data:** shows results from up to the last 90 days.
++ **No copying between tools:** text and image go directly into the campaign.
++ **Clear approval process:** every change requires your confirmation.
++ **Several platforms:** one brief can be adapted for different channels.
+- **No brief management:** templates and versions have to be stored elsewhere.
+- **One ad at the beginning:** a test with three versions needs additional steps.
+overall: Punchy Mango is suitable for implementing a finished brief without working in several ad managers. Use Claude or Notion to develop and store it.
 :::
 
 ::: tool superscale
-best: Filling lines 1 to 3 from reviews
-how: It reads what customers say, and suggests angles
-Superscale looks at your brand, your reviews and your competitors before it makes pictures and videos. So it writes its own small brief, in a way. Give it yours as well, and look at where the two disagree.
-There are three free credits a day. Pro is €49 plus VAT.
-+ Starts with customers and not with adjectives
-+ Pictures and videos come out
-- Needs reviews to be at its best
-- Costs in euros, and credits on top
-overall: Overall, good if you've got 80 reviews and no time.
+best: Generating messages from reviews, searches and competitors
+You can use Superscale through Claude, ChatGPT or Grok. It researches customers and competitors, creates images and videos and manages campaigns on Meta and Google.
+It can help if you don't know which message to choose. The tool evaluates reviews, searches and questions and suggests what an ad should say. Compare its proposal with your own brief and check every claim before you use it. The free plan includes three credits a day, while Pro costs €49 a month plus VAT and covers two brands.
+* **Customer research:** summarizes reviews and questions.
+* **Creative strategy:** suggests messages and concepts.
+* **Image and video ads:** develops the selected idea further.
++ **Begins with customer information:** useful for the first three steps.
++ **Research and production together:** the context is retained.
++ **Free test possible:** no credit card is required at the start.
+- **Needs public information:** few reviews provide a weak foundation.
+- **Two campaign platforms:** media buying covers Meta and Google.
+overall: Superscale is a good option for stores with many reviews and little time for research. If your brief is already complete, a simpler ad tool may be enough.
 :::
 
 ::: tool adkit
-best: When one person writes the brief and another one says yes
-how: The AI only makes drafts, and Ines publishes
-With AdKit your AI app gets access to nine ad platforms, and you can set it so that it's only allowed to prepare drafts. The other person opens the draft, puts the brief next to it and decides.
-That setting isn't on from the start, so take care of it first. From $29 a month if you pay for a year, or $49 by the month.
-+ Real drafts that wait for a person
-+ Many platforms
-- No free plan
-- You have to switch on the safe way
-overall: Overall, the right thing for two people with one brief.
+best: Preparing drafts that another person approves
+AdKit connects AI assistants with nine ad platforms. It's intended for companies and agencies that want to create, edit and analyze campaigns through a chat.
+Access can be limited to drafts for each ad account. One person can prepare the ads from the brief, and another compares them with the document and publishes them. Check the permission setting first, because new projects may also allow the agent to publish on request. Single Project costs $49 a month, or $29 billed yearly, with one ad account per platform and a seven-day trial.
+* **Draft-only access:** separates creation from publication.
+* **Permissions by account:** set different rules for each client.
+* **Multi-platform campaigns:** adapt a brief for nine networks.
++ **Good for two-person approval:** responsibilities are clearly divided.
++ **Changes are visible:** drafts can be compared with the brief.
++ **Competitor tracking:** adds examples for future briefs.
+- **Short trial:** you have seven days to test the approval process.
+- **Setting must be checked:** draft-only mode may need activation.
+overall: AdKit is a strong choice if someone else has to approve every ad. Individuals who want a free start can use Punchy Mango.
 :::
 
-## Which lines are you missing?
+## Which tools do you need?
 
-- **You don't know who buys it:** Gemini Notebook and your emails.
-- **You sound like everybody:** Meta Ad Library, 20 minutes.
-- **You can't get started:** the interview prompt in Claude.
-- **You can show it better than say it:** Foreplay.
-- **The brief is done, and you want to see it as a campaign:** Punchy Mango, paused, with the page next to it.
-- **Somebody else has to approve it:** AdKit.
+- **For a first brief:** use Claude and the template in this guide.
+- **For better customer insights:** add Gemini Notebook, or Superscale if you have many public reviews.
+- **For a more distinctive message:** compare current ads in Meta Ad Library.
+- **For visual production:** use Foreplay for creators or Atria for concept analysis.
+- **For teams:** store briefs in Notion and use Jasper if many people need the same brand rules.
+- **For campaign setup:** choose Punchy Mango for direct work with approval or AdKit for separate drafts.
 
-I don't think that briefs will disappear when AI gets smarter. It's rather the other way round. The better they get at doing things, the more it matters that you said the right thing. Somebody who can drive anywhere in ten seconds still needs an address.
+## FAQ
 
-So write the eight lines. And if you're stuck at number three, go and read a chapter first. Quietly, she has to get up at six.
+### How long should an ad brief for AI be?
+
+One page is sufficient for most ads. Include only information that affects the message, design or campaign. Store long product documents separately and add them only when they're needed.
+
+### What should an AI ad brief include?
+
+It should describe the customer's situation, their current solution, the main message, evidence, exclusions, required information, format and goal. Add an instruction that the AI should ask questions when information is missing.
+
+### Can AI write the ad brief for me?
+
+AI can structure information and interview you. It can't know your margins, customer conversations or evidence unless you provide them. Always review assumptions and numbers before you use the finished document.
+
+### Can I use one brief for several platforms?
+
+Yes. The customer, message and evidence can stay the same, but the format should be adapted. A Google Search ad needs different text limits and information than a TikTok video.
+
+### How often should I update an ad brief?
+
+Update it when prices, products, claims or audiences change. Add results after each test and remove messages that didn't work. This is more useful than starting with a completely new document for every campaign.

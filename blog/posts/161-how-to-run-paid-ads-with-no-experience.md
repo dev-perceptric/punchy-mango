@@ -3,343 +3,373 @@ title: How to run paid ads with no experience
 keyword: run paid ads with no experience
 kind: How to
 live: 2027-02-17T14:54:00Z
-desc: Run paid ads with no experience on a $300 budget. Build it paused, check ten things, switch it on, and know when to stop. With prompts and 13 easy tools.
+desc: Run your first paid ads without experience: set a small budget, choose a platform, build a paused campaign, check ten settings and review four weeks.
 ---
-The first ad you make should be one that nobody sees.
+You can run a first ad campaign without experience if you keep it small and check it before it goes live. Most expensive beginner mistakes are simple: the wrong region, a daily budget with an extra zero, a slow page or no way to measure a sale.
 
-I'm serious. You can build a complete campaign, with keywords and headlines and a budget and everything, and leave it switched off. It sits in your account and costs nothing. You can walk around it, poke it, show it to your sister, sleep on it, and change it nine times.
+A useful feature is often overlooked: campaigns can be created in a paused state. A paused campaign costs nothing, so you can review every setting and correct it without time pressure.
 
-Almost nobody tells beginners this. So they do it all in one evening, press the big button at 11:30, and wake up to a bill and a feeling.
+This guide takes you from the first calculation to a four-week test with a $300 budget. It includes prompts, a ten-point check and clear limits for stopping. At the end, you'll find 13 tools for beginners, compared on the basis of their websites and pricing pages from December 2026.
 
-What people call "experience" with ads is mostly a list of mistakes they've already paid for. Wrong country. A link to a page that doesn't work on phones. Counting clicks and calling them customers. You can't download ten years of that, but you *can* check for each one while the thing's still off. And AI is good at building something for you to check.
+## What you need before you start
 
-So we'll make one tiny campaign together, for one tiny business, with $300. Build it paused, go through ten checks, turn it on, and see how four weeks go. You'll get the prompts, the point where you quit, and 13 tools, most of them free.
+- **One product or service with a clear price.** Don't try to advertise your whole range.
+- **A page where people can buy, book or contact you.** It has to work well on a phone.
+- **A test budget you can afford to lose.** A first campaign is mainly for learning.
+- **About two hours,** divided between setup and a review on the next day.
 
-You need a thing to sell, a page to sell it on, and one quiet evening. Got it? Let's go.
+Get professional advice first if you advertise health services, financial products, legal services or alcohol. These categories have additional rules. Ads are also the wrong choice if your business depends on the first campaign making a profit.
 
-## June teaches people to sew
+## Step 1: Calculate whether ads can pay off
 
-**The Thimble Room** is June, eight sewing machines and a very good kettle. On Saturdays she teaches beginners to sew a tote bag. I invented her, and her prices.
+Divide your test budget by the profit from one sale. The result is the number of sales you need to break even.
 
-- A seat costs **$85**.
-- After fabric, thread and cake, **$60** is left.
-- There are eight seats, and she normally fills four.
+Take a sewing school as an example. A beginner class costs $85, and $60 remains after materials. With a budget of $300, the school needs five additional bookings.
 
-She's never run an ad. She knows what a campaign is roughly like I know what a carburetor is.
+Compare that with a realistic number of clicks. The marketing agency WebFX puts the average cost of a Google search click at $2 to $4 in 2026 and says that 3% to 5% of clicks lead to an action such as a booking. At $3 a click, $300 buys about 100 clicks and three to five bookings. The school would roughly break even at best.
 
-Her budget is **$300**. With $60 left per seat, she needs **five extra people** to get her money back. That's the only math in this post, and I'd like you to do yours now. Take what's left from one sale, and divide your budget by it.
+That's still a reasonable test, because it shows what people search for, what a customer costs and whether the page works. If your calculation requires 40 sales from $300, change the price or offer before you advertise.
 
-If the answer is something like 40, stop. Your price or your budget doesn't fit ads yet, and it's great that you found out for free.
+## Step 2: Choose one platform
 
-## What are you allowed to expect?
+Start with only one. Two platforms at once divide a small budget and double the learning effort.
 
-Not a lot, and that's fine.
+- **Google Search** is suitable if people look for what you sell, for example "sewing class near me". A search ad consists mainly of text, so you don't need photos.
+- **Facebook and Instagram** are suitable if people wouldn't search for the product but might be interested when they see it. You need a good photo or short video.
 
-WebFX, an American agency, says a click in Google search costs $2 to $4 on average in 2026, and that 3% to 5% of clicks turn into something, like a booking or a request. So $300 buys June about 100 clicks. That might be three to five people.
+If you aren't sure, use Google's Keyword Planner to see how often people search for your service in your area. The rest of this guide uses Google Search, but the budget, checks and review apply to Meta as well.
 
-So she'll probably end up around zero. A bit up, or a bit down.
+## Step 3: Set up your ad account
 
-I'd still do it, because of what else she gets for the money. She'll know what people type, what a customer costs, and if her page works. Think of it as a class that costs $300 and sometimes pays you back. (Hers costs $85 and there's cake.)
+1. Create the account and choose the correct type, organization or individual. According to Google, this choice can't be changed later.
+2. Expect advertiser verification. Your name or business name and your location may be shown publicly with your ads.
+3. If Google leads you directly into a first campaign, look for the option to skip campaign creation.
+4. Check whether you're offered ad credit. It usually requires a minimum spend, so don't raise your budget only to receive it.
 
-Don't use the rent. If losing the whole amount would hurt, wait until it wouldn't.
+## Step 4: Define and test one conversion
 
-## Google or Facebook?
+A conversion is the action you want to pay for. For the sewing school, it's a paid booking. Clicks and page visits aren't a result.
 
-One question: **do people look for it?**
+1. In Google Ads, create a conversion for the action, for example a visit to the confirmation page after payment.
+2. Use your website builder's Google integration if it has one.
+3. Complete a test purchase yourself.
+4. Check after a day whether it was recorded.
 
-If they type it in, use Google. "Sewing class for beginners near me" is a person with a free Saturday. You don't have to convince her that sewing is nice.
+Don't launch until the test works. Without a conversion, you can't tell whether the campaign is successful.
 
-If nobody would think of searching for it, use Facebook and Instagram. A surprise, a gift, something pretty, something new. There you need a photo or a video that makes people stop.
+## Step 5: Let AI plan and build the campaign
 
-June takes Google. If she had no photos at all, that'd be another reason, since a search ad is only text.
+An AI assistant such as Claude or ChatGPT can prepare the campaign. If it's connected to your ad account through one of the tools below, it can also create it. Otherwise, use the plan to build it by hand.
 
-And just the one, please. I know both sound better. But you'd be learning two languages in one week.
+::: prompt Plan my first search campaign
+I've never run ads. Help me plan one small Google Search campaign.
 
-## Your account, set up slowly
-
-There's a trap right at the start, so take your time here.
-
-**Choose the account type carefully.** Google asks if you're an organization or an individual. Its help page says that this is permanent, you can't change it later. Pick the one that matches the papers you have.
-
-**Expect to prove who you are.** Google wants all advertisers to verify themselves sooner or later. Your name, or your business name, and your location then show up next to your ads, for everybody to see. If you work from home and don't like that idea, better to know it now.
-
-**Skip the "let us set up your first campaign" part** if you can. New accounts love to walk you straight into spending. You want an account first and a campaign tomorrow.
-
-**Look for the offer.** Google often gives new advertisers credit after they've spent a certain amount. Read how much you have to spend first. It's a nice bonus, and a bad reason to spend more.
-
-## Count one thing
-
-Before the campaign, decide what a win is. For June it's a **paid booking**. Not a click or a visit, and also not "somebody looked at the calendar for a while".
-
-Then make that countable. Her booking page has a "thank you" page after the payment, so that's the spot. Set it up as a conversion in Google Ads. If your website has a helper for this, use it, and if you get stuck, ask your AI and tell it which website builder you've got.
-
-Now test it. Book a seat with your own card, wait a day, and look if a 1 shows up. When you see it, you're ahead of a lot of people who've been doing this for years. I'm not joking.
-
-## Hand the building to the AI
-
-Here's what I'd send. You need an AI app that's connected to your ad account for this, there are some below. If you don't have one, leave out the last line, and build it by hand from the answer.
-
-::: prompt My first campaign, please don't turn it on
-I've never run an ad. Help me plan one small Google search campaign.
-
-- I sell: a beginner sewing class, Saturdays, $85, all materials included
+- Product: [beginner sewing class, $85, materials included]
 - Page: [link]
-- Area: people who are within 15 miles of [town]
-- Budget: $10 a day for 30 days, not more
-- A win is: a paid booking
+- Area: within [15] miles of [town]
+- Budget: [$10] a day for [30] days
+- Conversion: [paid booking]
 
-First ask me up to five questions. Then show me the plan in plain words: about 10 keywords, words to keep out, and one ad with several headlines. Explain each choice in one sentence, like I'm new. I am new.
+First ask me up to five questions. Then show me about 10 keywords, words to exclude and one ad with several headlines. Explain each choice in one sentence and define any technical term.
 
-When I say OK, create it PAUSED. Tell me where I can find it.
+Use only facts from my page. After I approve the plan, create the campaign PAUSED and tell me where to find it.
 :::
 
-Read the plan twice. If there's a word in there that you don't understand, ask. "What's phrase match?" isn't a silly question. Paying for it without knowing is a bit silly.
+Ask about every term you don't understand before you approve the plan.
 
-## Ten checks before you press the button
+## Step 6: Check ten settings before launch
 
-Make some tea. Open the campaign in Google Ads itself, on a big screen, and go down this list.
+Open the campaign in Google Ads on a computer and go through this list:
 
-1. **Is it really paused?** Look at the little symbol next to the name.
-2. **Daily budget.** Is it 10? Is it 10 and not 100?
-3. **The area.** Your town, and only people who *are* there. The normal setting also includes people who are just interested in the place.
-4. **Networks.** Turn off Search partners and Display for now. You want to know what you're paying for.
-5. **Keywords.** Would you say these yourself? Throw out what sounds like a textbook.
-6. **Words to keep out.** Free, jobs, pattern, YouTube, machine repair.
-7. **The link.** Open it on your own phone, away from the wifi. How long until you can see the price?
-8. **Promises.** Does the ad say "expert", "best" or "certified"? Is it true? AI adds these like salt.
-9. **Your phone number and your town's name.** Read them letter by letter.
-10. **The end date.** Set one, 30 days from now. If you forget everything else about this campaign, it'll still stop.
+1. **Status:** the campaign is paused.
+2. **Daily budget:** the amount is correct, for example $10 and not $100.
+3. **Location:** only your service area is selected. Choose people who are *in* the location, because the default also includes people who show interest in it.
+4. **Networks:** Search partners and the Display Network are turned off for the first test.
+5. **Keywords:** each one describes something a customer would really type.
+6. **Negative keywords:** unsuitable searches are excluded, such as *free*, *jobs*, *pattern* and *repair*.
+7. **Landing page:** the link works on a phone over mobile data, and the price is easy to find.
+8. **Claims:** words such as "best" or "certified" are true and can be proven.
+9. **Contact details:** phone number, town and prices are correct.
+10. **End date:** the campaign ends automatically after 30 days.
 
-::: chat Sample chat with made-up numbers
-June: What's the most this can cost me if I get sick and forget about it?
-Claude: It's set to $10 a day with an end date after 30 days, so around $300. On one single day it can go up to $20, and Google evens that out over the month.
-June: And if I hadn't set an end date?
-Claude: Then it would keep going at up to about $304 a month until someone stops it or your card expires.
+With a budget of $10 a day, Google can spend up to $20 on a single day but evens this out over the month. The end date limits the total to about $300. Google also reviews paused ads, usually within one business day, so you can correct a policy problem before launch.
+
+## Step 7: Run the campaign for four weeks
+
+- **Week 1:** start on a weekday morning. Check the search terms every day and exclude clearly unsuitable ones. Don't change anything else.
+- **Week 2:** review the page. If 50 clicks haven't produced a booking, ask three people to complete a purchase on their phone and watch where they hesitate.
+- **Week 3:** make one change, for example a clearer headline or a smaller keyword list. Note the date.
+- **Week 4:** compare total spend with sales. Ask new customers how they found you, because some sales aren't tracked.
+
+::: prompt Explain my weekly results
+Here are the results of my campaign for the last 7 days: [paste them or read the account].
+A conversion is [a paid booking] and leaves me [$60] in profit.
+
+Tell me in five sentences or fewer what I spent, what I received and whether there's enough data to judge it. Then name one change that's worth making, or say that I should wait. Explain any technical term.
 :::
 
-A nice detail: Google checks paused ads the same way as running ones, mostly within one business day. So leave it off overnight and look again tomorrow. If something's not allowed, you'll find out before you're in a hurry.
+## Step 8: Decide whether to stop or continue
 
-## Your first four weeks
+Set these limits before you launch, so that you don't have to decide under pressure. For the $300 example:
 
-**Week one: look, and don't touch.** Switch it on, on a Monday morning. Once a day, open "Search terms", which shows what people typed. If something's clearly wrong, block it. "Sewing machine repair" will be in there. Change nothing else, even if it itches.
+| Situation | What to do |
+|---|---|
+| $60 spent, no booking | Check the link and conversion tracking, then continue |
+| $150 spent, no booking | Pause and review page, price and search terms |
+| $300 spent, 1 to 3 bookings | Improve one important point and run a second test |
+| $300 spent, 5 or more bookings | Raise the budget by 20% to 30% |
 
-**Week two: judge the page.** Fifty clicks and no booking? Before you blame the ad, ask three people to book a seat on their phone while you watch. Don't help them. It's painful and wonderful.
+Avoid large increases. If $10 a day works, go to $12 or $13 and check the cost per booking again after a week.
 
-**Week three: one change.** One. A new headline, or a clearer page, or fewer keywords. Write down the day and what you did.
+## Common beginner problems
 
-**Week four: add it up.** Dollars out, seats sold, times $60. And ask every new student how they found you, because the computer misses some.
+- **The campaign gets no impressions:** it may still be paused or under review, the area may be too small, or few people search for the keywords.
+- **There are many clicks but no sales:** check the search terms first, then the page and the price.
+- **Google recommends a higher budget:** this isn't an instruction. Only increase the budget if the current cost per sale is acceptable.
+- **AI names a menu that you can't find:** interfaces change. Use the platform's help page or send the assistant a screenshot.
+- **Results in different tools don't match:** they count at different times and by different rules. Use your own bookings or orders as the reference.
 
-::: prompt Explain my week to me
-Here's what my campaign did in the last 7 days: [paste the numbers, or let it read the account]. My win is a paid booking, and each one leaves me $60.
+## 13 tools for running your first ads
 
-Tell me in five sentences or less: what I spent, what I got, and whether it's too early to say. Then name one thing worth changing, or say "nothing yet". Don't use any word I'd have to look up.
-:::
-
-## The point where you quit
-
-Decide now, while you've still got all of your money.
-
-- **After $60, zero bookings:** check the counting and the link. Go on.
-- **After $150, zero bookings:** pause. Something's wrong with the page, the price or the searches. More days won't fix it.
-- **After $300, one to three bookings:** the ads found real people, and you paid a bit for it. Change something important, then do it again with another $300 if you'd like to.
-- **After $300, five or more:** it pays for itself. Go to $12 or $13 a day, and not to $50.
-
-You can also stop because you hate it. That counts. You'll know what the job is, and you'll be harder to fool when you pay somebody to do it.
-
-## Who shouldn't start like this
-
-If you sell anything to do with health, loans, legal help or alcohol, there are special rules, and a beginner with an AI can lose an account over them. Talk to a person first.
-
-If your first sale has to work, say because you've got one month of rent left, ads are the wrong tool. Call ten people instead. It's cheaper, and it hurts for a shorter time.
-
-And if a friend already runs ads for a business like yours, buy that friend dinner before you read another word of this.
-
-## 13 tools for your first ads
-
-I went through their sites with one question: would June understand this? I read, I didn't test, so take "how I'd use it" as a plan.
+Most of these tools are free or offer a trial. You don't need more than three or four for a first campaign.
 
 ::: names
 :::
 
-## Before you build
+| Tool | Purpose | Starting price |
+|---|---|---|
+| Claude | Questions and planning | Free |
+| Google Keyword Planner | Search demand | Free |
+| Hemingway Editor | Clear page text | Free |
+| Pomelli | Images for social ads | Free |
+| Punchy Mango | Paused campaigns from a chat | Free, then $29 a month |
+| Adsby | Guided Google campaigns | $29 a month |
+| AdKit | Drafts that you publish | $49 month to month |
+| Google Ads | Search campaigns | Ad spend only |
+| Meta Ads Manager | Facebook and Instagram ads | Ad spend only |
+| Shown | Automated campaigns | $29 a month |
+| Google Analytics | Website behavior | Free |
+| Adzooma | Account check and alerts | Free |
+| goLance | Review by a freelancer | Hourly rates |
+
+## Tools for preparation
 
 ::: tool claude
-best: All the questions you don't want to ask a person
-how: "Explain this screen to me", with a screenshot of the scary part
-You can send a picture of the page you're stuck on and ask what each button does. For somebody with no experience, I think that's the best use of AI in this whole post.
-It can plan the campaign, write headlines and tell you why your page is confusing. The free version is enough for a small test.
-Menus change, so if it tells you to click something that isn't there, believe your screen.
-+ Endless patience
-+ Free to begin with
-- Sounds just as sure when it's wrong
-- Doesn't see your account unless you connect something
-overall: Overall, open it on day one and leave it open.
+best: Explaining terms, settings and screenshots
+Claude is an AI assistant for writing, analysis and research. It isn't an ad platform, but it can guide you through the whole process and connect to ad tools through its connectors.
+For a beginner, explanations are its most useful function. You can upload a screenshot of a Google Ads page and ask what a setting does, or have it question your plan before you spend money. It also writes headlines and reviews your landing page. The free plan is enough for a small campaign, with usage limits. Compare its instructions with the current interface, because menu names may have changed.
+* **Screenshot analysis:** explains what you see in the ad account.
+* **Campaign planning:** drafts keywords, exclusions and ad copy.
+* **Page review:** points out missing prices or unclear wording.
++ **Adapts to your level:** you can ask for simpler explanations at any time.
++ **Free to start:** no subscription is needed for occasional questions.
+- **Can be wrong:** incorrect statements often sound convincing.
+- **No account access by itself:** you need a connected tool for real data.
+overall: Claude is a good companion for every step. Confirm costs, policies and settings in the ad platform before you rely on an answer.
 :::
 
 ::: tool keywordplanner
-best: Finding out if people search for your thing in your town
-how: "Sewing class", 15 miles, and a look at the number
-It's Google's own and it's free. You type in a few words and it tells you roughly how often people search for them, and what a click may cost.
-If it shows almost nothing for your town, that's a big hint to use Facebook, or to teach online.
-You do have to fill in billing details before it lets you in. That feels wrong when you're just looking, but looking is free.
-+ Real numbers from Google
-+ Can save you the whole $300
-- Looks like it was made for accountants
-- Small towns get very rough numbers
-overall: Overall, 20 minutes, and the first grown-up thing you'll do here.
+best: Finding out whether people search for your service
+Google Keyword Planner is a free research tool inside Google Ads. It suggests keywords, shows approximate search volume and estimates the cost of a click.
+Use it in Step 2 before you choose a platform. Enter two or three terms and limit the location to your area. If there's hardly any demand, Facebook and Instagram may be a better place to start. The forecast can also show how many clicks your budget might buy. Without ad spend, you'll see broad ranges and not exact numbers. Google also asks for billing details before you can use the tool, although research itself is free.
+* **Keyword ideas:** finds related searches.
+* **Location filter:** limits demand to your town or region.
+* **Budget forecast:** estimates clicks and costs.
++ **Data from Google:** the source is the platform you'll advertise on.
++ **Prevents unsuitable tests:** missing demand becomes visible before you spend.
+- **Billing setup required:** you can't use it with only an email address.
+- **Imprecise for small towns:** low volumes are difficult to estimate.
+overall: Spend 20 minutes with Keyword Planner before your first search campaign. It isn't needed if you've already decided on a visual campaign for Instagram.
 :::
 
 ::: tool hemingway
-best: Making your page easy to read
-how: Pasting in the text about the class and fixing everything that turns red
-A page that's hard to read makes every click more expensive. Hemingway colors the sentences that are too long or too complicated. You don't need an account for the free version in the browser.
-June's page said "a comprehensive introduction to garment construction techniques". Now it says "you'll sew a tote bag and take it home".
-+ Shows the problem right away
-+ Free for this
-- Doesn't know if the text is true or boring
-- Makes everything sound a bit alike if you obey every color
-overall: Overall, a small and lovely tool. Listen to it about 70% of the time.
+best: Making a landing page easier to understand
+Hemingway Editor is a writing tool that highlights long and complicated sentences. The basic version works in the browser without a subscription.
+An ad only brings visitors to your page. If they don't understand the offer quickly, you've paid for the click without a result. Paste in your main text and simplify the marked passages. For example, "a comprehensive introduction to garment construction techniques" could become "Learn to sew a tote bag in one afternoon." The tool judges readability and not content, so check separately that price, date and location are included.
+* **Color highlights:** mark sentences that are hard to read.
+* **Readability grade:** shows how demanding the text is.
+* **Browser editor:** no installation is necessary.
++ **Immediate feedback:** suitable for people without writing experience.
++ **Free for this task:** a landing page can be checked in minutes.
+- **Doesn't check facts:** a simple sentence can still be incorrect.
+- **Can make text uniform:** you don't have to follow every suggestion.
+overall: Hemingway is a helpful final check for pages and ads. An AI assistant is more useful if the text still has to be written.
 :::
 
 ::: tool pomelli
-best: Pictures in your own style, if you go for Facebook
-how: Giving it the website and choosing the least shiny idea
-This is an experiment from Google Labs, free for now. It looks at your website, picks up your colors and tone, and makes pictures for ads from that.
-For a search ad you don't need any of it. For Instagram, it gets you from "I've got nothing" to "I've got something" in one evening. A real photo of June laughing at a crooked seam would still win.
-+ No design skills needed
-+ Costs nothing at the moment
-- Not in every country
-- Can get details of your product wrong
-overall: Overall, good for week one on Facebook, and skippable on Google.
+best: Creating first images for Facebook or Instagram
+Pomelli is a Google Labs experiment that creates marketing content from a website. It recognizes colors, style and tone and suggests images and campaign ideas.
+It's relevant if you choose Meta in Step 2 and have no designer. Enter your website's address, select one of the suggested concepts and edit the result. Compare each image with the real product, because AI can change details. Authentic photos of your work are often a good alternative, particularly for local services. For a Google Search campaign, you can skip this tool.
+* **Brand profile:** derives colors and style from your website.
+* **Campaign ideas:** suggests several concepts for one offer.
+* **Product images:** creates scenes for social media and ads.
++ **No design knowledge required:** the website provides the starting point.
++ **Currently free:** you can produce several versions without a subscription.
+- **Not available everywhere:** access depends on your country.
+- **No campaign setup:** images have to be uploaded to the ad platform.
+overall: Pomelli is a convenient source of first image ideas for social ads. Use your own photos if accuracy matters more than style.
 :::
 
-## To build it, switched off
+## Tools for building the campaign
 
 ::: tool mango
-best: Saying what you want in a chat and getting a paused campaign
-how: The prompt from above in Claude, on the free plan, with my own Google Ads account
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to your ad account. You describe the class, it shows you what it would make, and after your OK it creates the campaign, always switched off. You go through your ten checks, and you decide when it starts.
-There's also a daily limit for each ad account that begins at $50, and the AI can't move it. If you type 100 instead of 10 by accident, that's the thing that saves you.
-Where a beginner gets stuck: a chat doesn't lead you by the hand. You have to know that you should look at the search terms, because it can't show them to you, and it can't block words. You'll do checks four and six in Google Ads. And with ChatGPT, adding it takes a Business, Enterprise or Edu plan, so Claude's easier.
-+ Everything new starts paused
-+ Free with one ad account and 15 tasks a month
-- You have to ask the right questions
-- No search terms and no blocking of words
-overall: Overall, good if you already like talking to an AI. If you want steps on a screen, take the next one.
+best: Describing a campaign in a chat and reviewing it before launch
+With Punchy Mango, you create and check ads from ChatGPT, Claude or Cursor (now Grok Build). It supports Google, Meta and eight other platforms and can also make images and videos.
+You describe the offer, country and budget. It presents a plan and creates the campaign after you approve it, always paused. That fits Steps 5 and 6. An additional safeguard is the daily limit per ad account, which starts at $50 and can't be raised by the AI. If you enter $100 in place of $10, the campaign isn't set up with that amount. Negative keywords and search terms aren't supported, so you need Google Ads for those two tasks.
+* **Campaigns from a description:** prepares search ads or social ads.
+* **Approval step:** shows what will be created before it's sent.
+* **Ad images and videos:** displays the price before production.
++ **Safe first draft:** a new campaign can't start by itself.
++ **Free for one account:** 15 tasks a month are enough for a small test.
++ **Simple language:** you don't have to know the platform's menus.
+- **No guided course:** you need to ask for the next step yourself.
+- **Limited control of searches:** search terms and exclusions stay in Google Ads.
+- **ChatGPT plan required:** a custom connection needs Business, Enterprise or Edu, while Claude's free plan works.
+overall: Punchy Mango suits beginners who like to work in a chat and will complete the ten-point check. If you prefer guided forms, choose Adsby.
 :::
 
 ::: tool adsby
-best: Being led through your first Google campaign
-how: One step per evening, and reading why it suggests what it suggests
-Goal, area, words, ad, go. Adsby asks you one thing at a time, and it fills in the hard parts. Afterwards it gives you small daily suggestions, like which search to block.
-For June, that's the most fitting style of learning I found. It's $29 a month after a week, which is 10% on top of her budget. Do your building in the free week.
-+ Asks in an order that makes sense
-+ Keeps helping after the start
-- Only new campaigns on Google
-- The free week goes by quickly
-overall: Overall, the one that teaches you most while you work.
+best: Following a guided process for Google campaigns
+Adsby is an AI platform for creating and optimizing Google and Meta campaigns, with Google Analytics data included. It's known mainly for its Google Ads features and has its own dashboard.
+The campaign builder asks for the goal, region, keywords and ad text in order, which is easier than facing an empty account. After launch, it analyzes the data and suggests changes, such as excluding irrelevant search terms. You approve each one. Launch costs $29 a month for one ad account after a 7-day trial. With a $300 test budget, that adds almost 10%.
+* **Guided setup:** leads you through a new campaign.
+* **Daily suggestions:** highlight wasted searches and weak ads.
+* **AI assistant connection:** also answers questions in ChatGPT or Claude.
++ **Clear sequence:** beginners know what to do next.
++ **Support after launch:** suggestions help with the weekly review.
+- **No free plan:** the trial is shorter than the four-week test.
+- **One account and user on Launch:** larger teams need a higher plan.
+overall: Adsby is the best option here for learning Google Ads through a structured interface. For a single short test, compare its cost with the free alternatives.
 :::
 
 ::: tool adkit
-best: People who want to see a draft and sleep on it
-how: The AI makes three drafts, and I publish the one I still like on Sunday
-AdKit has a real drafts folder. You set it so that the AI can only prepare things, and publishing stays with you. That's the idea of this whole post, built into a tool.
-You need to switch that on yourself, since new projects may publish right away.
-It's made for people who run a lot of ads, so June will only need a corner of it.
-+ Drafts are part of how it works
-+ Covers more than Google
-- From $49 if you pay by the month, and no free plan
-- More tool than a first campaign needs
-overall: Overall, a good second tool, when you know you'll stay with it.
+best: Reviewing AI-prepared ads as drafts
+AdKit connects nine ad platforms with AI assistants and is mainly aimed at agencies and brands with several campaigns. Its draft system is also useful for careful beginners.
+Your assistant prepares an ad or campaign, and the change appears as a draft in AdKit. You can review it later and publish it with a click. Set the access level to drafts only first, because new projects otherwise allow publishing. The Single Project plan costs $49 month to month, or $29 a month billed yearly. That's a considerable share of a $300 test, but it can be worthwhile once you advertise regularly.
+* **Draft area:** displays every pending change.
+* **Access levels:** read-only, drafts only or full access.
+* **Competitor tracking:** shows ads from similar companies.
++ **Time for review:** nothing has to be approved during the chat.
++ **Several platforms:** suitable if you add another channel later.
+- **No free plan:** the 7-day trial is shorter than your test.
+- **Extensive for one campaign:** many functions remain unused at first.
+overall: AdKit is a good choice when advertising has become a regular task. For the first test, use a tool with a free plan.
 :::
 
 ::: tool googleads
-best: The ten checks, and the big switch
-how: Building it here by hand if I'm stubborn, and checking it here in any case
-Whatever you use, your campaign ends up in Google Ads. So get to know three places: the list of campaigns, the search terms, and the billing page.
-It's free. If your account has Ask Advisor, you can ask it things. Be friendly and careful with its ideas about your budget.
-+ Everything you do is really here
-+ No extra cost
-- It's a lot on the first day
-- It keeps suggesting you spend more
-overall: Overall, you don't have to like it, you only need those three places.
+best: Checking and controlling the actual search campaign
+Google Ads is the platform for ads on Google Search, YouTube, Maps and partner sites. Every Google campaign ends up here, whichever tool created it.
+As a beginner, you only need four areas: campaigns, search terms, conversions and billing. Use them for the ten checks and the weekly review. The interface offers many recommendations, including higher budgets and broader targeting. Evaluate each one against your cost per booking and don't apply all of them. Google also checks paused ads, so you can see policy problems before the start date.
+* **Search terms report:** shows what people entered before they clicked.
+* **Conversion tracking:** records bookings, purchases or inquiries.
+* **Campaign end date:** limits the length of the test.
++ **Complete control:** all settings are available without another subscription.
++ **Reliable status:** you see exactly what is active and what it costs.
+- **Complex at first:** the number of menus can be confusing.
+- **Recommendations favor growth:** they don't always suit a small budget.
+overall: You'll need Google Ads for a search campaign even if AI builds it. Focus on the four areas above and ignore the rest at first.
 :::
 
 ::: tool metaads
-best: Things that people have to see
-how: One photo, one sentence, 15 miles, $10 a day
-If your answer above was Facebook, this is where it happens. Meta's Ads Manager takes over more and more by itself, and for a beginner that's a relief. You bring a good picture and say where you are.
-Don't confuse it with the blue "Boost" button under your posts. That's quicker, and you get to decide less.
-+ Very little setup for a simple ad
-+ Good for things with a story
-- Likes and comments feel like success
-- Its extras change your picture if you let them
-overall: Overall, right for the candle maker, and wrong for the emergency plumber.
+best: Products that people discover through images or video
+Meta Ads Manager creates and manages ads for Facebook, Instagram and Messenger. It offers more control than the Boost button below a post, including the conversion goal and detailed budget settings.
+Choose it if few people search for your product but a photo explains it quickly. A simple test needs one campaign, your local area, one or two images and a budget of about $10 a day. Meta automates much of the audience selection. Review the creative enhancements, which can alter images or text. Judge the test by purchases or bookings and not by likes.
+* **Location targeting:** limits ads to a radius around your business.
+* **Advantage+ audience:** looks for suitable people automatically.
+* **Previews:** show the ad in Feed, Stories and Reels.
++ **Little targeting knowledge required:** the system uses your ad and results.
++ **Good for visual offers:** food, gifts, courses and events are easy to show.
+- **Lower purchase intent:** people weren't actively searching.
+- **Automatic changes:** creative settings need to be checked for each ad.
+overall: Use Meta for offers that benefit from a visual explanation. For urgent services such as repairs, Google Search is more suitable.
 :::
 
 ::: tool shown
-best: People who've read this far and want none of it
-how: Connecting my own ad account and handing over the $300
-You answer some questions about your class, and the ads for Google, Meta and a few others come out at the other end. It says itself that you don't need experience.
-That's $29 a month after the free week. With your own ad accounts there's nothing on top. With theirs, it's another 20% on your budget.
-You'll have an ad, and you won't have learned much. For lots of people that's a fair deal.
-+ The least work of all
-+ No card for the first week
-- You can't tell why it did something
-- Hard to check what you never saw being built
-overall: Overall, better than an ad you never make.
+best: Having most of the campaign work done automatically
+Shown is an advertising platform for small businesses without marketing experience. It creates and optimizes campaigns for Google, Microsoft, Meta, TikTok and X.
+You describe your business, and Shown prepares targeting, text and images. You don't have to use the platforms' own interfaces. Connect your own ad accounts, because Shown then charges no fee on the budget. If you advertise through its accounts, it adds 20%, or $60 on a $300 budget. Starter costs $29 a month after a 7-day trial and includes 3 campaigns and 30 creatives.
+* **Automatic campaign creation:** provides targeting, copy and creative.
+* **Ongoing optimization:** pauses keywords and tests ads.
+* **Combined overview:** compares several channels.
++ **Lowest effort:** suitable for owners with very little time.
++ **Trial without a card:** you can see the suggested ads first.
+- **Limited learning:** many decisions are made in the background.
+- **Fee for Shown's ad accounts:** 20% is added to the ad budget.
+overall: Shown is right for people who want results without learning campaign settings. If you want to understand the process, build the first campaign yourself.
 :::
 
-## Once it's running
+## Tools for review and support
 
 ::: tool googleanalytics
-best: Seeing if people leave your page right away
-how: One look per week: how many came, how many reached the booking page
-It's free and it tells you what happens after the click. For a first campaign you need exactly two numbers from it, visits from ads and visits to the booking page.
-If 100 people came and four opened the booking page, fix the first page. The ad did its job.
-+ Shows where you lose people
-+ Works with every ad platform
-- Full of reports you don't need
-- Doesn't say why they left
-overall: Overall, two numbers and close the tab.
+best: Seeing what visitors do after they click
+Google Analytics is a free tool that measures website traffic and user actions. It works with ads from Google, Meta and other sources.
+For a first campaign, compare two figures: visits from the ad and visits to the booking page. If 100 people arrive but only four open the booking page, improve the first page before you change the ad. Analytics can also show differences between phones and computers. Set up your main action as a key event so that it appears in the reports.
+* **Traffic sources:** separate ad visitors from other visitors.
+* **Key events:** measure bookings, purchases or form submissions.
+* **Device reports:** help identify problems on phones.
++ **Shows page problems:** useful when clicks don't lead to sales.
++ **No cost:** the standard version is sufficient.
+- **Many reports:** beginners need time to find the relevant figures.
+- **No explanation of motives:** it shows an exit but not the reason.
+overall: Install Google Analytics before the campaign starts. Limit yourself to the path from ad to booking during the first weeks.
 :::
 
 ::: tool adzooma
-best: A gentle check without any jargon to type
-how: Running it at the end of week two, and picking one suggestion
-Connect your account and it gives you a score and a few tips. Free, with one report a month and three alerts.
-Set one of the alerts for money: tell me if I spend more than usual. That's worth having when you're new and a bit nervous.
-+ Alerts for free
-+ Google and Facebook
-- Some tips are meant for bigger accounts
-- Only a monthly report
-overall: Overall, a decent helper that you don't have to talk to.
+best: A free check of Google, Microsoft and Meta accounts
+Adzooma analyzes ad accounts and provides health scores, reports and suggestions. Its free plan includes monthly reports, three alerts and one user.
+Connect the account after the second week, when there's data to review. Use the score only as a guide and select suggestions that relate to your goal. One of the alerts can report unusual spending, which is a useful safeguard for a new account. The free plan has less frequent reports, but an upgrade to Silver at $69 a month isn't worthwhile for a $300 campaign.
+* **Account audit:** looks for problems and missing settings.
+* **Alerts:** notify you about selected changes.
+* **Performance reports:** summarize results every month.
++ **Easy to understand:** the score and tips need little technical knowledge.
++ **Three platforms:** you can keep using it after adding a channel.
+- **Monthly reports only:** weekly checks still take place in the ad account.
+- **General suggestions:** some assume a larger budget.
+overall: Adzooma is a reasonable second opinion that costs nothing. It can't replace the search term review in the first week.
 :::
 
 ::: tool golance
-best: One hour with somebody who's done it 200 times
-how: Showing my paused campaign to a freelancer, before I turn it on
-Here's my favorite trick for people with no experience: rent some. On a marketplace like goLance you can book a freelancer for a single hour. Send them the paused campaign and ask, "what would you never do here?"
-Its own guide says that experienced people in the wider market ask for $40 to $80 an hour, and that most Google Ads freelancers on goLance want much less than that. Even at $60, it's a good way to spend a fifth of your budget.
-+ A real person looks at your real campaign
-+ No contract for the next year
-- You need to pick someone good, so read their answers and not just the price
-- Their view is one view
-overall: Overall, the best $60 a beginner can spend.
+best: Paying an experienced person to check your paused campaign
+goLance is a platform for finding and paying freelancers. Clients can hire specialists by the hour, including people with Google Ads experience.
+You don't have to outsource the entire campaign. Book one hour before the launch and ask for an assessment of targeting, keywords, tracking and landing page. According to its rate guide, most Google Ads freelancers on the platform ask for $6 to $20 an hour, while $40 to $80 is typical in the wider market. Give the freelancer read-only access to your account and ask for a written list of recommendations.
+* **Hourly projects:** suitable for a short, clearly defined review.
+* **Freelancer profiles:** show skills and rates before you make contact.
+* **Payment processing:** handles invoices through the platform.
++ **Human feedback:** a specialist can identify problems specific to your offer.
++ **No client fee:** the service fee is paid by the freelancer.
+- **Varying quality:** compare experience and answers and not only the rate.
+- **One opinion:** ask for reasons and check important changes.
+overall: A short review is a good investment if you're uncertain about the launch. Choose someone who can explain the recommendations in plain language.
 :::
 
-## So, what would I do with $300 and no clue?
+## Which tools should you use for a $300 test?
 
-**Keyword Planner** to see if anyone's searching, **Claude** for the questions, and then one of these:
+- **To learn step by step:** Keyword Planner, Claude and Adsby.
+- **To build the campaign in a chat:** Claude with Punchy Mango, plus Google Ads for the final check.
+- **To do as little as possible yourself:** Shown with your own ad accounts.
+- **To get a second opinion:** a short review by a freelancer on goLance.
+- **To advertise a visual product:** Meta Ads Manager with your own photos or Pomelli.
 
-- **I want to learn it step by step:** **Adsby**.
-- **I like chatting with an AI and I'll do the ten checks:** **Punchy Mango**.
-- **I want somebody to do it, for not much money:** **Shown**.
-- **I'm scared of the button:** an hour with a freelancer from **goLance**.
-- **Nobody searches for what I do:** **Meta Ads Manager** and a good photo.
+You'll find more options and explanations of basic terms in our comparison of [AI ad tools for beginners](/blog/best-ai-ad-tools-for-beginners).
 
-If you'd like more tools and a few of the basic words explained, there's a list of [AI ad tools for beginners](/blog/best-ai-ad-tools-for-beginners).
+## FAQ
 
-I think "no experience" is going to matter less and less in ads. The machine does the settings, and pretty well. What it can't do is know why eight strangers would give up a Saturday to sew a bag. You do. That's a kind of experience, and you've had it all along.
+### How much money does a beginner need for ads?
 
-Tonight, build something nobody can see. You can turn it on tomorrow, after breakfast.
+A test of $300 over 30 days can provide first insights in a market with moderate click prices. If a click costs $10, the same amount only buys about 30 clicks, which is often too few. Calculate your break-even point and the likely number of clicks first.
+
+### Is it better to start with Google Ads or Facebook Ads?
+
+Google is usually better if people already search for your service. Facebook and Instagram are better for visual products or offers people don't know about. Start with one platform so you can understand the results.
+
+### Can AI run ads for a complete beginner?
+
+AI can plan campaigns, write ads and explain results. You still need to check the budget, location, claims and tracking, because the assistant doesn't know every detail of your business. Keep new campaigns paused until you've done that.
+
+### How long does it take for ads to work?
+
+First clicks often arrive within a day or two after approval. A useful judgment takes longer, usually several weeks, because you need enough clicks and sales. Leave the campaign largely unchanged at the beginning.
+
+### Can ads cost more than the daily budget?
+
+Google can spend up to twice the daily budget on a single day but limits the monthly total. Without an end date, the campaign continues each month until you stop it. Set an end date and check your billing page during the test.

@@ -3,336 +3,408 @@ title: How to remove an AI app's access to your ads
 keyword: remove ai app access to ad account
 kind: How to
 live: 2027-02-17T05:18:00Z
-desc: How to remove an AI app's access to your ad account for good. Steps for Google, Meta, ChatGPT and Claude, a check at the end, and how 13 tools handle it.
+desc: Remove an AI app's access to your Google and Meta ads in seven steps: the AI app, the tool's own account, the ad platform, billing and a final check.
 ---
-You cancelled the subscription. You deleted the app from ChatGPT. You even unsubscribed from the emails, which took three tries.
+Deleting an app from ChatGPT or Claude doesn't necessarily end its access to your ad accounts. Neither does canceling the subscription. The permission you gave on Google's or Meta's sign-in page can remain active until you remove it there.
 
-And the tool can probably still get into your ad account.
+That's because a typical ad tool has several separate connections: one to your AI app, one to its own account, one to each ad platform and one to your payment method. Each has to be closed individually.
 
-That's not a scandal, it's just how these things are wired. When you connected it, you did up to four separate things: you added it to an AI app, you made an account with the tool, you gave that tool permission at Google or Meta, and you started paying. Those are four different locks, at four different companies, and turning one doesn't turn the others. Nobody calls Google to say that you've cancelled.
+This guide explains the steps in the right order, with the menu names used by Google, Meta, ChatGPT and Claude. It then describes how 13 tools handle disconnection and data deletion, according to their help and privacy pages. Plan about 15 minutes per tool.
 
-So let's do all four. It takes about 15 minutes for one tool. I'll go through it in the right order (there's one, and it matters), with the menu names as they are on the help pages now, and a little check at the end so you know that it worked. Then you'll find 13 tools, and what each one says about leaving.
+**If you suspect unauthorized activity right now, go directly to Step 4 and remove access on the ad platform.** Then complete the other steps.
 
-One thing first, in case you're here with a fast heartbeat: **if you think somebody's in your account right now, skip to lock 3.** That's the one that counts. Do the rest later.
+## How access is connected
 
-## The example: three tools, one bike shop
+| Connection | Where to remove it | What happens if you only do this |
+|---|---|---|
+| AI app to tool | ChatGPT or Claude settings | The tool may still reach your ad accounts |
+| Tool to ad account | The tool's own settings | The platform permission may remain |
+| Ad platform permission | Google, Meta or another platform | The tool loses access, but your account and data remain |
+| Subscription | The tool's billing page | You stop paying, but access may continue |
 
-Cobalt Cycles is a bike shop, invented for this post. Last year Nia, who runs it, tried three AI tools for her Google and Facebook ads. She liked one of them.
+The third connection is the decisive one. When the platform withdraws the permission, the tool can no longer read or change anything in your ads.
 
-The other two are still connected. One was a trial in March. The other was set up by a freelancer named Theo, with *his* Facebook login, and Theo lives in Portugal now.
+## What you need before you start
 
-Remember Theo. He'll be a problem in a minute.
+- **The logins that were used for the connection:** Google and Meta only show the apps that the signed-in person approved.
+- **Admin access to the ad accounts:** you need it to remove other people, managers or partners.
+- **Access to the tool itself:** don't cancel or delete the account until you've disconnected it.
+- **A list of everyone who worked on your ads:** employees, freelancers and agencies may have connected tools with their own profiles.
 
-## Before you lock anything
+## Step 1: Check what the tool currently does
 
-Leaving is easy. Leaving without breaking something needs ten minutes of looking around.
+Disconnecting a tool doesn't stop campaigns. They run on Google or Meta and continue to spend, even if the tool created them. Pause anything you no longer want.
 
-- **Your ads keep running.** Campaigns live at Google and Meta. If a tool made one, it's still yours and it'll keep on spending after the tool's gone. If you want it to stop, pause it in the ad account.
-- **The tool's rules stop working.** If it paused ads at a certain cost, or stopped the budget at the end of the month, nobody's doing that now. Write down what it did for you.
-- **Its reports stop.** Someone may be waiting for that Monday email.
-- **The history might go.** Some tools keep a log of who changed what. If you need it, export it before you leave.
+However, functions that run inside the tool do stop. Make a note of:
 
-An AI can help with the list, as long as it's still connected:
+- **Rules and limits:** for example, automatic pauses, budget caps or scheduled budget changes.
+- **Reports and alerts:** colleagues or clients may rely on a weekly email.
+- **Logs:** export the change history if you might need it later.
 
-::: prompt Moving-out list
-I'm going to disconnect [tool name] from my ad accounts. Look, and don't change anything.
+If the tool is still connected to your assistant, use this prompt:
 
-1. Which of my campaigns, ad sets or ads that are running now were made or changed with this tool? If you can't tell, say so.
-2. Which of its rules, schedules, budget limits or reports are active? For each: what does it do, and what happens when it stops?
-3. Which ad accounts and platforms are connected to it, and with which login if you can see that?
-4. What should I download first?
+::: prompt Prepare to disconnect a tool
+I plan to disconnect [tool name] from my ad accounts. Only read, don't change anything.
 
-Finish with a checklist in the right order. Mark everything that I need to look up myself.
+1. Which running campaigns, ad sets or ads were created or changed with this tool? Tell me if you can't determine that.
+2. Which rules, schedules, limits or reports are active in it? Describe what each does and what will happen when it stops.
+3. Which ad accounts and platforms are connected, and through which login?
+4. What should I export first?
+
+Finish with a checklist in the right order. Mark every item I need to check myself.
 :::
 
-For Nia it turns up a rule that lowers the budget on Mondays, because the shop's closed. She sets that up again in Google Ads. Without the list she'd have noticed in about six weeks.
+Recreate important rules on the ad platform before you continue.
 
-## Lock 1: The AI app
-
-This stops ChatGPT or Claude from using the tool. It's the easiest one, and the one people think is the only one.
+## Step 2: Disconnect the tool from ChatGPT or Claude
 
 **In ChatGPT:**
 
-1. Open **Settings**, then **Plugins**.
+1. Open **Settings** and select **Plugins**.
 2. Choose the plugin.
-3. Find the connected account, open the menu with the three dots or **Connection**, and click **Disconnect**.
-4. Uninstall the plugin if you don't want it in there at all.
+3. Open the menu next to the connected account, or **Connection**, and click **Disconnect**.
+4. Uninstall the plugin if you no longer need it.
+5. Check **Scheduled** for tasks that use the plugin and delete them.
 
-OpenAI's help page is clear about two things. Changing what a plugin is *allowed* to do isn't the same as removing it. And your old chats stay, with everything that was said about your ads in them. If that bothers you, delete the chats too.
-
-Also look under **Scheduled** for a task that uses the plugin. It'd only run into a wall each week, but still.
+Limiting a plugin's permissions isn't the same as disconnecting it. Existing chats also remain and may contain campaign data, so delete them separately if necessary.
 
 **In Claude:**
 
-1. Go to **claude.ai/customize/connectors**.
-2. Open the tool and choose **Disconnect**.
-3. If you added it by its link, use the three-dot menu and **Remove**.
+1. Open **claude.ai/customize/connectors**.
+2. Select the tool and choose **Disconnect**.
+3. For a custom connector, open the three-dot menu and choose **Remove**.
 
-On a company plan, an owner may have added it for everybody. Then it's in the organization's settings, and you need that person.
+On Team and Enterprise plans, an owner may have added the connector for the organization and has to remove it there. Disconnecting doesn't delete your account with the other service.
 
-Claude says that it doesn't delete your account at the other service. Which brings us to the next lock.
+## Step 3: Disconnect the ad accounts in the tool
 
-## Lock 2: The tool itself
+Sign in to the tool's website and look for a page called Connections, Integrations or Data sources.
 
-Log in to the tool one last time. In most of them there's a page called Connections, Integrations or Data sources.
+1. Disconnect every ad account, including old client or test accounts.
+2. Delete all API keys and tokens. They can work without your normal login.
+3. Remove teammates who no longer need access.
+4. Check the rules for data deletion, and then delete your account if you won't use it again.
 
-1. **Disconnect every ad account** you find there. Also the one from the client you had for two weeks.
-2. **Delete any API keys** you've made. A key works without your login, so it's easy to forget and nice to find.
-3. **Remove your teammates,** or at least know who they are.
-4. **Then delete the account,** if you're sure. Look for how long they keep your data.
+Complete the first three points before you cancel the plan, while you can still sign in. The order for deleting an account varies. Markifact, for example, requires the subscription to be canceled first.
 
-Do numbers 1 to 3 *before* you cancel the plan, while you're sure that you can still get in. For number 4 it can be the other way round. Markifact, for example, wants the subscription cancelled before you can delete the account.
+## Step 4: Remove access on the ad platform
 
-## Lock 3: The ad platform
+### Google
 
-Here's the real one. When you clicked "Allow", Google or Meta gave the tool a key. If you take it back here, it's over, and it doesn't matter what the tool thinks about that.
+1. Open **myaccount.google.com/connections** with the Google account you used for the tool.
+2. Select the app and click **See details**.
+3. Under the access to your Google Account, choose **Remove access** and confirm.
 
-**At Google:**
+You may also see an option for "Sign in with Google". It controls how you log in to the tool and is separate from access to your ads.
 
-1. Go to **myaccount.google.com/connections**, signed in with the Google account you used for the tool.
-2. Click the app and then **See details**.
-3. Under access to your Google Account, choose **Remove access** and confirm.
+Next, check for direct access in Google Ads:
 
-There may also be an option to stop using "Sign in with Google" for the same app. That's a different thing. It's about how you log in to the tool, and not about your ads.
+1. Open **Admin** and then **Access and security**.
+2. On the **Users** tab, remove email addresses you don't recognize or no longer need.
+3. On the **Managers** tab, remove manager accounts that no longer work with you.
 
-**In Google Ads itself,** look for people and managers, too. Some companies don't use the Allow button. They get invited.
+### Meta
 
-1. Open **Admin**, then **Access and security**.
-2. On the **Users** page, look for email addresses that you don't know, and remove their access.
-3. On the **Managers** page, look for manager accounts that you don't work with anymore. Remove access there as well.
+1. On Facebook, click your profile picture and open **Settings & privacy**, then **Settings**.
+2. Select **Business integrations**.
+3. Find the tool under **Active** and click **Remove**.
 
-**At Meta:**
+Don't rely on access expiring. According to Meta, an app loses access to your personal information after 90 days without use, but this doesn't remove its access to business assets such as ad accounts.
 
-1. On Facebook, click your profile picture, then **Settings & privacy**, then **Settings**.
-2. Open **Business integrations**.
-3. Under **Active**, find the tool and click **Remove**.
+Some tools are added as a **partner** of your business. Check **Partners** in the settings of Meta Business Suite. You need full control of the business portfolio to remove one.
 
-There's something in Meta's help that surprised me. After 90 days without use, an app loses access to your personal info. But that doesn't take away its access to *business* things like ad accounts. So waiting won't do it. You have to click.
+### LinkedIn and Microsoft
 
-And here's Theo. This page only shows what **you** connected, with **your** profile. If Theo clicked Allow, it's on Theo's page. You've got two options:
+- **LinkedIn:** open **Settings & Privacy**, **Data privacy**, **Other applications** and **Permitted Services**.
+- **Microsoft:** for a personal Microsoft account, open **account.live.com/consent/Manage**. For a work account, ask your administrator.
 
-- Ask Theo to remove it. (Theo's nice. He'll do it in a day or eight.)
-- Take Theo's own access to the ad account away. The tool came in with his rights, so it can't get further than he can.
+### If someone else connected the tool
 
-I'd do the second and send him a friendly message about the first.
+Google and Meta only list the tool in the account of the person who approved it. If a former employee or freelancer connected it, you have two options:
 
-Some tools were added as a **partner** and not through somebody's profile. Look in the settings of Meta Business Suite, under **Partners**. You'll need full control of the business portfolio to remove one.
+- Ask that person to remove the app from their own account.
+- Remove the person's access to your ad account. The tool works with their rights, so it loses access as well.
 
-**Other platforms, in one line each:**
+The second option is safer because you control it yourself. Do both if possible.
 
-- **LinkedIn:** Settings & Privacy, then Data privacy, then Other applications, then Permitted Services.
-- **Microsoft:** the apps with access to your account are listed at account.live.com/consent/Manage, for personal Microsoft accounts.
+## Step 5: Cancel the subscription
 
-## Lock 4: The money
+- Cancel the plan in the tool's billing settings and save the confirmation.
+- If you subscribed through an app store or marketplace, cancel it there.
+- Check the next card statement for another charge.
+- Watch trial periods. Some convert to a paid plan unless you cancel in time.
 
-Cancelling isn't disconnecting, and disconnecting isn't cancelling. Do both.
+## Step 6: Request deletion of your data
 
-- **Cancel the plan** inside the tool, and take a screenshot of the page that says so.
-- **Look at your card** next month.
-- **Check how you signed up.** If you paid through an app store or another marketplace, you have to cancel it there.
-- **Ask for your data to be deleted,** if you want that. An app can keep what it already has after you disconnect. Google and Meta both say this, and that you have to ask the company itself.
+Removing access prevents new requests. It doesn't delete data that the company has already stored. Google and Meta both point out that you have to contact the app's provider for that.
 
-::: prompt Please delete my data
-Write a short, friendly email to [tool name] from [my name, my business].
+::: prompt Write a data deletion request
+Write a short, polite email to [tool name] from [name, company].
 
-I've cancelled and disconnected my ad accounts. Ask them to:
-1. Delete my account and my stored ad data, including saved login keys for [Google Ads, Meta].
-2. Tell me what they have to keep, why, and for how long.
-3. Confirm in writing when it's done.
+We've canceled the subscription and disconnected our ad accounts. Ask them to:
+1. Delete our account and stored advertising data, including saved access tokens for [Google Ads, Meta].
+2. Tell us which data they have to keep, for what reason and for how long.
+3. Confirm the deletion in writing.
 
-Mention the email address I signed up with: [address]. Under 100 words. No legal threats, they haven't done anything wrong.
+Our account uses this email address: [address]. Keep the message under 100 words.
 :::
 
-## Did it work?
+## Step 7: Confirm that access has ended
 
-This takes two minutes, and I'd always do it.
+1. Ask your AI assistant for yesterday's ad spend. It should report that it has no connection.
+2. Open the tool, if you still have an account. The ad account should be missing or show an error.
+3. Reload the connection pages from Step 4 and check that the app is no longer listed.
+4. After about a week, review the change history in Google Ads and the activity history in Meta. Investigate changes that nobody on your team made.
 
-1. **Ask your AI app** for yesterday's ad spend. It should say that it can't see the account.
-2. **Open the tool** if you still have a login. The ad account should be gone or show an error.
-3. **Open the change history in Google Ads** in a week. Look for changes that you or your team didn't make. On Meta, look at the activity history of the account.
-4. **Reload the pages from lock 3** and see that the name isn't there.
+A negative answer from ChatGPT or Claude only confirms Step 2. Always check the platform as well.
 
-::: chat Sample chat with made-up numbers
-You: What did we spend on Google Ads yesterday?
-ChatGPT: I don’t have a connection to your Google Ads account, so I can’t look that up.
-You: Great, that’s what I wanted to hear.
-ChatGPT: Happy to disappoint! That only tells you about me, though. The tool itself could still have access. Did you remove it in your Google Account as well?
-You: Yes. And on Facebook. And I’ve written to Theo.
-ChatGPT: Then put a note in your calendar for next week to look at the change history. If nothing unknown shows up there, you’re done.
-:::
+## Common problems and fixes
 
-## How 13 tools handle goodbyes
+- **The app isn't listed on Google or Meta:** you may be signed in with a different profile, or the app appears under the name of its technical provider. The tool's privacy page often mentions that name.
+- **The remove button isn't available:** you probably don't have sufficient rights. An account owner or administrator has to do it.
+- **Campaigns are still changing:** check platform rules, automatically applied recommendations, other users and other connected tools.
+- **A report stopped working:** it used the same connection. Reconnect only that data source with read-only access or choose another source.
+- **You can't delete the tool account:** disconnect all ad accounts and cancel the plan first.
 
-I read their help and privacy pages with one question in mind: what happens when somebody leaves? This isn't a ranking. A tool can be great and still have a confusing exit, and I haven't walked through these exits myself.
+## How 13 tools handle disconnection
+
+The following reviews focus on leaving a service and not on its overall quality. Check the current help page before you delete anything.
 
 ::: names
 :::
 
-## The platforms and the AI app
+| Tool | Where to disconnect | Data deletion or special feature |
+|---|---|---|
+| Google Ads | Google Account and Access and security | Ends access on the platform side |
+| Meta Ads Manager | Business integrations and Partners | Each person sees only their own apps |
+| Claude | Connectors page | Doesn't delete the other account |
+| Adspirer | Connections page | Within 90 days |
+| NotFair | NotFair website | Separate data deletion page |
+| Punchy Mango | Ads page and account page | Within 30 days of a request |
+| Pipeboard | Platform or account settings | Tokens deleted when access ends |
+| AdKit | Projects, then Integrations | Unused agents expire after 90 days |
+| HYPD | Account settings | 30 days, or 10 for LinkedIn |
+| Windsor.ai | Data source settings | Sign-in may remain |
+| Supermetrics | Hub | Restorable for 30 days |
+| Coupler.io | Sources or Destinations | Removal is final |
+| Zapier | App Connections | Up to 100 connections at once |
+
+## Ad platforms and AI apps
 
 ::: tool googleads
-best: Taking back the key, and finding people you forgot
-how: The connections page first, then Users, then Managers
-You need two places: your Google Account for apps, and Access and security for people and manager accounts. It's a bit annoying that they aren't connected.
-The upside is that Google has the last word. If it's gone here, it's gone.
-+ Works even if the tool doesn't exist anymore
-+ A change history to check afterwards
-- Two different places to look
-- You have to be signed in with the right Google account
-overall: Overall, the most important five minutes of the whole post.
+best: Ending access to Google campaigns regardless of the tool
+Google Ads is the platform where your search, shopping, video and Performance Max campaigns run. Third-party tools reach it either through a permission in someone's Google Account or through direct user and manager access.
+Because these are different routes, you need to check both. The connections page of the Google Account lists approved apps, while Access and security in Google Ads lists people and manager accounts. Removal works even if the tool's website is offline or you've lost its login. Afterwards, the change history helps you confirm that no further edits were made.
+* **Third-party connections:** show each app and the access it received.
+* **User management:** removes individual people from the ad account.
+* **Manager accounts:** list agencies and tools linked at account level.
+* **Change history:** records edits with the user and time.
++ **Final control:** a tool can't bypass a removed permission.
++ **Independent of the provider:** you don't need the tool's cooperation.
+- **Two separate areas:** it's easy to forget manager accounts.
+- **Personal view:** connections approved by colleagues don't appear in your account.
+overall: Always complete the Google check, even if a tool confirms that it's disconnected. For an urgent case, this is the first page to open.
 :::
 
 ::: tool metaads
-best: Finding out how many apps you've said yes to since 2016
-how: Business integrations, from top to bottom, reading each name
-You'll find old quizzes in there, probably. For ads, it's the Business integrations page of the person who connected the tool, and the Partners list of the company.
-+ One click removes it
-+ You can look at what it was allowed to do
-- Each person only sees their own
-- Being quiet for 90 days doesn't end access to business things
-overall: Overall, do it together with everyone who ever had access.
+best: Removing app and partner access to Facebook and Instagram ads
+Meta Ads Manager runs campaigns on Facebook, Instagram, Messenger and the Audience Network. Access for outside tools is managed in Facebook's settings and in Meta Business Suite.
+The Business integrations page shows apps that you approved and the permissions they have. You can remove an app completely or review its rights first. Partners are listed separately and are common when an agency or service was given access to the business portfolio. Since colleagues only see their own integrations, ask everyone with an admin role to check their profile.
+* **Business integrations:** list active, expired and removed apps.
+* **Partner management:** ends access granted at company level.
+* **Permission details:** show which business assets an app can use.
++ **Quick removal:** one app can be disconnected in a few clicks.
++ **Transparent rights:** you can see what was approved.
+- **Access to business assets doesn't expire after 90 days:** inactive apps have to be removed by hand.
+- **Spread over several menus:** partners and personal integrations are in different places.
+overall: Check both pages whenever a tool, employee or agency leaves. The personal integrations page alone isn't sufficient for a company.
 :::
 
 ::: tool claude
-best: A clean list of everything that's connected
-how: Going through the connectors page twice a year
-Claude has one page with all your connectors. You disconnect there, or set single tools to "Blocked" if you'd only like to take away a part.
-That second thing is good for a tool that you want to keep, but only for reading.
-+ Easy to find
-+ You can block one action and keep the rest
-- Doesn't delete anything at the other company
-- Connectors from your organization need an owner
-overall: Overall, lock 1 at its best, and still only lock 1.
+best: Managing all AI connectors in one list
+Claude is Anthropic's AI assistant. It connects to advertising tools, documents and business software through connectors, which can come from its directory or be added by address.
+The connectors page shows what each service may do. In addition to disconnecting a tool, you can block individual functions. That's useful if you want to keep an ad tool for reports but no longer allow edits. Disconnecting ends Claude's use of the tool, but the provider keeps your account and may keep its connection to Google or Meta. Continue with the tool and the platform afterwards.
+* **Connector overview:** displays connected services in one place.
+* **Function permissions:** allow, ask or block for each action.
+* **Organization settings:** let owners manage shared connectors.
++ **Partial restriction:** you don't have to remove a useful tool completely.
++ **Clear separation:** other connectors aren't affected.
+- **Only the first step:** it doesn't revoke platform access.
+- **Owner required on company plans:** members can't remove shared connectors themselves.
+overall: Review the connectors page every few months and block functions you don't need. To end access completely, you also need to disconnect the tool and the ad platform.
 :::
 
-## Tools that work from a chat
+## Ad management tools
 
 ::: tool adspirer
-best: A clear warning about the most common mistake
-how: Connections page, then the ad platforms, then Claude
-Adspirer's docs say it directly: disconnecting your AI app doesn't disconnect your ad accounts. I wish that everyone wrote that sentence. You do the second part on its Connections page, and it recommends removing it at the platform, too.
-They say that your data's deleted within 90 days.
-+ Explains the difference
-+ Says how long it takes
-- 90 days is on the long side
-- API keys are on another page
-overall: Overall, a good example of telling people the truth.
+best: Clear instructions for ending each connection
+Adspirer is an AI agent for paid media on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It can be used from ChatGPT, Claude, Slack or email.
+Its documentation states that disconnecting the AI app doesn't disconnect your ad accounts. You do that on Adspirer's Connections page, and it also recommends removing access on the ad platform. If you created API keys, delete them on their own page. According to the company, data is deleted within 90 days. Scheduled checks stop when the accounts are disconnected, so recreate the ones you still need.
+* **Connections page:** lists linked ad accounts by platform.
+* **API key management:** lets you delete keys individually.
+* **Stated deletion period:** sets a maximum of 90 days.
++ **Precise documentation:** explains the difference between AI app and ad account.
++ **Recommends the platform check:** the most important step isn't left out.
+- **Long deletion period:** some other tools state 30 days.
+- **Keys managed separately:** they're easy to miss.
+overall: Adspirer documents the process well. Follow all three parts, and request faster deletion if your internal rules require it.
 :::
 
 ::: tool notfair
-best: Knowing which button does what
-how: Disconnecting the ad platform in NotFair, not only in ChatGPT
-NotFair makes the same point. If you disconnect in ChatGPT or Claude, you only stop that one app. For the ad account you go to NotFair itself. And it has its own page about deleting data.
-+ A page only for data deletion
-+ Clear wording
-- Two steps where most people expect one
-- If you leave, its notes on what your changes did aren't with you anymore
-overall: Overall, easy to leave, if you know where.
+best: Disconnecting one AI app while keeping the ad accounts connected
+NotFair connects Google, Meta, Microsoft, LinkedIn, Reddit, TikTok, X and ChatGPT Ads to AI assistants. It lets an agent review accounts, make approved changes and measure their effect.
+If you disconnect NotFair in ChatGPT or Claude, only that app loses access. That's practical when you change assistants but want to keep using NotFair. To end the connection with an ad account, you have to sign in to NotFair and disconnect the platform there. A separate page explains how to request data deletion. Save the notes on earlier changes first if you still need them.
+* **Separate connections:** AI apps and ad platforms are managed individually.
+* **Data deletion page:** describes how to request removal.
+* **Change records:** store the result of previous actions.
++ **Flexible:** you can replace the assistant without setting up the ads again.
++ **Clear explanation:** the help text distinguishes the two connections.
+- **Additional step:** many users will expect one button to be enough.
+- **Records stay with the service:** learnings aren't transferred automatically.
+overall: NotFair is easy to leave if you know the two levels. Don't stop after removing it from your AI app.
 :::
 
 ::: tool mango
-best: Leaving in two clicks on two pages
-how: Ad accounts on the ads page, AI apps on the account page
-With Punchy Mango you disconnect ad accounts on its ads page and AI apps on its account page. If you ask for your account to be deleted, that happens within 30 days, and it doesn't keep copies of your campaigns or results.
-Two things that are easy to trip over. In Google's or Meta's list of apps you may see another name, the connection company that's named on its privacy page. So don't be confused if there's no "Punchy Mango". And on the free plan, your ad accounts get disconnected after 14 quiet days. That's nice for safety, and surprising if you only went on vacation.
-+ Little to clean up
-+ Ads keep running after you've left
-- Another name in the list at Google or Meta
-- Its daily limit stops protecting you as soon as you go
-overall: Overall, a simple exit, with one confusing sign on the door.
+best: Separate controls for ad accounts and AI apps
+Punchy Mango links ten ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns and also generates creatives.
+Ad accounts are disconnected on its ads page and AI apps on its account page. After you request account deletion, the data is removed within 30 days. It doesn't keep copies of campaigns or results. In Google's or Meta's list of apps, the connection can appear under the name of the technical provider mentioned in the privacy policy. On the free plan, ad accounts are disconnected automatically after 14 days without use.
+* **Ads page:** disconnects individual ad accounts.
+* **Account page:** ends access for each AI app.
+* **Automatic disconnection:** removes inactive accounts on the free plan.
++ **Little stored data:** campaign results aren't copied permanently.
++ **Defined period:** deletion follows within 30 days of a request.
+- **Different name on the platform:** the entry may be hard to recognize.
+- **Unexpected on the free plan:** after a break, you may have to reconnect.
+overall: Leaving Punchy Mango requires two pages and a check on the ad platform. Note the provider name in the privacy policy before you start.
 :::
 
 ::: tool pipeboard
-best: Leaving from the platform's side
-how: Removing it at Google and Meta, then deleting the account
-Pipeboard says that its saved keys are deleted when you take away the access at Facebook or Google, or when you delete your account. The delete button is in the settings, in an area called Danger zone.
-+ Taking the key back at the platform is enough to clear it
-+ You can delete your account by yourself
-- "Danger zone" sounds scarier than it is
-- Google and Meta are separate connections, so check both
-overall: Overall, straightforward.
+best: Ending access from the platform or from the tool
+Pipeboard connects AI assistants to 11 ad platforms and provides detailed functions for campaigns, creatives and reports. It's used by brands, agencies and technical users.
+According to Pipeboard, stored access tokens are deleted when you revoke access on Facebook or Google or when you delete your account. Account deletion is available in the settings under "Danger zone". Because Google and Meta are separate connections, revoke each one. If you gave tokens to other agents or scripts, delete those as well, since they represent independent access.
+* **Self-service deletion:** the account can be removed without a support request.
+* **Token management:** shows tokens for assistants and automations.
+* **Separate platforms:** connections can be ended individually.
++ **Platform removal is respected:** revoked access also clears the stored token.
++ **Immediate control:** no email to support is needed.
+- **Several tokens possible:** custom setups need a careful review.
+- **One removal per platform:** disconnecting Google doesn't affect Meta.
+overall: Pipeboard offers a direct way to end access. Teams with custom agents should make a list of tokens first.
 :::
 
 ::: tool adkit
-best: People who want to know the right order
-how: Unassign the ad accounts, then remove the login
-In AdKit you first take the ad accounts out of your projects, and then remove the login on the Integrations page. If it doesn't let you remove something, that's probably why. AI apps and keys have their own page, Devices & Keys.
-An app that isn't used for 90 days loses its access by itself.
-+ Unused AI apps get locked out
-+ Keys and devices in one list
-- Two steps in a fixed order
-- Trial goes over into a paid plan, so cancel in time
-overall: Overall, tidy, with a small puzzle at the start.
+best: Agencies that remove one client but keep the others
+AdKit manages ads on nine platforms from AI assistants and saves changes as drafts. Projects contain the ad accounts, team members and permissions.
+Follow the correct order. First, unassign the ad account from all projects. Then remove the login on the Integrations page. If the login can't be removed, an account is probably still assigned to a project. AI agents and API keys are listed separately under Devices & Keys. An agent that hasn't been used for 90 days loses access automatically. Cancel the subscription separately.
+* **Project assignment:** removes one client account without affecting others.
+* **Devices & Keys:** displays all connected agents and keys.
+* **Automatic expiry:** ends unused agent access after 90 days.
++ **Suitable for client work:** accounts and people are organized by project.
++ **Safeguard for old agents:** forgotten connections don't remain active indefinitely.
+- **Fixed sequence:** the login can't be removed while accounts are assigned.
+- **Trial converts:** cancel before it ends if you don't want a paid plan.
+overall: AdKit handles client separation well once you know the order. Check open drafts before you remove an account.
 :::
 
 ::: tool hypd
-best: Businesses that need dates for their paperwork
-how: Disconnecting, then writing the date of deletion into my files
-HYPD says that access stops right away when you disconnect, and that saved data's deleted within 30 days, or 10 days for LinkedIn. The log of changes is kept separately, which you'd want if someone asks questions later.
-+ Exact numbers of days
-+ Access ends at once
-- The log stays longer than the rest
-- You have to know that LinkedIn has its own rule
-overall: Overall, the one that a data protection person would like.
+best: Companies that need documented deletion periods
+HYPD connects Google, Meta, Microsoft and LinkedIn Ads as well as Google Analytics and Search Console to AI assistants. It starts with read-only access and adds permissions and client context.
+The company states that access ends immediately when you disconnect. Stored data is deleted within 30 days, or within 10 days for LinkedIn. The audit log is kept separately, so record which information remains and why. These details make it easier to answer questions from a data protection officer or client when you document the exit.
+* **Defined periods:** 30 days in general and 10 days for LinkedIn data.
+* **Audit log:** keeps a record of actions.
+* **Permission settings:** can restrict access without a complete disconnection.
++ **Specific commitments:** you can add exact periods to your documentation.
++ **Immediate end of access:** no waiting time after disconnection.
+- **Log is retained:** not all information disappears at the same time.
+- **Different rules by platform:** LinkedIn needs a separate entry in your records.
+overall: HYPD is a good example for teams with formal data requirements. Ask about the log if you need complete deletion.
 :::
 
-## Data tools and connectors
+## Data and automation tools
+
+These tools often have more connections than an ad agent, so check which reports and automations depend on them.
 
 ::: tool windsor
-best: Remembering that unticking isn't removing
-how: Accounts off in Windsor.ai, then straight to Google and Facebook
-In Windsor.ai you switch off the accounts of a source. The sign-in itself can stay there, though, so do lock 3 as well.
-This is a good reason not to stop after lock 2, with any tool.
-+ Easy to switch off a single account
-+ You could keep one source and drop the other
-- The sign-in isn't gone after that
-- You need the platform's page to finish
-overall: Overall, fine, as long as you don't stop halfway.
+best: Removing individual accounts while keeping other data sources
+Windsor.ai transfers data from more than 350 sources to AI assistants, spreadsheets, dashboards and databases. It can also make campaign changes on Google, Meta and other ad platforms.
+You can deselect accounts in the settings of a data source. The sign-in for the source may still remain, so this step alone doesn't revoke the permission. Remove the app on Google's or Meta's connection page as well. Before you do, check which sheets, dashboards or databases use the source, since they'll no longer be updated after that.
+* **Account selection:** controls which accounts of a source are used.
+* **Separate sources:** one platform can be removed while others continue.
+* **Direct platform check:** Google and Meta list Windsor.ai as a connected app.
++ **Partial removal:** useful when you only lose one client.
++ **Other workflows continue:** unaffected sources keep running.
+- **Deselecting isn't revoking:** the authorization can remain active.
+- **Reports may become outdated:** existing data can look current even though updates stopped.
+overall: Windsor.ai is flexible if you only want to remove part of your data. For a complete exit, the platform step is essential.
 :::
 
 ::: tool supermetrics
-best: Changing your mind
-how: Disconnecting one source and waiting to see who complains
-At Supermetrics you disconnect a data source in the Hub. The reports with that source stop. For 30 days you can bring it back, and after that it's deleted.
-In a company that's really handy. You'll find out who was using that report on the first Monday.
-+ 30 days to undo it
-+ One place for all sources
-- "Disconnected" isn't "deleted" for the first month
-- Will break sheets that you've forgotten
-overall: Overall, a gentle way out.
+best: Testing which reports depend on a connection
+Supermetrics delivers marketing data to spreadsheets, dashboards, warehouses and AI apps and can also manage campaigns. In many companies, several departments use the same connections.
+You disconnect a data source in the Supermetrics Hub. Reports based on it stop updating, but the connection can be restored for 30 days. After that, it's deleted. This is useful when nobody knows which reports are still needed. Inform the team, disconnect the source and wait for feedback. If access must end immediately, also remove it on the ad platform.
+* **Hub:** manages connections for the whole team.
+* **30-day recovery:** restores a source that was removed too early.
+* **Individual sources:** disconnect one platform without affecting the others.
++ **Reversible at first:** mistakes can be corrected.
++ **Central overview:** administrators don't have to check every report.
+- **Not deleted immediately:** consider this for data protection requests.
+- **Older reports can fail:** dependencies aren't always documented.
+overall: The recovery period makes Supermetrics convenient for larger teams. For a security incident, revoke access on the platform first.
 :::
 
 ::: tool coupler
-best: Finding connections that a colleague made
-how: Asking the owner of the workspace to look with me
-In Coupler.io, you remove a connection from its three-dot menu under Sources or Destinations. It can't be brought back. If it's private, only the person who made it or the owner of the organization can remove it.
-So this is Theo again. Before a colleague leaves, have them clean up.
-+ Removing is final
-+ The owner can step in
-- No way back if you clicked the wrong one
-- Data in your spreadsheets stays there
-overall: Overall, good, if you know who's the owner.
+best: Cleaning up connections created by different team members
+Coupler.io combines marketing, sales and finance data from more than 400 apps and sends it to spreadsheets, dashboards, databases and AI tools.
+Connections are managed under Sources and Destinations. Open the three-dot menu to remove one. This can't be undone. A private connection can only be removed by the person who created it or by the owner of the organization, so ask colleagues to review their connections before they leave. Data that has already been exported to a spreadsheet isn't deleted and has to be removed there.
+* **Connection list:** shows sources and destinations separately.
+* **Private and shared connections:** control who can use a login.
+* **Owner rights:** allow removal when a colleague is no longer available.
++ **Definite removal:** no recovery period keeps the connection.
++ **Clear responsibility:** private logins have an identifiable creator.
+- **No undo:** check dependent data flows first.
+- **Exported data remains:** files and databases need separate cleanup.
+overall: Coupler.io works well if somebody is responsible for the organization. Without an active owner, private connections are difficult to remove.
 :::
 
 ::: tool zapier
-best: Cleaning out a drawer full of old connections
-how: App Connections, sorted, and everything unused goes at once
-Zapier probably has the longest list, since you've connected it to everything at some point. You delete connections on the App Connections page, up to 100 at a time. Zaps that used one stop working until you give them a new one.
-So look at which Zaps use it first. A lead form that quietly stops sending leads is worse than an old connection.
-+ Many at once
-+ All apps on one page
-- Can break something important
-- Needs a careful look first
-overall: Overall, the best place for spring cleaning, slowly.
+best: Removing many old connections at the same time
+Zapier links thousands of apps through automated workflows. Advertisers often use it to pass on leads, update spreadsheets or send notifications.
+Open App Connections to see all linked accounts. You can delete up to 100 at once. Workflows, called Zaps, stop if they depend on a deleted connection, until you assign another one. Check the use of each connection first, especially for lead forms. A failed lead transfer can remain unnoticed for longer than a broken report, so submit a test lead after the cleanup.
+* **App Connections:** displays all linked services.
+* **Bulk deletion:** removes several unused connections together.
+* **Zap overview:** shows which workflows use a connection.
++ **Fast cleanup:** suitable for accounts that have grown over years.
++ **Replaceable connections:** a Zap can continue with a new login.
+- **Risk of interrupted workflows:** a deletion can affect lead handling.
+- **Requires preparation:** old connection names aren't always clear.
+overall: Zapier is worth checking even if you don't consider it an ad tool. Delete unused connections first and test every remaining lead workflow.
 :::
 
-## The short version
+## Which steps apply to your situation?
 
-- **You're worried right now:** lock 3. Google's connections page, Meta's business integrations. Then change your passwords.
-- **You're just switching tools:** connect the new one, wait a week, and then remove the old one with all four locks.
-- **A colleague or freelancer left:** remove *their* access to the ad account first, and then look for the tools they connected.
-- **You're keeping the tool, but want less risk:** give it less. I wrote about that in [safe access for AI agents](/blog/how-to-give-an-ai-agent-safe-access-to-your-ad-account).
+- **You suspect misuse:** remove access on Google or Meta, change passwords, check users and partners, and review the change history.
+- **You're switching to another tool:** connect the new one with read-only access, run both for a week and then complete all seven steps for the old one.
+- **An employee or freelancer is leaving:** remove their access to the ad account, then look for tools they connected.
+- **You want to keep the tool with fewer rights:** change it to read-only or limit it to specific accounts. Our guide to [safe access for AI agents](/blog/how-to-give-an-ai-agent-safe-access-to-your-ad-account) explains the options.
 
-I hope we'll get one page for all of this at some point, with every app, every login and one big "off" button. It'd be a boring product. I'd use it twice a year and love it.
+## FAQ
 
-Until then, it's four locks and a message to Theo. How many did you find? Nia found five, and she'd only remembered three.
+### Does canceling a subscription remove access to my ad account?
+
+Not necessarily. Cancellation ends the payment, while the permission at Google or Meta is a separate setting. Remove the app on the platform even after the plan has expired.
+
+### Will my campaigns stop when I disconnect an AI tool?
+
+No. Campaigns run on the ad platform and continue with their current budgets. Only the tool's own rules, limits, reports and alerts stop.
+
+### Where can you see which apps have access to a Google Ads account?
+
+Open myaccount.google.com/connections for apps approved by your Google Account. Then check Users and Managers under Admin and Access and security in Google Ads. Repeat the first check with every Google account that has been used for your ads.
+
+### Can an app keep my data after I remove it?
+
+Yes. Removing access prevents new requests, but stored data is governed by the provider's privacy policy. Send a deletion request and ask for written confirmation.
+
+### How often should I review connected apps?
+
+Every three to six months is reasonable for most businesses. Also review them whenever an employee, freelancer or agency leaves or when you stop using a tool.

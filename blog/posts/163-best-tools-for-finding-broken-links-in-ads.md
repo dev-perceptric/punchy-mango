@@ -3,223 +3,256 @@ title: 11 best tools for finding broken links in ads in 2027
 keyword: broken link checker for ads
 kind: Best tools
 live: 2027-02-18T04:10:00Z
-desc: 11 tools for finding broken links in your ads, from Google's free script to monitors that spot sold-out pages and dead checkouts.
+desc: Compare 11 tools for finding broken links in ads, from checkers that read your ad accounts to website monitors, and learn which errors each one detects.
 ---
-Somebody renamed a page.
+Ads often break because of a change on the website. A product page gets a new address, an event page is removed or an item sells out, while the ad continues to send visitors to the old link.
 
-That's all it takes. They were tidying up the website, "dill-pickle-popcorn" became "dill-popcorn", it looks much cleaner now, and everybody's happy. Except the ad. The ad still sends people to the old address, where a cheerful cartoon says "Oops! Nothing here."
+The cost adds up quickly. At 40 clicks a day and $0.90 a click, three days of traffic to a missing page cost $108. In the reports, this only looks like a lower conversion rate, so the link is easy to overlook.
 
-And you keep paying for it. Forty clicks a day at 90 cents, for three days, is $108 to show people a cartoon.
+This guide compares 11 tools that find broken links in ads. Some read the addresses from your ad accounts, while others monitor pages you select or scan the whole website. The comparison is based on documentation and pricing pages, read in December 2026.
 
-What bugs me is how quiet it is. The website people don't know there's an ad. The ad people don't know there's a new address. No alarm goes off anywhere, and in the report it only looks like "conversions are a bit soft this week". I'd guess that a lot of ads have been rewritten and a lot of audiences blamed for a missing hyphen.
+## What counts as a broken link?
 
-The fix is a tool that clicks for you. I've found 11, and they come from two directions. A few read your ads and visit the pages. Most others were made for websites and have never heard of an ad, but they'll catch things the first group misses. You'll probably want one of each. I went by their guides and price pages, and some of the free ones are really good.
+A landing page can fail in five ways, and most tools only detect some of them:
 
-Let's go clicking.
+- **Missing page:** the server returns an error such as 404. Every tool on this list can detect this on the pages it checks.
+- **Unavailable website:** the server doesn't respond or takes too long.
+- **Wrong content:** the page loads, but the product is sold out or the event has ended.
+- **Unexpected redirect:** the ad leads to the homepage or another product.
+- **Broken function:** the page looks normal, but the cart, form or checkout doesn't work.
 
-## "Broken" can mean five things
+Google and other platforms also check landing pages and can reject an ad for "destination not working". That protects visitors, but the ad stops until the problem is resolved.
 
-It sounds like a yes or no question. It isn't, and this decides which tool you need:
+## What to look for
 
-1. **The page is gone.** The classic 404. Every tool here finds it.
-2. **The whole site is down.** Same result, more panic.
-3. **The page is there, and it's useless.** "Sold out." "This event has ended." To a machine, that looks completely fine, since the page loaded.
-4. **It jumps somewhere else.** The old product now forwards to your homepage. No error, and no product either.
-5. **The page works, and the button doesn't.** The worst one. Everything's pretty until someone tries to pay.
-
-A normal link checker finds the first two. Three to five need something smarter, and I'll point it out when a tool can do that.
-
-(Google also checks ads by itself, by the way. If a page doesn't work, it can reject the ad for "destination not working". That's nice of it, but then you've got no ad.)
-
-## Our patient today
-
-To keep it concrete, meet Kernel Panic, a popcorn shop from Omaha that I've just invented. It has eight flavors, one page for each, and ads on Google, Meta and TikTok. Flavors sell out. Flavors get renamed. In October there's a pumpkin one that nobody asked for. So its links break all the time, in all five ways.
+- **Source of the links:** tools connected to an ad account automatically know which pages receive paid traffic. Website tools need a list of addresses or a starting page.
+- **Type of error:** decide whether you only need to find missing pages or also sold-out products and failed checkouts.
+- **Frequency:** a manual check is enough after a website change. High ad budgets justify hourly or more frequent monitoring.
+- **Alerts:** messages should reach the person who can pause the ad or repair the page.
+- **Unlinked landing pages:** crawlers follow links on your site and may miss pages that were created only for ads.
 
 ## 11 best tools for finding broken links in ads
 
 ::: names
 :::
 
+| Tool | Reads links from ads | Detects | Starting price |
+|---|---|---|---|
+| Opteo | Yes, five platforms | Missing and unavailable pages | $129 a month |
+| Google Ads link checker | Yes, Google | Page errors | Free |
+| Punchy Mango | Yes, ten platforms | Pages that don't work | Free plan |
+| Adpulse | Yes | Broken links and rejected ads | $33 a month |
+| UptimeRobot | No | Downtime and missing keywords | Free |
+| Checkly | No | Failed steps and page errors | Free |
+| Visualping | No | Visible changes | Free |
+| Little Warden | No | Errors, redirects, expired domains | £34.99 a month |
+| Dead Link Checker | No | Page errors | Free |
+| Dr. Link Check | No | Page errors and soft errors | Free |
+| Sitebulb | No | Broken links and redirect chains | $18 a month |
+
+## Tools that check links in ad accounts
+
+These tools begin with the ads and are therefore the most direct solution.
+
 ::: tool opteo
-best: Watching the links of live ads on five platforms
-how: Switching on the alerts and forgetting about it
-Opteo does exactly what this list is about. It regularly visits the pages behind your live ads, on Google, Microsoft, Meta, LinkedIn and TikTok. If a page is missing, gives a server error or can't be reached, you get an issue in your list. After you've fixed it, there's a button to check again.
-The key word is *live*. It doesn't crawl your whole site and hand you 400 dead links from old blog posts. It only looks at the ones you're paying for.
-It's a full ad management tool, though, and it's priced like one.
-+ Starts with the ads, so you see what matters
-+ Five platforms
-+ Recheck button after the fix
-- From $129 a month
-- Won't tell you that the pumpkin one is sold out
-- Lots of other features you may not need
-overall: Overall, the most complete answer, if the rest of Opteo is useful to you too.
+best: Continuous checks on five ad platforms
+Opteo is optimization software for agencies and in-house advertisers. It works with Google, Meta, Microsoft, LinkedIn and TikTok Ads and combines suggestions, alerts and an AI agent.
+It regularly opens the landing pages of active ads and creates an issue if a page is missing, returns a server error or can't be reached. Its agent can look for the nearest working page on your site and update the address in all affected ads after you approve it. You can then start another check. Since Opteo focuses on active ads, the results aren't mixed with old links from blog posts. It doesn't recognize sold-out products or incorrect content.
+* **Landing page checks:** monitor pages connected to active ads.
+* **Issue list:** collects problems and allows a new check after a fix.
+* **Final URL updates:** correct one address across several ads.
++ **Relevant results:** only pages with paid traffic are reported.
++ **Five platforms:** suitable for accounts beyond Google.
++ **Repair included:** you don't have to edit each ad individually.
+- **Expensive for link checks alone:** Basic costs $129 a month.
+- **Limited to technical errors:** page content isn't evaluated.
+overall: Opteo is the most complete choice for teams that will also use its optimization functions. For Google links alone, the free script is sufficient.
 :::
 
 ::: tool googlelinkchecker
-best: Google Ads for zero dollars
-how: Copying the script on a quiet afternoon and letting it run each night
-Google wrote a small script for this and gives it away. It goes through your ads, keywords and sitelinks, opens every address, writes the results in a spreadsheet, and emails you when something's wrong.
-I'm a fan of the sitelinks part. Those small extra links under a search ad are the ones everybody forgets.
-You don't have to program, but you do have to copy and paste some code into your account and fill in a sheet. If the word "script" makes you sweat, ask a friend. It's a one-time thing. One tip from the guide: let it email you even when there's nothing to report. Then you know it's still alive.
-+ Free, and made by Google
-+ Checks keywords and sitelinks, too
-+ Remembers where it stopped in big accounts
-- Google Ads only
-- Setting it up feels like homework
-- An "all good" only means that the page loaded
-overall: Overall, if you're on Google, you don't have an excuse anymore.
+best: Automatic checks for Google Ads at no cost
+Google provides Link Checker as a free script for Google Ads. It's suitable for advertisers who can copy a script into their account and fill in a settings spreadsheet.
+The script opens the addresses of ads, keywords and sitelinks, saves the results in the spreadsheet and sends an email about errors. In large accounts, it continues where the last run ended. Schedule it daily and activate the option to receive an email even when no errors are found. That confirms the script is still running. A page that loads with a sold-out message counts as valid by default.
+* **Ads, keywords and sitelinks:** covers links that are easy to forget.
+* **Result spreadsheet:** documents checked addresses and response codes.
+* **Email options:** choose between error messages and a summary of each run.
++ **No cost:** available for every Google Ads account.
++ **Works automatically:** no manual list of pages is needed.
++ **Suitable for large accounts:** progress is saved between runs.
+- **Google Ads only:** links on Meta or TikTok aren't included.
+- **Setup requires care:** you have to copy code and authorize the script.
+overall: Every regular Google advertiser should consider this script. If you use several platforms, add Punchy Mango or a page monitor.
 :::
 
 ::: tool mango
-best: Asking once, across ten platforms
-how: "Do all my running ads lead somewhere?", right after we've changed the website
-Punchy Mango checks links when you ask it to, inside ChatGPT, Claude or Cursor (now Grok Build). It opens the pages behind your running ads on Meta, Google, TikTok and seven more, and tells you which ones don't work. It also tells you which ones it couldn't check. I appreciate that, because "no problems found" and "I couldn't look" are two very different sentences.
-And then you're already in the right place. "Pause those two until the page is back" takes one line and one yes.
-What it won't do is wake you up. No question, no check. For an alarm in the middle of the night, take a monitor from further down.
-+ Ten platforms in one go
-+ You can pause the bad ads in the same chat
-+ Free for 15 tasks a month
-- Only when you ask
-- Running ads only, so check paused ones before you switch them on
-- Can't change the words of a live Google ad for you
-overall: Overall, the fastest check after a website change, if you remember to ask.
+best: A one-time check across ten platforms after a website change
+Punchy Mango is used from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, including Meta, Google, TikTok, Pinterest and Amazon, and covers account checks, campaign changes and ad creation.
+Ask it to check the links of all active ads. It opens the pages, lists those that don't work and also names links it couldn't check. You can then have the affected ads paused in the same chat, after you confirm the change. That's useful directly after a relaunch or when products are removed. It doesn't check automatically, so schedule a reminder. Test paused ads separately before you activate them, because the check covers active ones.
+* **Link check:** opens the landing pages of active ads.
+* **Transparent results:** lists pages that couldn't be reached for a check.
+* **Pause function:** stops ads after your approval.
++ **Widest platform coverage here:** one request covers up to ten networks.
++ **Direct response:** check and pause take place in one conversation.
++ **Free for occasional use:** 15 tasks a month for one ad account.
+- **No automatic alerts:** a new error remains unknown until you ask again.
+- **Google ad text can't be edited:** some corrections must be made in Google Ads.
+overall: Punchy Mango is a good choice for checks after a website update. For continuous protection, combine it with Google's script or UptimeRobot.
 :::
 
 ::: tool adpulse
-best: Agencies that keep an eye on dozens of accounts
-how: Sending the alerts into the Slack channel where people really look
-Adpulse is a tool for running lots of ad accounts, and it has alerts for the embarrassing stuff: broken links, rejected ads, paused accounts, campaigns that suddenly stopped. They land in Slack, Teams or your inbox.
-I like that these are bundled. When a page dies, the rejected ad usually follows, and it helps to see both in one place.
-Its website doesn't go into how often it looks at the links, so ask about that in the trial.
-+ Several kinds of trouble in one feed
-+ Slack, Teams and email
-+ From $33 a month with every feature
-- How often it checks isn't spelled out
-- The price goes up with your ad spend
-- Not made for a single small shop
-overall: Overall, good value if you look after more than a few accounts.
+best: Agencies that want link errors together with other account alerts
+Adpulse is a management platform for paid media teams. It combines budgets, reports and optimization for Google, Meta, TikTok, Microsoft, LinkedIn and other platforms.
+Its alerts cover broken links, rejected ads, paused accounts and campaigns that have stopped spending. They can be sent to Slack, Microsoft Teams or email. The combination is useful because a faulty page often leads to a rejected ad, and the team sees both. The website doesn't state how often links are checked, so ask during the trial. The price starts at $33 a month and depends on ad spend, with all features and users included.
+* **Combined alerts:** report technical and account problems.
+* **Team channels:** send messages to Slack or Teams.
+* **Client overview:** shows which accounts need attention first.
++ **Several risks in one place:** links are checked next to budgets and ad status.
++ **Unlimited users:** the whole agency can receive and process alerts.
+- **Unclear check frequency:** important if you need quick detection.
+- **Rising cost:** larger ad budgets lead to a higher price.
+overall: Adpulse suits agencies that want a general monitoring tool with link alerts. A single small business can use a free alternative.
 :::
 
-**From here on, tools that don't know your ads.** You give them addresses, and they keep an eye on them. That's a bit more work at the start, and they see more.
+## Tools that monitor selected landing pages
+
+You add the addresses yourself. In return, these tools can recognize more than a missing page.
 
 ::: tool uptimerobot
-best: A free alarm for your ten most important pages
-how: One monitor per landing page, and a second one for the words "Add to cart"
-You type in an address, and it visits every five minutes. If the page doesn't answer, you get a message. The free plan has 50 monitors, and it's allowed for businesses, too.
-The clever part is the keyword monitor. You tell it a word that should be on the page, and it alerts you when the word's gone. So Kernel Panic watches for "Add to cart", or the other way around for "Sold out". That's broken way number three, solved, for free.
-It reads the code of the page, not the picture. If your shop loads its buttons later, try it out first.
-+ 50 pages for free
-+ Notices missing or unwanted words
-+ Double-checks before it bothers you
-- You add each page by hand
-- New ads aren't added by themselves
-- Only looks at the page, so it can't test a checkout
-overall: Overall, my favorite on the whole list for a small shop. Do this one first.
+best: Free monitoring of important landing pages
+UptimeRobot monitors websites and online services and sends a message when they don't respond. The free plan includes 50 monitors with a check every five minutes.
+Create one monitor for each landing page. A keyword monitor also checks whether certain text is present. For a store, it could report when "Add to cart" disappears or "Sold out" appears. This detects pages that load correctly but no longer have a useful offer. The tool reads the page code, so test it first if your store loads buttons with JavaScript. New ads aren't added automatically, which means the list needs regular updates.
+* **Page monitoring:** checks availability at fixed intervals.
+* **Keyword monitoring:** reacts to missing or unwanted text.
+* **Instant alerts:** report a failure to the responsible person.
++ **Generous free plan:** 50 pages cover many small stores.
++ **Finds wrong content:** more useful than a check of response codes alone.
++ **Fast detection:** a failure is noticed within minutes.
+- **Manual page list:** new landing pages can be forgotten.
+- **No functional test:** a broken checkout may go undetected.
+overall: UptimeRobot is the best free starting point for small businesses with a manageable number of landing pages. Add Checkly if the checkout is critical.
 :::
 
 ::: tool checkly
-best: Finding out that the button's dead
-how: A robot that buys popcorn every ten minutes and stops right before paying
-Here's the one for broken way number five. Checkly runs a real browser on a schedule. It opens your page, picks a flavor, puts it in the cart and goes to the checkout, just like a customer would. If a step fails, you hear about it.
-No link checker can do that. The link is fine. The page is fine. The shop's still closed.
-It's made for developers, and the checks are written in code. So this is a thing you ask someone for, maybe with a bag of popcorn as payment.
-+ Tests the whole path, and not just the address
-+ Free plan with 1,000 browser runs a month
-+ Alerts by email and Slack on every plan
-- Needs somebody who codes
-- Running it often uses up the free plan quickly
-- Checks break when you redesign your shop
-overall: Overall, worth it the day your checkout matters more than your homepage.
+best: Testing whether visitors can complete a purchase
+Checkly is a monitoring platform for developers. It runs automated tests in a real browser from different locations and reports when a step fails.
+A test can open the landing page, select a product, add it to the cart and go to the checkout. That detects errors that a link checker can't see, because the address itself still works. Tests are written in code, although AI assistants can help create them. The free Hobby plan includes 1,000 browser checks a month. A test that runs every ten minutes needs more than 4,000, so choose a longer interval or a paid plan.
+* **Browser checks:** simulate the steps of a visitor.
+* **URL monitors:** test simple availability without a browser.
+* **Global locations:** show whether an error is limited to one region.
++ **Tests the complete path:** cart, form and checkout can be included.
++ **Frequent checks possible:** intervals can match your ad budget.
++ **Free entry:** enough for one test about every 45 minutes.
+- **Developer knowledge required:** setup and maintenance involve code.
+- **Tests need updates:** a redesign can cause false alerts.
+overall: Checkly is worthwhile for stores that lose noticeable revenue when the checkout fails. For simple landing pages, UptimeRobot is easier.
 :::
 
 ::: tool visualping
-best: Pages that change behind your back
-how: Watching the product pages for changes in the part with the price
-Visualping takes a picture of a page, comes back later, and compares. If something's different, it sends you the before and after, along with a short summary of what changed.
-That's great for pages you don't control. Say your ads go to your page on a ticket site or a marketplace, and they change something without telling you. It also marks if a change is important or not, so you don't get an email for each new comma.
-+ Sees what a person would see
-+ Works on other people's websites
-+ Free for 5 pages
-- 150 checks a month on the free plan is about one per page per day
-- You need to look at the alerts and decide
-- Gets expensive with many pages
-overall: Overall, the one for "it still loads, but it's wrong".
+best: Detecting visible changes, including on other companies' websites
+Visualping compares versions of a web page and reports differences. It provides screenshots and highlights added or removed text.
+It's helpful when your ads lead to a page you don't control, for example a marketplace, ticket seller or partner website. You can select a specific area, such as the price or the order button, and ignore the rest. The tool reports a change but doesn't always know whether it's a problem, so a person has to review it. The free plan covers 5 pages and 150 checks a month, or about one check per page and day.
+* **Before-and-after comparison:** displays visual differences.
+* **Selected area:** monitors only the relevant part of a page.
+* **Change summary:** describes what is new.
++ **Works without website access:** suitable for partner pages.
++ **Recognizes price and content changes:** even if the link works.
+- **Alerts need interpretation:** harmless updates can also trigger a message.
+- **Limited free checks:** large product ranges require a paid plan.
+overall: Visualping is the right addition when other people can change your landing page. For your own technical errors, choose UptimeRobot or Little Warden.
 :::
 
 ::: tool littlewarden
-best: Agencies with a lot of websites and very little sleep
-how: Putting the landing pages of every client on the hourly list
-Little Warden runs a checklist on your pages each hour. Does the page still answer? Does it suddenly redirect? Is the certificate about to run out? Did the title change? Then it tells you in plain English.
-So it's strong with way number four, the silent jump to the homepage. And with the domain check, it covers the all-time classic, which is a company forgetting to renew its own address.
-The price is in pounds, and you pay by the number of pages. You've got 30 days to try it without a card.
-+ Notices redirects, and not only errors
-+ Watches domains and certificates, too
-+ Alerts can go to the right person per client
-- From £34.99 a month for 25 pages
-- Made for SEO, so some alerts won't matter for ads
-- You keep the list of pages up to date
-overall: Overall, a calm, thorough watchdog for people with many sites.
+best: Agencies that monitor redirects, domains and certificates for clients
+Little Warden monitors websites for technical changes. It was developed for agencies that look after many client sites and want to discover problems early.
+For ads, its redirect monitoring is particularly relevant. If a product page suddenly leads to the homepage, a simple availability check might still report success. Little Warden also checks page titles, response codes, domains and SSL certificates. Alerts explain the change and can be sent to the responsible account manager or developer. Uptime is checked every five minutes. The Freelancer plan costs £34.99 a month for 25 pages, and there's a 30-day trial.
+* **Redirect monitoring:** reports a new destination.
+* **Expiry calendar:** shows domains and certificates by date.
+* **Client projects:** separate settings and recipients.
++ **Finds unexpected redirects:** an error that basic monitors may miss.
++ **Understandable alerts:** messages can be forwarded to clients.
++ **All checks in every plan:** prices differ mainly by page count.
+- **Designed for SEO:** some alerts aren't relevant to ads.
+- **Few pages in the first plan:** 25 are quickly used with several clients.
+overall: Little Warden suits agencies that are responsible for ads and websites. If you only manage one site, compare its price with UptimeRobot's free plan.
 :::
 
+## Tools that scan a whole website
+
+Crawlers are useful after a relaunch or before a large campaign. They don't know which pages are used in ads, so compare the results with your list of final URLs.
+
 ::: tool deadlinkchecker
-best: A quick, free look at the whole site
-how: Typing in the address, pressing check and getting a coffee
-The name tells you everything. You enter your website, it follows all links, and shows you the dead ones and where they are. Free up to 2,000 links, without an account. It looks like it's from another decade, and it does its job.
-Use it right after a website relaunch. It won't know which pages have ads, but if you see your product page on the list, you'll know.
-There's an automatic version for $9.95 a month that checks daily, weekly or monthly and emails you the report.
-+ Free, right in the browser
-+ The cheapest automatic check here
-+ Shows the page where each dead link sits
-- Only finds pages that something on your site links to
-- Landing pages made just for ads often aren't linked anywhere
-- Sold-out pages count as fine
-overall: Overall, a good broom for after the move.
+best: A free scan after website changes
+Dead Link Checker follows the links on a website and lists the ones that don't work. A manual scan covers up to 2,000 links and requires no account for a single site.
+Enter your homepage after a redesign and review the list for product or landing pages. Each result shows where the faulty link was found. Pages that exist only for a campaign may be missing, because the crawler can't find them through the menu. Auto Checker scans up to five websites on a schedule for $9.95 a month and sends the report by email.
+* **Site check:** scans one website directly in the browser.
+* **Multi check:** examines several sites, with a free account.
+* **Auto check:** runs daily, weekly or monthly.
++ **Quick to use:** a scan starts without installation.
++ **Low price:** automatic checks cost less than $10 a month.
++ **Shows the source:** you can see where each link has to be corrected.
+- **Misses unlinked pages:** campaign pages need a separate check.
+- **Only finds technical errors:** sold-out products appear valid.
+overall: Dead Link Checker is a practical choice immediately after website updates. It shouldn't be your only control for active ads.
 :::
 
 ::: tool drlinkcheck
-best: Pages that say "OK" and mean "not found"
-how: A check of the full site each month, sorted by soft errors
-Some websites are polite to a fault. The page is missing, but the server still answers "200, all good" and shows a nice message. Most checkers fall for it. Dr. Link Check has a test for that, called a soft error check, and it looks at the text to see if something's off.
-It also tells you when a link goes to a site that's known for malware. That's rare, but if it happens in an ad, you'll lose more than the click.
-The free plan runs once when you press the button. For regular checks you pay, and daily ones are only in the biggest plan.
-+ Catches errors that pretend to be pages
-+ Warns about dangerous links
-+ Reports as CSV or PDF
-- Monthly checks at $13, weekly at $49, daily at $159
-- Follows links on your site, so hidden ad pages need extra care
-- Knows nothing about your campaigns
-overall: Overall, a better nose than most, on a slower schedule.
+best: Finding error pages that appear to work
+Dr. Link Check scans websites for faulty, risky and unsuitable links. It examines internal and external links as well as images and other files.
+Its soft error check is the main difference from simpler tools. Some websites display "Page not found" but technically report success. Dr. Link Check analyzes the page content for such cases. It also checks links against blacklists for harmful websites. The free Lite plan allows one-time scans of two sites with 1,500 links each. Scheduled monthly checks start at $13 a month, weekly ones at $49 and daily ones at $159.
+* **Soft error check:** identifies misleading success codes.
+* **Blacklist check:** finds links to known harmful sites.
+* **Filters and export:** prepare results for further work.
++ **More accurate detection:** false success messages are recognized.
++ **Security check included:** useful for websites with many external links.
++ **Free scan:** suitable for a first assessment.
+- **Expensive frequent checks:** daily scans cost more than some monitoring tools.
+- **No ad connection:** campaign links have to be compared by hand.
+overall: Choose Dr. Link Check if your website often shows custom error pages. For immediate alerts on a few pages, use a monitoring service.
 :::
 
 ::: tool sitebulb
-best: Websites with thousands of pages
-how: One big check before a season starts, together with whoever runs the website
-Sitebulb is a serious program for website audits. It goes through up to 500,000 pages on the Pro plan, shows you broken links, chains of redirects and lots more, and explains each problem in normal words. That last part is unusual for this kind of tool.
-For eight flavors of popcorn it's far too much. For a shop with 9,000 products that all run in shopping ads, it's the right size.
-You can also connect it to Claude and other AI apps now, so you could ask it about your results instead of reading charts.
-+ Explains what it finds
-+ Follows redirects through every stop
-+ 14 days free, then from $18 a month
-- An audit and not an alarm
-- The small plan stops at 10,000 pages and has no schedule
-- You'll need an afternoon to get to know it
-overall: Overall, for big shops and people who enjoy a tidy website.
+best: Technical audits of websites with thousands of pages
+Sitebulb is a website crawler for SEO specialists and agencies. It's available as desktop software and as a cloud version and explains more than 300 types of issues.
+Before a large shopping campaign, it can check thousands of product pages for errors, redirect chains and incorrect internal links. Results are ordered by priority, and an MCP connection lets you ask questions about the crawl in Claude or ChatGPT. Lite costs $18 a month and covers 10,000 pages per audit, while Pro adds scheduled audits. It produces a detailed snapshot and isn't an uptime alarm.
+* **Full website crawl:** examines pages, links and redirects.
+* **Issue explanations:** describe the cause and importance.
+* **Reports:** can be shared with developers or clients.
++ **Suitable for large ranges:** thousands of pages can be checked together.
++ **Helpful guidance:** findings are explained and not only listed.
++ **Trial available:** 14 days to scan your own site.
+- **Extensive for a few pages:** much of the function is intended for SEO.
+- **No immediate warning:** errors between audits aren't reported.
+overall: Sitebulb is a good option for large stores before a relaunch or season. Use it together with a monitor for the most important ad pages.
 :::
 
-## A setup that covers all five
+## Which setup do you need?
 
-For Kernel Panic, I'd spend nothing at first:
+- **Small store on Google and Meta:** use Google's script, UptimeRobot for the main product pages and an occasional check with Punchy Mango. This combination can be free.
+- **Agency with many accounts:** compare Opteo and Adpulse for ad links, and add Little Warden if you're also responsible for client websites.
+- **Store with a high ad budget:** add a Checkly test for the checkout.
+- **Ads to marketplaces or partner pages:** monitor visible changes with Visualping.
+- **Website relaunch:** scan the site with Dead Link Checker or Sitebulb on the same day, then check all active ads.
 
-- **UptimeRobot** on all eight flavor pages, watching for "Add to cart". That handles gone, down and sold out.
-- **Google's script** for the Google ads, including the sitelinks.
-- **One question to Punchy Mango** after every change to the website, for Meta and TikTok.
+Technical checks work better with a simple process. When a page address changes, set up a redirect to the new page and inform the person responsible for ads. For other causes of unnecessary cost, see our comparison of [tools for finding wasted ad spend](/blog/best-tools-for-finding-wasted-ad-spend).
 
-If the shop grows, **Checkly** for the checkout comes next. Agencies can start with **Opteo** or **Adpulse** and put **Little Warden** next to it. And if you're about to relaunch your website, run **Dead Link Checker** the same evening. Not the next week. The same evening.
+## FAQ
 
-There's also a trick without any software. When you rename a page, forward the old address to the new one. Then nothing breaks in the first place. Tell the person who does your website, and tell them why, with the $108.
+### How do I check whether my ad links work?
 
-Dead links are only one of the ways money slips out, and if you'd like to look for the others, here are [the best tools for finding wasted ad spend](/blog/best-tools-for-finding-wasted-ad-spend).
+Copy the final URL from the ad and open it in a private browser window on a phone and a computer. Don't click the live ad, because that can cause a charge. Check the product, price, button and form as well as the page itself.
 
-I hope this whole article gets old quickly. Ad platforms already visit your pages, so they could just as well send you a message that says "hey, this one's gone, we've stopped the ad for now". Until that's normal, somebody has to click.
+### Does Google Ads detect broken landing pages?
 
-So go and click your own ads' links today. Copy the address, though, and don't click the ad itself. You'd pay for that one, too.
+Google reviews destinations and can reject an ad for "destination not working". The review doesn't replace regular monitoring, because a page can fail later. Google's free Link Checker script lets you run your own scheduled check.
+
+### Can a landing page be broken without a 404 error?
+
+Yes. A page may load normally while showing a sold-out product, redirecting to the homepage or containing a faulty form. Use a keyword monitor for content and a browser test for functions.
+
+### How often should ad links be checked?
+
+A daily check is reasonable for active campaigns. High-traffic pages benefit from monitoring every few minutes. Always run an additional check after changes to product addresses, themes or checkout settings.
+
+### What should I do when an ad has a broken link?
+
+Pause the ad if the page can't be repaired quickly. Then restore the page, add a redirect or change the final URL, and test the complete path. On some platforms, editing the link leads to a new review.

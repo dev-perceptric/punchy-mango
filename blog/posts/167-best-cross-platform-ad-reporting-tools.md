@@ -3,240 +3,285 @@ title: 12 best cross-platform ad reporting tools in 2027
 keyword: cross platform ad reporting
 kind: Best tools
 live: 2027-02-19T19:04:00Z
-desc: 12 cross-platform ad reporting tools for people whose ad platforms disagree, from free dashboards to data warehouses, with prices and honest limits.
+desc: Compare 12 cross-platform ad reporting tools for dashboards, data cleaning and sales tracking, with prices, limits and advice for small and large teams.
 ---
-Meta says it sold 41. Google says it sold 38. TikTok would like to be thanked for 12.
+Every ad platform reports results from its own perspective. Meta, Google and TikTok can each count the same sale, use different attribution periods and show costs in different currencies or time zones.
 
-You sold 60.
+A cross-platform ad reporting tool brings this data together. Some products only place the figures next to each other. Others standardize names and currencies, connect ad costs with real revenue or track sales independently.
 
-If you advertise on more than one platform, you've had this morning. Each platform is a salesman filling in his own commission form, and nobody lies exactly. They were all in the shop when the customer walked in. They just all put their name on the same receipt.
+This guide compares 12 tools for different budgets and levels of experience. The information about functions, limits and prices comes from the companies' websites and documentation, read in December 2026.
 
-And that's only the loudest disagreement. One of them calls it a conversion and another calls it a result. One ends its day at midnight in New York, another at midnight wherever you were when you opened the account. One bills in euros because someone in 2022 clicked the wrong thing.
+## What is cross-platform ad reporting?
 
-A cross-platform reporting tool can put those numbers side by side in ten minutes. Making them mean the same thing is the actual job, and there the tools differ a lot. So I've ordered these 12 by how much of the arguing they settle: first the ones that give you a shared table, then the ones that clean things up on the way in, and then the ones that check what really sold.
+Cross-platform ad reporting combines data from several advertising channels in one report. Typical figures are spend, clicks, conversions, revenue and cost per result.
 
-I've gone by what the companies publish about their connectors, limits and prices. Shall we get everyone into one room?
+A shared table doesn't automatically make the numbers comparable. Suppose a store spends $6,000 on Meta, Google and TikTok and receives 60 orders. The platforms report 41, 38 and 12 sales, or 91 in total, because several of them claim the same orders. Based on the platforms, a sale costs about $66. The store's own data shows $100.
 
-## Four fights, and who can end them
+You can calculate this figure without special software:
 
-- **The names.** Meta has ad sets, Google has ad groups, and "video view" can mean almost anything. A tool with ready-made shared fields ends this one.
-- **The money.** Currencies, taxes, and discounts that one platform includes and another doesn't. You want a tool that converts, and says at what rate.
-- **The clock.** Time zones, and how long after an ad a sale still counts. You can often set the same rules in the ad platforms. Do that first, it's free.
-- **The receipt.** Who gets the sale if three ads were seen? No reporting tool can settle it by looking at the platforms only. You need to count the sales yourself.
+**Total ad spend ÷ all store orders = advertising cost per order**
 
-If your fight is number four, a prettier dashboard won't help. I'd love to have known that earlier.
+Orders from email, organic search and returning customers are included, so it isn't a measure of a single campaign. It does show whether your entire advertising remains affordable when you add or increase a channel.
 
-## One number that can't be argued with
+## What to look for
 
-Before you buy anything, make this one. Take everything you spent on ads, on all platforms. Divide it by all the orders in your shop, no matter where they came from.
+- **Platforms:** check whether all your ad accounts are supported and whether each one counts as a separate source.
+- **Standardized fields:** a report should combine names such as ad set and ad group and convert currencies correctly.
+- **Attribution settings:** you should know which clicks, views and time periods a conversion includes.
+- **Store or CRM data:** real orders and revenue are needed to identify double counting.
+- **History:** you need at least 13 months for a comparison with the same month last year.
+- **Work required:** some tools offer templates, while others need a data analyst.
 
-Let's use an imaginary lamp shop called Tall Order. It spent $3,000 on Meta, $2,400 on Google and $600 on TikTok, and it got 60 orders. That's $6,000 ÷ 60, so $100 of ads per order.
-
-The platforms claim 91 sales between them, which would be $66 each. Lovely number. It isn't real.
-
-Track the $100 each week. When you add a platform and the $100 goes down, it's helping. When a platform's own report looks amazing and the $100 doesn't move, you've found the guy who signs other people's receipts. Every tool below can show you this number, and it's the first thing I'd ask it for.
+First, use the same attribution period and time zone in your ad accounts where possible. This removes some differences without extra software.
 
 ## 12 best cross-platform ad reporting tools
 
 ::: names
 :::
 
-**A shared table**
+| Tool | Best for | Main limitation | Starting price |
+|---|---|---|---|
+| Porter Metrics | First shared report | 30 days of history on the free plan | Free, then $15 per account |
+| Data Studio | Custom dashboards | Other platforms need connectors | Free |
+| Metricool | Social media and ads | Limited ad detail | Free, then $25 a month |
+| Punchy Mango | Questions across ten platforms | No dashboards | Free, then $29 a month |
+| Coupler.io | Ads with sales and finance data | Account limits | Free, then $32 a month |
+| Supermetrics | Detailed marketing data | Two sources on Starter | $44 a month, billed yearly |
+| Funnel | Standardized international data | High starting price | $300 a month, billed yearly |
+| Adverity | Large marketing teams | Prices on request | Free start |
+| Improvado | Enterprise data | Complex full version | $100 a month |
+| Power BI | Companies using Microsoft | No simple ad setup | Free, then $14 per user |
+| Google Analytics | Independent website data | Incomplete user paths | Free |
+| RedTrack | Tracking sales across channels | Setup effort | $169 a month |
+
+## Tools for shared reports and dashboards
+
+These tools are suitable if you mainly want to see spend and results together.
 
 ::: tool porter
-best: Seeing three platforms in one place today
-how: Connecting Meta, Google and TikTok, and ignoring the other 40 charts
-Porter Metrics is my choice for a first shared report. The free plan connects three accounts, and that's exactly Tall Order's situation. You start from a template, so you're looking at your own numbers and not at an empty page.
-It's honest about the clock fight, too. You can see which counting window a conversion uses, and split sales after a click from sales after somebody only saw the ad. Put the click-only column next to each other for all platforms and the 91 will already shrink.
-You'd outgrow free when you ask about last winter. It keeps 30 days.
-+ Free for three accounts
-+ Click sales and view sales are separate
-+ Ready-made templates
-- Only a month of history without paying
-- Each account adds $15 a month after that
-- Doesn't check the claims against your shop by itself
-overall: Overall, the easiest start for a small shop. An agency with 60 accounts should do the multiplication first.
+best: Creating a first report for up to three ad accounts
+Porter Metrics is a marketing reporting tool for small businesses, freelancers and agencies. It connects more than 40 platforms with Data Studio, Google Sheets and AI assistants.
+You can start with a template that already contains the most important fields for Meta, Google and TikTok. Porter also separates conversions after a click from conversions after a view. This helps you understand why platform totals differ. Add your store orders to calculate the total cost per order. The free plan includes three connected accounts and 30 days of history. Paid accounts cost $15 a month each, or $12.50 billed yearly, and have unlimited history.
+* **Report templates:** provide layouts for several ad platforms.
+* **Attribution fields:** separate click and view conversions.
+* **AI access:** lets you ask questions about connected data.
++ **Free for three platforms:** sufficient for many small advertisers.
++ **Quick start:** you don't begin with an empty dashboard.
++ **Clear pricing:** costs are based on accounts.
+- **Short free history:** comparisons over several months aren't possible.
+- **Expensive with many accounts:** agencies should calculate the total in advance.
+overall: Porter Metrics is the best starting point for small businesses with up to three ad accounts. For very large account lists, compare it with Funnel or Supermetrics.
 :::
 
 ::: tool datastudio
-best: A free dashboard that you can shape any way you like
-how: One page, five numbers, and a rule that nobody adds a sixth
-Google's Looker Studio has gone back to being called Data Studio. It's free for the people who build reports and the people who read them, and you can share or embed one like any other Google file.
-Google Ads, Analytics and Sheets connect directly. For Meta or TikTok you need a connector from another company (several are on this page), and that's where free usually ends. Gemini can help with the calculated fields, which is good, because that's the part where I've seen grown adults give up.
-It'll show two columns with different meanings next to each other without blinking. It's a drawing tool. The thinking is on you.
-+ Free, also for viewers
-+ More than 1,400 sources through its connectors
-+ You can blend data from different places
-- Non-Google ad platforms need a connector
-- Blending takes some practice
-- Won't warn you that two numbers don't match
-overall: Overall, still the best free canvas. Wrong if you hoped it would come with the paint.
+best: Building a free dashboard with your own layout
+Data Studio, formerly known as Looker Studio, is Google's free reporting tool. It creates interactive dashboards that you can share, embed or send to other people.
+Google Ads, Analytics and Sheets can be connected directly. For Meta, TikTok or LinkedIn, you need a partner connector or a spreadsheet as the data source. You can combine several sources in one chart, but you have to define matching fields yourself. The tool won't warn you if a view-based conversion from one platform is compared with a click-based one from another. Begin with spend, orders, revenue and total cost per order on one page.
+* **Dashboard editor:** arranges charts, tables and filters freely.
+* **Data blending:** combines fields from several sources.
+* **Sharing:** gives clients and colleagues access through a link.
++ **Free for creators and readers:** no cost per dashboard.
++ **Very flexible:** the report can match your process.
++ **Many partner connectors:** more than 1,400 data sources are supported.
+- **Extra cost for ad data:** connectors for other platforms often require a subscription.
+- **Manual definitions:** you need to standardize fields and formulas.
+overall: Data Studio is ideal if you want full control over the presentation. Combine it with Porter Metrics, Supermetrics or Coupler.io for the data.
 :::
 
 ::: tool metricool
-best: Paid and unpaid posts in one view
-how: Checking whether the ad did anything the normal post didn't
-Metricool starts from social media. It plans your posts, shows how they did, and reads your Meta, Google and TikTok ads next to that. If the same person does the posting and the advertising, this is the report that matches their day.
-And there's one cross-platform question it answers that the big tools ignore: does the paid video beat the one you posted for free?
-It won't settle any receipts. The ads part is a summary.
-+ Free for one brand
-+ From $25 a month for five brands
-+ Pleasant to look at
-- Not much depth on ads
-- 30 days of numbers on the free plan
-overall: Overall, great for a social media person with some ad money. Too light if ads are the main thing.
+best: Comparing paid campaigns with organic social media
+Metricool is a social media management platform for businesses, creators and agencies. It combines content planning, analytics and reports with data from Meta, Google and TikTok Ads.
+The main advantage is the connection between posts and ads. You can see which organic content performs well and compare it with paid results before you increase a budget. Reports can be generated automatically and sent to clients. The ad data is less detailed than in specialized tools and isn't designed to remove duplicate conversions. Starter costs $25 a month for up to five brands, while the free plan covers one.
+* **Combined overview:** displays social media and ad results.
+* **Automatic reports:** summarize performance for clients or managers.
+* **Content calendar:** plans posts in the same application.
++ **Suitable for social media teams:** publishing and reporting are combined.
++ **Affordable:** five brands are included in the first paid plan.
++ **Free plan:** useful for one company with basic requirements.
+- **Limited ad analysis:** campaign questions often need another tool.
+- **30 days of free data:** longer comparisons require a subscription.
+overall: Metricool is a good choice if social media is your main work and ads are an addition. Performance marketers will need more detail.
 :::
 
+## Tools for questions and flexible analysis
+
 ::: tool mango
-best: Asking all your platforms one question
-how: "Which platform had ads rejected or links broken this week?"
-Punchy Mango works from the other side. It brings ten ad platforms into ChatGPT, Claude or Cursor (now Grok Build), and you ask in one sentence what you'd otherwise look up in three tabs.
-For comparing, that's nice. For finding faults across platforms, it's better. If TikTok's tracking stopped working on Wednesday, then TikTok's "bad week" isn't one, and no shared table will mention that. It looks for that kind of thing, and for rejected ads and spend without sales, and it can fix some of it after you've agreed.
-It doesn't merge sales, though. It reads what each platform claims, so the 91 stays 91 until you put your real order count next to it.
-+ Explains odd numbers, not only shows them
-+ Meta, Google, TikTok, LinkedIn, Amazon and five more
-+ $29 a month covers three ad accounts
-- Doesn't remove double-counted sales
-- No dashboard to share with others
-- 90 days back at most
-overall: Overall, for someone who runs the ads and wants to ask around. For a monthly board report, take another one.
+best: Finding differences and technical problems across ad platforms
+Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) access to ten ad platforms. It's an agent for managing ads, so reporting is only one of its functions.
+You can compare spend, results and cost per result for all connected accounts in one request. It also checks whether a weak result is connected to rejected ads, broken links or missing tracking. If a change is necessary, you can approve it in the same chat. The tool uses the conversions reported by each platform and doesn't combine duplicate sales. Give it your actual order number if you want to calculate the total advertising cost per order.
+* **Platform comparison:** covers accounts on up to ten networks.
+* **Account check:** adds possible causes to unusual figures.
+* **Campaign changes:** pauses ads or adjusts budgets after approval.
++ **No dashboard setup:** results are available after a question.
++ **Broad platform support:** includes Pinterest, Reddit, Snapchat and Apple Ads.
++ **Three accounts for $29:** the Plus plan allows unlimited tasks.
+- **No duplicate removal:** platform totals can still be too high.
+- **90-day history:** annual comparisons aren't possible.
+- **No shared dashboard:** unsuitable for regular presentations.
+overall: Punchy Mango is suitable for owners who want quick answers and direct changes. For a permanent report, choose Porter Metrics or Data Studio.
 :::
 
 ::: tool coupler
-best: Getting ad costs next to invoices
-how: Ads in one tab, accounting in the next, and one formula
-Coupler.io moves data from 400+ apps to a spreadsheet, a dashboard, a warehouse or an AI chat. What makes it interesting for this problem is that the list includes accounting and CRM tools.
-So Tall Order could take spend from the platforms and orders from the shop, and work out the $100 without touching either. The person doing your books will understand that sheet, and you can't say that about most ad reports.
-The free plan is a taste (one account, refreshed by hand). $32 a month gets three accounts, and four platforms means the $132 plan. Ouch.
-+ Goes far beyond ads
-+ Many places to send the data
-+ Everyone on the team can use it from $132
-- A steep second step
-- Hourly refresh only on Pro
-- You put the logic together yourself
-overall: Overall, right for people who live in sheets and need finance to agree. Wrong if you want charts by tonight.
+best: Combining ad costs with store, CRM and accounting data
+Coupler.io is a data integration platform with more than 400 connectors. It sends information to spreadsheets, dashboards, databases and AI assistants.
+You can combine spend from several ad accounts with orders from a store or closed deals from a CRM. This allows you to calculate cost per real order without using platform conversions. Templates help with common reports, while filters, formulas and SQL are available for custom analysis. Starter costs $32 a month for three accounts and one user. With four or more accounts, you need Active at $132, which includes 15 accounts and unlimited users.
+* **Data blending:** joins advertising, sales and finance sources.
+* **Scheduled updates:** refresh reports without manual exports.
+* **AI analysis:** answers questions and suggests campaign changes.
++ **Real revenue in the report:** important for assessing profit.
++ **Flexible destinations:** works with familiar spreadsheet and dashboard tools.
++ **Templates available:** reduce the initial work.
+- **Large price step:** a fourth account increases the cost considerably.
+- **Limited free plan:** one account must be refreshed manually.
+overall: Coupler.io is a strong choice for small teams that work with spreadsheets and want to include sales data. If you only need ad platforms, Porter Metrics is easier.
 :::
 
-**Cleaning up on the way in**
+## Tools that prepare and standardize large amounts of data
 
 ::: tool supermetrics
-best: A report that'll still work in three years
-how: Paying for the sources I need, and not one more
-Supermetrics has been carrying marketing numbers from A to B for ages. Sheets, Data Studio, Excel, a warehouse, and now Claude and ChatGPT too. Its strength is depth. If a platform offers a field, there's a good chance you can get it.
-It can also match ads with closed deals in a CRM, which is one honest way to end the receipt fight if you sell to businesses.
-The counting unit is the data source, and cross-platform people use many. Two on Starter is Meta and Google. TikTok makes three, and three makes $177.
-+ Very detailed fields per platform
-+ Sends data almost anywhere
-+ Runs on a schedule, quietly
-- Starter covers just two platforms
-- One user on Starter, two on Growth
-overall: Overall, the safe pick for a serious in-house marketer. A hobby shop will feel the price.
+best: Detailed and reliable data for experienced marketers
+Supermetrics transfers marketing data to Google Sheets, Excel, Data Studio, databases and AI assistants. It's widely used by agencies and in-house marketing teams.
+The connectors provide many fields and breakdowns, which is useful for detailed reports by campaign, country or creative. You can also relate advertising to CRM results. Supermetrics Studio creates live dashboards from a description. The price depends on the number of data sources: Starter includes two for $44 a month, billed yearly, while Growth includes seven for $177. A report with Meta, Google and TikTok therefore already exceeds Starter.
+* **Detailed connectors:** retrieve many metrics and dimensions.
+* **Several destinations:** supply reports, sheets and databases.
+* **Dashboard creation:** develops a live report from your request.
++ **Good for complex reports:** more fields than many simple tools.
++ **Existing processes remain:** works with common reporting software.
++ **Scheduled refresh:** keeps regular reports current.
+- **Only two sources on Starter:** the third platform requires Growth.
+- **Few users included:** one on Starter and two on Growth.
+overall: Supermetrics suits marketers who need detailed data and already use sheets or dashboards. Small businesses should compare the cost of Growth with Porter Metrics.
 :::
 
 ::: tool funnel
-best: Companies with several currencies and several opinions
-how: Agreeing on the shared names first, in a meeting with snacks
-Funnel does the boring middle part really well. It collects from your platforms, gives fields shared names, and converts the currencies, so "cost" is one column and means one thing. Then you can look at it there or pass it on to your own dashboards.
-This is the tool for fights one and two. A team in four countries can stop asking whether that's in kroner.
-It starts at $300 a month, paid for a year. I think that's reasonable for what it takes off your hands, and ridiculous for a lamp shop.
-+ Shared names and currencies are its main thing
-+ Unlimited users from the first plan
-+ You can ask your data questions from an AI app
-- Yearly contract
-- 100+ connectors on Starter, the full 600+ need Business
-- No changes to campaigns
-overall: Overall, for marketing teams in more than one country. Below $30,000 a month in ads, I'd wait.
+best: Standardizing names, metrics and currencies across countries
+Funnel is a marketing data platform for companies with many channels and markets. It collects data, prepares it according to shared rules and makes it available for reports, databases and AI tools.
+If each country uses a different currency or campaign structure, Funnel can create common fields before the data reaches the report. "Cost" then has the same meaning for every channel. Teams can also track budgets and display creatives. The rules require some planning, but they can be reused in all reports. Starter costs $300 a month, billed yearly, with more than 100 connectors and unlimited users.
+* **Field mapping:** assigns platform metrics to common definitions.
+* **Currency conversion:** makes international costs comparable.
+* **Central exports:** send prepared data to several destinations.
++ **Consistent basis:** marketing and finance can use the same figures.
++ **Unlimited users:** included from the first plan.
++ **No code required:** marketers can configure many rules themselves.
+- **High starting cost:** not intended for small accounts.
+- **Some connectors need Business:** the plan costs at least $600 a month.
+overall: Funnel is the best option for international teams with inconsistent data. A local business with three platforms doesn't need this level of preparation.
 :::
 
 ::: tool adverity
-best: Big teams that want data help inside Slack or Teams
-how: Trying the free Discovery on one messy question
-Adverity used to be mainly pipes for large advertisers. Now it leads with Atlas, a set of agents you talk to in Slack, Teams, ChatGPT, Claude and other places. They answer questions about your marketing data and can suggest changes that a person approves.
-There's a free way in with your own data, and I'd take it, because that's rare for a company of this kind. After that you're talking to sales. The Standard plan has up to 10 workspaces, plus an audit trail so you can see who approved what.
-Nobody with two platforms and one inbox needs this.
-+ A free start on your own data
-+ Works in the chat tools offices already use
-+ Approvals and a record of them
-- No public prices after the free part
-- Yearly plans
-- Up to 25 agents and users on Standard
-overall: Overall, for companies with a data person and a budget meeting. Not for you if you're both.
+best: Large organizations that want AI agents to monitor their data
+Adverity is a marketing data platform for brands and agencies. Its Atlas product combines data preparation with agents that find problems and answer questions.
+It includes paid media, retail media, CRM, analytics and offline advertising. Results are compared with the company's own definitions, so departments don't have to use the total from each platform. Agents can report broken tracking or suggest a budget change in Slack, Teams, Claude or ChatGPT, and employees approve the action. The free Discovery version lets you test it with your data. Prices for the full product are available on request.
+* **Shared definitions:** align marketing metrics with business data.
+* **Monitoring agents:** look for errors and unusual developments.
+* **Approval records:** show who accepted a change.
++ **Online and offline channels:** suitable for complete media reports.
++ **Use in existing chats:** answers reach teams where they work.
++ **Free first analysis:** your own data can be tested before a contract.
+- **No public full price:** you need an individual offer.
+- **Extensive setup:** responsibilities and definitions must be clear.
+overall: Adverity suits large companies with several data sources and formal approvals. Small and medium-sized teams can usually start with Funnel or Supermetrics.
 :::
 
 ::: tool improvado
-best: Enterprises that want an answer with a source attached
-how: Starting with the $100 version to see if anyone asks it anything
-Improvado connects 1,400+ sources, stores the data in a proper warehouse, and checks things on the way, like campaign names that ignore the rules or a number that suddenly looks weird. Its AI agent answers in plain words and shows where the answer came from.
-Naming sounds petty until you've got nine people on five platforms, and one of them writes "Spring_US" and another "us-spr". Then half your spring disappears from the report.
-There's a nice small door here: an MCP-only plan for $100 a month, for asking from your own AI app. The full thing starts at $20,000 a year.
-+ Enforces names before they ruin a report
-+ Answers come with their source
-+ A cheap way to test the idea
-- From $100 a month straight to $20,000 a year
-- Needs someone to own it
-overall: Overall, serious equipment for large teams. A small team would spend a year on the setup and the money.
+best: Enterprise reporting with central rules for campaign data
+Improvado is a marketing analytics platform for large companies and agencies. It connects advertising, CRM and revenue sources and stores the prepared information in a central database.
+Its governance functions check whether campaigns follow naming rules and whether values are plausible. That's important when names such as "Spring_US" and "us-spr" have to appear in the same group. The AI agent answers questions and refers to the underlying data. An MCP-only plan for $100 a month connects an existing AI assistant, while managed plans begin at $20,000 a year.
+* **Naming checks:** find campaigns that don't follow company rules.
+* **Data modeling:** joins ad, CRM and revenue information.
+* **AI agent:** answers questions with references to the source.
++ **Suitable for large data volumes:** designed for many teams and brands.
++ **Early error detection:** incorrect names are found before reporting.
++ **Smaller entry plan:** the MCP version can be tested separately.
+- **Expensive managed plans:** they require a corresponding ad budget.
+- **Implementation takes time:** data owners and rules have to be defined.
+overall: Improvado is suitable for enterprises with hundreds of campaigns and a data team. The $100 plan is interesting for technical teams that only need AI access.
 :::
 
 ::: tool powerbi
-best: Companies that already run on Microsoft
-how: Asking IT whether we already pay for it (often, yes)
-Power BI is Microsoft's reporting tool for everything, from ads to warehouses to how many chairs were sold in Leeds. The desktop app is free to build with. To share what you've built, you and your readers usually need Pro, at $14 per person a month.
-Its advantage is boring and huge. If the finance team already works in Power BI, ad spend can live in the same place as revenue, and the receipt fight gets decided by the people who hold the receipts.
-Ad platforms don't simply plug in with a click, so you'll probably pair it with one of the tools above. And someone has to learn it. It's a career for some people.
-+ Ads next to the real business numbers
-+ Cheap per person
-+ Included in Microsoft 365 E5
-- You need a connector or a data person for ad platforms
-- 8 refreshes a day on Pro
-- The free account can't share reports
-overall: Overall, perfect with an analyst in the building. Without one, it'll be opened twice.
+best: Connecting ad spend with company reports in Microsoft
+Power BI is Microsoft's business intelligence platform. Companies use it to analyze sales, finance, operations and marketing in shared dashboards.
+If your finance team already works with Power BI, you can compare ad spend with the same revenue and margin data used for company reports. This avoids a separate marketing calculation. Most ad platforms need a connector such as Supermetrics or Funnel, or a custom data connection. An analyst also has to define the relationship between campaigns, orders and products. The Pro plan costs $14 per user a month, billed yearly.
+* **Data models:** connect information from many business systems.
+* **Interactive dashboards:** filter results by period, channel or region.
+* **Copilot:** helps with reports and questions on supported plans.
++ **Strong business analysis:** revenue and margins can be included.
++ **Low price per person:** useful for a larger group of readers.
++ **Suitable for Microsoft users:** connects with Excel, Teams and SharePoint.
+- **Ad connectors cost extra:** direct setup isn't available for every platform.
+- **Requires knowledge:** data modeling takes time to learn.
+overall: Power BI is a good choice for companies with an analyst and existing Microsoft reports. Without that support, Data Studio is easier to begin with.
 :::
 
-**Counting the sales yourself**
+## Tools that count website visits and sales themselves
+
+These products don't rely entirely on conversions from ad platforms. Their results are still based on rules and can't identify every customer path.
 
 ::: tool googleanalytics
-best: A free second opinion on who sold what
-how: Tagging every ad link the same way, and then waiting a month
-Google Analytics sits on your website, so it sees every visitor and not only the ones a platform likes to talk about. It gives each sale to a source once. Meta's 41 will look smaller here, and that's the point.
-If you link Google Ads, the Advertising section also lets you compare different ways of sharing the credit. Try two and watch the winner change. It's a cure for certainty.
-It has its own blind spots. People who refuse cookies, people who saw an ad on the phone and bought on a laptop. So it's a second opinion, not a judge. (And yes, the judge works for one of the parties.)
-+ Free
-+ Counts each sale once
-+ Covers every channel, also email and search
-- Needs tidy links on all of your ads
-- Misses people who only saw an ad
-- Made by a company that sells ads
-overall: Overall, everyone with a website should have it on. Just don't expect a peace treaty.
+best: Comparing channels with free website data
+Google Analytics measures visits and actions on websites and in apps. It's suitable for nearly every business and covers advertising as well as organic search, email and referrals.
+Mark every ad link with consistent campaign parameters. Analytics can then assign a purchase to its sources and prevent each platform from claiming a full sale in the same report. If you connect Google Ads, additional campaign data is available. Attribution settings let you compare different models. Privacy settings, missing consent and changes between devices lead to gaps, so the total should also be compared with orders in your store system.
+* **Traffic reports:** show visits and sales by source and campaign.
+* **Attribution comparison:** examines different ways to assign conversions.
+* **Ask Advisor:** answers questions about results in normal language.
++ **Free for most companies:** also suitable for small websites.
++ **Consistent rules:** all channels are measured in the same system.
++ **Includes non-paid traffic:** the effect of ads can be placed in context.
+- **Needs clean campaign links:** missing parameters lead to incorrect sources.
+- **Misses many ad views:** people may see an ad and visit the website later.
+- **Costs from other platforms:** they have to be imported or added separately.
+overall: Google Analytics should be the second source for every cross-platform report. Use it together with store data and don't treat it as a complete record.
 :::
 
 ::: tool redtrack
-best: Heavy spenders who want their own count
-how: Letting it run next to the platforms for two weeks before I believe either
-RedTrack records clicks and sales on its own servers, for all of your channels, with the cost beside them. So there's one list of sales and each has one origin, by rules that you picked. It then reports the sales back to the ad platforms, which helps them look for the right people.
-Out of everything here, it goes furthest with the receipt fight. It can also act on what it finds, with rules that stop an ad.
-The setup is real work, and the price ($169 a month, or $141 for the year) only makes sense when being wrong costs you more. For Tall Order, with $6,000 a month, that's getting close.
-+ One count for all platforms
-+ Sends real sales back to them
-+ 14 days free without a card
-- Takes time to set up
-- One user on Solo
-- The way of sharing credit is still an opinion, only now it's yours
-overall: Overall, for people spending real money on three or more channels. A beginner will drown in it.
+best: Tracking sales independently across several paid channels
+RedTrack is an ad tracking and attribution platform for performance marketers, agencies and stores. It records clicks and conversions through server-side tracking and combines them with ad costs.
+One attribution model is applied to all channels, so you can compare Meta, Google and TikTok under the same conditions. RedTrack can also send verified conversions back to the ad platforms and pause weak campaigns through rules. Run it alongside your existing reports for at least two weeks and compare its orders with the store. Solo costs $169 a month, or $141 billed yearly, and includes one user.
+* **Server-side tracking:** records conversions outside platform reports.
+* **Shared attribution:** uses the same model for every channel.
+* **Conversion transfer:** supplies ad platforms with sales data.
++ **Addresses double counting:** each order is assigned according to common rules.
++ **Frequent cost updates:** return can be checked during the day.
++ **Automation:** rules can pause unprofitable campaigns.
+- **Technical setup:** tracking links and events need careful testing.
+- **High price for small budgets:** the benefit must exceed the subscription.
+overall: RedTrack is suitable for advertisers with high spend on several channels. For small budgets, Google Analytics and a simple cost calculation are sufficient.
 :::
 
-## So who goes home with whom?
+## How to choose a cross-platform ad reporting tool
 
-- **Tall Order, or anyone with three accounts:** Porter Metrics for the table, Google Analytics for the second opinion. That's $0.
-- **You run the ads yourself and want to know what's off:** Punchy Mango.
-- **Social media first, ads second:** Metricool.
-- **Finance has to believe it:** Coupler.io for a small company, Power BI for a big one.
-- **You'd like to build your own dashboard:** Data Studio, with Supermetrics feeding it.
-- **Several countries:** Funnel.
-- **Hundreds of campaigns and a data team:** Improvado or Adverity.
-- **You don't trust a single one of them anymore:** RedTrack.
+- **Up to three ad accounts:** Porter Metrics for the report and Google Analytics for comparison. Both can be used at no cost.
+- **A custom dashboard:** Data Studio with a suitable connector.
+- **Social media and ads together:** Metricool.
+- **Quick questions and direct changes:** Punchy Mango.
+- **Sales, CRM or accounting data:** Coupler.io for small teams and Power BI for companies with an analyst.
+- **Detailed data for existing reports:** Supermetrics.
+- **Several countries and currencies:** Funnel.
+- **Enterprise data and approval processes:** Adverity or Improvado.
+- **Independent sales tracking:** RedTrack.
 
-If you'd also like to change things from one place and not only read them, I've collected [AI tools for managing ads on several platforms](/blog/best-ai-tools-for-managing-ads-on-several-platforms) in a separate post.
+Before you subscribe, test the tool with a completed month. Compare the spend with each invoice and the orders with your store. Small differences can come from taxes, refunds or time zones, but larger ones need an explanation.
 
-I don't think the platforms will ever agree. They've got no reason to, since each one gets a bigger budget for a bigger number. Privacy rules make it blurrier still, so I expect more guessing on their side and more "just look at the total" on ours. I'm fine with that. The total was always the honest one.
+If you also want to edit campaigns from one place, see our comparison of [AI tools for managing ads on several platforms](/blog/best-ai-tools-for-managing-ads-on-several-platforms).
 
-Add up your spend, divide by your orders, and write the number on something yellow. Then let them argue.
+## FAQ
+
+### What is the best free cross-platform ad reporting tool?
+
+Porter Metrics is a good free choice for three accounts and 30 days of data. Data Studio is more flexible, but you often need a connector for platforms outside Google. Google Analytics should be used in addition because it measures visits and sales on your website.
+
+### Why do Meta and Google report more sales than my store?
+
+Both platforms can claim the same order if a customer saw or clicked ads on each one. They may also use different attribution periods and include estimated conversions. Compare the reported total with the orders in your store.
+
+### Can a reporting tool remove duplicate conversions?
+
+A simple reporting tool usually can't. It only displays the figures supplied by the platforms. Google Analytics and RedTrack apply common attribution rules, although they also can't track every customer completely.
+
+### Which metrics should a cross-platform ad report include?
+
+Start with spend, orders, revenue, cost per order and return on ad spend. Add the total advertising cost per store order and note the attribution period for every platform. Use clicks and click-through rate to explain changes and not as the main result.
+
+### How often should cross-platform reports be updated?
+
+A daily update is sufficient for spending checks, and a weekly review works for most decisions. Conversions can be added later, so avoid judging the most recent days too early. Use monthly reports for comparisons with invoices and company revenue.

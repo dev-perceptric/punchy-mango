@@ -3,246 +3,301 @@ title: 13 best Meta Advantage+ alternatives in 2027
 keyword: advantage plus alternatives
 kind: Alternatives
 live: 2027-02-16T23:01:00Z
-desc: Advantage+ picks the audience, placement and budget for you. Here are 13 Meta Advantage+ alternatives: take control back, add your own brakes, or go elsewhere.
+desc: Compare 13 Meta Advantage+ alternatives: manual campaigns, rules and testing tools for Meta, and automated campaigns on Google, Pinterest and LinkedIn.
 ---
-"Trust me" is a wonderful thing to hear from a friend, and a slightly worrying thing to hear from a company that sells you ads.
+Meta Advantage+ automates much of what used to be manual work in Ads Manager. You provide a budget, a goal and creatives, and Meta decides who sees the ads, where they appear and how the money is divided.
 
-That's my mixed feeling about Meta Advantage+ in one line. You bring a budget and some pictures. Meta decides who sees them, where, and how the money's divided. Often that works better than your own clever plan, which is a bit insulting. And sometimes it spends a whole week showing your ad to people who already bought from you.
+That saves time, but it also limits what you can control and explain. Some advertisers need precise audiences, want every ad to get a fair test or don't want to rely on a single platform's automation.
 
-So what's the alternative? This one's trickier than usual, because Advantage+ isn't an app that you can cancel. It's a way of running ads inside Meta. That leaves three roads: switch parts of it off, put your own tools around it, or give your money to another platform's version of the same idea.
+This guide compares 13 alternatives in three groups: manual controls inside Meta, tools that add rules or analysis, and automated campaigns on other platforms. The information comes from the help pages, documentation and pricing pages of Meta and the other companies, read in December 2026.
 
-I've got 13 options over those three roads. The facts come from Meta's help pages and from the websites of the others. No secret spending tests in my garage.
+## What is Meta Advantage+?
 
-Let's take it apart.
+Advantage+ is a group of automation features and not a separate product you can cancel. What used to be called Advantage+ shopping campaigns is now [Advantage+ sales campaigns](https://www.facebook.com/business/ads/meta-advantage-plus/sales-campaigns), and there are versions for leads and apps.
 
-## What Advantage+ means these days
+According to [Meta's help page](https://www.facebook.com/business/help/1362234537597370), a campaign has the Advantage+ status when three settings are left to Meta:
 
-The name has moved around, and that confuses people. What used to be called Advantage+ shopping campaigns is now [Advantage+ sales campaigns](https://www.facebook.com/business/ads/meta-advantage-plus/sales-campaigns). There are versions for apps and leads as well.
+- **Audience:** your targeting is treated mainly as a suggestion.
+- **Placements:** Meta chooses between Feed, Stories, Reels and other positions.
+- **Budget:** one campaign budget is distributed across the ad sets.
 
-According to [Meta's help page](https://www.facebook.com/business/help/1362234537597370), a campaign counts as Advantage+ when three things are left to Meta:
+If you change one of the three, the campaign becomes a regular one with some automated parts. Advantage+ creative is separate. It modifies images, text or music at the ad level, has its own switches and may be partly active by default.
 
-1. the audience
-2. the placements
-3. the budget, shared at the level of the campaign
+Its main strengths are the short setup, the wide reach and the ability to find buyers without detailed targeting. Meta reports a 9% lower cost per conversion on one page and a 20% lower cost per result on another. These are averages from Meta's own studies, so your results may differ.
 
-Turn one of these off, and you've got a normal campaign with some automatic parts. That's it! There's no secret second Facebook. All the old controls are still there, just one click deeper.
+### What does Advantage+ cost?
 
-The touch-ups to your pictures and texts are a separate thing, with their own switches. Some can already be on, so check them per ad.
+There's no additional fee. You pay for the ads, as with any Meta campaign. The alternatives inside Ads Manager are free as well, while third-party tools on this list start between $29 and $299 a month.
 
-## Is it any good?
+## Why advertisers look for an alternative
 
-Meta says yes, naturally. You'll see 9% better cost per conversion on one page and 20% lower cost per result on another. Those are averages from Meta's own studies. They might be true and still not be true for *you*.
+- **Limited control over the audience:** businesses with a narrow target group or regional restrictions often have to switch settings off.
+- **No cap for existing customers:** Meta's [developer documentation](https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-campaigns) says the budget cap for existing customers isn't available in new campaigns. You can still see the split in reports.
+- **Uneven tests:** the system can concentrate spend on a few ads before the others have enough data.
+- **Few explanations:** you see results but not why a certain audience or ad was preferred.
+- **One platform only:** Advantage+ can't tell you whether the money would work better elsewhere.
 
-These are the complaints I'd take seriously, because they follow from how it works:
+**When you should stay with Advantage+:** if your cost per sale is on target, your product appeals to a broad audience and you have several good creatives, there's little reason to switch. Before you leave, run an A/B test against a manual campaign. The function is free in Ads Manager.
 
-- **You can't steer much.** Whoever has a narrow audience, or a rule like "only in these regions", ends up switching things off anyway.
-- **Old customers.** The older shopping campaigns let you cap how much budget went to existing customers. Meta's [developer documentation](https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-campaigns) says that setting isn't there for new campaigns. You can still see the split in your reports.
-- **It keeps the reasons to itself.** You get results. You don't get a "because".
-- **It's Meta only.** It'll never say "try Pinterest".
+## What to compare
 
-Before you leave, though, do the sensible thing. Run it against a manual campaign in a proper A/B test. Meta suggests that itself, and it's free.
+- **Which part it replaces:** targeting, budget decisions, creative choice or the platform itself.
+- **How decisions are made:** rules you wrote are easy to explain, while automated campaigns on other platforms work much like Advantage+.
+- **Extra workload:** manual campaigns and tests need regular attention.
+- **Price model:** several tools become more expensive as your ad spend grows.
 
-## 13 Meta Advantage+ alternatives
-
-All three roads, thirteen stops:
+## 13 best Meta Advantage+ alternatives
 
 ::: names
 :::
 
-### Road one: take the wheel back
+| Alternative | What it changes | Best for | Starting price |
+|---|---|---|---|
+| Meta Ads Manager | Manual audience, placements, budget | First step for everyone | Free |
+| Meta automated rules | Stops and alerts | Protecting automated campaigns | Free |
+| Ads Uploader | Structure of creative tests | Many new ads | $59 a month |
+| Birch | Budget and pause decisions | Rules you can explain | $99 a month for rules |
+| Madgicx | Analysis and recommendations | Meta-focused stores | $45 a month |
+| Motion | Creative decisions | Teams with many ads | On request |
+| AdAmigo.ai | Daily optimization | Owners who want an agent | $99 a month per brand |
+| Confect | Catalog design | Large product ranges | $299 a month |
+| Punchy Mango | Channel comparison and ad creation | Small teams on several platforms | Free, then $29 a month |
+| Google Performance Max | Platform | Products people search for | Ad spend only |
+| Pinterest Performance+ | Platform | Home, fashion and food | Ad spend only |
+| LinkedIn Accelerate | Platform | B2B companies | Ad spend only |
+| Microsoft Performance Max | Platform | A second search market | Ad spend only |
+
+## More control inside Meta
 
 ::: tool metaads
-best: Everyone, before trying anything else
-how: Same ads, same budget, one Advantage+ campaign and one manual, and no peeking for two weeks
-The first alternative to Advantage+ sits in the same screen. Set your own audience instead of giving Meta a suggestion. Choose placements by hand. Give each ad set its own budget.
-You'd do this when you *know* something Meta doesn't. Your product's only legal in three states. Your buyers are all nurses. Your ad looks silly in a square. If you don't know something like that, the automatic version will probably win, and that's fine.
-+ Costs nothing
-+ Switch off one part and keep the others
-+ A real A/B test is built in
-- More work each week
-- Small hand-picked audiences get tired fast
-overall: Overall, the honest first step. Half of the people looking for alternatives can stop here.
+best: Setting audience, placements or budget yourself without a new tool
+Meta Ads Manager is the standard interface for ads on Facebook, Instagram, Messenger and the Audience Network. The manual settings remain available next to Advantage+, so the nearest alternative needs no new account.
+You can define a fixed audience, select placements individually and give each ad set its own budget. It isn't necessary to replace everything: you could keep automatic placements and only restrict the audience. Manual control makes sense when you know something Meta can't infer, for example that a product is legal in only three states or relevant to one profession. Without such a reason, broad automated targeting is often the better starting point.
+* **Original audience options:** set firm limits on who can see an ad.
+* **Manual placements:** exclude positions that don't suit your creative.
+* **Ad set budgets:** reserve money for each test or region.
+* **A/B testing:** compares an automated campaign with a manual one.
++ **No additional cost:** all settings are part of the ad account.
++ **Gradual change:** single automated parts can be switched off.
++ **Fair comparison:** the built-in test separates the two groups.
+- **More maintenance:** budgets and audiences need regular review.
+- **Narrow audiences wear out:** small groups see the same ads more often.
+overall: Start here before you buy anything. A manual campaign in an A/B test shows whether more control improves your results at all.
 :::
 
 ::: tool metarules
-best: Keeping Advantage+ and adding a brake
-how: One rule that emails me when a sale costs double what I want
-You can leave the driving to Meta and still tie a rope to the bumper. Automated rules live in Ads Manager. "If an ad spent $80 without a sale, turn it off." "If cost goes over $30, tell me."
-Advantage+ moves budget between ads by what it expects. A rule doesn't expect anything, it just looks at your limit. I like having one of each.
-+ Free, and done in ten minutes
-+ Can warn only, without acting
-+ Works next to Advantage+
-- Only "if this and this", no "or"
-- Set the limit too tight and you'll stop good ads early
-overall: Overall, the cheapest insurance there is for automatic campaigns.
+best: Adding limits to an Advantage+ campaign
+Automated rules are a free function in Meta Ads Manager. They check campaigns, ad sets and ads at set intervals and then send a notification or carry out an action.
+They don't replace Advantage+ but restrict it. Meta distributes budget based on expected results, while a rule only checks the limit you defined. Two useful examples are pausing an ad that has spent $80 without a purchase and sending a message when the cost per purchase exceeds $30. Begin with notifications to see how often a rule would act. An ad account can have up to 250 rules, and they also apply to ads created by colleagues.
+* **Actions:** pause ads, change budgets or adjust bids.
+* **Notifications:** report a problem without changing anything.
+* **Account-wide scope:** covers work by the whole team.
++ **Quick to set up:** no connection or subscription is needed.
++ **Combines with automation:** Advantage+ can continue within your limits.
++ **Predictable:** the same condition always leads to the same action.
+- **Simple conditions:** all conditions have to be true, so "or" requires another rule.
+- **Strict limits can backfire:** ads may be stopped before they have enough data.
+overall: Automated rules are the best free addition if you're generally satisfied with Advantage+ but want a safeguard. For complex logic, use Birch.
 :::
 
 ::: tool adsuploader
-best: Testing many ads in your own structure
-how: Ten ads, ten labels, my own ad sets
-One reason that people dislike Advantage+: it falls in love with two ads and ignores the other 18. If you want each ad to get its fair chance, you need separate ad sets, and making those by hand is awful. Ads Uploader does it in bulk from a folder, copying the settings of an ad that you already have.
-It's $59 a month for as many accounts as you like, and doesn't care which of Meta's settings you believe in.
-+ Makes manual testing bearable
-+ Puts each size in the right spot
-+ Also runs from ChatGPT or Claude
-- Uploads, and leaves the thinking to you
-- Check its permissions, because it can launch from the start
-overall: Overall, for people whose problem with Advantage+ is that it won't listen to their test plan.
+best: Testing many creatives in ad sets you control
+Ads Uploader launches Meta ads in batches. It imports files from a computer, Google Drive or Dropbox and copies the settings of an existing ad to all new ones.
+It addresses the problem of uneven tests. If Advantage+ gives most of the budget to two of 20 ads, you can place ads in separate ad sets with their own budgets. That structure takes a lot of time by hand, and the tool creates it in one batch. It also assigns square, portrait and vertical files to the matching placements. The strategy remains your responsibility, since Ads Uploader doesn't decide which ads to test or stop.
+* **Copied settings:** new ads use a proven configuration.
+* **Format matching:** sorts 1:1, 4:5 and 9:16 files.
+* **Agent access:** starts launches from ChatGPT or Claude.
++ **Practical manual testing:** a large batch no longer takes hours.
++ **Flat price:** unlimited ad accounts for one user.
++ **Works with any structure:** you decide on campaigns and ad sets.
+- **No analysis:** results have to be evaluated elsewhere.
+- **Publishing allowed at first:** review the agent permissions before use.
+overall: Ads Uploader suits teams that want a controlled test plan and produce many creatives. It offers little to advertisers with a few new ads a month.
 :::
 
-### Road two: your own brain around Meta
+## Tools for rules, analysis and creative
 
 ::: tool birch
-best: Rules that go way past Meta's own
-how: Raise by 15% when it's profitable for three days, and pull back when it isn't
-Birch checks every 15 minutes. Its rules can compare periods, combine conditions, and do more than 20 things. That gives you an automatic system like Advantage+, except you wrote it, so you can read why something happened.
-It covers Google, TikTok and Snapchat too. Automated rules come with the $99 plan.
-+ Automatic, and explainable
-+ Slack message when something moves
-+ Can work on Advantage+ campaigns as a guard
-- Your rules are only as good as you are
-- Costs grow with ad spend
-overall: Overall, the best choice for people who like automation and hate mystery.
+best: Automation based on rules you can read
+Birch was called Revealbot until its rename and covers Meta, Google, TikTok and Snapchat. Performance teams use it to scale budgets, stop weak ads and launch tests.
+Like Advantage+, it changes budgets without a daily decision by a person. The difference is that you write the logic. A rule can raise a budget by 15% after three profitable days and lower it when the return falls. Birch checks conditions every 15 minutes, compares periods and logs each action, so every change can be explained. It can also monitor Advantage+ campaigns. Automated rules require the Pro plan, which costs $99 a month for up to $10,000 in ad spend.
+* **Nested conditions:** combine several criteria with AND and OR.
+* **More than 20 actions:** include budget changes, duplication and pausing.
+* **Birch AI:** drafts a rule from a written description.
++ **Traceable decisions:** the history shows which rule acted.
++ **Not tied to Meta:** rules also work on Google, TikTok and Snapchat.
++ **Trial available:** 14 days to test your rules.
+- **Results depend on your rules:** poor limits lead to poor decisions.
+- **Rising cost:** the price follows your ad spend.
+overall: Birch is the strongest alternative for advertisers who want automation but not unexplained decisions. Beginners should first use Meta's free rules.
 :::
 
 ::: tool madgicx
-best: Someone who'd like a reason with their advice
-how: Reading which audience and which picture it blames
-Madgicx sits on top of your Meta account and explains what's going on: which creative, which people, where the money leaks. There are automations you can switch on, and it makes new ad pictures.
-Meta gives you a result. Madgicx tries to give you a result with a story. It's from $45 a month if you spend little, and more later.
-+ Creative insights Meta doesn't show like this
-+ You decide what's automatic
-+ Makes ads, too
-- Another screen on top of the first
-- Prices follow your spend
-overall: Overall, good for shops that live on Meta and want to understand it better.
+best: Understanding what drives results in a Meta account
+Madgicx is an AI platform for managing Meta ads. It combines optimization, creative production and reporting and is used mainly by online stores and agencies.
+It analyzes an account and explains which creatives, audiences or budgets cause a problem. Suggested changes include a reason, and you approve them. That offers more context than Advantage+, which only shows the outcome. You can also adapt ideas from the Meta Ad Library into new images. Data from Google, TikTok, Shopify and Klaviyo can appear in the dashboard, but campaign management is limited to Meta. The price starts at $45 a month for less than $1,000 in monthly ad spend.
+* **Account analysis:** finds wasted spend and opportunities to scale.
+* **Ad creation:** develops new versions from existing concepts.
+* **Bulk launcher:** combines proven images and headlines.
++ **Reasons included:** recommendations explain the expected benefit.
++ **Analysis and creative together:** findings can lead directly to a new ad.
++ **Low entry price:** suitable for small stores.
+- **Only manages Meta:** other channels are for reporting.
+- **Price increases with spend:** check the tier you expect to reach.
+overall: Madgicx fits stores that rely on Meta and want clearer recommendations. If you need independent advice on several channels, choose another tool.
 :::
 
 ::: tool motion
-best: Finding out *why* Advantage+ loves that one ad
-how: Sorting last month's ads by their first three seconds
-Now that Meta picks the audience, your ads do the targeting. An ad with a tired parent finds tired parents. So knowing what works in an ad is worth more than ever, and Motion shows just that. Pictures next to numbers, grouped by hook, format or person.
-It covers TikTok, YouTube and LinkedIn as well. It doesn't show a price.
-+ Turns results into ideas
-+ Easy for designers to read
-+ Works with any campaign type
-- Not for changing campaigns
-- You have to ask what it costs
-overall: Overall, keep Advantage+ and get this if you make a lot of ads.
+best: Learning which creative elements perform well
+Motion analyzes the creatives behind Meta, TikTok, YouTube and LinkedIn campaigns. It displays creatives next to their results and is used by growth and design teams.
+When Meta selects the audience, the ad itself becomes the most important lever. Motion groups ads by hook, format, message or person and shows which patterns gain or lose performance. Its AI labels creatives automatically and recommends what to produce next. You can therefore continue to use Advantage+ and improve the material it works with. Motion doesn't change campaigns, and prices for its Professional and Enterprise plans are available on request.
+* **Visual reports:** show images and videos with their metrics.
+* **AI tags:** classify hooks, formats and creative angles.
+* **Video analysis:** shows at which second viewers leave.
++ **Specific input for new ads:** findings can be used in a brief.
++ **Easy to share:** designers see results without opening Ads Manager.
++ **Independent of campaign type:** works with manual and automated setups.
+- **No control over delivery:** audience and budget issues remain.
+- **No public prices:** small teams can't estimate the cost in advance.
+overall: Motion is valuable for brands that produce many ads and want to know why some succeed. With only a few creatives, Ads Manager reports are sufficient.
 :::
 
 ::: tool adamigo
-best: An agent that isn't from Meta
-how: Comparing its suggestions with Meta's, and enjoying the arguments
-AdAmigo does the thinking part too, but works for you. It proposes changes to your Meta and Google campaigns, makes ads, and waits for your approval unless you turn on the automatic mode.
-A second robot with a different boss. That's useful, because Meta's tips do have a certain fondness for larger budgets.
-+ Says what it wants to do, first
-+ Handles Google as well
-+ Learns your taste
-- $99 for each brand
-- Built for accounts under $2,000 a month on that plan
-overall: Overall, for owners who want automation with a conversation in it.
+best: An AI agent for daily work on Meta and Google
+AdAmigo.ai offers an AI agent that handles ad creation, launches and optimization on Meta and Google. It's aimed at business owners and agencies that want to delegate routine work.
+Its Autopilot audits the accounts daily and proposes changes with a reason and the expected effect. You can approve each one or allow automatic changes within your goals and limits. In contrast to Advantage+, you see the proposal before it's applied, and the agent takes your previous decisions into account. The Entry plan costs $99 a month per brand, gives two suggestions a day and is intended for less than $2,000 in monthly ad spend. Unlimited costs $349.
+* **Daily proposals:** explain what should change and why.
+* **Creative production:** designs image and video ads based on earlier ads.
+* **Custom agents:** create reports, alerts or launches for recurring tasks.
++ **Two levels of automation:** approve changes or let the agent act.
++ **Includes Google:** budget decisions can cover both platforms.
++ **Remembers decisions:** suggestions adapt to your account.
+- **Price per brand:** several stores multiply the cost.
+- **Limited Entry plan:** a growing account needs the $349 plan.
+overall: AdAmigo.ai is a good option for owners who want automated work with visible reasons. If you prefer fixed rules, Birch is easier to predict.
 :::
 
 ::: tool confect
-best: Shops with thousands of products
-how: A new frame on the whole catalog, against the plain white one
-With a catalog, Advantage+ picks which product to show to whom. The picture is usually the one from your store, on white, like everybody else's. Confect puts your design on all of them, with prices, badges and so on.
-You're not leaving Advantage+ here. You're giving it something better to work with. It starts at $299 a month for one market and 3,000 products.
-+ Thousands of ads look like your brand
-+ Goes to TikTok, Pinterest and Snapchat as well
-+ A 30-day trial
-- Pointless with 12 products
-- Needs a tidy product feed
-overall: Overall, more of an upgrade than an alternative, for real webshops.
+best: Improving catalog ads for large online stores
+Confect designs product images for catalog ads on Meta and other channels. It adds brand elements, prices and campaign messages to products from a feed.
+It complements Advantage+ catalog ads more than it replaces them. Meta still selects the product and audience, but shoppers see a branded design in place of a standard photo on a white background. Designs can be scheduled for a sale and adapted by product group. The Local plan costs $299 a month and covers one market and up to 3,000 products. Video designs start with Pro at $499.
+* **Design templates:** apply one layout to the whole range.
+* **Scheduling:** starts and ends seasonal designs automatically.
+* **Several channels:** uses catalog designs beyond Meta.
++ **Scales with the range:** thousands of products are updated together.
++ **Better starting material:** the automation has more distinctive ads to show.
++ **Long trial:** 30 days to compare designs.
+- **Unsuitable for few products:** the price is high for a small range.
+- **Clean feed required:** incorrect product data appears in the ads.
+overall: Confect is worthwhile for established stores that want to keep Advantage+ and improve their catalog ads. It doesn't give you more control over targeting.
 :::
 
 ::: tool mango
-best: Simple campaigns, made on request
-how: "How did my Meta ads do this month next to TikTok? Then make two new pictures for the winner"
-Punchy Mango is for the ones who find Ads Manager itself the problem. In ChatGPT, Claude or Cursor (now Grok Build), you ask how things are going, get rejected ads and waste pointed out, and have it make new ads and campaigns. Nothing starts without your yes.
-It keeps things simple: a new campaign has one ad set and one ad, and you add more. No A/B tests, no catalog ads, no audiences from customer lists. If you want deep manual control over Meta, that isn't it.
-What it brings is the view from outside. It sees ten platforms, so it can tell you if that money would've done better elsewhere. $29 a month, or free for one account.
-+ Compares Meta with nine others
-+ Paused by default, with a daily limit
-+ Pictures and video included
-- Few of Meta's advanced settings
-- Can't do a proper test against Advantage+
-overall: Overall, good for the big picture and the boring parts, not for fine-tuning.
+best: Comparing Meta with other channels and creating ads in a chat
+Punchy Mango brings campaign management into ChatGPT, Claude or Cursor (now Grok Build). It covers Meta and nine other platforms and generates images, videos and voiceovers.
+It's an alternative for people who find Ads Manager time-consuming. You can ask how Meta performed compared with TikTok or Google, identify rejected ads and wasted spend, and create a new campaign. Each change needs approval, and campaigns start paused with one ad set and one ad. For advertisers who want detailed manual control, it's less suitable, because catalogs, customer lists and A/B tests aren't available. You'd therefore set up a formal test against Advantage+ in Ads Manager.
+* **Channel comparison:** shows spend, results and cost per result by platform.
+* **Creative generation:** makes new versions of a successful ad.
+* **Account check:** looks for rejected ads, broken links and tracking faults.
++ **View beyond Meta:** helps you decide where to move budget.
++ **Safe setup:** approval, paused campaigns and a daily limit per account.
++ **Free plan:** covers one ad account and 15 tasks a month.
+- **Few advanced Meta settings:** it doesn't replace Ads Manager for specialists.
+- **No built-in experiments:** differences between campaigns aren't tested statistically.
+overall: Punchy Mango suits small teams that want simpler campaign work on several platforms. For more precise targeting on Meta, use manual campaigns.
 :::
 
-### Road three: the same idea, somewhere else
+## Automated campaigns on other platforms
+
+These options replace the platform and not the principle. They're useful if you want to reduce your dependence on Meta.
 
 ::: tool googleads
-best: Shops people already search for
-how: Performance Max next to Advantage+, half the budget each, sales counted by my own shop
-Performance Max is Google's cousin of Advantage+. You hand over texts, pictures and a goal, and it goes to Search, YouTube, Gmail, Maps and the rest.
-It has the same weakness, by the way: a sealed box from the company that sells the ads. But it reaches people while they're looking for something. And two sealed boxes that compete for your budget behave better than one.
-+ Catches people who are ready to buy
-+ You can exclude brands and places
-+ No fee on top
-- Also hard to look inside
-- Both platforms will claim the same sale, so count your own
-overall: Overall, the first place I'd try with 30% of a Meta budget.
+best: Products and services that people actively search for
+Google Performance Max is an automated campaign type in Google Ads. It uses your text, images, videos and conversion goal to show ads on Search, YouTube, Display, Discover, Gmail and Maps.
+Like Advantage+, it leaves targeting and distribution to the platform. The difference is the situation in which people see the ad: many are already looking for a product. You can add brand exclusions, negative keywords and location settings. As an example, a store that spends $3,000 a month on Meta could move $900 to Performance Max for six weeks. Compare total store sales, because both platforms may claim the same purchase.
+* **Several Google channels:** one campaign covers search and visual placements.
+* **Search themes:** give the automation a direction.
+* **Exclusions:** block brands, search terms and locations.
++ **Reaches active buyers:** particularly useful for known product categories.
++ **No software fee:** the budget goes to ads.
++ **Independent second channel:** sales no longer depend on Meta alone.
+- **Limited transparency:** detailed control is also restricted here.
+- **Overlapping attribution:** platform reports can't simply be added together.
+overall: Performance Max is the most logical second channel for stores with search demand. It isn't the answer if your main objection is automation itself.
 :::
 
 ::: tool pinterestads
-best: Things that look good in a home, a kitchen or a wardrobe
-how: Performance+ with my best ten pictures and a bit of patience
-Pinterest's version is called Performance+. It takes over bidding and most of the targeting, and can make backgrounds for your product photos.
-The mood's different here. People are planning a bathroom, not avoiding one. They save your ad and come back weeks later, so don't judge it by Friday. One catch: a Performance+ sales campaign uses your whole catalog.
-+ People who are in the mood to choose
-+ Few settings to fill in
-+ You can still add keywords
-- Slow by nature
-- Not for every product. Try plumbing
-overall: Overall, lovely if you sell something pretty.
+best: Visual products that people plan and save
+Pinterest Performance+ is the automated campaign type in Pinterest Ads Manager. It handles bidding and most of the targeting for consideration, lead and sales campaigns.
+Pinterest users often collect ideas weeks before they buy, for example for a room, an outfit or an event. Judge results over a longer period than on Meta. You can add signals such as interests and keywords, and AI can create backgrounds for catalog photos. Pinterest recommends at least 50 conversions a week for sales campaigns. With fewer, start with consideration. A sales campaign uses the whole catalog, so remove unsuitable products from the feed.
+* **Automated bidding and targeting:** reduces the number of settings.
+* **Performance+ creative:** adapts product photos for Pins.
+* **Shopping ads:** use a connected catalog.
++ **Buying mindset:** users actively look for products and ideas.
++ **Optional signals:** keywords and interests can guide the campaign.
+- **Longer path to purchase:** quick sales are less likely.
+- **Depends on the category:** technical or urgent services are a poor fit.
+overall: Pinterest is a sensible test for home, fashion, beauty, food and gifts. For services people need immediately, choose Google.
 :::
 
 ::: tool linkedinads
-best: B2B companies that Meta keeps sending to teenagers
-how: Accelerate for a first draft, then a strict look at the audience
-If you sell to purchasing managers, Advantage+ has to guess who they are. LinkedIn knows. Its automated campaign type is called Accelerate, and there are helpers for the audience and the text.
-Clicks cost a lot more. For a $50 product, forget it. For a $20,000 contract, that's okay.
-+ Knows people's jobs
-+ Drafts a campaign quickly
-+ Nothing to buy except ads
-- Expensive per click
-- Makes audiences a bit too big if you let it
-overall: Overall, better than any trick on Meta if you're selling to companies.
+best: B2B companies that need to reach specific job functions
+Accelerate is LinkedIn's AI-supported campaign type. It uses a product page and LinkedIn data to suggest an audience and create a campaign with text and images.
+Meta has to infer whether someone is a purchasing manager. LinkedIn members state their job, employer and industry in their profile. That makes LinkedIn the better choice when only certain roles can buy. Check the suggested audience carefully, because it may be broader than you need. Clicks cost considerably more than on Meta, so the platform is suited to contracts worth thousands of dollars and not to low-priced products.
+* **Professional data:** targets by function, seniority, company and industry.
+* **Campaign drafts:** suggest audience, copy and creative.
+* **Lead forms:** fill in contact details from the profile.
++ **Better B2B targeting:** less reliance on inferred interests.
++ **Short preparation:** the first draft comes from your page.
+- **High click costs:** a small budget produces little data.
+- **Broad suggestions:** unsuitable audiences need to be excluded manually.
+overall: LinkedIn is the right alternative if you sell to companies and Meta brings in the wrong people. Consumer brands should look at Google or Pinterest.
 :::
 
 ::: tool microsoftads
-best: A second market with less crowd
-how: Importing what works on Google, with lower bids and my own schedule
-Microsoft has a Performance Max too, with its own places in it, Copilot included. You can import campaigns from Google, and even from Meta, so you don't begin with an empty page. Use the custom import and look at the budgets before you press go.
-It won't replace Meta in size. But some audiences are worth having, like office people at their work computer.
-+ Quick to set up through import
-+ Different people from Instagram's
-+ AI help included
-- Smaller
-- Like the others, it grades its own work
-overall: Overall, a nice extra for shops that have search working already.
+best: Extending existing Google campaigns to a smaller market
+Microsoft Advertising also offers Performance Max campaigns. Ads can appear on Bing and other Microsoft properties, including Copilot, and across partner sites.
+You can import campaigns from Google and from Meta, which reduces the setup time. Use the advanced import settings to review budgets, bids and schedules first, since imported amounts create additional spend. The market is smaller than Meta's, but part of the audience is hard to reach elsewhere, such as people who use Windows and Edge at work. Treat it as an addition once another channel is already working.
+* **Campaign import:** transfers existing structures and ads.
+* **Copilot support:** helps with setup and creative.
+* **Audience and search placements:** combine several Microsoft surfaces.
++ **Little extra work:** existing material can be reused.
++ **Additional reach:** useful for business and desktop audiences.
+- **Lower volume:** it won't replace a large Meta budget.
+- **Own attribution:** results should be checked against store data.
+overall: Microsoft Advertising is a practical extension for companies with successful search campaigns. It isn't a first alternative for brands that depend on social ads.
 :::
 
-## Which road should you take?
+## Which alternative should you choose?
 
-Ask yourself what bothers you about Advantage+. I mean the real reason.
+- **Your audience is narrow or restricted:** use manual settings in Ads Manager.
+- **You're worried about wasted spend:** add Meta's automated rules, or Birch for more complex conditions.
+- **Advantage+ ignores most of your ads:** create separate test ad sets with Ads Uploader.
+- **You want to know why ads work:** choose Motion for creative analysis or Madgicx for the whole Meta account.
+- **You want to delegate the work but approve it:** compare AdAmigo.ai and Punchy Mango.
+- **You depend too much on Meta:** move a small share of the budget to Google, Pinterest or LinkedIn, depending on your product.
+- **Your costs suddenly increased:** automation may not be the cause. Check the landing page, tracking and offer with our guide to [Facebook ads with spend but no sales](/blog/how-to-fix-facebook-ads-with-spend-but-no-sales).
 
-*"It spends on the wrong people."* First look at the audience segments in your reports, so you know it's true. Then manual audiences in Ads Manager, or rules.
+Change one thing at a time and compare it with your current campaign for at least two weeks. Use orders from your own store as the final measure.
 
-*"I don't know why it does things."* Birch for rules you can read, Motion or Madgicx for reasons.
+## FAQ
 
-*"It picks one ad and ignores the rest."* Your own ad sets, with Ads Uploader to save your wrists.
+### Can I turn off Advantage+ on Facebook ads?
 
-*"It got expensive."* That might not be Advantage+. It might be the ads. Here's what I'd check when there's [spend but no sales on Facebook](/blog/how-to-fix-facebook-ads-with-spend-but-no-sales).
+Yes. You can set your own audience, placements or ad set budgets, and the campaign then loses its Advantage+ status. Creative enhancements are controlled separately at the ad level, so review those as well.
 
-*"I'm nervous with everything at Meta."* Good instinct. Take a fifth of the budget to Google or Pinterest and see.
+### Is Advantage+ better than manual campaigns?
 
-## My guess for the next few years
+It depends on the product and the account. Broad offers with several creatives often suit automation, while restricted or specialized audiences may need manual settings. An A/B test in Ads Manager gives you a direct comparison.
 
-More sealed boxes. Every platform's building one. TikTok now even asks outside tools to [make new sales campaigns as Smart+](https://business-api.tiktok.com/portal/docs/whats-new/v1.3), its automatic kind, unless they're search campaigns. Manual settings won't vanish overnight, but they'll be in deeper menus.
+### What is the difference between Advantage+ and Performance Max?
 
-I'm not sad about all of it. I don't miss choosing between 14 interests at midnight. But someone outside the box has to keep count: how many sales did *we* see, in *our* shop, from people who hadn't bought before? Do that every month and you can use as much Advantage+ as you like. Skip it and "trust me" is all you have.
+Both automate targeting, placements and budget distribution. Advantage+ works on Meta's apps, while Performance Max covers Google channels such as Search, YouTube and Maps. Performance Max reaches more people with an existing search intent.
 
-And with friends, that's plenty. See you around.
+### Can I exclude existing customers from Advantage+ campaigns?
+
+Meta's reports show how much was spent on new and existing customers if you define your customer audience. The former budget cap for existing customers isn't available in new campaigns. For a strict exclusion, use a campaign with manual audience controls.
+
+### Do other platforms also push automated campaigns?
+
+Yes. TikTok, for example, requires new sales, lead and app campaigns created [through its Marketing API](https://business-api.tiktok.com/portal/docs/whats-new/v1.3) to use Smart+ from January 1, 2027, except Search campaigns. Manual settings remain available on most platforms but are often less prominent.
