@@ -3,318 +3,398 @@ title: How to use a Google Ads MCP server without a developer token
 keyword: google ads mcp without developer token
 kind: How to
 live: 2027-01-10T04:40:00Z
-desc: Google sunset developer tokens in September 2026, so you don't need one for a Google Ads MCP server. Here's what replaced them, two ways to connect, and 13 tools.
+desc: Google Ads MCP servers no longer need a developer token. Learn how access works now, how to connect, which errors to expect and how 13 servers compare.
 ---
-You can stop looking for the developer token. It's gone.
+You no longer need a developer token to use a Google Ads MCP server. Google discontinued these tokens for the Google Ads API on September 9, 2026, but many setup guides still describe the old application process.
 
-Google sunset it on September 9, 2026. There's no token form to fill in, no manager account to open just for that, and no waiting to hear if you're worthy. If you were stuck on that step of some guide, you weren't doing it wrong. The guide is old.
+API access is now assigned to a Google Cloud project. If you choose a hosted MCP server, the provider uses its own approved project and you only sign in with Google. If you run Google's server or an open source project yourself, you need your own Cloud project with the correct access level.
 
-I'm writing this because so many pages still send people there. Setup guides, forum answers, even the docs of a few ad tools. I get why. For years, the token was the first thing you needed, and everybody hated it.
+This guide explains both methods, the four access levels and the most common errors. It also compares 13 servers. The information comes from Google's developer documentation and from the providers' setup and pricing pages, last reviewed in December 2026.
 
-But "you don't need a token" isn't quite the same as "you don't need anything". Google moved the check somewhere else. So let me show you what's asked for now, which two ways you have to connect, what those new access levels mean, how to decode the errors, and how to tell if a guide is out of date. Then there are 13 Google Ads MCP servers that work without a token, Google's own included.
+## What changed in September 2026
 
-Good news first, details second. Let's go.
+A developer token was a 22-character code that identified the software using the Google Ads API. You applied for it in a Google Ads manager account. Google now checks the Cloud project that owns the login credentials instead.
 
-## What Google changed
+According to [Google's migration guide](https://developers.google.com/google-ads/api/docs/api-policy/developer-token), this has several consequences:
 
-The developer token was a code that every piece of software had to send along when it talked to Google Ads. You got it through a manager account, and it had its own approval.
+- **New users:** neither a developer token nor a manager account is required for API access.
+- **Existing software:** requests that still include a token continue to work, but Google ignores the token.
+- **Existing access:** the previous access level was transferred to Cloud projects that had used the API in the 90 days before the change.
+- **Old applications:** requests submitted through the API Center are no longer processed.
+- **One exception:** the separate App Conversion Tracking API still uses developer tokens. It isn't needed to analyze or manage campaigns through an MCP server.
 
-Now the approval belongs to a **Google Cloud project**. That's the thing in Google's developer console that a program signs in with. Google looks at which project is calling, and what that project is allowed to do. That's all.
+## Which connection method do you need?
 
-Here's what it means in practice, from [Google's own page about it](https://developers.google.com/google-ads/api/docs/api-policy/developer-token):
+| | Hosted server | Your own Cloud project |
+|---|---|---|
+| Suitable for | Marketers, agencies and business owners | Developers and companies with technical teams |
+| Google API approval | Handled by the provider | You apply for it |
+| Setup | Google login and account selection | Cloud project, credentials and installation |
+| Campaign management | Available from many providers | Limited in Google's official server |
+| Data path | Through the provider's service | From Google to the server you operate |
+| Support | Provided by the vendor | Your responsibility |
 
-- **New users don't need a token,** and they don't need a manager account either.
-- **Old software that still sends one keeps working.** Google ignores it. In some future version, sending one will cause an error, so developers should take it out at some point.
-- **Existing access moved over by itself** to the Cloud projects that had been using the token in the 90 days before.
-- **There's one exception.** Google's App Conversion Tracking API still uses a developer token. If you're here to ask ChatGPT about your campaigns, that's not you.
+Choose a hosted server if you want to ask questions or change campaigns without maintaining software. Your own project is appropriate if company rules don't allow another provider or if you want to build custom functions.
 
-So the question isn't "how do I get a token?" any more. It's **"whose Cloud project am I using?"** And there are only two answers: somebody else's, or your own.
+## Method 1: Connect a hosted server
 
-## Way 1: Use a tool that brings its own access
+You need an account with the provider, an AI app that supports the connection and a Google login with access to the ad account. Read-only access in Google Ads is sufficient for reports. For campaign changes, your user normally needs Standard access.
 
-This is the right one for nearly everyone. A company runs the MCP server, its project has Google's approval, and you just sign in. (An MCP server is what lets ChatGPT or Claude get to your ad account.)
+### Step 1: Check the provider's requirements
 
-You need three things, and none of them are technical:
+Open the current setup page and look for instructions about Google Cloud or developer tokens. A hosted service shouldn't ask you to supply its API approval. If the page still requests a token, contact support before you continue. The instructions may not have been updated.
 
-- A Google login that can open the ad account. **Read-only** is enough for questions, and you'll want **Standard** for changes.
-- An account with the tool.
-- ChatGPT, Claude, or another AI app that can connect to it.
+### Step 2: Add the server to your AI app
 
-Then:
+- **Claude:** open Customize, select Connectors and search for the provider. If it isn't listed, choose Add custom connector and paste the address from the provider's website.
+- **ChatGPT:** open Plugins and look for the provider in the directory. On the web, Business, Enterprise and Edu workspaces can also add a custom MCP server.
 
-1. Find the tool in your AI app's directory, or paste the address that the company gives you.
-2. Sign in to the tool.
-3. Sign in with Google in the window that opens, and approve the access.
-4. Choose the ad account. If you use a manager account, choose the client below it.
-5. Ask it to list your accounts.
+The complete menus are described in our guides for [Claude](/blog/how-to-connect-google-ads-to-claude) and [ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt).
 
-At no point should it ask you for a developer token. If a hosted tool does, its setup page probably hasn't been updated, and I'd wonder what else hasn't.
+### Step 3: Sign in and choose an account
 
-For screenshots-level detail on the ChatGPT side, there's [my guide to connecting Google Ads](/blog/how-to-connect-google-ads-to-chatgpt). If you're on Claude, take [this one](/blog/how-to-connect-google-ads-to-claude).
+Sign in to the provider first, then authorize the Google user who has access to the ad account. If you use a manager account, select the specific client account below it. Review the permissions and disable write access if you only need reports.
 
-## Way 2: Use your own Cloud project
+### Step 4: Run a read-only test
 
-You'd do this for Google's own MCP server, for something from GitHub, or for something you built. It's for people who are okay with a terminal.
+Use the prompt in the testing section below before you allow changes. Compare the result with Google Ads for the same account, period and conversion columns.
 
-1. **Make a Google Cloud project,** or use one that you have.
-2. **Turn on the Google Ads API** in it.
-3. **Open the API's overview page** in the Cloud Console and apply for **Explorer** access. Don't skip this one. Without it, you can only reach test accounts.
-4. **Set up the sign-in,** either an OAuth client or a service account, in that same project.
-5. **Install the server** and give it the project and the sign-in. For Google's that means Python, pipx and gcloud.
+## Method 2: Use your own Google Cloud project
 
-If you work under a manager account, you'll also have to tell the server which one, with its login customer ID.
+This method is required for Google's official MCP server and for most self-hosted projects. You should be comfortable with a terminal and have an Owner or Editor role in the Cloud project.
 
-Google says that Explorer is approved automatically in most cases. So this went from "wait and hope" to "click and check". It's a real improvement, and I don't say that about Google consoles very often.
+### Step 1: Create or select a project
 
-You need the right role on the project to apply. If you're the Owner or an Editor, you're fine. If somebody at work owns it, send them this section.
+Open Google Cloud Console and create a project for the server. If your company already has an approved project, ask its administrator whether you can use it. A separate project makes access and usage easier to monitor.
 
-## Which access level do you need?
+### Step 2: Enable the Google Ads API
 
-There are four now, and each one is a daily limit more than anything else:
+Search for "Google Ads API" in the API library and select Enable. The project receives Test access automatically. This level works only with test accounts and can't read a normal advertising account.
 
-- **Test:** you get it when you turn on the API. 15,000 operations a day, but only on test accounts, so it's no use for real campaigns.
-- **Explorer:** 2,880 a day on real accounts. For one business asking questions in a chat, I'd expect that to be plenty.
-- **Basic:** 15,000 a day. Google says the review is automatic and usually takes minutes, but new applicants have to verify their brand first.
-- **Standard:** no daily limit. People at Google look at it, and it takes about 10 business days.
+### Step 3: Apply for Explorer access
 
-There's one catch with Explorer that you should know. **It can't use Keyword Planner.** It also can't do things like creating accounts, managing users or billing. So if you want your AI to look up search volumes with your own project, plan for Basic.
+Open the Google Ads API Overview page in the same project. Expand "Upgrade access level", confirm that Explorer is the next level and select "Apply for access". Google states that the review is automated in most cases.
 
-And use it now and then. If you leave the access unused for 90 days, Google takes it away.
+### Step 4: Create the login credentials
 
-## What the errors really mean
+Set up an OAuth client or a service account in the approved project. This detail is important: Google uses the project that owns the credentials to determine your access. Credentials from a different project can cause an approval error even if the first project is configured correctly.
 
-The funny part is that some errors still talk about the token. Don't fall for it.
+The Google user or service account must also have permission to open the ad account. API approval doesn't replace this permission.
 
-- **CLOUD_PROJECT_NOT_APPROVED_FOR_PRODUCTION.** Your project only has Test access. Apply for Explorer. On older versions of the API, the same problem is called **ACTION_NOT_PERMITTED**.
-- **DEVELOPER_TOKEN_NOT_APPROVED.** This looks like proof that I'm wrong, but no. Google still shows it when Explorer tries something it isn't allowed to do, like Keyword Planner. You need Basic. You don't need a token.
-- **It worked for months and then stopped.** Your access may have been removed after 90 quiet days. Look at the API's overview page and apply again.
-- **You applied through the API Center** in your manager account and heard nothing. Applications there aren't processed any more. Do it in the Cloud Console.
+### Step 5: Install and configure the server
 
-If you use a hosted tool and see one of these, it's not yours to fix. Send it to their support.
+Google's MCP server requires Python 3.11 or newer. The local installation uses pipx and the Google Cloud command line. Follow the [official setup guide](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server) for the current version and command.
 
-## Is your guide out of date?
+The configuration includes:
 
-You can check in half a minute. If it tells you to do one of these, it was written before September 2026:
+- **`GOOGLE_CLOUD_PROJECT`:** the ID of your Cloud project.
+- **`GOOGLE_APPLICATION_CREDENTIALS`:** the location of the credentials file.
+- **`GOOGLE_ADS_LOGIN_CUSTOMER_ID`:** the manager account ID, if you access a client through a manager account.
 
-- "Apply for a developer token in the API Center"
-- "Create a manager account first so you can get a token"
-- "Paste your token into `GOOGLE_ADS_DEVELOPER_TOKEN`"
-- "Wait for Basic access before you begin"
+Keep the credentials file outside public folders and never paste its contents into a chat.
 
-It doesn't mean that the tool is bad. AdKit's setup guide still mentioned a token when I read it, and there are open-source servers whose files still have a spot for one. If a server refuses to start without that line, look for a newer version. I'd rather not type in fake text to keep old software happy.
+### Step 6: Restart the AI app and check the tools
 
-## Test it with one question
+After you save the configuration, restart the app and confirm that the Google Ads tools are available. Begin with a list of accessible accounts and a short campaign report.
 
-::: prompt Check the connection, and whose access you're on
-Use the Google Ads connection only, and don't change anything.
+## Which API access level is enough?
 
-1. List the Google Ads accounts you can reach, with their IDs.
-2. For [account], show clicks, cost and conversions for the last 7 days.
-3. Try to get search volume for "[one of your keywords]".
-4. Tell me which of these three worked. For the ones that didn't, show me the full error text.
+| Level | Accounts | Daily operations | Suitable for |
+|---|---|---|---|
+| Test | Test accounts only | 15,000 | Software development |
+| Explorer | Normal and test accounts | 2,880 on normal accounts | Reports and basic management |
+| Basic | Normal and test accounts | 15,000 | Keyword Planner and higher usage |
+| Standard | Normal and test accounts | Unlimited | Large companies and software providers |
+
+Explorer is a suitable starting point for one company that uses an AI assistant for reports. However, it blocks Keyword Planner, billing, user management and the creation of new accounts.
+
+For search volume and forecasts through your own project, apply for Basic access. New applicants must complete Google's brand verification first. The subsequent Basic review usually takes minutes, while Standard access takes about ten business days.
+
+These limits don't apply to your own project if you use a hosted server. The provider's plan may still restrict tasks, credits or accounts.
+
+## Test the connection
+
+::: prompt Google Ads access test
+Use only the Google Ads connection and don't make changes.
+
+1. List the accounts I can access with their IDs.
+2. For [account], show clicks, cost and conversions for the last seven complete days.
+3. Request the average monthly search volume for "[keyword]".
+4. State whether each request worked. Include the complete error message if one failed.
+5. List the available functions that can change the account.
 :::
 
-The third question is there on purpose. If one and two work and three gives you an error about approval, you're on your own project with Explorer. And now you know why.
+If the first two requests work but the keyword request returns an approval error, you're probably using a project with Explorer access. If the account isn't listed, check the Google user and manager account ID first.
 
-## 13 Google Ads MCP servers that don't need a token
+## Common problems
 
-For each one I checked what the company says about tokens and Cloud projects. That's reading, not running, so give your favorite a small job before you trust it with a big one.
+**CLOUD_PROJECT_NOT_APPROVED_FOR_PRODUCTION.** The project has only Test access. Apply for Explorer on the Google Ads API Overview page. Versions 24 and earlier of the API show ACTION_NOT_PERMITTED for this problem.
+
+**DEVELOPER_TOKEN_NOT_APPROVED.** Google still uses this name if Explorer access attempts a restricted function, such as Keyword Planner. You need Basic access, not a new token.
+
+**The project is approved, but the error continues.** Check whether the OAuth client or service account belongs to another project. Create the credentials in the approved project and restart the server.
+
+**A client account can't be opened.** Enter the manager account ID as the login customer ID. Confirm that the authorized user can open the client in Google Ads.
+
+**The software refuses to start without a token.** The project may be outdated. Check for a newer release or an instruction in its repository. Avoid entering random text, because future API versions may reject requests that contain a token.
+
+**An old application has received no answer.** Google closed pending Basic applications during the transition. Submit a new request in Google Cloud Console.
+
+## 13 Google Ads MCP servers without a developer token
 
 ::: names
 :::
 
-## You just sign in
+| Server | Best for | Cloud project needed | Starting price |
+|---|---|---|---|
+| Pipeboard | Fast access with campaign controls | No | Free, then $29.90 a month |
+| PaidSync | Extensive Google Ads management | No | Free, then $25 a month |
+| Adspirer | Keyword research and new campaigns | No | Free, then $49 a month |
+| Opus Growth | Frequent use at a fixed price | No | $49 a month |
+| Porter Metrics | Reports for three accounts | No | Free, then $15 an account |
+| groas | Individual projects | No | $10 for 100 credits |
+| Ryze AI | Agencies with manager accounts | No | $89 a month |
+| Superscale | Visual ads for Google and Meta | No | Free, then €49 a month plus VAT |
+| Punchy Mango | Simple campaigns with a budget limit | No | Free, then $29 a month |
+| Windsor.ai | Google Ads data with other sources | No | Free, then $23 a month |
+| Supermetrics | Company reporting | No | $44 a month, billed yearly |
+| Optmyzr | Professional reviews and rules | No | Based on ad spend |
+| Google Ads MCP Server | Direct technical access | Yes | Free |
 
-Their project, their approval, your Google login.
+## Hosted servers for campaign management
 
 ::: tool pipeboard
-best: Getting going today, with changes if you want them
-how: Free plan, one account, everything paused
-Pipeboard's guide says it in so many words: no token and no Cloud project. You add the address, sign in with Google and it works.
-There are 74 tools for Google Ads, and what it makes is paused by default. It covers a lot more than Google's own server, which can't build campaigns at all.
-The free plan gives you 30 runs a week. A good question can use several of them, so be specific.
-+ Setup without any Google paperwork
-+ Builds campaigns, paused
-+ Free for two ad accounts
-- 30 runs a week go fast
-- Another company sits between you and Google
-overall: Overall, it's the quickest cure for token trouble that I found.
+best: Connecting Google Ads quickly without giving up detailed controls
+Pipeboard is a hosted MCP service for Google Ads and ten other advertising platforms. It supports Claude, ChatGPT, Cursor and other AI clients and is aimed at people with campaign management experience.
+Its Google Ads instructions explicitly state that you don't need a developer token or Cloud project. After the Google login, the assistant can analyze search terms and create or edit campaigns, bids and keywords. New campaigns start paused. This gives you more management options than Google's official server, which can't create campaigns. The free plan includes two account slots and 30 weekly runs. An extended audit can use several of these runs.
+* **Campaign editing:** covers bids, budgets, ads and keywords.
+* **Read-only access:** can be selected for reporting.
+* **Several campaign types:** go beyond standard search campaigns.
++ **Quick setup:** Google API access is already prepared.
++ **Detailed functions:** suitable for active optimization.
++ **Low paid price:** Pro includes unlimited runs for one user.
+- **Limited free usage:** 30 runs may not cover daily work.
+- **Requires Google Ads knowledge:** there are few guided recommendations.
+overall: Pipeboard is the best general choice for experienced advertisers who want to avoid the API setup. Beginners should consider a simpler service with fewer functions.
 :::
 
 ::: tool paidsync
-best: Replacing a half-finished API project
-how: Everything I wanted to build myself, in one evening
-Did you want the token because you were going to build something? Look at PaidSync before you do. It has 198 tools just for Google, and it says that it has Google's approval for Standard access, the highest level.
-So there's a good chance your idea already exists in there. You get 100 tasks a month to find out.
-+ Google-approved access, no daily limit to manage
-+ Covers analytics and Tag Manager as well
-+ A decent free plan
-- Next step is $99 a month
-- You depend on their server and their prices
-overall: Overall, it might save you a weekend of coding. Or ruin one, if you were looking forward to it.
+best: Replacing a planned custom Google Ads integration
+PaidSync combines a marketing agent, a web app and an MCP server. It supports 14 platforms, with particularly broad functions for Google Ads, Analytics and Tag Manager.
+If you wanted a developer token to build an internal tool, compare the existing PaidSync functions first. According to the company, its Google integration has Standard API access and about 200 tools. It can analyze search terms, manage several campaign types, update extensions and check conversion tracking. Changes are shown before they're applied, and many can be undone. You avoid API maintenance, but remain dependent on the provider's functions and task limits.
+* **Broad Google Ads coverage:** supports routine and advanced changes.
+* **Tracking review:** includes Analytics and Tag Manager information.
+* **Change previews:** compare planned values before confirmation.
+* **Undo:** restores supported campaign changes.
++ **Less development work:** many common requests are already available.
++ **Useful free allowance:** 30 tasks are available each month.
++ **Affordable next step:** Plus includes 150 tasks for $25.
+- **Task-based plans:** large accounts may need the Pro plan.
+- **No custom server code:** unusual requirements may still need development.
+overall: PaidSync is a strong option for marketers who need more than reports. Developers with unusual internal data requirements should use their own project.
 :::
 
 ::: tool adspirer
-best: Keyword research without fighting for Basic access
-how: Search volumes for ten ideas before I pay for one click
-Remember that Explorer can't open Keyword Planner? With Adspirer that isn't your problem, since it uses its own access and has keyword research built in. It never asks for a token.
-From there it goes on to write the ads and set up a paused search campaign. That's a natural order, and it's what I'd use it for.
-+ Keyword data without your own approval
-+ From keywords to campaign in one chat
-+ Works on any ChatGPT plan, it says
-- 15 tasks a month for free
-- For Claude, it says you need a paid plan
-overall: Overall, it's the one to pick if keyword ideas were the reason you wanted a token.
+best: Using Keyword Planner data without applying for Basic access
+Adspirer is an advertising agent for ChatGPT, Claude and other apps. It helps marketers to research keywords, prepare budgets and create campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads.
+Explorer access blocks Keyword Planner in a new Cloud project. Adspirer uses its own Google access, so you can request search volumes and click prices after a normal login. It then turns the selected keywords into a paused campaign with ad copy, targeting and a budget. Search, Performance Max, Display and YouTube campaigns are supported. Check the proposed keyword match types and landing page before activation.
+* **Keyword research:** provides search volume and estimated costs.
+* **Campaign creation:** turns research into a complete structure.
+* **Search term reports:** help you find new negative keywords.
++ **No separate Basic application:** important for keyword planning.
++ **Complete planning process:** research and setup use the same chat.
++ **Several campaign types:** useful as an account grows.
+- **Small free allowance:** 15 tasks may cover only one larger project.
+- **Limited paid usage:** Plus includes 150 tasks for $49.
+overall: Adspirer is the best choice if you needed API access for keyword data and new campaigns. For frequent account questions, Opus Growth has a more generous usage limit.
 :::
 
 ::: tool opusg
-best: Changes with a preview, on a clear price
-how: Read-only for reports, Standard when I'm ready to edit
-"No developer token and no code" is on their Google Ads page, more or less word for word. You sign in with Google, and it reminds you that you need Standard access in the ad account if you'd like to change something.
-(Not to be confused with Google's "Standard" API level. Yes, they really gave two different things the same name.)
-Each change is shown to you before it's made. It's $49 a month after the trial.
-+ Explains Google's access levels well
-+ Search terms and negatives
-+ Shows changes before they happen
-- Paid after a week
-- One Google Ads account on Pro
-overall: Overall, it's a good fit for one business that wants things to be simple and doesn't mind paying.
-:::
-
-::: tool porter
-best: A free start with your reports, and room for edits
-how: Three accounts, last 30 days, one weekly question
-Porter's page lists what you don't need: a token, a project or any keys. You connect Google Ads with a normal sign-in, and the free plan covers three accounts.
-It's a reporting company at heart, so you can also get live dashboards out of the chat. Changes are included on free, which isn't common.
-+ Three accounts for free
-+ Dashboards you can share
-+ Edits aren't locked behind a paid plan
-- Only 30 days of history on free
-- Costs add up per account later
-overall: Overall, it's great for a freelancer with three clients. Client number four is where you start paying.
+best: Daily Google Ads work without counting requests
+Opus Growth is a hosted AI connection for ad platforms, Google marketing products and websites. It works with ChatGPT, Claude and other compatible apps and includes unlimited requests on paid plans.
+The service manages Google API access, so you need only a Google login and the correct role in the ad account. Its instructions explain when Read-only access is sufficient and when Standard access is required. You can review search terms, add negatives, edit campaigns and create paused drafts. Changes are previewed, and a budget can't increase by more than double in one day. Analytics, Tag Manager and Search Console can also be used in the same conversation.
+* **Access guidance:** explains the required Google Ads role.
+* **Search term review:** prepares negative keywords for confirmation.
+* **Connected Google tools:** support analysis beyond the ad account.
++ **Predictable usage:** Pro has no credit or task limit.
++ **Budget protection:** limits the size of a daily increase.
++ **Unlimited members:** colleagues don't require paid seats.
+- **No permanent free plan:** the test period is seven days.
+- **One Google Ads account on Pro:** several clients require Agency for $99.
+overall: Opus Growth is well suited to one company that uses the connection every day. For occasional questions, a free or prepaid tool is less expensive.
 :::
 
 ::: tool groas
-best: Asking for one job without signing up for months
-how: A single check of last month's search terms
-groas has its own approved access, so there's no project for you to create. It starts read-only. You have to tick a box to allow changes when you connect it.
-You top up credits and pay per job, with no subscription. It also explains Google's server and its own next to each other on its site, and it's fairer about it than I expected.
-+ Read-only unless you say otherwise
-+ No monthly payment
-+ Can build several campaign types
-- You need a card before you begin
-- Costs are hard to guess in a busy month
-overall: Overall, it's nice if you need this three times a year.
+best: A single Google Ads project without a subscription
+groas is an AI marketing agent for advertising, SEO, creatives and landing pages. It works in ChatGPT, Claude, Cursor and other AI tools and is paid with credits.
+You can connect Google Ads through its hosted service instead of applying for your own API access. The connection is read-only until you explicitly enable changes. This is suitable for an initial audit of search terms and conversion tracking. If you want to continue, groas can create campaigns, update keywords or improve the landing page. It estimates the credit cost of a task before work begins, and supported changes can be reversed.
+* **Account audit:** identifies wasted spend and tracking problems.
+* **Landing page connection:** relates keywords to page content.
+* **Optional write access:** is enabled during account setup.
++ **No fixed monthly payment:** useful for irregular work.
++ **Reads by default:** suitable for a new connection.
++ **Several marketing tasks:** goes beyond changes in Google Ads.
+- **Payment method required:** you need a card before you use the service.
+- **Less predictable at high volume:** frequent audits consume credits.
+overall: groas is a sensible choice for a limited project or occasional review. Daily users should compare the fixed plans from Pipeboard and Opus Growth.
 :::
 
 ::: tool ryze
-best: Agencies that used to share one token between clients
-how: Mapping the manager account, then asking about each client
-In the old days, an agency got one token and put everything behind it. Ryze AI is a simple replacement. Its page says the hosted server brings its own access, and it understands manager accounts and the clients below them.
-There are 14 tools for Google Ads: eight that read and six that write, and those wait for your approval. It has keyword ideas and search volumes too.
-+ Knows its way around manager accounts
-+ Unlimited accounts for one price
-+ Can do test runs of some changes
-- $89 a month after the trial
-- Fewer Google tools than others
-overall: Overall, it makes sense from about your fourth client.
+best: Agencies that access clients through a manager account
+Ryze AI is a marketing platform with paid ad management, reports and an MCP connection. Its $89 plan includes unlimited ad accounts and is intended for businesses and agencies with ongoing campaigns.
+The hosted server supplies its own Google Ads API access. After the login, it recognizes manager accounts and their clients, so you can select each account without adding separate credentials. It supports keyword ideas, search volumes, reports and campaign edits with approval. The platform can also identify possible optimizations in the background. Its Google functions are less extensive than those of a specialized server, so check requirements such as shared budgets or detailed bid changes.
+* **Manager account support:** connects clients through one login.
+* **Keyword data:** includes ideas and search volumes.
+* **Monitoring:** suggests changes outside the AI chat.
++ **Price independent of client number:** useful for growing agencies.
++ **Approval before edits:** gives account managers control.
++ **No API administration:** the agency doesn't maintain a Cloud project.
+- **High price for one account:** the plan costs $89 a month.
+- **Seven-day trial only:** no permanent free version is available.
+overall: Ryze AI is a good replacement for an agency's former shared API setup. A company with one account will usually find a less expensive option in this list.
 :::
 
 ::: tool superscale
-best: Performance Max, where you need pictures too
-how: Making the missing images, then publishing from the card
-Superscale's guide says you don't need a Cloud project or a token. You add its address and sign in.
-It makes image and video ads and can send them to Google and Meta. For plain text ads on search it's more than you need. For Performance Max, which always wants one more picture, it's handy.
-+ Creative and campaigns in one place
-+ Free credits each day
-+ Changes wait for a button
-- Credits for questions too
-- Not much for keyword people
-overall: Overall, choose it for the visuals. The missing token is a bonus.
+best: Creating images and videos for Google and Meta campaigns
+Superscale is an AI marketing agent for ad creatives and campaign management. It connects to Google, Meta, Shopify and Klaviyo and is primarily intended for online stores.
+Its hosted MCP server doesn't require a token or Google Cloud project. The assistant can use product information to prepare images, videos and texts, then add approved ads to campaigns. This is useful for Performance Max and other formats that need several visual assets. It's less suitable for detailed keyword and bid management in search campaigns. The free plan offers three credits a day, while Pro includes 100 credits for €49 a month plus VAT.
+* **Ad generation:** produces image and video variations.
+* **Store data:** uses products and previous sales information.
+* **Campaign publication:** shows an action card for approval.
++ **Assets and account access in one product:** saves several transfer steps.
++ **Free daily credits:** allow a small initial project.
++ **Useful for stores:** ads can be based on the product catalog.
+- **Limited search functions:** not designed for detailed keyword work.
+- **Credits for several task types:** monthly capacity depends on usage.
+overall: Superscale is a good choice if missing creatives delay your Google campaigns. Search specialists should use Pipeboard, PaidSync or Optmyzr.
 :::
 
 ::: tool mango
-best: Small budgets that need a firm limit
-how: One search campaign, paused, with $50 a day as the most it can spend
-Punchy Mango handles the Google part itself, so you sign in and choose an ad account, and that's all. Its address is `https://punchymango.com/mcp`.
-On Google it makes search campaigns, finds rejected ads and broken links, and asks you before each change. There's a daily limit on every ad account that the AI can't lift.
-But let's be fair. If you were chasing a developer token, you're probably a bit of a power user. This one doesn't do search term reports, negative keywords or bid strategies, and it won't make Performance Max campaigns. You might bump your head on the ceiling pretty soon.
-+ Setup in a couple of minutes
-+ Daily limit on each account
-+ Covers nine other ad platforms
-- Search campaigns only on Google
-- No search terms or negatives
-overall: Overall, it's for owners and small teams. Power users will be happier with PaidSync or Google's own server.
-:::
-
-## You sign in, and mostly get answers
-
-::: tool windsor
-best: Reading your data without giving anyone the keys to your bids
-how: Leaving write actions off
-Windsor.ai says you don't need a Cloud project. It pulls your Google Ads data, and changing things is a separate setting, so it can stay a pure question machine for as long as you like.
-If you wanted the API just to get your numbers out, this does it without any code.
-+ Free with one account
-+ Changes are off until you want them
-+ Same setup for lots of other sources
-- 30 days of data on free
-- You have to ask good questions to get good answers
-overall: Overall, it's the simple answer to "I just want my data in ChatGPT".
-:::
-
-::: tool supermetrics
-best: Companies where IT has to sign off
-how: The same Google Ads numbers that are in our reports
-Supermetrics has been getting data out of Google Ads for years, and it says that its connection needs no Cloud project of yours. That's a much shorter talk with IT than "I'd like to run a Python server".
-It costs money after two weeks, and the smallest plan only has two data sources.
-+ A known name for IT and legal
-+ Feeds your dashboards too
-+ No project or token to manage
-- No free plan
-- Small plans are quite limited
-overall: Overall, it's for bigger teams, and I'd say overkill for one account.
+best: Small companies that want a clear daily spending limit
+Punchy Mango connects Google Ads and nine other platforms with ChatGPT, Claude and Cursor (now Grok Build). This AI ad agent focuses on simple reports, campaign setup and ad creation.
+You don't need to prepare Google API access. Add `https://punchymango.com/mcp`, sign in and choose an account. On Google, it creates paused search campaigns for sales, leads or website traffic. It also finds rejected ads, broken links, tracking problems and wasted spend. Each change waits for your approval, and a daily limit applies to the entire account. Search term reports, negative keywords, bid strategies and Performance Max aren't available, so it doesn't replace a specialized Google Ads tool.
+* **Account check:** looks for common technical and budget problems.
+* **Search campaign setup:** prepares a small campaign for review.
+* **Spending limit:** begins at $50 a day and can be raised only by you.
++ **Easy for beginners:** campaign settings are limited to essential decisions.
++ **Several platforms:** supports a business that also advertises elsewhere.
++ **Free entry:** includes one ad account and 15 tasks each month.
+- **No negative keyword management:** active search accounts need another tool.
+- **No Performance Max creation:** stores have fewer Google options.
+overall: Punchy Mango is suitable for owners and small teams with simple search campaigns. Advanced Google Ads users should choose PaidSync, Pipeboard or Optmyzr.
 :::
 
 ::: tool optmyzr
-best: Search pros who want rules and reviews
-how: Preparing negatives in Claude and approving them in Optmyzr
-Optmyzr wrote about the end of the token on its own blog, so they've been paying attention. You connect your accounts in Optmyzr and then add it to Claude or ChatGPT.
-Whatever the AI wants to change lands in a list, and someone on your team checks it first. And its rule engine does the heavy sorting, so your AI isn't guessing its way through 4,000 keywords.
-+ Every change goes through a review
-+ Rules do the math, not the AI
-+ Good with many accounts
-- Priced by ad spend
-- More than a small account needs
-overall: Overall, it's a strong choice if Google Ads is your job.
+best: Search teams that need rules, benchmarks and formal reviews
+Optmyzr is PPC management software for agencies and professional advertisers. It supports Google, Microsoft, Amazon, Yahoo, Meta and LinkedIn Ads and provides a connection for Claude, ChatGPT and Gemini.
+You connect the ad accounts in Optmyzr and don't need separate API access for the AI app. The assistant can use Optmyzr's reports, benchmarks, competitor information and rules. Proposed changes are collected as change requests, which a team member can edit, approve or reject. This is a better structure for large accounts than a series of confirmations in one person's chat. The Rule Engine can calculate consistent bid or keyword recommendations across clients.
+* **Change requests:** separate preparation from approval.
+* **Rule Engine:** applies the same criteria to many accounts.
+* **Alerts:** identify budget and performance changes.
++ **Strong review process:** suitable for several employees.
++ **Mature PPC functions:** also available without an AI assistant.
++ **Broad search support:** includes Microsoft and Amazon.
+- **Spend-based price:** the cost depends on your advertising volume.
+- **Complex for a small account:** many functions may remain unused.
+overall: Optmyzr is recommended for agencies and professional search teams. If you only want to connect one account to Claude, choose Pipeboard or PaidSync.
 :::
 
-## You bring your own project
+## Hosted servers mainly for reports
+
+::: tool porter
+best: Free reports for freelancers with up to three accounts
+Porter Metrics is a reporting platform that connects advertising and marketing data with AI assistants, Google Sheets and Looker Studio. It's intended for marketers and agencies with regular client reports.
+The setup uses a normal Google login and no developer credentials. You can ask for campaign, keyword and conversion results, then turn the answer into a shared dashboard. Google Ads changes are also supported, although reporting remains the main purpose. The free plan includes three accounts and 30 days of history. This is sufficient for a recent performance review, but not for a comparison with the same month last year.
+* **AI-generated dashboards:** present Google Ads results visually.
+* **Reporting templates:** simplify recurring client updates.
+* **Combined data:** adds other marketing platforms to a report.
++ **Three free accounts:** more than most hosted competitors.
++ **Unlimited users:** clients and colleagues can access reports.
++ **Flexible output:** use a chat, spreadsheet or dashboard.
+- **Short free history:** a paid plan is needed for longer comparisons.
+- **Less specialized for optimization:** search managers may need more functions.
+overall: Porter Metrics is the best free option for simple client reporting. Compare a management server if your main goal is to improve bids and keywords.
+:::
+
+::: tool windsor
+best: Google Ads reports with CRM or store data
+Windsor.ai connects marketing, sales and commerce data with AI assistants and reporting tools. It supports more than 350 sources and doesn't require you to program an API integration.
+For Google Ads, you authorize the account in Windsor.ai and use its connection in ChatGPT or Claude. The data can be combined with CRM revenue or store orders, so you can evaluate more than Google's conversion figures. It can also carry out selected campaign changes. If you want a reporting-only connection, disable the write actions in Windsor.ai and require approval in your AI app. The free plan covers one source, one account and 30 days.
+* **Joined reports:** compare ad costs with customers and revenue.
+* **Data destinations:** include spreadsheets, databases and dashboards.
+* **Field selection:** provides detailed Google Ads metrics.
++ **No API development:** suitable if you only need data access.
++ **Broad source selection:** helps companies with several systems.
++ **Low entry price:** Basic is $23 a month, or $19 with annual billing.
+- **Limited campaign functions:** not a full Google Ads manager.
+- **Reports may use stored data:** check the refresh time before urgent decisions.
+overall: Windsor.ai is a practical choice for reports that include sales information. For campaign creation and search optimization, use a dedicated server.
+:::
+
+::: tool supermetrics
+best: Companies with standardized marketing reports
+Supermetrics transfers advertising, analytics and sales data to AI apps, spreadsheets, dashboards and data warehouses. It's mainly used by agencies and marketing departments that require consistent reports.
+Its Google Ads connection uses the provider's API access, so an IT team doesn't have to maintain a separate project. The assistant works with the same data sources as the company's regular reports. Supported campaign changes are disabled by default and can be controlled for each account. This is useful in organizations where analysts may read data but only selected managers can edit campaigns. The smaller plans limit users and sources.
+* **Shared metrics:** keep AI answers and dashboards consistent.
+* **Account controls:** separate reporting from write access.
+* **Data exports:** support existing company systems.
++ **Suitable for formal IT requirements:** access can be managed centrally.
++ **Extensive reporting options:** not limited to an AI chat.
++ **No server maintenance:** updates are handled by Supermetrics.
+- **Two sources on Starter:** larger teams soon need Growth.
+- **Annual billing for the lowest price:** Starter is $44 a month under this condition.
+overall: Supermetrics is a good option for companies with an established reporting process. For one Google Ads account, Porter or Windsor.ai is less expensive.
+:::
+
+## Server for your own Cloud project
 
 ::: tool googlemcp
-best: Developers, and companies that don't want anyone in between
-how: Explorer access first, and Basic if I miss Keyword Planner
-This is Google's official server, and it's the one people usually needed a token for. Its setup doesn't ask for one any more. You bring a Cloud project with at least Explorer access.
-It answers very precise questions. It can also add assets, labels and negative keywords, and it shows you the change before it's made. It doesn't touch campaigns, budgets or bids.
-It's at version 0.0.7, so expect it to change. And you're the support team.
-+ Free, official and open source
-+ Your data goes from Google to you
-+ Asks before it changes something
-- You need Python and a Cloud project
-- Can't edit campaigns, budgets or bids
-overall: Overall, with the token gone, it's easier to recommend than ever. Only to people who like this sort of thing, though.
+best: Developers who want a direct connection to Google
+Google Ads MCP Server is Google's official open source project for AI access to Google Ads. It can run on your computer or on Google Cloud and supports compatible AI clients.
+This server doesn't require a developer token, but your Cloud project needs at least Explorer access for normal accounts. It creates detailed queries for campaigns, conversions, keywords and search terms. Supported changes include assets, labels and negative keywords. Each proposed change is validated and requires confirmation. The server can't edit campaigns, budgets or bids. It's therefore most useful for technical teams that need flexible reports and don't want another company to process the data.
+* **Flexible queries:** support reports beyond fixed templates.
+* **Negative keyword tools:** include campaign and shared lists.
+* **Read-only mode:** removes access to supported edits.
++ **Official documentation:** Google describes the current access process.
++ **No software fee:** the source code is freely available.
++ **Direct data path:** you control the server and credentials.
+- **Complete technical setup:** requires Python and Cloud administration.
+- **Restricted management functions:** campaign optimization still needs Google Ads or another server.
+overall: Google's server is the right choice for developers and companies with strict infrastructure rules. Most marketers will save time with a hosted service.
 :::
 
-## So, what should you use now?
+## Which server should you choose?
 
-- **You only wanted ChatGPT or Claude to see your ads:** **Pipeboard** or **Porter**. Both are free to start.
-- **You wanted keyword data:** **Adspirer**, or your own project with Basic access.
-- **You were going to build your own tool:** try **PaidSync** first, then **Google's server** if you still feel like it.
-- **You run an agency:** **Ryze AI** for one flat price, **Optmyzr** for reviews.
-- **You run a small business:** **Punchy Mango** for the spending limit, **Opus Growth** for more Google features.
-- **You need it once:** **groas**.
+- **For detailed campaign management:** Pipeboard at a low price, or PaidSync for broader Google functions.
+- **For keyword data:** Adspirer. The self-hosted alternative requires Basic access.
+- **For unlimited requests:** Opus Growth for one Google Ads account.
+- **For free client reports:** Porter Metrics.
+- **For agencies:** Optmyzr for structured approvals, Ryze AI for unlimited accounts.
+- **For small search campaigns:** Punchy Mango if you want a fixed daily limit.
+- **For combined business reports:** Windsor.ai, or Supermetrics for larger organizations.
+- **For a one-time project:** groas for account and page work, Superscale for new creatives.
+- **For full technical control:** Google's official server.
 
-I think killing the token was one of the better things Google did for normal people in 2026. It was a gate that made sense for software companies and made no sense for a bakery that wanted to ask one question about its ads.
+If you aren't sure, start with a hosted read-only connection. You can evaluate useful questions for a week and decide later whether your own server is worth the maintenance.
 
-What I'd watch now is the other side. When it's this easy to connect, it's also easy to connect something you know nothing about. So check who's behind a tool before you press "Allow". You don't need a token for that, only two minutes and a bit of suspicion.
+## FAQ
 
-Now go close that old guide. You've got campaigns to talk to.
+### Does the Google Ads API still require a developer token?
+
+No. Tokens were discontinued for the Google Ads API on September 9, 2026. Access now depends on the Google Cloud project that owns the OAuth client or service account. The App Conversion Tracking API is an exception.
+
+### Do I need a Google Cloud project for a hosted MCP server?
+
+Usually not. The hosted provider uses its own project. You sign in with Google and authorize access to your ad account.
+
+### Do I need a Google Ads manager account?
+
+Not for new API access. You may still use a manager account to organize clients. In that case, a self-hosted server needs the manager account ID for the login.
+
+### Can Explorer access use Keyword Planner?
+
+No. Explorer blocks keyword planning and forecasts. Apply for Basic access or use a hosted server that includes keyword research.
+
+### Will an old MCP server with a developer token stop working?
+
+Not immediately. Google currently ignores the token and checks the Cloud project instead. Update the software when the developer releases a version without it, because a later API version may no longer accept the old header.

@@ -3,316 +3,369 @@ title: How to connect Snapchat Ads to ChatGPT or Claude
 keyword: connect snapchat ads to chatgpt
 kind: How to
 live: 2027-01-07T04:07:00Z
-desc: How to set up Snap's official AI connection, with the client ID most people miss and the admin approval it needs, plus 11 tools for when reading isn't enough.
+desc: Connect Snapchat Ads to ChatGPT or Claude with Snap's official server, use the right client ID, get admin approval and compare 11 connection tools.
 ---
-If you've already tried to connect Snapchat Ads and got an error that says `invalid_client`, hi. You're in the right place, and you didn't do anything stupid.
+Snap offers an official MCP server that lets ChatGPT, Claude and other AI apps read your Snapchat Ads data. You can ask about spend, purchases, ad squads or rejected ads without building a report in Ads Manager.
 
-Snap has an official connection for ChatGPT and Claude. There's no price on it that I could find, and you don't need to apply. But it wants a special ID that you have to type in yourself, and an admin at your company has to say yes first. Skip one of those and it just won't work.
+The setup differs from most other connections in two ways. You have to enter a client ID that Snap has registered for your AI app, and an administrator has to approve that app for your organization. If either is missing, the connection fails, often with the message `invalid_client`.
 
-It also only reads. You can ask it anything about your ads and it can't change one of them.
+This guide covers the setup in both apps, the errors you may see, Snapchat's attribution rules and prompts for a first analysis. Since Snap's server is read-only, it also compares 11 tools, eight of which can change campaigns. The information is based on Snap's developer documentation and each provider's website, read in December 2026.
 
-So this post has two halves. First, how to get Snap's own connection running, step by step, with the ID, the admin part and the errors. And then what to use when you want your AI to do more than look, with 11 tools in total.
+## What you need before you start
 
-Open Snapchat's Ads Manager in another tab, you'll need it.
+- **An administrator's approval:** an organization Admin or Business Admin has to approve each AI app once. Approval for Claude doesn't cover ChatGPT, because Snap treats them as separate agents.
+- **Your own Snapchat business login:** every team member authorizes their own access and sees only the accounts their role allows.
+- **A role on the ad account:** a Business Admin can manage the organization without having access to an ad account. Check this separately in Business Manager.
+- **An AI plan that accepts custom servers:** in Claude, the free plan includes one custom connector. In ChatGPT, OpenAI offers custom MCP servers to Business, Enterprise and Edu customers on the web.
 
-## Before you start: who has to say yes
+### Which Snapchat role should you use?
 
-Two people have to agree, though they can both be you.
+- **Data Analyst:** can view results. This is sufficient for Snap's own server.
+- **Campaign Manager:** can create and edit campaigns. Use it with tools that make changes.
+- **Data Manager:** works with audiences and doesn't show campaign results, so it isn't suitable for reports.
 
-1. **An admin approves the app** for the whole organization. That's an Organization Admin or a Business Admin. They do this once for each app, so a yes for Claude isn't a yes for ChatGPT.
-2. **You approve your own access.** Everyone on the team does that with their own Snapchat login.
+## Step 1: Have the AI app approved
 
-If you're not an admin, message them now. It takes them a minute, and then you won't be sitting there with a half-finished setup.
+If you're an administrator, you'll approve the app during your own sign-in. Snapchat shows the organizations you belong to and an approval option for those that haven't approved the agent yet.
 
-And one trap. A Business Admin can manage the business, but that doesn't open any ad accounts. Someone has to give them the ad account separately. I can imagine a founder spending an hour on that one.
+If you aren't an administrator, an unapproved organization won't appear in the list at all. Ask an Admin or Business Admin to connect first. After that, you can sign in and authorize your own access.
 
-For the ad account itself, **Data Analyst** is enough to see your numbers. **Campaign Manager** is for people who edit. Careful with **Data Manager**, it sounds right and it isn't. It's for audiences and doesn't show any results.
+## Step 2: Connect Snapchat Ads to Claude
 
-## Set it up in Claude
+1. Open **Customize** and then **Connectors**, and choose **Add custom connector**.
+2. Enter a name and the server address `https://mcp.snapchat.com/ads`.
+3. Open the advanced settings and enter the client ID `claude-snap-ads`. Leave the client secret empty.
+4. Add the connector, click **Connect** and sign in with your Snapchat business login.
+5. Select your organization and allow access.
+6. Open a new chat and turn on the connector in the plus menu.
 
-1. Go to Settings, then Connectors, and choose **Add custom connector**.
-2. Paste `https://mcp.snapchat.com/ads`.
-3. Open the advanced settings. For the client ID, type `claude-snap-ads`. Leave the secret empty.
-4. Add it, press Connect, and sign in with Snapchat.
-5. Choose your organization and allow access.
+Many MCP servers register an AI app automatically. Snap's doesn't support that, so step 3 is required.
 
-Step 3 is the one people miss. Most connections work out the ID by themselves, and Snap's doesn't.
-
-This does use up the single custom connector you get on Claude's free plan.
-
-**With Claude Code,** it's two lines:
+For Claude Code, use these two commands:
 
 - `claude mcp add --transport http --client-id claude-snap-ads snap-ads https://mcp.snapchat.com/ads`
 - `claude mcp login snap-ads`
 
-## Set it up in ChatGPT
+## Step 3: Connect Snapchat Ads to ChatGPT
 
-Do this in the browser. Snap says the desktop app doesn't have the field you need, but once it's added on the web it shows up there too.
+Use the ChatGPT website for the setup. Open **Plugins**, add a custom server and choose a **user-defined OAuth client**. Our guide to [connecting Google Ads to ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt) explains how to reach this page.
 
-You add it as a custom server under Plugins, and OpenAI gives that to Business, Enterprise and Edu. (If you've never been on that page, [my post about Google Ads and ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt) shows how to get there.) Then choose a **user-defined OAuth client** and fill it in like this:
+Copy these values:
 
-- **Server address:** `https://mcp.snapchat.com/ads`
-- **Client ID:** `chatgpt-snap-ads`
-- **Client secret:** empty
-- **Token authentication:** none
-- **Scope:** `snapads.read`
-- **Authorization URL:** `https://mcp.snapchat.com/authorize`
-- **Token URL:** `https://mcp.snapchat.com/token`
-- **Resource:** `https://mcp.snapchat.com/ads`
-- **Registration URL:** empty
+| Field | Value |
+|---|---|
+| Server address | `https://mcp.snapchat.com/ads` |
+| Client ID | `chatgpt-snap-ads` |
+| Client secret | Leave empty |
+| Token authentication | None |
+| Scope | `snapads.read` |
+| Authorization URL | `https://mcp.snapchat.com/authorize` |
+| Token URL | `https://mcp.snapchat.com/token` |
+| Resource | `https://mcp.snapchat.com/ads` |
+| Registration URL | Leave empty |
 
-Yeah, it's a lot of boxes. Copy and paste them, don't type. And look at Snap's page before you start, in case one of them has changed.
+Save the server, sign in with Snapchat and select your organization. Compare the values with Snap's documentation before you start, because the server is new and details can change.
 
-## When it doesn't work
+Snap also lists client IDs for Codex (`codex-snap-ads`), Gemini (`gemini-snap-ads`) and Antigravity (`antigravity-snap-ads`). The ID depends on where you add the server. A connection created in the Codex command line remains a Codex connection, even if you use it in the ChatGPT desktop app.
 
-- **`invalid_client`:** the client ID is wrong or missing. The Claude one doesn't work in ChatGPT, and you can't make up your own.
-- **Your organization isn't in the list:** it hasn't been approved, and you're not an admin. Send them a message.
-- **It's connected but your ad account isn't there:** your Snapchat user has no role on it.
-- **It won't pause an ad:** it can't. Snap says changes are planned, and hasn't given a date that I could find.
+## Step 4: Test the connection
 
-To remove it, open the connected apps page in your Snapchat account and take away the access. Be careful, because that removes all your AI apps at once. An admin can also revoke an app for the whole team.
+Begin with a request that checks access, reporting and attribution at the same time:
 
-## Snapchat words your AI will use
+::: prompt Snapchat connection test
+Use only the Snapchat Ads connection.
 
-You'll see these in the answers, so here they are:
+1. List the organizations and ad accounts you can see, with currency and time zone.
+2. For [ad account], show spend, swipe ups and purchases by ad squad for the last 7 complete days.
+3. State the attribution window you used.
+4. List ads that are in review or were rejected.
 
-- **Ad squad** is an ad set. Same thing, better name.
-- **Swipe up** is a click. Nobody has to swipe anywhere, the name just stayed.
-- **eCPSU** is what you pay for one of those.
-- **Story open** is when somebody opens your Story ad. A **complete** is when they watch the whole thing.
-
-::: prompt Snapchat check after connecting
-Use the Snapchat Ads connection only.
-
-1. Which organizations and ad accounts can you see?
-2. For [ad account], show spend, swipe ups and purchases for the last 7 full days, for every ad squad.
-3. Which attribution window are you using?
-4. List ads that are still in review or were rejected.
-
-If you can't get one of these, say which one and why.
+If any of this isn't available, tell me which part and why.
 :::
 
-## The numbers: swipes, views and 28 days
+Compare the spend with Ads Manager for the same dates. If the totals match, you can continue with analysis.
 
-By default, Snapchat counts a sale if it happens within **28 days after a swipe** or **1 day after a view**.
+### Snapchat terms in the answers
 
-That's generous. On Snapchat people see a lot of ads very quickly, so many of your sales could be from people who only saw it. Ask for the two separately before you get excited (or sad).
+- **Ad squad:** Snapchat's name for an ad set.
+- **Swipe up:** a click on the ad.
+- **eCPSU:** the effective cost per swipe up.
+- **Story open and complete:** a person opened a Story ad, or viewed it to the end.
 
-Fresh numbers come in about every 15 minutes, but a day isn't final until 48 hours after it ends. So the last two days are always a bit wrong.
+## Step 5: Check attribution before you judge results
 
-Some breakdowns only show delivery. You can see how much you spent by region or device, but no sales. If your AI gives you "purchases by region", ask where it got that.
+By default, Snapchat counts a conversion within **28 days after a swipe** or **1 day after a view**. Many purchases can therefore come from people who saw an ad but didn't interact with it. Ask for both types separately.
 
-::: prompt Did they swipe or just see it?
-For [ad account], look at the last 30 days and leave out the last 2 days.
+Timing also matters. Results are updated about every 15 minutes, but a day is only final 48 hours after it ends. Leave out the last two days when you compare periods. Some breakdowns, such as region and device, show delivery data without conversions, so question any answer that lists purchases by region.
 
-For each ad squad show spend, purchases after a swipe, purchases after a view only, and the cost of each.
+::: prompt Compare swipe and view conversions
+For [ad account], analyze the last 30 days without the 2 most recent days.
 
-Then do it again with a 1-day window after the swipe. Which ad squads look great at 28 days and bad at 1 day?
+For each ad squad, show spend, purchases after a swipe, purchases after a view and the cost per purchase for each type.
 
-Finish with the one I should look at first. Don't suggest more than one.
+Repeat the comparison with a 1-day window after a swipe. Name the ad squads that perform well with 28 days but poorly with 1 day.
+
+Recommend one ad squad to investigate first and explain why.
 :::
 
-Other things I'd ask on Snapchat:
+Three more questions are useful once the basics work:
 
-- "Which videos get shared or saved from the camera?" Those are free views, and a hint about what to film next.
-- "Is an app install cheaper on iPhone or Android?" If they're in the same ad squad, you're paying for the average.
-- "Do people who open our Story ad finish it?" If they don't, cut it shorter.
+- "Which videos were shared or saved most often?" This indicates which topics to produce next.
+- "Compare cost per install on iPhone and Android." Separate ad squads may be worthwhile if the difference is large.
+- "How many people who opened our Story ad completed it?" A low rate suggests that the story is too long.
 
-## Budgets and formats, quickly
+## Step 6: Plan changes with Snapchat's limits in mind
 
-You can start with **$5 a day**. Snapchat recommends **$20 to $50 a day** so the system can learn who reacts. There's been a credit for new advertisers as well, $75 back when you spend $50, so look for that when you sign up.
+If you add a tool that can edit campaigns, these requirements help you avoid rejected requests:
 
-If you put a cap on the whole campaign, it has to be at least 20 in your currency.
+- **Budget:** an ad squad needs at least $5 a day. Snapchat recommends $20 to $50 a day so delivery can stabilize. A spending cap for a whole campaign must be at least 20 in your currency.
+- **Video:** use a vertical 9:16 file of at least 720 by 1280 pixels, between 3 and 180 seconds long.
+- **Headline:** the limit is 34 characters.
+- **Formats:** in addition to single images and videos, Snapchat offers Story ads, Collections, Commercials, AR Lenses, Filters and Sponsored Snaps.
+- **Spotlight placement:** according to Opus Growth's Snapchat page, the separate Spotlight placement will be merged with another placement on February 15, 2027. Ad squads that use only Spotlight will stop delivering, so check your account for them.
 
-Everything's **vertical**. Your video should be 9:16, at least 720 by 1280, and between 3 and 180 seconds long. The headline has room for 34 characters, which is shorter than you think. This sentence wouldn't fit.
+::: prompt Find ad squads that need attention
+For [ad account], list all active ad squads with their daily budget, placement and end date.
 
-Besides normal pictures and videos there are Story ads, Collections, Commercials, AR Lenses and Filters. There are also Sponsored Snaps, which land in the Chat tab. I'd start with a plain video and leave the Lenses for later.
+Mark those that use only the Spotlight placement, those with a budget below $20 a day and those without a conversion in the last 14 complete days.
 
-One date to know: Opus Growth's page says Snapchat folds the Spotlight placement into another one on **February 15, 2027**. Ad squads that only use Spotlight will stop running. Ask your AI if you've got one of those.
-
-::: chat Sample chat with made-up numbers
-You: Do any of our ad squads run only on Spotlight?
-Claude: One does, “Teens UK, Spotlight test”. It spent $210 last month.
-You: Can you add another placement to it?
-Claude: I can’t, this connection only reads. Open it in Ads Manager, or connect a tool that can edit.
+Don't change anything. Give me a table I can review.
 :::
 
-And that's exactly why the rest of this list exists.
+## Common problems and fixes
 
-## 11 tools for Snapchat Ads
+- **`invalid_client`:** the client ID is missing, misspelled or belongs to another app. Use the exact ID for the app in which you add the server.
+- **Your organization isn't listed:** it hasn't approved this AI app, and you don't have an administrator role.
+- **The connection works but no ad account appears:** your Snapchat user has no role on the account.
+- **The AI can't pause an ad:** Snap's server has read-only access. Snap says write access is planned but doesn't give a date.
+- **ChatGPT desktop doesn't show the OAuth fields:** complete the setup on the website first.
+- **Numbers differ from Ads Manager:** check the attribution window, the time zone and whether recent days are included.
 
-There aren't as many as for Google or Meta, and some companies that say "all platforms" don't mean this one. These eleven have something written about Snapchat that I could check. I've read about them, and haven't tried them on a live account.
+To disconnect, remove Ads MCP at `accounts.snapchat.com/v2/manage-apps`. This ends access for every AI app you connected to it. An administrator can revoke a single app for the whole organization on the consent screen.
+
+## 11 tools that connect Snapchat Ads to ChatGPT or Claude
 
 ::: names
 :::
 
-## They only read
+| Tool | Snapchat access | Starting price |
+|---|---|---|
+| Snapchat Ads MCP server | Read-only | No price listed |
+| Two Minute Reports | Read-only | $81 a month, billed yearly |
+| Swydo | Read-only | $26 a month, billed yearly |
+| Windsor.ai | Status and budgets | Free, then $23 a month |
+| PaidSync | Status and budgets | Free, then $25 a month |
+| Opus Growth | Creates campaigns | $49 a month |
+| Markifact | Creates campaigns | $79 a month |
+| Pipeboard | Creates campaigns | Free, then $29.90 a month |
+| Supermetrics | Creates campaigns | $44 a month, billed yearly |
+| Punchy Mango | Creates campaigns | Free, then $29 a month |
+| Synter | Creates campaigns on paid plans | Free, then $20 a month |
+
+## Read-only connections
 
 ::: tool snapmcp
-best: Anyone who wants answers from Snapchat directly
-how: For questions, with changes done in Ads Manager
-Snapchat Ads MCP server is Snap's own connection, the one I just explained. Nobody else sees your data, and it's made by the people who own the numbers.
-Say you run ads for an app and check them twice a day on your phone. Asking a question is much nicer than fighting with tables.
-It covers Snapchat and nothing else, so it can't tell you if TikTok is cheaper.
-+ Straight from Snap
-+ Can't spend or break anything
-+ No waiting list
-- The setup is fiddly
-- No changes, for now
-overall: Overall, start here. If you only have questions, you can stop here too.
+best: Advertisers who only need answers from Snapchat
+The Snapchat Ads MCP server is Snap's official connection for AI agents. It gives Claude, ChatGPT, Codex, Gemini and Antigravity structured access to the Snapchat Ads data that your own user is allowed to see.
+Access is self-service. You don't need an account manager or a place on a waiting list, but each AI app requires an administrator's approval and each person signs in individually. Because the server can't create, edit or delete anything, it's a safe starting point for analysis. If you find a problem, you correct it in Ads Manager or with one of the other tools. Snap's terms also apply to how long you store the data and how you use it.
+* **Account structure and setup:** reads campaigns, ad squads and ads.
+* **Performance data:** answers questions about delivery and conversions.
+* **Approval by organization:** administrators decide which AI apps are permitted.
++ **No third party:** the data comes directly from Snap.
++ **No risk of edits:** the current release has no write functions.
++ **No listed fee:** Snap doesn't mention a price.
+- **More setup than usual:** client ID, OAuth fields and approval are all required.
+- **Snapchat only:** comparisons with other channels need another source.
+overall: Start with Snap's server if you mainly want reports. Add a second tool when you need to edit campaigns from the chat.
 :::
 
 ::: tool twominutereports
-best: Story ads, camera shares and app installs
-how: Asking what's stuck in review and what got shared
-Two Minute Reports is a reporting tool that knows Snapchat's odd little details. It reads Story opens and completes, camera saves and shares, and installs on iPhone and Android.
-It also shows you which ads are still waiting for review. That's handy the day before a launch.
-You won't get around the price if you only have one account. $81 a month on the yearly plan, for something that reads.
-+ Snapchat details the others miss
-+ Easier to connect than Snap's own
-+ Shows the review status
-- A lot of money for one account
-- Can't edit
-overall: Overall, great for app companies that spend serious money here.
+best: Agencies that need detailed Snapchat reports
+Two Minute Reports is a marketing reporting system with dashboards, client reports, goals and an AI assistant. It has more than 39 connectors, including Snapchat, and sends data to Google Sheets, Google Data Studio and AI tools.
+For Snapchat, it includes story opens and completes, saves, shares and app installs by operating system. It also shows the review status of ads, which is helpful before a launch. You sign in without entering a client ID and can use the same data for questions in Claude or ChatGPT and for a scheduled report. All plans include every feature and unlimited seats. The price depends on the number of accounts, starting at three per connector.
+* **Snapchat-specific metrics:** cover stories, saves, shares and installs.
+* **Automated client reports:** combine figures with written commentary.
+* **Watch Tower:** checks connected accounts every day.
++ **One source for several outputs:** chat, spreadsheet and dashboard use the same data.
++ **Unlimited team seats:** clients can also be invited.
++ **Trial without a card:** 14 days.
+- **High price for one account:** $97 a month, or $81 with yearly billing.
+- **Campaigns can't be edited:** changes stay in Ads Manager.
+overall: Two Minute Reports is a good choice for agencies and app advertisers with regular reporting needs. A single small account is better served by Snap's server.
 :::
 
 ::: tool swydo
-best: Agencies with Snapchat clients
-how: "Which age group bought the most for this client?"
-Swydo is a client reporting tool with a connection for Claude and ChatGPT. For Snapchat it can sort purchases by age group and compare one month with the last.
-All your clients are in there once you've added them, so you don't go through Snap's admin approval for each new AI app.
-It's from $26 a month for the plan that's only about the AI part.
-+ Cheap for an agency
-+ Lots of other platforms in the same place
-+ You can try it for 14 days
-- Reading only
-- Doesn't help you make anything
-overall: Overall, a practical one for the monthly report.
+best: Including Snapchat in client reports at a moderate price
+Swydo is a reporting and monitoring platform for marketing agencies with more than 41 integrations. Its MCP connector makes the data of all clients available in ChatGPT and Claude.
+Once a client's Snapchat account is connected in Swydo, you can compare months, break down purchases by age group or place the results next to other channels. There's no separate Snap approval for every AI app, because the assistant connects to Swydo. The Connect plan, from $26 a month with yearly billing, is intended for AI access and the API. Branded reports, dashboards and alerts belong to Pro, which starts at $62 for ten data sources.
+* **Client-based structure:** separates data for each customer.
+* **Cross-platform comparison:** combines Snapchat with search and social data.
+* **Goals and alerts:** notify you by email or Slack on Pro.
++ **Unlimited clients and users:** the price is based on data sources.
++ **Affordable AI access:** Connect costs less than most reporting suites.
++ **Personal support:** available on both plans.
+- **No campaign changes:** Swydo only reads ad data.
+- **Agency focus:** a single advertiser won't need the client functions.
+overall: Swydo suits agencies that want to discuss Snapchat results in the same place as other channels. Choose another tool if you also want to manage ads.
 :::
 
-## They can switch things on and off
+## Tools that control status and budgets
+
+These two can't create Snapchat campaigns, but they can correct existing ones.
 
 ::: tool windsor
-best: A simple remote control with good data
-how: Pausing an ad squad in the middle of a report
-Windsor.ai is a data connector for hundreds of sources, and it has a few buttons for Snapchat too. It pauses and turns on campaigns, ad squads and ads, and it sets budgets.
-It knows Snapchat's rules, like the $5 minimum for an ad squad. If your AI tries $3, it won't go through.
-You can't build a campaign with it. But for "this one's too expensive, stop it", it's enough.
-+ Reads and does the simple changes
-+ Has a free plan
-+ Mixes in your shop or analytics data
-- Doesn't create Snapchat ads
-- The free plan is one source and one account
-overall: Overall, a nice step up from only reading.
+best: Combining Snapchat reports with simple corrections
+Windsor.ai is a data connector for more than 350 sources, including stores, CRMs and analytics. It provides 123 Snapchat fields and works in ChatGPT, Claude, spreadsheets and BI tools.
+You can compare Snapchat spend with store orders and then pause or activate a campaign, ad squad or ad in the same conversation. Budgets can also be changed, and the tool observes the $5 minimum for ad squads. New campaigns have to be built in Ads Manager. Confirmation depends on the permission settings in your AI app, so set the writing functions to ask first. Basic costs $23 a month, or $19 billed yearly, for three data sources and 75 accounts.
+* **Combined analysis:** relates ad data to orders and leads.
+* **Status control:** works at campaign, ad squad and ad level.
+* **Scheduled exports:** fill dashboards and spreadsheets.
++ **Low price:** paid plans include unlimited users.
++ **Limited write access:** reduces the consequences of a mistake.
++ **Permanent free plan:** one source and one account.
+- **No campaign creation:** launches require another tool.
+- **Short history on the free plan:** 30 days.
+overall: Windsor.ai is a good fit if reports are the priority and you occasionally need to pause an ad. It isn't designed for launching Snapchat campaigns.
 :::
 
 ::: tool paidsync
-best: People who'd like to be asked twice
-how: Lowering budgets with a test run first
-PaidSync is a connection for 14 platforms that keeps things tight on Snapchat. It reads, pauses, turns on and changes budgets, and that's it. You make new campaigns in Ads Manager.
-If a budget changes by more than half, it wants a second confirmation. I'm a fan of anything that stops an extra zero.
-It needs no client ID or list of boxes. You sign in with Snapchat and go.
-+ Extra check for big budget changes
-+ 100 tasks a month for free
-+ Simple sign-in
-- No new campaigns on Snapchat
-- Paid starts at $99 a month
-overall: Overall, the careful option, and probably free for a small account.
+best: Careful budget changes on existing campaigns
+PaidSync is an AI agent for 14 marketing platforms that works in ChatGPT, Claude and its own app. Its Snapchat integration contains 15 tools for reports, status changes and budgets.
+Each change is first shown as a dry run and applied only after you confirm it. A budget change of more than 50% needs a second confirmation. The company states clearly what isn't possible on Snapchat: no new campaigns, no uploads and no targeting changes. The connection itself is simple, because you sign in with Snapchat and don't enter a client ID. One change uses one task, and four look-ups use one task.
+* **Dry runs:** show the effect of an edit in advance.
+* **Cost-ranked findings:** help you decide what to fix first.
+* **Change log:** documents edits and offers undo for supported ones.
++ **Additional budget check:** reduces the risk of typing errors.
++ **Good value for analysis:** look-ups use only a quarter of a task.
++ **One view of all channels:** Snapchat appears next to Meta, Google and TikTok.
+- **Existing campaigns only:** you create new ones in Ads Manager.
+- **Small free plan:** 30 tasks a month.
+overall: PaidSync is suitable for monitoring and adjusting active campaigns. To build ads in the chat, choose a tool from the next group.
 :::
 
-## They can build campaigns
+## Tools that create Snapchat campaigns
 
 ::: tool opusg
-best: Finding problems before Snapchat does
-how: Uploading a video and asking if anything's wrong with it
-Opus Growth is an ads connection that checks a lot before it sends anything. If your video isn't vertical, it tells you. If your pixel doesn't have enough data for a purchase goal, it tells you that too and shows which goals you can use.
-New campaigns, ad sets and ads are all paused, and you switch on each of the three. It's a bit of clicking and I'd still take it.
-It'll also stop you if you type a bid of 3500 when you meant 3.5. Someone must have done that once.
-+ Checks video, pixel and bids first
-+ Lookalike audiences from your lists
-+ Warns about the Spotlight change
-- You make the pixel in Ads Manager
-- One account per platform on the small plan
-overall: Overall, my first choice for building on Snapchat.
+best: A first Snapchat campaign with technical checks
+Opus Growth is a hosted MCP server for ten ad platforms, analytics and website tools. It's available in ChatGPT and Claude and runs on servers in Germany.
+Before it creates a Snapchat campaign, it checks the video format and whether your pixel has enough data for the selected goal. If it doesn't, it lists goals you can use instead. It also detects unusual bids, for example a missing decimal point. Campaigns, ad squads and ads are all created paused, so you have to activate each level. The pixel itself has to be set up in Ads Manager. Pro costs $49 a month with unlimited use and one Snapchat account.
+* **Format and pixel checks:** run before anything is sent.
+* **Lookalike audiences:** created from your customer lists.
+* **Placement information:** identifies ad squads affected by the Spotlight change.
++ **Fewer rejected requests:** problems are explained in advance.
++ **Budget safeguards:** increases are limited per step and per day.
++ **No usage limit:** useful for detailed questions.
+- **No permanent free plan:** the trial lasts 7 days.
+- **No creative production:** you need finished images or videos.
+overall: Opus Growth is a strong choice for advertisers who are new to Snapchat campaigns. If you lack video material, combine it with a creative tool.
 :::
 
 ::: tool markifact
-best: Lenses, Collections and the less common ads
-how: Making a Collection ad without the long form
-Markifact is an approval-first connector, and it makes more kinds of Snapchat ads than anything else I read about. It does pictures, video, Story and Collection ads, plus Lens, call, message and lead ads.
-You approve every write, and new work stays paused. It can also change a bunch of ad squads at once.
-For one plain video ad it's a bit much. It's $79 a month and you count credits.
-+ The most ad formats here
-+ Bulk changes with approval
-+ In Claude's directory
-- Too big for a simple test
-- The credits run out if you ask a lot
-overall: Overall, choose it if you really use Snapchat's special formats.
+best: Story ads, Collections, Lenses and other special formats
+Markifact is an AI and workflow platform for marketing teams that supports 14 ad platforms. Its Snapchat functions cover more formats than the other tools in this guide.
+You can prepare image, video, Story, Collection, Lens, call, message and lead ads. You upload the files, Markifact builds the ad and every write action waits for approval in the chat or in Slack. It can also edit several ad squads together. Reports and changes cost one credit each, and Pro includes 3,000 credits for $79 a month. That's economical for several channels but expensive for a single Snapchat campaign.
+* **Broad format support:** includes ads that many connections omit.
+* **Bulk editing:** changes groups of ad squads after approval.
+* **Workflows:** automate reports or budget checks.
++ **Approvals are part of the product:** they don't depend on the AI app.
++ **Unlimited ad accounts:** suitable for agencies.
++ **Listed in Claude:** the connection takes few steps.
+- **Trial credits instead of a free plan:** continued use requires a subscription.
+- **One user on Pro:** teams pay $249 a month.
+overall: Choose Markifact if you use Snapchat's special formats or automate several channels. It's unnecessary for one standard video ad.
 :::
 
 ::: tool pipeboard
-best: Copying a good ad into many ad squads
-how: One winner, six audiences, a single message
-Pipeboard has more than 60 tools for Snapchat. It can copy an ad into lots of ad squads at once, change many budgets in one go, and make lookalikes from your customers.
-Say your spring video works for one audience and you want it in five more. By hand that's half an hour of clicking.
-Do be careful with "raise all budgets by 20%". Bulk changes are wonderful until they're wrong, so ask for a list first.
-+ Fast with lots of ad squads
-+ Works with several Snapchat logins
-+ $29.90 is a fair price
-- Easy to change too much at once
-- Free plan is only 30 runs a week
-overall: Overall, it's for people who have found what works and want more of it.
+best: Copying proven ads to many ad squads
+Pipeboard connects 11 ad platforms to AI assistants and has more than 60 tools for Snapchat. They cover campaigns, creatives, audiences, pixels, custom conversions and reports.
+Its main advantage is speed in larger accounts. You can copy one ad to several ad squads, change many budgets in one request and create lookalikes from a customer list. Several Snapchat logins can be connected at the same time. Since bulk edits can also spread a mistake, ask the assistant for a list of planned changes first and set a budget limit in Pipeboard's settings. Some functions delete items, so ask it to pause instead.
+* **Ad duplication:** places a creative in several ad squads.
+* **Audience tools:** manage customer lists and lookalikes.
+* **Budget limits:** experimental, and set outside the chat.
++ **Detailed Snapchat coverage:** includes pixels and custom conversions.
++ **Unlimited runs from $29.90:** suited to frequent work.
++ **Several logins:** practical for client accounts.
+- **No approval queue:** you rely on the confirmations in your AI app.
+- **Limited free use:** 30 runs a week.
+overall: Pipeboard is a good option for experienced Snapchat advertisers with many ad squads. Beginners get more guidance from Opus Growth.
 :::
 
 ::: tool supermetrics
-best: App campaigns in bigger companies
-how: Installs and budgets, with a cap for the team
-Supermetrics is a marketing data tool that can also build Snapchat campaigns. It reads swipe up rate, installs and Story opens, and you turn on the editing separately for each account.
-There's a budget cap for the team, levels of approval and a history. If four people share one ad account, that's what keeps you friends.
-Its page also says when Snap's own connection is the better choice, which I appreciate.
-+ Editing is off until you turn it on
-+ Good for teams with rules
-+ Reads your CRM as well
-- Two sources on the cheapest plan
-- More than a small shop needs
-overall: Overall, the grown-up option for teams.
+best: Larger teams with rules for campaign changes
+Supermetrics is a marketing data platform that connects ad, analytics and CRM data with AI assistants, dashboards and warehouses. It can also create and edit Snapchat campaigns.
+Editing is disabled until an administrator enables it for a specific account. The company can then define approvals, cap budget changes and review the history of all actions. Reports include swipe up rate, installs and story opens and can be combined with CRM data. The Starter plan begins at $44 a month, billed yearly, with one user and two data sources, so most teams with several channels need Growth from $177.
+* **Account-level write access:** controlled by an administrator.
+* **Approval rules:** define which changes need sign-off.
+* **Live dashboards:** built in Supermetrics Studio.
++ **Traceable changes:** the team shares one record.
++ **Data beyond advertising:** connects installs or leads with later sales.
++ **24/7 support:** included in the packages.
+- **Cost of additional sources:** a broad setup becomes expensive.
+- **Complex for one advertiser:** many controls are designed for teams.
+overall: Supermetrics is appropriate for companies with several users and formal approval rules. Small advertisers can manage Snapchat at lower cost.
 :::
 
 ::: tool mango
-best: A shop that has photos and needs vertical video
-how: Making three short clips, then launching one paused
-Punchy Mango is a chat connection for ten ad platforms that can also make the video. Snapchat wants vertical and a lot of shops only have square photos, so that part's useful here.
-It shows the price before it makes anything. Changes wait for your yes, and there's a daily limit on the account that only you can raise.
-It isn't a Snapchat specialist, though. If you want Lenses or lookalikes from a customer list, go with Markifact or Pipeboard. It also only reads 90 days back.
-+ Makes the vertical video for you
-+ Hard daily limit
-+ Free plan for one ad account
-- No customer list audiences
-- The free 15 tasks go quickly
-overall: Overall, it's good for a first test when you've got nothing to post.
+best: Creating vertical videos and a first campaign
+Punchy Mango is an AI ad agent for ten platforms that works in ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns and produces images, videos and voiceovers.
+Snapchat requires vertical material, which many small businesses don't have. You can generate a 9:16 video from product photos, review its price before production and place it in a new campaign. Snapchat campaigns can aim for sales, traffic or video views. Sales campaigns require a tracking tag on your website. Everything is created paused, with one ad set and one ad, and each change waits for your approval. For lookalikes or special formats, Pipeboard or Markifact is more suitable.
+* **Vertical creatives:** made with a choice of 29 AI models.
+* **Problem check:** finds rejected ads and broken links.
+* **Daily limit:** starts at $50 and can be raised only on the website.
++ **No existing video needed:** production and setup share one chat.
++ **Mandatory approval:** applies to every edit.
++ **Free plan:** one ad account and 15 tasks a month.
+- **No customer list audiences:** retargeting options are limited.
+- **No Lenses or Collections:** it's intended for standard ads.
+- **Short history:** results cover up to 90 days.
+overall: Punchy Mango is useful for small businesses that want to test Snapchat without existing creatives. Experienced teams will need more targeting functions.
 :::
 
 ::: tool synter
-best: Checking Snapchat against TikTok and Meta for free
-how: One question a week, comparing all three
-Synter is an open-source ads connection for more than 30 platforms. Reading is free, so "how does Snapchat compare with TikTok this month" costs you nothing.
-For $20 a month it can stage new campaigns, paused, and change budgets. The Snapchat part is small compared to the tools above, only a handful of actions.
-+ Reading costs nothing
-+ Many platforms with one address
-+ New campaigns are paused
-- Not many Snapchat actions
-- Feels technical
-overall: Overall, a cheap way to see if Snapchat deserves more money.
+best: Comparing Snapchat with many other channels
+Synter is an AI media buying platform with connections to more than 30 ad platforms. It has plugins for Claude and Grok and works with ChatGPT, Cursor and other AI apps.
+Reports are free through its open source server, so you can compare Snapchat with Meta, TikTok or connected TV without a subscription. Paid plans can create campaigns, which remain paused until you approve them, and change budgets. The selection of Snapchat actions is smaller than in Pipeboard or Markifact. Solo costs $20 a month for one person and requires approval for each action.
+* **Cross-channel reports:** cover search, social, video and programmatic.
+* **Waste and pixel audits:** included in the read-only version.
+* **Campaign IDE:** plans campaigns from a website or brief.
++ **Free analysis:** no card is needed for the open source server.
++ **Low entry price for changes:** lower than the other tools that create campaigns.
++ **Wide platform choice:** new channels don't require a new product.
+- **Fewer Snapchat functions:** special formats aren't its strength.
+- **Technical language:** parts of the product are aimed at developers.
+overall: Synter fits advertisers who are deciding whether Snapchat deserves more budget than other channels. For detailed Snapchat work, use a more specialized tool.
 :::
 
-## So, which one?
+## Which Snapchat connection should you use?
 
-Start with **Snap's own connection**. It can't hurt anything, and after a week you'll know what you're missing.
+- **Reports for your own account:** Snap's official server.
+- **Client reports:** Swydo for a moderate budget, or Two Minute Reports for more Snapchat detail.
+- **Pausing ads and changing budgets:** PaidSync or Windsor.ai.
+- **Building a first campaign:** Opus Growth if you have a video, Punchy Mango if you need one.
+- **Special formats:** Markifact.
+- **Many ad squads:** Pipeboard.
+- **Formal team approvals:** Supermetrics.
 
-If you miss a pause button, add **PaidSync** or **Windsor.ai**. If you want to build ads, go with **Opus Growth**, or **Markifact** for the special formats. If you've got a winner and want to copy it everywhere, that's **Pipeboard**. No video? **Punchy Mango**. And if you're not sure you want to pay for anything, I keep [a list of tools with a free plan](/blog/best-ai-ad-tools-with-a-free-plan).
+You can use Snap's server for analysis and a second tool for changes. In that case, name the connection in every request so the assistant doesn't choose the wrong one. If cost is your main concern, compare the options in our list of [AI ad tools with a free plan](/blog/best-ai-ad-tools-with-a-free-plan).
 
-You can have two connected, by the way. Snap's for reading and another one for changes works fine. Just tell your AI which one to use, or it'll pick for you.
+## FAQ
 
-Snap says it'll add changes to its own connection. When that happens, I'd look at this list again, because a few of these will have to come up with a better reason to exist.
+### Does Snapchat have an official MCP server?
 
-So get past that client ID, and then ask how many of your sales came from people who never swiped. It might be a bigger number than you think.
+Yes. It's available at `https://mcp.snapchat.com/ads` and supports Claude, ChatGPT, Codex, Gemini and Antigravity. The current version can only read data.
+
+### What is the client ID for Snapchat Ads in Claude and ChatGPT?
+
+Use `claude-snap-ads` in Claude and `chatgpt-snap-ads` in ChatGPT. Snap registered both IDs, so you don't need your own developer app. Leave the client secret empty.
+
+### Can ChatGPT create Snapchat ads?
+
+Not through Snap's own server. It's possible with a third-party tool that has write access, such as Opus Growth, Markifact, Pipeboard, Supermetrics or Punchy Mango. New campaigns should start paused so you can review them.
+
+### Why do Snapchat's sales differ from my store?
+
+Snapchat counts purchases up to 28 days after a swipe and one day after a view by default. Your store or analytics tool may credit another channel for the same order. Compare a shorter window and separate swipe from view conversions.
+
+### Do I need an administrator to connect Snapchat Ads?
+
+For Snap's server, yes. An Admin or Business Admin approves each AI app for the organization once. Third-party tools use their own sign-in process, but you still need a role on the ad account.

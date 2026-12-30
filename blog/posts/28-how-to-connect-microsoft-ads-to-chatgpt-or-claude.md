@@ -186,10 +186,10 @@ overall: Coupler.io is the right choice for deciding how to split a search budge
 ::: tool windsor
 best: A low-cost reporting connection for a small account
 Windsor.ai connects more than 350 marketing and sales sources to AI tools, spreadsheets and databases. For Microsoft Ads, it provides around 150 dimensions and also works in ChatGPT, Claude and Copilot.
-Its focus is reporting, but a limited set of actions is available, such as changes to bids and daily budgets. For full campaign setup, including locations, use Microsoft Ads or a dedicated campaign tool. Use the qualified conversions field in your prompts, because the documentation describes the older conversion field as outdated. Data may be several hours old, so Windsor.ai is less suitable for checking a change you've just made.
+Its focus is reporting, but a limited set of actions is available, such as pausing items, editing daily budgets and adding negative keywords. It can't create Microsoft campaigns, add keywords or change keyword bids. For that work, use Microsoft Ads or a dedicated campaign tool. Use the qualified conversions field in your prompts, because the documentation describes the older conversion field as outdated. Data may be several hours old, so Windsor.ai is less suitable for checking a change you've just made.
 * **Detailed reports:** covers devices, locations, search terms and audiences.
 * **Cross-channel data:** adds Google Ads, analytics or CRM results.
-* **Selected actions:** updates bids and budgets.
+* **Selected actions:** pauses items, updates daily budgets and adds negative keywords.
 + **Permanent free plan:** one source and one account with 30 days of history.
 + **Fast to connect:** native apps are available for major AI assistants.
 + **Many users on paid plans:** Basic doesn't charge per seat.
@@ -313,8 +313,8 @@ For Microsoft, it reports spend, results and cost per result, and it finds disap
 * **Channel overview:** compares Microsoft with Google, Meta and other platforms.
 * **Budget protection:** the daily limit can only be raised by the account owner.
 + **One review for several channels:** smaller accounts aren't overlooked.
-+ **Approval for each change:** nothing is modified without confirmation.
-+ **Free plan:** one ad account and 15 tasks a month.
++ **Approval for each change:** Microsoft bids and budgets stay as they are until you agree.
++ **Free plan:** enough for a weekly review of one Microsoft account.
 - **No search term tools:** keyword cleanup requires another product.
 - **Traffic campaigns only:** new Microsoft campaigns can't optimize for sales or leads.
 - **One login:** there are no separate accounts for teammates.

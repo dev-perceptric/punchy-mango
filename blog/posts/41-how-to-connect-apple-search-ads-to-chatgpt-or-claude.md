@@ -3,271 +3,356 @@ title: How to connect Apple Search Ads to ChatGPT or Claude
 keyword: connect apple search ads to chatgpt
 kind: How to
 live: 2027-01-07T23:38:00Z
-desc: Connect Apple Search Ads to ChatGPT or Claude before Apple closes its old API on January 26, with the right role, two ways to sign in, and 11 tools to choose from.
+desc: Connect Apple Search Ads to ChatGPT or Claude step by step, prepare for Apple's API change on January 26, 2027, and compare 11 tools.
 ---
-On January 26, Apple is switching off the connection that a lot of Apple Ads tools run on.
+Connecting Apple Ads, formerly Apple Search Ads, to ChatGPT or Claude lets you review App Store campaigns by asking questions. You can compare the cost per install by country, find search terms without installs or identify keywords that should have their own bid.
 
-It's called the Campaign Management API, and Apple is replacing it with a new one, the Apple Ads Platform API. If you're about to connect your App Store ads to ChatGPT or Claude, that's great timing in one way and terrible timing in another. You could spend tonight setting up a tool that stops working in under three weeks.
+Apple doesn't provide an official MCP server for its ad platform, so you need a tool from another company. There's also a technical deadline to consider: Apple will retire its Campaign Management API on January 26, 2027. Any tool that hasn't moved to the replacement, the Apple Ads Platform API, will stop working on that date.
 
-So before you sign up for anything, send its support team one question: "Are you on the Apple Ads Platform API yet?" A good tool will have an answer ready.
+This guide explains the required Apple role, both connection methods and the first reports to request. It then compares 11 tools. The details are taken from Apple's help pages and the providers' documentation and price lists, checked in December 2026.
 
-Okay, with that out of the way, the rest is a nice story. Apple Search Ads (it's officially just Apple Ads now) is a small, tidy ad platform. There are keywords, taps, installs and not much else. An AI can really get its head around it.
+## What you need
 
-I'll go over who in your team can give access, the two ways to sign in, a few Apple rules that make reports look strange, and what to ask. After that come 11 tools. Only some of them say which API they use, so I'll point it out where I found it, and you ask the rest.
+- **An Apple Ads Advanced account:** Apple Ads Basic doesn't offer API access.
+- **The right role:** only an Account Admin can invite an API user. For Sign in with Apple, you need to be an Account Admin or a Campaign Group Manager.
+- **A tool that uses the new API:** ask the provider to confirm that it supports the Apple Ads Platform API.
+- **An AI plan that accepts the tool:** Claude Free includes one custom connector, and tools from Claude's directory don't count toward it. In ChatGPT, custom MCP servers are available on the web for Business, Enterprise and Edu, while the plugin directory is open to every plan.
 
-## Who can give access
+You also have to decide how much access the tool receives. Read-only access is sufficient for all the reports in this guide, and it's the safest choice for the first few weeks.
 
-Is there an official Apple server for this, like Google and Amazon have? I looked and couldn't find one, and a few of the tool makers below say the same. So you'll need another company in the middle.
+## Step 1: Check which connection method your tool uses
 
-Apple is stricter than most about who can invite one. To connect a tool with Sign in with Apple, you need to be an **Account Admin** or a **Campaign Group Manager**. If you're on Read & Write or Read Only, you'll have to ask someone.
+Apple supports two methods, and most tools offer only one of them.
 
-When you approve a tool, you choose how much it gets:
+| | Sign in with Apple | API user and key |
+|---|---|---|
+| Who sets it up | Account Admin or Campaign Group Manager | Account Admin invites the user |
+| Technical work | Sign in and approve | Copy one key and three IDs |
+| Access levels | Read and Write, Read Only, Limited Access | API roles with the same types of access |
+| Examples | Opus Growth, Supermetrics | AdPilot, Porter, Hermoso |
 
-- **Read and Write**, for everything
-- **Read Only**, for reports
-- **Limited Access**, for the campaign groups you pick
+One restriction applies to Sign in with Apple. Each Account Admin or Campaign Group Manager can approve only one third-party provider per Apple Ads account at a time. If you want to compare two such tools, you'll need a second authorized person or have to revoke the first approval.
 
-I'd choose Read Only for the first month, honestly. With Apple's version of it, the tool can't change a bid even if the AI gets a brilliant idea at 2 am.
+## Step 2: Connect with Sign in with Apple
 
-And here's the rule that surprises people: each admin or campaign group manager can give access to **only one** third-party provider per account at a time. So if you already approved a tool this way with your login, a second one may need a colleague's. Plan for that before you start comparing four trials on the same afternoon.
+1. Open the connection or authorization page in your chosen tool and click **Sign in with Apple**.
+2. Sign in as an Account Admin or Campaign Group Manager.
+3. Select the Apple Ads account the tool may use.
+4. Choose the access level. **Read Only** allows reports, **Read and Write** also allows changes, and **Limited Access** restricts the tool to certain campaign groups.
+5. Confirm the access and return to the tool.
 
-## Two ways to connect
+If your tool supports this method, you can skip step 3.
 
-### Sign in with Apple
+## Step 3: Connect with an API user
 
-This is the quick one. The tool sends you to Apple, you sign in, choose the access level and you're done. On this list, Opus Growth and Supermetrics both describe it in their docs.
+This method takes longer but doesn't require programming. Your tool creates the key, and you register it with Apple.
 
-To take it back later, open your **Account Settings** in Apple Ads, go to the **API** tab and revoke the access.
+1. Sign in to Apple Ads as an Account Admin and open **Account Settings**, then **User Management**.
+2. Invite a user and select an API role. **API Account Read Only** is suitable for reports, and **API Account Manager** allows changes. There are two limited roles for specific campaign groups.
+3. Open the invitation and accept it with the Apple Account that uses the same email address.
+4. In your tool, generate a key pair and copy the complete public key, including its first and last line.
+5. Sign in to Apple Ads as the new API user. Open **Account Settings** and then **API**, and paste the public key.
+6. Copy the **Client ID**, **Team ID** and **Key ID** that Apple displays, and enter them in the tool.
 
-### An API user and three IDs
+Use a separate Apple Account for the API user instead of your own admin login. Don't change this user to a role without API access later, because Apple then revokes the connection.
 
-Most of the other tools use this one. It looks scary, but it's really a lot of copy and paste:
+## Step 4: Add the tool to Claude or ChatGPT
 
-1. **Invite a user in Apple Ads** under User Management, and give it an API role. There's API Account Manager, API Account Read Only, and two limited versions for certain campaign groups.
-2. **Accept the invite** with the Apple Account of that same email address.
-3. **Get the public key** from your tool. Porter, Hermoso and AdPilot all create it for you, so you don't have to do anything on a command line.
-4. **Sign in as the API user,** open Account Settings, then API, and paste the key.
-5. **Copy the three IDs** that Apple shows you (client, team and key) back into the tool.
+**In Claude**
 
-If you can't find where to paste the key, you're probably signed in as the admin. The field only shows up for a user with an API role. Hermoso explains this one in its guide, and I'm grateful, since Apple's own page doesn't make it very clear.
+1. Open **Customize** and then **Connectors**.
+2. Search the directory for your tool. If it isn't listed, choose **Add custom connector** and enter its server address.
+3. Sign in to the tool and approve access.
+4. In a new chat, open the plus menu and turn the connector on.
 
-Also, leave that user's role alone once it works. If you change it to a role without API access, the access is gone.
+**In ChatGPT**
 
-After that, you add the tool to ChatGPT or Claude like any other one. In Claude that's Customize, then Connectors. In ChatGPT it's Plugins, and [this guide](/blog/how-to-connect-google-ads-to-chatgpt) shows each click and which plans can add a tool by its address.
+1. Open **Plugins** and look for the provider's name.
+2. If it isn't in the directory and your plan supports custom servers, select the plus button and **Add custom MCP server**.
+3. Enter the address, choose OAuth and sign in.
+4. In a chat, type @ and select the tool.
 
-## Why Apple's numbers look odd
+Our guide to [connecting Google Ads to ChatGPT](/blog/how-to-connect-google-ads-to-chatgpt) describes these screens and plan limits in more detail.
 
-Before you accuse your AI of making things up, know these four:
+## Step 5: Run a first account review
 
-**Some search terms are hidden.** Apple won't name a search that had very few impressions in a day. It groups them as low volume terms instead. If a third of your spend sits in there, the AI can't tell you what those people typed, and neither can Apple. (The new API added a weekly report for low volume terms in December, so that's getting better.)
+Begin with a report-only request. It also shows you what the tool can and can't access.
 
-**There are two kinds of installs.** Tap-through means someone tapped the ad and then installed. View-through means they only saw it. Your cost per install looks better when both are counted, so ask which one you're getting.
+::: prompt Apple Ads account review
+Only read data. Don't change bids, budgets or keywords.
 
-**New downloads and redownloads are different people.** Someone who deleted your app in 2024 and came back isn't a new customer, however much your dashboard would like that.
-
-**Search Match isn't a keyword.** It's Apple picking searches for you. When you ask for your best keyword, make sure Search Match has its own line.
-
-## What to ask first
-
-::: prompt A first look at your Apple Ads account
-Only read. Don't change bids, budgets or keywords.
-
-1. List the campaigns you can see, with country, daily budget and status.
-2. For the last 30 days, show spend, taps, installs and cost per install for each one. Tell me if installs are tap-through or total.
-3. Split it into my brand name, competitor names, generic words and Search Match.
-4. List search terms with 5 or more installs that aren't exact match keywords yet.
+1. List all campaigns with country, daily budget and status.
+2. For the last 30 complete days, show spend, taps, installs and cost per install by campaign. State whether installs are tap-through or total.
+3. Group the results into brand, competitor, category and Search Match.
+4. List search terms with at least 5 installs that aren't exact match keywords.
 5. List search terms with more than 30 taps and no installs.
-6. Tell me how much spend is in low volume terms that you can't see.
+6. Show how much spend belongs to low volume terms.
 :::
 
-Question four is how you grow on Apple. You let Search Match and broad match explore, and then you move the winners to exact match with their own bid. Doing it by hand each week is dull. Asking for the list takes ten seconds.
+Compare the total spend with Apple Ads for the same dates and time zone. Continue only when both numbers match.
 
-Then try these when you have a feel for it:
+## Step 6: Interpret the numbers correctly
 
-- "Taps are steady but installs dropped. Which product page were people sent to?" If people tap and leave, the ad did its job and your screenshots didn't.
-- "What do I pay for people who search my own name, and does anyone else show up there?"
-- "Where is my impression share low on words that are popular?" This one needs a tool that reads impression share, and several don't.
-- "What does a paying subscriber cost me per keyword?" For that, the tool has to know your revenue.
+Apple's reports use several terms that can lead to wrong conclusions.
+
+- **Low volume terms:** Apple doesn't show the wording of searches with very few impressions. It groups them together, and no tool can reveal the individual terms. A weekly report for these terms was added to the new API in December.
+- **Tap-through and view-through installs:** a tap-through install follows a tap on the ad. A view-through install follows an impression. The cost per install is lower if both are included.
+- **New downloads and redownloads:** a redownload comes from a person who already had the app. Separate the two when you calculate the cost of a new customer.
+- **Search Match:** Apple selects these searches automatically. Report them separately from the keywords you chose.
+- **Impression share:** this shows how often your ad appeared compared with the available impressions. Several tools don't support the report.
+
+## Step 7: Improve your keywords every week
+
+A common Apple Ads structure uses Search Match and broad match to discover searches and exact match to control bids. The weekly task is to move successful terms into the exact match campaign and exclude them from discovery.
+
+::: prompt Weekly keyword review
+Use the last 14 complete days.
+
+Find search terms from Search Match and broad match that produced at least 3 installs below my target of [cost per install].
+
+For each term, suggest an exact match keyword, a starting bid and the negative keyword needed in the discovery campaign. Show the data behind each suggestion and wait for my approval before you change anything.
+:::
+
+These additional questions are useful once the basics are correct:
+
+- "Installs fell while taps stayed stable. Which product page did the affected ads use?"
+- "How much do I spend on searches for my own app name, and what is my impression share there?"
+- "Which countries have a cost per install at least 30% below the average?"
+- "What does a paying subscriber cost by campaign?" This requires a tool that also has access to your revenue data.
+
+## Common problems
+
+- **The API tab is missing:** you're probably signed in as the admin. Sign in with the account that has the API role.
+- **The invitation stays open:** the email address of the invitation and the Apple Account have to match exactly.
+- **An app or campaign isn't visible:** the API user may have a limited role. Check the campaign groups assigned to it.
+- **Reports work but changes fail:** the role is read-only, or your plan with the tool doesn't include editing.
+- **Results differ from Apple Ads:** compare the time zone, exclude the current day and check the type of installs.
+- **The connection stops after January 26:** the tool probably still used the old API. Contact the provider for an update.
+
+To remove access, open **Account Settings** and the **API** tab in Apple Ads. Select the provider and choose **Revoke Access** from the Actions menu. For an API user, delete the client or remove the user.
 
 ## 11 tools that connect Apple Search Ads
 
-Everything here is from the companies' own docs and pricing pages. I didn't connect 11 of them to one account. (With Apple's one-provider rule, I'd need a lot of friends.)
+The table shows what we found about the new API. "Ask first" means that the public information we read didn't confirm the change.
 
 ::: names
 :::
 
-## Made for apps
+| Tool | Best for | Starting price | Can change campaigns | New Apple API |
+|---|---|---|---|---|
+| Adapty | Subscription revenue | Free under $5,000 app revenue | Yes | Ask first |
+| AdPilot | Independent developers | Free, then $29 a month | Yes, on paid plans | Yes |
+| Opus Growth | Easy sign-in | $49 a month | Yes | Yes |
+| Porter Metrics | Free access with editing | Free, then $15 an account | Yes | Not yet, as of December 24 |
+| Hermoso | Reports in Google Sheets | Free for 30 days, then $29 | Yes | Ask first |
+| Synter | Apps on several ad platforms | Free reads, then $20 a month | Yes | Ask first |
+| Punchy Mango | Apple with social campaigns | Free, then $29 a month | Yes | Ask first |
+| Supermetrics | Company-wide reports | $44 a month, billed yearly | No | Ask first |
+| Windsor.ai | A simple free report | Free, then $23 a month | No | Ask first |
+| Coupler.io | Reports by country | Free, then $32 a month | No | Ask first |
+| Markifact | Scheduled reports | $79 a month | No | Ask first |
 
-They know what happens after the install.
+## Tools for app businesses
+
+These two products connect advertising with subscriptions and revenue.
 
 ::: tool adapty
-best: Subscription apps that want to bid on revenue
-how: "Which keywords brought in people who paid, and not only installed?"
-Adapty handles in-app subscriptions, and it has an Ads Manager for Apple Ads on top. Through its connector, you can ask an AI about campaigns and keywords next to trials, subscriptions and revenue.
-That's such a better question than cost per install. A $6 install that subscribes beats a $1 one that leaves the same day.
-Its docs warn you that changes are real and spend real money, so keep your AI app set to ask before each action. And it's a whole platform for selling subscriptions. You don't sneak it in on a Friday.
-+ Revenue for each keyword
-+ Free until your app earns $5,000 a month
-+ Has automation rules too
-- You need its subscription tools for the full picture
-- Takes 1% of tracked revenue once you grow
-overall: Overall, look here first if your app sells subscriptions, and skip it if it doesn't.
+best: Subscription apps that set bids based on revenue
+Adapty provides subscription infrastructure, paywalls and analytics for mobile apps. Its Ads Manager adds Apple Ads campaigns to the same platform, so developers and marketing teams can use one source of data.
+The main advantage is that campaigns, ad groups and keywords are linked to installs, trials, subscriptions and revenue. This helps you to identify a keyword with a high cost per install but many paying users. You can manage campaigns through an AI connection or install Adapty's Apple Ads skills in Claude Code and Codex. Rules can adjust bids and budgets toward a target CPA or ROAS. Changes affect the live account, so keep the confirmation in your AI app turned on. To use the complete revenue data, your app needs Adapty's subscription setup.
+* **Revenue by keyword:** shows more than installs and taps.
+* **Bid and budget rules:** follow your target cost or return.
+* **Single-keyword ad groups:** can be created from existing search terms.
+* **Product page tests:** connect ads with suitable paywalls and offers.
++ **Strong subscription data:** suitable for decisions based on customer value.
++ **Free for small apps:** the platform has no fee below $5,000 of monthly revenue.
++ **Complete campaign editing:** includes keywords and negatives.
+- **Significant setup:** moving subscriptions requires work in the app.
+- **Two fees after the free stage:** 1% of tracked revenue plus 3.5% of ad spend for Ads Manager.
+overall: Adapty is the best choice for subscription apps that already use it or plan a new setup. For ad data alone, AdPilot is easier to add.
 :::
 
 ::: tool adpilot
-best: Indie developers who use RevenueCat
-how: The free plan for my one app, to find wasted keywords
-AdPilot does Apple Ads and nothing else. It connects your ads with RevenueCat and gives ChatGPT, Claude or Cursor about forty tools, with names like "find wasted spend" and "analyze under-delivery".
-You set a spending limit, a highest bid and the countries. Inside those limits, it makes the changes you ask for right away, without a second question. I'd feel better with one, so start with low limits. There's a history of changes, and many can be rolled back.
-The free plan is read-only and covers one app, which is exactly how I'd want to begin. I couldn't find which Apple API it uses, so ask.
-+ Only does Apple Ads, and does it in depth
-+ Your own limits on spend and bids
-+ Free for one app
-- Changes inside your limits don't wait for approval
-- You make a key and an API user
-overall: Overall, I'd recommend it to any solo developer with RevenueCat.
+best: Independent developers and small app studios
+AdPilot is a hosted MCP server made exclusively for Apple Ads. It connects your campaigns with RevenueCat and works in ChatGPT, Claude, Cursor, GitHub Copilot, Codex and Grok.
+It offers about 40 tools for tasks such as finding wasted spend, checking campaigns that don't deliver and comparing bids. Its documentation confirms that every workspace uses the Apple Ads Platform API. You connect through an API user. On paid plans, the assistant can add keywords, change bids and create campaigns immediately within limits you define, without another approval in AdPilot. These limits include a monthly spending ceiling, a maximum bid change and protected keywords. RevenueCat proceeds are shown for the whole app, not for each campaign.
+* **Change evaluation:** compares results before and after an edit.
+* **Protected terms:** prevent important keywords from being paused or excluded.
+* **Rollback:** reverses many supported changes.
+* **Prepared skills:** guide weekly reviews, launches and bid work.
++ **Ready for the API change:** no new key or role is required.
++ **Useful free plan:** one app with read-only analysis and 30 days of history.
++ **Fixed price:** there's no percentage of ad spend.
+- **No separate approval step:** set conservative limits before you allow changes.
+- **Manual key setup:** Sign in with Apple isn't supported.
+overall: AdPilot is the strongest specialist for one to three apps, especially with RevenueCat. Larger companies may prefer a platform with formal approvals.
 :::
 
-## They can build and change campaigns
+## Tools that can manage Apple campaigns
 
 ::: tool opusg
-best: The easiest sign-in, already on the new API
-how: Impression share on my ten best keywords
-Opus Growth says it connects through the Apple Ads Platform API, so January 26 shouldn't bother it. And it uses Sign in with Apple, so no keys and no IDs. For this post, that's two big points before we've even started.
-It goes deep, too: impression share, search popularity, Apple's recommendations, rejection reasons, custom product pages and Apple Maps ads. Campaigns, ad groups and ads are created paused, and you turn on each level yourself.
-There's no free plan, only a trial week, and then it's $49 a month.
-+ On Apple's new API
-+ No keys to copy
-+ Reads impression share and popularity
-- Costs $49 a month after the first week
-- You need to be an admin or campaign group manager to connect
-overall: Overall, it's the safest choice this month, and a very complete one.
+best: Complete campaign management with a simple login
+Opus Growth connects ten ad platforms, analytics and website tools with Claude, ChatGPT, Grok and other AI apps. It's a hosted service for businesses and agencies.
+It states that its connection uses the Apple Ads Platform API and supports Sign in with Apple. You therefore don't have to create keys or copy IDs. The available data includes impression share, search popularity, Apple's recommendations, rejection reasons, custom product pages and ads on Apple Maps. New campaigns, ad groups and ads are created paused, and each level has to be activated. Only an Account Admin or Campaign Group Manager can complete the connection, so involve that person before the seven-day trial starts.
+* **Impression share reports:** show missed demand for important keywords.
+* **Search popularity:** supports keyword selection.
+* **Custom product pages:** can be analyzed with their campaigns.
++ **Quick authorization:** requires no technical setup.
++ **Broad Apple coverage:** includes reports several competitors don't provide.
++ **No request limit:** weekly and daily reviews are included.
+- **No permanent free plan:** Pro costs $49 a month.
+- **No subscription revenue:** you can't evaluate keywords by paying users alone.
+overall: Opus Growth is the most convenient option for detailed Apple Ads work. Developers who need RevenueCat data should compare AdPilot.
 :::
 
 ::: tool porter
-best: Three accounts for free, with editing
-how: Keyword and search term reports, then a few negatives
-Porter's free plan surprised me. You get three connected accounts, 30 days of history, and it can make changes. It adds keywords and campaign negatives, changes budgets and bids, and creates new campaigns paused.
-Its docs also list what it doesn't do, which I wish everyone did. No impression share, no age or gender, no split by country or device, and you can't edit an existing keyword's settings from the chat.
-Now the important bit. When I read those docs, they said Porter's actions still use the old API that Apple closes on January 26. They clearly know about it. Just check that it's been switched before you count on it.
-+ Free for three accounts, edits included
-+ Very honest docs
-+ New campaigns start paused
-- Was still on the old API at last check
-- No impression share
-overall: Overall, it's the best free deal here, as long as the move to the new API goes through.
+best: Managing up to three accounts at no cost
+Porter Metrics connects more than 40 marketing sources with AI assistants, Google Sheets and Looker Studio. It's used for reports, but it can also edit campaigns on several platforms.
+For Apple, it reads campaigns, keywords and search terms and can add keywords and campaign negatives, change budgets and set default bids. New campaigns start paused. It can't edit or pause an existing keyword, read impression share or create ads. The API deadline is particularly important here. Porter's page, updated on December 24, 2026, says that it still uses the Campaign Management API and mentions the shutdown date. Ask for confirmation of the change before you build a workflow on it.
+* **Search term reports:** support weekly keyword work.
+* **Download types:** separate new downloads from redownloads.
+* **Google Sheets export:** updates a shared report.
++ **Editing on the free plan:** includes three connected accounts.
++ **Clear documentation:** lists supported and unsupported actions.
++ **Claude directory listing:** doesn't use the free plan's custom connector.
+- **Old API at the last check:** this is a real risk after January 26.
+- **Limited keyword editing:** existing bids for keywords have to be changed in Apple Ads.
+overall: Porter Metrics offers the best free feature set, provided it completes the API change. Until then, use it for tests and reports.
 :::
 
 ::: tool hermoso
-best: Getting Apple reports into a Google Sheet
-how: Last week's keywords, added to the same sheet every Monday
-Hermoso does a lot of marketing jobs from ChatGPT or Claude, and one of them is Apple Ads, with 44 things it can do there. Campaigns, keywords, negatives, budget orders, impression share and ads on Apple Maps are all in.
-What I like is the report part. It pulls the numbers and writes them into a Google Sheet, and reading a report doesn't use credits.
-You connect with a key and three IDs, and its guide walks you through every screen. Since it also makes videos, sends emails and posts on social media, you'll have to ignore a lot of buttons.
-+ Reports straight into Google Sheets
-+ Free to start without a card
-+ The clearest setup guide for Apple's keys
-- Tries to be everything at once
-- Credits for the creative stuff can run out
-overall: Overall, it's handy for a small team that lives in spreadsheets.
+best: Small teams that analyze Apple Ads in spreadsheets
+Hermoso is a marketing agent for creatives, social media, email and ad management. It works in ChatGPT, Claude and other MCP clients and supports 16 ad platforms.
+Its Apple Ads connection has 44 functions, including bulk keywords, negatives, budget orders, search popularity and impression share. Reports can be written to a Google Sheet, where you can sort a long keyword list and return the result to the assistant. The connection uses an API user, and the setup guide explains each Apple screen. Managing ads and reading reports normally don't use credits. Credits are mainly needed for images, videos and research. The free plan ends after 30 days.
+* **Bulk keyword work:** adds long lists and distributes them across ad groups.
+* **Spreadsheet reports:** store results outside the chat.
+* **Apple Maps ads:** supported for eligible locations.
++ **Wide range of Apple functions:** useful beyond basic reports.
++ **Ad work without credits:** costs remain predictable.
++ **Low paid price:** Starter is $29 a month.
+- **Very broad product:** many functions are unrelated to app advertising.
+- **Temporary free plan:** you have to subscribe or buy credits after a month.
+overall: Hermoso is good value for teams with large keyword lists. If you want a focused tool, choose AdPilot.
 :::
 
 ::: tool synter
-best: App teams that also run Google and Meta
-how: Free reports first, paused campaigns later
-With Synter, reading your Apple results is free, and it can prepare paused campaigns from the $20 Solo plan. It covers the other big ad platforms, so you could compare an install from Apple with one from Google.
-Its Apple page names the old API in the headline, or it did when I read it. That could just be an old headline. It could also be a broken report on January 27, so ask before you pay.
-+ Reports are free
-+ Compare installs across platforms
-+ Low price for editing
-- Page still mentioned the old Apple API
-- Not made for apps specifically
-overall: Overall, good value if Apple is one channel of many. Get an answer on the API first.
+best: App teams that also advertise on Google and Meta
+Synter connects AI assistants with more than 30 ad platforms. Teams can use its MCP server, a plugin or its own workspace to review and manage campaigns.
+For an app business, the benefit is a comparison of Apple Ads with installs from Google, Meta or TikTok. Account analysis has no charge. The Solo plan at $20 a month adds changes, and new campaigns remain paused until you approve them. When its Apple page was last reviewed for this guide, it referred to Apple's old Campaign Management API. The page may not reflect the current software, so request a written answer before you subscribe.
+* **Channel comparison:** shows app campaigns from several platforms.
+* **Paused campaign drafts:** allow a review before spending starts.
+* **Granular permissions:** separate reading from editing.
++ **Free analysis:** suitable for a longer test.
++ **Low monthly price:** editing costs less than with most competitors.
+- **Unclear API status:** check it before January 26.
+- **Not specialized in apps:** subscriptions and paywalls aren't part of the product.
+overall: Synter is a good option if Apple is one part of a larger media plan. Confirm the API support first.
 :::
 
 ::: tool mango
-best: Making new ads for Meta while Apple brings the searches
-how: "What did an install cost me on Apple and on Meta this month?"
-Punchy Mango connects Apple Ads together with nine other platforms, in ChatGPT, Claude or Cursor. Most apps don't live on App Store searches alone, so one place for Apple, Meta, TikTok and Snapchat makes sense.
-It asks for your yes before each change. On Apple those are pausing, budgets and simple new campaigns, with your app, some keywords and the most you'd pay for a tap. You also set a daily limit for each ad account. And it can make images and videos for the platforms that need them, with the price shown before you agree.
-For Apple alone, it's thinner than Opus Growth. There are no search term reports and no negative keywords, and those are what I'd do every week on Apple. It doesn't connect to RevenueCat or Adapty from what I can see either.
-+ Apple next to TikTok, Meta and Snapchat
-+ Makes video ads for the other channels
-+ Asks before it changes anything
-- Doesn't show search terms or add negatives
-- Nothing about subscriptions or revenue in your app
-overall: Overall, pick it for the mix of channels. For App Store keywords alone, there are better ones on this list.
+best: App teams that combine App Store search with social ads
+Punchy Mango is an AI ad agent for ten platforms, including Apple Ads, Meta, TikTok and Snapchat. It works in Claude, ChatGPT and Cursor (now Grok Build).
+It can compare spend, installs and cost per result across channels for up to 90 days. For Apple, it creates paused App Store search campaigns with your app, a list of keywords and one maximum bid. It can also pause campaigns and change budgets after your approval. The same conversation can produce images, videos and voiceovers for your social ads. It isn't suitable for the weekly keyword process in step 7, because it can't read search terms or add negatives. It also has no connection to subscription revenue.
+* **Cross-channel results:** compare Apple with TikTok, Meta and Snapchat.
+* **Basic campaign setup:** needs only an app, keywords and a bid.
+* **Creative production:** offers 29 models and shows the price first.
++ **Approval for each change:** no edit is made automatically.
++ **Daily spending limit:** only you can raise it.
++ **Free plan:** 15 monthly tasks are enough for a regular check.
+- **No search term work:** detailed optimization requires another tool.
+- **No impression share or revenue:** Apple reports are limited to basic results.
+overall: Punchy Mango is useful for small app teams that manage several channels. For Apple Ads alone, Opus Growth and AdPilot offer much more depth.
 :::
 
-## They're for reports
+## Tools for reports only
 
-These read your Apple results and leave the account alone.
+These products don't change Apple campaigns.
 
 ::: tool supermetrics
-best: Companies with an analyst
-how: Weekly tap-through rate, with the bad weeks marked
-Supermetrics offers both sign-in types for Apple, and it only reads. There are 117 fields to ask about, and you can put Apple's cost next to your other channels by day.
-It's a paid tool after two weeks, and it's meant for teams that report on everything. If Apple Ads is your only channel, that's a big hammer for a small nail.
-+ Sign in with Apple works
-+ Can't change anything
-+ Combines Apple with other channels
-- No free plan
-- A lot of tool for one ad account
-overall: Overall, it's fine if your company already pays for it.
+best: Companies that already use it for marketing reports
+Supermetrics transfers marketing data to AI chats, spreadsheets, dashboards and data warehouses. Analysts and larger marketing teams use it to work with consistent numbers across channels.
+Its Apple connection supports Sign in with Apple as well as API credentials. It provides 117 fields, which is sufficient for detailed reports by campaign, ad group, keyword and country. You can ask Claude or ChatGPT to mark weeks with an unusual tap-through rate or place Apple costs next to other channels. Campaign changes aren't available for Apple. Starter includes one user and two data sources, so Apple and one other platform already use the allowance.
+* **Detailed field list:** supports custom reports.
+* **Combined channel data:** compares Apple with other ad costs.
+* **Data destinations:** sends the same report to Sheets or a dashboard.
++ **Both Apple login methods:** fits different company policies.
++ **Suitable for analysts:** provides documented fields and repeatable queries.
+- **Expensive for one channel:** Starter costs $44 a month, billed yearly.
+- **No campaign management:** changes have to be made in Apple Ads.
+overall: Supermetrics makes sense if your company needs its other reports too. For one app, a free tool is a better start.
 :::
 
 ::: tool windsor
-best: A free report from a simple account
-how: One Apple account on the free plan
-Windsor.ai can send Apple Ads data to ChatGPT or Claude, and the free plan includes one source with one account. For "what did I spend and what did I get?", you don't need more.
-Its list of things an AI can change covers Google, Meta, TikTok, Microsoft and LinkedIn, but I didn't see Apple in that table. So count on reports only.
-+ Free for a single account
-+ Quick to understand
-+ Also reads analytics and shops
-- I found no Apple actions, only data
-- Only the last 30 days on free
-overall: Overall, it's a decent way to find out if you even enjoy asking an AI about this.
+best: Testing AI reports with one Apple Ads account
+Windsor.ai connects more than 350 marketing and business sources with AI assistants, spreadsheets, databases and dashboards. It offers a native connector for Claude and an app for ChatGPT.
+Its free plan supports one data source and one account with 30 days of history. This covers basic questions about spend, installs and cost per install, but not a comparison with last year. Windsor.ai can edit campaigns on some platforms, including Google, Meta and TikTok. We didn't find Apple in its list of supported actions, so plan for reports only. On a paid plan, you can add app analytics or revenue data from another source.
+* **Natural language reports:** answer simple questions about results.
+* **Large source library:** adds analytics, CRM and store data.
+* **Spreadsheet and dashboard export:** uses the same connection.
++ **Free after the trial:** sufficient for one small account.
++ **Low upgrade cost:** Basic is $23 a month for three sources, or $19 billed yearly.
+- **Short history on the free plan:** long-term trends aren't visible.
+- **No Apple changes found:** you need the Apple Ads console for edits.
+overall: Windsor.ai is a sensible test for people who only want to ask questions. Choose AdPilot's free plan if you also need waste analysis.
 :::
 
 ::: tool coupler
-best: Putting Apple costs next to your App Store income
-how: Ad spend and revenue in one table, by country
-Coupler.io has a source for Apple Search Ads, with reports for campaigns, keywords and search terms by country. It sends a copy to ChatGPT or Claude, so the AI never touches the ad account.
-The country split is useful for apps. A keyword that's hopeless in the US can be a bargain in Portugal, and an average will never tell you.
-+ Search terms by country
-+ Mixes with your other data
-+ The AI only sees a copy
-- You set up a data flow first
-- Refreshing by hand on the free plan
-overall: Overall, it's good for people who already think in tables.
+best: Comparing keywords and search terms by country
+Coupler.io collects data from more than 400 business sources and sends it to spreadsheets, dashboards and AI apps. The assistant works with a stored copy and has no direct access to the ad account.
+Its Apple Search Ads source includes campaign, ad group, ad, keyword and search term reports. Several of them are available by country, which helps to find a keyword that performs well in one market but poorly in another. You can also combine ad costs with App Store income in one data set. First, you create a data flow and select the report, dates and dimensions. The free plan requires a manual refresh.
+* **Country reports:** cover keywords, search terms and ads.
+* **Data preparation:** filters and combines fields before the AI uses them.
+* **Automatic updates:** refresh the data on paid plans.
++ **Safe data access:** the AI can't modify campaigns.
++ **Useful for international apps:** shows differences hidden by an average.
+- **Additional setup:** each report needs a data flow.
+- **Not live:** answers depend on the last refresh.
+overall: Coupler.io is well suited to teams that compare many countries. For quick questions about one market, Windsor.ai is simpler.
 :::
 
 ::: tool markifact
-best: Sending an Apple report to Slack by itself
-how: A Monday message with installs and cost per country
-Markifact's docs show two things for Apple: choose your accounts and get a report. So no changes here, although it does make changes on other platforms.
-What makes it interesting is that you can turn the report into a workflow. It runs on its own and lands in Slack or your inbox, and you never have to ask.
-+ Reports that arrive by themselves
-+ Can't touch your Apple campaigns
-+ One tool for lots of platforms
-- Apple is one of its smaller connections
-- No free plan once the trial credits are gone
-overall: Overall, get it for the automation, not for Apple in particular.
+best: Agencies that send Apple reports automatically
+Markifact combines AI agents, reports and workflows for 14 ad platforms and many other marketing sources. Agencies use it to repeat the same work for several clients.
+Its documentation lists account selection and reporting for Apple Ads, but no changes. The advantage is the workflow function. A scheduled process can retrieve installs and cost by country every Monday, write a summary and send it to Slack or email. The same workflow can include data from Google or Meta. Each report uses a credit, and the Pro plan contains 3,000 credits a month with one seat.
+* **Scheduled workflows:** deliver reports without a new prompt.
+* **Several destinations:** include Slack, email, Sheets and Slides.
+* **Client agents:** keep accounts and instructions separate.
++ **Unlimited accounts:** suitable for agencies with several apps.
++ **Consistent reports:** each client receives the same structure.
+- **Basic Apple connection:** campaign work isn't available.
+- **High price for Apple alone:** Pro costs $79 a month.
+overall: Markifact is worthwhile if you need automated reports on several platforms. A single app team should choose a less expensive option.
 :::
 
-## Before January 26 and after
+## Which tool should you choose?
 
-Here's how I'd decide:
+- **For a connection that's ready for the deadline:** AdPilot or Opus Growth. Both state that they use the new Apple API.
+- **For subscription apps:** Adapty if it manages your subscriptions, or AdPilot if you use RevenueCat.
+- **For free campaign editing:** Porter Metrics, after it confirms the API change.
+- **For large keyword lists:** Hermoso.
+- **For several ad platforms:** Punchy Mango if you also need creatives, or Synter if you want finer permissions.
+- **For reports only:** Windsor.ai for one account, Coupler.io for many countries, Supermetrics or Markifact for larger reporting systems.
 
-- **If you want to connect today and forget about the deadline:** **Opus Growth**. It says it's on the new API already.
-- **If your app sells subscriptions:** **Adapty**, or **AdPilot** if you use RevenueCat.
-- **If you don't want to pay:** **Porter**, once they confirm the switch.
-- **If you live in Google Sheets:** **Hermoso**.
-- **If Apple is one of many channels:** **Punchy Mango** or **Synter**.
-- **If you only need the numbers:** **Windsor.ai**, or **Supermetrics** if it's already in your company.
+After January 26, request yesterday's spend and compare it with Apple Ads. If the report fails or is empty, check the API status before you change any settings.
 
-And put January 27 in your calendar. Open the chat, ask for yesterday's spend, and compare it with Apple. If it works, you're set. If it doesn't, you'll know why, and you can stop blaming your Wi-Fi.
+## FAQ
 
-I think the new API is good news in the long run. It knows more than the old one, and I'd love to see Apple build its own server on top of it. I wouldn't hold my breath, but I'd be the first to write about it.
+### Does Apple have an official MCP server for Apple Ads?
 
-Good luck out there. May your brand name stay cheap.
+No. We found no official Apple Ads server for ChatGPT or Claude. Apple provides the Apple Ads Platform API, which outside tools and developers can use to build their own connections.
+
+### What happens to Apple Ads tools on January 26, 2027?
+
+Apple retires the Campaign Management API on that date. Tools that still use it will lose access. The Apple Ads Platform API uses the same type of sign-in and the same API roles, so your existing API user may remain valid.
+
+### Can ChatGPT change my Apple Ads bids?
+
+Yes, if the connected tool supports it and your Apple role allows changes. AdPilot, Opus Growth, Adapty and Hermoso offer bid management. In ChatGPT, write access through custom servers also depends on your plan.
+
+### Can I connect more than one tool?
+
+Yes, but there's a limit for Sign in with Apple. Each Account Admin or Campaign Group Manager can approve one provider per account at a time. Tools that use a separate API user follow a different process.
+
+### Which Apple role is best for reports?
+
+Use API Account Read Only for an API user or select Read Only during Sign in with Apple. If a team member or agency needs only part of the account, use limited access for the relevant campaign groups.

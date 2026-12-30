@@ -3,249 +3,307 @@ title: 12 best AdKit alternatives in 2027
 keyword: adkit alternatives
 kind: Alternatives
 live: 2027-01-06T19:28:00Z
-desc: AdKit gives you drafts, an ad library and nine platforms, if you do the driving. 12 alternatives that are free, make more ads or run more by themselves.
+desc: Compare 12 AdKit alternatives for ad creation, campaign management and automation, with platforms, prices, limits and advice on when to stay.
 ---
-AdKit's founder has written, on his own website, that AdKit won't magically run your ads for you.
+AdKit lets you manage ad accounts from Claude, ChatGPT or another AI agent. The agent prepares each change as a draft, and a person reviews it before it goes live. For agencies with many accounts, that's a practical and inexpensive setup.
 
-I love that. Almost everybody in this business promises the opposite, usually with a rocket on the homepage. AdKit tells you to bring an AI, bring some ideas, and it'll handle the boring middle part. Your AI writes drafts, you look at them, somebody hits publish.
+Other teams need something different. AdKit doesn't generate video ads, has no free plan and doesn't support Amazon, Snapchat or Apple Ads. It also expects you to decide what to work on, so it won't suit someone who wants regular recommendations.
 
-The thing is, some of us do want a bit of magic. Or at least video ads, a free plan, or an agent that notices a broken campaign before Thursday.
+This guide compares 12 AdKit alternatives and groups them by the job they do: creating ads, managing campaigns or optimizing accounts with less supervision. It's based on product pages, help articles and price lists from the end of 2026.
 
-If that's you, these are 12 AdKit alternatives. About half of them are better at making ads, and the rest are better at running them. I'll tell you which is which, because mixing those two up is how you end up paying for the wrong tool.
+## What is AdKit?
 
-I put this together from what's on their websites, in their help docs and on their pricing pages at the end of 2026. So these are opinions about what they offer, and not a review after six months of use.
+AdKit is an ad management workspace with an MCP connection, the standard that lets AI apps use outside software. It combines three functions:
 
-## What you get with AdKit
+- **Account management:** your AI agent can read results and create or edit ads on Meta, Google, TikTok, LinkedIn, Reddit, X, Microsoft, Pinterest and ChatGPT Ads. The last three are described as beta connections in its documentation.
+- **Draft review:** changes wait in AdKit until somebody publishes them. For each ad account, you choose read-only, drafts only or full access.
+- **Creative research:** an ad library covers Meta, Google and LinkedIn, and you can follow competitors and receive alerts about new ads. An AI generator creates image ads or adapts existing ones.
 
-There are really three products in one:
+Every plan includes unlimited team members with admin, write or read-only roles. Reports and drafts aren't counted.
 
-- **A connection for your AI.** Claude, ChatGPT and others can read your ad accounts and create ads on Meta, Google, TikTok, LinkedIn, Reddit and X. Microsoft, Pinterest and ChatGPT Ads are in beta.
-- **A draft queue.** You decide per platform if your AI can only read, only write drafts, or also publish.
-- **A research corner.** You can go through an ad library, follow competitors and clone image ads. The AI image part runs on your own API keys, at roughly $0.05 an ad.
+### AdKit pricing
 
-It's made for people who are in several ad accounts every week. The founder says so himself.
+| Plan | Monthly billing | Yearly billing | Ad accounts |
+|---|---|---|---|
+| Single Project | $49 a month | $29 a month | 1 on each platform |
+| Multiple Projects | $97 a month | $49 a month | Unlimited |
 
-It costs $29 a month billed yearly (or $49 monthly) for one project with one ad account per platform. Unlimited projects and accounts are $49 billed yearly, or $97 monthly. You can add as many teammates as you want to both. There's a 7-day trial.
+Both plans include all functions and a 7-day trial.
 
-## Where it might not fit
+## Why do teams look for an AdKit alternative?
 
-- **You want to start for free.** There isn't a free plan.
-- **You need video ads.** The generator and the cloner are about images. I didn't find video making in there.
-- **You don't want to handle API keys.** That's a strange thing to ask of someone who sells candles.
-- **You're on Amazon, Snapchat or Apple Ads.** None of them are on the list.
-- **You want something to watch your account.** AdKit works when you do.
+- **No free plan:** after the trial, you need a subscription. Several competitors have a permanent free version.
+- **Images only:** we found no video generation in AdKit. Teams that advertise on TikTok or Reels need another tool for that.
+- **Separate API keys for the image generator:** the AI studio uses your own keys, which adds a setup step and a second bill.
+- **Missing platforms:** Amazon, Snapchat and Apple Ads aren't supported.
+- **No independent monitoring:** the agent works when you ask it to. AdKit alerts you to competitors' ads but doesn't propose a daily list of optimizations.
 
-Also, a small thing that matters whatever you choose. New AdKit projects begin on "Draft + Publish". So if you're trying it right now, switch that to "Draft only" first.
+If you manage several clients, already have creatives and want a reliable review step, there's little reason to leave. Unlimited accounts and teammates for $49 a month on yearly billing are hard to match. Check one setting before you compare: new projects allow the agent to publish, and drafts only has to be selected.
 
-## Making ads or running ads?
+## What to compare
 
-Quick way to use this list. Think about the last time your ads got worse.
-
-If you fixed it with a new picture or video, you need a tool that **makes** ads. Look at Superscale, Creatify, Omneky, Atria and AdStellar.
-
-If you fixed it by moving money, pausing things or finding a mistake, you need one that **runs** them. That's Adspirer, Pipeboard, Opus Growth, Madgicx, AdAmigo.ai and Meta's own server.
-
-Punchy Mango sits in the middle. And if you can't remember the last time, well, we've found the problem.
+- **Creation or management:** decide which task takes most of your time. Creative tools often support only one or two platforms for launching, and management tools often create no ads.
+- **Review process:** a draft area outside the chat is useful for teams. Many alternatives show a confirmation in the chat instead.
+- **Price model:** AdKit charges a flat fee. Others charge by credits, tasks, brands, account slots or ad spend.
+- **Platforms with write access:** some tools display data from many channels but can change campaigns only on Meta.
 
 ## 12 best AdKit alternatives in 2027
-
-Here are the best AdKit alternatives:
 
 ::: names
 :::
 
+| Tool | Best for | Starting price | Creates ads |
+|---|---|---|---|
+| Superscale | Research and new creatives | Free, then €49 a month | Images and videos |
+| Creatify | Video ads in volume | Free, then $15 a month | Videos and images |
+| Omneky | Branded ads on many channels | $29 a month | Images, videos and avatars |
+| Atria | Creative research teams | $39 a month, billed yearly | Images and videos |
+| AdStellar | Large Meta launches | $500 a month | Images, videos and avatars |
+| Punchy Mango | One person who creates and manages | Free, then $29 a month | Images, videos and voice |
+| Pipeboard | Detailed control of accounts | Free, then $29.90 a month | No |
+| Adspirer | Planning and building campaigns | Free, then $49 a month | Text only |
+| Opus Growth | Ads and tracking | $49 a month | No |
+| Meta's ads MCP server | Technical Meta advertisers | No price listed | No |
+| Madgicx | Meta optimization | From $45 a month | Images |
+| AdAmigo.ai | Daily proposals on Meta and Google | $99 a month | Images and videos |
+
+## Alternatives for creating more ads
+
+Choose from this group if you usually improve results by launching new creatives. All five also publish ads, but their platform coverage varies.
+
 ::: tool superscale
-best: Going from competitor research to a finished video
-how: Finding the complaint that keeps coming up in reviews and turning it into three short videos
-Superscale covers the same path as AdKit's research corner and then keeps walking.
-You look at competitor ads and real customer reviews, pick an angle, and it makes image and video ads from that. No API keys. When you like one, a Publish card shows up in the chat and it goes to Meta or Google. New Google campaigns start paused.
-It has a free plan with 3 credits a day, and the first five ads are free too. The Pro plan is €49 a month plus VAT for 100 credits, which is about 65 ads.
-AdKit is still the better choice if you run LinkedIn, Reddit, TikTok or X, because Superscale only launches on two platforms. And here you pay for each ad you make, so if you already have a designer, that's money for nothing.
-+ Makes videos as well as images
-+ Free to start
-+ Nothing to set up on the AI side
-- Launches on Meta and Google only
-- Credits go down with every ad
-overall: Overall, if new ads are what you're missing, this is the one I'd open first.
-:::
-
-::: tool mango
-best: Making the ad and launching it on any of ten platforms
-how: Ordering a voiceover and a short video for one product, then approving the paused campaign
-Punchy Mango is close to AdKit in how you use it. You talk to ChatGPT, Claude or Cursor and it does the work. The two big differences are who makes the ads and who can publish.
-Making ads is built in. You choose from 29 AI models for pictures, video and voice, see the price, and pay from your credit. No keys from anyone else.
-On publishing, there's no setting that lets the AI skip you. Each change needs your yes and each ad account has a daily limit. It also has the three platforms AdKit is missing, Snapchat, Amazon and Apple.
-AdKit wins for teams, and it isn't close. Punchy Mango has no separate logins, no ad library and no competitor tracking. It also can't do X, or the detailed Google stuff like bid strategies and negative keywords.
-+ Pictures, video and voice without API keys
-+ Small free plan
-+ Snapchat, Amazon and Apple Ads
-- One login for everybody
-- You need to find your own inspiration
-overall: Overall, a good swap for somebody working alone, and a bad one for a team of five.
-:::
-
-::: tool adspirer
-best: Getting campaigns planned for you
-how: Describing the product, getting keywords and a structure back, and only fixing the details
-With AdKit, the plan is your job. With Adspirer you can show up with a product and a budget.
-It does the keyword research, builds the campaign and leaves it off. It goes much further into Google Ads than most tools like this, and you can have agents check in daily or weekly and leave suggestions for approval.
-You can test it without paying, but the free plan is 15 tool calls a month. After that it's $49 for 150. AdKit doesn't count what your AI does, so if you like to experiment, you'll feel the difference by the second week.
-It covers Amazon, which is new for you, and drops Reddit and X.
-+ Does the research and the structure
-+ Agents that look in regularly
-+ Free plan
-- You have to watch your calls
-- Doesn't make the creatives for you
-overall: Overall, better than AdKit when you don't know what to build yet.
+best: Turning customer and competitor research into new ads
+Superscale is a creative strategy and ad production tool that works inside Claude, ChatGPT and Grok. It analyzes reviews, searches and competitors' Meta ads, produces static and video ads and manages campaigns on Meta and Google.
+AdKit's library shows you what others are running, and you decide what to do with it. Superscale continues to the finished ad: it identifies an argument customers care about, compares it with what competitors say and creates several versions in your brand's style. It then reads how each ad performs so the next round uses that result. Nothing is published until you approve it. The free plan gives you three credits a day, and Pro includes 100 credits a month, which the company equates to about 65 ads.
+* **Review analysis:** finds the reasons people buy or hesitate.
+* **Competitor mapping:** sorts active Meta ads by audience and message.
+* **Static and video production:** uses your photos, colors and tone.
+* **Results analysis:** compares ad and store data to explain changes.
++ **Research leads directly to ads:** no separate brief is needed.
++ **No API keys:** AI models are included in the credits.
++ **Free to test:** the first five ads are included without a card.
+- **Two platforms for publishing:** LinkedIn, Reddit, TikTok and X campaigns aren't covered.
+- **Extra brands cost €29 a month:** AdKit is much cheaper for agencies.
+overall: Superscale is the best replacement if new Meta creatives are your main need. Keep AdKit if you run ads on several other networks.
 :::
 
 ::: tool creatify
-best: Video ads for products, in bulk
-how: Pasting a product link and picking the least awkward AI presenter
-Creatify is mostly about video. You give it a product page, it writes a script, picks an AI actor and gives you a video ad. Then you make nine more.
-Its Ad Agent can research, make and launch ads on Meta, Google, TikTok and OpenAI's ads, and you approve every change. It also works from Claude and ChatGPT.
-The first paid plan is $15 a month with 55 credits and one ad account, and there's a free one with 10 credits and a watermark. Two ad accounts cost $55. AdKit's unlimited accounts are a better deal if you manage clients.
-I'd use it for ideas and volume, and still film a real person once in a while.
-+ Fast product videos
-+ $15 to start
-+ Can launch what it makes
-- Few ad accounts per plan
-- Credits decide how much you can make
-overall: Overall, it's the video department AdKit doesn't have.
-:::
-
-::: tool atria
-best: Creative teams that collect ads like recipes
-how: Saving 30 competitor ads to a board and having the AI explain what they've got in common
-If the ad library is your favorite part of AdKit, Atria is a whole product around that feeling.
-You search and save ads, get AI to break down why they work, and turn that into new briefs, images and videos. It can track how your Meta ads do as well.
-The cheaper Maker plan ($39 a month billed yearly) is for creating only and doesn't connect to ad accounts. To connect and launch, you're looking at Core for $129 a month billed yearly. AdKit gives you a library and publishing for a lot less, across more platforms.
-So this only makes sense if creative is somebody's full job at your company.
-+ Great for research and briefs
-+ A lot of credits for making ads
-+ Good for creative teams
-- Ad accounts start at the $129 plan
-- Launching is about Meta
-overall: Overall, more inspiration than AdKit, less plumbing.
-:::
-
-::: tool pipeboard
-best: Power users who find AdKit too tidy
-how: Making bulk edits on a messy Meta account that somebody else built
-Pipeboard is AdKit without the training wheels.
-You get 700+ tools and 11 ad platforms, including Amazon, Snapchat and AppLovin. If your AI is good at following long instructions, you can get really detailed with it, most of all on Meta.
-It has a free plan with 30 runs a week, and Pro is $29.90 a month. So for one brand the price is about the same as AdKit's yearly plan. For lots of accounts it changes, since each one takes a slot, and extra slots are $10 a month.
-There's no draft queue that I could find. Your AI either has permission to change things or it doesn't. For me that's the biggest thing you'd lose.
-+ More platforms and more tools
-+ Free plan
-+ Unlimited runs on Pro
-- No drafts to review
-- You pay for each extra account
-overall: Overall, more power, less of a filter. Know yourself.
+best: Producing many product videos from links
+Creatify is an AI video ad platform for ecommerce brands, app companies and agencies. It turns a product page into a script and a video with an AI actor, and it also creates product videos, cinematic clips and image ads.
+Its agent, called Max, covers the steps after production. It researches competitors, launches ads on Meta, Google, TikTok, OpenAI Ads and other channels, and reports on a schedule. Each launch, pause or budget change appears as an approval card, which is comparable to AdKit's drafts. The difference lies in the limits: Standard has 55 credits and one ad account, Pro has 280 credits and two accounts, and Ultra allows five accounts. Creatify can also be used through Claude and ChatGPT.
+* **URL to video:** creates an ad from a product link.
+* **AI actors:** 300 on Standard and 1,500 on higher plans.
+* **Competitor tracker:** follows three to ten competitors, from Pro upward.
+* **Scheduled routines:** run spend checks or weekly reports.
++ **Strong video selection:** covers formats that AdKit doesn't offer.
++ **Low entry price:** Standard costs $15 a month on monthly billing.
++ **Approval cards:** record who accepted a change.
+- **Few ad accounts:** agencies reach the plan limits quickly.
+- **Credit use depends on the video model:** longer or higher-quality clips cost more.
+overall: Creatify suits advertisers who need regular video for one or two brands. It isn't a substitute for AdKit's unlimited account management.
 :::
 
 ::: tool omneky
-best: Keeping every ad on brand while making many of them
-how: Turning one good photo into 14 sizes without a designer crying
-Omneky begins with your website. It picks up your logo, colors, fonts and tone, and then makes image and video ads that look like you.
-You can launch those on nine channels, with Meta, Google, TikTok, LinkedIn, Reddit, Pinterest and X in there. That's a lot closer to AdKit's reach than most creative tools get. It also ranks your ads and connects to Claude, ChatGPT and Slack.
-Lite is $29 a month for 200 credits, and an HD image is 7 of those. Avatars and longer commercials need Standard, for $99.
-AdKit's image ads are cheaper per piece, if you're fine with bringing API keys. Omneky's look more like a brand made them, or at least that's what it's trying to do.
-+ Learns your brand from your website
-+ Launches on nine channels
-+ Shows the cost of each ad first
-- Best video features start at $99
-- The credits on Lite don't last long
-overall: Overall, a good middle ground if you want AdKit's reach with a design team attached.
+best: Keeping a consistent brand look across many channels
+Omneky generates image, video and avatar ads and publishes them on nine channels, including Meta, Google, TikTok, LinkedIn, Reddit, Pinterest, X and OpenAI Ads. It connects to Claude, ChatGPT and Slack and is used by in-house teams and agencies.
+It comes closest to AdKit's channel coverage among the creative tools here. Omneky reads your website and builds a brand profile with logos, colors, fonts and voice. New ads follow that profile and can be exported in 14 aspect ratios. Afterwards, each ad receives a performance score. Lite costs $29 a month with 200 credits, and an HD image uses seven of them. Commercials, avatars and the clone function start with Standard at $99.
+* **Brand profile:** applies your design rules to each ad.
+* **Creative scores:** rank ads from 0 to 100.
+* **Campaign planning:** drafts a plan with budgets by channel.
+* **Automations:** repeat creative tasks on a schedule.
++ **Broad publishing:** one creative can be used on nine channels.
++ **Costs are visible:** the credit price appears before you generate.
++ **Account connections are free:** they don't use credits.
+- **Advanced video costs more:** the $29 plan includes only short cinematic clips.
+- **Brand limits:** one on Lite, three on Standard and five on Pro.
+overall: Omneky is a good fit for brands that advertise on many networks and need consistent creatives. If designers already supply your ads, AdKit offers better value.
 :::
 
-::: tool opusg
-best: Running ads and fixing the tracking behind them
-how: Finding out that the campaign was fine and the thank-you page tag wasn't
-Opus Growth has no ad cloner and no library, and I couldn't find a way to make ad images with it. What it has is everything behind the ads.
-Your AI can work in Tag Manager, Analytics, Search Console, Merchant Center and WordPress, next to ten ad platforms. AdKit has Analytics and Search Console, but it isn't trying to fix your tags.
-You approve changes in the chat instead of in a queue. I think AdKit's queue is nicer when more than one person is involved. Opus Growth has tougher limits on budget changes, though.
-It's $49 a month for one account per platform. For more accounts it's $99, about the same as AdKit month to month.
-+ Repairs tracking too
-+ Snapchat and Apple Ads
-+ No limits on use or teammates
-- Doesn't make ads
-- No draft queue outside the chat
-overall: Overall, for the person who suspects the tracking. (It's always the tracking.)
-:::
-
-::: tool madgicx
-best: Meta stores that want advice with their tools
-how: Checking its to-do list for Meta each morning and remaking one competitor ad a week
-Both of these let you find a competitor's ad and make your own version of it. After that they go in different directions.
-Madgicx keeps working on the account. Its AI Marketer recommends changes to budgets, bids and ads on Meta, and you can approve those or let it run. It also has server-side tracking as an add-on.
-AdKit works on many platforms and gives no advice. Madgicx only manages Meta and gives a lot of it.
-It's from $45 a month if you spend under $1,000 on ads, and the price goes up with your budget. AdKit's price doesn't care what you spend, and that's a big plus for larger accounts.
-+ Tells you what to do next
-+ Remakes ads from the Ad Library
-+ Has its own Claude and ChatGPT connection
-- Meta only for changes
-- Pricing follows your ad spend
-overall: Overall, go with it if Meta is your shop's main street.
-:::
-
-::: tool adamigo
-best: Doing as little as possible on Meta and Google
-how: Reading a daily message in Slack and replying "yes"
-This is the "magic" option, or the closest thing on this list.
-AdAmigo.ai looks at your Meta and Google ads every day and comes back with things to change and why. It also designs ads in your style. You say yes, or on the bigger plan you let it go ahead without you.
-AdKit starts at $29. AdAmigo.ai starts at $99 for one workspace, with two recommendations a day and small accounts only. For auto-apply it's $349. You're paying for the thinking part, basically.
-If you're a control person, you'll hate it. If your ads get checked every third Sunday, it's probably an upgrade.
-+ Comes to you with ideas
-+ Creates ads and changes campaigns
-+ Works in Slack
-- Much more expensive than AdKit
-- Two platforms for now
-overall: Overall, AdKit helps you do the work, and this one tries to do it.
-:::
-
-::: tool metamcp
-best: Developers who only need Meta
-how: Setting up an A/B test on Facebook from a terminal, because I can
-Do you only use AdKit to get Claude into your Meta account? Meta has an official server for that.
-It can report, build and edit campaigns, handle catalogs and set up tests. I couldn't find a price in Meta's docs, so there may be nothing to pay.
-You'd be on your own for the rest. No drafts screen, no library, no teammates, no founder in the chat box. It's Meta's documentation, and it reads like Meta's documentation.
-+ Made by Meta
-+ Can run proper A/B tests
-+ Catalog support
-- Not friendly for beginners
-- Useless outside Meta
-overall: Overall, a smart choice for technical people and homework for everyone else.
+::: tool atria
+best: Creative teams that study ads before they brief new ones
+Atria is a creative research and production platform. It combines a large ad library with saved boards, AI analysis, briefs and a video ad studio. An assistant called Raya helps with concepts, scripts and variations.
+Compared with AdKit's library, Atria offers more ways to work with what you find. You can follow 50 brands on Core, extract hooks and scripts, analyze customer reviews and turn the result into new ads. Account management is limited, though. The Maker plan at $39 a month, billed yearly, doesn't connect ad accounts. Core costs $129 with yearly billing and connects five accounts, but includes only 25 Meta ad launches a month.
+* **Ad library and boards:** store and organize references.
+* **Brand tracking:** monitors new ads from selected companies.
+* **Ad Maker:** creates videos from a script, brief or existing ad.
+* **Review mining:** derives ad angles from customer comments.
++ **Detailed research:** more useful than a simple swipe file.
++ **Large credit allowance:** Maker includes 4,000 credits a month.
++ **Several seats included:** Core has five and Plus eight.
+- **Account access is expensive:** it starts at more than twice AdKit's top yearly price.
+- **Launching focuses on Meta:** other channels need a separate tool.
+overall: Atria is worth considering if creative strategy is a dedicated role in your company. It doesn't replace AdKit for daily campaign work.
 :::
 
 ::: tool adstellar
-best: Bigger brands launching huge batches on Meta
-how: Making 60 versions of a winner and sending them out in one go
-Last one, and it's for a very specific company.
-AdStellar makes image, video and UGC style ads with AI and launches them on Meta in bulk. There's an agent in Slack, a canvas to work on, and a connection for ChatGPT and Claude that shows a preview and starts things paused.
-It starts at $500 a month. That's about five times AdKit's most expensive plan, with 250,000 credits and unlimited people. If you launch four ads a month, please don't.
-+ Creation and bulk launching together
-+ Unlimited teammates and accounts
-+ Trial with $100 in credit
-- $500 a month
-- Built around Meta
-overall: Overall, only if you count your ads in hundreds.
+best: Brands that launch hundreds of Meta ads a month
+AdStellar creates image, video and avatar ads and launches them on Meta in bulk. Its agent can be used in the app, on a visual canvas or in Slack, and it also connects to ChatGPT and Claude.
+It's designed for a much larger volume than AdKit. The agent ranks your previous creatives, headlines and audiences, combines the strongest ones into a campaign and explains its choices. Bulk launching multiplies audiences and creatives into separate ads. According to the company, nothing goes live without approval. There's one plan with all functions, starting at $500 a month for 250,000 credits, which corresponds to roughly 2,500 images or 89 ten-second videos.
+* **Campaign builder:** assembles ad sets from proven elements.
+* **Bulk launch:** turns a set of creatives and audiences into hundreds of ads.
+* **Competitor cloning:** adapts ads from Meta's Ad Library.
+* **Slack agent:** answers questions and prepares changes in a channel.
++ **Creation and launch at scale:** suited to continuous testing.
++ **Unlimited accounts and members:** the price depends only on credits.
++ **Substantial trial:** seven days with $100 in credit.
+- **High minimum price:** five times the cost of AdKit's most expensive monthly option.
+- **Built around Meta:** other ad platforms play a minor role.
+overall: AdStellar makes sense for companies with large Meta budgets and constant creative testing. Smaller advertisers should choose Superscale or Creatify.
 :::
 
-## How I'd choose
+## Alternatives for creating and managing in one tool
 
-Three questions, and you're done.
+::: tool mango
+best: One person who needs creatives and campaigns on several platforms
+Punchy Mango is an AI ad agent that you use through ChatGPT, Claude or Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it generates images, video and voice.
+The way of working is similar to AdKit's: you describe a task in the chat and review the proposed change. There are two differences. Creative production is built in, with 29 AI models and a price shown before each job, so you don't need your own API keys. Approval also can't be switched off, whereas AdKit lets you grant publishing rights to the agent. In return, AdKit offers more for teams. Punchy Mango has a single login, no ad library and no competitor tracking.
+* **Creative studio:** makes product images, short videos and voiceovers.
+* **Account check:** looks for rejected ads, broken links and spend without results.
+* **Daily limit per account:** begins at $50 and is changed only by the owner.
++ **Three additional platforms:** Snapchat, Amazon and Apple aren't available in AdKit.
++ **Free plan:** includes 15 tasks a month, one ad account and $1 of creative credit.
++ **New campaigns start paused:** you activate them separately.
+- **No team functions:** colleagues can't have their own roles.
+- **Basic Google management:** search campaigns only, without negative keywords or bid strategies.
+- **No X or ChatGPT Ads:** AdKit covers both.
+overall: Punchy Mango is a suitable alternative for owners who do everything themselves. Agencies and larger teams are better served by AdKit.
+:::
 
-**Do you need more ads?** Superscale is my first pick. Creatify is cheaper and all about video. Omneky if your brand guide is 40 pages long. Atria if you've got a creative team, AdStellar if you've got a big one and a budget to match.
+## Alternatives for managing campaigns
 
-**Do you need less work?** AdAmigo.ai for Meta and Google, Madgicx if it's just Meta. Adspirer if the work you want to skip is the planning.
+These four connect an AI assistant to your ad accounts, as AdKit does, but with a different emphasis.
 
-**Do you just need a different connection?** Pipeboard for depth, Opus Growth for tracking, Punchy Mango if you want ads made in the same chat, and Meta's server if you're a developer with one platform.
+::: tool pipeboard
+best: Experienced advertisers who want more platforms and detailed controls
+Pipeboard is a hosted MCP connection with more than 700 tools for 11 ad platforms. It includes Amazon, Amazon DSP, Snapchat and AppLovin, which AdKit doesn't support, and is especially detailed for Meta.
+It leaves more to you and your assistant. You can edit up to 200 Meta campaigns, ad sets or ads in one request on Premium, but there's no draft screen where a colleague reviews the result. Access is controlled by read-only tokens, roles and experimental spend limits. Pro costs $29.90 a month with three account slots and unlimited runs, similar to AdKit's yearly entry price. Each additional slot costs $10, so AdKit becomes cheaper as the number of accounts grows.
+* **Bulk editing:** changes many Meta items at once.
+* **Drive and Dropbox import:** turns a folder into ad creatives.
+* **Team Context:** stores goals and instructions for every teammate's assistant.
+* **Spend limits:** refuse changes above a set budget.
++ **Deeper platform access:** more functions than most connections.
++ **Free plan:** 30 tool runs a week for two accounts.
++ **Paused by default:** applies to new and copied Meta campaigns.
+- **No draft queue:** you review changes in your AI app.
+- **Cost per account:** the Agency plan has 25 slots for $199.
+overall: Choose Pipeboard for more platforms and finer control. Stay with AdKit if drafts or unlimited accounts are important to you.
+:::
 
-If none of the three sounds right, maybe stay. AdKit with unlimited accounts and teammates for $49 a month (billed yearly) is a really good price for an agency, and I didn't find many that beat it. You could also pair it with a tool that makes videos and still come out under $100.
+::: tool adspirer
+best: Getting keyword research and campaign structure done
+Adspirer is an AI agent that plans, builds and monitors campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You can brief it in ChatGPT, Claude, Slack or by email.
+AdKit creates the campaign you describe. Adspirer takes on more of the preparation: it researches keywords with click prices, groups them, writes the ad text and builds the campaign in a paused state. For Google, it supports Search, Performance Max, Display, YouTube, Shopping and Demand Gen. Agents can also check accounts regularly and collect suggestions for your approval. The main disadvantage is the task limit. Plus costs $49 a month, or $40 with yearly billing, and includes 150 tasks.
+* **Keyword research:** uses live data from Google Keyword Planner.
+* **Campaign building:** delivers a complete structure from a short brief.
+* **Search term audits:** identify queries to exclude.
+* **Scheduled checks:** monitor pacing and performance.
++ **More guidance:** helpful if you don't have a campaign plan.
++ **Amazon support:** missing from AdKit.
++ **Permanent free version:** 15 tasks a month on every platform.
+- **Usage is counted:** frequent questions reduce your allowance.
+- **No Reddit, Pinterest, Microsoft or X:** AdKit covers more social networks.
+overall: Adspirer is the better option if planning and building take most of your time. For unlimited daily edits, AdKit is easier to budget.
+:::
 
-For the social side, I've got a separate list of [AI paid social tools](/blog/best-ai-paid-social-tools) with more options for making ads.
+::: tool opusg
+best: Fixing tracking and campaigns in the same conversation
+Opus Growth connects ten ad platforms and a set of marketing tools to ChatGPT, Claude, Grok and other AI apps. The tools include Google Analytics, Search Console, Tag Manager, Merchant Center, Business Profile and WordPress.
+AdKit can compare ad data with Analytics and Search Console. Opus Growth goes further and can also correct tags or product feeds, so you can solve a measurement problem without changing tools. It previews each change in the chat and restricts large budget increases, but it has no separate review screen. The Pro plan costs $49 a month for one account per platform, and Agency costs $99 for multiple client accounts. AdKit offers unlimited accounts for $97, or less with yearly billing.
+* **Conversion checks:** show when a tracking action last recorded a result.
+* **Tag Manager access:** creates and edits tags and triggers.
+* **Client reports:** export results as a PDF or shareable page.
++ **Covers tracking and feeds:** useful when results and measurement don't match.
++ **Snapchat and Apple Ads:** both are supported.
++ **No usage limit:** tasks and team members aren't counted.
+- **No ad creation:** images and videos have to come from elsewhere.
+- **No ad library:** competitor research is limited to SEO.
+overall: Opus Growth fits teams that are also responsible for tracking and the website. AdKit remains stronger for reviewing ads and following competitors.
+:::
 
-I think we'll see a lot more of these small, honest tools run by one person who answers the chat. Some of them will get bought, some will disappear, and some will quietly be better than the thing with the rocket. I'm rooting for them.
+::: tool metamcp
+best: Technical teams that only advertise on Meta
+Meta's ads MCP server is an official, Meta-hosted connection for AI agents. It covers Facebook and Instagram advertising and requires no third-party ad management product.
+If you use AdKit only to let Claude work in a Meta account, this server may be sufficient. It provides reports, campaign creation, catalog management, signal quality data, activity logs and tests. Conversion lift studies and A/B tests in particular go beyond what AdKit describes. You lose the draft area, the library, team roles and support from a small company. Permissions are managed in Meta's business settings, and the documentation assumes some technical experience.
+* **Campaign tools:** handle setup, edits and reports for Meta campaigns.
+* **Experiments:** set up split tests and measure conversion lift.
+* **Catalogs:** find problems with feeds and product visibility.
++ **No additional provider:** data moves between Meta and your AI app.
++ **No subscription listed:** Meta's documentation doesn't mention a price.
++ **Works with any MCP client:** the server address is public.
+- **Meta only:** all other channels need another solution.
+- **No visual review:** you have to configure confirmations in the AI app.
+overall: Meta's server is a sensible choice for one-channel advertisers with technical knowledge. It isn't a full replacement for a team workspace.
+:::
 
-Okay, off you go. Set it to "Draft only" first.
+## Alternatives that recommend and optimize
+
+With AdKit, you start each task. These two examine your account and suggest what to change.
+
+::: tool madgicx
+best: Meta advertisers who want optimization advice
+Madgicx is an AI marketing platform for Meta ads with optimization, creative and reporting functions. It also displays data from Google Ads, TikTok, Shopify and Klaviyo, but campaign changes are limited to Meta.
+Its AI Marketer looks for wasted spend and scaling opportunities, explains what to change and applies the changes you approve. You can also search Meta's Ad Library and recreate a concept for your brand, similar to AdKit's cloning tool. The price depends on ad spend. Pro Complete starts at $45 a month for advertisers who spend less than $1,000 a month and rises with larger budgets, while AdKit's price stays the same. Creative Insights costs an additional $79 a month.
+* **AI Marketer:** lists optimization opportunities with reasons.
+* **Ad Launcher:** publishes existing posts or new creatives in bulk.
+* **Live dashboard:** combines ad, store and email data.
+* **Server-side tracking:** available as a $49 add-on per account.
++ **Specialized in Meta:** recommendations cover budgets, audiences and creatives.
++ **Reports for clients:** can be shared and branded.
++ **ChatGPT and Claude connection:** available in addition to the web app.
+- **Changes only on Meta:** other channels are for reporting.
+- **Price rises with spend and add-ons:** calculate the full cost first.
+overall: Madgicx is a good alternative for Meta-focused stores that need recommendations. Multi-platform teams should look elsewhere.
+:::
+
+::: tool adamigo
+best: Small teams that want daily suggestions for Meta and Google
+AdAmigo.ai is an AI marketer for Meta and Google Ads. It creates image and video ads, launches campaigns and reviews accounts every day. You can use its web app or add the agent to Slack.
+Its Autopilot prepares a daily plan and explains each proposal, including the expected effect. You approve items individually or enable auto-apply within your limits. This saves more time than AdKit but costs more. Entry is $99 a month per workspace, with two recommendations a day, and is intended for accounts that spend less than $2,000 a month. Unlimited recommendations, automations and auto-apply require the $349 plan. Each workspace includes one Meta and one Google account.
+* **Autopilot:** proposes budget, targeting and creative changes.
+* **Custom agents:** handle alerts, reports and stock-based pauses.
+* **Change history:** records what was changed and its effect.
+* **CRM and store data:** connects ads with leads and sales.
++ **Works without prompts:** the review happens every day.
++ **Creates and launches ads:** design and management share one account history.
++ **Team members included:** no additional cost on any plan.
+- **One brand per workspace:** the cost multiplies for agencies.
+- **Two platforms:** the website lists TikTok as coming soon.
+overall: AdAmigo.ai is suitable for businesses that prefer to approve work instead of planning it. For several brands, AdKit is far less expensive.
+:::
+
+## Which AdKit alternative should you choose?
+
+- **You need new Meta creatives:** start with Superscale. AdStellar is an option for very large volumes.
+- **You need video for several channels:** choose Creatify for product videos or Omneky for consistent branding.
+- **You have a dedicated creative team:** Atria supports research, briefs and production.
+- **You work alone and need both creatives and campaigns:** compare Punchy Mango with Superscale. The first covers more platforms, and the second offers more research.
+- **You need more ad platforms or technical detail:** choose Pipeboard.
+- **You want help with campaign planning:** Adspirer.
+- **Your tracking is unreliable:** Opus Growth.
+- **You want a daily list of improvements:** AdAmigo.ai for Meta and Google, or Madgicx for Meta.
+
+You can also keep AdKit and add a creative tool. AdKit Multiple Projects on yearly billing and Creatify Standard cost $64 a month together, which is less than many single products with a similar range. For more options in this category, see our list of [AI paid social tools](/blog/best-ai-paid-social-tools).
+
+Before you cancel, export or publish any open drafts, note the permissions of each account and test the new tool with one brand.
+
+## FAQ
+
+### Is there a free AdKit alternative?
+
+Yes. Superscale, Creatify, Punchy Mango, Pipeboard and Adspirer have free plans with limited credits, tasks or accounts. Creatify's free exports carry a watermark. Meta doesn't list a price for its own server.
+
+### Which AdKit alternative can create video ads?
+
+Superscale, Creatify, Omneky, Atria, AdStellar, AdAmigo.ai and Punchy Mango can generate videos. Creatify and Omneky launch on the largest number of channels among the specialized creative tools.
+
+### Does any alternative have a draft queue?
+
+Creatify shows approval cards, and AdAmigo.ai and Madgicx hold recommendations until you accept them. Adspirer collects suggestions from its scheduled checks for approval. Pipeboard, Opus Growth and Punchy Mango handle the review in the chat.
+
+### What's the best AdKit alternative for agencies?
+
+It depends on what's missing. Pipeboard offers more platforms, and Opus Growth adds tracking for multiple clients at $99 a month. For unlimited accounts with drafts and team roles, AdKit itself is still one of the least expensive options.
+
+### Can I use AdKit with ChatGPT and Claude?
+
+Yes. AdKit has a ChatGPT app and a Claude connector, and it also works with Cursor, Codex, Gemini CLI and other compatible agents. The connection is included in both plans.

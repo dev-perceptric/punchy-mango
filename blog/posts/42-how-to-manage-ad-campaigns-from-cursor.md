@@ -3,45 +3,43 @@ title: How to manage ad campaigns from Cursor
 keyword: cursor mcp ads
 kind: How to
 live: 2027-01-08T03:24:00Z
-desc: How to add your ad accounts to Cursor (now Grok Build), keep clients in separate folders, avoid risky auto-approvals, and pick from 13 ad tools that work there.
+desc: Manage ads from Cursor (now Grok Build): connect an MCP server, organize projects, set approvals and compare 13 tools for reports and campaigns.
 ---
-Managing ads from a code editor sounds like something you'd do to win a bet.
+Cursor (now Grok Build) can connect to ad platforms through MCP servers. The AI agent in the editor can then read campaign results, compare ads with the landing pages in your project and prepare changes for your approval.
 
-But I've come around to it. A campaign is mostly text: headlines, budgets, landing pages, and a list of things you promised a client. An editor is made for working with text in folders, and the AI in there can read all of it at once. A chat window forgets. A folder doesn't.
+This is useful if you manage both a website and its advertising. Brand guidelines, budget limits and reports can be stored as files next to the code, and the agent uses the same information in every session. You don't need programming experience, although you'll have to edit a short settings file for some tools.
 
-Think about it. Your landing page is in the project, and the ad that points at it is one question away. You change the price on the page, and you can ask "which ads still say $49?" without leaving the window. I don't know any ads dashboard that can do that.
+This guide explains three ways to add an ad account, a suitable folder structure and the approval settings that protect your budget. It also compares 13 tools. We used the editor's documentation and the setup guides and prices each provider published in December 2026.
 
-So in this post, I'll cover what happened to Cursor's name, the three ways to add an ad platform, how I'd lay out the folders, what may run without asking you, and what tends to break. And then 13 tools that work there, from one-click installs to one that runs on your own machine.
+## What you need
 
-You don't have to write any code, I promise. You'll paste about five lines, at worst.
+- **The editor:** Cursor was renamed Grok Build on November 30, 2026. The product is the same, and several names remain in use, including the `.cursor` settings folder. The free plan includes limited agent use. Plus costs $8 a month, and cloud agents require Premium at $30.
+- **An ad account with suitable permissions:** use read-only access if you only need reports.
+- **An MCP server:** choose one from the list below that supports your ad platforms.
+- **A project folder:** this can be your website or a new folder with a few text files.
 
-## First things first: Cursor is called Grok Build now
+## Step 1: Add an MCP server
 
-If you opened Cursor lately and wondered where it went, it's still there. After SpaceX bought the company, the app was renamed Grok Build at the end of November 2026. The announcement says it's the same editor with the same agents.
+There are three methods. They provide the same connection and differ only in the amount of manual work.
 
-I'll keep saying Cursor, since that's what most of us still call it. A lot under the hood does too: the settings folder is still named `.cursor`, and many ad tools still have a button that reads "Add to Cursor".
+### Option A: Install from the marketplace
 
-There's a free plan with limits, and Plus is $8 a month. Agents that run in the cloud and automations start with Premium at $30.
+1. Open **Customize** in the sidebar.
+2. Search for the ad tool and add it.
+3. Choose whether it should be available in all projects or only in the current one.
+4. Sign in to the tool when the browser opens.
 
-## Three ways to plug in an ad account
+You can also use a command in the chat, for example `/add-plugin adspirer`. A plugin may include skills and rules in addition to the MCP server, so read its description before you install it.
 
-They all end in the same place. It's just a matter of how much you want to see.
+### Option B: Use an install link
 
-### 1. The marketplace
+Some providers have an **Add to Cursor** or **Add to Grok Build** button on their website. Click it, allow the browser to open the app and confirm the installation. If nothing happens, your browser may be blocking `cursor://` links.
 
-Open **Customize** in the sidebar, search for the ad tool and add it. You can also type a command in the chat, such as `/add-plugin adspirer`.
+### Option C: Edit the settings file
 
-It'll ask if you want it for yourself everywhere, or only in this project. The plugin might bring along extra instructions for the agent, so it knows how to go about building a campaign.
+This method works with any remote MCP server. Create a folder named `.cursor` in your project and add a file named `mcp.json`. The following example connects Punchy Mango:
 
-### 2. A link on the tool's website
-
-Some companies have an install button on their site. You press it, your browser asks if it can open the app, and you confirm. If nothing happens at all, your browser is probably blocking `cursor://` links.
-
-### 3. The settings file
-
-This one works for nearly everything. Make a file named `mcp.json` in a folder named `.cursor`, and paste this:
-
-::: prompt The mcp.json file, with Punchy Mango as the example
+::: prompt Example of an mcp.json file
 {
   "mcpServers": {
     "mango": {
@@ -51,285 +49,355 @@ This one works for nearly everything. Make a file named `mcp.json` in a folder n
 }
 :::
 
-Save it, open Customize, and you'll see the new server asking you to log in. It opens your browser, you sign in, and you're back in the editor. For a second tool, add a comma after the first block and put the next one below it.
+Save the file, open **Customize** and sign in to the new server. To add another tool, place a comma after the first server block and add the next one.
 
-Where you put the file matters:
+The location of the file determines where the server is available:
 
-- **In your project folder** (`.cursor/mcp.json`): the tool only shows up in that project.
-- **In your home folder** (`~/.cursor/mcp.json`): it's there in every project you open.
+| Location | Availability |
+|---|---|
+| `.cursor/mcp.json` in the project | Only in this project |
+| `~/.cursor/mcp.json` in your home folder | In all projects |
 
-Does the tool give you a secret key? Then don't type it into that file, especially if the folder is shared or on GitHub. Save it as an environment variable on your computer and write `${env:MY_KEY}` in its place.
+If a server requires an API key, store the key as an environment variable. In the settings file, refer to it as `${env:MY_KEY}`. Never save the key itself in a shared folder or repository.
 
-## Make one folder per client
+## Step 2: Create a folder for each client or brand
 
-This is the best reason to do all of this, so I'd set it up before anything else.
+Separate folders make it easier to give the agent the correct context. A useful structure contains these files:
 
-Say you do marketing for a bakery and a plumber. Make two folders. Each one gets its own `.cursor/mcp.json` with only the tools that client needs, and a few text files:
+- `brand.md` for the audience, offers, tone and terms to avoid
+- `limits.md` for the monthly budget, target cost and actions that aren't allowed
+- `log.md` for the date and reason of every change
+- `ads/` for approved copy, creative briefs and previous results
+- `.cursor/mcp.json` for the tools this client needs
 
-- `brand.md` has the tone, the offers, and words the client hates.
-- `limits.md` has the monthly budget, the most one sale may cost, and what's off the table.
-- `log.md` has each change you made, with the date and the reason.
-- `ads/` has headline ideas and old winners.
+A separate folder doesn't automatically separate account access. If one login can reach two clients, the agent can reach both from either folder. Limit the accounts in the ad tool itself, or create a different token for each client if the provider supports it.
 
-When you open the plumber's folder, the bakery's notes aren't there. Just be careful with one thing: a folder doesn't separate the logins. If the same ad tool login can reach both clients, it can reach both from either folder. So also choose the accounts inside the ad tool, or write the right account ID into a rule.
+## Step 3: Add a project rule
 
-A rule is a note that the agent reads every time. They live in `.cursor/rules`, and this is roughly what I'd put in mine:
+Rules are instructions the agent receives in every session. Save them in the `.cursor/rules` folder.
 
-::: prompt A project rule for one client
-This project is for [client] only. The ad account ID is [number]. Never open or change another account, even if you can see it.
+::: prompt Project rule for ad management
+This project is for [client]. The ad account ID is [number]. Don't open or change any other account.
 
-Before you suggest a change, read limits.md and brand.md.
-Show each change like this: campaign, what it is now, what it'll be, and why.
-Wait for my yes before you change anything. New campaigns are always paused.
-After a change, add one line to log.md with the date, the change and the reason.
-Never write keys or passwords in any file.
+Read brand.md and limits.md before you recommend a change.
+Present every change with the campaign name, current value, new value and reason.
+Wait for my approval before you change anything.
+Create all new campaigns in a paused state.
+After an approved change, add the date, change and reason to log.md.
+Never write passwords or API keys to a file.
 :::
 
-A rule is a strong hint and not a lock, though. The lock has to be in the ad tool or in the approval settings. Which brings me to…
+A rule guides the agent but doesn't technically prevent an action. Combine it with the restrictions in the next step.
 
-## Watch what runs by itself
+## Step 4: Set approvals and spending limits
 
-By default, the agent stops before it uses an MCP tool. There's a little arrow that shows exactly what it's about to send, and then you run it or skip it. Open that arrow. It's where you'll see `"daily_budget": 500` when you meant 50.
+By default, the editor asks for approval before it uses an MCP tool. Click the arrow next to the tool name to view the exact values, such as the account ID and daily budget, before you confirm.
 
-The trouble starts once you get impatient. Editors like this have modes where the agent keeps going, and there's a list of tools that are allowed to run right away. That's wonderful for code. If it breaks a file, you undo it. If it doubles an ad budget overnight, you get an invoice.
+The editor also has modes that run approved tools automatically. Use an allowlist only for tools that read data. Functions that create, edit, publish or delete should continue to require confirmation, because an ad change can cause costs immediately and can't be undone like a file edit.
 
-So I'd only ever put reading tools on that list. Everything that changes, publishes or deletes something can wait for me.
+We recommend these additional controls:
 
-::: chat Sample chat with made-up numbers
-You: I changed the emergency call-out price to $89 on the pricing page. Do any live ads still show the old one?
-Mango: Yes, two Google ads in “Emergency, evenings” say $79. The Meta ads don’t mention a price.
-You: Write new text for those two, and stay inside brand.md.
-Mango: Ready. Both now say “Evening call-outs, $89 flat”. brand.md says no exclamation marks, so I took one out. Shall I send the two changes to Google?
-You: Yes, and add it to log.md.
+1. Connect the ad account with read-only access for the first tests.
+2. Turn on draft or preview mode in the ad tool.
+3. Set a daily or monthly spending limit in the ad platform or tool.
+4. Disable delete functions if you don't need them.
+5. Review the change log once a week.
+
+## Step 5: Run your first report
+
+Start a new agent chat and name the MCP server in your request. This prevents the agent from searching the project files for campaign data.
+
+::: prompt First campaign report
+Use the [tool name] MCP server and only read data.
+
+List the campaigns in account [ID] with status and daily budget. Show spend, conversions and cost per conversion for the last 30 complete days.
+
+Compare the results with the target in limits.md. Save the table and a five-sentence summary as reports/[date].md.
 :::
 
-I'd love to see anyone do that in Ads Manager in under a minute.
+Compare the total with the ad platform before you use the report. Check the date range, time zone and conversion definition if the numbers don't match.
 
-## When something's off
+## Step 6: Check ads against landing pages
 
-- **The server doesn't show up.** Nine times out of ten I'd bet on a missing comma or bracket in `mcp.json`. Ask the agent to check the file, it's good at that. Then restart the app.
-- **It says "Needs authentication".** You haven't signed in, or your sign-in has run out. Click it in Customize.
-- **It's on, but the agent isn't using it.** Say the tool's name in your message, and check that you're in agent mode and not one that only answers questions.
-- **You have no idea what's going on.** Open the Output panel with Ctrl+Shift+U (Cmd+Shift+U on a Mac) and choose **MCP Logs**. Copy the red part into the chat.
-- **It works on your laptop but not in the cloud.** Cloud agents run on another computer. They don't read the file in your home folder, and they have their own sign-ins.
-- **Meta's official server says "Dynamic registration is not available for this client".** Meta doesn't support this app directly. You'd need your own Meta developer app and put its ID in the file. For most people, one of the tools below is a lot less work.
+The combination of project files and campaign data is the main advantage of working in an editor. After a price or offer changes, the agent can compare the new page with all active ads.
 
-## Taking a tool out
+::: prompt Find outdated ad copy
+The price on [page] changed from [old price] to [new price].
 
-In Customize you can switch a server off, and that's enough for a break. To remove it, uninstall the plugin or delete its block from `mcp.json`. Check both files, since the one in your home folder is easily forgotten.
+Find all active ads that send people to this page. List every ad that mentions the old price or an offer that no longer appears on the page. Suggest replacement copy that follows brand.md.
 
-If you used it with cloud agents, log out on the cloud row too. Signing out on your computer doesn't do that for you.
+Don't publish anything. Show me the current and new text side by side.
+:::
 
-After that, go to the ad tool's website and disconnect the accounts there. And if you ever pasted a key anywhere, delete that key and make a new one. Keys have a habit of sticking around in old versions of a file.
+Other suitable tasks include checking tracking parameters, finding ads that lead to a missing page and drafting headlines from new product copy.
 
-## 13 ad tools that work in Cursor
+## Common problems
 
-Okay, the tools. This comes from their install guides, docs and pricing pages, with a note on what I'd do with each:
+- **The server isn't displayed:** check `mcp.json` for a missing comma or bracket. The agent can validate the file. Restart the app after you correct it.
+- **The status is "Needs authentication":** sign in again from **Customize**.
+- **The agent doesn't use the server:** mention its name in the request and make sure you use Agent mode.
+- **The cause is unclear:** open the Output panel with Ctrl+Shift+U, or Cmd+Shift+U on a Mac, and select **MCP Logs**.
+- **The tool works locally but not in a cloud agent:** cloud agents have separate sign-ins and don't use the settings file in your home folder.
+- **Meta reports that dynamic registration isn't available:** Meta's official server doesn't support the editor's automatic registration. You need your own Meta developer app or one of the tools below.
+
+To remove a connection, disable the server in **Customize** or delete its block from `mcp.json`. Also log out on the cloud row if you used cloud agents. Finally, revoke access in the ad tool and delete any API keys you no longer need.
+
+## 13 tools for managing ads from Cursor
 
 ::: names
 :::
 
-## One click from the marketplace or their site
+| Tool | Best for | Setup | Starting price |
+|---|---|---|---|
+| Adspirer | A complete ad plugin | Marketplace | Free, then $49 a month |
+| AdKit | Drafts for websites and ads | Marketplace | $29 a month, billed yearly |
+| Ads Uploader | Local Meta creatives | Install link or local server | $44 a month, billed yearly |
+| Synter | Detailed permissions | Install link | Free reads, then $20 a month |
+| Coupler.io | Reports as project files | Marketplace | Free, then $32 a month |
+| Punchy Mango | Ads and landing page checks | Settings file | Free, then $29 a month |
+| Windsor.ai | Data from many sources | Settings file | Free, then $23 a month |
+| Pipeboard | Separate read-only access | Settings file | Free, then $29.90 a month |
+| PaidSync | Previews on many platforms | Settings file | Free, then $25 a month |
+| Markifact | Separate client tokens | Settings file | $79 a month |
+| groas | Occasional changes | Command or settings file | $10 for 100 credits |
+| Superscale | Creatives | Agent setup | Free, then €49 a month |
+| Google Ads MCP Server | Google Ads analysis | Local server | Free |
+
+## Tools with a plugin or install link
 
 ::: tool adspirer
-best: A whole marketing setup, not only a connection
-how: Installing it for one project and filling in the brand file first
-Adspirer has the most complete plugin of the bunch. It comes with 14 skills, two rules and a separate marketing agent, so your main agent hands ads work over to someone who knows the drill.
-It can also set up a brand folder for you, which is pretty close to what I described above.
-There are smaller versions that only do one job, like a read-only one for analytics. Choose either the main one or a small one, and don't install both.
-+ Skills and rules included
-+ A read-only version for reports
-+ You can read the plugin's code
-- 15 free tasks are gone fast in an editor
-- A lot to take in at first
-overall: Overall, start here if you want Cursor to feel like it was made for ads.
+best: A complete setup for campaign work in the editor
+Adspirer is an AI agent for campaign planning, creation and monitoring. It supports Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads and offers a plugin for Cursor in addition to its ChatGPT and Claude apps.
+The plugin contains 14 skills, two rules and a separate marketing agent. The editor's main agent can transfer advertising tasks to this specialist, which follows prepared processes for research, setup and review. Adspirer can also create a folder with brand information. There are smaller plugins, including a read-only version for reports. Install either the main plugin or one of the smaller ones to avoid duplicate tools. The free plan's 15 tasks can be used quickly, because an agent often makes several requests for one assignment.
+* **Marketing agent:** handles campaign tasks separately from code.
+* **Prepared skills:** provide steps for planning, launches and audits.
+* **Brand folder:** stores relevant context in the project.
+* **Read-only plugin:** limits the connection to performance data.
++ **Extensive editor support:** little manual configuration is needed.
++ **Transparent instructions:** you can read the plugin files.
++ **Six ad platforms:** covers search, social and retail media.
+- **Limited free tasks:** regular agent work requires a paid plan.
+- **Large installation:** new users have to understand many functions.
+overall: Adspirer is the best choice for people who want the editor to support the full campaign process. For reports alone, use its smaller plugin or another read-only tool.
 :::
 
 ::: tool adkit
-best: Founders who build the product and the ads in one place
-how: Asking for ads right after shipping a feature
-AdKit is in the marketplace as well, so it's a quick `/add-plugin adkit`. Sign in, run its little test prompt, and you'll know if it's working.
-You can keep it to drafts in AdKit's own settings. I'd do that here for sure. An agent that's in the middle of a long task can get a bit too excited.
-Its help page is also where I found the tip about `cursor://` links, so thanks for that.
-+ Quick install
-+ Can be limited to drafts
-+ Good help when the install fails
-- No free plan, only a trial
-- Lower plan has one ad account per platform
-overall: Overall, it suits a one-person company that ships on Friday and advertises on Saturday.
+best: Founders who manage their product and ads together
+AdKit is a workspace for creating, reviewing and publishing ads on nine platforms. Its MCP server and plugin give coding agents access to campaigns, drafts and creative research.
+After you update a feature or landing page, the agent can use the project files to prepare suitable ad copy. The draft appears in AdKit, where you or a colleague can review the visual result. Installation takes one command, `/add-plugin adkit`, followed by a login and a test request. Change the publishing setting to drafts before you begin, because publishing is allowed by default. AdKit also has a help page for common Cursor installation problems.
+* **Draft workspace:** displays ads outside the agent chat.
+* **Competitor tracking:** collects examples for new creative ideas.
+* **Bulk ad creation:** prepares several variations for review.
++ **Good fit for product teams:** connects website changes with campaigns.
++ **Unlimited members:** colleagues can review drafts without extra seats.
++ **Simple installation:** a test prompt confirms the connection.
+- **Trial instead of a free plan:** you have seven days to test it.
+- **One account per platform on the lower plan:** agencies need the higher plan.
+overall: AdKit is well suited to founders and small product teams. If you mainly analyze large accounts, Pipeboard offers more detailed controls.
 :::
 
 ::: tool adsuploader
-best: Turning a folder of videos into Meta ads
-how: Dropping new clips in a folder and asking for ads like the best one
-This is where an editor beats a chat app. Your videos are already on your computer, and Ads Uploader has a version that runs locally and takes them straight from your disk.
-There's a one-click install, or a command line tool that you can run yourself. The local one needs Node.js, so it's a step up in effort.
-You get a preview before anything's made, plus settings for each ad account. As usual with this one, it's Meta and nothing else.
-+ Uploads files from your computer
-+ Copies the settings of your best ad
-+ Preview and undo
-- The local version takes more setup
-- No Google, TikTok or others
-overall: Overall, my pick for anyone with a "final_final_v3.mp4" problem.
+best: Launching Meta ads from local image and video folders
+Ads Uploader is a bulk launch tool for Meta ads. It offers a web app, an MCP server, a command-line tool and an API, so marketers and AI agents can use the same process.
+An editor is practical here because creative files are often stored on the same computer. With the local version, the agent can read a folder, match different aspect ratios to placements and create ads from an existing template. You can review the launch before it's published. The hosted server is easier to install, while the local version requires Node.js. The Solo plan includes unlimited ad accounts and launches but only one user.
+* **Local file upload:** uses images and videos from your computer.
+* **Ad templates:** copy settings from a successful ad.
+* **Format matching:** assigns square, portrait and vertical files.
+* **Agent Inbox:** collects changes for approval.
++ **Fast bulk launches:** saves repeated work in Ads Manager.
++ **No fee based on ad spend:** costs are fixed per user.
++ **Preview before publication:** mistakes can be corrected in advance.
+- **Meta only:** Google, TikTok and LinkedIn aren't supported.
+- **Extra setup for local files:** requires Node.js and a terminal command.
+overall: Ads Uploader is the right tool for teams that regularly launch many Meta creatives. It offers little benefit if you publish only a few ads a month.
 :::
 
 ::: tool synter
-best: People who care about approvals as much as I do
-how: The read-only permission set, and a dry run before every edit
-Synter was clearly made by people who work with agents. It has an install link for Cursor, a dry run for changes, and permissions that you can hand out in small pieces.
-New campaigns are paused, and spending needs your approval. Pausing something or lowering a budget goes through immediately, which makes sense to me. Saving money isn't an emergency.
-There's a free open-source server you can run on your own, and it only reads. For edits you'd be on Solo, at $20 a month.
-+ Permissions in small pieces
-+ Low price for editing
-+ Free version with public code
-- The docs assume you know the lingo
-- Lots of settings to go through
-overall: Overall, the one a developer will like the most.
+best: Developers who want precise permission controls
+Synter gives AI agents access to more than 30 advertising platforms. It provides an install link for Cursor, a hosted server and an open source version for reading account data.
+You can assign separate permissions for reports, campaign edits and spending. A dry run displays the planned request before it's sent, and new campaigns remain paused. Actions that increase spend require approval, while pausing or reducing a budget can take effect immediately. This distinction is useful for automated tasks, but you should review it if every change needs a person's consent. The documentation uses technical terms and is intended for people who understand API permissions.
+* **Permission scopes:** restrict what each agent can do.
+* **Dry run:** validates a change without applying it.
+* **Open source server:** can be reviewed before installation.
++ **Free for your own account data:** suitable for reports and tests.
++ **Affordable write access:** Solo costs $20 a month.
++ **Broad platform support:** includes programmatic and connected TV channels.
+- **Technical documentation:** beginners need more time.
+- **Some changes run without a second approval:** check the default rules.
+overall: Synter is a strong option for developers who want to define permissions in detail. Marketers will usually find AdKit or Punchy Mango easier.
 :::
 
 ::: tool coupler
-best: Reports that end up as a file in your project
-how: Asking for a weekly summary, saved in the client's folder
-Coupler.io can be added from Cursor's directory. You pick the data and the schedule in Coupler.io, and the agent works with the saved copy.
-As it can't change an ad account, you could let it run without approval and not lose sleep. Ask it for a chart, a CSV or a page for the client, and it'll make the file right there.
-Just don't ask it what's happening this minute. It only knows what was in the last refresh.
-+ Safe to leave running
-+ Mixes ads with sales data
-+ Scheduled updates on paid plans
-- Only as new as the last refresh
-- No changes to campaigns
-overall: Overall, great for the reporting half of the job.
+best: Creating reports from advertising and sales data
+Coupler.io connects more than 400 business sources with spreadsheets, dashboards, databases and AI tools. It's available in the editor's directory and works with a stored copy of your data.
+You define the sources, fields and refresh schedule in Coupler.io. The agent can then answer questions, create charts or save a weekly CSV and summary in the project. Coupler.io performs the calculations before it sends the result to the AI, which reduces errors in large reports. It can't change ad campaigns, so the risk for the account is low. The free plan has a manual refresh and a limit of 100 rows per run. It's intended for tests instead of regular reports.
+* **Combined data sets:** join ad spend with store or CRM revenue.
+* **Business definitions:** explain terms such as net sales to the AI.
+* **SQL queries:** support detailed analysis for technical users.
++ **No campaign access:** the agent can't change ads.
++ **Reusable data:** dashboards and AI use the same values.
++ **Automatic refresh:** available on paid plans.
+- **Preparation required:** you need to create data flows first.
+- **Data can be outdated:** results reflect the last refresh.
+overall: Coupler.io is a good choice for recurring reports in a project folder. Use another server for live campaign management.
 :::
 
-## Paste a few lines
+## Tools you add through the settings file
 
 ::: tool mango
-best: Checking ads and landing pages together
-how: The price-change example from above, every time I edit a page
-Punchy Mango goes in with the five lines I showed you. Then sign in, ask the agent to connect Google or Meta, and pick an account from the link you get.
-It fits this kind of work well since it'll spot a dead link or a tag that stopped firing, and in Cursor the page that's causing it might be open in the next tab. Nothing gets sent without your yes, and each account has a daily limit that the agent can't raise.
-It's not one for scripts or big teams. There are no teammate logins, it reads 90 days back at most, and Google is search campaigns only.
-+ A budget limit the agent can't change
-+ Ten ad platforms with one address
-+ Can make images and video too
-- Up to 90 days of results
-- No logins for your team
-overall: Overall, a good fit if you're building the site and running its ads yourself.
+best: Reviewing ads and landing pages in the same project
+Punchy Mango connects ten ad platforms with Cursor, ChatGPT and Claude. The AI agent can review accounts, manage simple campaigns and create images, videos and voiceovers.
+Add the address from step 1, sign in and connect an ad account in the browser. In the editor, the account check is particularly useful. It can find broken landing page links, rejected ads and conversion tags that no longer report results. If the website is part of the project, the agent can look for the cause in the page files. Each campaign change requires approval, and the daily spending limit can be raised only on the website. There are no scripts, team logins or detailed reports on keywords.
+* **Account check:** covers ads, links, tracking and wasted spend.
+* **Creative generation:** offers 29 image, video and voice models.
+* **Campaign creation:** prepares paused campaigns with one ad.
++ **Clear spending limit:** the agent can't change it.
++ **One server for ten platforms:** keeps the settings file short.
++ **Free start:** the plan includes 15 tasks a month and one ad account.
+- **Limited history:** performance data covers up to 90 days.
+- **Not made for complex automation:** larger teams will need more controls.
+- **Google Search campaigns only:** other Google formats can't be created.
+overall: Punchy Mango is a practical option for one person or a small team that manages a website and its ads. For large accounts or detailed keyword work, choose Pipeboard or Adspirer.
 :::
 
 ::: tool windsor
-best: Questions that need data from everywhere
-how: Letting the agent join ad costs with orders
-Windsor.ai is a single address in `mcp.json`, and then you click "Needs Login". Shops, analytics, CRMs, ad platforms, it'll bring in nearly anything.
-In an editor you can do more with that than just read it. The agent can write a small script, clean up the numbers and save the result. It's a bit like having a junior analyst who never gets bored.
-Editing campaigns is possible after you've enabled it in your Windsor account. I'd leave that off and let it do the math.
-+ Lots of data sources
-+ Changes are off to begin with
-+ The free plan is enough to try it
-- One source on Free
-- Doesn't make ads
-overall: Overall, the numbers person of this list.
+best: Analyzing data from ads, stores and business tools
+Windsor.ai provides a single MCP connection to more than 350 data sources. It's used to combine ad platforms with analytics, CRM systems, online stores and databases.
+In the editor, the agent can request the data, write a script for a special calculation and save the result as a file. You could combine ad costs with refunds from your store to calculate contribution by campaign. Windsor.ai also offers changes for some ad platforms. Check this setting in your account before you use automatic approvals, and keep it off if you only need reports. The free plan contains one source and one account with 30 days of history.
+* **Cross-source queries:** join advertising with sales or analytics.
+* **Custom calculations:** use scripts for metrics a dashboard doesn't provide.
+* **Data exports:** send the same information to a warehouse or dashboard.
++ **Extensive source library:** covers more than advertising.
++ **Low entry price:** Basic costs $23 a month for three sources, or $19 billed yearly.
++ **Suitable for technical analysis:** works well with code and local files.
+- **One source on the free plan:** cross-channel work requires an upgrade.
+- **No creative production:** you need another tool for ad images and videos.
+overall: Windsor.ai is a strong option for analysts who use code to process marketing data. For direct campaign work, choose a dedicated ad server.
 :::
 
 ::: tool pipeboard
-best: Separate read-only and editing setups
-how: Read-only in my home folder, the full version in one project
-Here's a trick that works really well with folders. Put Pipeboard's address with `?read_only=true` in the file in your home folder. Now you can ask about any account, wherever you are, and change nothing.
-Then, for the one project where you do want edits, add the normal address under a different name.
-It also works for Meta in Cursor, without having to make your own Meta app. That's a real plus after reading that error message further up.
-+ Read-only with one small addition
-+ Meta works without a developer app
-+ Has servers for each platform
-- 30 tool runs a week on Free
-- Feels technical
-overall: Overall, the best match for the folder idea.
+best: Using read-only and write access in different projects
+Pipeboard offers MCP servers for Google, Meta, TikTok, LinkedIn, Amazon and other ad platforms. It supports coding agents and gives experienced advertisers access to detailed campaign functions.
+Its access options fit the folder structure in this guide. Add `?read_only=true` to the server address in your home folder to use reports in every project. Then add the normal address only to a project where changes are allowed. Pipeboard also provides access to Meta without your own Meta developer app, which avoids the registration problem described above. Its functions are detailed, but you have to tell the agent which strategy, limits and naming rules to follow.
+* **Read-only address:** removes write functions from the connection.
+* **Dry runs:** show supported changes before they're made.
+* **Separate platform servers:** let you load only the tools you need.
++ **Clear separation of access:** different projects can use different modes.
++ **Detailed campaign tools:** suitable for experienced PPC managers.
++ **Unlimited runs on Pro:** useful for agents that make many requests.
+- **Small free allowance:** 30 runs a week can be used in one session.
+- **No built-in strategy:** the quality depends on your instructions.
+overall: Pipeboard is the best match for technical advertisers who want separate reporting and editing environments. Beginners should consider Adspirer instead.
 :::
 
 ::: tool paidsync
-best: Agents that work on many platforms
-how: Leaving the previews on, always
-PaidSync covers 14 platforms and has its own guide for Cursor. You add the address, sign in, and choose which accounts it can see.
-Changes come back as a preview unless you say otherwise, and big budget moves need a second yes. In an editor, that's a proper safety net, since agents like to do five things in a row.
-A hundred tasks a month for free sounds like a lot. But an agent that's exploring can burn through a few for each question.
-+ Preview is the normal mode
-+ Pick the accounts it sees
-+ A log to undo things
-- Agents use up tasks quickly
-- $99 is the first paid plan
-overall: Overall, a safe choice if you're all over the place with your ads (in a good way).
+best: Previewing changes across several marketing platforms
+PaidSync is an AI agent for 14 ad, analytics and commerce platforms. It works in its own web app and through MCP, with a setup guide for Cursor and other AI tools.
+Changes are returned as previews by default, so the agent can prepare several edits without applying them. Large budget changes require an additional confirmation. You select the accounts the connection can access and can review completed actions in a log. PaidSync counts four look-ups or one change as a task. Agents often request data several times while they solve a problem, so monitor the allowance of 30 free tasks or 150 tasks on Plus.
+* **Preview mode:** shows the planned result before publication.
+* **Account selection:** limits the connection to approved clients.
+* **Change history:** supports reviews and the reversal of some edits.
++ **Wide platform range:** includes the main search and social channels.
++ **Clear approval process:** useful when an agent prepares several changes.
++ **Low entry price:** Plus costs $25 a month.
+- **Task limits:** complex agent sessions need more than a simple question.
+- **Team access is expensive:** 20 seats are included from $249 a month.
+overall: PaidSync suits individual marketers who manage several platforms and want previews. For unlimited requests, compare AdKit or Pipeboard.
 :::
 
 ::: tool markifact
-best: A separate, limited token for every client folder
-how: One server per client, and its token saved outside the project
-Markifact's docs say to use a token in Cursor and not the normal sign-in. That's a little more work, but it's also what makes it good here.
-You make a server for each client, tick only their accounts and use that token in their folder. Now the folders really are separate, because the bakery's token can't open the plumber's account.
-Just keep the token out of the file itself. If somebody gets hold of it, they get whatever that server can do.
-+ Real separation between clients
-+ Read-only for each account, if you want
-+ Ads plus sheets, analytics and more
-- You have to look after tokens
-- Priced for agencies
-overall: Overall, the setup I'd build if I had ten clients and one laptop.
+best: Agencies that separate access by client
+Markifact connects AI tools with advertising, analytics, CRM and spreadsheet accounts. It also provides AI agents and automated workflows for recurring marketing tasks.
+For Cursor, its documentation recommends token authentication. An agency can create one MCP server for each client, select only that client's accounts and store the token as an environment variable. This provides a real technical separation, not only a different folder. You can set accounts to read-only or allow changes with approval. The project agent can then combine campaign data with a Google Sheet or analytics report. Credits are used for reports and changes, so avoid unnecessary repeated requests.
+* **Client-specific servers:** restrict both accounts and functions.
+* **Read-only settings:** apply to individual connections.
+* **Workflow automation:** repeats reports outside the editor.
++ **Reliable client separation:** one token doesn't open every account.
++ **Unlimited ad accounts:** suitable for a growing agency.
++ **Many connected systems:** combines ads, documents and CRM data.
+- **Token management:** you need to store and replace tokens securely.
+- **High entry price:** Pro costs $79 a month with one seat.
+overall: Markifact is the recommended choice for agencies with a separate project for each client. It isn't necessary for one brand with a single account.
 :::
 
 ::: tool groas
-best: People who only run ads now and then
-how: One command, and leaving it on read-only
-groas has a page for Cursor and one for Grok Build, so they've kept up with the name change. In the terminal version it's a single command. If you've set it up for Cursor before, the terminal finds it by itself.
-It only reads until you tick the box for changes at sign-in. You pay for the work it does, and there's no monthly plan.
-I'd set a budget for the credits if you let an agent loose with it. "Look at everything and improve it" could be an expensive sentence.
-+ Works in the app and the terminal
-+ Reading only by default
-+ No subscription
-- Costs are harder to guess
-- You need a card on file
-overall: Overall, handy for a side project with a few ads.
+best: Occasional work without a subscription
+groas is an AI marketing agent for ads, websites and search visibility. It connects Google, Microsoft, Meta, LinkedIn, Snapchat and ChatGPT Ads with coding agents and AI assistants.
+It has setup instructions for both Cursor and Grok Build. In the terminal version, you can add it with one command. Access is read-only unless you select write permissions during login. Each paid action uses credits, and the cost is displayed first. This is economical if you review a small campaign a few times a year. For an autonomous agent, set a maximum number of credits, because a broad request can start several paid tasks. A card is required when you create the account.
+* **Pay per action:** there's no monthly minimum.
+* **Competitor research:** provides rival ads and landing pages.
+* **Optional autopilot:** runs approved goals continuously.
++ **Unlimited users and accounts:** costs depend on completed work.
++ **Read-only default:** write access needs a deliberate selection.
++ **More than ads:** includes landing page and SEO tasks.
+- **Variable costs:** frequent use is harder to budget.
+- **Card required at the start:** even if you only want to test it.
+overall: groas is useful for irregular tasks in a side project or small business. A fixed subscription is better for daily campaign work.
 :::
 
 ::: tool superscale
-best: Letting the agent install it by itself
-how: Pasting the install line and watching it work
-This one made me smile. Superscale has a line you give to a coding agent, and the agent reads the instructions and does the setup. (Do read what it's planning to do before you say yes. It's a good habit with any instructions from a website.)
-Once it's in, it answers questions about your ads and makes new ones. In ChatGPT or Claude you'd get nice cards with buttons. In an editor, you only get text.
-So it does work here, but it isn't where it looks its best.
-+ The agent does the setup
-+ Makes ads as well
-+ Free credits every day
-- No cards or previews in an editor
-- It wants your brand details first
-overall: Overall, I'd use it in a chat app, and in Cursor only if I never left it.
+best: Developing ad creatives from brand and performance data
+Superscale is an AI marketing platform for ad images, videos and creative analysis. It can connect to coding agents and also works in ChatGPT and Claude.
+The provider supplies a setup instruction for AI agents. Copy it into the editor, review the steps the agent plans to take and then approve the installation. Superscale first needs information about your brand and products. The agent can use existing website content for this purpose, analyze current ads and request new variations. Visual selection is easier in Superscale's own app or a chat interface, so the editor is most useful for briefs, copy and repeated requests.
+* **Brand profiles:** store product and style information.
+* **Creative analysis:** identifies patterns in existing ads.
+* **Image and video creation:** produces variations from a brief.
++ **Simple guided setup:** the agent can complete most steps.
++ **Free credits:** three credits a day are available for tests.
++ **Good use of project content:** landing page copy can support new briefs.
+- **Visual work is limited in an editor:** compare final assets in the web app.
+- **Few credits for regular video:** Pro includes 100 a month.
+overall: Superscale is suitable if creative production is your main need. Choose another tool for daily budget and keyword management.
 :::
 
-## Runs on your own computer
+## Local server for developers
 
 ::: tool googlemcp
-best: Developers with a Google Ads account
-how: Read-only, for writing reports and scripts
-If there's one place where Google's own server feels at home, it's here. It's open source, it runs on your machine, and the agent can help you with the setup and the error messages.
-You need Python, a Google Cloud project, and the Google Ads API with the right access level. You can turn off its few writing features in a settings file, and then it only reads.
-Campaigns and budgets are off limits for it, so it won't manage your ads for you. It's for finding things out.
-+ Free and from Google
-+ Your data goes directly to your computer
-+ Very flexible questions
-- Doesn't edit campaigns
-- Needs a Google Cloud project
-overall: Overall, if you're comfortable in a terminal, add it today.
+best: Technical Google Ads reports and small account edits
+Google Ads MCP Server is Google's official open source project. It gives an AI agent access to detailed Google Ads data and runs on your own computer or in Google Cloud.
+A code editor is a natural environment for this server because setup takes place in a terminal and configuration file. You need Python 3.11 or later, a Google Cloud project and suitable access to the Google Ads API. The server can create assets, upload videos and manage labels, negative keywords and shared negative lists. Changes are validated first and require confirmation. You can also enable read-only mode. Campaigns, bids and budgets can't be managed with it.
+* **Flexible queries:** retrieve data that standard reports may not include.
+* **Proposed changes:** display the effect before confirmation.
+* **Audit records:** log tool calls for later review.
++ **Official and free:** Google publishes and maintains the source code.
++ **No additional data provider:** your computer connects directly to Google.
++ **Useful for scripts:** query results can be processed in the project.
+- **Demanding installation:** requires Google Cloud and local software.
+- **Limited campaign management:** budgets and bids need another tool.
+- **Google Ads only:** no other platform is included.
+overall: Google's server is an excellent choice for developers who analyze Google Ads. Use Adspirer or Pipeboard if you also want to create and manage campaigns.
 :::
 
-## Which one goes in your editor?
+## Which tool should you choose?
 
-- **You want everything set up for you:** Go with Adspirer.
-- **You build the site and run its ads:** Go with Punchy Mango or AdKit.
-- **You have a folder for each client:** Go with Markifact, or Pipeboard if you want something cheaper.
-- **Your desktop is full of video files:** Go with Ads Uploader.
-- **You want tight permissions for a low price:** Go with Synter.
-- **You just need answers and files:** Go with Coupler.io or Google's server.
+- **For guided campaign work:** Adspirer.
+- **For websites and ads in one project:** Punchy Mango for checks and simple campaigns, AdKit for visual drafts.
+- **For separate client access:** Markifact, or Pipeboard for a less expensive setup.
+- **For large Meta launches:** Ads Uploader.
+- **For custom permissions:** Synter.
+- **For reports and scripts:** Coupler.io, Windsor.ai or Google's server.
+- **For irregular use:** groas.
 
-If you'd rather see how different tools handle that "wait for my yes" moment, I compared them in [this post about approvals](/blog/best-ai-ad-tools-with-human-approval-built-in).
+Install one tool first and use it for reports for at least a week. Each additional server gives the agent more functions to choose from and makes requests less predictable. For a detailed comparison of approval options, read our guide to [AI ad tools with human approval](/blog/best-ai-ad-tools-with-human-approval-built-in).
 
-I think ads work is slowly going to look more like this, even for people who'd never call themselves technical. Not because of the code. It's the folder: your brand, your limits and your history in one place, where you and the agent can both read it. Try that with a chat from last March.
+## FAQ
 
-So make a folder, write three lines in `limits.md`, and connect one account. If you hate it, you've lost ten minutes and gained a text file.
+### Can I use Cursor to manage ads without coding?
 
-Now go and close a few of those browser tabs!
+Yes. You can install several tools from the marketplace and manage campaigns with normal text requests. Basic knowledge of files and folders is helpful, especially if you use `mcp.json`.
+
+### Do Cursor MCP servers still work in Grok Build?
+
+Yes. The app still supports MCP and uses the `.cursor` settings folder. The terminal version can also read `.cursor/mcp.json`.
+
+### Is it safe to give a coding agent access to an ad account?
+
+It can be safe if you limit permissions, require confirmation for changes and set a spending limit. Begin with read-only access and never include write tools in an automatic allowlist.
+
+### Can Cursor create Meta ads?
+
+Yes, through a compatible MCP server. Ads Uploader, Adspirer, AdKit, Pipeboard and Punchy Mango support Meta campaigns. The exact formats and approval process depend on the tool.
+
+### When is ChatGPT or Claude a better choice?
+
+A chat app is easier if you only ask questions about results or want a simple visual interface. An editor is more useful when campaigns depend on website files, saved guidelines, scripts or reports in a project folder.

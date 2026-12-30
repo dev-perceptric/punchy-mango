@@ -3,249 +3,299 @@ title: 13 best Microsoft Ads MCP servers for Claude and ChatGPT
 keyword: best microsoft ads mcp server
 kind: Best tools
 live: 2027-01-09T10:12:00Z
-desc: 13 Microsoft Ads MCP servers for people who imported their Google campaigns to Bing and never looked back, with what each one can read, change and break.
+desc: Compare 13 Microsoft Ads MCP servers for Bing campaigns by search tools, Google Import support, approvals, campaign types and price.
 ---
-When did you last open Microsoft Ads? No judgment.
+A Microsoft Ads MCP server connects Claude, ChatGPT or another AI assistant to a Microsoft Advertising account. You can use it to review Bing campaigns, find search terms without conversions and check whether settings copied from Google Ads still make sense.
 
-For a lot of people the story is the same. You imported your Google campaigns once, some cheap clicks came in, and you promised yourself you'd check on it. That was a while ago. The import is still running, by the way.
+This is particularly useful for accounts that receive little attention. Many companies import their Google campaigns, set a small budget and check the results only occasionally. An AI assistant can create the same review every month and show where a person needs to act.
 
-And that's a shame, because plenty of people search on Bing simply since it came with their work laptop. It just never feels important enough to learn a second ad platform for it.
-
-So to me this is the perfect job to give to an AI. You don't have to remember where anything is. You ask "what happened on Bing last month?" and then you decide if it's worth five more minutes.
-
-I've gone through 13 servers that do this, by reading what their makers say in their docs and help pages. Microsoft has one too, and it's free, so that's a good place to begin.
+Microsoft has its own free server, but it only reads data and requires a technical setup for ChatGPT and Claude. The 12 other servers in this guide offer an easier login, more analysis or the ability to change campaigns. We compared them through their Microsoft Ads documentation and pricing information as of December 2026.
 
 ## What does a Microsoft Ads MCP server do?
 
-It lets Claude, ChatGPT or another AI app look into your Microsoft Advertising account. You sign in with your Microsoft login, pick an account, and the AI can pull the numbers itself.
+MCP is an open standard for connecting AI applications to external systems. A Microsoft Ads server lets the assistant request reports and settings from the ad account. Depending on the server and your account role, it can also pause keywords, change budgets and create campaigns.
 
-A few only look. The others can pause keywords, move budgets or build a search campaign.
+The terms "Bing Ads MCP server" and "Microsoft Advertising MCP server" describe the same category. Microsoft renamed Bing Ads several years ago, but the old name is still common.
 
-You'll see people call these Bing Ads MCP servers too. Same thing. Microsoft changed the name years ago and the rest of us are still catching up.
+## What to look for
 
-## What I'd check before picking one
+- **Google Import controls:** a scheduled import can replace bids and budgets you changed in Microsoft Ads. Check whether the server can read or edit import jobs.
+- **Setup requirements:** hosted tools normally use a Microsoft login. Microsoft's server and open source projects require an app registration.
+- **Search term and negative keyword tools:** these are essential for active search campaigns.
+- **Campaign types:** most tools create search campaigns. Performance Max and Shopping support varies considerably.
+- **Network and location reports:** you should be able to separate search partners and check whether users were actually in your target area.
+- **Approval process:** accounts that aren't checked daily need reliable previews, because a mistake may go unnoticed for longer.
 
-**Can it show you what the Google import is doing?** This is the big one. An import can run on a schedule and quietly write over the bids you've changed in Microsoft. Very few tools deal with that.
-
-**Does it get into the search partner and network settings?** Your ads can show on Bing, on partner sites and in Copilot, and those don't perform alike.
-
-**Do you need an Azure app?** Sounds harmless. Isn't, if you've never seen the Azure portal. The hosted tools don't ask for it.
-
-**Can it edit, and who gets the last word?** Since you don't look at this account much, a wrong change could sit there for weeks. I'd be stricter here than on Google.
-
-## 13 servers for Microsoft Advertising
-
-The full lineup:
+## 13 best Microsoft Ads MCP servers
 
 ::: names
 :::
 
+| Server | Best for | Starting price | Can edit | New campaign types |
+|---|---|---|---|---|
+| Microsoft Advertising MCP | Official account analysis | No price listed | No | None |
+| MCP Microsoft Ads | Self-hosting with write access | Free | Optional | Search, Performance Max |
+| Pipeboard | Accounts with Google Import | Free, then $29.90 a month | Yes | Search |
+| PaidSync | Broad campaign management | Free, then $25 a month | Yes | Search, Performance Max |
+| Opteo | Search agencies | $129 a month | Yes | Broad support |
+| InsightfulPipe | Permissions for each action | $29.99 a month | Yes | Search, Performance Max |
+| AdLoop | Location and tracking checks | Free, then $39 a month | Yes | Search |
+| Markifact | Performance Max with approval | $79 a month | Yes | Search, Performance Max |
+| Jumon | Comparing Google and Microsoft | Free, then $79 billed yearly | Yes | Not specified |
+| AdKit | Search ad drafts | $29 a month, billed yearly | Yes, beta | Search |
+| Windsor.ai | Combined reports | Free, then $23 a month | Selected edits | No, only ad groups and ads |
+| Punchy Mango | Small accounts on several platforms | Free, then $29 a month | Yes | Search for traffic |
+| Ryze AI | Many client accounts | $89 a month | Yes | Not specified |
+
+## Official and open source servers
+
 ::: tool microsoftadsmcp
-best: A free, safe look at an account you've ignored
-how: Asking who changed what in the last 180 days, before I touch anything
-Microsoft's server is made for reading. It gives you reports, keyword and audience analysis, checks on your conversion tracking, and whether ads got stuck in review. It can go through the change history of the past 180 days and tell you who did it, which could get awkward in the best way.
-Say you've inherited an account from someone who left in October. Ask what they changed in their last month, and you've got a better handover than they ever gave you.
-In VS Code with GitHub Copilot, you paste the address into a file and sign in. In ChatGPT or Claude you'll need the Azure command line and an app registration of your own first. Microsoft has a guide for it, but it's a guide with a lot of steps.
-It doesn't edit your campaigns. For now that's Microsoft's plan, not a bug.
-+ Free, and made by Microsoft
-+ Change history with names
-+ Can't change your ads
-- Azure app needed for ChatGPT and Claude
-- You still make every fix by hand
-overall: Overall, the best option for tech people who want answers. If the word "Entra" made you tired, keep scrolling.
-:::
-
-::: tool pipeboard
-best: Accounts that are still fed by a Google import
-how: Checking the import schedule first, then stopping it from overwriting my bids
-Pipeboard goes further with the Google import than anything else I read about. It can read your import jobs, pause them, move them to another time, and stop them from replacing your bids and budgets.
-Picture this. You lower a bid on Bing on Tuesday because clicks cost less there. On Wednesday night the import runs and puts Google's bid back. You'd never notice! You'd only think "huh, Microsoft is getting expensive."
-Beyond that it makes search campaigns with ad groups, responsive ads, keywords, negatives and extensions. Shopping, audience and Performance Max campaigns can be read.
-Its delete tools really delete, so use a read-only token while you're getting to know it.
-+ Manages Google import jobs
-+ Full search campaigns, extensions included
-+ On the free plan too
-- New campaigns are search only
-- It does what you say, including the silly things
-overall: Overall, if your Microsoft account is a copy of your Google one, this is the server I'd pick.
-:::
-
-::: tool paidsync
-best: Doing a lot in Microsoft without paying at first
-how: One "where am I wasting money" check per week on the free tasks
-PaidSync has 173 tools for Microsoft Ads and 82 of them can change something. That's a lot of attention for a platform most companies treat like a side dish.
-Nearly every one of those starts with a preview. You see the exact change, nothing gets sent, and you confirm. The deletes and removals always want a clear yes. New search and Performance Max campaigns are paused unless you ask for something else.
-It can even appeal rejected ads and start experiments. And I like the page where they list what it can't do. Labels, Shopping campaigns and other ad formats are still done at Microsoft, and they just say so.
-You get 100 tasks a month for free, and there's no Azure setup.
-+ Performance Max as well as search
-+ Previews by default
-+ 100 free tasks a month
-- Goes from $0 straight to $99
-- No label tools, and no new Shopping campaigns
-overall: Overall, the most complete free start of the 13. Only the next price step makes me hesitate.
-:::
-
-::: tool opteo
-best: Agencies that make big changes across many accounts
-how: Fixing the same tracking template on 200 ads in one go
-Opteo says its MCP server can make any change in Microsoft Ads that you could make yourself. It does that with bulk uploads, so a big batch goes in at once.
-First you get a list with the old value next to the new one, and it checks that list against the live account. That check only counts for a few minutes and for that exact change, so nothing stale sneaks through. Smart.
-One thing I'd want you to know: Opteo doesn't have its own approval step here. Your AI app is the one that asks "are you sure?", so leave that question switched on. There's no undo either, but it can show the recent changes so you can ask for the old value back.
-It's in every plan, and they begin at $129 a month.
-+ Can change anything the platform allows
-+ Before and after for each line
-+ Good with shared negative lists
-- $129 a month if you only need Bing
-- Changes go live right away once approved
-- The approval depends on your AI app
-overall: Overall, powerful, and priced for people who do this all day.
-:::
-
-::: tool insightfulpipe
-best: Deciding exactly what the AI may do
-how: Turning on bids and negatives, and leaving budgets off for the first month
-InsightfulPipe has a switch for every action on every account. There are 103 of them for Microsoft, and 60 can write.
-So you could allow new negative keywords for one client, allow bids for another, and forbid the budget for both. Deletes begin switched off. It's a bit like setting up a phone for a kid, and I mean that as praise.
-Reports go deep too: search queries, devices, locations, Shopping products and change history. It can build campaigns and Performance Max asset groups, and whatever's new starts paused. You then launch it at Microsoft, not in the chat.
-It's $29.99 a month for eight accounts and one person.
-+ A switch for each action, per account
-+ Shopping product reports
-+ Low price for eight accounts
-- No free plan, only a trial
-- All those switches take an evening
-overall: Overall, my favorite here for careful people with several clients.
-:::
-
-::: tool adloop
-best: Lead businesses that depend on location
-how: Splitting results by where people are and where they searched about
-AdLoop does Google, Microsoft and Reddit, and it's good at checks most people don't know exist.
-Here's one. You're a dentist in Leeds, and you'd like people who are in Leeds. But Microsoft can also show your ad to someone in Spain who's searching about Leeds. AdLoop can split those two groups, so you'll see if you've been paying for Spanish toothaches.
-It also looks at your UET tag (that's Microsoft's tracking tag) and your conversion goals. Before it adds a negative keyword, it names the keywords you'd accidentally block. I haven't seen that spelled out anywhere else on this list.
-Search campaigns are created paused. The free plan has one account per platform and 250 operations a month, or there's an open source version if you have your own developer token.
-+ Splits real location from searched location
-+ Warns you before a negative blocks a good keyword
-+ Free plan and open source version
-- Only search campaigns
-- Three ad platforms, so no Meta or TikTok
-- The self-hosted route needs a token and an app
-overall: Overall, a clever one. Local service businesses should try this before the big names.
-:::
-
-::: tool windsor
-best: Putting Microsoft numbers next to everything else
-how: Asking for one weekly table with Bing, Google and store sales
-Windsor.ai collects data from hundreds of sources, and it pulls 150 dimensions from Microsoft Ads alone. If you've got one dashboard for everything and Bing is the missing row, this closes the gap.
-It can do 11 kinds of changes. Pause or enable campaigns, ad groups and ads, change a daily budget, add or remove negatives, make an ad group or a paused ad. It can't put together a whole new campaign.
-Answers can be up to six hours old, since it saves them for a bit. No problem for a Monday report. Annoying if you're trying to see whether the thing you changed ten minutes ago worked.
-It also works inside Microsoft Copilot, which feels right somehow.
-+ Mixes Bing with sales and analytics data
-+ Works in Microsoft Copilot too
-+ Free for one source and one account
-- No complete campaign building
-- Numbers may be a few hours behind
-overall: Overall, for reports with a few quick fixes, it's a bargain. For real campaign work, choose another one.
-:::
-
-::: tool jumon
-best: Reading Microsoft and Google side by side for free
-how: Asking where the same campaign is cheaper, on Bing or on Google
-Jumon connects six ad platforms, and the free plan lets you have one account on each. So Microsoft and Google together cost nothing, and that's exactly the pair you'd want to compare.
-Imagine the same "emergency plumber" campaign on both. Google charges you $31 a lead, Bing charges $19 but brings four a month. Now you've got something to think about.
-You can sign in with a Microsoft or a Google button, whichever matches your ads login. If your role in the account is Viewer, it can read and that's all. Changes ask for approval, unless a team admin decides otherwise, and everything lands in a change log.
-On Free, you get 50 changes in the first week and 15 a week after that.
-+ Free for Microsoft and Google together
-+ Respects your role in the ad account
-+ Listed in Claude's directory
-- 15 free changes a week is a tight limit
-- The paid plan jumps to $79 a month
-overall: Overall, a really good free pick for comparing, and an okay one for heavy editing.
-:::
-
-::: tool adkit
-best: Letting an agent write search ads while you publish them
-how: Asking for three new text ads per ad group and reading them as drafts
-With AdKit, the AI's changes to Microsoft become drafts, and you can go through them before they reach the account. Bids, budgets, negatives, new search campaigns, it all works like that.
-Let's say you want fresh headlines for a campaign that's been using the same ones since the import. The agent writes them, you throw out the weird one, and publish the rest.
-Microsoft is in beta here. You have to turn on something called Advanced Platform Access in your project, or most of this won't work. Pictures can't be uploaded to Microsoft yet, so stick to text ads. A very big report can also get refused, and then you ask for one week at a time.
-+ You see each ad before it's published
-+ No developer token or Azure app
-+ Plans with unlimited ad accounts
-- Beta, with an extra setting to turn on
-- No image upload for Microsoft
-overall: Overall, pleasant for writing ads. For heavy reporting on Bing I'd look at Windsor.ai instead.
-:::
-
-::: tool mango
-best: People who'd never open Microsoft Ads otherwise
-how: Adding "and check Bing too" to the question I ask about Google anyway
-Punchy Mango connects ten ad platforms to ChatGPT, Claude or Cursor, and Microsoft is one of them. The nice thing is that you don't treat Bing as a separate project. It's just one more account in the same chat.
-It can look at the last 90 days, spot rejected ads, broken landing pages and tracking that's gone quiet, and suggest what to pause. You say yes to each change. Daily spend is limited to $50 per ad account until you raise it yourself, and for most Bing accounts that's plenty anyway.
-But search is a keyword game, and this is where it falls short. It can't show search term reports, add negatives or change a bid strategy. For an account that came over from Google, you'll need those sooner or later.
-+ Bing becomes part of your normal check
-+ Finds broken links and tracking trouble
-+ Ask first, always
-- Can't do negative keywords or search terms
-- No bid strategy changes
-- ChatGPT needs a Business, Enterprise or Edu workspace
-overall: Overall, good for keeping an eye on a small Bing account. To really tune one, use PaidSync or Pipeboard.
-:::
-
-::: tool ryze
-best: Freelancers with a pile of accounts
-how: Listing which campaigns came from a Google import, for each client
-Ryze AI charges $89 a month for as many ad accounts as you like. If you've got twelve clients and each has a sleepy Bing account, the price per account gets silly in a good way.
-It can list campaigns with their budget, bid strategy and whether they were imported from Google. The search query report is there, and so are locations. It can change budgets and bids, add negatives and set up campaigns.
-In Claude, set its write and delete tools to "Needs approval" in the connector settings. Deleting works from a list you approve item by item, since Microsoft won't give a deleted campaign back.
-+ One price for all your clients
-+ Tells you what was imported
-+ Reads search queries
-- 7-day trial and then you pay
-- You need to set the approvals yourself
-overall: Overall, the math works from about four accounts. Below that, start with something free.
-:::
-
-::: tool markifact
-best: Performance Max on Bing
-how: Building one asset group and checking it before the approval button
-Markifact makes both search and Performance Max campaigns in Microsoft Ads, with asset groups and extensions. It also handles shared negative lists and can read the account's history.
-Suppose your Google Performance Max does well and you'd like a small version on Microsoft. You hand it the texts and images, it puts the thing together, and you get an approval request that lists what's about to happen. Nothing's written until you press it.
-You pay with credits. Pro has 3,000 for $79, one credit for a report or change, and any number of ad accounts.
-+ Creates Performance Max campaigns
-+ Shared negative lists
-+ Approval on each write
-- One seat on the Pro plan
-- Too much tool if Bing is all you need it for
-overall: Overall, choose it if Performance Max is your thing. For plain search, there are cheaper ways.
+best: Free, official access to Microsoft Ads data
+Microsoft Advertising MCP server is Microsoft's hosted connection for AI assistants. It supports Copilot, Claude, ChatGPT and other compatible apps and is designed for account analysis.
+It provides campaign and keyword reports, audience information, conversion checks and details about disapproved ads. The change history covers up to 180 days and includes the person or process responsible for a change. This is useful when an agency or colleague transfers an account to you. None of the documented tools edits campaigns. GitHub Copilot in Visual Studio Code has a prepared login, while ChatGPT and Claude require your own app registration through the Azure command line.
+* **Change history:** explains edits from the last six months.
+* **Policy information:** shows the reason for a disapproved ad.
+* **Conversion checks:** review goals and tracking tags.
+* **Performance analysis:** includes search, audience and Performance Max campaigns.
++ **Direct access:** no outside marketing provider is involved.
++ **Safe for the account:** the assistant can't change any setting.
++ **No subscription listed:** Microsoft doesn't publish a fee.
+- **Technical registration:** the setup isn't suitable for every marketer.
+- **Manual implementation:** you have to complete all recommended changes in Microsoft Ads.
+overall: Microsoft's server is the best option for technical users who need analysis only. Use Jumon or PaidSync for a faster login and optional edits.
 :::
 
 ::: tool mcpmicrosoftads
-best: Developers who want the code on their own computer
-how: In read-only mode, which is how it starts
-This is an open source project by a GitHub user called wvuhskr, and the README is one of the most honest I've read. It has 51 tools, and it only reads until you change a setting.
-When you do allow changes, it makes a preview first and applies it with a second command. There's a ceiling for daily budgets (1,000 in your currency) and for clicks (50), and it writes a log.
-And then the README says something companies rarely say. That confirm step is done by the AI, so it's not the same as a human saying yes. Exactly. If you want a human in there, set up your AI app so it asks you.
-You'll need a Microsoft developer token and an app registration. The author guesses about 20 minutes.
-+ Free, and you can read all of the code
-+ Built-in ceilings for budgets and bids
-+ Reads only, until you say otherwise
-- Token and app registration needed
-- An unofficial project from one person
-overall: Overall, a great choice if Microsoft's own server is too limited for you and you don't mind a terminal.
+best: Developers who want a self-hosted server with limited write access
+MCP Microsoft Ads is an unofficial open source project published by the GitHub user wvuhskr. It runs on your own computer and provides 51 tools for reports, keywords, ads, audiences and campaigns.
+The server starts in read-only mode. If you enable changes, each action creates a preview and has to be applied with a second command. Budget and bid limits provide additional protection, and a log records the activity. The AI can execute the second command itself, so configure your AI app to request your confirmation. You need a Microsoft developer token and an app registration. The project estimates about 20 minutes for the setup. It's maintained by a small open source project, without commercial support.
+* **Custom reports:** use any available Microsoft report type and column.
+* **Keyword forecasts:** estimate clicks for a selected bid.
+* **Performance Max creation:** available after you enable writes.
+* **Configurable limits:** restrict high budgets and bids.
++ **Broader functions than Microsoft's server:** includes optional campaign edits.
++ **Transparent code:** licensed under MIT and available for review.
++ **Local credentials:** login data stays in a private file on your computer.
+- **Unofficial software:** long-term maintenance isn't guaranteed.
+- **Terminal and token required:** inexperienced users will need technical help.
+overall: This server is a good fit for developers who are missing write access in Microsoft's version. Marketing teams should choose a supported hosted product.
 :::
 
-## So, where should you start?
+## Servers for active campaign management
 
-If you just want to know **what's going on in there**, use **Jumon's** free plan. It takes a few minutes and you can compare with Google right away. If you're technical, **Microsoft's own server** does it for free without another company involved.
+::: tool pipeboard
+best: Managing accounts that were imported from Google Ads
+Pipeboard is an MCP provider for 11 ad platforms. It gives experienced marketers detailed functions in ChatGPT, Claude, Cursor and other AI apps through separate platform servers.
+Its Microsoft server can list, pause and reschedule Google Import jobs. It can also prevent the import from replacing bids and budgets. This solves a common problem: a change made in Microsoft Ads disappears after the next scheduled import. Pipeboard creates complete search campaigns with ad groups, responsive ads, keywords, negatives and extensions. Shopping, audience and Performance Max campaigns are available for reports. Deletions are permanent, so use a read-only token until you know the functions well.
+* **Import management:** controls schedules and transferred settings.
+* **Search campaign creation:** includes keywords, ads and extensions.
+* **Several Microsoft logins:** can be connected to one workspace.
++ **Best import support on this list:** reduces unexpected changes.
++ **Microsoft included for free:** with 30 runs a week.
++ **Unlimited use on Pro:** suitable for long account reviews.
+- **Search campaigns only:** other formats can't be created.
+- **Little automatic guidance:** you need to know what to change.
+overall: Pipeboard is the recommended server for a Microsoft account based on Google campaigns. If you need new Performance Max campaigns, consider PaidSync or Markifact.
+:::
 
-If the account is **a copy of your Google campaigns**, go with **Pipeboard** and sort out that import.
+::: tool paidsync
+best: Extensive Microsoft Ads management at a low price
+PaidSync manages Microsoft Ads as one of 14 marketing platforms in ChatGPT, Claude and its own app. It offers 173 tools for this platform, including 82 with write access.
+It covers search and Performance Max campaigns, budgets, bids, keywords, negatives and shared settings. It can also start experiments and submit an appeal for a disapproved ad. A change normally begins as a preview, and removals require explicit confirmation. New campaigns are paused unless you request otherwise. PaidSync doesn't create Shopping campaigns or manage labels. The hosted login avoids the Azure app registration that Microsoft's own server needs.
+* **Performance Max tools:** create campaigns and asset groups.
+* **Disapproval support:** explains rejected ads and prepares appeals.
+* **Experiments:** compare campaign settings on Microsoft Ads.
+* **Google comparison:** places both search platforms in one report.
++ **Large feature set:** covers most routine search work.
++ **Preview by default:** displays the change before publication.
++ **Reasonable prices:** 30 free tasks, then 150 tasks for $25 a month.
+- **No new Shopping campaigns:** stores need Microsoft's interface for this.
+- **Task allowance:** a large cleanup may exceed the Plus plan.
+overall: PaidSync offers the best balance of functions and price for one marketer. Large agencies should compare its Team plan with Opteo and Ryze AI.
+:::
 
-If you'd like to **grow it properly**, I'd try **PaidSync** first and **Opteo** once you've got the budget. With **many clients**, compare **Ryze AI** and **InsightfulPipe**. One is cheaper at scale, the other gives you more control.
+::: tool opteo
+best: Agencies with many search accounts and bulk changes
+Opteo is performance marketing software for Google, Microsoft, Meta, LinkedIn and TikTok Ads. It includes its own AI agent, account checks and one-click improvements. An MCP connection is available in beta.
+In Claude, ChatGPT or Cursor, you can use Opteo's live account data and saved prompts to prepare Microsoft Ads changes. Large edits are submitted through bulk uploads. The assistant first shows the current and new values and checks them against the live account. MCP approvals depend on your AI app, so keep confirmation enabled. Opteo's own software also finds automatically applied recommendations, broken links and negative keyword conflicts. These functions are useful for accounts that were imported and then left unchanged.
+* **Bulk editing:** updates many campaigns, ads or tracking templates.
+* **Improvement queue:** prepares optimizations with supporting data.
+* **Shared negative lists:** identifies missing terms and conflicts.
+* **Broken link alerts:** find errors before more budget is spent.
++ **Deep search expertise:** goes beyond a basic data connection.
++ **Useful outside the chat:** monitoring and optimization continue in its app.
++ **Clear comparison of values:** helps you review large uploads.
+- **High entry price:** Basic costs $129 a month.
+- **Spend-based limits:** Basic covers ten accounts and up to $25,000 a month.
+- **MCP still in beta:** details may change.
+overall: Opteo is a strong choice for agencies and professional search teams. It's difficult to justify for one small Microsoft Ads account.
+:::
 
-If Bing is only **one of six things you run**, **Punchy Mango** or **Windsor.ai** will keep it from being forgotten again.
+::: tool insightfulpipe
+best: Setting separate permissions for each account and action
+InsightfulPipe connects more than 50 marketing platforms and tools with Claude, ChatGPT and other AI agents. It offers 103 actions for Microsoft Ads: 43 for reading and 60 for changes.
+Every action can be allowed or blocked for each account. For example, a colleague's connection could add negative keywords but not change budgets. Delete actions are off at the beginning. The assistant can review search terms, devices, locations, Shopping products and change history. It can create campaigns and Performance Max asset groups in a paused state. You have to activate new campaigns in Microsoft Ads, which provides an additional check. The detailed permissions require some time to configure.
+* **Action controls:** define exactly what the AI can do.
+* **Product reports:** analyze Shopping results by item.
+* **Shared budgets:** can be reviewed and changed.
++ **Precise access management:** useful for clients with different rules.
++ **Low price for several accounts:** Starter includes eight for $29.99 a month.
++ **All actions on every plan:** functions aren't reserved for agencies.
+- **One user on Starter:** each additional person costs $5 a month.
+- **Longer initial setup:** permissions need to be checked account by account.
+overall: InsightfulPipe is the best choice for freelancers and agencies that need strict permissions. If you want a preconfigured approval process, compare Markifact.
+:::
 
-You can also widen the search with my list of [AI PPC management tools](/blog/best-ai-ppc-management-tools), since most of those started with Google and grew from there. And if Google is the account that really pays the bills, set that one up first with [this guide for Claude](/blog/how-to-run-google-ads-with-claude).
+::: tool adloop
+best: Local lead campaigns that depend on accurate locations
+AdLoop is an AI connection for Google, Reddit and Microsoft Ads, with additional access to analytics and tracking tools. LinkedIn Ads is available for reports. The service offers a hosted version and an open source project.
+For Microsoft Ads, it can separate users located in your target area from people who only searched for that area. This is important for local services, because Microsoft's location settings can include both groups. AdLoop also checks the UET tag and conversion goals. Before it adds a negative keyword, it identifies existing keywords the new term would block. Changes appear on an approval card, and test runs are enabled by default. The free plan has one ad account per platform and 250 operations a month.
+* **Location analysis:** distinguishes physical location from search interest.
+* **Tracking audit:** compares ads, tags and website events.
+* **Negative keyword check:** finds conflicts before a change.
+* **Budget cap:** rejects daily budgets above your limit.
++ **Practical safeguards:** previews and test runs are standard.
++ **Useful free plan:** includes reports and campaign changes.
++ **Flat agency price:** unlimited clients for $129 a month.
+- **Search only on Microsoft:** no new Shopping or Performance Max campaigns.
+- **Limited social support:** Meta and TikTok aren't included.
+overall: AdLoop is an excellent option for local service companies and search consultants. Stores with product campaigns should choose another server.
+:::
 
-What I find interesting is that Microsoft kept its own server to reading. I'd guess that changes at some point, because all the companies above are already filling that hole. When it does, half of this list will need a new reason to exist. The ones that explain your account, and don't just press its buttons, should be okay.
+::: tool markifact
+best: Creating Performance Max campaigns with formal approvals
+Markifact connects AI assistants with 14 ad platforms and other marketing tools. It also provides agents and visual workflows for teams that repeat reports or account checks.
+On Microsoft Ads, Markifact creates search and Performance Max campaigns, including asset groups and extensions. It manages shared negative lists and reads the change history. Every write action pauses for approval and displays the planned values. You can transfer images and texts for a new Performance Max campaign and review the complete structure before it's created. The platform also supports a scheduled monthly check, which is useful for accounts that are easily overlooked.
+* **Asset groups:** combine texts, images and audience information.
+* **Shared negative lists:** apply exclusions to several campaigns.
+* **Scheduled reviews:** run without a manual chat.
++ **Reliable write approval:** the change stops until a person confirms it.
++ **Performance Max support:** broader than most servers in this guide.
++ **Unlimited ad accounts:** useful for agencies.
+- **Credits:** reports and changes use the monthly allowance.
+- **Expensive for Microsoft alone:** Pro costs $79 with one seat.
+overall: Markifact is a good fit for agencies that manage Performance Max campaigns or need automatic reviews. A small search account can use a less expensive tool.
+:::
 
-Until then, go and say hi to your Bing account. It's been waiting.
+## Servers for comparisons and smaller accounts
+
+::: tool jumon
+best: Comparing Microsoft Ads and Google Ads for free
+Jumon is an MCP server for LinkedIn, Google, Meta, Microsoft, Reddit and Google Analytics. It works with Claude, ChatGPT, Cursor and other AI clients and is intended for paid media teams.
+Its free plan includes one account on each platform and unlimited read-only requests. You can therefore compare the same campaign on Microsoft and Google by cost per lead, conversion rate and volume. The login supports Microsoft and Google accounts. Jumon respects the user's ad account role, so a Viewer can't make changes. If the role allows edits, the action requires approval and appears in the change log. Without a subscription, you can make 50 changes during the first week and 15 a week after that.
+* **Cross-platform comparison:** uses the same questions for both search channels.
+* **Role-based access:** follows permissions from Microsoft Ads.
+* **Team workspace:** includes five members on the free plan.
++ **Unlimited free analysis:** suitable for monthly account reviews.
++ **Approval and history:** cover changes made through the AI.
++ **Simple login:** no Azure app is required.
+- **Limited free edits:** active campaign management needs a paid plan.
+- **Large price step:** the next plan is Starter at $79 a month with annual payment.
+overall: Jumon is the best free option for comparing Google and Microsoft. For frequent edits at a lower price, choose PaidSync.
+:::
+
+::: tool adkit
+best: Reviewing search ad texts before publication
+AdKit is a shared workspace for ad creation, drafts and campaign management. Its MCP connection supports nine ad platforms, although Microsoft Ads is still in beta.
+The assistant can prepare new responsive search ads, bids, budgets, negatives and campaigns. You review them in AdKit and publish the approved version. This is useful if old headlines were imported from Google and several people have to approve new copy. Before you begin, turn on Advanced Platform Access in the project settings. Also select draft access for the AI, because new projects allow publishing. Large reports may need to be split into shorter periods.
+* **Text ad drafts:** present proposed headlines and descriptions.
+* **Search campaign setup:** adds keywords and negatives.
+* **Shared review:** all project members can access the draft.
++ **Good workflow for copy approval:** colleagues don't need an AI account.
++ **No Azure registration:** access is managed through AdKit.
++ **Fixed price:** drafts and reports don't use credits.
+- **Beta support:** some functions may change.
+- **No image upload for Microsoft:** visual assets have to be added elsewhere.
+overall: AdKit is suitable for teams that mainly want to improve search ad copy. For extensive data analysis, Windsor.ai or PaidSync is a better option.
+:::
+
+::: tool windsor
+best: Combining Bing results with sales and analytics data
+Windsor.ai connects more than 350 data sources with AI assistants, spreadsheets, dashboards and databases. It works in Claude, ChatGPT and Microsoft Copilot.
+Its Microsoft Ads data can be combined with Google Ads, website analytics, a CRM or store sales. This helps you to determine whether Bing traffic produces customers and not only clicks. Selected changes are possible, such as pausing items, editing daily budgets and adding negatives. You can also create a paused ad group or responsive search ad in an existing campaign. Windsor.ai can't create Microsoft campaigns, add keywords or change keyword bids. Data may be cached for several hours, which makes the tool less useful for checking a change immediately.
+* **Combined reports:** add Microsoft to existing marketing data.
+* **Conversion fields:** include Microsoft's current qualified conversions.
+* **Copilot connection:** supports companies that use Microsoft 365.
++ **Low cost for reporting:** Basic is $23 a month, or $19 billed yearly.
++ **Large number of sources:** covers more than paid media.
++ **Free plan:** supports one source and one account.
+- **Delayed data:** not suitable for real-time checks.
+- **No new campaigns:** the basic structure has to exist in Microsoft Ads.
+overall: Windsor.ai is a good solution for regular reports across marketing and sales. Choose a dedicated ads server for detailed campaign management.
+:::
+
+::: tool mango
+best: Monitoring a small Microsoft account with other ad platforms
+Punchy Mango is an AI ad agent for small teams. It connects ten platforms, including Microsoft, Google and Meta, with Claude, ChatGPT and Cursor (now Grok Build).
+You can include Microsoft Ads in the same review as your other accounts. The assistant shows spend, results and cost per result for up to 90 days and checks for rejected ads, broken links and tracking problems. It can pause items or change budgets after your approval. New Microsoft campaigns are limited to search campaigns with a traffic goal. There's no search term report, negative keyword function or bid strategy control. An imported account with many broad keywords therefore needs an additional tool.
+* **Shared account review:** covers all connected platforms.
+* **Tracking and link checks:** identify technical problems.
+* **Daily spending limit:** starts at $50 and is controlled by you.
++ **Easy routine:** Microsoft doesn't require a separate process.
++ **Confirmed changes only:** the assistant always waits for your answer.
++ **Affordable:** a free plan is available, and Plus costs $29 a month.
+- **No detailed search optimization:** important keyword functions are missing.
+- **One new campaign type:** conversion-focused Microsoft campaigns aren't supported.
+overall: Punchy Mango is suitable for basic monitoring of a small account next to larger channels. If Microsoft is important to your business, choose PaidSync, Pipeboard or AdLoop.
+:::
+
+::: tool ryze
+best: Freelancers who manage Microsoft Ads for several clients
+Ryze AI is an AI marketing platform for paid ads, SEO and websites. The Paid Ads plan includes unlimited ad accounts, an MCP connection and approval controls for changes.
+For Microsoft, it lists budgets, bid strategies and whether a campaign came from a Google import. It also provides search query and location reports. The assistant can create campaigns, change bids and budgets and add negatives. This makes it possible to run the same checklist for every client. Deleted Microsoft campaigns can't be restored, so set all delete functions in your AI app to require approval. Ryze also offers monitoring in its own interface.
+* **Import information:** identifies campaigns copied from Google.
+* **Search query reports:** support negative keyword reviews.
+* **Client-wide checks:** repeat the same analysis for all accounts.
++ **Unlimited accounts:** the cost per client falls as you grow.
++ **Fixed monthly price:** $89 isn't linked to ad spend.
++ **Additional automation:** works outside ChatGPT and Claude.
+- **Short test period:** you have seven days before the subscription begins.
+- **Too expensive for one small account:** several alternatives start below $30.
+overall: Ryze AI is a sensible option for freelancers with at least several active clients. For a single company, PaidSync or Pipeboard offers better value.
+:::
+
+## How to choose a Microsoft Ads MCP server
+
+- **For free analysis:** Jumon has the easiest setup. Microsoft's server is the direct option for technical users.
+- **For imported Google campaigns:** Pipeboard.
+- **For regular campaign management:** PaidSync for one marketer, Opteo for a professional search team.
+- **For local lead generation:** AdLoop.
+- **For strict permissions:** InsightfulPipe, or Markifact for a complete approval workflow.
+- **For several clients:** Ryze AI for unlimited accounts, InsightfulPipe for a lower starting price.
+- **For reports or basic monitoring:** Windsor.ai for sales data, Punchy Mango for a small group of ad accounts.
+
+Use the following request to evaluate a server before you allow changes:
+
+::: prompt Microsoft Ads server test
+Only read my Microsoft Ads account.
+
+1. Show spend, conversions and cost per conversion by campaign for the last 30 complete days.
+2. Separate Bing search from search partner results if the data is available.
+3. List search terms with spend but no conversions.
+4. Check whether campaigns use Google Import and when the next import is scheduled.
+5. Tell me which of these reports you can't access.
+:::
+
+For role settings and login steps, continue with [how to connect Microsoft Ads to ChatGPT or Claude](/blog/how-to-connect-microsoft-ads-to-chatgpt-or-claude). If you want software with its own dashboard, compare these [AI PPC management tools](/blog/best-ai-ppc-management-tools).
+
+## FAQ
+
+### Is there an official Microsoft Ads MCP server?
+
+Yes. Microsoft provides a server for analysis in Copilot, Claude, ChatGPT and other apps. It can't edit campaigns. ChatGPT and Claude users need their own app registration.
+
+### Which Microsoft Ads MCP server is free?
+
+Microsoft doesn't list a price for its server, and MCP Microsoft Ads is free open source software. Jumon, PaidSync, Pipeboard, AdLoop, Windsor.ai and Punchy Mango offer free plans with different limits.
+
+### Can Claude or ChatGPT change Microsoft Ads campaigns?
+
+Yes, through a server with write access and a user role that permits changes. PaidSync, Pipeboard, Opteo and several other tools support this. Keep approval enabled for each write action.
+
+### Why does Microsoft Ads undo my changes?
+
+A scheduled Google Import may have restored the values from Google Ads. Check the change history and import settings. You can stop the import, exclude bids and budgets or make future changes in Google.
+
+### Do I need an Azure account?
+
+Not for the hosted third-party tools in this list. Microsoft's own server requires an app registration for ChatGPT and Claude, but an Azure subscription isn't necessary for this step.

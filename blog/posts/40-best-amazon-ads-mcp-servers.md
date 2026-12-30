@@ -3,249 +3,292 @@ title: 12 best Amazon Ads MCP servers in 2027
 keyword: best amazon ads mcp server
 kind: Best tools
 live: 2027-01-07T18:23:00Z
-desc: 12 Amazon Ads MCP servers, Amazon's own included, with what each one reads and changes, which ad types it covers, and which ones know if you made a profit.
+desc: Compare 12 Amazon Ads MCP servers for Claude and ChatGPT by ad types, search term tools, seller data, editing controls and price.
 ---
-Amazon can tell you that an ad has a 22% ACOS and still let you lose money on every order.
+An Amazon Ads MCP server lets an AI assistant such as Claude or ChatGPT work with your Amazon advertising data. You can ask which search terms spent money without producing an order, compare campaigns by ACOS or prepare a bid change without downloading a report first.
 
-That's because ACOS only compares ad spend with sales. It has no idea about your fees, your returns or the 300 units stuck in a warehouse. So you sit there with the ad console in one tab, Seller Central in another, and a spreadsheet that only you understand.
+Amazon has an official server, but it's in open beta and intended for partners that already have Amazon Ads API credentials. Most sellers will find a hosted server from another provider easier, because they only need to sign in with their Amazon account.
 
-This is why I got curious about Amazon Ads MCP servers. Ask ChatGPT or Claude which search terms wasted money and you get a list back, without downloading a report first. Some of these can go one step further and look at stock and profit too.
+This guide covers 12 options. Some work only with advertising data, while others also include fees, stock and orders from Seller Central. We compared their supported ad types, editing controls and costs using the product information published in December 2026.
 
-There are 12 on this list. I went through the docs, setup guides and pricing pages for each of them, so think of it as homework I did for you and not as a lab test with 12 seller accounts.
+## What is an Amazon Ads MCP server?
 
-Quick warning before we start: the most official one is also the one that most sellers can't easily use.
+MCP, the Model Context Protocol, is a standard that connects AI apps to outside tools and data. An Amazon Ads server receives a request from the assistant, retrieves the information from Amazon's advertising API and sends the result back to the chat.
 
-## First, what is an Amazon Ads MCP server?
+A read-only server can answer questions and create reports. A server with write access can also build campaigns, change bids and budgets or add negative keywords. Amazon creates many reports in the background, so a detailed question can take a few minutes to answer.
 
-It's a connection between your AI app and your Amazon Ads account. The AI asks for a report or a change, the server passes it on to Amazon, and the answer comes back into your chat.
+Advertising data and seller data come from two separate Amazon connections. A server that uses only the first can calculate ACOS, which is ad spend divided by ad sales. It can't determine whether an order was profitable after Amazon fees, refunds and product costs.
 
-Without one, you'd export a search term report, upload the file and ask your questions about old numbers. With one, you just ask.
+## What to look for
 
-## Does Amazon have its own?
+- **Ad types:** most servers support Sponsored Products, Sponsored Brands and Sponsored Display. Support for Sponsored TV and Amazon DSP is less common.
+- **Search terms and negatives:** check that the server can both read the search term report and add negative keywords.
+- **Seller data:** profit and stock questions require Seller Central access. Vendors need Vendor Central support.
+- **Regions:** Amazon separates North America, Europe and the Far East. Check that one connection covers all your marketplaces.
+- **History:** Amazon's API keeps report data for a limited time. Servers that store data themselves can offer longer comparisons.
+- **Change controls:** new campaigns should start paused, and you should be able to review a bid change before it's sent.
 
-It does, and it's more capable than I expected. It's been in open beta since February 2026.
-
-But Amazon says it's for partners with active Amazon Ads API credentials. In normal words: you (or somebody at your company) need a developer account and an approved app. If that already exists, great. If you sell garlic presses from a spare bedroom, it probably doesn't, and one of the hosted ones will get you there a lot sooner.
-
-## What matters more on Amazon than elsewhere
-
-- **The ad types.** Sponsored Products is covered by everybody. Sponsored Brands and Sponsored Display, by most. Sponsored TV and Amazon DSP, by a handful.
-- **Search terms and negatives.** Reading the wasted ones is nice. Blocking them from the same chat is nicer.
-- **Seller data.** Stock, returns and fees are a separate connection at Amazon, and only a few tools have both.
-- **Your marketplaces.** North America, Europe and the Far East are separate regions. If you sell in two, check that you won't have to connect everything twice.
-- **Patience.** Amazon makes many reports in the background, so an answer can take a while. It's not broken. It's Amazon.
-
-## The 12 Amazon Ads MCP servers
-
-These are the ones I'd look at:
+## 12 best Amazon Ads MCP servers
 
 ::: names
 :::
 
+| Server | Best for | Starting price | Seller data | Can edit ads |
+|---|---|---|---|---|
+| WisePPC | Profit per product | $45 a month plus 1% of ad spend | Yes | Yes |
+| DataDoe | Seller and Vendor Central | $97 a month | Yes | Yes |
+| Marketplace Ad Pros | Short-term access | $10 a week | Yes | Yes |
+| Amazon Ads MCP Server | Teams with API access | No price listed | No | Yes |
+| Adspirer | Product launches | Free, then $49 a month | No | Yes |
+| Pipeboard | Direct keyword and bid work | Free, then $29.90 a month | No | Yes |
+| Markifact | Agency approvals | $79 a month | No | Yes |
+| Punchy Mango | Amazon next to other ad platforms | Free, then $29 a month | No | Yes |
+| Synter | Sponsored ads and DSP | Free reads, then $20 a month | No | Yes |
+| Porter Metrics | Free reports | Free, then $15 an account | No | No |
+| Two Minute Reports | Client reporting | $97 a month | Yes | No |
+| Kuudo | Self-hosting | Free | Separate server | Yes |
+
+## Servers with advertising and seller data
+
+These tools are made for Amazon businesses. They're the best starting point if your main question is which products earn money.
+
 ::: tool wiseppc
-best: Sellers who want ad spend and profit in one answer
-how: Asking which products still make money after ads, fees and refunds
-WisePPC is a tool for Amazon sellers that connects both Amazon Ads and Seller Central. That second half is why it's first here.
-Say you've got a stainless steel lunchbox that sells like crazy at a 25% ACOS. Lovely. Then you take off the fees, the refunds and the ad spend, and it turns out you're paying people to eat lunch. WisePPC keeps profit per product, so you can ask about that directly.
-It also stores about 24 months of daily history, plus hourly data that runs around an hour behind. That makes questions like "do we waste money at 3am?" possible.
-For changes, each type of action can be off, gated or direct. They start out gated, which means the change waits in WisePPC until you approve it there. It can build campaigns, edit bids, add negatives and set rules for different hours of the day.
-+ Knows profit per product, not only ACOS
-+ Around two years of daily numbers
-+ Changes wait for approval unless you decide otherwise
-- The price includes 1% of your Amazon ad spend
-- You approve in WisePPC, so there's a second window open
-- No use for your Google or Meta ads
-overall: Overall, this is where I'd start if you sell your own products. The 1% stings a little when you grow, so do the math first.
-:::
-
-::: tool amazonadsmcp
-best: Agencies and software teams that already have Amazon Ads API access
-how: Expanding a campaign that works in one country into the next one
-Amazon's own server creates, updates and deletes campaigns, runs reports, and gets into account settings and invoices. One of its tools builds a complete Sponsored Products campaign in one go, and another one copies a campaign into other countries.
-Let's say your German campaign for camping chairs is doing great and you want it in France and Italy. That's a dull afternoon by hand. Here it's one request (and then a careful look at the bids, please).
-There's a separate address for North America, Europe and the Far East. There's also a lite version with only three tools, which looks up what it needs as it goes, so your AI has less to read.
-You'll need an Amazon developer account, a Login with Amazon app that's approved for the Ads API, and some comfort with settings files. It can also delete campaigns. Amazon's docs show how to switch off single tools like that one in your AI app, and I'd do it on day one.
-+ Straight from Amazon, with nobody in between
-+ Copies campaigns to other countries
-+ You can switch off the risky tools
-- Needs API credentials that most sellers don't have
-- Still a beta
-- No seller data like stock or fees
-overall: Overall, it's the best choice for people who already have a developer around, and a headache for everyone else.
-:::
-
-::: tool adspirer
-best: Launching new products
-how: Giving it a list of ASINs and asking for one automatic and one manual campaign
-Adspirer has 61 tools for Amazon, across Sponsored Products, Sponsored Brands and Sponsored Display. You connect with your normal Amazon login, and it finds your profiles in all three regions.
-What I like is how it treats a new product. It checks if the ASIN can be advertised at all, and tells you the reason when it can't. Anyone who has built a campaign for a product that wasn't eligible knows why that deserves applause.
-After that you can target keywords, categories or a competitor's exact product, and add negatives. Every campaign is created paused, because Amazon has no practice mode. It's all your real account.
-A few limits. Sponsored Brands needs Brand Registry (that's Amazon's rule), and I found nothing about DSP. In ChatGPT, look for the listing called "Adspirer Advertising Agents".
-+ Checks if a product can be advertised before building
-+ Targets keywords, categories and competitor products
-+ Handles all three regions with one login
-- 15 free tasks are gone after about one launch
-- No Amazon DSP in its docs
-overall: Overall, a strong pick when you launch often. If you mostly look after old campaigns, others here give you more history.
-:::
-
-::: tool pipeboard
-best: People who already think in bids and match types
-how: Pulling the search term report, then adding the negatives in the next message
-Pipeboard's Amazon server has 39 tools that read and edit all three sponsored ad types. You don't need a developer app, and it's included in the free plan.
-It's direct. You say "add these nine search terms as negative exact in the auto campaign" and that's what happens. For Sponsored Products there are bid suggestions, keyword suggestions and budget rules too. Budget rules are handy for something like Black Friday, where you want 40% more for four days and don't want to remember to turn it back.
-DSP and Amazon Marketing Cloud are on a second server with the same login. That's an uncommon thing to offer, and I like that it isn't hidden behind a sales call.
-If you'd rather look first, create an API token that can only read. Archiving on Amazon can't be undone, so that's a good habit.
-+ Has a separate server for DSP and Marketing Cloud
-+ Budget rules for sale days
-+ Read-only tokens
-- No tools for Amazon audiences
-- 30 runs a week on the free plan
-- Won't tell you what to do next
-overall: Overall, great if you know PPC and want fewer clicks. Beginners will want something chattier.
+best: Sellers who need profit and advertising data together
+WisePPC is a platform for Amazon sellers that combines Amazon Ads with Seller Central. It calculates profit per product and includes tools for campaigns, listings and stock. You can use its data in Claude, ChatGPT and other MCP clients.
+The connection can identify products that have an acceptable ACOS but lose money after fees, refunds and product costs. It stores about 24 months of daily advertising data and provides hourly data for analysis by time of day. Every type of action can be turned off, gated or allowed directly. Gated is the default, so a change waits in WisePPC until a person approves it, and the AI can't approve its own request. The ChatGPT app can read data and propose advertising changes. Other actions require a custom MCP connection.
+* **Product profit and loss:** includes sales, fees, refunds, ad spend and product costs.
+* **Search term analysis:** finds terms to add as keywords or negatives.
+* **Hourly data:** shows when ads spend money and produce orders.
+* **Brand Analytics:** adds search and purchase data for registered brands.
++ **Complete view of a product:** decisions aren't limited to ACOS.
++ **Clear permission levels:** each connection has its own settings.
++ **One plan for all features:** the 30-day trial doesn't need a card.
+- **Price increases with spend:** the subscription includes 1% of your Amazon ad budget.
+- **Approval in a second window:** gated changes are confirmed in WisePPC, not in the chat.
+- **Marketplaces only:** Google, Meta and other ad platforms aren't included.
+overall: WisePPC is the best choice for sellers with their own products who want to manage ads by profit. Calculate the 1% fee before you connect an account with a large budget.
 :::
 
 ::: tool datadoe
-best: Brands that sell on Seller Central and Vendor Central
-how: Asking if we should keep advertising something that's nearly sold out
-DataDoe puts Amazon Ads together with orders, stock, listings and settlements in one database that your AI can question. It also knows Vendor Central, which hardly anybody bothers with.
-A typical one would be "which advertised products have less than two weeks of stock?" You'd normally need three exports for that, and by the time you're done, it's one week of stock.
-It can write back as well, for example campaigns, bid rules and budget rules, or your listing text. Those action types are off until you turn them on, one kind at a time.
-It's $97 a month with unlimited Amazon accounts. Only one seat though, and the plan has 2,000 AI tokens a month, so look at how that's counted during the 14-day trial.
-+ Ads, stock and settlements in the same place
-+ Works with Vendor Central
-+ Actions are off until you choose them
-- No free plan
-- One seat
-- More of a data tool, so the first week takes some learning
-overall: Overall, for a brand with 50+ products it could replace a lot of spreadsheets. For three products I'd save the $97.
-:::
-
-::: tool markifact
-best: Agencies that need a second person to say yes
-how: Changing 40 bids at once and reading the list before approving it
-Markifact does the four sponsored formats: Products, Brands, Display and TV. Sponsored TV is the surprise, since most tools here stop at three.
-You can change up to 100 budgets or bids in one request. That sounds scary, but each write stops for approval in Markifact first, and new campaigns arrive paused or as drafts. So 100 bids is one list to read, not 100 accidents.
-Creative files can come from Google Drive or a link. If your designer drops the new Sponsored Brands video in a folder, you point at the folder and carry on with your day.
-It's $79 a month for one seat and 3,000 credits. Accounts are unlimited, which is why I'd put it on an agency's list before a seller's.
-+ Can make Sponsored TV campaigns
-+ Up to 100 bid or budget edits in one approval
-+ No limit on ad accounts
-- Credits run down with every report and change
-- Extra seats mean a much bigger plan
-- No stock or profit data on its Amazon page
-overall: Overall, tidy and careful. I'd pick it for five client accounts, not for one.
+best: Brands that need Seller, Vendor and Ads data in one place
+DataDoe is a data platform for Amazon businesses. It combines Seller Central, Vendor Central and Amazon Ads in more than 130 tables, which Claude, ChatGPT, Gemini and other tools can use through MCP or an API.
+It's useful for questions that normally require several exports. For example, you can request a list of advertised products with less than two weeks of stock, or calculate net profit after settlements and ad spend. DataDoe stores up to two years of history. The assistant can also change campaigns, bids, prices and listings. These actions are off by default, are enabled by type and can be tested in a dry run. The $97 plan includes one seat and 2,000 AI tokens a month, which are used for exports and changes.
+* **Vendor Central support:** covers purchase orders and shipments.
+* **Profit by SKU:** includes fees, refunds, ads and your unit costs.
+* **Custom tools:** the API and BigQuery access support your own dashboards.
+* **Alerts:** send a message when a metric such as ACOS changes.
++ **Unlimited Amazon accounts:** the price doesn't depend on the number of stores.
++ **Several safeguards:** actions, dry runs and a change log reduce mistakes.
++ **Personal onboarding:** an account manager is included.
+- **No free version:** you have a 14-day trial.
+- **Seats cost extra:** each additional user is $29 a month.
+- **More setup than an ad tool:** you need time to understand the data model.
+overall: DataDoe is worth its price for brands with many products, several marketplaces or a vendor account. A seller with a small catalog will usually need less.
 :::
 
 ::: tool marketplaceadpros
-best: Trying a specialist for ten dollars
-how: Paying for one week and asking it everything I've ever wondered about my account
-Marketplace Ad Pros only does marketplaces, and it goes wide on Amazon: the sponsored ads, DSP, Seller Central, Vendor Central and Marketing Cloud questions.
-There's a $10 weekly plan. I love that. You can have one intense week, clean up the account, and stop. Try doing that with a $500 yearly contract.
-It starts read-only. You have to opt in before it can change anything, and then each change is still confirmed. So you could give it to an intern with a lot of questions and sleep fine.
-The $39 plan has 500 AI queries a week and up to five brands, with $10 for each extra one. The automatic optimization stuff is a separate suite that starts at $179 month to month, so make sure you're looking at the right column.
-+ One week for $10
-+ Reads DSP and Marketing Cloud data
-+ Read-only until you opt in
-- Two product lines with confusing price steps
-- Up to five brands on the cheap plan
-overall: Overall, the easiest way to find out if this whole idea is useful for your account.
+best: Testing an Amazon specialist for one week
+Marketplace Ad Pros, also called MAP, connects Amazon Ads, Seller Central and Vendor Central to AI assistants. It's used by sellers, consultants and agencies across 23 marketplaces.
+Its AI Connect plan can be booked for a week at $10, which is practical for a single account review. You can check search terms, compare the last 90 days or find ads for products that are nearly out of stock. MAP covers Sponsored Products, Brands and Display and Amazon DSP. Access is read-only until you allow edits, and each change has to be reviewed. The separate Optimization Suite adds dashboards, alerts and daily recommendations. It's considerably more expensive, so check which product you're ordering.
+* **Search term review:** lists spend without orders and suggests negatives.
+* **Stock checks:** connect inventory with active ads.
+* **Listing updates:** change titles, descriptions and images.
+* **Keepa connection:** adds price history if you have your own Keepa API key.
++ **Low initial cost:** you can cancel after one week.
++ **Broad Amazon coverage:** includes DSP and both seller platforms.
++ **Complete change history:** records who made each edit.
+- **Limits on the basic plan:** 500 AI queries a week and five brands.
+- **Automation costs more:** the Optimization Suite starts at $179 month to month.
+overall: Marketplace Ad Pros is a sensible way to test AI on an existing Amazon account. For long-term profit tracking, compare it with WisePPC.
+:::
+
+## Servers for campaign management
+
+These servers focus on advertising. Several of them also support platforms outside Amazon.
+
+::: tool amazonadsmcp
+best: Agencies and software teams with Amazon Ads API credentials
+Amazon Ads MCP Server is Amazon's own connection for AI assistants. It has been in open beta since February 2026 and supports campaign management, reports, account settings and billing information.
+The server contains prepared tools for longer tasks. One creates a complete Sponsored Products campaign, and another transfers a campaign to additional countries. North America, Europe and the Far East have separate server addresses. A lite version with three tools reduces the amount of information the assistant has to load. To connect, you need an Amazon developer account and a Login with Amazon app that's approved for the Ads API. Because the server can delete campaigns, turn off the delete tools in your AI app before other people use it.
+* **Campaign setup:** creates a Sponsored Products campaign from one request.
+* **Country expansion:** copies an existing campaign to other marketplaces.
+* **Billing access:** retrieves invoices and account information.
+* **Tool selection:** lets you disable individual functions in the AI app.
++ **Direct connection:** no other provider processes the data.
++ **Broad API coverage:** goes beyond reports and bid changes.
++ **Works with several assistants:** Amazon names Claude, ChatGPT and Gemini.
+- **Requires API approval:** most individual sellers don't have it.
+- **Beta status:** functions may still change.
+- **Advertising only:** stock, returns and product costs aren't included.
+overall: Amazon's server is the first option to consider if your company already uses the Ads API. Other sellers should choose a hosted tool with a normal login.
+:::
+
+::: tool adspirer
+best: Preparing campaigns for new products
+Adspirer is an AI agent that creates and manages campaigns on Amazon, Google, Meta, LinkedIn and TikTok. It works in ChatGPT, Claude and Slack and offers 61 tools for Amazon.
+You can provide a list of ASINs and request an automatic campaign plus a manual campaign for each product. Adspirer first checks whether a product can be advertised and explains why if it can't. Manual campaigns can target keywords, categories or competing products. Sponsored Products, Brands and Display are supported, and all new campaigns are created paused. The Amazon login includes the profiles in all three regions. Sponsored Brands requires Amazon Brand Registry, and we found no information about DSP.
+* **Eligibility check:** identifies products that can't be advertised.
+* **Automatic and manual campaigns:** can be created in one session.
+* **Product targeting:** selects categories or individual ASINs.
+* **Negative keywords:** exclude unsuitable searches from the beginning.
++ **Designed for launches:** covers research, setup and exclusions.
++ **One login for all regions:** useful for international sellers.
++ **Other sales channels:** can compare Amazon with Google and Meta.
+- **Small free allowance:** a larger launch can use all 15 tasks.
+- **Higher price than Pipeboard:** Plus costs $49 a month for 150 tasks.
+overall: Adspirer is the strongest option for sellers that launch products regularly. If you mainly need long-term reports, choose WisePPC or DataDoe.
+:::
+
+::: tool pipeboard
+best: Experienced advertisers who give exact instructions
+Pipeboard connects ChatGPT, Claude, Cursor and other AI apps to 11 ad platforms. Its Amazon server has 39 tools for Sponsored Products, Brands and Display and doesn't require a developer account.
+It's suited to daily keyword and bid work. You can request the search term report, select the unprofitable terms and add them as negative exact keywords in the same conversation. For Sponsored Products, it also provides bid and keyword suggestions. Budget rules can increase a budget for a fixed period, for example a four-day sale. Amazon DSP and Amazon Marketing Cloud are available through a second server with the same login. Archived Amazon campaigns can't be restored, so use a read-only token for people who only need reports.
+* **Keyword management:** adds keywords, match types, bids and negatives.
+* **Budget rules:** adjust spending for a defined period.
+* **DSP and Marketing Cloud:** use a separate Pipeboard server.
+* **Read-only tokens:** protect the account during reporting.
++ **Detailed control:** suitable for people who know Sponsored Products well.
++ **Included in the free plan:** you can test Amazon with 30 runs a week.
++ **Fixed monthly price:** Pro has no run limit.
+- **No Amazon audience tools:** audience work has to be done elsewhere.
+- **Little guidance:** you need to define the strategy and the rules.
+- **Account slots:** Pro includes three, and each additional slot costs $10.
+overall: Pipeboard is an efficient option for PPC specialists. Sellers without campaign experience will receive more help from Adspirer.
+:::
+
+::: tool markifact
+best: Agencies that approve changes for several sellers
+Markifact provides AI agents and workflows for 14 ad platforms, analytics tools and CRMs. For Amazon, it supports Sponsored Products, Brands, Display and TV.
+It can prepare up to 100 bid or budget changes in one request. The changes appear as a list in Markifact and are carried out only after approval, which is easier to review than 100 separate edits. New campaigns are created paused or as drafts. Images and videos can be added from Google Drive or a link. An agency can store separate instructions for every seller account and run the same review for each client. Its Amazon documentation doesn't mention stock or profit data.
+* **Bulk edits:** collect up to 100 changes for one review.
+* **Sponsored TV:** supported in addition to the three common formats.
+* **Creative import:** uses files from Google Drive.
+* **Scheduled workflows:** create a weekly report for each account.
++ **Suitable approval process:** a second person can check all edits.
++ **No account limit:** agencies don't pay for each seller.
++ **Many destinations:** results can be sent to Sheets, Slides or Slack.
+- **Credit-based pricing:** every report and change reduces the monthly allowance.
+- **Limited seats:** Pro includes one user, while Team costs $249 a month.
+overall: Markifact is a strong agency tool for controlled bulk edits. It's less useful for a single seller who wants to understand product profit.
 :::
 
 ::: tool mango
-best: Sellers who also run ads outside of Amazon
-how: Asking why the Meta ad gets clicks and the Amazon product doesn't get orders
-Punchy Mango is an ad agent for ChatGPT, Claude and Cursor, and Amazon is one of its ten platforms. I wouldn't call it an Amazon specialist, and that's fine. It's for the person who has Amazon, Meta and Google going and wants to ask about all three in one place.
-It reads up to 90 days of results and looks for rejected ads, broken links and money going nowhere. It can pause things and move budgets, and never without a yes. It can also set up a paused Sponsored Products campaign from your products, some keywords and one bid. Sponsored Brands and Display are still a job for Amazon's own ad console.
-There's also a daily limit on each ad account. It starts at $50 and the AI can't raise it, only you can. For a small seller before Q4, that's a decent seatbelt. And if you need a product video, it can make one and shows the cost before it starts.
-Now the part that hurts on Amazon. There are no search term reports and no negative keywords, and that's half the job of Sponsored Products. It doesn't know your stock or fees either.
-+ Amazon next to nine other ad platforms
-+ A daily limit that only you can raise
-+ Makes pictures and videos too
-- No search term reports or negative keywords
-- No new Sponsored Brands or Display campaigns
-- No seller data
-overall: Overall, good when Amazon is one of several channels. If Amazon is the whole business, go with WisePPC or Adspirer.
+best: Sellers who also advertise on Google, Meta or TikTok
+Punchy Mango is an AI ad agent that works in Claude, ChatGPT and Cursor (now Grok Build). It connects Amazon and nine other ad platforms and can create images, videos and voiceovers.
+For Amazon, it shows spend, results and cost per result for up to 90 days and can compare them with other platforms. It creates paused Sponsored Products campaigns with keywords, products or automatic targeting and one bid. It can also pause campaigns or change budgets after you agree. A daily limit applies to every connected ad account. It starts at $50, and only you can raise it on the website. There are important gaps for Amazon specialists: search term reports, negative keywords and seller data aren't available.
+* **Cross-platform results:** place Amazon next to your other ad accounts.
+* **Sponsored Products setup:** creates a paused campaign from selected products.
+* **Account check:** looks for rejected ads, problems and wasted budget.
+* **Product creatives:** generates images and videos for use on other platforms.
++ **Every change needs approval:** nothing is edited automatically.
++ **Fixed spending limit:** the AI can't increase it.
++ **Free plan available:** one ad account with 15 tasks a month.
+- **No search term management:** you need Amazon's console for this work.
+- **One ad type for new campaigns:** Sponsored Brands and Display can't be created.
+- **No profit or stock data:** the assistant sees advertising results only.
+overall: Punchy Mango is suitable if Amazon is one of several advertising channels. For a business that sells mainly on Amazon, WisePPC, Adspirer or Pipeboard is a better choice.
 :::
 
 ::: tool synter
-best: Brands that buy Amazon DSP as well as sponsored ads
-how: Comparing DSP orders with Sponsored Products over the same 30 days
-Synter works with a very long list of ad platforms, and for Amazon that includes the three main sponsored types and DSP on the same connection.
-That matters once you spend on both. DSP says it brought 400 sales, Sponsored Products says 900, and you'd like to know if they're talking about the same people. At least now you can put them side by side without two exports.
-It finds wasted search terms, changes bids and adds negative exact and phrase keywords. New campaigns are staged paused. Reading doesn't use up credits, so ask away. It has a profile for each marketplace, so say which country you mean.
-+ Sponsored ads and DSP on one connection
-+ Reading your account costs no credits
-+ Adds negatives straight from the waste report
-- You'll pay from $20 a month once you want changes
-- Most small sellers don't have DSP, and that's its best trick
-overall: Overall, worth it from the day someone says "programmatic" in your meetings.
+best: Comparing Sponsored Products with Amazon DSP
+Synter supports more than 30 ad platforms through an MCP server and its own workspace. On Amazon, it covers Sponsored Products, Brands and Display as well as DSP.
+Teams that use both sponsored ads and DSP can compare spend and reported orders for the same period without combining two exports. Remember that both reports may count the same customer. Synter also finds search terms without orders, changes bids and adds negative exact or phrase keywords. New campaigns are prepared in a paused state. It uses one profile for each marketplace, so include the country in your request. Reading your own account data is free, while changes require a paid plan.
+* **DSP and sponsored ads:** available through the same connection.
+* **Waste review:** identifies costly search terms and creates negatives.
+* **Marketplace profiles:** separate results by country.
++ **Free account analysis:** reads don't use credits.
++ **Low price for editing:** Solo starts at $20 a month.
++ **Many other channels:** includes connected TV and programmatic platforms.
+- **Main advantage needs DSP:** many small sellers don't use it.
+- **No product profit:** fees and stock require another tool.
+overall: Synter fits brands that combine Amazon sponsored ads with programmatic advertising. For Sponsored Products alone, Pipeboard provides more specific controls.
 :::
 
+## Servers for reports and self-hosting
+
 ::: tool porter
-best: A free look at Sponsored Products
-how: A Monday message that compares ACOS per campaign with the week before
-Porter Metrics is a reporting tool, and its Amazon connection only covers Sponsored Products. It can't change a thing on Amazon.
-I still think it deserves a spot, because it's free for three connected accounts and you don't need to be technical. It's in Claude's own directory too, so on Claude Free it doesn't take the one custom connector you're allowed.
-The free plan goes back 30 days. Paid goes up to 95 days, because that's how far Amazon lets it look. So don't plan on comparing this Prime Day with the last one.
-+ Free for three accounts
-+ Doesn't use up your custom connector in Claude
-+ Can't break anything
-- No Sponsored Brands or Display
-- 95 days is as far back as it goes
-overall: Overall, a very nice first step. You'll know in a week if you want more than reports.
+best: Free Sponsored Products reports
+Porter Metrics connects more than 40 marketing sources with Claude, ChatGPT, Looker Studio and Google Sheets. It's a reporting tool with campaign functions for some platforms.
+Its Amazon connection reads Sponsored Products data and can't change the account. This is sufficient for a weekly comparison of spend, sales and ACOS by campaign. The free plan includes three connected accounts and 30 days of history. A paid plan removes Porter's own history limit, but Amazon makes only about 95 days of this data available. A comparison with last year's sales event therefore isn't possible unless you stored the older reports. Porter is included in Claude's connector directory.
+* **Campaign reports:** cover spend, sales, clicks and ACOS.
+* **Scheduled messages:** send weekly results to your team.
+* **Combined reports:** add Google Ads, Analytics or Shopify data.
++ **Free for small accounts:** three data sources and unlimited users.
++ **No risk of ad changes:** the Amazon connection only reads.
++ **Easy to connect:** suitable for people without technical knowledge.
+- **Only one ad type:** Sponsored Brands and Display aren't covered.
+- **Short history:** seasonal comparisons are limited.
+overall: Porter Metrics is a good first test for sellers who want reports without a subscription. You'll need another server to manage campaigns.
 :::
 
 ::: tool twominutereports
-best: Agencies that send Amazon reports every month
-how: Checking which products sell through ads that were never meant for them
-Two Minute Reports reads the three main sponsored types for seller and vendor accounts, down to the search term and the advertised product.
-There are two details in here I'd use a lot. It shows sales of other products after someone clicked your ad, so you'll see when the ad for the blue mug mostly sells the green one. And it puts availability and best seller rank next to spend, so a sudden drop isn't a mystery when the thing was simply sold out.
-It's read-only, so nothing can go wrong in the account. Results can go into a spreadsheet or a dashboard, next to 30+ other sources.
-+ Shows which other products an ad sold
-+ Availability next to ad spend
-+ Unlimited seats
-- From $81 a month, billed yearly, just to read
-- No free plan after the 14 days
-overall: Overall, solid if clients pay you for reports. If you only want answers for yourself, Porter's free plan does the basics.
+best: Agencies with regular Amazon reports
+Two Minute Reports sends marketing data to Google Sheets, Looker Studio, dashboards and AI assistants. It supports more than 39 sources, including Amazon Ads, Seller Central and Vendor Central.
+Its Amazon data goes down to search terms and advertised products. It also shows sales of other products after an ad click, which helps to identify ads that mainly sell a different color or size. Reports can display availability and best seller rank next to ad spend, so you can see whether lower sales were caused by missing stock. The connection is read-only. Agencies can use the same data for a client dashboard and for questions in Claude or ChatGPT.
+* **Purchased product reports:** separate advertised items from other purchases.
+* **Availability data:** explains sudden changes in campaign results.
+* **Report templates:** reduce repeated work for monthly client reports.
++ **Detailed reporting:** covers sellers, vendors and three sponsored ad types.
++ **Unlimited users:** the complete team can access the reports.
++ **Familiar output:** results can be edited in Google Sheets.
+- **High price for one seller:** plans start at $97 a month, or $81 billed yearly.
+- **No campaign changes:** negatives and bids have to be edited elsewhere.
+overall: Two Minute Reports is useful for agencies that deliver Amazon reports every month. A single seller should first test Porter's free plan.
 :::
 
 ::: tool kuudo
-best: Developers who want everything Amazon's API can do
-how: Turning on only the reporting package and leaving the other 50 services alone
-Kuudo's open source server is the big one. The README lists 711 operations in 53 services: sponsored ads, TV, DSP, Marketing Cloud, the whole warehouse.
-You run it yourself with Docker or Python, and you bring your own Amazon Ads app or a partner token. You choose which packages are loaded, and please do, because giving an AI 711 buttons is like handing someone a cockpit when they asked for a bicycle.
-Why would you do this to yourself? Control. The data goes from Amazon to your own machine. If your legal team has opinions about other people's servers, this is how you keep them happy. There's a hosted version from the same company if you change your mind.
-+ Free, with an MIT license
-+ Covers DSP, TV and Marketing Cloud
-+ Runs on your own servers
-- You need Amazon Ads API access first
-- Docker, tokens and settings files
-- No profit view, it's the raw ads API
-overall: Overall, a gift for a developer and homework for a seller.
+best: Developers who need complete access to Amazon's Ads API
+Kuudo's Amazon Ads MCP server is an open source project with an MIT license. It connects Claude, ChatGPT and Cursor to 711 API operations in 53 services.
+The server covers Sponsored Products, Brands, Display and TV, Amazon DSP and Marketing Cloud. You run it with Docker or Python on your own computer or cloud account. You need your own Amazon Ads app or a partner token before installation. Load only the packages required for your task, such as reporting, because a very large list of tools makes it harder for the assistant to select the right one. Seller and Vendor Central use separate Kuudo servers. A hosted version is also available if you don't want to maintain the software.
+* **Extensive API coverage:** includes campaigns, exports, DSP and Marketing Cloud.
+* **Selectable packages:** limit the available functions for each task.
+* **Region support:** routes requests to the correct Amazon region.
++ **Full hosting control:** data can stay in your own environment.
++ **No license fee:** the source code can be used and modified.
++ **Suitable for internal tools:** developers can build their own workflows on it.
+- **API access required:** you still need Amazon's approval.
+- **Technical maintenance:** updates, tokens and settings are your responsibility.
+- **No profit calculation:** the ads server returns advertising data only.
+overall: Kuudo is an excellent option for development teams with specific hosting requirements. Sellers without technical support should use a hosted service.
 :::
 
-## Which Amazon Ads MCP server would I pick?
+## How to choose an Amazon Ads MCP server
 
-It depends on what you're tired of.
+Start with the decision you need to improve:
 
-- **Tired of guessing your profit?** WisePPC. DataDoe if you also sell to Amazon as a vendor.
-- **Tired of building launch campaigns?** Adspirer.
-- **Tired of clicking through bids?** Pipeboard on your own, Markifact with a team.
-- **Tired of switching between Amazon, Google and Meta?** Punchy Mango or Synter.
-- **Tired of paying for things?** Porter for reports, or Kuudo if you can run it yourself.
-- **Already have API credentials?** Use Amazon's own server and skip the middleman.
+- **Which products are profitable:** WisePPC, or DataDoe if you also use Vendor Central.
+- **How to launch new products:** Adspirer.
+- **Which bids and keywords to change:** Pipeboard for one specialist, Markifact for a team with approvals.
+- **How Amazon compares with other channels:** Punchy Mango for small teams, Synter if you use DSP.
+- **How to provide regular reports:** Porter for a free start, Two Minute Reports for agencies.
+- **How to use Amazon's complete API:** Amazon's own server or Kuudo.
 
-If you're buying for a small shop that does more than Amazon, my list of [AI ad management tools for small businesses](/blog/best-ai-ad-management-software-for-small-businesses) might save you some money.
+Test the selected server with a read-only request and compare the totals with the Amazon Ads console. A search term review is a suitable first task because the result is easy to verify.
 
-And if you want one good first question, use this:
-
-::: prompt Find the waste first
-Look at my Sponsored Products campaigns for the last 30 days. List the search terms with at least 10 clicks and no orders, with the campaign, the spend and the match type. Sort them by spend. Don't change anything yet.
+::: prompt Search terms without orders
+Review my Sponsored Products campaigns for the last 30 days. List all search terms with at least 10 clicks and no orders. Include the campaign, match type, clicks and spend, and sort the list by spend. Mark any term that is closely related to the product. Don't change anything.
 :::
 
-Go through that list yourself once before you block anything. You'll find a few obvious ones, and at least one that makes you wonder what people are typing at night.
+Check the list before you add negative keywords. A relevant term may need more data, a lower bid or a better product page. The connection steps are described in [how to connect Amazon Ads to ChatGPT or Claude](/blog/how-to-connect-amazon-ads-to-chatgpt-or-claude). If you also advertise outside Amazon, compare these [AI tools for managing ads on several platforms](/blog/best-ai-tools-for-managing-ads-on-several-platforms).
 
-I think the ad-only tools will have a hard time here in a year or two. An Amazon ad is only as good as the stock, price and reviews behind it, and the AI needs to see those to say something smart. So if two tools look the same to you, take the one that knows what's in the warehouse.
+## FAQ
 
-Good luck out there, and may your returns be few.
+### Does Amazon have an official Ads MCP server?
+
+Yes. The Amazon Ads MCP Server has been in open beta since February 2026. It's available to partners with active Amazon Ads API credentials and can create, update and delete campaigns.
+
+### Is there a free Amazon Ads MCP server?
+
+Porter offers free Sponsored Products reports for up to three connected accounts, and Synter doesn't charge for reading your own data. Adspirer, Pipeboard and Punchy Mango have limited free plans. Kuudo is free to self-host but requires Amazon API access.
+
+### Can ChatGPT or Claude change Amazon bids?
+
+Yes, if the connected server has permission to edit campaigns. WisePPC, DataDoe, Adspirer, Pipeboard, Markifact and Synter support bid changes. Check whether the server creates a preview or whether you have to request one in the chat.
+
+### Can an MCP server calculate Amazon profit?
+
+Only if it also has seller data and your product costs. WisePPC and DataDoe combine ad spend with sales, fees and refunds. Tools that connect only to Amazon Ads can report ACOS and ROAS but not net profit.
+
+### How much historical data is available?
+
+It depends on whether the provider stores the reports. WisePPC keeps about 24 months of daily data, and DataDoe offers up to two years. Tools that request data directly from Amazon are usually limited to about 95 days for Sponsored Products.
