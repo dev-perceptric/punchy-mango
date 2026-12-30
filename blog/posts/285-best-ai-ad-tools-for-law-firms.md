@@ -3,223 +3,259 @@ title: 12 best AI ad tools for law firms in 2027
 keyword: ai ads for law firms
 kind: Best tools
 live: 2027-04-01T15:31:00Z
-desc: How much should a machine say in your name? 12 AI ad tools for law firms, sorted by exactly that, with the bar rules that differ from state to state.
+desc: Compare 12 AI ad tools for law firms covering compliant copy, Google leads, search terms, call tracking, client intake and answering services.
 ---
-You may tell people that you're a lawyer. After that, it gets complicated.
+Law firms pay high prices for ad clicks and work under stricter advertising rules than most businesses. A phrase such as "the best divorce lawyer in town" may require proof, and a promise about the outcome of a case can violate professional rules.
 
-A bakery can write "the best bread in town" on its window, and nobody will ask for evidence. A lawyer who writes "the best divorce lawyer in town" could get a letter. And depending on the state, "we'll save your home" isn't a slogan. It's a forbidden prediction.
+AI increases both the opportunities and the risks. It can draft ads, analyze campaigns, summarize calls and answer inquiries at any hour. The firm remains responsible for every statement, including those made by software or an answering service.
 
-Now add AI to that. It writes ads by looking at other ads, and it loves words like "aggressive", "proven" and "guaranteed". It answers your phone at night. It chats with a scared person on your website, and it might sound an awful lot like legal advice. All of it under your name, with your license hanging on the wall.
+The following 12 tools are therefore grouped by how much they do on the firm's behalf, from drafting text to speaking with potential clients. Prices and functions come from the providers' public information in December 2026. The article offers an overview and no legal advice on advertising rules.
 
-So I didn't sort these 12 by price or by popularity. I sorted them by **how much they say and do for you**. In the beginning they only write drafts, then they spend money, then they count things, and at the end they talk to your future clients. The further down you go, the more you have to watch them.
+## Check your state's advertising rules first
 
-I should say that I'm not a lawyer, and you probably are, so you have an advantage. I've read what a few bars publish, and the tools' own pages.
+Rules differ by state and can change within a year. Two examples show the range.
 
-Please be seated.
+**Florida:** many advertisements have to be submitted to the state bar at least 20 days before use. Since July 1, 2026, the [Florida Bar](https://www.floridabar.org/advertising) charges $250 for each ad filed on time and $750 for a late filing. A changed ad generally counts as a new one. If AI creates 40 versions of a filed ad, the fees alone could reach $10,000. A firm's own website generally doesn't have to be filed, but the content rules still apply to it.
 
-## The rules are local, and they move
+**New York:** amended rules took effect on June 1, 2026. According to the [New York State Bar Association](https://nysba.org/wp-content/uploads/2026/08/The-Amendments-to-the-Advertising-Rules.pdf), they largely follow the American Bar Association's rules from 2018. The requirements to add "Attorney Advertising" and a fixed sentence about prior results were removed. Communications still mustn't be false or misleading, and they need the name and contact information of a responsible lawyer or firm.
 
-This is the thing I'd get right before anything else. Three examples of how different it is.
+Before you use a tool, check your own bar's rules on testimonials, past results, specialization, actors, filing and storage of advertisements.
 
-**Florida is strict.** Most ads that aren't very basic have to be sent to the bar at least 20 days before you use them. It costs $250 for each ad since July 2026, and $750 if you're late. Change the ad and it counts as a new one. Your website doesn't need to be sent in, but the rules apply to it all the same. No predictions of success, and results from the past have to be something one can check. A testimonial must be real, and you can't write it for the client. If an actor plays somebody, you have to say so.
+## What to look for in an ad tool for law firms
 
-**New York has just relaxed.** In 2026 it changed its advertising rules. The old duty to write "Attorney Advertising" is gone, and so is the fixed sentence about prior results, as the state bar association explains. What's still there is the most important one: nothing false or misleading. And there has to be a name and a way to reach the person responsible.
-
-**Your state** is probably somewhere in between. Look it up at your own bar, and look again next year.
-
-Think about what Florida's rule does to AI. A tool that makes 40 versions of an ad and tests them all is great for a shoe shop. In Florida, that could be 40 filings. That's $10,000, for shoes, so to speak.
-
-So write few ads. Write them well, have them checked, and leave them alone.
-
-## Questions I'd ask of every tool
-
-- **Can it publish without me?** If yes, can I switch that off?
-- **Can I keep a copy of everything it said?** Ads, chats and calls.
-- **Does it make promises?** Test it with a sad story and see what it says.
-- **Where do the clients' stories go?** Somebody's worst day isn't marketing data.
+- **Approval before publication:** the firm should review every ad, automatic text suggestion and scripted answer.
+- **Fixed wording:** automatic changes need to be easy to disable, especially if ads were filed.
+- **Useful records:** keep versions of ads, calls and chat conversations for the required period.
+- **Data protection:** inquiries may contain confidential information. Check access, storage and use for AI training.
+- **Measurement by signed case:** calls and forms are only an intermediate result.
+- **Clear limits for AI answers:** the system shouldn't assess a case, predict a result or suggest that an attorney-client relationship already exists.
 
 ## 12 best AI ad tools for law firms
 
 ::: names
 :::
 
-## It writes, and you decide
+| Tool | Best for | Starting price | Direct contact with clients |
+|---|---|---|---|
+| Claude | Drafting and reviewing copy | Free plan, Pro $20/month | No |
+| LinkedIn Ads | Business law | No platform fee | Through ads and forms |
+| Local Services Ads | Local inquiries | Pay per lead | Through profile and calls |
+| Google Ads | Specific legal problems | No platform fee | Through ads |
+| Karooya | Excluding unsuitable searches | $300 for 6 months | No |
+| ClickCease | Checking invalid clicks | $149/month | No |
+| Punchy Mango | Campaign questions and drafts | Free plan, paid from $29/month | Through approved ads |
+| CallRail | Call sources | $55/month | Optional AI answering |
+| Lead Docket | High inquiry volume | Custom | Intake forms and messages |
+| Lawmatics | Automated client intake | Custom | Messages and booking |
+| Smith.ai | AI and human answering | $50/month for AI | Yes |
+| Ruby | Human receptionists | Custom | Yes |
+
+## Drafting ads and reaching business clients
 
 ::: tool claude
-best: Plain words for complicated things
-how: Giving it your bar's rules, then asking it to attack your ad
-Lawyers write like lawyers. The person searching at midnight wants to know "can she take the kids to another state?" Claude is good at turning your careful paragraph into a sentence like that.
-The better use is the other way round. Paste in the advertising rules of your state and your ad, and let it look for trouble. "Which word here is a prediction?" It'll find a few you'd got used to.
-Check its answers in the real rules, since it can invent one with great confidence. And no names of clients in there.
-+ Good at both jobs, the soft one and the strict one
-+ Free to begin with
-- Not a filing, not an approval, not a colleague
-- Left alone, it writes "aggressive representation"
-overall: Overall, a clever intern. You sign, so you read.
+best: Explaining legal services in clear language and checking ad wording
+Claude is a general AI assistant for writing and document analysis. Law firms can use it for ad drafts, landing pages, call questions and comparisons between text and a written policy.
+Provide the relevant advertising rules together with approved facts about the firm. Ask for a neutral draft, then let Claude mark predictions, comparisons and statements that need evidence. Check its explanation against the original rule, because an AI can misread or invent a requirement. Don't enter client information without a suitable agreement and internal approval. There's a free version, and individual Pro access costs $20 a month.
+* **Policy comparison:** examines ad copy against a document you provide.
+* **Plain-language drafts:** turns legal terms into understandable questions and answers.
+* **Version review:** shows which statement changed between two drafts.
++ **Useful for both sides:** writes an ad and helps question its wording.
++ **Low initial cost:** a small firm can begin without special software.
+- **No regulatory approval:** a responsible lawyer still has to review the text.
+- **Confidentiality requires rules:** staff need to know what they may enter.
+overall: Claude is a good drafting tool for firms that check every version. It isn't suitable for automatic publication or legal assessment of an ad.
 :::
 
 ::: tool linkedinads
-best: Business lawyers with a very short list of possible clients
-how: One useful page about a new rule, shown to HR managers in two states
-If you do employment law for companies, or contracts for software firms, there may be 3,000 people who could ever hire you. LinkedIn can show your ad to those job titles and to few others.
-It's expensive per click. But one client can stay for ten years, so I wouldn't worry about that. Advertise knowledge and not yourself. "What changed for contractors in Ohio" beats a photo of a handshake.
-The text suggestions are optional. Decline them politely.
-+ You choose jobs and companies
-+ Calm surroundings for a serious topic
-- Pointless for divorces and accidents
-- Slow, because companies don't change lawyers in a week
-overall: Overall, for firms with companies as clients. The others can move on.
+best: Reaching decision-makers for business legal services
+LinkedIn Campaign Manager offers ads based on job title, company, industry, seniority and other professional information. This makes it relevant for employment, contract, tax and technology law.
+Use a specific subject, such as a change that affects HR managers, and offer an understandable article or event. A small, clearly defined group is more useful than broad advertising for the firm. Keep AI suggestions as drafts, and remove claims the practice wouldn't make itself. Because companies rarely change counsel immediately, measure qualified conversations and new matters over several months.
+* **Job and company targeting:** narrows ads to relevant functions.
+* **Lead forms:** collect contact information within LinkedIn.
+* **Document ads:** present practical guidance as a readable file.
++ **Professional context:** suitable for complex business topics.
++ **Precise groups:** useful when only certain companies need the service.
+- **High click prices:** broad campaigns quickly use a small budget.
+- **Unsuitable for urgent private cases:** search advertising is more direct.
+overall: LinkedIn is worth considering when one business client has a high long-term value. Firms for family, criminal or injury law should begin with Google.
 :::
 
-## It spends your money
+## Paid search and campaign control
 
 ::: tool localservices
-best: Being at the very top when somebody needs a lawyer nearby
-how: Two practice areas, and somebody who really answers
-Google's Local Services Ads put you at the top with your name, reviews and phone number, and Google charges you per inquiry. Many kinds of law are in there, such as family, criminal, immigration, estate and personal injury.
-For cautious people it has a big advantage. You write almost nothing, so there's little to get wrong. It's a name and a phone number.
-Google checks you before you can start. Bring patience and your license number.
-+ Almost no ad text, so almost no risk
-+ You pay when somebody gets in touch
-- You can't pick the exact case
-- Callers often want free advice
-overall: Overall, first choice for firms that work for private people.
+best: Local legal inquiries with little ad copy
+Google Local Services Ads show verified providers with reviews and contact options near the top of local results. Eligible fields listed by Google include personal injury, immigration, criminal, bankruptcy, business and real estate law.
+You choose the service area, case types and weekly budget, then pay for valid leads. Since the profile contains little free text, there are fewer advertising statements to manage than in a normal search ad. Complete Google's verification early and prepare license information. Someone has to answer inquiries reliably, because a missed call can still be an expensive opportunity. Mark unsuitable contacts and check invoices regularly.
+* **Verified profile:** displays that Google has completed its checks.
+* **Case type selection:** limits the services shown in the profile.
+* **Lead management:** records calls and messages from potential clients.
++ **Payment by lead:** ordinary ad clicks aren't charged separately.
++ **Little text to approve:** useful for a cautious first campaign.
+- **Limited case control:** some callers need another type of help.
+- **Verification can take time:** advertising can't start immediately.
+overall: Local Services Ads are a sensible first test for eligible local practices. Use regular Google Ads as well if you need control over individual search terms.
 :::
 
 ::: tool googleads
-best: Choosing the exact problem you'd like to solve
-how: One campaign for each practice area, with fixed headlines that somebody has approved
-Legal clicks are among the pricey ones, so be narrow. "Prenup lawyer Tampa" is fine. "Lawyer" is a donation to Google.
-What matters here is the automation. Google can write headlines from your website and mix them as it likes. In your business I'd switch off every setting that adds text by itself. If you had to get an ad approved, then the approved words are the ones that should run.
-+ You reach people at the moment of the question
-+ Every word can be fixed, if you insist
-- Expensive to learn on
-- New automatic options keep appearing, so check now and then
-overall: Overall, strong, but it needs an adult in the room.
+best: Advertising for a precise legal problem and location
+Google Ads reaches people who enter a legal question or search for a lawyer. Campaigns can be separated by practice area, location, budget and landing page.
+Start with terms such as "prenuptial agreement lawyer Tampa" and exclude research or employment searches. Use one page for each service and approve all headlines. Turn off automatically created assets and review recommendation settings if your wording mustn't change. Google's responsive ads combine approved headlines in different orders, so every combination has to make sense on its own. Bid costs can be high, which makes conversion tracking and a daily limit especially important.
+* **Location settings:** restrict ads to areas the firm serves.
+* **Search term data:** identifies unsuitable questions and new needs.
+* **Fixed positions:** keep selected headlines visible in a defined place.
++ **High relevance:** the person describes a current need.
++ **Detailed control:** search terms, schedule and text can be managed separately.
+- **Expensive learning phase:** broad legal keywords cost a lot.
+- **Automation needs supervision:** new settings can add text or placements.
+overall: Google Ads is suitable for firms with a clear practice area and regular campaign management. Without tracking and search term checks, begin with Local Services Ads.
 :::
 
 ::: tool karooya
-best: Not paying for people who want to become lawyers
-how: Blocking "salary", "school", "free" and "template" in one sitting
-Someone searches "divorce lawyer salary" and clicks your ad for $60. Karooya reads the searches you've paid for, puts them in groups, and suggests which words to block. You approve them with a click.
-It says nothing and writes nothing, so your bar won't have an opinion about it.
-$300 for six months, if you spend up to $10,000 a month. That's about five bad clicks.
-+ One job, done properly
-+ You approve what gets blocked
-- Half a year in advance
-- No help with anything else
-overall: Overall, probably the quickest money you'll save in this post.
+best: Excluding job, education and free-advice searches
+Karooya's Negative Keywords Tool analyzes the search terms of Google and Microsoft Ads. It suggests terms to exclude and applies them after approval.
+Law firms can use it to find clicks from people looking for "salary", "school", "template" or free representation. The tool groups similar word sequences, which makes a large report easier to review. Don't block every information search automatically, because some questions come from potential clients. For monthly ad spend up to $10,000, the current price is $300 for six months, reduced from $600. The amount is billed in advance.
+* **Word group analysis:** connects cost with repeated phrases.
+* **Negative keyword suggestions:** prioritizes searches without suitable results.
+* **Shared lists:** applies exclusions across several campaigns.
++ **Visible saving potential:** shows the cost of each unsuitable group.
++ **Approval required:** a person decides which terms are blocked.
+- **Limited to search terms:** ads and landing pages need separate work.
+- **Payment for six months:** there's no small monthly plan.
+overall: Karooya can pay for itself in a legal account with many expensive clicks. For a small campaign, review Google's search term report manually first.
 :::
 
 ::: tool clickcease
-best: Cities where law firms click on each other
-how: Only for the most expensive practice area
-With $100 clicks, it's tempting for a rival to click yours a few times over lunch. ClickCease watches the visitors from your ads and blocks the ones that look wrong. It costs $149 a month for sites with fewer than 10,000 visits.
-Google already filters some of that. So try the free week, look at the list of blocked visitors, and then decide if you believe it.
-+ Makes sense when single clicks are this expensive
-+ Nothing to do once it runs
-- You can't really prove what you saved
-- No use if you only pay for leads
-overall: Overall, for big-city injury firms. A small-town notary can sleep well without it.
+best: Monitoring suspicious clicks in expensive practice areas
+ClickCease checks visits from Google, Meta, Microsoft and TikTok ads and identifies bots, repeated clicks and AI agents. It can block suspicious sources from future ads.
+Legal advertising is a possible use because individual clicks can be costly. Google already filters some invalid traffic, however, so compare the reported cases with actual costs during the seven-day trial. Look for repeated patterns and make sure real potential clients aren't excluded. Plans start at $149 a month for up to 10,000 website visits, with a 15% reduction for yearly payment.
+* **Click analysis:** checks device, network and behavior.
+* **Automatic exclusions:** prevents known sources from seeing more ads.
+* **AI agent tracking:** separates automated assistants from human visitors.
++ **Little ongoing work:** protection runs after the initial setup.
++ **Several ad platforms:** covers more than Google Search.
+- **Savings are estimates:** a blocked visit doesn't prove a prevented charge.
+- **Less useful for pay-per-lead ads:** Local Services Ads follow another model.
+overall: ClickCease is an option for firms with high click prices and signs of invalid traffic. Correct keywords and locations before you add it.
 :::
 
 ::: tool mango
-best: Small firms whose office manager does the ads
-how: "Are there rejected ads or broken links in our accounts, and what did a lead cost in the last 30 days?"
-With Punchy Mango you ask about your ads in Claude, ChatGPT or Cursor (now Grok Build). It reads the results on Google, Meta, LinkedIn and others, and it prepares changes that somebody has to approve first. That habit fits a law firm. So does the daily limit, which only you can raise.
-But negative keywords and the list of real searches are missing, and for legal clicks you need both. So it's a companion to Google Ads and Karooya and doesn't replace either. It doesn't know your bar's rules, and it can't change the words of a Google ad that's already running, only make a new one.
-+ Nothing goes out by itself
-+ One flat price for a small office
-- Weak where legal ads hurt most, in the search terms
-- No logins for several people
-overall: Overall, okay for small firms with simple campaigns. An injury firm with a six-figure budget needs a specialist.
+best: Reviewing campaigns without learning several ad managers
+Punchy Mango lets you ask questions about ad accounts and prepare changes through ChatGPT, Claude or Cursor (now Grok Build). It covers Google, Meta, LinkedIn, Microsoft and six other platforms.
+An office manager could ask for rejected ads, broken links or cost per lead for the past 30 days. The firm can review a new draft before anything is published. For local legal services, note an important limit: the tool targets whole countries, so set your city, county or state in Google or Meta before activating a paused campaign. Punchy Mango also has no search term reports or negative keywords. Use it together with Google Ads for these tasks.
+* **Results on request:** compares spend and leads for up to 90 days.
+* **Ad drafts:** prepares text and images for review.
+* **Error checks:** identifies rejected ads, links and tracking problems.
++ **Clear approval process:** each change requires confirmation.
++ **Fixed price:** Plus costs $29 a month for three ad accounts.
+- **No local targeting:** the location has to be corrected in the ad platform.
+- **No search term management:** a weakness for expensive legal keywords.
+- **No bar compliance check:** state rules must be reviewed separately.
+overall: Punchy Mango can help small firms understand results and prepare drafts. It isn't suitable as the only tool for local search campaigns.
 :::
 
-## It counts
+## Connecting inquiries with new clients
 
 ::: tool callrail
-best: Tracing a signed client back to an ad
-how: A number for each practice area, and a weekly look at the calls that went nowhere
-Most legal work begins with a call. CallRail shows which ad it came from, and on higher plans it can write down and sum up what was said.
-Now you're holding recordings of people telling a law firm their troubles. Think about consent, about who can listen, and about how long you keep them. Some states want both sides to agree to a recording. You know that better than I do.
-From $55 a month.
-+ Ends the guessing about where clients come from
-+ You find out how your front desk sounds
-- Recordings need a policy, so write one
-- Only as good as the notes on who became a client
-overall: Overall, every firm with a phone and an ad should have something like it.
+best: Identifying the ad behind a phone inquiry
+CallRail assigns tracking numbers to campaigns and records where a call came from. It serves businesses in the US, Canada, the UK and Australia and offers additional form, text and AI functions.
+Create a number for each practice area or source and mark whether the call led to a consultation or signed agreement. Higher plans summarize conversations and suggest tags. Before you record calls, check consent requirements, confidentiality, access rights and storage periods. Lead Tracking costs $55 a month, or $50 with yearly billing, and includes five numbers and 250 local minutes. A 14-day trial doesn't require a card.
+* **Dynamic numbers:** shows website visitors a number linked to their source.
+* **Call summaries:** condenses conversations on suitable plans.
+* **Google Ads connection:** returns qualified calls to the campaign.
++ **Reliable source assignment:** useful when most clients call.
++ **Better intake quality:** missed and unsuitable calls become visible.
+- **Sensitive recordings:** the firm needs a clear data policy.
+- **Case results aren't automatic:** staff have to update the outcome.
+overall: CallRail should be considered early if phone calls are important. Firms that work mainly through referrals or forms may not need it.
 :::
 
 ::: tool leaddocket
-best: Injury firms with hundreds of inquiries a month
-how: Comparing sources by signed cases
-Lead Docket belongs to Filevine and does one thing: it follows each inquiry from the first contact to signed or rejected, with the source next to it. It takes them in from web forms, reminds your team to follow up, and has AI that helps judge which ones could be a case.
-I'd treat that judgment as a hint. A machine that says "no case" to somebody who had one is a problem nobody wants to explain.
-You ask for a quote.
-+ Shows what a signed case costs per ad
-+ Made only for law firms
-- Too much for ten inquiries a month
-- No price on the site
-overall: Overall, for firms that work with volume. The solo lawyer has a notebook.
+best: Comparing lead sources in firms with many cases
+Lead Docket is intake software for law firms and belongs to Filevine. It collects inquiries from forms and other sources, assigns tasks and tracks them until a case is signed or rejected.
+For advertising, the most useful result is cost by signed case and source. A campaign with fewer leads can be better if more of them meet your criteria. The software summarizes information and gives each inquiry an AI-based viability assessment. Use this only to prioritize work, and let a qualified person decide whether to reject a case. Prices depend on the firm and are available by quote.
+* **Source reports:** connect marketing channels with accepted cases.
+* **Automatic follow-up:** creates messages and tasks after an inquiry.
+* **Filevine connection:** transfers client data to case management.
++ **Designed for legal intake:** stages reflect how firms review cases.
++ **Useful for large teams:** open inquiries and responsibilities are visible.
+- **Too extensive for low volume:** ten inquiries a month can be managed more simply.
+- **AI assessment carries risk:** a suitable case could be ranked too low.
+overall: Lead Docket is mainly relevant for injury and other high-volume practices. Smaller firms should first test whether CallRail and a simple list are enough.
 :::
 
 ::: tool lawmatics
-best: Everything between "hello" and a signed agreement
-how: An email that says what happens next, one minute after the form
-People write to three lawyers and hire the first one who seems organized. Lawmatics does the forms, booking, e-signature, reminders and emails, and it can check for conflicts. There are AI extras that look at inquiries or answer them, and you pay for those on top.
-I'd use the plain automation first. "Thank you, we've got your message, Dana will call you tomorrow before noon" needs no AI. It needs Dana.
-Prices are by quote, and you need at least three users.
-+ Fits how firms take on clients
-+ Connects with Google Ads and Meta
-- Three users minimum, bad luck for solos
-- You'll spend a week setting it up well
-overall: Overall, when good inquiries get lost in somebody's inbox.
+best: Automating the steps from inquiry to signed agreement
+Lawmatics combines legal client management with forms, scheduling, email, text messages, electronic signatures and reports. It's intended for firms that want to standardize client intake.
+After a form is submitted, it can confirm receipt, propose an appointment and remind the person before the consultation. Start with factual messages that explain the next step and don't comment on the case. Reports then show which campaigns lead to appointments and signed agreements. Prices are available on request, with at least three users. Its Merlin AI functions are additional.
+* **Intake forms:** collect the information needed for each practice area.
+* **Automated communication:** sends confirmations and reminders.
+* **Electronic signatures:** completes agreements within the same process.
++ **Fast response:** interested people receive information immediately.
++ **Continuous reporting:** connects marketing with the intake process.
+- **Three-user minimum:** often unsuitable for solo lawyers.
+- **Setup takes planning:** poor processes shouldn't simply be automated.
+overall: Lawmatics is useful for growing firms with regular inquiries and several employees. A solo practice may need only online booking and email templates.
 :::
 
-## It talks to your clients
+## Answering calls
 
 ::: tool smithai
-best: A phone that's answered at 2 am by AI, with people as an option
-how: Calling it myself first, and asking it for legal advice to see what it does
-Smith.ai answers calls, asks your questions, books appointments, and passes on what matters. The AI version starts at $50 a month for 25 calls. If you want people to answer, it's from $300 for 30 calls.
-Write the rules down before you turn it on. It doesn't say whether somebody has a case. It doesn't quote chances. It says it isn't a lawyer, and that nobody is a client yet.
-And then call it yourself, upset and confusing, the way real people are.
-+ You can see the price, which is rare here
-+ You can move from AI to humans
-- An AI saying the wrong thing is still your firm saying it
-- Extra calls add up in a busy month
-overall: Overall, good for nights and weekends. With clear limits.
+best: Combining AI phone answering with human support
+Smith.ai answers calls, asks defined questions, transfers callers and books appointments. Firms can choose an AI receptionist or plans with human agents.
+Prepare a script that states the firm's name, collects basic information and explains when somebody will respond. The assistant mustn't predict a result or give legal advice. Test difficult questions and urgent situations before publication. AI Basic costs $50 a month for 25 calls, AI Pro starts at $150 for 75, and human answering starts at $300 for 30 calls. Additional calls and services can increase the cost.
+* **Intake script:** asks for contact details and the type of matter.
+* **Appointment booking:** adds suitable consultations to the calendar.
+* **Transfer to people:** connects callers according to your instructions.
++ **Published prices:** makes a calculation possible before a sales call.
++ **Coverage outside office hours:** reduces missed inquiries.
+- **AI statements need supervision:** an incorrect answer affects the firm.
+- **Price depends on calls:** active campaigns may require a larger plan.
+overall: Smith.ai is a suitable option for firms that miss calls in the evening or during hearings. Use human answering for emotionally difficult matters.
 :::
 
 ::: tool ruby
-best: Firms where the caller's usually crying
-how: Real people for the first call, AI for the notes
-Ruby is people first. Receptionists pick up around the clock, in English and Spanish, and the AI does the parts in the background, like writing down the call.
-For family law, criminal defense or an accident, I'd choose this over any robot. Somebody whose son has just been arrested shouldn't have to say "representative" three times.
-You pay by the minute, in plans, and you only see the prices after filling in a form.
-+ A kind voice at a bad moment
-+ Spanish is included
-- More expensive than a machine
-- They can't answer legal questions either, and shouldn't
-overall: Overall, if I could give a small family law firm one thing from this list, it's this.
+best: Personal phone support for sensitive matters
+Ruby is a virtual receptionist service. People answer calls and chats 24 hours a day in English and Spanish, while AI supports transcription, spam filtering and information processing.
+This model fits practices where the first conversation can be stressful, for example criminal, family or injury law. Define which information receptionists may request, when they transfer a call and what they mustn't answer. The company reports an average answer time of less than ten seconds. Plans are based on receptionist minutes, and you receive prices after completing a form.
+* **Live receptionists:** answer and transfer calls according to instructions.
+* **Bilingual support:** covers English and Spanish.
+* **Client intake:** collects agreed information and schedules appointments.
++ **Human first contact:** helps when callers are anxious or confused.
++ **Available around the clock:** ads can generate calls outside business hours.
+- **Prices aren't public:** comparison takes additional time.
+- **Usage by minute:** long conversations increase the monthly cost.
+overall: Ruby suits firms that value personal contact and receive regular calls. For simple appointments or a very small budget, compare it with AI answering.
 :::
 
-## So how much would I let them say?
+## How to choose
 
-For an invented two-lawyer firm, **Ortiz & Lund**, wills and divorces, I'd do it like this.
+- **Solo lawyer with local clients:** start with Local Services Ads, a clear answering process and simple source tracking.
+- **Expensive search campaigns:** use Google Ads with fixed wording and add Karooya when the search term report becomes too large.
+- **Many clients call:** connect ads with CallRail and choose Smith.ai or Ruby for missed calls.
+- **High-volume injury firm:** consider Lead Docket, with ClickCease if invalid clicks are a demonstrated problem.
+- **Business law:** test LinkedIn with one specific legal topic.
+- **Small office with several ad accounts:** Punchy Mango can help with reports and drafts, but locations and search terms need another tool.
 
-**Let it draft:** **Claude**, with the bar's rules open next to it.
+If inquiries are too expensive, first review the steps in [how to lower your cost per lead on Google Ads](/blog/how-to-lower-your-cost-per-lead-on-google-ads).
 
-**Let it spend, on a leash:** **Local Services Ads** first. Then a small **Google Ads** campaign with fixed text, and **Karooya** to keep the law students out. **Punchy Mango** if the office manager would rather ask questions than read tables.
+## FAQ
 
-**Let it count everything:** **CallRail** from day one.
+### Can law firms use AI to write ads?
 
-**Let it talk to clients:** Hardly. **Ruby** by day, or **Smith.ai** at night with strict instructions.
+They can generally use AI for drafts, but the firm is responsible for the published statement. Check every version against the rules of the relevant state. Pay particular attention to promises, comparisons, testimonials and past results.
 
-A big injury firm adds **ClickCease** and **Lead Docket**. A firm for companies takes **LinkedIn** and forgets half of this page. **Lawmatics** comes in when the inbox gets messy.
+### Are Google Local Services Ads good for lawyers?
 
-If the clicks are eating you alive, have a look at [how to lower your cost per lead on Google Ads](/blog/how-to-lower-your-cost-per-lead-on-google-ads).
+They can be a good option for eligible local practice areas because you pay for leads and need little ad copy. Results depend on location, reviews and response time. You have less control over individual questions than with Google Search campaigns.
 
-Lots of people will ask an AI their legal question first, and many of them won't need you. Fine. The ones who do will arrive having read a lot, half of it right. I think what they'll pay for is a person who says "I've seen this before, and here's what we'll do on Monday", and who's allowed to say it.
+### How should a law firm measure advertising?
 
-One small thing for today. Read your own website as if you were the bar. And then count how many times it says "aggressive".
+Record every inquiry with its source, consultation and result. Compare the cost by qualified inquiry and signed case, not only by click or call. For longer matters, add the actual fee later.
+
+### Do law firm ads need approval from the bar?
+
+That depends on the state, format and content. Florida requires submission of many ads before use, while other states have different procedures. Check the current rules for every state in which you advertise.
+
+### Can an AI receptionist give legal advice?
+
+It shouldn't. Limit it to organizational questions, basic intake and transfer to the firm. Tell callers that they aren't speaking with a lawyer and that contact alone doesn't create an attorney-client relationship.

@@ -55,7 +55,7 @@ The table also shows which type of tool you need. High returns require a differe
 || Ecommerce tool | Main task | Price from ||
 |---|---|---|
 | Loop | Reducing refunds and analyzing returns | Free for eligible stores, Returns from $340 a month |
-| Polar Analytics | Central ecommerce data | $720 a month |
+| Polar Analytics | Central ecommerce data | Price on request |
 | Haus | Incrementality tests | Custom |
 | Intelligems | Price and offer tests | Based on orders, full bundle $1,279 a month |
 | Producthero | Product selection for Google Shopping | €29 a month |
@@ -89,7 +89,7 @@ overall: Loop is worthwhile for clothing, shoes and other categories with high r
 ::: tool polar
 best: Combining store, ad and cost data for a team
 Polar Analytics is a data platform for ecommerce brands. It connects shops, advertising, email, marketplaces and financial data and adds its own tracking pixel.
-You can define contribution margin once and use the same calculation in every report. This prevents marketing, finance and an agency from working with different numbers. AI agents answer questions or propose budget changes in Slack, where a person can approve them. Core starts at $720 a month for brands with less than $5 million in annual sales. Before the setup, prepare product costs, shipping rules and the exact definition of new customers.
+You can define contribution margin once and use the same calculation in every report. This prevents marketing, finance and an agency from working with different numbers. AI agents answer questions or propose budget changes in Slack, where a person can approve them. Prices are no longer published, so you have to book a demo for a quote. The last listed starting price was $720 a month. Before the setup, prepare product costs, shipping rules and the exact definition of new customers.
 * **Semantic data layer:** applies consistent definitions to metrics.
 * **AI agents:** analyze performance and prepare actions.
 * **Attribution pixel:** adds independent customer journey data.

@@ -232,7 +232,7 @@ overall: sellerboard is the right starting point for Amazon sellers of almost an
 ::: tool polar
 best: Larger ecommerce brands with several data sources
 Polar Analytics collects data from stores, ad platforms, email and other sources in a dedicated Snowflake database for each ecommerce brand and offers dashboards, attribution and AI agents. Every plan includes unlimited users and a success manager.
-Teams can define contribution margin once and use the same definition in every report, by campaign or by product. Agents in Slack can compare campaigns with a target and propose budget changes, which you approve. The Core plan costs $720 a month for brands with less than $5 million in yearly sales, so it only makes sense when decisions involve a substantial ad budget.
+Teams can define contribution margin once and use the same definition in every report, by campaign or by product. Agents in Slack can compare campaigns with a target and propose budget changes, which you approve. Prices are given in a demo, and the last published starting price was $720 a month, so it only makes sense when decisions involve a substantial ad budget.
 * **Shared definitions:** more than 400 metrics plus your own formulas.
 * **First-party pixel:** links orders to ads.
 * **AI agents:** answer questions and propose changes in Slack or Teams.

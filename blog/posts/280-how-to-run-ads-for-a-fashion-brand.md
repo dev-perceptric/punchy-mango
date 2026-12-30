@@ -3,289 +3,402 @@ title: How to run ads for a fashion brand
 keyword: run ads for a fashion brand
 kind: How to
 live: 2027-03-29T21:58:00Z
-desc: How to run ads for a fashion brand without paying for sold-out sizes, with Google Shopping first, six weeks, prompts and 13 tools.
+desc: Run ads for a fashion brand step by step: choose products by size availability, include returns, set up Shopping and Meta ads, and compare 13 tools.
 ---
-Your best ad this week is for a pair of trousers you only have in XS.
+Fashion ads can look profitable while the business loses money. An ad may promote trousers that are only left in two sizes, or it may bring many orders that customers send back three weeks later. Neither problem is obvious in the ad platform.
 
-It doesn't know that. It's doing a brilliant job. People see it, love it, click, pick their size, and find a little grey box with a line through it. You've paid for each one of those clicks. And tomorrow the ad will do it again, with more budget, since it's your best ad.
+A useful advertising plan for clothing therefore starts with stock and returns. You need to know which products most visitors can buy in their size and how much is left after refunds. Then you can decide which photos, platforms and budgets make sense.
 
-Clothes are the only thing I can think of where you can be sold out and in stock at the same time. That changes how you should advertise. Everybody talks about the photos, and photos matter. But the size table in your stock room decides what an ad is worth.
+This guide covers that process in eight steps, from the margin calculation to the review of kept orders. It uses a trouser brand with a $1,500 test budget as an example. The tool details come from company websites and help pages read in December 2026.
 
-So in this post we'll run ads the way a stock room would. We'll look at what's left before we choose what to push, start on the platform where people type in their size, count what stays with the customer, and stop in time. One invented trouser brand, six weeks, about $1,500. Then come 13 tools.
+## What you need before you start
 
-(I've read the platforms' and tools' pages for this. I haven't run a clothing brand, and nobody should ask me what goes with brown.)
+- **Current stock by variant:** product, color, size and, where relevant, length
+- **Sales by size:** preferably for the last 90 days
+- **Costs and return rate:** including shipping both ways, payment fees and damaged items
+- **Product photos:** front, back, detail and fit on a real person
+- **Measurements:** for the garment, plus the height and size of each model
+- **A product feed:** from your store system or a feed app
+- **Conversion tracking:** order value and product IDs for every purchase
 
-Let's go into the stock room.
+## Step 1: Calculate profit after returns
 
-## The brand: Longshanks
+This invented example uses a pair of trousers sold for $98:
 
-**Longshanks** makes trousers for tall women. That's it. Four colors, eight sizes, two leg lengths, so **64** different boxes for "one" product. The brand and the numbers are invented.
+| Item | Amount per order |
+|---|---|
+| Selling price | $98.00 |
+| Production | $34.00 |
+| Outbound shipping | $8.00 |
+| Payment fees | $3.00 |
+| Left before returns | $53.00 |
 
-- A pair costs **$98**. Fabric and sewing **$34**, shipping **$8**, fees **$3**. That leaves **$53**.
-- Of 100 pairs sold, **28** come back. Each of those costs around **$20** in shipping both ways and fees, and the trousers go back on the shelf.
+Now assume that 28 of 100 pairs come back and that each return costs $20 for shipping and fees. The remaining 72 orders contribute $3,816. After $560 in return costs, $3,256 is left, or about $32.50 for each original order.
 
-So: 72 pairs at $53 is $3,816. Take off 28 returns at $20, which is $560. What's left is $3,256, or about **$32.50 per order**.
+An ad cost of $25 per order would leave roughly $7.50 for other expenses. Measured per kept order, the maximum before other costs is about $45, because $3,256 divided by 72 is $45.22. If you ignored returns and planned with $53, you'd overestimate the possible ad budget considerably.
 
-I'd pay up to **$25** for an order. Look how far that is from the $53 you'd have if you forgot about returns. A brand that plans with $53 can lose money on a great-looking month.
+Calculate this separately for product groups. Dresses, jeans and accessories often have different return rates.
 
-(There's more on returns and fit in the list of [AI ad tools for fashion brands](/blog/best-ai-ad-tools-for-fashion-brands). Here I'll stick to running the ads.)
+## Step 2: Choose products by size availability
 
-## Choose what to push by what's left
+Create a table with one row for each product and one column for each size. Then compare the available sizes with your normal sales by size. If sizes M and L represent 55% of sales and both are out of stock, an otherwise popular item isn't a good product to advertise.
 
-Before you pick a photo, make a table. Every product is a row, each size is a column, and the number is how many you've got.
+Use these rules as a starting point:
 
-Then I'd use three simple rules:
+1. Advertise products that at least 70% of your usual buyers can find in their size.
+2. Exclude products with a late restock date, even if the ads perform well.
+3. Give products with complete size runs a chance, including slower sellers with a good margin.
+4. Remove items with an unusually high return rate until you know the reason.
 
-1. **Only advertise things with the middle sizes in stock.** If two of your four most-bought sizes are gone, the product's out, even if it's the bestseller.
-2. **Don't push what arrives late.** If the next delivery is in five weeks, a hit is a problem.
-3. **Give the slow, complete ones a chance.** The rust-colored pair that's there in every size might just need a better picture.
+::: prompt Choose fashion products for ads
+Here is my stock by product, color, size and length: [paste]. Here are sales and returns by variant for the last 90 days: [paste]. Costs and prices: [paste].
 
-For Longshanks, black is nearly gone in 10 and 12, and olive has everything. So olive gets the budget. That feels wrong, since black sells better. It sells better *when you've got it*.
+For each product:
 
-::: prompt Which products should I advertise?
-Here's my stock by product, color, size and length: [paste]. Here are sales and returns by size for the last 90 days: [paste].
+1. Calculate the share of usual buyers whose size is available.
+2. Calculate the margin after returns.
+3. Estimate when availability will fall below 70% at the current sales rate.
+4. Recommend "advertise", "watch" or "exclude" and give the reason.
 
-For each product, tell me what share of my usual buyers could still find their size today. Rank the products for advertising: high share first, then margin, then return rate. Tell me which ones to keep out of ads completely and why. At my current sales speed, on which day would each advertised product drop below 70% of buyers? Show it as a table.
+Sort the table by availability, then margin after returns. Mark missing data and don't estimate it.
 :::
 
-Do that every Monday. It takes ten minutes, and it's the best ad decision you'll make all week.
+Repeat this review every week. Increase the frequency during a sale or when a product sells quickly.
 
-## Google Shopping first
+## Step 3: Prepare the product feed
 
-If your clothes solve a problem that people can name, start with Google. "Wide leg trousers 36 inch inseam" is a sentence that a frustrated tall person really types, usually late, usually after returning something.
+Google Shopping and catalog ads depend on correct product data. For clothing, check these fields before you upload:
 
-With **Shopping ads**, she sees your photo, the price and the shop name before she clicks. Then you're only paying for people who've already seen what it looks like and what it costs.
+- **Title:** place the garment, target group, fit, material or length and color in a logical order. "Women's tall wide-leg trousers, 36-inch inseam, olive" is more informative than "Olive trousers".
+- **Size:** Google requires it for apparel in countries such as the US, the UK, Germany and France. Submit the actual size, not "multiple".
+- **Color, gender and age group:** use consistent values.
+- **Item group ID:** connects the variants of one product.
+- **Availability:** update it for each size, not only for the whole product.
+- **Image:** make sure the photo matches the selected color.
+- **Shipping and returns:** keep the information in Merchant Center and on your website identical.
 
-For this, Google needs a list of your products, and for clothes it's picky. In countries like the US, the UK, Germany and France, you have to send the **size** for each item. Every size is its own entry, and they're tied together with a group ID. Google shows people results filtered by size. So if the size field is empty or says "multi", you're not in the room.
+In Google Merchant Center, review the product issues and correct disapproved variants before starting a campaign.
 
-Put the thing people search for into the title as well. "Olive trousers" helps nobody. "Tall women's wide leg trousers, 36 inch inseam, olive" is ugly and it works.
+## Step 4: Choose the first ad platform
 
-**When isn't Google first?** When people buy your clothes because they look great and not because they need them. Nobody searches for "surprisingly nice shirt with ducks". Then it's **Instagram**, or **Pinterest** if people plan outfits around it.
+Start with **Google Shopping** if people search for a specific need, such as tall trousers, wide shoes or a black linen shirt. They see the image, price and store before they click.
 
-Longshanks starts on Google and adds Meta in week three.
+Start with **Meta** if style and visual appeal create the demand. You can use catalog ads together with videos, outfits and customer content. **Pinterest** is useful for outfits, seasons and events that people plan in advance, but it often needs more time. **TikTok** requires a steady supply of videos and is easier to test once you have several strong clips.
 
-## What needs tracking
+The example brand sells trousers with a rare length, so it starts with Google Shopping and adds Meta in the third week.
 
-- **Orders with value and product.** Not just "a sale". You want to know *which* trousers.
-- **Returns, three to four weeks later.** No ad platform will show you this by itself. Put it in your own sheet, per product and per channel.
-- **Size clicks that end in a grey box.** Watch a few recordings, or see which sizes people pick before they leave.
-- **Kept orders.** Orders minus returns. It's the only column you need to look at on the last day.
+## Step 5: Create ads that explain the fit
 
-And check what happens with exchanges. Someone who swaps a 10 for a 12 is a happy customer, and in some systems it looks like a return and a new sale.
+Fashion shoppers need information that a flat product photo doesn't provide. Plan at least three types of material:
 
-## Six weeks and $1,500
+- **Fit:** a real person from the front, side and back, with height and size shown
+- **Movement:** walking, sitting or lifting an arm
+- **Detail:** fabric, seams, pockets, length and fasteners
+- **Combination:** the item with other pieces from your range
 
-At $25 an order, $1,500 brings about 60 orders, and roughly 43 of them stay. That's enough to see a pattern by product. It's about **$35 a day**.
+If you use an AI model for additional colors, compare length, cut, seams and pattern with the garment. AI images are unsuitable as proof of fit. Label them where a platform or local rule requires it.
 
-**Week 1: Google only.** The product list goes in. Look for errors and fix titles. Something's always wrong with one color.
+::: prompt Write fashion ads around fit
+My product is [garment] for [group]. Available sizes: [sizes]. Garment measurements: [list]. The model is [height] and wears [size]. Material and care: [details]. Price: [price].
 
-**Week 2: Read the searches.** You'll find "petite" and "mens" and "pattern pdf". Block them.
+Write 10 short ad texts. Each should contain one useful fact about fit, length, material or price. Describe the garment and don't comment on the reader's body. Avoid "flattering", "perfect" and claims that aren't in my details.
 
-**Week 3: Add Meta, $15 of the $35.** Two videos. A tall woman puts on the olive pair and the camera *stays on the ankles*. You know why. So does every tall person watching.
-
-**Week 4: The first returns arrive.** Read the reasons. "Too long" is a sentence I'd love to see for this brand.
-
-**Week 5: Restock check.** If olive is running low in 12, take it out of the ads today. Rust comes in.
-
-**Week 6: Count kept orders** for weeks 1 to 3. The later ones aren't finished yet, since people still have time to send things back.
-
-::: prompt Count what stayed
-Orders by week, product, size and channel: [paste]. Returns with date and reason: [paste]. Ad spend by channel and product: [paste].
-
-Only use orders older than [return window] days. For each channel, tell me the cost per order and the cost per *kept* order. Treat a swap for another size as kept. Which product looks good before returns and bad after? Which reason for returns could I fix with a sentence on the page or a different photo?
+Then write three Google Shopping titles that include garment, fit, size-related feature, material and color in a natural order.
 :::
 
-::: prompt Write ads for one exact fit
-I sell [garment] for [who], in [sizes], [lengths]. Real measurements: [list]. The person in the photo is [height] and wears [size].
+## Step 6: Set up the campaigns
 
-Write 10 short ads. In every one there has to be a number: height, inseam, waist or price. Talk about the garment and never about the reader's body. Don't write "flattering", "perfect for every body" or "finally". Then write three product titles for Google Shopping with the garment, the fit, the inseam and the color, in the order that people search.
+### Google Shopping
+
+1. Connect Merchant Center to Google Ads.
+2. Create a sales campaign and select Shopping.
+3. Add only the product groups you selected in step 2.
+4. Choose the countries you ship to.
+5. Set a daily budget and check the purchase conversion.
+6. Review search terms after the first week and exclude unrelated ones.
+
+### Meta
+
+1. Create a sales campaign with purchase as the event.
+2. Select the country and keep the target group broad for a small test.
+3. Add two or three clearly different videos or images.
+4. Connect the catalog if you want to use product ads.
+5. Check that automatic image changes don't alter the color or crop the garment.
+
+## Step 7: Follow a six-week schedule
+
+A budget of $1,500 is about $35 a day. At $25 per order, it would generate 60 orders, of which roughly 43 would be kept in this example.
+
+- **Week 1:** start Google Shopping and correct feed errors.
+- **Week 2:** review search terms. Exclude other garments, patterns and target groups that you don't serve.
+- **Week 3:** move $15 a day to Meta and test two videos.
+- **Week 4:** record the first return reasons.
+- **Week 5:** check stock and replace products with missing core sizes.
+- **Week 6:** calculate results for orders whose return period has ended.
+
+Don't evaluate the newest orders as final sales. If customers have 30 days to return an item, you need to wait until that period has passed.
+
+## Step 8: Evaluate kept orders
+
+Combine order data, ad spend and returns in one table. Count an exchange as a kept order if the customer receives another size and doesn't get a refund.
+
+::: prompt Calculate the cost per kept order
+Orders with date, product, size and channel: [paste]. Returns and exchanges with reason: [paste]. Ad spend by product and channel: [paste]. The return period is [number] days.
+
+Use only orders older than the return period. Treat exchanges as kept orders.
+
+1. Calculate cost per order and cost per kept order by channel.
+2. Calculate profit after returns and ad spend by product.
+3. Show products that look profitable before returns but not after.
+4. Group return reasons into size, quality, color, delivery and other.
+5. Suggest changes to photos, size information or product selection.
+
+Say where the sample is too small for a conclusion.
 :::
 
-## Turn it off if...
+Pause or change the campaign in these cases:
 
-- **A kept order costs more than $45 in ads** by the end of week six. ($3,256 divided by the 72 pairs that stay.) You're paying to lend people trousers.
-- **One product has a return rate over 40%.** Take that one out of all ads today. It's a pattern problem or a photo problem.
-- **You're below 70% of sizes on everything.** Turn the ads off until the delivery's here, and collect email addresses instead. "Tell me when my size is back" is a lovely list to own.
-- **After $400 on Google, there are clicks and no orders.** Compare your price and photo with the ones that show up next to you. She did.
+- The cost per kept order exceeds the limit from step 1.
+- A product has a return rate above 40%, or far above similar items.
+- Fewer than 70% of usual buyers can find their size.
+- About $400 on Google has produced clicks but no orders.
 
-## 13 tools for fashion ads
+In the last case, compare price, photos, shipping and page speed with the products shown next to yours.
+
+## Common problems with fashion ads
+
+- **The bestseller uses the whole budget:** create a separate campaign or product group for other items with complete sizes.
+- **Many visitors choose a size and leave:** check stock, delivery time and the size guide.
+- **Products are missing from Shopping:** open the item in Merchant Center and look for size, image, price or policy issues.
+- **Returns mention color:** compare the website, ad and product under daylight.
+- **Meta reports more sales than the store:** check duplicate events and the attribution window.
+- **A sale changes the results:** evaluate full-price and discounted periods separately.
+
+## 13 tools for running fashion ads
+
+The tools are grouped by the problem they solve. Small brands usually need a feed, one ad platform, a size guide and a simple results table.
 
 ::: names
 :::
 
-## The list, the sizes, the stock
+## Product data, sizes and returns
 
 ::: tool simprosys
-best: Getting 64 variants into Google properly
-how: Checking that size, length and color arrive as three things
-Simprosys sends your Shopify products to Google, Meta, Microsoft and Pinterest in the form each of them wants. That includes the size field and the group ID that ties a pair of trousers together.
-$4.99 a month for up to 500 products. If you've ever built that list by hand, you'd pay ten times as much.
-+ Does the dull work well
-+ The same list feeds several platforms
-- Won't notice that your titles are bad
-- A page with a lot of settings
-overall: Overall, install this on day one if you're on Shopify.
+best: Sending correct variant data to several ad platforms
+Simprosys Google Shopping Feed manages product data for more than 15 advertising platforms, including Google, Meta, Microsoft and Pinterest. The Shopify app supports several languages and currencies and can also set up server-side tracking for Google Analytics.
+For clothing, it transfers size, color, availability and item group information from your store. You can edit titles and attributes in bulk or define rules, such as adding the inseam to a group of trousers. That saves time when one product has dozens of variants. The app sends the data but can't decide whether a title describes the fit well. A plan for up to 500 products costs $4.99 a month after a 21-day trial.
+* **Variant editing:** changes titles and attributes in bulk.
+* **Several channels:** manages feeds for different platforms from one source.
+* **Campaign support:** creates Shopping and Performance Max campaigns.
++ **Low monthly cost:** affordable for a small collection.
++ **Regular synchronization:** price and stock changes are transferred.
+- **Many settings:** the first setup needs care.
+- **Data quality remains your task:** missing measurements stay missing.
+overall: Simprosys is a good first tool for a Shopify fashion store that wants to use Shopping ads. Stores with a few simple products can start with their platform's own connection.
 :::
 
 ::: tool kiwisizing
-best: The grey box before the grey box
-how: A chart with real inches, and "I'm 6'1, what do I take?"
-Kiwi Sizing adds size charts to your shop, and a recommendation when somebody enters a few numbers. For Longshanks, I'd put the inseam in the first column. That's what they came for.
-Three charts are free. For one product, that's two more than you need.
-+ Saves you returns for no money
-+ Works on every visitor and not just the ones from ads
-- For Shopify
-- Only as good as your tape measure
-overall: Overall, do it before the first ad, since it makes every later ad cheaper.
+best: Size charts and recommendations on product pages
+Kiwi Sizing adds size charts, unit conversion and a size recommender to Shopify stores. It works for clothing, shoes, rings and other products where buyers have to choose a size.
+Shoppers can enter a few details and receive a suggestion before they add an item to the cart. This helps visitors from every channel, so it's worth improving before you raise the budget. Use garment measurements and explain how you measured them. For special lengths, place that figure at the top of the chart. The free plan includes three charts. Premium costs $7.99 a month for up to 10, while larger plans depend on order volume.
+* **Size recommender:** gives an individual suggestion after a few questions.
+* **Unit conversion:** lets shoppers read the chart in inches or centimeters.
+* **Product rules:** assigns charts to the right collection.
++ **Free start:** enough for a small range.
++ **Clearer choice:** customers can check fit before ordering.
+- **Shopify focus:** other store systems need a different app.
+- **Depends on your data:** wrong measurements lead to wrong advice.
+overall: Kiwi Sizing is one of the least expensive ways to address size-related returns. It won't solve problems caused by quality or misleading photos.
 :::
 
 ::: tool loop
-best: Turning a return into another size
-how: Offering the longer leg before the refund
-Loop runs your return page. It asks for the reason and offers an exchange first. The reasons go into your next product page and your next ad.
-There's a free version for shops that qualify. Otherwise it's from $340 a month on a yearly contract, and with 17 returns in six weeks you don't need that.
-+ Keeps some of the money in the shop
-+ You find out *why*
-- Priced for bigger brands
-- Free only if your numbers fit
-overall: Overall, see if you qualify. If not, an email template does the same for now.
+best: Offering an exchange before a refund
+Loop manages returns, exchanges, tracking and order changes for online brands. It started on Shopify and now supports other platforms as well.
+When a customer registers a return, Loop can offer another size, a different product or store credit. That keeps part of the revenue and gives you a reason for each return. Use these reasons to correct a size guide or exclude a product from ads. Checkout+ is free for stores that qualify and finances return shipping through a customer fee. The regular Returns plan starts at $340 a month on a yearly contract, which is too much for a brand with a few returns a week.
+* **Guided exchanges:** presents available sizes before a refund.
+* **Return reasons:** collects feedback by product.
+* **Fraud controls:** flags unusual return behavior.
++ **More kept revenue:** some refunds become exchanges.
++ **Useful product feedback:** problems can be compared by item.
+- **High entry price:** small brands can handle returns manually.
+- **Eligibility rules:** not every store receives the free option.
+overall: Loop is useful for growing brands with many size exchanges. Until then, a form with clear return reasons is sufficient.
 :::
 
-## The pictures
+## Fashion images
 
 ::: tool fashn
-best: The other three colors
-how: Photographing olive on a real person, then making rust, black and sand
-You need one real shoot with one tall woman. After that, FASHN can put the other colors on a model without a second day in a studio. It starts at $19 a month.
-Check the length in every picture. AI models tend to have normal legs, and these trousers would suddenly end at the wrong place. For this brand that's the entire point.
-+ Saves you three shoots
-+ You can correct things by typing
-- Fit is what AI shows worst
-- Say that it's AI where the platform asks you to
-overall: Overall, great for color. Let a person show the length.
+best: Showing additional colors or outfits on AI models
+FASHN is an AI image and video tool for fashion. It creates product photos, virtual try-ons, model images and short clips, and is available on the web, on phones and through an API.
+Start with a real photo shoot for fit and use FASHN for additional colors, poses or backgrounds. You can keep the same AI model across a campaign and request edits in plain language. Check sleeves, hems, patterns and length against the original garment, because an attractive image may still show the wrong cut. New users receive 10 credits. Basic costs $19 a month for 250 credits, and unused credits roll over for a limited time.
+* **Virtual try-on:** places a garment on a selected model.
+* **Consistent models:** uses the same person in several images.
+* **Fashion videos:** turns a selected image into a short clip.
++ **Less repeated shooting:** additional looks can be produced later.
++ **Made for clothing:** offers more suitable controls than a general image tool.
+- **Fit can be wrong:** AI images don't prove how an item sits.
+- **Review takes time:** details have to be checked in every image.
+overall: FASHN is a good addition to real product photography. Don't use it as the only source of images for clothing with a special fit.
 :::
 
 ::: tool productstudio
-best: Clean photos for Google, for free
-how: Fixing the background on eight product pictures
-Google's Product Studio lives in Merchant Center. You can clean up a background or sharpen a photo that's too small and send it right to the product.
-It prefers things that lie still in the middle of a picture. Folded trousers, yes. Somebody mid-jump, no.
-+ Free
-+ It's right where the photo's needed
-- Google still calls it experimental
-- Not available in France and Russia
-overall: Overall, good enough for the second and third photo of each product.
+best: Preparing simple product photos inside Merchant Center
+Google Product Studio is a set of AI image tools in Merchant Center. It can remove or replace a background, improve resolution and create product scenes. Merchant Center and Product Studio are free.
+It suits folded items, shoes, bags and accessories photographed from the front. You can improve the image where your Shopping data is managed and add it to the product. Clothing on a moving person is more difficult, and Product Studio isn't a virtual fitting tool. According to Google, it's available everywhere except France and Russia. Video creation is limited to six countries.
+* **Background tools:** creates a plain or styled setting.
+* **Resolution improvement:** enlarges images that are too small.
+* **Merchant Center connection:** adds results to product listings.
++ **No cost:** useful for basic corrections.
++ **Direct workflow:** no additional file transfer for Google products.
+- **Limited fashion controls:** poses and fit can't be managed precisely.
+- **Country restrictions:** some functions aren't available everywhere.
+overall: Product Studio is sufficient for simple Google Shopping images. Choose FASHN if you need clothing on models.
 :::
 
-## The campaigns
+## Ad platforms and campaign tools
 
 ::: tool googleads
-best: "Wide leg trousers 36 inch inseam"
-how: A Shopping campaign with only the products that have their sizes
-Connect the product list, make a campaign, and choose which products take part. Start with the complete ones.
-Read the searches every week. "Tall" brings the right people. "Long" brings some very confusing ones.
-+ People see photo and price before you pay
-+ You can take one product out in seconds
-- The list has to be clean or nothing shows
-- Big shops sit right next to you with lower prices
-overall: Overall, first choice if your clothes fit someone that others forget.
+best: Shoppers searching for a specific garment
+Google Ads runs Search, Shopping, YouTube and Performance Max campaigns. Fashion brands can use Shopping ads to show the photo, price and store name directly in the results.
+It fits products that people can describe, such as a color, material, length or occasion. A standard Shopping campaign lets you exclude searches and select products with complete sizes. Performance Max reaches more placements but gives you less direct control. Combine product groups with stock data and remove weak items quickly. New advertisers may receive ad credit after meeting a spending requirement.
+* **Shopping campaigns:** promotes individual products from Merchant Center.
+* **Search terms:** shows how shoppers describe clothing.
+* **Product groups:** separates items by category, margin or availability.
++ **Clear intent:** shoppers are already looking for a type of item.
++ **Price shown first:** some unsuitable clicks are avoided.
+- **Feed errors block products:** variants need complete data.
+- **Strong price competition:** large retailers appear beside small brands.
+overall: Google Ads should come first for clothing with a clear function or special fit. For visually distinctive fashion without search demand, begin with Meta.
 :::
 
 ::: tool metaads
-best: Showing how it moves
-how: The ankle video, for people who've never searched
-Meta's good at finding people from their behavior, so I'd leave the audience wide and let the video do the choosing. Tall women will stop. The others will scroll on, for free or nearly.
-Connect the product list here as well. Then people who looked at the olive pair can see it again.
-+ Finds people before they give up on trousers
-+ Works with a phone video
-- Pushes the favorite until every size is gone
-- Reports orders, never returns
-overall: Overall, the second platform for Longshanks, and the first for anything that's just beautiful.
+best: Presenting style, movement and complete outfits
+Meta Ads Manager covers Facebook, Instagram, Messenger and Audience Network. It can combine catalog ads with videos, photos and creator posts in sales campaigns.
+Use a broad target group and let different creatives speak to different needs. One video could show length and movement, while another explains three outfits. Catalog ads can later show the viewed product again. Meta optimizes for purchases and doesn't automatically account for later returns. It may also keep promoting a popular item with few sizes left, so compare spend by product with your stock table.
+* **Catalog ads:** creates ads from products and prices in your feed.
+* **Advantage+ campaigns:** automates audience and placement choices.
+* **Partnership ads:** promotes content from creators with permission.
++ **Good for discovery:** reaches people who aren't searching yet.
++ **Many creative options:** style and practical details can both be tested.
+- **No profit after returns:** you need separate store data.
+- **Regular creative work:** fashion ads can become outdated with the season.
+overall: Meta is a central channel for visual fashion brands. Its reported sales should always be compared with kept orders.
 :::
 
 ::: tool pinterestads
-best: Clothes that people plan around
-how: "Work outfits for tall women" as a small test
-On Pinterest, someone collects outfits for a job she starts in May. That's a much longer look than on Instagram, and she's got a list.
-Pins take time. I'd give it two months and compare it on kept orders only.
-+ People come with a plan
-+ Products from your list turn into pins
-- Slow to show anything
-- Weak for a quick sale
-overall: Overall, a good third platform for wardrobes, weddings and work.
+best: Seasonal outfits and occasions planned in advance
+Pinterest Ads promotes images, videos and products between saved ideas and search results. People use the platform for outfit planning, weddings, travel wardrobes and seasonal changes.
+Create Pins for a complete situation, such as a linen outfit for a summer wedding, and link to the matching products. A product catalog can create shopping ads and keep prices current. Because users often plan early, evaluate Pinterest over a longer period than Meta. Kept orders and new customers are better measures than clicks from the first week.
+* **Product Pins:** displays price and availability from a catalog.
+* **Trend search:** shows when styles and occasions gain interest.
+* **Idea-based targeting:** uses search terms and interests.
++ **Planning intent:** people collect items for a specific purpose.
++ **Useful for combinations:** complete outfits fit the platform.
+- **Slower response:** immediate sales may be limited.
+- **Weak for technical garments:** search can explain special features better.
+overall: Pinterest is a sensible second or third channel for style-led brands. It isn't the best choice for clearing stock within a few days.
 :::
 
 ::: tool mango
-best: The Monday routine in one chat
-how: Pasting in my stock table and pausing what's running out
-Punchy Mango lets ChatGPT, Claude or Cursor (now Grok Build) read and change your ads. Paste the stock table, ask which running ads point at broken sizes, and approve the pauses one by one. It can write the ad for the rust pair in the same conversation.
-But there's a real gap for fashion. It doesn't do catalogs, and on Google it only makes search campaigns. So the Shopping campaign in this plan is something you'd build in Google Ads.
-+ Turns the stock table into changes, with your okay
-+ Handles Meta, Pinterest and Google in one place
-- No Shopping or catalog ads
-- Doesn't see your stock unless you show it
-overall: Overall, good for a small range with ads made by hand. With hundreds of products, you need a catalog tool.
+best: Reviewing ads against a pasted stock table
+Punchy Mango adds ad management to ChatGPT, Claude and Cursor (now Grok Build). It can read results, change campaigns and create images or videos for Meta, Google, Pinterest and seven other platforms.
+Paste your weekly stock table and ask which running ads promote products with missing sizes. It can prepare a pause or budget change, which is only applied after you approve it. You can then create a new ad for an item with complete stock. This doesn't happen automatically, because Punchy Mango isn't connected to your inventory. It also can't create Shopping or catalog campaigns, so those have to be managed in Google Ads and Meta.
+* **Ad and budget changes:** pauses ads or adjusts budgets after approval.
+* **Image creation:** produces new product scenes from uploaded photos.
+* **Result comparison:** shows spend and cost per purchase across platforms.
++ **Useful weekly routine:** stock and ad data can be discussed together.
++ **No unapproved changes:** you confirm each action.
+- **No product catalogs:** a major limitation for large fashion ranges.
+- **No live stock data:** you have to provide a current table.
+- **Google Search only:** Shopping campaigns aren't available.
+overall: Punchy Mango is suitable for small collections with individually created ads. Brands that depend on Shopping and catalog ads need other tools for the main campaigns.
 :::
 
 ::: tool cropink
-best: Putting the inseam on the picture
-how: A small badge, "36 inch inseam", on every product ad
-Ads from a product list all look the same, a photo and a price. Cropink adds your own design on top, for all products at once, and updates the price.
-For Longshanks, one number on the photo says more than a slogan. You can try it with up to 25 products for free.
-+ One template for everything
-+ Lets the size do the talking
-- $119 a month, billed yearly, after the free plan
-- A badge on a bad photo is still a bad photo
-overall: Overall, stay on the free plan until you've got more products than fingers.
+best: Adding size, material or price information to catalog ads
+Cropink creates designed product images from a feed. It works with Shopify, Meta, XML and CSV sources and supports catalog ads on Facebook, Instagram, TikTok and Snapchat.
+You define a template once and fill it with product data. A fashion brand could display the inseam, fabric, sale price or available size range on each image. Rules can use a different design for new products and discounts. Avoid adding information that changes several times a day unless your update frequency supports it. The free plan includes 25 products, while Starter costs $119 a month with yearly billing for up to 1,000.
+* **Dynamic templates:** inserts current feed information.
+* **Conditional designs:** changes the layout by product or price.
+* **Figma integration:** uses designs created by your team.
++ **Consistent catalog ads:** the entire range follows one design.
++ **Fast seasonal changes:** one template updates many products.
+- **High step after the free plan:** small brands may not need it.
+- **Needs good photos:** a template can't correct poor product images.
+overall: Cropink is worthwhile for brands with a large catalog and regular Meta spending. For 20 products, use the free plan or design ads individually.
 :::
 
-## Counting trousers
+## Behavior, profit and account checks
 
 ::: tool clarity
-best: Counting the grey boxes
-how: Watching people who pick a size and leave
-Watch ten recordings of people on the black pair. If seven of them tap on 12, see that it's gone, and leave, you don't have an ad problem. You've got a stock problem with an ad on top.
-+ It's free
-+ Turns a feeling into something you can see
-- You have to sit and watch
-- It doesn't link to your stock list
-overall: Overall, half an hour that'll change what you advertise.
+best: Finding out why visitors leave at the size selection
+Microsoft Clarity is a free behavior analytics tool with recordings, heatmaps and AI summaries. It works on websites and mobile apps without a traffic limit.
+Filter recordings for visitors from ads and product pages. Look for repeated clicks on unavailable sizes, missed size guides or images that people try to enlarge. A few recordings can explain why a campaign has clicks but no sales. Clarity doesn't know your stock or profit, so compare its observations with store data. Inform visitors about tracking and obtain consent where required.
+* **Session recordings:** show movement, taps and scrolling.
+* **Heatmaps:** reveal which images and sections receive attention.
+* **AI summaries:** highlight patterns in several sessions.
++ **Free without limits:** suitable for stores of any size.
++ **Direct evidence:** makes page problems easier to understand.
+- **Manual interpretation:** a recording doesn't always explain a decision.
+- **No return data:** it covers website behavior only.
+overall: Clarity should be installed before you spend heavily on ads. It helps you separate weak traffic from product page problems.
 :::
 
 ::: tool lebesgue
-best: A free check of all your ad accounts
-how: Running the audit before week three
-Lebesgue looks at Meta, Google and TikTok accounts of online shops, and the audits are in the free plan. It also tracks profit with product costs and shipping in it.
-I'd use it to catch mistakes in the setup. For returns, I'd trust my own sheet.
-+ Free audits
-+ Thinks in shop terms
-- Questions to its AI cost $79 a month and are limited to ten
-- Doesn't know about your missing size 12
-overall: Overall, a good free check-up for a young shop.
+best: A free audit of Meta, Google and TikTok accounts
+Lebesgue is an analytics and AI platform for online stores. It combines store and ad data and offers account audits, profit reports, customer value analysis and competitor information.
+The free plan includes automatic audits for three ad platforms and basic profit tracking. This can uncover setup problems before you increase the budget. For fashion, enter accurate product and shipping costs and check how returns are treated in each report. The $79 Ultimate plan adds customer value, competitor and inventory information, plus 10 questions a month to its AI assistant. The $149 plan removes that question limit.
+* **Ad audits:** checks campaigns against platform practices.
+* **Product intelligence:** compares sales and customer growth by product.
+* **Competitor analysis:** monitors advertising in your category.
++ **Useful free plan:** covers ads and store performance.
++ **Store-specific data:** goes beyond platform-reported revenue.
+- **Limited AI access on Ultimate:** 10 questions can be used quickly.
+- **Return treatment needs checking:** compare totals with your own records.
+overall: Lebesgue is a good second check for small and medium-sized stores. It shouldn't replace your own calculation of kept orders.
 :::
 
 ::: tool trueprofit
-best: Seeing what a month of trousers really left
-how: Entering fabric, sewing, postage and the return label
-TrueProfit subtracts costs and ads from your Shopify sales in real time. Put your return costs in as well, or you'll be admiring a number that isn't yours.
-$35 a month covers 300 orders. With 60 orders, the prompt above and a spreadsheet are fine.
-+ Shows profit per product
-+ 14 days free
-- Shopify only
-- Returns that arrive next month change last month
-overall: Overall, for when you've got more colors than you can keep in your head.
+best: Tracking product profit in a Shopify store
+TrueProfit calculates the net profit of a Shopify store in real time. It combines sales with product costs, shipping, payment fees and advertising from connected channels.
+You can compare products by net profit and see whether a bestseller still earns money after ads. Add return handling and other custom costs, because standard values may not cover everything. Results for the current month will change when refunds arrive later, so review completed periods as well. Basic costs $35 a month for 300 orders. The profit and loss report starts with the $60 plan, and marketing attribution with the $100 plan.
+* **Product profit:** compares revenue, costs and margin by item.
+* **Automatic ad spend:** imports expenses from connected platforms.
+* **AI connection:** makes store data available in ChatGPT or Claude.
++ **Real-time overview:** no manual spreadsheet for daily figures.
++ **Detailed cost inputs:** supports different products and shipping rules.
+- **Limited to Shopify:** stores on other systems can't use it.
+- **Order limits:** high volume requires a larger plan.
+overall: TrueProfit helps Shopify brands with regular orders and several cost types. During a small test, the spreadsheet from this guide costs nothing.
 :::
 
-## What I'd do on Monday
+## Which setup fits your brand?
 
-**Clothes that solve a problem** (tall, small, nursing, workwear): **Simprosys**, **Kiwi Sizing**, and a Shopping campaign in **Google Ads** with the complete sizes only.
+- **Clothing with a specific function or fit:** use Simprosys, Kiwi Sizing and Google Shopping. Add Meta after the first search data.
+- **Style-led collections:** start with Meta and real fit videos, then test Pinterest.
+- **A small range:** manage stock in a table and use Ads Manager or Punchy Mango for individual ads.
+- **A large catalog:** add Cropink for product images and TrueProfit for margins. Consider Loop once returns take too much time.
 
-**Clothes people fall in love with:** **Meta** first with a real person in a real room, and **Pinterest** a month later.
+For more options by category, see our comparison of [AI ad tools for fashion brands](/blog/best-ai-ad-tools-for-fashion-brands).
 
-**A tiny range and no time:** stock table on Monday, **Punchy Mango** for the changes, coffee.
+## FAQ
 
-**Hundreds of products:** **Cropink**, **Loop**, and somebody whose job is the product list.
+### How much should a fashion brand spend on ads?
 
-I hope that ad platforms will soon read stock by size by themselves and stop showing people shoes that end three sizes before their feet do. It can't be that hard! Until then, ten minutes on Monday puts you ahead of brands with far bigger budgets.
+Set a limit from the profit after returns. For a first test, plan enough budget for at least 30 to 50 orders at your target cost. With a target of $25, that means about $750 to $1,250. Continue only if the cost per kept order works.
 
-So, how many 12s have you got left? Have a look. I'll wait by the olive ones.
+### Are Google Shopping ads good for clothing brands?
+
+Yes, particularly for garments that people describe by type, size, color or material. The product feed must contain correct variants and availability. Unusual designs without existing search demand often perform better on visual platforms.
+
+### How do I advertise clothes without a professional shoot?
+
+Use daylight, a plain background and a phone, and show the garment on a person whose height and size you state. AI can help with backgrounds and additional colors. Keep real images for fit, fabric and details.
+
+### Should I advertise products that are almost sold out?
+
+Only if the remaining sizes match the demand you can reach. Otherwise you pay for visitors who can't buy. Collect email addresses for restock messages and move the budget to an item with a complete size range.
+
+### How can fashion brands reduce returns from ads?
+
+Show height, model size and garment measurements, add a size recommendation and make sure colors are accurate. Then compare return reasons by product and ad. If one ad creates the wrong expectation, change or stop it.

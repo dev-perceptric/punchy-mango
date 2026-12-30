@@ -3,295 +3,393 @@ title: How to run ads for a beauty brand
 keyword: run ads for a beauty brand
 kind: How to
 live: 2027-03-29T02:28:00Z
-desc: How to run ads for a beauty brand, from claims you can prove to twenty testers, a $1,000 plan, what to track, prompts and 13 tools.
+desc: Run ads for a beauty brand step by step: allowed claims, customer testers, a $1,000 test plan, tracking, prompts and 13 tools for each stage.
 ---
-Take the lid off. Put some on the back of your hand. Now tell me, how would you advertise *that* to somebody holding a phone?
+Beauty products are hard to judge on a screen. Customers want to know how a cream feels, whether a shade suits them and how the product performs after a week. Ads have to answer those questions without exaggerating the result.
 
-It's the strange thing about beauty. The product works through touch and smell and "ooh, it's not sticky", and an ad has none of those. So brands reach for what an ad does have: big words and perfect skin. And those are the two things that get beauty ads rejected, or worse, believed.
+The rules make this more demanding. A sentence that sounds harmless, such as "heals cracked skin", can turn a cosmetic claim into a medical one. Ad platforms also reject content that criticizes a person's appearance or shows unrealistic changes.
 
-I'd go the other way. Before any ad, I'd put the product on twenty real people and write down what they say. Then I'd check which of those sentences are allowed. The ads come out of what's left, and there's usually plenty.
+This guide explains how to plan, produce, launch and evaluate ads for a cosmetic or skincare brand. It uses a hand balm with a $1,000 test budget as an example. The policy information comes from the FDA and the ad platforms, and the tool information from company websites read in December 2026. It isn't legal advice.
 
-That's the plan for this post. One invented product, twenty testers, about $1,000, and six weeks. You'll get the math, the rules in normal words, a decision between Meta and TikTok, prompts to copy, the moment to stop, and 13 tools.
+## What you need before you start
 
-I read the FDA's page on cosmetics, the platforms' policies and the tools' websites for it. I'm not a lawyer and not a chemist, so treat this as a good reading list with opinions.
+- **A product people finish:** beauty brands often earn their profit from the second order. If customers don't use up the product, acquisition costs have to be much lower.
+- **Real testers:** plan for 10 to 20 people from your target group.
+- **A list of ingredients and evidence:** keep documents for every factual claim.
+- **Written permission:** you need the right to use each video, photo and quote in paid ads.
+- **Working tracking:** purchases should reach the ad platform with their value.
+- **A complete product page:** include ingredients, directions, size, shipping and returns.
 
-Lids off. Here we go.
+## Step 1: Calculate what a new customer may cost
 
-## The product: Good Knuckles
+Start with the margin on the first order and add only the repeat profit you can support with data. All figures in this example are invented:
 
-**Good Knuckles** is a hand balm in a tin, for people who wash their hands forty times a day. Nurses, cooks, kindergarten teachers. I made it up, and the numbers as well.
+| Item | Amount |
+|---|---|
+| Price of a set of two tins | $42.00 |
+| Product and packaging | $8.00 |
+| Box and shipping | $5.50 |
+| Payment fees | $1.50 |
+| Left from the first order | $27.00 |
+| Average profit from repeat orders in six months | $5.60 |
+| Total before advertising | $32.60 |
 
-- One tin is **$24**. A set of two is **$42** with free shipping.
-- For the set: product and tins **$8**, box and shipping **$5.50**, fees **$1.50**. That leaves **$27**.
-- Within half a year, **40 of 100** customers buy another $24 tin by themselves. That leaves about $14 each time, so **$5.60** more per customer.
+The repeat figure assumes that 40 of 100 customers buy another tin, with about $14 left each time. A target of $22 per new customer would leave around $10 for other costs and profit.
 
-A new customer is worth around **$32** in six months. I'd pay up to **$22** for one.
+If you're new and don't have repeat data, use the first order alone. Calculate single products separately. A $24 tin that leaves $14 can't support the same ad cost as a set.
 
-A tin gets empty. That's your biggest advantage over somebody who sells lamps. So before anything else, ask yourself if people *finish* it. A balm that lies in a drawer half full is a one-time sale with a nice lid.
+## Step 2: Check your claims
 
-## The sentence test
+In the US, the FDA distinguishes [cosmetics from drugs](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-or-it-soap) mainly by their intended use. Your ads, website and customer quotes can all show that intention. A cosmetic cleans, beautifies or changes appearance. A product meant to treat a condition or affect how the body functions may be regulated as a drug.
 
-You'll write a hundred sentences about your product. Here's how I'd sort them.
+For a hand balm, the difference could look like this:
 
-In the US, the FDA looks at what a product is **meant** to do, and it takes that from what you say, in your ads too. A cosmetic cleans you or makes you look better. As soon as you claim that it treats something, or changes how the body works, it can count as a drug, and drugs have very different rules.
+| Statement | Assessment |
+|---|---|
+| "Softens dry hands" | Describes a cosmetic effect |
+| "Hands look less dry" | Describes appearance |
+| "Heals cracked skin" | Suggests a medical effect |
+| "Treats eczema" | Refers to treatment of a disease |
+| "The lavender scent helps you fall asleep" | Can suggest an effect on the body |
 
-So, for a hand balm:
+The word "cosmeceutical" has no meaning under US law, according to the FDA. Other countries have their own cosmetics rules, so check each market.
 
-- "Softens dry hands." Cosmetic.
-- "Hands look less red." About looks, so it's in the cosmetic neighborhood.
-- "Heals cracked skin." Now it sounds like medicine.
-- "Treats eczema." Medicine. Out.
-- "The lavender helps you sleep." Surprise! The FDA's own example is a scent that's supposed to help you sleep, and that makes it a drug.
+The ad platforms add their own requirements:
 
-"Cosmeceutical" doesn't save you, by the way. The FDA says that the word means nothing in law.
+- **Meta:** don't imply that something is wrong with the viewer's body. "Do you hate your hands?" is a poor opening. Review the current rules and age settings before you use before-and-after images.
+- **TikTok:** misleading transformations aren't allowed, and rules for wrinkle or acne claims differ by country. Realistic content that AI created or significantly changed has to be labeled.
+- **Creator content:** paid partnerships and free products need a clear disclosure. A sentence isn't safer because a customer said it.
 
-**Meta** adds one that I like: an ad can't attack how somebody looks. "Ugly hands?" is out. For creams and makeup you don't need the 18+ setting that surgery and treatments need. Before-and-after pictures for cosmetic products are on the list of things you can show when you aim at 18 and over.
+::: prompt Review beauty claims
+My product is [product], sold as a cosmetic in [country]. It contains [main ingredients] and is used for [purpose].
 
-**TikTok** is touchier. Its example of a misleading ad is a cream that makes wrinkles vanish in a before-and-after. In many of its country lists, claims about removing wrinkles or curing acne aren't allowed, and neither are promises of permanent change. And if AI made the picture or changed it a lot, TikTok wants a label on it.
+Review the statements below. Put each one in a group:
 
-::: prompt Sort my sentences about the product
-My product: [product, main ingredients, what it's for]. It's sold as a cosmetic in [country]. Here are sentences from testers, my website and my own notes: [paste].
+1. Describes appearance, texture, scent or use.
+2. Could suggest treatment or an effect on the body.
+3. Could make the viewer feel criticized.
+4. Needs evidence, such as a test or study.
 
-Sort them into three lists. (1) Describes look, feel, smell or use. (2) Could be read as treating a condition or changing how the body works. (3) Insults the reader's looks. For list 2 and 3, suggest a true version that stays with look and feel, or say "drop it". Don't add any claims of your own. Mark everything that a specialist should look at.
+For groups 2 to 4, explain the concern and suggest a factual alternative that stays within what I've told you. Don't invent benefits. Mark statements that a regulatory specialist should review.
+
+Statements: [paste].
 :::
 
-## Twenty hands before one ad
+## Step 3: Collect material from real users
 
-Send a set of two to 20 people who really have the problem. Not to your friends with nice hands. Ask a hospital ward, a restaurant kitchen, a school.
+Send the product to people who match your customers. For the hand balm, that could be nurses, cooks or hairdressers who wash their hands often. Ask them to use it for two weeks and record three short clips:
 
-The deal is simple. They use it for two weeks, and they send you three short videos: day 1, day 4 and day 14. By a window, no filter. They can say whatever they want, including "it smells like my aunt".
+1. **Day 1:** opening the product, texture and first application
+2. **Day 4:** how it fits into their routine
+3. **Day 14:** their honest opinion, including any disadvantages
 
-Pay them something, or give them a year of balm, and get their okay in writing for using the videos in ads. If someone was paid or got it for free, viewers have to be able to see that.
+Ask for daylight, the same position and no beauty filter. Request separate clips of the texture and packaging, because you can combine them with different openings. Get written permission for ads, state the countries and duration, and disclose payment or free products.
 
-20 sets cost you about **$270** with shipping. You'll get maybe 12 usable people out of it. And you'll have the words. "I forgot I had it on" is a better line than anything an agency would bring you.
+With costs of $13.50 per set, 20 test sets would cost about $270 before any payment to the testers. Not everyone will return usable videos, so plan for some loss.
 
-## Meta or TikTok?
+## Step 4: Produce three different ads
 
-Beauty is one of the few cases where I'd honestly hesitate.
+Give each ad a clear idea instead of changing only the music or the text color:
 
-**TikTok** loves this stuff. Texture, first impressions, somebody trying it in a car. But $20 a day is the least you can put into an ad group, new videos wear out fast, and the rules on skin are tighter.
+- **Texture:** show the amount, application and finish in close-up.
+- **User experience:** combine clips from day 1 and day 14 with a factual quote.
+- **Problem and routine:** let a nurse or cook explain when they use the product.
 
-**Meta** is more patient. A good video can run for weeks, you can start with less, and the nurses and teachers of this world are on Instagram and Facebook in large numbers.
+Show the product in the first few seconds, add captions and put the important information in the picture as well as the voice. AI can remove a background or place the packaging in a new setting. Don't use it to smooth skin, create results or change a shade. For more ideas on images and shade tools, see our comparison of [AI ad tools for beauty brands](/blog/best-ai-ad-tools-for-beauty-brands).
 
-So I'd do this: **ads on Meta, and the same videos as normal posts on TikTok.** The free posts are a contest. If the cook with the burn scars gets ten times more views than everyone else, she's your TikTok ad, with $20 a day behind her for two weeks.
+## Step 5: Prepare the product page and tracking
 
-One technical thing. Since January 2027, tools outside TikTok can only create new sales campaigns there as TikTok's automatic Smart+ type. Fine for us. We only want to push one video.
+The landing page should repeat the main statement from the ad. Place a texture image or video near the top, followed by benefits, directions, ingredients and reviews. Answer common questions about scent, allergens, skin type and returns.
 
-**Google** comes last. People don't search for Good Knuckles until they've heard of it. They might search "hand cream for nurses", though, so I'd keep that in the back of my mind for month three.
+Then complete a test purchase and check four points:
 
-## What has to be counted
+1. The purchase appears once in Meta's Events Manager or TikTok's event tools.
+2. The value and currency are correct.
+3. The product or set can be identified in your store.
+4. The confirmation email arrives, and the refund process works.
 
-- **Orders, with their value.** Do one test purchase, and see if it arrives once in Meta's Events Manager.
-- **Sets and single tins.** If ads mostly sell single tins, your $22 is too much. The single leaves you around $14.
-- **The second tin.** Look at it 60 and 120 days later, by the ad that brought the person. It takes a while to know this. It's also the number that decides if you're a brand or a one-hit gift.
-- **Returns and complaints about skin.** Not for marketing. For safety. Read each one yourself, on the day it arrives.
+Also record customer complaints and possible skin reactions in one place. Pass safety information to the responsible person immediately, regardless of ad results.
 
-## The first six weeks, about $1,000
+## Step 6: Choose the first platform
 
-$270 goes to the testers. That leaves **$730** for ads. At $22, it's around 33 new customers.
+Meta is a practical start for a $1,000 test, because you can use videos and images and run a campaign with a small daily budget. TikTok suits products with a visible texture or application. Its help pages list minimum budgets of $50 a day for a campaign and $20 a day for an ad group. It also needs new videos more frequently.
 
-**Weeks 1 and 2.** No ads. Testers test, you cut videos, and the page gets built around what they say.
+You can publish the clips on TikTok without paying and wait for a response. If one performs clearly better than your usual posts, promote it as an ad. Google Search is useful once people look for your brand or for a specific product type, for example "fragrance-free hand cream for nurses".
 
-**Week 3.** One sales campaign on Meta, $25 a day, with three videos: a texture shot, day 1 against day 14 of one person, and a cook explaining her hands in one sentence.
+For the first campaign on Meta:
 
-**Week 4.** Leave it. Answer every comment. Beauty ads get real questions ("is there nut oil in it?"), and other people read your answer.
+1. Choose **Sales** as the goal and **Purchase** as the event.
+2. Select the countries where you can ship.
+3. Set the daily budget to $25.
+4. Add the three ads to one ad set.
+5. Review automatic image improvements and switch off those that change skin or product color.
+6. Check the claim, link, price and tracking again before publishing.
 
-**Week 5.** The weakest video goes and a new tester comes in. Change nothing else.
+## Step 7: Run a six-week test
 
-**Week 6.** Add it up.
+After $270 for testers, $730 remains for ads. At a cost of $22 per customer, that would buy about 33 new customers.
 
-::: prompt Did the balm ads work?
-Spend per video, orders of sets, orders of single tins, comments and questions: [paste]. A set leaves me [amount], a single tin leaves me [amount]. My limit for a new customer is [amount].
+- **Weeks 1 and 2:** testers use the product. You prepare the page and tracking.
+- **Week 3:** the campaign starts with three ads and $25 a day.
+- **Week 4:** fix technical errors but otherwise leave the campaign unchanged. Answer comments and note repeated questions.
+- **Week 5:** replace the weakest ad with one new idea.
+- **Week 6:** compare spend, new customers and product mix.
 
-What did a new customer cost, all in, also counting the [amount] I spent on testers? Which video brought sets and which brought singles? List the three questions people asked most in the comments, and tell me where on the page I should answer them. If 33 orders are too few to choose a winner, say that.
+::: prompt Evaluate a beauty ad test
+Here are the results for each ad: [spend, clicks, orders, sets sold, single items sold]. Comments and customer questions: [paste].
+
+I have [amount] left from a set and [amount] from a single item. My limit per new customer is [amount]. I also spent [amount] on testers.
+
+1. Calculate the cost per new customer with and without the tester costs.
+2. Compare the ads by profit after ad spend, not only by orders.
+3. List the three most common questions from the comments.
+4. Say clearly whether there's enough data to choose a winner.
+5. Recommend one change for the next two weeks.
 :::
 
-## Reasons to put the lid back on
+## Step 8: Decide what to do next
 
-- **$300 spent on ads and fewer than eight orders.** Pause. If people click and leave, it's the page or the price. If they don't click, it's the video.
-- **Several people report a skin reaction.** Stop at once, whatever the numbers say.
-- **An ad is rejected twice for the same sentence.** Don't try a third wording of the same claim. Drop the claim.
-- **After four months, hardly anybody bought a second tin.** The ads did their part. Now it's about the balm.
+Set the limits before the campaign starts:
+
+- **Spend without enough orders:** pause after about $300 if you have fewer than eight orders in this example. That would be more than $37 per order.
+- **Many clicks, few purchases:** check the price, shipping, page speed and whether the page confirms the promise in the ad.
+- **Few clicks:** test another opening or subject.
+- **Repeated rejections:** remove the claim instead of rephrasing it several times.
+- **Possible skin reactions:** stop the ads and investigate.
+- **Good first orders but few repeats:** review the product, size and reminder emails before you scale.
+
+If the cost stays below your limit for several weeks, increase the budget gradually. Watch the share of new customers, because retargeting existing customers can make results look better than they are.
+
+## Common problems with beauty ads
+
+- **The ad was rejected:** read the reason, then check the video, text and landing page together. A claim on the page can cause the problem.
+- **The product color looks different:** use original photos and turn off automatic color changes.
+- **People ask the same question:** add the answer to the product page and a new ad.
+- **Reviews mention medical effects:** don't use those quotes in ads, even if they're real.
 
 ## 13 tools for beauty ads
 
-Sorted in the order you'd need them. Two are too expensive for a first test, and I'll say so when we get there.
+The tools follow the order of the steps above. A first test needs only a few of them.
 
 ::: names
 :::
 
-## The words and the ideas
+## Research and creators
 
 ::: tool claude
-best: The sentence test, a hundred sentences at a time
-how: Sorting everything twenty testers wrote
-Paste in the messages from your testers and use the first prompt. Claude's good at noticing that "it calms my skin down" is a different kind of sentence from "it feels cool".
-It isn't your lawyer. For anything near sunscreen, acne or "sensitive skin", have a person look at it.
-+ Goes through long lists without getting tired
-+ Free for a job of this size
-- Can be too careful or not careful enough
-- Doesn't know the newest rule on every platform
-overall: Overall, a first filter. You still sign for it.
+best: Reviewing claims and organizing tester feedback
+Claude is an AI assistant that works with text, files and images on the web, on desktop and on phones. It can connect to other apps and search the web. For a beauty brand, it's useful for research, scripts and the analysis of customer feedback.
+Paste tester comments into the claim review prompt above and ask for a table with the exact quote, topic and possible concern. In a second request, turn the approved statements into short video scripts. Claude can misjudge a claim, so give it the current policy text for your market and have a specialist check statements about acne, sun protection or sensitive skin.
+* **File analysis:** summarizes surveys, reviews and ingredient lists.
+* **Projects:** keeps brand rules and product facts together.
+* **Script drafts:** turns approved quotes into scenes and captions.
++ **Fast sorting:** groups many comments by topic and risk.
++ **Free start:** a small product range can be reviewed without a subscription.
+- **No legal approval:** its assessment may be incomplete or wrong.
+- **Usage limits:** large files can use up the free allowance.
+overall: Claude is a good preparation tool for claims, briefs and scripts. A regulatory specialist should make the final decision on sensitive products.
 :::
 
 ::: tool foreplay
-best: Collecting ads that show texture well
-how: A board called "hands" and a board called "never"
-Foreplay saves ads you like, keeps them after they've gone, and writes down what's said in the video. You turn them into a brief for a tester or a creator.
-For one tin of balm, a folder with screenshots does the job too. The $49 a month starts to make sense when you brief new creators every week.
-+ Saved ads don't disappear
-+ Good briefs, and creators like good briefs
-- Costs more than two sets of balm every month
-- Collecting feels like working
-overall: Overall, great for a brand that makes ads all the time. Wait a bit if that's not you.
+best: Collecting ad references for texture and application
+Foreplay is a research and briefing tool for ad creative. It saves ads from Meta, TikTok and LinkedIn libraries, searches a large ad database and helps turn references into briefs.
+Create separate boards for texture shots, routines and customer stories. Saved ads remain available after the original ends, and transcripts make it easier to compare openings. You can then write a brief that tells testers which shots you need. The Basic plan costs $49 a month for one user. Competitor tracking and analysis of your own ads start at $215.
+* **Shared boards:** group examples by product or format.
+* **Transcription:** converts spoken text in videos.
+* **Brief builder:** combines references, scenes and instructions.
++ **Permanent references:** saved ads don't disappear with the campaign.
++ **Clearer creator briefs:** examples explain the desired shot.
+- **High cost for one product:** a folder may be enough at first.
+- **No performance proof:** a long-running ad isn't necessarily profitable.
+overall: Foreplay is useful once you brief several creators each month. For a first test, the free ad libraries provide enough examples.
 :::
 
-## The hands
-
 ::: tool insense
-best: Paying creators once your own testers aren't enough
-how: Asking for people who work with their hands
-You write what you need, creators apply, you send the tins. You get the rights to use the videos, and you can run an ad from the creator's own account.
-It starts with a trial month from $650, and the creators' pay is extra. Our whole test costs $1,000, so that's for round two.
-+ Contracts and rights are handled
-+ You can ask for real cooks and real nurses
-- Way over the budget of a first test
-- Paid creators sound more like ads than testers do
-overall: Overall, a good step two. Twenty tins and a kind message are step one.
+best: Buying creator videos with usage rights
+Insense is a marketplace for creator content and influencer campaigns. It lists more than 140,000 creators in over 57 countries and supports ads from a creator's account on Meta and TikTok.
+You publish a brief, select applicants, send the product and receive edited clips and raw footage. Contracts, payments and lifetime usage rights are part of the process. For skincare, ask for evidence of skin type and explain which claims creators mustn't make. The trial starts at $650 for one month and one campaign, plus creator payments and a 20% marketplace fee. It renews into a quarterly plan unless you cancel at least 48 hours before it ends.
+* **Creator marketplace:** collects applications for your brief.
+* **Partnership ads:** connects creator accounts for paid promotion.
+* **Rights management:** documents the use of videos.
++ **Organized process:** communication, contract and payment are in one place.
++ **Raw footage:** you can edit several versions.
+- **High entry cost:** it exceeds the budget of a small first test.
+- **Automatic upgrade:** cancel in time if you only want the trial.
+overall: Insense fits brands that need new creator videos regularly. Start with your own testers if your total budget is around $1,000.
 :::
 
 ::: tool modash
-best: Finding people who already talk about their dry hands
-how: Searching for bakers with a few thousand followers
-Modash lets you search Instagram, TikTok and YouTube yourself, checks if someone's followers look real, and helps you stay in touch with them.
-A pottery teacher with 3,000 followers and permanently dry hands is worth more to you than a beauty star. This is how you'd find her.
-+ The relationship is yours
-+ 14 days free, no card
-- $199 a month, billed yearly, after that
-- Writing to people takes time, every day
-overall: Overall, for brands that want creators all year round. Use the trial for your first twenty.
+best: Finding and managing beauty influencers yourself
+Modash is an influencer marketing platform for discovery, outreach, gifting, affiliate programs and payment. You can search creators by description and audience and check estimated fake followers and engagement.
+Unlike a marketplace such as Insense, Modash also includes people who haven't applied for a campaign. That helps you find nurses, makeup artists or people with a particular skin tone who already discuss a relevant topic. You contact them and agree on terms yourself, which takes time. Essentials costs $199 a month with yearly billing and allows two team members, after a 14-day trial without a card.
+* **Creator search:** uses descriptions, location and audience data.
+* **Product gifting:** lets creators choose items through a personal link.
+* **Affiliate management:** handles codes, sales and commissions.
++ **Direct relationships:** you work with creators without a marketplace.
++ **Audience checks:** suspicious follower numbers are easier to find.
+- **Regular outreach required:** many messages won't lead to a partnership.
+- **Yearly commitment for listed prices:** compare the total cost.
+overall: Modash suits brands that want a long-term creator program. For a few ad videos, a marketplace or your customers will be faster.
 :::
 
+## Video and product images
+
 ::: tool capcut
-best: Day 1, day 4, day 14, in one video
-how: Three clips of the same hand, same window, with the day written on it
-CapCut puts the clips in a row, adds captions and gives you a tall version. That's the whole ad.
-Leave the beauty filters off. There's a smoothing effect in every editor these days, and if you use it on a hand balm ad, you've just made up your result.
-+ Nothing to pay for the basics
-+ Works with videos that testers send you
-- Smoothing is one careless tap away
-- Fancy effects make people suspicious
-overall: Overall, plain cuts and plain light. It can do that very well.
+best: Editing tester clips into vertical ads
+CapCut is a video and photo editor for phones, browsers and computers. It combines a manual timeline with templates, automatic captions, voice generation and AI tools.
+For a two-week test, place the clips from day 1 and day 14 next to each other and label the dates. Add captions and export a vertical version. Keep the original color and avoid smoothing filters, because both can change how the product result looks. The free plan covers basic editing. Pro is listed at $19.99 a month and adds premium features and 1,200 AI credits, although the final price appears after you sign in.
+* **Automatic captions:** transcribes speech for editing.
+* **Templates:** provides layouts for short social videos.
+* **Background removal:** isolates the bottle, tin or person in a clip.
++ **Suitable for phone footage:** testers don't need professional equipment.
++ **Free basic editing:** simple ads don't require a plan.
+- **Beauty filters are easy to apply:** they can make results misleading.
+- **Music rights:** songs in the app aren't automatically cleared for ads.
+overall: CapCut covers most editing tasks for a small beauty brand. Set a rule that skin and shade must remain unchanged.
 :::
 
 ::: tool pebblely
-best: The tin on a nice surface
-how: Tin on wood, tin on stone, tin next to a sink
-You also need calm pictures for the shop, and Pebblely puts your product photo on a background you choose. $9 a month gets you 30 pictures.
-AI may do the table. The tin has to be your tin, with the right label. And no AI hands, please.
-+ Very easy
-+ Cheap for a small range
-- Small text on a label can get strange
-- It's for objects, not for people
-overall: Overall, good for the shop page and the email header.
+best: Simple packaging images with different backgrounds
+Pebblely creates product photos from an existing image. It removes the background and places the item in a generated scene, with more than 100 templates for surfaces, colors and seasons.
+Beauty brands can use it for tins, bottles and tubes in a store or a static ad. A clear front view with even light works best. Compare the logo, volume and ingredient text with the original after each generation. Pebblely isn't the right tool for showing a finish or shade on skin, because you need real evidence for that. Lite costs $9 a month for 30 images, and Basic costs $19 for 200 with bulk generation.
+* **Background templates:** offer ready-made product scenes.
+* **Bulk generation:** produces images for several products.
+* **Multiple sizes:** adapts images for stores and social media.
++ **Affordable:** suitable for a small range.
++ **Little preparation:** one good product photo is enough.
+- **Fine print can change:** check labels at full size.
+- **No proof of effect:** generated scenes don't replace application photos.
+overall: Pebblely is a good low-cost option for packaging shots. Use real people for texture, color and results.
 :::
 
-## The campaign
+## Campaigns and comments
 
 ::: tool metaads
-best: The $25 a day from week three
-how: One campaign for purchases, with three testers in it
-In Ads Manager, pick sales, choose the country, upload the videos. Then go through the automatic extras and turn off what changes the picture. You don't want Meta brightening the skin on your proof.
-+ Good videos can run for weeks
-+ Finds nurses without being told to look for nurses
-- It'll suggest more budget before you know if this works
-- Comments need you every day
-overall: Overall, the main stage for this plan.
+best: The first sales test on Facebook and Instagram
+With Meta Ads Manager, you run campaigns on Facebook, Instagram, Messenger and Audience Network. It supports images, short videos, catalogs and ads from creator accounts.
+For the test above, create one sales campaign with three clearly different ads. Broad targeting is usually easier to evaluate than many small groups with $25 a day. Compare them by profit after ad spend. Before publishing, review automatic enhancements that brighten images or change text. Comments are visible to other customers, so assign somebody to answer questions about ingredients.
+* **Sales campaigns:** optimize for purchases tracked on your website.
+* **Partnership ads:** promote content from a creator's account.
+* **Placement preview:** checks how an ad appears in feeds, Stories and Reels.
++ **Flexible formats:** texture photos and user videos can run together.
++ **Suitable for small tests:** you can control spending each day.
+- **Strict appearance rules:** some before-and-after images may be rejected.
+- **Automatic changes:** enhancements need attention for beauty content.
+overall: Meta is a sensible starting platform for most online beauty brands. Its results depend on enough different, credible creative.
 :::
 
 ::: tool tiktokads
-best: The one tester who took off
-how: Putting $20 a day behind her post, for two weeks
-You post all the clips for free and pay for the winner only. It keeps looking like a normal post, since it is one.
-Read the rules on cosmetics for your country first. If the video says "my cracks are gone", it can be stopped, even if it's true.
-+ You know that people like the video before you pay
-+ Texture is at home here
-- $20 a day at least
-- Stricter about skin than most
-overall: Overall, a bonus round, and beauty brands get lucky here more often than others, I think.
+best: Promoting a demonstration that already works as a post
+TikTok Ads Manager runs video ads on TikTok. Advertisers can upload new videos or use Spark Ads, which promote an existing post from the brand or a creator with permission.
+Beauty products with a visible texture or application suit the format. Publish several clips first and promote the one with strong viewing time and relevant comments. An ad group needs at least $20 a day, and a campaign $50, according to TikTok. From January 1, 2027, new sales campaigns created by outside tools have to use Smart+. Check the cosmetics rules in every country you target, because they aren't identical.
+* **Spark Ads:** keep the post's profile, likes and comments.
+* **Smart+ campaigns:** automate targeting and delivery.
+* **AI content label:** discloses realistic generated material.
++ **Strong for demonstrations:** application and finish are easy to show.
++ **Organic test first:** a post can show interest before you spend.
+- **Higher minimum budgets:** $1,000 is used up quickly.
+- **Frequent new videos:** ads can lose effect within a short time.
+overall: Use TikTok as a second channel after a post has performed well. Begin with Meta if you have few videos or a small budget.
 :::
 
 ::: tool mango
-best: Checking the campaign and writing the next version
-how: Asking which video brought sets and what to try after it
-Punchy Mango connects your ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It can build the Meta campaign from your testers' videos, one ad at a time, find out why an ad was rejected, and suggest what to change. You approve each step.
-It has AI models for pictures and video as well. For this brand I'd use those for tins and backgrounds and leave the skin to people. And it can't see who bought a second tin.
-+ Shows the reason behind a rejected ad
-+ Meta and TikTok in the same chat
-- No A/B tests
-- It can't judge if a claim is legal, and neither can I
-overall: Overall, a good assistant for week three to six. The testers are still your job.
+best: Preparing ads and checking results through a chat
+Punchy Mango connects ad accounts on ten platforms to ChatGPT, Claude or Cursor (now Grok Build). It prepares campaigns, checks problems and generates images, video and voice.
+For this workflow, you could upload tester videos and prepare a paused Meta sales campaign with one ad, then add the others. You can also ask why an ad was rejected and draft a corrected version. Use generated visuals for packaging and backgrounds, not for skin results. Each change needs approval, and a sales campaign requires a tracking tag on your website. It doesn't know whether customers buy again, so repeat orders have to come from your store data.
+* **Rejection check:** shows rejected ads and their reason.
+* **Creative tools:** produces product images and video with prices shown first.
+* **Cross-platform results:** compares spend and cost per purchase on Meta and TikTok.
++ **Clear approval step:** campaigns are paused when created.
++ **One place for changes and creative:** useful without a marketing team.
+- **No A/B tests:** you compare ads within the normal campaign.
+- **No legal claim check:** specialists still have to review sensitive statements.
+- **No catalogs:** larger ranges need another solution.
+overall: Punchy Mango suits small beauty brands that prefer a chat to several ad managers. It doesn't replace testers, regulatory review or repeat-order analysis.
 :::
 
 ::: tool commentguard
-best: Ads that get 200 comments
-how: Hiding the spam and answering the nut oil question
-Under every beauty ad there's someone selling fake followers, someone with a serious allergy question, and someone's sister. CommentGuard hides the first, helps you answer the second, and you'll enjoy the third.
-With $25 a day, you can do this by hand.
-+ Works under ads and posts
-+ Drafts answers that you can check
-- From $29 a month
-- Health questions need a human, always
-overall: Overall, get it when you're missing questions. Not before.
+best: Moderating questions and spam under beauty ads
+CommentGuard manages comments on Facebook and Instagram posts and ads in one inbox. It can hide spam automatically, draft replies with AI and give teammates limited access.
+Beauty ads often receive questions about allergens, skin types and shades. Save checked answers and let CommentGuard draft a reply, but send possible reactions or medical questions directly to a person. Don't hide all negative comments. A factual complaint may contain safety information. Starter costs $29 a month for up to 5,000 comments, with unlimited pages and team members, after a 7-day trial.
+* **Automatic filters:** hides spam links, offensive language and selected words.
+* **Reply drafts:** uses your FAQ and brand instructions.
+* **Dark post support:** includes comments on ads that aren't on your page.
++ **All comments in one place:** easier than checking each ad.
++ **Unlimited team access:** support and marketing can share the work.
+- **Facebook and Instagram only:** TikTok comments remain separate.
+- **Automation needs limits:** health questions require a trained person.
+overall: CommentGuard is worth adding when comments take more than a few minutes a day. During a small test, moderate them manually.
 :::
 
-## The page and the second tin
+## Store, reviews and repeat orders
 
 ::: tool shopify
-best: A page that answers what hands would ask
-how: Set of two first, texture video at the top, ingredients in full
-Put the texture video where the logo wall usually goes. Then day 14, then the complete list of ingredients. People with sensitive skin read that list before the price.
-+ Tracking for Meta and TikTok connects easily
-+ Bundles are simple to set up
-- From $29 a month, billed yearly
-- The nice themes hide the ingredients
-overall: Overall, does everything a tin of balm needs.
+best: Product pages, bundles and sales tracking
+Shopify is an online store platform with checkout, product management, analytics and an app marketplace. It connects with Meta, TikTok, Google and other sales channels.
+Create a set as a separate product or bundle so you can compare it with single items. Put texture images, ingredients and directions where customers can find them on a phone. Basic costs $39 a month, or $29 with yearly billing, and further apps for reviews or subscriptions can add to that. Check the total before you calculate your cost per order.
+* **Bundles:** combine several products at a set price.
+* **Marketing reports:** show sales by channel and campaign.
+* **App integrations:** connects reviews, email and subscriptions.
++ **Direct ad connections:** simplifies tracking and catalogs.
++ **Room to grow:** suitable for one product or a larger range.
+- **Additional app costs:** beauty stores often need several extensions.
+- **Themes vary:** some give ingredients and usage information little space.
+overall: Shopify is a reliable base for a beauty brand that sells online. If your current store tracks purchases correctly, switching isn't necessary for ads.
 :::
 
 ::: tool loox
-best: Reviews with somebody's hands in them
-how: Asking on day 16, once there's something to say
-Loox sends the request and collects the photo. Ask too early, and all you'll get is "arrived fast, cute tin".
-Bad reviews stay up. "Too greasy for me" helps the next person decide, and it makes the good ones believable.
-+ Free plan for small shops
-+ Your best pictures come from here
-- Only for Shopify
-- $49.99 a month is the next step
-overall: Overall, one real photo beats five stars.
+best: Customer photos and videos for product pages
+Loox is a review app for Shopify that collects text, photos and videos. It sends review requests automatically and displays the content in widgets on your store.
+Set the request date according to the product. A mascara can be reviewed after a few uses, while skincare may need two or more weeks. Ask about skin type, shade and use so that reviews help other customers. Publish critical reviews as well. Before you use a customer's photo in an ad, get permission and check whether the text contains a medical statement. The Beginner plan is free, and Convert costs $49.99 a month.
+* **Timed requests:** sends messages after an order.
+* **Photo and video reviews:** shows the product with real customers.
+* **AI translation:** makes reviews available in other languages.
++ **Relevant evidence:** customers show shades and application themselves.
++ **Free entry:** suitable for a new store.
+- **Limited to Shopify:** stores on other systems need a different review app.
+- **Permission is still needed:** a published review isn't automatically an ad.
+overall: Loox is a good choice for visual products on Shopify. Collect the first reviews before you increase ad spend.
 :::
 
 ::: tool klaviyo
-best: Catching the moment when the tin's empty
-how: One email around day 50, with a photo of an empty tin
-Count how long 20 testers needed for a tin. Then write to customers a few days before that. "Scraping the edges yet?"
-It's free up to 250 profiles and 500 emails a month. Those emails are where the $5.60 per customer comes from.
-+ The cheapest sale you'll ever make
-+ Runs by itself
-- More expensive with a longer list
-- Guess the day wrong and it's just another email
-overall: Overall, build it in week one, since you'll need it in week eight.
+best: Reminding customers when a product is likely to run out
+Klaviyo is a customer relationship and marketing platform for email, text messages and other channels. It uses store data to build segments and automated messages.
+For cosmetics, estimate how long a product lasts and send a useful reminder a few days earlier. Test whether customers prefer the same product, a larger set or a related item, and leave out anyone who has just ordered. The free plan covers 250 active profiles and 500 emails a month. Email starts at $20, and the cost rises with the number of profiles.
+* **Automated flows:** sends welcome, abandoned cart and refill emails.
+* **Segments:** groups customers by product, date or purchase frequency.
+* **Repeat purchase data:** shows which customers order again.
++ **Lower dependence on ads:** existing customers can return without a new click.
++ **Free for a small list:** enough to test the first reminders.
+- **Growing cost:** a larger list requires a higher plan.
+- **Good timing takes data:** the first interval is only an estimate.
+overall: Klaviyo helps make the first ad purchase profitable over time. Set up a welcome email and one refill reminder before building complex flows.
 :::
 
-## What I'd do for Good Knuckles
+## Which tools should you start with?
 
-**With $1,000:** twenty tins first. **Claude** for the sentences, **CapCut** for the clips, then $25 a day on **Meta**, set up in Ads Manager or through **Punchy Mango**. **Klaviyo** from the first order.
+- **First test with about $1,000:** use Claude for claim preparation, CapCut for editing and Meta for the campaign. Punchy Mango is an option if you'd like to manage it from a chat.
+- **Budget of about $300:** work with five testers, publish their clips without paying and promote only the best one.
+- **Several thousand dollars a month:** add Insense or Modash for regular creators, Foreplay for briefs and CommentGuard for moderation.
+- **Strong first orders but few repeats:** improve reviews and refill reminders with Loox and Klaviyo before you add another ad platform.
 
-**With $300:** five testers, free posts everywhere, and the rest on the one clip that people liked. Don't stretch $300 over six weeks.
+## FAQ
 
-**With $5,000 a month:** **Insense** or **Modash** for a steady stream of hands, **Foreplay** for the briefs, and **CommentGuard**.
+### How much should a beauty brand spend on ads?
 
-If you want to go deeper into skin tools, shade finders and AI pictures, that's in my list of [AI ad tools for beauty brands](/blog/best-ai-ad-tools-for-beauty-brands).
+Use your profit per new customer to set the limit. A first test should be large enough for around 30 purchases at your target cost, which would be about $660 at $22. With fewer orders, look for clear problems and avoid detailed conclusions.
 
-I have a small prediction. In a year or two, the most believable beauty ad will be a bit ugly. Bad light, a chipped nail, a person who says "it's okay, not magic, but I bought it again". No AI would dare to write that.
+### Can I use before-and-after photos in beauty ads?
 
-Do you know anybody with terrible hands? You need twenty. I'd start with the cooks.
+It depends on the platform, product and country. Use realistic images with the same light, angle and expression, and check the current policy. Don't show changes that suggest a medical effect or an instant result.
+
+### Which platform is best for cosmetics ads?
+
+Meta suits a first sales test with images and videos. TikTok works well for texture, application and creator content but requires more video. Pinterest can be useful for makeup looks and gifts, and Google Search for people who already know what they need.
+
+### Do I have to label AI-generated beauty content?
+
+TikTok requires a label for realistic content that AI created or significantly changed. Other platforms can add labels or have their own rules.
+
+### How often should beauty ads be replaced?
+
+There's no fixed interval. Replace or add an ad when cost per customer rises, viewing time falls or the same people see it frequently. Keep a small reserve of approved clips so you don't have to rush production.
