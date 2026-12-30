@@ -3,227 +3,278 @@ title: 12 best AI tools for Snapchat ads in 2027
 keyword: best ai tools for snapchat ads
 kind: Best tools
 live: 2027-01-19T18:12:00Z
-desc: Few ad tools are made with Snapchat in mind. Here are 12 AI tools for Snapchat ads that are useful there, from free ones by Snap to bulk launchers.
+desc: Compare 12 AI tools for Snapchat ads: Snap's own tools, video editors, bulk launchers, automation and app measurement, with prices and Snapchat limits.
 ---
-It's 11:40 pm. Three students are on the floor of a dorm room with a stats exam in the morning. One of them opens Snapchat, and there's a cookie. It's warm, somebody pulls it in half, and there are four words on the screen: "We deliver until 2."
+Snapchat ads fill the whole screen, are usually watched on a phone and compete with messages from friends. They need short vertical videos, very brief text and frequent new variations. That makes production the main challenge for many advertisers.
 
-I don't think there's a more perfect ad placement in the world.
+Finding suitable software is harder than for other platforms. Many ad tools name Snapchat only in a list of supported channels, include it in a more expensive plan or don't support its campaigns at all.
 
-Now try to find a tool to make that ad. Search for "AI tools for Snapchat ads" and you'll get a lot of pages that say Meta, Google, TikTok, and then, way down, "and more". Snapchat is very often the "and more".
+This guide compares 12 AI tools that either work with Snapchat directly or produce video in the right format. It covers Snap's free tools, video editing, campaign management, automation and app measurement, and is based on each company's website, help pages and pricing as of December 2026.
 
-So I had one rule for this list. Either the tool really says that it works with Snapchat, or it makes something you'd plausibly put on Snapchat. That threw out a lot of big names. What's left is 12 tools, and the first two are free and come from Snap itself.
+## What to look for in a Snapchat ads tool
 
-It's all from public pages: features, help articles, prices. I haven't tested them one against the other, and in some spots their Snapchat pages were thinner than I'd like. I'll say where.
+- **Vertical video:** ads should be 9:16, ideally 1080 x 1920 pixels. Snapchat accepts videos from 3 seconds to 3 minutes, but short ones suit the way people use the app.
+- **Short text:** the brand name can have up to 25 characters and the headline 34. A good AI writer respects these limits.
+- **Snapchat in the right plan:** several products include it only from the second plan upward. Check the plan table and not just the homepage.
+- **A commercial license:** some AI video tools don't allow you to use clips from the free plan in ads.
+- **The kind of access:** exporting a video, launching ads and reading results are different functions. Few tools offer all three.
 
-Anyone else hungry?
-
-## The cookies
-
-**Night Batch** bakes and delivers cookies between 8 pm and 2 am in Lawrence, Kansas, which is a college town. I made it up, and I'm sorry if you live there. A box of six is $19. They've got one oven, two drivers and $25 a day for ads.
-
-It's a good example because it's *small*. They don't need a million views. They need a few thousand people within three miles who are awake. And everything they make has to look like it was filmed by somebody who's also awake at midnight, and not by an agency.
-
-## What's different about tools for Snapchat?
-
-There are four things I'd check, and they're not the same as for other platforms.
-
-- **Tall, full screen, short.** 1080 by 1920 or at least 720 by 1280. A video can be anywhere from 3 seconds to 3 minutes, and you want the lower end.
-- **Tiny texts.** Your brand name gets 25 characters and the headline gets 34. AI writers love to write 60.
-- **Is Snapchat in the plan you're paying for?** With several tools it's only in the second plan. Always check that.
-- **Does it look like a Snap?** If your ad has a logo animation at the start, it's over before it began.
-
-## 12 best AI tools for Snapchat ads
+## 12 best AI tools for Snapchat ads in 2027
 
 ::: names
 :::
 
-### Free, and from Snap
+| Tool | Best for | Starting price | Connects to Snapchat ads? |
+|---|---|---|---|
+| Snapchat Ads Manager | Running first campaigns | No fee, you pay for ads | Yes, native |
+| Lens Studio | Interactive AR Lenses | Free | Publishes Lenses |
+| Pika | Short product effects | $10 a month for ads | No |
+| Runway | Learning from ad results | $15 a month | Yes, through Runway Ads |
+| VEED | Subtitles and quick edits | Free, then $13 a month, billed yearly | No |
+| invideo | Editing a lot of footage | $20 a month | No |
+| Punchy Mango | Small budgets managed by chat | Free, then $29 a month | Yes |
+| uplads | Launching on several platforms | €199 a month with Snapchat | Yes |
+| AdManage | High volume on 15 platforms | $249.99 a month | Yes |
+| Hunch | Catalogs and local ads | Custom | Yes |
+| Birch | Rules for active campaigns | $99 a month with rules | Yes |
+| AppsFlyer | App install measurement | Free package, then $0.07 per conversion | Measures results |
+
+## Snap's own tools
+
+Both products are free. For many small advertisers, they cover most of what's needed at the beginning.
 
 ::: tool snapads
-best: Your first campaign, with a helper in the corner
-how: Three miles around campus, evenings only, and asking the assistant about each word I don't know
-Snapchat's Ads Manager has changed more than people think. Since December 2026, everybody gets the Snap Smart Assistant, a chat in the corner that answers questions, helps with the setup and the Pixel, and passes you to a human if it's stuck. For somebody who's never advertised there, that takes the fear out.
-It has some AI for pictures and videos, too. It can turn an image into a video, clean up a background, and make a small picture larger. If you turn a picture into a video, the label that says AI was used goes on by itself.
-For Night Batch, I'd set it to a small area around the campus and only spend money at night. Then I'd wait a week before touching anything.
-It's still a full ads manager, with all the menus. The assistant explains them, but it won't make them go away.
-+ Free, assistant included
-+ Can move photos without another tool
-- AI features are helpful but basic
-- You'll need a Public Profile before you begin
-overall: Overall, start here. Several people will find out they don't need the other 11.
+best: Setting up and running your first Snapchat campaigns
+Snapchat Ads Manager is the platform's own tool for creating, managing and measuring ads. It suits every advertiser, from local businesses to app companies. You pay only for the ads, and the minimum daily budget is $5, although Snapchat recommends $20 to $50 so the system can collect enough data.
+Since December 2026, it includes the Snap Smart Assistant. It answers questions during setup, helps with the Snap Pixel and can pass you to a person. AI functions also turn an image into a short video, edit backgrounds and enlarge small images. These are useful for a first test, while Pika and Runway offer more creative control. You need a Public Profile before you can advertise.
+* **Snap Smart Assistant:** explains settings and guides you through the setup.
+* **Image to video:** animates a photo without additional software.
+* **Location and schedule settings:** limit ads to an area and to certain times.
+* **Automatic AI label:** marks videos created from images inside Ads Manager.
++ **Complete campaign options:** no external tool supports more Snapchat formats.
++ **Low minimum budget:** a small local test is possible.
++ **Support for beginners:** help is available directly in the interface.
+- **Basic creative tools:** complex videos have to be produced elsewhere.
+- **Snapchat only:** results can't be compared with other platforms.
+overall: Every Snapchat advertiser should start here. Add another tool when video production or the number of campaigns becomes too time-consuming.
 :::
 
 ::: tool lensstudio
-best: Ads that people play with
-how: A face filter that gives you a cookie monster's crumbs, made in an evening with Easy Lens
-Lenses are the thing nobody else has in quite the same way. The filters that turn you into a dog? Companies can make those, too.
-Lens Studio is Snap's free program for that, on Mac and Windows. It's got an AI helper, and you don't have to code to get started. If even that's too much, there's Easy Lens, where you describe the Lens in a chat, in your browser.
-I'd publish one for free first and see if students send it to each other. If they do, you've got something no video can give you. If they don't, you've lost an evening and had fun.
-A Lens doesn't sell cookies by itself. People will have crumbs on their faces and no idea where to order. So put the name in it.
-+ Free, and made for this app
-+ Easy Lens needs no skills at all
-- Good ones take time
-- Fun doesn't always end in an order
-overall: Overall, the most Snapchat thing on this list. Try it if your brand has a sense of humor.
+best: Brands that want people to interact with their product
+Lens Studio is Snap's free desktop program for creating augmented reality Lenses. A Lens changes what people see through the camera, for example by placing glasses or a hat on their face. The program runs on macOS and Windows and is used by brands, agencies and independent creators.
+You can describe an idea to Lens Studio AI, and it helps assemble the Lens. Ready-made templates, 3D models and effects shorten the work further. For simple ideas, you can create a Lens by chatting with AI in the browser. Before you spend on promotion, publish the Lens and check whether people use and share it. Products that can be worn, such as accessories or makeup, are the most obvious candidates.
+* **Lens Studio AI:** builds and edits Lenses from a description.
+* **Asset library:** provides templates, 3D models, sounds and effects.
+* **Phone preview:** shows changes on a device before publishing.
+* **Scripting:** supports TypeScript for more advanced interactions.
++ **Distinctive format:** people can try a product instead of only watching it.
++ **No software cost:** all main features are free.
++ **No code to begin:** templates and AI cover simple Lenses.
+- **Time-consuming:** a polished Lens takes far longer than a video.
+- **Uncertain sales effect:** interaction doesn't automatically lead to visits or orders.
+overall: Lens Studio is a good option for brands with a visual or wearable product. If you need direct sales from a small budget, begin with video ads.
 :::
 
-### Tools that make it look like a Snap
+## For making Snapchat videos
+
+Pika and Runway generate footage. VEED and invideo are better if you have filmed something yourself.
 
 ::: tool pika
-best: Small, silly effects on a real photo
-how: Cookie gets pulled in half, chocolate stretches for a very long time, done
-You've got one good photo of a cookie. Pika makes it do something. It's split into little tools with clear names, so there's one for product pictures, one to make a clip longer, one that adds music and sounds that fit.
-For six seconds of cookie that's exactly the right size. I wouldn't tell a story with it. I'd make one satisfying thing happen, and then the four words.
-You need a paid plan for ads, because the free version doesn't include a commercial license. Paid begins at $10 a month.
-And please don't let the AI cookie look better than the real one. The person who orders at midnight will compare, at 12:25, and she's got a phone too.
-+ One photo is enough
-+ Cheap, and quick to learn
-- Free clips can't be used in ads
-- Food made by AI can turn weird up close
-overall: Overall, good fun, and it fits the platform better than most serious tools.
+best: Turning a product photo into a short clip with an effect
+Pika is an AI video generator organized into small tools for specific tasks. It creates clips from text or images, extends them, changes the lighting and adds matching sound. It's designed for creators and marketers without editing experience and can also be used inside ChatGPT.
+For Snapchat, you could animate a product photo with one clear movement, such as a package opening, and add text afterwards. Clips can be up to 30 seconds long with several shots, but a few seconds are enough for this placement. The free plan has no commercial license. You need at least Starter at $10 a month, which includes 600 credits and removes the watermark.
+* **Image to video:** animates existing product photos.
+* **Clip extension:** adds seconds to a video that's too short.
+* **Sound generation:** creates music and effects that match the picture.
+* **Relighting:** changes color, contrast and mood.
++ **Quick to learn:** each tool has one clearly defined purpose.
++ **Affordable license:** commercial use starts at $10 a month.
++ **Little source material:** one good photo is sufficient.
+- **Free clips can't be used in ads:** the license requires a paid plan.
+- **Limited accuracy:** check labels, shapes and food closely before publishing.
+overall: Pika is a good low-cost choice for short visual effects. Choose Runway if you need more control or want to connect creatives with results.
 :::
 
 ::: tool runway
-best: A team that wants to make videos and learn from the ads as well
-how: Five versions of the cookie shot, live on Snapchat, and new ones based on the winner
-Runway is known for making videos with AI, and it's one of the strongest names in that. What's newer is Runway Ads. You connect your ad accounts, and Snapchat is on the list. Then it looks at which of your ads work, makes new ones in that direction, and can publish them.
-They go out paused, and somebody on your team has to say okay first. That's the right way to do it.
-It comes with the paid plans, from $15 a month. The credits are the real cost, since video uses them up quickly. A handful of test clips and the month's allowance starts to look small.
-For one cookie shop it's more engine than car. For a brand that makes new ads every week, making and measuring in one place is a big deal.
-+ Snapchat is officially supported
-+ Ads wait for a yes before they go live
-- Credits disappear fast
-- The ads part makes little sense with three ads
-overall: Overall, the most complete one in this group, and the one I'd watch in 2027.
+best: Producing new ads based on past performance
+Runway is an AI platform for generating and editing images and video. It's used by creative teams, agencies and film producers. Runway Ads extends it with connections to ad accounts, including Snapchat, and is part of the paid plans.
+Runway Ads reviews your existing creatives and their results, then suggests variations of elements such as the opening or the message. After a team member approves a new ad, it's published in a paused state, so you still activate it yourself. This makes Runway the only video generator in this group that links production to Snapchat campaigns. Standard costs $15 a month and includes 625 credits. Longer or higher-quality videos use them quickly.
+* **Creative analysis:** compares ad elements with performance.
+* **Controlled variations:** change one element at a time.
+* **Video editing:** modifies existing footage with written instructions.
+* **Approval before publishing:** keeps a person involved in every launch.
++ **Learning loop:** results directly inform the next ads.
++ **High creative control:** suitable for demanding product videos.
++ **Commercial use:** permitted on paid plans.
+- **Credits limit the volume:** 625 credits correspond to 52 seconds with the Gen-4.5 model.
+- **Needs existing data:** the ad analysis is of little use with only a few ads.
+overall: Runway fits brands that test new Snapchat videos every week. Occasional advertisers can create simple clips for less with Pika.
 :::
 
 ::: tool veed
-best: Subtitles and quick edits in the browser
-how: Driver films the walk to the door, VEED cuts it and puts big words on top
-Night Batch's best ad might be filmed by a driver. Dark street, warm box, door opens, three people scream. You can't generate that.
-VEED takes it from there. It runs in the browser, makes subtitles, keeps your colors and font in place, and can clean up a clip without anyone learning proper video editing. It can also generate videos and make a digital copy of you that talks. I'd leave that one alone for cookies.
-Creator is $13 a month if you pay for a year. If two people edit, that's two seats.
-+ Easy enough for the driver
-+ Good subtitles
-- The good prices are yearly ones
-- Doesn't connect to Snapchat's ads
-overall: Overall, the plain, useful editor for people with real footage.
+best: Editing phone footage and adding subtitles
+VEED is a browser-based video editor with AI features. It creates subtitles, improves sound, removes backgrounds and applies brand colors and fonts. It can also generate videos and talking avatars. The product is aimed at marketing teams and small businesses without a professional editor.
+Authentic phone footage often suits Snapchat better than a polished commercial. You can cut a recording to a few seconds in VEED, add large text and export it vertically. Subtitles make the message clear when the sound is off. The Creator plan costs $13 a month per person on yearly billing and includes 6,000 AI credits for the whole year. Finished videos have to be uploaded to Snapchat manually.
+* **Automatic subtitles:** create and style text from speech.
+* **Audio cleanup:** removes background noise.
+* **Brand settings:** apply logos, fonts and colors to each video.
+* **Reusable projects:** update an existing ad with a new date or clip.
++ **Easy to use:** no installation and little training required.
++ **Works well with real footage:** ideal for employees who film their work.
++ **Free start:** you can try the editor before subscribing.
+- **No ad connection:** it can't launch or measure campaigns.
+- **Annual credit allowance:** heavy AI use early in the year reduces what's left.
+overall: VEED is the practical choice for businesses that film their own material. It isn't intended for creating large numbers of ads automatically.
 :::
 
 ::: tool invideo
-best: Describing the edit when you've got too many clips
-how: "Find every clip where somebody opens the box, take the best three, keep it under seven seconds"
-After a month you'll have 60 clips of doors opening. Nobody wants to look through those.
-invideo has an AI that watches your footage and remembers what's in it. So you search by describing. Then you tell it the edit you want, for one clip or for all of them, and it does it on a normal timeline, where you can still fix things by hand. You can use it from ChatGPT and Claude, too.
-Starter is $20 a month, and at the time I'm writing there's a sale on yearly plans. Those come and go, so don't rush because of a countdown.
-It wants to make bigger things than a six-second Snap. Tell it to keep it short, more than once.
-+ Finds moments in a pile of clips
-+ You can always take over
-- More tool than one short ad needs
-- Prices jump around with sales
-overall: Overall, worth it when your problem is too much footage. Before that, use VEED or your phone.
+best: Finding and editing the best moments in long footage
+invideo is an AI video editor that you control with written instructions. It analyzes uploaded clips, remembers their content and edits them on a multitrack timeline. It also generates complete videos and works in ChatGPT and Claude.
+The advantage over VEED is the handling of large amounts of material. You can ask for every clip in which a customer opens a package, select three and create a six-second vertical version. The same instruction can be applied to many clips. You can adjust the result by hand at any time. State the desired length in the prompt, because the tool is designed for longer formats too. Starter costs $20 a month with 400 credits, and yearly plans are often on sale.
+* **Footage search:** finds scenes from a description.
+* **Batch edits:** apply one change to several clips.
+* **Timeline editing:** allows manual corrections.
+* **Shared projects:** let several people work on a video at the same time.
++ **Saves selection time:** useful after events or longer shoots.
++ **Flexible sources:** combines your own clips with generated scenes.
++ **Works in AI assistants:** edits can be requested from ChatGPT or Claude.
+- **More than a short ad needs:** the interface covers complex video projects.
+- **Credit use varies:** advanced models consume the allowance faster.
+overall: invideo is worthwhile if you have many recordings and little time to review them. For cutting a single clip, VEED is simpler.
 :::
 
-### Tools that run the ads
+## For launching and managing campaigns
+
+These tools differ mainly in volume, from a single weekly ad to hundreds of launches.
 
 ::: tool mango
-best: One person with a small budget and a chat window
-how: "Traffic campaign on Snapchat, Lawrence only, $25 a day, with this video. Show me before you make it"
-Punchy Mango plugs into ChatGPT, Claude or Cursor (now Grok Build). On Snapchat it can set up campaigns for sales, traffic or views. You talk it through, it shows the plan, and a yes from you makes it real, but paused. Then you switch it on when the oven's hot.
-Later on, find out what you paid per click on Thursday, or what Snapchat didn't like about ad number two. It looks back up to 90 days.
-Not everything's there. A sales campaign needs the Snap Pixel on your site first. There's no Lens support that I know of, and no lead campaigns for Snapchat. A campaign begins with a single ad, and each further one is its own step. If you'd like a chart to look at, there isn't any.
-The free plan stops at 15 tasks a month. For a shop that changes its ad every second week, that's plenty.
-+ Snapchat isn't an extra here, even on the free plan
-+ Paused by default, with a daily limit
-- No lead campaigns on Snapchat
-- No dashboard and no split tests
-overall: Overall, a good match for a shop with one oven. A big team will miss things.
+best: Small advertisers who want to run Snapchat from an AI chat
+Punchy Mango is an AI agent for ads that you use in ChatGPT, Claude or Cursor (now Grok Build). It supports Snapchat alongside nine other platforms and combines campaign management with image, video and voice generation.
+On Snapchat, it can create campaigns for sales, traffic or video views. It first shows the plan, and after your approval it creates a paused campaign with one ad set and one ad. More ads are added individually. A sales campaign requires the Snap Pixel on your website. You can also ask for results from up to 90 days, find rejected ads or check links. Lead campaigns, Lenses and split tests aren't available, so you'd set those up in Ads Manager.
+* **Vertical creatives:** produces 9:16 images and videos and shows the cost first.
+* **Campaign checks:** finds rejections, broken links and spend without results.
+* **Daily limit:** begins at $50 per account and can't be raised by the AI.
++ **Snapchat on every plan:** including the free one with 15 tasks a month.
++ **Explicit approval:** changes aren't sent without your confirmation.
++ **Ad creation included:** a clip can be used directly in a campaign.
+- **No lead or app campaigns on Snapchat:** the available goals are limited.
+- **Not built for volume:** adding ads one by one takes time with larger tests.
+- **No visual reports:** results appear only in the chat.
+overall: Punchy Mango is suitable for a small business with a few ads and a limited budget. Teams that launch dozens of videos should use uplads or AdManage.
 :::
 
 ::: tool uplads
-best: Sending the same videos to Snapchat and everywhere else
-how: Eight cookie videos, dropped in once, with headlines that fit in 34 characters
-Snapchat often loses because it's the fifth upload of the day. By then everybody's tired.
-uplads is for that. You load the files once and launch them on Meta, TikTok, Snapchat, LinkedIn and more. It writes headlines with AI and it knows that Snapchat's stop at 34 characters, so you don't get "Freshly baked cookies delivered straight to y".
-Snapchat isn't in the smallest plan. That one is only for Meta. You'd need Growth, at 199€ a month plus tax. The company is from Germany, so the prices are in euros.
-+ Knows Snapchat's small limits
-+ A week to try it for free
-- 199€ before Snapchat is included
-- For volume, not for one ad a month
-overall: Overall, a fair choice if you post the same ads in four places each week.
+best: Publishing the same ads on Snapchat, Meta and TikTok
+uplads is a bulk launcher for agencies and in-house teams. It publishes finished images and videos on Meta, Google, TikTok, Snapchat, LinkedIn, Microsoft Ads and Pinterest. It can be used in the browser or through Claude and ChatGPT.
+You upload the files once, select ad sets and add text. uplads applies naming rules and writes headlines within Snapchat's 34-character limit. In the chat connection, new Snapchat ads are prepared as drafts and confirmed in uplads. Changes that increase spending need a workspace setting and your approval, while pausing or lowering a budget is quicker. The Starter plan covers only Meta. Snapchat requires Growth at €199 a month before VAT, with five ad accounts and five users.
+* **Bulk launch:** creates large numbers of ads in one operation.
+* **AI headlines:** follow the limits of each platform.
+* **Naming rules:** keep campaigns consistent for later reports.
+* **Rejection details:** show why an ad wasn't approved.
++ **Unlimited launches:** the price doesn't depend on the number of ads.
++ **Spending safeguards:** increases are treated more strictly than reductions.
++ **Short test possible:** a 7-day free trial is available.
+- **Expensive for Snapchat alone:** the lower plan doesn't support it.
+- **No editing of live ad text:** corrections require a new ad.
+overall: uplads is a good choice for teams that publish the same creatives on several platforms every week. It isn't economical for a single Snapchat campaign.
 :::
 
 ::: tool admanage
-best: Apps, games and anybody with odd ad networks
-how: One folder of videos to Snapchat, TikTok and AppLovin on the same afternoon
-AdManage does a similar job to uplads and goes much further out. It launches on 15 platforms, Snapchat included, and also on the networks that app and game companies use.
-It's a flat price with no limit on launches. But one ad account costs $249.99 a month, and extra accounts are $129.99 each. So count your accounts, and ask how Snapchat and TikTok are counted, *before* the call where somebody shows you a nice slide.
-For cookies? No. For a game studio with 200 new videos a month, it might pay for itself in the first week.
-+ Goes to places nobody else goes
-+ Launch as much as you want
-- Costly from the first account
-- I found no free trial
-overall: Overall, for people with an upload problem on many networks at once.
+best: App and game companies with many creatives and networks
+AdManage launches ads in bulk on 15 platforms. In addition to Snapchat, Meta, TikTok and Google, it supports networks such as AppLovin and Unity that matter for apps and games. More than 1,400 teams use it, according to the company.
+Files can come directly from Google Drive, Dropbox, Frame.io, Canva or Figma. You prepare settings once, preview the ads and publish a batch. That's an advantage over uplads if you need app networks or a larger choice of file sources. The Essential plan costs $249.99 a month and includes one ad account. Each additional account is $129.99, so an advertiser with separate accounts for four platforms should calculate the total before signing up.
+* **15 ad platforms:** managed with one launch process.
+* **Cloud storage sync:** loads creatives without manual downloads.
+* **Google Sheets upload:** creates many ads from a table.
+* **AI Namer:** applies naming conventions automatically on higher plans.
++ **Wide network coverage:** includes several app advertising platforms.
++ **No launch limit:** suitable for extensive creative testing.
++ **Money-back guarantee:** 7 days on Essential.
+- **High price per account:** costs rise quickly with several platforms.
+- **Limited automation at entry level:** Essential includes one Meta rule.
+overall: AdManage is worth considering for teams that launch hundreds of ads on specialized networks. Small Snapchat advertisers won't use enough of it to justify the cost.
 :::
 
 ::: tool hunch
-best: The chain with 80 stores
-how: One template, 80 cities, each with its own opening hours in the ad
-Imagine that Night Batch makes it. Eighty college towns, and each has a different closing time and a different "favorite cookie of the week".
-Hunch makes ads from data. You connect a sheet or a product feed, build a template, and it fills in the city, price and picture for each one. It has its own page about Snapchat, with templates for product ads, video and automatic campaigns. That's more than most of the big tools can say.
-There's no price, only a button for a demo. And somebody has to keep the sheet clean, or 80 towns will learn that you close at 25 o'clock.
-+ Takes Snapchat seriously
-+ Local ads without local designers
-- You have to ask for a price
-- Useless without tidy data
-overall: Overall, the one for chains and big catalogs. Come back when you've got the second oven.
+best: Retailers and chains with product or location data
+Hunch is a creative and campaign platform for Meta, Snapchat and TikTok. It creates ads from product feeds, spreadsheets and templates and is aimed at larger retailers, travel companies and businesses with many locations.
+A template can include the correct price, city, map or offer for each location. Hunch then publishes the campaigns in bulk to Snapchat and updates the ads when the data changes. It also supports catalog campaigns and groups products by performance, so you can promote items that currently sell well. Compared with uplads, which distributes finished files, Hunch creates the variations itself. Prices are available only on request.
+* **Dynamic templates:** generate images and videos from data.
+* **Local campaigns:** adapt prices, language and offers by location.
+* **Product sets:** select items by sales or performance.
+* **Catalog campaigns:** can be launched on Snapchat and Meta.
++ **Strong Snapchat support:** covers creative, launch and reporting.
++ **Scales to many locations:** one published case involves more than 4,000.
++ **Current information:** data changes carry over to the ads.
+- **No public prices:** a sales conversation is necessary.
+- **Requires structured data:** errors in the feed appear in every affected ad.
+overall: Hunch is the best fit here for large catalogs and store networks. A business with one location or a few products doesn't need it.
 :::
 
-### Tools that keep an eye on it
+## For automation and measurement
 
 ::: tool birch
-best: Rules for hours when you're baking
-how: Stop everything at 1:30 am, start again at 8 pm, and text me if clicks get expensive
-Night Batch has a special problem. An ad at 3 am sells cookies that nobody will bring.
-Birch lets you build rules for Snapchat campaigns with a drag-and-drop editor. Pause this, start that, raise a budget when something happens. It checks as often as every 15 minutes and can tell you by email or Slack. It has a whole page about its Snapchat rules, so it's not an afterthought.
-You'll want the $99 plan, because the one below doesn't include rules. For $25 a day in ads that doesn't add up, and Snapchat's own schedule will do the job. At $250 a day it's another conversation.
-+ Real support for Snapchat
-+ Shows why a rule did or didn't act
-- Too expensive for a small budget
-- You have to think of good rules yourself
-overall: Overall, a night guard for accounts that are big enough to need one.
+best: Automatic budget and pause rules
+Birch, formerly Revealbot, is rule software for paid social and search that also supports Snapchat. It's intended for performance teams that manage enough campaigns to need continuous checks.
+You define a condition and an action, such as pausing an ad when its cost per purchase exceeds a limit. Birch checks as often as every 15 minutes and keeps a history of each decision. You can also describe the rule in a sentence and review the draft before activating it. For Snapchat, it can also launch ads from Google Drive or a spreadsheet. The $49 plan doesn't include automated rules. You need Pro at $99 a month for up to $10,000 in monthly ad spend.
+* **Rule builder:** combines nested conditions with more than 20 actions.
+* **Birch AI:** converts a written goal into a draft rule.
+* **Run history:** documents why a rule acted or didn't.
+* **Notifications:** inform the team by Slack or email.
++ **Continuous control:** reacts outside working hours.
++ **Predictable decisions:** the same condition always leads to the same action.
++ **Free trial:** 14 days to set up and check rules.
+- **Too expensive for small budgets:** the fee is high next to a spend of $25 a day.
+- **You define the logic:** unsuitable thresholds can stop good ads too early.
+overall: Birch is a sensible addition once Snapchat spending reaches a few hundred dollars a day. Below that, the schedule and budget settings in Ads Manager are sufficient.
 :::
 
 ::: tool appsflyer
-best: Finding out if Snapchat brought the app installs it says it did
-how: Snapchat, TikTok and Apple in the same report, each install counted once
-Let's say Night Batch builds an app, like everybody eventually does. Now Snapchat says it brought 300 installs. TikTok says 280. You've got 350 in total. Hmm.
-AppsFlyer sits between the networks and your app, and decides who gets the credit for each install. It's not perfect, since privacy rules hide a lot. But it's a referee, and right now the players are counting their own goals.
-There's a year with 12,000 free conversions on the Growth plan, and after that it's $0.07 for each one. A developer has to build it into the app.
-No app? Skip this. Your website tracking does the job.
-+ Counts each install only once
-+ A big free amount to begin with
-- Only for apps
-- Needs a developer
-overall: Overall, boring and necessary, if you pay for installs on more than one network.
+best: Comparing app installs from Snapchat with other networks
+AppsFlyer is a measurement platform for mobile apps. It records installs and in-app events and assigns them to an ad network. It's relevant for app companies that advertise on Snapchat and at least one other platform.
+Ad networks count results by their own rules, so two of them can claim the same install. AppsFlyer applies one method to all of them and counts it once. It also identifies suspicious installs and sends conversion data back to the networks for optimization. A developer has to integrate its software into the app. The Growth plan includes 12,000 free conversions in the first year. After that, each conversion costs $0.07.
+* **Attribution:** assigns installs across networks with one set of rules.
+* **Fraud protection:** filters fake installs and clicks.
+* **Deep links:** open the right screen in the app after a click.
+* **In-app events:** connect campaigns with registrations and purchases.
++ **Consistent comparison:** avoids counting the same install twice.
++ **Substantial free allowance:** enough for a first test phase.
++ **Many integrations:** works with most relevant ad networks.
+- **Apps only:** websites and local businesses should use the Snap Pixel.
+- **Technical integration:** requires development and testing.
+overall: AppsFlyer is important for apps with paid campaigns on several networks. Without an app, you can leave it out.
 :::
 
-## What I'd get for the cookies
+## How to choose
 
-Night Batch needs exactly three things: a phone, **VEED** or **Pika** to make it look right, and **Snapchat's Ads Manager** or **Punchy Mango** to run it. That's $10 to $15 a month. If someone on the team is a bit weird (in the good way), give them **Lens Studio** and a free evening.
+- **Your budget is around $25 a day:** use Snapchat Ads Manager with VEED or Pika. Punchy Mango is an option if you prefer to manage campaigns in a chat. Avoid tools that cost more than your weekly ad budget.
+- **You spend around $100 a day:** you'll need new creatives more often. Runway helps with generated videos, invideo with your own footage and uplads with publishing on several platforms.
+- **You spend several hundred dollars a day:** add Birch for rules.
+- **You advertise an app:** use AppsFlyer for measurement and compare AdManage if you also buy ads on app networks.
+- **You have many products or locations:** request a quote from Hunch.
 
-From there I'd let the daily budget decide.
+Keep the number of tools small. One product for video and one for campaigns are enough for most advertisers. Before you subscribe, produce one real Snapchat ad during the trial and check the format, the text length and the export.
 
-**Around $25 a day:** the setup above. Every dollar you'd pay for a tool is a dollar that doesn't show anybody a cookie.
+If you want to connect your account to an AI assistant, see our comparison of [Snapchat Ads MCP servers](/blog/best-snapchat-ads-mcp-servers). For low budgets, there's also a list of [AI ad tools with a free plan](/blog/best-ai-ad-tools-with-a-free-plan).
 
-**Around $100 a day:** you'll need new videos all the time now, because the same few thousand students have seen the old one. That's when **Runway** or **invideo** earns its money, depending on whether you want to generate clips or already have too many. If the same videos go to TikTok and Meta as well, look at **uplads**.
+## FAQ
 
-**$250 a day and up:** put **Birch** on guard. With an app, add **AppsFlyer** for the counting and maybe **AdManage** for the launching. With 80 shops, talk to **Hunch**.
+### Does Snapchat have its own AI tools for ads?
 
-If you'd like to run it from a chat, I compared the [Snapchat Ads MCP servers](/blog/best-snapchat-ads-mcp-servers), which is the technical name for that. And in case money is the main question, there's a list of [ad tools you can start with for free](/blog/best-ai-ad-tools-with-a-free-plan).
+Yes. Ads Manager includes the Snap Smart Assistant and AI functions for turning images into videos, editing backgrounds and improving resolution. Lens Studio AI helps create augmented reality Lenses. All of these are free to use.
 
-I think Snapchat is one of the few places where being ignored by the tool makers is a good thing. Fewer companies bother, so there's less of everyone's identical AI video. If you're local and you're fun, you can still show up there and look like a person.
+### What size should a Snapchat ad be?
 
-Wherever you end up, spend the evening on the four words. "We deliver until 2" did most of the work here. It wasn't AI, it was just true.
+Use the 9:16 format with 1080 x 1920 pixels. The minimum is 720 x 1280. Keep important text and logos away from the top and bottom edges, where interface elements can cover them.
 
-Good night. Save me one with walnuts.
+### How much do Snapchat ads cost?
+
+The minimum is $5 a day. Snapchat recommends a daily budget of $20 to $50 so that its system can learn. Your actual cost per result depends on the audience, the objective and the ad.
+
+### Can I reuse TikTok videos on Snapchat?
+
+Yes, if the video has no TikTok watermark and the music may be used commercially. Both platforms use vertical video. Check that the text isn't covered on Snapchat, and test a shorter version.
+
+### Do I have to label AI-generated Snapchat ads?
+
+Snapchat automatically labels videos that you create from images with its own Ads Manager feature. For material from other tools, check the current advertising policies and local rules. Realistic images of people or product effects need particular care.

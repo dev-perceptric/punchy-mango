@@ -3,250 +3,305 @@ title: 13 best AI tools for Apple Search Ads in 2027
 keyword: best ai tools for apple search ads
 kind: Best tools
 live: 2027-01-24T09:53:00Z
-desc: 13 AI tools for Apple Search Ads, and three of the big ones are free until you spend $10,000 to $25,000 a month. What each does and who it fits.
+desc: Compare 13 AI tools for Apple Search Ads by bidding, keyword research, revenue tracking and price, including three with generous free plans.
 ---
-I was ready to complain about prices in this post.
+Apple Search Ads, now officially called Apple Ads, puts your app at the top of App Store search results. The people who see it are already looking for an app, but the reporting stops at the install. Finding out which keywords bring paying users, and adjusting bids accordingly, requires extra work or extra software.
 
-App marketing tools have a habit of saying "contact sales" in a big friendly font. So I expected thirteen of those, and I expected to end up recommending a spreadsheet.
+Several specialist platforms are now free for smaller accounts, some up to $25,000 in monthly ad spend. The harder decision is which part of the work you need help with: bids, keywords or revenue data.
 
-Then I read the pricing pages. Three of the serious Apple Search Ads platforms, the ones that do bidding rules, bulk changes and all that, are free for smaller accounts. And "smaller" goes up to $25,000 a month in ad spend at two of them. For an indie developer who puts $600 a month into the App Store, that's basically free forever.
+This guide covers 13 tools for those three jobs. It draws on the vendors' product pages, pricing pages and help centers as they stood in December 2026.
 
-So this list has a different problem than most. Money isn't what separates the tools. It's which question you're trying to answer. *What should I bid? Which keywords should I try? Did any of these people ever pay me?* Those are three questions, and no single tool here is the best at all of them.
+## How Apple Search Ads works
 
-I worked from what the companies publish on their sites and in their help centers. No app of mine was harmed or promoted in the process.
+You choose keywords and the maximum amount you'll pay for a tap. Your ad then appears above the organic results for matching searches. Since March 2026, more than one ad can appear for a search. Apple also sells placements on the Today tab, the Search tab and product pages.
 
-(It's officially called Apple Ads now. I'll use both names, because we all still say Search Ads.)
+Two characteristics affect the choice of software:
 
-Let's go through it.
+- **The ad is your store listing:** Apple builds it from your app name, icon and screenshots. To adapt the message to a keyword, you create a custom product page in App Store Connect.
+- **Apple measures installs:** its reports don't show whether a person started a trial or bought a subscription. That information has to come from your app or a measurement service.
 
-## How Apple Search Ads works, in one minute
+## What to look for
 
-Someone searches in the App Store, and your app shows up on top with a small ad label. You pay when they tap. You choose keywords and what a tap is worth to you.
+- **Bid automation:** rules change bids when a condition is met. AI bidding predicts a suitable bid for a target. Many free plans include only the first type.
+- **Keyword discovery:** sources include Apple's suggestions, organic rankings and estimates of what competitors buy.
+- **Revenue data:** check whether the tool can optimize for trials, subscriptions or return on ad spend, or only for cost per install.
+- **Custom product pages:** useful if you group keywords by need and want a different page for each group.
+- **Support for Apple's new API:** Apple will switch off its older campaign API on January 26, 2027. Ask a vendor whether its migration to the Apple Ads Platform API is complete.
 
-There are other spots too: the Search tab before anybody types, the Today tab, and the bottom of other apps' pages. Search results are where nearly everyone begins.
-
-Two things make it unusual:
-
-- **You barely write ads.** The ad is built from your App Store page. So your screenshots do the job that a headline does on Google. You can point a keyword to a different version of the page, called a custom product page.
-- **Apple stops at the install.** It'll tell you that a keyword brought 80 installs. It won't tell you that 74 of those people never opened the paywall.
-
-## The three parts of a good setup
-
-Almost all the tools below cover one of these:
-
-1. **Running it.** Bids, budgets, rules, campaigns.
-2. **Finding keywords.** What people search, and what your rivals pay for.
-3. **Following the money.** Which keyword led to a subscription or a purchase.
-
-If you've got a paid app or a subscription, I'd set up number 3 before number 1. Automating bids toward cheap installs is a great way to collect people who don't pay.
-
-## Something to ask before you sign up
-
-Apple is switching off the old connection that tools use to manage campaigns, on **January 26, 2027**. Everybody has to be on the new Apple Ads Platform API by then. If you're picking a tool around that time, one short message to support will do: "Have you moved?" Any answer other than yes is an answer.
-
-## 13 AI tools for Apple Search Ads worth a look
+## 13 best AI tools for Apple Search Ads in 2027
 
 ::: names
 :::
 
-I've put them roughly in the order of the three parts above.
+| Tool | Best for | Starting price | Changes campaigns? |
+|---|---|---|---|
+| Apple Ads | Automated bids without extra software | No fee | Yes |
+| AppTweak | Free AI bidding | Free up to $25,000 in ad spend | Yes |
+| SplitMetrics Acquire | Large keyword sets | Free up to $25,000 in ad spend | Yes |
+| MobileAction | Rule templates | Free up to $10,000 in ad spend | Yes |
+| Skai | Large cross-channel budgets | $114,000 a year | Yes |
+| Appfigures | Competitor keywords | $349.99 a month for this feature | Yes |
+| Asodesk | Competitor research in an AI chat | Free, then $59 a month | No |
+| Astro | Low-cost keyword research | $9 a month, billed yearly | No |
+| Adapty | Bids based on subscription revenue | Free under $5,000 in app revenue | Yes |
+| RevenueCat | Revenue by campaign | Free up to $2,500 in app revenue | No |
+| AppsFlyer | Several ad networks | 12,000 free conversions, then $0.07 each | No |
+| AdPilot | Apple Ads in a chat | Free, then $29 a month | On paid plans |
+| Punchy Mango | Apple plus other ad platforms | Free, then $29 a month | Yes, after approval |
+
+## Tools for bids and campaign management
 
 ::: tool appleads
-best: Letting Apple set the bids for you, free
-how: One Maximize Conversions campaign with a target I can live with for two weeks
-Apple has its own automation, and it's easy to miss. It's called Maximize Conversions. You give it a target cost per install, it sets a bid for each search, and it uses Search Match to find the searches.
-Apple suggests giving it at least two weeks before you judge, and a daily budget with room for several installs.
-For a developer who'd rather write code than bids, this could honestly be enough. The catch is the word "conversions". To Apple, that's an install. It doesn't know who subscribed.
-+ No other software needed
-+ Suggests a target to begin with
-+ Finds searches you didn't think of
-- Aims for installs, not for money
-- Needs Search Match, so you give up some control over keywords
-overall: Overall, run this first. It's the number every other tool on this list has to beat.
-:::
-
-::: tool splitmetrics
-best: The most generous free plan with real automation
-how: Eight rules, and I'd spend three of them on stopping waste
-SplitMetrics Acquire has been an Apple Ads partner since 2017, and the Starter plan is free without an end date. That covers up to $25,000 a month in ad spend, 20,000 keywords, 8 active automations and one user.
-You can make campaigns for all four placements, find keywords, change things in bulk and build your own metrics. Eight automations sounds tight, but for one app I'd struggle to need more.
-The famous parts are behind the Enterprise door: Samba, which predicts and sets bids, tools that show rivals' product pages, and a team that helps you. Iris, their AI agent, is a "let's talk" as well.
-+ Free up to $25,000 a month in spend
-+ All four ad placements
-+ 12 months of history on the free plan
-- The AI bidding isn't in the free plan
-- One user only
-overall: Overall, this is where I'd send most small teams that have outgrown Apple's own screen.
-:::
-
-::: tool mobileaction
-best: Building your own rules from templates
-how: Starting from a "pause it if it spends and nobody installs" template
-MobileAction's campaign tool has more than 20 automation templates that you can edit, and rules can have several layers. If a keyword costs too much *and* your impression share is already high, lower the bid. That kind of thing.
-You can create a campaign in three steps and connect your measurement tool, so in-app events show up next to the spend.
-The free plan stops at $10,000 a month in ad spend, with one seat. Smart Bidding, where AI predicts the bid, is listed under Enterprise.
-+ Templates save you the thinking
-+ Post-install data on the free plan
-+ No card needed
-- Lower free limit than SplitMetrics or AppTweak
-- Smart Bidding costs extra, and they don't say how much
-overall: Overall, pick it for the rules. It's the friendliest way to learn what a good automation looks like.
+best: Developers who want automated bidding without another subscription
+Apple Ads is Apple's own platform for advertising apps in the App Store. It supports manual keyword campaigns, automated bidding, four types of placement and detailed keyword reports. New advertisers can receive a $100 credit.
+Its automated strategy is called Maximize Conversions. You enter a target cost per install, and Apple sets a bid for each search and uses Search Match to find relevant queries. Apple recommends at least two weeks of learning time and a daily budget large enough for several installs. A conversion means an install here. A keyword with cheap installs and no subscribers will therefore look successful, so combine this strategy with revenue tracking if you sell subscriptions.
+* **Maximize Conversions:** automates bids toward a target cost per install.
+* **Search Match:** connects your app with searches you haven't added as keywords.
+* **Ad variations:** use custom product pages for different keyword groups.
+* **Recommendations:** suggest keywords, bids and budgets.
++ **No software fee:** you pay only for taps.
++ **Every placement available:** search results, Search tab, Today tab and product pages.
++ **Fast setup:** the ad uses your existing store listing.
+- **Installs are the endpoint:** purchases and retention aren't considered.
+- **Less keyword control:** Maximize Conversions depends on Search Match.
+overall: Start with Apple's own automation and use its cost per install as the benchmark. Add another platform when you need revenue-based decisions or complex rules.
 :::
 
 ::: tool apptweak
-best: Free AI bidding, and organic and paid in one place
-how: Checking whether I'm paying for keywords where I already rank first
-AppTweak is a big name in app store optimization, and its Campaign Manager for Apple Ads is free up to $25,000 a month. You get 10 automation rules, and here's the nice surprise: Smart Bidding can be one of them. It moves bids toward a cost per install, an event or a ROAS target.
-The real reason to choose it is that your organic rank sits next to your ads. If you're already number one for "tide times" and nobody else is bidding, do you want to pay for that tap? Maybe. But you should at least know.
-The AI agent, competitor keywords and page tests are only in Enterprise.
-+ AI bidding without paying
-+ See organic and paid side by side
-+ Connects to AppsFlyer, Adjust, Branch and Singular
-- One seat on the free plan
-- The other AppTweak tools are sold separately
-overall: Overall, if you want AI to set the bids and you don't want a sales call, this is my pick.
+best: Free AI bidding combined with organic ranking data
+AppTweak is an app marketing platform for the App Store and Google Play. Its Campaign Manager handles Apple Ads and is available separately from its app store optimization plans.
+The free version covers up to $25,000 in monthly ad spend, 10 automation rules and one user. Smart Bidding can be used within those rules and works toward a cost per install, an in-app event or a return target. Campaign Manager also shows organic rank next to paid results. If your app already ranks first for a term and no competitor bids on it, you can test a lower bid. Competitor keywords and the AI agent for ads require an Enterprise contract.
+* **Smart Bidding:** adjusts bids for installs, events or return on ad spend.
+* **Automation rules:** change bids, budgets and keyword status.
+* **Paid and organic view:** shows both positions for the same keyword.
+* **Attribution connections:** import data from AppsFlyer, Adjust, Branch and Singular.
++ **AI bidding on a free plan:** SplitMetrics and MobileAction reserve it for Enterprise.
++ **High spend allowance:** covers many small and mid-size apps.
++ **Avoids unnecessary spend:** organic data shows where ads may add little.
+- **One user:** teams need a paid agreement.
+- **Separate products:** app store research plans start at $79 a month, billed yearly.
+overall: AppTweak is the best first choice for teams that want AI bidding without a sales process. Choose SplitMetrics if a large keyword list matters more.
 :::
 
-::: tool adapty
-best: Subscription apps that want bids based on revenue
-how: Raising bids only when a keyword's first week has paid back enough
-Adapty runs the subscriptions inside your app, so it already knows who paid. Its Apple Ads part connects that to each keyword.
-You can make rules on it. One of their templates raises a bid by 15% if the keyword spent more than $20 and brought back over 40% of that within seven days. Compare that with "raise the bid if installs are cheap" and you see how different the two are.
-It also lets you match a keyword with its own product page, onboarding and paywall. So someone who searches "AI video" doesn't land in a photo editor.
-It's free under $5,000 a month in app revenue, then 1%.
-+ Rules on revenue, not only on installs
-+ One story from the search to the paywall
-+ Costs nothing for small apps
-- You need to run subscriptions through it
-- 1% of revenue isn't small later
-overall: Overall, the strongest option for subscriptions, if you're willing to build on it.
+::: tool splitmetrics
+best: Apps with large keyword lists and one campaign manager
+SplitMetrics Acquire is a campaign management platform built for Apple Ads. The company has been an Apple Ads partner since 2017 and also offers app store intelligence, page testing and growth services.
+The Starter plan has no time limit and includes $25,000 in monthly ad spend, 20,000 keywords, eight active automations and one user. It supports all placements, bulk edits, custom metrics and 12 months of history. It can also create and manage campaigns with one keyword per ad group, which gives you separate control over each bid. Predictive bidding, competitor page analysis and dedicated support are part of Enterprise.
+* **Campaign builder:** sets up structured campaigns for several apps and countries.
+* **Automations:** apply conditions to bids, budgets and keywords.
+* **Benchmarks:** compare results with similar apps.
+* **Custom dashboards:** combine campaign data and your own metrics.
++ **Free without an end date:** no card is required.
++ **High keyword limit:** suitable for many languages and storefronts.
++ **Specialist focus:** the product is designed around Apple Ads workflows.
+- **No AI bidding on Starter:** free automation is based on rules.
+- **Eight automations:** complex accounts may reach the limit.
+- **Enterprise prices aren't public:** you need a quote to grow beyond Starter.
+overall: SplitMetrics Acquire is a strong free platform for experienced users who manage many keywords. If you want the software to predict bids, begin with AppTweak.
 :::
 
-::: tool adpilot
-best: Asking questions about one small app
-how: "What did I waste this month, and on what?"
-AdPilot is a small specialist that lives in your AI app instead of a dashboard. It joins your Apple Ads with RevenueCat and answers in plain words, like which keywords cost more than they brought in.
-You can read for free with one app. For $29 a month it can also change things, inside limits you set: a monthly cap, a highest bid, and words it's not allowed to touch.
-Next to the big platforms it has fewer charts, fewer buttons and less market data. For somebody with one app and no marketing department, that might be the best part.
-+ Free if you only want to look
-+ Knows about revenue through RevenueCat
-+ Hard limits on bids and spending
-- Needs an AI app like Claude or ChatGPT
-- No keyword data about your rivals
-overall: Overall, a lovely fit for solo developers who'd rather ask than click.
-:::
-
-::: tool appfigures
-best: Seeing what your competitors bid on
-how: Comparing my app with three rivals and looking for the gaps
-Appfigures shows you which keywords other apps pay for in Apple Ads. You can put up to eight apps next to each other, see roughly how much of the ad space each one gets, and filter for the words *they* buy and you don't.
-That filter is the best cure for an empty keyword list I can think of. The shares are Appfigures' own estimates, as they say themselves, so use them as a direction and not as a fact.
-You can also create and edit campaigns, bids and keywords from inside it. The competitor keywords start with the Boost plan, at $349.99 a month.
-+ Ready-made ideas from your rivals
-+ From report to campaign in one tool
-+ Free plan for basic app statistics
-- The Apple Ads spying is on an expensive plan
-- Estimates, not Apple's numbers
-overall: Overall, I'd subscribe for a month, take a lot of notes, and see if I still need it after.
-:::
-
-::: tool astro
-best: Cheap keyword research for indie developers
-how: Sorting by popularity, then crossing out everything that's too hard
-Astro is a small app for organic keywords, and I'm including it for one reason. It uses the popularity numbers that come from Apple Ads and adds how hard it'd be to rank.
-So you can spot two groups. Popular and easy: work on your page and get those for free. Popular and hard: those are candidates for ads. That's a proper strategy for $9 a month.
-It doesn't manage campaigns at all. It can connect to Claude or Cursor (now Grok Build), so you could ask it for the second group and carry the list over yourself.
-+ $108 a year, with no limits on apps or keywords
-+ Popularity comes from Apple Ads
-+ Very simple to look at
-- Doesn't touch your ads
-- Billed for the whole year
-overall: Overall, the best small purchase here. It helps you decide what *not* to pay for.
-:::
-
-::: tool mango
-best: Apps that also advertise on other platforms
-how: Making one App Store campaign, then a traffic ad with a video somewhere else
-Punchy Mango is an ads agent for ChatGPT, Claude and Cursor. On Apple it can read up to 90 days of results and set up a new search campaign with your app, a list of keywords and one bid. It's created paused, and you say yes to each step.
-That's a simple campaign. No negative keywords, no search term reports, no bid rules, and no idea what happened after the install. All of the free platforms above go much deeper on Apple.
-I'd consider it if the App Store is just one part of your plan. It works with nine other ad platforms and makes images and videos, which Apple's text-and-screenshots world doesn't prepare you for. Keep in mind that it can't make app install campaigns on those other platforms.
-+ Covers nine platforms besides Apple
-+ You approve every change
-+ Free with one ad account
-- One bid for the whole campaign
-- App campaigns only on Apple
-overall: Overall, useful on the side. Not what I'd use to run a serious Apple Ads account.
-:::
-
-::: tool revenuecat
-best: Free proof of which campaigns bring subscribers
-how: Filtering the revenue chart by campaign once a month
-If RevenueCat already handles your subscriptions, you're one setup away from a much better answer. It collects Apple's attribution and lets you filter your charts by campaign or ad group. You can follow those people for months, too, which matters if you sell yearly plans.
-It won't change a bid. You look, you learn, and you make the change somewhere else.
-Its docs mention a trap that I hadn't seen anywhere else: since September 2026, ad groups with age or gender targeting don't send this data anymore. If your numbers suddenly went blank, now you know.
-+ Free up to $2,500 a month in revenue
-+ Long-term revenue by campaign
-+ Very clear docs
-- Only measures
-- Needs a bit of code in your app
-overall: Overall, do this before you automate anything. It'll change which keywords you like.
-:::
-
-::: tool appsflyer
-best: Apps that buy installs in lots of places
-how: Putting Apple, Meta and TikTok installs in one table
-Once you run ads on four networks, each one claims the same install. AppsFlyer sits in the middle and counts it once.
-From Apple it gets the campaign and the keyword. Keywords can arrive 8 to 12 hours late, and the ones from Search Match don't come through, because Apple doesn't share them. Cost data by keyword needs their ROI360 add-on.
-The Growth plan gives you 12,000 conversions for free in the first year and then costs $0.07 for each one.
-+ One count for all your networks
-+ Fraud protection
-+ Connects to nearly everything
-- Too much for one app on one network
-- Cost data is extra
-overall: Overall, get it when you start on your third ad network, and not earlier.
-:::
-
-::: tool asodesk
-best: Asking ChatGPT or Claude what your rivals do in the App Store
-how: The free 300 credits, spent on my two closest competitors
-Asodesk is mostly for keywords, rankings and reviews. The newer part is that competitors' Apple Ads keywords, their share of voice and their custom product pages are available through its connection to AI apps.
-So you'd ask Claude something like "which words does this app advertise on that I don't?" and skip the dashboard. There's a free plan with one app and 300 credits a month to try that with.
-The visual version, Apple Ads Spy, is marked as coming soon. If you want to click around in it, you'll have to wait.
-+ You can try it for free
-+ Also answers your reviews
-+ Works in ChatGPT, Claude and Grok Build
-- Reads only, and can't change your ads
-- The ad spy screens aren't there yet
-overall: Overall, a cheaper way to peek at rivals than most, as long as you like doing it in a chat.
+::: tool mobileaction
+best: Teams that want tested rule templates
+MobileAction offers app store intelligence, creative research and Apple Ads campaign management. The campaign product has its own free plan, while the app store tools start at $12.50 a month, billed yearly.
+More than 20 automation templates provide a starting point for common tasks. You can edit them or combine conditions, such as lowering a bid only when cost per install is high and impression share is already strong. The free plan covers up to $10,000 in monthly ad spend and one seat. It can also import post-install events from a measurement partner. Predictive Smart Bidding and unlimited spend require Enterprise.
+* **Automation templates:** cover bids, budgets and keyword management.
+* **Multi-condition rules:** consider several metrics before acting.
+* **Quick campaign setup:** creates a structure in three steps.
+* **MCP connection:** gives AI assistants access to keyword and Apple Ads data.
++ **Helpful for beginners:** templates show how useful rules are structured.
++ **In-app events on the free plan:** decisions can go beyond installs.
++ **No card required:** you can start without a sales call.
+- **Lower free limit:** AppTweak and SplitMetrics allow $25,000.
+- **Undisclosed Enterprise price:** Smart Bidding needs a quote.
+overall: MobileAction suits teams that prefer editable rules and spend less than $10,000 a month. Larger free accounts should compare AppTweak and SplitMetrics.
 :::
 
 ::: tool skai
-best: Companies where Apple is one line in a huge budget
-how: Not at all, unless somebody hands me a few million
-Big app companies run Apple Ads next to Google, Meta and retail ads, and they want one system for it. Skai supports Apple Ads with campaign management, keyword discovery and reporting, and its keyword manager adds words to lots of ad groups at once.
-It begins at $114,000 a year. I'm mentioning it so that you know where the ceiling is, and because a few of you do work at places like that.
-+ Apple next to the rest of a big budget
-+ Built for large teams
-+ They publish the price, which is rare up there
-- The price
-- Much more than an app team needs
-overall: Overall, you already know if this is for you.
+best: Companies that manage Apple Ads within a multi-million-dollar media budget
+Skai is an enterprise platform for search, retail media, social and app advertising. It serves large brands and agencies that manage budgets across many publishers.
+Its Apple Ads support includes campaign management, keyword discovery and reporting. Keywords can be added to many ad groups at once, and App Store results can be compared with Google, Meta or retail campaigns. This is useful when a central media team is responsible for all channels. The Standard plan costs $114,000 a year for up to $4 million in annual ad spend, so it isn't intended for a team that only advertises an app.
+* **Cross-channel budgets:** place Apple Ads in the same plan as other media.
+* **Keyword management:** edits large lists across accounts.
+* **Celeste AI:** explains performance and suggests actions.
+* **Automated pacing:** keeps spending within planned limits.
++ **One system for all channels:** reduces separate reporting.
++ **Published pricing:** useful for early budget planning.
++ **Dedicated support:** client success is included in Standard.
+- **Annual contract size:** unrealistic for most app companies.
+- **Less App Store research:** specialists offer more keyword and page data.
+overall: Skai is relevant only for large organizations where Apple is one of many channels. App-first teams will get more specialized functions from the platforms above.
 :::
 
-## So, what would I set up?
+## Tools for keyword research
 
-**One app, small budget.** Apple's **Maximize Conversions** for the bids, **Astro** for keyword ideas, and **RevenueCat** to see who pays. Apart from the ads, that's $9 a month while you're small.
+These tools help you decide where to bid. Appfigures can also create campaigns.
 
-**One app that makes real money.** **AppTweak's** free Campaign Manager, or **SplitMetrics** if you'd like more keywords and longer history. Choose **Adapty** if you haven't settled on a subscription tool yet.
+::: tool appfigures
+best: Finding keywords that competing apps advertise on
+Appfigures combines app analytics, app store optimization and market intelligence. It tracks downloads, revenue, reviews and rankings across stores.
+For Apple Ads, you can compare up to eight apps and see the keywords they appear to buy, with an estimated share of impressions. A filter shows terms your competitors use and you don't. You can then create or edit campaigns, bids and keywords in Appfigures. Competitor ad keywords start with the Boost plan at $349.99 a month. The shares are estimates, so confirm a promising keyword with a small budget.
+* **Keyword gap analysis:** lists paid terms missing from your campaigns.
+* **Share estimates:** indicate which app appears most often.
+* **Campaign editing:** turns research into ad groups and keywords.
+* **Ad spend dashboard:** compares several networks with installs and revenue.
++ **Direct route from research to action:** no export is required.
++ **Useful for new markets:** shows how competitors advertise there.
++ **Free basic analytics:** app statistics don't require Boost.
+- **Expensive entry for this use:** lower plans exclude competitor ad keywords.
+- **Modeled data:** Apple doesn't publish exact competitor shares.
+overall: Appfigures is worthwhile for a focused research project or a competitive category. For ongoing bid management, use a specialist platform.
+:::
 
-**A studio with several apps.** **MobileAction** for the rules, plus **AppsFlyer** when you advertise on more networks.
+::: tool asodesk
+best: Researching competitor ads in ChatGPT or Claude
+Asodesk is a platform for app store optimization and review management. It supports the App Store, Google Play and other stores, and connects to ChatGPT, Claude and Grok Build.
+Through that connection, an assistant can read competitors' Apple Ads keywords, share of voice and custom product pages. You could ask which terms three competitors advertise on and compare them with your own list. The visual version, Apple Ads Spy, is still marked as coming soon. The free plan includes one app, 200 keywords and 300 AI credits a month, which is enough to assess the data for your category.
+* **Competitor keyword data:** available through the AI connection and API.
+* **Rank tracking:** follows organic keywords and competitors.
+* **Custom product page data:** shows how other apps adapt their store pages.
+* **Review replies:** helps teams answer user feedback.
++ **Lower entry price:** AI plans cost less than Appfigures Boost.
++ **Questions in plain language:** no complex reports to configure.
++ **Combines ads and organic data:** both can be reviewed in one conversation.
+- **Read-only for ads:** you apply changes elsewhere.
+- **No visual ad research yet:** you need an AI app or the API.
+overall: Asodesk is a good option if you already work in an AI assistant and need research, not campaign management. Prefer Appfigures if you want a dashboard today.
+:::
 
-**Stuck for keywords.** **Appfigures** for one month, or **Asodesk** if you like chatting.
+::: tool astro
+best: Independent developers with a small research budget
+Astro is a macOS app for App Store keyword research. It shows popularity, difficulty and rankings for more than 90 storefronts and has no limit on apps or keywords.
+The popularity score comes from Apple Ads, and Astro adds an estimate of how difficult it is to rank among the top ten. That helps you divide keywords. Terms with good popularity and low difficulty belong in your store listing. Popular terms with high difficulty are better candidates for ads. You then add them to a campaign yourself. Astro can also connect to Claude, Cursor (now Grok Build) or VS Code for questions about your keywords.
+* **Popularity and difficulty scores:** help prioritize organic and paid terms.
+* **Daily rank tracking:** records position changes over time.
+* **Keyword suggestions:** come from a database of existing app rankings.
+* **AI connection:** analyzes your saved data in a chat.
++ **Fixed low cost:** $108 a year, regardless of keyword count.
++ **Apple-based popularity data:** the source is relevant to ad planning.
++ **Easy to understand:** the main information fits in one view.
+- **No campaign functions:** bids and results stay in Apple Ads.
+- **Mac required:** the app runs on macOS 14 or later.
+- **Yearly billing only:** there's no monthly payment.
+overall: Astro is an affordable first research tool for iOS developers. Teams that need competitor ad data should use Appfigures or Asodesk.
+:::
 
-**Allergic to dashboards.** **AdPilot** for Apple only, or **Punchy Mango** if you're on other platforms too. There are more like that in my list of [Apple Search Ads MCP servers](/blog/best-apple-search-ads-mcp-servers).
+## Tools for revenue and attribution
 
-Before you turn on any automation, try this small test. Take your ten most expensive keywords and write next to each one whether the search sounds like *your* app or just like your category. "Sleep sounds for babies" and "sleep" are both cheap to type and very different to pay for. No bidding AI will fix a word that was wrong to begin with.
+::: tool adapty
+best: Subscription apps that want to bid by revenue
+Adapty manages in-app purchases, paywalls and subscription analytics. It also includes an Ads Manager for Apple Ads, so campaign costs and customer revenue are available in the same system.
+You can create rules based on what a keyword earns. One of Adapty's templates raises a bid by 15% when the keyword has spent more than $20 and returned over 40% of that amount within seven days. You can also match a keyword with a specific product page, onboarding flow and paywall. To use this, your app must run subscriptions through Adapty, which requires development work. It's free under $5,000 in monthly app revenue and costs 1% after that.
+* **Revenue by keyword:** connects spend with trials and purchases.
+* **Automation rules:** change bids by return and not only by install cost.
+* **Paywall tests:** compare offers for different audiences.
+* **Revenue predictions:** estimate long-term customer value.
++ **Acts on actual income:** a clear advantage over install-based bidding.
++ **Consistent user journey:** ad, onboarding and paywall can address the same need.
++ **Free for small apps:** all functions are available at the start.
+- **Deep integration:** changing subscription providers takes time.
+- **Revenue share:** 1% grows with your app.
+overall: Adapty offers the most complete Apple Ads workflow for subscription apps. If RevenueCat already works well for you, AppTweak with revenue events is easier to add.
+:::
 
-I expect the free plans to stay, by the way. The money in this business has moved from pressing the buttons to knowing the market, and the companies know that. So enjoy the free buttons.
+::: tool revenuecat
+best: Checking which campaigns bring long-term subscribers
+RevenueCat provides purchase infrastructure, subscription analytics and paywalls for iOS, Android and the web. It doesn't manage ads, but it can receive Apple's attribution data.
+After setup, you can filter revenue charts by campaign or ad group and follow a group of users over several months. That's important for yearly plans, where results in the first week say little about profit. You use the findings to change bids in Apple Ads or another tool. According to RevenueCat's documentation, ad groups with age or gender targeting stopped sending this attribution data in September 2026.
+* **Campaign attribution:** connects subscriptions with Apple campaigns and ad groups.
+* **Cohort charts:** show revenue and retention over time.
+* **Paywall experiments:** test offers without an app update.
+* **Integrations:** pass subscription events to marketing and analytics tools.
++ **Useful before automation:** reveals which installs become valuable customers.
++ **Free up to $2,500 in monthly tracked revenue:** then 1%.
++ **Works across stores:** iOS, Android and web revenue are combined.
+- **No bid changes:** action takes place elsewhere.
+- **Development required:** the app needs RevenueCat's SDK.
+- **Demographic targeting limits data:** some ad groups can't be attributed.
+overall: Set up RevenueCat before you increase spend if your app sells subscriptions. Pair it with a campaign tool, because it only measures results.
+:::
 
-Good luck with the launch. I hope your keywords pay rent.
+::: tool appsflyer
+best: Apps that advertise on several networks
+AppsFlyer is a mobile measurement platform. It attributes installs and in-app events to channels such as Apple Ads, Google, Meta and TikTok and also provides deep linking and fraud protection.
+Several networks can claim the same install in their own reports. AppsFlyer applies one set of rules and counts it once. For Apple Ads, it receives campaign and keyword information, although keyword data can arrive 8 to 12 hours late and Search Match terms aren't shared. Cost data by keyword requires the ROI360 add-on. Growth includes 12,000 conversions in the first year and then costs $0.07 for each conversion.
+* **Cross-network attribution:** assigns installs and events to one source.
+* **In-app event tracking:** measures registrations, purchases and other actions.
+* **Fraud protection:** identifies suspicious installs on higher plans.
+* **Partner integrations:** send events to campaign tools.
++ **Comparable results:** all networks follow the same definitions.
++ **Large partner ecosystem:** works with the campaign platforms on this list.
++ **Free starting volume:** allows a low-cost introduction.
+- **Unnecessary for one channel:** Apple's attribution may be enough.
+- **Costs grow with installs:** 10,000 paid conversions would cost $700.
+overall: Use AppsFlyer when you advertise on several networks and need one count. An app that only runs Apple Ads should begin with RevenueCat or Adapty.
+:::
+
+## Tools that work in an AI chat
+
+::: tool adpilot
+best: Independent developers who want to manage Apple Ads by conversation
+AdPilot is a hosted MCP server for Apple Ads. It connects your campaigns and RevenueCat data to ChatGPT, Claude, Cursor, Codex and other AI assistants.
+You can ask why a campaign isn't spending, which keywords cost more than they earned or whether a bid change helped. The free plan is read-only and covers one app with 30 days of history. Solo costs $29 a month and allows changes. You define limits for bids, spending and protected keywords in advance. Actions inside those limits run without a second approval, so begin with low values.
+* **Waste analysis:** compares ad spend with subscription revenue.
+* **Delivery checks:** identify reasons for low campaign activity.
+* **Change review:** evaluates results after an adjustment.
+* **Operating limits:** restrict bids, spend, countries and keywords.
++ **Knows Apple Ads in detail:** about 40 specialized functions.
++ **Revenue context:** RevenueCat data is included in the analysis.
++ **No share of ad spend:** plans have a flat price.
+- **No competitor keyword data:** research needs another source.
+- **Technical setup:** you create a signing key and connect it to Apple.
+- **Direct changes:** requests within your limits aren't held as drafts.
+overall: AdPilot is well suited to a solo developer with RevenueCat and one to three apps. Teams that prefer visual reports should choose a free campaign platform.
+:::
+
+::: tool mango
+best: App companies that also advertise their website or service elsewhere
+Punchy Mango is an AI advertising agent that you use in ChatGPT, Claude or Cursor. In addition to Apple Ads, it connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft and Amazon.
+On Apple, it reads up to 90 days of results and sets up new search campaigns with your app, a list of keywords and one bid. The campaign is created paused, and each action needs approval. It doesn't show results for individual keywords or activity after the install, so detailed optimization requires another tool. On the other platforms, it can create website traffic, lead or sales campaigns and generate the images and videos for them. App install campaigns are available only on Apple.
+* **Simple campaign setup:** collects app, keywords, bid and budget in the chat.
+* **Results overview:** compares spend and cost per result across platforms.
+* **Creative production:** makes visual ads for channels that need them.
+* **Account limit:** restricts daily spend and can't be raised by the AI.
++ **Confirmation for every change:** useful if you're new to Apple Ads.
++ **Nine other platforms:** relevant for businesses with an app and a website.
++ **Free plan:** one ad account and 15 tasks a month.
+- **Basic Apple functions:** no negative keywords, search terms or bid rules.
+- **No revenue attribution:** results end with the platform's reported conversions.
+overall: Punchy Mango is suitable when Apple Ads is a small part of your marketing. Use AppTweak, SplitMetrics or MobileAction for active keyword management.
+:::
+
+## How to choose the right setup
+
+- **One app and a small budget:** use Maximize Conversions, Astro for keyword research and RevenueCat for revenue. Apart from ads, this costs $9 a month until your revenue passes RevenueCat's free limit.
+- **A growing app with up to $25,000 in monthly spend:** start with AppTweak for AI bidding or SplitMetrics for keyword volume.
+- **A new subscription app:** consider Adapty before you build your purchase system.
+- **Several apps or a team:** request Enterprise quotes from the three campaign platforms, because their free plans include one user.
+- **Several ad networks:** add AppsFlyer for a consistent install count.
+- **Few keyword ideas:** use Asodesk's free plan first and Appfigures if you need more detail.
+
+Set up revenue tracking before you automate bids. For example, a keyword with a $2 cost per install and one subscriber per 100 installs costs $200 per customer. Another with a $5 cost per install and one subscriber per 20 installs costs $100. An install target would favor the wrong one.
+
+For the campaign structure itself, follow our guide to [setting up Apple Search Ads with AI](/blog/how-to-set-up-apple-search-ads-with-ai). If you prefer to work in a chat, compare the [Apple Search Ads MCP servers](/blog/best-apple-search-ads-mcp-servers).
+
+## FAQ
+
+### Is Apple Search Ads the same as Apple Ads?
+
+Yes. Apple renamed the product Apple Ads, but many advertisers and software companies still use the old name. App Store search results are only one of its placements.
+
+### What is the best free tool for Apple Search Ads?
+
+AppTweak's Campaign Manager offers AI bidding for up to $25,000 in monthly ad spend. SplitMetrics Acquire has the same spend limit and allows 20,000 keywords. MobileAction is free up to $10,000 and has more prepared rule templates.
+
+### Can AI set my Apple Search Ads bids?
+
+Yes. Apple's Maximize Conversions does this for installs at no extra cost. AppTweak supports installs, events and return targets, while Adapty can use subscription revenue in its bid rules.
+
+### How do I track subscriptions from Apple Search Ads?
+
+Use a subscription platform such as RevenueCat or Adapty, or a measurement service such as AppsFlyer. All three need to be integrated into the app. They then connect Apple's attribution data with later events.
+
+### Can I see which keywords competitors use in Apple Search Ads?
+
+Only as an estimate, because Apple doesn't publish this information. Appfigures shows it in a dashboard, and Asodesk makes it available through AI assistants. Test promising terms with a limited budget before you expand them.

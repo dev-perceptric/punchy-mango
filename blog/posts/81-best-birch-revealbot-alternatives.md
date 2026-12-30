@@ -3,256 +3,325 @@ title: 13 best Birch (Revealbot) alternatives in 2027
 keyword: revealbot alternatives
 kind: Alternatives
 live: 2027-01-22T04:08:00Z
-desc: Revealbot is called Birch now, and automatic rules start at $99 a month. 13 alternatives for ad rules, from Meta's free ones to full PPC platforms.
+desc: Compare 13 Birch (formerly Revealbot) alternatives for ad rules, budgets, tracking and AI optimization, with prices, rule limits and platform coverage.
 ---
-"If this ad spends $30 and nobody buys, turn it off."
+Birch, formerly known as Revealbot, is one of the most flexible rule tools for paid social. It checks campaigns automatically and can pause ads, change budgets or send alerts when defined conditions are met.
 
-You could tape that sentence to your monitor and it'd be a better ad strategy than most. The only problem is that somebody has to check. At lunch. On Sunday. At 2am, when the one ad you forgot about decides to spend its whole budget on people who can't sleep.
+It isn't the right choice for every advertiser. Automated rules start on the $99 plan, prices increase with ad spend, and important platforms such as LinkedIn, Pinterest and Microsoft aren't supported. Some teams also need recommendations or better sales data instead of more rules.
 
-That's the job Birch does, and it's really good at it. If you know it as Revealbot, that's the same company with a new name.
+This comparison presents 13 Birch alternatives in five categories. It's based on product websites, help pages and pricing information as of December 2026.
 
-So why look for something else? Mostly because of the price, or because it doesn't work where you advertise, or because you've realized you don't have any rules in your head to give it. (That last one is more common than people admit.)
+## What is Birch?
 
-I've picked 13 alternatives. Some are rule engines too. Some are trackers with rules built in. A few do the thinking for you, so you don't need rules at all. I've only compared what's on their websites and help pages, and I haven't had 13 sets of rules running at once. My browser would've given up.
+Birch is an automation platform for Meta, Google, TikTok and Snapchat ads. The company changed its name from Revealbot. Its main product consists of rules that can combine several nested conditions, compare time periods and use custom metrics.
 
-Let's sort it out.
+Other functions include:
 
-## Why people like Birch so much
+- **More than 20 actions:** rules can pause, start, scale, duplicate or report on ads.
+- **Frequent checks:** automations can run as often as every 15 minutes.
+- **External data:** conditions can use values from Google Sheets, AppsFlyer, Adjust or Hyros.
+- **Birch AI:** converts a written description into a rule that you can review.
+- **Stage:** launches creative tests in bulk on Meta, TikTok and Snapchat.
+- **MCP server:** lets assistants such as Claude create, edit and check rules.
 
-You can say almost anything in a Birch rule. Put conditions inside other conditions. Compare today with last week. Rank things ("the three most expensive ad sets"). Build your own formula. Use a number from a Google Sheet, like how many units you've got left in stock.
+### Birch pricing
 
-Then it checks, as often as every 15 minutes, on Meta, Google, TikTok and Snapchat, and picks from more than 20 actions. If your post does well by itself, it can even turn it into an ad.
+| Plan | Monthly price for up to $10,000 ad spend | Automated rules |
+|---|---|---|
+| Essential | $49 | No |
+| Pro | $99 | Yes |
+| Enterprise | Custom | Yes |
 
-There are ready-made strategies for people who start from zero, and Birch AI writes a rule from a sentence. It also has an MCP server, so you can manage rules from Claude.
+The price rises with monthly ad spend across connected accounts. You can evaluate the paid functions for 14 days, and no card is needed. Pro includes the free version of Stage, while extensive bulk launching costs extra.
 
-If you use half of that, I don't think you'll be happier anywhere else.
+## Why teams look for a Birch alternative
 
-## The plans, minus the fine print
+- **Rules aren't included in the entry plan.** If you need only one simple automation, $99 a month may be difficult to justify.
+- **The platform selection is limited.** Birch doesn't manage LinkedIn, Pinterest, Microsoft or Amazon Ads.
+- **Rules require a strategy.** You have to know suitable thresholds, time periods and exceptions.
+- **Creative production remains separate.** Birch can launch and evaluate ads, but it doesn't produce new images and videos as a main function.
+- **Platform sales data may be incomplete.** Teams that measure revenue in a tracker often want rules based on those numbers.
 
-- **Essential**, $49 a month. No automatic rules.
-- **Pro**, $99 a month. This is the one you came for.
-- **Enterprise**, ask them.
+## What to compare
 
-Those prices are for up to $10,000 a month in ad spend over all your accounts, and they go up from there. You can try it for 14 days without a card. Stage, the tool for launching ads in bulk, is billed separately once you go past 50 uploads a month.
+- **Check frequency:** 15 minutes, one hour and one day make a clear difference with high ad spend.
+- **Number and complexity of rules:** compare limits and check whether conditions can be combined with AND and OR.
+- **Data source:** determine whether a rule uses platform results, tracked revenue or product data.
+- **Preview and history:** you should be able to see which ads a rule would affect and why it acted.
+- **Approval or automatic execution:** AI tools often propose changes first, while rule engines usually act immediately.
+- **Total price:** include ad spend, extra accounts and automation add-ons.
 
-What it doesn't do: make the ads for you, or cover LinkedIn, Pinterest, Microsoft or Amazon.
+A short inventory helps. Write down every rule you use, its purpose and the last time it made a useful change. The result often shows whether you need a complete rule engine.
 
-## A test before you shop
-
-Write your rules down on paper. All of them.
-
-**If you've got one or two**, like stopping expensive ads, you don't need a $99 tool. Meta and Google both have basic rules for free.
-
-**If you've got ten**, with "and", "or" and "unless it's a Friday", you need a real rule engine. That's a short list.
-
-**If the paper stays empty**, you don't want a rule engine. You want something that looks at your account and suggests what to do.
-
-Here are the best Birch alternatives:
+## 13 best Birch alternatives in 2027
 
 ::: names
 :::
 
+| Tool | Best for | Starting price | Automation method |
+|---|---|---|---|
+| Meta automated rules | Simple safeguards on Meta | Free | Basic rules |
+| WASK | Rule templates | $25 a month at $2,500 ad spend | Visual workflows |
+| TheOptimizer | Social and native ads | $159 a month | Advanced rules |
+| Optmyzr | Search advertising | $299 a month | Rule Engine |
+| RedTrack | Rules based on tracked sales | $169 a month | Stop Rules |
+| Voluum | Affiliate and landing page campaigns | $119 a month | Automizer |
+| Madgicx | Meta recommendations | $45 a month | AI suggestions and rules |
+| AdAmigo | Automated Meta and Google management | $99 a month per brand | AI optimization |
+| Punchy Mango | Manual checks in an AI chat | Free, then $29 a month | Approved changes, no rules |
+| Adpulse | Monthly client budgets | $33 a month | Budget pacing |
+| Markifact | Marketing workflows | $79 a month | Agents and schedules |
+| AdManage | Bulk launches on many platforms | $249.99 a month | Launching with a few rules |
+| Ads Uploader | Bulk launches on Meta | $59 a month | Launching, no rules |
+
+## Direct alternatives with automated rules
+
 ::: tool metarules
-best: One or two simple safety rules, for free
-how: Turning ads off when the cost per purchase goes past what I can afford
-Start here, seriously. Ads Manager has automated rules built in. You pick a condition (cost per result, how often people saw it, spend, return), and it turns things off or on, changes a budget or a bid, or sends you a message.
-You can have up to 250 rules on an ad account, which is about 245 more than I'd trust myself with.
-Birch is far more flexible. In Meta's version each condition can be used once per rule, one rule can't cover both campaigns and ad sets, and of course it's Meta only.
-+ Free, and already in your account
-+ Can scale budgets or only notify you
-+ Nothing to connect
-- No complex logic
-- Only for Meta ads
-overall: Overall, if this is enough for you, congratulations, you just saved $1,188 a year.
-:::
-
-::: tool theoptimizer
-best: The closest thing to Birch, with native ads on top
-how: Rules on real profit from my tracker instead of what the ad platform claims
-TheOptimizer is for people who run a lot of campaigns in a lot of places. Meta, TikTok and Google, but also Taboola, Outbrain and other native networks that Birch doesn't touch.
-It can use numbers from more than 20 tracking tools. So a rule can say "pause it when I lose money", based on your real income.
-Look at the limits before you compare prices. Solo is $159 a month with five active rules, checked once an hour. Birch checks more often and doesn't sell its Pro plan as a five-rule package. On the Agency plan, TheOptimizer is unlimited and checks every ten minutes.
-+ Rules on Google, Meta, TikTok and native
-+ Works with your tracker
-+ Has an AI that can set things up
-- Five rules on the first plan
-- More expensive to start
-overall: Overall, for affiliates and media buyers this might be the upgrade.
-:::
-
-::: tool madgicx
-best: Meta advertisers who want rules plus advice
-how: Reading its daily suggestions and making a rule out of the ones I keep approving
-Madgicx also has rules that run all day. The big difference is that it comes with ideas. An AI goes through your Meta account every day and says what it'd change, so your empty piece of paper gets filled in by somebody.
-There's an image ad maker as well, and reports on which ads are winning.
-You lose TikTok and Snapchat, and on Google it only reads. The price starts at $45 for small budgets and follows your spend, a bit like Birch's.
-+ Suggests, instead of waiting for orders
-+ Makes and rates ads
-+ Rules are included from the first plan
-- Manages Meta only
-- An adviser first and a rule engine second
-overall: Overall, better for people who want an opinion along with their automation.
-:::
-
-::: tool optmyzr
-best: Search advertisers who think in rules
-how: Previewing a rule on last month's data before I let it run
-Birch has rules for Google, but it grew up on Facebook. Optmyzr grew up on Google. Its Rule Engine handles keywords, search terms, bids and Shopping products, and it shows you what a rule would change before you run it.
-You also get budget pacing, audits, and tools for Microsoft, Amazon, Meta and LinkedIn.
-The catch is speed. Rules run weekly or monthly on Essentials, and daily on Premium. Birch's 15 minutes is another world. For search campaigns that's often fine, because they don't burn out overnight the way social ads do.
-+ Very deep for Google and Microsoft Ads
-+ Preview before running
-+ Lots of ready-made strategies
-- $299 a month, or $209 when you pay yearly
-- Hourly rules only on the biggest plan
-overall: Overall, if most of your rules are about keywords, move here.
-:::
-
-::: tool redtrack
-best: Stopping ads based on sales you've counted yourself
-how: A stop rule on ads that got 100 clicks and no order in my own data
-RedTrack is first of all a tracker. It counts clicks and sales on its own servers and sends the results back to the ad platforms. And since it knows what really sold, it can stop the ads that didn't.
-Those Stop Rules come with every plan. Rules that *raise* budgets are for the $999 plan or an add-on. That's a strange split if you ask me, but stopping the bleeding is the more important half.
-Birch can connect to a few outside data sources. RedTrack *is* the data source.
-+ Decisions based on real sales
-+ Costs of each ad updated through the day
-+ No percentage of your ad spend
-- Rules for scaling aren't in the normal plans
-- You have to set up tracking first
-overall: Overall, right for you if you don't trust the numbers your rules use now.
-:::
-
-::: tool mango
-best: People who want someone to ask, not a robot with a schedule
-how: Asking "anything I should turn off?" every morning, and saying yes from my chat
-I'll be blunt: Punchy Mango doesn't do rules. Nothing runs while you're gone. If you want ads paused at 2am, don't pick it.
-What it does is make the daily check really short. It looks over your accounts from inside ChatGPT or Claude, brings up the waste, the rejected ads and the broken links, and lines up the fixes. You say yes, and it does them.
-And instead of a rule that catches overspending, there's a daily limit for each ad account that the AI can't go past. You're the only one who can move it.
-It covers ten platforms, LinkedIn, Pinterest and Microsoft among them, and makes pictures and videos, which Birch leaves to you.
-+ No rules to write
-+ Ten platforms at a flat $29 for three accounts
-+ Makes new ads too
-- Nothing happens until you're there
-- No custom formulas or reports on a schedule
-overall: Overall, for small accounts where five minutes a day is realistic. For big budgets, get a rule engine.
-:::
-
-::: tool adpulse
-best: Agencies who mostly use rules to stop overspending
-how: One monthly budget for each client, with the pacing done automatically
-A lot of rules I've seen people write are really about one thing: don't spend more than the client agreed to. Adpulse does that without the rules. You give it a budget, it spreads it out over the month, moves money between platforms, and warns you when something's off.
-It works on nine platforms, including LinkedIn, Pinterest, Reddit, Amazon and Microsoft. Birch has four.
-It starts at $33 a month for $3,000 in ad spend and goes up in steps, with unlimited people and up to 100 ad accounts.
-+ Budgets handled automatically
-+ Lots of platforms
-+ Every feature on every price step
-- Not for creative tests or quick reactions to a single ad
-- Priced by ad spend, like Birch
-overall: Overall, the budget person's Birch.
-:::
-
-::: tool admanage
-best: Launching hundreds of ads, with rules as a bonus
-how: Using it for the launches and giving it ten rules for the cleanup after
-If the part of Birch you use is Stage, look at AdManage. It launches ads in bulk to 15 platforms from Drive, Dropbox, Figma or a spreadsheet, keeps your names tidy, and doesn't count uploads.
-Rules are included from the In-House plan ($599.99 a month), where you get ten. On the Agency plan they're unlimited.
-So it's a launcher that can do rules, and Birch is a rule engine that can launch.
-+ Unlimited launches
-+ 15 platforms
-+ Comments and reports too
-- Starts at $249.99, and rules cost more
-- The rules aren't the main event
-overall: Overall, for teams whose problem is volume.
-:::
-
-::: tool voluum
-best: Affiliates who send traffic to landing pages
-how: A rule that lowers a bid when a campaign's return drops under 25%
-Voluum is another tracker with rules, and it has a long history with native, push and pop traffic. Its Automizer lets you write if-then rules that pause, change bids, or block websites that bring nothing. Meta, Google and TikTok are connected as well.
-The first plan is listed at $119 a month (there was a New Year sale at $97, paid yearly), with ten rules. Automizer is included for up to $1,000 in monthly ad spend, and after that it costs extra: $375 for up to $50,000.
-So for bigger budgets, Birch is the cheaper rule engine. For the landing page side, Birch has nothing like it.
-+ Rules plus landing page testing
-+ Great for native ads
-+ Blocks bad traffic sources
-- The extra cost for rules is easy to miss
-- Overkill for a normal online shop
-overall: Overall, you know if you need this. If you had to look up "push traffic", you don't.
+best: Basic Meta automation without another subscription
+Automated rules are a standard function in Meta Ads Manager. They monitor campaigns, ad sets or ads and either notify you or perform an action. They're available to every Meta advertiser and apply to ads created by all members of the account.
+You can pause ads after a certain cost, change budgets or adjust bids. An account can contain up to 250 rules. Compared with Birch, combinations are limited: conditions can't be nested, each condition can be used only once per rule, and one rule can't cover several campaign levels. For cost limits and notifications, this is often sufficient.
+* **Performance conditions:** use spend, frequency, cost and return.
+* **Budget and bid actions:** adjust values within a selected schedule.
+* **Notifications:** inform you without changing the campaign.
+* **Rule templates:** provide common starting settings.
++ **Free access:** potentially saves the complete Birch subscription.
++ **No connection to maintain:** the rules run inside Meta.
++ **Quick setup:** suitable for simple safeguards.
+- **Limited logic:** complex OR conditions need several rules.
+- **Meta only:** other ad accounts have to be managed separately.
+overall: Meta's rules are the best alternative if you use one to five simple automations. Advanced scaling strategies require a specialist tool.
 :::
 
 ::: tool wask
-best: Beginners who'd like rules somebody else wrote
-how: Picking a template that matches my goal and running it in "check first" mode
-WASK has a visual rule builder. You draw a flow: where to look, what condition, what happens. And there are more than 1,000 templates, so you can start by copying.
-It works for Google and Meta. Actions can run automatically or wait for you, and there's an AI agent if you'd rather describe what you want.
-At $25 a month for $2,500 in ad spend, it's a cheap way to find out if rules help you at all.
-+ Templates for almost everything
-+ Automatic or by hand, your call
-+ Also improves weak ads
-- Only two platforms
-- 75 AI credits a month at that price
-overall: Overall, my pick for a first rule tool after Meta's free one.
+best: Creating rules from templates at a low price
+WASK is an optimization platform for Google and Meta Ads. It includes automation workflows, AI analysis, reports and creative design. It's aimed at small companies and agencies that want to start without developing every rule themselves.
+The visual editor connects data, conditions and actions. You can select one of more than 1,000 templates, adjust the thresholds and choose between automatic execution and approval. That makes entry easier than in Birch, but support is limited to two platforms. At $2,500 monthly ad spend, WASK costs $25 a month and includes 75 AI credits.
+* **Visual workflow builder:** displays each automation step.
+* **Template library:** covers budgets, reports and performance alerts.
+* **AI agent:** converts descriptions into tasks and workflows.
+* **Creative redesign:** suggests changes to weak ads.
++ **Low entry price:** clearly below Birch Pro for small budgets.
++ **Choice of control level:** automatic or manual actions.
++ **Unlimited Google and Meta accounts:** useful for small agencies.
+- **No TikTok or Snapchat:** Birch covers more social platforms.
+- **Few AI credits in lower tiers:** frequent creative work can require more.
+overall: WASK is a good choice for beginners who have outgrown Meta's own rules. Birch remains better for custom formulas and frequent checks.
 :::
 
-::: tool markifact
-best: "When this happens, do these four things"
-how: A Monday workflow that finds tired ads, posts them on Slack and waits for my yes
-Birch acts on ads. Markifact can act on ads, and then update a sheet, write a report, and send it to a client. You describe the workflow and it builds it, and you can run it on a schedule.
-You also keep a person in the loop, since changes stop and wait for approval. That makes it slower than Birch in an emergency and more relaxing the rest of the time.
-Pro costs $79 a month for one seat, and each run uses credits.
-+ Goes beyond the ad account
-+ More than 100 templates
-+ Google, Meta, TikTok, LinkedIn and others
-- Checking every 15 minutes would burn your credits
-- One seat on Pro
-overall: Overall, for automating your week, not each ad.
+::: tool theoptimizer
+best: Media buyers who combine social and native advertising
+TheOptimizer is a campaign automation platform for Meta, TikTok, Google and native networks such as Taboola and Outbrain. It's mainly used by affiliates, publishers and performance teams with many campaigns.
+It resembles Birch in its rule-based approach but supports more native traffic sources and connects over 20 trackers. Rules can therefore use recorded revenue and profit. It can also block weak placements. Solo costs $159 a month and includes five active rules with hourly checks. Team includes 50, while Agency removes the rule limit and checks every ten minutes.
+* **Cross-network rules:** pause, scale and adjust bids.
+* **Tracker connections:** use actual conversions and revenue.
+* **Placement blocking:** excludes unprofitable websites or apps.
+* **Campaign launching:** creates campaigns on several networks.
++ **Strong native coverage:** closes an important gap in Birch.
++ **Profit-based automation:** decisions aren't restricted to platform data.
++ **Trial without a card:** seven days.
+- **Few rules on Solo:** five aren't enough for many setups.
+- **Higher starting price:** worthwhile only with sufficient spend.
+overall: TheOptimizer is the closest alternative for professional media buyers and native advertising. Smaller social accounts usually pay less with WASK or Birch.
+:::
+
+::: tool optmyzr
+best: Search campaigns with detailed optimization rules
+Optmyzr is a PPC management platform with a Rule Engine for keywords, search terms, bids, budgets and Shopping campaigns. It supports Google and Microsoft in particular, but also Amazon, Meta and LinkedIn.
+Birch concentrates on fast reactions in paid social, while Optmyzr provides more depth for search. A preview displays affected items before a rule changes them. The schedule depends on the plan: Essentials supports weekly and monthly automation, Premium adds daily runs, and hourly runs are available on request for larger customers. Prices start at $299 a month, or $209 with yearly billing, and depend on ad spend.
+* **Rule Engine:** uses performance data and custom conditions.
+* **Prebuilt strategies:** accelerate common search optimizations.
+* **Budget forecasts:** help avoid overspending.
+* **Shopping management:** groups products by performance.
++ **Better search functions:** clearly more extensive than Birch.
++ **Preview before execution:** reduces incorrect changes.
++ **Several search platforms:** Microsoft and Amazon are included.
+- **Slower automation on standard plans:** not intended for minute-level control.
+- **High price for small accounts:** the function range needs regular use.
+overall: Optmyzr is the right replacement when most of your rules concern search campaigns. For Meta creative tests, Birch is more suitable.
+:::
+
+## Alternatives based on tracked conversion data
+
+::: tool redtrack
+best: Pausing ads according to verified revenue
+RedTrack is a tracking and attribution platform for e-commerce, affiliates and media buyers. It records clicks and purchases on its servers, sends conversion data to ad platforms and calculates the return per ad.
+Its Stop Rules can pause ads that spend money without producing tracked sales. The conditions rely on the same data source as your reports, so differences between Meta and store revenue have less influence. Solo costs $169 a month. Rules that increase budgets are reserved for Enterprise at $999 or an add-on, so a complete Birch replacement can become expensive.
+* **Server-side tracking:** reduces losses caused by browser restrictions.
+* **Attribution reports:** compare all channels by one method.
+* **Stop Rules:** pause campaigns after defined losses.
+* **Conversion transfer:** sends sales back to advertising platforms.
++ **Consistent sales data:** useful with contradictory platform results.
++ **Current costs:** updates are possible up to every five minutes.
++ **No percentage of ad spend:** the base fee is easier to plan.
+- **Tracking setup required:** you have to configure links, store and events.
+- **Scaling costs extra:** normal plans mainly stop weak ads.
+overall: RedTrack is worthwhile if incorrect conversion data is the actual problem. If your current data is reliable, a pure rule tool is easier to use.
+:::
+
+::: tool voluum
+best: Affiliate campaigns with several landing pages
+Voluum is an ad tracker for native, push, display, search and social campaigns. It connects more than 130 platforms and provides reports, landing page tests and traffic distribution. Affiliates and professional media buyers are the main audience.
+The Automizer uses rules to pause campaigns, change bids or exclude weak traffic sources. AI can distribute visitors between landing pages according to results, a function that Birch doesn't offer. Profit costs $119 a month with ten rules. Automizer is included only up to $1,000 in monthly ad spend. The next level costs an additional $375 for up to $50,000.
+* **Automizer rules:** control bids, campaigns and placements.
+* **Traffic distribution:** sends more visitors to successful pages.
+* **Anti-fraud reports:** identify suspicious visits.
+* **Broad integrations:** connect networks and affiliate platforms.
++ **Tracking and testing in one product:** useful for complex campaign paths.
++ **Strong for native and push traffic:** covers less common sources.
++ **Detailed reporting:** evaluates many visitor characteristics.
+- **Additional automation fee:** calculate it before you compare plans.
+- **Demanding setup:** unnecessary for a basic online store.
+overall: Voluum is a suitable option for affiliate teams. Stores that mainly use Meta and Google should consider RedTrack or a direct rule tool first.
+:::
+
+## AI alternatives that suggest changes
+
+::: tool madgicx
+best: Meta advertisers who want recommendations and rules
+Madgicx specializes in Facebook and Instagram advertising. It combines account optimization, automation, ad creation and performance reports. Google, TikTok, Shopify and Klaviyo data can be displayed, while campaign management is limited to Meta.
+Birch waits for rules that you define. Madgicx additionally analyzes your account and explains which budget, ad or audience should be changed. You can approve the recommendation or automate suitable processes. This is helpful if you don't know the right thresholds yet. Prices start at $45 a month for less than $1,000 in ad spend and rise with the budget.
+* **AI recommendations:** identify waste and scaling opportunities.
+* **Automation:** runs predefined and custom actions on Meta.
+* **Ad generation:** develops variations from existing concepts.
+* **Cross-channel dashboard:** displays store and platform results.
++ **Less preparation:** the system provides concrete suggestions.
++ **Creative functions:** you need fewer additional tools.
++ **Rules on the first plan:** no separate automation tier.
+- **Meta is the only managed platform:** Google and TikTok remain read-only.
+- **Costs rise with spend:** compare the correct tier for your budget.
+overall: Madgicx is a strong alternative for Meta advertisers who need optimization ideas. Teams with precise rules on several platforms should stay with Birch.
 :::
 
 ::: tool adamigo
-best: Handing over the thinking as well
-how: Giving it a target cost and a ceiling, then reading its reasons for a few weeks before I let go
-AdAmigo's homepage says you can automate everything "without building a single rule", and I think that's aimed right at tools like Birch.
-You tell it your goals and limits. It looks at Meta and Google every day, suggests changes and says why, and with auto-apply turned on it just does them.
-You lose the certainty. A rule does the same thing every time. An AI makes a decision, and you find out what it was. If you're the type who re-reads sent emails, you'll hate it.
-+ No rules to maintain
-+ Explains each change
-+ Doesn't get pricier with ad spend
-- Auto-apply needs the $349 plan
-- No TikTok or Snapchat
-overall: Overall, for the empty piece of paper people.
+best: Daily Meta and Google optimization without writing rules
+AdAmigo is an AI agent that creates, launches and optimizes Meta and Google Ads. It considers account history, brand information and earlier tests. The service is designed for small teams and agencies that want to delegate regular campaign work.
+You set goals and limits, and Autopilot proposes daily changes with a reason and expected effect. You can approve them individually or permit automatic execution on the Unlimited plan. Unlike a Birch rule, the decision may differ from day to day. Entry costs $99 a month per brand and suits accounts with up to about $2,000 in ad spend. Unlimited costs $349.
+* **Daily Autopilot:** checks budgets, targeting and ads.
+* **Custom agents:** handle alerts, reports or stock-related tasks.
+* **Creative production:** develops and launches new variations.
++ **No rule maintenance:** goals replace detailed conditions.
++ **Explained suggestions:** you can follow the reason for a change.
++ **Price independent of spend:** useful for growing accounts on Unlimited.
+- **Expensive automatic mode:** requires the higher plan.
+- **Two platforms:** TikTok and Snapchat aren't available.
+overall: AdAmigo suits teams that want to delegate decisions within limits. If every action has to follow an exact condition, choose a rule engine.
+:::
+
+::: tool mango
+best: Small accounts with regular manual checks
+Punchy Mango works as an advertising agent inside ChatGPT, Claude or Cursor (now Grok Build). It connects ten ad platforms, including LinkedIn, Pinterest and Microsoft, which Birch doesn't cover. The focus is on small advertisers with a limited number of campaigns.
+It doesn't provide automated rules and doesn't monitor accounts in the background. Instead, you ask for a check, receive a list of problems and approve the necessary changes. It can identify expensive ads without results, rejected ads and broken links. A daily limit per account restricts spending through the agent and can be increased only by you on the website.
+* **Account analysis:** reviews campaign results for up to 90 days.
+* **Approved edits:** pause ads and adjust budgets in the chat.
+* **Ad production:** creates images, videos and voice content.
++ **Broad platform selection:** more channels than Birch.
++ **Fixed prices:** $29 a month for three ad accounts.
++ **No automation setup:** instructions can be written in plain language.
+- **No background actions:** nothing is paused while you're away.
+- **No custom metrics:** complex evaluation isn't supported.
+overall: Punchy Mango is suitable if a short daily check is enough. It isn't a replacement for businesses that depend on automatic rules.
+:::
+
+## Alternatives for budgets and workflows
+
+::: tool adpulse
+best: Agencies that use rules mainly to control monthly spend
+Adpulse is a management platform for agency budgets and campaign performance. It covers nine ad platforms and brings client accounts, optimization suggestions and alerts together in one dashboard.
+Instead of defining many budget rules in Birch, you enter a monthly amount. AutoPacing adjusts daily budgets, and AutoProtect reacts when spending exceeds a threshold. Budgets can be managed across platforms. The entry tier costs $33 a month for up to $3,000 in ad spend and includes all features, up to 100 ad accounts and unlimited users.
+* **Budget groups:** combine campaigns with a common target.
+* **Hourly updates:** show current budget progress.
+* **Priority alerts:** highlight accounts that need attention.
++ **More platforms than Birch:** includes LinkedIn, Pinterest, Reddit, Microsoft and Amazon.
++ **Suitable for agencies:** numerous accounts and users are included.
++ **Less rule maintenance:** budgets follow a single target.
+- **Limited control of individual ads:** not designed for creative stop rules.
+- **Price depends on spend:** costs increase in steps.
+overall: Adpulse is the best alternative when budget compliance is the main requirement. Teams that automate creative tests will miss Birch's detailed conditions.
+:::
+
+::: tool markifact
+best: Connecting ad changes with reports and team approval
+Markifact automates marketing processes across more than 50 platforms. It includes AI agents, scheduled workflows and an MCP connection. It's suitable for agencies and teams that want to include spreadsheets, reports and communication tools.
+For example, a weekly workflow can identify ads with declining performance, record them in a sheet and request approval in Slack before they are paused. Birch reacts faster, while Markifact supports more steps outside the ad account. Pro costs $79 a month with one user and 3,000 credits. Frequent checks consume credits, so the tool isn't economical for a 15-minute schedule.
+* **Workflow builder:** creates processes from a text description.
+* **More than 100 templates:** cover audits, alerts and campaign launches.
+* **Multichannel approvals:** work in Slack, WhatsApp or email.
+* **Execution log:** records completed actions.
++ **Broad process automation:** connects advertising with other systems.
++ **Human control:** write actions wait for confirmation.
++ **Unlimited ad accounts:** no charge per client account.
+- **Credit-based usage:** complex processes are harder to calculate.
+- **One user on Pro:** larger teams need the $249 plan.
+overall: Markifact is a good choice for repeated team processes. Birch or TheOptimizer is more suitable for immediate performance rules.
+:::
+
+## Alternatives for bulk ad launches
+
+::: tool admanage
+best: Teams that launch hundreds of ads on several platforms
+AdManage is a bulk launch platform for performance teams and agencies. It supports 15 ad platforms and imports media from sources such as Drive, Dropbox, Figma and Google Sheets. It's primarily an alternative to Birch Stage.
+You prepare creatives, texts, links and naming conventions in a batch and preview the ads before publication. Launches are unlimited. Rules are only a small part of the package: Essential includes one Meta rule, In-House ten and Agency an unlimited number. The first plan costs $249.99 a month with one ad account, and additional accounts cost $129.99 each.
+* **Bulk launches:** publish large numbers of creatives.
+* **Naming management:** maintains consistent campaign names.
+* **Comment inbox:** collects reactions from supported channels.
+* **Creative reports:** compare performance by ad.
++ **No upload limit:** suitable for high testing volume.
++ **Wide platform coverage:** 15 channels instead of three in Stage.
++ **Several file sources:** existing production processes can remain.
+- **High account costs:** agencies must calculate each additional account.
+- **Few rules in lower plans:** not a complete automation replacement.
+overall: AdManage is worthwhile for teams with a high volume of new ads. If pausing and scaling is your main process, keep Birch.
 :::
 
 ::: tool adsuploader
-best: Replacing only the launch part of Birch, for Meta
-how: Copying the settings of my best ad onto 30 new videos
-Last one, and it's a small one. Ads Uploader launches Meta ads in bulk. New ads copy their settings from one that already works, sizes get matched to the right placements, and it's a flat $59 a month for unlimited ad accounts.
-There are no performance rules here. But some people pay for a big tool and only use the uploader, and if that's you, this is a much smaller bill.
-An AI agent can use it too, and you decide for each ad account if its launches are off, need approval, or can go straight out.
-+ Cheap and flat
-+ Copies settings from ads that work
-+ Approvals per ad account
-- No automatic rules
-- Only Meta
-overall: Overall, pair it with Meta's free rules and you've got a lot of Birch for $59.
+best: Affordable bulk uploads for Meta ads
+Ads Uploader is a specialized launch tool for Facebook and Instagram. It creates many ads from media files and copies settings from an existing ad. Media buyers and agencies can use it for an unlimited number of ad accounts.
+It matches 1:1, 4:5 and 9:16 files to suitable placements and transfers text, links and tracking settings. AI agents can also prepare launches through a connection, with separate permissions for each account. Performance rules aren't included, but you can combine it with Meta's free rules. Solo costs $59 a month with monthly billing or $44 a month when billed yearly.
+* **Settings transfer:** uses a proven ad as a template.
+* **Automatic format assignment:** combines related image sizes.
+* **Cloud imports:** support Drive, Dropbox and Frame.io.
++ **Low fixed price:** less expensive than Birch Pro.
++ **Unlimited ad accounts:** suitable for freelancers with several clients.
++ **Precise permissions:** launch and editing rights can be separated.
+- **No optimization:** the tool's work ends after the launch.
+- **Meta only:** other social platforms aren't supported.
+overall: Ads Uploader is a practical replacement if you use Birch only for Meta launches. Add Meta's own rules for basic spending control.
 :::
 
-## What your piece of paper says
+## Which Birch alternative should you choose?
 
-**One or two rules:** Meta's own, free. Add WASK when you want more.
+- **A few simple Meta rules:** use Meta automated rules. Consider WASK if you need templates or Google support.
+- **Many rules for social and native ads:** choose TheOptimizer.
+- **Mostly search campaigns:** choose Optmyzr.
+- **Rules based on confirmed sales:** compare RedTrack for e-commerce with Voluum for affiliate campaigns.
+- **Recommendations instead of fixed conditions:** Madgicx is focused on Meta, while AdAmigo also covers Google.
+- **Monthly budgets for clients:** choose Adpulse.
+- **Bulk launches:** Ads Uploader is economical for Meta, and AdManage covers more platforms.
 
-**A page full of rules, and it's social ads:** stay with Birch, or move to TheOptimizer if you run native ads.
+**Birch is still a good choice** if you use complex rules on Meta, Google, TikTok or Snapchat and need frequent checks. In this case, a cheaper tool can create more manual work than it saves in subscription costs.
 
-**A page full of rules, and it's search ads:** Optmyzr.
+Before switching, export or document your existing rules. Run the new system in notification or preview mode for one to two weeks and compare the results. Then activate the changes gradually and turn off the old rules so both systems don't control the same campaigns.
 
-**Rules about money and nothing else:** Adpulse.
+If you prefer to confirm every change, read our comparison of [AI ad tools with human approval](/blog/best-ai-ad-tools-with-human-approval-built-in).
 
-**Rules you don't trust because the numbers are wrong:** RedTrack or Voluum. Fix the numbers first.
+## FAQ
 
-**Nothing at all:** Madgicx for Meta, AdAmigo for Meta and Google, or Punchy Mango if you'd rather just ask once a day.
+### Is Revealbot now called Birch?
 
-And if you do stay on Birch, delete some rules! I'd bet a good part of them were made in one bad week and never looked at again. Two old rules that fight each other can cost more than the subscription.
+Yes. Revealbot changed its name to Birch, and the website is now bir.ch. The product continues to focus on automated rules, reports and bulk launches for paid advertising.
 
-(If the bigger question is how much an AI should be allowed to do alone, I wrote about [AI ad tools with human approval built in](/blog/best-ai-ad-tools-with-human-approval-built-in). It's sort of the opposite of this page.)
+### Is there a free alternative to Birch?
 
-Writing rules by hand will feel old-fashioned soon, I think. You'll describe what you want, and the tool will write it down. But I hope the rules themselves stay visible, because "the AI felt like it" is a terrible answer when your boss asks why the best ad was off all weekend.
+Meta's automated rules are free in Ads Manager and cover basic conditions. Punchy Mango also has a free plan for manual account checks, but it doesn't run automatic rules. More advanced alternatives usually require a paid plan.
 
-Now go tape that sentence to your monitor.
+### How much does Birch cost?
+
+Essential starts at $49 a month for up to $10,000 in monthly ad spend but doesn't include automated rules. Pro costs $99 for the same amount and includes them. Prices rise with total ad spend across connected accounts.
+
+### What is the closest alternative to Birch?
+
+TheOptimizer is the most similar option for complex rules across several platforms. WASK is simpler and less expensive but covers only Google and Meta. For search campaigns, Optmyzr offers a comparable rule-based approach.
+
+### Are AI recommendations better than automated rules?
+
+They serve different purposes. A rule reacts consistently to a defined situation, while AI can find patterns and suggest measures you haven't considered. Many teams use fixed rules for spending limits and review AI recommendations before making larger changes.

@@ -3,257 +3,328 @@ title: 13 best Smartly alternatives in 2027, big and small
 keyword: smartly.io alternatives
 kind: Alternatives
 live: 2027-01-23T16:53:00Z
-desc: Smartly makes and runs ads for some of the biggest brands. 13 alternatives, from full enterprise platforms to $199 tools that do one part of it well.
+desc: Compare 13 Smartly.io alternatives for creative automation, catalog ads, bulk launching and media buying, from enterprise platforms to $29 plans.
 ---
-Somewhere right now, a designer is changing "20% off" to "25% off" on 340 banners.
+Smartly combines ad production, media buying and reporting in one platform for large advertisers. That scope is its main advantage, and also the reason many teams look elsewhere. You can't sign up without a sales process, and a company that only needs better catalog ads or faster launches ends up evaluating a complete enterprise system.
 
-In eleven languages. With a slightly different logo for Belgium.
+The alternatives fall into two groups. Some are platforms of similar size with a different focus, such as retail media, brand control or B2B. Others cover a single part of Smartly at a published price.
 
-Smartly exists so that person can go home. You make a template, connect your products and prices, and it builds the versions, sends them to the ad platforms, and moves the budget to what works. For a company with that problem, it's a beautiful thing.
+This guide reviews 13 of them and states which part of Smartly each one replaces. The details come from the vendors' own product and pricing pages, checked in December 2026.
 
-For everyone else, it's a lot of software. I think most people searching for an alternative are in one of two camps. Either you're a big brand comparing big platforms before you sign something. Or you're much smaller, you saw one Smartly feature you'd love, and you'd like to buy *just that*.
+## What is Smartly?
 
-I've got both here. 13 tools, and I'll say which camp each one is for. My sources are the companies' own sites, so take the big claims there with some salt. I had no demo calls with any of them.
+Smartly is an advertising platform with three suites:
 
-## Smartly in a few lines
+- **Creative:** imports templates from After Effects, Photoshop or Figma and fills them with products, prices, languages and formats for image, video, display and TV.
+- **Media:** launches and manages campaigns on Meta, TikTok, Snapchat, Pinterest, Reddit, LinkedIn, Google, YouTube, Amazon and Spotify, among others, with rules and predictive budget allocation.
+- **Intelligence:** reports results across channels and shows which creative elements perform.
 
-It has two big halves.
+A set of AI agents plans, builds and checks campaigns within limits your team defines. Smartly also offers onboarding, creative support and managed services. According to the company, more than 700 brands use it.
 
-**Creative** makes the ads. You bring templates from After Effects, Photoshop or Figma, and it fills them with products, prices, languages and sizes, for image, video, display and TV.
+The advantage of this setup is the connection between the suites. Creative results influence production, and budgets can follow the best versions. Most alternatives cover only one side.
 
-**Media** runs them. Campaigns on Meta, TikTok, Snapchat, Pinterest, Reddit, LinkedIn, Google, YouTube, Amazon, Spotify and more are launched and managed from one place, with rules and a budget tool that predicts where the next dollar does best.
+### Smartly pricing
 
-On top there's reporting, a part for brand campaigns, and a set of AI agents called Synapse that plan, build and check campaigns while your team sets the limits.
+Smartly doesn't publish prices and has no public trial. You request a demo and receive a quote.
 
-It says more than 700 brands use it. And there are people included: onboarding, creative help, managed services.
+## Why companies look for an alternative
 
-What makes it special is that both halves are in one system. The ad knows how it performed, and the budget knows which ad it's paying for. Keep that in mind, because most alternatives only do one half.
+- **No public price:** smaller teams can't tell whether the product fits their budget without speaking to sales.
+- **Internal resources:** templates, feeds and approval flows need somebody who maintains them.
+- **Unused functions:** a team that only wants designed catalog ads or automated rules can buy that separately.
+- **Different focus:** B2B companies and brands that mainly buy retail media have needs outside Smartly's core.
 
-## Three reasons it might not be for you
+Staying with Smartly is the right decision if you produce ads for several markets, buy media on many channels and have people who operate the system. Replacing it with three smaller tools would mean losing the link between creative and media.
 
-**You can't just sign up.** There's no price and no trial on the site. You ask for a demo. For a company with a buying department that's normal. For a team of four it's a long road to "how much?"
+## What to compare
 
-**It needs people.** Templates, feeds and approval flows don't build themselves. If nobody on your team would own it, you'd be paying for a kitchen nobody cooks in.
+- **Scope:** decide whether you need creative production, media buying or both.
+- **Source of the ads:** template tools multiply your designer's layout. Generative tools create new ads from a link or a brief.
+- **Channels:** check TV, display and retail media separately, because many tools support only social platforms.
+- **Limits on lower plans:** products, markets, live designs and ad accounts determine the real price.
+- **Ownership:** ask each vendor how many hours a week the system needs from your team.
 
-**You might only need a slice.** Prettier catalog ads. Faster launches. Rules. Each of those exists as its own product, and some of them have a signup button.
-
-## Which half do you need?
-
-Ask your team one question: "What do we do by hand that we hate the most?"
-
-- "Resizing and translating" means **creative automation**.
-- "The product ads look like a spreadsheet" means **catalog design**.
-- "Uploading" means a **launcher**.
-- "Moving budgets on nine platforms" means a **media platform**.
-- "All of it" means you're looking for another Smartly, and there are only a few of those.
-
-Here are the best Smartly alternatives:
+## 13 best Smartly alternatives in 2027
 
 ::: names
 :::
 
+| Tool | Replaces in Smartly | Best for | Starting price |
+|---|---|---|---|
+| Hunch | Creative and media on social | Large catalogs and local ads | Custom |
+| Pixis | Creative and media | AI-led campaign management | Custom |
+| Skai | Media | Retail media and search | $114,000 a year |
+| Metadata | Creative and media for B2B | Pipeline-based marketing | Custom |
+| Celtra | Creative | Global brand control | Custom |
+| Bannerflow | Creative | Display banners | Custom |
+| Storyteq | Creative and assets | Local marketing teams | Custom |
+| Marpipe | Catalog design | Stores with up to 500 products | $199 a month |
+| Confect | Catalog design | Several social channels | $299 a month |
+| Kitchn.io | Bulk launching | High-volume launch teams | $529 a month |
+| Birch | Rules | Performance teams | $99 a month for rules |
+| Omneky | Creative and launching | Teams without designers | $29 a month |
+| Punchy Mango | Small-scale creative and media | Small businesses | Free, then $29 a month |
+
+## Platforms for creative and media
+
 ::: tool hunch
-best: Paid social teams with lots of products or locations
-how: One template with local prices, turned into ads for 200 stores
-Hunch is the first name I'd put next to Smartly for social. It takes your product feed, removes backgrounds, adds prices and your design, and makes images and short videos from it. You can import Figma and Photoshop files, like in Smartly.
-It also launches and manages the ads. One of its sharper ideas is picking the products themselves: it looks at your sales data and builds a set of the ones worth advertising, refreshed every week.
-It focuses on Meta, Snapchat and TikTok, and Smartly covers many more channels, including TV. If social is 80% of your budget, you may not miss them.
-+ Creative and campaigns together
-+ Strong with catalogs and local ads
-+ Picks which products to push
-- Fewer channels than Smartly
-- Prices only after a demo
-overall: Overall, the most direct swap for social teams.
-:::
-
-::: tool skai
-best: Companies who spend a lot on retail media and search
-how: Amazon, Walmart, Google and social budgets planned as one number
-Skai covers more than 300 channels, with real strength in places like Amazon and other shops that sell ads. It has an AI agent called Celeste, and you can connect your own agents to its data.
-It's the media half of Smartly, wider and with much more search and retail. The creative half isn't why you'd buy it.
-And it publishes prices! Standard is $114,000 a year for up to $4 million in ad spend. I found that oddly refreshing. At least you know.
-+ Best here for retail media and search
-+ Public prices
-+ Works with your own AI agents
-- Not a creative tool
-- A six-figure yearly contract
-overall: Overall, for big advertisers whose ads live in shops and search results.
-:::
-
-::: tool celtra
-best: Global brands who need thousands of on-brand ads
-how: Locking the logo, the font and the legal line, and letting local teams change the rest
-Celtra calls itself the system behind every ad you run. It makes, versions and checks creative for Meta, Google, TikTok, programmatic and more, and it names Unilever, adidas and Spotify as customers.
-Compared to Smartly, it leans to the creative side: production, brand control, and seeing which parts of an ad perform. It does send ads out to channels, but I wouldn't look at it for managing daily budgets.
-Their team will help rebuild your whole process, which tells you who it's for.
-+ Very strong on brand control
-+ Used by well-known global brands
-+ Also makes rich media formats
-- Enterprise only
-- No price on the site
-overall: Overall, if your problem is making ads and not buying them.
-:::
-
-::: tool bannerflow
-best: Display banners in lots of sizes and languages
-how: Changing one price and watching every live banner update
-Remember the designer with 340 banners? Bannerflow is for them. You design one, and it makes every size and language, with translation built in. And when the offer changes, you update the live ads without sending new files to anyone.
-It connects to more than 100 ad platforms and handles HTML5, video and product feeds.
-Smartly wants to run the campaigns as well. Bannerflow's heart is in the banners. It makes and hosts the versions, and it says itself that your ad server decides who sees which one.
-+ Live updates without re-uploading
-+ Translation and approvals included
-+ 100+ ad platforms
-- Not a campaign manager
-- Demo needed for a price
-overall: Overall, great for travel, gaming and anyone with offers that change daily.
-:::
-
-::: tool marpipe
-best: Online stores with boring catalog ads
-how: Three designs on my 500 best sellers for a month, against the plain white ones
-You know those product ads with a white background and a price? Marpipe turns them into something that looks designed. Your own backgrounds, colors and price tags, for every product in your feed.
-It's one slice of what Smartly does, and you can start today with a free look around. Startup is $199 a month for 500 products and three live designs. Bigger catalogs start at $999.
-It doesn't charge a share of your ad spend, either. You keep running campaigns in Meta the way you do now.
-+ You can sign up without a call
-+ Big difference for product ads
-+ Unlimited seats
-- One channel on the $199 plan
-- Doesn't buy media
-overall: Overall, if catalogs were the reason you looked at Smartly, start here.
-:::
-
-::: tool confect
-best: Catalog ads on several channels and in several countries
-how: Scheduling the sale design for Friday and the normal one for Monday
-Confect does the same kind of job as Marpipe, with a few differences. The $299 plan already works on several channels, like Meta, TikTok, Snapchat, Pinterest and Reddit, and allows 3,000 products. You can plan design changes ahead and show different designs by product.
-Each country counts as a market, and the first plan has one. Europeans, do that math first.
-A 30-day free trial is generous, and long enough to see if better pictures sell more.
-Smartly can do catalog design too, inside a much bigger product. Confect is what you'd get if somebody cut that piece out and gave it a price tag.
-+ Several channels from the start
-+ Scheduled designs
-+ A full month to try it
-- Pays off only if catalog ads matter to you
-- Video needs the $499 plan
-overall: Overall, better than Marpipe for smaller shops on more than one channel.
-:::
-
-::: tool kitchn
-best: Getting ads live, fast and without mistakes
-how: One sheet for the whole team, with Meta's extra AI edits turned off once and for all
-Kitchn looks like a spreadsheet, and each row is an ad. You drop in a Drive folder, it matches the files to the formats, and you launch them all.
-I like its obsession with settings. It tracks more than 80 of the little "enhancements" that ad platforms like to switch on, and keeps them off unless you want them.
-Smartly also launches ads in bulk. Kitchn does it without the templates, the TV ads and the long onboarding. It's still $529 a month, so it's for teams with volume.
-+ Quick to learn
-+ Keeps names and settings consistent
-+ Unlimited seats, 14 days to try
-- Doesn't design ads
-- Extra ad accounts cost more
-overall: Overall, for the uploading camp.
-:::
-
-::: tool birch
-best: The rules half of Smartly for $99
-how: Pausing tired ads and moving budget at night, on four platforms
-Smartly has triggers that swap ads and shift money when something happens. If that's the part you want, Birch does it on Meta, Google, TikTok and Snapchat, with very detailed rules checked around the clock.
-It can also launch in bulk, with a separate product called Stage.
-No creative tools, no TV, no account team. You sign up, connect, and write your first rule in the same hour.
-+ Detailed rules without an enterprise contract
-+ Two weeks to try, no card
-+ Bulk launches too
-- The price grows with your ad spend
-- Doesn't design anything
-overall: Overall, for media buyers who saw a Smartly demo and only got excited about one screen.
+best: Paid social teams with large catalogs or many locations
+Hunch is a creative and media platform for paid social. It focuses on Meta, Snapchat and TikTok and serves e-commerce brands, retailers and agencies that produce many versions of the same ad.
+Its workflow is the closest to Smartly's on this list. You import a design from Figma or Photoshop, connect layers to feed data and create image and video versions with the current price, location, language or weather. Campaigns are launched and edited in the same system. Hunch also uses sales data to select products worth advertising. One customer quoted on its website localized ads for more than 4,000 US locations.
+* **Dynamic templates:** update every version when feed data changes.
+* **Local ads:** adapt text, price and imagery by city or region.
+* **Product selection:** builds product sets from performance and sales data.
+* **Image to video:** creates animated versions from static product photos.
++ **Creative and media in one tool:** you keep the main benefit of Smartly on social.
++ **Accepts existing designs:** Photoshop and Figma files don't need to be rebuilt.
++ **Product-level insights:** results are visible for individual items.
+- **Fewer channels:** it isn't intended for TV, display networks or LinkedIn.
+- **No published price:** a demo is required.
+overall: Hunch is the most direct replacement if most of your budget goes to Meta, Snapchat and TikTok. Brands with TV or broad display campaigns should stay with Smartly.
 :::
 
 ::: tool pixis
-best: Consumer brands who want AI to act, but with limits
-how: Asking it why cost per customer went up, then letting it move budget inside my limits
-Pixis has three products: Adroom makes ads, Prism runs and explains campaigns, and Visibility tracks if AI chatbots mention your brand. So it covers both of Smartly's halves, with a chat in the middle.
-Prism can pause, scale and move money across campaigns, and it keeps a record of what it did. You set the guardrails.
-It feels built around asking and doing, where Smartly feels built around templates and flows. If your brand needs strict layouts, that's a real difference.
-+ Creative and media in one company
-+ Records what the AI changed
-+ Reports on a schedule
-- Demo only
-- Less about templates and feeds
-overall: Overall, worth a call if you're comparing Smartly's AI agents with somebody else's.
+best: Consumer brands that want AI to manage campaigns within limits
+Pixis offers three connected products: Adroom for ad creation, Prism for campaign management and Visibility for monitoring how AI search tools mention a brand. Its customers are mainly consumer brands and agencies.
+Prism is operated through a conversation. You ask why acquisition costs rose, review the explanation and let it pause, scale or reallocate campaigns inside your approval rules. It keeps a record of its actions and can prepare scheduled reports. Smartly is organized around templates and workflows, while Pixis starts with a question or a goal. This is useful for fast analysis but less suitable when every ad must follow a fixed layout.
+* **Adroom:** generates on-brand images and copy from product and brand data.
+* **Prism:** analyzes campaigns, reallocates budget and adjusts bids.
+* **Guardrails:** define which actions the AI may take.
+* **AI search tracking:** shows brand mentions in ChatGPT, Gemini, Perplexity and Claude.
++ **Both sides covered:** creative and campaign management come from one vendor.
++ **Accessible analysis:** marketers can query data without building dashboards.
++ **Action history:** helps you trace automated changes.
+- **Less template control:** Smartly offers more for complex feed-based layouts.
+- **Quote only:** neither price nor minimum spend is public.
+overall: Pixis is worth comparing if you value AI-driven optimization above template production. Request a test with your own account data.
 :::
 
-::: tool omneky
-best: Getting a lot of fresh ads without a design team
-how: Pasting my product page and picking the four best of twenty
-Omneky makes image, video and avatar ads from a link, in your brand's style, and launches them on nine channels, Meta, Google and TikTok included. Then it looks at what worked and starts the next round from the winners.
-That's a small version of Smartly's loop, and it starts at $29 a month. Really.
-Smartly takes your designer's template and multiplies it. Omneky makes up the ad for you. So your designer will have feelings about one of those.
-+ Very cheap compared with this crowd
-+ Makes and launches
-+ Works from ChatGPT and Claude
-- Runs on credits
-- Less control over the exact layout
-overall: Overall, the best entry ticket if you're small.
-:::
-
-::: tool storyteq
-best: Marketing teams where nobody can find the right file
-how: One library, one briefing flow, and local teams who help themselves
-Storyteq puts three things together: a library for all your files, automation that turns one ad into every size and language, and a place for briefs, reviews and approvals.
-So it starts earlier than Smartly, back when the ad is still an email with "final_v7" in it. And it stops earlier too, because it's not there to manage budgets.
-You can license one part instead of the whole thing. There's a pricing page, but it doesn't have prices on it (sigh).
-+ Library, versions and approvals together
-+ Good for local teams
-+ Buy only the part you need
-- No media buying
-- Quote only
-overall: Overall, if the chaos is in your files and not in your ad accounts.
+::: tool skai
+best: Large advertisers in retail media and paid search
+Skai manages retail media, search, social and app campaigns for large brands and agencies. It connects more than 300 channels and over 100 retail media networks, including Amazon, Walmart and Instacart.
+It replaces Smartly's media side and goes further in planning, forecasting, search term analysis and share of voice. Its AI agent, Celeste, explains performance and recommends actions, and you can connect your own agents to its data. It isn't designed for creative production, so you'd still need a tool for ad versions. Prices are public: Standard costs $114,000 a year for up to $4 million in annual ad spend, and you can review the commitment after three months.
+* **Omnichannel planning:** combines budgets and forecasts across publishers.
+* **Retail media management:** controls campaigns for many retailers in one interface.
+* **Automated bidding and pacing:** adjusts spend to your goals.
+* **Experiments:** measure the effect of campaign changes.
++ **Strongest retail coverage here:** useful for brands sold through several stores.
++ **Public annual prices:** you can assess affordability before a call.
++ **Open to external agents:** data and actions can be used in your own AI systems.
+- **No creative suite:** ad production needs a separate product.
+- **High minimum:** the first plan is a six-figure contract.
+- **Search term analysis costs more:** it begins with the $276,000 Advanced plan.
+overall: Choose Skai when retail media and search account for most of your spend. For social creative at scale, Hunch or Smartly is more suitable.
 :::
 
 ::: tool metadata
-best: B2B companies, where Smartly isn't a natural fit
-how: One audience of target companies, three ads, and results measured in sales pipeline
-Smartly shines with products, prices and shoppers. If you sell software to 400 companies, you need something else. Metadata builds B2B audiences, makes the ads and landing pages, runs campaigns on up to 12 channels, and moves budget to what brings in real sales opportunities.
-It connects to your CRM, so "that worked" means a deal and not a click.
-You decide the budget and what needs approval. Prices come after a demo, like with most of this list.
-+ Made for B2B
-+ Audiences, ads and landing pages
-+ Measures pipeline
-- Not for online shops
-- No public price
-overall: Overall, the odd one out, and the right one for software companies.
+best: B2B companies that measure advertising by sales pipeline
+Metadata is a campaign platform for B2B marketing. It creates audiences, landing pages, ads and video commercials, and runs campaigns on up to 12 channels, including LinkedIn, Meta, Reddit, Microsoft and X.
+Smartly is well suited to products, feeds and consumer audiences. Metadata starts with target companies and job roles instead. It connects to Salesforce, HubSpot or Pipedrive and can evaluate campaigns by opportunities and revenue, which matters when a sale takes months. Your team defines goals, budgets and approvals. You can license audience building alone or add campaign execution and optimization.
+* **B2B audiences:** combine company, contact and intent data.
+* **Campaign execution:** sets up and optimizes ads across channels.
+* **Landing pages and ads:** are produced in the same platform.
+* **CRM reporting:** links spend to leads, accounts and pipeline.
++ **Relevant success metric:** optimization can focus on qualified opportunities.
++ **Modular scope:** companies can start with a single function.
++ **Usable in ChatGPT:** campaigns can also be managed through an assistant.
+- **Not made for product catalogs:** retailers won't find feed-based ad design.
+- **CRM data required:** its main benefit depends on well-kept sales records.
+- **Custom price:** cost depends on channels, spend and scope.
+overall: Metadata is the best fit for B2B software and services companies with a sales team. It isn't an alternative for consumer brands.
+:::
+
+## Tools for enterprise creative production
+
+These products replace Smartly's creative suite. You keep your current process for media buying.
+
+::: tool celtra
+best: Global brands with strict design and approval requirements
+Celtra is a creative production system for large companies. It covers social, display, video, connected TV and retail media, and lists Unilever, adidas and Spotify among its customers.
+Central teams create approved designs, lock elements such as the logo or legal text and let AI agents or local teams produce the remaining versions. Celtra can send finished ads to media platforms and analyzes which visual elements perform. Compared with Smartly, it puts more emphasis on governance, records and production cost, and less on day-to-day budget management. You can build ads yourself, use Celtra's production team or combine both.
+* **Brand rules and checkpoints:** control what can be changed and who approves it.
+* **Agentic versioning:** creates variants by size, language, offer or audience.
+* **Creative Intelligence:** links ad elements to results and scores new designs.
+* **Dynamic creative:** updates ads from feeds and APIs.
++ **Broad format support:** includes connected TV and rich media.
++ **Documented production:** a record shows how each asset was created.
++ **Production support available:** useful during busy campaign periods.
+- **Not a media buying platform:** budgets are managed elsewhere.
+- **Enterprise focus:** no public price or self-service entry.
+overall: Celtra suits international brands whose main difficulty is producing compliant ads for many markets. Teams that need campaign management as well should compare Smartly and Hunch.
+:::
+
+::: tool bannerflow
+best: Frequent display campaigns in several languages
+Bannerflow is a creative automation platform for display, social, affiliate and digital outdoor ads. It supports HTML5, video and rich media and connects to more than 100 advertising platforms.
+You design a master banner, and Smart Scaling creates the other sizes. Translation, comments and approvals take place in the same system. Because published banners can stay connected to Bannerflow, a new price or offer can appear in live ads without sending new files to each platform. This is particularly useful for travel, gaming and retail promotions. Media targeting and budgets remain in your ad platform.
+* **Smart Scaling:** generates multiple formats from one design.
+* **Live updates:** change published ads centrally.
+* **Localization:** manages languages and approvals for each market.
+* **Predictive scoring:** estimates which creatives are likely to perform.
++ **Little extra work after launch:** corrections don't require new uploads.
++ **Specialized in display:** covers formats many social tools don't support.
++ **Data feeds:** keep prices and products up to date.
+- **No budget management:** you still need a buying platform.
+- **Price on request:** small teams may find it difficult to justify.
+overall: Bannerflow is a strong choice when display ads change often and appear in many markets. It offers little benefit if you mainly run social video.
+:::
+
+::: tool storyteq
+best: Companies with local teams that share brand assets
+Storyteq is a content marketing platform with digital asset management, creative automation, and tools for briefs, reviews and approvals. It covers digital formats, print and video.
+It addresses an earlier stage than Smartly. A central team stores approved assets, and local teams adapt them through templates with locked elements. Briefs and approvals stay connected to the files, which reduces outdated versions. Campaign budgets and bidding aren't part of the product. You can license individual modules, such as the asset library or creative automation, and add others later. The website lists packages but no prices.
+* **Asset library:** finds files with AI-generated tags and usage information.
+* **Creative automation:** produces versions by language, channel and format.
+* **Campaign workflows:** organize briefs, comments and approvals.
+* **Brand portals:** give local teams access to approved material.
++ **Covers print as well:** useful for retail and consumer goods companies.
++ **Modular licensing:** you don't have to buy the entire platform.
++ **Controlled local changes:** protected elements stay consistent.
+- **No media buying:** ads are managed in other systems.
+- **Requires organization:** an asset library needs clear rules and maintenance.
+overall: Storyteq is appropriate when file management and approvals slow down campaigns. If you already have an asset library, compare Celtra or Bannerflow.
+:::
+
+## Tools for catalog ads
+
+Both products redesign catalog ads and leave campaign management in Meta or your existing platform.
+
+::: tool marpipe
+best: Stores that want designed product ads without a sales call
+Marpipe turns product feeds into branded catalog ads. You choose backgrounds, colors, prices and labels in an editor, and the design is applied to every selected product.
+It replaces the dynamic product ad function in Smartly. The free plan lets you explore and preview designs. Startup costs $199 a month for 500 products, one channel and three live designs. Larger catalogs and several channels need Enterprise, which starts at $999 and includes a design strategist. You run the campaigns in Meta as before. Marpipe can also remove products that sell poorly or have high return rates from the catalog.
+* **Catalog designer:** applies branded layouts to live feed data.
+* **Product-level video:** creates a video version for each item on Enterprise.
+* **Product optimization:** filters items by sales, returns or click rate.
+* **Feed management:** corrects fields and builds product sets.
++ **Self-service start:** you can sign up and preview designs for free.
++ **Unlimited seats:** designers and media buyers share one account.
++ **No share of ad spend:** the price depends on products and features.
+- **Narrow Startup plan:** one channel, one market and 500 products.
+- **Large price step:** most growing catalogs move directly to $999.
+overall: Marpipe is a practical option for a small catalog on one channel. For more products or platforms, compare Confect's plans first.
+:::
+
+::: tool confect
+best: E-commerce brands using catalog ads on several channels
+Confect is a design platform for catalog ads. It supports Meta, TikTok, Snapchat, Pinterest, Reddit and more than ten other channels, and is available in three self-service plans.
+You can assign different designs to new, discounted or best-selling products and schedule changes around a campaign. A sale layout can start on Friday and return to the regular version on Monday. An AI Design Agent creates layouts from a description or a reference. The $299 plan includes 3,000 products and several channels but one market. A brand selling in Germany, France and the UK would need the $499 Pro plan.
+* **Design rules:** show different layouts depending on product data.
+* **Scheduling:** activates seasonal designs automatically.
+* **A/B testing:** compares catalog designs.
+* **Video catalog ads:** available from the Pro plan.
++ **Higher limits than Marpipe's first plan:** six times as many products.
++ **Several channels included:** no upgrade is needed to add TikTok or Pinterest.
++ **Long trial:** 30 days allow a meaningful comparison.
+- **Markets are limited:** each additional country affects the plan.
+- **No campaign management:** it doesn't control budgets or bids.
+- **Limited value for small ranges:** a store with 20 products can design ads manually.
+overall: Confect offers better value than Marpipe for stores on several social channels. Choose Smartly or Hunch if design and campaign management must be connected.
+:::
+
+## Tools for launching and rules
+
+::: tool kitchn
+best: Teams that launch hundreds of social ads each month
+Kitchn.io is a bulk launching tool for Meta, TikTok, Snapchat and Pinterest. Its interface resembles a spreadsheet, where each row represents an ad.
+You import files from Google Drive, Dropbox or Frame.io, and Kitchn.io matches them to formats, campaigns and copy. Before launch, it checks spelling, naming, file specifications and settings and can block an ad that breaks your rules. Meta's automatic creative enhancements stay off unless you select them. Launch Team costs $529 a month and includes five ad accounts, 900 uploads and unlimited users.
+* **Launch sheet:** edits and publishes many ads together.
+* **Pre-launch checks:** compare ads with your team's standards.
+* **Templates:** store recurring settings, links and names.
+* **Preview approvals:** let colleagues review an ad before it's published.
++ **Fast introduction:** the spreadsheet format is familiar.
++ **Fewer setup errors:** checks happen before money is spent.
++ **No seat limit:** suitable for larger media teams.
+- **Doesn't create ads:** finished files are required.
+- **Extra accounts cost more:** agencies can exceed five quickly.
+- **Upload allowance:** the 900 monthly uploads are a hard planning factor.
+overall: Kitchn.io suits teams whose bottleneck is getting finished ads live. For low launch volume, the price is difficult to recover.
+:::
+
+::: tool birch
+best: Media buyers who mainly want Smartly's automation triggers
+Birch, formerly Revealbot, automates campaign management on Meta, Google, TikTok and Snapchat. It serves performance teams and agencies and can be set up without a sales call.
+Rules check campaigns every 15 minutes and can pause ads, change budgets, duplicate campaigns or send alerts. You can combine several conditions, compare time periods and use data from Google Sheets, AppsFlyer or Hyros. The Stage launcher builds ads in bulk from a sheet or Drive folder. Automated rules require the Pro plan, which costs $99 a month at up to $10,000 in monthly ad spend. The price rises with spend.
+* **Automation builder:** offers more than 20 actions with nested conditions.
+* **Prepared strategies:** provide common rule sets to adapt.
+* **Stage launcher:** publishes creative tests to several accounts.
+* **Slack alerts:** inform the team when a condition is met.
++ **Low entry cost:** far below enterprise media platforms.
++ **Precise control:** each automatic action follows a rule you can read.
++ **14-day trial:** enough to test basic rules.
+- **No ad design:** creative production remains separate.
+- **No TV or programmatic channels:** four platforms are supported.
+overall: Birch is a cost-effective replacement if rules and budget changes were your main interest in Smartly. Combine it with Confect or Marpipe if you also need catalog design.
+:::
+
+## Lower-cost tools for small teams
+
+::: tool omneky
+best: Teams that need many new ads and have no designer
+Omneky generates image, video and avatar ads from a website link or brand assets. It launches them on nine channels, including Meta, Google, TikTok, LinkedIn and Pinterest.
+After launch, it compares the performance of each version and uses the results for the next round. That's similar to Smartly's creative cycle at a much smaller scale. The difference lies in production: Smartly multiplies a designer's template, while Omneky creates the layout itself. Lite costs $29 a month with 200 credits, enough for about 28 HD images. Commercials and avatar videos require the $99 Standard plan.
+* **Brand system:** takes logos, colors, fonts and tone from your site.
+* **14 image formats:** adapts one idea to different placements.
+* **Launch agent:** proposes a media plan and publishes ads.
+* **Creative insights:** show which versions and elements perform.
++ **Low starting price:** suitable for a first test of automated creative.
++ **Production and launch together:** no separate upload step.
++ **Works in ChatGPT and Claude:** you can brief it from a chat.
+- **Credit limits:** video uses the monthly allowance quickly.
+- **Less exact layouts:** strict design rules need a template-based tool.
+- **Watermark during the trial:** test ads can't be used as final versions.
+overall: Omneky is a sensible choice for small marketing teams that need a steady supply of new ads. Brands with detailed layout rules should consider Confect or Bannerflow.
 :::
 
 ::: tool mango
-best: Small businesses who landed here by accident
-how: Making two pictures and a short clip, then one paused campaign per platform
-Every "alternatives" list for a big platform gets read by people with a $40 daily budget. Hi! This one's for you.
-Punchy Mango works in ChatGPT or Claude. It writes ads, makes pictures and video at a price you see first, and sets up campaigns for sales, leads or traffic on several platforms, each one paused until you say yes. Afterwards it looks for rejected ads, broken links and waste.
-It's not trying to be Smartly. No product feeds, no catalog ads, no templates from your designer, no logins for your team, and new campaigns start with one ad. A brand with 3,000 products should scroll back up.
-But it's free for one ad account and $29 for three, and you can start in the time it takes to book a demo elsewhere.
-+ Makes ads and looks after them
-+ Ten platforms
-+ No sales call
-- No feeds, catalogs or templates
-- One person per account
-overall: Overall, for the corner shop, not the supermarket.
+best: Small businesses that need a few ads and simple campaigns
+Punchy Mango is an AI agent that creates ads and manages campaigns from ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, among them Meta, Google, TikTok, LinkedIn and Pinterest.
+It covers a small part of what Smartly does. You describe an offer, review the generated images or video and have a campaign prepared for each platform. New campaigns contain one ad set and one ad and stay paused until you approve them. Later, the account check identifies rejected ads, broken links and spend without results. There's no product feed, catalog campaign, template import or user management, so it isn't suited to a large assortment.
+* **Creative generation:** offers 29 AI models for images, video and voice and shows the cost in advance.
+* **Campaign setup:** supports sales, leads or traffic goals, depending on the platform.
+* **Approval:** every change waits for your confirmation.
+* **Spending limit:** caps the daily budget of each ad account.
++ **Accessible price:** free for one account and $29 a month for three.
++ **Ten platforms:** broader than most low-cost tools.
++ **No implementation project:** you work in an AI app you already know.
+- **No feeds or catalogs:** a main reason to buy Smartly isn't covered.
+- **No team accounts:** colleagues can't have their own logins.
+- **Manual pace:** it doesn't optimize between requests.
+overall: Punchy Mango is an option for owners who found Smartly while searching for help with a small budget. Retailers with a large catalog should choose Confect, Hunch or Smartly.
 :::
 
-## Where I'd start
+## Which Smartly alternative should you choose?
 
-**Big brand, and you want both halves:** put **Hunch** (if it's mostly social) and **Pixis** next to Smartly and ask all three the same questions. Bring your own product feed to the demo. A demo with their sample data always looks great.
+- **Creative and media, mostly on social:** Hunch. Add Pixis to the comparison if AI-led optimization is a priority.
+- **Creative production for global brands:** Celtra for governance, Bannerflow for display and Storyteq for asset management.
+- **Retail media and search:** Skai.
+- **B2B advertising:** Metadata.
+- **Catalog ads:** Confect for several channels, Marpipe for a small catalog on one.
+- **Launching or rules only:** Kitchn.io or Birch.
+- **Small budgets:** Omneky for ad volume, Punchy Mango for ads together with basic campaign management.
 
-**Big brand, only the creative half:** **Celtra** for control, **Bannerflow** for display, **Storyteq** if approvals are the mess.
+For enterprise products, bring your own feed and one real campaign to every demo. Ask the vendor to build the same three ads in two languages, change a price and show the resulting report. That comparison tells you more than a prepared presentation. Also request the implementation time and the number of hours your team will need each week.
 
-**Big brand, only the media half:** **Skai**, mostly for retail and search.
+If your company is much smaller than the typical Smartly customer, our guide to [AI ad management software for small businesses](/blog/best-ai-ad-management-software-for-small-businesses) covers more suitable products.
 
-**A shop with a catalog:** **Confect** or **Marpipe**. Try one for a month before you talk to any salesperson.
+## FAQ
 
-**A team with too many uploads or too few rules:** **Kitchn** or **Birch**.
+### How much does Smartly.io cost?
 
-**B2B:** **Metadata**.
+Smartly doesn't publish its prices. You need to request a demo and a quote, and the amount depends on your requirements. If you need a price before a sales conversation, Skai, Confect, Marpipe, Kitchn.io, Birch and Omneky show theirs online.
 
-**Small:** **Omneky** for lots of ads, **Punchy Mango** for a few ads and the campaigns around them. My post about [AI ad tools for small businesses](/blog/best-ai-ad-management-software-for-small-businesses) will be more useful to you than this one, to be honest.
+### What is the closest alternative to Smartly?
 
-One question I'd ask on every sales call: "Who at my company will have to work in this every day, and for how long?" If they can't answer that, the price doesn't matter much.
+Hunch is the closest for paid social, because it combines feed-based creative with campaign management. For retail media and search, Skai is the more comparable platform, but it doesn't include creative production.
 
-I think the word "template" is about to change. For ten years, making 340 versions meant filling 340 boxes. Now AI can just make the 340th version from scratch. The big platforms are all adding that, and the small ones started there. They'll meet in the middle, and I expect the prices will too.
+### Is there a Smartly alternative for small businesses?
 
-Until then, somebody please tell that designer it's 25% now.
+Yes. Omneky starts at $29 a month and Punchy Mango has a free plan. Neither offers Smartly's templates and workflows, but both can create ads and prepare campaigns without a sales process.
+
+### Can I replace Smartly with several smaller tools?
+
+You can combine Confect for catalog design, Kitchn.io for launches and Birch for rules. At entry prices, that's about $927 a month. The drawback is that creative results and budget decisions are no longer connected in one system.
+
+### What is the difference between creative automation and generative AI?
+
+Creative automation fills an approved template with different products, prices, languages and sizes. Generative AI creates new images, videos or text. Many platforms now offer both, but template-based tools remain easier to control for strict brand rules.

@@ -138,7 +138,7 @@ These products are more suitable when Apple Ads is part of a regular marketing r
 ::: tool porter
 best: Search term reports for up to three accounts without a subscription
 Porter Metrics sends marketing data to AI apps, spreadsheets, Looker Studio and other reporting tools. It has added campaign actions, so it can also help with simple optimization.
-You can review Apple search terms, add keywords or campaign negatives and change bids and budgets. New campaigns start paused. The free plan covers three accounts but only 30 days of history, which can be too short for keywords with few installs. Porter's documentation doesn't include impression share or results by country and age. It also described the old Apple API for changes when it was reviewed, so confirm the migration.
+You can review Apple search terms, add keywords or campaign negatives and change budgets and default bids. The bid of an individual keyword has to be edited in Apple Ads. New campaigns start paused. The free plan covers three accounts but only 30 days of history, which can be too short for keywords with few installs. Porter's documentation doesn't include impression share or results by country and age. It also described the old Apple API for changes when it was reviewed, so confirm the migration.
 * **Search term report:** compare actual searches with spend and installs.
 * **Keyword actions:** add selected terms or exclude them.
 * **Report destinations:** continue the analysis in Sheets or Looker Studio.

@@ -3,246 +3,305 @@ title: 13 best Google Ads automation tools in 2027
 keyword: google ads automation tools
 kind: Best tools
 live: 2027-01-24T15:47:00Z
-desc: Google already automates your bids. These 13 Google Ads automation tools take over the other chores: budgets, negatives, product feeds, leads and more.
+desc: Compare 13 Google Ads automation tools for rules, negative keywords, budgets, ad testing, product feeds and lead tracking, with prices and limits.
 ---
-Monday, you check if the budgets are on track. Tuesday, you go through search terms and block "free" for the ninetieth time. Wednesday, somebody asks why a sold-out product still has an ad. Thursday, you copy leads from a form into a spreadsheet. Friday, you write a report about all of it.
+Google already automates bidding in most campaigns through Smart Bidding. Many recurring tasks remain manual: checking search terms, keeping budgets on track, testing ads, correcting product data and reporting which leads became customers.
 
-None of that is strategy. It's housekeeping, and it's most of the job.
+Google Ads automation tools take over one or several of these tasks. A platform with every function isn't always the best choice, because a focused product can solve a single problem for less money and with less setup.
 
-When people look for Google Ads automation, they often think of bids. But Google took over bids years ago, and it's good at them. It sees things about each auction that no outside tool gets to see. I wouldn't pay anyone to beat it there.
+This guide compares 13 tools by the task they automate. The comparison relies on published features, documentation and prices from December 2026.
 
-So this list is about the other five days. For each chore there's a tool that does it well, and quite a few of them do *only* that one thing. I kept those in on purpose. A small tool that finishes a job beats a big one that sends you a notification about it.
+## What you can automate in Google Ads
 
-There are 13 here, sorted by chore. I put this together from their sites, help pages and price lists, without running them on a live account.
+- **Rules:** change bids, budgets or status when a condition is met, such as a keyword that spends $50 without a conversion.
+- **Search terms:** find irrelevant queries and add them as negative keywords.
+- **Budget pacing:** adjust daily budgets so that a campaign ends the month close to its target.
+- **Audits and ad tests:** detect errors, compare ads and apply predefined fixes.
+- **Product feeds:** improve titles and attributes for Shopping and Performance Max, and group products by performance.
+- **Conversion data:** send sales from a CRM back to Google so that Smart Bidding learns from customers and not only from form entries.
+- **Click fraud protection:** exclude visitors who repeatedly click without real interest.
 
-## What counts as automation?
+Bidding itself is rarely a reason to buy another tool. Smart Bidding uses signals from each auction that external software can't access. Third-party tools are more useful for setting targets, preparing data and controlling the rest of the account.
 
-My test is simple: does something get done while you're asleep?
+## How to choose the first task to automate
 
-- An **alert** isn't automation. It's a to-do with better timing.
-- A **suggestion** is halfway there. The thinking is done, you still click.
-- A **rule** is automation. You decided once, and it repeats your decision.
-- An **agent** goes further. You gave it a goal, and it decides.
+List everything you did in the account last week with the time it took. Mark the tasks that followed a fixed rule. The one that takes longest or causes the most expensive mistakes is the best starting point.
 
-You want a mix. I'd use rules for things that are always true ("pause ads for sold-out products"), suggestions for things that are usually true, and I'd be stingy with the last one.
+Before you automate it, check your conversion tracking. If a page view is counted as a sale, a rule will increase the budget of the wrong campaign. Also confirm three details for each product: how often it checks the account, whether you can preview a change and whether an action can be reversed.
 
-## Which chore should you automate first?
-
-Take last week and write down what you did in the account, with rough minutes. Then cross out everything where you had to think. What's left is your shopping list.
-
-If you didn't write anything down because you didn't do anything, that's useful too. In that case start with budgets and links, because those can hurt you while you're not looking.
-
-One warning before the tools. Automation repeats whatever you taught it, mistakes included. If your conversion tracking counts every page view as a sale, a rule will happily shovel money into your About page. Fix tracking first. It's dull and it's the whole game.
-
-## 13 best Google Ads automation tools
-
-The full list:
+## 13 best Google Ads automation tools in 2027
 
 ::: names
 :::
 
-And now one by one.
+| Tool | Automates | Starting price | Approval or control |
+|---|---|---|---|
+| Google Ads | Bids, rules and scripts | No fee | Your settings |
+| Birch | Multi-condition rules | $99 a month for rules | Your rules |
+| Optmyzr | Complex account workflows | $209 a month, billed yearly | Preview or schedule |
+| Adalysis | Audits, ad tests and budgets | $149 a month | Manual or automatic |
+| Karooya | Negative keywords | $300 for six months | You approve suggestions |
+| Adpulse | Budget pacing | $33 a month | Automatic within a budget |
+| NinjaCat | Budgets and reports for agencies | Custom | Automatic within a budget |
+| DataFeedWatch | Product feeds | $64 a month | Your feed rules |
+| Producthero | Shopping product groups | €29 a month | Automatic labels |
+| Zapier | Lead and conversion data | Free, then $19.99 a month | Your workflow |
+| ClickCease | Click fraud protection | $149 a month | Automatic |
+| groas | Complete campaigns | $10 in credits | Optional autopilot |
+| Punchy Mango | Account checks and fixes on request | Free, then $29 a month | Every change needs approval |
+
+## Tools for rules and account maintenance
 
 ::: tool googleads
-best: Bids, simple rules and the price of zero
-how: Smart Bidding for the bids, plus one rule that emails me when a campaign spends too fast
-Under Tools there's a page called Rules. You can change bids, budgets and status when something happens, or on a schedule, and get an email about it. Turn off the weekend? One rule. Raise the budget on sale day and put it back the day after? Two rules.
-For more than that there are scripts. They're JavaScript, they run inside your account, and they can pull in outside data. AI writes them pretty well now. Read what it wrote before you run it, though, because Google says changes made by scripts can't be undone.
-+ Costs nothing
-+ Rules work for Performance Max, too
-+ Scripts can do nearly anything
-- Rules have no preview of what they'll do next month
-- No undo for scripts
-overall: Overall, see how far you get here. Many small accounts never need the rest of this page.
+best: Small accounts that need basic automation at no extra cost
+Google Ads includes several automation functions in every account: Smart Bidding, automated rules, scripts and recommendations. They work with the campaign types you already use and don't require access by another company.
+Automated rules are found under Tools. You can change bids, budgets or status at a set time or when a condition is met, and receive an email about the result. A store could raise its budget on the first day of a sale and lower it when the sale ends. Scripts use JavaScript for more complex tasks and can include external data. Changes made by scripts can't be undone automatically, so preview each script before you schedule it.
+* **Smart Bidding:** sets a bid for each auction based on your goal.
+* **Automated rules:** manage schedules, budgets and simple performance conditions.
+* **Scripts:** automate custom checks, reports and changes.
+* **Auto-applied recommendations:** implement selected suggestion types without review.
++ **Included in the account:** there's no subscription or connection to maintain.
++ **Direct access to auction signals:** external bidding tools can't match this information.
++ **Broad support:** rules also work for many Performance Max tasks.
+- **Limited rule logic:** complex conditions require scripts.
+- **Requires supervision:** auto-applied recommendations can change more than you expect.
+overall: Use Google's functions first and buy another tool only for a task they don't cover. Accounts with a few campaigns often need nothing else.
 :::
 
 ::: tool birch
-best: Rules with more than one "if"
-how: "Pause the keyword at 100 clicks and zero sales, but not in the first week"
-Birch checks your rules every 15 minutes, and they can be as layered as you want. You can compare a number with last week, build your own metrics, and use one rule in several accounts.
-On Google it can work with campaigns, ad groups, ads and keywords. There are limits it's open about: each rule covers one type of campaign, and for Performance Max you can only act on whole campaigns.
-You can type a rule in normal language, and it builds it for you to check. Rules are in the $99 plan, not in the $49 one.
-+ Reacts within 15 minutes
-+ Very flexible conditions
-+ Also does Meta, TikTok and Snapchat
-- Rules don't come with the cheapest plan
-- You need to know what you want
-overall: Overall, the step up from Google's own rules, especially if you run social ads as well.
-:::
-
-::: tool karooya
-best: Negative keywords, and nothing else
-how: Letting it group the bad searches, then blocking a whole group with one click
-Going through search terms is the chore everyone skips. Karooya's tool reads them for you, looks for words that keep costing money, and suggests what to block. It checks first if a word ever brought you a sale.
-The grouping is what makes it quick. "Nurse", "nurses" and "nursing" are one decision and not three. You can put a negative on a campaign, an ad group or a shared list, and undo it.
-It's $300 for six months if you spend up to $10,000. That's $50 a month, paid in one go.
-+ Does one annoying job really well
-+ Undo and change history
-+ Works for Microsoft Ads, too
-- You still approve the list yourself
-- Six months up front
-overall: Overall, if search terms are your only problem, stop here. You don't need a platform.
+best: Advertisers who want frequent, multi-condition rules on several platforms
+Birch, formerly Revealbot, is an automation platform for Google, Meta, TikTok and Snapchat Ads. It runs rules every 15 minutes and is used by in-house performance teams and agencies.
+On Google, rules can act on campaigns, ad groups, ads and keywords. You can compare current results with an earlier period, combine conditions or use your own metrics. Each rule applies to one campaign type, and Performance Max can only be controlled at campaign level. Birch can turn a written instruction into a rule, which you review before activation. Rules require the $99 Pro plan, because the $49 Essential plan doesn't include them.
+* **Nested conditions:** combine several metrics with AND/OR logic.
+* **Custom metrics:** calculate values that Google doesn't provide as a standard column.
+* **Cross-account rules:** apply the same logic to several accounts.
+* **Slack alerts:** report actions or unusual results.
++ **Faster than daily checks:** conditions are reviewed every 15 minutes.
++ **Clear cause for each action:** the rule log shows what happened.
++ **Useful for mixed accounts:** the same tool covers paid social.
+- **Limited Performance Max control:** no actions for individual asset groups.
+- **Price rises with spend:** $99 covers up to $10,000 a month.
+overall: Birch is the logical next step when Google's rules are too simple and you also advertise on social platforms. For search-specific analysis, Optmyzr and Adalysis go further.
 :::
 
 ::: tool optmyzr
-best: Building an automated routine for the whole account
-how: Turning my Monday checklist into one strategy, step by step
-Optmyzr's Rule Engine is what you graduate to when single rules get messy. You can build multi-step logic for bids, keywords, search terms and budgets, look at the changes, and then put it on a schedule.
-This year they've added an AI side as well, where changes wait in a review step.
-Think of an agency with 20 accounts that all need the same hygiene. Build it once, use it 20 times. For one bakery with one campaign, it'd be like buying a bus to go to the shops.
-It's priced by ad spend, starting at $209 a month if you pay yearly.
-+ The deepest rule builder here
-+ Templates to begin with
-+ Good for repeating work over accounts
-- Daily rules need the bigger plan
-- Learning it is a project
-overall: Overall, for people who do this for a living and like building things.
+best: Agencies and PPC teams with repeatable processes
+Optmyzr is a PPC management platform for Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo. It combines audits, optimization suggestions, reports and automation, with the greatest depth in search and Shopping.
+Its Rule Engine lets you create multi-step processes for bids, budgets, keywords and search terms. You can start with a template, review the proposed actions and run the same strategy across many accounts. Rules on Essentials can run weekly or monthly. Daily automation requires Premium, and hourly rules are available on higher tiers with restrictions. This matters if you intend to use rules for overspending. Essentials starts at $299 a month, or $209 with yearly billing.
+* **Rule Engine:** builds custom conditions and sequences of actions.
+* **Sidekick:** answers questions and explains account data inside the platform.
+* **One-click optimizations:** prepare changes for keywords, bids and budgets.
+* **MCP connection:** makes data and campaign functions available in Claude or ChatGPT.
++ **High flexibility:** useful for processes that standard tools don't cover.
++ **Reusable strategies:** saves time across similar client accounts.
++ **Preview available:** you can check actions before automation.
+- **Learning time:** advanced rules require a good understanding of PPC data.
+- **Frequency depends on the plan:** Essentials isn't suitable for daily control.
+- **Priced by ad spend:** costs increase with larger accounts.
+overall: Optmyzr is the most capable choice for teams that want to design their own automation. A single account with simple needs will rarely justify it.
 :::
 
 ::: tool adalysis
-best: Testing ads without setting up tests
-how: Letting it pause the losing ad, after I've read the first few decisions
-Ad testing is something everybody agrees on and nobody does. Adalysis just does it. Wherever two ads compete in an ad group, it compares them on six metrics and tells you when there's a loser. You can have it replaced by itself.
-The audits have an auto-resolve option too. When a check finds, say, a broken link, it can apply the fix you chose, keep a log, and let you undo it.
-Budgets can adjust daily toward a monthly number. All of that is in every plan, from $149 a month.
-+ Tests run without any setup
-+ Automatic fixes with an undo
-+ No features locked away
-- Lots of screens
-- Priced for accounts with a proper budget
-overall: Overall, the best pick if your ads haven't changed since spring.
+best: Search teams that want continuous audits and ad testing
+Adalysis is an optimization platform for Google and Microsoft Ads, with support for Meta and LinkedIn added in 2026. It monitors account quality, budgets, ads, keywords and landing pages.
+More than 100 checks run in the background. For many problems, you can define a fix that Adalysis applies automatically, with a log and undo option. It also compares ads within each ad group without a manual test setup and can pause an ad once the data shows a clear loser. Budget tools range from simple alerts to automatic daily adjustments. All functions are included from $149 a month for up to $50,000 in ad spend.
+* **Automated ad testing:** evaluates ads across six performance metrics.
+* **Custom audits:** adapt checks and thresholds to each account.
+* **Budget automation:** forecasts spend and adjusts daily limits.
+* **Search term analysis:** groups terms by word and suggests negatives.
++ **All features on every plan:** smaller accounts aren't limited to basic tools.
++ **Unlimited users and accounts:** the price depends only on ad spend.
++ **Controlled automation:** you can choose between alerts, approval and automatic action.
+- **Data-heavy interface:** new users need time to configure priorities.
+- **Not aimed at small budgets:** $149 is significant for an account spending $1,000.
+overall: Adalysis is the best option here for regular quality control and ad testing. Choose Optmyzr if you need to build more unusual workflows.
+:::
+
+## Tools for one specific task
+
+::: tool karooya
+best: Accounts with many irrelevant search terms
+Karooya's Negative Keywords Tool analyzes search terms in Google Ads and Microsoft Ads. It's designed for one job and can be used alongside other management software.
+The tool divides search terms into words and phrases and shows how much each one cost across all queries. It groups close variants such as "nurse" and "nursing" and checks conversions before it recommends a negative. You approve or reject suggestions in bulk and send them to a campaign, ad group or shared list. Pricing depends on last month's spend. Accounts up to $10,000 currently pay $300 for six months, billed at once. The page lists $600 as the regular amount.
+* **Phrase analysis:** identifies repeated waste across different searches.
+* **Conversion check:** reduces the risk of blocking useful terms.
+* **Shared lists:** applies exclusions to several campaigns.
+* **Change history:** records actions and allows them to be reversed.
++ **Focused workflow:** suggestions can be reviewed quickly.
++ **Supports Shopping and dynamic search ads:** both depend heavily on negatives.
++ **No card for the trial:** you can assess the suggestions first.
+- **Prepaid for six months:** there's no monthly plan.
+- **Approval remains manual:** you need to schedule regular reviews.
+- **No budget or bid functions:** it solves one problem only.
+overall: Karooya is a cost-effective solution if search terms are your main source of waste. For a wider set of tasks, Adalysis offers better value.
 :::
 
 ::: tool adpulse
-best: Agencies with a monthly budget for each client
-how: Setting each client's number once and letting it pace the rest
-"We have $6,200 for this month" is how clients talk. Google wants a daily budget for each campaign. Somebody has to translate, every day, for every client.
-Adpulse does that. It adjusts spending so that you land on the monthly number, makes schedules, and can move money between platforms when one is doing better.
-From $33 a month for $3,000 in ad spend, with all features.
-+ Thinks in monthly budgets, like clients do
-+ Nine ad platforms
-+ Unlimited users
-- Overkill for one account
-- The price moves with ad spend
-overall: Overall, the cheapest way out of the budget spreadsheet.
+best: Agencies that manage a monthly budget for each client
+Adpulse is a paid media management platform for Google, Meta, TikTok, Microsoft, LinkedIn, Amazon, Pinterest, Reddit and ChatGPT Ads. It combines dashboards, budget controls, alerts and optimization suggestions.
+Google works with daily campaign budgets, while clients usually approve a monthly amount. Adpulse connects the two. You enter the monthly target and schedule, and it adjusts spending during the month. It can also move budget between platforms and stop spend at a limit. Budget information updates every hour. The price starts at $33 a month for up to $3,000 in ad spend and includes all standard features, 100 ad accounts and unlimited users.
+* **Budget automation:** changes daily spend to meet a monthly target.
+* **Overspend protection:** pauses activity when a defined limit is reached.
+* **Unified dashboard:** shows pacing and results for all clients.
+* **Priority suggestions:** rank optimization tasks by likely effect.
++ **Low starting price:** affordable for small agencies.
++ **Nine ad platforms:** budgets don't need separate spreadsheets.
++ **Team access included:** no charge per user.
+- **Automatic budget changes:** campaigns in a learning phase need careful settings.
+- **Cost increases with spend:** compare the tier for your full client portfolio.
+overall: Adpulse is the first budget tool to consider for small and mid-size agencies. It offers less rule customization than Optmyzr.
 :::
 
 ::: tool ninjacat
-best: Large agencies with hundreds of budgets
-how: Getting a demo, with last month's overspends printed out
-NinjaCat is the bigger version of the same idea. It adjusts daily budgets so campaigns spend evenly, stops at your target, and has alerts, notes and custom budget periods. (Some clients' months start on the 12th. Don't ask.)
-It also has AI agents that check accounts, answer questions in Slack and help with reports.
-You won't find a price, and you'll need a call. So for five clients I'd go with Adpulse.
-+ Holds spending to the target
-+ Reports, budgets and agents in one place
-+ Budget periods that don't follow the calendar
-- No public price
-- Built for big teams
-overall: Overall, worth a call from about 50 accounts up.
-:::
-
-::: tool datafeedwatch
-best: Shops whose product data is the actual problem
-how: Fixing my titles first, then labeling products by return
-In Shopping ads there are no keywords. Google reads your product data and decides. So a title like "Oslo 3S grey" gets shown to nobody, and no bid will save it.
-DataFeedWatch rewrites titles with rules or AI, fills in missing details, and catches errors before they reach Google. It can also read your ad results each day and label products as top performers or underperformers, and you use those labels to split your campaigns.
-There are 15 days free. After that it depends on your catalog, so use the slider on their site.
-+ Fixes the cause and not the symptom
-+ Labels update every day
-+ More than 2,000 channels
-- Only for shops
-- Those labels only work for Google
-overall: Overall, the first thing I'd buy for a shop with a few hundred products or more.
-:::
-
-::: tool producthero
-best: European shops that want cheaper Shopping clicks
-how: Separate campaigns for Heroes, Sidekicks, Villains and Zombies
-Producthero sorts your products into four groups every day. Heroes sell. Villains cost money and don't. Sidekicks could do more, and Zombies are asleep. Products move between groups by themselves, and so between your campaigns. Finally, a management method with zombies in it.
-The other half is a European thing. Shopping ads there can run through a price comparison partner instead of Google's own, and Producthero is one. They say you get a 20% advantage in the auction that way.
-Premium is €29 a month and Pro, with the sorting, is €99. It belongs to Channable now, so expect to be sent there.
-+ Products change campaigns without you
-+ Clear prices
-+ Easy to explain to a colleague
-- The biggest benefit is only for Europe
-- Changing owners means things may move around
-overall: Overall, great value in Europe. Elsewhere, look at DataFeedWatch.
-:::
-
-::: tool zapier
-best: Telling Google which leads turned into customers
-how: One Zap: when a deal is won in the CRM, send it to Google Ads
-I think this is the most underrated automation on the page. Google sees that someone filled in your form. It doesn't know if that person bought a $9,000 kitchen or was a student doing homework. So it goes and finds you more students.
-Zapier can send the sale back as an offline conversion, and Google learns what a good lead looks like. It can also put new leads into your CRM or a sheet, and add contacts to customer lists.
-Follow their setup guide slowly. You have to approve Zapier as a data partner in Google Ads and turn on enhanced conversions for leads first.
-+ Makes Google's own bidding smarter
-+ Connects with thousands of apps
-+ Free plan to try things
-- Setup has some fiddly steps
-- A Zap can say "done" when Google hasn't matched the lead
-overall: Overall, if you sell something by phone or email, do this one before anything else here.
+best: Large agencies that combine budget control with client reporting
+NinjaCat is a marketing performance platform with data integration, reports, budget management and AI agents. It's designed for agencies and marketing organizations with many accounts.
+Its budget tools distribute spend evenly, prevent campaigns from exceeding a target and support custom budget periods, for example from the 12th of one month to the 11th of the next. Teams can add notes and assign tasks next to the data. The same information then feeds client reports and AI agents, which can answer questions in Slack. NinjaCat doesn't replace Smart Bidding or detailed search term work, and prices are available only on request.
+* **Automated pacing:** adjusts daily budgets across accounts and platforms.
+* **Custom budget periods:** match contracts and campaign flights.
+* **AI agents:** monitor accounts and prepare analysis.
+* **Data Cloud:** combines advertising, CRM and offline sources.
++ **Consistent reporting:** budgets and client reports use the same data.
++ **Scales to large portfolios:** suited to several account teams.
++ **Broad integrations:** covers more than advertising platforms.
+- **No public pricing:** early comparison is difficult.
+- **Limited campaign optimization:** another PPC tool may still be necessary.
+overall: Consider NinjaCat if reporting and budget control take many hours across a large client base. Smaller agencies can start with Adpulse more easily.
 :::
 
 ::: tool clickcease
-best: Blocking the same fake visitor for good
-how: Checking the reports for a month in a business with expensive clicks
-If you're a locksmith or a lawyer, one click can cost more than lunch, and some people click for the wrong reasons. ClickCease looks at each visit in real time and keeps invalid visitors from clicking again.
-You could do some of this by hand, by excluding IP addresses. You'd also have to do it at 3am.
-Look at your own click prices before you sign up. At $149 a month for 10,000 visits, it makes sense when a click costs $30, and not when it costs 40 cents.
-+ Works around the clock
-+ Covers Meta and Microsoft in the same plan
-+ Catches fake form leads, too
-- All site traffic counts toward the limit
-- Hard to know in advance how much it'll save
-overall: Overall, for expensive niches only.
+best: Businesses with expensive clicks and signs of invalid traffic
+ClickCease detects and blocks invalid traffic on Google, Meta and Microsoft Ads. It also protects websites from bots and checks form submissions for fake leads.
+After you install a tracking code, it evaluates each visit and excludes visitors identified as fraudulent from seeing the ads again. This is most relevant in sectors such as legal services or emergency repairs, where a click can cost $30 or more. Google already filters some invalid clicks and refunds them, so use the 7-day trial to measure the additional effect. The $149 plan covers 10,000 website visits a month, including organic and direct traffic.
+* **Real-time screening:** checks every visit with automated tests.
+* **IP exclusions:** updates blocked addresses in the ad account.
+* **Lead checks:** marks suspicious form submissions.
+* **AI agent tracking:** shows automated assistants that visit the site.
++ **Works continuously:** no manual exclusion lists.
++ **Three ad platforms included:** one plan covers all of them.
++ **Unlimited websites:** useful for companies with several domains.
+- **All traffic counts:** a busy blog can move you to a higher tier.
+- **Uncertain savings:** the benefit depends on the actual share of invalid clicks.
+overall: ClickCease can pay off when clicks are expensive and suspicious patterns are visible. With average click costs under $1, other automation usually has priority.
+:::
+
+## Tools for online stores
+
+::: tool datafeedwatch
+best: Stores that need better product data for Shopping and Performance Max
+DataFeedWatch manages product feeds for Google, Meta, TikTok, ChatGPT and more than 2,000 other channels. It works for single stores, retailers and agencies.
+Google matches Shopping ads to searches through product data, so incomplete titles limit visibility regardless of the bid. You can add brand, size or color to many titles with one rule or use AI to rewrite text and fill missing fields. Performance Labels use Google Ads results to separate strong and weak products, which you can then place in different campaigns. The Shop plan costs $64 a month for 1,000 products, and Merchant costs $84 for 5,000.
+* **Feed rules:** apply changes across the catalog.
+* **AI optimization:** creates titles, descriptions and missing attributes.
+* **Error checks:** identify problems before the feed is submitted.
+* **Performance Labels:** classify products by advertising results.
++ **Improves the source data:** Search, Shopping and AI channels all benefit.
++ **Large channel selection:** one catalog can supply many platforms.
++ **15-day trial:** includes full access.
+- **Only useful for product catalogs:** service businesses don't need it.
+- **Catalog-based pricing:** more products lead to a higher plan.
+overall: DataFeedWatch is a good first investment for stores with several hundred products and weak feed data. A store with ten products can edit Merchant Center directly.
+:::
+
+::: tool producthero
+best: European stores that want to segment Shopping products
+Producthero provides tools for Google Shopping and Performance Max. It focuses on online stores in Europe, and its functions are now also part of the Channable platform.
+The Labelizer places products in groups according to clicks and sales. Its groups are called heroes, sidekicks, villains and zombies, and stand for strong sellers, products with potential, unprofitable products and items with little traffic. Labels update automatically and can move products between campaigns. Producthero is also a comparison shopping service. In participating European countries, the company says this provides a 20% margin advantage over Google Shopping's own service. The Pro plan with segmentation costs €99 a month per shop.
+* **Labelizer:** groups products and tracks changes over time.
+* **Comparison shopping service:** displays Shopping ads through Producthero.
+* **Products AI:** suggests improved titles and content.
+* **PMax Insights:** shows how spend is distributed across Google's channels.
++ **Simple segmentation:** campaigns react when product performance changes.
++ **Potentially lower auction costs in Europe:** relevant for competitive categories.
++ **Published price:** easy to compare with other feed tools.
+- **Limited benefit outside Europe:** the comparison shopping advantage doesn't apply.
+- **Segmentation requires Pro:** the €29 plan mainly covers the shopping service.
+- **Product transition:** new customers are directed to Channable.
+overall: Producthero is attractive for European stores with large catalogs. Stores elsewhere should begin with DataFeedWatch.
+:::
+
+## Tools for leads and complete campaigns
+
+::: tool zapier
+best: Lead generation companies that close sales outside the website
+Zapier connects more than 10,000 apps, including Google Ads, CRMs, spreadsheets and form tools. You create automated workflows without code or describe them to an AI assistant.
+For Google Ads, the most valuable use is offline conversion tracking. When a lead becomes a customer in your CRM, a workflow can send the sale and its value back to Google. Smart Bidding then has better information than a form submission. The setup requires you to approve Zapier as a data partner and activate enhanced conversions for leads. The free plan includes 100 tasks a month and two-step workflows. Professional starts at $19.99 a month, billed yearly, with 750 tasks.
+* **Offline conversions:** send qualified leads or sales to Google Ads.
+* **Lead transfer:** adds new contacts to a CRM or spreadsheet.
+* **Customer Match:** updates contact lists used for targeting.
+* **Notifications:** inform the sales team about new inquiries.
++ **Improves bidding data:** Google can optimize for customers with value.
++ **Large app directory:** works with most common CRMs.
++ **Free test:** a simple workflow can be tried without a subscription.
+- **Technical details matter:** missing click or contact data prevents a match.
+- **Success messages can mislead:** a completed workflow doesn't confirm that Google matched the lead.
+overall: Zapier should be a priority if you sell by phone, quote or appointment. Stores that already track purchases online don't need it for conversions.
 :::
 
 ::: tool groas
-best: Handing over a whole campaign
-how: Giving it the campaign I care about least, with a hard budget
-All the tools so far do a chore. groas can do the campaign. It sets up search, Performance Max and Demand Gen, and its autopilot can look after one with a goal and a budget from you. It's off by default, it logs each change with a reason, and you can undo most of them.
-You use it from Claude or ChatGPT, and pay for credits instead of a subscription.
-Would I start there? No. If you haven't automated the small things, you don't know yet what "good" looks like in your account, and then you can't judge its work.
-+ The most hands-off option here
-+ Explains each change
-+ No monthly fee
-- You need to trust it, and check that you're right to
-- A busy month costs more than a quiet one
-overall: Overall, the last step. For some people it's the right one.
+best: Advertisers who want an AI agent to run whole campaigns
+groas connects AI assistants with Google, Microsoft, Meta, Snapchat, LinkedIn and ChatGPT Ads. It also covers websites, search optimization and competitor research.
+It can create and manage Search, Performance Max and Demand Gen campaigns. Autopilot is off by default. If you activate it, you define a goal and budget, and groas adjusts the campaign within your rules. Each action appears in a change log with an explanation, and supported edits can be undone. Pricing is usage-based: $10 buys 100 credits, and the cost appears before a job. A managed service starts at $3,000 a month.
+* **Campaign autopilot:** adjusts search terms, ads and budgets.
+* **Change log:** documents actions and reasons.
+* **Competitor data:** analyzes ads and landing pages.
+* **Unlimited access:** accounts, brands and users aren't limited.
++ **Broadest automation here:** covers creation as well as maintenance.
++ **No fixed fee:** suitable for irregular use.
++ **Reversible edits:** many mistakes can be corrected quickly.
+- **Less direct control:** continuous changes require clear goals and regular review.
+- **Variable cost:** heavy use is harder to budget.
+overall: groas suits experienced advertisers who can judge automated decisions. Begin with a small campaign and compare it with your current results.
 :::
 
 ::: tool mango
-best: Checking for broken stuff across several ad accounts
-how: Asking "what's broken or wasting money?" with my coffee, and approving two fixes
-Punchy Mango isn't automation by my own test, and I'd rather say it than hide it. Nothing happens while you sleep. It works when you ask, in ChatGPT, Claude or Cursor, and every change waits for a yes.
-What it takes off your hands is the looking. It finds rejected ads, dead links, tracking trouble and waste, on Google and nine other platforms, and then prepares the fix. It can build a search campaign too, paused.
-For the chores above it's no help: no negative keywords, no search terms, no bid strategies, no rules. So use it next to one of the others, and not instead of them.
-+ One check for all your ad accounts
-+ Can't surprise you
-+ Free plan for one account
-- Not really hands-off
-- Only makes search campaigns on Google
-overall: Overall, for people who want less work and still want the final word.
+best: Finding and correcting account problems on request
+Punchy Mango is an AI agent for paid ads in ChatGPT, Claude and Cursor (now Grok Build). It connects Google Ads and nine other platforms, including Meta, Microsoft and LinkedIn.
+It isn't automation in the same sense as the other products, because it doesn't monitor the account between requests. When you ask for a check, it looks for rejected ads, broken links, tracking problems and spend without results, and prepares a correction. You approve each change individually. It can also create paused Google search campaigns. Negative keywords, search term reports, bid strategies and scheduled rules aren't available, so it complements a specialized tool.
+* **Account check:** reviews delivery, links, tracking and wasted spend.
+* **Prepared fixes:** explain the change before you confirm it.
+* **Search campaign setup:** creates ad groups, keywords and ads from a brief.
+* **Cross-platform results:** summarizes up to 90 days of performance.
++ **Low risk of unwanted changes:** nothing is applied without approval.
++ **Several platforms in one check:** useful for small teams.
++ **Free plan:** includes one ad account and 15 tasks a month.
+- **No continuous work:** you need to start every check.
+- **Search only on Google:** Performance Max, Shopping and Display campaigns can't be created.
+- **No live ad text edits:** existing Google ad copy can't be changed.
+overall: Punchy Mango is helpful for owners who want guided account checks and final control. It isn't suitable as your only tool for ongoing automation.
 :::
 
-## My shopping list, by business
+## Which Google Ads automation tool should you choose?
 
-**You have a small local business.** Google's own rules and Smart Bidding. Add **Karooya** if your search terms are a mess. That's about $50 a month, tops.
+- **Small local business:** start with Google's rules and Smart Bidding. Add Karooya if irrelevant searches are a recurring problem.
+- **Lead generation:** set up Zapier or your CRM's own Google Ads integration to return qualified leads.
+- **Online store:** choose DataFeedWatch for feed quality or Producthero for product segmentation in Europe.
+- **In-house search team:** Adalysis covers audits, tests and budgets in one plan.
+- **Agency:** Adpulse for pacing, Optmyzr for repeatable workflows and NinjaCat for large reporting needs.
+- **Paid search and social:** Birch applies rules to both.
+- **Campaign management with little manual work:** test groas under close supervision.
 
-**You sell by phone or quote.** **Zapier**, before anything else.
+Introduce one automation at a time and record its name, purpose and limits. A name such as "Pause keyword at $50 without conversion" is easier to maintain than "Rule 14". Review all active rules every three months, because targets, prices and tracking can change.
 
-**You run an online shop.** **DataFeedWatch** or **Producthero**, then **Birch** if you want faster reactions.
+For a broader comparison of management platforms, see our guide to [AI PPC management tools](/blog/best-ai-ppc-management-tools). If you prefer to manage the account in a conversation, read [how to run Google Ads with Claude](/blog/how-to-run-google-ads-with-claude).
 
-**You're the PPC person at a company.** **Adalysis** for tests and audits.
+## FAQ
 
-**You run an agency.** **Adpulse** for the budgets and **Optmyzr** for the routine work. **NinjaCat** when it's hundreds of clients.
+### Can Google Ads be fully automated?
 
-**You want out.** **groas**, with a budget you can afford to lose while you learn to trust it.
+Performance Max and Smart Bidding automate targeting, bids and placements. You still need to provide goals, budgets, conversion data and ads. Tools such as groas can manage more of the process, but results should be reviewed regularly.
 
-If you'd rather compare full PPC platforms side by side, I've done that in [this list](/blog/best-ai-ppc-management-tools). And if you like the idea of asking for things in a chat, here's [how to run Google Ads with Claude](/blog/how-to-run-google-ads-with-claude).
+### Are Google Ads automated rules free?
 
-Two habits keep all of this safe. Give every rule a name that says what it does, like "pause at $50 no sale". In a year, "Rule 14 copy" will mean nothing to you. And put a reminder in your calendar every three months to read through the list and delete what you don't need. Old rules are how accounts get haunted.
+Yes. Rules and scripts are included in every Google Ads account. A third-party tool becomes useful when you need more complex conditions, faster checks, previews or the same rule across several platforms.
 
-I think rules and agents will slowly turn into the same thing. You'll describe what you want, and the software will decide whether it needs a rule, a script or a bit of judgment. But you'll always have to know what you want. Nobody's selling that by the month.
+### Which tool is best for automating negative keywords?
 
-So, what did you do last Tuesday? Start there.
+Karooya is a focused option for reviewing and adding negative keywords. Adalysis and Optmyzr include similar functions within larger platforms. Continue to review suggestions, because a term without conversions may simply have too little data.
+
+### Do automation tools work with Performance Max?
+
+Yes, but control varies. Birch can act at campaign level, while Producthero and DataFeedWatch group products that you can assign to different campaigns. Google's own rules can also change Performance Max budgets and status.
+
+### How much should a small business spend on Google Ads automation?
+
+Compare the fee with your ad budget and the time saved. A $149 tool equals about 15% of a $1,000 monthly budget. In that case, free Google functions or a single-purpose tool are usually a better start.

@@ -3,362 +3,471 @@ title: How to create Microsoft Ads with AI
 keyword: create microsoft ads with ai
 kind: How to
 live: 2027-01-22T06:32:00Z
-desc: Create Microsoft Ads with AI from scratch. Keywords, headlines, location setting, tracking, budget and the Google import, with one example and 12 tools.
+desc: Create a Microsoft Ads search campaign with AI: Google import, keywords, headlines, location, tracking, budget and launch checks, plus 12 tools.
 ---
-Some office computers have never been asked which search engine they'd like.
+Microsoft Ads can reach people who search on Bing, including many who use Edge and Windows at work. This makes the platform particularly relevant for business services, professional products and local companies with commercial customers.
 
-Somebody in IT set them up. The browser is Edge and the search is Bing. The person using it has a job to do and doesn't care one bit about any of this. They need a new part, or a repair, or a quote by Friday, so they type it into the bar at the top and click something.
+There are two ways to begin. If you already have a successful Google Ads campaign, you can import and check it. If you don't, AI can help you prepare a new search campaign with suitable keywords, ads and settings.
 
-Those are the people I'd build a Microsoft Ads campaign for. Not "everyone on the internet, but cheaper". People at a desk, with a work problem and sometimes with a company card.
+This guide covers both options and explains each step up to the first optimization. It also compares 12 tools, based on their websites, documentation and pricing pages as of December 2026.
 
-The usual advice is to copy your Google campaigns over and be done with it. I'll show you that too, because it's often the right move! But if you don't have Google campaigns, or they're a mess you wouldn't wish on another platform, you can build a small good one from zero. With AI helping, that's an afternoon.
+## What you need
 
-We'll do keywords, ads, the one location setting that costs people money, tracking, the budget, and a paused campaign at the end of it. Then 12 tools, and who I'd use them for.
+- **A Microsoft Advertising account:** it's free to create, and you pay for ad clicks.
+- **A relevant landing page:** it should describe one service or product and include a clear contact or purchase option.
+- **Access to your website:** you need it to install Microsoft's tracking tag.
+- **Basic business figures:** determine your average order value, margin and conversion rate.
+- **An AI assistant:** ChatGPT or Claude is sufficient for keywords and text. A connected tool can also create the campaign.
 
-## Who's behind the desk
+### Example used in this guide
 
-This is for **Fixed Point**, a company of three people near Minneapolis. They repair and calibrate the precise scales you find in labs, pharmacies and food factories. A scale that's off by a hair can stop a whole production line. I made the company up, but look around any lab and you'll find a sticker from a real one.
+The example is a small company near Minneapolis that repairs and calibrates scales for laboratories and pharmacies. An average order brings in $420, of which $170 remains before advertising. One in three quotes becomes an order. The first monthly budget is $600.
 
-- An average job brings **$420**, and about **$170** of it is left.
-- They win one out of every three quotes they send.
-- They've got **$600** for the first month.
+At least four orders are needed to cover that budget ($600 ÷ $170 = 3.5). This requires about 12 quote requests, so one request may cost up to **$50**.
 
-$600 divided by $170 is 3.5, so four jobs pay for it. Four jobs means twelve quote requests. So a request can cost up to **$50**.
+## Step 1: Decide between an import and a new campaign
 
-Why Microsoft for these people? The buyer is a lab manager or somebody in quality control. They search for this at work, on a work computer, during work hours. It's about as Bing as a person can get.
+Use Microsoft's import if a comparable Google campaign already produces good results. It transfers campaigns, ad groups, keywords and ads.
 
-And be careful with the opposite case. If your customers are 19 and shop on their phones, I'd put the money elsewhere.
+1. Open the import function in Microsoft Advertising and select Google Ads.
+2. Sign in to the Google account and choose the campaigns.
+3. Use the customized options to check bids, budgets and other settings.
+4. Select a single import or a daily, weekly or monthly schedule.
+5. Review the imported campaign before you activate it.
 
-## Have you got Google Ads already? Then stop here
+A single import is usually suitable if you want to optimize Microsoft independently. A recurring import can overwrite changes you make in the Microsoft account.
 
-If you've got a Google Ads campaign that works, don't build a new one with AI. **Import it.** That's the fastest thing in this whole post, and it's made by Microsoft.
+::: prompt Check a Google Ads import
+I imported these campaigns from Google Ads to Microsoft Ads: [names].
 
-You sign in to your Google account from inside Microsoft Advertising, choose the campaigns, and it copies them over with keywords and ads. You can do it once, or let it repeat every day, week or month.
-
-Then use your AI for the part that people skip, which is checking what arrived:
-
-::: prompt Check what the import brought
-I imported these campaigns from Google Ads into Microsoft Ads: [names].
-Compare both, and tell me what's different:
-- daily budgets (Microsoft may have raised ones that were too low)
-- bids and the bidding method
-- locations, and the setting for who counts as being in the location
+Compare both versions and list all differences in:
+- daily budgets
+- bids and bid strategies
+- locations and location intent
 - negative keywords
-- tracking links, and anything that still says "google" in them
-- whether the import repeats, and when it runs next
+- tracking links, especially links that still contain "google"
+- the import schedule and next run
 
-Only tell me. Don't change anything yet.
+Don't make changes. Mark settings you can't access and tell me where to check them.
 :::
 
-That line about the links is worth a look on its own. If your links say `utm_source=google`, all your Bing visitors are going to show up as Google visitors. And then Bing "doesn't work", and you switch it off.
+Tracking links deserve particular attention. If imported links contain `utm_source=google`, your analytics tool may assign Microsoft visitors to Google. Change the source to `bing` or use another consistent name.
 
-If the import repeats, changes you make in Microsoft can be overwritten by the next one. Set it to run once, unless you really want a copy.
+If you don't have a suitable Google campaign, continue with the next step.
 
-Still here? Then you're starting fresh, like Fixed Point.
+## Step 2: Find keywords with a clear intent
 
-## Pick words that mean "I need someone to come"
+Similar searches can have very different purposes. For the calibration company, these examples show the difference:
 
-For a repair company there are three kinds of searches:
+| Search | Intent | Use |
+|---|---|---|
+| scale calibration service minneapolis | Wants to hire a company | Keyword |
+| how to calibrate a lab scale | Wants instructions | Negative keyword |
+| lab scale 0.1 mg | Wants to buy equipment | Usually negative |
+| scale calibration jobs | Wants employment | Negative keyword |
 
-1. **"scale calibration service minneapolis".** They want someone to come. Yes, please.
-2. **"how to calibrate a lab scale".** They want to do it themselves. No.
-3. **"lab scale 0.1 mg".** They want to buy one. Also no.
+Ask AI to classify searches instead of producing one long list.
 
-They share nearly all of their words, and that's why a lazy keyword list gets expensive. AI is good at telling them apart if you ask it to sort and not only to list.
+::: prompt Classify searches by intent
+We offer [service] for [customer group] in [area]. We don't offer: [list].
 
-::: prompt Sort the searches
-We do: [service], for [who], in [area]. We don't do: [list].
+List 40 possible searches and assign them to these groups:
+A: wants to hire a provider now
+B: wants to do it without a provider
+C: wants to buy a product
+D: is looking for a job, course or definition
 
-Give me 40 searches people might type about this. Sort them into:
-A: wants to hire someone now
-B: wants to do it themselves
-C: wants to buy the product
-D: looking for a job, a course or a definition
-
-Turn A into keywords, phrase and exact match, in groups where one ad fits all of the words.
-Turn B, C and D into negative keywords. Check that none of the negatives would block something from A.
-Don't make up search volumes.
+Create phrase and exact match keywords from group A. Organize them so one ad fits every keyword in an ad group.
+Suggest negative keywords from groups B, C and D. Check whether they would block a keyword from group A.
+Don't invent search volumes.
 :::
 
-For Fixed Point I'd end up with two groups:
+For the example, two ad groups are sufficient:
 
-- **Calibration:** "scale calibration service", "balance calibration near me", "lab balance calibration", "pharmacy scale calibration"
-- **Repair:** "lab scale repair", "analytical balance repair", "industrial scale repair"
+- **Calibration:** scale calibration service, balance calibration near me, lab balance calibration, pharmacy scale calibration
+- **Repair:** lab scale repair, analytical balance repair, industrial scale repair
 
-And a list of words to keep out: *how to, DIY, weights for sale, jobs, course, free, bathroom, kitchen, jewelry.*
+Negative keywords can include *how to, DIY, jobs, course, free, bathroom, kitchen* and *jewelry*. Review every term, because a broad negative keyword can exclude relevant searches.
 
-("Bathroom scale repair" is a real sort of search. I don't want to know the story behind it.)
+Use Microsoft's Keyword Planner to check search volume. A specialized local service may have few searches. This isn't a problem if one order has sufficient value, but it takes longer to collect reliable data.
 
-Seven lab phrases in one city won't bring crowds, and that's okay. We only need twelve requests.
+## Step 3: Write responsive search ads
 
-## Fifteen headlines, 30 letters each
+A responsive search ad combines several headlines and descriptions. Microsoft's specifications are:
 
-The ad is a **responsive search ad**. You write a bunch of headlines and descriptions, and Microsoft mixes them.
+- **Headlines:** 3 to 15, with a maximum of 30 characters each
+- **Descriptions:** 2 to 4, with a maximum of 90 characters each
+- **Recommended variety:** at least 8 to 10 different headlines
 
-- **Headlines:** 3 to 15, with up to **30 characters** each. Microsoft suggests at least eight to ten different ones.
-- **Descriptions:** 2 to 4, with up to **90 characters** each.
+Each headline should add information. Cover the service, location, response time, evidence and next step instead of repeating the same keyword in slightly different forms.
 
-"Different" is the word people miss. "Scale Calibration Service", "Scale Calibration Services" and "Best Scale Calibration" are one headline wearing three hats.
+::: prompt Write a responsive search ad
+Create an ad for this ad group: [keywords]
+Landing page: [URL or text]
+Verified facts: [list]
 
-::: prompt Headlines that don't repeat each other
-Write 12 headlines for this ad group: [keywords]. Up to 30 characters, with the count behind each one.
+Write 12 headlines with up to 30 characters. Cover:
+- service
+- location
+- response time
+- evidence
+- price or quote
+- reason to act
 
-Two each of: what we do, where we are, how fast we come, proof (only from the facts below), price or quote, and what happens if they wait.
-Any three of them can appear next to each other, so check that no combination sounds silly or says the same thing twice.
-Then 4 descriptions up to 90 characters. Each has to make sense alone.
-
-Facts: [list]. If you need a fact I didn't give you, ask me.
+Write 4 descriptions with up to 90 characters. Each must make sense on its own.
+Show the character count. Avoid repeated statements and check different combinations.
+Don't add facts. Ask me if important information is missing.
 :::
 
-A few that I'd keep:
+Possible headlines for the example are:
 
-- *Lab Scale Calibration* (21)
-- *Twin Cities, On Site* (20)
-- *We Come to Your Lab* (19)
-- *Certificate the Same Day* (24)
-- *Audit Coming Up? Call Us* (24)
-- *Quote Within One Workday* (24)
+| Headline | Characters | Purpose |
+|---|---|---|
+| Lab Scale Calibration | 21 | Service |
+| Twin Cities, On Site | 20 | Location |
+| We Come to Your Lab | 19 | Process |
+| Certificate the Same Day | 24 | Benefit |
+| Audit Coming Up? Call Us | 24 | Reason to act |
+| Quote Within One Workday | 24 | Response time |
 
-"Audit coming up?" is my favorite. It's the moment when nobody's comparing prices anymore.
+Use claims such as "same day" only if you can fulfill them. Then add assets such as sitelinks, callouts and a phone number. They provide useful information and can increase the space your ad occupies.
 
-Only write "same day" if it's true, of course. AI loves a promise that it doesn't have to keep.
+## Step 4: Set the location, language and schedule
 
-Add the free extras as well: a phone number, links to the two services, and a few short facts. They make your ad bigger and don't cost anything.
+For local services, location is one of the most important settings. In the example, the campaign covers Minneapolis and St. Paul plus 40 miles.
 
-## The location setting I'd check twice
+Microsoft also asks who should be included:
 
-You choose Minneapolis and St. Paul, plus 40 miles. Easy. But there's a second setting behind it that asks *who counts*.
+- **People in your targeted locations:** suitable for companies that visit customers in a defined area.
+- **People in, searching for or viewing pages about your locations:** suitable for hotels, tourism or relocation services.
 
-One option is **people in your targeted locations**. The other also takes in people who are *searching for* your location or looking at pages about it.
+The calibration company should choose the first option. Otherwise its ads may appear to someone in another state who only researches Minneapolis.
 
-For a hotel, that's great. For three people with a van, it isn't. A lab in Arizona that has a sister company in Minneapolis doesn't need Fixed Point to come over. So choose the first one: people who are really there.
+Select the language used in the ad and on the landing page. If you can answer inquiries only during business hours, set an ad schedule. For the example, this could be Monday to Friday from 7 am to 6 pm.
 
-Then two smaller ones:
+## Step 5: Install conversion tracking
 
-- **Hours.** Monday to Friday, 7 am to 6 pm. That's when the labs are open, and when somebody at Fixed Point picks up the phone.
-- **Language.** It has to match the language that you write the ads in.
+Microsoft uses the **Universal Event Tracking tag**, or UET tag. It connects website actions with ad clicks.
 
-## Tag first, money second
+1. Create the UET tag in Microsoft Advertising.
+2. Add it to every page of the website, either in the head section, through a tag manager or with your website builder's integration.
+3. Create a conversion goal for the most important action, such as a submitted form.
+4. Add another goal for phone clicks if calls are relevant.
+5. Submit a test inquiry and check whether it's recorded.
 
-Microsoft's tracking code is called the **UET tag**. You make it once, and it goes on every page of your website. After that you tell Microsoft what counts: in our case somebody sending the quote form, or tapping the phone number.
+Complete this step before launch. Without conversions, you can measure clicks but not their business value. Check which consent requirements apply in your target region as well.
 
-If you build your site with a common website builder, look for a field for tracking codes. If someone else takes care of your website, send them this exact sentence: "Please add this to the head of every page." Done.
+## Step 6: Calculate the budget and maximum bid
 
-Then send yourself a quote request and see if it's counted. I can't tell you how many people find out in week three that it never was. (I can't, really. But it's a lot, I'm sure.)
+The example budget of $600 for 30 days equals **$20 a day**. A maximum cost per click can be calculated from the target cost per inquiry:
 
-## Twenty dollars a day, more or less
+**Maximum cost per click = target cost per inquiry × conversion rate**
 
-$600 over 30 days is **$20 a day**. I'd use one budget for the campaign and let the two ad groups share it.
+If one in 12 visitors requests a quote, the calculation is $50 ÷ 12 = **about $4.17**. A limit of $4 is therefore reasonable at the beginning.
 
-How much per click? Work backwards again. If one in twelve visitors asks for a quote, and a request can cost $50, then a click can cost a bit over **$4**. I'd set the limit there and see if I get shown at all. If not, either the page has to work better or the word is too expensive for us.
+Use manual bidding or a click-based strategy with a maximum cost per click if the account has no conversion data. Conversion-based bidding becomes more useful when enough results have been recorded. For this small campaign, review the change after approximately 15 conversions.
 
-I'd start by hand with the bids, or with a setting that aims for clicks under a limit. Microsoft also has bidding that aims for conversions, but it needs conversions to learn from, and we've got zero. Come back to that after the first fifteen or so.
+If the ads receive hardly any impressions, compare the bid with Microsoft's estimates. A higher bid is justified only if a better conversion rate or a higher order value supports it.
 
-## Ask for the whole thing, paused
+## Step 7: Create the campaign in a paused state
 
-::: prompt One search campaign, switched off
-Create a search campaign in Microsoft Ads. Paused.
+You can enter the prepared information in Microsoft Advertising or use a connected AI tool. Functions differ considerably between providers, so ask about unsupported settings first.
+
+::: prompt Create a paused Microsoft search campaign
+Create a search campaign in Microsoft Ads and keep it paused.
 
 Name: Search - Calibration - Twin Cities
-Budget: $20 a day. Highest bid: $4.
-Locations: Minneapolis and St. Paul plus 40 miles, only people who are IN that area
+Budget: $20 a day
+Maximum cost per click: $4
+Locations: Minneapolis and St. Paul plus 40 miles, only people in the area
 Schedule: Monday to Friday, 7:00 to 18:00
-Two ad groups with these keywords: [lists]
-Negative keywords for the campaign: [list]
-One responsive search ad for each group: [headlines, descriptions, page]
+Ad groups and keywords: [lists]
+Negative keywords: [list]
+Ads: [headlines, descriptions and landing page]
 Tracking: ?utm_source=bing&utm_medium=cpc&utm_campaign=calibration
 
-Before you start: is there anything here you can't set? I'll do those by hand. Afterwards, read the campaign back to me.
+First list every setting you can't create. Show a complete preview and wait for my approval.
+After creation, read the campaign back and compare it with this plan.
 :::
 
-I'd never skip the "anything you can't set". Tools are different on Microsoft. One can't do schedules, another can't do locations or negatives. That's no drama if you *know*. It's a drama if it quietly leaves it out and your van gets a call from Tucson.
+If a tool can't set the location intent, schedule or negative keywords, add them directly in Microsoft Advertising. Don't activate the campaign until all missing points are complete.
 
-::: chat Sample chat, everything in it is invented
-You: Anything you can't set?
-Claude: Two things. I can't set the schedule, and the location comes out as the default, which includes people searching about Minneapolis. You can change both in the campaign settings.
-You: Fine, I'll do those. Build the rest.
-Claude: It's there and it's paused, with 2 ad groups, 7 keywords and 2 ads.
+Use this checklist before launch:
+
+- The campaign uses the correct daily budget and bid limit.
+- Location includes only the intended customers.
+- Keywords and negative keywords don't conflict.
+- Landing pages work on desktop and mobile devices.
+- The UET tag records a test conversion.
+- Links contain the correct source and campaign name.
+- No recurring import can overwrite the settings.
+
+After activation, Microsoft reviews the ads. The company states that most reviews are completed within 48 hours. Contact support if an ad is still pending after two business days.
+
+## Step 8: Review the first results
+
+Check delivery and tracking during the first days, but wait about two weeks before you evaluate a small campaign. Then analyze the search terms.
+
+::: prompt Analyze Microsoft Ads search terms
+Analyze this search term report from the last 14 days: [attach or paste it]
+Our target cost per inquiry is $50. We offer [services] in [area].
+
+Create these groups:
+1. relevant terms to add as keywords
+2. irrelevant terms to exclude
+3. terms with too little data
+4. phrases that should be mentioned in an ad
+
+Show clicks, cost and conversions. Explain each suggestion briefly and check negative keywords for conflicts. Don't change the account.
 :::
 
-After you switch it on, the ads go through an editorial review. Microsoft says most are done within **48 hours**. If yours is still waiting after two business days, contact support. That's their own advice, and it's better than staring at it.
+Look for the terminology customers use. In the example, a phrase such as "balance out of tolerance" could be more relevant than a general marketing term.
 
-## Two weeks later, on a Monday
+Also compare results from Bing with those from search partners. If partner sites generate cost without inquiries over a sufficient period, adjust the network selection. Avoid decisions based on only one or two conversions.
 
-Ask for the **search terms**. Those are the exact words that people typed before they clicked. That's where the truth is.
+## Common problems and how to fix them
 
-You'll find five or six that make you laugh, and those go on the list of negatives. You may find one that you hadn't thought of. "Balance out of tolerance", for example, is what a lab person would say, and no AI and no marketing person would ever come up with it. That one gets its own headline.
+- **Ads aren't shown:** check approval, campaign status, bid, budget and keyword volume. Very specific exact match keywords may have insufficient searches.
+- **Ads reach the wrong region:** check the location intent setting, not just the selected cities.
+- **Conversions remain at zero:** complete a test form and verify the UET tag and conversion goal.
+- **Settings change unexpectedly:** look for an active Google import or automatically applied recommendations.
+- **Google appears as the traffic source:** correct old UTM parameters in the final URL or tracking template.
+- **Many clicks are irrelevant:** review search terms, match types and negative keywords.
 
-Then look at where the ads were shown. Microsoft also puts search ads on partner sites, and not only on Bing. If the partners bring clicks and no requests, you can cut them back.
-
-And be patient with the numbers. This is a small campaign on a quiet platform. A week with one request isn't a trend, it's a Tuesday.
-
-## 12 tools that can help with it
-
-I sorted these by what you'd use them for. I went by what the companies write about Microsoft in particular, since a lot of them get vague at that point. I didn't build a campaign with every one.
+## 12 AI tools for creating and managing Microsoft Ads
 
 ::: names
 :::
 
-## If you're building from nothing
+| Tool | Best for | Starting price | Microsoft functions |
+|---|---|---|---|
+| Microsoft Advertising | Import and complete setup | No fee, you pay for ads | All |
+| Microsoft Advertising MCP | Official data access | No price listed | Reports and analysis |
+| PaidSync | Extensive campaign work by chat | Free, then $25 a month | Search and Performance Max |
+| AdLoop | Local search campaigns | Free, then $39 a month | Search and tracking checks |
+| Synter | Paid search with audiences | $20 a month for changes | Campaigns, keywords and audiences |
+| Pipeboard | Managing Google imports | Free, then $29.90 a month | Search and import jobs |
+| Jumon | Comparing Google and Microsoft | Free, then $79 a month, billed yearly | Reports and changes |
+| Punchy Mango | A simple traffic campaign | Free, then $29 a month | Search campaigns for traffic |
+| InsightfulPipe | Detailed permissions | $29.99 a month | 103 read and write actions |
+| AdKit | Reviewing ads as drafts | $49 a month | Beta |
+| Opus Growth | Search terms and rejected ads | $49 a month | Reports and approved changes |
+| Opteo | Several client accounts | $129 a month | Recommendations and changes |
 
-::: tool paidsync
-best: Setting up nearly all of it from the chat
-how: I'd paste the big prompt from above and see how short the "I can't do that" list gets.
-PaidSync takes Microsoft seriously. It has 82 actions that can change something there, and it builds search and Performance Max campaigns. You see each change first, and new ones are paused.
-100 tasks a month are free. Building Fixed Point's campaign would use some of those, and there'd be enough left for two or three check-ups.
-+ Goes further on Microsoft than most
-+ A free plan that's enough for one small campaign
-- The first paid plan is $99
-- Can't make Shopping campaigns
-overall: Overall, the first one I'd open for a new campaign.
-:::
-
-::: tool adloop
-best: Local companies with a van
-how: I'd have it build the search campaign and then check who counts as "in Minneapolis".
-Remember the location setting? AdLoop can show you how many clicks came from people who are in your area, and how many only searched *about* it. It also has a look at whether your UET tag works.
-And before it adds a negative, it tells you which of your own keywords that would block.
-It does search campaigns and nothing else on Microsoft. For us that's everything we need.
-+ Catches the location problem
-+ Checks the tag before you spend
-- Only search
-- The free plan covers one account
-overall: Overall, if you drive to your customers, take this one.
-:::
-
-::: tool synter
-best: A cheap paid plan with real building
-how: I'd let it set up both ad groups and add an audience for watching only.
-Synter builds Microsoft campaigns from $20 a month and can add audiences on top. Microsoft lets you see how different groups do without limiting your ad to them, and that's a nice way to learn who your lab people are.
-Its pages feel like they're written for developers. The chat itself is normal.
-+ Low price for a tool that builds
-+ Audiences are covered
-- Reading about it takes longer than using it
-- You need to bring the plan
-overall: Overall, a fair deal once the free plans get too tight.
-:::
-
-::: tool mango
-best: A light start on Bing, without learning a new screen
-how: I'd ask for a paused search campaign that goes for visits, and set the location and the negatives myself in Microsoft.
-Punchy Mango covers Microsoft together with nine other ad platforms. There's a limit you should know about, though. On Microsoft it makes search campaigns for traffic only. So it brings visitors, and it won't aim for quote requests.
-For our first month that's okay, because we don't have any requests to learn from. It just means you've outgrown it by month two.
-It doesn't do negative keywords or search terms either. You'd be back in Microsoft's own screens on that Monday.
-You say yes to each change, and the daily limit of $50 is plenty for us.
-+ Simple start with a firm yes or no
-+ Good if Google and Meta are in the same chat
-- Traffic only on Microsoft
-- No negatives, no search terms, no bidding strategies
-overall: Overall, okay for a small first try. For a business that depends on Bing, use PaidSync or AdLoop.
-:::
-
-::: tool insightfulpipe
-best: Checking and fixing with the same tool
-how: I'd have it read the finished campaign back to me and compare it with my plan.
-InsightfulPipe started with reports and by now has 103 actions for Microsoft. You can decide which ones your AI is allowed to use, so I'd switch off everything with "remove" in its name.
-It's $29.99 a month, which sits nicely between free and serious.
-+ You choose what it may touch
-+ Reads and changes
-- No opinion on your keywords
-- Lots of actions to scroll through
-overall: Overall, good for careful people who like switches.
-:::
-
-::: tool adkit
-best: Showing the ads to your boss before they exist
-how: I'd draft both ads here and send them to the technician who knows what labs worry about.
-AdKit makes drafts that a normal human can read and comment on. The technician will tell you that nobody says "precision weighing solutions".
-Its Microsoft part is marked as a beta, and you need its Advanced Platform Access for it. For search ads we don't need pictures, which is lucky, because it can't upload those to Microsoft yet.
-+ Drafts for people who don't do ads
-+ Nothing's published without you, if you set it that way
-- Microsoft is still a beta
-- Extra access needed
-overall: Overall, nice for the words. I'd wait a bit before trusting it with the whole account.
-:::
-
-## If you're coming from Google
-
-::: tool pipeboard
-best: Setting up and watching the import
-how: I'd ask it when the next import runs, and what it'll overwrite.
-Pipeboard can manage Microsoft's import jobs. That's rarer than it should be, since the import is how most accounts begin. You can start one, look at the schedule and check the result, all from the chat.
-It also creates search campaigns directly, if you'd like to add something that Google doesn't have.
-+ Understands the import
-+ Builds new ones too
-- Expects you to know the Microsoft words
-- 30 free runs a week, then $29.90 a month
-overall: Overall, my pick if your Microsoft account is a copy of your Google account.
-:::
-
-::: tool jumon
-best: Seeing if Bing is worth it, for free
-how: I'd put the same service on both platforms and compare the price of a request after a month.
-Jumon's free plan takes one account on each platform. So you can hold Google and Microsoft next to each other and pay nothing for it.
-You get 50 changes in week one. That's about when you'd need them. After that it's 15 a week.
-+ A free, fair comparison
-+ Only does what your login is allowed to
-- 15 changes a week isn't much
-- Big step up to the paid plan
-overall: Overall, the best way to answer "should we even bother with Bing?"
-:::
-
-::: tool opusg
-best: People who log in to Microsoft with Google
-how: I'd use it for the Monday search terms, and for rejected ads.
-It sounds silly, but the login is where many people give up. Microsoft Advertising lets you sign in with a Google account, and lots of tools can't deal with that. Opus Growth has a button for each.
-It reads search terms, finds rejected ads, and asks before it changes anything.
-+ Both kinds of login
-+ Search terms and rejections in one place
-- $49 a month after a week of trial
-- One account per platform on the normal plan
-overall: Overall, easy to live with, if you'll use it for more than Bing.
-:::
-
-## To keep it alive afterwards
-
-::: tool opteo
-best: Agencies with a drawer full of small Bing accounts
-how: I'd click through its suggestions once a week, coffee in hand.
-Opteo looks at the account for you and puts suggestions in a list. You approve or skip. For one campaign with seven keywords that's way too much tool. For 20 clients that all have a forgotten Microsoft account, it's a good business.
-It starts at $129 a month for ten accounts.
-+ Suggestions you can act on
-+ Made for several accounts
-- Out of proportion for Fixed Point
-- You still have to understand what you click
-overall: Overall, for agencies, and not for a company with one van.
-:::
+## Official Microsoft tools
 
 ::: tool microsoftads
-best: The settings nobody else reaches
-how: I'd do the import, the schedule and the location right here.
-Microsoft Advertising is free to use, and it has Copilot built in to help with texts and questions. You can also type in your website and get suggestions for a campaign.
-Everything from the "I can't set that" list ends up here. So make yourself at home.
-+ The import from Google
-+ All the settings, with AI help included
-- A lot of menus for a small campaign
-- It suggests things that make you spend more
-overall: Overall, if you've got a good Google campaign, this is the only one you need.
+best: Complete control over setup and imports
+Microsoft Advertising is the central interface for all Microsoft campaigns. It includes the Google import, Keyword Planner, conversion tracking and Copilot. It's suitable for every advertiser and remains necessary even if you use external software.
+You can complete all eight steps in this guide here. Copilot can suggest campaign text and answer questions, while the interface provides access to location intent, ad schedule, assets and import settings. Website-based suggestions can accelerate preparation, but check keywords and claims before use. This is the most direct option for a single campaign.
+* **Google import:** transfers existing campaign structures.
+* **Keyword Planner:** provides search estimates and ideas.
+* **Copilot:** assists with text and setup.
+* **UET management:** creates tags and conversion goals.
++ **No missing campaign settings:** external tools often have gaps.
++ **Free software:** the budget can go directly to ads.
++ **Reliable final check:** displays what's actually stored in the account.
+- **Many options:** new users need time to find relevant settings.
+- **Budget suggestions require review:** more spend isn't always profitable.
+overall: Microsoft Advertising is the best choice for the first campaign and for imports. An additional tool is optional.
 :::
 
 ::: tool microsoftadsmcp
-best: Asking Microsoft directly, if you're a bit technical
-how: I'd connect it just for reports, and only if I'd already done the registration.
-Microsoft has its own free server that your AI can read from. It doesn't change anything, so there's no building with it. And the setup has a step where you register an app, and that's the point where normal people close the window.
-+ Free and from Microsoft
-+ It can't break anything
-- Reads only
-- The registration is a small adventure
-overall: Overall, good for reports in a company that has an IT person.
+best: Asking questions about Microsoft Ads data with official access
+Microsoft Advertising MCP server connects account data with Copilot, Claude, ChatGPT and other compatible assistants. It's intended for companies and agencies that want to include Microsoft Ads in AI workflows.
+After setup, you can ask about campaign performance, Performance Max or account changes. The published examples focus on analysis, so use the normal interface for the campaign creation described in Step 7. Authentication requires an app registration and technical configuration. Because the product is new, functions and setup may change. Microsoft doesn't list a separate price.
+* **Conversational reports:** answer questions with current account data.
+* **Account audit:** checks results and possible problems.
+* **Assistant compatibility:** works with several MCP clients.
++ **Direct Microsoft connection:** no external ad platform is needed.
++ **Suitable for enterprise workflows:** can be integrated with Microsoft 365 Copilot.
++ **Low change risk:** documented use is mainly reporting.
+- **Technical setup:** an administrator may be required.
+- **Not intended for this guide's setup process:** campaigns need another tool.
+overall: Microsoft's MCP server is useful for technical teams that need reports. Small companies should use Microsoft Advertising or a simpler connection.
 :::
 
-## Where I'd put the $600
+## Tools for building search campaigns
 
-If you've got a decent Google campaign: **Microsoft's own import**, today, and then **Pipeboard** if you'd like someone to keep an eye on it.
+::: tool paidsync
+best: Creating and optimizing a campaign largely in the chat
+PaidSync is an AI advertising agent for several platforms. It works in its own application and in assistants such as Claude and ChatGPT. The Microsoft connection contains 173 tools, including 82 that can make changes.
+It supports search and Performance Max campaigns, ads, keywords, budgets and negative keywords. That covers most of the plan in this guide. Changes are displayed before approval, and new campaigns are paused. Later, the audit ranks search terms and settings by potential savings. Free includes 30 tasks a month, and Plus costs $25 for 150 tasks.
+* **Campaign creation:** covers structure, ads and keywords.
+* **Ranked audit:** orders problems by financial effect.
+* **Change history:** documents edits and supports undo in some cases.
+* **Ad appeals:** can respond to rejected ads.
++ **Extensive Microsoft support:** one of the broadest options in this list.
++ **Affordable Plus plan:** suitable for one brand.
++ **Clear approval process:** changes are visible before execution.
+- **No Shopping campaign creation:** stores have to use Microsoft directly.
+- **Small free allowance:** setup and later checks can exceed it.
+overall: PaidSync is the strongest choice if you want to complete most of the setup in a conversation. For local traffic analysis, compare AdLoop.
+:::
 
-If you're starting at zero like Fixed Point: **AdLoop** if you work in one area, or **PaidSync** if you want the most done for you. **Jumon** is the free way to compare it with Google. **Punchy Mango** is fine for a light start, if you know that it only goes for visits. And I'd leave **Opteo** to the agencies.
+::: tool adloop
+best: Service companies that work in a defined area
+AdLoop connects AI assistants with Google Ads, Microsoft Advertising, Reddit Ads and analytics tools. It concentrates on search advertising, tracking and controlled changes and suits freelancers, local companies and PPC managers.
+It can separate clicks from people in the target area and people who only searched for it. This makes errors in Step 4 visible. AdLoop also checks the UET tag and warns if a negative keyword would block one of your own terms. It creates search campaigns only, which is sufficient for the example. Free includes one account per platform and 250 operations a month.
+* **Location analysis:** distinguishes presence from interest.
+* **Keyword conflict check:** prevents harmful negatives.
+* **Tracking diagnosis:** combines ads and website data.
+* **Budget ceiling:** restricts the values an assistant can enter.
++ **Relevant local functions:** addresses common setup errors.
++ **Strict confirmation:** changes require a click in supported apps.
++ **Free use for small accounts:** enough for a first campaign.
+- **Search campaigns only:** no Performance Max creation on Microsoft.
+- **Few ad platforms:** not a complete paid social solution.
+overall: AdLoop is the best match for local search campaigns like the example. Choose PaidSync if you need more Microsoft campaign types.
+:::
 
-The login part has its own post, with the steps for each way in: [how to connect Microsoft Ads to ChatGPT or Claude](/blog/how-to-connect-microsoft-ads-to-chatgpt-or-claude).
+::: tool synter
+best: Adding audiences to a Microsoft search campaign
+Synter is an AI media buying platform with connections to more than 30 ad channels. It works through its own interface and assistants such as Claude. Its functions are aimed at marketers, developers and B2B teams.
+It can create paused Microsoft campaigns, manage keywords and synchronize audiences. An audience can be used for observation first, which shows how certain groups perform without excluding others. The open source connection reads data without a fee, while write access starts at $20 a month. Prepare the campaign plan in advance and check which settings are supported.
+* **Search setup:** creates campaigns, ads and keywords.
+* **Audience synchronization:** transfers company or contact lists.
+* **Tracking check:** reviews conversion setup before launch.
++ **Low price for write access:** suitable for one user.
++ **B2B connections:** can include CRM information.
++ **Free data access:** allows an evaluation before payment.
+- **Technical presentation:** documentation requires some experience.
+- **Functions vary by platform:** test the required Microsoft actions.
+overall: Synter is a good option for B2B marketers who work with audience lists. For a simple local campaign, AdLoop offers clearer checks.
+:::
 
-What I find interesting is where Microsoft is heading with this. Copilot sits on the same office computers, and Microsoft already shows ads in there. So the lab manager may soon just *ask* for someone to fix the scale. I'd guess that the companies with clear, boring, honest ads have the best chance of being the answer.
+::: tool mango
+best: Launching a basic campaign without the Microsoft interface
+Punchy Mango supports paid advertising on ten platforms through ChatGPT, Claude and Cursor (now Grok Build). It's designed for small companies that need campaign creation, account checks and approval in one conversation.
+For Microsoft, it prepares a paused search campaign with keywords, one ad group and one ad. Further ads can be added. The available goal is traffic, so conversion-focused bidding isn't possible. Location details and negative keywords from Steps 2 and 4 should be checked in Microsoft Advertising. The tool also doesn't provide the search term report needed for Step 8.
+* **Campaign proposal:** shows the main settings before creation.
+* **Error check:** detects rejected ads and broken links.
+* **Cross-platform overview:** compares spend and results by campaign.
++ **Simple first launch:** suitable for users without Microsoft experience.
++ **Free plan:** 15 tasks a month for one ad account.
++ **Spending limit:** initially restricts the daily amount to $50.
+- **Traffic campaigns only:** less suitable for lead optimization.
+- **Missing search functions:** no negatives, search terms or bid strategies.
+overall: Punchy Mango is useful for a limited first test. PaidSync or AdLoop is more suitable if you want to optimize for inquiries.
+:::
 
-Until then, there's a person at a desk with an audit on Friday. Go and be easy to find.
+::: tool adkit
+best: Preparing ads that colleagues need to review
+AdKit manages ads on nine platforms through AI assistants. It saves proposed changes as drafts and lets teams set permissions for each ad account. It's suitable for marketers and agencies with an internal review process.
+For Step 3, you can prepare responsive search ads and ask a subject specialist to check the wording. The Microsoft connection is in beta and requires Advanced Platform Access in the project settings. Image uploads aren't available for Microsoft yet, but they aren't necessary for text search ads. Single Project costs $49 a month with monthly billing.
+* **Draft review:** displays proposed ads before publication.
+* **Access levels:** separate reading, drafting and publishing.
+* **Competitor research:** follows ads from other companies.
++ **Suitable for approvals:** colleagues can comment on the content.
++ **Several platforms included:** the same process works outside Microsoft.
++ **No charge per team member:** useful for small teams.
+- **Beta status:** availability and functions may change.
+- **Additional activation:** campaign work requires a project setting.
+overall: AdKit is helpful if ad approval is the main difficulty. For complete Microsoft management, a mature search tool is safer.
+:::
+
+## Tools for imports, reports and optimization
+
+::: tool pipeboard
+best: Monitoring recurring imports from Google Ads
+Pipeboard connects AI assistants with advertising platforms through MCP. It supports Microsoft reports and changes and provides separate controls for spending and access. Experienced advertisers and agencies are its main target group.
+One important difference is access to Microsoft's import jobs. You can start an import, check its schedule and verify the result in a chat. This helps identify when a recurring job will overwrite bids or budgets. Pipeboard also creates new search campaigns. The free plan allows 30 runs a week, and Pro starts at $29.90 a month.
+* **Import management:** shows and controls Google import tasks.
+* **Search campaigns:** creates ads, keywords and ad groups.
+* **Multiple logins:** supports more than one Microsoft connection.
++ **Specialized import support:** rarely available in comparable tools.
++ **Extensive edits:** covers creation and ongoing management.
++ **Spending restrictions:** can block changes above a defined budget.
+- **Platform knowledge required:** requests should use precise terms.
+- **Run limit on Free:** frequent audits require a paid plan.
+overall: Pipeboard is the best option if Microsoft remains connected to a Google campaign. For an independent new campaign, compare it with PaidSync.
+:::
+
+::: tool jumon
+best: Comparing Microsoft inquiries with Google inquiries
+Jumon connects LinkedIn, Google, Reddit, Meta, Microsoft and Google Analytics with AI assistants. It focuses on B2B advertising and lets several people work with their existing platform permissions.
+For the example company, it could compare cost per quote on Google and Microsoft over the same period. The assistant can also examine search terms and prepare changes. Users with a Viewer role can only read data. Free includes one account per platform and five users, with 50 changes in the first week and 15 in each following week. Paid plans start at $79 a month, billed yearly.
+* **Platform comparison:** displays metrics in the same currency and period.
+* **Role inheritance:** follows permissions from Microsoft Ads.
+* **Scheduled checks:** report anomalies without changing them.
++ **Free comparison:** Google and Microsoft can be connected.
++ **Suitable for several users:** no additional account sharing is necessary.
++ **Either login method:** Microsoft or Google sign-in works.
+- **Restricted write actions:** Free isn't suitable for frequent changes.
+- **Large price step:** the first paid plan is billed yearly.
+overall: Jumon is well suited to deciding whether Microsoft adds value to existing Google Ads. PaidSync covers more detailed Microsoft tasks.
+:::
+
+::: tool insightfulpipe
+best: Restricting an AI assistant to selected Microsoft actions
+InsightfulPipe connects marketing accounts with ChatGPT, Claude and Gemini. It provides reports, campaign functions and detailed access controls for teams and agencies.
+There are 103 Microsoft actions, and each can be allowed or blocked. During setup, you could permit campaign creation and reports but disable functions that remove items. New campaigns are paused and are activated in Microsoft. The reports include search queries, devices, locations and change history, so the tool is also useful for Step 8. Starter costs $29.99 a month for eight accounts and one person.
+* **Action controls:** define permissions by account and function.
+* **Detailed reports:** cover search terms, locations and changes.
+* **Campaign building:** supports search and Performance Max elements.
++ **Precise access management:** reduces unintended actions.
++ **Read and write functions:** setup and analysis use one connection.
++ **Eight accounts included:** suitable for a small agency.
+- **Permission setup takes time:** many options have to be reviewed.
+- **Little strategic guidance:** you provide the campaign plan.
+overall: InsightfulPipe is suitable if control over permissions is a priority. Beginners who need recommendations should choose PaidSync.
+:::
+
+::: tool opusg
+best: Checking search terms and rejected ads after launch
+Opus Growth is a marketing assistant with connections to advertising, analytics and SEO platforms. It works in Claude, ChatGPT and other clients and is aimed at small businesses and agencies.
+It supports Microsoft accounts with either a Microsoft or Google sign-in. You can ask for irrelevant search terms, find rejected ads and compare cost per conversion with other channels. Proposed changes require approval, and new campaigns are paused until you activate them. Growth costs $49 a month and includes one account per ad platform. Agency costs $99.
+* **Search term review:** identifies queries for exclusion.
+* **Rejection check:** lists ads with approval problems.
+* **Channel comparison:** includes Google, Meta and further platforms.
++ **Flexible sign-in:** helpful if Microsoft uses a Google login.
++ **Marketing context:** ads can be analyzed with SEO and website data.
++ **Seven-day trial:** sufficient for an initial account check.
+- **No permanent free plan:** costs begin after the trial.
+- **One account per platform on Growth:** multiple clients need Agency.
+overall: Opus Growth is a good choice if Microsoft is one part of your marketing. For Microsoft alone, AdLoop costs less.
+:::
+
+::: tool opteo
+best: Regular improvements across several client accounts
+Opteo is optimization software for agencies and PPC specialists. It connects Google, Microsoft, Meta, LinkedIn and TikTok accounts and generates change suggestions from performance data.
+It becomes useful after Step 8, when enough data is available. You receive recommendations for bids, budgets, search terms and settings, which you can apply individually. It also detects automatic expansion and text settings that Microsoft may have enabled. Basic costs $129 a month for ten accounts and up to $25,000 in ad spend, so it exceeds the needs of the example company.
+* **Prepared changes:** include data and a clear action.
+* **Agent:** can prepare larger edits for review.
+* **Automatic setting detection:** finds unwanted expansion.
++ **Efficient for many accounts:** important tasks appear in one queue.
++ **Adjustable optimization logic:** thresholds can be changed.
++ **Several platforms:** the same workflow applies across channels.
+- **High price for one campaign:** not suitable for a $600 test budget.
+- **Existing data necessary:** it provides less value at launch.
+overall: Opteo is appropriate for agencies with ongoing optimization work. A single small company can use Microsoft's reports or AdLoop.
+:::
+
+## Which tool should you choose?
+
+- **You have a successful Google campaign:** use Microsoft's import. Add Pipeboard if the import repeats regularly.
+- **You need a new local campaign:** choose AdLoop for its location, tracking and keyword checks.
+- **You want broad Microsoft functions in a chat:** choose PaidSync.
+- **You want to compare Google and Microsoft for free:** use Jumon.
+- **You only need a small traffic campaign:** Punchy Mango is sufficient.
+- **You manage many client accounts:** compare Opteo and InsightfulPipe according to recommendations and permissions.
+
+For connection instructions, see our guide to [connecting Microsoft Ads to ChatGPT or Claude](/blog/how-to-connect-microsoft-ads-to-chatgpt-or-claude).
+
+## FAQ
+
+### Can AI create a complete Microsoft Ads campaign?
+
+Yes, connected tools can create campaigns, ad groups, keywords and ads. Some settings may still have to be added manually, particularly location intent, schedules or audience options. Review the campaign in Microsoft Advertising before you activate it.
+
+### Should I import my Google Ads campaigns?
+
+An import is useful if the Google campaign performs well and the same offer is relevant on Microsoft. Check budgets, tracking, locations and negative keywords afterward. A single import is preferable if you want to optimize both accounts separately.
+
+### How much should I spend on Microsoft Ads?
+
+Start with an amount that allows enough clicks for a basic evaluation. In this example, $600 at a maximum of $4 per click pays for at least 150 clicks. Your suitable budget depends on conversion rate, order value and available searches.
+
+### How long does Microsoft take to approve an ad?
+
+Microsoft states that most ads are reviewed within 48 hours. Check the policy message if an ad is rejected. If the review isn't finished after two business days, contact support.

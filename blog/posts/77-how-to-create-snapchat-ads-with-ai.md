@@ -3,342 +3,370 @@ title: How to create Snapchat ads with AI
 keyword: create snapchat ads with ai
 kind: How to
 live: 2027-01-21T00:02:00Z
-desc: Create Snapchat ads with AI in a day. A six-second video, safe zones, headline limits, audience, pixel, budget and review, with one example and 12 tools.
+desc: Create Snapchat ads with AI step by step: vertical video, safe zones, headlines, audience, pixel, budget and a paused launch, plus 12 tools to do it.
 ---
-Hold your phone upright and count to six.
+A Snapchat ad fills the whole phone screen and has only a few seconds to explain an offer. Many businesses don't have suitable material: their product photos are square, their videos are horizontal and their text is too long.
 
-That's your whole ad. There's no second scene, and there's no "but first, a word about our founder". Somebody was looking at a friend's blurry pizza, your thing filled the entire screen for six seconds, and then came another friend's dog.
+AI can help with each of these problems. It turns photos into vertical clips, writes headlines that fit Snapchat's limits and builds the campaign in a paused state. You still need to choose a clear message, check the video and set a realistic goal.
 
-I think that's great news if you're a small business, because nobody can spend a fortune on six seconds. A phone, some daylight (or the opposite, as you'll see) and one idea is enough.
+This guide takes you from the account setup to a campaign that's ready to launch, with prompts for each important step. It then compares 12 tools for video production, campaign setup and reporting. The information comes from Snapchat's help pages and each company's website and documentation as of December 2026.
 
-What stops most people is that they don't have anything vertical. They've got square product photos, a landscape video from 2022, and a logo. And that's where AI really earns its keep on Snapchat. It turns what you have into the shape you need, it writes the tiny texts that have to fit, and it can set up the campaign with everything switched off.
+## What you need before you start
 
-This post is one long example, from an empty folder to a campaign that's ready to go. After that I'll go through 12 tools, including the ones that *only* do video and the ones that only do the campaign.
+- **A Public Profile:** Snapchat requires one for advertising. It's free and represents your business in the app.
+- **An ad account with the right settings:** check the currency and time zone carefully, because you can't change them later.
+- **The Snap Pixel:** create it in Ads Manager under Events Manager. If you use a shop system, look for its Snapchat integration first. You can run traffic ads without the pixel, but not optimize properly for sales.
+- **A product that's easy to show:** Snapchat works best when people understand the offer visually.
+- **A target number of orders:** divide your test budget by the profit per order. With a budget of $350 and a profit of $13, you need 27 orders to cover the test.
 
-Phone upright? Good.
+## Step 1: Plan a six-second video
 
-## Six seconds for a bicycle light
+Snapchat accepts longer videos, but its help pages recommend about five or six seconds. A video needs at least three. The company also advises showing the offer by the second or third second and not starting with a logo.
 
-I've made up **Glow Goose**. It sells lights that clip into the spokes of a bike, so the wheel turns into a glowing circle when you ride. They're $24 a set, and $13 stays with the shop after costs and shipping. The buyers are mostly students who bike home in the dark.
+A simple structure for bicycle lights, as an example, would be:
 
-They can spend $350 in two weeks. $350 divided by $13 is 26.9, so they need **27 orders**.
+1. **Second 0 to 1:** a dark street and a bicycle that starts moving.
+2. **Second 1 to 2:** the wheel lights up.
+3. **Second 2 to 4:** the rider passes, with the text "$24, clips on without tools."
+4. **Second 4 to 6:** a close-up of the product and the call to action.
 
-It's the right kind of product for this app. You see it, you get it. If you need more than one sentence to explain what you're selling, Snapchat is going to be hard work.
+The opening has the greatest influence on whether people keep watching. Prepare several versions of it and leave the rest unchanged:
 
-## Before the fun part: two bits of admin
+::: prompt Write ten video openings
+Product: [description and price]
+The moment that shows its benefit: [what can be seen]
+Available for filming: [phone, places, people]
 
-Do these today, since both can hold you up.
+Write 10 openings for a 6-second vertical Snapchat video. For each one, describe the image in the first second, the sound and up to six words of on-screen text.
 
-**A Public Profile.** Snapchat doesn't let you advertise without one. It's free, it's basically your business page, and you pick or create it when you make the ad account. While you're there, choose carefully: the currency and the time zone of an ad account can't be changed later. (Ask anyone whose daily budget resets at 4 pm.)
-
-**The Snap Pixel.** This is the code on your website that tells Snapchat who bought something. You make it in Ads Manager, under Events Manager. If you use a shop system, look for its Snapchat app or connection first, so you don't have to paste code.
-
-You can start with clicks without the pixel. But you can't ask Snapchat to find *buyers* until it has seen a few.
-
-## Make the video
-
-### What goes where
-
-The screen is **1080 x 1920, or 9:16**. Snapchat covers some of it. Its own guide says to keep the **top 150 pixels and the bottom 330** free of text and logos, because your name, the headline and the button sit there. That bottom part is bigger than you'd expect. Nearly every AI video tool puts its captions exactly there, so move them up.
-
-For the length, Snapchat's help pages say three to five seconds often gets people to act, and they recommend staying around five or six. Anything under three gets looped.
-
-A still picture works as well. It needs to be PNG or JPG and at most 5 MB, and Snapchat shows it as a five-second video. That's a decent plan B if nobody wants to film.
-
-### Second by second
-
-Here's how I'd split the six seconds for Glow Goose:
-
-- **0 to 1:** Black street. You hear a chain and nothing else.
-- **1 to 2:** The wheel starts to turn and lights up. This is the whole reason to stay.
-- **2 to 4:** The rider goes past the camera. Text in the middle: "$24. Clips on. No tools."
-- **4 to 6:** Somebody off camera says "wait, what is THAT?"
-
-Snapchat recommends getting your offer in at second two or three, and not opening on a logo. I agree so much that I'd like it on a poster.
-
-Now let AI write ten different first seconds, because that's the only part you really need to test.
-
-::: prompt Ten different first seconds
-Product: [what it is, price]
-The moment where people get it: [what you see]
-I can film with: [phone, places, people]
-
-Give me 10 openings for a 6-second vertical Snapchat video. For each: what's on screen in second one, what you hear, and up to six words of text.
-
-It has to look like a friend filmed it. No logo in the first two seconds, no voice-over, no slow motion of the product alone. At least three have to work without sound.
-
-Then write the same offer as a text of max 6 words for seconds 2 to 4.
+Keep it natural and easy to film with a phone. Don't show a logo in the first two seconds. At least three versions must work without sound. Then suggest an offer text of up to six words for seconds 2 to 4.
 :::
 
-Film three of them on the same evening. Twenty minutes, I'd say, if your friend with the bike is patient.
+Choose three ideas that differ clearly, for example a demonstration, a problem and a reaction.
 
-### If you have no video at all
+## Step 2: Create the video in the right format
 
-You can give a tool one good photo of the lights and have it make a short vertical clip. For a glowing wheel that could look pretty convincing.
+| Setting | Requirement or recommendation |
+|---|---|
+| Format | 9:16, 1080 x 1920 pixels |
+| Video length | 3 seconds minimum, 5 to 6 recommended |
+| Top area | Keep the first 150 pixels free of text and logos |
+| Bottom area | Keep the last 330 pixels free |
+| Image ad | PNG or JPG, up to 5 MB |
 
-I'd be careful with one thing, though. The clip has to show what the lights *actually* do. If the AI makes them brighter, or adds a color that isn't in the box, you're advertising something you don't sell.
+Snapchat places the profile name, headline and button in the upper and lower areas. Many video tools put automatic captions exactly there, so move them toward the center.
 
-Snapchat has a switch in the ad called **Add AI Info**, for ads with content made or changed by AI. It doesn't put anything on your video. It adds a little "About Gen AI Ads" note in the menu. It's optional, and Snapchat says it's up to you to know if you have to use it. If the whole clip is AI, I'd turn it on.
+You have three production options:
 
-## The two tiniest texts you'll ever write
+- **Film with a phone:** usually the most credible option. Edit the clip in a tool such as CapCut.
+- **Animate a product photo:** useful if you have no footage. Compare the result with the real product and remove any effect it can't produce.
+- **Use a still image:** Snapchat displays it for five seconds. It's a simple first test.
 
-There are two text fields on the ad, and they're strict.
+For AI-generated material, Snapchat has the optional setting **Add AI Info**. It adds a note to the ad's menu. Whether you need to label an ad depends on the content and local rules, and Snapchat leaves that responsibility with the advertiser.
 
-- **Brand name:** up to 32 characters. It has to be the company that's really paying.
-- **Headline:** up to 34 characters, with spaces. It can't be the same as the brand name.
+## Step 3: Write the brand name and headline
 
-Thirty-four! "Light up your ride home tonight" is 31. "The coolest bike lights you've ever seen" is 40 and therefore illegal. (Also not very good.)
+- **Brand name:** Snapchat takes it from your Public Profile. Its ad format page lists a maximum of 25 characters.
+- **Headline:** up to 34 characters including spaces. Snapchat suggests aiming for 25 to 28.
 
-AI is famously bad at counting letters. So don't ask it for "a headline under 34 characters" and trust the answer. Ask like this:
+AI assistants often miscount characters, so leave some margin:
 
-::: prompt Headlines that really fit
-Write 25 headlines for [product, price]. Aim for 20 to 28 characters each, so that none can go over 34.
-Put the character count behind each one, and count twice.
-Plain words, like a text message. Price in at least five of them. No exclamation marks.
+::: prompt Write short Snapchat headlines
+Write 25 headlines for [product and price]. Each should have 20 to 28 characters including spaces and must not exceed 34.
+
+Use plain words and one message per headline. Include the price in at least five. Don't use exclamation marks or claims I haven't given you. Put the character count after each headline.
 :::
 
-Then check the winner in the ad preview anyway. "Your wheels, but glowing" is 24. I'd go with that one.
+Check your choice in the ad preview. The headline should add information to the video, such as the price or main benefit, and not repeat the on-screen text.
 
-## Who sees it
+## Step 4: Choose the audience and goal
 
-Snapchat won't run an ad set for fewer than 1,000 people, and it doesn't recommend more than 20 million with the same video. Between those two there's a lot of room.
+Snapchat needs an audience of at least 1,000 people for an ad set. It advises against using the same creative for more than 20 million. For a small budget, use location and age first and add interests only when they're clearly relevant. Every additional condition reduces the audience.
 
-For Glow Goose: ages 18 to 24, in ten towns with a big university and proper bike lanes. That's a nice job for AI, by the way. "Give me 20 US college towns where a lot of students bike, and tell me why you think so." Check the ones you don't know.
+The available objectives are awareness and engagement, traffic, leads, app promotion and sales. Snapchat recommends waiting for 30 to 50 results of the selected type before you judge an ad set. With an expected 27 orders, a sales campaign wouldn't reach that level.
 
-Leave the rest alone. Interests, phones, networks, you can set all of that, and every setting makes the audience smaller. The video tells people who it's for. If you own a bike, you'll know.
+A two-stage plan is therefore more useful:
 
-Remember that everything you show has to be okay for viewers of 13 and up. No beer in the basket.
+1. **Week 1, traffic:** $20 a day with three videos. Compare which opening brings the most visits at a reasonable cost.
+2. **Week 2, sales:** $30 a day with the best video and the pixel enabled.
 
-## Two weeks, split in half
+The objective of an existing campaign can't be changed, so the second stage needs a new campaign. Snapchat's minimum is $5 a day per ad set, and it recommends $20 to $50.
 
-You could go straight for **sales** as the objective. Snapchat has five of them now: awareness and engagement, traffic, leads, app promotion, and sales.
+## Step 5: Build the campaign paused
 
-But Snapchat's advice is to wait for **30 to 50 results** of the kind you've chosen before judging an ad set. We're hoping for 27 orders in total. And it warns that if you're going for purchases for the first time, the learning takes longer, since there's so little to learn from.
+Campaigns, ad sets and ads each have their own status on Snapchat. Ask the AI tool to pause all three:
 
-So I'd do it in two halves:
-
-**Week one, $140: traffic.** That's $20 a day. One audience, three videos. The question is which first second makes people tap. It also gives the pixel a few hundred visitors to look at.
-
-**Week two, $210: sales.** That's $30 a day behind the best video, now with the pixel switched on in the ad set. It still may not be enough to finish learning. But you'll have real orders to count, and that beats arguing about taps.
-
-Snapchat's minimum is **$5 a day**, and it recommends 20 to 50. I'd stay in that range. At five dollars, you'll be learning until you graduate.
-
-One thing you can't fix afterwards: the objective of a campaign. If you picked traffic and want sales, you make a new campaign. So "week two" is a second campaign, and not an edit.
-
-## Build it, switched off
-
-In Snapchat, the campaign, the ad set *and* the ad each have their own status. All three can be active or paused. So ask for all three.
-
-::: prompt Build week one, paused
-Create this on Snapchat. Campaign, ad set and ads all PAUSED.
+::: prompt Build a paused Snapchat campaign
+Create this on Snapchat. Set the campaign, the ad set and all ads to PAUSED.
 
 Objective: traffic
-Ad set: $20 a day, [start] to [end], ages 18 to 24, these towns: [list]
+Ad set: $20 a day from [date] to [date], ages 18 to 24, locations: [list]
 Placement: automatic
-Ads: three vertical videos [files], same headline "[headline]", brand name "[name]"
+Ads: three vertical videos [files], headline "[text]"
 Link: [page]?utm_source=snapchat&utm_medium=paid&utm_content=[video name]
 
-Before you make anything, check each video: is it 9:16, is it at least 3 seconds, is there text in the top 150 or the bottom 330 pixels? Count the characters of the headline. Then show me the plan.
+First check the format, the video length and the headline length. Tell me if you can't check whether text is inside the safe zones. Show me the full plan and wait for my approval.
 :::
 
-::: chat Sample chat, not a real account
-You: Are the three videos okay?
-Claude: Two are. In "hallway.mp4" the text "$24. Clips on." sits 210 pixels from the bottom, so the button will cover it.
-You: I'll move it up. Go ahead with the other two.
-Claude: Done. One campaign, one ad set and two ads, all paused. The estimated audience is above the 1,000 minimum.
-:::
+Not every tool can analyze the content of a video. Open the ad preview in Ads Manager and turn on the **safe zone** view to check the text position yourself.
 
-Not every AI tool can look inside a video like that. If yours can't, Snapchat's Ads Manager has a **safe zone** switch in the preview, and you check it there in ten seconds.
+## Step 6: Review, launch and evaluate
 
-Then it goes to review. Snapchat says most ads are done within **eight hours**, and it can take longer. If you edit an approved ad or ad set, it may go back in. I'd submit in the morning and launch the next day.
+Before you activate the campaign, confirm the budget, dates, age range, link and tracking. Snapchat states that most reviews are completed within eight hours, though some take longer. Changes to an approved ad or ad set can trigger another review.
 
-## Where your own thumb is faster
+After seven days, look at:
 
-For one video and one link, don't connect anything. Ads Manager has a short route called **Instant Create**: pick a goal, add a headline and your video, choose the budget and the audience, publish. Snapchat describes it as a few minutes' work, and that sounds right to me.
+1. **Two-second views:** a low share points to a weak opening.
+2. **Clicks and cost per click:** compare the three videos.
+3. **Website behavior:** check whether visitors view the product or leave immediately.
+4. **Orders:** compare Snapchat's figures with your store.
 
-There's also a button that writes headlines with AI, right where you need them. It knows the limit, at least.
+Snapchat recommends waiting at least 6 to 12 hours before you evaluate a change. Avoid several edits on the same day.
 
-The chat wins when the work repeats. Three videos in four ad sets is 12 ads, and I've never met anyone who enjoyed clicking those together. So let AI do *that*, and do the single ones by thumb.
+## Common problems and fixes
 
-## What to check on day seven
+- **Text is hidden:** move it out of the top 150 and bottom 330 pixels.
+- **The headline is rejected or shortened:** count the characters manually, including spaces and emojis.
+- **The ad doesn't run:** check all three statuses, the review result, the start date and the audience size.
+- **Many clicks but no orders:** test the landing page on a phone. The price, delivery cost and product from the video should be visible quickly.
+- **The sales campaign hardly spends:** the pixel may have too few purchase events. Return to traffic or select a more frequent event.
 
-1. **How many people watched to second two?** If they left before, the opening is the problem.
-2. **Swipe-ups or taps,** and the price of one.
-3. **What happened on the website.** Did people look at the lights, or did they leave right away? If they left, look at your page on a phone. Outside. With one hand.
-4. **Orders,** compared with your shop system and not only with what Snapchat says.
+For a single video, you don't need an external connection. Snapchat's **Instant Create** guides you through the goal, creative, budget and audience in a few minutes. AI campaign tools are more useful once you have several ads and audiences.
 
-And wait at least 6 to 12 hours after a change before you decide that it did nothing. That's Snapchat's own advice, and it saves you from making five changes on one evening.
-
-## 12 tools, from filming to launching
-
-About half of these make the video and the other half run the campaign. Two do both. I read their sites and guides and didn't launch ads with all 12, so take the "how" lines as my plan and not as a report.
+## 12 tools for creating Snapchat ads
 
 ::: names
 :::
 
-## For the six seconds
+| Tool | Best for | Starting price | Function |
+|---|---|---|---|
+| CapCut | Editing phone footage | Free | Video |
+| Creatify | Videos from a product page | $15 a month | Video |
+| Pencil | Teams with several channels | $14 a month | Video and images |
+| Punchy Mango | From photo to paused campaign | Free, then $29 a month | Video and campaigns |
+| Hermoso | Lead generation | Free, then $29 a month | Video and campaigns |
+| Opus Growth | Checks before launch | $49 a month | Campaigns |
+| Pipeboard | Many ad sets | Free, then $29.90 a month | Campaigns |
+| Markifact | Special ad formats | $79 a month | Campaigns |
+| groas | Occasional campaigns | $10 for 100 credits | Campaigns |
+| Snapchat Ads MCP (AI Shopping Feeds) | Developers | Free, open source | Campaigns |
+| Snapchat Ads Manager | One or two ads | No fee, you pay for ads | Campaigns |
+| Snapchat's official MCP server | Results by chat | No price listed | Reports |
+
+## Tools for video production
 
 ::: tool capcut
-best: Cutting three openings onto the same ride
-how: I'd film one good ride-by, then stick three different first seconds in front of it.
-CapCut is free, it's on your phone already or will be in a minute, and it does vertical by default.
-Watch its automatic captions. They love the bottom of the screen, and that's where Snapchat's button lives. Drag them to the middle.
-+ Three versions in one evening
-+ Free for everything we need here
-- Captions land in the wrong place
-- You still have to upload the video somewhere
-overall: Overall, if you can film, you don't need another video tool.
+best: Editing your own footage into several short versions
+CapCut is a video editor for phone, computer and browser. It includes templates, automatic captions, background removal and AI video and image generation. It's suitable for small businesses that film their own material and want to edit it without professional software.
+For this guide, film one product demonstration and combine it with three different openings. Set the project to 9:16 and move captions out of the lower area. The free plan covers basic editing. Pro costs $19.99 a month and adds 1,200 AI credits. Check the license before using music, templates or generated content in an ad, because not everything is intended for commercial use.
+* **Project copies:** make it easy to test different openings.
+* **Automatic captions:** create text from speech.
+* **Background removal:** isolates people or products.
++ **Low cost:** simple Snapchat ads are possible for free.
++ **Works on several devices:** projects can continue on a computer.
++ **Little training needed:** the timeline is easy to understand.
+- **No Snapchat campaign connection:** you upload the exported file yourself.
+- **Rights require attention:** music and templates may have restrictions.
+overall: CapCut is the best starting point if you can film your product. Without footage, use a tool that generates video.
 :::
 
 ::: tool creatify
-best: Clips when you've only got a product page
-how: I'd paste the page, look at what it makes, and use the best idea to film my own.
-You give Creatify a link and it comes back with short videos, with AI actors if you want them. For lights on a bike, I'd skip the actors. Nobody needs a man in a kitchen explaining a wheel.
-But as a machine for ideas, $15 a month is fair. You'll see quickly which angle has something.
-+ From a link to a moving draft
-+ Many versions without filming
-- Actors can feel stiff in an app full of real friends
-- Uses up credits while you play
-overall: Overall, good for sketches and okay for the real thing.
+best: Creating first drafts from a product link
+Creatify is an AI video platform for ads. It reads a product page, writes a script and creates videos with voiceover, product images or AI presenters. Its users are online stores, agencies and performance marketers.
+You can generate several concepts and shorten the best one for Snapchat. A presenter who speaks for 30 seconds doesn't suit the format, so ask for a brief product demonstration. The Standard plan costs $15 a month and includes 55 credits. Creatify can launch ads on Meta, Google and TikTok, but Snapchat isn't on its published list, so plan a manual upload.
+* **URL to video:** turns page content into a script and scenes.
+* **AI presenters:** demonstrate or explain a product.
+* **Variations:** change the opening, script or format.
++ **No filming required:** useful for testing an idea.
++ **Affordable entry:** cheaper than most video services.
++ **Fast comparison of angles:** several scripts from one page.
+- **Limited credits:** repeated revisions reduce the allowance.
+- **Presenters can look artificial:** this may not suit every audience.
+overall: Creatify is helpful for stores without video material. If you can film a real demonstration, CapCut offers more authenticity at a lower cost.
 :::
 
 ::: tool pencil
-best: Teams who make video for several apps
-how: I'd make one Snapchat cut and one TikTok cut from the same material, with the text in different places.
-Pencil brings lots of picture and video models together and keeps your brand's look. It starts at $14 a month for 50 generations.
-It gives your ads a score before they run. On an app where a shaky phone video can beat a polished one, I'd treat that as a fun fact.
-+ Cheap entry for many video models
-+ Keeps colors and logo the same
-- The score doesn't know what your friends find funny
-- More tool than one product needs
-overall: Overall, useful once you're making ads every week.
+best: Teams that adapt creatives for several platforms
+Pencil is a platform for generating image and video ads with models from OpenAI, Google, Adobe, Runway and others. It includes brand controls and performance predictions and is used by marketing teams and larger companies.
+You can create a Snapchat version and a TikTok version from the same material and position the text separately. The Core plan at $14 a month includes 50 generations and one workspace. Pencil supports launches on several platforms, but Snapchat isn't among those it names. Treat its performance prediction as guidance and still test the videos.
+* **Multiple AI models:** available in one subscription.
+* **Brand settings:** keep colors, logos and style consistent.
+* **Performance prediction:** ranks creatives before launch.
++ **Low entry price:** suitable for a limited trial.
++ **Consistent design:** useful when several people create ads.
++ **Flexible model choice:** you can select one for each task.
+- **Generations are used by revisions:** 50 aren't many for video testing.
+- **No stated Snapchat launch:** finished files have to be uploaded.
+overall: Pencil suits teams that produce ads for several channels each week. For a single product, Creatify or CapCut is easier.
 :::
 
-## For video and campaign together
+## Tools for video and campaigns
 
 ::: tool mango
-best: One product photo and zero videos
-how: I'd have it make two vertical clips, pick one, and ask for the traffic campaign from week one.
-With Punchy Mango you can go from a photo to a paused campaign without changing apps. It makes video with several AI models and tells you the price before it starts.
-On Snapchat it creates campaigns for traffic, views and sales. The sales kind needs a tracking tag on your site, so it fits our week two. You start with one ad, and add the second and the third afterwards.
-Its daily limit begins at $50 per ad account, and both our weeks stay below that.
-It doesn't do app installs or lead forms on Snapchat, and you can't upload a customer list.
-+ Makes the vertical video you don't have
-+ Shows the cost of a clip first
-- Ads go in one by one
-- No lead forms, app campaigns or customer lists here
-overall: Overall, right for a first try from nothing. If you've got ten videos ready, use Pipeboard.
+best: Creating a clip from a photo and setting up a small campaign
+Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns on ten platforms, including Snapchat, and generates images, video, voice and music. It's meant for small teams without a separate production process.
+For this workflow, upload a product photo, request a 9:16 clip and confirm the displayed price. You can then create a paused campaign for traffic, video views or sales. It begins with one ad, and you add the second and third separately. Sales campaigns need the Snap Pixel. The initial daily limit of $50 covers both stages of the example.
+* **Photo to video:** offers several models with different prices.
+* **Voice and sound:** can be created in the same chat.
+* **Campaign preview:** shows settings before you approve them.
++ **Continuous process:** no transfer of files between video and campaign tools.
++ **Cost shown first:** you decide before a clip is generated.
++ **Controlled launch:** campaigns start paused and changes require consent.
+- **Ads are added individually:** inconvenient for large tests.
+- **Limited Snapchat options:** no lead forms, app campaigns or customer lists.
+overall: Punchy Mango is a good fit if you have a product photo but no video and want a small campaign. If your videos are already finished, Pipeboard is faster for many ads.
 :::
 
 ::: tool hermoso
-best: When you want names and phone numbers
-how: I'd use it for a bike repair course and not for the lights, with a form inside Snapchat.
-Hermoso makes videos that look like someone's friend filmed them. It can also set up Snapchat campaigns, create lead forms, and bring you the people who filled them in.
-That last bit is rare. So if you're a driving school or a gym, this could be your whole setup.
-Campaigns don't use credits, videos do.
-+ Lead forms from start to finish
-+ Videos in the style that fits the app
-- A huge menu of other things it wants to do
-- Making video eats credits
-overall: Overall, better for services than for a $24 product.
+best: Service businesses that want to collect leads
+Hermoso is an AI marketing platform for ChatGPT, Claude and other agents. According to the company, it publishes to 18 channels, manages ads on 16 platforms and generates videos with more than 100 models.
+It can create a short UGC-style video, set up a Snapchat campaign with a lead form and retrieve the submissions. That's useful for driving schools, gyms or courses, where a contact is more relevant than an immediate purchase. Campaign management doesn't use credits, but video generation does. Starter costs $29 a month with 1,000 credits. The free plan includes 165 credits and doesn't require a card.
+* **Snapchat lead forms:** create the form and collect results.
+* **UGC-style video:** produces clips in an informal format.
+* **Publishing:** covers organic posts and paid campaigns.
++ **Complete lead process:** video, form and contacts in one tool.
++ **No credit cost for campaign management:** checks and edits are included.
++ **Broad model selection:** suitable for different visual styles.
+- **Large range of functions:** finding the right settings takes time.
+- **Destructive actions are possible:** check requests to delete or change items.
+overall: Hermoso is suitable for service businesses that need leads and video. Stores with a simple product campaign may prefer a more focused tool.
 :::
 
-## For the campaign
+## Tools for campaign setup
 
 ::: tool opusg
-best: Hearing "that won't work" before Snapchat says it
-how: I'd upload the three videos and ask it what's wrong with them.
-This is the strictest one here. Opus Growth checks the shape and size of the file, and the 34 and the 32 characters. It also looks at your pixel, and tells you if there isn't enough data to go for purchases yet. That's our week two question, answered in a second.
-Everything gets created paused, on all three levels, and you switch them on one after the other.
-+ Finds mistakes before the review does
-+ Honest about whether your pixel is ready
-- Costs $49 a month after a trial week
-- You make lead forms yourself in Ads Manager
-overall: Overall, I'd choose this one if it's your very first time on Snapchat.
+best: Finding setup errors before Snapchat's review
+Opus Growth connects AI assistants to ad platforms, analytics and website tools. It's intended for small teams and agencies and supports Snapchat campaign creation and reporting.
+Before it creates an ad, it checks file dimensions, video length and character limits. It also examines the pixel and points out when there isn't enough data for purchase optimization. That helps you choose between the two stages in this guide. The campaign, ad set and ads are created paused. You supply the videos and create lead forms in Ads Manager.
+* **Creative check:** compares files with Snapchat's requirements.
+* **Pixel assessment:** shows whether relevant events are available.
+* **Edit preview:** displays each change before confirmation.
++ **Prevents avoidable rejections:** useful for a first campaign.
++ **Analytics included:** can compare campaign and website data.
++ **Unlimited use:** repeated checks don't cost extra.
+- **No video creation:** production requires another tool.
+- **Subscription after the trial:** Pro costs $49 a month.
+overall: Opus Growth is the best choice in this list for a careful first setup with finished videos. It costs too much for one isolated ad.
 :::
 
 ::: tool pipeboard
-best: The 12 ads nobody wants to click together
-how: I'd make one ad set by hand and then say "copy this for these four towns".
-Copying one ad into many ad sets is what Pipeboard does best on Snapchat. It also builds lookalikes and changes a lot of budgets at once.
-Ask for a list before you say yes to anything with the word "all" in it.
-You can do 30 runs a week without paying, and our little plan fits into that if you don't chat too much.
-+ Loves boring, repeated work
-+ Audiences and lookalikes too
-- Deleting is possible, so say "pause"
-- No opinion about your video
-overall: Overall, the best pair of hands for someone who has a plan.
+best: Creating the same ads in several ad sets
+Pipeboard connects AI assistants with 11 ad platforms. It has a large selection of Snapchat functions and is aimed at agencies and advertisers who already know the platform.
+You can create one ad set in Ads Manager and ask Pipeboard to copy it for further locations. It also manages customer lists, lookalike audiences, pixels and bulk budget changes. Before you approve a request that affects all campaigns, ask for a list of the affected items. The free plan's 30 tool runs a week may cover a small setup, while Pro at $29.90 a month includes unlimited use.
+* **Ad duplication:** transfers ads to several ad sets.
+* **Audience management:** supports lists and lookalikes.
+* **Bulk edits:** change status or budgets for many items.
++ **Efficient for larger structures:** reduces repeated manual work.
++ **Extensive Snapchat access:** more options than general ad agents.
++ **Read-only mode:** available for analysis.
+- **Little creative guidance:** it doesn't judge the video.
+- **Errors can affect many items:** bulk changes require careful review.
+overall: Pipeboard is a strong tool for experienced Snapchat advertisers with many ad sets. Beginners will find more support in Opus Growth.
 :::
 
 ::: tool markifact
-best: Lenses, Collections and other special formats
-how: I'd make a Collection ad with four colors of lights under the video.
-Once one video works, you could try the formats that only Snapchat has. Markifact does more of those than the others: Story ads, Collections, Lenses, call ads.
-Each change waits for approval, even when it does twenty at a time.
-It's $79 a month. So don't buy it for one six-second clip.
-+ The most formats on this list
-+ Nothing goes out without a yes
-- Too much for beginners
-- Credits need watching
-overall: Overall, for month three, when you know that Snapchat works for you.
+best: Using Story, Collection and Lens ads
+Markifact provides AI agents, workflows and an MCP connection for marketing teams. It covers 14 ad platforms and documents a wide range of Snapchat formats.
+Once a simple video ad works, you can add a Collection ad with several products or a Story ad. Markifact also supports Lenses, call and message ads and lead ads. You upload the material, and the agent prepares the campaign for approval. Pro costs $79 a month with 3,000 credits, so it's more suitable for continuous work than for a first test.
+* **Extended format support:** covers more than single videos.
+* **Spreadsheet uploads:** prepare several ads at once.
+* **Approval requests:** can be sent to Slack, WhatsApp or email.
++ **Useful for complex campaigns:** formats don't require separate tools.
++ **Reusable workflows:** help with regular launches.
++ **Unlimited accounts:** suitable for agencies.
+- **High cost for one campaign:** basic Snapchat ads don't need this scope.
+- **More planning required:** formats and credits have to be understood.
+overall: Markifact is a good option for agencies and brands that use Snapchat regularly. A first video campaign can be created more cheaply.
 :::
 
 ::: tool groas
-best: A campaign now and then, without a subscription
-how: I'd buy $10 of credits for the two weeks and forget about it afterwards.
-Glow Goose sells in the dark months. So why pay for a tool in July? With groas you pay $10 for 100 credits and there's no monthly fee.
-It can make a paused ad from your video and change budgets, bids and dates. The numbers are updated every four hours, which is fine for a two-week test.
-+ Pay only when you're advertising
-+ New ads begin paused
-- You need a card to begin
-- Not for watching results by the minute
-overall: Overall, a good match for anything seasonal.
+best: Seasonal campaigns without a subscription
+groas is an AI agent for ads, SEO and websites that you use from Claude, ChatGPT or another assistant. It supports Snapchat along with Google, Meta, LinkedIn, Microsoft and ChatGPT ads.
+It charges per job and shows the price before starting. A payment of $10 provides 100 credits, and there's no monthly fee. This suits a product that you advertise for only a few weeks each year. groas can create a paused Snapchat ad from your video and edit budgets, bids and dates. Results are updated every four hours. An optional autopilot can act within your targets, but it needs clear limits and enough data.
+* **Price per job:** visible before confirmation.
+* **Campaign editing:** covers budgets, bids and schedules.
+* **Autopilot:** performs ongoing optimization if activated.
++ **No fixed monthly cost:** inactive months are free.
++ **Unlimited accounts:** the price depends on work performed.
++ **Additional website functions:** can adapt landing pages.
+- **Variable total cost:** many jobs make budgeting harder.
+- **Card required:** you need one to begin.
+overall: groas is reasonable for occasional campaigns with existing videos. Teams that work with ads every day should compare fixed-price plans.
 :::
 
 ::: tool aisfsnap
-best: Developers who like a dry run
-how: I'd leave dry-run on and read what it would have done.
-This one is free and open source, and you run it on your computer. It uploads videos and builds campaigns, paused. In dry-run mode it tells you what it *would* do and does nothing.
-You need your own Snap app and Python. It doesn't work in ChatGPT or Claude's website, only in apps on your machine.
-+ Costs nothing
-+ Really careful by design
-- Technical from the first minute
-- Very new
-overall: Overall, lovely if you're the kind of person who reads the code first.
+best: Developers who want to simulate changes locally
+This open source MCP server from AI Shopping Feeds connects local AI apps to the Snapchat Marketing API. It has 58 tools for campaigns, media, audiences, product sets and reports and is available under the MIT license.
+New campaigns, ad sets and ads are created paused. A dry-run mode shows what would happen without changing the account. Larger budget increases and deletions require a confirmation word, and a log records changes. You need Python and your own Snap OAuth app. It runs in local clients such as Claude Desktop or Cursor and not in the browser versions of ChatGPT or Claude.
+* **Dry run:** simulates requests before execution.
+* **Media upload:** transfers images and videos to Snapchat.
+* **Audit log:** records changes and previous values.
++ **Extensive safeguards:** paused creation and spend checks are built in.
++ **Local control:** credentials remain on your computer.
++ **Free license:** no subscription is necessary.
+- **Technical setup:** requires a terminal and developer access.
+- **New project:** there's little public experience with it so far.
+overall: This server is worth reviewing for developers who want full control. Business users should choose a hosted tool.
 :::
 
-## Straight from Snapchat
+## Snapchat's own tools
 
 ::: tool snapads
-best: A single ad, today
-how: I'd use Instant Create for the first video, then look at the longer route once I had three.
-Snapchat Ads Manager is free and has some AI inside. It writes headlines that fit, and turns pictures into video. The safe zone switch is in here, and it's worth opening for that alone, even if you built everything in a chat.
-What it doesn't have is patience for repetition. Or rather, it has endless patience, and you don't.
-+ Always has the newest formats
-+ Preview with safe zones
-- Many ads means many clicks
-- It'll happily let you launch a boring video
-overall: Overall, start here, and only leave when it gets tedious.
+best: Publishing one or two ads directly
+Snapchat Ads Manager is the official interface for creating and managing campaigns. It includes all objectives, audience settings and formats, along with AI functions for headlines and image-to-video conversion.
+Use Instant Create for one simple ad and Advanced Create if you need several ad sets. The safe zone view is important even when another tool builds the campaign. Since December 2026, the Snap Smart Assistant also explains settings and helps with the pixel. For three videos and one audience, the manual effort is manageable. It increases when you test many combinations.
+* **Instant Create:** publishes a simple ad in a few steps.
+* **Safe zone preview:** shows where interface elements cover the video.
+* **AI headlines:** creates text within the character limit.
++ **Current functions:** new formats are available here first.
++ **No software fee:** only the ad spend is charged.
++ **Built-in help:** the assistant supports new advertisers.
+- **Repeated work is slow:** several ad sets require many entries.
+- **Basic video functions:** complex editing needs another tool.
+overall: Start with Ads Manager if you have a finished video and one audience. It's also the right place for the final check of every campaign.
 :::
 
 ::: tool snapmcp
-best: Asking how it went, with nobody in between
-how: On day seven I'd ask which first second kept people watching.
-Snap has an official connection for ChatGPT and Claude. It reads your results, and it can't change anything. So it won't build Glow Goose's campaign, but it's the simplest way to talk about it afterwards.
-An admin of your business has to allow it once. If you're the only person in the company, congratulations, you're the admin.
-+ Directly from Snap
-+ Can't spend your money
-- Doesn't create campaigns
-- The setup has a few fiddly steps
-overall: Overall, a good partner for building by hand.
+best: Asking questions about results in ChatGPT or Claude
+Snapchat's official MCP server connects ad account data to supported AI assistants, including ChatGPT, Claude and Gemini. It was released in August 2026 and is intended for advertisers and agencies that want reports in plain language.
+The current version is read-only, so it's useful for step 6 and not for creating the campaign. You can compare the three videos or ask for the cost per result by ad set. An organization admin has to approve the AI app once. Each user then signs in with their own Snapchat login. Snap has announced plans for write functions but no confirmed scope here.
+* **Campaign reports:** retrieve results by campaign, ad set and ad.
+* **User permissions:** follow the existing Snapchat roles.
+* **Hosted connection:** doesn't require a developer app.
++ **Direct data access:** no third-party ad tool is involved.
++ **No risk of edits:** it can't change budgets or campaigns.
++ **No application process:** an admin can enable it.
+- **Can't create ads:** a second tool is required.
+- **Limited app selection:** only clients supported by Snap work.
+overall: Use the official server for analysis if you create campaigns by hand. For setup and reporting in one place, choose Opus Growth or Pipeboard.
 :::
 
-## What I'd pick for the bike lights
+## Which tools should you combine?
 
-**CapCut** for the video and **Snapchat Ads Manager** for the first ad. That's free, and you'll have learned something by tonight. If you'd like someone to check your work, take **Opus Growth**. If you've got no footage, **Punchy Mango** or **Creatify**. For many ads at once it's **Pipeboard**, and for a season it's **groas**. **Hermoso** if you want sign-ups and not orders.
+- **You can film and have one audience:** CapCut and Snapchat Ads Manager.
+- **You only have photos:** Punchy Mango for video and campaign, or Creatify with a manual upload.
+- **You're setting up your first campaign:** Opus Growth for additional checks.
+- **You need many ad sets:** Pipeboard.
+- **You want leads for a service:** Hermoso.
+- **You advertise only in one season:** groas.
+- **You want reports in a chat:** Snapchat's official MCP server.
 
-If you'd like the official connection for the results, I wrote down [how to connect Snapchat Ads to ChatGPT or Claude](/blog/how-to-connect-snapchat-ads-to-chatgpt-or-claude), including the fiddly bits.
+The setup of the official connection is described in our guide to [connecting Snapchat Ads to ChatGPT or Claude](/blog/how-to-connect-snapchat-ads-to-chatgpt-or-claude).
 
-What I like about six seconds is that it forces you to know what your product *is*. If you can't show it in that time, the problem usually isn't the video. And AI can't help you there. It can only make you ten versions of the wrong thing, very quickly.
+## FAQ
 
-So go outside tonight, find someone with a bike, and press record.
+### Can I create a Snapchat ad without a video?
+
+Yes. Snapchat accepts PNG and JPG images and shows them for five seconds. You can also use the image-to-video function in Ads Manager or an external AI generator. A short product demonstration often explains the offer better than a still image.
+
+### How long should a Snapchat ad be?
+
+Snapchat recommends around five or six seconds. The minimum for a video is three seconds, and longer videos are possible. Show the product and offer within the first two or three seconds in any case.
+
+### Do Snapchat ads work with a small budget?
+
+A technical minimum of $5 a day is possible, but Snapchat recommends $20 to $50. Use a small budget to test creatives and traffic first. Sales campaigns need more results before you can evaluate them reliably.
+
+### Can ChatGPT publish ads on Snapchat?
+
+Yes, through a connected tool with write access such as Pipeboard, Opus Growth or Punchy Mango. Snapchat's official connection currently only reads data. Always check that the campaign, ad set and ads are paused before your final review.

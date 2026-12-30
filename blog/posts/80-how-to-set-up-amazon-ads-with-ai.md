@@ -3,347 +3,463 @@ title: How to set up Amazon Ads with AI
 keyword: set up amazon ads with ai
 kind: How to
 live: 2027-01-21T21:58:00Z
-desc: Set up Amazon Ads with AI, step by step. Listing check, highest bid, automatic and manual campaigns, negatives and a weekly routine, plus 12 tools to do it.
+desc: Set up Amazon Sponsored Products with AI: check the listing, calculate your maximum bid, create two campaigns and review search terms, plus 12 tools.
 ---
-Here's the strangest thing about advertising on Amazon: there's no ad.
+Amazon Sponsored Products ads use your existing product listing. You choose the product, targeting, bids and budget, and Amazon shows the listing in search results or on product pages.
 
-You don't write a headline. You don't make a video. You pick a product, you say what a click is worth to you, and Amazon takes your listing and shows it higher up with the word "Sponsored" next to it.
+This makes setup relatively quick, but it also means that a weak listing or an incorrect bid can cost money from the first day. AI is most useful for checking the listing, calculating profitable bids, preparing keywords and analyzing the results.
 
-So people think it's the easy one. Then three weeks go by, they've sold 41 spice racks, and they have less money than when they started.
+This guide explains how to create an automatic and a manual campaign for one product. It includes prompts, a sample calculation, a weekly optimization process and 12 suitable tools. The product information is based on company websites, documentation and pricing as of December 2026.
 
-It's because the whole game has moved somewhere else. It's in the price you're willing to pay for a click, in the words you show up for, and in the listing that was already there. Those are dull topics with lots of small numbers. If you ask me, that's exactly the kind of thing you should do with an AI sitting next to you.
+## What you need
 
-I'll set up a first campaign with you here, for one product, with all the sums written out. You'll see what to give the AI and what to do yourself. Then come 12 tools for it.
+- **A professional seller account:** it's required for Sponsored Products as a third-party seller.
+- **An eligible product:** the item must be in stock and belong to a permitted category.
+- **The Featured Offer:** your offer should be able to appear in the box with the Buy Now button. Otherwise your ad may not run.
+- **Your profit per sale:** calculate it after product cost, Amazon fees, shipping and returns, but before advertising.
+- **Your conversion rate:** Seller Central shows the share of visitors who buy.
+- **An AI assistant:** a general chat is enough for planning. You need a connected tool only if it should read your account or create campaigns.
 
-And there's a point early on where I'll try to talk you out of advertising. Only for a minute.
+You don't have to install a tracking tag, because Amazon records sales on its own site.
 
-## One product, one magnet
+### Example used in this guide
 
-The product is a spice rack. It sticks to the side of your fridge with magnets, it holds 12 jars, and it costs $29.99. The seller is called **Cinder Shelf**. (You won't find it on Amazon, I invented it for this post.)
+The calculations use a magnetic spice rack for refrigerators with a selling price of $29.99. After all costs except advertising, $9 remains per sale. The product has 23 reviews and an average rating of 4.3 stars. The test runs for 21 days with a budget of about $315.
 
-After Amazon's fees, shipping, the rack itself and a few returns, **$9** is left per sale. Remember that nine. Everything else hangs on it.
+Replace these example numbers with your own before you set a bid.
 
-They're a professional seller with one color and 23 reviews at 4.3 stars. They want to spend about $300 over three weeks and find out if ads work for them at all.
+## Step 1: Check the product listing
 
-## Can you even run ads? And should you?
+Before you advertise, compare the page with these recommendations from Amazon:
 
-For Sponsored Products, the basic ad type, Amazon has a few conditions. You need a **professional seller account**. The product must be **in stock** and in a category that's allowed. And it needs to be able to win the **Featured Offer**, which is the box with the Buy Now button. If someone else is winning that box on your listing, sort that out first.
+- at least five reviews and an average rating of 3.5 stars or higher
+- a clear title with about 60 characters
+- at least four images with a minimum size of 1,000 pixels for the zoom function
+- at least three bullet points
 
-And now the minute I promised.
+Then ask an AI assistant to assess the listing from the customer's point of view.
 
-An ad doesn't fix a listing. It sends people to it, and you pay for each one. If 100 people look at the rack and two buy it, more visitors just means more people not buying it, at your expense.
+::: prompt Review my Amazon listing
+You're a customer looking for a magnetic spice rack for a refrigerator.
+Here is my listing: [paste title, bullets, price and reviews]
+Here are three competing listings: [paste them]
 
-Amazon's own checklist for products worth advertising goes like this:
+1. Which product would you buy, and why?
+2. Which questions does my listing leave unanswered?
+3. What do the negative reviews have in common?
+4. Rewrite the title in about 60 characters and improve the first three bullets.
 
-- five or more reviews, at 3.5 stars or better
-- a clear title of about 60 characters
-- at least four pictures, and big enough to zoom in (1,000 pixels or more)
-- three bullet points or more
-
-Let the AI be the mean customer:
-
-::: prompt Would you buy this?
-You're standing in your kitchen with your phone and you want a spice rack for the side of a fridge. Here's a listing: [paste title, bullets, price, reviews] and here are three competitors: [paste theirs].
-
-1. Which one do you buy, and why?
-2. What did you want to know that my listing doesn't tell you?
-3. What do my bad reviews have in common?
-4. Rewrite my title in about 60 characters and my first three bullets. Only use facts from the listing.
-
-Don't be nice. I'm about to pay for people to see this.
+Use only facts from my listing. Mark missing information instead of guessing.
 :::
 
-For Cinder Shelf it could notice that nobody says *how strong the magnets are*, or if it works on a stainless steel fridge. (Many of those aren't magnetic. That's a whole pile of returns right there.) Fix that before spending a dollar.
+For the example product, the weight capacity and compatibility with stainless steel refrigerators would be important. Not every stainless steel surface is magnetic. Clear information can improve the conversion rate and prevent returns.
 
-If your listing isn't ready, close this tab and come back in two weeks. I mean it kindly.
+Correct these points first. If the product has almost no reviews or a poor rating, delay the campaign until the offer is more convincing.
 
-## The one sum you have to do
+## Step 2: Calculate your maximum cost per click
 
-How much can a click cost?
+Your bid should reflect profit and conversion rate. The basic formula is:
 
-You need two numbers. The profit per sale before ads, so $9 for us. And how many visitors buy. You'll find that in Seller Central for your own product. Let's say it's one in ten.
+**Break-even cost per click = profit per sale before ads × conversion rate**
 
-If ten clicks bring one sale, and a sale brings $9, then ten clicks can cost $9. So **90 cents a click** is the point where you earn exactly nothing.
+In the example, $9 × 10% results in **$0.90**. At this cost, ten clicks cost $9 and produce one sale on average. The advertising uses the complete profit, so the actual bid should be lower.
 
-You'll also meet the word **ACOS** everywhere. It's your ad spend divided by the sales from ads. For us the break-even is $9 out of $29.99, so **30%**. Anything above that and you're paying people to take spice racks.
+The second value is ACOS, or advertising cost of sales. It shows ad spend as a percentage of ad revenue:
 
-::: prompt Check my sums
-Price: $29.99. Left after fees, product, shipping and returns, before ads: $9.
-Visitors who buy: 10%.
+**Break-even ACOS = profit per sale before ads ÷ selling price**
 
-Work out: the highest cost per click where I don't lose money, my break-even ACOS, and what both would be if only 7% buy or if my costs go up by $1.
-Show each step, I want to check it.
-Then suggest a starting bid that leaves me some room, and tell me why.
+For the spice rack, $9 ÷ $29.99 equals about **30%**. An ACOS above 30% means a loss on the individual order.
+
+| Scenario | Profit before ads | Conversion rate | Break-even cost per click |
+|---|---|---|---|
+| Base case | $9 | 10% | $0.90 |
+| Lower conversion rate | $9 | 7% | $0.63 |
+| Costs rise by $1 | $8 | 10% | $0.80 |
+
+An initial bid of **$0.60 to $0.70** leaves some room in the base case. Amazon's suggested bid can be higher because it reflects competition for the placement and not your product margin.
+
+::: prompt Calculate my bid limits
+Selling price: $29.99
+Profit after product cost, fees, shipping and returns, before ads: $9
+Conversion rate: 10%
+
+Calculate:
+1. my break-even cost per click
+2. my break-even ACOS
+3. both values with a 7% conversion rate
+4. both values if costs increase by $1
+
+Show each calculation. Then suggest a cautious starting bid and explain it.
 :::
 
-With 7% the limit is 63 cents, and that's a lot tighter. So I'd start bidding at **60 or 70 cents** and not at 90.
+## Step 3: Plan the campaigns and budget
 
-Amazon will suggest a bid as well. It's based on what others are paying. It doesn't know about your nine dollars. If it says $1.40, that isn't advice for you, it's news about your competitors.
+Use two campaigns with different purposes. The automatic campaign discovers relevant searches, while the manual campaign targets terms you already know.
 
-## Campaign one: let Amazon look around
+| Setting | Automatic campaign | Manual campaign |
+|---|---|---|
+| Purpose | Discover searches and products | Target known buying intent |
+| Daily budget | $9 | $6 |
+| Starting bid | $0.65 | $0.65 |
+| Targeting | Selected by Amazon | 10 to 15 keywords |
+| Bidding strategy | Dynamic bids, down only | Dynamic bids, down only |
+| End date | None | None |
 
-Start with **automatic targeting**. You don't give it any keywords. Amazon reads your listing and decides on its own which searches and which product pages fit.
+The total is $15 a day, or **$315 over 21 days**. At $0.65 per click, this buys around 480 clicks. A 10% conversion rate would produce about 48 sales and $432 in profit before ads, leaving $117 after ad spend. At 7%, about 34 sales would result in a small loss of around $10.
 
-It uses four groups, and you can see how each one does:
+Amazon recommends a daily budget of at least $10 per campaign to collect data faster. The lower amounts here are possible, but they make the test slower. If you want to follow the recommendation without raising the total, start with only the automatic campaign.
 
-- **Close match:** searches that really fit, like "magnetic spice rack"
-- **Loose match:** roughly related, like "kitchen organizer"
-- **Substitutes:** people who are looking at another spice rack
-- **Complements:** people looking at something that goes with it, like empty spice jars
+### Understand automatic targeting
 
-This campaign has one job, and it's to find words. You'll be surprised by what people type. That surprise is what you're paying for.
+Amazon uses four targeting groups:
 
-For Cinder Shelf: **$9 a day**, bid **65 cents**, and the bidding set to **"dynamic bids, down only"**. With that one, Amazon may lower your bid when a sale looks unlikely, but it can't raise it. The other setting, "up and down", can go up too. That's for later, when you trust your numbers.
+- **Close match:** searches that are closely related to the product, such as "magnetic spice rack".
+- **Loose match:** broader searches, such as "kitchen organizer".
+- **Substitutes:** visitors who view comparable products.
+- **Complements:** visitors who view related items, such as empty spice jars.
 
-## Campaign two: the words you'd bet on
+You can check the results of each group and adjust its bid later.
 
-Next to it goes a **manual** campaign, with keywords you choose. You can match them three ways: broad (loosely), phrase (these words in this order, with others around them) and exact (only this).
+## Step 4: Prepare keywords and negative keywords
 
-I wouldn't put in 200. I'd start with ten or fifteen where I'm sure the person wants *this thing*.
+A manual campaign can use broad, phrase or exact match. Broad match covers related searches, phrase match requires your words in the same order, and exact match is the most restricted.
 
-::: prompt Words a buyer would type
-My product: [paste the listing]
+Start with 10 to 15 terms that describe your product precisely. A small list is easier to evaluate than hundreds of vague keywords.
 
-Give me 15 searches from someone who would be happy to get exactly this. For each: exact or phrase, and one reason.
-Then 15 searches that look right and are wrong, for example a rack that needs screws, a drawer insert, or a spice set with spices in it. I'll use those as negative keywords.
-Mark brand names of competitors separately. Don't invent search volumes.
+::: prompt Create an Amazon keyword list
+Here is my product listing: [paste it]
+
+Create two lists:
+1. 15 searches by people who want exactly this product. Suggest phrase or exact match and give one reason for each.
+2. 15 related searches that don't fit, such as racks that need screws, drawer inserts or spice sets that include spices.
+
+Mark competitor brand names separately. Don't invent search volumes. Check whether a negative keyword would block one of the terms in list 1.
 :::
 
-That second list is the one I'd be happier about. "Spice rack wall mounted" sounds perfect, until you remember that it's people who own a drill. With 65 cents per click, 40 drill owners cost you $26, which is three sales' worth of profit.
+Check the negative list manually. For example, a negative phrase match for "spice rack" would also block the useful search "magnetic spice rack". A more specific phrase such as "wall mounted spice rack" is safer if your product can't be mounted on a wall.
 
-Give this campaign **$6 a day** and the same bid.
+A general AI model doesn't know current Amazon search volumes. Verify the terms with Amazon's keyword suggestions or a research tool such as Helium 10.
 
-So it's $15 a day in total, for 21 days, which makes **$315**. At an average of 65 cents that's about 480 clicks. If one in ten buys, you've got 48 sales, worth $432 before ads. Congratulations, that's $117 in your pocket and a list of words that work. If only 7% buy, it's 34 sales and you're about $10 down, with the same list. I could live with either.
+## Step 5: Create the campaigns
 
-## The settings that people get wrong
+You can enter the settings in Amazon's ad console or let a connected AI tool create them. The console process is:
 
-**Campaign end date.** Amazon recommends leaving it open, so the campaign doesn't stop in the middle of a good week. I'd leave it open and put a reminder in my calendar.
+1. Open campaign creation and select **Sponsored Products**.
+2. Select one product.
+3. Choose **Automatic targeting** and enter a bid of $0.65.
+4. Enter a clear campaign name, such as "Spice rack - Auto".
+5. Set a daily budget of $9 and leave the end date open.
+6. Select **Dynamic bids - down only**.
+7. Add negative keywords under the ad group's negative targeting settings.
+8. Repeat the process with **Manual targeting** and the prepared keywords.
 
-**Daily budget isn't a daily maximum.** It's an average over the month. On a busy day it can go higher. The lowest you can set is very low, but Amazon suggests starting with **$10 a day**, and below that the answers come slowly. Our two are a bit under it, and that's why I wouldn't add a third.
+With "down only", Amazon can reduce a bid when a conversion appears less likely. "Up and down" can also increase it, so it's better for a later phase with reliable results.
 
-**Placement adjustments.** You can tell Amazon to bid more for the top of the search results, up to 900% more. Please leave this at zero for now. A 65 cent bid with a 900% increase is $6.50. For a spice rack click.
+If you use a connected tool, give it all settings in one request and ask for a review before it writes to the account.
 
-**One product per campaign.** With two in one, the stronger one eats the budget and you learn nothing about the other.
+::: prompt Create two paused Sponsored Products campaigns
+Create two Sponsored Products campaigns for ASIN [your ASIN]. Keep both paused.
 
-**Tracking.** The good news is that there's nothing to install! The sale happens on Amazon, so Amazon counts it. I wish every platform had a section this short.
+Campaign 1: "Spice rack - Auto"
+Automatic targeting, $9 a day, bid $0.65, dynamic bids down only, no end date.
 
-## Get it built and keep it off
+Campaign 2: "Spice rack - Manual"
+Keywords: [list with match types]
+$6 a day, bid $0.65, dynamic bids down only, no end date.
 
-::: prompt Two campaigns, both paused
-Create two Sponsored Products campaigns for ASIN [your product]. Keep both paused.
+Negative keywords for both: [list]
+Don't add placement adjustments.
 
-Campaign 1: "Rack - Auto". Automatic targeting, $9 a day, bid $0.65, dynamic bids down only, no end date.
-Campaign 2: "Rack - Manual". Keywords: [list with match types], $6 a day, bid $0.65, dynamic bids down only, no end date.
-Negative keywords in both: [list].
-No placement adjustments.
-
-First check whether the product can be advertised right now. Show me everything as a table, wait for my yes, and then read it back to me from Amazon.
+First check whether the product is eligible and has the Featured Offer. Also check for conflicts between keywords and negative keywords. Show all settings in a table and wait for my approval. After creation, read the settings back from Amazon.
 :::
 
-::: chat Sample chat, invented like the rack
-You: Can it be advertised?
-Claude: Yes, it's in stock and it has the Featured Offer. Two of your keywords are also on your negative list: "spice rack" as phrase would block "magnetic spice rack". Shall I make that negative an exact match?
-You: Oh, wow. Yes.
-Claude: Done. Both campaigns are ready and paused. Together that's $15 a day.
+Not every AI tool supports negative keywords. If yours doesn't, add them in the Amazon console before you activate the campaign.
+
+## Step 6: Review the settings before launch
+
+Check these points in Amazon's console:
+
+- **Daily budget:** it's an average over the calendar month. Amazon can spend more on an individual day.
+- **Placement adjustment:** leave it at 0% for the first test. An increase of 900% can raise a $0.65 bid to $6.50.
+- **Product selection:** advertise only one product per campaign at first. Otherwise a stronger product may receive most of the budget.
+- **End date:** without an end date, the campaign continues until you pause it. Set a reminder for the planned end of the test.
+- **Stock:** make sure enough units are available for the expected number of sales.
+
+Activate the campaigns only after you've compared the values with your plan.
+
+## Step 7: Optimize the campaigns every week
+
+Check the status at least twice in the first week. Look for rejected products, missing impressions or unexpected spend, but avoid large bid changes. Amazon recommends collecting data for two to three weeks before you evaluate performance.
+
+Then use the **search term report**. It shows what shoppers entered before they clicked. Export the report or connect a tool that can read it.
+
+::: prompt Analyze my search term report
+Analyze this Amazon search term report: [paste or attach it]
+My break-even ACOS is 30%. My current bid is $0.65.
+
+Create a table with these groups:
+1. terms with at least two sales that should be added to the manual campaign as exact match
+2. terms with at least 15 clicks and no sale
+3. terms with an ACOS clearly below 30%
+4. product pages with clicks but no sales
+
+Show clicks, spend, sales and ACOS for each item. Suggest an action, but don't change anything. Mark cases with too little data.
 :::
 
-That mistake in the middle, by the way, is a real classic. A negative that's too wide blocks your best keyword, and the campaign just sits there without a click while you wonder what you did. Always ask for the clash check.
+Use the result for a weekly routine:
 
-Not every tool can add negatives. If yours can't, you do it in the ad console. You'll find it inside the ad group, under negative targeting.
+1. **Transfer successful terms:** add searches with two or more sales to the manual campaign.
+2. **Exclude expensive terms:** review searches with 15 clicks and no sale. At $0.65 per click, they have already cost about $9.75, which is more than the profit from one order.
+3. **Raise selected bids:** increase profitable keywords in small steps, for example by $0.10.
+4. **Exclude unsuitable products:** add negative product targets if they receive clicks without sales.
+5. **Check stock:** reduce ads if the product may sell out before the next delivery.
 
-## When the console is quicker
+If a campaign is no longer useful, pause it. Archiving can't be reversed on Amazon.
 
-If you want just campaign one, don't get a tool. In Amazon's ad console it's this: create campaign, Sponsored Products, pick the product, automatic targeting, bid, name, budget, launch. That's a coffee, and not even a big one.
+## Troubleshooting Sponsored Products campaigns
 
-Where AI saves you real time is **before**, with the sums and the word lists, and even more **after**. Because the setup happens once. The clean-up happens every week.
+- **The campaign has no impressions:** check eligibility, stock and the Featured Offer. If these are correct, the bid may be too low or a negative keyword may be too broad.
+- **There are clicks but no sales:** compare search terms with the listing. Then check price, reviews, images and delivery time.
+- **The budget is used early in the day:** identify the terms with the highest spend. Reduce unsuitable traffic before you increase the budget.
+- **ACOS is above the limit:** lower the bids for terms with enough data.
+- **Total profit is lower than expected:** include returns, storage costs and discounts. ACOS doesn't consider these expenses.
 
-## The Sunday routine
-
-Amazon says to look at least twice in the first week, and then to let it collect for two or three weeks before you judge. I'd look and not touch.
-
-After that, there's one report that matters. It's called the **search term report**, and it shows what people really typed. Give it to the AI, or let a connected tool read it:
-
-1. **Terms with two or more sales** in the automatic campaign: move them to the manual one as exact match.
-2. **Terms with 15 clicks and no sale:** add them as negatives. (At 65 cents that's about $10, more than a sale earns you.)
-3. **Good terms with an ACOS well under 30%:** raise the bid a bit. Ten cents, not a dollar.
-4. **Product pages where you never sell:** exclude those too.
-5. **Stock.** If you've only got nine days of racks left, slow the ads down.
-
-Do that four Sundays in a row and you'll have a better account than a lot of people with software.
-
-And don't archive a campaign to tidy up. On Amazon, archived is forever. Pause it.
-
-## 12 tools to set up and run Amazon ads
-
-Some of these know your profit, some know your keywords, and some just do what you say. I read through their sites, price lists and help pages for this and haven't run a store on each of them.
+## 12 tools to set up and run Amazon Ads
 
 ::: names
 :::
 
-## Free, or close to it
+| Tool | Best for | Starting price | Role in Amazon Ads |
+|---|---|---|---|
+| Amazon Ads | First campaigns | No fee, you pay for ads | Complete campaign management |
+| Windsor.ai | Reading reports in a chat | Free, then $19 a month | Data access |
+| Kuudo | Developers | Free and open source | Amazon Ads API |
+| Adspirer | Building campaigns by chat | Free, then $49 a month | Setup and search terms |
+| Pipeboard | Budget rules | Free, then $29.90 a month | Campaign actions |
+| Punchy Mango | Sellers with other ad channels | Free, then $29 a month | New Sponsored Products campaigns |
+| Markifact | Bulk changes | $79 a month | Operations across ad types |
+| WisePPC | Profit by product | $45 a month plus 1% of ad spend | Ads and Seller Central |
+| Marketplace Ad Pros | Ads and inventory | $10 a week or $39 a month | Marketplace data in AI chats |
+| DataDoe | Larger product ranges | $97 a month | Sales database |
+| Helium 10 | Keyword research | $129 a month, ads from $359 | Research and optimization |
+| Adspert | Automatic bids | €99 a month plus a share of ad sales | Bidding |
+
+## For basic setup and reporting
 
 ::: tool amazonads
-best: The very first automatic campaign
-how: I'd build campaign one here myself, so I know what each field means.
-Amazon's own ad console is where all of this ends up. It costs nothing, it suggests bids and keywords, and the search term report is in there for you to download.
-New sellers can also get ad credits, up to $1,000 according to Amazon, so look for that before you spend your own money.
-The suggested bids will always be a little optimistic. You've got your 90 cents on a sticky note, right?
-+ Free, with every ad type
-+ Credits for new sellers
-- Doesn't know your profit
-- Reports are something you go and fetch
-overall: Overall, begin here even if you buy something else next week.
+best: Creating and controlling your first campaign
+Amazon Ads is the official advertising platform for Sponsored Products and other Amazon formats. It's available to sellers and brands, provides targeting and bid suggestions and doesn't charge a software fee.
+For the setup described here, it includes every necessary option: automatic targeting, manual keywords, negative targets and dynamic bids. After launch, you can export the search term report. New sellers in selected markets may receive up to $1,000 in ad credits, depending on spend and eligibility. Compare bid suggestions with your own limit, because the platform doesn't include your complete product costs.
+* **Automatic targeting:** matches products with searches and product pages.
+* **Search term report:** provides the basis for weekly changes.
+* **Budget rules:** adjust budgets for selected conditions.
++ **Full functionality:** no feature depends on an external connection.
++ **No subscription:** the available budget can be used for ads.
++ **Transparent setup:** you see every setting and its effect.
+- **No complete profit calculation:** product costs must be considered separately.
+- **Manual evaluation:** reports have to be opened or scheduled.
+overall: Amazon's platform is the best starting point for one or two products. Add another tool when analysis or frequent changes take too much time.
 :::
 
 ::: tool windsor
-best: Reading your search terms in a chat, for free
-how: I'd ask on Sundays for terms with 15 clicks and no order.
-Windsor.ai brings your Amazon numbers into Claude or ChatGPT, and the search terms are included. It can edit Sponsored Products too. But I'd see it as the reading glasses here and not as the builder.
-The free plan covers one account and the last 30 days. For a three-week test that's just enough, and I find that funny.
-+ Search terms without downloads
-+ Free for one account
-- 30 days of history goes by fast
-- Not made for building from zero
-overall: Overall, a nice free way to do the weekly routine.
+best: Free access to Amazon Ads data in Claude or ChatGPT
+Windsor.ai connects marketing and sales data with AI assistants, spreadsheets and reporting software. It's suitable for sellers who want to ask questions about performance without exporting a file each time.
+You can request search terms with many clicks and no orders or compare the two campaigns from this guide. Windsor can also change selected parts of Sponsored Products, including bids, budgets, keywords and negatives. It's less suitable for creating an entire campaign structure. The free plan includes one account and 30 days of data, while Basic costs $19 a month.
+* **Search term access:** makes the most important report available in a chat.
+* **Data export:** transfers results to Sheets, Excel or BI software.
+* **Selected edits:** update bids, budgets and keywords.
++ **Free test option:** covers the 21-day period in this example.
++ **Flexible destinations:** the same data can support regular reports.
++ **Low effort:** no developer access is required.
+- **Limited free history:** older periods aren't available.
+- **No profit management:** Amazon fees and product costs aren't the focus.
+overall: Windsor.ai is a good addition to Amazon's console for weekly analysis. Choose Adspirer if the assistant should also build campaigns.
 :::
 
 ::: tool kuudo
-best: Developers with API access and a free weekend
-how: I'd load the Sponsored Products part only, and leave the rest of Amazon alone.
-Kuudo has an open source server that covers a silly amount of what Amazon's API can do. It's free, and you host it yourself.
-You bring your own access to the Amazon Ads API, and getting that takes an application and some waiting. For one spice rack? No. For an agency with a developer who's bored, maybe.
-+ No subscription
-+ Your numbers stay on your own machine
-- You need approval from Amazon first
-- Won't hold your hand at any point
-overall: Overall, it's a kit. Some people love kits.
+best: Technical teams that want to host the connection themselves
+Kuudo offers an open source MCP server for the Amazon Ads API. It's intended for developers and agencies and covers Sponsored Products, Sponsored Brands, Sponsored Display, TV ads, DSP and Amazon Marketing Cloud.
+The catalog contains more than 700 operations. For the campaigns in this guide, load only the package for Sponsored Products so the AI model has fewer tools to choose from. You run the server with Docker or Python and need approved access to the Amazon Ads API. Data remains in your own environment, although the connected AI service still processes the information you send it.
+* **Broad API coverage:** supports campaigns, reports and advanced ad products.
+* **Package selection:** limits the functions visible to the assistant.
+* **Self-hosting:** provides control over credentials and infrastructure.
++ **Open source license:** the software has no subscription fee.
++ **Extensive functions:** suitable for custom workflows.
++ **Hosted version available:** can be considered if operation becomes too demanding.
+- **Technical requirements:** setup needs API credentials and server knowledge.
+- **Few guided processes:** the user has to know Amazon's campaign structure.
+overall: Kuudo is worthwhile for technical teams with specific requirements. Individual sellers should select a hosted product.
 :::
 
-## They set it up for you
+## For creating and editing campaigns with AI
 
 ::: tool adspirer
-best: Building both campaigns in one go
-how: I'd paste my two word lists and ask for the automatic and the manual campaign, paused.
-Adspirer checks if a product can be advertised *before* it builds anything. That's a small thing, and it's the first thing that goes wrong for beginners.
-It does automatic and manual targeting, negatives, bids and the search terms afterwards. New campaigns are paused.
-You get 15 free tasks a month. Our setup fits in there if you've prepared your lists and don't use it to brainstorm.
-+ Checks the product first
-+ Handles negatives, which not everyone does
-- 15 tasks are gone quickly in the weekly routine
-- Doesn't know your $9
-overall: Overall, my first pick for getting from zero to two campaigns.
+best: Creating both campaigns in one conversation
+Adspirer is an AI advertising tool for ChatGPT, Claude and other assistants. It supports Amazon together with Google, Meta, TikTok, LinkedIn and ChatGPT Ads. It's aimed at marketers who want to plan and execute campaigns in a chat.
+Before it creates a Sponsored Products campaign, it checks whether the item can be advertised. You can transfer the automatic and manual setup from this guide, including keywords, bids and negative keywords. New campaigns are paused. Search terms can be evaluated later in the same conversation. Complete the calculations and lists beforehand to save tasks, because the free plan includes only 15 a month. Plus costs $49 with monthly billing.
+* **Eligibility check:** detects product problems before setup.
+* **Automatic and manual targeting:** supports both campaign types.
+* **Negative keywords:** can be added and reviewed.
+* **Search term analysis:** identifies terms for the next optimization.
++ **Complete process for beginners:** covers planning, setup and review.
++ **Paused creation:** you can check the result in Amazon first.
++ **Other channels included:** useful for products promoted outside Amazon.
+- **Small free allowance:** regular optimization uses it quickly.
+- **No full margin calculation:** you have to provide your profit data.
+overall: Adspirer is the best match for sellers who want to create the setup in this guide by chat. WisePPC is stronger if profitability is the main question.
 :::
 
 ::: tool pipeboard
-best: Budget rules for busy days
-how: I'd set the two campaigns up here, and add a rule for weekends once I know that weekends sell.
-Pipeboard has a solid set of actions for Amazon, including budget rules that raise a budget by themselves on certain days. It'll do the building and the bid changes, and you can have it rehearse a change first.
-Be careful with the word "archive" in a chat like this. It means what it says.
-+ Rules for budgets, not only budgets
-+ A rehearsal before the real thing
-- Assumes that you know Amazon's words
-- After 30 free runs a week, you'll pay
-overall: Overall, strong once you know what you want it to do.
+best: Controlling Amazon budgets with rules
+Pipeboard is a hosted MCP service for managing ads through AI assistants. It supports Amazon and several other platforms and provides a large selection of individual operations. The product is mainly suitable for experienced advertisers.
+You can create Sponsored Products campaigns, update bids and define budget rules for certain periods. A preview mode shows an action before execution, and experimental spending limits provide an additional control. State campaign IDs and values precisely in the chat. Free includes 30 weekly runs, while Pro starts at $29.90 a month.
+* **Budget rules:** increase budgets for selected dates or conditions.
+* **Dry run:** checks a change before it's applied.
+* **Spending limits:** restrict changes to campaign budgets.
++ **Detailed control:** useful for advertisers who know Amazon's settings.
++ **Low paid entry price:** less expensive than Markifact.
++ **Free test volume:** sufficient for a small number of requests.
+- **Requires subject knowledge:** beginners receive less guidance.
+- **Separate profit analysis necessary:** Seller Central data isn't the main focus.
+overall: Pipeboard is a good choice for specialists who need flexible actions and rules. Beginners will find Adspirer easier for the first setup.
 :::
 
 ::: tool mango
-best: Sellers who also run ads outside of Amazon
-how: I'd have it make the automatic campaign with one bid, paused, and add my negatives in Amazon's console.
-Punchy Mango can create a new Sponsored Products campaign with your products, and either keywords or automatic targeting. There's one bid for the lot. It waits for your yes and stays off until you switch it on.
-What it can't do is add negative keywords or read search term reports. And on Amazon that's a real gap, since the Sunday routine is made of exactly those two things.
-So it's a fit if Amazon is one stop among several, say with Meta and Google. It's not one if Amazon is your whole business.
-+ New Amazon campaigns from the same chat as your other ads
-+ Asks first, every time
-- The weekly clean-up isn't possible with it
-- One bid for everything in a new campaign
-overall: Overall, fine for starting. For looking after it every week, take Adspirer or one of the Amazon specialists below.
+best: Adding an Amazon campaign to other advertising channels
+Punchy Mango is an AI ad agent that runs in ChatGPT, Claude and Cursor (now Grok Build). It manages ten advertising platforms and is suitable for small sellers who also promote products on channels such as Google or Meta.
+On Amazon, it creates new Sponsored Products campaigns with selected products and either automatic targeting or keywords. One bid applies to the complete campaign. You approve the plan, and the campaign starts paused. The software can't add negative keywords or read search term reports, so Steps 4 and 7 of this guide have to be completed in Amazon's console.
+* **Sponsored Products setup:** prepares targeting, budget and bid.
+* **Cross-channel results:** compares Amazon with other platforms.
+* **Spending ceiling:** the agent can't exceed the daily amount you allow.
++ **Simple automatic campaign:** few settings are necessary.
++ **Consistent approval process:** every change is confirmed.
++ **Free entry:** 15 tasks and one ad account.
+- **No search term optimization:** an essential Amazon function is missing.
+- **Limited bid control:** no individual keyword bids during creation.
+overall: Punchy Mango is suitable for a simple start when Amazon is only one channel. For regular optimization, choose Adspirer or an Amazon specialist.
 :::
 
 ::: tool markifact
-best: Changing many bids after a good month
-how: I'd ask for every keyword under 20% ACOS and raise those bids by ten cents, all in one list.
-Markifact works with all of Amazon's sponsored ad types and can change up to 100 bids at a time. You see the list and approve it.
-That's not a day-one problem. With 15 keywords you can do it by hand while the pasta cooks. With 15 products you can't.
-+ Big batches with one approval
-+ Goes past Sponsored Products
-- $79 a month is a lot of spice racks
-- You're counting credits
-overall: Overall, come back to it when you've got ten products.
+best: Editing many bids with one approval
+Markifact is an AI marketing platform with connections to major ad networks and analytics tools. For Amazon, it supports Sponsored Products, Sponsored Brands and Sponsored Display. It's intended for professionals who carry out many operations.
+You can filter keywords by ACOS, prepare changes and update up to 100 bids together. The assistant shows the list before you approve it. This becomes useful when your account contains numerous products or campaigns. For the 15 keywords in this guide, manual editing is sufficient. The $79 plan includes one user and 3,000 credits a month.
+* **Bulk bid updates:** process up to 100 keywords.
+* **Several Amazon formats:** not limited to Sponsored Products.
+* **Workflow automation:** can repeat reports and checks.
++ **Efficient for large accounts:** fewer individual changes are necessary.
++ **Approval step:** all values can be checked in advance.
++ **Broad marketing coverage:** combines Amazon with other data sources.
+- **High price for a first test:** the subscription equals several days of ad spend.
+- **Usage is measured in credits:** extensive reports reduce the allowance.
+overall: Markifact is useful for established advertisers with many changes. New sellers don't need this capacity.
 :::
 
-## They know Amazon inside out
+## For profit, research and automated bidding
 
 ::: tool wiseppc
-best: Finding out if you're really making money
-how: I'd let it check my $9, because I bet it's $7.
-Almost everybody guesses their profit too high. WisePPC looks at Seller Central as well as your ads, so fees and refunds are part of the answer.
-It can also create campaigns and add negatives, and changes wait for you to approve them in its own window.
-You pay $45 a month and 1% of your ad spend on top. In our test that's an extra $3 or so.
-+ Real profit, product by product
-+ Builds and cleans up too
-- The price is more than a tenth of our budget
-- A second window for approvals
-overall: Overall, the best one here for someone with a few products who's serious about it.
+best: Comparing advertising with actual product profit
+WisePPC is a management tool for Amazon sellers. It combines Amazon Ads and Seller Central data and calculates profit after fees, returns, product costs and advertising. It works in its own app and through AI assistants.
+That helps verify the most important assumption in Step 2. If returns or fees are higher than expected, you can reduce bids before the campaign becomes unprofitable. WisePPC can also create campaigns and prepare negative keywords. Relevant changes wait for approval. The price is $45 a month plus 1% of ad spend, with a free 30-day trial.
+* **Product profitability:** includes fees, refunds and recorded costs.
+* **Campaign suggestions:** identify unprofitable search terms.
+* **Inventory data:** connects advertising with available stock.
+* **Permission controls:** determine what an agent may change.
++ **Relevant decision data:** profit is more meaningful than ACOS alone.
++ **Ads and sales combined:** no separate spreadsheet is needed.
++ **Trial without a card:** covers the first test period.
+- **Additional fee on ad spend:** the price increases with your budget.
+- **Accurate costs required:** missing product costs distort the result.
+overall: WisePPC is the strongest option here for sellers who want to optimize for profit. For a single test campaign, the free trial may be enough.
 :::
 
 ::: tool marketplaceadpros
-best: Asking about ads and stock in the same sentence
-how: I'd pay for a week or two around a sale and ask "what's about to run out?"
-Marketplace Ad Pros sees your orders, listings and stock next to your campaigns, right inside Claude or ChatGPT. Then point five of the Sunday routine is just a question.
-A week costs $10. So you can try it during your test and stop when it ends.
-Editing is off until you turn it on, which is how I like it.
-+ Stock and ads together
-+ Pay by the week
-- There's a cap on questions per week
-- Of no use outside of Amazon
-overall: Overall, great for trying out the "ask my shop" idea for the price of a sandwich.
+best: Including stock and orders in advertising decisions
+Marketplace Ad Pros connects Amazon Ads, DSP, Seller Central and Vendor Central to Claude, ChatGPT and other AI clients. It's intended for Amazon sellers, vendors and agencies that want to analyze several data types in a chat.
+You can ask which advertised products may sell out soon or why sales fell although clicks remained stable. After you activate editing, the assistant can prepare campaign, listing and inventory changes for approval. AI Connect costs $10 a week or $39 a month, which makes a limited test possible.
+* **Seller and vendor data:** combines orders, listings and stock with ads.
+* **Campaign editing:** covers bids, budgets and keywords.
+* **Change log:** documents approved actions.
++ **Weekly payment:** suitable for a short project.
++ **Broad Amazon coverage:** includes DSP and 23 marketplaces.
++ **Editing is initially disabled:** you decide when to allow changes.
+- **Usage limit:** up to 500 questions a week.
+- **Marketplace focus:** not suitable for general advertising.
+overall: Marketplace Ad Pros suits sellers who need answers from several Amazon systems. For detailed product profitability, compare it with WisePPC.
 :::
 
 ::: tool datadoe
-best: Sellers with lots of products and little time
-how: I'd ask which five products deserve an ad next, going by stock, profit and reviews.
-Datadoe is less about building the campaign and more about choosing what to build it for. It puts the whole shop, stock included, where your AI can ask about it.
-At $97 a month, one spice rack can't pay for it. Thirty products might.
-+ Helps you choose the right product
-+ Looks at more than ads
-- Too expensive for a first test
-- You'll still need a plan for the ads themselves
-overall: Overall, for shops that have outgrown the spreadsheet.
+best: Selecting products for advertising in a large catalog
+DataDoe combines Amazon sales, fees, inventory, listings and advertising in one database. AI assistants can query this data and carry out permitted actions. The product is aimed at established sellers and agencies.
+Before campaign setup, you can compare margin, stock and reviews to decide which products should be advertised. Later, you can identify products whose ad costs exceed their contribution. The setup itself still needs a clear targeting and bid strategy. One plan costs $97 a month with one user, unlimited Amazon accounts and 2,000 AI tokens. Promotions are common.
+* **Unified database:** contains order, payout and inventory information.
+* **Prepared analysis skills:** calculate metrics such as net profit.
+* **Custom tools:** use the data for dashboards or automations.
++ **Useful for many products:** supports prioritization.
++ **Unlimited accounts:** suitable for several marketplaces.
++ **Detailed financial data:** includes settlements and Amazon fees.
+- **Only one user included:** teams need to check additional costs.
+- **Too extensive for one product:** manual analysis is faster at that size.
+overall: DataDoe is appropriate for sellers with many products and data questions. It's not necessary for the first campaign.
 :::
 
 ::: tool helium10
-best: Keyword research before you pay for clicks
-how: I'd look up what the three best-selling racks show up for, and steal their words.
-Helium 10 is well known among sellers for its research. You put in a competitor's product and see which searches it appears for. That's a much better start than a list from a chatbot, which can only guess.
-The catch is that the parts for ads sit in the expensive plan, at $359 a month. Do your research in a cheaper one and build the ads elsewhere.
-+ Real data on what people search for
-+ Useful for the listing as well
-- The ad features cost a lot
-- So many tools that you need a map
-overall: Overall, worth a month for the words, before launching a new product.
+best: Finding keywords from competing Amazon products
+Helium 10 is a software suite for Amazon product research, listing optimization, rank tracking and advertising. It's designed for sellers who need market data beyond their own account.
+For Step 4, enter the ASINs of comparable products and check which searches they rank for. This provides stronger evidence than keyword suggestions from a general AI chat. You can also use the terms to improve the listing. Platinum costs $129 a month. Advertising automation and the AI connector require Diamond at $359 a month, so consider using Helium 10 only for research.
+* **Competitor keywords:** show organic and paid search visibility.
+* **Search volume data:** helps prioritize terms.
+* **Listing tools:** integrate relevant keywords.
+* **Advertising module:** automates bids and rules on Diamond.
++ **Extensive market data:** useful before a product launch.
++ **Benefits beyond ads:** also supports organic visibility.
++ **Several research methods:** products and keywords can be compared.
+- **Expensive ad functions:** they aren't included in Platinum.
+- **Broad interface:** new users need time to find the relevant tools.
+overall: Helium 10 is a good temporary investment for keyword research. Its complete plan is worthwhile only if you use several modules.
 :::
 
 ::: tool adspert
-best: Never thinking about bids again
-how: I'd wait until I had two months of sales, set a goal, and let it work.
-Adspert changes your bids by itself, toward the return you want. No chat, no approval for each step.
-It needs something to learn from, though, and 480 clicks isn't much. And it starts at €99 a month plus a share of your ad spend.
-There are 30 days free without a card, so you can at least look at what it would do.
-+ Takes the bids off your plate
-+ A long trial
-- You give up a lot of control
-- Doesn't make sense for a tiny budget
-overall: Overall, a tool for the second year and not for the second week.
+best: Automatic bid changes after sufficient sales data
+Adspert is bid management software for marketplaces and search platforms. It supports Amazon, eBay and Walmart in the basic marketplace plan and adjusts campaigns toward goals such as ACOS or profit.
+It becomes relevant after the initial test, when the campaigns have enough clicks and orders for automated decisions. You define the target, and the software changes bids and suggests keywords or ASINs. Individual changes don't require approval, so the target and product costs must be correct. Essential costs €99 a month plus a percentage of ad sales. A 30-day trial is available without a card.
+* **Goal-based bidding:** optimizes toward cost, return or profit.
+* **Target discovery:** proposes keywords and products.
+* **Scenario forecasts:** compare possible outcomes.
++ **Less routine work:** bids are adjusted continuously.
++ **Several marketplaces:** suitable for sellers outside Amazon as well.
++ **Long trial:** allows a comparison with manual bids.
+- **Limited individual control:** changes happen automatically.
+- **Not economical for small budgets:** the base fee applies in addition to the share.
+overall: Adspert is suitable for growing sellers with stable campaign data. Begin with manual bids until you know your profitable terms.
 :::
 
-## Who'd get my $315?
+## Which tool should you choose?
 
-Amazon would, mostly. I'd do the sums and the words in a normal AI chat, build the automatic campaign in **Amazon's console**, and use **Windsor.ai** for free to read the search terms.
+- **One product and a small budget:** Amazon Ads for setup and Windsor.ai for reading search terms.
+- **Campaign creation by chat:** Adspirer.
+- **Uncertain product margins:** WisePPC.
+- **Stock is a frequent problem:** Marketplace Ad Pros.
+- **A large catalog:** DataDoe for selection and Markifact for bulk changes.
+- **Several ad platforms:** Punchy Mango for simple campaigns, combined with Amazon's search term report.
+- **Large marketplace budgets:** Adspert after the first campaigns have delivered enough data.
 
-If you want the building done for you, go with **Adspirer**. If you're not sure your product makes money, it's **WisePPC**. Try **Marketplace Ad Pros** for a week if stock is your headache. And **Punchy Mango** only makes sense if you're running ads in other places too.
+For more detail on connected tools, see the comparison of [Amazon Ads MCP servers](/blog/best-amazon-ads-mcp-servers).
 
-Bigger seller? I wrote a separate one on the [best Amazon Ads MCP servers](/blog/best-amazon-ads-mcp-servers), with more on the big setups.
+## FAQ
 
-One last thought. Amazon keeps adding AI of its own, and it's now even calling the whole ad platform "Amazon Ads Agent". I think a lot of the button pressing will be gone in a few years. But the agent works for the company that sells the clicks. Someone still has to walk in and say "nine dollars, that's all I've got".
+### Can ChatGPT or Claude create Amazon Ads campaigns?
 
-Bring your own sticky note.
+Yes, if you connect a tool with write access to Amazon Ads. Without a connection, the assistant can prepare keywords, bids and settings, which you enter in the console. Always check the created campaign before activation.
+
+### How much should I spend on Amazon Ads at the beginning?
+
+Amazon suggests about $10 a day per campaign. For a two- to three-week test, plan enough money to receive several hundred clicks at your expected bid. Set the total according to the loss you can accept during the test.
+
+### What is a good ACOS?
+
+It depends on your margin. If you keep 30% of the selling price before advertising, an ACOS below 30% leaves a profit on the order. A general benchmark without product costs isn't reliable.
+
+### Should I use automatic or manual targeting?
+
+Use automatic targeting to discover searches and manual targeting for terms you want to control. If your budget is very limited, start with automatic targeting. After several weeks, transfer successful search terms to a manual campaign.
+

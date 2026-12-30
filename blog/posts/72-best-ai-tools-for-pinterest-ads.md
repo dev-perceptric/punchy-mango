@@ -3,216 +3,278 @@ title: 11 best AI tools for Pinterest ads in 2027
 keyword: best ai tools for pinterest ads
 kind: Best tools
 live: 2027-01-19T03:47:00Z
-desc: Pinterest shoppers plan months ahead, so your tools need a calendar. 11 AI tools for Pinterest ads, from 90 days before the sale to 30 days after it.
+desc: Compare 11 AI tools for Pinterest ads by task: keyword research, product images, catalog designs, campaign setup and measurement, with prices and limits.
 ---
-In about 90 days a woman named Ruth will buy three large green flowerpots.
+People use Pinterest to plan purchases, often weeks or months before they buy. That changes how you prepare ads. Seasonal campaigns have to start earlier, keywords matter more than on other social platforms, and results take longer to appear.
 
-She doesn't know it yet. At the moment she's looking at pictures of balconies, on her couch, in thick socks. She'll save eleven of them. In a month she'll measure the balcony. In two, she'll have an opinion about terracotta. And then, on some sunny Saturday morning, she'll order the pots in four minutes and tell her sister that it was a spontaneous decision.
+Few AI ad tools are built for this. Many list Pinterest as one of several channels but offer little that is specific to it, such as keyword data, vertical 2:3 images or support for product catalogs.
 
-Pinterest is where you can talk to Ruth in the socks phase. Most other ad platforms only get to meet her on Saturday, together with everybody else who sells pots.
+This guide covers 11 AI tools that help with a specific part of Pinterest advertising, from trend research to measuring sales. The comparison is based on each company's website, help pages and pricing, read in December 2026.
 
-It also means that your work has a different order. If you make your spring ads in spring, you've missed the whole conversation. So I've put these 11 AI tools on a calendar that counts down to the day of the sale. 90 days before, 60, 30, the day itself, and the weeks after.
+## What to look for in a Pinterest ads tool
 
-I've researched all of them on their own websites and in Pinterest's help center, prices included. I haven't run each one for a season, and I won't pretend that I did.
+- **Keyword and trend data:** people search on Pinterest, and you can target those searches. Knowing the wording and the season helps you decide what to advertise and when.
+- **Vertical images:** Pinterest recommends a 2:3 ratio, for example 1000 x 1500 pixels. A tool that only exports squares creates extra work.
+- **Accurate products:** AI scenes are useful as long as the color, size and shape of the product stay correct. Shoppers save a Pin and compare it with the product page later.
+- **Catalog support:** Pinterest can turn a product feed into shopping ads. Online stores benefit from tools that sync, clean or design that feed.
+- **Real Pinterest access:** check whether a tool can create Pinterest campaigns, only read results, or only export images.
+- **AI labels:** Pinterest can mark a Pin as modified with AI. You should know when that happens to an ad you're paying for.
 
-Socks on? Good.
+## 11 best AI tools for Pinterest ads in 2027
 
-## Who's selling Ruth the pots?
-
-**Big Pot Energy**. (Sorry. It's made up, so I got to name it.) It's a small shop in Asheville, North Carolina, that sells large planters made from recycled plastic that looks like stone. A pot is $89, people usually buy two or three, and there are 34 products in the store. Their Pinterest budget is $900 for the season.
-
-Two facts about them matter for this list. They have a proper product catalog on Shopify, and that unlocks a good part of what Pinterest's AI can do. And their season starts in April, so their Pinterest season starts in January.
-
-If you sell birthday gifts, your calendar is flatter. If you sell wedding things, it's much longer. Count back from the day people *buy*, and start there.
-
-## What makes a tool useful on Pinterest?
-
-- **It works with keywords.** People type things into Pinterest, just like they do in Google. If a tool ignores search, it only understands half of the platform.
-- **It makes tall pictures.** Two wide by three high is the shape you want. A square one just takes up less space than its neighbors.
-- **It keeps your product honest.** If the AI turns a stone-gray pot into a sage-green one, Ruth will save the wrong pot.
-- **It really supports Pinterest.** Lots of ad tools say "all channels" and mean Meta and TikTok. Look for the word on the pricing page.
-- **It tells you about AI labels.** Pinterest can mark a Pin as changed with AI. You'll want to know when that happens to yours.
-
-## 11 best AI tools for Pinterest ads
+The tools are grouped in the order you'd use them: research, images, organic Pins and product sync, campaigns, then measurement.
 
 ::: names
 :::
 
-**90 days to go.** Ruth's looking at balconies. You're looking at Ruth.
+| Tool | Best for | Starting price | Role in Pinterest ads |
+|---|---|---|---|
+| Pinterest Trends | Timing a season | Free | Research |
+| PinClicks | Keyword volumes | $29 a month | Research |
+| Flair | Lifestyle scenes | Free, then $8 a month, billed yearly | Images |
+| Claid | Repairing product photos | $9 a month | Images |
+| Confect | Large catalogs | $299 a month | Catalog ad design |
+| Tailwind | Testing organic Pins | Free, then $14.99 a month | Pin creation and scheduling |
+| Shopify | Product sync and tracking | $29 a month, billed yearly | Catalog and tag |
+| Pinterest Ads | Running campaigns | No fee, you pay for ads | Campaigns |
+| Punchy Mango | Checks and traffic campaigns by chat | Free, then $29 a month | Campaigns and checks |
+| Windsor.ai | Comparing ads with orders | Free, then $19 a month | Reporting |
+| Microsoft Clarity | Landing page behavior | Free | Website analysis |
+
+## For keyword and trend research
+
+Start here, ideally about three months before your season. The results decide your launch date, your keywords and the scenes you photograph.
 
 ::: tool pinteresttrends
-best: Knowing when people start looking
-how: Comparing "balcony planters" and "large outdoor pots" over two years, and marking the week both start to climb
-Pinterest Trends is free, it's made by Pinterest, and it answers the question that decides everything else: when?
-You type in a search and see how it moves over the year. Some of the curves have a small crystal ball, and that means Pinterest also shows its estimate of what comes next. You can look at different countries, at shopping categories and at the moments people plan for.
-For Big Pot Energy, I'd look for the week the curve wakes up. If that's the end of January, the ads have to be ready in the middle of January. It's the cheapest advantage you can get on this platform, and most shops skip it because it doesn't look like work.
-It shows you how interest changes over time. Don't expect an exact number of searches.
-+ Free, and straight from the source
-+ Looks ahead as well as back
-- No precise volumes
-- Some parts only exist in some regions
-overall: Overall, your whole calendar begins on this page.
+best: Finding out when demand for a product starts to rise
+Pinterest Trends is a free research tool from Pinterest. It shows how interest in a search term changes over the year, and you can compare several terms, countries and shopping categories. It's useful for any advertiser with seasonal products, such as garden, fashion, wedding or gift items.
+For ad planning, look up your main product terms and note the week in which interest starts to climb. Your campaign should be running before that point, because people save ideas first and buy later. For some terms, the tool also shows a forecast. It displays relative interest and not exact search volumes, so use it for timing and combine it with PinClicks if you need numbers for individual keywords.
+* **Trend curves:** show the seasonal pattern of a search term.
+* **Forecasts:** estimate how interest will develop for selected terms.
+* **Country and category filters:** narrow the data to your market.
+* **Seasonal moments:** collect topics that people plan for, such as holidays.
++ **First-party data:** the figures come from Pinterest's own searches.
++ **No cost:** a useful first step even with a very small budget.
++ **Helps with stock and content:** the same curve tells you when to order products and prepare photos.
+- **No precise volumes:** you can't estimate how many people a keyword would reach.
+- **Uneven availability:** some regions and features aren't included, and a few need a Pinterest ad account.
+overall: Every seasonal advertiser should check Pinterest Trends before setting a launch date. It isn't sufficient on its own for building a keyword list.
 :::
 
 ::: tool pinclicks
-best: The exact words to put in titles and keywords
-how: Finding 30 phrases around "balcony garden" with their volumes, and dropping the ones that belong to magazines
-Trends tells you when. PinClicks tells you which words, and how many people use them.
-It's got more than 20 million keywords with search volumes, plus the top Pins for each one and how they're doing. So you can see that "small balcony ideas" is huge and full of magazines, while "tall planters for privacy" is smaller and full of people with a tape measure. You want the tape measure people.
-It'll also follow how your own Pins rank, and email you if one gets marked as changed with AI. I haven't seen that one in many places.
-It was made for bloggers who want free traffic, and it doesn't know anything about your ads. But keywords are keywords. Copy them into your ad group.
-+ Real numbers next to the words
-+ Alerts for the AI label
-+ A free trial without a card
-- Nothing for managing ads
-- The cheap plan follows only 25 keywords
-overall: Overall, take one month in your planning season for $29, and cancel until next year.
+best: Building a keyword list with search volumes
+PinClicks is a research and rank tracking tool made only for Pinterest. It includes more than 20 million keywords with search volumes, statistics for top Pins and data on public accounts. Its main audience is bloggers and publishers who want organic traffic, but the keyword data is equally useful for ads.
+Pinterest recommends at least 25 keywords for an ad group. In PinClicks, you can enter a product term, sort related searches by volume and look at the Pins that rank for them. If the top results are all articles, the search is probably informational. If they show products, it's a better candidate for an ad. You then copy the terms into Pinterest Ads Manager yourself, as there's no connection to ad accounts.
+* **Keyword explorer:** lists related searches with volumes.
+* **Pin statistics:** shows which Pins perform best for a search, with a score for each.
+* **Rank tracking:** follows your own Pins for selected keywords.
+* **AI label alerts:** sends an email when Pinterest marks one of your Pins as AI modified.
++ **Volume figures:** more specific than the curves in Pinterest Trends.
++ **Competitor insight:** you can study the boards and Pins of any account.
++ **Trial without a card:** gives access to the Plus plan before you decide.
+- **No ad features:** it doesn't create, manage or measure campaigns.
+- **Small tracking limit:** the $29 plan follows 25 keywords, compared with 5,000 on the $49 plan.
+overall: PinClicks is worth a month's subscription when you plan a season and need concrete keywords. Advertisers who update their keywords once a year don't need it all year.
 :::
 
-**60 days to go.** The words are clear. Now somebody has to make the pictures.
+## For product images and catalog design
+
+Pinterest users respond to products shown in use. These three tools cover new scenes, photo repair and designs for a whole catalog.
 
 ::: tool flair
-best: Building a scene around your pot, like a tiny film set
-how: One pot, a wooden balcony, two chairs, evening light, and then the same with rain
-You put your product on a canvas, drag props next to it, say what the light should be like, and Flair makes the photo. It feels more like arranging a shop window than typing into a box, and I like that a lot. You decide where the chair goes.
-Pinterest is full of finished scenes. A pot on a white background is a pot. A pot with a fig tree next to an open door is somebody's plan for spring. This is a cheap way to get from the first to the second.
-The free plan lets you make five pictures. The Pro plan is $8 if you pay for the year, and check the license, because the one meant for companies comes with a bigger plan.
-+ You control the scene, not only the prompt
-+ Very affordable
-- Five free pictures are gone in ten minutes
-- Size can go wrong, and a pot as tall as a door helps nobody
-overall: Overall, my first choice for anything that lives in a room or a garden.
+best: Creating lifestyle scenes with control over the layout
+Flair is an AI design tool for product photography. You place a product image on a canvas, arrange props around it and describe the setting, and the AI turns the arrangement into a photo. It also offers AI models for clothing and short product videos. It's intended for brands and small design teams.
+The canvas is helpful for Pinterest because you decide where the product stands and where space remains for a headline. You can prepare one scene and reuse it as a template for several products. Check scale carefully: a planter or lamp that looks too large next to the furniture will mislead buyers. The Pro plan costs $8 a month on yearly billing, but companies need Pro+ at $26 for the commercial license.
+* **Drag-and-drop staging:** positions products and props before the image is generated.
+* **Reusable templates:** apply the same scene to several products.
+* **On-model images:** show clothing and jewelry on AI models.
+* **Product videos:** included in small numbers, from one on Free to five on Scale.
++ **Predictable composition:** more control than a text prompt alone.
++ **Low entry price:** suitable for a small set of seasonal Pins.
++ **Consistent series:** templates keep the look the same across Pins.
+- **Public gallery:** by Flair's terms, images made on plans below Scale can be shown to and used by others.
+- **Low image limits:** five images on Free and 80 on Pro+.
+overall: Flair is a good choice for home, garden, beauty and fashion products that need a setting. Don't use the smaller plans for products you haven't launched yet.
 :::
 
 ::: tool claid
-best: Fixing the photos you already have
-how: Sharpening 34 supplier photos, evening out the light, and cutting out the gray background
-Big Pot Energy has pictures. They were taken by the manufacturer, in a warehouse, by somebody who was in a hurry.
-Claid cleans that up. It makes small images sharp and large, fixes the light and the color, takes out backgrounds, and can place the product into a new setting. It says that it only does product photography, and you notice that in the details it cares about, like labels and texture.
-Fifty credits are free, and then it's $9 a month. Video eats credits quickly, so I'd stay with still pictures. They do just fine on Pinterest.
-I'd run the whole catalog through this first and then make scenes for the five best sellers with Flair. Better input, better output. It's true for soup as well.
-+ Rescues mediocre photos
-+ Careful with product details
-- Videos cost a lot of credits
-- Less playful than Flair
-overall: Overall, not exciting, but every other step gets better because of it.
+best: Improving existing product photos before you advertise them
+Claid is an AI photo studio for product and fashion images. It sharpens and enlarges photos, corrects light and color, removes backgrounds, creates new scenes and can animate a still image. It specializes in e-commerce and aims to preserve labels, textures and shapes.
+Many stores start with supplier photos that are too small or poorly lit for a vertical Pin. Claid can bring them to a common standard before you create scenes or send them to a catalog. Removing a background costs one credit and an AI photoshoot image costs four, so 500 credits on the $9 plan cover about 125 new scenes. Compared with Flair, you have less influence on the arrangement, but the correction tools are stronger.
+* **Upscaling:** increases resolution for small source images.
+* **Light and color correction:** evens out photos from different suppliers.
+* **AI photoshoot:** places a product in a new setting.
+* **API access:** processes images automatically for larger catalogs.
++ **Built for products:** the model is trained on product photography and not on general images.
++ **Low cost per image:** about 7 cents for a new scene on the Essentials plan.
++ **Free test:** 50 credits are enough to try your most difficult product.
+- **Transparent items:** Claid's own FAQ says the background remover may not recognize them.
+- **No image storage for AI scenes:** download the results immediately.
+overall: Claid is the right first step if weak source photos are the problem. For carefully arranged scenes, use Flair afterwards or instead.
 :::
 
 ::: tool confect
-best: Making all 34 products look like they belong together
-how: One tall template with the pot, the height in inches, and "ships in 3 days"
-If you've got a product catalog, Pinterest can make ads from it by itself. They'll show the photo from your store on white, and that's about it.
-Confect puts a design on top. Your font, a price, a badge, the size of the pot, for the whole catalog at once. It works with Pinterest as well as Meta, TikTok, Snapchat and others, you can plan designs in advance, and there's an AI helper for the design part.
-It starts at $299 a month for up to 3,000 products, and Big Pot Energy has 34. That's a hard no from me. For a furniture store with 2,000 items it's a different story, and the 30-day trial covers a good part of a season.
-+ Every product gets a proper ad
-+ Pinterest is really on the list
-- Too expensive for a small catalog
-- You need a clean product feed first
-overall: Overall, for shops with hundreds of products and up. Below that, make ten good Pins by hand.
+best: Designing catalog ads for hundreds or thousands of products
+Confect creates designs for catalog ads. It takes the product feed of an online store and adds branded layouts with prices, labels and other product information. The designs can be used on Meta, Pinterest, TikTok, Snapchat and further channels. Its customers are mainly e-commerce companies and agencies.
+Without such a tool, Pinterest shopping ads usually show the standard product image from your store. Confect lets you build one vertical template that fills itself with each product's details, for example its price and dimensions. You can also schedule a sale design in advance. The first plan costs $299 a month for one market and up to 3,000 products, which makes it uneconomical for small catalogs.
+* **Dynamic templates:** insert prices, badges and product data from the feed.
+* **Design scheduling:** switches layouts for sales and seasons automatically.
+* **Multi-channel output:** adapts a design for several ad platforms.
+* **AI design help:** supports the creation of new templates.
++ **Covers the whole catalog:** no manual work for each product.
++ **Prices stay current:** the information comes directly from the feed.
++ **Long trial:** 30 days are enough to run a comparison.
+- **High starting price:** difficult to justify below several hundred products.
+- **Depends on clean data:** missing or incorrect feed information appears in the ads.
+overall: Confect makes sense for stores that spend consistently on catalog ads and have a large range. With 50 products, individual Pins made in Flair or Claid cost far less.
 :::
 
-**30 days to go.** Post first. Let Pinterest get used to you.
+## For organic Pins and product sync
+
+An ad can start from a Pin you've already published. These tools help you build that base and connect your products.
 
 ::: tool tailwind
-best: Filling your account with good Pins before you pay for any
-how: Three new Pins a week for the best five pots, and ad money for the two that get saved most
-An ad from an empty account is a bit like a restaurant with no guests. And the free Pins tell you which picture works, before you've spent anything.
-Tailwind has been doing Pinterest for longer than most. Its SmartPin feature looks at your website and makes new Pins every week, with picture, title and description. The scheduler puts them out at good times. There's a keyword tool, too, and a community that saves each other's Pins.
-About that community, I'm split. Saves from other professionals aren't saves from Ruth. I'd look at clicks to the shop when I choose the ad.
-You can start for free, and the parts are sold one by one, which is a bit confusing. You want the scheduling one.
-+ New Pins without a new job
-+ Finds your best picture for free
-- Pricing in pieces
-- Automatic Pins need a look before they go out
-overall: Overall, the best thing to do with the month before your ads start.
+best: Testing Pins organically before paying to promote them
+Tailwind is a marketing tool for Pinterest and has been a Pinterest developer partner since 2012. It creates Pins from your website, researches keywords and publishes on a schedule. It suits stores, bloggers and small marketing teams that want a steady flow of Pins without designing each one.
+Its SmartPin feature pulls photos from your site and produces new Pins with a title and description every week. After a few weeks, you can see which Pins attract saves and clicks and turn those into ads in Pinterest Ads Manager. Judge them by clicks to your site as well, since the engagement product adds activity from other Tailwind users. The products are sold separately: scheduling and creation cost $29.99 a month, or $17.99 billed yearly.
+* **SmartPin:** creates new Pins from your pages automatically.
+* **SmartSchedule:** publishes at recommended times and spaces Pins out.
+* **Keyword research:** combines search suggestions, trend data and audience signals in one score.
+* **Turbo:** shows your best Pins to a community of Pinterest creators.
++ **Low-cost creative testing:** you learn which images work before you spend on ads.
++ **High output:** the scheduling plan includes credits for up to 300 Pins a month.
++ **Flexible purchase:** you can buy only the part you need.
+- **No campaign management:** promotion has to be set up in Pinterest.
+- **Priced per account:** each Pinterest account needs its own plan.
+overall: Tailwind is a good investment for the weeks before a campaign, especially if your account has few Pins. Advertisers who only run catalog campaigns can skip it.
 :::
 
 ::: tool shopify
-best: Getting your products onto Pinterest without doing it by hand
-how: Installing the Pinterest app, checking the 34 products came over, and testing that a sale gets counted
-Shopify is your shop, and not an ad tool. But Pinterest makes a free app for it, and that app does three jobs you'd hate to do yourself. It turns your products into Pins and keeps prices up to date, it sets up the tracking, and it lets you start Performance+ campaigns from inside Shopify.
-Do this at least a month early. Products need to come over, tracking needs to be tested, and something is always odd with one product. (It's the one with the emoji in its name.)
-If you're a new advertiser on Pinterest, look for the ad credit. The app page says that some shops can get one.
-+ Products and tracking in one step
-+ The app itself is free
-- Only if your shop's on Shopify
-- Simple campaigns only
-overall: Overall, if you have a Shopify store, this is 20 minutes that can save you days.
+best: Connecting a store's products and tracking to Pinterest
+Shopify is an e-commerce platform and not an ad tool. It's included because Pinterest provides a free app for it that handles much of the technical preparation. The app is relevant for any Shopify store that wants to use shopping ads or measure sales from Pinterest.
+After installation, the app creates product Pins from your store, keeps prices and availability in sync and sets up conversion tracking. You can also start Performance+ campaigns from the Shopify admin. Install it several weeks before the launch, because products have to be transferred and reviewed and tracking should be tested with a real order. For detailed settings such as keyword lists, you'll still use Pinterest Ads Manager.
+* **Product sync:** turns the store's catalog into Pins with current prices.
+* **Tracking setup:** connects store events to Pinterest without manual code.
+* **Campaign creation:** starts simple campaigns from the store admin.
+* **Sales reports:** provide order data to compare with Pinterest's figures.
++ **Three tasks in one installation:** catalog, tag and first campaign.
++ **Free app:** there's no charge beyond your Shopify plan.
++ **Possible ad credit:** the app page mentions one for some new advertisers.
+- **Shopify stores only:** other shop systems need a different integration.
+- **Basic campaign options:** advanced targeting takes place in Pinterest.
+overall: If your store already runs on Shopify, install the Pinterest app before you look at paid tools. It isn't a reason to change your shop system.
 :::
 
-**Day zero.** Well, not quite. The ads start running while Ruth is still deciding.
+## For creating and managing campaigns
+
+Pinterest's own Ads Manager remains the main place to run ads. A chat-based tool can help with checks and simpler campaigns.
 
 ::: tool pinterestads
-best: Letting Pinterest's own AI do the matching
-how: One Performance+ sales campaign for the catalog, and a second one for the balcony scenes
-This is where you pay for the ads, and it has more automation than people expect. When you make a campaign you can switch on Performance+. Then Pinterest does the bidding and most of the targeting for you, and it wants fewer answers than before. It works for consideration, leads and sales.
-With a catalog, it can also create backgrounds for your products, change the shape of pictures and turn them into shopping ads. Two things to know there. The backgrounds that AI makes don't show up in the normal ad preview. There's a "View examples" button with samples, but that's not exactly what Ruth sees. And a sales campaign takes *all* products, without a way to pick. If there's one pot you're ashamed of, take it out of the catalog.
-You can still add keywords and interests. Remember the words from day 90? They go here.
-+ No extra cost
-+ Does well with a proper catalog
-- AI backgrounds only show as examples
-- Sales campaigns use everything in your catalog
-overall: Overall, for a shop with a catalog, this is what I'd run. Read the settings twice.
+best: Sales and catalog campaigns with Pinterest's own automation
+Pinterest Ads Manager is the platform's tool for creating, paying for and measuring ads. Its automated campaign type is called Performance+ and covers consideration, leads and sales. It's available to every business account without a monthly fee.
+With Performance+, Pinterest handles bidding and most of the targeting, while you provide the budget, the creatives and optional signals such as keywords and interests. Stores can use their catalog, and AI can add backgrounds to product photos or adjust them to 2:3. According to Pinterest, sales campaigns work best with at least 50 conversions a week. With fewer, it recommends starting with the consideration objective. Allow about two weeks for learning before you judge the results.
+* **Performance+ campaigns:** automate bidding, targeting and budget distribution.
+* **Performance+ creative:** generates backgrounds and resizes catalog images.
+* **Keyword targeting:** reaches people by what they search for.
+* **Shopping ads:** use products from a connected catalog.
++ **Full feature access:** new formats and settings appear here first.
++ **No software cost:** the entire budget goes to ads.
++ **Little setup for stores:** a catalog and a tag are the main requirements.
+- **Whole catalog in sales campaigns:** Performance+ sales campaigns use all products, so remove unsuitable ones from the feed.
+- **Limited preview:** AI backgrounds are shown only as examples before publishing.
+overall: Pinterest Ads Manager should be the base for every sales campaign on the platform. The other tools in this guide prepare or evaluate what you run there.
 :::
 
 ::: tool mango
-best: Sending people to a page, and keeping an eye on the account by chat
-how: "Which of my Pins got clicks but no saves?" and a small traffic campaign for the privacy planters
-Let me start with what it can't do, because on Pinterest that's the bigger part. Punchy Mango can't make sales or lead campaigns there. It makes campaigns for traffic or for being seen, so people click and land on your site. It also doesn't touch catalogs. So Big Pot Energy's main campaign belongs in Pinterest's own Ads Manager.
-What's left is still handy. You ask in Claude, ChatGPT or Cursor (now Grok Build), and it reads up to 90 days of your account, which happens to be one Pinterest season. It finds rejected Pins and links that go nowhere, and it can set up a traffic campaign for a guide like "How many pots does a balcony need?" Every change waits until you say yes, and new campaigns start paused.
-It gets more useful if you run Meta or Google too, because it's the same chat for all of them. The free plan has one ad account, though.
-+ Good at finding what's broken
-+ One place for Pinterest and nine other platforms
-- No sales or lead campaigns on Pinterest
-- No catalog, so no shopping ads
-overall: Overall, a helper for checking and for small traffic campaigns. Not where I'd run sales on Pinterest.
+best: Account checks and traffic campaigns from an AI chat
+Punchy Mango is an AI agent for paid ads that you use in ChatGPT, Claude or Cursor (now Grok Build). It supports Pinterest and nine other platforms, including Meta, Google and TikTok. It's aimed at small teams that manage their own ads and want to approve each change.
+On Pinterest, it reads up to 90 days of results by campaign, ad set and ad, and it finds rejected ads, broken links and spend without results. It can create campaigns for traffic, awareness or engagement, which start paused after your approval. It doesn't offer sales or lead campaigns on Pinterest and has no access to catalogs. An online store would therefore run its main campaign in Pinterest Ads Manager and use Punchy Mango for checks or to promote a buying guide.
+* **Problem detection:** reviews ads, destination links and tracking on request.
+* **Traffic campaigns:** builds a paused campaign from a description in the chat.
+* **Image and video creation:** shows the price before anything is generated.
+* **Daily spending limit:** starts at $50 per ad account and can only be raised by you.
++ **Approval for every change:** the AI can't publish or edit without your confirmation.
++ **Several platforms in one chat:** useful if Pinterest is a secondary channel.
++ **Free plan:** one ad account and 15 tasks a month.
+- **No Pinterest sales campaigns:** the most important objective for stores is missing.
+- **No 2:3 images:** it produces 1:1, 4:5, 9:16 and 16:9, so you need another tool for the standard Pin format.
+overall: Punchy Mango is useful for small advertisers who want help with checks and traffic campaigns across several platforms. Stores that depend on Pinterest shopping ads should work directly in Ads Manager.
 :::
 
-**30 days after.** Ruth's pots have arrived. Was it you?
+## For measuring results
+
+Pinterest often influences a purchase weeks before it takes place. These two tools show what happens after the click.
 
 ::: tool windsor
-best: Comparing what Pinterest says with what the shop says
-how: A sheet with ad spend, saves and Shopify orders, week by week, from January to June
-Pinterest will tell you about sales it thinks it caused. Shopify will tell you about sales. These two numbers are never the same, and the interesting part is how far they're apart.
-Windsor.ai pulls data from your platforms into one place, like a spreadsheet, a dashboard or an AI chat. It gets a lot out of Pinterest, and it does shops and Google Analytics as well.
-For something as slow as this, I'd look at weeks and not at days. A Pin that somebody saves in January and buys from in April looks like a failure for ten weeks. Please don't switch it off in week two.
-It moves numbers around. You'll have to do the thinking.
-+ Pinterest is covered in real depth
-+ Puts slow results next to real orders
-- Setting it up isn't fun
-- No advice, only data
-overall: Overall, good if Pinterest is one of three or four channels. With only one, export two files and compare.
+best: Comparing Pinterest results with store orders over time
+Windsor.ai is a data integration platform with more than 350 sources, among them ad platforms, online stores and Google Analytics. It sends the data to spreadsheets, dashboards, data warehouses or AI assistants such as Claude and ChatGPT.
+You can combine Pinterest spend and conversions with orders from your store in one weekly table. This helps you see whether sales rose during a campaign or whether Pinterest is claiming orders that would have come anyway. For products with a long decision time, compare weeks or months instead of single days. The Basic plan includes three data sources, which is enough for Pinterest, your store and one more platform. Its campaign editing features don't cover Pinterest.
+* **Pinterest connector:** transfers campaign and ad data automatically.
+* **Cross-source reports:** combine ad costs with orders and web analytics.
+* **AI access:** answers questions about the data in Claude or ChatGPT.
+* **Report templates:** provide ready-made dashboards to adapt.
++ **Independent comparison:** store data sits next to the platform's own figures.
++ **Reasonable price:** $19 a month for up to 75 accounts.
++ **Long history:** paid plans go back up to 10 years, which helps with seasonal comparisons.
+- **No recommendations by itself:** you have to ask the right questions or read the report.
+- **Read-only for Pinterest:** changes have to be made in Ads Manager.
+overall: Windsor.ai is a sensible addition when Pinterest is one of several paid channels. If it's your only one, a monthly export from Pinterest and your store will do.
 :::
 
 ::: tool clarity
-best: Watching Ruth get lost on your website
-how: Ten recordings of phone visitors from Pinterest who left the pot page
-Lots of saves, lots of clicks, no orders. Before you blame the ads, look at the page.
-Microsoft Clarity is free and records how visitors move around your site. You can filter for people who came from Pinterest and see where they stop. For pots I've got a theory: they can't find out how big the thing is. If ten people in a row scroll up and down looking for the height, put the height next to the price.
-It has AI summaries, so you don't need to watch all of them. Watch a few anyway. It's humbling.
-+ Free, with no limit you're likely to notice
-+ Finds problems that no ad report shows
-- Mention it in your privacy notice
-- Tells you where people leave, and not why
-overall: Overall, install it on day 90, so that you've got something to look at on day zero.
+best: Finding out why Pinterest visitors don't buy
+Microsoft Clarity is a free website analytics tool that records visits and creates heatmaps. It shows where people click, how far they scroll and where they leave. It works on any website and has no traffic limit or paid plan.
+For Pinterest campaigns, filter the recordings by traffic source and by mobile visitors. If people arrive and leave quickly, check whether the landing page shows the same product and setting as the Pin. If they scroll repeatedly without adding to the cart, information such as size or shipping cost may be hard to find. AI summaries reduce the time you need to review many sessions. Install the tool before the campaign starts, since it can't record past visits.
+* **Session recordings:** replay individual visits.
+* **Heatmaps:** show clicks and scroll depth for each page.
+* **Filters:** separate visitors by source, device and behavior.
+* **AI summaries:** describe patterns across several sessions.
++ **No cost at any size:** unlimited websites, heatmaps and team members.
++ **Explains weak conversion rates:** shows page problems that ad reports don't include.
++ **Quick segmentation:** more than 40 filters are available.
+- **No ad data:** it doesn't know your spend or cost per sale.
+- **Privacy duties:** you need to mention the recording in your privacy notice and follow local consent rules.
+overall: Clarity is a useful addition for every advertiser with a website. It identifies where visitors struggle, but you have to work out the solution.
 :::
 
-## The calendar for Big Pot Energy
+## How to choose
 
-This is the whole plan, and it fits on a Pin.
+- **Small online store with fewer than 50 products:** use Pinterest Trends, Flair or Claid, and Pinterest Ads Manager. Add the Shopify app if it fits your store.
+- **Store with a large catalog:** put your effort into the product feed first, then test Confect during its 30-day trial.
+- **Service business or publisher:** skip the catalog tools. Create a few strong Pins with Tailwind and run a consideration campaign to a useful page.
+- **Several ad platforms:** Punchy Mango helps with checks and approvals, and Windsor.ai with cross-channel figures.
+- **Clicks without sales:** use Clarity before you change the ads.
 
-- **Early January:** Trends and one month of PinClicks. 30 keywords on a list.
-- **Late January:** Claid for all photos, Flair for scenes with the five best sellers.
-- **February:** the Shopify app, three Pins a week with Tailwind, Clarity on the website.
-- **From late February:** $900 in Pinterest's Ads Manager, spread out until May. Performance+ for the catalog.
-- **June:** compare with real orders, write down which picture won, and don't lose that note.
+### An example schedule for a spring season
 
-With Flair's five free pictures, one month each of PinClicks and Claid, and two of Tailwind, the tools come to roughly $100. That's about one pot.
+A store with 40 garden products and a budget of $900 could plan as follows:
 
-If you've got no store, or you offer a service, leave out the catalog tools. Flair, Tailwind and a traffic campaign will do. And if you'd like to see the campaign part step by step, I've written about [how to create Pinterest ads with AI](/blog/how-to-create-pinterest-ads-with-ai).
+1. **12 weeks before the peak:** check Pinterest Trends and collect 30 keywords in PinClicks.
+2. **10 weeks before:** correct the product photos in Claid and create scenes for the five best sellers in Flair.
+3. **8 weeks before:** sync the catalog, install the tag and Clarity, and publish new Pins every week.
+4. **6 weeks before:** start the campaign in Pinterest Ads Manager and spread the budget over the season.
+5. **4 weeks after the season:** compare Pinterest's reported sales with actual orders and note which images worked.
 
-Is Pinterest one of several places you advertise? Then have a look at the [AI paid social tools](/blog/best-ai-paid-social-tools) as well.
+For the campaign setup itself, see our guide on [how to create Pinterest ads with AI](/blog/how-to-create-pinterest-ads-with-ai). If Pinterest is only one of your social channels, our overview of [AI paid social tools](/blog/best-ai-paid-social-tools) covers products that work across platforms.
 
-I've got a soft spot for this platform. Everywhere else the ads shout, because they've got a second and a half. Here you've got three months. AI is about to fill all of it with perfect balconies, I'm sure, and then the honest photo with the watering can and the ugly drainpipe will be the one people save.
+## FAQ
 
-Get the pots ready. Ruth's already on the couch.
+### Does Pinterest have its own AI for ads?
+
+Yes. Performance+ automates bidding, targeting and budgets, and Performance+ creative can add backgrounds to product images and adjust their format. Both are included in Pinterest Ads Manager at no extra charge. The creative features are designed for catalog products.
+
+### Can I use AI-generated images in Pinterest ads?
+
+Yes. Pinterest offers a setting to mark an ad as AI modified and can also detect and label such images itself. Make sure the product looks exactly like the one you sell, because an incorrect color or size leads to returns.
+
+### How far in advance should Pinterest ads start?
+
+Check when interest in your product rises in Pinterest Trends and launch before that week. For seasonal products, planning about three months ahead leaves enough time for research, images and organic tests. Everyday products need less lead time.
+
+### What is the best free tool for Pinterest ads?
+
+Pinterest Trends and Pinterest Ads Manager are both free to use and cover research and campaigns. Microsoft Clarity adds free website analysis. For images, Flair includes five free generations and Claid 50 trial credits.
+
+### Do I need a product catalog to advertise on Pinterest?
+
+No. You can promote individual image or video Pins without one. A catalog is required for shopping ads and for the AI backgrounds in Performance+ creative, so it's mainly relevant for online stores.

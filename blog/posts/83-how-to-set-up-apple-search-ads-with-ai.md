@@ -3,346 +3,477 @@ title: How to set up Apple Search Ads with AI
 keyword: set up apple search ads with ai
 kind: How to
 live: 2027-01-22T23:55:00Z
-desc: Set up Apple Search Ads with AI. Work out your highest bid, sort keywords into four groups, launch paused and clean up weekly, with one app and 12 tools.
+desc: Set up Apple Search Ads with AI: calculate your maximum bid, organize keywords, launch paused campaigns and review search terms, plus 12 tools.
 ---
-It's 3:12 in the morning. The baby is asleep, finally. The parent isn't. They're lying there with the screen on the lowest brightness, typing "baby sleep app" into the App Store with one thumb.
+Apple Search Ads place your app at the top of relevant App Store searches. The platform is now officially called Apple Ads, although the previous name is still widely used.
 
-They'll tap one of the first things they see. They're not going to compare eleven apps.
+The ad is based on your App Store page, so you spend little time on design. The important decisions concern keywords, bids, campaign structure and the quality of the page. AI can support all four tasks if you provide accurate figures and verify its suggestions.
 
-That's what Apple Search Ads sells you: the first thing they see, at the moment they're looking for it. (Apple calls it just "Apple Ads" these days, but everyone I know still uses the old name.) And when someone taps, they're already in the store. There's no website in between, no form and no cart. There's a button that says Get.
+This guide explains how to calculate a bid, prepare keywords, create paused campaigns and optimize them every week. It also compares 12 tools, based on their websites, documentation and pricing as of December 2026.
 
-Compared to other ad platforms, there's not a lot to design. Your ad is your App Store page. So the work is choosing words and prices, and being tidy about it. AI is really useful for that, as long as you've told it one number that only you know.
+## What you need
 
-I'll take one app through the whole setup, from that number to a set of paused campaigns, and then to the ten minutes a week it needs afterwards. There are 12 tools at the bottom.
+- **A published app:** it must be available in the App Store and eligible for Apple Ads.
+- **An Apple Ads account:** you use it for campaigns, billing and access rights.
+- **Your revenue per customer:** calculate the amount after Apple's commission.
+- **Conversion data:** you need the share of store visitors who download and the share of downloads that lead to payment.
+- **An AI assistant:** a general chat can prepare keywords and text. For direct changes, you need a compatible Apple Ads tool.
 
-Keep your voice down, though. He's only just gone to sleep.
+### Example used in this guide
 
-## The app
+The example is an app that helps parents track their baby's naps. It's free to download and offers an annual subscription for $29.99. About $25 remains after Apple's commission. One in ten downloads leads to a subscription, and half of the people who tap the ad download the app. The first monthly budget is $600, or about $20 a day.
 
-**Nap Ledger** tracks when your baby slept and guesses when the next nap is due. It's free to try, and a subscription is **$29.99 a year**. It's an example I came up with, and a tired one.
+Replace these assumptions with your own App Store and subscription data.
 
-After Apple's share, about **$25** of that is left. And let's say one out of ten people who download it ends up paying.
+## Step 1: Calculate the value of a download and a tap
 
-There's $600 for the first month, so about **$20 a day**.
+A general bid recommendation doesn't consider your revenue. Calculate the limit in two steps:
 
-## The number only you know
+1. **Value per download:** $25 × 10% = **$2.50**
+2. **Value per tap:** $2.50 × 50% = **$1.25**
 
-Ask an AI what to bid and it'll say "$1 to $2, depending on the category". That's a horoscope. Do this instead:
+At $1.25 per tap, first-year revenue covers the advertising cost without leaving a profit. Apple calls your bid limit the maximum cost per tap, or **max CPT**. The actual price is usually lower but can approach this limit.
 
-- A subscriber is worth $25 in the first year.
-- One in ten downloads becomes a subscriber. So a **download is worth $2.50**.
-- Say half of the people who tap also download. So a **tap is worth $1.25**.
+If only 5% of downloads lead to a subscription, the value per tap falls to about $0.63. A starting bid of **$0.80** is therefore a compromise that you should check after the first results. Choose a lower bid if you want to avoid losses in the weaker scenario.
 
-And there it is. $1.25 is where you earn nothing and lose nothing. Apple calls this your **max CPT**, the highest you'll pay for a tap. You'll normally pay less than your maximum, but don't count on it.
+::: prompt Calculate an Apple Ads bid
+My app: [short description]
+Price: [subscription or purchase]
+Revenue after Apple's commission: [amount]
+Share of downloads that lead to payment: [x]%
+Share of ad taps that lead to a download: [y]%
 
-If you don't know your numbers yet, use a careful guess and write the word GUESS next to it. In four weeks you'll have real ones.
-
-::: prompt What's a tap worth to me?
-My app: [what it does]. Price: [subscription or one-time], after Apple's share I keep [amount].
-Out of 100 downloads, [x] end up paying. Out of 100 taps on my page, [y] download.
-
-Work out what a download and a tap are worth in the first year. Show the steps.
-Then do it again with half as many people paying, so I can see how bad it could get.
-Suggest a starting bid with some safety, and say which of my numbers matters the most.
+Calculate the first-year value of a download and a tap. Show each step.
+Repeat the calculation with half the payment rate.
+Suggest a cautious starting bid. Explain which assumption has the greatest effect.
 :::
 
-With half as many paying, a tap is worth 63 cents. So I'd start most words at **80 cents** and go from there.
+If data isn't available yet, use a cautious estimate and mark it as an assumption. Replace it when you've collected enough downloads and purchases.
 
-## You've got one ad, and it's your store page
+## Step 2: Improve the App Store page
 
-Before we get to keywords, look at the page. Because that's what they'll see at 3:12.
+Apple creates a search ad from the app name, icon, subtitle and screenshots. The first images must therefore explain the benefit without additional text.
 
-Apple builds the ad from what you already have in the App Store: icon, name, subtitle and screenshots. You don't type a headline. So if your first screenshot says "Welcome to Nap Ledger", that's your ad now.
+::: prompt Review an App Store page
+App name: [name]
+Subtitle: [text]
+First three screenshots: [attach or describe]
+Search term: [keyword]
 
-Ask the AI to look at it like the tired parent would:
+Assess the page from the perspective of someone who enters this search:
+1. What does the app appear to do?
+2. Which important information is missing?
+3. Suggest 5 subtitles with up to 30 characters.
+4. Suggest a caption of up to 6 words for each screenshot.
 
-::: prompt Three seconds at 3 am
-Here are my app's name, subtitle and first three screenshots: [paste or describe].
-Someone just searched for "[keyword]". They're tired and give me three seconds.
-
-1. What do they think this app does?
-2. What are they looking for that I'm not showing?
-3. Write 5 new subtitles, up to 30 characters.
-4. Suggest a caption for each of the first three screenshots, up to 6 words. Say what it does for them, not what the feature is called.
+Focus on the user's benefit. Use only confirmed product features.
 :::
 
-"Know when the next nap is due" beats "Smart sleep insights". It isn't close.
+For the example, "Know when the next nap is due" is more specific than "Smart insights". It has 29 characters and describes a clear result.
 
-You can go further with **custom product pages**. Those are extra versions of your store page that you make in App Store Connect. One could be about twins, for the word "twin baby tracker". Then you choose that page as the ad for these words. I'd leave it for month two, but it's the best trick on this platform.
+**Custom product pages** let you adapt screenshots and text to individual topics. You create them in App Store Connect and can use them for ads. For instance, a page about twins could match the search "twin baby tracker". Begin with the standard page and add a custom version when a keyword group has enough traffic.
 
-## Four boxes for your words
+## Step 3: Choose a campaign structure
 
-Apple recommends sorting your campaigns into four kinds, and I think it's great advice, because it stops you from mixing things up that have nothing in common.
+You can manage keywords yourself or let Apple automate more of the process.
 
-1. **Brand.** Your own name. "Nap ledger". It's cheap, and it keeps other apps from sitting on top of you.
-2. **Category.** What it does. "Baby sleep tracker", "nap schedule", "newborn log".
-3. **Competitor.** The names of similar apps. These people had something else in mind, so it's harder.
-4. **Discovery.** You give Apple a longer leash, and it finds words that you didn't think of.
+### Option A: Maximize Conversions
 
-In the first three, you use **exact match**, and you turn off a thing called **Search Match**. That's Apple picking searches for you.
+With Maximize Conversions, you define a target cost per install. Apple uses automated bidding and Search Match to find suitable searches. This option is useful for a small account with little management time.
 
-In Discovery it's the other way around. It gets two ad groups. One has all your words again but as *broad* match. The other has no words at all and Search Match on. And here comes the part that people forget: you add all of your exact words to Discovery as **negative keywords**. Otherwise Discovery just buys the same words again, and you'll never find anything new.
+Apple recommends a daily budget that allows at least five conversions. With a target of $2.50, that equals $12.50 a day. Let the campaign run for at least two weeks before you evaluate it. Costs on individual days can be above or below the target.
 
-That's a lot of lists that have to fit together. Which is why I'd let the AI do it.
+The system optimizes for downloads. It doesn't automatically know which users later pay for a subscription.
 
-::: prompt Fill the four boxes
-My app: [paste the App Store text]
+### Option B: Four manual campaign types
+
+If you want to compare keyword groups in detail, use Apple's recommended structure:
+
+| Campaign | Content | Match type | Search Match |
+|---|---|---|---|
+| Brand | Your app and company name | Exact | Off |
+| Category | Function and category terms | Exact | Off |
+| Competitor | Names of similar apps | Exact | Off |
+| Discovery | New related searches | Broad or no keyword | Separate ad group with Search Match on |
+
+The Discovery campaign needs two ad groups:
+
+- one with broad match keywords and Search Match turned off
+- one without keywords and with Search Match turned on
+
+Add all exact match keywords from the other campaigns as negative keywords in Discovery. This prevents duplicate targeting and helps identify new terms.
+
+With a $20 daily budget, four campaigns can spread the data too thinly. Start with this allocation:
+
+| Campaign | Daily budget | Starting bid |
+|---|---|---|
+| Brand | $2 | $0.80 |
+| Category | $12 | $0.80, up to $1.10 for highly relevant terms |
+| Discovery | $6 | $0.60 |
+
+Add a Competitor campaign later. Limit the first test to one country so budget, language and App Store page remain comparable.
+
+## Step 4: Prepare the keywords
+
+App Store searches are often short. Ask AI for terms with one to four words and sort them by purpose.
+
+::: prompt Create Apple Ads keyword lists
+App Store text: [paste it]
 Similar apps: [names]
 
-Make keyword lists for: brand (up to 5), category (up to 25), competitor (up to 10).
-Think of what people type in the App Store, so 1 to 4 words, sometimes misspelled.
-For the category words, mark how likely it is that this person wants MY app: high, medium, low.
-Then make the lists for Discovery: the same words as broad match, and all of them as exact negatives.
-Also suggest negatives for things we aren't: [for example white noise, sleep music, baby monitor].
-Say it openly if you don't know how popular a word is.
+Create these lists:
+- brand: up to 5 terms
+- category: up to 25 terms
+- competitor: up to 10 terms
+
+Use one to four words per term and include common spelling variants. For category terms, rate the match with my app as high, medium or low.
+Then create the Discovery lists: the same terms as broad match and all exact terms as exact negatives.
+Suggest negative keywords for unsuitable functions, such as white noise, sleep music or baby monitor.
+
+Don't invent popularity data. Mark terms that require verification.
 :::
 
-It *doesn't* know how popular they are, by the way. A normal chat has no idea what people type into the App Store. Apple shows you suggestions and popularity in Apple Ads itself, and some of the tools below can read them.
+Check the results in Apple Ads. The platform displays keyword suggestions and popularity, while a general AI model can't provide reliable current values. Remove terms that describe a function your app doesn't have.
 
-For Nap Ledger with $20 a day, I wouldn't even run all four. The competitor box can wait. So:
+For the first campaign, about 15 category keywords are enough. More terms divide the budget and make the results harder to evaluate.
 
-- **Brand:** $2 a day, bid 80 cents
-- **Category:** $12 a day, 15 words, bid 80 cents, and up to $1.10 for the "high" ones
-- **Discovery:** $6 a day, bid 60 cents
+## Step 5: Create the campaigns and keep them paused
 
-One country only. Yes, you could tick forty. But then you'd have a budget of 50 cents per country, and screenshots in the wrong language.
+In Apple Ads, the setup follows this order:
 
-## Set it up without starting it
+1. Select your app.
+2. Choose **Search Results** as the placement.
+3. Select the country or region.
+4. Enter the campaign name and daily budget.
+5. Create an ad group and set the default bid.
+6. Turn Search Match on or off according to the plan.
+7. Add keywords, match types and negative keywords.
+8. Check the audience settings and the ad.
+9. Set the campaign status to paused until all details are complete.
 
-In Apple Ads, the order goes like this: choose the app, choose where the ad appears (take **search results**), the countries, a name, the daily budget. Then the ad group with its bid, Search Match on or off, the words, and who should see it.
+Leave the audience broad at the beginning. Apple notes that narrow customer settings reduce the number of people who can see the ad.
 
-About that last one: leave it at everyone. Apple says itself that narrowing it down means fewer people see you.
+There is another important billing detail. If you create a campaign before you add a payment method, it can start automatically after the card is added. An explicit pause prevents this.
 
-Two details about the money:
+A compatible AI tool can perform the setup from one structured instruction.
 
-**The daily budget is an average.** Apple can spend more on a good day. Over a month it won't go beyond 30.4 times your daily amount. For us that's $608.
+::: prompt Create paused Apple Ads campaigns
+Create three Search Results campaigns for my app [name] in the United States. Keep every campaign paused.
 
-**Paused really has to mean paused.** If you create a campaign before you've added a credit card, it starts running *by itself* as soon as the card is in, unless you set it to paused. That's the sort of thing you find out by accident, from your bank.
+Brand: $2 a day. Exact match, Search Match off. Keywords and bids: [list]
 
-::: prompt Three campaigns, all sleeping
-Create three search results campaigns in Apple Ads for my app [name], only in the United States. Status: paused, every one.
+Category: $12 a day. Exact match, Search Match off. Keywords and bids: [list]
 
-Brand: $2 a day. Exact match, Search Match off. Words and bids: [list]
-Category: $12 a day. Exact match, Search Match off. Words and bids: [list]
-Discovery: $6 a day. Two ad groups. "Broad": all words as broad match, Search Match off, bid $0.60. "Search Match": no words, Search Match on, bid $0.60. Add all the exact words as exact negatives.
+Discovery: $6 a day, two ad groups:
+- "Broad": broad match keywords, Search Match off, bid $0.60
+- "Search Match": no keywords, Search Match on, bid $0.60
+Add all exact keywords from the other campaigns as exact negatives.
 
-Audience: everyone. No end date.
-Before you start, tell me what you can't set. Afterwards list each campaign with its status, budget, Search Match setting and number of words.
+Audience: all eligible users. No end date.
+Before creation, list settings you can't change and show the complete plan. Wait for my approval.
+Afterward, read back the status, budget, countries, Search Match setting and number of keywords for each campaign.
 :::
 
-::: chat Sample chat, invented at a normal time of day
-You: Are they all asleep?
-Claude: Yes, all three are paused. One thing doesn't fit your plan: Search Match is on in the Brand campaign.
-You: Turn it off there, please.
-Claude: It's off. Brand has 3 words, Category 15, and Discovery has the same 18 as negatives.
+Check Search Match in particular. If it's active in the Brand campaign, unrelated searches can distort the results.
+
+## Step 6: Check budget and tracking before launch
+
+Apple treats the daily budget as an average. Spend can be higher on days with more opportunities, but the monthly limit is the daily budget multiplied by 30.4. A total of $20 a day can therefore reach **$608 a month**.
+
+Apple reports downloads. To evaluate subscriptions, connect a subscription platform or an attribution service that assigns revenue to campaigns or keywords. Adapty and RevenueCat are common options for subscription data.
+
+Before activation, confirm that:
+
+- all campaigns use the correct app and country
+- budgets and bids match the calculation
+- Search Match is active only in the intended Discovery ad group
+- negative keywords are complete
+- the App Store page is available in the campaign language
+- subscription data can be compared with Apple Ads
+
+Then activate the campaigns in Apple Ads or give the connected tool explicit approval.
+
+## Step 7: Optimize once a week
+
+Avoid major changes in the first week unless there is a clear error. Afterward, use the search terms report.
+
+::: prompt Review Apple Ads search terms
+Analyze this Apple Ads report from the last 7 days: [attach it]
+My maximum value per download is $2.50. My bid limit is $1.25.
+
+Create four groups:
+1. successful Discovery terms to add as exact keywords
+2. terms with spend and taps but no downloads
+3. relevant keywords with few impressions
+4. keywords with downloads but no subscriptions, if subscription data is available
+
+Suggest one action for each term and show the supporting figures. Mark small samples. Don't make changes.
 :::
 
-That Search Match check is the one to remember. If it's on in Brand, you're buying random searches and calling them "brand". Your brand numbers look terrible, and you don't know why.
+Use this routine:
 
-## The short way, and when I'd take it
+1. **Transfer successful terms:** add good searches to Category as exact match and exclude them from Discovery.
+2. **Exclude unsuitable searches:** for example, "white noise" with 14 taps and no download would be a candidate for a negative keyword.
+3. **Check reach:** if a relevant term has few impressions, raise the bid by $0.10 to $0.15, provided it stays within your limit.
+4. **Compare revenue:** a keyword with six downloads and several subscriptions can be more valuable than one with many inexpensive downloads.
 
-Apple has a type of campaign called **Maximize Conversions**. You tell it what a download may cost, and it does the rest. It picks the searches and sets the bids. You don't sort any words.
+Pause a campaign instead of removing it, because a removed campaign can't be restored in Apple Ads.
 
-If your evening is short, do that. You can set it up in Apple Ads by yourself, probably faster than you can explain the four boxes to an AI. For Nap Ledger the target would be $2.50 per download, or a little less.
+## Troubleshooting Apple Ads campaigns
 
-Apple says to give it a budget for at least **five downloads a day**, so about $12.50 for us, and to let it run for two weeks before you judge.
+- **Campaign has no impressions:** check status, payment method, eligibility and countries. Then review the bid and keyword popularity.
+- **Many taps but few downloads:** compare the search intent with the first screenshots. A custom product page may improve relevance.
+- **Downloads are too expensive:** reduce bids for weak terms and exclude unsuitable searches. Don't change all keywords at once.
+- **Discovery repeats known terms:** complete the list of exact negatives.
+- **Brand results look unusually weak:** check whether Search Match is active.
+- **There are downloads but no revenue:** verify subscription tracking and examine what users do after installation.
 
-What it can't do is tell a parent who pays from someone who deletes the app in the morning. It's aiming for downloads. So I'd see it like this:
+## Check API compatibility before connecting a tool
 
-- **One app, one country, not much time:** Maximize Conversions, by hand, no extra tool.
-- **You want to know which *words* bring subscribers:** the boxes, with AI.
+External tools need Apple's new **Apple Ads Platform API**. The older Campaign Management API is scheduled to close on **January 26, 2027**, and tools that haven't migrated may lose access to reports and campaign functions.
 
-## Ten minutes, once a week
+Ask the provider whether both reading and writing already use the Platform API. Also check how you sign in. Some services support Sign in with Apple, while others require an API user and a key pair.
 
-Leave it alone for the first week. After that, get the **search terms** and go through them with your AI:
-
-1. **What did Discovery find?** Words that brought downloads at a good price move to Category as exact. And they go into Discovery as negatives. Both steps, every time.
-2. **What costs money and brings nothing?** "White noise" with 14 taps and no download is a negative now.
-3. **Who's thirsty?** If a good word hardly gets shown, your bid is too low. Raise it by 10 or 15 cents.
-4. **Did anyone subscribe?** Apple counts downloads. It doesn't see who paid. For that you need your subscription service, or one of the tools below that joins the two.
-
-The fourth one is the whole game. I can easily imagine that "baby tracker" gets lots of cheap downloads and "nap schedule 4 month old" gets six, and that the six all pay. They're having a very specific night.
-
-And don't *remove* a campaign to tidy up. Apple doesn't let you bring it back. Pause it.
-
-## Before you connect a tool, ask one question
-
-Apple has replaced the technical connection that tools use for its ads, and the old one shuts down on **January 26, 2027**. A tool that hasn't moved to the new one, the **Apple Ads Platform API**, stops working. So write to support and ask, "Are you on the Platform API?" It takes a minute. I've marked the ones below where I'd ask.
-
-You'll also need the right login. Most of these want an API key that you create in Apple Ads. A few let you sign in with Apple, which is a lot nicer.
-
-## 12 tools for setting up Apple Search Ads
-
-I read each one's pages for what it can do on Apple and how it logs in. What I haven't done is run an app through all of them.
+## 12 tools to set up and manage Apple Search Ads
 
 ::: names
 :::
 
-## They build the campaigns
+| Tool | Best for | Starting price | Apple Ads functions |
+|---|---|---|---|
+| Apple Ads | First campaigns | No fee, you pay for ads | Complete setup |
+| Opus Growth | Setup without an API key | $49 a month | Campaigns, keywords and reports |
+| Hermoso | Long keyword lists | Free, then $29 a month | 44 functions, including bulk edits |
+| Sprites | Editable approval cards | $29 to $99 a month | Bids, budgets and keywords |
+| Punchy Mango | One simple campaign | Free, then $29 a month | New search campaigns |
+| Synter | Planning across channels | $20 a month for changes | Confirm availability first |
+| Adapty | Subscription-based optimization | Free up to $5,000 in monthly app revenue | Campaigns, revenue and rules |
+| AdPilot | RevenueCat users | Free, then $29 a month | Analysis and changes |
+| Apple Ads MCP by AI Shopping Feeds | Developers | Free and open source | 89 tools |
+| Apple Ads MCP by zelentsov-dev | Cautious technical users | Free and open source | Research and approved changes |
+| Porter Metrics | Regular reports | Free for 3 accounts | Reports and selected changes |
+| Markifact | Cross-platform analysis | $79 a month | Reports only |
+
+## Official platform
+
+::: tool appleads
+best: Your first campaign and automated bidding
+Apple Ads is the official platform for App Store advertising. It supports search results and other placements such as the Search tab, Today tab and product pages. It's suitable for independent developers and larger app companies.
+All settings in this guide can be entered directly, including Search Match, keywords, negatives and custom product pages. Maximize Conversions reduces the work if you mainly want downloads at a defined target cost. Apple also provides keyword suggestions, popularity values and optimization recommendations. New accounts may be eligible for a $100 credit. Subscription revenue requires additional measurement.
+* **Search campaigns:** match ads with App Store queries.
+* **Maximize Conversions:** adjusts bids and searches to a target cost.
+* **Keyword suggestions:** show relevant terms and their popularity.
+* **Custom product pages:** adapt the advertised content.
++ **Complete range of functions:** settings aren't limited by an external API tool.
++ **No software cost:** suitable for small budgets.
++ **Direct data:** current status and changes appear in one place.
+- **Manual keyword transfers:** repeated work increases with more campaigns.
+- **No complete subscription analysis:** the standard result is a download.
+overall: Apple Ads is the best starting point for nearly every app. Additional software becomes useful for frequent keyword work or revenue analysis.
+:::
+
+## Tools for creating campaigns
 
 ::: tool opusg
-best: Setting up the boxes without touching an API key
-how: I'd sign in with Apple, paste my lists, and get the three campaigns paused.
-This is the easiest way in that I found. Opus Growth lets you use Sign in with Apple, so there's no key to create at midnight. It's on the new API, and it can do campaigns, ad groups, words, negatives and bids.
-It also shows you Apple's own suggestions for words, so your list doesn't depend on what an AI made up.
-+ No keys and no certificates
-+ Covers everything in our setup
-- $49 a month is a lot next to $600 of ads
-- You only get a week to try it
-overall: Overall, my first choice if you'd like to be done today.
+best: Creating campaigns with Sign in with Apple
+Opus Growth combines advertising, SEO and analytics functions in an AI assistant. It supports ten ad platforms and works with ChatGPT, Claude and other clients. Small app teams and agencies can use it for several marketing channels.
+For Apple, it uses the Platform API and supports Sign in with Apple, so you don't need to create a certificate. It can create campaigns, ad groups, keywords, negatives and bids and retrieve Apple's keyword recommendations. Each new level starts paused. This covers the manual structure in this guide. Growth costs $49 a month after a seven-day trial.
+* **Complete campaign setup:** includes Discovery and negative keywords.
+* **Keyword recommendations:** use data from Apple.
+* **Impression share:** shows visibility for important searches.
+* **Custom product pages:** can be connected with ads.
++ **Simple sign-in:** no manual API key is necessary.
++ **Migration completed:** the provider states that it uses the new API.
++ **Suitable for beginners:** setup can be directed in normal language.
+- **Relatively expensive for one app:** consider the fee in a $600 budget.
+- **Short trial:** optimization results take longer than seven days.
+overall: Opus Growth is the best option for users who want a complete setup without technical configuration. Developers can use a free open source server instead.
 :::
 
 ::: tool hermoso
-best: Pasting in a long list of words
-how: I'd put all three lists in one spreadsheet and let it sort them into the campaigns.
-Hermoso can add words in bulk, and negatives too, so the "same 18 words in Discovery" part goes quickly. It can also check how popular a word is before you bid on it.
-You connect with a key, and the guide goes step by step. Managing ads doesn't use up credits.
-It'll offer you videos and emails and a hundred other things. Just say no.
-+ Quick with long lists
-+ You can start on the free plan
-- Takes some patience to connect
-- Does so much that it's easy to get lost
-overall: Overall, great value if you don't mind making a key.
+best: Adding numerous keywords and negatives
+Hermoso is an AI marketing platform for creative production, social media, email and advertising. It connects 16 ad platforms and can be used in ChatGPT, Claude and other assistants.
+Its Apple connection includes 44 functions for campaigns, bulk keywords, negatives, search popularity and rejection details. You can prepare the lists from Step 4 and transfer them together. An API key is required, and the documentation explains the setup. Campaign management doesn't use credits, which are mainly consumed by creative generation. The free plan is suitable for a test, while Starter costs $29 a month.
+* **Bulk keyword management:** adds several terms and match types.
+* **Popularity check:** evaluates suggestions before use.
+* **Suggested targets:** provide starting values based on Apple data.
++ **Extensive Apple support:** covers setup and optimization.
++ **Free entry:** no card is required.
++ **Creative tools included:** useful for app videos and other channels.
+- **Technical connection:** you have to create and store a key.
+- **Broad product:** many functions aren't relevant to Apple Ads.
+overall: Hermoso offers good value for app teams that also produce marketing content. For the easiest login, choose Opus Growth.
 :::
 
 ::: tool sprites
-best: Correcting a bid right before it goes out
-how: I'd let it suggest bids and then type my own number on the card.
-In Sprites every change shows up as a little card, with the old value and the new one, and you can edit it before you say yes. For a platform where everything is about 80 cents or $1.10, that's exactly what you'd want.
-The price goes from $29 to $99 depending on your business, and I couldn't tell which one I'd get. The trial is a dollar.
-+ You change the number, and not the prompt
-+ Helps with creating the key
-- It isn't clear what you'll pay
-- More useful after the setup than for it
-overall: Overall, the best feeling of being in charge.
+best: Reviewing and editing bids before approval
+Sprites is an AI advertising platform with separate agents for research, creative production and campaign management. It's designed for startups, app companies and marketing teams and connects with ChatGPT and Claude.
+Its Apple connection covers search terms, budgets, bids, keywords and negatives. A proposed change appears on a card with the old and new value. You can correct the number before approval, which is practical for small bid adjustments. Sprites also supports the creation of the necessary key pair. Build costs $29 to $99 a month depending on the business, so confirm the final price and Apple support during registration.
+* **Editable approvals:** change values without another prompt.
+* **Search term review:** identifies terms for expansion or exclusion.
+* **Guided key setup:** generates the required technical file.
++ **Clear before-and-after view:** helps prevent incorrect amounts.
++ **Optimization functions:** suitable after the initial launch.
++ **Low trial price:** $1 for seven days.
+- **Individual plan price:** costs aren't clear from the start.
+- **Less information about setup:** new campaign functions should be verified.
+overall: Sprites is a good choice for teams that want precise control over ongoing changes. For the initial structure, Opus Growth is better documented.
 :::
 
 ::: tool mango
-best: One simple App Store campaign and nothing more
-how: I'd make the Category campaign with it, one bid for all 15 words, paused.
-Punchy Mango can make a new App Store search campaign with your app, your words and a single bid. You confirm it, and it's off until you switch it on.
-So it does one of our boxes well. It doesn't do Discovery, because it can't add negatives or read search terms, and the weekly routine lives from those. And you can't give your best words a higher bid when you create it.
-I'd only use it here if I were already running Meta or TikTok with it, though it doesn't make app campaigns on those.
-+ Quick for a plain first campaign
-+ A yes from you before each step
-- Discovery is out, since it can't add negatives
-- One bid for all of the words
-overall: Overall, okay for a first try. For the four boxes, pick Opus Growth or Hermoso.
+best: A simple search campaign alongside other channels
+Punchy Mango is an advertising agent with connections to ten platforms, including Apple Ads. It runs in ChatGPT, Claude and Cursor (now Grok Build) and is designed for small teams without a dedicated media buyer.
+For Apple, it can create a new App Store search campaign with one app, selected keywords and one bid. This is sufficient for a basic Category campaign. It can't create the Discovery structure described here because negative keywords aren't supported. Different starting bids per keyword and search term reports are also unavailable. You approve the proposed campaign, which remains paused until you activate it.
+* **Basic campaign setup:** uses one keyword list and bid.
+* **Account overview:** compares campaign results across platforms.
+* **Spending protection:** applies a daily limit to each account.
++ **Few setup decisions:** suitable for an initial category test.
++ **Free plan:** covers one ad account and 15 monthly tasks.
++ **Visible approval:** no campaign is created without confirmation.
+- **No Discovery management:** important weekly tasks remain manual.
+- **Limited bid structure:** all starting keywords receive the same value.
+overall: Punchy Mango is suitable for a basic Apple campaign if you already use it elsewhere. Choose Opus Growth or Hermoso for the complete structure.
 :::
 
 ::: tool synter
-best: Apps that advertise in lots of places on a small budget
-how: I'd check in with support first, then use it for the Category campaign.
-Synter starts at $20 a month and works with a very long list of ad platforms, with Apple being one. New campaigns are paused, and it can read back what's there.
-Its page about Apple still mentioned the old connection when I read it. So this is one of the tools where you send that question.
-+ Low monthly price
-+ Handy if you're on many platforms
-- Ask about the new API first
-- Apple isn't where it's strongest
-overall: Overall, a maybe, and it becomes a yes if support has a good answer.
+best: Preparing an Apple campaign plan with other channels
+Synter is an AI media buying platform for marketers and developers. It connects a broad range of advertising channels with assistants such as Claude and is particularly useful for coordinated B2B and performance campaigns.
+It can prepare keyword groups, a Discovery structure and screenshot requirements for Apple. However, its published information on live access is inconsistent: one page lists reporting and write actions, while a prompt guide describes Apple as planned. The integration page also names the old Campaign Management API. Ask for written confirmation before you pay. Reading supported platforms is free, and write access starts at $20 a month.
+* **Campaign planning:** develops keyword and test structures.
+* **Channel comparison:** combines data from supported platforms.
+* **Approval workflow:** keeps proposed campaigns paused.
++ **Low monthly price:** useful if several channels are supported.
++ **Extensive planning guides:** prepare a manual Apple setup.
++ **Free data access:** lets you check the connection first.
+- **Unclear Apple availability:** company pages contain different statements.
+- **API migration must be confirmed:** this is essential after January 26.
+overall: Synter can help with planning, but it's not the first choice for direct Apple management. Opus Growth provides clearer information on compatibility.
 :::
 
-## They know who paid
+## Tools that include subscription revenue
 
 ::: tool adapty
-best: Raising bids for words that bring subscribers
-how: I'd set one rule: lower the bid if a word has cost $25 and nobody has subscribed.
-Adapty runs the subscriptions in your app, so it knows about the parent who paid. It connects that to the word they typed, and you can make rules from it.
-That's the answer to question four, all in one place. You do need to have your subscriptions there, and that means work in your app's code.
-It's free up to $5,000 a month in app income, and then 1%.
-+ Money for each word, and not just downloads
-+ Rules that follow the money
-- You need to build it into the app
-- The 1% grows with you
-overall: Overall, if you haven't launched yet, start with this and thank yourself later.
+best: Changing bids according to subscription revenue
+Adapty is a platform for in-app subscriptions, paywalls and revenue analysis. Its Ads Manager connects Apple Ads campaigns with trials, subscriptions and income. The product is intended for mobile app companies.
+This closes the measurement gap described in Step 6. You can compare keyword costs with revenue and create rules, for example to reduce a bid after $25 of spend without a subscription. The app has to use Adapty's subscription infrastructure, which requires development work. It's free while monthly app revenue is below $5,000. After that, the fee is 1% of tracked revenue.
+* **Keyword revenue:** connects advertising with subscription events.
+* **Automation rules:** adjust bids according to costs and results.
+* **Lifetime value forecasts:** estimate later customer revenue.
++ **Meaningful optimization target:** paying users matter more than downloads.
++ **Free for small apps:** no initial platform fee.
++ **Ads and subscriptions together:** fewer data exports are needed.
+- **Integration into the app:** a developer must implement the SDK.
+- **Revenue-based price:** the fee increases with success.
+overall: Adapty is an excellent option for new subscription apps or a planned platform change. Existing RevenueCat users should compare AdPilot first.
 :::
 
 ::: tool adpilot
-best: One person, one app, RevenueCat
-how: I'd connect it for free and ask "which words paid for themselves?"
-AdPilot does Apple Ads and nothing else. If you use RevenueCat for your subscriptions, it puts both together and answers in normal sentences.
-With the $29 plan it can also make changes, and it does so without asking each time, inside limits that you've set. So set the highest bid to $1.25 before you do anything else.
-+ Free for looking
-+ Made for tiny teams
-- Changes happen without a yes, so your limits matter
-- Its strengths need RevenueCat
-overall: Overall, the one I'd want on my phone at 3 am.
+best: Analyzing Apple Ads together with RevenueCat
+AdPilot is a specialized MCP service for Apple Ads. It connects campaign data with RevenueCat and makes it available in ChatGPT, Claude and other assistants. It's aimed at independent developers and small app teams.
+You can ask which searches cause waste, why a campaign has low delivery or how revenue changed after an adjustment. The free plan provides read-only access for one app and 30 days of history. Write access is part of Solo at $29 a month. Changes are executed immediately within your limits, without a separate approval, so define the maximum bid and budget before you connect it.
+* **Revenue comparison:** combines Apple spend with RevenueCat income.
+* **Delivery diagnosis:** examines bids, budgets and Search Match.
+* **Change evaluation:** compares results before and after an action.
+* **Action history:** records edits and supports many reversals.
++ **Clear specialization:** functions match typical Apple Ads tasks.
++ **Useful free plan:** allows analysis without write access.
++ **Defined operating limits:** restrict budgets, bids and countries.
+- **Direct execution:** an unclear request can create an unwanted change.
+- **RevenueCat required for full value:** other subscription systems need checking.
+overall: AdPilot is the best match for small apps that already use RevenueCat. Teams without a subscription platform should consider Adapty.
 :::
 
-## They're free, if you're technical
+## Free tools for technical users
 
 ::: tool aisfapple
-best: Developers who'd like to script the whole setup
-how: I'd keep dry-run on until the plan looks right, and then let it build.
-You made an app. You can probably install this. It's open source, it has 89 tools for Apple's new API, and new things start paused. If a bid goes up by more than 20%, it asks you again.
-It runs in apps on your computer, like Claude Desktop or Cursor (now Grok Build).
-+ Everything's possible, for $0
-+ Good brakes
-- No ChatGPT, no website
-- You're the support team
-overall: Overall, for a developer with one app, it's hard to argue with.
+best: Developers who want extensive control over Apple Ads
+Apple Ads MCP by AI Shopping Feeds is an open source server for the new Platform API. It provides 89 tools for campaigns, keywords, reports, custom product pages and Apple Maps ads. It's designed for technically experienced users.
+The complete setup in this guide can be executed after a dry run. New campaigns are paused, and budget or bid increases above 20% require an additional confirmation. The server runs locally in Claude Desktop, Claude Code, Cursor (now Grok Build) and other compatible clients. It doesn't work directly in ChatGPT or on the Claude website, because the server has no public sign-in process.
+* **Broad API access:** covers almost every Platform API function.
+* **Dry run:** displays changes without executing them.
+* **Read-only mode:** hides functions that can edit the account.
++ **Free software:** no subscription or usage limit from the provider.
++ **Current Apple connection:** built for the Platform API.
++ **Local credentials:** the key remains on your computer.
+- **Technical installation:** requires configuration files and an API user.
+- **Community support:** there is no guaranteed service.
+overall: This server is the most extensive free choice for developers. Users without technical experience should select Opus Growth.
 :::
 
 ::: tool zelentsov
-best: People who are scared of their own scripts
-how: I'd use it to find words I'm missing, and leave changes switched off for a month.
-It's another open source one, and it's careful to a degree that I find adorable. It only reads until you say otherwise. After that, every change needs a preview first, and the preview is only good for a few minutes.
-You install it with Homebrew, and it's written for the new API as well.
-+ Very hard to make a mistake with
-+ Easy to install, by developer standards
-- One person maintains it
-- Slow if you've got 200 changes
-overall: Overall, perfect for an app with a small budget and a nervous owner.
+best: Technical users who require strict confirmation
+Apple Ads MCP by zelentsov-dev is an open source server for local AI clients such as Codex and Claude Code. It focuses on research, account analysis and controlled changes and uses Apple's Platform API.
+By default, it can only read data. If you enable write access, every action needs a preview and a confirmation receipt that can be used once and expires after a short time. This is suitable for reviewing keyword opportunities before you allow changes. Installation is available through Homebrew. You still need your own Apple Ads credentials and basic command-line knowledge.
+* **Read-only default:** prevents unintended edits after installation.
+* **Single-use receipts:** connect an approval with one specific change.
+* **Keyword research:** separates Apple data from AI assumptions.
++ **High level of control:** outdated approvals can't be reused.
++ **Free and local:** credentials aren't sent to a hosted provider.
++ **No background optimization:** changes happen only after a request.
+- **Slow for bulk work:** confirmations require additional steps.
+- **Small project:** long-term maintenance depends mainly on one developer.
+overall: This server is suitable for technical users who value control over speed. For large keyword lists, the server from AI Shopping Feeds is more practical.
 :::
 
-## They help you look
+## Tools for reports and comparisons
 
 ::: tool porter
-best: Search terms every week, for nothing
-how: I'd open it on Mondays and go through the four questions.
-Porter Metrics gives you three accounts for free, and it reads your words and search terms. It can also make a few changes, like adding negatives.
-Its help pages still described the old connection when I looked. Reading and changing may not be on the same one, so ask about both.
-+ Free, and enough for one app
-+ Search terms included
-- Get an answer about the new API
-- Remembers only 30 days on the free plan
-overall: Overall, a good free habit, once you've checked that it'll last.
+best: Free weekly reports on search terms and downloads
+Porter Metrics is a marketing reporting tool with connections to AI assistants, Google Sheets and other destinations. It provides more than 120 Apple Ads fields and is suitable for marketers and small agencies.
+You can request a weekly list of search terms with cost and downloads and add keywords or campaign negatives. Porter can also create a paused campaign and change budgets or default bids. It can't edit individual keyword bids or custom product pages. The company's current reference still names the old Campaign Management API and acknowledges the shutdown date, so confirm the migration before use.
+* **Search term reporting:** supports the routine in Step 7.
+* **Cross-channel comparison:** combines Apple with other ad data.
+* **Selected write actions:** cover campaigns, budgets and negatives.
++ **Permanent free plan:** three accounts and 30 days of history.
++ **Flexible reporting:** results can be used outside the chat.
++ **Simple connection to Claude:** available as a plugin.
+- **API status needs checking:** the previous connection closes in January.
+- **No individual keyword bids:** a key optimization function is missing.
+overall: Porter is useful for free reports if the API migration is complete. For active bid management, choose Hermoso or an open source server.
 :::
 
 ::: tool markifact
-best: Reports that put Apple next to Meta and TikTok
-how: I'd ask it once a month where a download was cheapest.
-On Apple, Markifact only reads. So it won't build your boxes. I'm mentioning it because lots of apps advertise on other platforms too, and there it *can* build things.
-For Apple alone, $79 a month is far too much.
-+ Apple and the other platforms in one answer
-+ Already on the new connection
-- Can't change anything on Apple
-- Priced for bigger teams
-overall: Overall, only if Apple is a small part of what you do.
+best: Comparing Apple downloads with Meta and TikTok results
+Markifact is an AI platform for marketing reports, automation and campaign work. It connects more than 50 services and is intended for agencies and teams with several channels.
+For Apple Ads, it currently provides reports on campaigns, ad groups and keywords, but no write functions. You can compare cost per download with Meta or TikTok and include the result in a scheduled report. The provider states that the Apple connection already accounts for the API change. At $79 a month for one user and 3,000 credits, it isn't economical for a single Apple campaign.
+* **Cross-platform reports:** compare spend and results.
+* **Scheduled workflows:** send summaries to Slack or email.
+* **No separate Apple key:** simplifies the connection.
++ **Useful for channel decisions:** places Apple results in context.
++ **Changes on other platforms:** supports broader campaign processes.
++ **Automation:** reduces repeated exports.
+- **Read-only for Apple:** the setup has to happen elsewhere.
+- **High price for one channel:** designed for larger marketing processes.
+overall: Markifact is suitable when Apple Ads is part of a larger advertising program. Porter is less expensive for simple reports.
 :::
 
-## And Apple itself
+## Which tool should you choose?
 
-::: tool appleads
-best: The one-hour version of all this
-how: I'd run Maximize Conversions here for two weeks, to have something to beat.
-You can do the whole thing in Apple Ads for free. It suggests words, shows you how popular they are, and it has the automatic campaign that I'd recommend to anyone with little time.
-It gets tedious when you copy words from box to box. And it'll never tell you who subscribed.
-+ Free, and nothing to connect
-+ Automatic campaigns that are easy to start
-- Moving words around is boring work
-- It stops counting at the download
-overall: Overall, everyone should start here. A few people never need to leave.
-:::
+- **You're new to Apple Ads and have little time:** use Maximize Conversions in Apple Ads.
+- **You want the manual structure without an API key:** choose Opus Growth.
+- **You need bulk keyword changes:** choose Hermoso.
+- **You use RevenueCat:** test AdPilot's free plan.
+- **You're still selecting a subscription platform:** consider Adapty.
+- **You're a developer:** use the AI Shopping Feeds server for broad functionality or the zelentsov-dev server for strict confirmations.
+- **You need one basic campaign in addition to other channels:** Punchy Mango is sufficient.
 
-## What I'd do for Nap Ledger
+For a more detailed comparison of connections, see [the best Apple Search Ads MCP servers](/blog/best-apple-search-ads-mcp-servers).
 
-Week one: **Apple Ads** by itself with a Maximize Conversions campaign, while I fix the first screenshot.
+## FAQ
 
-After that I'd build the boxes. With **Opus Growth** if I want it to be easy, with **aisfapple's open source server** if I'm the developer anyway, and with **Hermoso** if I've got a long list. For knowing who paid, it's **AdPilot** if you're on RevenueCat, and **Adapty** if you're still choosing. **Punchy Mango** is fine for one simple campaign if it's already doing your other ads.
 
-I've also written about [the best Apple Search Ads MCP servers](/blog/best-apple-search-ads-mcp-servers) if you'd like more to choose from.
+### How much budget do I need for Apple Search Ads?
 
-My guess is that sorting words into boxes will go away at some point. Apple is clearly moving toward "tell us what a download is worth and we'll do it". But then the number is *all* that's left. And most people I read about don't know theirs.
+There is no fixed minimum for a basic campaign. For Maximize Conversions, Apple recommends enough daily budget for at least five downloads. Multiply your target cost per download by five to calculate this amount.
 
-So do the sum tonight. You might be up anyway.
+### Can AI choose Apple Search Ads keywords?
+
+AI can suggest and group keywords, but a general assistant doesn't know their current popularity. Verify the list with Apple's suggestions or a connected tool. After launch, search term data is a better basis for decisions.
+
+### Should I use Search Match?
+
+Use it to find additional searches, preferably in a separate Discovery ad group. Turn it off in Brand, Category and Competitor campaigns if you want to control the exact terms. Add known keywords as negatives in Discovery.
+
+### Does Apple Ads show subscription revenue?
+
+Its standard campaign results focus on downloads. Connect a subscription or attribution platform to compare ad spend with purchases and renewals. This is especially important if low-cost downloads rarely lead to payment.
