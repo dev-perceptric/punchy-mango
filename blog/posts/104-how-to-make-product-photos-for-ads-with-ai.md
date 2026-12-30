@@ -3,309 +3,381 @@ title: How to make product photos for ads with AI
 keyword: make product photos with ai
 kind: How to
 live: 2027-01-29T22:49:00Z
-desc: Make product photos for ads with AI that still show your real product. What to shoot first, scene prompts to copy, a check before you publish, and 12 tools.
+desc: Make product photos for ads with AI while keeping details accurate. Includes source photos, scene prompts, a review checklist and 12 tools.
 ---
-Go and look at your phone. You've got a photo of your product on the carpet, with a corner of your foot in it.
+AI can place a product in a kitchen, studio or outdoor scene without a new photo shoot. The quality depends mainly on the source photos and on how clearly you define what must remain unchanged.
 
-That photo is worth more than any prompt in this post.
+A text prompt alone isn't enough. If you describe "a gray wool slipper", an image model creates a possible slipper, not the one you sell. Reference photos from several angles give it the information it needs.
 
-I know that sounds backwards. But an AI that has seen your real product from a few sides can put it on a mountain. An AI that has only read "cozy wool slipper" will draw *a* cozy wool slipper. It'll be lovely, and it won't be yours, and you can't ship it.
+This guide covers the complete process: taking source photos, writing a product description, creating four useful ad images, checking details and repeating the process for a larger range. It then compares 12 tools, based on their product information, help pages and prices in December 2026.
 
-So we'll do this in the right order. Twenty minutes of honest photos, one page of notes about what mustn't change, and then the fun part with the scenes. I'll show you the prompts for four photos that you really need for ads, how to check them, and how to do the same for 40 products without losing your mind. Then we'll look at 12 tools.
+## What you need
 
-## Two sisters and a green sole
+- **The actual product:** clean and undamaged.
+- **A phone with a clean lens:** no professional camera is necessary.
+- **Window light and white paper:** together they provide a neutral setup.
+- **An image editor:** for background removal and light correction.
+- **An AI image tool with reference images:** for new scenes.
 
-My example today is a pair of slippers. The company's made up: two sisters who felt slippers by hand from gray wool, with a bright green rubber sole. $68. No two pairs are exactly the same.
+The example in this guide is a pair of gray felt slippers with a green rubber sole. They cost $68. The wool texture, sole thickness and shade of green are important product details, so they must be reproduced correctly.
 
-It's a nice hard case. Wool has a texture that AI likes to smooth out. The green is a very certain green. And slippers go on feet, which brings us to toes, and AI has a history with toes.
+## Step 1: Take five source photos
 
-## Shoot five boring photos
+Place the product on white paper near a window. Turn off artificial lights, since they can change the color.
 
-You don't need a camera. You need a window, a big sheet of white paper and your phone. Turn off the lamps, because they make everything yellow.
+1. **Side view:** shows the overall shape.
+2. **Top view:** shows both parts of the pair.
+3. **Front corner:** provides the angle most suitable for lifestyle scenes.
+4. **Underside:** records the sole and its color.
+5. **Close-up:** records the material and workmanship.
 
-1. **From the side,** straight on. The shape.
-2. **From above.** The pair together.
-3. **From the front corner,** a bit up. That's the angle that most ads use.
-4. **The bottom.** Yes, the bottom. It's where the green is.
-5. **Very close.** The wool, so close that you see single hairs.
+Add another photo if the product opens, folds or has a mechanism. Take one more next to an object of known size, such as a cup. This helps you detect incorrect proportions later.
 
-If the product does something, like bend or open, shoot that too. And put a normal object in one of them, like a mug, so you remember how big the thing is. AI has no clue about size. It'll give you slippers like canoes.
+Save the unedited originals in a separate folder. They're your reference for all future corrections.
 
-Don't use filters. You want the truth here, and the makeup comes later.
+## Step 2: Define what the AI must not change
 
-## Write the "don't touch" list
+List the features that identify the product. Include small irregularities if they're part of the material or production method.
 
-This is the step that nobody does. Look at your product and write down what makes it *yours*.
-
-::: prompt Write my don't-touch list
-Look at these five photos of my product. Describe it so exactly that somebody could spot a fake.
+::: prompt Write an accurate product description
+Look at these five photos of my product and describe it precisely.
 
 List:
-- shape, and where it's thick or thin
-- each material and what the surface looks like
-- the colors, as plain words and as hex codes from the photos
-- small details: seams, labels, edges, things that aren't perfect
-- how big it is compared to a mug
+- shape and proportions
+- materials and surface texture
+- colors, in words and as approximate hex codes
+- seams, labels, edges and other details
+- size compared with the cup in the photo
 
-Then write one paragraph of 60 words that I can paste into every image prompt, starting with "Keep the product exactly like the reference:".
-Ask me if you're not sure about something.
+Then write one paragraph of 60 words for my image prompts. Start with: "Keep the product exactly like the reference:"
+Tell me which details can't be seen clearly.
 :::
 
-For the slippers, that gives you something like "thick gray felt with visible loose hairs, a slightly uneven top edge, a 1.5 cm bright green sole, no logo". The uneven edge has to stay in there. If the AI makes them perfect, they look like they came from a factory, and then they aren't worth $68.
+For the slippers, the result could mention thick gray felt, visible wool fibers, a slightly uneven upper edge, a 1.5 cm green sole and no logo. Compare the paragraph with the physical product and correct it before you continue.
 
-## Photo 1: Clean, with a shadow
+## Step 3: Create a clean product image
 
-The simple one. Nothing around it, soft shadow, good light. You need it for the shop, for catalog ads and as the base for all of the others.
+The first ad image is a cut-out on a white or light background with a soft shadow. It can be used in a store, a catalog ad or as the source for other scenes.
 
-Don't *generate* this one. Just clean it. Cut out the background, fix the light, add a shadow. The less that AI draws here, the better.
+Edit the real photo and don't regenerate the product:
 
-## Photo 2: The place where it lives
+1. Remove the background.
+2. Correct brightness and white balance.
+3. Remove dust and unwanted reflections.
+4. Add a subtle shadow under the product.
+5. Export a transparent PNG and a version on a white background.
 
-::: prompt A scene with a bit of life in it
-Use my reference photos. [Paste your 60-word paragraph.]
+This image normally requires the least AI and provides the highest product accuracy.
 
-Scene: the slippers stand next to a bed on an old wooden floor. One of them has fallen over. Early morning, gray light from a window on the left, a bit of blanket hanging down.
-Camera: low, about knee height, from the front right corner.
-The slippers take up about a third of the picture and stand on the floor properly, with a real shadow.
-Space on the left for words. No text, no people, no extra objects that look like they're for sale.
-4:5 vertical.
+## Step 4: Create a lifestyle scene
+
+A lifestyle photo shows where or how the product is used. Specify the place, light, camera angle, product size and empty space for text.
+
+::: prompt Place the product in a scene
+Use my reference photos. [Paste the 60-word product description.]
+
+Scene: the slippers stand on a wooden floor next to a bed. Soft morning light enters from a window on the left. A blanket is partly visible.
+Camera: knee height, from the front right corner.
+Composition: the slippers take up one third of the image and stand firmly on the floor with a natural shadow. Leave the left side empty for text.
+Format: 4:5 vertical.
+
+Don't change the product. No people, text, logos or additional products.
 :::
 
-There are five things in there, and I'd put them in every scene prompt: the place, the light, the camera, the size, the empty space. If you leave one out, the AI picks it for you, and it always picks "golden hour".
+Generate two to four versions. If the scene is good but the product is wrong, use the clean cut-out and replace only the background instead of asking for another complete image.
 
-"One of them has fallen over" does more than the whole rest. It's the difference between a photo and a picture from a catalog.
+## Step 5: Show the product in use
 
-## Photo 3: On somebody
+An image with a person can explain size, fit or handling. For clothing and footwear, a real photo is the safest option because fit is part of the promise made to the buyer.
 
-Slippers without feet are a bit sad. But here you've got a choice to make.
+Photograph a person wearing the product and obtain written permission for use in advertising. You can then change the surroundings with AI.
 
-**Real feet.** Ask a friend, a cousin, whoever has decent socks. If they can be recognized, or if there's a tattoo or a face, ask for a written okay to use it in ads.
+::: prompt Replace only the background
+This is a real photo of a person wearing my product. I have permission to use it in advertising.
 
-**AI feet.** Fine for a mood. Socks help a lot. (Toes, remember?) But fit is a promise. If the slippers look tight in the picture and they're wide in real life, you'll get them back in the mail.
-
-So I'd do it this way: real feet for anything that shows how it fits, and AI for the room around it.
-
-::: prompt Change the room and leave the feet
-This is a real photo of my friend wearing the slippers. She agreed to it.
-
-Only change the background: from my hallway to a small kitchen in the morning, with a kettle and a tiled floor.
-Don't change the slippers, the socks, the legs or how the fabric folds. Match the light on her feet to the new room.
-If you can't do it without touching the slippers, tell me.
+Replace the hallway in the background with a bright kitchen with a tiled floor.
+Don't change the slippers, socks, legs, pose, proportions or folds of the fabric.
+Match the background light to the original photo.
+If this isn't possible without changing the product, stop and explain why.
 :::
 
-## Photo 4: The detail that explains the price
+AI-generated people can be used for a general lifestyle image. Check hands, feet, shadows and proportions, and don't use the image as proof of fit.
 
-$68 is a lot for slippers. The close-up is where you say why. Wool hairs, a thumb pressing in the felt, the green edge.
+## Step 6: Add a close-up that supports the price
 
-Use your real macro photo. You can sharpen it and fix the light. But don't ask an AI to *make* a close-up, because it doesn't know what your wool looks like up there. It'll invent a texture, and that's exactly the one thing that this photo should prove.
+A detail photo can show material, workmanship or a useful function. For the $68 slippers, this could be the wool texture or the connection between felt and sole.
 
-## Hold them next to each other
+Use a real close-up and correct only sharpness, light and small distractions. Don't ask AI to invent a macro view. It would generate a plausible texture, but not evidence of the material you sell.
 
-Open your real photo on the left and the AI one on the right. Then go down your don't-touch list.
+## Step 7: Compare every image with the real product
 
-::: chat Sample chat with a made-up product
-You: Compare picture A, my real slipper, with picture B, the AI scene. What's different?
-Claude: Three things. The sole is thinner in B, maybe half as thick. The top edge is smooth and yours is uneven. And the green is a little darker, but that could be the morning light.
-You: Which ones do I have to fix?
-Claude: The sole, for sure. People choose these because of it. The edge too, because it shows they're handmade. The green I'd check on a second screen.
+Place the original and the AI version next to each other and check:
+
+- shape, thickness and proportions
+- number and position of components
+- color and material
+- labels, text and logo
+- contact with the surface and direction of the shadow
+- size relative to people or other objects
+
+::: prompt Check the product for differences
+Compare image A, the real product, with image B, the AI version.
+
+List every visible difference in shape, proportions, color, material, labels and details.
+For each one, state whether it could mislead a buyer.
+Don't assume that a difference is caused by the light. Mark it as uncertain and tell me how to check it.
 :::
 
-Do ask, but also look for yourself. AI is good at comparing and it's not perfect at it. The final judge is a person who has held the thing. One of the sisters, in this case, and probably the stricter one.
+The AI comparison can support the review but shouldn't replace it. A person who knows the product should approve the final image.
 
-## Do you need to label them?
+## Step 8: Check disclosure rules
 
-It depends on how much you've changed, and where it runs.
+- **Meta:** may show "AI info" if an image was created or significantly edited with generative AI. A new AI background can be included.
+- **TikTok:** requires disclosure of significantly altered or fully generated content. Changing or removing a background is among the minor edits it lists.
+- **Google Ads:** provides an AI setting for image assets and may display a label in certain regions.
 
-- **Meta** may put "AI info" on an ad when the picture was made or strongly edited with AI. A new background counts. A new size or a color correction doesn't. It can see that from other companies' tools as well.
-- **TikTok** is more relaxed about backgrounds. Changing or removing one is on its list of small edits, together with light and color. A scene that's completely made by AI needs a label.
-- **Google Ads** has a setting where you mark a picture as AI-made or AI-edited. In places like the EU, New York and California, it then adds a label on the ad itself.
+Local laws may contain further requirements. In every case, the product in the ad must match the product that's delivered.
 
-The laws are moving quickly here, so check your own country. But the rule that matters more has been the same for a hundred years: the thing in the ad must be the thing in the box.
+## Step 9: Repeat the process for more products
 
-## From one pair to forty products
+Create a simple file with four columns: product description, scene, output size and file name. Keep camera angle, light and background the same for each item in the series.
 
-When you've got a scene that works, keep the recipe. Same light, same camera, same floor, and only the product changes. That's how a small shop suddenly looks like a brand.
+Test three different products first. Include one with a difficult material or an unusual shape. If all three images are accurate, process the remaining range in small groups and review every file before it's published.
 
-Put it in a file with four parts: the don't-touch paragraph for each product, one scene text for all of them, the size you need, and the name. Then do three products first and not forty. If something's wrong with the shadow, you'd like to know it after three.
+## Common problems and fixes
 
-And keep the originals in their own folder, called "real". In a year you won't be able to tell anymore, and that's a slightly scary sentence.
+- **The product looks too smooth:** include the close-up as a reference and mention the texture.
+- **The size is wrong:** add an object of known size to the source photo and specify the product's proportion of the frame.
+- **The product appears to float:** request contact with the surface and a natural shadow.
+- **The color changes:** correct white balance first and compare the image on two screens.
+- **Text on the label is incorrect:** use the original product cut-out and generate only the background.
 
-## 12 tools for product photos
-
-Sorted by how much they change. I read the product pages, the prices and the small print for these. I haven't run the same photo through all of them, so I can't tell you which one gets the wool right.
+## 12 tools for AI product photos
 
 ::: names
 :::
 
-## Tools that clean up
+| Tool | Best for | Starting price | Main step |
+|---|---|---|---|
+| Photoroom | Clean images in batches | $12.99 a month | Preparation |
+| Claid | Restoring weak photos | $9 a month | Preparation |
+| Pixelcut | Small corrections | Free, then $10 a month | Preparation |
+| Pebblely | Simple themed scenes | $9 a month | Scene |
+| Flair | Controlled layouts | Free, then $8 a month | Scene |
+| Google Product Studio | Merchant Center users | Free | Scene |
+| Asset Studio | Google Ads accounts | Free | Scene |
+| Caspa | People and lifestyle scenes | $59 a month | Product in use |
+| Soona | Real studio photos | $149 per shoot | Product in use |
+| Punchy Mango | From photo to ad | Free, then $29 a month | Ad creation |
+| Pomelli | Images in a brand style | Free | Scene |
+| Confect | Large catalogs | $299 a month | Ad creation |
+
+## For cleaning and correcting source photos
 
 ::: tool photoroom
-best: Photo 1, for one product or two hundred
-how: The five window photos in a batch, all with the same shadow
-This is what I'd open first. Background gone, shadow in, right size, and you can do it to a whole folder at once. It's an app too, so the photos don't even have to leave your phone.
-There's also something called AI Product Fixer, and a place to store your brand colors.
-From $12.99 a month for 1,000 exports, or $7.50 if you pay for a year.
-+ Quick for the everyday stuff
-+ Same look for all products
-- The AI scenes use a separate pot of credits
-- 4K is far up the price list
-overall: Overall, the washing machine of this list. You'd miss it right away.
+best: Preparing consistent images for an entire product range
+Photoroom is a product photo editor for phones and the web. It removes backgrounds, corrects images, adds shadows and creates new scenes. Online stores can process several products in one batch.
+Use it for step 3 and save the shadow, size and position as a consistent layout. The same settings can then be applied to the other products. AI Product Fixer helps correct common defects in the source. Pro starts at $12.99 a month, or $7.50 with yearly billing, and permits 1,000 exports. Claid is preferable if low resolution or poor lighting is the main problem.
+* **Batch background removal:** prepares a group of photos together.
+* **Shadow generation:** connects the cut-out visually to the surface.
+* **Brand settings:** save colors and recurring design elements.
++ **Consistent product series:** size and spacing remain uniform.
++ **Works directly on a phone:** source photos don't need to be transferred.
+- **AI scenes use credits:** they aren't covered by the export limit alone.
+- **High price for 4K:** large files require the Ultra plan.
+overall: Photoroom is the best starting point for most stores. A designer who already uses Photoshop may not need another preparation tool.
 :::
 
 ::: tool claid
-best: Bad photos of good products
-how: The close-up of the wool, sharper and bigger, with nothing invented
-Claid works on product pictures and nothing else. It repairs light and color, makes small pictures big, extends them, and builds scenes when you want some.
-If somebody sent you 60 photos from 2019 that are the size of a stamp, start here.
-$9 a month for 500 credits. A background costs one, a new scene costs four. You can try it with 50 for free.
-+ Good at rescuing old pictures
-+ Fair price for each photo
-- Save your work, because the AI scenes aren't stored for you
-- Doesn't do anything with words or ads
-overall: Overall, a repair shop, and I mean that as a compliment.
+best: Improving small, dark or inconsistent product photos
+Claid is an image platform specifically for product photography. It increases resolution, corrects light and color, extends images and generates new scenes. Developers can automate these steps through an API.
+Its enhancement tools are useful before step 4, because errors in the source photo often become more visible in a new scene. Precise mode keeps the product's shape and angle, while Creative mode allows greater changes. Essentials costs $9 a month with 500 credits. Background removal uses 1 credit and an AI photoshoot uses 4. Photoroom is quicker for simple work on a phone.
+* **Upscaling:** creates larger files from small source images.
+* **Light and color correction:** improves unsuitable supplier photos.
+* **Precise mode:** positions the original product in a new setting.
++ **Economical production:** a new scene costs about 7 cents.
++ **Suitable for large image collections:** the process can be automated.
+- **Temporary storage:** finished files should be downloaded immediately.
+- **No complete ad design:** text and campaign setup need other tools.
+overall: Claid is a good choice if existing supplier images need to be reused. With well-lit source photos, its correction functions matter less.
 :::
 
 ::: tool pixelcut
-best: Tiny jobs that would otherwise take you ten minutes each
-how: Erasing the corner of my foot
-There's a hair on the paper. There's a price tag. There's your foot. Pixelcut has a small tool for each of those, plus backgrounds and making pictures larger.
-The free version doesn't put a watermark on what you export. For ads I'd get Pro anyway, because the commercial license is listed there, and it's $10 a month.
-+ Easy to use
-+ Up to three people on Pro
-- Doesn't go deep on anything
-- Lots of tools you'll never open
-overall: Overall, a drawer full of useful little things.
+best: Removing small distractions and changing image sizes
+Pixelcut is a mobile and web editor for product sellers. It combines background removal, object erasing, enlargement and AI-generated scenes, and it includes several third-party image models.
+It's practical for the corrections in step 3. You can remove a price tag, extend a tight crop or clean a visible stain without opening a professional editor. The free version exports without a watermark. For ads, use Pro at $10 a month, because the commercial license is listed there. Pixelcut covers more individual tasks than Pebblely but provides fewer focused scene themes.
+* **Object eraser:** removes unwanted objects from a photo.
+* **Image expansion:** adds space around the product.
+* **Product Studio:** creates studio, model and lifestyle scenes.
++ **Broad free test:** exports have no watermark.
++ **Team access:** Pro includes three people.
+- **License depends on the plan:** check commercial rights before publication.
+- **Extensive menu:** the right function can take time to find.
+overall: Pixelcut fits sellers who need many quick corrections. If you process a standardized catalog, Photoroom is more focused.
 :::
 
-## Tools that build a scene
+## For generating backgrounds and scenes
 
 ::: tool pebblely
-best: Nice scenes when you hate writing prompts
-how: Three themes for the slippers, picked by looking and not by typing
-You upload a product, you click on a theme, you get a photo. There are more than 40 themes, and you can also describe your own.
-You'll want the $19 plan with 200 pictures. The $9 one has only 30, and you'll use up ten of those just by being curious.
-It's best with things that stand still on a surface. For feet you need something else.
-+ Nothing to learn
-+ Bulk mode from the middle plan
-- "One has fallen over" isn't a theme
-- Small first plan
-overall: Overall, right for calm product shots and calm people.
+best: Creating a scene by selecting a visual theme
+Pebblely generates product photos with a new background. You upload an image and choose from more than 40 themes or describe your own setting. It's designed for items that stand on a surface.
+It simplifies step 4 because light and composition are part of the theme. Apply the same style to several products to create a series. Basic costs $19 a month for 200 images and includes bulk generation. The $9 plan has only 30 images, which limits experimentation. Flair is better if you need to determine the exact position of props.
+* **Prepared themes:** provide surfaces, props and lighting.
+* **Written backgrounds:** allow settings beyond the theme library.
+* **Bulk generation:** creates several product scenes from Basic.
++ **Minimal prompting:** beginners can get a usable draft quickly.
++ **Predictable monthly quantity:** plans state the number of images.
+- **Limited composition control:** specific arrangements need repeated attempts.
+- **Less suitable for people:** use a lifestyle tool for step 5.
+overall: Pebblely is suited to cosmetics, packaged goods and similar small items. For clothing or products in use, choose Caspa or a real photo.
 :::
 
 ::: tool flair
-best: Deciding where everything goes
-how: Building the bedside scene once and then swapping the slippers
-In Flair you get an empty stage. You drag your product onto it, add props, move them around, and then the AI makes a photo out of that. So "space on the left for words" is something you *do*, and not something you hope for.
-Read the terms before you use it for something new. On the smaller plans your pictures go into a public gallery and other people may use them. Only Scale, from $38 a month, keeps them private.
-+ You control the layout
-+ The same scene for many products
-- Not for secret products on the cheap plans
-- Takes longer than a prompt
-overall: Overall, great for people who move the furniture around every spring.
+best: Reserving exact space for an ad headline
+Flair lets you compose a product scene on a canvas before the AI renders it. You can place products, surfaces and props, save templates and create model photos.
+This is useful in step 4 if an image must follow a fixed ad layout. Place the product on one side, keep the other empty and use the arrangement for the next item too. Pro costs $8 a month with yearly billing. The images on Free, Pro and Pro+ may be displayed publicly and reused by others. Private use starts with Scale at $38.
+* **Canvas editor:** controls position, size and spacing.
+* **Prop library:** adds objects to complete the scene.
+* **Saved layouts:** support a consistent product range.
++ **Predictable composition:** less trial and error than with text alone.
++ **Suitable for team design work:** scenes can be edited together.
+- **Not private by default:** avoid it for products before launch.
+- **More manual work:** each scene has to be arranged.
+overall: Flair is a strong option for visual precision. If you prefer automatic scenes, Pebblely is faster to learn.
 :::
 
 ::: tool productstudio
-best: Free scenes for people who sell through Google
-how: Trying four versions of the bedside photo without paying
-Google gives this to everyone with a Merchant Center account, except in Russia and France. You can change backgrounds, remove them, make pictures bigger and create new ones from your product photos.
-It works best if your product stands on its own in the middle. Google also says that people may look at your pictures to check the quality, so don't upload next year's secret.
-The photos can go straight to your products on Google, or you download them.
-+ No cost at all
-+ Turns a photo into a short clip as well, in some countries
-- Still marked as experimental
-- No good for photo 3, it doesn't do hands or people well
-overall: Overall, if you've got the account, why wouldn't you?
+best: Testing AI backgrounds free of charge
+Google Product Studio provides AI image editing for businesses with a Merchant Center account. It creates scenes, removes backgrounds and enlarges small files. In selected countries, it can also turn a photo into a video.
+You can use it for steps 3 and 4 with products already in Merchant Center. Describe the setting, compare the versions and download the best one. Google recommends simple products placed in the center and states that human reviewers may examine content for quality. Asset Studio is the related option inside Google Ads and has different access requirements.
+* **AI scenes:** produce several alternatives from one description.
+* **Image enhancement:** increases resolution for older photos.
+* **Animated product photos:** create short clips in supported countries.
++ **Free access:** there's no monthly plan.
++ **Direct Merchant Center connection:** the selected image can be used for a listing.
+- **Restricted product types:** hands and several categories aren't supported well.
+- **Not suitable for confidential items:** uploads may be reviewed.
+overall: Google Product Studio is useful for merchants with uncomplicated products. Choose Flair Scale if privacy and exact layout are requirements.
 :::
 
 ::: tool assetstudio
-best: Shops that already run Google Ads
-how: Asking for the kitchen scene, and downloading it before it's gone
-Asset Studio sits inside Google Ads. It takes your product photos and makes new scenes from them, with people in them if you want, and Google doesn't mind if you use them somewhere else.
-There's a waiting rule. Your account has to have been running ads for 30 days before you can write your own prompts. And pictures that you don't use disappear after 14 days.
-+ Included in Google Ads
-+ Can show people using the product
-- New accounts have to wait
-- Hidden pretty well in the menu
-overall: Overall, the second free thing from Google that people don't know they have.
-:::
-
-## Tools that add people
-
-::: tool caspa
-best: Somebody wearing or holding your product
-how: Two models in the slippers, and then a close look at the soles
-Caspa puts your product together with people, and with animals too. (A dog next to slippers. You can see where that ad is going.) It also makes info graphics for Amazon pages.
-It costs $59 a month, or a lot less if you pay for the year, and you can get your money back in the first 30 days. Commercial use is included.
-Check the fit in each picture. It shows how your slippers *could* look on a foot.
-+ Good for lifestyle pictures
-+ Several products in one photo
-- No free plan
-- Video costs more
-overall: Overall, worth it if people in the picture are what sells your thing.
-:::
-
-::: tool soona
-best: Photo 3, done by people with real feet
-how: One booking, three photos, and then AI for all the rest
-With Soona you send in your product and a real studio takes the photos, while you watch online and say "a bit more to the left". You pay $149 for the booking and $39 for each photo you keep.
-That sounds like cheating in a post about AI. But a few perfect photos are the best thing you can feed an AI with, and your feet question is solved.
-+ Real wool, real light, real toes
-+ Pay only for the ones you pick
-- Shipping, waiting and planning
-- Ten photos cost you about $540
-overall: Overall, do it once for your best product.
-:::
-
-## Tools that take it all the way to the ad
-
-::: tool mango
-best: Going from the slipper photo to a paused ad without exporting anything
-how: The 60-word paragraph pasted in, two scenes, and one of them in an ad
-Punchy Mango is a chat thing, inside ChatGPT, Claude or Cursor (now Grok Build). You add up to ten reference photos, and one of its picture models is there to keep your product the same. The price is shown first, and it's cents. Cutting out costs $0.03, and sharpening about $0.24.
-When you like the photo, ask it to put it in a campaign on Meta, Pinterest or somewhere else. It stays paused until you've had a look.
-If you've got a whole shelf of products, this isn't it. There's no batch mode, no themes and no catalog ads. One thing at a time, by typing.
-+ The next step is right there
-+ No subscription needed for a few photos
-- Slow for forty products
-- You're the one who has to describe the light
-overall: Overall, for the photo that's going to be an ad tonight.
+best: Creating product scenes directly in an active Google Ads account
+Asset Studio is the creative area of Google Ads. It generates and edits images, applies product photos to new settings and helps prepare assets for campaigns.
+It covers step 4 without exporting the image to another platform. You can request a scene, adjust it and add it to the asset library. An account must have run ads for at least 30 days before custom prompts are available. Unused results can expire after 14 days, so download anything you want to keep. For merchants without active Google campaigns, Product Studio is easier to access.
+* **Product scenes:** place uploaded items in generated environments.
+* **AI editing:** changes or removes parts of an image.
+* **Asset library:** makes approved files available in Google campaigns.
++ **No additional charge:** included with Google Ads.
++ **Short path to a campaign:** images are already in the correct account.
+- **Waiting period for new accounts:** immediate use may not be possible.
+- **Focused on Google campaigns:** other channels require manual export.
+overall: Asset Studio is worthwhile for active Google advertisers. If you mainly advertise on Meta, use an independent image tool.
 :::
 
 ::: tool pomelli
-best: Photos that match the rest of your brand
-how: Giving it the shop link and asking for a photoshoot with the slippers
-Pomelli, Google's free experiment, learns your colors and your style from your website. After that, its product photos look like they belong to you and not to a theme.
-It can change little things on the product, and Google says so. So take out your list and check the sole. Twice.
-+ No cost at the moment
-+ Your style without explaining it
-- Only in some countries
-- Tends to be too neat for handmade things
-overall: Overall, a good place to see your product in five moods.
+best: Creating product images in the style of an existing brand
+Pomelli is a Google Labs experiment for marketing content. It analyzes a website, identifies colors, fonts and visual style, and uses that profile to create campaigns and product photos.
+Its Photoshoot function is useful if the scene in step 4 should match your current branding without a detailed style prompt. Upload a product image, choose a template and edit the result through text instructions. Generated details can differ from the original, so complete the comparison in step 7. Pomelli currently has no subscription fee and is available only in countries listed by Google.
+* **Brand profile:** collects visual information from your website.
+* **Photoshoot templates:** apply different commercial photo styles.
+* **Text-based editing:** changes parts of a finished image.
++ **Consistent brand style:** less preparation is required for each prompt.
++ **Free while in testing:** suitable for several experiments.
+- **Limited availability:** not every country has access.
+- **Experimental status:** functions and conditions can change.
+overall: Pomelli is a good free option for small brands with an existing website. For exact reproduction of technical products, keep the original cut-out.
+:::
+
+## For people and real product use
+
+::: tool caspa
+best: Generating lifestyle photos with AI models
+Caspa creates product scenes with people, animals and interiors. It uses an uploaded photo as the reference and can also produce infographics and additional product content for online stores.
+It can generate a draft for step 5 if you don't need to prove fit. Describe who is using the product, how it's held and where the scene takes place. Starter costs $59 a month, or $39.33 on yearly billing, with 500 credits. Commercial use is included. Soona costs more but photographs the actual product with a real person.
+* **Products with models:** show an item being held, worn or used.
+* **Multiple products:** combine several items in one scene.
+* **AI editing:** corrects or changes parts of the result.
++ **Context without a shoot:** useful for early ad concepts.
++ **30-day guarantee:** reduces the risk of the first subscription.
+- **No proof of actual fit:** clothing and footwear may look different when worn.
+- **Relatively expensive for one product:** the plan is intended for regular use.
+overall: Caspa suits brands that need a variety of lifestyle images. Use real photography if fit or handling influences the purchase decision.
+:::
+
+::: tool soona
+best: Producing accurate photos of a product in use
+Soona offers professional photo and video production for ecommerce. You ship the product to a studio, plan the shoot online and select the finished photos. Models and stylists can be booked as well.
+This is the reliable option for step 5 when fit, texture or operation has to be shown correctly. A shoot costs $149 without membership, plus $39 per selected photo. Ten images therefore cost about $540 before models and extras. A few accurate studio photos can later be used as references in an AI tool.
+* **Remote photo shoot:** lets you give feedback during production.
+* **Models and styling:** show the product in a real use situation.
+* **Photo editing:** prepares selected images for commercial use.
++ **Accurate material and fit:** nothing about the product has to be generated.
++ **Selection after the shoot:** you pay the photo fee only for chosen images.
+- **Higher production cost:** additional services are priced separately.
+- **Lead time:** shipping and planning are necessary.
+overall: Soona is appropriate for an important or high-priced product. For routine background changes, it isn't cost-effective.
+:::
+
+## For turning product photos into ads
+
+::: tool mango
+best: Moving from a reference photo to a prepared ad
+Punchy Mango is available in ChatGPT, Claude and Cursor (now Grok Build). It gives an AI assistant tools to create ad images and manage campaigns on platforms such as Meta, Pinterest and Google.
+Paste the product description from step 2, attach reference photos and approve the displayed generation price. Some models accept up to ten references. Background removal costs $0.03 and sharpening costs $0.24. An approved photo can then be placed in a paused campaign. The tool doesn't have batch processing for a large catalog, unlike Photoroom or Confect.
+* **Reference-based generation:** uses several views of the same product.
+* **Background removal and sharpening:** prepares files for ads.
+* **Campaign setup:** connects the finished photo with text and audience settings.
++ **One process for photo and ad:** fewer files have to be transferred.
++ **Transparent generation costs:** the price is stated beforehand.
+- **Text-based control only:** objects can't be moved on a canvas.
+- **One product at a time:** large series take longer.
+overall: Punchy Mango suits businesses that need a few images for an immediate campaign. A large online store should use a batch tool.
 :::
 
 ::: tool confect
-best: Shops with a catalog and hundreds of products
-how: One design with the green in it, on every product at once
-At some point you don't have a photo problem, you have a volume problem. Confect takes the products from your feed and puts a design around them for catalog ads on Meta, TikTok, Pinterest and others, with prices and labels.
-It doesn't make a new scene for each slipper. It makes your whole catalog look like somebody cared.
-From $299 a month, with 30 days to try it.
-+ Hundreds of products in one go
-+ You can plan a sale design ahead
-- Much too big for two sisters
-- Your photos have to be decent already
-overall: Overall, come back to this one when you've got more products than you can count.
+best: Applying a consistent design to hundreds of catalog products
+Confect creates dynamic catalog ads from a product feed. It adds prices, labels and brand elements to existing photos and supports Meta, TikTok, Pinterest and other channels.
+It becomes relevant after the image review, when a whole range is ready for advertising. A design can be assigned by product group and scheduled for a promotion. Changes in the feed update the ad. Local costs $299 a month for one market and up to 3,000 products, with a 30-day trial. Confect doesn't replace good source photos, so prepare them in Photoroom or Claid first.
+* **Dynamic templates:** apply feed information to every ad.
+* **Scheduling:** activates seasonal designs for a defined period.
+* **Product rules:** show different layouts for selected categories.
++ **Efficient for large catalogs:** no manual design is needed for each item.
++ **Current prices:** product data is updated automatically.
+- **Expensive for small ranges:** a few products don't require the system.
+- **Source photo quality remains visible:** poor images need correction beforehand.
+overall: Confect is intended for stores with a well-maintained catalog. For fewer than 20 products, individual ads are normally sufficient.
 :::
 
-## Which one do you need first?
+## Which tool should you use first?
 
-- **You have one product and a phone:** **Photoroom**, and one good scene from **Punchy Mango** or **Pebblely**.
-- **You want free:** **Product Studio**, **Pomelli**, and a window.
-- **Your old photos are awful:** **Claid**.
-- **People need to wear it:** real feet, **Soona**, or **Caspa** if it's only about the mood.
-- **You sell 500 things:** **Confect**.
+- **One product and a phone:** Photoroom for preparation, followed by one scene in Pebblely.
+- **No software budget:** Google Product Studio or Pomelli, depending on access.
+- **Poor source photos:** Claid.
+- **An exact layout with text space:** Flair.
+- **A product that has to be worn or operated:** a real photo or Soona.
+- **A few photos for a new campaign:** Punchy Mango.
+- **Several hundred products:** Photoroom or Claid for preparation and Confect for catalog ads.
 
-If you want to turn one of these photos into a video next, I wrote about [making a video ad from one product photo](/blog/how-to-make-a-video-ad-from-one-product-photo).
+Finished photos can also be used for short videos. Our guide explains [how to make a video ad from one product photo](/blog/how-to-make-a-video-ad-from-one-product-photo).
 
-The toes will be fixed very soon, I'm sure of that. AI will get everything right, and that makes it more important to have a folder called "real", because one day you'll need to remember what your own product looks like.
+## FAQ
 
-Now go get the white paper. The light is probably good for another two hours.
+### Can AI make product photos from a phone picture?
+
+Yes. A sharp phone photo in daylight is sufficient for many tools. Provide several angles and check that the result matches the physical product.
+
+### How do I stop AI from changing my product?
+
+Cut out the original product and generate only a new background. If the full image has to be regenerated, add several references and a precise product description. Reject results with changed labels, proportions or materials.
+
+### Can I use an AI model to show clothing?
+
+You can use one for a lifestyle image if the plan permits commercial use. Don't present it as evidence of the exact fit. Real photos are more reliable for product pages and claims about size.
+
+### Which size should an AI product photo be?
+
+Create a version of at least 1080 x 1350 pixels for a 4:5 social ad and 1080 x 1080 for a square ad. A larger source file gives you more flexibility for cropping. Keep important details away from the edges.
+
+### Do I need to label AI product photos?
+
+It depends on the platform, the edit and local law. Minor light and color corrections usually don't need a label. Significantly changed or fully generated scenes may require disclosure.

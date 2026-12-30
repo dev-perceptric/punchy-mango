@@ -3,333 +3,402 @@ title: How to refresh tired ads with AI
 keyword: refresh ad creative with ai
 kind: How to
 live: 2027-01-30T18:52:00Z
-desc: Find out if your ad is really tired, keep what made it work, and make new versions with AI. Prompts to copy, a simple rhythm, and 12 tools to help.
+desc: Find out whether an ad has creative fatigue, identify what made it work and create new versions with AI. Includes prompts and 12 tools.
 ---
-Nobody is as tired of your ad as you are.
+Even successful ads can lose efficiency when the same audience has seen them several times. The usual result is a gradual rise in cost and a declining click rate. This is known as creative fatigue.
 
-You've seen it 400 times. You were there when it got made. You know that the lamp in the background is crooked. Meanwhile your average customer has seen it twice, once while waiting for a pizza.
+A higher cost doesn't automatically mean that the ad needs to be replaced. Seasonal competition, tracking errors, changes to the landing page and campaign edits can produce a similar effect. Check these causes before you create new ads.
 
-So a lot of good ads get killed because their owner got bored. And at the same time, others really are worn out, and they keep running for months because nobody checked.
+This guide shows how to diagnose creative fatigue, identify the effective part of an ad and use AI for new versions. It also compares 12 tools for analysis, planning and production, based on official product information and pricing available in December 2026.
 
-This post is for telling those two apart. First you find out if the ad is tired or if something else is going on. Then you work out *why* it worked, so you don't throw out the good part. And then you use AI to make the next ones, from a tiny fix to a completely new idea. The prompts are in here, and there are 12 tools after that.
+## What you need
 
-No funeral until we've checked the pulse.
+- **Results for the last 60 to 90 days:** ideally divided by week.
+- **Access to the ad account:** including edit history, delivery status and frequency.
+- **The original files:** video, images, text and unused footage.
+- **Customer feedback:** comments, reviews, questions and reasons for returns.
+- **A target:** for example, a maximum cost per purchase.
 
-## The patient has been running since September
+The example is a small kitchen compost bin that sells for $42. An 11-second video shows a person closing the lid and checking for odor. The cost per sale was $13 for four months and has now increased to $22.
 
-Crumb makes a small compost bin for kitchens. $42, closes tight, fits next to the sink. (There's no such company. I needed a bin.)
+## Step 1: Rule out other causes
 
-They've got one ad that did everything for them. It's a video, eleven seconds long. Somebody scrapes onion skins into the bin, closes the lid, leans in, sniffs, and shrugs. Text: "Smells like nothing."
+Compare the affected ad with the rest of the account:
 
-For four months it brought in orders at around $13. Now it's at $22. The owner wants to make a whole new campaign tonight.
+- **All ads became more expensive:** the cause may be seasonality, competition or a general decline in demand.
+- **Clicks are stable but purchases fell:** check the landing page, price, stock and checkout.
+- **The change happened on one day:** look for an edit, technical fault or tracking problem.
+- **Only one ad declined gradually:** creative fatigue is more likely.
 
-Let's slow down a bit.
+On Meta, compare frequency, click rate and cost per result by week. Rising frequency together with a lower click rate supports the diagnosis.
 
-## Is it tired, or is it something else?
+The Delivery column may also show a status. **Creative limited** means that the cost per result is higher than that of your earlier ads. **Creative fatigue** indicates a cost at least twice as high. Not every fatigued ad receives a message, so its absence isn't proof that everything is working.
 
-An ad gets more expensive for a lot of reasons. Check the boring ones first:
+::: prompt Diagnose creative fatigue
+Review the ad [name] over the last 90 days, week by week. Don't make any changes.
 
-- **Did everything get more expensive?** If all your ads cost more, it isn't this ad. It could be the season, or a competitor with a big wallet.
-- **Did the page change?** New price, slower page, a color that's sold out.
-- **Did somebody touch it?** On Meta, a big edit can send the ad set back to learning.
-- **Is the tracking okay?** Fewer sales *counted* looks the same as fewer sales.
+Show spend, frequency, click rate, results and cost per result, if available. State clearly which metrics you can't access.
+Compare the development with the other ads in the account.
 
-Then the signs that it's really tired. People see it more often, fewer of them click, and the cost goes up slowly over weeks. A cliff from one day to the next is something else, usually something broken.
+Answer:
+1. Did only this ad decline or the whole account?
+2. Was the change gradual or sudden, and when did it begin?
+3. Were there edits, budget changes, price changes or tracking problems at that time?
+4. Is creative fatigue likely? Give your confidence and the evidence.
 
-Meta will also tell you, in the Delivery column. **Creative limited** means it costs more per result than your older ads, but less than double. **Creative fatigue** means double or worse. You see that for ad sets with a single ad in them, so no message doesn't always mean no problem.
-
-::: prompt Is this ad tired or not?
-Look at the ad called [name] for the last 90 days, week by week. Only read.
-
-Show me: spend, how often each person saw it, click rate, cost per sale.
-Then compare it with all other ads in the account for the same weeks.
-
-Answer these:
-1. Did only this ad get worse, or did all of them?
-2. Slow slide or sudden drop? On which date?
-3. Were there edits, budget changes or a new page around that date?
-4. So: tired, broken, or just more expensive for everybody? How sure are you?
-
-If it isn't tired, tell me. I don't want to make new ads for nothing.
+If another cause is more likely, tell me what to check first.
 :::
 
-At Crumb, only the sniffing ad got worse, slowly, and people had seen it more and more often. Okay. It's tired.
+In the example, other ads remained stable, while frequency increased and clicks declined for the odor video. A new creative is therefore a reasonable next step.
 
-## Find out what it was that worked
+## Step 2: Identify why the original ad worked
 
-Now don't open an image tool yet. An ad has a few parts, and one of them did the heavy lifting.
+Separate the ad into its components before you change it:
 
-- **The thought.** "Compost in the kitchen stinks, and this one doesn't."
-- **The first two seconds.** Onion skins, a scraping noise.
-- **The proof.** Somebody puts their nose in it.
-- **The look.** Normal kitchen, phone camera.
-- **The words.** "Smells like nothing."
-- **The offer.** $42, no discount.
+- **Main message:** the bin stays closed and helps contain odors.
+- **Opening:** food scraps go into the bin.
+- **Demonstration:** a person checks the closed lid.
+- **Visual style:** a normal kitchen filmed on a phone.
+- **On-screen text:** a short statement about the result.
+- **Offer:** $42 without a discount.
 
-::: prompt Take the winner apart
-Here's my best ad: [video or a description, second by second] and the text.
-Here are some comments from people under it: [paste].
+The demonstration may be the element that builds trust. If so, a new version should preserve it or replace it with equally strong evidence.
 
-1. In one sentence, what does a person believe after watching it that they didn't believe before?
-2. Which part does that? Pick one. Explain why.
-3. Which parts could we change without losing it?
-4. What did people ask or make fun of in the comments? Give me their exact words.
+::: prompt Analyze the successful ad
+Here is my best ad: [video or a description by second] and its text.
+Here are comments and customer reviews: [paste].
 
-Be careful: you're guessing from one ad. Say where you're guessing.
+1. What is the main reason to believe the claim?
+2. Which scene communicates that reason?
+3. Which elements can change without weakening it?
+4. Which questions or objections appear in the comments? Quote them exactly.
+5. Which conclusions are uncertain because they come from only one ad?
 :::
 
-For Crumb it's the nose. Not the bin, not the kitchen, the nose. Somebody was willing to smell it. So whatever comes next needs a proof as strong as that one.
+Comments are particularly useful for the next concept. If several people ask how the bin performs with fish, that question can become the opening of a new product test.
 
-And read the comments, always. "Okay but what about fish" has 90 likes. There's your next ad, written by a stranger for free.
+## Step 3: Decide how large the change should be
 
-## Four sizes of new
+**Small change: new opening.** Keep the main video and replace the first two or three seconds. This is suitable if the message still works but viewers recognize the beginning.
 
-People say "refresh" and mean very different things. I'd sort it by effort.
+**Medium change: new execution.** Keep the demonstration but use another person, location or product situation.
 
-**Small: a new beginning.** Same video, new first two seconds. Ten minutes of work. It helps when people scroll past because they recognize it.
+**Large change: new message.** Present a different reason to buy, such as the compact size or easy cleaning.
 
-**Medium: same idea, new person or place.** The sniff again, but in a tiny student kitchen, or a grandfather does it. Same proof, different picture.
+**Offer change: new purchase incentive.** Test a bundle or refill set. This is a commercial decision, not only a creative refresh.
 
-**Large: same product, new thought.** "It fits next to your sink" instead of "it doesn't smell". It's for the people who never cared about the smell.
+A new border or button color is rarely sufficient. Meta recommends materially different creatives for fatigued ads.
 
-**Extra large: new offer.** Two bins, or a refill set. That's not the ad's job anymore, but sometimes it's the honest answer.
+::: prompt Create a refresh plan
+Effective element of the current ad: [demonstration of the closed lid].
+Product facts: [facts and price].
+Customer questions: [paste].
 
-Most people only do small ones, forever. New color, new border, new button. Meta's advice is to make something *materially different* if an ad is worn out. A blue border isn't materially different. A fish is.
+Suggest six new ads:
+- two small changes with a new opening for the existing video
+- two medium changes with the same demonstration in a different situation
+- two large changes with another reason to buy
 
-::: prompt Make the next six, in three sizes
-The proof that worked: [somebody smells the bin and there's nothing].
-The product: [facts, price].
-From the comments: [paste the good ones].
-
-Give me 6 new ads:
-- 2 small: a new first two seconds for the old video
-- 2 medium: same proof, very different person, place or food
-- 2 large: a new reason to buy that has nothing to do with smell
-
-For each: what we see second by second, the text on screen, and what we'd learn if it wins.
-Mark every shot that has to be filmed for real, because it proves something.
-No claims about hygiene or health, we can't back them up.
+For each one, include scenes, on-screen text, required material and what we'd learn from the result.
+Mark every scene that must be filmed because it demonstrates product performance.
+Don't make hygiene or health claims.
 :::
 
-## What AI can make here, and what it can't
+## Step 4: Decide what AI should produce
 
-New openings, new backgrounds, new formats, other languages, a voice, captions, forty versions of a headline: yes, please.
+AI is suitable for these tasks:
 
-But the sniff has to be a real sniff. If an AI person smells an AI bin and shrugs, that's not proof. That's a cartoon. So film the fish test with a real fish, in a real kitchen, and let somebody brave smell it after three days. And if it does stink? Then you know something about your product, and you don't run that ad.
+- new headlines and alternative openings
+- captions, translations and voice-over
+- backgrounds and simple supporting scenes
+- vertical, square and wide versions
+- shorter edits from existing footage
 
-The same goes for customers. If you want a new face saying "it doesn't smell", then it needs to be a person who has the bin. An AI face with a made-up opinion is a fake testimonial.
+Film product tests, results and customer statements in reality. An AI-generated person can't confirm that a product contains odors. A fictional testimonial presented as a customer's opinion is misleading.
 
-When a lot of the new ad is made by AI, label it. TikTok asks for that when you set up the ad, Meta may add "AI info" by itself, and Google Ads has a setting for it.
+Check disclosure rules for the finished ad. TikTok requires a label for significantly altered or generated content. Meta may add "AI info", and Google Ads offers a setting for AI-generated assets.
 
-## Put the new ones in without breaking the old one
+## Step 5: Produce the first round
 
-This is where people hurt themselves.
+Start with two or three versions of different sizes instead of 20 similar files:
 
-**Don't switch off the old ad right away.** Meta says that keeping the original running next to the new one can get you the best results. At $22 it's worse than it was, but it still sells bins.
+1. Create one new opening for the original video.
+2. Film the same demonstration in another situation.
+3. Prepare one ad with a completely different benefit.
 
-**Add new ads all together, not one a day.** A new ad in an ad set counts as a significant edit, and that can restart the learning. So do it once, with all of them, and then hands off.
+Before production, write a short brief for each version: the message in one sentence, a scene list with seconds, the available and missing footage, the on-screen text and the usage rights to check.
 
-**Or put them in their own ad set.** That leaves the old one alone. It does need its own budget, though, and enough sales to learn from.
+Name files consistently, for example with date, concept, size and version. This makes later comparisons easier.
 
-**Decide before you start how you'll judge them.** "After $150 each or two weeks" is a rule. "When I've got a feeling" isn't one.
+## Step 6: Add new ads without losing current sales
 
-::: chat Sample chat with made-up numbers
-You: Can we put the six new ads in and turn the old one off?
-Mango: I'd leave the old one on. It still made 31 sales last week at $22. If it stops today, you'll have nothing that's selling while the new ones learn.
-You: Fine. Add the fish one first.
-Mango: I can add all six now, one after the other, so the learning restarts once and not six times. They're ready and nothing goes live until you say yes.
+Keep the original active if its results are still acceptable. Meta states that running it together with new creatives may lead to better overall performance.
+
+Adding an ad can count as a significant edit and restart the learning phase. Prepare the whole group first and add it at once instead of adding one ad each day. Alternatively, use a separate ad set for the new creatives. This protects the existing setup but needs its own budget.
+
+Set the evaluation rule before launch. In this example, each concept is reviewed after two weeks or $150 in spend. Use an amount that suits your cost per sale, because a single result isn't enough for a conclusion.
+
+## Step 7: Compare the results and plan the next round
+
+Review spend, purchases, cost per purchase and margin first. Click and video metrics help explain the result but don't replace it.
+
+Then record:
+
+- the concept and the element that changed
+- start date and budget
+- cost per result
+- useful comments
+- the decision to continue, revise or stop
+
+::: prompt Evaluate the refresh
+Here are the results of the original ad and all new versions: [paste].
+Our target cost per purchase is [$18].
+
+Compare results, not only click rates.
+State which versions have too little data for a decision.
+For the better versions, describe which part of the message may have influenced the result, and label this as an assumption.
+Recommend what to keep, stop and produce next.
 :::
 
-## Make it a habit and not a rescue
+## A practical schedule for new creatives
 
-The best time to make a new ad is while the old one still works. Then you've got time, and you're not writing in a panic.
+- **Weekly:** compare the cost per result of the most important ads with the previous weeks.
+- **Monthly:** prepare one small and one large variation.
+- **Quarterly:** review which benefits, objections and formats haven't been tested.
 
-Here's a rhythm for a small shop:
+Higher budgets and small audiences may require faster production. For TikTok performance campaigns, TikTok recommends adding new creatives at least weekly.
 
-- **Every week, five minutes.** Cost per sale of the top three ads, next to last week.
-- **Every month, one afternoon.** Two new ads. One small, one large.
-- **Every three months, an hour.** Which thoughts won? Which did we never try?
+## Common mistakes
 
-And keep a list. Name of the ad, the thought behind it, what it cost, what you think you learned. It's the dullest document in your company, and in a year it's worth more than the ads.
+- **Replacing an ad after one weak day:** review several weeks first.
+- **Stopping the original too early:** keep it active while it remains profitable.
+- **Changing only the design:** test a different opening or reason to buy.
+- **Adding ads continuously:** repeated edits can disturb the learning phase.
+- **Generating evidence:** use real demonstrations and customer statements.
 
-On TikTok it goes faster. They recommend new videos at least weekly for performance campaigns. If that sounds like a lot, make it one new opening a week and not one new video.
-
-## 12 tools for getting new life into old ads
-
-I've put them in the order of the work: find out, get ideas, make. I'm going by the companies' own information, and I haven't fed the onion video to any of them.
+## 12 tools for refreshing ads
 
 ::: names
 :::
 
-## Is it tired?
+| Tool | Best for | Starting price | Task |
+|---|---|---|---|
+| Meta Ads Manager | Fatigue diagnosis | Free | Analysis |
+| Motion | Patterns across many ads | Custom price | Analysis |
+| Madgicx | Meta monitoring and new images | $45 a month | Analysis and creation |
+| Foreplay | Research and briefs | $49 a month | Planning |
+| Atria | Variations of winning ads | $39 a month, billed yearly | Planning and creation |
+| Pencil | Selecting between many versions | $14 a month | Creation |
+| Runway | Performance-based video ads | $15 a month | Creation |
+| AdsTurbo | Low-cost video variations | $8.90 in credits | Creation |
+| TikTok Symphony | New TikTok openings | Free | Creation |
+| Punchy Mango | Analysis and replacement by chat | Free, then $29 a month | Analysis and creation |
+| Marpipe | New catalog designs | $199 a month | Creation |
+| Descript | Reusing recorded footage | Free, then $24 a month | Editing |
+
+## Tools for diagnosing creative fatigue
 
 ::: tool metaads
-best: Checking the pulse for free
-how: Adding frequency and cost per result to my columns, week by week
-Before you pay someone to tell you that your ad is worn out, look at the Delivery column. Meta has two warnings for it, and it compares the ad with your own older ones and not with some average.
-It also gives you a warning before you publish if it expects people to get tired of your ad within a week.
-+ No cost and no guessing about where the data comes from
-+ Warns you before and after
-- The message only shows in certain setups
-- Its favorite cure is more Advantage+
-overall: Overall, do this first. Half of you can stop reading after it.
+best: Checking frequency, cost and fatigue status at the source
+Meta Ads Manager contains the original performance data for Facebook and Instagram ads. It lets you compare frequency, clicks, cost and conversions by week and may display fatigue messages in the Delivery column.
+Use it for step 1 before paying for an analysis tool. Create a saved column set with frequency, link click rate and cost per result. Then open the ad's history to rule out edits. Meta can also create text and background variations, but its suggestions may not produce a sufficiently different concept. Motion makes it easier to compare a large number of creatives visually.
+* **Delivery status:** warns about limited or fatigued creatives in supported cases.
+* **Weekly breakdown:** shows whether the decline was gradual.
+* **Creative enhancements:** generate simple text and image variations.
++ **No additional cost:** all advertisers can use the reports.
++ **Complete account data:** settings and history are available together.
+- **Manual comparison:** patterns across many ads take time to identify.
+- **Only Meta:** other platforms have to be checked separately.
+overall: Every Meta advertiser should begin with Ads Manager. Add another tool only if analysis or production takes too long.
 :::
 
 ::: tool motion
-best: Seeing which *kind* of ad is wearing out
-how: Grouping by proof, person and place, and looking at the trend
-With one ad you can use your eyes. With 80, you need Motion. It shows your videos and pictures next to their numbers, and whether they're going up or down week by week.
-So you might find out that "somebody smells it" is still strong and only this one kitchen is worn out. That's a medium fix and not a large one.
-The main plan's price isn't public. There's a trial that doesn't need a card, says the homepage.
-+ Good at finding patterns
-+ Meta, TikTok, YouTube and LinkedIn
-- You need many ads before it's useful
-- The making happens elsewhere
-overall: Overall, for teams who make new ads every week.
+best: Finding the formats and messages that are losing performance
+Motion is an analytics platform for creative teams. It combines ad previews with results and groups assets by hook, format, message and other attributes. It supports Meta, TikTok, YouTube and LinkedIn.
+This helps distinguish fatigue of one video from the decline of a complete theme. For example, product demonstrations may remain effective while one location no longer performs. The software can turn that observation into a new brief. Motion requires enough spend and creative volume for useful comparisons, and its paid prices are available only on request.
+* **Creative trends:** show whether ads gain or lose performance over time.
+* **AI tags:** identify common elements without manual labels.
+* **Shared reports:** give designers access to results.
++ **Detailed diagnosis:** compares themes as well as single ads.
++ **Clear creative direction:** results can be translated into new tests.
+- **Limited value for small accounts:** few ads don't provide reliable groups.
+- **Price not published:** a sales conversation is required.
+overall: Motion suits teams that manage a continuous stream of ads. For three to ten active ads, Ads Manager is usually enough.
 :::
 
 ::: tool madgicx
-best: Meta shops that want a warning and a replacement together
-how: Letting it flag the ad and then putting two new ones into the same ad set
-Madgicx watches your Meta account for ads and audiences that are used up. It can make new image ads, too, and put them into ad sets that are already running.
-That's convenient. Remember what a new ad does to the learning phase, and add them in one go.
-It starts at $45 a month if you spend less than $1,000 on ads.
-+ Finding and replacing in one app
-+ Made for online shops
-- Stronger with pictures than with videos
-- Costs more as your ad spend grows
-overall: Overall, a good all-round helper if Meta is where you sell.
+best: Monitoring Meta ads and creating replacement images
+Madgicx is a management and creative platform for Facebook and Instagram advertising. It identifies performance changes, recommends actions and generates new ad images from references.
+It covers the path from step 1 to step 6. You can find a declining ad, create a new version and send it to an existing ad set. Prepare several replacements together to limit repeated edits. Prices start at $45 a month for accounts with less than $1,000 in monthly spend. Creative Insights costs an additional $79 and is relevant for more detailed analysis.
+* **Account recommendations:** highlight problems and possible budget changes.
+* **AI ad generator:** creates images from competitor or own-brand references.
+* **Bulk launch:** adds several creatives to Meta campaigns.
++ **Diagnosis and action together:** less data has to be transferred.
++ **Specialized in Meta:** recommendations relate to Facebook and Instagram delivery.
+- **Variable price:** the fee grows with ad spend.
+- **Limited video focus:** product demonstrations still need separate production.
+overall: Madgicx fits Meta-focused stores with regular ad changes. Advertisers with several main platforms should consider a wider tool.
 :::
 
-## What should the next one be?
+## Tools for planning the next concept
 
 ::: tool foreplay
-best: Getting out of your own head
-how: Saving ten ads from companies that sell something boring
-After four months with one ad, you can't think of anything but onions. Foreplay is a big, tidy collection of other people's ads. Save the ones that make you stop, write next to it why, and turn them into a brief.
-Don't look at other compost bins. Look at mattresses and toothbrushes. How do *they* prove things?
-A week is free, and then it's $49 a month.
-+ You can follow what a competitor tests, on the higher plan
-+ Good briefs for whoever films
-- No making, only thinking
-- Not worth it if you come by twice a year
-overall: Overall, a walk outside for your brain.
+best: Finding references and preparing a precise creative brief
+Foreplay helps marketing teams save ads, organize research and create briefs. Its library includes examples from Meta, TikTok and LinkedIn, and higher plans track competitors and your own results.
+Use it in step 3 if new ideas remain too similar to the original ad. Compare how brands in other categories demonstrate quality, price or durability. Then add your message, scenes and production notes to a brief. Basic costs $49 a month after a seven-day trial. Atria is preferable if the software should also create the visual.
+* **Ad boards:** group references by message or format.
+* **Storyboards:** define scenes for a creator or editor.
+* **Competitor tracking:** follows new creatives on eligible plans.
++ **Useful outside perspective:** other categories can suggest new structures.
++ **Clear production handoff:** references and instructions stay connected.
+- **No complete ad generation:** another person or tool creates the file.
+- **Subscription for occasional research:** Meta's free Ad Library may be sufficient.
+overall: Foreplay is a good investment for teams that brief designers or creators regularly. Solo advertisers can start with free research.
 :::
 
 ::: tool atria
-best: Making new versions of your own winner
-how: The onion ad goes in, and I ask for the same proof in three other rooms
-Atria has an ad library too, but it goes one step further. It explains what an ad does, and then it makes versions from it, with credits. Its AI strategist, Raya, can plan the next round.
-If you want Raya to look at your real results, you need the $129 plan. The $39 one doesn't connect to an ad account.
-+ From "why did it work" to new versions in one app
-+ Your own ads can be the starting point
-- Results only from the second plan on
-- Remixing somebody else's ad too closely is a bad look
-overall: Overall, the best mix of thinking and making in this group.
+best: Creating new versions of an existing successful ad
+Atria connects ad research, analysis and AI creative production. Its strategist, Raya, reviews concepts and can suggest new messages, scripts and visual variations.
+The iteration function is particularly relevant for step 3. Provide the original ad, define what must stay the same and create versions with a different person, location or argument. Maker costs $39 a month on yearly billing but doesn't connect to an ad account. Core costs $129 and includes performance data from five accounts. Pencil is less expensive if you only need a limited number of generated assets.
+* **Ad iteration:** creates variations from your own creative.
+* **Raya:** turns results and research into suggestions.
+* **Script writing:** prepares new video concepts.
++ **Planning and production combined:** ideas can be developed immediately.
++ **Considers successful examples:** new versions have a clear reference.
+- **Performance access costs more:** Core is required.
+- **Complex for occasional use:** learning the platform takes time.
+overall: Atria suits teams that refresh several ads each month. For one or two new videos, a simpler editor is more economical.
 :::
+
+## Tools for producing new versions
 
 ::: tool pencil
-best: Making twelve and only running three
-how: Every new opening gets a score, and I ignore the difference between 71 and 74
-Pencil makes picture and video ads from your material and guesses how they'll do, before you spend. Use it to throw out the weakest ones, not to pick the winner.
-$14 a month for 50 generations. On that plan you get a lasting license for what you make, and the company keeps the ownership.
-+ Cheap way to get a lot of versions
-+ Launches on several platforms
-- Scores are guesses
-- 50 is fewer than it sounds
-overall: Overall, a good filter when you've got too many ideas and not enough budget.
+best: Creating and prioritizing several drafts before testing
+Pencil is an AI creative platform for images, video and ad text. It uses models from several providers and estimates performance with creative scores. It can publish to Meta, TikTok, YouTube, LinkedIn and Google Display.
+Provide the concept from step 3 and generate versions for review. The scores can help remove weak drafts, but small differences shouldn't determine which ad receives budget. Core costs $14 a month with 50 generations and one workspace. That's enough for a small refresh round. Runway is better suited to detailed video production, while Pencil covers a wider range of assets.
+* **Multi-format generation:** creates images, clips and copy.
+* **Performance scores:** compare drafts before launch.
+* **Publishing tools:** send approved ads to several platforms.
++ **Low entry price:** suitable for limited tests.
++ **Several AI models:** no separate subscriptions are necessary.
+- **Predictions are uncertain:** only live results show actual performance.
+- **Generation limit:** revisions use part of the monthly allowance.
+overall: Pencil is useful if you need several drafts at low cost. Don't treat its score as a replacement for a real test.
 :::
 
-## Make the new ones
-
 ::: tool runway
-best: Teams that want results and new ads in one loop
-how: Runway Ads on the old winner, changing one thing per version
-Runway isn't only for making clips anymore. Runway Ads hooks up to your ad accounts, looks at the hook, message and format of each ad next to the results, and suggests versions that each change one thing. I love that, because then you learn something from every version.
-Your team approves, and what gets published is paused.
-It's in every paid plan, and those start at $15 a month. The credits are the real cost.
-+ One change per version
-+ Nothing goes out without approval
-- It's new, so expect some rough edges
-- Video credits are gone quickly on Standard
-overall: Overall, the most interesting one here if you make video ads every month.
+best: Creating controlled video variations from performance data
+Runway is an AI platform for image and video production. Runway Ads connects ad accounts and relates hooks, messages and formats to spend and conversions. It can then suggest and create new ads.
+This supports a refresh in which only one element changes, such as the opening or setting. The approved version can be published from the same platform. Runway Ads is included from Standard at $15 a month with 625 credits. Those credits cover about 52 seconds with Gen-4.5, so plan the scenes before generating them. AdsTurbo is less expensive if existing footage only needs to be recombined.
+* **Creative performance analysis:** identifies effective hooks and messages.
+* **Video editing with AI:** changes scenes, style or product context.
+* **Brand kit:** uses approved product images and visual settings.
++ **Direct connection between data and production:** results can inform the next version.
++ **High visual control:** suitable for demanding video scenes.
+- **Limited credits on Standard:** several video drafts use them quickly.
+- **Real product tests still required:** generated scenes aren't evidence.
+overall: Runway suits brands that produce new video ads every month. A small image account doesn't need its full range of functions.
 :::
 
 ::: tool adsturbo
-best: Lots of small refreshes from one good video
-how: Same voice, new pictures, twenty versions
-AdsTurbo's Video Mashup keeps the sound of your winning ad and changes the shots under it, for about 30 cents per version. Up to 100 from one video, they say.
-Please don't run 100. Pick five that look really different.
-It costs $39 a month, or you buy credits from $8.90, and they last for two years.
-+ Costs almost nothing per version
-+ Keeps the part that already worked
-- It's a small refresh, not a new idea
-- The sniff shouldn't be one of the replaced shots
-overall: Overall, great for the small size. For the large size you still need a fish.
+best: Making small changes to a successful video at low cost
+AdsTurbo creates and varies video ads. Its Video Mashup function keeps the original voice-over and combines it with new shots. Other tools create presenters and complete ads from references.
+It's suited to the small change described in step 3. Keep the message and proof scene, then vary the opening or supporting footage. The company states a cost of about $0.30 per version and supports up to 100 versions. Creator costs $39 a month, and credit packs start at $8.90. Testing five clearly different versions is more useful than publishing the maximum number.
+* **Video Mashup:** exchanges visuals while preserving the audio.
+* **Clip assembly:** creates new combinations from existing scenes.
+* **Ad reference tools:** analyze an ad's structure.
++ **Low variation cost:** existing material is used efficiently.
++ **Credits without a subscription:** packs remain valid for two years.
+- **No new strategic message:** results depend on the original idea.
+- **Proof scenes can be replaced accidentally:** check every final edit.
+overall: AdsTurbo is suitable for extending a video that already performs well. For a different reason to buy, first create a new concept.
 :::
 
 ::: tool tiktoksymphony
-best: Giving an old TikTok ad a new start for free
-how: Uploading the video and asking for three new hooks
-TikTok's Symphony studio has a feature for exactly this. You upload an ad, or pick one from your ad account, and it adds a new hook, new music, or both. The music comes from TikTok's own library for businesses.
-It takes minutes, and you see quickly if a new beginning is all you needed.
-+ Free
-+ The music is cleared for TikTok ads
-- Its hooks are a bit general
-- Only changes the beginning and the sound
-overall: Overall, try this before you make anything new for TikTok.
+best: Adding a new opening or music to a TikTok ad free of charge
+TikTok Symphony Creative Studio offers AI tools for TikTok advertisers. It can generate videos, avatars and translations and revise existing ads with new hooks or music.
+Select an ad from the account or upload the file. Symphony can create an alternative beginning while the main demonstration remains in place. That makes it a practical first test for TikTok creative fatigue. The music comes from TikTok's commercial library. If viewers no longer respond to the message itself, a new opening may not be sufficient, and Atria or Foreplay can help with another concept.
+* **Refresh function:** changes the hook, music or both.
+* **Text and link to video:** creates additional supporting ads.
+* **Translation and dubbing:** adapts a video for other markets.
++ **Free creative tools:** require a TikTok for Business login.
++ **Appropriate commercial music:** selected for use in TikTok ads.
+- **Limited depth of change:** the original concept remains the same.
+- **Generic hook suggestions:** important text needs manual editing.
+overall: Symphony is the best first option for a small TikTok refresh. For Meta or YouTube, use a platform-independent editor.
 :::
 
 ::: tool mango
-best: Checking, making and adding the new ad in one chat
-how: The "is it tired?" prompt first, then two new pictures, then a yes
-You can ask Punchy Mango how an ad did over the last 90 days, on any of ten platforms. If it's worn out, it can make a new picture, clip or voice for it and add that to a campaign, one ad at a time, after you've approved it.
-Small refreshes cost cents, and you see the price first. A new voice line starts at $0.01.
-It isn't a creative analytics tool. It won't group your ads by hook or draw a trend, and there aren't any A/B tests. If you've got 80 ads, start with Motion.
-+ From question to new ad without switching
-+ Sees Google, TikTok and Meta together, so you notice if everything dropped
-- No reports about hooks and formats
-- Only you know which part of the ad was the good one
-overall: Overall, right for a small account with three to ten ads.
+best: Checking results and adding approved replacements in one conversation
+Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) access to ad accounts and creative models. It works with ten platforms, including Meta, Google and TikTok.
+Ask it to compare spend, results, clicks and cost per result over the last 90 days. It can also show whether other platforms declined at the same time. You can then generate a new image, clip or voice line and add an approved ad to the campaign. Frequency isn't available, so confirm fatigue in Meta Ads Manager. The free plan covers one ad account and includes $1 of creative credit.
+* **Cross-platform comparison:** helps separate one weak ad from a general decline.
+* **Creative generation:** shows the price of each image, voice line or clip.
+* **Ad replacement:** adds new versions after your approval.
++ **Short process:** analysis, production and setup take place together.
++ **Suitable for small accounts:** a few ads can be reviewed quickly.
+- **No detailed fatigue metrics:** frequency and hook reports are missing.
+- **No A/B test setup:** controlled experiments have to be created in the ad platform.
+overall: Punchy Mango suits accounts with about three to ten active ads. For a large creative archive, choose Motion.
 :::
 
 ::: tool marpipe
-best: Catalog ads that everybody's stopped seeing
-how: A new design for all products in one go
-If your tired ad is a catalog ad, with a white background and a price, none of the above will help you. Marpipe changes the design around the products, for your whole feed at once.
-You can look around for free. Live designs start at $199 a month for 500 products.
-+ One change, hundreds of new ads
-+ No extra cost for teammates
-- One channel on the first paid plan
-- No use for a shop with one bin
-overall: Overall, a new coat of paint for the ads that nobody thinks of refreshing.
+best: Refreshing the design of a complete product catalog
+Marpipe creates branded designs for dynamic product ads. It combines feed data with backgrounds, prices, labels and additional images and applies the design to many products.
+It's the right type of tool when catalog ads have looked the same for months. Instead of editing individual files, you change the template and assign it to a product group. Startup costs $199 a month for up to 500 products, one channel and three live designs. Confirm that prices, stock and discounts in the feed are correct before the new design goes live.
+* **Catalog templates:** change the visual style of all selected items.
+* **Product rules:** show separate designs for sales or categories.
+* **Catalog video:** creates product-level videos on the higher plan.
++ **Large refresh from one template:** saves repetitive design work.
++ **Unlimited users:** marketing and design can collaborate.
+- **High price for a small store:** useful only with regular catalog advertising.
+- **Relies on feed data:** errors are repeated across many ads.
+overall: Marpipe is suitable for stores with several hundred products. For a single hero product, use a video or image editor.
 :::
 
 ::: tool descript
-best: Finding the second ad inside the first one
-how: Going back to the raw footage from September
-You filmed ten minutes to get those eleven seconds. What's in the rest? Put it in Descript, read the text, and look for the sentences you cut because they were "too honest".
-You get an hour of video a month for free, and $24 a month gives you ten.
-+ Old footage costs nothing
-+ Cutting by deleting words
-- Only works if somebody's talking
-- No help if you didn't keep the raw files
-overall: Overall, look here before you film again.
+best: Creating a new ad from unused spoken footage
+Descript is a video and audio editor based on transcripts. You remove or rearrange parts of a recording by editing the text. AI functions improve sound, create captions and generate short clips.
+Upload the complete footage from the original production and search for statements that weren't used. A customer question, concise explanation or different benefit can become a new opening without another shoot. The free plan includes one hour of media a month. Hobbyist costs $24 for ten hours and exports without a watermark. For silent product demonstrations, a standard timeline editor is more practical.
+* **Transcript editing:** finds and cuts spoken passages quickly.
+* **AI voice correction:** replaces individual words with an authorized voice.
+* **Studio Sound:** improves weak audio recordings.
++ **Uses existing material:** production costs can remain low.
++ **Easy search:** relevant statements are found by keyword.
+- **Limited help without speech:** visual scenes have to be reviewed manually.
+- **Original footage required:** a finished ad provides fewer options.
+overall: Descript is useful for interviews, demonstrations and customer videos. If the ad consists mainly of product shots, choose AdsTurbo or CapCut.
 :::
 
-## What would I do for Crumb?
+## Which tools should you use?
 
-Check the pulse in **Ads Manager**. Try three new openings for the old video, with **Symphony** or **AdsTurbo**. Film the fish.
+- **One or two ads and a limited budget:** diagnose the problem in Meta Ads Manager and edit existing footage first.
+- **A TikTok ad with a weak opening:** use TikTok Symphony.
+- **A successful video that needs more versions:** compare AdsTurbo and Runway.
+- **A small account on several platforms:** use Punchy Mango for the overview and new assets.
+- **A team with many active ads:** combine Motion for analysis with Foreplay or Atria for planning.
+- **A large product catalog:** refresh the template with Marpipe.
 
-For your account it could be different:
+For additional production options and prices, see our comparison of the [best AI ad generators](/blog/best-ai-ad-generators).
 
-- **One or two ads, small budget:** **Ads Manager** and **Punchy Mango**.
-- **A new video every month:** **Runway**, or **Atria** if you need more help with ideas.
-- **Dozens of ads and a team:** **Motion** to understand them, **Foreplay** for the briefs.
-- **A big catalog:** **Marpipe**.
+## FAQ
 
-And if you're wondering where the first versions should come from, there's a list of [AI ad generators](/blog/best-ai-ad-generators) that goes through the prices and the small print.
+### What are the signs of creative fatigue?
 
-Making new versions is about to cost nothing at all, so everybody will have thousands of them. And then we'll all find out that a thousand versions of a dull idea are still dull.
+Look for a gradual increase in cost together with higher frequency and a lower click rate. Compare it with other ads and check for edits or tracking problems. A sudden decline is more likely to have another cause.
 
-Read your comments tonight. Somebody in there is asking about the fish.
+### How often should Facebook ads be refreshed?
+
+There's no fixed interval. Prepare new creatives when the cost per result shows a clear negative trend, and ideally before the current ad becomes unprofitable. A small account can often begin with two new ads a month.
+
+### Should the old ad be turned off when a new one starts?
+
+Not if it's still within your target. Keep it active while the new versions collect data. Pause it after a replacement shows stable results or if its cost is no longer acceptable.
+
+### Can AI refresh an ad without changing its message?
+
+Yes. AI can create a new opening, format, voice, background or translation. Keep the main proof and offer unchanged, and check that the revised ad still represents the product correctly.
+
+### How many new ad variations are enough?
+
+Two or three clearly different versions are sufficient for a small account. Include at least one new message instead of testing only design changes. Larger budgets can support more versions at the same time.

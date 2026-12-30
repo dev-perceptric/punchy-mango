@@ -3,320 +3,359 @@ title: How to make a talking avatar ad
 keyword: make talking avatar ad
 kind: How to
 live: 2027-01-27T19:08:00Z
-desc: Make a talking avatar ad step by step. Choose a face you're allowed to use, write a script it can say, fix the voice, label it, and compare 12 tools.
+desc: Make a talking avatar ad in six steps: consent, script length, voice, editing, AI labels and testing. With prompts to copy and 12 tools compared.
 ---
-A talking avatar has about two seconds before people notice.
+A talking avatar ad shows a computer-generated presenter who speaks your script. You can produce one without a camera, a studio or an actor, and you can change a sentence later without filming again.
 
-It's the blinking, or the teeth, or the way the shoulders never move. And then something funny happens. If the avatar is saying something useful, most people don't care and keep listening. If it's saying "Unlock your potential today", they're gone, and they'd be gone with a real person too.
+The technical part takes a few minutes. Most problems come from elsewhere: a face you aren't allowed to use in paid ads, a script that's too long, an unnatural voice or a missing AI label.
 
-So I think the avatar isn't the hard part. The script is, and the voice, and whether it was a good idea to use an avatar in the first place.
+This guide covers those points in six steps, with prompts you can copy. It then compares 12 tools for avatars, voices and editing, based on their websites, pricing pages and terms, read in December 2026.
 
-This post goes through all of that with one small ad: whose face to use, how many words fit, how to write so that a computer can say it without sounding like a hostage, and how to tell people it's AI. Then 12 tools, from the free ones to the ones with a sales team.
+## When an avatar ad is a good idea
 
-## A bookkeeper who hates cameras
+An avatar suits offers that a person would normally explain:
 
-Meet Dario. (He's made up.) He does the bookkeeping for food trucks. $180 a month, he knows everything about cash tips and propane receipts, and he'd rather do taxes for a circus than look into a lens.
+- **Services and advice:** bookkeeping, insurance, consulting, courses and software have no product to film.
+- **Messages that change often:** prices, dates and rules can be updated by editing the script.
+- **Several languages:** the same presenter can speak each version.
 
-That's a good reason for an avatar. He's selling advice, so there's no product to film. A person explaining something is the natural picture. And his message changes all the time, because rules and deadlines do, so he'd have to film a lot.
+Choose real footage if customers need to see how a product looks, fits or tastes. The same applies if your own personality is the reason people buy. Never use an avatar as a customer who recommends you, because that's a fake testimonial (see step 5).
 
-When is it a bad idea? If you sell something you can touch or taste, show that. If your face *is* the reason people come, like a therapist or a trainer, then film yourself, even if it's awkward. And if you want a customer to say something nice about you, ask a customer.
+The examples below use a bookkeeping service for restaurants that costs $180 a month.
 
-## Step 1: Choose a face you're allowed to use
+## What you need before you start
 
-You've got three options.
+- **A presenter:** a stock avatar, a generated person or someone who has agreed to be used.
+- **A plan with commercial rights:** many free plans exclude ads.
+- **Four or five facts:** price, service, delivery time and anything else you can prove.
+- **Two or three supporting clips:** for example a desk with receipts, a finished report or a screen recording.
 
-**A stock avatar.** The tool gives you a list and you pick one. Easy. Read what the plan says about ads and commercial use, because some free plans don't allow it. And keep in mind that a dentist in Ohio may have the same "Sophia".
+## Step 1: Choose a presenter you may use
 
-**A face that doesn't exist.** You describe a person and an image model makes one. Nobody else has it. But search for the face afterwards, to see that it doesn't look like somebody.
+There are three options.
 
-**A real person.** You, or somebody who works for you. It's the best one for trust, because the person really exists and stands behind the words.
+1. **Stock avatar:** the quickest choice. Other companies can use the same face, and the license may restrict advertising. Synthesia's acceptable use policy, for instance, doesn't allow its stock avatars in paid or boosted social media ads without written consent.
+2. **Generated person:** you describe someone, and an image model creates the face. Run a reverse image search to make sure it doesn't resemble a real person.
+3. **Real person:** you or an employee. This is the most credible choice, because the person exists and stands behind the message.
 
-For a real person, there's one rule: they have to agree. Not "he won't mind". Not "it's from our team page". A proper yes that covers the face, the voice, what it's used for, how long, and what happens when they leave the company.
+For a real person, get written consent that covers face, voice, purpose, channels, duration and what happens if they leave the company. Some tools add their own check. HeyGen asks for a live video in which the person reads a consent statement, and D-ID requires consent for custom avatars and voice clones.
 
-Good tools make you prove it. HeyGen wants a short live video where the person reads a consent text and says two digits from the screen, and it says that written permission doesn't replace that. D-ID says it won't make a custom avatar or clone a voice without consent, either. If a tool is happy to animate any face you upload, then *you're* the one who has to be careful.
+::: prompt Draft a consent form
+Write a one-page consent form for using an AI avatar of an employee.
 
-::: prompt A simple permission form
-Write a one-page permission form for making an AI avatar of an employee.
+Company: [name]. Person: [name].
+Cover: use of the photo, moving likeness and cloned voice; ads on Facebook, Instagram, TikTok and YouTube; approval of every script before publication; duration; how to withdraw consent; deletion of data when the person leaves.
 
-Person: Dario [last name]. Company: [name].
-Cover: use of his photo, his face in motion and his cloned voice; ads on Facebook, Instagram, TikTok and YouTube; he sees every script before it runs; how long it lasts; how he can take it back; what gets deleted if he leaves.
-
-Plain language, no legal Latin. Leave blanks for what you don't know.
-Add a note at the top that a lawyer should look at it.
+Use plain language and leave blanks for missing details.
+Add a note that a lawyer should review the form.
 :::
 
-Dario agrees to be Dario. That makes the rest easier.
+## Step 2: Write a script that fits the length
 
-## Step 2: Do the math on words
+People speak about 150 words a minute. Plan your script accordingly:
 
-People speak around 150 words a minute. So a 15-second ad has space for 35 words, maybe 38. That's nothing. That's this paragraph, more or less.
+- **15 seconds:** 35 to 38 words
+- **30 seconds:** 70 to 75 words
+- **60 seconds:** about 150 words
 
-Write short, and then cut it again.
+Use one idea per ad. Open with a situation the viewer recognizes, explain what you offer, state the price if it helps, and end with one action.
 
-::: prompt A script that fits in 15 seconds
-Write 6 scripts for a talking avatar ad. Maximum 36 words each. Count them and write the number behind each script.
+::: prompt Write a 15-second avatar script
+Write 6 scripts for a talking avatar ad. Maximum 36 words each. Put the word count after each script.
 
-Who's talking: Dario, a bookkeeper for food trucks. $180 a month. He talks like a calm older brother.
-Who's listening: people who own one or two food trucks and keep receipts in a shoebox.
-True facts you can use: [paste 4 or 5]
+Offer: bookkeeping for restaurants, $180 a month.
+Audience: owners of one or two restaurants who do their own books.
+Facts you may use: [paste 4 or 5]
 
-First sentence: a small, real situation from a food truck. Not "Are you a food truck owner?"
-One idea per script.
-Last sentence: what to do, in 6 words or less.
-Easy to say out loud. No brackets, no abbreviations, write numbers as words.
-Don't suggest that we know the viewer has debts or money problems.
+Start with a specific situation from the working day, not a question about who the viewer is.
+Use one idea per script and end with an action in 6 words or fewer.
+Write for speaking: short sentences, no abbreviations, numbers as words.
+Don't suggest that we know anything about the viewer's finances.
 :::
 
-That last line is there because of Meta. Its ad rules don't allow you to claim or hint at personal things about the person watching. "You're behind on your taxes" can get an ad rejected. "Shoebox season is over" is about shoeboxes.
+The last instruction matters on Meta. Its rules don't allow ads that state or imply personal attributes such as financial status. "You're behind on your taxes" may be rejected, while "Restaurant books, finished every month" describes the service.
 
-Here's one that I'd keep:
+An example with 36 words: "Supplier invoices, card payments, cash tips. They all have to match by the end of the month. Send us photos of the receipts and we'll do the books, for a hundred eighty dollars. Book a call."
 
-> "Propane is on one receipt. Buns are on another. And the parking one's in your apron. Send me photos of it all, and I'll turn it into books. Hundred eighty a month. Text me a receipt."
+## Step 3: Prepare the text for the voice
 
-36 words. No unlocking of any potential.
+Text-to-speech follows punctuation and spelling closely, so edit the script for listening.
 
-## Step 3: Write for a mouth, not for a screen
+- **Write out numbers and symbols:** "$180/mo" becomes "a hundred eighty dollars a month".
+- **Control pauses:** a comma gives a short pause and a period a longer one.
+- **Use contractions:** "we'll" sounds more natural than "we will".
+- **Spell difficult names phonetically:** enter them the way they sound if the voice mispronounces them.
 
-Text-to-speech reads what's there. So help it.
+Generate the audio first and listen to it without the video. If you clone a voice, record in a quiet room and speak as you would to a customer, since the clone reproduces the tone of the recording. Have a native speaker check every translated version.
 
-- **Spell out what's tricky.** "$180/mo" becomes "a hundred eighty a month".
-- **Use commas for breath.** A comma is a small pause, and a period is a bigger one.
-- **Use contractions.** "I will" makes anybody sound like a robot, also humans.
-- **Watch the names.** If it says "Dah-ree-oh" wrong, write it the way it sounds.
-- **Cut "very", "simply" and "just".** You won't miss them.
+## Step 4: Combine the avatar with other footage
 
-Then listen with your eyes closed. If it's odd without the picture, it'll be odd with it.
+A face that fills the screen for 15 seconds becomes monotonous, and small errors in the mouth or eyes become more visible. Limit each avatar shot to three or four seconds and show the service in between.
 
-If you clone a voice, use a quiet room and talk the way you talk to customers. The clone copies the mood too. A bored recording gives you a bored clone, for months.
+::: prompt Plan the shots
+Here is my 15-second script: [paste].
 
-## Step 4: Give the avatar something to do
+Divide it into 4 parts of 3 to 4 seconds. For each part, state:
+- whether the avatar or other footage is visible
+- what the footage shows and whether I can film it on a phone
+- the text on screen, 5 words at most
 
-Fifteen seconds of a face, right in the middle, on a gray wall. That's a passport photo with sound.
-
-::: prompt Plan the pictures around the avatar
-Here's my 15-second script: [paste it].
-
-Split it into 4 parts of 3 to 4 seconds. For each part, tell me:
-- do we see the avatar, or something else?
-- if it's something else: what exactly, and can I film it on my phone in ten minutes?
-- the words on screen, 5 at most
-
-The avatar should be on screen for less than half of the time.
-Start with a picture that isn't a face.
+Show the avatar for less than half of the total time. Begin with footage that explains the subject.
 :::
 
-For Dario that's a shoebox, a hand with greasy receipts, Dario, and then a clean page with numbers. He filmed the shoebox himself, and he was very happy to be behind the camera for once.
+For the bookkeeping ad, the sequence could be: receipts on a desk, the avatar, a finished monthly report, the avatar with the call to action. Export in 9:16 for Reels, Stories and TikTok and add captions, because many people watch without sound.
 
-It also hides the weak spots. Avatars are at their best for three or four seconds. After ten you start watching the eyebrows.
+## Step 5: Label the ad and check the rules
 
-## Step 5: Say that it's AI
+- **TikTok:** content made entirely with AI, or that shows people saying things they didn't say, needs a label. This includes cloned voices. Use the AI-generated content setting in the ad and check it again if you copy a campaign.
+- **Meta:** an ad with an AI-generated person can receive an "AI info" label, which Meta may also apply automatically.
+- **YouTube:** realistic AI scenes must be disclosed under "AI use". A clone of your own voice for a voice-over is exempt, but a clone of someone else's isn't.
+- **Google Ads:** an AI label setting is available for places that require disclosure, including the EU, India, California and New York.
+- **New York State:** ads that knowingly use an AI-generated performer must disclose it clearly. Penalties range from $1,000 to $5,000.
 
-Just say it. Put a small line on the video, for example "AI version of Dario, checked by the real one". That's honest and it makes people smile.
+In the US, the FTC's rule on fake reviews and testimonials also covers people who don't exist. An avatar may explain the service, but it can't claim to have been your customer.
 
-What the platforms and the law ask for:
+## Step 6: Test the message before the avatar
 
-- **TikTok:** content that was fully made by AI, or that makes a person say things they didn't say, needs a label. Cloned voices count. You'll find a switch for AI-generated content when you make the ad. If you copy a campaign, check it again.
-- **Meta:** an AI-made person can get an "AI info" label, and Meta puts it on by itself if it notices.
-- **YouTube:** realistic AI scenes have to be marked under "AI use". Cloning your *own* voice for a voice-over doesn't need it. Cloning somebody else's does.
-- **Google Ads:** has an AI label setting. In the EU, India, New York, California and a few other places, the label then shows on the ad.
-- **New York State:** if an AI-made performer is in your ad and you know it, viewers have to be told, and not in tiny print. Fines go from $1,000 up to $5,000.
+Most tools let you change clothes, rooms and hairstyles. These details matter less than the message. Test in this order:
 
-And one more, because avatars make it so easy. Don't let one say "Dario saved my business" as if it were a client. In the US that's a fake testimonial, and the FTC's rule on those covers people who don't exist. An avatar can explain your service. It can't have been your customer.
+1. Three opening sentences with the same avatar.
+2. The best opening with a different presenter.
+3. The best version against a video with voice-over and no face.
 
-## Step 6: Test the opening, not the shirt
+Compare cost per lead or sale, not only clicks. With small numbers, wait before you decide: two leads against three doesn't show a reliable difference.
 
-These tools let you change the avatar's clothes, hair, wall and plant. You can spend a whole day on the plant.
+## Common problems and fixes
 
-Test things that matter:
-
-1. Three different first sentences with the same avatar.
-2. Then the winner with a different *person*, like a stock avatar against Dario.
-3. Then the winner against a plain video of the shoebox with a voice. No face at all.
-
-Don't be sad if number three wins. It means you've got a good script, and it's cheaper to make.
-
-::: chat Sample chat with made-up numbers
-You: The avatar video has a lower cost per click than the shoebox video. Do I stop the shoebox?
-Mango: Not yet. The avatar got 140 clicks and 2 messages. The shoebox got 60 clicks and 3 messages. That's too few to be sure about, but people who text a receipt are what you're paying for.
-You: So what do I do?
-Mango: Let both run until each has at least 200 clicks. I haven't changed anything.
-:::
+- **The voice sounds flat:** shorten the sentences, add pauses or generate the audio in a dedicated voice tool.
+- **Lips and sound don't match:** upload a clean audio file without music and add the music later.
+- **The avatar looks unnatural:** use shorter shots and a front-facing, evenly lit photo.
+- **The ad is rejected:** remove statements about the viewer and check the AI label.
+- **Credits run out:** approve script and voice first, and generate the video last.
 
 ## 12 tools for talking avatar ads
-
-I looked at what each company says about faces, voices, limits and rights. I haven't had them all read the shoebox script, so "looks real" isn't something I'll judge here. Try the free versions and trust your own eyes.
 
 ::: names
 :::
 
+| Tool | Best for | Starting price | Avatar options |
+|---|---|---|---|
+| HeyGen | Reusable digital twin | Free, then $29 a month | Stock and your own |
+| Synthesia | Explainers with your own avatar | Free, then $19 a month | Stock and your own |
+| D-ID | Animating one photo | $16 a month for commercial use | Stock and photo |
+| VEED | Avatar plus editing | $13 a month, billed yearly | Stock and your own |
+| Creatify | Complete product ads | $15 a month | 300 actors on Standard |
+| Zeely | Avatars plus Meta campaigns | $59 a month | 1,000+ and your own |
+| TopView | Comparing styles | $36 a month | Several avatar types |
+| Punchy Mango | Occasional clips | Free, then $29 a month | From one photo |
+| ElevenLabs | Voices | Free, then $6 a month | Voice only |
+| Descript | Editing real recordings | Free, then $24 a month | Photo avatar on Business |
+| Submagic | Captions and cuts | $19 a month | Included as an extra |
+| Captions | Work on a phone | $29.99 a month | Talking videos by request |
+
 ## Avatar studios
 
 ::: tool heygen
-best: A digital twin that you'll use again and again
-how: One evening of filming myself, and then only typing
-HeyGen is the big one for this. It has a huge number of ready-made avatars and speaks more than 175 languages, and you can make a twin of yourself from a short recording. The consent step is strict, and I count that as a plus.
-You also get an avatar that holds a product you upload.
-On the free plan it's three videos a month with a watermark. Creator is $29 a month, without the watermark.
-+ Really takes consent seriously
-+ The same ad in many languages
-- Credits are used up by the best avatars
-- You launch the ad somewhere else
-overall: Overall, if an avatar is going to be your thing, this is where I'd begin.
+best: Businesses that will use the same digital presenter regularly
+HeyGen is a video platform built around AI avatars. It offers more than 500 ready-made presenters on the free plan and over 700 on paid plans, and you can create a digital twin from a recording of yourself. It suits companies that publish presenter videos in several languages.
+Record yourself once, complete the consent check, and create later ads by typing a new script. The free plan allows three watermarked videos of up to one minute a month and is meant for personal use, so ads need Creator at $29. That plan has 600 credits, 1080p export and more than 175 languages. Credit use depends on the model: a five-second scene costs 4 credits with HeyGen's own model and up to 25 with a premium one.
+* **Avatar 6:** creates presenters with matching gestures in up to 2K.
+* **Video Agent:** drafts a complete video from a written request.
+* **Translation:** produces language versions with adjusted lip movement.
++ **Strict consent process:** protects employees whose likeness is used.
++ **Consistent presenter:** one recording serves many ads.
+- **Uneven credit use:** premium models reduce the monthly allowance quickly.
+- **No campaign management:** you upload the finished video to the ad platform yourself.
+overall: HeyGen is the best starting point if avatars will be a permanent part of your marketing. For one ad a month, a pay-per-clip tool costs less.
 :::
 
 ::: tool synthesia
-best: Calm, clear explaining
-how: The free plan, with my shoebox script and three different presenters
-Synthesia comes from the world of company training, and that's how it feels. Tidy, professional, clear. For Dario's kind of ad, somebody who explains money, that's not a bad thing.
-The free plan gives you nine avatars and up to ten minutes a month, with a watermark. Starter is $19 a month and has more than 125, plus three personal ones.
-It would be the wrong choice for a loud TikTok joke.
-+ A free plan you can learn with
-+ 140+ languages
-- A bit stiff for social media
-- The really good studio version of you costs $1,000 a year on top
-overall: Overall, great for services, courses and software. Less so for hot sauce.
+best: Companies that want a calm, professional explainer with their own avatar
+Synthesia is an AI video platform used mainly for training, internal communication and product explanations. It turns scripts, documents and presentations into videos with avatars in more than 140 languages.
+For paid social ads, the avatar type is decisive. Stock avatars may not appear in paid or boosted social media posts without Synthesia's written consent. A personal avatar needs the consent of the person shown. Starter includes three personal avatars and costs $19 a month, or $14 when billed yearly. The free plan has nine stock avatars, a watermark and ten minutes a month, which is enough to check pacing and pronunciation. A studio-quality avatar of yourself costs an additional $1,000 a year.
+* **Document to video:** converts slides, PDFs and links into scenes.
+* **Brand kit:** applies approved colors, fonts and logos.
+* **Approval roles:** let a colleague review videos before release.
++ **Suitable for complex topics:** scenes, text and presenter are easy to combine.
++ **Easy updates:** change the script without recording again.
+- **Restriction on ads:** library avatars need written permission in paid social media.
+- **Formal style:** training videos are its main use.
+overall: Synthesia fits service and software companies that use their own avatar. If you want stock presenters in social ads, choose a tool whose license allows it.
 :::
 
 ::: tool did
-best: Making one photo talk
-how: The 14-day trial with a good, front-facing picture
-D-ID was early with this, and one photo is all it needs. You add a script or a recording, and the picture speaks, in more than 120 languages.
-Mind the plans. The trial is for personal use, and Lite at $4.70 a month still has D-ID's watermark. The commercial license starts with Pro, at $16 a month if you pay for the year, and that one has a watermark that says it's AI.
-For an ad, that isn't even a downside. You need to say it anyway.
-+ Works from a single picture
-+ They want consent for faces and voices
-- 15 minutes a month on Pro
-- The cheap plan isn't for ads
-overall: Overall, the simplest idea on this list, and a fair price if you pick the right plan.
+best: Turning one good portrait into a short talking video
+D-ID creates talking videos from a photo, a stock presenter or a short recording. It supports more than 120 languages and also offers interactive avatars for websites and sales teams.
+Upload a front-facing picture, enter a script or an audio file and generate the clip. Read the plan details before you use it in an ad. The 14-day trial is for personal use, and Lite at $4.70 a month carries a D-ID watermark. The commercial license starts with Pro at $16 a month, billed yearly, with 15 minutes a month and one voice clone. Pro videos show a small AI mark, which you should take into account in the layout.
+* **Photo avatars:** animate a single image without a video recording.
+* **Audio upload:** lets you use a real voice with a generated face.
+* **Video translation:** keeps the speaker's voice in other languages.
++ **Minimal source material:** one portrait is enough.
++ **Clear consent rules:** required for custom faces and cloned voices.
+- **Low plans exclude ads:** the trial and Lite aren't suitable for campaigns.
+- **Visible AI mark:** it can only be replaced with your own logo on Advanced.
+overall: D-ID Pro is a sensible choice for short clips based on one photo. For full-body movement or product scenes, HeyGen offers more.
 :::
 
 ::: tool veed
-best: Avatar and editing in the same place
-how: Cutting to the shoebox without leaving the page
-VEED is a video editor in your browser that also has avatars. More than 60 ready-made ones, or a copy of you from one recording. That fits with step 4, because you can put your own clips, text and subtitles around the talking head right away.
-Creator is $13 a month if you pay for the year.
-+ No exporting from one tool to the next
-+ Subtitles are quick to add
-- A smaller choice of faces
-- Monthly billing costs more
-overall: Overall, the sensible choice if you only want one subscription.
+best: Teams that want to create and edit the avatar video in one browser tool
+VEED is an online video editor with AI avatars, subtitles, text-to-speech and brand templates. It has a library of ready-made avatars and can create one of you from a recording.
+Its advantage for step 4 is the timeline. You can place receipts, screenshots or product clips between the avatar scenes, add subtitles and export the finished ad without another program. The choice of avatars is smaller than at HeyGen or Zeely. Creator costs $13 per person a month when billed yearly and includes 6,000 AI credits for the year. Pro has 30,000 credits and 4K export.
+* **Avatar and timeline together:** mixes generated scenes with your footage.
+* **Automatic subtitles:** creates editable captions.
+* **Brand settings:** stores colors, fonts and logos.
++ **Fewer programs:** script, avatar, cuts and captions stay in one project.
++ **Reusable projects:** update one scene for the next ad.
+- **Smaller avatar library:** you have fewer faces to choose from.
+- **Yearly credits:** heavy use early in the term leaves less for later.
+overall: VEED is practical if you want one subscription for avatars and editing. If the realism of the presenter matters most, start with a specialized studio.
 :::
 
-## Ad makers with avatars inside
+## Ad makers with avatars
 
 ::: tool creatify
-best: A full ad with a talking person, and not only the person
-how: Uploading Dario's photo and his own voice recording
-Creatify is about ads first. It has 300 actors on the first plan, and one of its models takes a photo and a sound file and makes them match. So Dario could record his voice in the truck and only the picture would be AI.
-That's my favorite mix, to be honest. Real voice, AI face.
-From $15 a month.
-+ You can use your own voice recording
-+ It can publish to ad platforms
-- Credits limit how often you can try again
-- Everything leans toward products from a shop
-overall: Overall, a cheap way to go from a script to a running ad.
+best: Online stores that want a complete ad with a presenter
+Creatify generates video ads from a product link. It writes scripts, adds AI actors, footage and captions and can publish to Meta, Google, TikTok and other platforms. It's designed for ecommerce brands and agencies.
+You can use one of 300 actors on Standard or animate a photo with an audio recording. The second option lets you combine a real voice with a generated picture. Standard costs $15 a month with 55 credits and videos of up to two minutes. Pro adds more actors, three custom avatars and 280 credits for $55. Approve the script before you generate, since each new version uses credits.
+* **Link to video:** collects product details and drafts the ad.
+* **Aurora model:** creates a talking person from one photo and one audio file.
+* **Ad templates:** includes more than 200 formats on Standard.
++ **Finished ads instead of raw clips:** scenes, captions and call to action are included.
++ **Own voice possible:** upload a recording in place of synthetic speech.
+- **Limited number of attempts:** 55 credits go quickly with premium models.
+- **Focus on products:** services without a product page need more manual input.
+overall: Creatify is a good choice for product ads with a presenter at a low starting price. Service providers may prefer HeyGen or D-ID.
 :::
 
 ::: tool zeely
-best: Sellers who want avatars, pictures and a Meta campaign in one app
-how: One avatar version and one without, in the same campaign
-Zeely makes avatar videos and picture ads from your site or product, and the first plan has a basic setup for Meta campaigns. It holds your hand quite a lot.
-It's happiest with things you can buy in a shop. A bookkeeper will have to push it a bit.
-$59 a month, and the next plan is $375. There's nothing in between.
-+ From an idea to a Facebook ad in one app
-+ Simple for beginners
-- That jump in price
-- Services aren't its strong side
-overall: Overall, good for small shops, and so-so for Dario.
+best: Small shops that want avatars and Meta ads in one app
+Zeely creates image and video ads from a product or website and helps you publish them on Meta. The Create plan includes more than 1,000 AI avatars, custom avatars and over 800 reference ads.
+The app takes you through product details, script, presenter and format, which helps beginners. You can also make an image ad for the same offer and compare it with the avatar version. Create costs $59 a month with 1,000 credits, or about 66 videos with one of the available models according to the company. Bulk launches and competitor tracking require the Launch plan at $375, with nothing in between.
+* **Custom avatars:** adds your own presenter to the library.
+* **Reference ads:** offers structures for new videos.
+* **Basic Meta setup:** creates a simple campaign in the app.
++ **Large selection of avatars:** included in the first plan.
++ **Guided process:** suitable without editing experience.
+- **Large price difference:** the second plan costs six times as much.
+- **Product orientation:** service offers need more adaptation.
+overall: Zeely works well for shops that want guidance from script to campaign. For avatar videos alone, other tools are cheaper.
 :::
 
 ::: tool topview
-best: Comparing avatar styles without signing up five times
-how: The same 36 words with three kinds of avatar
-TopView has its own talking avatars and a lot of video models next to them. If you don't know yet if you want a realistic person, a product in someone's hands or a cartoon tomato, you can try them all here.
-Plus costs $36 a month, or $15 a month if you pay for 12 months. Those prices were part of an offer, so check.
-+ Lots of variety
-+ Can be used from ChatGPT and Claude
-- Finding the right tool in the menu takes a while
-- 100 credits a month on the first plan
-overall: Overall, a playground. Set a timer.
+best: Comparing several avatar styles in one account
+TopView is an AI video platform for marketing content. It combines talking avatars, product avatars, product videos and many external video models. A connection to Claude and ChatGPT is available as well.
+That range is helpful if you haven't decided on a style. The same script can be tested with a realistic presenter, a person holding the product and an animated character. Plus costs $36 a month, or $15 if you pay for a year, and includes 100 credits. Discounts and bonus credits change often on the pricing page, so calculate the yearly total before you subscribe.
+* **Product avatars:** show a presenter with your item.
+* **Video agent:** plans scenes and selects models from a brief.
+* **Canvas editing:** keeps individual shots changeable.
++ **Many styles:** fewer separate subscriptions during a test phase.
++ **Capacity shown in seconds:** makes credit use easier to estimate.
+- **Frequent promotions:** the regular price is difficult to identify.
+- **Complex selection:** choosing among models and tools takes time.
+overall: TopView suits marketers who want to compare formats before settling on one. For a fixed presenter and a simple process, use HeyGen.
 :::
 
 ::: tool mango
-best: Two or three avatar ads a month, with the campaign made for you too
-how: Dario's photo, the script, and a look at the price first
-Punchy Mango can make a person talk from a single photo and a script. It uses a HeyGen model for that, and it's in your ChatGPT or Claude chat. Nine seconds come to about $0.92, says the site, and you see the exact price before you say yes.
-Then you can ask for a campaign with it on Meta, TikTok or LinkedIn. It's made paused, and a daily limit that you control is on from the start.
-It's not an avatar studio, though. There's no list of presenters to pick from and no saved twin. You bring the photo each time, and you're the one who makes sure that the person said yes.
-+ You pay for the clip and not for a month
-+ Avatar and campaign in the same conversation
-- No gallery of avatars
-- Can't cut the clip together with other shots
-overall: Overall, handy when the ad is the goal and the avatar is only one part of it.
+best: Businesses that need an occasional avatar clip and the campaign for it
+Punchy Mango lets you create ads and manage campaigns from ChatGPT, Claude or Cursor (now Grok Build). It produces images, video and voices and manages campaigns on ten ad platforms.
+For an avatar ad, you provide a portrait and a script. The clip is generated with a HeyGen model, and voices come from ElevenLabs, HeyGen or Google. Nine seconds cost about $0.92, and the exact price is shown first. After you approve the video, you can request a campaign on Meta, TikTok or LinkedIn. It's created paused and needs your approval, and a daily spending limit applies to the ad account. You're responsible for obtaining the consent of the person in the photo.
+* **Photo and script to video:** needs no filmed recording.
+* **Voice selection:** includes several providers and styles.
+* **Campaign creation:** sets up a paused ad with the finished clip.
++ **Payment per clip:** no avatar subscription is needed.
++ **Short path to the campaign:** video and ad setup share one conversation.
+- **No avatar library:** there are no stock presenters or saved twins.
+- **No editing timeline:** combining clips requires another program.
+overall: Punchy Mango is suitable for a few short avatar ads that go directly into a campaign. Frequent avatar production calls for HeyGen or a similar studio.
 :::
 
-## Voices and editing
+## Voice and editing tools
 
 ::: tool elevenlabs
-best: Fixing the thing that people notice first
-how: Cloning my own voice and fixing the pauses with commas
-People forgive a strange eyebrow. They don't forgive a strange voice. ElevenLabs only does sound, and you can put its audio into most avatar tools.
-Voice cloning and the commercial license are included from Starter, for $6 a month. It speaks 90 languages, so there could be a Spanish Dario by lunch. Have somebody who speaks Spanish listen to it.
-+ Voices with a bit of life
-+ Good for changing one sentence later
-- One more tool in the chain
-- You'll need permission to clone anybody but yourself
-overall: Overall, if your avatar feels off, try changing the voice before the face.
+best: Improving the voice of an avatar ad
+ElevenLabs generates speech, sound effects and music and offers voice cloning. It covers 90 languages and exports audio that you can upload to avatar tools such as Creatify and D-ID.
+Working on the voice separately has a practical benefit: you can correct pauses and pronunciation before paying for video. The commercial license starts with Starter at $6 a month, which includes 30,000 credits, or roughly 30 minutes of speech. The free plan doesn't permit commercial use. Professional voice cloning, based on more source material, begins with Creator at $22.
+* **Voice library:** offers voices for different ages, accents and styles.
+* **Voice cloning:** reproduces your voice from a recording.
+* **Multilingual output:** creates versions for other markets.
++ **Low cost:** short ad scripts use few credits.
++ **Simple corrections:** regenerate one sentence instead of recording again.
+- **No picture:** you still need an avatar or footage.
+- **Additional step:** files must be moved between two programs.
+overall: Add ElevenLabs if the built-in voice of your avatar tool isn't convincing. It isn't necessary when that voice already works for your audience.
 :::
 
 ::: tool descript
-best: Using a bit of the real you and a bit of the AI you
-how: Filming one good take, and fixing one wrong price later without filming
-Descript lets you edit video like a text document. On the Business plan it can also make a custom avatar from a photo.
-For most people I'd go the other way around. Film yourself once, badly, and let Descript remove the ums and the long pauses. You might find that you didn't need an avatar.
-Hobbyist is $24 a month, or $16 with yearly billing. For avatars from your photo you need Business, at $65.
-+ Makes average takes usable
-+ An hour a month for free
-- The photo avatar is on the most expensive plan
-- Not made for quick, loud ads
-overall: Overall, the tool that might talk you out of an avatar.
+best: Correcting a real recording and avoiding a full avatar
+Descript edits video and audio through a transcript. Delete a word in the text, and it's removed from the video. It's used for interviews, tutorials, podcasts and social clips.
+It offers an alternative to avatars: record yourself once, remove pauses and filler words, and replace an incorrect word with your cloned voice. Hobbyist costs $24 a month, or $16 with yearly billing, and exports without a watermark. Custom avatars from a photo or description are available on Business at $65 a month. That plan is worthwhile only if you also need its team functions.
+* **Text-based editing:** cuts video by editing the transcript.
+* **Regenerate:** replaces spoken words and adjusts the picture.
+* **Studio Sound:** improves recordings made without a microphone.
++ **Real presenter:** viewers see an actual person.
++ **Fast revisions:** small errors don't require another take.
+- **Avatars on Business only:** the entry plans don't include photo avatars.
+- **Less suited to visual ads:** its strengths depend on speech.
+overall: Descript is the better option if you're willing to record yourself. For ads without any filming, choose an avatar studio.
 :::
 
 ::: tool submagic
-best: Captions that keep people reading along
-how: Big words in the middle, one color, no confetti
-I'd put captions on every avatar, if only because people then look at the words and not at the mouth. (I'm half joking.)
-Submagic adds them in 118 languages and it can cut, add music and put in extra footage. It also has avatars of its own now.
-Starter is $19 a month for 15 videos.
-+ Takes the attention off the face
-+ Edit by asking for it
-- Many styles are a bit much for a bookkeeper
-- Two minutes per video at most on Starter
-overall: Overall, a nice last step for any avatar clip.
+best: Adding captions, cuts and supporting footage to a finished clip
+Submagic edits short talking videos automatically. It adds captions in 118 languages, removes silences and inserts supporting footage, music and effects. It has also introduced AI avatars.
+Upload the avatar clip, choose a caption style and correct names and numbers. The AI editor, Iris, can make further changes from a chat request. Starter costs $19 a month for 15 captioned videos of up to two minutes, in 1080p. Only two of them can be edited by Iris, so check the higher plans if you want that function regularly. Use a plain caption style for services such as finance or insurance.
+* **Word-by-word captions:** synchronize text with the voice.
+* **Silence removal:** shortens pauses between sentences.
+* **B-roll and music:** adds visual variety to a static presenter.
++ **Better understanding without sound:** captions carry the message.
++ **Little editing work:** suitable for frequent short videos.
+- **Length limit:** two minutes per video on Starter.
+- **Prominent styles:** some designs distract from a serious message.
+overall: Submagic is useful as the final step for clips made elsewhere. If your avatar tool already creates good captions, you don't need it.
 :::
 
 ::: tool captions
-best: Making and changing the ad on your phone
-how: Trying it with the free credits before I decide anything
-Captions does talking videos from every side: record yourself, fix it, add words, design around it. It remembers your style from the last time, so number five looks like number four.
-You get up to 200 credits once to try it out. To download something, you need the $29.99 plan.
-+ Feels made for a phone
-+ Keeps your look the same
-- You can't take a free video with you
-- The price is close to what a full studio costs
-overall: Overall, for people who do everything between two orders of tacos.
+best: Creating and editing talking videos mainly on a phone
+Captions is an AI video assistant for filming, editing, designing and adding text to short videos. It remembers colors, fonts and pacing between projects and can be directed through written requests.
+You upload footage or describe the video, review the proposed plan and its credit cost, and approve it. This works well for combining a talking presenter with your own clips. You can test it with up to 200 free credits, but exporting requires a subscription. The Max plan is $29.99 a month and comes with 500 credits and two seats. The credits needed for a video vary with the task, so a fixed price per ad can't be calculated in advance.
+* **Editing by request:** changes cuts, colors, sound and titles from instructions.
+* **Automatic captions:** transcribe speech and allow manual corrections.
+* **Style memory:** applies earlier design choices to new videos.
++ **Mobile workflow:** filming and editing happen in one app.
++ **Consistent series:** later videos keep the same look.
+- **No free export:** the trial can't produce a usable ad.
+- **Variable cost:** complex edits need more credits.
+overall: Captions is a good fit for owners who film and publish from a phone. For a permanent digital presenter, HeyGen is more specialized.
 :::
 
-## Whose face will it be?
+## Which tool should you choose?
 
-- **You, many times, in several languages:** **HeyGen**.
-- **Somebody neutral who explains things well:** **Synthesia**.
-- **One photo, one short clip, low cost:** **D-ID Pro**, or **Punchy Mango** if you'd like the campaign made as well.
-- **A full product ad with a presenter:** **Creatify**.
-- **You don't need a face:** a shoebox, **ElevenLabs** and a phone. I'm serious, try it.
+- **Regular videos with your own digital twin:** HeyGen.
+- **Explanatory videos for services or software:** Synthesia with a personal avatar.
+- **One portrait and a small budget:** D-ID Pro, or Punchy Mango if you also need the campaign.
+- **A complete product ad:** Creatify, or Zeely for more guidance.
+- **A real recording that needs improvement:** Descript.
+- **An avatar whose voice isn't convincing:** ElevenLabs together with your current tool.
 
-If Dario's ad is going to be on LinkedIn, there's [how to create LinkedIn ads with AI](/blog/how-to-create-linkedin-ads-with-ai) for the rest of the setup.
+If you plan to publish the video on LinkedIn, our guide to [creating LinkedIn ads with AI](/blog/how-to-create-linkedin-ads-with-ai) explains the campaign setup.
 
-I think the labels will become normal really fast, a bit like "contains nuts". Nobody will stop scrolling because of them. What people will notice is if there's a real human behind it who answers when they text.
+## FAQ
 
-The avatar can do the talking, and Dario does the answering. That's what he's good at.
+### How much does a talking avatar ad cost?
+
+A single short clip can cost around $1 with pay-per-clip pricing. Subscriptions with commercial rights start at about $15 to $30 a month. Voice, captions and editing may require further tools.
+
+### Can I use a stock avatar in paid ads?
+
+It depends on the license. Synthesia requires written consent for stock avatars in paid social media ads, and several free plans exclude commercial use. Check the terms for the words "advertising", "paid" and "commercial".
+
+### Do avatar ads perform better than real people?
+
+There's no general answer, because results depend on the offer, script and audience. Run the same message with an avatar, a real recording and a voice-over, and compare cost per lead or sale.
+
+### Can I make an avatar ad from a photo?
+
+Yes. HeyGen, D-ID, Creatify and Punchy Mango can animate a portrait. Use a sharp, front-facing picture with even light, and get the person's consent first.
+
+### Do I have to disclose that the presenter is AI-generated?
+
+Often, yes. TikTok requires a label for realistic AI content, Meta can apply one automatically, and laws in New York State and other places set additional rules. A short on-screen note is a sensible default.

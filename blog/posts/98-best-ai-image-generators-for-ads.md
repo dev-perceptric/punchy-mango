@@ -3,230 +3,271 @@ title: 11 best AI image generators for ads in 2027
 keyword: best ai image generator for ads
 kind: Best tools
 live: 2027-01-28T02:15:00Z
-desc: 11 AI image generators for ads, sorted by what they're good at. Words on the label, real products, price per picture, and which free plans you can't advertise with.
+desc: Compare 11 AI image generators for ads by text accuracy, product consistency, resolution, price per image and commercial rights on each plan.
 ---
-Here's my test for an AI image generator: a tin of sardines.
+A good sample gallery doesn't tell you whether an AI image generator is suitable for advertising. An ad image has to show the real product, keep the words on its packaging readable, leave space for a headline and come with a license that allows commercial use.
 
-A sardine tin is small and shiny, it's covered in tiny words, and it has a drawing of a fish on it that somebody's cousin made. If an AI can put that exact tin on a kitchen table without rewriting the label as "SARDNIES IN OLVIE OIL", it can probably do your product too.
+Several well-known tools fail that last requirement on their free or cheapest plan. Others limit downloads to a resolution that's too low for some placements.
 
-Most galleries you'll see are full of astronauts and foggy mountains. Lovely. But you don't sell fog. An ad needs a thing you can buy, a word you can read and some empty space for the price.
+This guide compares 11 AI image generators for ads and groups them by the job they do best. It's based on each company's website, documentation, pricing page and terms, read in December 2026.
 
-So I sorted this list by the job and not by how pretty the samples are. For each tool I looked up what one picture costs, how big the file is, and the question that surprised me the most: are you even allowed to use it in an ad? For a few of these the answer on the smallest plan is no.
+## What an ad image generator needs to do
 
-All of this comes from their own pages and terms. I'm not going to pretend I made the same tin in all 11 and scored them. But I'll tell you which one I'd hand the tin to first.
+An AI image generator creates a picture from a written description, a reference photo or both. For advertising, compare these capabilities:
 
-Alright, here we go.
+- **Text rendering:** can it reproduce the words on a label and write a short headline without errors?
+- **Product consistency:** does it accept one or more photos of your product and keep shape, color and logo?
+- **Local editing:** can you correct one area without generating the whole picture again?
+- **Resolution:** 1K is about 1,000 pixels wide and sufficient for a draft. For finished ads, 2K leaves room for cropping.
+- **Formats:** you'll usually need 1:1, 4:5 and 9:16, plus wide images for Google.
+- **Commercial license:** the plan has to allow use in paid advertising.
 
-## What makes a picture good enough for an ad?
+It's usually better to generate the picture without a headline and add text in a design tool. You can then change a price or translate the ad without creating a new image.
 
-An AI image generator turns a description, or a photo plus a description, into a new picture. For ads I'd check it for these things:
+### Plans that don't allow commercial use
 
-- **Words.** Can it spell what's on the package? And will it write a headline if you ask?
-- **Your product stays your product.** Can you send in a real photo, and more than one?
-- **Size.** 1K means about a thousand pixels across. That's fine for a quick test, and a bit thin for a phone ad you'll run for months. I'd want 2K.
-- **Room to breathe.** Ask for "empty space on the left third" and see if it listens.
-- **The license.** Can you use it to sell something?
+- **Recraft Free:** images are public, belong to Recraft and can't be used commercially.
+- **Krea Free:** 100 units a day, but no commercial license.
+- **OpenArt Starter:** a paid plan at $14 a month without commercial rights.
 
-The last one gets skipped the most, so let me say it now. **Recraft's free plan, Krea's free plan and OpenArt's $14 plan don't include commercial use.** You can play with them, but the picture can't go in an ad.
+Playground and Figma Weave allow commercial use on their free plans.
 
-And one tip that works in every tool here. Don't ask for the headline inside the picture unless you love the way it looks. Make the picture clean, and put the words on top afterwards. Then you can change the price without making the fish again.
-
-## 11 best AI image generators for ads
-
-This is the whole list:
+## 11 best AI image generators for ads in 2027
 
 ::: names
 :::
 
-## When there are words in the picture
+| Tool | Best for | Starting price | Commercial use |
+|---|---|---|---|
+| Ideogram | Labels and headlines | $10 in credits | Yes |
+| GPT Image | Detailed instructions | About $0.025 an image | Yes |
+| Recraft | Illustrations and vectors | $12 a month for ads | Paid plans |
+| Gemini | Editing real photos | Free, 2K from $4.99 a month | See Google's terms |
+| Punchy Mango | Comparing models | From about $0.02 an image | Yes |
+| Bria | Licensed training data | 100 free images, then from $0.018 | Yes, with indemnification |
+| Krea | Visual experimentation | $9 a month for ads | Paid plans |
+| OpenArt | Recurring characters | $34 a month for ads | From Plus |
+| Playground | Templates | Free | All plans |
+| FLUX | Large volumes | About $0.015 an image | Yes |
+| Figma Weave | Repeatable workflows | Free, then $17 a month | All plans |
+
+## For images with text and layout
 
 ::: tool ideogram
-best: Labels, signs and headlines that are spelled right
-how: Giving it the sardine tin first
-If someone asked me where to start with text, I'd say Ideogram. It's been the "can actually spell" company for years, and readable text is still the first thing they talk about.
-The trick from their guide is to put the exact words in quotation marks and say where they go. If one letter is wrong, you don't have to start over. You can edit just that spot, or turn the words into a text layer and type them yourself.
-You can buy $10 of credit without a subscription, and one credit is one cent. A normal 2K picture with their newest model is 3 to 10 credits, depending on the quality. If you send in your own photos at high quality, it's 22. So there's no monthly fee staring at you if you only need ads in spring.
-Their terms say they don't claim your pictures and don't limit what you do with them, ads included. But if you don't pay for a subscription, check if your pictures are public. Private generation is listed with Plus and up.
-+ Made for text
-+ Credit without a subscription, good for a year
-+ 2K and 4K pictures
-- High quality with your own photos costs a lot more
-- Private pictures are a subscription thing
-overall: Overall, this is who gets my tin.
+best: Product labels, signs and headlines that must be spelled correctly
+Ideogram is an AI platform for generating and editing images, with a focus on readable text. It's used for posters, packaging, social posts and ads and works in the browser, through an API or in assistants such as Claude.
+For best results, put the exact wording in quotation marks and describe its position. If a letter is wrong, edit the selected area or convert the words into an editable text layer. The current model accepts one to five reference images and exports up to 4K. No subscription is required: $10 buys credits that remain valid for a year, and a standard 2K image uses roughly 3 to 10. High-quality images with your own references cost about 22 credits. Private generation is listed for Plus and higher plans.
+* **Text layers:** let you correct wording after the image is generated.
+* **Precise Edit:** changes only the area you select.
+* **Ad resizer:** adapts a finished creative to several placements.
+* **Custom models:** learn a style or product from 15 to 100 images.
++ **Reliable option for labels:** text is the company's main focus.
++ **Low commitment:** credits can be purchased without a monthly plan.
++ **High resolution:** suitable for cropping into several formats.
+- **References raise the price:** detailed product work costs several times more than a standard image.
+- **Privacy depends on the plan:** check visibility before uploading an unreleased product.
+overall: Ideogram is the first tool to try when your product or ad contains words. For large layouts with many separate instructions, compare GPT Image.
 :::
 
 ::: tool gptimage
-best: Busy layouts with a lot of instructions
-how: Describing a whole poster, from the tin to the lemon to the little star with the price
-GPT Image is OpenAI's picture model, and it's the one behind the pictures in ChatGPT. It's good at long, bossy prompts. Put this here, that there, leave the top empty, make the lemon look tired.
-You can mark up a picture with circles and arrows and it'll change only that part. It can also make transparent backgrounds, so you get a tin you can drop on anything.
-OpenAI is refreshingly honest about the limits. They say it can still struggle with exact text placement, and with keeping brand elements the same across several pictures. That's *exactly* what an ad set needs, so check each one.
-The prices here are for developers. A square picture is about 4 cents at medium quality, plus a bit for what you send in. If you use it inside ChatGPT, your plan covers it instead.
-+ Follows long and detailed instructions
-+ Transparent backgrounds
-+ Change one marked spot without redoing the rest
-- Brand details can drift from picture to picture
-- A complicated one can take up to two minutes
-overall: Overall, it's what I'd use when the layout is the hard part.
+best: Complex compositions described in detail
+GPT Image is OpenAI's image model. It's available inside ChatGPT and, for developers, through an API. It creates and edits pictures from text and reference images and can follow long prompts with several elements.
+You can specify the position of a product, background, light, empty space and short text in one request, then change parts in the conversation. This suits ads with a planned composition. OpenAI's documentation notes that exact text placement and consistent brand elements across several images can still be difficult, so compare every version with your product. Through the API, a square image costs about 2.5 to 5.3 cents, plus input. ChatGPT subscriptions are billed separately.
+* **Multi-step editing:** keeps the context of earlier changes.
+* **Masked edits:** limits a change to a marked area.
+* **Transparent backgrounds:** creates product cutouts and graphics for other layouts.
++ **Precise prompting:** handles a detailed list of requirements.
++ **Familiar interface:** ChatGPT users don't need another program.
++ **Low API price:** suitable for automated production.
+- **Variation between images:** brand details can change within a series.
+- **Slower complex requests:** generation can take up to two minutes.
+overall: GPT Image is a strong choice when composition matters and you can describe it clearly. Check logos and packaging carefully before publication.
 :::
 
 ::: tool recraft
-best: Drawings, icons and anything that should look designed
-how: A row of little fish icons for flavors, all in the same style
-Not every ad needs a photo. A flat drawing of a fish in three colors can beat a perfect kitchen scene, because nobody else in the feed looks like that.
-Recraft does photos too, but its special thing is vectors. You get a real SVG file, so it stays sharp on a sticker and on a truck. And you can drop in a few of your own pictures to make a style, then use that style for everything after.
-Now the license. On the free plan, Recraft owns your pictures, they're public, and commercial use isn't allowed. From $12 a month they're private and yours, and they stay yours after you cancel. I think that's fair. Just don't make your ad on the free plan and upgrade later, because the rights go with the plan you had when you made it.
-+ Real vector files
-+ Keeps one drawing style across a whole set
-+ Pictures from a paid plan stay yours
-- The free plan can't be used for ads
-- Unused monthly credits disappear
-overall: Overall, if your brand is more "illustrated" than "photographed", start here.
+best: Illustrated ads, icons and scalable brand graphics
+Recraft is a design-oriented image generator that produces photos, illustrations, mockups and editable vector graphics. Designers use it for brand assets, and it also connects to Claude, ChatGPT and Cursor.
+Its distinguishing feature for ads is SVG export. An icon or illustration remains sharp at any size and can be edited in a design program. You can also upload several examples to create a style and apply it to a complete campaign. Basic costs $12 a month and includes 1,000 credits, ownership and commercial rights. Don't generate on the free plan with the intention of upgrading later, because rights depend on the plan active when the image was created.
+* **Vector generation:** creates native SVG files.
+* **Custom styles:** repeat colors, line and texture across images.
+* **Saved characters and products:** can be reused by name in prompts.
+* **Mockups:** place designs on packaging and other items.
++ **Consistent illustration style:** useful for campaigns with many motifs.
++ **Rights remain after cancellation:** applies to images made on a paid plan.
++ **Editable output:** a designer can continue working with the file.
+- **Free plan excludes ads:** its images are public and owned by Recraft.
+- **Monthly credits expire:** unused amounts don't roll over.
+overall: Recraft is the best choice here for illustrated brands and scalable graphics. For accurate edits of a product photo, start with Gemini.
 :::
 
-## When it has to be your product
+## For images of your real product
 
 ::: tool gemini
-best: Changing a photo you already have
-how: Uploading my own photo of the tin and asking for a rainy window behind it
-Nano Banana 3 is Google's picture model with the silly name, and you'll find it in the normal Gemini app. Its strength is editing. You upload a photo, say what should change, and the rest is supposed to stay where it was.
-That's the honest way to make a product picture, if you ask me. The tin is real, only the window is made up.
-Watch the file size. Without a paid plan you download at 1K. From the $4.99 plan it's 2K. For five dollars, that's an easy yes if the picture is going into an ad.
-Google puts an invisible SynthID mark into its pictures. You won't see it, but it can be used to check that a picture was made with AI.
-+ Easy to use, no design knowledge needed
-+ Good at changing one thing in a real photo
-+ 2K downloads from $4.99 a month
-- Only 1K for free
-- Limits depend on how much you use it, so they're hard to plan around
-- One chat at a time isn't made for 50 versions
-overall: Overall, it's the first thing I'd tell a friend to try.
+best: Changing the setting of an existing product photo
+Google's Gemini app includes the Nano Banana 3 image model. It generates pictures and edits uploaded photos through written instructions, so you don't need design software.
+Upload a clean product photo and name one change, such as a new surface or softer light. Then state which parts must remain the same. You can continue with further edits in the chat, although a new conversation for each scene helps to avoid gradual changes to the product. Free downloads are limited to 1K. Google AI Plus costs $4.99 a month and raises this to 2K. All images contain an invisible SynthID watermark.
+* **Conversational editing:** adjusts background, lighting, angle or objects.
+* **Object selection:** targets one part of the picture.
+* **Format changes:** adapts an image to tall, square or wide formats.
++ **Easy to learn:** instructions are written in ordinary language.
++ **Based on real photos:** the product doesn't have to be described from the beginning.
++ **Inexpensive upgrade:** $4.99 a month is enough for 2K downloads.
+- **Usage limits vary:** it's difficult to plan a fixed monthly volume.
+- **No batch process:** 50 product versions require considerable manual work.
+overall: Gemini is a good starting point for small businesses with their own product photos. For catalogs, use a tool with batch processing or an API.
 :::
 
 ::: tool mango
-best: Comparing several of these models without signing up for each
-how: Making the tin with three models and keeping the one that can spell
-Punchy Mango is an agent for running ads that also makes pictures, from inside ChatGPT or Claude. You're not getting its own picture model here. You're getting Ideogram, Nano Banana, GPT Image, FLUX, Seedream, Krea and a few more behind one login.
-So you can say "make the tin with Ideogram and again with Seedream", and you see the price for each before it starts. They run from about 2 cents to around 25 cents for a big 4K one. Some take up to 10 reference photos, which helps with a shiny little thing like this.
-The shapes are 1:1, 4:5, 9:16 and 16:9. That covers most ads, but if you need a 2:3 or a wide website banner, you'll have to crop.
-You'd miss the extras each company has in its own app, though. Ideogram's text layers aren't in there, and neither is a canvas to push things around on.
-+ Several picture models with one balance
-+ You see the price of each picture first
-+ Can put the winner straight into a paused ad
-- Four shapes and nothing in between
-- No editor for small fixes
-- $1 of free credit goes fast if you like 4K
-overall: Overall, it's handy if you don't want to marry one model.
+best: Comparing several image models before launching an ad
+Punchy Mango is an AI agent for advertising in ChatGPT, Claude and Cursor (now Grok Build). It doesn't have its own image model. It provides access to models such as Ideogram, Nano Banana, GPT Image, FLUX, Seedream and Krea through one balance.
+You can request the same product scene from two or three models and compare them. The price of each image is shown first and ranges from about 2 cents to about 25 cents for a large 4K result. Some models accept up to ten reference photos, which helps with reflective packaging or unusual shapes. The selected picture can be used in a paused campaign that you review before launch.
+* **Model comparison:** one request can be repeated with different providers.
+* **Reference photos:** guide shape, color and details of the product.
+* **Image repair:** offers cutouts for $0.03 and sharpening for $0.24.
+* **Ad setup:** transfers the image to a supported ad platform.
++ **No separate subscriptions:** several model providers share one account.
++ **Transparent cost:** each image has a stated price.
++ **Direct use in ads:** no download and upload between tools is needed.
+- **Four aspect ratios:** 1:1, 4:5, 9:16 and 16:9 only.
+- **No design canvas:** provider features such as Ideogram's text layers aren't available.
+- **Small starting credit:** $1 is used quickly at 4K.
+overall: Punchy Mango suits advertisers who want to try different models and use the result in a campaign. Designers who need precise editing should work in the model's own application.
 :::
 
 ::: tool bria
-best: Companies with a legal department
-how: Sending the pricing page and the license page to the lawyer in one email
-You know the question that comes up in every big company. "What was this trained on?" Bria has a short answer: only licensed pictures, from Getty Images, Alamy and Envato.
-It also protects you if somebody claims your picture copied theirs. On pay-as-you-go that protection has a cap, and on Enterprise it doesn't.
-There are special tools for products too. Packshots, shadows, putting a product in a scene, or in someone's hand. Most cost between 2 and 5 cents a picture. You get 100 free ones without a card.
-It's built for developers first, so expect a page of documentation and not a big friendly button. There's a plugin for Figma if that's more your thing.
-+ Trained on licensed pictures only
-+ Legal protection, also on the small plan
-+ 100 free pictures
-- Feels technical
-- The full protection is for Enterprise
-overall: Overall, it's the choice when "it's probably fine" isn't good enough.
+best: Companies that need documented training data and legal protection
+Bria provides image generation and editing for businesses. Its models are trained on licensed content from partners including Getty Images, Alamy and Envato. It's mainly offered through an API, with integrations for tools such as Figma.
+For product ads, Bria has functions for packshots, shadows, background replacement and lifestyle scenes. Pay-as-you-go costs $0.032 per standard image and $0.048 at 2K, while background removal costs $0.018. Pay-as-you-go includes indemnification up to a limit. Unlimited protection is part of Enterprise. The first 100 generations are free and don't require a card, so a development team can test product accuracy before making a commitment.
+* **Licensed training data:** documents the origin of the material used.
+* **Product tools:** create packshots, shadows and placed scenes.
+* **Structured instructions:** define light, camera and composition in repeatable form.
+* **Image attribution:** links output to its data sources.
++ **Lower legal uncertainty:** useful for companies with strict approval rules.
++ **Protection below Enterprise:** capped cover is part of pay-as-you-go.
++ **Suitable for automation:** product images can be processed in large numbers.
+- **Technical setup:** the main offer addresses developers.
+- **Full indemnification costs more:** you need an Enterprise agreement.
+overall: Bria is the appropriate choice when legal origin matters as much as image quality. A small business with a few ads will find Gemini easier.
 :::
 
-## When you need a mood
+## For developing a visual style
 
 ::: tool krea
-best: Playing until something looks right
-how: Moving a rough shape around and watching the picture change with it
-Krea has a mode where the picture updates while you draw. You put a gray blob where the tin should be, a yellow one for the lemon, and it turns into a scene as you go. I like that a lot more than typing "slightly to the left" nine times.
-Its own model, Krea 3, is made for editing. They say an edit takes under 8 seconds and costs 6 cents. You also get many of the well-known models from other companies.
-You get 100 free units a day, but without a commercial license. Basic at $9 has one. There's nearly always a sale on (it was up to 70% off when I looked), so compare with the normal price before you feel lucky.
-+ You can draw instead of describing
-+ Fast edits
-+ Commercial license from $9 a month
-- Free pictures can't go in ads
-- Units don't roll over
-- So many tools that it takes a while to find yours
-overall: Overall, it's the most fun one here, and that does count.
+best: Designers who want to adjust a composition visually
+Krea is a creative platform for images and video with its own models and many from other providers. Its real-time canvas updates a generated picture while you move shapes, draw or change a reference.
+This is helpful when a layout is hard to describe in words. Place simple forms where the product, headline and background should be, then refine the result. Krea's own editing model costs about 6 cents per edit and is designed for fast changes. The free plan includes 100 units a day without commercial rights. Basic costs $9 a month, includes 5,000 units and allows use in ads.
+* **Real-time canvas:** shows changes while you work.
+* **Image editing:** modifies existing pictures from instructions.
+* **Model selection:** includes Krea's models and external ones.
+* **Upscaling:** increases the size of finished images.
++ **Direct control of composition:** no long position descriptions are needed.
++ **Fast revisions:** useful in early concept work.
++ **Affordable commercial plan:** advertising use starts at $9.
+- **Free output isn't for ads:** upgrade before you create final images.
+- **Units expire:** unused units don't move to the next month.
+- **Many separate tools:** new users need time to find the right one.
+overall: Krea is well suited to designers developing a campaign look. If you only need product scenes from a photo, a specialized product tool is faster.
 :::
 
 ::: tool openart
-best: Series with the same character
-how: Inventing a fisherman and keeping his face the same in every ad
-Maybe your sardines have a mascot. An old man in a yellow hat, let's call him Rui. In most generators, Rui gets a new nose in every picture.
-OpenArt lets you save a character and use him again. It counts them right in the plans, about 13 on the smallest one. You also get more than 100 models for pictures, video and sound.
-But please look at this before you pay. Starter is $14 a month, it's watermark-free, and it has **no commercial rights**. Those begin with Plus, at $34. It's on the pricing page and in the terms, and I think a lot of people miss it. So for ads, the real starting price is $34.
-+ Characters that stay the same
-+ More than 100 models
-+ Plenty of credits for the money
-- You can't advertise with Starter pictures
-- $34 is the honest entry price
-overall: Overall, great for a mascot. Just skip the first plan.
+best: Campaigns with the same character in several scenes
+OpenArt combines more than 100 image, video and audio models in one creative platform. You can generate, extend, edit and upscale pictures or continue with a short video.
+Its character function is the main reason to consider it for ads. Create a person or mascot from a description or reference images, save it and use it in later scenes. Starter allows about 13 consistent characters, but doesn't include commercial rights. For advertising, the actual entry point is Plus at $34 a month. It has 12,000 credits and up to 16 generations at a time.
+* **Character library:** stores faces and figures for later use.
+* **Broad model access:** compares results from several providers.
+* **Integrated editor:** erases, expands and replaces parts of an image.
+* **Image to video:** turns a finished scene into a clip.
++ **Consistent campaign figures:** reduces changes to a face between images.
++ **High parallel capacity:** makes model comparisons faster.
++ **Still and moving images:** both can use the same character.
+- **Misleading entry price for advertisers:** the $14 plan excludes commercial use.
+- **Variable output:** advertised image totals assume low-cost models.
+overall: OpenArt is useful if a character carries your campaign. For product-only ads, you'd pay for functions you don't need.
 :::
 
 ::: tool playground
-best: Making a finished design for free
-how: Starting from a poster template and swapping in the tin
-Playground is closer to a design app. You pick a template, change the words and the picture, and you've got something you can use. Stickers, posters, labels, square ads.
-And the free plan has something most don't: commercial use is included. You get 5 pictures every 3 hours and 2 downloads a day. If you're making one ad a week, that's enough.
-Pro is $15 a month and gives you pictures up to 2K. 4K is on the $45 plan.
-Its terms do give Playground a very wide, permanent license to what you make there. For a sardine ad I'd shrug. For a product nobody's seen yet I'd wait.
-+ Commercial use on the free plan
-+ Templates, so you don't start from nothing
-+ SVG export on paid plans
-- 2 downloads a day for free
-- Broad license on what you create
-overall: Overall, it's the best free pick here if you need the words and the picture together.
+best: Small businesses that want templates and a free commercial license
+Playground is an AI design tool for social graphics, posters, labels and other simple layouts. It offers thousands of templates and uses models such as GPT Image, Nano Banana Pro and Seedream.
+You start with a design, describe your changes and replace the text or picture. The result is closer to a finished ad than the output of a pure image model. The free plan allows five images every three hours and two downloads a day, including commercial use. Pro costs $15 a month and adds premium templates, unlimited downloads and images up to 2K. Under its terms, Playground receives a broad license to content created on the service.
+* **Template library:** covers 24 categories with adaptable designs.
+* **Text and image together:** produces complete graphics.
+* **Background removal and upscaling:** included with credits on paid plans.
+* **SVG conversion:** turns images into vector files on paid plans.
++ **Usable free plan:** its output may appear in ads.
++ **Little design experience required:** templates provide the structure.
++ **Predictable daily access:** limits are stated clearly.
+- **Two free downloads a day:** testing many versions requires Pro.
+- **Broad platform license:** avoid uploading confidential product information.
+overall: Playground is the best free option here for simple finished graphics. If strict product accuracy is essential, use a tool that starts from several product photos.
 :::
 
-## When you need hundreds
+## For high volume and repeatable production
 
 ::: tool flux
-best: Lots of cheap drafts
-how: Having a developer generate the tin in 200 kitchens overnight
-FLUX comes from Black Forest Labs, and you've probably used it without knowing, because it's inside many other tools. You can also go straight to them and pay per picture.
-The fast version of FLUX 3.1 is $0.015 for a 1K picture. So 200 kitchens would cost you $3. No subscription, no seats, and the calculator on their page shows the price for other sizes.
-I'd use it like a photographer uses a contact sheet. Make too many, look at them small, circle five, and then make those five properly.
-There's a page to try it on, but it's really for people who write code. The terms also give them a wide license to use what you put in and what comes out.
-+ $0.015 for a fast picture
-+ Pay only for what you make
-+ They also offer training on your own style
-- Made for developers
-- Wide license for them in the terms
-overall: Overall, it's the cheap bulk option, if someone on your team can code.
+best: Developers who generate many images at a low unit price
+FLUX is a family of image and video models from Black Forest Labs. Many creative applications include it, and companies can access it directly through an API or try it in FLUX Studio.
+FLUX 3.1 Image Fast costs $0.015 for a 1K image at the regular price, so 200 drafts cost $3. Larger and higher-quality images cost more. You can keep a product from a reference photo and use boxes to define where objects belong or which area should change. That's useful for creating hundreds of consistent background variations. The terms grant the company broad rights to inputs and outputs, so review them before you upload sensitive material.
+* **Bounding boxes:** control position and local edits.
+* **Reference images:** preserve product color, shape and lettering.
+* **Color variants:** creates further versions from one approved photo.
+* **Custom models:** can be adapted to a brand or product.
++ **Very low draft cost:** large tests remain affordable.
++ **No subscription or seats:** you pay for generated images.
++ **Flexible integration:** fits automated content systems.
+- **Development knowledge required:** automated production uses the API.
+- **Terms need review:** usage rights for the company are extensive.
+overall: FLUX is a good choice for teams with technical resources and high volume. Non-technical users can reach the same models through a creative app.
 :::
 
 ::: tool figmaweave
-best: Repeating the same recipe every week
-how: Building one workflow for the tin and feeding it a new flavor each time
-Figma Weave used to be called Weavy. You connect boxes on a canvas: product photo goes in here, background gets made there, light gets fixed, text goes on top. Then you save it and run it again with the next photo.
-The first one takes an afternoon. The second takes a minute. So if you've got lemon sardines, chili sardines and the smoked ones that nobody buys, that's when it pays off.
-The free plan has 150 credits a month and five workflows, and a commercial license is included. They say 150 credits is around 375 pictures, depending on the model. Starter is $17 a month if you pay for the year.
-+ Build it once and reuse it
-+ Commercial license on the free plan
-+ Proper tools for masks, light and layers
-- It looks scary at first
-- Paid plans are cheapest by the year
-overall: Overall, go for it when you've made the same kind of ad five times by hand.
+best: Creative teams that repeat the same production process
+Figma Weave, formerly Weavy, is a visual workflow tool for images and video. You connect steps on a canvas, such as product upload, background, lighting, text and export. It includes models from several AI providers and professional editing functions.
+The first workflow takes time to build, but later products can use the same process. This makes sense for a product range that needs matching scenes. The free plan includes 150 credits a month, five workflows and a commercial license. The company estimates about 375 images, depending on the model. Starter costs $17 a month when billed yearly and provides 1,500 credits and access to all models.
+* **Node-based workflows:** connect generation and editing steps.
+* **Compositing tools:** include layers, masks, blending and relighting.
+* **Simplified interface:** turns a workflow into a form for colleagues.
+* **Several AI models:** can be combined in one process.
++ **Repeatable results:** each product follows the same steps.
++ **Commercial use on Free:** the workflow can be tested in real ads.
++ **Detailed control:** single steps can be changed without rebuilding the image.
+- **Higher initial effort:** occasional users may not recover the setup time.
+- **Annual billing for the listed price:** monthly payment costs more.
+overall: Figma Weave is worthwhile for teams that create similar ads every week. For a single campaign, a simple generator is more efficient.
 :::
 
-## Who gets the tin?
+## How to choose an image generator for your ads
 
-Think about what usually goes wrong in your pictures.
+- **Packaging or headlines contain important text:** choose Ideogram, then compare GPT Image for complex layouts.
+- **You already have a good product photo:** start with Gemini. Use FLUX or Bria if you need automation.
+- **You want to compare several models:** Punchy Mango shows a price per image, while Krea provides more visual control.
+- **Your brand uses illustrations:** Recraft offers editable vectors.
+- **You have no budget:** Playground supplies templates, and Figma Weave offers workflows. Both allow commercial use without payment.
+- **Your company requires legal protection:** Bria combines licensed training data with indemnification.
 
-- **The words are wrong:** go with **Ideogram**, or **GPT Image** if there's a lot going on.
-- **The product changes:** go with **Gemini** and start from your own photo.
-- **You can't decide on a model:** **Punchy Mango** or **Krea** let you try several.
-- **It should look drawn:** **Recraft**.
-- **You have a mascot:** **OpenArt**, on Plus.
-- **You have no money at all:** **Playground** or **Figma Weave**. Both allow ads on the free plan.
-- **You have a lawyer:** **Bria**.
-- **You have a developer:** **FLUX**.
+Test two tools with the same product photo and prompt. Compare the label, proportions, color and small details at full size. Then count how many usable images you received and divide the total cost by that number.
 
-You may miss a few famous names. Midjourney, Adobe Firefly and Canva all make pictures you could use. I couldn't open their price pages while I was writing this, and I didn't want to give you numbers from memory. So look at those yourself.
+Adobe Firefly, Canva and Midjourney are also widely used. They aren't included because their current pricing pages weren't accessible during the research for this comparison.
 
-Whatever you use, zoom in before you publish. Read every word on the package. Count the fingers holding it. And compare it with the real thing on your table, because a customer will do that when the parcel comes.
+If you need headline, logo and button in addition to the picture, see our guide to [AI ad generators](/blog/best-ai-ad-generators).
 
-If you'd like something that makes the whole ad and not only the picture, I wrote about [AI ad generators](/blog/best-ai-ad-generators) as well.
+## FAQ
 
-I think the spelling problem will be gone soon, and then we'll all have to find something else to laugh at. Until then, may your olive oil stay spelled right.
+### Can I use AI-generated images in ads?
+
+Yes, if your plan includes commercial rights and the image doesn't misrepresent the product. Some regions also require AI labels in ads. Ad platforms can reject misleading pictures regardless of how they were made.
+
+### Which AI image generator is best for text?
+
+Ideogram concentrates most clearly on readable text and offers editable text layers. GPT Image is a good alternative for layouts with many instructions. For prices, legal text and long copy, use a design tool.
+
+### Is there a free AI image generator with commercial rights?
+
+Playground permits commercial use on its free plan, with two downloads a day. Figma Weave's free plan also includes a commercial license and 150 credits a month. Bria offers 100 free generations for testing.
+
+### What resolution should an ad image have?
+
+Use at least 1080 pixels on the shorter side for common social formats. A 2K original gives you more room for cropping and is a better choice for finished ads. Check the specifications of the placement before export.
+
+### How do I keep my product the same in every image?
+
+Use several clear reference photos and change only one part of the scene at a time. State explicitly that shape, color, label and proportions must stay the same. Compare each result with the real item before publishing.
