@@ -3,326 +3,403 @@ title: How to fix a disapproved Google ad
 keyword: fix disapproved google ad
 kind: How to
 live: 2027-03-11T04:54:00Z
-desc: Fix a disapproved Google ad, from "HOT DEAL!!" headlines to pages only Google can't open. Where the reason hides, how appeals work, and 13 tools.
+desc: Find the reason for a disapproved Google ad, fix text or landing page errors, submit an appeal correctly and compare 13 tools that help prevent new problems.
 ---
-Every Google ad gets read by two very different characters.
+A Google ad can be disapproved because of its text, its landing page or the product it promotes. These problems need different solutions. A new headline won't correct a page that returns an error to Google's review system.
 
-The first one is a strict English teacher. She doesn't care what you sell. She cares that you've used three exclamation marks and written HOT in capital letters, and she'll hand it back with red ink on it.
+Start with the policy details and find out which group the problem belongs to. If you edit the ad, Google reviews it again automatically. If you correct only the website, you usually need to submit an appeal through Policy manager.
 
-The second one is a robot with a flashlight. It goes to your website, tries the door, and writes down what happens. If the door doesn't open, your ad's out, and it doesn't matter that the door opens perfectly for you.
+This guide covers common editorial and destination errors, the review process and two prompts for finding and rewriting affected ads. It's based on Google's help pages. You'll also find 13 tools for text corrections, link checks and account monitoring.
 
-Nearly every disapproved ad I've read about failed with one of them. And people mix them up all the time. They rewrite the headline four times because they think they've annoyed the teacher, and in reality the robot is standing outside in the rain because somebody's security plugin thinks it's a burglar.
+## What you need before you start
 
-So first we'll find out who said no. Then we'll go through five disapproved ads from one small company, three for the teacher and two for the robot. I'll explain how appeals work, since Google limits them, and there are two prompts and 13 tools. The rules come from Google's help pages, as they were today.
+- access to the Google Ads account with permission to edit ads
+- the policy details for each disapproved ad
+- the final URL and any tracking template
+- a contact who can change the website, firewall or security settings
+- verified information about your services, prices and offers
 
-Pencils ready.
+## Step 1: Find the policy details
 
-## A hot tub in Boise
+1. In Google Ads, open **Campaigns** and then **Ads**.
+2. Find the **Status** column.
+3. Move the pointer over **Disapproved**.
+4. Click **Read the policy** and compare the ad with the examples.
 
-**Bubble Doctor** repairs hot tubs in Boise, Idaho. Two vans, one very wet dog. All invented, wet dog included.
+For several ads, add the reason to the table:
 
-They run eight search ads. On Wednesday, five of them say **Disapproved**. Nobody remembers changing anything.
+1. Click **Columns**.
+2. Open **Attributes**.
+3. Select **Policy details** and apply the change.
+4. Sort or filter the table by reason.
 
-## Who said no?
+You can also open **Tools**, **Troubleshooting** and **Policy manager**. This page lists policy issues and the status of earlier appeals.
 
-1. In Google Ads, open **Campaigns**, then **Ads**.
-2. Go to the **Status** column and hold your mouse over "Disapproved".
-3. Click **Read the policy**.
+### What do the most common policy groups mean?
 
-If there are lots of ads, add a column instead: **Columns**, then **Attributes**, then **Policy details**. Now the reason stands next to each ad, and you can sort by it.
+| Policy detail | Likely area | First action |
+|---|---|---|
+| Capitalization, punctuation, repetition or spelling | Ad text | Correct the wording |
+| Destination not working or not crawlable | Website access | Check errors and AdsBot access |
+| Destination mismatch | URL or redirect | Compare every domain |
+| Trademark, healthcare or financial product | Restricted content | Read all requirements |
+| Misrepresentation | Business or offer | Review the complete ad and website |
 
-There's also a page for this: **Tools**, **Troubleshooting**, **Policy manager**. It has all the problems in one list, and later you'll see your appeals there.
+**Eligible (limited)** isn't the same as Disapproved. The ad can run in some locations or for some audiences. For certain topics, this status can be permanent even if the ad complies.
 
-Now read the name of the policy:
+::: prompt Group disapproved Google ads
+Here are disapproved ads with headlines, descriptions, final URLs and policy details: [paste table].
 
-- **Editorial** something (capitalization, punctuation, repetition, spelling): that's the teacher.
-- **Destination** something (not working, mismatch, not crawlable): that's the robot.
-- **Trademarks, healthcare, financial products, misrepresentation:** that's neither. That's the principal, and you should read the whole page slowly.
-
-If it says **Eligible (limited)**, your ad isn't dead. It runs, but only in some places or for some people. Google says that can be permanent for certain topics, and that's okay.
-
-::: prompt Who said no, and why?
-These Google ads were disapproved. For each one I've pasted the policy details: [paste the table: ad, headlines, descriptions, final URL, policy details].
-
-1. Sort them: problem with the text / problem with the website / restricted topic.
-2. For text problems, quote the exact characters or words that could be the reason.
-3. For website problems, explain the error in one sentence that I could send to the person who looks after our website.
-4. If several ads have the same cause, say so. I'd like to fix it once.
-
-Don't rewrite anything yet.
+1. Group them into ad text, website or URL, and restricted topic.
+2. Quote the exact word, character or policy detail behind each text problem.
+3. Explain each website problem in one sentence for a developer.
+4. Identify ads that have the same cause.
+5. List information that is missing.
+Don't rewrite or change any ads yet. Don't guess policy details that aren't in the table.
 :::
 
-Point 4 is worth gold. Five disapproved ads are often two problems.
+Correct shared causes first. One blocked landing page can affect many ads, even if their text is different.
 
-## For the teacher
+## Step 2: Fix problems in the ad text
 
-**Ad 1: "HOT TUB DEAD?? WE FIX IT!!"**
+The following examples use a company that repairs hot tubs in Boise.
 
-She's got her pen out before she's finished reading. Google doesn't allow capital letters just for effect, and it doesn't allow doubled punctuation. "flowers!!" is one of its own bad examples. Emoji are out as well, and so are tricks like "f1owers" or stars around a word.
+### Capitalization and punctuation
 
-Fixed: "Hot Tub Won't Heat Up? Fixed in Boise."
+- **Before:** HOT TUB DEAD?? WE FIX IT FAST
+- **After:** Hot Tub Not Heating? Get Help
 
-A normal abbreviation like ASAP is fine. And if your brand name is written strangely, you can ask for a review.
+Google doesn't allow capitalization used only for emphasis, repeated punctuation or symbols used to attract attention. Emojis and replacement characters, such as a number instead of a letter, can also cause disapproval. Standard abbreviations such as ASAP are allowed. If a brand name uses unusual capitalization or characters, request a review.
 
-**Ad 2: "Call 208-555-0142 today"**
+### Phone numbers in ad text
 
-You can't put a phone number in the ad's text. It feels natural, everyone does it, and it's not allowed. Google has a place for it called a **call asset**. Put the number there, and people can tap it, which is better anyway.
+- **Before:** Call 208-555-0142 Today
+- **After:** Request a Repair Visit
 
-Fixed: "Call Today, We Come Tomorrow" (if you do), with the number as a call asset.
+Remove the phone number from headlines and descriptions. Add it as a **call asset**, so eligible users can contact the business directly from the ad. Make sure the number works and belongs to the advertised business.
 
-**Ad 3: "Hot Tub Repair. Hot Tub Repair Boise. Best Hot Tub Repair."**
+### Repeated words and phrases
 
-Repetition. Saying the same phrase again and again within your ad can be a reason, and it also covers the small extras around it. If your headline says "Hot Tub Repair", a callout below it that says "Hot Tub Repair" adds nothing.
+- **Before:** Hot Tub Repair. Hot Tub Repair Boise. Best Hot Tub Repair.
+- **After:** Hot Tub Repair. Service in Boise and Meridian. Inspection From $89.
 
-Fixed: one headline with the service, one with the area, one with the price of a visit. "Hot Tub Repair", "We Drive to Meridian Too", "$89 to Come and Look".
+Repeating the same phrase across headlines, descriptions and assets can violate the editorial policy. Use each element for different information, such as service, area, price or guarantee. Publish prices and locations only if they are current.
 
-It's a better ad now, isn't it? The teacher's annoying, but she isn't wrong very often.
+### Spelling and spacing
 
-## For the robot
+Check unusual spaces, incomplete words and mistakes in product names. Read the ad in a preview and as separate headlines, because responsive search ads combine elements in different orders.
 
-**Ad 4: "Destination not working"**
+## Step 3: Fix problems with the landing page
 
-The owner opens the page. It's fine. He opens it on his phone. Fine. He gets angry.
+### Destination not working
 
-But the robot isn't the owner. Google sends a visitor called **AdsBot**, and if it gets an error like 403 (you're not allowed in), 404 (nothing here) or 500 (something broke), the ad's disapproved. A page can say hello to people and 403 to AdsBot, because a firewall or a security plugin blocks visitors that look like robots.
+A page may open in your browser and still return an error to Google's crawler, **AdsBot**. Common errors are 403 for denied access, 404 for a missing page and 500 for a server problem. A firewall, bot protection or security plugin may be responsible.
 
-Google describes how to check it: open the page in Chrome with the developer tools and pretend to be AdsBot. If that sentence made you tired, send it to whoever built your site. Ask three questions:
+Ask the person who manages the website to check:
 
-- Does our firewall or security plugin block AdsBot?
-- Does the file called robots.txt shut Google's ad robots out?
-- Does this exact address, with everything after the question mark, open without a login?
+- whether the firewall blocks AdsBot
+- whether robots.txt blocks Google's advertising crawlers
+- whether the complete URL works without a login, cookies or a location restriction
+- whether tracking parameters after the question mark cause an error
+- whether the server had an outage when the ad was reviewed
 
-At Bubble Doctor it was a plugin update from Tuesday night. So that's what "nobody changed anything" looks like.
+Google recommends testing the page in Chrome developer tools with an AdsBot user agent. This is a technical task, so give your developer the exact final URL and policy detail.
 
-**Ad 5: "Destination mismatch"**
+### Destination not crawlable
 
-The company used to be bubbledoctor.com. Now it's bubbledoctorboise.com, and the old address sends people over to the new one. That's nice for customers. For an ad it's a no: Google doesn't want the link to end up on a different domain than the one it shows. Link shorteners cause the same thing.
+Google must be able to access and read the content. Check robots.txt, page-level restrictions and content that appears only after a login or script. Don't disable all website protection. Ask the developer to allow the relevant Google crawler safely.
 
-Fixed: use the new address in the ad. The one where people really land.
+### Destination mismatch
 
-A tracking template can do it too, if it leads somewhere else than the page in the ad. If your agency set something up years ago and left, look there.
+The displayed and final domain must match the destination that visitors reach. A URL that redirects to a different domain can cause disapproval. Link shorteners and old company domains are common reasons.
 
-## Save, wait, look
+Use the current final address in the ad. Then compare the tracking template with it and open the complete expanded URL. If an agency created the tracking setup, ask whether the template still points to the correct page.
 
-When you edit the ad and press **Save**, it goes back to review by itself. Google says that usually takes 24 to 48 hours for text problems.
+### Limited or missing page content
 
-If you've fixed something on the website, nothing in the ad has changed, so nothing gets checked. Then you ask for it:
+An empty page, a page under construction or a general error message can be disapproved even if the server returns a successful status. Add useful content about the advertised service, contact information and a clear next step before you request another review.
 
-1. Open **Tools**, **Troubleshooting**, **Policy manager**.
-2. On the **Policy issues** tab, click **Appeal** next to the ad.
-3. Choose **Made changes to comply with policy**. If you think Google's wrong, choose **Dispute decision**.
-4. **Submit.** The status is on the **Appeal history** tab.
+## Step 4: Request a new review
 
-And the rules for appeals, since this is where people get stuck:
+### If you changed the ad
 
-- **Three per ad.** After three lost appeals, that ad can't be appealed again until you talk to support.
-- **Wait 24 hours** before you send another one for the same ads, or it counts as a duplicate.
-- **Not your whole account at once.** It can take longer. Do a campaign or a group.
-- **Not after six months.** For older decisions you need support.
+Edit the text or URL and click **Save**. Google starts a new review automatically. It says that reviews of editorial changes usually take 24 to 48 hours, although complex cases can take longer.
 
-If the problem is really fixed and the appeal still fails, Google has a tip that I like: stop appealing. Make a tiny change to the ad or its address and save it. That makes the robot come back.
+### If you changed only the website or disagree with the decision
 
-## Don't leave dead ads lying around
+1. Open **Tools**, **Troubleshooting** and **Policy manager**.
+2. Select the **Policy issues** tab.
+3. Click **Appeal** next to the affected ads.
+4. Choose **Made changes to comply with policy** after a correction, or **Dispute decision** if you believe the ad already complied.
+5. Click **Submit**.
+6. Check the result in the **Appeal history** tab.
 
-If an ad can't be fixed, remove it. Google suggests that itself, since repeated violations can lead to a suspended account. For the ordinary rules in this post, there's a warning at least seven days before that happens. The serious stuff, like pretending to be another company, doesn't come with a warning.
+Remember these limits:
 
-So once a month, sort by policy details and clean up.
+- An ad can be appealed three times. After three unsuccessful attempts, contact support.
+- Wait at least 24 hours before you appeal the same ads again. Earlier requests can count as duplicates.
+- Select affected ads or one campaign instead of the full account. Large appeals can take longer.
+- Contact support if the decision is more than six months old.
 
-::: prompt Write clean replacements
-For each of these disapproved ads, write a new version: [paste ads and policy details].
+If you've corrected the problem and an appeal still fails, make a small edit to the ad or URL and save it. Google describes this as a way to start another review.
+
+## Step 5: Write compliant replacements
+
+::: prompt Rewrite disapproved Google search ads
+Rewrite the following ads: [paste ads and policy details].
+Approved facts: [service, area, price, guarantee and contact options]
+Current policy text: [paste]
 
 Rules:
-- Headlines up to 30 characters, descriptions up to 90. Count them and show the number.
-- No words in capitals, no "!!", no emoji, no phone number.
-- No word or phrase twice across the headlines.
-- Only facts from this list: [services, area, prices, guarantee].
-- Keep it sounding like a person who repairs hot tubs, and not like a brochure.
-
-Show old and new next to each other. I'll decide which ones to use.
+- Headlines have a maximum of 30 characters and descriptions 90.
+- Don't use capital letters for emphasis, repeated punctuation, emojis or phone numbers.
+- Don't repeat the same phrase across headlines.
+- Use only approved facts and make no unsupported superlative claims.
+- Keep the language direct and natural.
+Show the original, new version, character count and corrected problem in a table.
+Don't publish the changes.
 :::
 
-Count the characters yourself afterwards. AI apps are famously bad at it.
+Check character counts in Google Ads or a spreadsheet. AI apps can calculate them incorrectly. Also test whether each headline makes sense in combination with the others.
 
-## 13 tools, for the teacher and for the robot
+## Step 6: Prevent repeated violations
 
-You can do it all in Google Ads for free. These help you to notice it sooner, or to fix 80 ads instead of five. I know them from their websites and docs, not from a hot tub company.
+Remove disapproved ads that you can't correct. Google recommends this because repeated violations can lead to account suspension. For many standard policies, Google gives at least seven days' warning. Serious violations can lead to immediate suspension.
+
+Add these checks to your monthly process:
+
+1. Filter all ads by policy details.
+2. Check every active final URL.
+3. Compare tracking templates after a website change.
+4. Send website changes to the person responsible for Google Ads.
+5. Review limited ads separately, since not all of them need correction.
+
+## 13 tools that help fix disapproved Google ads
+
+Google Ads contains the official reason and the appeal function. Additional tools can find problems earlier, edit many ads or monitor the website.
 
 ::: names
 :::
 
-## To notice that something's wrong
+## Tools for finding and tracking disapprovals
 
 ::: tool googleads
-best: The reason, the fix and the appeal
-how: The policy details column, always on
-Everything above happens here. Do save your column set, so the reasons are one click away next time.
-There's an advisor chat inside Google Ads now, too, and you can ask it why an ad isn't running. I'd still read the policy itself.
-+ Nobody else can tell you the official reason
-+ Appeals for whole groups of ads
-- The reason is short and sounds like a lawyer
-- Emails about it get lost among 20 others
-overall: Overall, the only one you can't skip.
+best: Finding the official reason and submitting an appeal
+Google Ads is the main platform for creating and managing ads on Google Search, YouTube and other Google services. It provides policy details, ad editing, appeals and an AI advisor.
+Save a column set with status and policy details so that you can review the reasons quickly. Open the linked policy before you edit an ad. Use Policy manager to group related problems, submit an appeal and see its result. The advisor can help explain why an ad isn't running, but the official policy remains the reference. Notifications can be missed among other account emails, so schedule a regular check.
+* **Policy details:** name the reason in the ad table.
+* **Policy manager:** shows current issues and appeal history.
+* **Ad editor:** corrects text, URLs and assets.
++ **Official source:** decisions come directly from Google.
++ **Complete process:** diagnosis, correction and appeal are available in one account.
+- **Short explanations:** website errors may require additional research.
+- **Limited bulk editing:** Editor is faster for large changes.
+overall: Google Ads is necessary for every correction. Small accounts often don't need an additional tool.
 :::
 
 ::: tool adpulse
-best: Agencies that hear about it from the client
-how: One Slack channel for rejected ads, across all accounts
-Adpulse sends an alert when ads are rejected or links break, on Google and a row of other platforms. You connect your accounts and choose what you want to be bothered with.
-Plans begin at $33 a month if you spend up to $3,000.
-+ You know it before your client does
-+ Rejections and broken links in one feed
-- More than one company with eight ads needs
-- The first week is noisy until you've set it up
-overall: Overall, great insurance for people with lots of accounts.
+best: Automatic notifications for agencies
+Adpulse is a management platform for Google, Meta, Microsoft, TikTok and other ad channels. It focuses on multi-account reporting, budgets, optimization and alerts.
+Connect the Google accounts and activate notifications for rejected ads and broken links. A Slack message can go to the responsible person, who then checks Policy manager. Define which alerts are urgent before you add many accounts, or the team may receive too many messages. The price begins at $33 a month for $3,000 in ad spend. Users are unlimited, and up to 100 accounts can be connected.
+* **Rejection alerts:** report policy problems across accounts.
+* **Broken link alerts:** identify unavailable destinations.
+* **Account dashboard:** displays priorities in one view.
++ **Continuous monitoring:** finds problems between manual reviews.
++ **Suitable for client work:** several teams can use the platform.
+- **Alert setup needed:** default notifications may not match every account.
+- **Paid by ad spend:** one small account may not justify the cost.
+overall: Adpulse suits agencies with several advertising platforms. If you only manage Google and Microsoft, compare it with TrueClicks.
 :::
 
 ::: tool trueclicks
-best: A free check-up for a Google account
-how: Reading its list on the first of the month
-TrueClicks looks at more than 150 things in your account, and landing pages that don't work are among them. It costs nothing up to $50,000 a month in ad spend.
-So it's a good way to find the problems that aren't red yet.
-+ Free for small companies
-+ Keeps looking after you've stopped
-- You do the repairs yourself
-- Not made for writing ads
-overall: Overall, put it in place before you need it.
+best: Free account audits for smaller advertisers
+TrueClicks audits and monitors Google Ads and Microsoft Ads accounts. It checks campaign settings, performance, budgets and technical issues and assigns an account score.
+Connect the account and review the list of high-priority problems. Landing page errors are part of its checks, which can reveal a problem before every affected ad is disapproved. TrueClicks can also help apply certain corrections in bulk. It's free for up to $50,000 in monthly ad spend. The first paid level costs $249 a month. Policy disputes still have to be submitted through Google Ads.
+* **Account audits:** compare settings with more than 150 checks.
+* **Monitoring:** reports performance changes and errors.
+* **Bulk corrections:** apply selected improvements.
++ **Generous free limit:** suitable for many small businesses.
++ **Google and Microsoft:** covers the main search platforms.
+- **No policy decision:** Google remains responsible for approval.
+- **Focused on experienced users:** some recommendations need PPC knowledge.
+overall: TrueClicks is a strong free addition for prevention. For an immediate text correction, start in Google Ads.
 :::
 
 ::: tool mango
-best: Finding rejected ads and dead links in one question
-how: "Which of my Google ads are disapproved, and do their links open?"
-Punchy Mango reads your Google Ads account from ChatGPT, Claude or Cursor (now Grok Build). It lists the disapproved ads and looks for broken links and tracking problems, and it covers nine more platforms.
-For fixing the text it's not the right one: it can't change the words of a live Google ad. It can prepare a new search campaign, paused until you agree. It can't send an appeal either.
-+ Text and link problems in one go
-+ You say yes to each change
-- No editing of existing Google ads
-- Only checks when you ask
-overall: Overall, good for finding, and then the repair happens in Google Ads.
+best: Checking disapproved ads and links in an AI chat
+Punchy Mango connects Google Ads and nine other platforms to ChatGPT, Claude or Cursor (now Grok Build). It can retrieve ad status, campaign results, broken links and tracking issues.
+Ask for all disapproved Google ads and their destinations. The answer helps you separate text problems from pages that don't open. It can also prepare a replacement Google Search campaign, which stays paused until you approve it. However, it can't edit the text of an existing Google ad or submit a policy appeal. Use Google Ads for those actions. Checks run on request, so it doesn't provide automatic alerts.
+* **Ad status:** lists disapproved items in a conversation.
+* **Link check:** tests final destinations.
+* **Tracking review:** identifies missing or incorrect information.
++ **Quick overview:** no custom report is required.
++ **Several ad platforms:** useful if the same page appears in other campaigns.
+- **No live Google text edits:** direct correction isn't available.
+- **No appeal function:** the final step remains in Google Ads.
+overall: Punchy Mango suits owners who want to find problems across several platforms. It isn't the right tool for editing many existing Google ads.
 :::
 
-## For the teacher
+## Tools for correcting ad text
 
 ::: tool googleadseditor
-best: The same mistake in 80 ads
-how: Search for "!!", replace, check, post
-If someone loved exclamation marks for three years, you don't want to open 80 ads. In Google's free Editor you find and replace text across the account. It warns you about some mistakes before anything goes online.
-+ Fixes 80 ads in five minutes
-+ Free, and works without internet
-- Looks like a tax program
-- Can also break 80 ads in five minutes
-overall: Overall, the best tool for big cleanups.
+best: Correcting the same error in many ads
+Google Ads Editor lets you change many campaigns and ads on your computer without a subscription. You download an account, edit it offline, check the result and post the changes to Google Ads.
+Use find and replace for repeated punctuation, an old domain or an incorrect name. Limit the search to the affected campaigns and review every result before you post it. Editor warns about some formatting errors, but it can't predict every policy decision. Download the latest account version before you begin so that you don't overwrite another person's work.
+* **Find and replace:** changes repeated text across ads.
+* **Offline editing:** prepares corrections before publication.
+* **Error check:** identifies missing fields and certain violations.
++ **Efficient at scale:** many ads can be corrected together.
++ **Free from Google:** no subscription is necessary.
+- **Risk of broad changes:** one incorrect replacement can affect the account.
+- **Learning required:** Google Ads online is easier for a few ads.
+overall: Google Ads Editor is the best option for large text or URL corrections. Use the web interface if you have fewer than ten affected ads.
 :::
 
 ::: tool claude
-best: Rewrites that still sound like you
-how: Pasting the rule, the ad and three facts
-Claude is good at saying the same thing without shouting. Give it real facts, such as "we also drive to Meridian", or it'll fill the space with "trusted experts".
-It's also fine for translating the reason into normal words.
-+ Explains what the policy means
-+ Free for a few ads
-- Its character counts are guesses
-- Loves the word "trusted"
-overall: Overall, a patient ghostwriter for the red ink.
+best: Explaining a policy and preparing new ad text
+Claude can compare documents, analyze tables and write text. For disapproved ads, it can connect the policy detail with the exact headline, description or URL that needs attention.
+Provide current policy text and an approved list of business facts. Use the first prompt to group causes and the second to prepare corrections. Ask for one change at a time if you want to understand its reasoning. Claude doesn't know Google's final decision, and its character counts can be wrong. The free plan covers occasional use, while Pro costs $20 a month.
+* **Policy comparison:** explains requirements in direct language.
+* **Table analysis:** groups many ads by cause.
+* **Text variations:** creates versions within defined limits.
++ **Clear explanations:** useful for communication with clients and developers.
++ **Works without account access:** an export is sufficient.
+- **Can add unsupported claims:** facts must be restricted and checked.
+- **Technical limits:** it may not be able to test AdsBot access.
+overall: Claude is the best tool here for preparing understandable corrections. Validate the final text in Google Ads.
 :::
 
 ::: tool grammarly
-best: Small spelling mistakes that cost a day
-how: A quick look before saving, since a day of review costs more
-Spelling and strange spacing are reasons for a no as well. The free Grammarly in your browser underlines them while you're typing in Google Ads.
-It'll also complain about "$89 to Come and Look". Let it.
-+ Works right where you type
-+ Free
-- Doesn't know Google's rules
-- Nervous about short, good headlines
-overall: Overall, not exciting. It works, though.
+best: Checking spelling before an ad enters review
+Grammarly is a writing assistant for browsers, desktop applications and phones. It identifies spelling, punctuation and grammar errors as you write.
+Use the browser extension while you edit an ad or paste the text into a document. Check headlines individually, because a sentence split across several fields may appear incorrect. Accept only suggestions that fit the character limit and your brand. The free plan covers spelling. Pro costs $12 a month with yearly billing and offers more rewriting functions, which aren't necessary for most disapproved ads.
+* **Spelling check:** finds incorrect and missing letters.
+* **Punctuation suggestions:** highlight unusual formatting.
+* **Browser integration:** works in many online text fields.
++ **Prevents simple errors:** requires little additional time.
++ **Free version is sufficient:** useful for occasional campaigns.
+- **No Google Ads policy knowledge:** compliant grammar can still contain a prohibited claim.
+- **Doesn't check the website:** destination errors need another tool.
+overall: Grammarly is a practical final check for text. Use Google's policy details to find the reason for an existing disapproval.
 :::
 
 ::: tool adalysis
-best: Hundreds of ads and a rule for each
-how: Letting it find weak and rejected ones, then testing new text
-Adalysis runs a long list of checks on ads and compares texts with each other. When you're already replacing 60 of them, you might as well find out which new line works better.
-From $149 a month, and the first 30 days are free.
-+ Unlimited users and accounts
-+ Turns a repair into a test
-- Too big for eight ads
-- Takes a while to learn
-overall: Overall, for people whose job this is.
+best: Managing corrections and ad tests in large search accounts
+Adalysis is a PPC platform for auditing, monitoring and optimizing Google Ads and Microsoft Ads. It also connects to other channels for reporting. More than 100 checks cover ads, keywords, budgets and landing pages.
+Filter weak or disapproved ads, prepare replacements and compare performance after approval. This is useful when a policy correction is part of a larger ad improvement project. You can create custom alerts so that similar problems appear earlier. Plans start at $149 a month for up to $50,000 in ad spend and include unlimited accounts and users.
+* **Prebuilt audits:** identify errors across accounts.
+* **Ad testing:** compares messages after enough data is available.
+* **Custom alerts:** report conditions defined by the team.
++ **Strong search focus:** more detailed than general ad dashboards.
++ **Unlimited users:** suitable for agencies and in-house teams.
+- **Learning effort:** many functions aren't necessary for a small account.
+- **Minimum cost:** not economical for an occasional correction.
+overall: Adalysis suits professional search teams with a high number of ads. A local business can use Google Ads, Editor and TrueClicks.
 :::
 
 ::: tool callrail
-best: A proper place for the phone number
-how: Using a tracked number in the call asset
-Since the number has to leave the text anyway, make it a useful one. CallRail gives you numbers that show which ad made the phone ring.
-Google wants the number to work and to belong to your company, so call it once yourself.
-+ You'll know if the ad brings calls
-+ 14 days free
-- $55 a month for something Google does in a simple way for free
-- You have to tell people if you record them
-overall: Overall, good if the phone is how you get jobs.
+best: Replacing phone numbers in text with trackable calls
+CallRail provides phone numbers, call tracking, recording and lead attribution. It shows which campaign, keyword or source generated a call.
+After you remove the number from the ad text, add a suitable business number through a Google call asset. CallRail can measure calls and send conversion information back to Google Ads. Test the number and confirm that it reaches the advertised company. The Lead Tracking plan is $55 a month and covers 250 minutes and five numbers. Follow the rules for recording consent in your location. Google's own call reporting may be enough if you only need the number of calls from ads.
+* **Call tracking:** connects calls with marketing sources.
+* **Recording and transcription:** help evaluate lead quality.
+* **Google Ads integration:** transfers call conversions.
++ **More useful than a visible number:** calls become measurable.
++ **Good for local services:** phone leads are included in reports.
+- **Monthly cost:** the correction itself is possible with a free call asset.
+- **Privacy requirements:** recorded calls need appropriate notice.
+overall: CallRail is worthwhile when phone calls are an important lead source. It isn't necessary only to resolve the policy violation.
 :::
 
-## For the robot
+## Tools for checking landing pages
 
 ::: tool googlelinkchecker
-best: Trying every door before AdsBot does
-how: The free script, once a day, with an email even if all's well
-Google's script opens the addresses in your ads, keywords and sitelinks and writes down the ones that give an error. You can also give it words to look for, like "page not found", for pages that are broken and pretend not to be.
-You have to paste code. Google explains it step by step.
-+ Made by Google, no cost
-+ Finds dead links and pages that lie
-- A bit of an afternoon to set up
-- Your firewall may treat it differently from AdsBot
-overall: Overall, the tool I'd install after a week like this.
+best: Testing all URLs in a Google Ads account
+Google Ads Link Checker is a script that Google publishes free of charge. It opens URLs from ads, keywords and sitelinks, saves the results in a spreadsheet and sends an email when it finds errors.
+Copy the script into Google Ads, connect its spreadsheet and choose a schedule. You can define text that indicates an error page, such as "Page not found", because some broken pages return a successful status. The script can continue a large check over several runs. It doesn't confirm that every AdsBot request is allowed, so check the firewall separately after a destination disapproval.
+* **URL check:** covers ads, keywords and sitelinks.
+* **Failure text:** finds pages with a visible error message.
+* **Email report:** sends results after a completed analysis.
++ **Based on your ads:** no manual URL list is required.
++ **Free automation:** can run every day.
+- **Script setup:** requires careful work with permissions.
+- **Different access:** AdsBot may receive another response from the website.
+overall: Google Ads Link Checker is the best free option for regular destination checks. For server uptime between runs, add UptimeRobot.
 :::
 
 ::: tool uptimerobot
-best: Websites that go down at night
-how: One check for each landing page
-If the page was only gone for an hour and the robot came just then, you'll never find out by looking. UptimeRobot visits every five minutes and keeps a history. So you've got proof for "yes, at 3:40 am we were down".
-50 pages are free.
-+ A history you can point at
-+ Set up in minutes
-- It can get in where AdsBot can't
-- You need to add new pages yourself
-overall: Overall, solves the "but it works for me!" fight.
+best: Recording short website outages
+UptimeRobot monitors websites, ports, keywords and other services. It sends an alert when a check fails and stores the time and duration of an outage.
+Add the exact landing pages that receive the most ad traffic. If Google reports a page as unavailable, compare the review period with the outage history. The free plan covers 50 monitors and checks them every five minutes. Solo starts at $13 a month with intervals of 60 seconds. A successful check only means that UptimeRobot can open the page. A security system may still block AdsBot.
+* **Uptime history:** documents failed requests.
+* **Keyword monitoring:** checks whether important text is present.
+* **Alerts:** notify the responsible person.
++ **Finds temporary failures:** a later manual test can miss them.
++ **Simple setup:** no Google Ads script is required.
+- **Manual URL list:** new landing pages must be added.
+- **No AdsBot simulation:** it can't confirm access for Google.
+overall: UptimeRobot is useful when pages fail irregularly. For a permanent 404 or incorrect URL, a link checker is more suitable.
 :::
 
 ::: tool opteo
-best: A to-do list where broken pages show up by themselves
-how: Five minutes a day, accept or dismiss
-Opteo checks the pages behind live ads on Google and four other platforms and puts the missing ones on a list. After the repair you can have it look again.
-$129 a month is a lot if this is all you want from it.
-+ Looks at what you're paying for, and not your whole website
-+ A button to check again
-- The price is for managing accounts
-- Doesn't argue with Google for you
-overall: Overall, a fine extra if you'd use the rest.
+best: Correcting disapproved ads as part of daily account optimization
+Opteo is optimization software for advertising accounts on Google, Meta, Microsoft, LinkedIn and TikTok. It analyzes accounts, suggests improvements and can apply approved changes to budgets, ads and campaigns.
+It lists every disapproved ad and keyword with its policy message and shows the busiest campaigns first. Its AI agent can draft a compliant version, which you check before it goes live. Recommendations also include broken landing pages in active ads. Basic costs $129 a month for ten accounts and up to $25,000 in ad spend. For a few disapproved ads, Google Ads is sufficient.
+* **Disapproval list:** shows policy messages by campaign priority.
+* **Landing page checks:** find errors in active campaigns.
+* **AI agent:** drafts corrected ads and other account changes.
++ **Connected workflow:** find and correct several issues in one tool.
++ **Focus on active ads:** the results are relevant to current spend.
+- **High cost for one function:** use it for the complete optimization process.
+- **No replacement for an appeal:** policy decisions stay with Google.
+overall: Opteo is a good choice for media buyers who need daily account management. A business that only wants link alerts should use a specialized checker.
 :::
 
 ::: tool drlinkcheck
-best: Pages that say "sorry" and pretend all's well
-how: One free run before sending an appeal
-Google can turn down a page that says "Whoops! Nothing to see here!", even if it technically loads. Dr. Link Check looks for those, and for links that lead to unsafe places.
-Checks by hand are free, automatic ones start at $13 a month.
-+ Sees through the polite error pages
-+ A free look before you use up an appeal
-- Doesn't know which pages have ads
-- Not a view through AdsBot's eyes
-overall: Overall, a cheap second opinion.
+best: Finding soft errors and unsafe links before an appeal
+Dr. Link Check examines a website for broken links, invalid certificates, server errors, blacklist entries and soft errors.
+A soft error is a page that says content is missing although the server reports success. Google may still disapprove it as a landing page. Run a check before you submit an appeal and compare affected addresses with the final URLs in your ads. The free Lite plan supports 1,500 links per website and one-time checks. Standard costs $13 a month. The report covers the site and doesn't show which pages receive ad traffic.
+* **Soft error detection:** finds misleading success pages.
+* **Blacklist check:** identifies links associated with malware or phishing.
+* **Website crawl:** checks internal and external links.
++ **Useful second check:** finds errors that a basic status test misses.
++ **Free one-time scan:** helps before you use an appeal.
+- **No Google Ads connection:** compare the report with your ads manually.
+- **Scheduled frequency costs more:** weekly and daily checks require higher plans.
+overall: Dr. Link Check suits advertisers who suspect a wider website problem. If you only need to test ad URLs, use Google's script.
 :::
 
-## My order for a bad Wednesday
+## Which tools should you use?
 
-Hold the mouse over the status, and find out if it's the teacher or the robot. Fix causes and not ads. Save, or appeal once, and then wait a full day.
+- **One to ten disapproved ads:** Google Ads and Claude
+- **A repeated text or URL error:** Google Ads Editor
+- **A destination error with an unknown cause:** Google Ads Link Checker and your web developer
+- **Many disapproved ads as part of daily optimization:** Opteo
+- **Irregular outages:** UptimeRobot
+- **Free ongoing audits:** TrueClicks for accounts within its spending limit
+- **Alerts across client accounts:** Adpulse
+- **A check of Google and other ad platforms in a chat:** Punchy Mango
 
-- **Eight ads, one afternoon:** **Google Ads** and **Claude**. Nothing else.
-- **Eighty ads:** **Google Ads Editor**.
-- **The page opens for you and not for Google:** the person who runs your site, plus **UptimeRobot** for the history.
-- **You never want to be surprised again:** **Google's Link Checker** and **TrueClicks**. Both are free.
-- **You look after several platforms:** **Punchy Mango** to find them, **Adpulse** if you want alerts.
+Correct the cause, save or appeal once and wait for the result. After approval, check impressions, clicks and conversions. If visitors arrive but don't contact you or buy, use our guide to [Google Ads clicks without conversions](/blog/how-to-fix-google-ads-with-clicks-but-no-conversions).
 
-If your ads are running again and people click but don't call, I've written about [clicks without conversions](/blog/how-to-fix-google-ads-with-clicks-but-no-conversions), too.
+## FAQ
 
-I think the teacher will retire first. More and more ad text is written by machines, and machines don't write "DEAD??". The robot is staying. It'll come more often, look at more, and it won't knock.
+### Why does Google say my destination isn't working when the page opens?
 
-So give it a key. And keep the dog dry.
+Your browser and AdsBot can receive different responses. A firewall, bot protection, regional restriction or login may block Google's crawler. Ask a developer to test the final URL with an AdsBot user agent and review server logs.
+
+### How long does Google need to review a corrected ad?
+
+Google says that editorial reviews usually take 24 to 48 hours. More complex reviews can take longer. Wait at least 24 hours before you submit another appeal for the same ad.
+
+### Should I edit or appeal a disapproved Google ad?
+
+Edit the ad if the text or URL is wrong. Submit an appeal after you've corrected only the website or if you believe the original ad complied with the policy.
+
+### Can disapproved ads lead to an account suspension?
+
+Yes. Repeated violations can cause a suspension, and serious violations may lead to one without prior warning. Remove ads that you can't correct and check the account regularly.
+
+### What does Eligible (limited) mean in Google Ads?
+
+The ad can run, but a policy restricts where, when or to whom it appears. Read the policy details before you change it. For some allowed products and topics, the limitation remains even when the ad is compliant.

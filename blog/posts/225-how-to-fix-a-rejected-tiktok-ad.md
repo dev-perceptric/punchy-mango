@@ -3,330 +3,395 @@ title: How to fix a rejected TikTok ad
 keyword: fix rejected tiktok ad
 kind: How to
 live: 2027-03-10T15:17:00Z
-desc: TikTok ad rejected? The usual reasons in the video, the caption, the sound and the landing page, how the one appeal works, and 13 tools for the fix.
+desc: Find out why TikTok rejected your ad, correct the video, music, claims or landing page, decide when to appeal, and compare 13 tools that help you fix it.
 ---
-A TikTok ad can be turned down for saying "swipe up".
+TikTok reviews more than the product when it checks an ad. Video format, sound, on-screen text, caption, display name, target country and landing page can all lead to a rejection.
 
-I'm not joking. If you swipe up on TikTok, you get the next video. So a line like that asks people to do something that doesn't work, and TikTok lists it as an example of what isn't allowed. The video could be charming, honest and beautifully lit. Two words, rejected.
+Many of these problems can be corrected in a simple video editor or on your website. An appeal makes sense only if the ad already follows the policy, because you can use it once and editing is locked after submission.
 
-I kind of love that rule, because it tells you how to think about all of them. TikTok isn't only asking "is this product legal?" It's asking whether the ad works as a TikTok. Is there sound? Does it move? Does the caption say the same thing as the video? Does the page open on a phone, in the right language, with the same product on it?
+This guide explains where to find the reason, how to check each part of the ad and when to edit or appeal. The steps are based on TikTok's help pages and advertising policies, and the prices of the 13 tools come from the providers' websites in December 2026.
 
-So fixing a rejected ad over here is less like a legal letter and more like a sound check. You go from one end of the stage to the other and tap every microphone.
+## What you need before you start
 
-We'll do that with one video that has six things wrong with it. I'll go through what TikTok's own help pages say about each, how to read the rejection, when to fix and when to appeal (there's one appeal, and it locks things), and which 13 tools can help. The rules are from today, and they do change.
+- access to TikTok Ads Manager
+- the full rejection message
+- the original video project, so you can edit text and sound separately
+- the caption, display name and landing page
+- the target countries and languages
+- licenses for music, footage, people and brand names
+- proof for product claims and offers
 
-One, two. One, two. Is this on?
+Keep the rejected version and its message until the case is resolved. You may need them for an appeal.
 
-## Our patient: 14 seconds of pickles
-
-**Brine Club** sells a small crock for making pickles at home. $46. It's invented, like everything about it.
-
-They made a video on Sunday. Close-up of a jar, a hand, a pop song everybody knows, and big letters: "THE #1 PICKLE CROCK ON TIKTOK!! SWIPE UP". The caption says 40% off. It leads to their homepage.
-
-Rejected on Monday. Let's count how many reasons we find.
-
-## First, read what TikTok wrote
+## Step 1: Read the complete rejection message
 
 1. Open **TikTok Ads Manager** and click **Campaigns**.
-2. Look at the **Status** column. A problem further down shows up here too, so you'll see it at campaign level.
-3. Click the **Disapproved** label (or **View** next to the status) for the explanation.
-4. Click **View more**. It tells you which rule it was, what they suggest, and which places and audiences are affected.
+2. Check the **Status** column. A problem at ad or ad group level can also appear at campaign level.
+3. Click **Disapproved** or **View** next to the status.
+4. Click **View more** to open the details.
+5. Record the policy, TikTok's recommendation and the affected countries, placements and audiences.
 
-That last part is easy to miss. An ad can be turned down for one country and be fine in another, because rules are different by market. If you aim at the US and Germany with one ad group, the problem might only be Germany.
+An ad can be approved in one country and rejected in another. If you target several markets in one ad group, check whether the message names all of them or only one.
 
-Also check if it's the ad or the ad group. One bad video can get the whole ad group rejected.
+You should also find out whether the problem affects one ad or the complete ad group. A non-compliant video can influence the status of the group.
 
-::: prompt Turn the rejection into a to-do list
-My TikTok ad was rejected. This is the full message, copied: [paste].
-It's running in: [countries]. The product is: [product].
+::: prompt Analyze the rejection
+My TikTok ad was rejected. This is the complete message: [paste].
+Target countries: [list]
+Product: [describe]
+Video by second, including visuals, on-screen text, speech and music: [describe]
+Caption and display name: [paste]
+Landing page and its content on a phone: [describe]
+Relevant TikTok policy: [paste]
 
-The video, second by second: [describe picture, text on screen, spoken words, music].
-The caption: [paste]. The display name: [name]. The link: [URL] and what the page shows on a phone: [describe].
-
-1. What does TikTok say is wrong? In plain words, max. 3 sentences.
-2. Which second, word or part of the page could it be about?
-3. What else in here might break the rule I'm pasting: [paste the policy text]?
-4. Sort everything into "must fix", "should fix", "fine".
-
-Don't guess rules that I haven't pasted.
+1. Summarize the stated reason in no more than three sentences.
+2. Identify the second, phrase or page element that could be affected.
+3. List other possible violations of the policy I pasted.
+4. Group all points into must correct, should improve and no visible problem.
+Don't guess rules that aren't in the supplied text.
 :::
 
-## The sound check
+## Step 2: Check the video and caption
 
-Here's the order I'd go in. Each of these comes from TikTok's rules on [ad format](https://ads.tiktok.com/help/article/tiktok-ads-policy-ad-format-and-functionality) and [misleading content](https://ads.tiktok.com/help/article/tiktok-ads-policy-misleading-and-false-content).
+Use TikTok's policies on [ad format and functionality](https://ads.tiktok.com/help/article/tiktok-ads-policy-ad-format-and-functionality) and [misleading content](https://ads.tiktok.com/help/article/tiktok-ads-policy-misleading-and-false-content) for this step.
 
-**1. The big claim.** "#1 on TikTok" is out. TikTok doesn't want absolute claims like that, and "Number 1 essence on TikTok" is nearly word for word one of its bad examples. It also doesn't want its own name or logo in your ad as if it had recommended you. Brine Club changes it to "Pickles in five days, on your kitchen counter." (Which has to be true, of course. Ask a cucumber.)
+### Remove unsupported claims
 
-**2. Gestures that don't work.** No "swipe up", no fake play button, no painted-on "x". Point to the real button if you have to point.
+Absolute statements such as "Number 1 on TikTok" can be rejected. Don't suggest that TikTok recommends or certifies your product, and don't use its name or logo in a misleading way.
 
-**3. The writing on the screen.** Typos, a dozen exclamation marks and SHOUTING can all be a reason. Funny spelling too. "Gonna" is fine, says TikTok, and "fressh" isn't.
+Replace a general claim with a specific fact. For a fermentation crock, "Make pickles on your kitchen counter in five days" is more useful than "The #1 crock on TikTok". The statement must be accurate and supported by the product.
 
-**4. The sound.** An ad needs sound, and it has to be clean. And that pop song? TikTok says that businesses can't use its general music library for commercial things. There's a separate **Commercial Music Library** with around a million songs that are cleared for it. If you use anything else, you need a license.
+### Remove misleading interactions
 
-**5. Does it move?** Still pictures shouldn't fill more than half of the video. A close-up of a jar that sits there for 14 seconds is a photo with music. Also keep it at five seconds or more, and in 9:16, 1:1 or 16:9.
+A phrase such as "swipe up" doesn't match how a TikTok ad works, because the gesture opens the next video. Fake play buttons, close buttons and notification symbols are also a problem. Refer to the actual call-to-action button instead.
 
-**6. Do the numbers match?** This is the sneaky one. The caption says 40% off, the homepage says 25%. TikTok's rules give that exact kind of thing as an example. The ad, the caption, the name on the account and the page have to tell one story.
+### Correct on-screen text
 
-Six out of six. Poor pickles.
+Check spelling, grammar, capitalization and punctuation in the video and caption. Excessive symbols, long passages in capital letters and intentionally misspelled words can lead to rejection. Common informal words such as "gonna" are allowed, according to TikTok's examples.
 
-## Then the page behind the button
+### Check the sound and music license
 
-People forget that the page is part of the review. TikTok wants it to:
+A TikTok ad needs clear audio. Remove distortion, long silence and background noise that makes speech difficult to understand.
 
-- open, on a phone, without being "under construction"
-- show the product from the video, not just your homepage with 30 other things
-- be in a language that makes sense for the country, with prices in the local currency
-- have the boring stuff: company name, contact details, shipping, returns, terms, privacy policy
-- not download anything by itself, and not ask for personal data before you can see it
+The general TikTok music library isn't cleared for commercial use by businesses. Use the **Commercial Music Library** or music for which you hold an advertising license. Save the license document with the video project.
 
-Brine Club's page had no return policy. It existed, but in a PDF from 2023. Put it in the footer, on every page, and you're done with that one forever.
+### Meet the video format requirements
 
-If you collect leads with TikTok's own form, there has to be a link to a privacy policy. And you can't ask for things like health details, income or a date of birth without written permission from them.
+- Use 9:16, 1:1 or 16:9.
+- Make the video at least five seconds long.
+- Avoid a sequence in which static images fill more than half of the running time.
+- Keep the product and text visible and in good quality.
 
-## If a robot helped make the video
+A still image with music usually isn't enough. Add a product demonstration, a different camera angle or a visible result.
 
-Did AI make the pictures, the voice or the person? Then it has to say so. TikTok asks for its AI label or a clear note of your own on videos that are made or strongly changed by AI. A bit of color correction or a new background doesn't count.
+### Match every price and offer
 
-Without it, the ad can be rejected or restricted. And I think that's fair. If the woman with the pickle has never eaten a pickle, people may know.
+The video, caption, display name and landing page must describe the same product and offer. If the caption promises 40% off and the page shows 25%, correct one of them. Check the price for every target country and currency.
 
-The rules on faces are strict, too. No celebrity who "recommends" your crock without knowing it, not even as a joke.
+## Step 3: Check the landing page
 
-## Fix or appeal?
+Open the final link on a phone with mobile data. The page should:
 
-**Fix it** if you found something. Click **Edit ad**, change it, and it goes to another review. Most reviews take up to 24 hours.
+- load completely and not be under construction
+- show the product from the video
+- use a suitable language and currency for the target market
+- provide the company name and contact details
+- include shipping, return, terms and privacy information
+- open without an automatic download
+- show relevant content before it requests personal data
 
-Some things can't be changed in place, and then you add a new ad. In a table on TikTok's help page the ad text is one of those, while the video, the link and the display name can be edited. Your screen has the last word here.
+A link to the homepage can be a problem if visitors have to search for the advertised product. Use the exact product page. Make the return policy accessible as a normal web page in the footer.
 
-**Appeal** if you're sure you did nothing wrong. Hover over the status, click **View more**, then **Appeal**. You have to write a description (up to 2,000 characters), and you can add up to five files, such as a license or a permission letter. TikTok aims to answer in 24 hours.
+If you use a TikTok lead form, add a privacy policy link. Questions about sensitive information, such as health, income or date of birth, can require written permission from TikTok.
 
-Before you click, know three things:
+## Step 4: Label AI-generated content
 
-- You get **one** appeal for the whole ad group. The other ads in there are looked at again as well.
-- After you've sent it, you **can't edit** that ad group or ad.
-- Writing five times makes it slower, not faster. They say so.
+Use TikTok's AI-generated content label or your own clear disclosure when AI created or significantly changed realistic images, video, voices or people. Minor color correction or a new background may not require a label.
 
-So don't use the appeal as a question mark. Fix what you can find, and save it for the time when the facts are on your side.
+Missing disclosure can lead to rejection or limited distribution. You also need permission to use a person's face or voice. Don't create a celebrity recommendation without consent, even if the video appears humorous.
 
-::: prompt Write my appeal, short and boring
-I want to appeal a rejected TikTok ad. The reason they gave: [paste].
-Why I think it's wrong: [your facts]. Proof that I can attach: [license, certificate, screenshot].
+## Step 5: Edit the ad or submit an appeal
 
-Write it in under 150 words.
-- Start with what the ad shows.
-- Name the rule and explain, point by point, why the ad follows it.
-- Mention each attachment and what it proves.
-- No anger, no flattery, no "we're a small business".
+### When to edit
 
-If my facts don't answer their reason, tell me. Then I'd rather fix the ad.
+Edit the ad if you've identified a problem.
+
+1. Open the affected ad and click **Edit ad**.
+2. Correct every element from your list.
+3. Check the caption, link, display name and video together.
+4. Submit the ad for another review.
+
+TikTok says most reviews are completed within 24 hours. Some elements can't be changed in an existing ad. One of its help pages says that ad text can't be edited, while video, link and display name can. Follow the options shown in your account and create a new ad if necessary.
+
+### When to appeal
+
+Submit an appeal if the ad and page already comply and you can explain why.
+
+1. Move the pointer over the ad status.
+2. Click **View more** and then **Appeal**.
+3. Write a factual explanation of up to 2,000 characters.
+4. Attach up to five files, such as a license or certificate.
+5. Submit the appeal once.
+
+TikTok aims to respond within 24 hours. There's one appeal for the ad group, and other ads in the group are reviewed again. You can't edit the ad or ad group after submission. Repeated messages don't accelerate the process.
+
+::: prompt Write a factual TikTok appeal
+Reason for rejection: [paste]
+Relevant policy: [paste]
+What the ad shows: [facts]
+Why it complies: [facts]
+Available evidence: [license, certificate or screenshot]
+
+Write an appeal with no more than 150 words.
+Begin with a neutral description of the ad. Name the policy and explain each relevant fact.
+State what every attachment proves.
+Don't use emotional statements, praise or information I didn't provide.
+If the facts don't answer the rejection reason, tell me to correct the ad instead.
 :::
 
-If it's still no, there's a **Feedback** option next to the result, and self-serve accounts can write to customer service from there.
+If the appeal is rejected, the result may include a **Feedback** option. Self-serve advertisers can also contact customer service from there.
 
-## Pickles, take two
+## Step 6: Check the corrected version before publishing
 
-Here's what they filmed on Tuesday, in one hour:
+- Watch the video without sound. Can you understand the product and offer?
+- Listen without looking. Is the speech clear and the music licensed?
+- Compare the caption, spoken words and on-screen text.
+- Open the link on two phones and check the price and product.
+- Confirm that the language and currency match each country.
+- Add the AI label if it's necessary.
 
-- **0 to 3 seconds:** a cucumber goes into the crock. You hear it. Clonk.
-- **3 to 10:** five days, one cut per day. On-screen text: "Monday... Friday."
-- **10 to 14:** crunch. A person laughs. "Crock, $46."
+From January 1, 2027, connected tools can create new sales, app promotion and lead generation campaigns only as Smart+ campaigns, except for Search. The creative policies apply to every campaign type.
 
-Sound from the kitchen, no music at all. Caption: "Pickles by Friday." The link goes to the crock, where it also says $46.
+## 13 tools that help fix rejected TikTok ads
 
-It's a better ad. That's the part I didn't expect when I read these rules. Take away the shouting, the borrowed song and the fake number, and you've got to show something.
-
-## Before the next one goes up
-
-Do the check before you upload, while you've still got the project file open. Turn the sound off and watch it. Turn it on and don't watch. Then open the link on a phone, with mobile data, and look for the price.
-
-And if you're making new campaigns: from January 1, 2027, tools that connect to TikTok can only create sales, app and lead campaigns as Smart+ (Search ones are the exception). The rules for the videos stay the same.
-
-## 13 tools for the repair
-
-Every one of these takes care of one microphone. I went by what they say on their websites, and I've put each one where it fits in the check.
+Use these tools for the element that caused the problem. A new video editor won't solve an incomplete return policy, and an appeal won't replace a missing music license.
 
 ::: names
 :::
 
-## Reading the status
+## Tools for finding rejected ads
 
 ::: tool tiktokmcp
-best: Asking TikTok's own connection what's stuck
-how: "Which of my ads aren't delivering, and what does the status say?"
-TikTok has an official server that links your ad account with an AI app. So you can ask about ten ad groups at once and don't have to hover over each.
-You sign in again every 30 days. And think before you let it change things, because I couldn't find a draft mode.
-+ TikTok's own data, nobody in between
-+ Good for a long list of ads
-- No brake except your AI app's question
-- It can't watch your video for you like a reviewer would
-overall: Overall, the shortest way from question to status.
+best: Checking the status of many ads through an AI assistant
+TikTok for Business provides an official MCP server for campaign management, reports, audiences and creative functions. It connects a TikTok advertising account to a compatible AI application.
+Ask for every ad that isn't delivering and request its status, ad group and available reason. This is faster than opening each item in a large account. Compare the answer with Ads Manager before you act, because the full rejection message may contain more detail. The connection has to be renewed every 30 days. It can also change campaigns, so instruct the assistant to use read functions only during the analysis.
+* **Account overview:** retrieves campaigns, ad groups and ads.
+* **Status check:** finds ads with delivery problems.
+* **Creative access:** connects ads with their videos and text.
++ **Official connection:** data comes directly from TikTok.
++ **Useful for large accounts:** checks many ads with one request.
+- **Can make changes:** approve functions individually in your AI app.
+- **No replacement for policy review:** the assistant can miss visual details.
+overall: TikTok's server suits advertisers who already use an AI assistant. For one rejected ad, Ads Manager is sufficient.
 :::
 
 ::: tool mango
-best: Finding the rejected one and building its replacement
-how: "Which TikTok ads were rejected this month? Check their links as well"
-From ChatGPT, Claude or Cursor (now Grok Build), Punchy Mango finds rejected ads and broken links in your TikTok account. It can then make a new video with AI, or take the one you filmed, and add it to the ad group. You see what a video costs before it's made, and nothing happens without your yes.
-It can't send the appeal, and it only looks when you ask it to. If AI made the video, make sure the label's on.
-+ Checks the ad and the link behind it together
-+ Lets you decide on each change
-- You need to remember to ask
-- Pictures alone won't do, TikTok needs a video
-overall: Overall, handy when the fix is a new video and not a new comma.
+best: Finding a rejected ad and adding a corrected video
+Punchy Mango is an ad management agent inside ChatGPT, Claude and Cursor (now Grok Build). It works with TikTok and nine other platforms and has functions for creative production and account checks.
+Ask it to list rejected TikTok ads and test their links. You can then upload a corrected video or generate a new one. The agent shows the generation cost and prepares the ad for the existing ad group after approval. This is helpful if the original video can't be edited. TikTok requires video, so generated still images aren't sufficient. Appeals have to be submitted in Ads Manager, and checks run only when you request them.
+* **Rejection check:** finds affected ads in the account.
+* **Link check:** identifies pages that don't work.
+* **Video creation:** produces a replacement from a script or reference.
++ **Combines correction and upload:** the new video stays in the same process.
++ **Changes require approval:** you can inspect the final ad first.
+- **No automatic alert:** it doesn't notify you about a new rejection.
+- **No appeal function:** official review steps remain in TikTok.
+overall: Punchy Mango suits small advertisers who need a replacement ad as well as a diagnosis. Use a separate editor for precise changes to existing footage.
 :::
 
-## Picture and movement
+## Tools for correcting the video
 
 ::: tool capcut
-best: Cutting out "swipe up" at 11 at night
-how: Shorten the still shots, change the text, export, done
-Most of the sound check ends in an editor. In CapCut you replace the text, cut the long still part and add a second angle. The free version is fine for that.
-Be careful with its songs and templates. Not all of them are okay in an ad, and that's how you get rejection number two.
-+ Fast, also on a phone
-+ Free for these fixes
-- Music rights are your problem
-- Its loudest templates are what got you here
-overall: Overall, the screwdriver for this job.
+best: Removing text, still scenes and unsuitable sound
+CapCut offers video editing on phones, computers and the web, including cuts, captions, effects, music and AI functions.
+Open the original project to delete a claim, correct spelling or replace a "swipe up" instruction. You can shorten a static scene and add a second camera angle or product demonstration. Export the video in 9:16 and check that all text remains visible in the TikTok interface. The free version covers these edits. Use only music and templates with a suitable commercial license, because availability in an editor doesn't confirm advertising rights.
+* **Timeline editing:** changes exact seconds of a video.
+* **Text and captions:** correct wording, position and style.
+* **Audio controls:** remove or replace individual tracks.
++ **Fast correction:** suitable for minor problems.
++ **Works on a phone:** useful when the source footage is stored there.
+- **License check needed:** library music isn't automatically allowed in ads.
+- **Original project is important:** text in an exported video is harder to remove.
+overall: CapCut is the best starting point for most video corrections. If you don't have enough footage, consider Billo.
 :::
 
 ::: tool billo
-best: Too many still pictures and no idea how to film
-how: Asking for hands, sounds and a real kitchen
-If your video is a slideshow, you need footage. On Billo, people film your brief, with your product in their own home. $1,000 covers up to ten videos.
-Tell them the rules in the brief: no other brands in the picture, no music, no promises.
-+ Real people, real crunch
-+ The budget's good for a year
-- $1,000 at once is a lot for one rejected ad
-- You depend on what people send back
-overall: Overall, for when all of your videos have the same problem.
+best: Replacing static content with creator footage
+Billo connects brands with more than 5,000 creators who film product videos. Companies prepare a brief, choose creators and receive content for advertising or social media.
+Use it if TikTok rejects a slideshow or if your team can't demonstrate the product. Ask for clear hand movements, real use and separate clips without music or on-screen text. That makes later corrections easier. Include prohibited claims, visible competitor brands and disclosure rules in the brief. The Essential package costs $1,000 and covers up to ten videos. Credits are valid for 12 months, so you can distribute production over several campaigns.
+* **Creator selection:** filters people by product and audience.
+* **Video briefs:** define scenes, statements and restrictions.
+* **Ad variations:** create several versions from existing footage.
++ **Real product use:** provides movement and credible demonstrations.
++ **No monthly subscription:** packages suit project work.
+- **High initial payment:** too expensive for one small correction.
+- **Production takes time:** you depend on delivery and creator availability.
+overall: Billo is useful when several ads need better footage. For one spelling or music problem, edit the current video in CapCut.
 :::
 
-## Sound
+## Tools for correcting sound
 
 ::: tool epidemicsound
-best: Music with a license you can show
-how: One calm track, with the license saved next to the video
-If an appeal is about music, a paper beats an explanation. Epidemic Sound licenses its songs, and for digital ads you want at least the Pro plan ($16.99 a month, billed yearly). The cheaper one covers boosted posts on your own channels.
-Before you pay, look at TikTok's free commercial library. It may be all you need.
-+ Something to attach to an appeal
-+ Lots of music that doesn't sound like an ad
-- The first plan isn't for ads
-- Not the song that everybody's humming
-overall: Overall, good if you use the same video on several platforms.
+best: Music with documented commercial rights
+Epidemic Sound offers music and sound effects for online videos, ads and other productions. You can search by mood, genre, length or a reference track.
+Replace an unlicensed song with a suitable track and download the license information. Keep it with the video so that you can support an appeal. For digital advertising, choose Pro or a business plan. Pro costs $16.99 a month with yearly billing, while Creator is intended for personal content and boosted posts. If the video runs only on TikTok, check its Commercial Music Library first, because that may cover your need without another subscription.
+* **Music search:** filters tracks by style and purpose.
+* **Sound effects:** add clear audio to product scenes.
+* **Rights information:** documents commercial use.
++ **Useful across platforms:** the same video can be adapted for other channels.
++ **Large selection:** alternatives are available for different markets.
+- **Plan choice matters:** Creator doesn't cover general digital ads.
+- **Doesn't include every popular song:** current chart music needs separate rights.
+overall: Epidemic Sound suits brands that publish ads on several platforms. TikTok-only advertisers can start with the Commercial Music Library.
 :::
 
 ::: tool descript
-best: Muffled voices and long pauses
-how: Cleaning the kitchen recording, then cutting the "uhm"s
-Bad sound is an actual reason for a no. Descript cleans up a recording and lets you edit by deleting words from the text.
-An hour a month is free, and Hobbyist is $24.
-+ Rescues a recording that you can't repeat
-+ You'll see typos in the transcript before others do
-- Not made for fast, wild cuts
-- Can't add a crunch that wasn't there
-overall: Overall, the sound engineer that you don't have.
+best: Improving unclear speech and background noise
+Descript is a video and audio editor based on text transcripts. You can delete words, remove pauses and improve speech without editing every audio section manually.
+Import the original recording and apply Studio Sound if echo or noise makes the message difficult to understand. Read the transcript at the same time and compare claims with the rejection reason. If a prohibited phrase was spoken, delete the sentence and check that the video cut remains natural. You can process one hour of media a month free of charge. Hobbyist costs $24 with monthly billing and includes ten hours.
+* **Studio Sound:** makes voices clearer in noisy recordings.
+* **Transcript editing:** removes spoken words through text.
+* **Filler word removal:** shortens hesitant recordings.
++ **Precise speech correction:** useful for testimonials and product explanations.
++ **Preserves existing footage:** a complete reshoot may not be necessary.
+- **Limited visual effects:** CapCut is more suitable for fast TikTok edits.
+- **Can't repair every recording:** strong distortion requires new audio.
+overall: Descript is the right choice when speech is the main problem. If you need a completely new voiceover, use ElevenLabs.
 :::
 
 ::: tool elevenlabs
-best: A clear voice when nobody wants to speak
-how: Three short sentences, one language per market
-A voice can carry a video that has no music. ElevenLabs reads your text in lots of languages. The license for ads starts with the $6 plan, and the free one doesn't have it.
-It's an AI voice, so remember the label.
-+ Clean sound, every time
-+ Easy to redo when the price changes
-- Needs the AI note
-- Less charming than your own voice with a cold
-overall: Overall, a cheap fix for silent videos.
+best: Creating a clear voiceover for a silent video
+ElevenLabs creates speech, sound effects and music with AI. It offers many voices and languages, so one script can be adapted for several TikTok markets.
+Write a short script that matches the visible scenes, generate a voiceover and add it in your editor. Check product names, numbers and pronunciation for each language. Voiceovers from the free plan can't be used commercially. That right starts with Starter at $6 a month, which includes 30,000 credits. Disclose the AI-generated voice where TikTok requires it, and use a cloned voice only with permission from that person.
+* **Text to speech:** converts scripts into natural speech.
+* **Several languages:** supports market-specific versions.
+* **Sound effects:** add audio to otherwise silent scenes.
++ **Easy to update:** a changed price doesn't require another recording.
++ **Consistent quality:** no recording equipment is necessary.
+- **Free results can't be used in ads:** a paid plan is required.
+- **Disclosure needed:** AI speech has to be reviewed under TikTok's rules.
+overall: ElevenLabs is suitable for short voiceovers and language versions. A real voice remains the simpler choice for personal testimonials.
 :::
 
-## Words and languages
+## Tools for correcting text and language
 
 ::: tool captions
-best: Subtitles that belong to what's being said
-how: Letting it write them, then reading every word
-If the caption, the voice and the text on screen say three different things, start over with one. Captions writes the subtitles from the recording, so at least these two agree.
-You can try it for free, but exporting needs a plan from $29.99.
-+ Takes out pauses as well
-+ Tells you what a job costs before it starts
-- No free export
-- Brand names come out funny, so check
-overall: Overall, quick, and good enough for most.
+best: Matching subtitles with spoken words
+Captions is an AI video application that edits recordings, adds subtitles and creates graphics. You can describe a change in a chat and review the plan and credit cost before processing.
+Upload the video and correct the transcript before you style the subtitles. Then compare every line with the voice and TikTok caption. Pay particular attention to brand names, prices and product statements. This is useful if inconsistent text contributed to the rejection. The free trial includes up to 200 credits once but no export. Max costs $29.99 a month with 500 credits, so a free editor is more economical for one short video.
+* **Automatic subtitles:** transcribe and position spoken words.
+* **AI editing:** cuts pauses and adds graphics.
+* **Cost preview:** shows credits before a job begins.
++ **Fast text correction:** suitable for people who speak to camera.
++ **Several changes together:** subtitles and pacing can be improved in one project.
+- **No free export:** evaluation doesn't produce a usable final file.
+- **Transcription errors:** unusual names need manual correction.
+overall: Captions suits advertisers who publish spoken videos regularly. For simple subtitle changes, CapCut is sufficient.
 :::
 
 ::: tool veed
-best: One video for three countries
-how: Translating the subtitles and checking them with a friend who speaks it
-TikTok wants a language that people in the target country understand, or subtitles in it. VEED does subtitles in the browser, and can read a text aloud in more than 50 languages.
-Creator is $13 a month, paid for the year.
-+ Nothing to install
-+ Makes a second market possible
-- A machine translation can create a new typo
-- The low price is the yearly one
-overall: Overall, the simplest fix for a "wrong language" rejection.
+best: Subtitles and voice versions for several countries
+VEED is a browser-based video editor with subtitles, translation, text to speech, noise reduction and brand templates.
+Use it when the rejection concerns the language of the target market. Create subtitles from the original video, translate them and have a fluent speaker check the result. You can also create a new voiceover for a version where subtitles aren't sufficient. Check the caption and landing page separately, since translating the video doesn't change them. Creator costs $13 per user a month with yearly billing. You can start for free to examine the editor.
+* **Automatic translation:** creates subtitles for another market.
+* **Text to speech:** produces a voiceover from the translated text.
+* **Browser editing:** combines video, text and audio.
++ **Practical for localization:** all versions stay in one project.
++ **No installation:** team members can access the editor online.
+- **Translation needs a human check:** product terms may be incorrect.
+- **Yearly price:** the published $13 rate requires annual billing.
+overall: VEED is a good choice for ads in several languages. If only one English word is wrong, correct it in the original editor.
 :::
 
 ::: tool grammarly
-best: Typos in the 30 characters that everybody sees
-how: Pasting captions and on-screen text before the export
-"Rrom" instead of "From" is TikTok's own example of a rejected text. Grammarly's free version finds that in a second.
-Ignore it when it asks you to write "going to". You're allowed to say "gonna".
-+ Free for spelling
-+ Sits in your browser anyway
-- Can't read text inside a video
-- Has no feeling for jokes
-overall: Overall, one of the few rejections you can avoid with a free app.
+best: Finding spelling errors before the video is exported
+Grammarly checks spelling, grammar, punctuation and clarity in browsers, desktop apps and online forms. The free version is sufficient for basic corrections.
+Copy the caption and every line of on-screen text into one document. Correct errors before you render the video, because Grammarly can't edit words that are already part of an image. Keep informal language when it's suitable and allowed. The goal is clear writing, not a formal tone. Also compare the text with your actual price and product name, since a correctly spelled sentence can still contain a false offer.
+* **Spelling and grammar:** identifies common writing errors.
+* **Tone suggestions:** show how a line may be understood.
+* **Browser extension:** checks captions while you type.
++ **Free basic check:** easy to add to every campaign.
++ **Immediate feedback:** helps before the video enters review.
+- **No video analysis:** on-screen text must be copied manually.
+- **No policy review:** it doesn't assess claims or restricted products.
+overall: Grammarly helps prevent simple text rejections. Use the policy prompt separately for product and offer claims.
 :::
 
-## AI videos
+## Tools for AI video and landing pages
 
 ::: tool tiktoksymphony
-best: AI videos that come with their label
-how: Making a second beginning for the same clip
-Symphony is TikTok's own studio, free with a business account. What it makes gets the AI label automatically, so that reason for a rejection is gone.
-It can also help with scripts and translations.
-+ Labels itself
-+ Free
-- Has a certain "TikTok made this" look
-- Labeled doesn't mean approved, the other rules still count
-overall: Overall, the low-stress way to use AI on TikTok.
+best: Creating AI videos with TikTok's disclosure
+TikTok Symphony is a group of AI creative tools for scripts, videos, avatars, translation and variations. It's available free of charge with a TikTok for Business account, although access to some functions depends on the account and region.
+Use Symphony when you need a new vertical video or a different opening for existing material. Content created with it receives an AI-generated label automatically. That removes the separate labeling step but doesn't confirm that the rest of the ad complies. Check the product, voice, price and claims before you publish. Request a version based on your real product images instead of a general scene.
+* **Script and video generation:** creates TikTok-specific drafts.
+* **Avatar functions:** produce presenter videos.
+* **Translation:** adapts content for other languages.
++ **Integrated disclosure:** AI content is identified on TikTok.
++ **No separate software fee:** available through TikTok for Business.
+- **Approval isn't guaranteed:** normal ad policies still apply.
+- **Limited use elsewhere:** the tools are designed mainly for TikTok.
+overall: Symphony is a practical choice for advertisers who want AI video specifically for TikTok. For a precise edit of real footage, use CapCut.
 :::
 
-## The page
-
 ::: tool uptimerobot
-best: Pages that are down just when the reviewer looks
-how: Watching the page for the word "Returns" and for the price
-A page that worked on Sunday can be gone on Monday. UptimeRobot visits every five minutes on the free plan and tells you when it doesn't answer.
-It can check for a certain word, too. If someone deletes the return policy from the footer, you'll know.
-+ 50 pages for free
-+ Works while you sleep
-- Only looks at the page, not at the ad
-- Doesn't know if the page matches the video
-overall: Overall, a two-minute setup that saves you a second round.
+best: Monitoring whether the landing page stays available
+UptimeRobot checks websites and online services at regular intervals. It sends an alert when a page doesn't respond or a monitored keyword disappears.
+Create a monitor for the exact ad destination and check for a stable term, such as the product name or "Return policy". This can identify a deleted page before the next TikTok review. The free plan supports 50 monitors with five-minute intervals and permits commercial projects. Open the page yourself after every correction, because a working server doesn't prove that the content, currency or product matches the ad.
+* **Website monitoring:** reports pages that become unavailable.
+* **Keyword check:** detects missing text on a page.
+* **Notifications:** send an alert after a failed check.
++ **Continuous control:** runs without a manual request.
++ **Quick setup:** requires only a page address and contact method.
+- **No policy analysis:** it doesn't compare the page with the video.
+- **Limited visual information:** layout problems can remain unnoticed.
+overall: UptimeRobot is useful after you've corrected an unavailable page. It doesn't replace the complete landing page checklist.
 :::
 
 ::: tool clarity
-best: Seeing the page like a phone does
-how: Watching three recordings of real visitors from TikTok
-Clarity records visits, for free. If the text's so small that people have to zoom, you'll see them do it. TikTok doesn't want that either.
-And you'll find out if they look for the 40% that you promised in the caption.
-+ Costs nothing
-+ Shows real phones, not your new one
-- Needs visitors first, so it's for the next ad
-- Mention it in your privacy policy
-overall: Overall, not a must for the rejection, and very good for what comes after.
+best: Finding mobile problems on the landing page
+Microsoft Clarity records website sessions and creates heatmaps. It shows how visitors click, scroll and move through a page and is free without a traffic limit.
+Watch mobile sessions from an earlier TikTok campaign. Repeated taps, zooming or fast exits may indicate small text, a hidden price or a button that doesn't work. Correct the problem before you submit the next ad. Clarity can't record a page that has received no visitors, so it isn't useful for a completely new destination. Add it to your privacy policy and consent process where required.
+* **Session recordings:** show how people used the page.
+* **Heatmaps:** summarize clicks and scrolling.
+* **Mobile filter:** separates phone visits from desktop traffic.
++ **Free analysis:** no paid plan is necessary.
++ **Shows actual behavior:** reveals problems that a link checker can't see.
+- **Needs previous visits:** no immediate result for a new page.
+- **Doesn't identify policy violations:** recordings require interpretation.
+overall: Clarity helps improve the page after the immediate rejection is resolved. For the first check, open the link on your own phone.
 :::
 
-## If you've only got half an hour
+## Which tool should you use first?
 
-Read the message, and do the sound check from one to six. In my reading, most of it is solved in an editor and in your website's footer.
+- **For on-screen text, movement or format:** CapCut
+- **For unlicensed music:** TikTok's Commercial Music Library, then Epidemic Sound
+- **For unclear speech:** Descript
+- **For the wrong language:** VEED with a fluent reviewer
+- **For AI content without disclosure:** TikTok Symphony or TikTok's label
+- **For an unavailable landing page:** correct the page, then add UptimeRobot
+- **For many rejected ads:** TikTok's MCP server
+- **For finding and replacing rejected videos in a chat:** Punchy Mango
 
-- **The video's the problem:** **CapCut**, and maybe **Descript** for the sound.
-- **It's the music:** TikTok's commercial library first, **Epidemic Sound** if you want a license of your own.
-- **It's a made-up person without a label:** **Symphony**.
-- **It's the page:** fix the footer, then let **UptimeRobot** watch it.
-- **You've got 15 ads and no overview:** **TikTok's own server**, or **Punchy Mango** if TikTok isn't your only platform.
+Correct the stated reason first and review the full ad once before you submit it. When the ad is active but too expensive, read our guide on [lowering your cost per sale on TikTok](/blog/how-to-lower-your-cost-per-sale-on-tiktok-ads).
 
-Got a yes, but the sales are getting expensive? Then you're in the next room, and there's [a post about that](/blog/how-to-lower-your-cost-per-sale-on-tiktok-ads).
+## FAQ
 
-I'd bet that review gets faster and pickier from here, since machines can now watch a video all the way through, sound included. That's bad for "swipe up". For somebody with a crock, a cucumber and a decent microphone, it's not bad at all.
+### How long does TikTok take to review an ad?
 
-Clonk. Still the best sound in the whole ad.
+TikTok says most reviews are completed within 24 hours. Some ads need more time. The stated target for an appeal is also 24 hours.
+
+### Can I edit my TikTok ad after an appeal?
+
+No. The ad and ad group are locked while the appeal is processed. Make all necessary corrections before you use the appeal option.
+
+### Can I use a popular TikTok song in an ad?
+
+Not automatically. The general music library isn't cleared for commercial use by businesses. Choose a track from the Commercial Music Library or obtain a license that covers paid advertising.
+
+### Do AI-generated TikTok ads need a label?
+
+Realistic content that was created or significantly changed with AI needs TikTok's label or a clear disclosure. Read the current rules for voices, people and edited product scenes.
+
+### Why is my TikTok ad rejected in only one country?
+
+Product rules, language requirements and restricted categories can differ by market. Check the affected location in the rejection details and create a separate ad group if that country needs a different version.

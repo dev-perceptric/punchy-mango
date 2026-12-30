@@ -3,321 +3,366 @@ title: How to fix a rejected Facebook ad
 keyword: fix rejected facebook ad
 kind: How to
 live: 2027-03-09T19:23:00Z
-desc: Facebook ad rejected? Don't delete it yet. How to read the reason, rewrite the usual problem lines, ask for a review, plus 12 tools that help.
+desc: Learn how to find why Meta rejected your Facebook ad, correct the text, image or settings, request another review and prevent the same problem next time.
 ---
-Whatever you do in the next five minutes, don't delete the ad.
+A rejected Facebook ad can often be corrected quickly once you know which policy it violated. The cause may be a sentence, an image, the audience, a missing category or the page behind the link.
 
-I know. It's sitting there with its red label, like a parking ticket, and you'd love it to be gone. But the red ad is your evidence. Meta says that if you delete it, you may lose the chance to have somebody look at it again. And it doesn't clean your record either, because the violation stays on the account.
+Don't delete the ad or publish an identical copy before you've read the reason. Meta says you may lose the option to request another review if you delete it, and deletion doesn't remove the violation from your account.
 
-The second bad reflex is to make a copy and publish the same thing again. That's arguing with a ticket machine by parking in the same spot.
+This guide shows you how to identify the policy, choose between editing and requesting a review, and rewrite common problem lines. It's based on Meta's published ad policies and help pages. You'll also find two prompts and 12 tools that help with the process.
 
-Most rejections I've read about aren't about shady products. They're about one sentence. Somebody wrote "Do you have...?" and Facebook has strong feelings about "Do you have...?". Once you know the handful of lines that cause trouble, fixing one takes ten minutes.
+## What you need before you start
 
-So here's the plan. Find the real reason, choose between three doors (fix, replace, protest), and go through four rejected ads with a before and an after. Everything about reasons and reviews comes from Meta's own pages, which I read today. After that there are prompts to copy and 12 tools.
+- access to the ad account in Meta Ads Manager and Business Support Home
+- the headline, main text, description, button and creative of the rejected ad
+- the full text of the page behind the link
+- the current Meta policy named in the rejection
+- proof for any health, financial or performance claims
 
-Leave the ticket on the windshield for now.
+If several ads were rejected, start with one. Ads from the same launch often repeat the same wording, so the first correction may help with the rest.
 
-## A pillow with a criminal record
+## Step 1: Find the exact rejection reason
 
-**Quiet Side** sells a wedge-shaped pillow for people who snore. $69. I made up the company, and I'm a little sorry that it doesn't exist.
+Meta sends an email with a link when it rejects an ad. You can also find the information in **Business Support Home**. Some older Meta pages still use the name Account Quality.
 
-They launched four ads on Monday. By Tuesday, all four were rejected. The owner's first message to her sister was "Facebook hates pillows."
-
-Facebook doesn't hate pillows. Let's look.
-
-## Find the reason, not the feeling
-
-You'll get an email with a link. It leads to **Business Support Home**, and that's where Meta keeps the reason for each rejected ad. (Some of Meta's older pages still call it Account Quality.)
-
-1. Open Business Support Home and choose your ad account.
+1. Open Business Support Home and select your ad account.
 2. Click the rejected ad.
-3. Write down the name of the policy. Not "they rejected it", but "Personal attributes" or "Health and wellness".
-4. Open that policy and read the examples. They're short, with green ticks and red crosses.
+3. Write down the exact policy name, such as "Personal attributes" or "Health and wellness".
+4. Open the policy and read its description and examples.
+5. Save a copy of the ad and the policy before you make changes.
 
-Meta won't always tell you which word did it. It says so itself: it may not share details of how the checking works. So you're looking at your ad the way a machine would, and in most cases it was a machine.
+Meta doesn't always identify the word or image that caused the decision. Its review can include text, images, video, audience and the landing page. You therefore need to compare each part with the policy.
 
-It doesn't only look at the text, by the way. A review can include the picture, the video, who you're aiming at, and the page behind the link.
+::: prompt Find the likely problem
+My Facebook ad was rejected under this policy: [policy name].
+Current policy text from Meta: [paste text]
+Ad headline, main text, description and button: [paste]
+Description of the image or video: [describe]
+Landing page text: [paste]
 
-::: prompt Which sentence did it?
-My Facebook ad was rejected. The policy named by Meta is: [policy name].
+Compare the ad with the policy.
+1. Quote each phrase that may violate it and the matching part of the policy.
+2. Describe any visual element that could cause a problem.
+3. Mark each item as clear violation, possible violation or no visible problem.
+4. Check the landing page separately.
 
-Here's the policy text, copied from Meta's page: [paste it]
-Here's my ad: [headline, main text, description, button]. What the picture shows: [describe]. The page it links to: [paste the text of the page].
-
-1. Which exact words or picture elements could break this policy? Quote the part of the rule for each.
-2. Rate each one: clear problem / could be read that way / fine.
-3. Is anything on the page a problem, even if the ad is okay?
-
-Only use the policy text I pasted. If you can't find a reason, say so.
+Use only the policy text I provided. If you can't find a reason, say so. Don't claim that Meta will approve the ad.
 :::
 
-The last two sentences are there on purpose. AI apps have read ten years of forum posts about Facebook's rules, and half of those are out of date.
+Paste the current policy instead of relying on the AI app's knowledge. Older rules and forum advice may no longer be accurate.
 
-## Three doors
+## Step 2: Choose the right action
 
-**Door 1: Edit the ad.** Take this one when you see the problem. Change it, publish, and it goes into review again by itself. Most reviews are done within 24 hours, says Meta, and some take longer.
+| Situation | What to do |
+|---|---|
+| You found a problem in an editable ad | Correct it and publish the change |
+| The ad format can't be edited | Create a new ad that follows the policy |
+| The ad follows the policy | Request another review |
+| The whole account is restricted | Follow the instructions in Business Support Home |
 
-**Door 2: Make a new ad.** Some kinds of ads can't be edited. Then build a new one that follows the rules, and leave the old one lying there.
+An edited ad automatically enters review again. Meta says most reviews are completed within 24 hours, although some take longer.
 
-**Door 3: Ask for another review.** For when you've read the policy and your ad really doesn't break it. More on that below, because you only get one try.
+Request a review only after you've compared the ad with the policy. If you can see the problem, correction is usually faster. If the ad is compliant, don't weaken it with unnecessary edits.
 
-The wrong door costs you time. If you protest against a rejection that was right, you wait two days to hear no. If you edit an ad that was fine, you've made a good ad worse.
+## Step 3: Correct the text, image or settings
 
-## Rejected ad 1: "Do you snore?"
+The following examples use an online store that sells a wedge pillow for people who snore.
 
-- **Before:** Do you snore? Your wife isn't sleeping either.
-- **After:** A pillow for snorers. And for whoever's lying next to them.
+### Remove statements about personal attributes
 
-This is the classic. Meta doesn't want ads that sound as if they know something private about the reader. Health is on that list, along with age, religion, money trouble, sexual orientation and a few more. It counts for the reader's family, too.
+- **Before:** Do you snore? Your partner hears it every night.
+- **After:** A wedge pillow designed for people who snore.
 
-You're allowed to say what the product is and who it's for. You're not allowed to point at the person. Meta's own example makes it clear: "Depression counseling" is fine, and "Depression getting you down?" isn't.
+Ads must not state or imply that you know private information about a person. This includes health, age, religion, financial situation and sexual orientation. The rule can also apply to statements about family members.
 
-"You" isn't forbidden, by the way. "Sleep on your side without thinking about it" is okay. It only gets dangerous next to something private.
+You can describe the product and its audience without addressing the reader's condition. Meta gives "Depression counseling" as an acceptable example and "Depression getting you down?" as one that isn't allowed. The word "you" isn't prohibited in general. "Choose from two firmness levels" doesn't imply a private attribute.
 
-A quick test: read your line aloud to a stranger in an elevator. If they'd take a step back, rewrite it.
-
-## Rejected ad 2: "Because nobody wants to sleep next to that"
-
-- **Before:** (photo of a big man with his mouth open) Nobody wants to sleep next to THIS.
-- **After:** (the pillow, from the side, with the angle drawn on it) 7 inches at the top, 0 at the bottom. That's the whole trick.
-
-For weight loss and cosmetic products, Meta forbids lines that make people feel bad about their body, and it doesn't like close-ups of pinched fat. A pillow isn't a diet pill. But a photo that laughs at a man's body gets very close to that rule, and the ad's a bit mean anyway.
-
-Show the product. Meta puts that first on its own list of things that are okay, and it's nicely boring advice that works.
-
-## Rejected ad 3: "Stop snoring in 3 nights. Guaranteed."
+### Replace unsupported promises
 
 - **Before:** Stop snoring in 3 nights. Guaranteed.
-- **After:** Try it for 30 nights. If it isn't for you, send it back.
+- **After:** Try the pillow at home for 30 nights. Return it if it isn't right for you.
 
-The health policy has a sentence about exactly this: no exaggerated claims, and no promise of a specific outcome within a certain time without a disclaimer. Claims to cure some serious illnesses are off the table completely.
+Meta's health policy restricts exaggerated claims and promises of a specific result within a certain time without a disclaimer. Claims to cure certain serious diseases aren't allowed.
 
-Notice what happened in the "after". There's still a number and still a promise. But now it's a promise about your shop, and you can keep that one.
+The revised example describes a store policy that the company can fulfill. Use it only if the return offer is real. Also remove the original claim from the landing page, product images and video captions.
 
-If you can prove a claim, put the proof on your page. And check your page for the old line, please. It's no use when the ad behaves and the landing page still shouts "3 NIGHTS!!!".
+### Use images that focus on the product
 
-## Rejected ad 4: The one that did nothing wrong
+- **Before:** A photo that makes fun of a person who sleeps with their mouth open.
+- **After:** A side view of the pillow with its height, angle and washable cover.
 
-"A wedge pillow in washable cotton. Two firmness levels. $69."
+Rules for weight loss and cosmetic products prohibit content that creates a negative self-image. They also cover close-ups that present body areas in an undesirable way. Even if your product belongs to another category, a neutral product image is the lower-risk option.
 
-I can't find a problem in there, and after reading the rules, neither can the owner. Meta admits that machines and people both make mistakes. So this one gets door 3:
+### Select the required ad category
 
-1. Go to **Business Support Home**.
-2. Select the account with the rejected ad.
+Ads for housing, employment and financial products require a **Special Ad Category** in the campaign settings. A compliant text can still be rejected when this setting is missing. In the United States, the category limits audience options such as age and ZIP code.
+
+### Check age restrictions
+
+Ads for supplements, weight loss products and cosmetic procedures must target people aged 18 or older. Other regulated products may have additional age or country requirements. Read the policy for your product and update the audience before you publish again.
+
+### Make the offer clear
+
+Hidden prices, misleading subscriptions and false business information fall under Meta's rules on deceptive practices. State important conditions near the offer. The ad and landing page need to show the same price, product and trial terms.
+
+## Step 4: Request another review if the ad is compliant
+
+Use this option if you can't find a violation after reading the full policy.
+
+1. Open **Business Support Home**.
+2. Select the ad account with the rejected ad.
 3. Select the ad.
-4. Click **Request review**, then **Submit**.
+4. Click **Request review**.
+5. Check the information and click **Submit**.
 
-Meta says it aims to answer within 48 hours, and that more humans are involved this time than in the first round. If they agree with you, the rejection doesn't count against you, and the ad starts by itself if its campaign is on.
+Meta aims to respond within 48 hours. According to its help pages, people are involved more often in this second review than in the first check. If the rejection is reversed, it doesn't count against the account. The ad can then run if its campaign and ad set are active.
 
-If it's rejected a second time, that's final for this ad. You can't ask again. So read the rules first and click second.
+The second decision is final for that ad. Submit the request only once you've checked the landing page and settings as well. A request for review doesn't harm your account by itself, according to Meta.
 
-Asking doesn't hurt your standing, says Meta. Good to know for people like me who feel guilty talking to customs officers.
+## Step 5: Check your other ads
 
-## Other reasons that catch normal businesses
+Use the policy from the first case to review similar ads before they are rejected.
 
-- **You didn't tick a box.** Ads for housing, jobs or financial products need a **Special Ad Category** in the campaign settings. Without it, a perfectly polite ad for a two-bedroom apartment can be turned down. In the US, choosing it also takes away some audience options, like age and ZIP code.
-- **Your ages are too wide.** Supplements, weight loss and cosmetic procedures have to be aimed at people who are 18 or older.
-- **It was okay for weeks and then it wasn't.** Ads can be checked again at any time. An edit to the text, picture, link or audience starts a new check too. Changing the budget doesn't.
-- **It sounds like a trick.** Offers that hide the price or pretend something fall under Meta's rules against deceptive ads. Those are among the most violated ones, says Meta.
-
-## Rewrite the lot in one go
-
-If one ad had the "Do you...?" problem, the others from the same evening have it too.
-
-::: prompt Clean up before the next launch
-Here are all my current ad texts: [paste, or "read them from my connected account"].
-Here are the rules I need to follow: [paste Meta's pages on personal attributes and on health and wellness].
+::: prompt Review all active ad texts
+Here are my current ad texts: [paste them or read them from the connected account].
+Here are the relevant Meta policies: [paste current text].
 
 For each ad:
-- quote any line that says or implies something private about the reader or their family
-- quote any promise with a result and a time in it
-- quote anything that makes people feel bad about their body
-- suggest one new line that keeps the idea and points at the product instead
+- quote statements that imply something private about the reader or a family member
+- quote promises that combine a result with a period of time
+- identify wording or visuals that create a negative self-image
+- suggest one replacement that describes the product and keeps the original message
 
-Leave ads alone that are fine. Don't publish or change anything. Give me a list, and I'll say yes to each line.
+Leave compliant ads unchanged. Return a table with the original, reason and suggested version.
+Don't edit or publish anything until I approve each change.
 :::
 
-Read the new lines yourself before you use them. A rewrite can be so careful that nobody would ever buy a pillow from it. If "Helps create a supportive sleep environment" shows up, throw it out and start again with "A pillow for snorers."
+Read the suggestions aloud and compare them with product facts. An AI rewrite can become vague or add a new unsupported claim.
 
-## Keep your account out of trouble
+## Step 6: Protect your ad account
 
-A rejection now and then is normal. What worries me is the pile.
+One rejection is common. Repeated or severe violations can restrict an ad, account, Page or person. Keep a record with the following information:
 
-Meta says that repeated or severe violations can get a whole ad account, a Page or a person restricted. Editing or deleting the ad won't remove the mark, but a rejection that's overturned doesn't count. So it's worth asking for a review of the wrong ones, even if you don't need the ad anymore.
+- date and ad name
+- policy and rejected element
+- correction or review request
+- final decision
+- new wording for future ads
 
-I'd keep a small list: date, ad, policy, what you did, what came out. After five entries you'll see that it's always the same person writing the same kind of headline.
+Ads can be reviewed again after approval. Changes to text, creative, link or audience also start a new review. A budget change doesn't, according to Meta.
 
-## 12 tools that help with a rejected ad
+## 12 tools that can help with a rejected Facebook ad
 
-No tool can press a secret button at Meta. If somebody sells you one, run. What they can do is find rejected ads early, help you rewrite, and stop the next one before it goes out. I've gone by their websites here.
+No external tool can approve an ad on Meta's behalf. The following products help you find rejections, compare content with policies, create corrected material and check future ads.
 
 ::: names
 :::
 
-## Find it and read the reason
+## Tools for finding and tracking rejections
 
 ::: tool metaads
-best: The only official answer
-how: Delivery column first, then the link to Business Support Home
-You need this one whatever else you use. The status sits in the Delivery column, you edit the ad right there, and the review request is a click away.
-Add a filter for rejected ads and look at it once a week. The emails about them have a talent for landing under a newsletter about shoes.
-+ The real reason, from the people who decide
-+ Editing sends the ad back to review by itself
-- Doesn't point at the word that caused it
-- The path from the ad to the explanation takes some clicking
-overall: Overall, begin and end here.
+best: Checking the official status and correcting the ad
+Meta Ads Manager is the main platform for ads on Facebook, Instagram, Messenger and Audience Network. It shows the delivery status and lets you edit ads, audiences and campaign settings.
+Start here and filter the account by rejected ads. Open the affected ad, compare its creative and destination, and follow the link to Business Support Home for the policy. When you publish an edit, the ad returns to review automatically. Check the filter once a week, because notification emails are easy to miss. Ads Manager shows the official status but doesn't always identify the exact phrase that caused the problem.
+* **Delivery status:** shows active, limited and rejected ads.
+* **Ad editing:** changes text, creative, link and audience.
+* **Review access:** connects to the official support process.
++ **Official information:** no interpretation by another provider.
++ **Free to use:** you only pay for the ads you run.
+- **Limited explanation:** the policy may leave room for interpretation.
+- **Several interfaces:** ad editing and review requests aren't always in the same place.
+overall: Every advertiser needs Ads Manager for this process. Use additional tools only for monitoring, writing or team approval.
 :::
 
 ::: tool mango
-best: Noticing a rejected ad and getting a clean one ready
-how: "Show me every rejected ad, and suggest one new text for each"
-Punchy Mango checks your ads from ChatGPT, Claude or Cursor (now Grok Build). It looks for rejected ones, broken links and tracking trouble, and it can write a replacement, make a new picture (you see the price before) and add the new ad to the ad set. You approve each step.
-The protest is still your job, though. That happens in Business Support Home. And it only looks when you ask, so it won't wake you up when an ad gets turned down.
-+ Goes from "rejected" to "new ad" in one chat
-+ Also covers nine other ad platforms
-- No alarm
-- Its new text can be rejected like anyone else's
-overall: Overall, nice if you'd forget to check, as long as you remember to ask.
+best: Finding rejected ads and preparing replacements in a chat
+Punchy Mango lets you check and change ads from ChatGPT, Claude or Cursor (now Grok Build). It connects to Meta and nine other ad platforms and can also create images and video.
+Ask it to list rejected Meta ads and explain which element needs attention. It can suggest new text, generate a different image and prepare a replacement in the existing ad set. You see the price of a generated image first and approve every account change. It can also check for broken links. You still request an official review in Business Support Home, and the agent doesn't monitor the account in the background.
+* **Rejection check:** finds affected ads when you ask.
+* **Creative replacement:** prepares new text and media.
+* **Meta ad edits:** supports text changes on live ads.
++ **One process:** identification and correction happen in the same conversation.
++ **Approval required:** no replacement is published automatically.
+- **No alerts:** you need to remember to run the check.
+- **No guaranteed approval:** Meta reviews the new ad under the same rules.
+overall: Punchy Mango suits advertisers who want help with the correction inside their account. If you need automatic notifications, choose Adpulse.
 :::
 
 ::: tool metamcp
-best: Asking Meta's own connection what's going on
-how: "Which ads aren't running, and what's their status?"
-Meta offers a server that links your ad account to an AI app. It reads reports and it can edit ads, so you can go through the rejected ones as a conversation.
-It's coming to accounts bit by bit. If yours isn't there yet, nothing you do will speed it up.
-+ Straight from the source
-+ No other company sees your account
-- Not everybody has it
-- The documentation isn't written for beginners
-overall: Overall, look if you've got it. If you do, start with this.
+best: Reading ad status through Meta's own AI connection
+Meta's ads MCP server connects a Meta ad account to compatible AI assistants. It provides tools for campaign data and management without a third-party advertising platform between the account and the assistant.
+You can ask which ads aren't delivering, retrieve their content and compare it with the current policy. Depending on your permissions, the assistant can also prepare changes. Begin with read-only instructions and check each proposed edit in Ads Manager. Availability is expanding gradually, so your account may not have access yet. The documentation is written mainly for technical users.
+* **Account access:** retrieves ads, settings and results.
+* **Campaign management:** supports edits with the required permission.
+* **AI connection:** works with compatible MCP clients.
++ **Provided by Meta:** no additional ad software company is involved.
++ **Useful for larger accounts:** filters many ads through a question.
+- **Limited availability:** you can't activate it if your account isn't included.
+- **More complex setup:** Ads Manager is quicker for a single ad.
+overall: Use Meta's server if it's available and you already work with an AI assistant. Otherwise, Ads Manager covers the necessary steps.
 :::
 
 ::: tool adpulse
-best: People who watch 20 accounts
-how: Sending its alerts to a Slack channel that somebody actually reads
-Adpulse tells you when an ad gets rejected, and also about broken links and accounts that went quiet. It works with Meta, Google, TikTok and some more.
-For a freelancer that's the difference between "I saw it this morning and it's fixed" and a phone call from the client.
-+ Tells you without being asked
-+ Up to 100 accounts in every plan
-- A bit much for one pillow
-- Price follows your ad spend
-overall: Overall, the best one here for agencies.
+best: Agencies that need alerts across many ad accounts
+Adpulse is a paid media management platform for Google, Meta, TikTok, Microsoft, LinkedIn and other channels. It combines account overviews, budget tracking, optimization suggestions and alerts.
+Set up notifications for rejected ads, broken links or accounts that stop delivering. Adpulse can send them to Slack, where a responsible person can start the correction. This is more reliable than opening every account separately. The starting price is $33 a month for up to $3,000 in ad spend, or $27 with yearly billing. Every plan includes up to 100 ad accounts and unlimited users.
+* **Automatic alerts:** report rejected ads and delivery problems.
+* **Unified dashboard:** shows accounts across platforms.
+* **Budget tracking:** identifies unusual spend at the same time.
++ **Continuous monitoring:** nobody has to request a report.
++ **Suitable for teams:** users aren't charged separately.
+- **Price increases with spend:** calculate the cost for all accounts.
+- **More functions than one store needs:** Meta notifications may be sufficient.
+overall: Adpulse is the best option here for agencies. A business with a small number of ads can use a weekly Ads Manager filter.
 :::
 
-## Rewrite the words
+## Tools for correcting text
 
 ::: tool claude
-best: Comparing your text with the rule, line by line
-how: The first prompt in this post, with the policy pasted in
-Give Claude the rule and the ad, and ask where they collide. It's good at reading two texts next to each other, and patient when you argue.
-Don't ask it "will Facebook accept this?" It doesn't know. It'll have an opinion anyway.
-+ Explains the reason and not only the fix
-+ Free for a handful of ads
-- Knows old rules, so always paste the current one
-- Likes careful sentences a bit too much
-overall: Overall, the best helper for the "which word was it?" part.
+best: Comparing an ad with the current policy
+Claude is an AI assistant that analyzes text, images and documents. The free plan is sufficient for occasional ad checks, while Pro costs $20 a month and provides more usage.
+Paste the policy, ad and landing page into one conversation and use the first prompt from this guide. Claude can quote the relevant lines and suggest a version that keeps the product benefit. Ask it to separate clear violations from uncertain interpretations. Avoid the question "Will Meta approve this?", since it can't know the decision. Also check that it hasn't removed an important fact or added a new claim.
+* **Document comparison:** reads the policy and ad together.
+* **Image analysis:** describes visual elements that may cause a problem.
+* **Rewriting:** suggests versions in the same tone.
++ **Explains its reasoning:** helps you understand the rule.
++ **Free to start:** no advertising subscription is needed.
+- **Can use outdated knowledge:** always supply the current policy.
+- **Can be too cautious:** approved wording may be rewritten unnecessarily.
+overall: Claude is the best tool here for finding the likely problem in an ad. Combine it with a human check for regulated products.
 :::
 
 ::: tool hemingway
-best: Getting back to a short, plain line
-how: Putting the rewritten text in and cutting until it's quiet
-Texts that try to avoid every rule get long and foggy. The free Hemingway editor marks those sentences.
-A clear line also leaves less to misunderstand. "A pillow for snorers" can only be read one way.
-+ Free, in the browser
-+ Kills the foggy sentences
-- Knows nothing about ad rules
-- Not everything it marks is bad
-overall: Overall, the last stop before you publish.
+best: Simplifying a corrected ad text
+Hemingway Editor is a writing tool that highlights long sentences, complex words and passive constructions. The basic browser version is free and doesn't require a connection to your ad account.
+Paste the revised text after you've checked it against Meta's rules. The highlights help you remove unnecessary phrases and present one clear product benefit. This is useful because attempts to avoid a policy problem can produce long, unclear sentences. Compare the shorter version with the policy again. Hemingway evaluates readability and doesn't identify personal attributes, unsupported claims or missing categories.
+* **Color highlights:** mark long and complex sentences.
+* **Readability score:** estimates the reading level.
+* **Browser editor:** works without installing software.
++ **Fast final check:** suitable for short ad texts.
++ **Free basic version:** covers the necessary functions.
+- **No policy knowledge:** a clear sentence can still violate a rule.
+- **General suggestions:** some highlighted lines are acceptable in an ad.
+overall: Use Hemingway after the policy correction to improve clarity. It can't tell you why Meta rejected the ad.
 :::
 
 ::: tool metaadlibrary
-best: Seeing how others in your corner say it
-how: Searching for "pillow" and "snoring" and reading 20 first lines
-The Ad Library shows ads that are running. If five companies have said "for side sleepers" for months, that wording seems to get through.
-It's a hint and not a permit. Being live today doesn't mean that an ad follows the rules, since Meta can check it again tomorrow.
-+ Free, no account needed
-+ Real wording from your market
-- Doesn't show what was rejected
-- Copying a line can copy the problem
-overall: Overall, good for ideas when every sentence sounds wrong.
+best: Researching how other companies describe similar products
+Meta Ad Library lets anyone look up the ads that currently run on Facebook and Instagram. You can search by advertiser or keyword and view text, images, video and start dates.
+Search for a competitor or product term and compare several ads. For a wedge pillow, you might find descriptions of its angle, material or trial period that don't refer to the reader's health. Use the results as wording research and write your own version. An active ad isn't proof that its wording complies with the policy, because Meta can review it again and reject it later.
+* **Keyword search:** finds ads by term and country.
+* **Creative view:** displays text and media.
+* **Start date:** shows how long an active ad has been running.
++ **Free access:** you don't need an ad account.
++ **Market examples:** helps when your revision feels too vague.
+- **No rejection information:** you can't see failed versions or policy decisions.
+- **Risk of copying errors:** another advertiser may use non-compliant wording.
+overall: The Ad Library is useful for ideas after you understand the policy. It shouldn't replace the official examples.
 :::
 
-## Fix the picture
+## Tools for correcting images
 
 ::: tool photoroom
-best: Replacing the photo that caused it
-how: One clean shot of the pillow, on a real bed
-If the picture was the problem, you'll need a calmer one by tonight. Photoroom cuts out the product and puts it in another place, so you don't need a second photo session.
-Pro is $12.99 a month after the trial.
-+ Fast
-+ Keeps the attention on the product
-- An AI bedroom can look like nobody's ever slept there
-- You still choose what's in the frame
-overall: Overall, a quick way from "mean photo" to "nice pillow".
+best: Replacing a problematic background or product photo
+Photoroom is a photo editor for product images and ads. It removes backgrounds, creates new scenes, adds shadows and exports common social media formats.
+Use it when the product photo is usable but the surrounding scene causes the policy problem. Upload the original, remove the background and place the product in a neutral setting. For a pillow, choose a simple bedroom and keep the dimensions, seams and label accurate. A trial is available. Pro costs $12.99 a month with monthly billing. Review generated scenes for text or visual claims that weren't in the original.
+* **Background removal:** isolates the product from the photo.
+* **AI backgrounds:** create a new setting from a description.
+* **Resizing:** prepares square and vertical versions.
++ **Quick replacement:** a new photo shoot may not be necessary.
++ **Product stays central:** easier to avoid sensitive images of people.
+- **Generated details can be wrong:** compare the result with the product.
+- **No policy check:** you decide whether the scene is acceptable.
+overall: Photoroom is useful when the image and not the text caused the rejection. If you only need to edit words on a design, use Figma.
 :::
 
 ::: tool figma
-best: Changing the text inside a picture
-how: Keeping the words on their own layer from now on
-"3 NIGHTS GUARANTEED" was written on Quiet Side's photo, too. If the designer only sent a flat picture, someone has to build it again.
-So keep a Figma file with the text on top. Next time, the fix takes one minute.
-+ Text can be changed any time
-+ Free for one person
-- You need to set it up once
-- It's a design tool, so it won't warn you about a claim
-overall: Overall, the boring habit that saves you the second evening.
+best: Correcting text that is part of an image
+Figma is a design application for editable layouts. A free plan is available, and teams can use it for social ads, landing pages and shared templates.
+Policy problems aren't limited to the main ad text. A headline inside an image can also contain a guarantee or personal statement. In Figma, keep the background, product and text on separate layers so that you can correct a claim without rebuilding the design. Apply the change to every format before export. If you only have a flat JPG or PNG, you'll need to recreate the affected text area first.
+* **Editable layers:** separate text from images.
+* **Components:** update repeated elements in several designs.
+* **Comments:** collect feedback on one shared file.
++ **Precise correction:** the rest of the design remains unchanged.
++ **Good source file:** future edits take less time.
+- **Basic design skills needed:** Photoroom is simpler for product scenes.
+- **No warning for risky claims:** Figma checks layout and not advertising policy.
+overall: Figma suits teams that maintain their own ad templates. For a one-time background change, a photo editor is quicker.
 :::
 
-## Stop the next one
+## Tools for preventing the next rejection
 
 ::: tool adkit
-best: Having a person look before Facebook does
-how: Drafts only, and my sister gets the publish button
-AdKit connects ad platforms with your AI app, and you can set it so the AI may only prepare drafts. Then a human reads the ad with the rules next to it.
-Change that setting on day one, because new projects are allowed to publish.
-+ A real stop before the launch
-+ Works for several platforms
-- The safe setting isn't on by itself
-- No free plan after the trial
-overall: Overall, useful for teams where one person writes and another worries.
+best: Requiring approval before an AI-created ad is published
+AdKit connects advertising accounts to AI assistants and gives teams a shared process for creating and managing ads. Projects can be configured so that the assistant prepares drafts and a person publishes them.
+Turn on the draft setting before you connect an account, because new projects can allow publishing. The reviewer can then compare the text, media, category and landing page with a checklist. This creates a separate decision before the campaign reaches Meta's review. AdKit offers a trial but no permanent free plan. It's most useful when one person or AI agent creates ads for someone else to approve.
+* **Draft control:** separates preparation from publishing.
+* **AI connection:** creates ads through a supported assistant.
+* **Several platforms:** applies the process beyond Meta.
++ **Clear responsibility:** a person makes the final decision.
++ **Fewer accidental launches:** the assistant can be limited to drafts.
+- **Setting needs attention:** don't assume approval is active by default.
+- **Paid use after the trial:** unnecessary for an owner who creates every ad personally.
+overall: AdKit suits small teams that use AI to prepare campaigns. Companies with formal compliance checks should consider Ziflow.
 :::
 
 ::: tool ziflow
-best: Companies with a legal department
-how: One round for design, one for "are we allowed to say this?"
-In Ziflow, people leave notes on the ad and approve it by name. If you sell anything around health or money, that record is worth something.
-The free plan has one round of approval. Two rounds are $199 a month, paid yearly.
-+ Everybody sees who said yes
-+ Reviewers don't cost extra
-- Big jump after the free plan
-- As good as the person who's reading
-overall: Overall, overkill for one shop, a relief for a company with lawyers.
+best: Formal reviews by marketing, clients and legal teams
+Ziflow is an online proofing platform for images, videos, documents and websites. Reviewers can comment on an exact position, compare versions and record their decision.
+Create one review stage for product facts and another for policy or legal approval. This is useful for health and financial advertising, where a designer shouldn't make the final decision alone. The free plan includes two users and one workflow stage. Standard provides two stages and costs $199 a month with yearly billing. Reviewers don't need paid seats. Export or link the relevant policy so that everyone uses the same source.
+* **Visual comments:** place feedback on a precise area.
+* **Version comparison:** shows changes between corrections.
+* **Approval records:** document the reviewer and decision.
++ **Clear history:** useful when a claim is questioned later.
++ **Unlimited reviewers:** clients and legal staff can participate.
+- **High price for two stages:** the free plan has only one.
+- **No official decision:** internal approval doesn't replace Meta's review.
+overall: Ziflow is suitable for regulated companies and agencies with several reviewers. A shared document is sufficient for most small businesses.
 :::
 
 ::: tool drlinkcheck
-best: Checking the page behind the ad
-how: One free run over the website before asking for a review
-Meta looks at the place your ad leads to. Dr. Link Check finds pages that are gone, also the sneaky ones that look alive to other checkers, and warns about links to dangerous sites.
-One check by hand is free.
-+ Finds what you can't see from the ad
-+ Free for a single look
-- Checks links, not claims
-- Regular checks cost money
-overall: Overall, five minutes before you write an angry message to Meta.
+best: Checking the page behind an ad for technical problems
+Dr. Link Check scans websites for broken links, server errors, invalid certificates, soft errors and links on malware or phishing blacklists.
+Run it when the ad text appears compliant but the destination may have a problem. Check whether the final page opens without a login, loads on mobile and shows the advertised product. Then review the report for unsafe or broken links. The Lite plan supports two websites with up to 1,500 links each and one-time checks. Standard costs $13 a month. The tool doesn't assess claims, prices or subscription terms.
+* **Broken link detection:** finds missing pages and server errors.
+* **Soft error check:** identifies pages that appear available but contain an error.
+* **Blacklist check:** flags links to known harmful sites.
++ **Easy technical check:** covers a complete website.
++ **Free Lite plan:** sufficient for an occasional review.
+- **No content assessment:** a working page may still violate a policy.
+- **Automatic checks cost more:** weekly checks begin on a higher plan.
+overall: Dr. Link Check helps rule out technical destination errors. Use Claude or a specialist to review the statements on the page.
 :::
 
-## What I'd do tonight
+## Which tool should you use first?
 
-Read the policy, not the forums. Then:
+- **To find and correct one rejected ad:** Meta Ads Manager
+- **To understand the policy problem:** Claude with the current policy text
+- **To find several rejections and prepare replacements:** Punchy Mango
+- **To receive alerts for many accounts:** Adpulse
+- **To replace an image:** Photoroom, or Figma for editable text
+- **To establish a review process:** AdKit for AI drafts or Ziflow for formal approval
 
-- **You can see the bad line:** fix it in **Ads Manager** and go to bed.
-- **You can't see it:** **Claude**, with the rule pasted in.
-- **You're sure it's fine:** one review request, and no copies in the meantime.
-- **You find rejected ads weeks later:** **Punchy Mango** as a Monday habit, or **Adpulse** if there are many accounts.
-- **It keeps happening:** a second person with a no. **AdKit** or **Ziflow** make that official.
+After the ad is approved, check that it receives impressions and leads to the correct page. If it runs but doesn't produce orders, continue with our guide to [Facebook ads that spend without sales](/blog/how-to-fix-facebook-ads-with-spend-but-no-sales).
 
-If your ads run but nobody's buying, that's a different kind of rejection, and [this post about Facebook ads without sales](/blog/how-to-fix-facebook-ads-with-spend-but-no-sales) is for you.
+## FAQ
 
-My guess is that ad platforms will soon show you the problem line before you press publish. It'd save everyone a lot of red labels. Until then, the best protection is one simple habit: write about the pillow, and not about the person who needs it.
+### How long does it take to review a corrected Facebook ad?
 
-Quiet Side is back up with three ads. The one with the open mouth stayed in the drawer. His wife asked for it.
+Meta says most ads are reviewed within 24 hours. Some take longer. For a requested review of a rejection, the stated target is 48 hours.
+
+### Can I publish the same ad again after a rejection?
+
+Don't publish an identical copy without correcting the problem. It can be rejected for the same reason and add another violation to the account. Request a review if you believe the original decision was wrong.
+
+### Why was my Facebook ad rejected after it had been approved?
+
+Meta can review active ads again. A change to the text, image, link or audience also starts another review. Compare the policy with the current landing page, because that may have changed as well.
+
+### Can too many rejected ads restrict my account?
+
+Yes. Repeated or severe violations can lead to restrictions. Correct similar ads, keep a record of decisions and request a review for rejections that you have good reason to consider incorrect.
+
+### What happens if the second review also rejects the ad?
+
+The result is final for that ad. Create a new version that removes the policy problem. If you don't understand the decision, use the support options available in Business Support Home.

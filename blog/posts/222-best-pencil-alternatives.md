@@ -3,256 +3,303 @@ title: 13 best Pencil AI alternatives in 2027
 keyword: pencil ai alternatives
 kind: Alternatives
 live: 2027-03-09T14:56:00Z
-desc: There are two Pencils, a $14 one and an enterprise one. 13 Pencil AI alternatives for ads, sorted by which of the two you're really replacing.
+desc: Compare 13 Pencil AI alternatives for solo advertisers, growing teams and global brands by creative output, editing, launching, ownership terms and price.
 ---
-Try typing "pencil alternatives" into a search box. You'll get pens.
+Pencil generates ad text, images and videos with AI, scores them and connects the finished ads to several advertising channels. It's available as a low-cost product for individuals and as an enterprise platform called Pencil Pro.
 
-That's the first problem with this subject. The second one is that even when you've found the right Pencil, the one that makes ads with AI, it turns out that there are two of them. One costs $14 a month and it's for a person with a laptop and a dream. The other one has no price, a legal department, and customers with offices in 24 countries.
+Those versions serve very different buyers, so there isn't one alternative for everyone. An online store may leave Core because 50 generations a month aren't enough. An international brand may need stronger approvals, asset management or media buying than Pencil Pro provides.
 
-They share a name and a website. But if you want to replace one, the list for the other won't help you. Nobody who pays $14 wants to hear about Celtra. And nobody with a procurement team is going to switch to a tool because it has a cute free plan.
+This guide compares 13 alternatives in three groups: self-service tools, products for growing performance teams and enterprise platforms. It's based on the companies' websites, terms and pricing pages, read in December 2026.
 
-So this post is in two halves, with a small bridge in the middle. Thirteen tools altogether. I read their sites, their prices and quite a bit of their terms for it. I haven't put any of them through a proper trial, so please use the free plans where there are some.
+## What is Pencil?
 
-Sharpened? Good.
+Pencil is an AI advertising platform from The Brandtech Group. It brings models from companies such as OpenAI, Google, Adobe and Runway into one application, so users don't depend on a single model provider.
 
-## The two Pencils
+Core and Growth can create text, images and videos, provide scores and insights, and launch and track ads on Facebook, Instagram, TikTok, YouTube, LinkedIn, Google Display and DV360. Pencil Pro adds enterprise permissions, brand controls, custom integrations and production from feeds.
 
-**Pencil** is the small one. [Core](https://trypencil.com/pricing) is $14 a month for 50 generations and one workspace. Growth is $55 for 250 and as many workspaces as you want. You get texts, pictures and videos, a score, and you can launch and follow ads on Facebook, Instagram, TikTok, YouTube, LinkedIn and Google's display network.
+### Pencil pricing
 
-**Pencil Pro** is the big one. It works with AI models from OpenAI, Google, Adobe, Runway and others in one place, with permissions, brand rules and mass production. It's part of The Brandtech Group.
+- Core: $14 a month for 50 generations and 1 workspace
+- Growth: $55 a month for 250 generations and unlimited workspaces
+- Pro: custom price with unlimited users, brands and markets
 
-What I like in both of them is that they don't marry you to one AI model. When a better one comes along, it gets plugged in.
+## Why teams look for an alternative
 
-And here's the thing that surprised me. The homepage promises "full ownership of everything you create". But the [terms for Core and Growth](https://trypencil.com/legals/pencil-core---terms-and-conditions) say (point 3.1) that Pencil owns the outputs, and you get a license to use them in your business, forever and worldwide. The ownership part belongs to the Pro plans, where the price page lists "IP assignment".
+- **Generation limits:** each creative attempt counts on Core and Growth. Frequent variations can use up 50 generations quickly.
+- **Ownership terms:** the homepage advertises full ownership. However, sections 3.1 and 3.2 of the [terms for Core and Growth](https://trypencil.com/legals/pencil-core---terms-and-conditions) say that Pencil owns the outputs and grants customers a perpetual license to use them in their business. The pricing page lists IP assignment under Pro.
+- **Channel coverage:** the published list doesn't include Pinterest, Reddit, Snapchat or Microsoft.
+- **Creative control:** some designers prefer a canvas or repeatable visual workflow.
+- **Enterprise requirements:** a company may place more weight on asset management, local adaptations or large-scale media buying.
 
-For running ads, that license is enough. If you want to sell the pictures, hand them over to a client, or stop others from using them, it could matter.
+The license for Core and Growth allows business use, so ownership isn't a practical problem for every advertiser. It matters more if you create work for clients, want to sell the assets or need exclusive rights.
 
-So why would you leave?
+### When Pencil is still the right choice
 
-- **From the small one:** 50 generations are gone quickly, you want to own your ads, or you'd like something you can edit by hand.
-- **From the big one:** you need stronger media buying, or stronger file management, or you've been quoted a number.
+Stay with Core if you make a moderate number of ads and use its supported channels. At $14 a month, few products combine generation, scoring and launching. If the allowance is your only problem, compare Growth before you move to another tool. Pencil Pro remains suitable for companies that want many AI models under one set of enterprise controls.
 
-My example is Domeshine, a sunscreen for bald heads. In the first half it's a guy named Pat with an online shop. In the second half Pat has been bought, and Domeshine is in 19 countries. (All invented. Good for Pat, though.)
+## What to compare
 
-## The 13 best Pencil AI alternatives
+- **Unit of use:** Pencil counts generations. Others count downloads, credits, dollars of usage or products.
+- **Editable files:** decide whether you need finished images or layers, templates and workflows.
+- **Rights:** compare ownership, license duration and rights after cancellation.
+- **Launch and reporting:** check whether the tool publishes ads, manages them or only exports files.
+- **Source of insights:** a predicted score isn't the same as results from your ad account.
+- **Governance:** larger teams need roles, approvals, brand rules and an audit trail.
+
+## 13 best Pencil AI alternatives in 2027
 
 ::: names
 :::
 
-### Replacing the $14 Pencil
+| Alternative | Best for | Starting price | Pencil product it replaces |
+|---|---|---|---|
+| AdCreative.ai | Many static variations | $39 a month | Core or Growth |
+| Omneky | Launching on more channels | $29 a month | Core or Growth |
+| FLORA | Visual exploration | Free, then $18 a month | Core or Growth |
+| Figma Weave | Repeatable workflows | Free, then $17 a month, billed yearly | Core or Growth |
+| Punchy Mango | Campaign management in a chat | Free, then $29 a month | Core or Growth |
+| Motion | Creative analysis | Custom price | Insights |
+| Superside Pro | Concepts from ad data | $499 a month | Growth |
+| Marpipe | Product catalog ads | Free, then $199 a month | Feed production |
+| Celtra | Global creative operations | Custom price | Pro |
+| Storyteq | Local versions and assets | Custom price | Pro |
+| Smartly | Creative and media buying | Custom price | Pro |
+| Jasper | Brand and campaign text | $59 a month, billed yearly | Text production |
+| Bria | Image generation on licensed data | $0.018 a generation | Generation layer |
+
+## Alternatives to Pencil Core and Growth
+
+These products can be started without an enterprise contract and suit individuals or small teams.
 
 ::: tool adcreative
-best: Being picky without paying for it
-how: Thirty versions of the shiny head, downloading only two
-At Pencil, every try uses up a generation. At AdCreative.ai, only downloads count. So you can be as indecisive as you like, and that's worth more than it sounds.
-It's got a score for each ad as well, like Pencil, plus product photos and a look at what competitors run.
-The entry plan is $39 a month for 20 downloads. That's a lot more than $14, so it's for people who throw a lot away.
-+ Trying is free, keeping costs
-+ Strong for picture ads in many sizes
-+ Shows what others in your market do
-- 20 downloads and then a jump to $249
-- You'll run the ads mostly elsewhere
-overall: Overall, better than Pencil for perfectionists. (I've looked at [its own alternatives](/blog/best-adcreative-ai-alternatives) as well, if you'd like a longer list.)
+best: Creating many image ads and downloading only the best
+AdCreative.ai generates image and video ads, text and product photos. It also scores creative and analyzes competitors, with formats for the main social and display channels.
+Its pricing works differently from Pencil's. A generation uses the allowance in Pencil, while AdCreative.ai counts downloaded results. That gives you more room to compare layouts before you select a final version. The $39 Starter plan allows 20 downloads a month. If you need more than that, the next regular plan costs $249, which makes Pencil Growth cheaper for many small teams. Treat the performance score as an estimate and compare it with actual sales.
+* **Ad generation:** applies your logo, colors and product images.
+* **Creative scoring:** predicts how a design may perform.
+* **Product photography:** places items in generated scenes.
+* **Competitor insights:** shows ads and patterns in your market.
++ **Flexible selection:** rejected versions don't use a download.
++ **Strong for static formats:** creates several sizes from one concept.
+- **Small entry allowance:** 20 downloads can be used quickly.
+- **Large price increase:** there's no regular plan between $39 and $249.
+overall: AdCreative.ai suits advertisers who compare many image versions. For a longer comparison, read our guide to [AdCreative.ai alternatives](/blog/best-adcreative-ai-alternatives).
 :::
 
 ::: tool omneky
-best: Launching in more places
-how: The same joke about shiny heads, on Meta, Reddit and Pinterest
-Omneky is Pencil's closest relative at the small end. It makes the ad, launches it and learns from the results. The list is longer, though. It's got nine channels, with Pinterest, Reddit and X among them, and those aren't on Pencil's list.
-The first plan costs $29 and has 200 credits in it. An HD picture takes seven.
-About ownership, sadly, it's not a clear step up. I found two parts in its terms that don't fit together. Ask them in writing if that's why you're leaving Pencil.
-+ Reaches Reddit and Pinterest
-+ Tells you which *element* works
-+ Extra credits don't expire
-- Unclear on ownership
-- Twice the price of Core
-overall: Overall, the one to try if Pencil's channels are too few.
+best: Creating and launching ads on more channels than Pencil
+Omneky is an AI platform that turns a website and brand assets into image, video and avatar ads. It launches on nine channels, including Meta, Google, TikTok, LinkedIn, Reddit, Pinterest and X, and can be used through Claude or ChatGPT.
+It's the closest functional alternative in this group because it combines production, launching and performance analysis. Insights show which images and messages perform well, and you can use them for the next round. Lite costs $29 a month with 200 credits, while video ads and avatars start with Standard at $99. Its terms contain different statements about output ownership and use after cancellation, so ask for clarification if those rights are your reason for leaving Pencil.
+* **Brand system:** collects logos, colors, fonts and tone.
+* **Multi-channel launch:** prepares formats and publishes ads.
+* **Performance insights:** compare creative elements across campaigns.
++ **More channels:** adds options such as Pinterest and Reddit.
++ **Connected process:** results can guide new creative.
+- **Rights need clarification:** switching doesn't automatically solve this issue.
+- **Video costs more:** Lite focuses on image ads.
+overall: Omneky is the best alternative if Pencil's channels are too limited. If ownership is the main concern, resolve the contract terms first.
 :::
 
 ::: tool flora
-best: Seeing the whole idea on one big board
-how: Photo on the left, twelve crazy directions to the right
-FLORA is like a kitchen table with endless space. Each card is a picture, a clip or a text, made with a model you choose, and you connect them. You can go back to step three and try the other way.
-Pencil thinks in ads. FLORA thinks in ideas. So there's no score and no launch button, but what comes out can look much more like *you*.
-Starter is $18 a month, and for that you get $18 of usage. No secret credit currency.
-+ Models from different companies, like Pencil
-+ You always see how you got there
-+ Simple pricing
-- Doesn't know what an ad account is
-- Video uses up $18 fast
-overall: Overall, for people who enjoy the making part.
+best: Developing and comparing visual ideas on a canvas
+FLORA is a creative workspace for text, image, video, audio and 3D. You connect models and inputs on a canvas, while its agent Ivy can work across tools such as Figma, Photoshop and Blender.
+Pencil begins with an ad brief and returns formatted ads. FLORA gives you more freedom to explore scenes, references and styles before the final format is decided. Each step remains visible, so you can change an earlier image and create another direction. Starter costs $18 a month and includes the same amount in usage. That's easy to understand, although video can use the balance quickly. Finished ads must be uploaded elsewhere.
+* **Model canvas:** connects inputs and results visually.
+* **Ivy agent:** completes tasks in supported design tools.
+* **Shared projects:** let a team review and continue work.
++ **High creative control:** useful for original campaign concepts.
++ **Transparent usage:** plans show a dollar amount.
+- **No ad scoring:** performance has to be evaluated separately.
+- **No campaign launch:** it isn't connected to ad management.
+overall: FLORA suits designers who find Pencil's process too fixed. Advertisers who want finished campaigns should choose Omneky.
 :::
 
 ::: tool figmaweave
-best: Doing the same good thing fifty times
-how: One flow: head photo, sun, bottle, text. New head? Press play
-In Figma Weave you build a little machine out of boxes. Product photo goes in, scene, light and text get added, ad comes out. Next month you put in the new bottle, and everything else stays.
-It takes an afternoon to set up. After that it saves you more time than Pencil does, if your ads look alike on purpose.
-There's a commercial license even on the free plan, with 150 credits. Starter's $17 a month when you pay for the year.
-+ Results that look like one family
-+ Commercial license from the start
-+ Shows what each model costs
-- The first hour isn't fun
-- No launching, no numbers from your ads
-overall: Overall, a workshop, not a vending machine. I mean that nicely.
+best: Building repeatable processes for product creative
+Figma Weave connects AI models and image editing functions in visual workflows. It covers compositing, lighting, masks, type and image or video generation.
+You create a process once, for example product photo, background, lighting, logo and export. For the next product, you replace the input and run the same steps. That offers more consistency than writing a new prompt for each ad. The free plan includes 150 monthly credits, five workflows and commercial rights, although individual models can have their own terms. Starter costs $17 a month with yearly billing. A regular paid Figma subscription doesn't include Weave.
+* **Node-based workflows:** connect models and editing steps.
+* **Layer and mask tools:** refine generated images.
+* **Simplified interface:** lets colleagues use a finished workflow.
++ **Reusable results:** suitable for product series and campaigns.
++ **Commercial use on Free:** useful for a realistic evaluation.
+- **Setup effort:** the first workflow takes time.
+- **No advertising functions:** launching and results require another tool.
+overall: Figma Weave is a good choice for designers who repeat the same production steps. For quick ads without setup, Pencil is easier.
 :::
 
 ::: tool mango
-best: Pat, who never opens Ads Manager voluntarily
-how: "Two pictures of a very shiny head, then a paused campaign in Florida for $12 a day"
-Punchy Mango does the same loop as the small Pencil, but inside ChatGPT, Claude or Cursor (now Grok Build). You talk, it makes the picture or video with one of 29 AI models, it tells you the cost first, and then it builds the campaign. There are ten ad platforms, nothing goes live before you say so, and the AI can't raise the daily limit on its own.
-It goes further than Pencil after the launch. Broken links, tracking trouble, money that goes nowhere, it looks for all of that.
-And it's behind on making. There's no score, no canvas, no workspaces, no brand kit screen, and you can't sort fifty versions next to each other. Google's display ads and YouTube aren't possible either, because it only does search campaigns there. Pencil lists both.
-+ Looks after the ads when they're running
-+ Shows the price of a picture before it's made
-+ Free plan, and $29 a month after that
-- Making lots of versions is slow in a chat
-- Fewer Google options than Pencil
-overall: Overall, good if running ads is what you dread. If making them is, stay with Pencil.
+best: Solo advertisers who need more help after the ads are created
+Punchy Mango is an AI agent for ads on ten platforms. It works in ChatGPT, Claude and Cursor (now Grok Build) and creates images, video and audio with 29 models.
+Compared with Pencil, it puts more emphasis on managing campaigns. You can create an image, see its price first and add it to a paused campaign. Later, the agent can look for broken links, rejected ads, tracking problems and spend without results. Changes require approval, and each ad account has a daily limit. Creative production is less structured. There's no score, visual library or workspace for comparing dozens of versions. On Google, it only creates search campaigns, while Pencil lists YouTube and Google Display.
+* **Chat-based creation:** produces media from prompts and reference photos.
+* **Campaign checks:** identify technical and performance problems.
+* **Paused launches:** hold new campaigns until you activate them.
++ **More platforms:** includes Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple.
++ **Ongoing management:** covers budgets, status and supported edits after launch.
+- **No predictive score:** you need campaign results to compare ads.
+- **Limited batch production:** Pencil is better for many creative variations.
+- **No Google Display or YouTube creation:** a disadvantage for those channels.
+overall: Punchy Mango suits owners who need support with campaigns as well as creative. If making and scoring variations is the priority, stay with Pencil.
 :::
 
-### On the bridge: a small team with real results
+## Alternatives for growing performance teams
 
-You're not Pat alone anymore. There are four of you, you spend serious money, and "make more" isn't the answer. You'd like to know *what* to make.
+These products help teams decide what to produce or turn existing data into new ads.
 
 ::: tool motion
-best: Meetings where everybody can see the ads
-how: Every bald head from the last 60 days on one page, sorted by sales
-Motion doesn't make ads. It puts the ones you've got on a page, big, with their numbers, and groups them. All the ones with a joke. All the ones with a beach.
-Pencil gives you a score *before* the ad runs. Motion shows you what happened *after*. If I could only have one of those, I wouldn't need to think for long.
-There's a free trial, but the main plan has no price on the website.
-+ Real results and not guesses
-+ Anybody understands it
-+ Meta, TikTok, YouTube and LinkedIn
-- You need plenty of ads for it to be useful
-- Ask for the price
-overall: Overall, the best partner for a tool that makes ads. Not a replacement for one.
+best: Replacing predictions with reports from active ads
+Motion is an analytics platform for creative strategy. It displays ads from Meta, TikTok, YouTube and LinkedIn with their performance and organizes them by hook, format and message.
+Pencil can score an ad before launch. Motion explains what happened after money was spent. Teams can compare creative groups, find weak points in videos and prepare a brief for the next version. It also tracks competitor ads. It doesn't replace Pencil's production functions, so you'll need designers or a generation tool alongside it. The Professional plan includes unlimited seats, but the website doesn't publish its price.
+* **Visual reports:** place each ad next to its metrics.
+* **AI tagging:** classifies hooks, angles and formats.
+* **Creative recommendations:** suggest what to change next.
++ **Based on account results:** more useful than a general quality score.
++ **Shared understanding:** designers and media buyers use one report.
+- **No ad production:** a separate creative process is necessary.
+- **Requires enough data:** small accounts receive less reliable patterns.
+overall: Motion is the best choice for teams that have many ads but don't know why some work. It should complement Pencil and not replace it directly.
 :::
 
 ::: tool superads
-best: Being told what to make on Monday
-how: Fourteen days of trial, with my own account connected
-Superads has turned into Superside Pro. It connects your results, your competitors' ads and your customers' comments, and comes up with ideas from all that. So it might notice that people keep asking "does it make my head look greasy?", and there's your next ad.
-You can have their designers make it, too, for more money.
-It's $499 a month, whatever you spend and however many people you are.
-+ Turns numbers into ideas
-+ One flat price
-+ Humans on call
-- A huge step from Pencil's $55
-- Works only once you've got some history
-overall: Overall, worth it when a bad month of ads costs you more than $499.
+best: Turning performance data into concepts and finished creative
+Superads is now called Superside Pro. It combines creative analytics, competitor research and AI-generated concepts with access to Superside's creative team.
+The platform reviews your ad results, competitor activity and customer conversations, then proposes ideas. You can produce them internally or order static ads, motion graphics and landing pages at a fixed price before work begins. This gives you more strategic support than Pencil Growth. The subscription costs $499 a month with unlimited seats, accounts and ad spend. Production by the creative team is charged separately.
+* **Creative analytics:** shows trends across connected accounts.
+* **Concept suggestions:** use performance and audience data.
+* **On-demand production:** adds professional designers when required.
++ **Flat software price:** higher ad spend doesn't increase the subscription.
++ **Human support available:** useful without an in-house creative team.
+- **Much higher cost than Growth:** $499 needs a sufficient ad budget.
+- **Finished work costs extra:** include production in your calculation.
+overall: Superside Pro suits teams with campaign data and too few ideas or designers. New advertisers won't have enough results to use its analysis fully.
 :::
 
 ::: tool marpipe
-best: Shops with lots of products
-how: SPF 30, SPF 50, matte, extra matte, all in one design
-If Domeshine has 300 products by now, you don't want 300 generations. Marpipe takes your product feed and puts one good design on all of it, with the right price, always up to date.
-It's something Pencil only does on the Pro side, where feeds come with the enterprise plan. Here it's $199 a month for up to 500 products.
-+ Prices in the ads stay right
-+ The whole team can log in
-+ Doesn't cost more when you spend more
-- For catalogs only
-- One channel on that plan
-overall: Overall, a specialist that saves you from a much bigger contract.
+best: Designing and updating catalog ads for many products
+Marpipe turns product feeds into designed catalog ads. You add branding, prices, sale information and product images to a template, and it applies the design across the catalog.
+It's an alternative to Pencil when each product needs an ad, because you don't have to generate them individually. Updates in the feed also change prices and availability in the creative. Pencil offers feed-based production only on Pro. Marpipe's free plan lets you explore the editor without live catalogs. On Startup, $199 a month covers 500 products, three live designs and a single channel.
+* **Dynamic templates:** use data from the product feed.
+* **Catalog enrichment:** adds badges, backgrounds and brand elements.
+* **Design tests:** compare templates by performance.
++ **Efficient for large ranges:** one design covers hundreds of products.
++ **Unlimited seats:** designers and marketers can work together.
+- **Catalogs only:** it doesn't replace general campaign creative.
+- **Limited Startup plan:** more channels or designs require Enterprise.
+overall: Marpipe is a strong option for online stores with large catalogs. If you sell a few products, Pencil or AdCreative.ai is more flexible.
 :::
 
-### Replacing Pencil Pro
+## Alternatives to Pencil Pro
 
-Welcome to the second half. There are no prices from here on, or hardly any. Bring a calendar.
+These products are intended for organizations with several brands, markets or departments. Most require a demo and an individual quote.
 
 ::: tool celtra
-best: Brands where a wrong logo is a small emergency
-how: One master ad, 19 countries, and a system that says no
-Celtra makes, versions, checks and sends out ads for some of the biggest brands. It names Unilever, adidas and Spotify. AI agents do the work, people approve, and results flow back into the next round.
-On paper that's almost the same promise as Pencil Pro. The feel is different, I think. Pencil comes from "all the AI models", Celtra comes from "control over thousands of ads", and it's strong in moving banner formats as well.
-In a demo I'd ask both to do the same thing: *change one claim in 19 languages, and show me who approved it.*
-+ Very serious about brand rules
-+ Also for rich media and publishers
-+ From production to results
-- Enterprise only
-- No price until you've talked
-overall: Overall, the first name on the shortlist for a global brand.
+best: Global brands with strict creative controls
+Celtra is an enterprise platform for creative production, automation, activation and analysis. It serves brands, media companies and advertising platforms and names Unilever, adidas and Spotify among its customers.
+Pencil Pro starts from access to many AI models. Celtra places more emphasis on controlled production of large campaign systems, including modular templates, digital banners, video and rich media. Agents can prepare assets from a brief, while people approve the result. During a demo, request the same change in several languages and ask how permissions, versions and approvals are recorded. That will show more than a comparison of generated images.
+* **Creative automation:** produces formats and market versions.
+* **Brand controls:** limit which elements users may change.
+* **Creative intelligence:** connects design elements with results.
++ **Experience with large volumes:** suited to complex campaigns.
++ **Rich media support:** useful for brands and publishers.
+- **Enterprise purchase:** cost and implementation need planning.
+- **Too extensive for small teams:** there's no public self-service plan.
+overall: Put Celtra on the shortlist if brand control across many markets is the main requirement. For quick access to AI models, Pencil Pro may be simpler.
 :::
 
 ::: tool storyteq
-best: Teams who can't find their own files
-how: Asking where last summer's beach photo is, and timing the answer
-Storyteq has a library for all your material, an engine that makes versions of an ad for each channel and market, and a place for briefs and approvals.
-Pencil starts where a new idea is needed. Storyteq starts where you've already *got* a campaign and need it in 19 countries by the first of June. If your agency makes the big idea and your team does the rest, that's the better fit.
-You can take one part or all three.
-+ Order in the chaos
-+ Local teams can adapt things without breaking them
-+ You can begin with one part
-- Less about inventing something new
-- Prices on request
-overall: Overall, dull in the best possible way.
+best: Managing existing assets and adapting campaigns for local markets
+Storyteq is a content marketing platform with digital asset management, creative automation and workflow tools. Companies can license individual products or the complete platform.
+It's suitable when the central campaign already exists and local teams have to adapt it. They can find approved files, change permitted elements and create versions for each channel. Briefs, reviews and approvals stay in the same process. Pencil Pro puts more weight on generating new material with AI models. Compare asset search, language versions and access rights if your team spends more time finding and adapting files than creating them.
+* **Asset library:** organizes approved content with AI tags.
+* **Creative automation:** creates channel and market versions.
+* **Workflow management:** tracks briefs, comments and approval.
++ **Modular purchase:** you don't need every component.
++ **Local self-service:** markets can work without a central designer.
+- **Less focused on new ideas:** other tools offer more creative exploration.
+- **No public prices:** comparison requires a quote.
+overall: Storyteq is a good alternative when content management and localization cause delays. If concept generation is the problem, consider Pencil Pro or Celtra.
 :::
 
 ::: tool smartly
-best: Teams that buy media at scale
-how: Making and running it all from the same system
-You can launch and track ads with Pencil. You can *run a department* with Smartly. It builds ads from templates and feeds, launches them in bulk on the social channels, and moves budgets around by results.
-So the question is where your bottleneck is. If it's ideas and pictures, Pencil Pro. If it's 600 live campaigns and a team that can't keep up, Smartly.
-+ Creative and media in one place
-+ Made for huge numbers of campaigns
-+ Prices from your feed always match
-- A real project, not a login
-- No public price
-overall: Overall, more than a Pencil alternative. Make sure that you need the rest.
+best: Combining creative automation with large-scale media buying
+Smartly is an advertising platform for creative production, campaign management and performance analysis across major digital channels. Its customers are large brands and agencies.
+Teams can build ads from templates and product data, launch many campaigns and adjust budgets from the same system. That goes beyond Pencil's launch and tracking functions. It's most useful when creative and media teams currently work with separate files and reports. Involve both departments in the evaluation, because changing the media buying process requires more effort than adding a generation tool. Ask for a quote based on expected spend and channels.
+* **Dynamic creative:** connects templates with product data.
+* **Campaign automation:** launches and updates large structures.
+* **Cross-channel reporting:** compares creative and media results.
++ **Complete advertising process:** creative and campaigns stay connected.
++ **Built for volume:** suited to many markets and products.
+- **Significant implementation:** teams need to change their process.
+- **Custom pricing:** small advertisers can't start on their own.
+overall: Choose Smartly if campaign operations are as difficult as creative production. For creative alone, Celtra or Pencil Pro is more focused.
 :::
 
 ::: tool jasper
-best: Companies where the words are the problem
-how: Loading the brand book in, and looking for the sentence that legal hates
-Jasper's gone the same way as Pencil, toward big marketing teams, agents and brand rules. But it comes from text. It learns your voice and your rules, and can write a whole table of ads at once, a row for each audience.
-It makes pictures too, but if a film for sunscreen is what you need, that's Pencil. If 19 countries describe your sun protection in 19 different ways, that's Jasper.
-There's a small door as well. Pro is $69 a month for one seat, so somebody can try before procurement wakes up.
-+ Very good on tone and rules
-+ You can start with one person
-+ Useful outside of ads as well
-- Not the strongest for video
-- Doesn't run your campaigns
-overall: Overall, for brands that care about each word. With sunscreen, you have to.
+best: Keeping campaign text consistent across teams and languages
+Jasper is an AI platform for marketing content. It uses brand voices, style guides, audience profiles and product information to create ads, web pages, emails and other text.
+It's an alternative if your Pencil project mainly concerns messages and approval, not video. Teams can create several ads for different audiences and check them against brand rules. Content can be adapted into 27 languages, according to Jasper. Pro includes one seat and two brand voices for $69 a month, or $59 with yearly billing. Business adds more governance and custom terms. Images are available, but visual production isn't its main focus.
+* **Brand Voice:** applies tone and preferred terms.
+* **Marketing agents:** complete content tasks from a brief.
+* **Content workflows:** organize production and review.
++ **Useful beyond ads:** the same guidelines cover other channels.
++ **Self-service entry:** one person can evaluate Pro.
+- **Limited video production:** Pencil covers more ad formats.
+- **No media management:** campaigns need another platform.
+overall: Jasper suits companies that need consistent language in large amounts of content. It isn't a direct replacement for visual ad production.
 :::
 
 ::: tool bria
-best: When legal asks "what was this trained on?"
-how: Connecting it to our own system, with a developer
-Pencil Pro promises to protect you legally, and it mixes models from many companies. Bria goes at the same worry from the other end. It trains its own models, and only on licensed pictures, for instance from Getty Images. So when somebody asks where that comes from, there's a list.
-It's an API for developers, with packshots, backgrounds, shadows and scenes. Pay as you go is 3.2 cents a picture with some protection included, and unlimited protection comes with Enterprise.
-+ A clean answer for the lawyers
-+ You can see a price
-+ 100 free pictures to test
-- You have to build the rest around it
-- No campaigns, no texts, no scores
-overall: Overall, a building block. For some companies, exactly the one that's missing.
+best: Integrating image generation trained on licensed data
+Bria provides visual AI models and tools for companies and developers. It covers image generation, product scenes, editing, background removal and video functions through an API, MCP and integrations with design software.
+Its models are trained only on licensed data, according to the company. That's useful if legal teams need clear information about training sources. Generated images start at $0.032, or $0.048 at 2K, and background removal costs $0.018. The free plan includes 100 generations. Enterprise offers broader legal protection than pay as you go. You'll need developers or existing software to connect it to briefs, brand approval and ad platforms.
+* **Licensed training data:** provides information about the source of outputs.
+* **Product image functions:** create packshots, scenes and shadows.
+* **Custom models:** can be trained on a company's own assets.
++ **Clear unit prices:** simple to estimate for high-volume production.
++ **Flexible integration:** works inside existing creative systems.
+- **Technical work required:** it isn't a complete advertising application.
+- **No campaign functions:** scoring, launching and reporting are separate.
+overall: Bria is suitable for companies that build their own creative platform and have strict legal requirements. Other teams will be productive sooner with Pencil.
 :::
 
-## Which half, then?
+## Which Pencil alternative should you choose?
 
-**For Pat:**
-- You like Pencil, and only the 50 generations annoy you? Take Growth for $55 and be done.
-- You throw away a lot: **AdCreative.ai**.
-- You want more channels: **Omneky**.
-- You want nicer things: **FLORA** or **Figma Weave**.
-- You want somebody to look after it: **Punchy Mango**.
+**For one person or a small team**
 
-**For the four on the bridge:** **Motion** first, always. Know what works before you produce more of it. Then **Superads** if ideas are missing, or **Marpipe** if you've got a big catalog.
+- Choose AdCreative.ai for a wide choice of image versions.
+- Choose Omneky if you need to launch on additional channels.
+- Choose FLORA for creative exploration and Figma Weave for repeatable production.
+- Choose Punchy Mango if campaign management takes more time than design.
 
-**For Domeshine International:** invite **Celtra**, **Pencil Pro** and one that's different on purpose, so **Storyteq** if files are your headache, and **Smartly** if campaigns are.
+**For a growing performance team**
 
-## One question, both halves
+- Choose Motion to understand existing ads.
+- Choose Superside Pro if you also need concepts and production support.
+- Choose Marpipe for product catalogs.
 
-Whoever you are, ask this before you sign or tap: *"When I leave, what do I take with me?"*
+**For an enterprise**
 
-There are three parts to it. The ads themselves (owned or licensed?). The files you can still edit (or just finished pictures?). And the history, meaning which ad did what. With small tools you'll find the answer in the terms. With big ones it's in the contract, and there you can still change it.
+- Compare Celtra with Pencil Pro for controlled global production.
+- Choose Storyteq for asset management and localization, or Smartly for creative and media buying.
+- Consider Jasper for brand text and Bria as a component for your own system.
 
-I'd ask it with a smile. You learn a lot from how long they need.
+Test each product with the same brief, product photos and brand rules. Compare the number of usable ads, correction time and total cost. Before you cancel Pencil, export your files, save performance data and read which rights continue after the contract ends.
 
-## Two halves, for how long?
+## FAQ
 
-I wonder if that split will last. The small tools get permissions and workspaces. The big ones get a cheap plan so people can try them, and Pencil has shown how that's done. In a few years, Pat might use the same tool at 19 countries that he started with at one.
+### What is the difference between Pencil and Pencil Pro?
 
-It'd be nice. He's had enough change.
+Pencil Core and Growth are self-service plans with a monthly number of generations. Pencil Pro is an enterprise platform with custom pricing, role controls, feed-based production, integrations and different legal terms.
 
-Until then, pick your half and make something. And put something on your head, Pat. It's sunny.
+### Is there a free Pencil alternative?
+
+FLORA, Figma Weave, Marpipe and Punchy Mango have free plans, and Bria offers 100 free generations. Their limits differ. Marpipe's free plan doesn't include live catalogs, for example, while Figma Weave allows commercial use.
+
+### Do I own the ads that I create with Pencil?
+
+On Core and Growth, the terms say Pencil owns the outputs and gives you a perpetual license to use them. Pro lists IP assignment. Read the current contract or ask for legal advice if you need exclusive ownership.
+
+### Which alternative is closest to Pencil Growth?
+
+Omneky is the closest in scope because it generates, launches and analyzes ads. AdCreative.ai is more suitable if you mainly need image variations and can launch them elsewhere.

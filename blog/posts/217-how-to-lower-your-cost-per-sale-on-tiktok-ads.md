@@ -3,352 +3,375 @@ title: How to lower your cost per sale on TikTok ads
 keyword: lower cpa tiktok ads
 kind: How to
 live: 2027-03-08T05:56:00Z
-desc: Lower your CPA on TikTok ads by replacing tired videos before they drag you down. What to check, a weekly plan for Smart+, prompts, 13 tools.
+desc: Lower your CPA on TikTok ads in seven steps: find the cause, protect the learning phase, replace tired videos and use Smart+ settings. With prompts and 13 tools.
 ---
-Your best video is going to die.
+When the cost per sale rises on TikTok, many advertisers change the budget, the audience or the bid. Often the cause is simpler: people have seen the video too many times, and there's no replacement ready.
 
-Not today, maybe. It's doing great, it brings sales, you've shown it to your mother. But one morning it'll be a bit more expensive. Then a bit more. And you'll change the budget, and the audience, and the bid, and none of it will help, because nothing's wrong with those. People have just seen the thing.
+That isn't always the reason. A tracking error, a slow page or a more expensive auction can produce the same result, and each needs a different fix. Changing the campaign before you know the cause can restart TikTok's learning phase and make results worse.
 
-Every platform has that. On TikTok it feels quicker, because the whole place runs on "what's next?". Nobody opens TikTok to see something again.
+This guide explains how to identify the cause, prepare new videos and introduce them without disrupting the campaign. It also covers the settings you still control in Smart+ campaigns and compares 13 tools. The information comes from TikTok's help pages and each company's website, read in December 2026.
 
-So a rising cost per sale over there is often not a problem of settings. It's a *supply* problem. You've got one or two videos, and you needed eight. And in the panic, people start poking at the campaign, which makes it forget what it learned, and now there are two problems.
+## What you need before you start
 
-This post is about keeping the kitchen stocked. How to tell a tired video from another illness, how to make new ones that are really new, how to swap them in without breaking anything, and what's left for you to control now that TikTok's automatic campaigns have taken over. I'll add prompts, and 13 tools.
+- **Your maximum cost per sale:** the amount left from an order after production, packing, shipping and payment fees. If a $24 product leaves $13, a sale that costs more than $13 loses money.
+- **Six weeks of results by video:** impressions, spend, 2-second views, 6-second views, clicks and purchases for each week.
+- **Your store's order numbers:** you need them to check whether TikTok counts purchases correctly.
+- **A record of changes:** note when somebody last changed the budget, target cost, videos, price or shipping fee.
 
-A minute of silence for the good one. Okay, that's enough.
+## Step 1: Check that the page and tracking work
 
-## Clips for the worst bed sheet in the world
+Do this first, because new videos can't fix a broken checkout.
 
-You know the fitted sheet that jumps off the corner at 3 am? **Cornerstay** makes four clips that hold it down. $24 a set. The company's made up. The sheet is in my bedroom.
+1. Open your landing page from the ad on a phone, using mobile data. It should load quickly and show the product from the video at the same price.
+2. Place a test order and confirm that TikTok receives the purchase event.
+3. Compare last week's purchases in TikTok Ads Manager with the orders in your store. The two never match exactly, but a sudden change in the gap points to a tracking problem.
+4. Look for rejected or limited ads. TikTok can reject an ad when the page doesn't match the video.
 
-After making, packing and shipping, they've got $13 left per set. So **$13** is the most a sale may cost. They spend $130 a day on TikTok, and it's been about $11 a sale. This week it's $16.
+::: prompt Check the account before making new videos
+Read my TikTok ads account for the last 30 days. Don't change anything.
 
-They've got two videos. One of them is six weeks old.
+1. Do purchases arrive every day? Point out days when they drop to zero or double.
+2. Are any ads rejected or limited?
+3. Which videos received most of the spend, and what did a purchase cost with each?
+4. How long has each active video been running?
+5. When were the budget, target cost or videos last changed?
 
-## Is it tired, or is it something else?
-
-Don't bury a video that's only got a cold. Look at the numbers for that one video, week by week, and put these next to each other:
-
-- **2-second video views ÷ impressions:** do people still stop?
-- **Click rate:** do they still want to know more?
-- **Sales ÷ clicks:** do they still buy, once they're on your page?
-- **Cost per 1,000 views:** is TikTok more expensive for everyone right now?
-
-Then read it like a doctor:
-
-- **The first two are sinking, the third is steady.** It's tired. Keep reading.
-- **The first two are fine and sales are sinking.** The video's innocent. Go to your page. Did the shipping price change? Is a size sold out?
-- **Sales fell off a cliff, on one day.** Something's broken. Check the pixel before anything else.
-- **Everything is steady, only the 1,000 views got pricier.** More advertisers want the same people. Wait, or be better.
-
-::: prompt Tired or sick?
-Here are the numbers for each of my TikTok videos, week by week, for the last 6 weeks:
-[impressions, spend, 2-second views, 6-second views, clicks, purchases]
-
-For each video:
-1. Calculate: 2-second views per impression, click rate, purchases per click, cost per 1,000 impressions, cost per purchase.
-2. Which one changed first, and in which week?
-3. Diagnosis: tired, page problem, tracking problem, market got pricier, or too little data. Pick one and say how sure you are.
-4. What number would prove you wrong?
-
-Videos with fewer than [15] purchases: only describe them, no diagnosis.
-:::
-
-For Cornerstay, the old video held 31% past two seconds in week one, and now it's 19%. People who click still buy like before. So it's tired. Fair enough. It's worked for six weeks without a day off.
-
-## First rule of the hospital: don't poke
-
-When an ad group is new, or you've changed something important, TikTok goes into a learning phase. According to its help page, results jump around less after about 25 sales or seven days. It asks you not to pause, not to keep editing, and not to overdo it with new videos in that time.
-
-At $11 a sale and $130 a day, Cornerstay gets there in two or three days. So one good change is fine. Five changes in five days, and it's a beginner every morning.
-
-Here's what TikTok recommends for automatic web campaigns, roughly:
-
-- leave it at least seven days without big edits
-- raise the budget in steps, by 30% at most
-- change a target cost by 15% at most, and only every couple of days
-- give it ten times the cost of a sale per day, or more
-
-That last one's worth checking. Ten times $11 is $110, so $130 is okay. With $30 a day, there's not much to learn from.
-
-## Six videos that are really six
-
-TikTok suggests at least six creatives for these campaigns, and says that they should be clearly different from each other.
-
-And this is where almost everybody cheats. Same kitchen, same person, same sentence, other shirt. To you that's a new video. To the viewer it's "oh, that again".
-
-A video is new if somebody who's seen the old one wouldn't notice that it's the same product for the first few seconds. So change the *reason*, and not the color. For Cornerstay:
-
-1. **The 3 am sheet.** Night camera, corner jumps off, a groan. (That's the old one.)
-2. **The hotel trick.** How do they get beds so flat? Somebody who's worked there shows it.
-3. **The couple.** One pulls, one has no blanket, no words.
-4. **The stress test.** A kid jumps on the bed for 20 seconds. Clips stay on.
-5. **The price talk.** "I bought $90 sheets. The problem was the corners." Straight into the camera.
-6. **The boring one.** Just hands, four clips, eleven seconds, no music.
-
-Do you see it? Six videos, six people who'd stop for different reasons. I'd never bet against the boring one.
-
-::: prompt Six reasons, not six shirts
-Product: [clips that hold a fitted sheet, $24 for four].
-Video that's getting tired: [describe it: who, where, first two seconds, main message].
-What people write in reviews and comments: [paste].
-
-Give me 8 new video ideas. Each needs:
-- a different REASON to buy (not a different way to say the same one)
-- a different person or no person
-- what we see in the first 2 seconds
-- how it can be filmed on a phone in under an hour
-
-Then compare each idea with the tired video: would someone who's seen that one think "I know this"? Throw out every idea where the answer is maybe.
-Only claims that I can prove. No fake customers.
-:::
-
-The last line isn't there for decoration. A made-up person who says "these changed my life" is a fake review, whether an AI or your cousin plays it. TikTok wants a label on AI-made content too.
-
-## Restock on a schedule, and not in a panic
-
-You don't want to begin filming when the good one dies. You want the next one waiting.
-
-A simple rhythm for a small shop:
-
-- **Every Monday,** look at the first number, the two-second one, for every video. Write it on a list.
-- **Every second Monday,** add two new videos to the ad group that's running. TikTok's own advice is to add fresh ones to the existing group when results go down.
-- **Never remove more than one at a time,** and only if it's had a fair chance.
-- **Always have two finished videos in the drawer.** That's the whole trick.
-
-What about the old star? Don't delete it. Turn it off in a few weeks when the new ones are carrying the weight. You can bring it back in half a year, and a lot of people will never have seen it.
-
-::: chat Sample chat with made-up sheets and numbers
-You: The hotel video has 9 sales at $19. Kill it?
-Claude: How long has it been in?
-You: Three days.
-Claude: And how do people stop, compared with the old one?
-You: 34% stay past two seconds. The old one’s at 19.
-Claude: Then I’d leave it alone until next Monday. People are interested, and 9 sales can’t tell you if it’s $19 or $12. What’s in the drawer?
-You: Nothing.
-Claude: That’s the real problem. Film the stress test this week.
-:::
-
-## What's left for you to control
-
-Since January 1, 2027, tools outside of TikTok can only make new sales campaigns there as **Smart+**. That's TikTok's automatic type. It chooses a lot by itself: who sees it, which video goes with which text, where the money goes.
-
-Some people hate that. I think that it makes your job clearer. These are your levers now:
-
-- **The videos.** By far the largest one.
-- **The price you'd like to pay.** You can go for as many sales as possible, or name a target cost per result. If you name one, give it enough budget (TikTok says ten times the target), and if it hardly spends, go up by about 20%.
-- **The page and the offer.** $24 for one set, or $39 for two? If more people take two sets, a $16 sale is suddenly fine.
-- **The limits.** You can still set things like age and place, or turn off automatic extras such as changed videos and translations. Have a look at what's on.
-
-That third one is my favorite, because no algorithm can do it for you. For Cornerstay: a second set costs them $5 to make and nothing extra to ship. So two for $39 leaves $23. Their limit goes from $13 to $23 on those orders, and no video had to change.
-
-## The five-minute check before you film anything
-
-Because it'd be a shame to make six videos for a broken shop:
-
-1. Open your page on a phone, from the ad, on normal mobile data. Does it load before you get annoyed?
-2. Does the page show the same thing as the video, at the same price? TikTok can reject ads that don't match the page, and people leave.
-3. Buy something. Does TikTok see the purchase?
-4. Compare last week's sales in TikTok and in your shop.
-
-::: prompt Before we film: is anything broken?
-Read my TikTok ads account, last 30 days. Don't change anything.
-
-1. Are purchases still coming in every day? Is there a day where they suddenly drop to zero or double?
-2. Are any ads rejected, or limited?
-3. Which videos took most of the money, and what did a purchase cost with each?
-4. How old is each video that's running?
-5. When did somebody last change the budget, the target or the videos?
-
-Finish with one sentence: is this a video problem, yes or no?
+End with one sentence: does this look like a video problem, a page problem or a tracking problem?
 If you can't see something, tell me where to find it in TikTok Ads Manager.
 :::
 
-## 13 tools for a full drawer
+## Step 2: Find out which number changed first
 
-Most of these make videos in some way, since that's the bottleneck. A few check that the rest isn't broken. I know them from their sites, their help pages and their price lists, and not from my own bed.
+Compare each video with its own earlier weeks. Four calculations are enough:
+
+- **2-second views divided by impressions:** how many people stop scrolling
+- **Clicks divided by impressions:** how many want to know more
+- **Purchases divided by clicks:** how many buy after reaching your page
+- **Cost per 1,000 impressions:** how expensive TikTok's auction is
+
+| What you see | Likely cause | What to do |
+|---|---|---|
+| Fewer people stop and click, purchase rate is steady | The video is worn out | Continue with step 3 |
+| People stop and click as before, fewer buy | Price, shipping, stock or page | Fix the page first |
+| Purchases collapse on a single day | Tracking or checkout error | Repeat step 1 |
+| Only the cost per 1,000 impressions rises | More competition in the auction | Wait, or improve the offer |
+
+For example, a video that held 31% of viewers past two seconds in its first week and now holds 19% is worn out if the purchase rate hasn't moved. Don't judge videos with only a few purchases. One extra sale can change their average completely.
+
+::: prompt Diagnose each video
+Here are the weekly numbers for each TikTok video over the last 6 weeks:
+[impressions, spend, 2-second views, 6-second views, clicks, purchases]
+
+For each video:
+1. Calculate 2-second views per impression, click rate, purchases per click, cost per 1,000 impressions and cost per purchase.
+2. Tell me which number changed first, and in which week.
+3. Choose one diagnosis: worn-out video, page problem, tracking problem, more expensive auction or too little data. State how certain you are.
+4. Name the number that would disprove your diagnosis.
+
+For videos with fewer than [15] purchases, describe the data without a diagnosis.
+:::
+
+## Step 3: Protect the learning phase
+
+A new or heavily edited ad group goes through a learning phase, in which results vary more. TikTok's help page says they become more stable after about 25 conversions or seven days. Until then, it advises against pausing, repeated edits and adding too many new videos.
+
+For automatic web campaigns, TikTok's recommendations are roughly:
+
+- Leave the campaign without major changes for at least seven days.
+- Raise the budget by no more than 30% at a time.
+- Change a target cost by no more than 15%, and wait a couple of days between changes.
+- Set a daily budget of at least ten times your cost per sale.
+
+With an average cost of $11 per sale, the last point means $110 a day. If you can only spend $30, expect slower and less reliable learning, and make fewer changes.
+
+## Step 4: Plan six videos with different reasons to buy
+
+TikTok suggests at least six clearly different creatives for these campaigns. A new shirt, room or caption on the same script isn't a different creative. Change the reason why somebody should care.
+
+For a set of clips that keeps a fitted sheet in place, six distinct videos could be:
+
+1. **The problem:** the corner of the sheet comes loose.
+2. **The expert method:** a housekeeper shows how to make a bed tightly.
+3. **The demonstration:** the clips are attached in 15 seconds, without speech.
+4. **The durability test:** a child jumps on the bed and the sheet stays on.
+5. **The price argument:** clips cost less than another set of sheets.
+6. **The questions:** a person answers the three most common comments.
+
+::: prompt Six different reasons
+Product: [name, price, what it does].
+The video that's losing performance: [who, where, first two seconds, main message].
+Reviews and comments: [paste].
+
+Give me 8 new video ideas. For each one, include:
+- the reason to buy, which must differ from the other ideas
+- who appears, or that nobody does
+- what's visible in the first 2 seconds
+- how to film it on a phone in less than an hour
+
+Then compare each idea with the current video. Remove it if a viewer could think they've already seen it.
+Use only claims I can prove. Don't invent customers or testimonials.
+:::
+
+The last instruction matters. A scripted person who claims to have used the product is a false testimonial, whether it's an actor or an AI avatar. TikTok also requires a label on realistic AI-generated content. Our guide to [writing TikTok ad hooks with AI](/blog/how-to-write-tiktok-ad-hooks-with-ai) helps with the first two seconds.
+
+## Step 5: Add new videos to the running ad group
+
+TikTok advises adding fresh creatives to the existing ad group when performance declines. That keeps what the campaign has already learned.
+
+1. Add one or two videos, not all six.
+2. Leave them alone for at least seven days.
+3. Compare the 2-second view rate first. It becomes meaningful earlier than the cost per sale.
+4. Remove one weak video at a time.
+5. Pause the old video only when the new ones produce sales at an acceptable cost. Keep the file, because it can work again after a few months.
+
+A new video with nine sales at $19 after three days hasn't failed. If it stops many more people than the old one, give it the full week.
+
+## Step 6: Use the settings you still control in Smart+
+
+Since January 1, 2027, tools that work through TikTok's Marketing API can only create new sales, lead and app campaigns as Smart+, apart from Search campaigns. Smart+ chooses much of the audience, placement and creative combination automatically. These decisions remain with you:
+
+- **Creative:** the number, quality and variety of videos.
+- **Target cost:** aim for the most sales within the budget, or name a cost per result. If a campaign with a target barely spends, raise the target by up to 15% and wait.
+- **Limits:** restrictions such as age and location are still available, as are switches for automatic translation and video changes. Review which ones are active.
+- **The offer:** a larger order can support a higher advertising cost.
+
+The offer is often overlooked. If one $24 set leaves $13 and a second costs you $5 to make, selling two for $39 leaves $23, assuming that shipping stays the same. A $16 sale loses money in the first case and is profitable in the second.
+
+## Step 7: Keep a weekly schedule
+
+- **Every Monday:** record the 2-second view rate and cost per sale of each video.
+- **Every second Monday:** add one or two new videos.
+- **At all times:** keep two finished videos in reserve.
+- **Once a month:** repeat the test order and check your margin.
+
+This way, the replacement is ready before the cost per sale passes your limit.
+
+## Common problems
+
+- **The cost per sale jumps after a budget increase:** you may have raised it by more than 30%. Leave it for a week before the next change.
+- **New videos get almost no spend:** the system prefers the older one. Wait seven days, then check whether the opening is actually different.
+- **TikTok reports more sales than the store:** check for duplicate purchase events and compare the attribution window.
+- **The campaign doesn't spend with a target cost:** the target is probably too low for the current auction, or the budget is under ten times the target.
+
+## 13 tools for lowering your TikTok cost per sale
+
+The first group helps you find the cause, the second and third produce new videos, and the last manages campaigns.
 
 ::: names
 :::
 
-## Is it really the video?
+## Finding the cause
 
 ::: tool tiktokpixelhelper
-best: Ruling out the boring explanation
-how: Opening my page, clicking through to checkout, watching the events
-TikTok's own browser extension shows if your pixel fires, and what's wrong if it doesn't. With an automatic campaign, a broken pixel is worse than a bad video, because TikTok learns from what it sees.
-It takes five minutes, and it's free. Do it first.
-+ Tells you what to repair
-+ Free, from TikTok
-- One page at a time
-- Can't see what gets lost on the way from your server
-overall: Overall, always before the camera.
+best: Confirming that purchase events work
+TikTok Pixel Helper is TikTok's free Chrome extension for checking pixel installation. It shows which events a page sends, reports errors and gives recommendations for fixing them.
+Use it in step 1 while you go from the landing page to a completed test order. The purchase event should appear once, on the confirmation page, with the correct value. This matters especially in automatic campaigns, because TikTok uses these events to decide who sees your ads. The extension checks what happens in your browser. Events that your server sends to TikTok have to be reviewed in Events Manager.
+* **Pixel detection:** finds the TikTok pixels on a page.
+* **Event list:** shows what fires as you browse and buy.
+* **Error guidance:** suggests a correction for detected problems.
++ **Quick to use:** one test order takes a few minutes.
++ **No cost or account data needed:** it works on any page you open.
+- **One page at a time:** it doesn't monitor your site.
+- **Browser events only:** server-side problems stay invisible.
+overall: Everyone who runs TikTok sales campaigns should use it before changing a campaign. It isn't a monitoring tool.
 :::
 
 ::: tool shopify
-best: Finding out if two sets for $39 would work
-how: Orders with more than one item, over the last 90 days
-Your shop knows things that TikTok doesn't. How many people already buy two? Do they come back? Did sales fall everywhere, or only from TikTok?
-Basic is $39 a month, and if you've got a shop there, you have the reports already.
-+ The honest order count
-+ You can try a bundle in ten minutes
-- Doesn't know which video it was
-- Not much use if your shop is somewhere else
-overall: Overall, sometimes the cure is in here and not on TikTok.
+best: Checking real orders and testing a better offer
+Shopify is an e-commerce platform for online and in-person sales. It includes the store, checkout, payments, order management and reports, and more than 21,000 apps extend it.
+For this topic, it has two uses. Its order list gives you the figure to compare with TikTok's purchases. Its product reports also show how often customers buy more than one item, which tells you whether a bundle is worth testing. You can create the bundle in the store and send existing ad traffic to it, without editing the campaign.
+* **Marketing reports:** track sales by channel.
+* **Bundles and recommendations:** encourage larger orders.
+* **Abandoned checkouts:** show where buyers leave.
++ **Reliable sales figure:** based on orders and not on ad attribution.
++ **Fast offer tests:** prices and bundles can be changed in minutes.
+- **No results by video:** it can't tell you which creative caused each sale.
+- **Only useful for Shopify stores:** the reports depend on orders placed there.
+overall: Existing Shopify stores should check margin and order size here before ordering more videos. Others can do the same in their own system.
 :::
 
 ::: tool motion
-best: Noticing that a video gets tired before it costs you
-how: Watching the curve for every opening, on Mondays
-Motion shows your ads as pictures with their numbers, and groups them by what's in them. With 30 videos, you'll see things like "beds at night get old faster than faces".
-With Cornerstay's two videos, there's nothing to group. You get a price when you ask for one.
-+ Made for people who restock every week
-+ The whole team understands it
-- Too early for a small shop
-- Price on request
-overall: Overall, for when the drawer is full and you've lost track.
+best: Seeing which videos and openings lose momentum
+Motion analyzes creative performance on Meta, TikTok, YouTube and LinkedIn. It shows ads next to their results and groups them by format, hook, message or your own naming system.
+For accounts with dozens of videos, it replaces the spreadsheet in step 2. Reports show which top performers gain or lose strength each week, and frame-by-frame analysis shows where viewers leave. You can then see whether one video is worn out or a whole type of opening has stopped working. With only two or three active videos, TikTok's own reports are enough. The site lists custom prices and offers a trial without a card.
+* **Momentum reports:** compare creative performance from week to week.
+* **AI tags:** sort ads by hook, format and angle.
+* **Competitor tracking:** collects new ads from other brands.
++ **Clear patterns:** groups give more reliable answers than a single ad.
++ **Useful for editors:** creative and numbers appear together.
+- **No public price:** you need to contact the company.
+- **Needs volume:** small accounts don't have enough videos to compare.
+overall: Motion suits teams that release new TikTok videos every week. Smaller stores should begin with a simple table.
 :::
 
 ::: tool hypd
-best: Asking about your TikTok numbers without breaking something
-how: "Which video lost the most in the first two seconds, week by week?"
-HYPD connects ad accounts to Claude or ChatGPT, and they're read-only until you allow more. In a hospital where the first rule is "don't poke", I like that.
-One account is free with a daily limit. Three are $19.99 a month.
-+ Can't disturb the learning
-+ You can save what matters for your shop
-- Doesn't make videos
-- Limited per day on the free plan
-overall: Overall, a calm way to do Monday's check.
+best: Asking questions about results without risking a change
+HYPD connects TikTok, Meta, Google, LinkedIn, Microsoft and Amazon ad accounts to Claude, ChatGPT and other AI apps. It also works with Google Analytics, Search Console and Tag Manager.
+Access is read-only by default, which is helpful during the learning phase when you want to look at data without editing anything. Save your maximum cost per sale as a goal, then run the diagnosis prompt with live numbers. If you enable changes later, TikTok support is limited to actions such as budgets, pausing and some exclusions. New videos and complete campaigns have to be prepared elsewhere.
+* **Saved goals:** keep targets and business context for each account.
+* **Prompt library:** provides workflows for common account checks.
+* **Account selection:** limits what the AI app can open.
++ **Safe default:** no accidental changes to a learning campaign.
++ **Several data sources:** ad and website figures can be compared.
+- **Limited TikTok actions:** its strength is Google and analysis.
+- **Daily limit on Free:** Starter costs $19.99 a month for three accounts.
+overall: HYPD is a good choice for regular analysis with an AI app. It doesn't help with the supply of new videos.
 :::
 
-## Make new ones fast
+## Producing new videos
 
 ::: tool tiktoksymphony
-best: Three more weeks for a video that's fading
-how: Same video, new opening, new music
-If a video's tired, it's often just the beginning that's tired. TikTok's free studio can put a different start on it. That isn't a new idea, but it buys you time for filming.
-It'll also make videos with AI people. For clips on a bed, I'd rather see a real bed.
-+ Free with a business account
-+ Sets the AI label
-- A new start isn't a new reason
-- Everything looks a bit like TikTok's own ads
-overall: Overall, first aid.
+best: Giving an existing video a new opening at no cost
+TikTok Symphony is the platform's collection of AI tools for advertisers. Its Creative Studio creates videos from a product page, writes scripts, offers digital presenters and translates content. Access requires a TikTok for Business login.
+It can also place a new hook or new music on an existing ad. That's a useful short-term measure when viewers leave in the first seconds but the rest of the video still sells. Treat it as a bridge until you have a video with a different message. Finished videos can be downloaded or sent to Ads Manager, and TikTok adds the AI label automatically.
+* **Hook replacement:** changes the opening of an uploaded ad.
+* **Product page to video:** creates drafts from a link.
+* **Translation and dubbing:** prepares the same ad for viewers in another country.
++ **Free Creative Studio:** suitable for testing before you pay for production.
++ **Cleared for TikTok:** includes music for ads and automatic labeling.
+- **Similar results:** presenters and layouts can look generic.
+- **Access varies:** Symphony Agent depends on your ad spend.
+overall: Use Symphony to extend the life of a good ad. Don't rely on it for all six videos.
 :::
 
 ::: tool capcut
-best: Turning one filming afternoon into six videos
-how: One folder of clips, six timelines
-Film everything on one Saturday: the jump, the hands, the couple, the corner. Then cut six videos from it that don't share a first shot.
-The basic editor is free. You really don't need the AI parts for that.
-+ Costs you a Saturday and nothing else
-+ You can do it on your phone
-- You still need ideas and a bed
-- Six cuts of the same clip don't count
-overall: Overall, the tool that fills most drawers.
+best: Making several ads from one filming session
+CapCut is an editor for mobile, desktop and web. It handles cutting, captions, voiceovers and background removal, and it offers templates and AI video models.
+Film the material for several ideas in one session, then create a separate project for each. Every video should start with its own shot, because a new caption over the same first scene won't look new to viewers. The free version covers trimming, text and vertical export. Pro is worth considering for premium effects or AI generation. Check that any music is cleared for advertising.
+* **Project copies:** keep the main part and replace the opening.
+* **Automatic captions:** make speech understandable without sound.
+* **EditPilot:** suggests cuts and pacing based on your instructions.
++ **Lowest production cost:** a phone and the free editor are sufficient.
++ **Shows the real product:** no risk of AI changing its shape or use.
+- **Your time:** ideas, filming and editing remain your job.
+- **Rights need checking:** some music and templates aren't cleared for ads.
+overall: CapCut is the best starting point for most small stores. If nobody can film, consider Billo or MakeUGC.
 :::
 
 ::: tool adsturbo
-best: Keeping the voice and changing the pictures
-how: The price talk, with ten different backgrounds
-AdsTurbo can take an ad that works and make versions with the same sound and other images. It says that's about 30 cents each.
-Careful. Those versions are cousins, and TikTok viewers know the family. Mix them with really new videos.
-You can buy credits without a subscription. 500 were $8.90 when I looked.
-+ Cheap, and the credits last two years
-+ Good for squeezing more out of a winner
-- Doesn't replace a new idea
-- Its AI people haven't slept in your bed
-overall: Overall, good for stretching. Not good for starting.
+best: Extending an ad that already sells
+AdsTurbo is an AI video tool for e-commerce ads. It creates videos from product links, analyzes existing ads and offers AI actors, voiceovers and image tools.
+Its main feature for this guide keeps the voiceover of a successful ad and replaces the pictures. The company states a price of about $0.30 per version and up to 100 versions per ad. That's an economical way to change the first scene, but the reason to buy stays the same. Use two or three of these versions and combine them with new concepts. You can send finished videos to a connected TikTok ad account, while budgets and campaigns stay in TikTok.
+* **Ad variations:** keeps the audio and creates new shots.
+* **Ad breakdown:** shows the structure of a video, clip by clip.
+* **TikTok connection:** uploads videos and displays delivery data.
++ **Low cost per version:** useful once you have a proven script.
++ **No subscription required:** credit packs start at $8.90 and last two years.
+- **Limited novelty:** versions share the same message.
+- **Rights remain your responsibility:** don't copy another brand's footage, music or people.
+overall: AdsTurbo is suitable for stores that already have a winning ad. Without one, start with a new concept.
 :::
 
 ::: tool makeugc
-best: Trying out a reason before you film it
-how: The "$90 sheets" talk with an AI presenter, as a test
-You've got six reasons and one free afternoon. Let an AI person present three of them, see which one makes people stop, and film that one for real.
-Starter's $59 a month with around 15 short videos. Their own rules forbid fake testimonials, so it has to be a presenter and not a "customer".
-+ You can calculate what a video costs
-+ $1 to look inside
-- 720p at most on the small plan
-- It's a monthly plan, whether you film or not
-overall: Overall, a decent test kitchen.
+best: Testing scripts before you pay for filming
+MakeUGC creates videos with AI actors who present or hold a product. It also includes generated clips, image ads and leading video models. Starter offers about 300 actors and the Pro plan more than 1,000.
+Take three of your six reasons, produce a short version of each and compare how many people stop. The best script can then be filmed with a real person. Starter includes 1,500 credits for $59 a month, about 15 ten-second videos or $3.93 each. Its terms describe the people as synthetic and prohibit false testimonials, so write the script for a presenter, not a customer.
+* **AI actors with products:** present the item from your photo.
+* **Batch creation:** produces versions with different openings.
+* **Personal avatar:** uses your own face and voice.
++ **Transparent cost per video:** the price page does the calculation.
++ **Commercial rights included:** no watermark on finished ads.
+- **Low resolution on Starter:** exports are limited to 720p.
+- **Monthly commitment:** you pay in months without new ideas too.
+overall: MakeUGC is useful for comparing messages quickly. For products that need proof of quality, use real footage in the final ad.
 :::
 
 ::: tool arcads
-best: The same reason with ten different faces
-how: Grandpa, student, nurse, all with one script
-Sometimes it isn't the message that got old, it's the person. Arcads has more than 1,000 AI actors and lets you swap them.
-There's no public price, you see it after signing up. And your actor may be selling somebody's face cream in the next video.
-+ The choice is huge
-+ Translations as well
-- You have to sign up to see what it costs
-- Popular faces wear out, too
-overall: Overall, for shops that need volume.
+best: High volumes of ads with different AI presenters
+Arcads is an AI ad studio with more than 1,000 actors. It combines presenters with product scenes, video models, captions, translation in over 30 languages and batch production.
+Sometimes the message still works and viewers are tired of the person. Arcads lets you repeat a script with another actor, age group or setting and create several hooks from one brief. Teams can connect the steps in a shared canvas. Compare the current plan prices with MakeUGC after you sign up, because the website doesn't publish them. Change one element per version, so you can see whether the actor or the script made the difference.
+* **Actor library:** can be filtered by age, style and setting.
+* **Batch variations:** combine hooks, scripts and presenters.
+* **Product interaction:** actors can hold or unbox items.
++ **Large selection:** repeated faces are easier to avoid.
++ **International versions:** translation and lip-sync are included in the tool.
+- **Hidden pricing:** you need an account to see the plans.
+- **Actors aren't exclusive:** other advertisers can use the same faces.
+overall: Arcads is designed for teams that test many ads each month. A small store will find it easier to budget for MakeUGC.
 :::
 
-## Get real people
+## Working with real creators
 
 ::: tool billo
-best: Ten real bedrooms
-how: One brief for each reason, two creators for each brief
-For the stress test and the hotel trick, you want a real person who's really doing it. Billo has creators who film your brief. $1,000 covers up to 10 videos, and you've got a year to use them.
-For Cornerstay that's eight days of ad budget. On the other hand, that's a full drawer.
-+ Actual proof, in actual beds
-+ No subscription
-- $1,000 at once
-- You wait, and you may have to ask for changes
-overall: Overall, if AI videos stop working for you, look here.
+best: Authentic demonstrations from different homes
+Billo is a creator marketplace with more than 5,000 vetted creators. You write a brief, select people, send the product and receive finished videos.
+It fits ideas that require evidence, such as a durability test or a before-and-after comparison. Give each creator one reason to buy and ask for two or three openings. A $1,000 pack covers up to 10 videos and is valid for 12 months, so you can order in stages. For a store that spends $130 a day, that equals about eight days of advertising. Calculate whether your account can support it.
+* **Creator selection:** lets you review profiles before you order.
+* **Direct chat:** helps clarify the brief.
+* **Creator handles:** ads can run from the creator's profile.
++ **Real product use:** viewers can judge the result.
++ **No recurring fee:** packs don't renew automatically.
+- **High first payment:** the smallest pack costs $1,000.
+- **Longer turnaround:** shipping, filming and corrections take time.
+overall: Billo is a good investment when AI videos can't prove your claim. Test the script cheaply before you order ten videos.
 :::
 
 ::: tool insense
-best: New faces each month, for growing shops
-how: Creators apply, I pick five, and two of them stay
-If you've got a budget for it, Insense brings a steady flow. You post what you need, creators apply, and you keep the rights.
-It starts with a trial month from $650, then it's $500 a month and more, and the creators get paid extra.
-+ Fresh people, all the time
-+ Contracts are taken care of
-- Several bills in one
-- Far too big for two videos a month
-overall: Overall, the grown-up version of the drawer.
+best: A steady supply of creator content for growing brands
+Insense connects brands with creators and influencers in more than 57 countries. It handles applications, contracts, payments and content rights, and supports TikTok Spark Ads.
+You publish a brief, choose from the applicants and typically receive content within 14 days, according to the company. This rhythm works for brands that add new videos every two weeks. Include raw footage in the agreement, so your editor can create more openings. The trial starts at $650 for one campaign with up to 10 creators, plus a 20% fee and creator payments. It renews on the Brand plan unless you cancel at least 48 hours before the end.
+* **Creator applications:** arrive within 48 hours, according to Insense.
+* **Automated contracts:** include content licenses.
+* **Spark Ads support:** collects the codes for running creator posts as ads.
++ **Repeatable process:** suitable for a monthly content plan.
++ **Raw footage available:** one shoot can provide several versions.
+- **Several costs:** subscription, marketplace fee and creators are separate.
+- **Automatic renewal:** the next plan is billed quarterly.
+overall: Insense suits brands with a monthly creator budget. For a one-time test, Billo is simpler.
 :::
 
-## Put them in without breaking anything
+## Managing the campaign
 
 ::: tool mango
-best: Finding the tired video, and lining up the new one for my yes
-how: "Which TikTok video got more expensive? Make a fresh one and show me the price first"
-From ChatGPT, Claude or Cursor (now Grok Build), Punchy Mango reads the last 90 days of your TikTok ads and says what's costing you. It can make a new video with AI, or take yours, and get it ready. You see the price of the video before it's made, and nothing changes in your account without your okay.
-New sales campaigns are Smart+ ones, and you need the tracking tag on your site for them. It adds videos one by one, and it doesn't compare them in an A/B test. It also won't call you when a video fades. You have to ask, so put it in your Mondays.
-+ From "it's tired" to a new video in one chat
-+ Nothing happens behind your back
-+ 15 free tasks a month
-- An AI video doesn't prove that the clips hold
-- Won't tap you on the shoulder
-overall: Overall, good for the Monday check and the restock. Film the proof yourself.
+best: Checking results and preparing the next ad in one conversation
+Punchy Mango brings ad management into ChatGPT, Claude and Cursor (now Grok Build). It works with TikTok and nine other platforms, reads up to 90 days of results and generates images, video and audio.
+Ask which TikTok videos became more expensive, then have it create a replacement or use your own file. It shows the price of generated video first and submits a change only after your approval. New sales campaigns are paused Smart+ campaigns and need TikTok's tracking tag on your website. Results cover spend, sales, cost per sale and clicks. For 2-second views, you still need TikTok Ads Manager.
+* **TikTok account check:** finds expensive ads, rejections and tracking problems.
+* **Video generation:** offers several AI models with prices shown in advance.
+* **Ad creation:** adds videos to a campaign one at a time.
++ **Analysis leads to action:** you can prepare a replacement in the same chat.
++ **Controlled spending:** approval and a daily account limit are built in.
+- **No video retention data:** the first two seconds need a separate check.
+- **No A/B tests:** compare videos within the campaign.
+overall: Punchy Mango suits small teams that want help with both analysis and production. Teams focused on detailed creative data need Motion as well.
 :::
 
 ::: tool tiktokmcp
-best: The full toolbox, straight from TikTok
-how: Reading only, until I know it better
-TikTok has an official connection for AI apps. If something new comes to Smart+, it should show up here early. You sign in with your business account again every 30 days.
-It didn't look to me like there's a draft mode or a spending limit of its own. So your AI app's question before each change is the only brake.
-+ Nobody in between
-+ No price listed for it
-- No safety net that I could find
-- It won't have an opinion on your video
-overall: Overall, for people who know what they're doing.
+best: Managing TikTok directly from an AI app
+TikTok for Business MCP server is TikTok's official connection for AI apps such as Claude. It covers campaign management, reports, audiences and creative tasks, and access follows the role of your TikTok login.
+Use it to request the figures for step 2 or prepare a Smart+ campaign without another company in between. The sign-in has to be renewed every 30 days. TikTok's description doesn't mention a draft mode or a separate spending limit, so set your AI app to ask before each writing action. During the learning phase, limit your requests to reports.
+* **Performance reports:** retrieve data for campaigns, groups and ads.
+* **Campaign tools:** create and edit advertising.
+* **Audience and creative tools:** cover more than basic reporting.
++ **Official source:** data goes directly between TikTok and your AI app.
++ **Broad functions:** suited to experienced advertisers.
+- **Few documented safeguards:** permissions in the AI app are essential.
+- **TikTok only:** other channels need separate connections.
+overall: Choose the official server if you know TikTok campaigns well and want direct access. Beginners should prefer read-only access or built-in approvals.
 :::
 
-## Where would I start?
+## Which tools should you start with?
 
-With your phone and a bed. Six reasons, one Saturday, **CapCut**, and **TikTok's Pixel Helper** before you begin.
+- **You have a small budget:** use Pixel Helper, your store's reports and CapCut.
+- **You need more time to film:** put a new hook on the current ad with Symphony.
+- **You can't film yourself:** test scripts in MakeUGC, then order the best one from Billo.
+- **You have many active videos:** use Motion to track fatigue by format and hook.
+- **You prefer to work in a chat:** choose HYPD for analysis or Punchy Mango for analysis, creative and changes.
 
-- **You need a week of breathing room:** **Symphony** for a new opening.
-- **You've got no time to film:** **Billo** if you have $1,000, **MakeUGC** if you don't.
-- **You want the check and the restock in a chat:** **Punchy Mango**.
-- **You want to look and not touch:** **HYPD**.
-- **You've got dozens of videos:** **Motion**.
+## FAQ
 
-And because the first two seconds get tired before the rest does, [how to write TikTok ad hooks with AI](/blog/how-to-write-tiktok-ad-hooks-with-ai) is a good way to spend an evening.
+### How long should I test a TikTok ad?
 
-I believe TikTok's machine will take over nearly everything in there, one lever after the other. The audience's gone already. The bids are going. What stays is somebody who's noticed that a fitted sheet at 3 am is funny. That's not a small thing to be left with.
+Allow at least seven days or about 25 conversions, which is when TikTok describes results as more stable. Stop earlier if the ad has the wrong price, a broken link or a tracking error.
 
-So go and film the next one, while the good one's still alive. It would've wanted that.
+### How often should I replace TikTok videos?
+
+There's no fixed lifespan. Check the 2-second view rate weekly and add one or two new videos every two weeks. Replace a video when its results fall for several weeks, not after a single poor day.
+
+### Does a lower target cost make sales cheaper?
+
+Not necessarily. A target that's too low can stop the campaign from spending. Change it by no more than 15% at a time and check both the number of sales and the total profit.
+
+### Should I pause a campaign to reset it?
+
+Usually not. TikTok advises against pausing during the learning phase, and a restart doesn't fix a worn-out video. Add new creative to the active ad group unless there's an error that wastes money.

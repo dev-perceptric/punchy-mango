@@ -3,333 +3,398 @@ title: 11 best ChatGPT prompts for Facebook ads in 2027
 keyword: chatgpt prompts for facebook ads
 kind: Best tools
 live: 2027-03-10T08:18:00Z
-desc: 11 ChatGPT prompts for Facebook ads, from customer words to a tired-ad check, with what to look for in each answer and 11 tools that help you use them.
+desc: Copy 11 ChatGPT prompts for Facebook ads, covering customer research, ad text, images, video, policy checks, results and tests, plus 11 tools to use with them.
 ---
-Nobody opens Facebook to see your ad. They came to look at a cousin's wedding, or to find out who's selling a trampoline.
+ChatGPT can help with almost every part of a Facebook ad, including customer research, headlines, video scripts and performance analysis. The quality depends on the information you provide. A short request such as "write a Facebook ad for my store" usually returns general claims that could describe many products.
 
-That's the whole difference to Google. There, people asked. Here, you're walking up to a stranger who's looking at wedding photos, and you have about a second. "Introducing our premium solution" isn't going to do it.
+The 11 prompts in this guide ask for specific evidence, limits and output formats. They follow the order of a real campaign, so the result of one prompt becomes the input for the next.
 
-ChatGPT, left alone, writes for people who asked. It explains. It lists benefits. It adds a rocket. So a good Facebook prompt has one main job: to drag it out of the brochure and into somebody's Tuesday.
+You'll also find 11 tools for the tasks ChatGPT can't complete alone, such as finding competitor ads, editing a video or accessing your ad account. Policy details and prices come from Meta's documentation and the providers' websites, read in December 2026.
 
-I've put together 11 prompts that do that, in three rounds: before you make the ad, while you're making it, and once it's running. Every one says what it's for and where the answer tends to go wrong. After that come 11 tools for the parts that aren't words, like pictures, comments and finding out if you actually earned anything.
+## What makes a good Facebook ad prompt?
 
-I'll use one made-up product for examples, a **raincoat for dogs, $48**, sold online. Swap in yours. Come on in.
+People on Facebook usually aren't searching for a product. An ad therefore has to make the situation and benefit clear before it explains features. Give ChatGPT the following information:
 
-## Why your last prompt gave you mush
+- **Customer and situation:** describe when the need appears, not only age and interests.
+- **Original customer language:** use reviews, emails and support questions without personal data.
+- **Verified facts:** include price, materials, delivery, guarantees and proof.
+- **Restrictions:** state which claims, words or offers aren't allowed.
+- **Output:** specify the number of versions, character limits and format.
 
-Three things are usually missing:
+You can use the prompts with a free ChatGPT account by pasting text or uploading files, within the limits of your plan. Direct access to Meta requires a connection, which is covered in the tools section.
 
-- **A person in a moment.** "Dog owners aged 25 to 55" isn't a person. "It's 6:50, it's pouring, the dog won't go out and you've got a meeting at eight" is.
-- **Words from real people.** Reviews, emails, questions in your inbox. ChatGPT can't invent those, but it's brilliant at sorting them.
-- **A rule about what it can't say.** Otherwise it'll give your raincoat a lifetime guarantee.
+The examples use a dog raincoat that costs $48. Replace the information in brackets with your own.
 
-You can paste everything into the free version. To let ChatGPT look into your ad account by itself, you need a plugin or a connected server, and I'll get to those in the tools.
+## Prompts for customer and competitor research
 
-## Round one: before you make anything
+### Prompt 1: Analyze customer reviews
 
-### Prompt 1: Mine your reviews
+Use this prompt to find reasons to buy, concerns and phrases for your ad text.
 
-::: prompt Customer words, sorted
-Here are [number] reviews and messages from customers: [paste, without names].
-Make four lists, using their exact words with quotation marks:
-1. What was happening right before they bought.
-2. What they were afraid would go wrong.
-3. What surprised them.
-4. Words they use for the product that I don't use.
-Next to each quote, write how many people said something similar. Don't improve the quotes.
+::: prompt Customer language analysis
+Here are [number] customer reviews and messages, without names or contact details: [paste].
+Create four lists and use exact quotations:
+1. Situation immediately before the purchase
+2. Concerns before the purchase
+3. Results or features that surprised the customer
+4. Words customers use that are missing from the product page
+For each point, state how many people mentioned something similar.
+Don't improve or combine quotations. If the evidence is weak, say so.
 :::
 
-**What it's for:** the first line of your next ad is probably in list 3.
+Search for several quotations in the original text to confirm that they are exact. Points that many customers mention are useful for main ads. An unusual but specific comment can become a separate test.
 
-**Look out for:** quotes that sound too good. Search for two of them in your original text. If they aren't there, ChatGPT "improved" them anyway.
+### Prompt 2: Develop different advertising angles
 
-### Prompt 2: Find different reasons to buy
+An angle is the main reason why a certain customer should be interested.
 
-::: prompt Six angles that aren't the same angle
-Product: [what it is, price]. Proof I can show: [facts].
-Give me six reasons to buy that would each speak to a different person. For each: who it is, the moment they're in, the one thing they want, the thing that stops them.
-Two of them have to be about something other than saving time or money.
-If two are basically the same reason in different clothes, delete one and try again.
+::: prompt Six advertising angles
+Product: [name, description and price]
+Facts I can prove: [list]
+Customer research: [paste the result of prompt 1]
+Create six different reasons to buy. For each, state the customer, situation, desired result, main concern and supporting evidence.
+At least two angles must focus on something other than saving time or money.
+Remove any angle that repeats another one in different words.
+Rank the angles by strength of evidence, not by assumed ad performance.
 :::
 
-**What it's for:** testing ideas and not commas. For the dog coat: the dry hallway, the old dog that gets cold, the owner who's embarrassed by the wet-dog smell in the car.
+For the raincoat, possible angles are a clean hallway, protection for older dogs or quick preparation before a walk. Choose two or three that you can demonstrate in an image or video.
 
-**Look out for:** reason number six. It's usually the strange one. Keep it.
+### Prompt 3: Compare competitor ads
 
-### Prompt 3: Read the competition
+Copy active ads and their start dates from the Meta Ad Library before you use this prompt.
 
-::: prompt What everyone else is saying
-Below are [number] ads from my competitors, copied from the Meta Ad Library, with the date each one started: [paste].
-Sort them by type of opening: problem, question, offer, story, proof, other.
-Which openings have been running for the longest? Which type is nobody using?
-Don't tell me which ads "perform well". You can't see that.
+::: prompt Competitor ad analysis
+Here are [number] active competitor ads with company, text, format and start date: [paste].
+Group them by opening: problem, question, offer, story, proof or product demonstration.
+Create a table with the main claim, offer and call to action.
+Show which messages appear often and which customer concerns from prompt 1 are missing.
+List ads that have run for more than [number] days separately.
+Don't claim that an ad performs well. We don't have its results.
 :::
 
-**What it's for:** seeing the gap.
+A long running time can suggest that an advertiser considers an ad useful. It doesn't prove that the ad is profitable. Use the analysis to find a distinct message and don't copy the text.
 
-**Look out for:** guesses about results. An ad that has run for five months is a hint, not a proof.
+## Prompts for creating Facebook ads
 
-## Round two: making the ad
+### Prompt 4: Write opening lines
 
-### Prompt 4: Write the first line, and only that
+Create the first line separately, because it determines whether the rest of the message receives attention.
 
-::: prompt Twelve first lines
-Write 12 opening lines for angle [number]. At most 12 words each.
-Four start in the middle of a scene. Four use a customer quote from prompt 1, word for word. Four say something a competitor wouldn't dare to say.
-No questions that can be answered with "no". No emojis. Don't use "tired of", "say goodbye to" or "game-changer".
+::: prompt Twelve opening lines
+Write 12 opening lines for this angle: [paste angle].
+Use no more than 12 words per line.
+Write four that show a specific situation, four based on exact customer quotations and four that state a provable product difference.
+Use only these facts: [facts].
+Don't use emojis, general superlatives, "tired of" or "say goodbye to".
+Mark each line with the fact or quotation it uses.
 :::
 
-**What it's for:** the first line does nearly all of the work. The rest can wait.
+Remove every line that would also fit a competitor's product. An example for the raincoat is "The coat closes with two clips, even on a wet morning." Use a statement like this only if it describes the product correctly.
 
-**Look out for:** lines that would work for any product. Put "toothpaste" in the sentence. If it still makes sense, bin it.
+### Prompt 5: Create the complete ad text
 
-### Prompt 5: The full ad, in the right size
+For an image ad in the feed, Meta's ads guide recommends 50 to 150 characters of primary text and a headline of up to 27 characters. Longer text is possible but may be shortened in the preview.
 
-::: prompt Text that fits the feed
-Turn first line [number] into a complete ad.
-Primary text: 50 to 150 characters for version A, and up to 500 for version B. Headline: 27 characters at most.
-Use only these facts: [facts]. Mention the price: [price].
-Show the character count for each part.
+::: prompt Short and long ad text
+Turn this opening line into a Facebook ad: [line].
+Goal: [purchase, lead or visit]
+Facts: [facts]
+Price and offer: [details]
+Landing page: [main statement]
+Create version A with 50 to 150 characters of primary text.
+Create version B with up to 500 characters.
+For both, add a headline of up to 27 characters and suggest a suitable Meta button.
+Use one main benefit per version. Don't add facts, urgency or guarantees.
+Show the character count, including spaces.
 :::
 
-**What it's for:** those are the lengths Meta's own ads guide suggests for a feed picture (50 to 150 for the text, 27 for the headline). Version B is for people who like a story.
+Check the count in a text editor. Then compare the price, offer and product name with the landing page.
 
-**Look out for:** the count. Check it in any text editor.
+### Prompt 6: Check the ad against Meta's policies
 
-### Prompt 6: Check it against Meta's rules
-
-::: prompt Would this get rejected?
-Read this ad as a strict reviewer at Meta: [paste text and describe the picture].
-Look for: anything that suggests we know something personal about the reader (health, money, age, religion, where they're from), before-and-after promises, claims without proof, and a landing page that says something different.
-For each problem: quote the words, say why, and suggest a safer version that means the same.
-If you aren't sure about a rule, say so and tell me what to look up.
+::: prompt Policy check before publishing
+Compare this ad with the policy text below.
+Ad: [text, headline and description of the creative]
+Landing page: [paste relevant text]
+Current Meta policy: [paste]
+Check for implied personal attributes, unsupported claims, misleading before-and-after content and differences between the ad and landing page.
+For each possible problem, quote the ad and policy, explain the reason and suggest a compliant version.
+Mark uncertain cases separately. Don't say that approval is guaranteed.
 :::
 
-**What it's for:** Meta [doesn't allow ads that hint at personal things](https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/) about the reader. "A cream for dry skin" is fine. "Your dry skin" is asking for trouble. "You" on its own is okay.
+Meta [doesn't allow ads that imply personal attributes](https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/), such as health, religion or financial status. "Moisturizing cream for dry skin" describes a product. "Your dry skin needs help" makes an assumption about the reader. The word "you" is allowed when it doesn't imply such an attribute.
 
-**Look out for:** too much fear. It'll sometimes ban perfectly good sentences. The policy page has examples, so compare.
+### Prompt 7: Prepare image concepts
 
-### Prompt 7: A picture brief
-
-::: prompt One picture, one idea
-For this ad, describe three pictures I could take with a phone. For each: what's in it, where, what light, what a person understands in one second without reading the text.
-At most four words on the picture. One of the three has no person in it.
-Then write the same idea as a prompt for an image tool, and tell it to keep the product exactly like my photo.
+::: prompt Three image concepts
+Create three image ideas for this ad: [paste text].
+For each, describe the subject, location, camera angle, light and what a viewer should understand within one second.
+All images must be possible with a phone. One must show only the product.
+Use no more than four words of text on an image.
+Then write an image generation prompt for the best concept. State that product shape, color, label and proportions must match my reference photo exactly.
 :::
 
-**What it's for:** stopping yourself from using the white background shot again.
+Choose the idea that still makes sense without a caption. If you generate the image, compare details such as fastenings, logos and seams with your product photo.
 
-**Look out for:** pictures that need explaining. If the dog coat needs a caption to be a dog coat, no.
+### Prompt 8: Write a 15-second video script
 
-### Prompt 8: A short video, second by second
-
-::: prompt Fifteen seconds
-Write a 15 second vertical video for the same idea, as a table: second, what we see, what we hear, text on screen.
-Something has to move or change in the first two seconds. It should make sense without sound.
-I have: a phone, [person or animal], [place]. Nothing else. No drone shots.
+::: prompt Vertical video script
+Write a 15-second vertical video for this ad: [paste text].
+Available people, animals, products and locations: [list]
+Camera: phone
+Return a table with time, scene, camera angle, spoken words and on-screen text.
+Show movement or a visible change within the first two seconds.
+Show the product by second [number].
+The message must be clear without sound. End with one action.
+Use only people, props and locations from my list.
 :::
 
-**What it's for:** a plan you can film before lunch.
+Read the spoken text aloud with a timer. If it takes longer than 13 seconds, shorten it so that viewers can still see the product and final action.
 
-**Look out for:** props and people you don't have. It loves "a diverse group of friends".
+## Prompts for results and optimization
 
-## Round three: once it's running
+### Prompt 9: Analyze campaign results
 
-### Prompt 9: Read the results without fooling yourself
+Export the ad report from Ads Manager with spend, impressions, purchases, cost per purchase, link clicks and frequency.
 
-::: prompt What do these numbers say?
-Here's my export from Ads Manager for the last 14 days: [upload].
-A sale may cost at most [amount]. I change things once a week.
-For each ad: spent, sales, cost per sale, link click rate, frequency. Then sort them into: keep, stop, too early to say.
-An ad with fewer than [number] sales or less than [amount] spent is always "too early".
-Give one reason per ad, with the number. Don't tell me to turn off a placement just because it looks more expensive.
+::: prompt Weekly ad analysis
+Analyze this Meta Ads export for the last 14 days: [upload].
+Maximum cost per sale: [amount]
+Minimum evidence for a decision: [number] sales or [amount] in spend
+Create a table by ad with spend, sales, cost per sale, link click rate and frequency.
+Assign each ad to one group: keep, stop or insufficient data.
+Apply the minimum evidence before you assign keep or stop.
+Give one reason with numbers for every decision.
+Don't recommend removing a placement only because its average cost is higher.
+Show missing data and any calculation that you couldn't verify.
 :::
 
-**What it's for:** a calm list on Monday.
+Meta says an ad set usually needs about 50 optimization results in the week after a significant edit to leave the learning phase. Small accounts may not reach that number, so avoid frequent changes based on one or two days.
 
-**Look out for:** an empty "too early" pile. With a small budget, most ads belong there. Meta says an ad set needs roughly 50 results in the week after a big change to settle, so killing things on day two mostly teaches you nothing.
+### Prompt 10: Find the reason for falling performance
 
-### Prompt 10: Is it tired or was it never good?
-
-::: prompt Tired or bad
-Here are the weekly numbers for this ad since it started: spent, reach, frequency, click rate, cost per sale: [paste].
-Is it wearing out, was it weak from day one, or did something else change (price, season, website, another campaign)?
-Say what in the numbers points to which. Then suggest the smallest new version worth testing: same idea with a new first line, same line with a new picture, or a new idea.
+::: prompt Creative fatigue analysis
+Here are weekly results since this ad started: [spend, reach, frequency, link click rate and cost per sale].
+Changes during this period: [price, stock, season, website, other campaigns].
+Decide whether the numbers suggest creative fatigue, a weak ad from the beginning or another cause.
+Show the evidence for and against each explanation.
+Then recommend one next step: change the opening, change the visual or test a new angle.
+If the data doesn't support a conclusion, tell me what is missing.
 :::
 
-**What it's for:** a tired ad needs a new coat. A bad ad needs a new idea. People mix those up all the time.
+Creative fatigue is more likely when an ad worked before, frequency rises and the click rate falls. If results were weak from the start, a new image for the same angle may not be sufficient.
 
-**Look out for:** "something else changed". Only you know that you raised the price on the 9th.
+### Prompt 11: Plan the next ad test
 
-### Prompt 11: Plan the next test
-
-::: prompt One test, one question
-Look at what we learned: [paste the results of 9 and 10].
-Write the next test as one sentence: "We believe that ___, because ___."
-Give me two ads that differ in exactly one thing. Tell me what I'd see after [days] if I'm right, and what I'd see if I'm wrong.
-Write down what we'll do in each case, now, before we know.
+::: prompt Controlled ad test
+Previous results: [paste the findings from prompts 9 and 10]
+Create one test in this form: "We believe [change] will improve [metric] because [evidence]."
+Write two ads that differ in only one element.
+Define the metric, duration, minimum data and decision for each possible result.
+Explain which conclusions the test won't allow.
+Don't include more than one change.
 :::
 
-**What it's for:** learning something, and not just "making more ads".
+Record the decision rule before you publish the test. This prevents you from selecting a different metric after the results arrive.
 
-**Look out for:** two ads that differ in five things. That's a lottery, not a test.
-
-## 11 tools for everything the prompts can't do
+## 11 best tools to use with these prompts
 
 ::: names
 :::
 
-### Finding out what to say
+## Tools for research
 
 ::: tool metaadlibrary
-best: The ads you need for prompt 3
-how: Five competitors, ten ads each, start dates included
-Meta shows every running ad to anyone, for free. Search for a company, open its ads, copy the text and the date. You don't need an account, and it's all legal and above board.
-What it doesn't show is how much they sold, and that's why prompt 3 tells ChatGPT not to guess.
-+ Free and complete
-+ Start dates are visible
-- Copying ads one by one is dull
-- No results
-overall: Overall, half an hour in here beats any "swipe file" you could buy.
+best: Collecting competitor ads for prompt 3
+Meta Ad Library contains ads that are currently active on Facebook, Instagram and other Meta services. Anyone can search by advertiser or keyword without an ad account.
+Choose five competitors and copy up to ten relevant ads from each. Record the start date, format, opening and offer in a table, then upload it to ChatGPT. This gives the assistant evidence instead of asking it to guess what others publish. The library usually doesn't show sales, clicks or costs for commercial ads. Don't treat the oldest ad as the most profitable one without other information.
+* **Advertiser search:** displays active ads from a company.
+* **Keyword search:** finds messages in a product category.
+* **Creative preview:** shows text, images and videos.
++ **Free data source:** suitable for every budget.
++ **Up-to-date examples:** ads come directly from Meta.
+- **Manual collection:** a larger comparison takes time.
+- **No performance data:** profitable and unprofitable ads look the same.
+overall: Every advertiser can start with the Ad Library. If you need saved boards and filters for a large collection, use GetHookd.
 :::
 
 ::: tool gethookd
-best: Seeing hundreds of opening lines quickly
-how: A week of trial, saving only first lines
-If copying by hand annoys you, GetHookd searches millions of Meta ads and lets you filter by how long they've been up. Collect 50 first lines from other industries, not yours, and give them to ChatGPT as examples of rhythm.
-Why other industries? Because your competitors all copy each other already.
-+ Filter by running time
-+ From $29 a month
-- Card needed for the trial
-- Credits go quickly if you browse
-overall: Overall, good for one curious week.
+best: Researching many Meta ads and opening lines
+GetHookd is an ad research platform with more than 22 million live Meta ads, according to its website. It offers filters, saved boards, competitor tracking and tools for creating static variations.
+Filter by category and running time, then save opening lines with a clear structure. Add them to prompt 4 as references for style, not text to copy. Examples from other industries can help you avoid the same claims as direct competitors. Starter costs $29 a month and includes 50 credits. Browsing doesn't use credits, but actions such as analysis and generation do. Access for AI assistants starts with yearly plans or monthly Team.
+* **Large ad database:** searches by niche, format and duration.
+* **Competitor tracking:** reports new launches from selected brands.
+* **Boards:** organize examples for a creative brief.
++ **Faster than manual research:** useful for agencies and frequent testing.
++ **Seven-day trial:** allows a focused research project.
+- **Card required:** cancel before the trial ends if you don't need it.
+- **Estimated success signals:** running time isn't direct profit data.
+overall: GetHookd suits teams that produce new Facebook ads every month. For a small first campaign, the free Ad Library is enough.
 :::
 
 ::: tool pickfu
-best: Asking humans which first line they'd stop for
-how: Two lines from prompt 4, 20 strangers
-ChatGPT will tell you which line is strongest, with great confidence, and it has never owned a dog. PickFu shows both to real people, and they choose and tell you why.
-It's $1 per person for a simple question, so 20 answers cost less than a wasted afternoon of ads.
-+ Real people with reasons
-+ No subscription needed
-- Picking the kind of person costs more
-- People who answer polls aren't scrolling
-overall: Overall, the best twenty dollars between prompt 4 and prompt 5.
+best: Comparing opening lines with real people
+PickFu is a consumer survey platform. You can show several texts, images or product names to a selected audience and receive votes with written explanations.
+Take the two strongest lines from prompt 4 and ask which one gives a better reason to learn more. The explanations can reveal unclear words that ChatGPT didn't notice. A simple question costs $1 per respondent, so a survey with 20 people costs about $20 without additional targeting. Remember that respondents are asked to evaluate the text. People in a feed behave differently, so the winner still needs an ad test.
+* **A/B surveys:** compare two text or image versions.
+* **Written feedback:** explains each decision.
+* **Audience selection:** filters respondents by characteristics.
++ **Fast external opinion:** useful before media spend.
++ **No subscription required:** suitable for single tests.
+- **Targeting costs extra:** narrow audiences increase the price.
+- **No behavioral data:** votes don't predict sales directly.
+overall: PickFu is helpful for choosing between two clear ideas. Don't use it to replace a campaign with real customers.
 :::
 
-### Making it
+## Tools for creating ads
 
 ::: tool photoroom
-best: Clean product pictures from a phone photo
-how: Cutting out the coat, then a wet street behind it
-Photoroom removes the background, puts in a new one and resizes the result. That covers prompt 7 if you've got the product and not the weather.
-Check the zips and the logo afterwards. AI backgrounds sometimes redecorate the product as well.
-+ Quick, also on a phone
-+ $12.99 a month for plenty of exports
-- The generated scenes can look a bit too perfect
-- No say in whether the idea is any good
-overall: Overall, a small tool that earns its place.
+best: Producing product images from phone photos
+Photoroom edits product images for stores, marketplaces and social ads. It can remove backgrounds, add shadows, create scenes and resize designs on a phone or computer.
+Use the image concept from prompt 7 and begin with a clear original photo. For the raincoat, you could create a neutral product image or place it in a hallway scene. Compare the generated image with the real product before you export it. Pro costs $12.99 a month with 1,000 exports, and a trial is available. Photoroom creates the visual but doesn't evaluate whether the advertising angle is convincing.
+* **Automatic cutouts:** isolate products with few steps.
+* **AI scenes:** create backgrounds from descriptions.
+* **Batch editing:** applies settings to several photos.
++ **Easy to learn:** practical without design experience.
++ **Suitable for small stores:** a phone photo is sufficient to begin.
+- **Limited strategic help:** the concept has to be ready.
+- **AI scenes need review:** scale and product details can be wrong.
+overall: Photoroom is a good choice for simple Facebook product images. For moving demonstrations, use CapCut.
 :::
 
 ::: tool capcut
-best: Turning prompt 8 into an actual video
-how: Four clips, big captions, done
-Film the table from prompt 8, drop the clips into CapCut, add captions. The free version is enough to begin. Pro is $19.99 a month if you want more AI help and templates.
-+ Free start
-+ Made for vertical video
-- Some templates are everywhere already
-- Paid items are easy to use by accident
-overall: Overall, no reason to look for anything fancier in the first month.
+best: Editing the video script from prompt 8
+CapCut is a video editor for desktop, web and mobile. It provides a timeline, templates, automatic captions, AI voices and generated images or clips.
+Record one clip for each row of the script and place the files in a vertical project. Add captions and check the first two seconds without sound. Keep the product and text inside the safe area for Facebook and Instagram placements. The free plan covers basic editing. Pro costs $19.99 a month and includes premium functions and 1,200 AI credits. Check the license before you use templates, sounds or other library material in an ad.
+* **Vertical timeline:** combines clips, text and sound.
+* **Automatic captions:** transcribe and style spoken words.
+* **AI editing:** removes backgrounds and assists with cuts.
++ **Free entry:** sufficient for a simple product video.
++ **Phone-friendly process:** filming and editing can happen on one device.
+- **Paid functions are mixed in:** check the export before you finish.
+- **Licenses vary:** not every library element is intended for commercial ads.
+overall: CapCut is the most practical first video editor for this process. Larger production teams may need stronger project and asset management.
 :::
 
 ::: tool anyword
-best: A score when you can't decide
-how: Comparing versions A and B from prompt 5
-Anyword predicts how a text will do with a certain audience. Think of it as a colleague with a strong opinion and lots of statistics. When it disagrees with you, read your line again, and then do what you like.
-It starts at $49 a month, which only makes sense if you write ads every week.
-+ A number to argue with
-+ Trained on lots of tested ads
-- A prediction is still a guess
-- Pricey for occasional use
-overall: Overall, for people who write a lot and doubt a lot.
+best: Scoring text variations before publication
+Anyword is an AI writing platform for marketing teams. It creates text and predicts how versions may perform for an audience, goal and channel.
+Use it after prompt 5 to compare short and long text or several headlines. The score can help you reduce a large list to a few versions, but it doesn't replace an ad test. Read the winning text for accuracy, because a high score doesn't confirm a product fact. Starter costs $49 a month with one seat and 50 performance predictions. Learning from your own past campaigns is part of the more expensive Business plan.
+* **Performance prediction:** compares marketing text by expected response.
+* **Brand voice:** stores rules for tone and wording.
+* **Ad templates:** generate text for common channels.
++ **Structured selection:** useful when a team has many versions.
++ **Works beyond Meta:** also supports emails and landing pages.
+- **Prediction isn't a result:** your offer and audience remain important.
+- **Paid entry level:** expensive for occasional ads.
+overall: Anyword suits marketers who write and compare ads every week. For one campaign, ChatGPT and a small real test are sufficient.
 :::
 
-### Letting ChatGPT see the account
+## Tools that connect ChatGPT with Meta Ads
 
 ::: tool metamcp
-best: Working on Meta with Meta's own connection
-how: Prompt 9 without the export
-Meta has a server that lets ChatGPT read your account and make changes too: campaigns, ad sets, ads, audiences, tests. In Business Suite you can set hard rules, such as a highest budget an AI may use. Set that before you say hello.
-Not every account has it yet, so look in your settings.
-+ Nobody in between
-+ Limits that Meta itself enforces
-- Still arriving account by account
-- Doesn't know your Google or TikTok ads
-overall: Overall, look here first when Meta is all you run.
+best: Direct access to Meta from an AI assistant
+Meta provides an ads MCP server that gives compatible assistants access to ad accounts. It covers campaigns, ad sets, ads, audiences, catalogs, tests and results.
+This removes the export from prompt 9. The assistant can retrieve the reporting period and compare ads in the conversation. It can also make changes if your permissions allow it. Set read-only access, approval requirements or a maximum budget in Meta's settings before you begin. Access is being introduced gradually, so it may not appear in your account. Google, TikTok and other platforms need separate connections.
+* **Performance data:** reads results at several campaign levels.
+* **Campaign functions:** creates and edits supported elements.
+* **Account controls:** apply limits on Meta's side.
++ **No additional ad platform:** the connection comes from Meta.
++ **Broad Meta functions:** includes audiences and tests.
+- **Not available everywhere:** some accounts still have to wait.
+- **Meta only:** it can't provide a cross-channel comparison.
+overall: Check for Meta's connection first if this is your only ad platform. Choose another tool if you need immediate access or several channels.
 :::
 
 ::: tool pipeboard
-best: Reading only, with the door locked
-how: Its Meta address with the read-only ending
-If you'd like ChatGPT to analyze and never touch, Pipeboard has a version of its address that refuses every change. Prompts 9 and 10 work well that way.
-You'll need a ChatGPT plan that lets you add your own server. The free plan covers 30 tool runs a week, so a Monday routine fits.
-+ Truly read-only
-+ Two ad accounts for free
-- 30 runs go fast on a chatty day
-- Needs the custom server button
-overall: Overall, the careful person's choice.
+best: Read-only account analysis
+Pipeboard connects advertising platforms such as Meta, Google and TikTok to AI assistants. It supports reports, campaign creation and edits, with separate options for permissions.
+For prompts 9 and 10, use its read-only Meta server address. The assistant can then retrieve results but can't pause or change ads. This is a safer first step than relying on an instruction in the chat. The free plan supports two ad accounts and 30 tool runs a week. ChatGPT needs a Business, Enterprise or Edu workspace to add the custom address on the web. Pro costs $29.90 a month and removes the weekly run limit.
+* **Read-only connection:** technically prevents account changes.
+* **Campaign reports:** retrieve data by account, campaign or ad.
+* **Several platforms:** extend the process beyond Meta.
++ **Clear separation:** analysis and management can use different access.
++ **Useful free plan:** covers a short weekly review.
+- **Technical setup:** the correct server address is necessary.
+- **Free limit:** detailed questions can use several tool runs.
+overall: Pipeboard is a strong choice for advertisers who want analysis without write access. If you want help creating campaigns, consider the next option.
 :::
 
 ::: tool mango
-best: Going from a finished text to a paused campaign
-how: Prompts 5 and 7 first, then one ad set with one ad
-Punchy Mango can take what you wrote, make the pictures, and build the campaign on Meta. It begins with one ad set and one ad, paused, and you add further ads one by one. Each step waits for your okay. It can also list ads that got rejected and links that are dead, which is handy after prompt 6.
-It has no A/B tests and no catalog ads. So prompt 11 means two ordinary ads next to each other, and a shop with 900 products should look elsewhere. In ChatGPT you need a Business, Enterprise or Edu plan to add it.
-+ Text, picture and campaign in one chat
-+ Nothing goes live on its own
-+ Also covers nine other platforms
-- No real split tests
-- Results go back 90 days at most
-overall: Overall, nice for one person who's tired of copying text between windows.
+best: Turning finished text into a paused Meta campaign
+Punchy Mango brings campaign management and creative production into an AI chat. It supports Meta and nine other ad platforms and works with ChatGPT, Claude and Cursor (now Grok Build).
+After prompts 5 to 8, it can generate the approved image or video and create the Meta campaign. It begins with one ad set and one paused ad. Further ads can be added individually. It also finds rejected ads and broken links and retrieves up to 90 days of results. There are no formal A/B tests or catalog ads, so use Ads Manager for those. In ChatGPT, setup requires a Business, Enterprise or Edu plan.
+* **Creative generation:** shows the price before it creates media.
+* **Campaign setup:** adds text, creative, budget and link.
+* **Account checks:** identify rejected ads and technical problems.
++ **Fewer manual transfers:** text and media go directly to the campaign.
++ **Approval for changes:** every step can be reviewed.
+- **No controlled split tests:** prompt 11 needs Ads Manager for an even split.
+- **No product catalogs:** unsuitable for stores that rely on dynamic ads.
+overall: Punchy Mango suits small businesses that create a few ads at a time. Large catalog advertisers should use Meta's own tools or a specialist.
 :::
 
-### Afterwards
+## Tools for analysis and customer feedback
 
 ::: tool motion
-best: Seeing what your winning ads have in common
-how: Grouping by first line, from prompt 4
-Prompt 9 reads a table. Motion shows the pictures with their numbers, so you notice that every good one has the dog looking annoyed. A table would never tell you that.
-You have to ask for the price, and with six ads you don't need it.
-+ Makes patterns visible
-+ Free trial
-- No public price for the main plan
-- Too much for small accounts
-overall: Overall, from about 30 ads on, it's worth a call.
+best: Finding patterns across many active ads
+Motion is a creative analytics platform for Meta, TikTok, YouTube and LinkedIn. It displays images and videos with their results and groups them by format, message, hook or other characteristics.
+Prompt 9 evaluates a table. Motion adds the visual context that's missing from an export. You might see that demonstrations have a lower cost per sale than product photos or that viewers leave a video before the product appears. Use those findings in prompt 11. Small accounts often don't have enough ads for reliable groups. The Professional plan has no public price, although a trial is available.
+* **Visual reports:** combine creative and performance data.
+* **AI tagging:** recognizes themes and formats.
+* **Trend comparison:** shows changes from week to week.
++ **Better creative decisions:** patterns are easier to recognize.
++ **Shared reports:** useful for marketers and designers.
+- **Needs volume:** a handful of ads provides limited information.
+- **Price on request:** you can't calculate the cost from the website.
+overall: Motion is worth considering when you regularly manage dozens of ads. Until then, use Ads Manager and prompt 9.
 :::
 
 ::: tool commentguard
-best: Handling what people write under the ad
-how: Turning the ten most common questions into the next ad
-Comments are free research. "Does it fit a dachshund?" five times is an ad waiting to be made. CommentGuard collects them, hides spam and can answer the standard questions.
-Export the comments once a month and run prompt 1 on them. That closes the circle nicely.
-+ Facebook and Instagram in one place
-+ $29 a month for up to 5,000 comments
-- One more subscription
-- Don't hide honest complaints with it
-overall: Overall, worth it once you can't keep up yourself.
+best: Collecting questions and concerns below ads
+CommentGuard manages comments on Facebook and Instagram posts and ads. It brings messages into one inbox, hides spam according to rules and prepares or sends AI replies.
+Review common questions each month and add them to prompt 1. If several people ask whether the raincoat fits a small dog, use the answer in the next ad. The tool can also reply to standard questions faster. Don't hide legitimate criticism, because it may point to a product or delivery problem. Starter costs $29 a month for up to 5,000 comments, with unlimited pages and team members.
+* **Shared inbox:** displays comments from posts and ads.
+* **Moderation rules:** hide spam and unwanted language.
+* **AI replies:** answer common questions or prepare drafts.
++ **Useful customer research:** comments contain original language.
++ **Unlimited team members:** support and marketing can share access.
+- **Facebook and Instagram only:** other channels need another tool.
+- **Rules need supervision:** automatic moderation can hide useful feedback.
+overall: CommentGuard suits brands whose ads receive more comments than they can review manually. Smaller pages can use Meta Business Suite.
 :::
 
-## Where I'd begin
+## How to choose the right prompt and tool
 
-With **prompt 1**, tonight, and with nothing else open. If you have no reviews, use your inbox. If you have no inbox, call three customers.
+- **You haven't created an ad yet:** begin with prompts 1 and 2, then use Meta Ad Library.
+- **You have an offer but no text:** use prompts 4 to 6.
+- **You have text but no creative:** use prompts 7 and 8 with Photoroom or CapCut.
+- **You already spend money:** begin with prompts 9 and 10.
+- **You want ChatGPT to read the account:** check Meta's MCP server or use Pipeboard's read-only address.
+- **You want to create campaigns in the chat:** consider Punchy Mango.
+- **You have many active ads:** add Motion for visual analysis.
 
-- **No budget for tools:** Meta's **Ad Library** and the free **CapCut**.
-- **Twenty dollars:** **PickFu**, once.
-- **You want ChatGPT inside your account:** **Meta's server** if you have it, **Pipeboard** for looking only, **Punchy Mango** if it should build things too.
-- **You have more ads than you can remember:** **Motion**.
+Don't run all 11 prompts for a small change. Customer research, one angle, one ad text and a policy check are enough for a first version. Our guide to [running Facebook ads from ChatGPT](/blog/how-to-run-facebook-ads-from-chatgpt) explains the account connection.
 
-For the connection itself, I've got [how to run Facebook ads from ChatGPT](/blog/how-to-run-facebook-ads-from-chatgpt).
+## FAQ
 
-Everybody has the same ChatGPT, and in a year everybody will have the same prompts. What they won't have is your customer saying "he looks like a grumpy little fisherman". I made that one up, but yours are real, and they're sitting in your reviews right now.
+### Can ChatGPT create a complete Facebook ad?
 
-Go read them. The trampoline can wait.
+It can write the text, plan the creative and generate images, depending on your plan and usage limit. To publish the ad, you need Meta Ads Manager or a connected tool with access to your account.
+
+### Which ChatGPT prompt should I use first?
+
+Start with the customer review prompt. It provides real situations, concerns and wording for every later step. If you don't have reviews, use support questions or short customer interviews.
+
+### Can ChatGPT predict which Facebook ad will work?
+
+No. It can compare text with research and good practice, but it can't know how people will respond. Use a controlled test and enough campaign data for that decision.
+
+### Is AI-generated text allowed in Facebook ads?
+
+Yes. The same policies apply to text from a person or an AI tool. Check personal attributes, claims, prices and landing page statements before you publish.
+
+### How many ad versions should I test?
+
+Two clearly different versions are a practical start for a small budget. More ads divide the available data and delay a decision. Add another version once the first test has reached your minimum evidence.

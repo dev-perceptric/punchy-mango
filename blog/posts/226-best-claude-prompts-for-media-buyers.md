@@ -3,337 +3,413 @@ title: 12 best Claude prompts for media buyers in 2027
 keyword: claude prompts for media buyers
 kind: Best tools
 live: 2027-03-10T23:41:00Z
-desc: 12 Claude prompts for media buyers with real accounts: pacing, launch checks, creative reviews and bad-news emails, plus how to save them and 12 tools to pair.
+desc: Use 12 Claude prompts for budget pacing, launch checks, creative analysis, attribution and client communication, plus 12 tools that supply data or act on it.
 ---
-Most prompt lists for media buyers are written for somebody who has never bought any media.
+Claude is useful for media buyers when a task needs careful comparison. It can check a media plan against campaign settings, calculate budget pacing, group creative results and prepare information for a client call.
 
-You know the type. "Act as a world-class media buyer with 20 years of experience." Great, now it's a robot *and* it's arrogant. "Create a full-funnel strategy for my brand." You've had a strategy since October. What you don't have is eleven free minutes before the 9:30 call.
+General prompts such as "optimize my campaigns" don't give it enough context. Claude needs a target, reporting period, trusted data source and clear limits on what it may change.
 
-I think Claude is at its best on the parts of this job that need patience and not genius. Comparing a media plan with what's actually in the account, line by line. Noticing that an account will run out of money on the 26th. Telling you, without fear of being fired, that the ad you love isn't working. That sort of thing.
+This guide contains 12 prompts for people who already manage ad accounts. Each one has a specific output and a control step. You'll also find 12 tools that connect data, manage campaigns or help with creative and client work. Their functions and prices were compared on the providers' websites in December 2026.
 
-So these are 12 prompts for people who already know what CPA means. I won't explain the basics, and I won't show you fake answers with wonderful numbers. For each you get what it's for and how I'd catch it being wrong. Then 12 tools that feed Claude or do something with what it says. My notes on the tools come from their own sites and docs.
+## How to set up Claude for media buying
 
-You've got a call in nine minutes, so let's move.
+### Create one project per client
 
-## Set it up once, so you never type it again
+A Claude project stores instructions and files for related conversations. Create one for each client so that targets, naming rules and previous decisions don't get mixed. The free plan supports up to five projects.
 
-**One Claude project per client.** A project keeps instructions and files together, so you don't explain the account every morning. The free plan has up to five of them, according to Claude's pricing page.
+Projects organize information, but they don't automatically restrict account access. Check which advertising connections are active and limit permissions with the connected tool.
 
-**Save the good prompts as skills.** A skill is a set of instructions Claude can pull out when the job comes up. They work on every plan as long as code execution is switched on in the settings. "Pacing check" is a perfect skill. It never changes, and you never want to write it again.
+### Save recurring prompts as skills
 
-**Schedule the boring ones.** Recurring tasks need a paid plan. I'd schedule reading and never changing.
+A skill contains instructions that Claude can use for a certain task. Budget pacing and launch checks are suitable because the process stays the same. Skills are available on every plan when code execution is active in the settings.
 
-Here's what I'd put in every client project:
+### Schedule read-only tasks
 
-::: prompt Prompt 1: The client file
-Client: [name]. Accounts: [platform, account name, ID for each].
-What counts as a result: [purchase, qualified lead...]. Where the true number lives: [Shopify, CRM, sheet].
-Target: [CPA or ROAS] measured by [platform or true number], over [days].
-Monthly budget: [amount per platform]. Who may approve changes: [name].
-Don't touch: [campaigns, brand terms, tests that are running until...].
-How the client talks: [short and direct, hates jargon...].
-What went wrong before: [two or three sentences].
+Paid Claude plans support recurring tasks. Use them for reports or anomaly checks. Don't allow a scheduled task to change budgets without a person reviewing the result.
 
-Rules: work only on these accounts. Give the source and the date range for each number. If two sources disagree, show both. If you're missing something, ask. Never change anything unless I write "do it".
+### Give Claude reliable data
+
+You can upload a CSV, connect a reporting tool or use an advertising MCP server. For every analysis, include the time zone, currency, attribution setting and refresh time. If current-day data is incomplete, exclude it.
+
+## 12 best Claude prompts for media buyers
+
+### 1. Create a client brief
+
+Save this information in the project before you use the other prompts.
+
+::: prompt Prompt 1: Client and account brief
+Client: [name]
+Accounts: [platform, account name and ID]
+Definition of a result: [purchase, qualified lead or other event]
+Primary data source: [store, CRM or spreadsheet]
+Target: [CPA or ROAS], measured over [period] in [source]
+Monthly budget: [amount by platform]
+Approval: [person responsible]
+Restrictions: [campaigns, brand terms or active tests that must not change]
+Communication style: [preferences]
+Previous problems and decisions: [summary]
+
+Rules: Use only the listed accounts. State the source, time zone and date range for every number. Show conflicting data separately. Ask if information is missing. Don't change an account until I approve the exact action.
 :::
 
-"What went wrong before" is the line people leave out. It's also the one that stops Claude from suggesting the exact idea that got the last agency fired.
+**What to check:** update targets and restrictions whenever they change. Previous problems are important because they prevent Claude from suggesting an action that was already unsuccessful.
 
-## The daily ones
+### 2. Find urgent account problems
 
-::: prompt Prompt 2: Triage before coffee
-Go through all accounts in this project. Compare yesterday and the last 3 days with the 14 days before.
-Tell me only about things that need a person today: stopped delivery, rejected ads, spend more than [30]% off plan, results at zero, broken links.
-At most five lines, worst first. Each line: account, what, since when, how much money is involved.
-If everything's normal, write "Nothing today" and stop.
+::: prompt Prompt 2: Daily account check
+Review all accounts in this project. Compare yesterday and the last 3 complete days with the previous 14 days.
+Report only issues that need action today: stopped delivery, rejected ads, spending more than [30]% from plan, missing conversions or broken links.
+Return no more than five items, ordered by financial impact.
+For each, state the account, problem, start date, amount affected and next check.
+If there are no urgent issues, write "No action needed".
+Don't make changes.
 :::
 
-**Good for:** ten accounts and one of you.
+**What to check:** compare the thresholds with normal daily variation. If Claude reports minor changes every morning, increase the percentage or minimum spend.
 
-**Catch it:** on quiet days it wants to be useful and finds "interesting trends". If you never see "Nothing today", tighten the numbers.
+### 3. Calculate budget pacing
 
-::: prompt Prompt 3: Pacing
-Today is [date]. For each platform: month's budget, spent so far, days left, what we'll spend by the end at the average of the last 7 days, and the daily amount needed to land on budget.
-Mark everything that lands more than 5% over or under.
-Don't suggest where to move the money yet. Only the table, with the formula for one row written out.
+::: prompt Prompt 3: Monthly budget pacing
+Today is [date and time zone]. Use complete days until yesterday.
+For each platform, show monthly budget, spend to date, remaining budget and remaining days.
+Calculate projected month-end spend from the last 7-day average and the daily spend needed to reach the budget.
+Mark projected results that are more than 5% above or below budget.
+Write out the formula for one row and list assumptions.
+Don't recommend budget moves in this step.
 :::
 
-**Good for:** not having That Conversation on the 30th.
+**What to check:** confirm the number of remaining days. Including an incomplete current day is a common reason for incorrect pacing.
 
-**Catch it:** check today's date and whether it counted today as a full day. It'll often do that, and you'll look underspent at 10 am.
+### 4. Compare the media plan with campaign settings
 
-## Before you spend
-
-::: prompt Prompt 4: Plan versus account
-Attached: the approved media plan. Now read the campaigns named [names] in the account.
-Compare them line by line: name, objective, countries, ages, budget and budget type, dates and time zone, optimization event, placements, link, tracking parameters, status.
-Show only the differences, in a table: what the plan says, what the account says.
-Finish with the settings you couldn't read, so I can check those by hand.
+::: prompt Prompt 4: Campaign launch check
+Compare the attached media plan with these campaigns: [names].
+Check the name, objective, countries, age range, budget, budget type, dates, time zone, conversion event, placements, destination URL, tracking parameters and status.
+Create a table with setting, planned value, current value and required correction.
+Show only differences.
+Add a separate list of settings you couldn't access.
+Don't assume that missing data is correct.
 :::
 
-**Good for:** the wrong country. The lifetime budget typed into the daily field. All the classics.
+**What to check:** inspect country, budget type, conversion event and final URL yourself before you activate the campaign.
 
-**Catch it:** the last line. If it says it could read everything, ask about tracking parameters specifically.
+### 5. Test the reason for a change
 
-::: prompt Prompt 5: Argue with me
-I want to [raise X to $Y / move budget from A to B / turn off C]. My reason: [reason].
-Make the strongest case against it, using this account's data. What would have to be true for me to be right? What's the cheapest way to find out first?
-If my plan is fine, say so in one line and don't invent objections.
+::: prompt Prompt 5: Review a proposed change
+I plan to [change] in [campaign] because [reason].
+Use the account data to present the strongest evidence for and against this decision.
+State which assumption is most important, what could cause a wrong conclusion and the least expensive way to test it.
+Consider conversion delay, sample size, budget changes and recent edits.
+Give one recommendation: proceed, wait or test first. If the plan is reasonable, don't create additional objections.
 :::
 
-**Good for:** Friday ideas.
+**What to check:** ask for the evidence behind every objection. Claude can also follow your opinion too easily, so don't include your preferred answer in the question.
 
-**Catch it:** Claude likes to agree with whoever spoke last. If you push back and it folds immediately, its first answer was probably the honest one.
+### 6. Analyze creative patterns
 
-## Creative
-
-::: prompt Prompt 6: Creative autopsy
-Here are the ads from the last [60] days with spend, results and cost per result, plus the text and a description of each picture or video.
-Leave out ads under [amount] spent.
-Tag each one: opening type, who's in it, promise, format, length. Then compare the tags and not the ads. Which tags show up more among the good half than the bad half?
-Show the count behind every claim. "3 of 4" isn't a pattern, call it a hunch.
-End with two hunches worth testing.
+::: prompt Prompt 6: Creative performance analysis
+Analyze these ads from the last [60] days with spend, results, cost per result, text and creative description: [data].
+Exclude ads with less than [amount] in spend.
+Tag each ad by hook, person, promise, proof, format and duration.
+Compare results by tag and show the number of ads, spend and results behind each finding.
+Repeat the analysis without the ad that has the highest spend.
+Call a finding a hypothesis if the sample is small.
+Recommend two creative tests based on the evidence.
 :::
 
-**Good for:** the monthly creative meeting.
+**What to check:** make sure that one high-spend ad doesn't determine the entire result. Tags also need a consistent definition.
 
-**Catch it:** survivor stories. One ad with half of the spend can make its tag look like magic. Ask it to repeat the analysis without that ad.
+### 7. Write a creator brief
 
-::: prompt Prompt 7: A brief a creator will read
-Turn hunch [number] into a one-page brief for a creator who has five minutes.
-The person in the video, the first three seconds, the one thing they have to say, the one thing they mustn't say, how the product has to be shown, length and shape.
-Give two example openings and make clear they're examples. No marketing words. Leave room for their own idea.
+::: prompt Prompt 7: Creator video brief
+Create a one-page brief from this creative finding: [paste].
+Product facts: [list]
+Approved claims: [list]
+Prohibited claims: [list]
+Include the target viewer, situation, first three seconds, main statement, product demonstration, duration, format and required files.
+Give two opening examples and identify them as examples, not mandatory text.
+Use direct language and leave room for the creator's delivery.
 :::
 
-**Good for:** getting something back that isn't a reading of your bullet points.
+**What to check:** compare each claim with approved information. Confirm usage rights, disclosure and delivery dates in the creator agreement.
 
-**Catch it:** claims. Compare each with what the client has approved.
+### 8. Reconcile platform and business results
 
-## The numbers nobody agrees on
-
-::: prompt Prompt 8: Platforms versus reality
-For [period]: results by day as each platform reports them, with the attribution setting used, and the true number from [Shopify, CRM].
-Show the total of the platforms against the true total, per day and per week.
-How much is claimed twice? Is the gap steady or did it jump on some day?
-Then tell me which number I should use for which decision. Don't average them.
+::: prompt Prompt 8: Attribution comparison
+For [period], compare daily results reported by each ad platform with actual results from [store or CRM].
+State the attribution window, time zone and conversion definition for every source.
+Show the combined platform total, actual total and difference by day and week.
+Identify days when the difference changed significantly.
+Explain which source is suitable for campaign optimization, budget planning and client reporting.
+Don't average conflicting numbers or assume that all differences are duplicate conversions.
 :::
 
-**Good for:** the client who says "but Shopify says".
+**What to check:** align time zones and exclude canceled or refunded orders consistently. Platform totals can include the same sale more than once.
 
-**Catch it:** time zones. An ad account in Los Angeles and a shop in Berlin will never agree about a Tuesday.
+### 9. Correct campaign names
 
-::: prompt Prompt 9: Clean the names
-Here are all campaign, ad set and ad names. Our naming rule: [rule].
-Give me a table with the old name, the proposed new name, and how sure you are. If something in the name is missing (country, date, audience), leave [?] and don't guess.
-Tell me which reports or automatic rules might depend on the old names.
+::: prompt Prompt 9: Naming audit
+Apply this naming convention: [rule].
+Here are the current campaign, ad set and ad names: [paste].
+Create a table with current name, suggested name, missing information and confidence.
+Use [?] when a country, audience, date or other element can't be verified.
+List reports, filters and automated rules that may depend on the existing names.
+Don't rename anything.
 :::
 
-**Good for:** the account you inherited.
+**What to check:** test important reports and rules before you apply the changes. Rename a small group first.
 
-**Catch it:** that final question. Renaming can break filters and rules that somebody built two years ago.
+### 10. Explain a problem to a client
 
-## People
-
-::: prompt Prompt 10: Bad news, in five sentences
-Write to [client]. The facts: [what happened, numbers, since when].
-Sentence one says what happened. Then why, as far as we know. What we've done. What we don't know yet. When they'll hear from me again.
-No "unfortunately", no "rest assured", no blaming the algorithm. If it was my mistake, say it was my mistake.
-Then list the three questions they'll ask back, with short answers.
+::: prompt Prompt 10: Client problem update
+Write a short update to [client] about this issue: [facts, time and financial effect].
+State what happened, the known cause, action already taken, open questions and time of the next update.
+Use a professional and direct tone. Separate confirmed facts from assumptions.
+If we caused the problem, say so clearly.
+Then list three likely client questions with short factual answers.
 :::
 
-**Good for:** pressing send before you've softened it into nothing.
+**What to check:** verify every date and amount before you send the message. For a serious financial error, call the client first and use the text as a summary.
 
-**Catch it:** read it out loud. If it sounds like a bank, once more.
+### 11. Prepare for a client call
 
-::: prompt Prompt 11: Ten minutes before the call
-Use this project. The call with [client] is about [topic].
-Give me: the three numbers they'll ask about, what we promised last time and whether we did it, one thing going well that they may not know, one decision I need from them today.
-Half a page. If you don't know what we promised, say so.
+::: prompt Prompt 11: Client call summary
+Prepare a one-page summary for a call with [client] about [topic].
+Use the project files and account data to list:
+- the three most relevant results with sources
+- actions promised in the previous call and their status
+- one positive development and its evidence
+- one risk
+- one decision the client needs to make
+State which previous notes or promises you couldn't find.
 :::
 
-**Good for:** walking in calm.
+**What to check:** compare promised actions with your own meeting notes. An incomplete project can't provide a complete history.
 
-**Catch it:** promises it can't find are promises you should look up in your notes.
+### 12. Record what the team learned
 
-::: prompt Prompt 12: What did we learn?
-Read this month's changes, tests and results in the project.
-Write down at most five things we know now and didn't know on the 1st. For each: the evidence, how sure we are, and what we'd do differently.
-Then update the "what went wrong before" part of the client file and show me the new version.
+::: prompt Prompt 12: Monthly learning review
+Review this month's changes, tests and results.
+Write up to five findings that weren't in the client brief at the beginning of the month.
+For each, show the evidence, confidence level and effect on the next decision.
+Remove findings that are based only on expected seasonal changes or too little data.
+Suggest an update for "Previous problems and decisions" in the client brief and show the old and new text.
 :::
 
-**Good for:** the next person on this account, who might be you in June.
+**What to check:** approve the wording before you add it to the brief. An uncertain finding can otherwise become a permanent rule.
 
-**Catch it:** "lessons" that were already in the client file. Those don't count.
-
-## The 12 tools I'd put around these
+## 12 best tools to use with Claude
 
 ::: names
 :::
 
-## To hold and feed the prompts
+## Tools for analysis and data
 
 ::: tool claude
-best: Long comparisons and honest arguments
-how: A project per client, five skills shared by all of them
-Claude is where the prompts live. Long tables, long documents and "check this against that" suit it well, and projects keep client A out of client B.
-For a buyer with ten accounts, Free will be tight, since there are limits every five hours and every week. Pro is $20 a month. That's less than you bill for the time it takes to read this.
-+ Projects and skills save the retyping
-+ Good at saying "this doesn't match"
-- Usage limits show up mid-afternoon
-- Agrees with you too easily if you let it
-overall: Overall, the desk everything else sits on.
+best: Storing client context and running all 12 prompts
+Claude is an AI assistant for text, documents, images, data and connected applications. Projects, skills and connectors make it suitable for repeated media buying tasks.
+Create the client brief as project instructions and upload the current media plan. Use a separate conversation for each task to keep the result easy to review. Free includes usage limits every five hours and every week. Pro costs $20 a month and is more practical for daily work across several accounts. Claude can calculate with uploaded data, but you should ask it to show formulas and missing rows.
+* **Projects:** store files and instructions by client.
+* **Skills:** repeat a defined process.
+* **Connectors:** retrieve data or work in external tools.
++ **Strong document comparison:** suitable for plans, policies and settings.
++ **Flexible inputs:** you can begin with a CSV file.
+- **Usage limits:** large files and long conversations use them faster.
+- **Answers need verification:** a plausible explanation may still be wrong.
+overall: Claude is the central tool for this process. Add data connections only when manual uploads take too much time.
 :::
 
 ::: tool supermetrics
-best: Big data pulls with a history
-how: Prompt 6 with a full quarter of data
-Supermetrics is where lots of agencies already get their numbers, and it connects to Claude. For prompts 6 and 8 you want months of data and plenty of columns, and that's its home ground.
-Starter is two sources and one person, from $44 a month on the yearly plan. Two sources isn't a lot for this job.
-+ Deep reporting data
-+ Possibly paid for already
-- Adds up with more sources
-- Not for changing campaigns
-overall: Overall, ask your boss if you already have it. You might.
+best: Detailed historical data from advertising platforms
+Supermetrics collects marketing data for spreadsheets, dashboards, warehouses and AI chats. It connects advertising, analytics and other marketing sources to Claude.
+Use it for creative analysis or attribution reviews that cover a complete quarter. You can request specific dimensions and periods instead of exporting several files. Supermetrics also offers actions in supported ad platforms, so separate analysis permission from campaign changes. Starter costs from $44 a month with yearly billing and includes two sources, two accounts per source and one user. Growth starts at $177 a month and is more suitable for several clients.
+* **Marketing connectors:** retrieve campaign and analytics data.
+* **Historical reporting:** supports longer comparisons.
+* **Claude connection:** answers questions from connected sources.
++ **Works with existing reports:** the same data can also go to Sheets or a dashboard.
++ **Broad source selection:** helpful for cross-channel accounts.
+- **Starter is limited:** two sources aren't enough for many media buyers.
+- **Costs increase with scope:** users, sources and accounts affect the price.
+overall: Supermetrics is a good choice for agencies that need detailed marketing data. If ad and order data must be combined, compare it with Coupler.io.
 :::
 
 ::: tool coupler
-best: Putting shop or CRM numbers next to ad numbers
-how: Prompt 8, from a sheet that updates on its own
-Prompt 8 fails if the true number lives in somebody's head. Coupler.io collects ad costs and orders or deals in one table, on a schedule, and Claude reads that table.
-It reads a stored copy, so nothing it does can disturb a campaign. $32 a month covers three accounts. After that comes $132.
-+ Ads, shops and CRMs together
-+ Can't break anything
-- A big step to the second plan
-- Fresh only as of the last refresh
-overall: Overall, the referee for prompt 8.
+best: Combining advertising, store and CRM results
+Coupler.io transfers and combines data from more than 400 applications. It supports ad platforms, stores, CRM and finance systems and can provide the prepared data to Claude.
+For prompt 8, create a dataset with ad spend, platform conversions and actual orders. Define the time zone and refund rules before you schedule it. Claude then works with the same prepared numbers each week. The $32 Starter plan has one user and three connected accounts. Active costs $132 and raises the limit to 15 accounts and unlimited users. Check whether an additional account is more economical than moving to the next plan.
+* **Data blending:** joins ad costs, orders and deals.
+* **Scheduled refresh:** updates data without a manual export.
+* **AI integration:** makes the dataset available to Claude.
++ **Connects revenue with spend:** useful for client reporting.
++ **Consistent calculations:** formulas remain part of the data process.
+- **Preparation required:** incorrect joins produce incorrect results.
+- **Limited Starter plan:** one client may already use three accounts.
+overall: Coupler.io is the strongest option here for comparing platform and business data. For a single ad platform, a CSV is sufficient.
 :::
 
-## To act on what comes out
+## Tools for campaign management
 
 ::: tool markifact
-best: Keeping clients apart, for real
-how: A separate connection per client, read-only for the nervous ones
-A project separates your notes. It doesn't separate access. Markifact can, since you decide which accounts a connection sees and if it can change anything.
-You can also have approvals arrive in Slack, which helps when the person who says "do it" isn't you. It's $79 a month for one seat, so do the math per client.
-+ Access limited account by account
-+ Approvals where your team chats
-- Credits to keep an eye on
-- One seat on Pro
-overall: Overall, the grown-up choice from about five clients.
+best: Agencies that need separate access and approvals
+Markifact connects marketing platforms with AI assistants and workflows. It supports reports, campaign creation, changes and approvals across more than 50 integrations.
+Create separate connections for clients and limit each one to the required accounts. You can use read access for prompts 2 to 6 and add write functions only where necessary. Approvals can arrive in the chat or Slack, which is practical when another person is responsible. Pro costs $79 a month with 3,000 credits and one seat. Team costs $249 with ten seats, so compare expected reports and changes before you choose.
+* **Account restrictions:** define what a connection can access.
+* **Approval workflows:** request confirmation before an action.
+* **Execution log:** records completed steps.
++ **Clear client separation:** more reliable than an instruction in a prompt.
++ **Many marketing functions:** covers ads, analytics and tagging.
+- **Credit-based usage:** detailed analysis consumes several actions.
+- **One user on Pro:** collaborative approval may require Team.
+overall: Markifact suits agencies with several clients and defined responsibilities. Individual buyers may prefer a simpler connection.
 :::
 
 ::: tool adkit
-best: Drafts that wait outside the chat
-how: Claude drafts on Thursday, I publish on Friday
-AdKit has a setting where the agent can only make drafts. Then "do it" in a chat isn't the last step anymore. You open AdKit, look at the thing, and press publish.
-I'd run prompt 4 on the drafts before that. Two checks, five minutes.
-+ A real gap between AI and live ads
-+ Nine ad platforms
-- New projects allow publishing until you change it
-- A trial and no free plan
-overall: Overall, good for buyers who've been burned once.
+best: Preparing campaign changes as drafts
+AdKit connects Claude and other AI assistants to nine advertising platforms. It focuses on creating and managing ads with controls for each project and account.
+Choose "Draft only" when Claude should prepare a campaign but not publish it. Then compare the draft with your media plan through prompt 4 and release it in AdKit. This creates two separate review steps. New projects can allow publishing, so check the setting before the first task. Single Project costs $49 a month with monthly billing or $29 with yearly billing. Multiple Projects is more suitable for agencies.
+* **Draft mode:** requires a person to publish the result.
+* **Access by account:** supports read-only, draft or full permissions.
+* **Bulk creation:** prepares several ads from media files.
++ **Technical publishing control:** doesn't depend only on Claude's instruction.
++ **Several ad platforms:** useful for multi-channel launches.
+- **Default access needs review:** draft-only mode has to be selected.
+- **No permanent free plan:** a seven-day trial is available.
+overall: AdKit suits buyers who use AI to create campaigns but want to publish them personally. For reports only, a data tool is sufficient.
 :::
 
 ::: tool tiktokmcp
-best: TikTok accounts with catalogs and GMV Max
-how: The core version, with approval on for each change
-TikTok's own server covers about 400 functions and shows up in Claude's marketplace. For deep TikTok work, third-party tools rarely go this far.
-I didn't find a spending cap or an approval step in its documentation. So the brake is Claude's permission setting. Leave it on "ask".
-+ The complete TikTok toolbox
-+ Sign in without a developer account
-- You bring your own brakes
-- One platform
-overall: Overall, for TikTok specialists. Generalists won't need 400 of anything.
+best: Detailed TikTok account management in Claude
+TikTok's official MCP server connects TikTok for Business with Claude. It provides functions for campaigns, reports, audiences, creative and commerce features.
+Use it when TikTok is a major part of the account and a general advertising tool doesn't expose the necessary settings. Start with analysis prompts and leave Claude's approval request active for every write function. Give the exact account ID, since media buyers often have access to several advertisers. For new sales, lead or app campaigns from 2027, include the Smart+ requirement in the instruction. Search campaigns are an exception.
+* **Campaign tools:** create, update and analyze TikTok ads.
+* **Creative functions:** work with videos and ad variations.
+* **Commerce data:** supports accounts that sell through TikTok.
++ **Official integration:** uses TikTok's own functions.
++ **Detailed platform coverage:** useful for specialists.
+- **Powerful write access:** check every proposed change.
+- **TikTok only:** cross-channel pacing needs other data.
+overall: TikTok's MCP server is the best choice for TikTok specialists. Generalists with small accounts should consider a multi-platform tool.
 :::
 
 ::: tool birch
-best: Decisions that shouldn't wait for you or for Claude
-how: Turning the third repeat of prompt 2 into a rule
-If triage tells you the same thing three times ("pause ads over $60 without a sale"), it isn't a prompt anymore, it's a rule. Birch runs rules around the clock, and no AI has to be in the mood.
-Automatic rules begin with the $99 plan. The $49 one doesn't have them, so don't buy the wrong one.
-+ Works at 3 am
-+ Does exactly what you wrote
-- Also does exactly what you wrote
-- Price follows your ad spend
-overall: Overall, prompts for thinking, rules for reflexes.
+best: Turning repeated decisions into automated rules
+Birch is an automation platform for Meta, TikTok, Snapchat and other paid social channels. It provides campaign launching, reports and rules based on performance conditions.
+If prompt 2 finds the same issue every week, define a rule. For example, pause an ad after it spends twice the target cost without a sale, and set a minimum time to account for delayed conversions. Rules can run every 15 minutes and don't require Claude to be active. Automated rules start with Pro at $99 a month for up to $10,000 in ad spend. Essential doesn't include them.
+* **Rule builder:** combines metrics, conditions and actions.
+* **Bulk launching:** creates ads across several accounts.
+* **Rule history:** documents when an action ran.
++ **Consistent execution:** the same threshold applies every time.
++ **Continuous operation:** reacts outside office hours.
+- **Rules need maintenance:** a changed target can make an old rule harmful.
+- **Price depends on spend:** larger accounts cost more.
+overall: Use Birch for repeated decisions with clear conditions. Keep Claude for tasks that require interpretation or comparison.
 :::
 
 ::: tool mango
-best: Small clients on many platforms
-how: Prompt 2 and prompt 4 across Meta, Google and LinkedIn in one go
-Some clients spend $1,500 a month on three platforms, and you can't justify a big tool for them. Punchy Mango reads ten platforms from one connection in Claude, shows rejected ads, broken links and waste, and prepares changes you approve. Agency is $199 a month for 25 ad accounts.
-You'll hit its limits fast on complex work. There are no bid strategies, no search terms, no customer lists, no A/B tests, and it looks back 90 days. There's one login, so your assistant can't have their own.
-+ One place for the small accounts
-+ A daily limit that only you can raise
-+ Makes creatives as well
-- Too simple for your biggest client
-- No team roles
-overall: Overall, for the long tail of your client list and not for the whale.
+best: Managing small client accounts across several platforms
+Punchy Mango gives Claude access to advertising accounts on ten platforms, including Meta, Google, TikTok and LinkedIn. It also provides creative generation and checks for rejected ads, broken links, tracking and wasted spend.
+Use it for the daily account check, simple launch reviews and changes that need approval. Campaigns are created paused, and a daily limit applies to each ad account. Agency costs $199 a month for 25 ad accounts. The tool isn't suitable for every media buying task. It doesn't manage bid strategies, search terms, customer lists or formal A/B tests, and results go back no more than 90 days.
+* **Cross-platform results:** compare spend, results and cost.
+* **Account diagnosis:** finds technical and performance issues.
+* **Approved actions:** update campaigns, budgets and supported ad elements.
++ **One connection for small accounts:** avoids several separate management tools.
++ **Built-in spending control:** the agent can't increase the daily limit.
+- **Limited advanced controls:** complex accounts need the native platforms.
+- **No team logins:** colleagues can't have individual roles.
+overall: Punchy Mango suits freelancers with several straightforward accounts. For enterprise clients or detailed search campaigns, choose more specialized software.
 :::
 
-## Creative
+## Tools for creative work
 
 ::: tool motion
-best: Seeing prompt 6 in pictures
-how: Its groups first, Claude's tags second
-Claude works from your descriptions of the ads. Motion shows the actual videos with the results, sorted into groups. If both tell the same story, believe it.
-The main plan has no public price, so somebody will want to schedule a call. (Use prompt 11.)
-+ Clients understand it at a glance
-+ Meta, TikTok, YouTube, LinkedIn
-- Price only on request
-- Needs volume
-overall: Overall, for accounts with new ads every week.
+best: Comparing Claude's creative analysis with visual reports
+Motion analyzes creative from Meta, TikTok, YouTube and LinkedIn. It shows ads with their metrics and organizes them by message, format, hook and other tags.
+Use its groups as a second view for prompt 6. If Claude and Motion identify the same pattern, review the actual ads before you prepare the next brief. If they disagree, compare spend filters, dates and tag definitions. Motion is particularly useful when clients or designers need to understand the evidence without reading a table. The Professional plan includes unlimited seats and has custom pricing.
+* **Creative groups:** combine ads with common characteristics.
+* **Automatic tags:** analyze images and videos.
+* **Shared reports:** update results for clients and teams.
++ **Clear presentation:** creative and results appear together.
++ **Useful for frequent testing:** patterns can be reviewed each week.
+- **Requires volume:** small accounts provide limited evidence.
+- **No published price:** budget planning needs a sales conversation.
+overall: Motion is worth considering for accounts with a continuous flow of new creative. A small account can use prompt 6 with an export.
 :::
 
 ::: tool foreplay
-best: Collecting examples for prompt 7
-how: A board per client, with a note on each ad about why it's there
-A creator understands three example videos faster than any brief. Foreplay keeps them, even after the original ad is gone, and has brief templates.
-$49 a month for one person. Teams jump to $215.
-+ Saved ads don't vanish
-+ Makes briefs quicker
-- That jump
-- Boards turn into attics
-overall: Overall, worth it if you brief more than two videos a month.
+best: Collecting references for creator briefs
+Foreplay is a platform for ad research, competitor tracking and creative briefs. Teams can save ads from several sources, organize them on boards and share examples.
+Before prompt 7, create a board for the client and add a note about the element that is relevant in each ad. This helps creators understand pacing, framing or demonstration without copying the script. Saved ads remain available if the original disappears. Basic is a single-user plan for $49 a month. Workflow costs $215 for five users and adds analysis of one brand's ads and AI connections.
+* **Ad boards:** organize references by client and concept.
+* **Brief builder:** connects examples with production instructions.
+* **Competitor tracking:** follows selected advertisers.
++ **Permanent reference library:** useful for repeated production.
++ **Easy sharing:** creators can view examples through a link.
+- **Large step to Workflow:** a small team may not need every function.
+- **Popularity isn't performance:** saved ads don't include proven results.
+overall: Foreplay suits media buyers who prepare several creator briefs each month. For occasional projects, use a shared folder with links.
 :::
 
-## Clients
+## Tools for client communication
 
 ::: tool agencyanalytics
-best: Reports that leave without you
-how: Numbers from here, three sentences from Claude on top
-Clients want the same report each month, with a logo, on time. AgencyAnalytics does this for $20 per client a month, billed yearly. You add the part that matters: what happened and what's next. Prompts 3 and 8 give you most of that.
-+ Same price for each client, easy to pass on
-+ Clients can look by themselves
-- Yearly commitment
-- Doesn't replace the explanation
-overall: Overall, stop making slides.
+best: Recurring client dashboards and reports
+AgencyAnalytics gives marketing agencies one place for client reports. It combines data from advertising, analytics, SEO and other channels in branded dashboards and scheduled reports.
+Use it for the numbers that clients need every month, then use prompts 8 and 11 to prepare a short explanation. This separates consistent reporting from interpretation. Check that the date range and attribution in the dashboard match the text. The price is $20 per client a month with yearly billing and includes unlimited reports and staff accounts for each client. That makes the cost easy to assign to a contract.
+* **Automated reports:** send results at a fixed time.
+* **Client portal:** gives customers access to current dashboards.
+* **Performance alerts:** identify unusual changes.
++ **Price by client:** simple to calculate for small agencies.
++ **Consistent presentation:** every client receives a defined report.
+- **Annual billing:** the published rate isn't a flexible monthly price.
+- **Explanation still required:** a dashboard doesn't replace the media buyer's assessment.
+overall: AgencyAnalytics is a good choice for agencies with regular reporting obligations. One or two clients can use a spreadsheet and Claude.
 :::
 
 ::: tool loom
-best: Bad news with a face
-how: Prompt 10 as notes, then two minutes on camera
-Some messages land better when they can hear you. Use prompt 10 for the order of things, then record yourself with the account on screen. The free plan has 25 videos of up to five minutes.
-Truly bad news still gets a phone call.
-+ Faster than a meeting
-+ Free to start
-- You'll record the first one four times
-- Not every client clicks
-overall: Overall, an underrated way to keep a client.
+best: Explaining account changes in a short video
+Loom is a video messaging tool that captures your screen, camera and voice. Media buyers can show a campaign, highlight a setting and explain the next action without scheduling a meeting.
+Use prompt 10 to put facts and open questions in order, then record the relevant account view. Remove other clients' names and sensitive information from the screen first. Starter is free for 25 recordings with a maximum of five minutes each. Business costs $18 per user a month and removes those limits. For urgent losses or a serious mistake, speak with the client directly before you send a recording.
+* **Screen recording:** shows the relevant setting or report.
+* **Comments:** let clients ask questions below the video.
+* **Transcripts:** provide a written version of the explanation.
++ **Clear context:** clients see the exact issue.
++ **Free entry:** suitable for occasional updates.
+- **Privacy risk:** an open browser can reveal unrelated information.
+- **Not suitable for every issue:** some decisions need a live conversation.
+overall: Loom is useful for short explanations between client calls. Use a report for regular results and a call for critical problems.
 :::
 
-## What I'd set up this week
+## Where media buyers should start
 
-Monday: one project, one client, **prompt 1**. Nothing else.
+Begin with prompt 1 for one client. Run prompts 2 and 3 manually for a week, compare the answers with your own checks and adjust the thresholds. Save them as skills once the results are reliable.
 
-Tuesday to Thursday: **prompts 2 and 3** each morning, checked by hand. Fix the thresholds until it stops telling you about nothing.
+- **For your next launch:** use prompt 4 and an export of the campaign settings.
+- **For conflicting results:** use prompt 8 with Coupler.io or your store export.
+- **For creative planning:** combine prompts 6 and 7 with Motion or Foreplay.
+- **For strict client access:** choose Markifact or AdKit's account permissions.
+- **For several small accounts:** consider Punchy Mango.
+- **For repeated actions:** move a tested decision to Birch.
 
-Friday: save both as skills. Then **prompt 4** before the next launch.
+Before you activate write access, read our guide to [safe AI access to an ad account](/blog/how-to-give-an-ai-agent-safe-access-to-your-ad-account). The main control should be a permission or limit in the connected system, with your prompt as an additional instruction.
 
-As for tools, **Claude** plus one source of data is enough for a month. **Supermetrics** if it's there already, **Coupler.io** if the shop numbers matter, **Punchy Mango** for a handful of small accounts. If several people approve, **Markifact**. If you want a wall, **AdKit**. And when a prompt becomes a habit, give it to **Birch**.
+## FAQ
 
-If a client asks how you keep an AI from spending their money, there's a post on [giving an AI agent safe access to an ad account](/blog/how-to-give-an-ai-agent-safe-access-to-your-ad-account).
+### Can Claude manage advertising campaigns?
 
-I don't think prompts will replace media buyers, and I also don't think that's the interesting question. What changes is what a client pays you for. Comparing two tables was never worth $90 an hour. Knowing that the client's best product is about to go out of stock, because you called and asked, still is.
+Yes, if it has a connector or MCP server with write access. The available actions depend on that tool. Without a connection, Claude can analyze uploaded reports and prepare instructions for you.
 
-That's nine minutes. Good luck on the call.
+### Do media buyers need Claude Pro?
+
+Not for every task. The free plan is suitable for testing prompts with small files. Pro is more practical if you analyze several accounts every day, use longer reports or need scheduled tasks.
+
+### Is it safe to upload client data to Claude?
+
+Check your client agreement, Claude's data settings and your company's policies first. Remove customer names, email addresses and other personal data that aren't necessary for the analysis.
+
+### How can I prevent incorrect calculations?
+
+Provide complete data, define each metric and ask Claude to show the formula. Recalculate important figures in a spreadsheet and compare the total with the original platform.
+
+### Which prompt saves the most time?
+
+This depends on your work. For most media buyers with several accounts, the daily account check and budget pacing prompts are the best starting points because they repeat and are simple to verify.

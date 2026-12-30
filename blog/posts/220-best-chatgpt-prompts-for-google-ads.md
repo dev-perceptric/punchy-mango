@@ -3,340 +3,402 @@ title: 12 best ChatGPT prompts for Google Ads in 2027
 keyword: chatgpt prompts for google ads
 kind: Best tools
 live: 2027-03-09T03:08:00Z
-desc: 12 ChatGPT prompts for Google Ads you can copy, what to check in every answer, and the tool that makes each one better. Keywords, headlines, waste, budgets.
+desc: Copy 12 ChatGPT prompts for Google Ads, from keywords and headlines to search terms, budgets and reports. Each comes with a check and a tool that supports it.
 ---
-"Write me 10 Google ads for my business."
+A short request such as "write ads for my business" gives ChatGPT very little to work with. It doesn't know your prices, margins, service area or search terms, so it produces general copy and may fill gaps with invented figures.
 
-I'd bet that's the most common Google Ads prompt in the world. And you've seen what comes back. *Unlock your potential. Quality you can trust. Elevate your experience today!* It fits a dentist, a hammer and a cemetery.
+Better results come from three things: accurate facts, a clearly defined task and rules for what ChatGPT must not assume. The 12 prompts in this guide follow that structure. They cover the usual stages of Google Ads work, from keyword ideas to a complete campaign.
 
-ChatGPT isn't bad at this. It just didn't know anything. It didn't know what you sell, what a customer is worth, or that somebody typed "free" 400 times last month and you paid for some of those clicks. So it did what I do at parties when I haven't caught the topic. It nodded and said something nice.
+After each prompt, you'll find the points to check in the answer and a tool that provides data or functions ChatGPT doesn't have. Tool information is based on company websites and documentation from December 2026.
 
-The prompts below fix that by giving it facts, a job and a few things it isn't allowed to do. There are 12, in the order you'd need them. Under each one I've put what to check in the answer, because it will be wrong sometimes, and very politely. And each comes with a tool that covers what ChatGPT can't.
+## How to use these prompts
 
-I'm not going to show you impressive made-up answers. You'll get your own in a minute. Let's start copying.
+There are two ways to give ChatGPT your Google Ads data:
 
-## Two ways to use these
+- **Upload a file:** download a report from Google Ads as a CSV and add it to the chat. Remove customer names, email addresses and other personal data first.
+- **Connect a tool:** a plugin lets ChatGPT read the account directly. The plugin directory is available on every plan. Custom MCP servers can be added by address on Business, Enterprise and Edu on the web.
 
-**Paste or upload.** Download a report from Google Ads as a CSV and drop it into the chat. No connection needed. Take out customer names and email addresses first.
+Replace the text in brackets, use one chat or project per account and keep the instruction to say when information is missing. That instruction prevents many invented answers.
 
-**Connect.** With a plugin, ChatGPT reads the account itself. The plugin directory opens on every plan. Adding your own server by address is for Business, Enterprise and Edu on the web.
+## What makes a good Google Ads prompt?
 
-Either way, one habit is worth more than any prompt here: **ask it to say when it doesn't know.** You'll see that line again and again below. It's not me being repetitive, it's me being careful.
+- **Facts:** products, prices, locations, margins and claims you can prove.
+- **Data period:** exact dates and the name of the attached report.
+- **Limits:** character counts, minimum clicks, maximum budget and excluded topics.
+- **Format:** a table, list or CSV that you can check and reuse.
+- **Uncertainty:** a clear request to mark weak data and unanswered questions.
 
-## Start here: the fact sheet
+## Start with a fact sheet
 
-Send this once, in a new project or at the top of a chat. All the others lean on it.
+Send this once at the beginning of a project. The other prompts refer to it.
 
-::: prompt The fact sheet
-You're helping me with Google Ads. Use only the facts below and the files I give you. If something is missing, ask me. Don't guess and don't fill gaps with "typical" numbers.
+::: prompt Business fact sheet
+You're helping me with Google Ads. Use only the facts below and the files I provide. If something is missing, ask. Don't guess and don't use "typical" figures.
 
-What I sell: [product or service, with price]
-Where I sell it: [area]
-Who buys it, and what's happening that day: [one sentence]
-What I don't do: [things people ask for that I don't offer]
-A sale or lead is worth: [amount]. The most I can pay for one: [amount]
+Product or service, with price: [text]
+Service or delivery area: [text]
+Typical customer and situation: [text]
+What we don't offer, although people ask for it: [text]
+Value of a sale or lead: [amount]. Maximum cost for one: [amount]
 Monthly budget: [amount]
 Landing page: [address]
-Things I can prove: [reviews, guarantee, years, certificates]
-Words I never use: [words]
+Claims we can prove: [reviews, guarantee, certificates, years in business]
+Words we don't use: [text]
 
-First, repeat this back in five lines and list your questions.
+First, summarize this in five lines and list your questions.
 :::
 
-"What I don't do" is the most valuable line in there. Keep it honest and long.
+The section on what you don't offer is especially useful. ChatGPT needs it for keyword selection and negative keywords.
 
-## The tools that go with them
+## 12 prompts and the tools that support them
 
 ::: names
 :::
 
-## 1. Find keywords people would really type
+## 1. Find keywords by customer situation
+
+Use this prompt before you open a keyword tool. It produces phrases based on needs and not only on your industry's terminology.
 
 ::: prompt Keywords by situation
-List 8 situations in which somebody would need what I sell. For each one, write 5 searches in the words that person would use, not in my industry's words.
-Mark each search: ready to buy, comparing, or only curious.
-Leave out anything from my "don't do" list.
-Don't give me search volumes or prices. You can't know those.
+Use my fact sheet. List 8 situations in which somebody would need what I sell. For each one, write 5 searches in the customer's own words.
+Mark each search as ready to buy, comparing or researching.
+Leave out anything related to services I don't offer.
+Don't provide search volumes or click prices, because you don't have that data.
 :::
 
-**Check:** would you say these out loud? And delete the "only curious" ones to begin with.
+**Check the answer:** remove phrases that no customer would use. For a small budget, begin with searches marked as ready to buy.
 
 ::: tool keywordplanner
-best: Real volumes for the list ChatGPT made
-how: Pasting in the 40 searches and dropping the ones nobody types
-ChatGPT will happily tell you that a keyword gets "around 2,400 searches a month". It made that up. Google's Keyword Planner has the actual ranges, plus what clicks have been costing.
-So the split is easy: imagination from one, numbers from the other.
-+ Google's own numbers
-+ No fee
-- Asks for billing details first
-- Broad ranges in small places
-overall: Overall, never skip this step after a keyword prompt.
+best: Adding real search volumes and forecasts to ChatGPT's ideas
+Google Keyword Planner is the keyword research tool in Google Ads. It suggests related terms and shows search volumes, competition and bid ranges for your location and language.
+Paste the phrases from prompt 1 and remove those without relevant demand. Then create a forecast with your budget to estimate clicks and conversions. This step is necessary because ChatGPT may present a search volume that it has no source for. In small towns or specialist markets, Google often displays broad ranges or very low numbers. Such keywords can still be worth testing if the search clearly describes your offer.
+* **Keyword discovery:** starts from terms or a website.
+* **Volume and bid data:** supports the first selection.
+* **Forecasts:** estimate results for a planned budget.
++ **Data from Google:** more reliable than an AI estimate.
++ **No separate fee:** included with a Google Ads account.
+- **Account setup needed:** Google asks for billing details.
+- **Rough ranges:** exact planning is difficult with little data.
+overall: Use Keyword Planner after every keyword prompt. It provides the figures, while ChatGPT provides ideas and structure.
 :::
 
-## 2. See what the others are saying
+## 2. Compare competitor messages
 
-::: prompt What competitors promise
-Here are the ads of [number] competitors: [paste them].
-Make a table: main promise, proof, price shown or not, call to action.
-Then tell me which promises all of them make, and which of my provable facts none of them mentions.
-Quote their words exactly. Don't add companies I didn't give you.
+::: prompt Competitor ad comparison
+Here are current Google ads from [number] competitors: [paste text].
+Create a table with main promise, proof, price, offer and call to action.
+Then tell me which promises most of them use and which of my provable claims none of them mentions.
+Quote their wording exactly. Don't add companies or ads that I didn't provide.
 :::
 
-**Check:** compare two quotes with the originals. If it "remembered" a competitor you didn't paste, start over.
+**Check the answer:** compare several quotes with your source. Start again if ChatGPT added a competitor or an offer from memory.
 
 ::: tool semrush
-best: Collecting those competitor ads
-how: The free week, one long evening, lots of notes
-You need material for prompt 2, and Semrush has it: which ads another company runs on Google, and for which keywords. The Advertising Toolkit is $99 a month after seven days.
-You could also search for your keywords yourself and copy what you see. That's free and a bit slower.
-+ Ads and keywords of other companies
-+ A week for nothing
-- Pricey if you only look once a year
-- Easy to end up sounding like the others
-overall: Overall, nice for a competitive market. For a small town, your own eyes are enough.
+best: Collecting competitors' search ads and paid keywords
+Semrush is a marketing platform for search visibility, content and advertising research. Its Advertising Toolkit covers Google Ads and Meta and includes competitor data and AI-generated ads.
+Prompt 2 needs real ads as input. Semrush shows which paid searches a competing domain appears for and which ad texts it uses. Export a small, relevant selection and ask ChatGPT to compare it. The Base plan costs $99 a month after a 7-day trial. If you only have a few local competitors, searching manually and copying the visible ads may be enough.
+* **Advertising Research:** displays competitors' search ads and keywords.
+* **Shopping research:** covers product listing ads.
+* **Ads Launch Assistant:** creates campaigns for Google and Meta.
++ **Historical comparison:** shows more than a single manual search.
++ **Free evaluation period:** enough for one focused analysis.
+- **High cost for occasional use:** many small advertisers need it only a few times a year.
+- **Estimated data:** it can't show a competitor's actual account results.
+overall: Semrush is useful in competitive national markets. Local businesses can often complete this step without a subscription.
 :::
 
-## 3. Write headlines that fit
+## 3. Write headlines within Google's limits
 
-::: prompt Headlines with limits
-Write 15 headlines and 4 descriptions for a responsive search ad about [keyword group].
-Headlines: 30 characters at most, with spaces. Descriptions: 90 at most.
-Five headlines say what it is, four use a proof from my facts, three name a price or a number, three tell people what to do.
-Each headline has to make sense alone and next to any other.
-Put the character count after each line. Use no fact that isn't on my sheet.
+::: prompt Responsive search ad
+Write 15 headlines and 4 descriptions for the ad group [topic]. Use only claims from my fact sheet.
+Headlines may have 30 characters including spaces. Descriptions may have 90.
+Write 5 headlines that name the offer, 4 with proof, 3 with a price or number and 3 with a next step.
+Each headline has to make sense alone and in combination with the others.
+Show the character count after every line and replace any line that's too long.
 :::
 
-**Check:** count again. ChatGPT is a good writer and a shaky counter. In Google Sheets, `=LEN(A1)` settles it.
+**Check the answer:** count again, for example with `=LEN(A1)` in a spreadsheet. ChatGPT can miscount characters. Also confirm every price and claim.
 
 ::: tool googleadseditor
-best: Getting many ads into the account without typing them
-how: Asking for the answer as a CSV and importing it
-Tell ChatGPT to give you the same ads as a CSV with columns for campaign, ad group, headline 1 to 15 and so on. Google's free Ads Editor imports it and shows you everything before you post.
-Lines that are too long get flagged there as well. So it's also your second counter.
-+ Free, from Google
-+ You review before anything's live
-- Computer only
-- Looks like it was made for accountants
-overall: Overall, the bridge between a chat and your account.
+best: Importing ads from ChatGPT in bulk
+Google Ads Editor is a downloadable application for managing campaigns offline. It's suitable for several accounts and for large numbers of keywords, ads or settings.
+Ask ChatGPT for a CSV with separate columns for campaign, ad group, headlines, descriptions and final URL. After the import, the application shows the new ads as proposed changes and marks fields that are missing or too long. You decide what to keep and post. This provides a complete review without giving ChatGPT access to your account. Import one ad group first to confirm that all columns are recognized.
+* **Bulk import:** processes complete campaign tables.
+* **Validation:** reports errors before publishing.
+* **Draft changes:** stay offline until you post them.
++ **Safe transfer:** nothing goes live automatically.
++ **Saves repetitive work:** especially with many ad groups.
+- **Desktop software:** it isn't available in the browser.
+- **Technical interface:** first-time users need to learn the import format.
+overall: Google Ads Editor is the best option for moving a large set of ads from a chat to an account. For one ad, copying the text is quicker.
 :::
 
-## 4. Clean up your search terms
+## 4. Find irrelevant search terms
 
-This is the prompt with the best return, in my opinion. Download the search terms report for the last 60 or 90 days first.
+Download the search terms report for the last 60 or 90 days first.
 
-::: prompt Find the searches I shouldn't pay for
-This file has my search terms with cost, clicks and conversions.
-Group the terms that got clicks and no conversions by the reason they don't fit: wrong product, wrong place, wants it free, job seeker, just researching, other.
-For each group: total cost, three examples, and a suggested negative keyword with match type.
-Then check every suggestion against my fact sheet and warn me if it would also block a search I want.
-Don't include terms with fewer than [number] clicks. Say when the data is too thin.
+::: prompt Search term review
+The attached file contains search terms, cost, clicks and conversions for [period].
+Group terms with clicks and no conversions by reason: wrong product, wrong location, free, job search, research or other.
+For each group, show the total cost, three examples and a suggested negative keyword with match type.
+Compare every suggestion with my fact sheet. Warn me if it could block a relevant search.
+Leave out terms with fewer than [number] clicks and tell me when there isn't enough data.
 :::
 
-**Check:** the warnings first. One careless negative like "cheap" or "near" can switch off good traffic. Add up one group by hand too.
+**Check the answer:** look at the warnings before the savings. A broad negative such as "cheap" can block customers. Calculate the cost of one group yourself to verify the total.
 
 ::: tool karooya
-best: Accounts with thousands of search terms
-how: Letting it look for wasted words every week
-Karooya does this one job for a living. It looks through search terms on Google and Microsoft and finds the words that keep costing money. You approve what gets blocked.
-It costs $300 for six months for accounts up to $10,000 a month. With 200 terms a month, the prompt is enough.
-+ Very good at one thing
-+ Microsoft Ads as well
-- Six months in one payment
-- A small account won't earn it back
-overall: Overall, a serious mop for a serious mess.
+best: Regular negative keyword work in accounts with many search terms
+Karooya's Negative Keywords Tool analyzes search terms in Google Ads and Microsoft Advertising. It works at account, campaign and ad group level and includes Shopping and Dynamic Search Ads.
+It groups individual words, phrases and close variants, then recommends negatives based on cost and conversions. You can inspect every related search before you approve a suggestion and undo it later. That makes it more suitable than prompt 4 for thousands of rows each month. The fee is $300 for six months for accounts that spend up to $10,000 a month, paid in one amount.
+* **N-gram analysis:** finds words shared by many poor searches.
+* **Conversion check:** warns about terms that bring results.
+* **Shared negative lists:** store exclusions once and use them wherever they're needed.
++ **Specialized and thorough:** handles more data than a chat file.
++ **Clear review process:** approve, ignore or edit suggestions.
+- **Six-month payment:** there's no low monthly entry option.
+- **Single purpose:** it doesn't write ads or manage budgets.
+overall: Karooya is worthwhile for larger search accounts. With a few hundred terms, the prompt and a manual review are sufficient.
 :::
 
-## 5. Check if the page keeps the promise
+## 5. Compare the ad with the landing page
 
-::: prompt Ad versus landing page
-Here's my ad: [paste]. Here's the text of the page it leads to: [paste or link].
-Read them as someone in a hurry on a phone.
-1. What did the ad promise, and where on the page is it? Quote the line.
-2. What question would I still have before I buy or call?
-3. What would make me leave?
-Give me three changes to the page, in order of importance. Keep my prices as they are.
+::: prompt Landing page check
+Here's my ad: [paste]. Here's the text of its landing page: [paste].
+Read both as a customer who's searching on a phone.
+1. Where does the page confirm each promise in the ad? Quote the line.
+2. Which question remains open before a purchase or inquiry?
+3. What could make the visitor leave?
+Suggest three changes in order of importance. Don't change prices or invent proof.
 :::
 
-**Check:** that it read the page. Ask for the first heading. If it can't tell you, paste the text yourself.
+**Check the answer:** make sure ChatGPT used the actual page. If you provided a link, ask it to quote the first heading.
 
 ::: tool clarity
-best: Watching what visitors did, not what the AI thinks they did
-how: Ten recordings of people who came from an ad
-The prompt gives you an opinion. Clarity gives you the film. You see where people scroll, get stuck and give up.
-Do both and see if they agree. When they don't, believe the film.
-+ Free, all of it
-+ Shows real visits
-- You have to sit and watch
-- Needs some traffic
-overall: Overall, the honest friend to prompt 5.
+best: Comparing ChatGPT's opinion with real visitor behavior
+Microsoft Clarity records website sessions and displays heatmaps. It includes AI summaries and doesn't have a paid plan.
+Prompt 5 evaluates text and structure. Clarity shows whether visitors notice them. Install it before you need the data, because it can't show earlier visits. Then filter recordings by landing page or campaign, and look for repeated behavior such as leaving at the price section or tapping an element that isn't a link. Give ChatGPT a summary of those observations and ask for possible solutions. If its original opinion and the recordings disagree, rely on the behavior you can observe.
+* **Recordings:** show clicks, scrolling and navigation.
+* **Heatmaps:** reveal which sections receive attention.
+* **AI chat:** answers questions about collected behavior.
++ **Free for ongoing use:** no limit by paid tier.
++ **Evidence for changes:** more reliable than a general page review.
+- **Requires visitors:** new pages don't have data yet.
+- **Privacy setup:** disclose recordings and adjust consent settings where required.
+overall: Clarity is a useful addition for any account with enough landing page traffic. It doesn't evaluate keywords or bids.
 :::
 
-## 6. Find the money that's leaking
+## 6. Find wasted spend
 
-::: prompt Where does it go
-Here's my campaign report for the last 30 days, with cost, clicks, conversions and settings.
-List up to five places where I'm spending without getting anything, sorted by cost.
-For each: the numbers from the file, how sure you are (low, medium, high) and why, and the smallest change that would test it.
-Ignore anything with less than [amount] spent. If conversion tracking looks broken, stop and tell me that first.
+::: prompt Waste analysis
+Attached is my campaign report for the last 30 days with cost, clicks, conversions and settings.
+Before you begin, check whether conversion tracking looks plausible. If it doesn't, stop and explain why.
+Otherwise, list up to five areas with the highest spend and too few results.
+For each one, show the figures, your confidence (low, medium or high), the reason and the smallest useful test.
+Ignore areas with less than [amount] in spend.
 :::
 
-**Check:** that last sentence. Zero conversions everywhere usually means broken counting and not broken ads.
+**Check the answer:** zero conversions in every campaign often indicate a tracking problem. Confirm that suggested savings don't include brand campaigns or new tests by mistake.
 
 ::: tool trueclicks
-best: A second opinion that doesn't get creative
-how: Running it before I ask ChatGPT anything
-TrueClicks runs fixed checks on the account, more than 150 of them. It either finds a problem or doesn't. There's no mood involved.
-It works with ChatGPT too, so you can ask about what it found. And up to $50,000 a month in ad spend it's free.
-+ Same checks every time
-+ Finds settings your report doesn't show
-- Long lists
-- Little help with wording
-overall: Overall, facts from this and explanations from ChatGPT. Good couple.
+best: Consistent account checks to support the AI analysis
+TrueClicks is PPC management software for Google Ads and Microsoft Advertising. It evaluates accounts against more than 100 best practices and also tracks budgets, performance and tasks.
+Fixed checks have an advantage over a prompt: they examine the same settings every time. Run TrueClicks first, then ask ChatGPT to explain the most important findings and compare them with your business goals. Some problems can be corrected in bulk. All functions and unlimited users are included free for up to $50,000 in monthly ad spend. A high account score doesn't prove profitability, so prioritize issues by their cost.
+* **Account score:** summarizes the condition of campaigns.
+* **Bulk fixes:** correct common problems.
+* **Budget monitoring:** compares spend with targets.
++ **Generous free limit:** covers most small businesses.
++ **Repeatable:** results can be compared over time.
+- **Many recommendations:** you need to decide which ones matter.
+- **Search focus:** social ad platforms aren't covered.
+overall: TrueClicks is the strongest free addition for prompt 6. It provides systematic checks, while ChatGPT helps explain them.
 :::
 
-## 7. Ask why something changed
+## 7. Explain a change in results
 
-::: prompt Before and after
-Conversions went from [number] in [period A] to [number] in [period B]. Attached: both periods by campaign, and my change history.
-Give me the possible causes in three groups: things we changed, things that changed outside, and plain chance.
-For each cause, say what in the files supports it and what speaks against it.
-End with the one thing I should look up to be sure.
+::: prompt Before-and-after analysis
+Conversions changed from [number] in [period A] to [number] in [period B].
+Attached are both periods by campaign and the change history.
+Group possible causes into our changes, outside factors and normal variation.
+For each cause, list evidence for and against it.
+Finish with the single check that would provide the most certainty.
 :::
 
-**Check:** whether it's too confident. With 11 conversions instead of 14, "plain chance" should be near the top.
+**Check the answer:** small differences may be random. A drop from 14 to 11 conversions isn't enough to prove that an ad change failed.
 
 ::: tool optmyzr
-best: Accounts that several people work on
-how: Asking who touched what before the drop
-Prompt 7 needs a change history, and Optmyzr can read Google's from inside ChatGPT. If ChatGPT wants to change something in return, it becomes a request that a person has to approve.
-The price depends on your ad spend, and it's made for professionals. A bakery doesn't need this.
-+ Connects changes to results
-+ Nothing happens without approval
-- Paid plans only
-- Lots of buttons
-overall: Overall, for teams who ask "who did that?" at least once a month.
+best: Finding the source of a performance change when several people edit the account
+Optmyzr is a PPC management platform for Google, Microsoft, Amazon, Meta and other channels. It offers optimization tools, a rule engine, reports, budget monitoring and AI assistance.
+Its PPC Investigator helps trace a performance change by campaign, device and keyword. ChatGPT can access account data and strategies through Optmyzr's MCP server. If it proposes a change, the change is held for review under rules set by your team. That's helpful when several people edit an account and responsibility matters. The cost depends on ad spend, from $209 a month with yearly billing.
+* **PPC Investigator:** breaks down the source of a change.
+* **Rule Engine:** creates and automates custom checks.
+* **Change review:** holds AI proposals for a person.
++ **Detailed analysis:** goes further than comparing two totals.
++ **Suitable for teams:** combines permissions, rules and approvals.
+- **High starting price:** not economical for a small account.
+- **Extensive product:** onboarding takes time.
+overall: Optmyzr suits agencies and in-house specialists. A business owner with one campaign should use the prompt and Google's change history.
 :::
 
-## 8. Do the budget math
+## 8. Calculate budget scenarios
 
-::: prompt Can this even work?
-Use my fact sheet. Build a small table that shows how many clicks, leads and sales I'd get for [budget] at a click price of [low], [middle] and [high] and a conversion rate of [low], [middle] and [high].
-Show each formula. Tell me at which click price I start losing money.
-Use only the numbers I gave you.
+::: prompt Budget table
+Use my fact sheet. Create a table for a monthly budget of [amount] with click prices of [low], [medium] and [high] and conversion rates of [low], [medium] and [high].
+Show clicks, conversions, cost per conversion and profit or loss for every combination.
+Show each formula and mark where I start to lose money.
+Use only my figures.
 :::
 
-**Check:** one row with a calculator. If the middle row loses money, no headline will save it.
+**Check the answer:** recalculate one row. If the medium scenario loses money, review the offer, conversion rate or target area before launching.
 
 ::: tool googlesheets
-best: Keeping the math after the chat is closed
-how: Asking for formulas and not for results
-Ask ChatGPT for the formulas and put them in a sheet. Now you can change the click price yourself and watch the answer move, and nobody has to trust a chat from March.
-It's free with a normal Google account.
-+ Numbers you can follow
-+ Good for all your lists as well
-- You build it yourself
-- Doesn't know when a number is silly
-overall: Overall, math belongs in here.
+best: Turning a calculation into a reusable budget model
+Google Sheets is an online spreadsheet for shared data, calculations and charts. It's free for personal accounts and also part of Google Workspace.
+Ask ChatGPT for formulas and cell references, not only a finished table. Put budget, click price, conversion rate and margin in separate input cells. You can then update them with real results and see when a campaign becomes unprofitable. Sheets is also useful for counting headline characters and sorting search terms. Compare new formulas with a manual calculation before colleagues rely on them.
+* **Custom formulas:** calculate cost, conversions and margin.
+* **Shared editing:** keeps assumptions visible to the team.
+* **Gemini functions:** can create and explain formulas.
++ **Transparent calculations:** each result can be traced.
++ **Flexible:** works for budgets, ad copy and keyword lists.
+- **Manual structure:** you have to design the model.
+- **No automatic judgment:** it won't tell you that an assumption is unrealistic.
+overall: Use Google Sheets for calculations that you'll need again. ChatGPT is better suited to creating the model than storing it.
 :::
 
-## 9. Write the weekly report
+## 9. Write a weekly report
 
-::: prompt The five-line report
-Compare last week with the week before, from the attached file.
-Line 1: spent, leads or sales, cost for each. Line 2: the biggest change and its likely reason. Line 3: what went badly. Line 4: what I should do this week, one thing. Line 5: what you're unsure about.
-No adjectives. No "overall positive trend".
+::: prompt Five-line report
+Compare [last week] with [the week before] using the attached data.
+Line 1: spend, conversions and cost per conversion.
+Line 2: the largest change and its likely cause.
+Line 3: the main problem.
+Line 4: one recommended action for this week.
+Line 5: what remains uncertain.
+Use exact figures and no general statements such as "a positive trend".
 :::
 
-**Check:** line 5. If it's empty two weeks in a row, it's being polite again.
+**Check the answer:** compare all totals with Google Ads. If the periods include a holiday or a recent tracking change, add that information before you share the report.
 
 ::: tool windsor
-best: Skipping the weekly download
-how: Asking for the report directly
-Windsor.ai has a plugin in ChatGPT's directory. Connect Google Ads once and the CSV routine is over. After the 30-day trial, one source with one account stays free.
-+ Easy to connect
-+ Free for one account
-- It fetches and doesn't advise
-- More sources cost money
-overall: Overall, the smallest step from pasting to connecting.
+best: Giving ChatGPT current report data without weekly downloads
+Windsor.ai connects more than 350 marketing and business sources to AI assistants, spreadsheets, warehouses and BI tools. ChatGPT users can install its app from the directory.
+After you connect Google Ads, prompt 9 can request the required dates directly. The same connection can add Analytics, store or CRM data, so the report shows more than ad platform conversions. A 30-day trial is followed by a free plan with one source and one account. Basic adds three sources and costs $23 a month, or $19 with yearly billing. Set ChatGPT to request approval before any campaign change, because Windsor.ai also has editing functions.
+* **Direct data access:** retrieves reports in the chat.
+* **Combined sources:** compares ads with sales or leads.
+* **Long history:** includes up to 10 years on paid plans.
++ **Little setup:** no CSV or server address is necessary.
++ **Free permanent option:** covers one simple account.
+- **Interpretation is up to ChatGPT:** define metrics and periods clearly.
+- **More sources require a plan:** the free version doesn't suit multi-channel reports.
+overall: Windsor.ai is a good choice for recurring questions about performance. If you create one report a month, a CSV may be enough.
 :::
 
-## 10. Check the counting
+## 10. Check conversion tracking
 
-::: prompt Is my tracking sane?
-Here's how many leads or sales Google Ads shows per day for the last 30 days, and how many I really had: [paste both].
-Show me the days that don't match. Which pattern is it: always too high, always too low, or broken from a certain date on?
-For that pattern, list the usual causes and how I can test each one myself.
+::: prompt Tracking comparison
+Here are daily conversions in Google Ads and actual sales or leads for the last 30 days: [paste both].
+Show the days with the largest differences.
+Is the platform number usually too high, usually too low or wrong after a certain date?
+List likely causes for that pattern and explain how to test each one.
+Don't assume that the two numbers must match exactly.
 :::
 
-**Check:** a small gap is normal. A gap that starts on a Tuesday is somebody's website update.
+**Check the answer:** differences in attribution and time zones are normal. A sudden break usually relates to a website, tag or consent change.
 
 ::: tool googleanalytics
-best: Seeing if the visits arrived at all
-how: My own test order, watched live
-Click through your site and see if Analytics notices you. If the ad platform says 100 clicks and Analytics saw 20 visits, prompt 6 can wait. This goes first.
-+ Free
-+ Shows the steps in between
-- Its numbers never match Google Ads exactly
-- You'll need some patience with the menus
-overall: Overall, a referee, as long as you know the rules.
+best: Following visitors between the ad click and conversion
+Google Analytics measures website and app activity. It shows traffic sources, pages, events and steps in a purchase or inquiry.
+Use it to see whether visitors from Google Ads reach the website and complete the expected event. Place a test order or send a test form and watch the realtime report. If Google Ads records 100 clicks but Analytics shows 20 sessions, investigate page loading, consent and tagging before you edit campaigns. Export both daily series for prompt 10, using the same dates and time zone.
+* **Realtime report:** confirms current test activity.
+* **Traffic sources:** separate Google Ads from other channels.
+* **Conversion paths:** show where visitors stop.
++ **Free for most websites:** no trial or ad spend limit.
++ **Independent comparison point:** helps locate a tracking gap.
+- **Different counting:** figures won't equal Google Ads.
+- **Setup errors remain possible:** Analytics can have missing tags too.
+overall: Google Analytics is useful for finding where data is lost. Use actual orders or leads as the final reference.
 :::
 
-## 11. Build a campaign without letting go
+## 11. Prepare a paused campaign
 
-This one is for a connected ChatGPT.
+This prompt requires a connected tool that can create campaigns.
 
-::: prompt Build it paused
-Using [tool], prepare a Google search campaign for [service] from my fact sheet.
-Two ad groups at most, exact and phrase match only, search network only, people *in* [area], [amount] a day.
-Show me everything as a list before you create it: keywords, negatives, ads, settings, daily budget.
-Wait for my "yes". Create it paused. Then read it back from the account and point out anything that's different from the list.
+::: prompt Build a paused search campaign
+Using [tool], prepare a Google search campaign for [service] based on my fact sheet.
+Use no more than two ad groups, only exact and phrase match, and no Display Network.
+Target people located in [area]. The daily budget is [amount].
+Show keywords, negative keywords, ads, final URL, location, network and budget before creation.
+Wait for my approval. Create the campaign paused.
+Then read it from the account and list every difference from the approved plan.
 :::
 
-**Check:** location, network and budget, in the account and not in the chat.
+**Check the answer:** open Google Ads and confirm location, networks, budget, bidding and conversion goal. Don't rely only on the confirmation in the chat.
 
 ::: tool adspirer
-best: Going from chat to finished campaign
-how: Running prompt 11 with one small service
-Adspirer has a reviewed plugin in ChatGPT and works on every plan. It researches keywords and builds search campaigns, so prompt 11 suits it well. Take the one called Adspirer Advertising Agents.
-Fifteen tasks a month are free, and one campaign with questions uses up a good few.
-+ Research and building in one plugin
-+ No server address to paste
-- The free tasks run out quickly
-- $40 a month is the yearly price
-overall: Overall, the easiest place to try number 11.
+best: Researching and creating a Google Ads campaign from ChatGPT
+Adspirer is an AI advertising platform for Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. Its plugin, listed as Adspirer Advertising Agents, is available in ChatGPT.
+It suits prompt 11 because research and creation belong to one process. Adspirer examines keywords, develops ad groups and copy, and prepares the campaign for approval. The free plan includes 15 tasks a month, while a complete Google campaign can use 8 to 12. Finish your fact sheet and landing page first, so tasks aren't spent on corrections. Plus costs $49 a month, or $40 billed yearly, for 150 tasks.
+* **Keyword research:** provides volumes and bid information.
+* **Search campaign creation:** builds structure, ads and extensions.
+* **Performance checks:** reviews active campaigns later.
++ **Direct plugin installation:** no custom server is required.
++ **Complete workflow:** suitable for users without a finished keyword list.
+- **Few free tasks:** one campaign can use most of the allowance.
+- **Review remains necessary:** location and conversion settings affect cost directly.
+overall: Adspirer is the best fit for creating campaigns from this prompt list. For analysis only, choose Windsor.ai or TrueClicks.
 :::
 
-## 12. Compare Google with everywhere else
+## 12. Compare Google Ads with other channels
 
-::: prompt One table for all platforms
-Look at my connected ad accounts for the last 30 days.
-One table: platform, spent, sales or leads, cost for each, rejected ads, links that don't work.
-Then: if I had [amount] more, where would it go and why? And where would you stop?
-Remind me that the platforms count sales differently.
+::: prompt Cross-platform comparison
+Read my connected ad accounts for the last 30 days. Don't make changes.
+Create a table with platform, spend, conversions, cost per conversion, rejected ads and broken links.
+Explain that platforms attribute conversions differently.
+Then answer: where would you test an additional [amount], where would you reduce spend, and what evidence supports each choice?
 :::
 
-**Check:** the total. Platforms love to claim the same customer twice.
+**Check the answer:** compare the sum of all conversions with actual sales. Two platforms can claim the same customer.
 
 ::: tool mango
-best: Google next to Meta, TikTok and the rest
-how: Prompt 12 once a month
-Punchy Mango reads ten ad platforms through one connection and points out rejected ads, dead links and spending that goes nowhere. If you agree with a fix, it can make it, after your yes.
-For the earlier prompts it's the wrong tool. It can't see search terms or add negative keywords, so number 4 stays with your CSV. And you connect it by its address, so in ChatGPT you'd need Business, Enterprise or Edu. In Claude the free plan is enough.
-+ All your platforms in one answer
-+ Every change waits for you
-- No search terms, no negatives
-- Not in ChatGPT's directory
-overall: Overall, useful once Google isn't your only platform. Before that, skip it.
+best: Comparing Google Ads with nine other platforms
+Punchy Mango is an AI agent that connects Google, Meta, TikTok, LinkedIn, Microsoft, Pinterest, Snapchat, Reddit, Amazon and Apple ad accounts to ChatGPT, Claude and Cursor (now Grok Build).
+Prompt 12 can use one connection and up to 90 days of data. Punchy Mango reports spend, results and cost and looks for rejected ads, broken links and waste. If you accept a recommendation, it prepares the change and waits for approval. It isn't suitable for prompt 4, because it can't read search terms or add negative keywords. In ChatGPT, it has to be added by address, which requires Business, Enterprise or Edu. It also works with Claude's free plan.
+* **Combined account check:** covers all connected channels.
+* **Approved changes:** can adjust status, budget and other supported settings.
+* **Paused search campaigns:** creates basic Google search campaigns.
++ **Broad platform coverage:** useful for deciding where to spend next.
++ **Built-in approval:** no change is sent without confirmation.
+- **Limited Google Ads depth:** no search terms, negatives or bid strategies.
+- **Restricted ChatGPT access:** there's no listing in the plugin directory.
+overall: Punchy Mango is useful if Google is one of several ad channels. Advertisers who only use Google should choose a search specialist.
 :::
 
-## If you only copy three
+## Which prompts and tools should you start with?
 
-Take the **fact sheet**, **number 4** and **number 6**. The first makes everything better, and the other two pay for your lunch.
+Use the fact sheet, then prompts 4 and 6. They address the most common sources of avoidable cost and only need two exported reports.
 
-For tools, **TrueClicks**, **Ads Editor** and **Keyword Planner** cost nothing and cover most of it. Add **Windsor.ai** when downloading files starts to annoy you, and **Adspirer** when you'd like it to build.
+- **For a new account:** Keyword Planner, prompts 1, 3 and 8, and Google Ads Editor.
+- **For an active small account:** TrueClicks, Clarity and prompts 4, 5 and 6.
+- **For regular reports:** Windsor.ai and prompt 9.
+- **For campaign creation:** Adspirer and prompt 11.
+- **For many search terms or a team:** Karooya for negatives and Optmyzr for account management.
 
-You'll find the step-by-step version, with the connection part, in [how to run Google Ads from ChatGPT](/blog/how-to-run-google-ads-from-chatgpt).
+Our guide on [how to run Google Ads from ChatGPT](/blog/how-to-run-google-ads-from-chatgpt) explains the connection and approval settings.
 
-I think prompt lists like this one have an expiry date. The models get better at asking what they need, and one day it'll refuse to write ten ads until you've told it what you sell. Good. But the fact sheet will still be yours to write, since nobody else knows what you *don't* do.
+## FAQ
 
-So write that one tonight. And if the word "elevate" shows up in the answer, send it back.
+### Can ChatGPT create Google Ads?
+
+It can write the text and campaign structure on any plan. To create a campaign in your account, it needs a connected tool such as Adspirer. Keep new campaigns paused until you've checked the settings.
+
+### Is it safe to upload Google Ads reports to ChatGPT?
+
+Remove personal data and confidential client information first. Check the data settings of your ChatGPT plan and your agreement with clients. Campaign names can also contain sensitive information.
+
+### Why does ChatGPT exceed the headline limit?
+
+Language models process text in units that don't correspond to individual characters. Ask for the count, but verify it with a spreadsheet or Google Ads Editor.
+
+### Can ChatGPT find negative keywords?
+
+Yes, if you provide the search terms report and explain what you don't offer. Review each suggestion for relevant searches that it could block. Without actual search terms, it can only suggest general exclusions.
