@@ -162,10 +162,10 @@ overall: Overall, good for starting, as long as the accounts are in your name.
 ::: tool plai
 best: Local businesses that want leads and social posts too
 how: A lead form on Facebook and a call ad on Google, made in the same place
-Plai can launch a lot: lead forms and Messenger ads on Facebook, and on the Google side Search, call ads and even Local Services Ads. For a van business, those last ones are the ones with your face and your stars at the very top. Not many tools do them.
+Plai can launch a lot: lead forms and Messenger ads on Facebook, and on the Google side Search and even Local Services Ads. For a van business, those last ones are the ones with your face and your stars at the very top. Not many tools do them.
 It also makes pictures, videos and posts, and has an "Optimize for Me" button for the rest.
 One brand costs $97 a month. That's about 3% of our $3,000, and you have to decide if it saves you that. You get a week for free.
-+ Covers call ads and Local Services Ads
++ Covers Local Services Ads
 + Pictures and posts are included
 + Works well for agencies with their own brand on it
 - Expensive for a very small budget
