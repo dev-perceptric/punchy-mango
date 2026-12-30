@@ -3,251 +3,312 @@ title: 13 best alternatives to TikTok's own Ads MCP server in 2027
 keyword: tiktok ads mcp server alternatives
 kind: Alternatives
 live: 2027-01-15T12:34:00Z
-desc: TikTok's Ads MCP server has 400 tools and only knows TikTok. 13 alternatives with approvals, rules or other ad platforms, and which ones make Smart+ ads.
+desc: Compare 13 alternatives to TikTok's Ads MCP server by Smart+ support, approvals, spending limits, other ad platforms and price, and see when to keep it.
 ---
-Every 30 days, TikTok's own MCP server forgets you.
+TikTok's official Ads MCP server connects a TikTok ad account to AI assistants such as Claude and ChatGPT. It offers around 400 tools, comes directly from TikTok and doesn't require a developer account.
 
-It's in the docs: the connection is good for a 30-day window, and then you sign in again. It takes a minute. But the first time it happens, it'll be a Monday, you'll be in a hurry, and you'll think something is broken.
+It also has clear limits. It only covers TikTok, its documentation doesn't describe a built-in approval step or spending limit, and you have to sign in again every 30 days. Teams that run several channels or need tighter control often look for another option.
 
-That alone isn't a reason to leave. It made me read the rest of the docs more carefully though, and by the end I had a decent list of people who'd be happier with something else. People with Google and Meta ads next to TikTok. People who want to press a button before money moves. People who saw "around 400 tools" and felt a bit tired.
+This guide compares 13 alternatives. For each one, it explains what the product does on TikTok, how changes are approved and whether it can create Smart+ campaigns, which matters for every new sales or lead campaign since January 2027. The information comes from TikTok's documentation and each company's own pages, read in December 2026.
 
-So here are 13 alternatives, sorted out by what they fix. I worked from TikTok's documentation and the pages of each company, and I say so when something wasn't written down anywhere.
+## What is TikTok's Ads MCP server?
 
-## The case for just keeping it
+MCP (Model Context Protocol) is a standard that lets AI assistants use external tools. TikTok's server makes the functions of its advertising platform available through this standard. You add it to your AI app, sign in with a TikTok for Business account and make requests in plain language.
 
-TikTok did a lot of things right here.
+- **Full TikTok scope:** campaigns, Smart+, GMV Max for TikTok Shop, catalogs, audiences, reports, comments and Business Center.
+- **Two addresses:** one loads all tools, while the other starts with about 40 and retrieves more when needed.
+- **Simple access:** it's available to every advertiser with a TikTok for Business login and is listed in Claude's marketplace.
+- **Cost:** TikTok doesn't list a price for it.
 
-You don't need a developer account, and it's open to everyone with a TikTok for Business login. You choose between two addresses. One gives your AI all of the tools, the other starts with about 40 and fetches more when needed. It's listed in Claude's marketplace, and there are guides for ChatGPT and others.
+## Why teams look for an alternative
 
-And it's deep. Smart+ campaigns, GMV Max for TikTok Shop, catalogs, lookalike audiences, music, comments, even your Business Center users and finances. New things get added all the time.
+- **One platform:** the server can't compare TikTok with Meta or Google, or help you divide a budget between them.
+- **No documented safeguards of its own:** approval depends on how your AI app handles write actions. TikTok's documentation doesn't describe a spending limit in the server.
+- **No independent recommendations:** it provides data and functions, while the analysis depends on your prompts.
+- **Monthly sign-in:** the connection is valid for 30 days, which interrupts recurring tasks.
+- **No creative production from a brief:** its published tool list doesn't mention generating a video from a product photo and a description.
 
-If you live on TikTok Shop, I'd stay. Nobody here covers GMV Max as well as the people who invented it.
+**When to stay with it:** TikTok's server is the best choice if TikTok is your only channel, if you rely on TikTok Shop and GMV Max, or if you don't want a third company to access your account.
 
-## What might send you looking
+## The Smart+ rule for new campaigns
 
-**It's only TikTok.** You can't ask it whether the next $500 should go to TikTok or Instagram.
+Since January 1, 2027, tools that use TikTok's Marketing API can no longer create or copy manual campaigns for sales, lead generation or app promotion. These have to be Smart+ campaigns, TikTok's automated campaign type. Search campaigns are an exception. Campaigns for traffic, reach and video views can still be created manually.
 
-**The brakes are up to you.** I didn't find an approval step or a spending limit described in the docs. TikTok even mentions that agents can run a workflow without a human at every step. So your safety net is whatever your AI app asks before it uses a tool.
+An alternative without Smart+ support can therefore still analyze, pause and edit existing campaigns, but it can't start a new sales campaign. The table shows what each company's pages say about this.
 
-**It hands you tools, not opinions.** It won't tell you a video is worn out unless you think of asking.
+## What to compare
 
-**The monthly sign-in.** Annoying if you've set up something that should run every week.
+- **Smart+ support:** check it for your goal, since a tool may support website sales but not app campaigns.
+- **Approval process:** find out whether changes wait in the product itself or only in your AI app.
+- **TikTok-specific functions:** Spark Ads, catalogs, comments and GMV Max are covered unevenly.
+- **Other platforms:** count the channels you use now and those you plan to add.
 
-## One TikTok rule you need to know first
-
-This decides a lot, so don't skip it.
-
-Since January 1, 2027, tools that connect to TikTok can't create new manual campaigns for sales, leads or app installs anymore. Those have to be **Smart+**, TikTok's automated type (search campaigns are an exception). Campaigns for traffic, reach and video views still work the old way.
-
-TikTok's own server makes Smart+ campaigns. Some alternatives do as well, and some don't. For each tool below I'll tell you which one it is, or that its pages don't say.
-
-(New to all this? Start with [how to connect TikTok Ads to ChatGPT or Claude](/blog/how-to-connect-tiktok-ads-to-chatgpt-or-claude) and come back.)
-
-Here are the best alternatives to TikTok's own Ads MCP server:
+## 13 best alternatives to TikTok's Ads MCP server
 
 ::: names
 :::
 
-::: tool markifact
-best: Turning your own popular posts into ads, with a yes in between
-how: Every second Friday, asking which posts did well for free and putting $30 a day behind the winner
-Markifact has the approval step that I missed in TikTok's docs. It prepares the change, stops, and waits for you in the chat or on Slack.
-And it's not a light version of TikTok. It makes manual, search and Smart+ campaigns, promotes your organic posts, looks through the Ads Library for what others are running, and finds commercial music.
-Outside of TikTok it connects to Google, Meta, your shop and your spreadsheets. So "where should the next $500 go?" is a question it can work on.
-+ Smart+ campaigns: yes
-+ Stops and asks before each change
-+ Good at finding posts worth promoting
-- $79 a month, for one seat
-- Big reports eat credits
-overall: Overall, my first stop if approvals are the reason you're here.
-:::
+| Tool | Best for | Starting price | New Smart+ campaigns |
+|---|---|---|---|
+| Pipeboard | Large numbers of videos | Free, then $29.90 a month | Yes |
+| Markifact | Approvals and organic posts | $79 a month | Yes |
+| Opus Growth | Limits on budget changes | $49 a month | Yes: conversions, leads, apps |
+| AdsMCP | Shopify comparison | $29 a month, changes from $79 | Yes, on Pro |
+| Punchy Mango | Businesses without a video | Free, then $29 a month | Yes: sales and leads |
+| Adspirer | Video analysis | Free, then $49 a month | Not in its TikTok documentation |
+| AdKit | Draft review | $29 a month, billed yearly | Not mentioned |
+| NotFair | Free start | Free, then $99 a month | Not mentioned |
+| Ryze AI | Proactive recommendations | $89 a month | Not mentioned |
+| Birch | Automated rules | $99 a month for rules | Not clearly documented |
+| AdManage | Bulk launches | $249.99 a month | Not mentioned |
+| Supermetrics | Reporting and governance | $44 a month, billed yearly | Reports on Smart+ |
+| Windsor.ai | Low-cost reporting | Free, then $19 a month | No |
+
+## Alternatives that create Smart+ campaigns
+
+These five products can replace TikTok's server for new sales or lead campaigns.
 
 ::: tool pipeboard
-best: Loading in piles of videos
-how: Sharing one Drive folder and getting a paused Smart+ ad with every clip in it
-Pipeboard is the most serious replacement on the TikTok side. Smart+ and manual campaigns, Spark Ads, pixels, catalogs, audiences. One Smart+ ad can carry 50 videos and images, and they can come straight from Drive or Dropbox.
-Unlike TikTok's server, the same account also does Meta, Google, Snapchat and more, and you can switch it to read-only.
-For TikTok Shop it's a step down. It shows you GMV Max campaigns and lets you edit them, but you'd make a new one in TikTok.
-+ Smart+ campaigns: yes
-+ Files straight from cloud folders
-+ Read-only mode
-- Doesn't create GMV Max campaigns
-- You'll want a paid plan quickly
-overall: Overall, the strongest pick for teams that produce a lot of video.
+best: Teams that publish many TikTok videos
+Pipeboard connects AI assistants to 11 ad platforms through one address. For TikTok, it supports Smart+ and manual campaigns, Spark Ads, pixels, catalogs and audiences. It's intended for agencies and advertisers who know which action they want to carry out.
+A single Smart+ ad can contain up to 50 images and videos, which can be imported from Google Drive or Dropbox. That makes Pipeboard the closest replacement for high-volume TikTok work. It can also submit an appeal when a Smart+ ad is rejected. GMV Max is more limited than on TikTok's own server: Pipeboard displays and edits these campaigns, but new ones have to be created in TikTok. Paid plans include unlimited tool runs and are priced by ad account.
+* **Smart+ creation:** builds automated campaigns with several creatives.
+* **Cloud import:** turns files in a Drive or Dropbox folder into ads.
+* **Spark Ads:** promotes creator posts with an authorization code.
+* **Read-only access:** prevents changes to connected accounts.
++ **Broad TikTok coverage:** includes pixels, audiences and catalogs.
++ **Ten additional platforms:** Meta, Google and Snapchat are part of the same connection.
++ **Free plan:** allows 30 tool runs a week for two accounts.
+- **No new GMV Max campaigns:** TikTok Shop sellers need a second tool.
+- **No approval queue:** changes depend on permissions and your AI app.
+overall: Pipeboard is the best overall alternative for experienced teams that need depth on TikTok and other channels. Choose Markifact if approval is more important than volume.
 :::
 
-::: tool adsmcp
-best: Shopify stores with trust issues
-how: Asking every Monday how many of TikTok's claimed sales exist in the shop
-Not everyone who leaves TikTok's server wants more platforms. AdsMCP is also TikTok only, and it's better at one thing: it puts your real Shopify orders next to what TikTok says it sold.
-That's a check TikTok's own server can't really do for you, for obvious reasons.
-Everything that changes your account is switched off at first. You turn on the parts you need, which I think is the right way around. And if you'd like rules that run by themselves or comment moderation, those are in Pro.
-+ Smart+ campaigns: yes, on Pro
-+ Compares orders with TikTok's count
-+ Changing things is off until you allow it
-- The $29 plan can only read
-- No help for your other platforms
-overall: Overall, still TikTok only, but on your side of the table.
-:::
-
-::: tool birch
-best: Pausing bad videos while you're not looking
-how: A rule that stops any video ad after $25 without a single add to cart
-Talking to an MCP server is great when you're there. Ads don't wait for that. Birch checks your TikTok ads as often as every 15 minutes and acts on the rules you wrote, whether or not there's a chat open.
-It has its own MCP server too, so you can write those rules by describing them. Its launch tool, Stage, can upload big batches of TikTok ads from a spreadsheet.
-TikTok's server has some automation, but it's all TikTok. In Birch one rule can cover Meta, Google and Snapchat too.
-I couldn't find a clear word about Smart+ on the pages I read, so ask before you build your plan on it.
-+ Works day and night
-+ Same rules on four platforms
-+ Bulk uploads from a sheet
-- Automatic rules start on the $99 plan
-- Doesn't say much about Smart+
-overall: Overall, less of a chat partner and more of a night guard.
+::: tool markifact
+best: Approving TikTok changes in the chat or in Slack
+Markifact is an automation platform for marketing teams with AI agents, workflows and an MCP connection. It covers ad platforms, analytics, stores and spreadsheets, and it can be used in Claude and ChatGPT as well as in its own app.
+On TikTok, it creates manual, search and Smart+ campaigns, promotes organic posts, searches TikTok's Ads Library and finds commercial music. The process differs from TikTok's server in one important way: every action that changes something stops and waits for approval in the chat or in Slack. Workflows also run on a schedule, for example to list the organic posts with the best watch time every two weeks. Each report, list or change uses one credit from the monthly allowance.
+* **Approval requests:** show the proposed action before it's carried out.
+* **Organic post promotion:** turns successful posts into ads.
+* **Ads Library search:** finds active ads in your category.
+* **Scheduled workflows:** repeat reports and checks automatically.
++ **Built-in approval:** you don't depend on your AI app's settings.
++ **Unlimited ad accounts:** suitable for agencies with several TikTok clients.
++ **Cross-channel work:** TikTok, Meta and store data can be combined.
+- **One seat on Pro:** teams need the $249 plan.
+- **No permanent free plan:** only trial credits are included.
+overall: Markifact is the strongest option for teams that miss a reliable approval step in TikTok's server. For one small account, it costs more than necessary.
 :::
 
 ::: tool opusg
-best: Nervous people with a small budget
-how: One Smart+ lead campaign at $30 a day, knowing it can't be tripled by a typo
-Opus Growth has brakes built in. In one go, a budget can only rise by half, and over a day it can't more than double. That's exactly the kind of limit I was looking for in TikTok's docs.
-It makes Smart+ campaigns for website conversions, leads and apps, plus the normal ones TikTok still allows. New ads get paused.
-It's $49 a month after a free week, and that includes Meta, Google and a few other platforms. There's more in there you might not need, like SEO.
-+ Smart+ campaigns: yes, for conversions, leads and apps
-+ Limits on every budget change
-+ Custom and lookalike audiences
-- No free plan
-- Nothing about TikTok Shop that I could find
-overall: Overall, the safest way to let an AI near a TikTok budget.
+best: Limiting how fast an AI can raise a TikTok budget
+Opus Growth is an MCP server for ad platforms, analytics and website tools. It works in ChatGPT, Claude, Grok, Cursor and other AI apps and is hosted in the EU. Besides TikTok, it supports Meta, Google, LinkedIn, Microsoft and further channels.
+It creates Smart+ campaigns for website conversions, leads and app promotion, as well as the manual types that TikTok still allows. New ads are paused. The main safeguard is a budget limit: one change can raise a budget by no more than 50%, and the total increase within a day can't exceed 100%. You also see a preview before every change. That addresses the main gap in TikTok's documentation. One TikTok account is included in Pro at $49 a month.
+* **Smart+ support:** covers conversions, leads and apps.
+* **Budget protection:** restricts individual and daily increases.
+* **Audience tools:** build custom and lookalike audiences for new ad groups.
+* **Lead access:** retrieves entries from TikTok instant forms.
++ **Protection against typing errors:** a budget can't be tripled in one request.
++ **Unlimited use:** reports and changes aren't counted.
++ **Trial without a card:** all functions are available for 7 days.
+- **No free plan:** a subscription is required after the trial.
+- **TikTok Shop not described:** GMV Max isn't mentioned on the pages reviewed.
+overall: Opus Growth is a good choice for small teams that want firm limits on budget changes. TikTok Shop sellers should stay with TikTok's server.
 :::
 
-::: tool supermetrics
-best: Explaining TikTok to somebody's boss
-how: One report with TikTok spend, watch time and new customers from the CRM
-If you mostly read numbers, you don't need 400 tools. Supermetrics gives your AI TikTok's reports, including Smart+ and GMV Max, and puts them next to the rest of your marketing.
-Making changes is possible, and it's done with care. Somebody turns it on per account, picks what needs an okay, and sets how far a budget can move. New campaigns always start paused.
-Do look at what the plan includes. Starter has two data sources, and TikTok plus Meta already uses both.
-+ Reports on Smart+ and GMV Max
-+ Limits, approvals and history
-+ Joins ads with customer data
-- Two sources fill up fast
-- Growth starts at $177 a month, billed yearly
-overall: Overall, for marketing teams that report more than they launch.
+::: tool adsmcp
+best: Comparing TikTok's reported sales with Shopify orders
+AdsMCP is a hosted MCP server that specializes in TikTok Ads. It provides 245 tools for Claude, ChatGPT and Codex, of which 121 only read data. It's aimed at online stores and agencies that focus on TikTok and don't need other channels.
+Its main addition to TikTok's own data is a comparison with Shopify and Google Analytics. If TikTok reports 60 purchases and Shopify shows 41, you can investigate the difference by campaign before you raise a budget. Write tools are off until you enable them, and they require the Pro plan at $79 a month. Pro also includes Smart+, GMV Max, automated rules and comment moderation for up to ten accounts. Starter costs $29 but can only read.
+* **Attribution check:** compares orders, sessions and reported conversions.
+* **Smart+ and GMV Max:** available on the Pro plan.
+* **Comment moderation:** manages comments under TikTok ads.
+* **Automated rules:** act on defined conditions.
++ **Safe default:** nothing can be changed until you allow it.
++ **Closest scope to TikTok's server:** covers the shop-related functions as well.
++ **Focused product:** setup and support material concentrate on TikTok.
+- **TikTok only:** it doesn't solve the multi-channel problem.
+- **Daily call limits:** 300 on Starter and 2,000 on Pro.
+overall: AdsMCP is recommended for Shopify brands that question TikTok's conversion figures. If you want to manage several platforms, choose one of the tools above.
 :::
 
 ::: tool mango
-best: Businesses that don't have a video yet
-how: Asking for a 9:16 clip of my product, checking the price, then a small video views campaign
-TikTok lives on video, and I didn't see anything in the server's tool list that makes one from a product photo and a sentence. Punchy Mango does that. It shows what the clip will cost, makes it, and builds a paused campaign around it.
-Sales and lead campaigns on TikTok are made as Smart+, which is what TikTok wants from January. They need a TikTok tag on your site that already counts sales. For app campaigns you'd still go to TikTok itself (or to one of the tools above).
-Where it wins is the rest of your week. It's connected to nine other platforms, it looks for rejected ads and broken links, and nothing changes without your yes. There's a daily cap as well, $50 to start with.
-+ Makes the video for you
-+ Ten ad platforms with one approval step
-+ A spending cap the AI can't move
-- App campaigns: no
-- No catalogs, GMV Max or customer lists
-- Making videos costs extra after the first free dollar
-overall: Overall, a gentle way to try TikTok next to your other ads. It's not made for a shop that sells through TikTok.
+best: Small businesses that need a TikTok video as well as a campaign
+Punchy Mango adds an AI agent for paid ads to ChatGPT, Claude or Cursor (now Grok Build). It covers TikTok and nine other platforms, checks accounts for problems, and creates images, videos and voiceovers with 29 AI models.
+TikTok ads need a video, and many small businesses don't have one. Punchy Mango can generate a vertical clip from a product photo, show the price beforehand and then create a paused campaign with it. Sales and lead campaigns are created as Smart+ and require a working TikTok tag on your site. Traffic and video view campaigns are available too. It supports far fewer TikTok functions than TikTok's own server: app campaigns, catalogs, GMV Max and customer list audiences aren't included.
+* **Video generation:** creates 9:16 clips and voiceovers in the chat.
+* **Approval for each change:** nothing is sent to TikTok without a yes.
+* **Daily limit:** starts at $50 per ad account, and only you can raise it.
+* **Account checks:** find rejected ads, broken links and tracking errors.
++ **Production and campaign together:** no separate video tool is needed.
++ **Ten platforms:** the same approval process applies everywhere.
++ **Free entry:** one ad account with 15 tasks a month.
+- **Limited TikTok functions:** it isn't suitable for TikTok Shop sellers.
+- **Production costs extra:** the free plan includes $1 of creative credit once.
+- **Simple results:** no watch time or audience breakdown.
+overall: Punchy Mango suits small businesses that are starting on TikTok and need help with the creative. Specialists and shop sellers will need Pipeboard, AdsMCP or TikTok's server.
 :::
 
-::: tool admanage
-best: Agencies launching hundreds of TikTok ads a week
-how: Setting up names, links and text once, then sending 80 Spark Ads out in one batch
-AdManage is built around one moment: the assets arrived late and everything has to be live tomorrow. You load files from Drive, Dropbox or Frame.io, match them to ad groups, and launch the lot.
-It covers 15 channels, TikTok Spark Ads included, and it has an MCP server if you'd like to start launches from Claude.
-Compared with TikTok's server, it's an actual app with a preview for each ad. Compared with nearly everything else here, it's expensive. I also didn't see Smart+ on the pages I went through, so make that your first question.
-+ Launches in bulk to 15 channels
-+ Unlimited launches at a flat price
-+ Reports and comments in one place
-- From $249.99 a month for one ad account
-- More about launching than analyzing
-overall: Overall, too much for most, and a lifesaver for a busy agency.
+## Alternatives for analysis and drafts
+
+These products are useful for existing campaigns and unaffected goals. Ask the company about Smart+ before you plan new sales campaigns with them.
+
+::: tool adspirer
+best: Finding out where viewers stop watching
+Adspirer is an AI agent for campaign planning, creation and monitoring on TikTok, Google, Meta, LinkedIn, Amazon and ChatGPT Ads. It works in ChatGPT, Claude and Slack and by email, and it's listed in the directories of the main AI apps.
+For TikTok, its strength is analysis. It detects creative fatigue, examines retention in the first seconds of a video and evaluates wasted spend according to the goal of each campaign. Before it creates an ad, it checks the file's format and length. New ads are paused. Its TikTok documentation doesn't mention Smart+ and doesn't cover image or carousel ads. The plans count tasks, with 15 a month on Free and 150 on Plus.
+* **Retention analysis:** identifies videos that lose viewers early.
+* **Fatigue detection:** finds ads with declining results.
+* **File validation:** checks technical requirements before upload.
++ **Relevant interpretation:** adds an assessment to TikTok's raw data.
++ **Fast installation:** available in the ChatGPT and Claude directories.
++ **Scheduled checks:** agents can review accounts without a prompt.
+- **No documented Smart+ support:** new sales campaigns may not be possible.
+- **Video ads only on TikTok:** images and carousels aren't supported.
+overall: Adspirer is a good supplement for advertisers who want to improve their TikTok videos. As a complete replacement for TikTok's server, it's too limited.
 :::
 
 ::: tool adkit
-best: Getting a second person's opinion before publishing
-how: Letting the AI draft from our video library while a teammate decides
-With TikTok's server, a finished ad goes to TikTok. With AdKit it goes to a draft first, inside AdKit, where someone can watch the video and read the text before it's published.
-You can build ads from videos that are already in your library or on your profile. It works on Google, Meta and LinkedIn too, and teammates don't cost extra.
-Switch the project to "Draft only" on day one. Its TikTok page doesn't mention Smart+, so check that with them if you sell online.
-+ A real review step
-+ No charge per person
-+ Also drafts pauses for tired videos
-- Nothing about Smart+ on its TikTok page
-- One TikTok account on the $29 plan
-overall: Overall, a good fit for a small team with one careful person in it.
-:::
-
-::: tool ryze
-best: An AI that comes to you with ideas
-how: Letting it audit TikTok, Google and Meta, then saying yes to about a third of it
-TikTok's server waits for your question. Ryze looks through your accounts by itself and shows up with suggestions.
-You can use it in its own app or through its MCP server, which covers TikTok, Google, Meta, Analytics and Shopify. It can read without asking, and changes need your approval one by one. Deleting something has an extra step.
-$89 a month gets you unlimited ad accounts, and the price doesn't move when your ad budget does. Its TikTok page talks about creating campaigns and doesn't bring up Smart+.
-+ Suggestions without asking
-+ Flat price, unlimited accounts
-+ Approval on each change
-- No free plan, only a trial week
-- Smart+ isn't mentioned
-overall: Overall, good for people who forget to check.
+best: Having a second person check every TikTok ad
+AdKit connects AI agents to nine ad platforms and saves their changes as drafts. It also includes an ad library, competitor tracking and a creative studio. Small teams and agencies use it to prepare ads in Claude or ChatGPT.
+For TikTok, the agent can use a video from your library or a published post, then add text, a button and a landing page. The result appears in AdKit, where a colleague can watch the video and publish it. Set new projects to drafts only, because publishing is allowed at first. AdKit can also prepare pauses for videos with declining results. Its TikTok page doesn't refer to Smart+, so clarify this during the 7-day trial.
+* **Visual draft review:** displays video, text and button together.
+* **Existing posts as ads:** uses content that's already on your profile.
+* **Fatigue drafts:** proposes pauses for weak videos.
++ **Approval outside the AI app:** the review doesn't depend on a chat.
++ **No fee per teammate:** reviewers can be added freely.
++ **Several platforms:** TikTok drafts are listed next to Meta and Google drafts.
+- **Smart+ unclear:** the TikTok page doesn't mention it.
+- **One account per platform on the lower plan:** more accounts cost $49 a month, billed yearly.
+overall: AdKit is suitable for teams with a designated reviewer. If Smart+ sales campaigns are your priority, Markifact is the safer choice.
 :::
 
 ::: tool notfair
-best: Trying something for free with better manners
-how: Doing the big TikTok cleanup during the unlimited first week
-NotFair is free for 300 operations a month and asks before it changes anything. What it creates starts switched off. For someone who only wanted TikTok's server with an approval button, that might be enough.
-It includes seven other ad platforms, and two ad accounts fit on the free plan.
-I didn't see Smart+ on its TikTok pages, so I'd use it for looking after what's running, not for launching sales campaigns.
-+ Free, and no card
-+ Asks first, every time
-+ Eight platforms
-- Its undo is a Google thing
-- Smart+ isn't mentioned
-overall: Overall, an easy one to try this afternoon.
+best: Testing a TikTok connection with approvals for free
+NotFair is an ads connector for Claude, ChatGPT and other AI apps. It supports eight platforms, including TikTok, Google, Meta and LinkedIn, and can add data from Search Console, Google Analytics, CRM systems and WordPress.
+It previews changes and asks for approval, and new items are created in a paused state. That's a simple improvement if you only miss an approval step in TikTok's server. The first seven days are unlimited, followed by 300 operations a month for two ad accounts. Use the first week for a complete review of your TikTok account. The most advanced features, such as undo and result comparisons, are designed for Google Ads, and the TikTok pages don't mention Smart+.
+* **Change preview:** shows edits to budgets, audiences and ads.
+* **Batch operations:** combine several changes in one request.
+* **Additional data:** connects analytics and CRM sources.
++ **Free permanent plan:** no card is required.
++ **Eight platforms included:** all plans have the same coverage.
++ **Careful defaults:** new ads don't start automatically.
+- **Google-focused features:** undo isn't available for TikTok.
+- **Smart+ isn't mentioned:** check it before planning new campaigns.
+overall: NotFair is a low-risk way to analyze and maintain existing TikTok campaigns. It's less suitable for launching sales campaigns.
 :::
 
-::: tool adspirer
-best: Figuring out where people stop watching
-how: Asking which videos lose people before the third second
-TikTok's server will hand your AI the watch numbers. Adspirer has tools that do something with them: it spots tired videos, looks at the first seconds, and judges waste by what the campaign was meant to do.
-It also checks a video's shape and length before it makes an ad out of it. Ads start paused.
-It does cost tasks to ask, and the free plan has 15 of them. I'd save it for a good look twice a month.
-+ Reads your videos like an editor would
-+ Checks files before uploading
-+ Google, Meta and LinkedIn too
-- No Smart+ in its TikTok docs
-- No picture or carousel ads on TikTok
-overall: Overall, more useful as a critic than as a builder.
+::: tool ryze
+best: Receiving TikTok recommendations without asking
+Ryze AI is an AI marketer for Google, Meta, TikTok, LinkedIn and Microsoft Ads. It works in its own app and through an MCP server, which also connects analytics and Shopify. A flat monthly price covers unlimited ad accounts.
+TikTok's server responds to requests. Ryze audits connected accounts by itself and proposes changes, for example a new creative or a different budget. You can review each proposal with its reasoning. Through the MCP connection, reading is allowed, changes need confirmation and deletions require an additional step. In the Ryze app, turn on approvals in the settings before you begin. The TikTok page describes campaign creation but doesn't mention Smart+.
+* **Automatic audits:** look for waste, fatigue and tracking problems.
+* **Proposal list:** collects recommendations from all platforms.
+* **Creative generation:** produces ad variations for tests.
++ **Less manual analysis:** problems are reported without a prompt.
++ **Predictable price:** $89 a month, independent of ad spend.
++ **Cross-channel view:** TikTok results can be compared with Google and Meta.
+- **No free plan:** there's a 7-day trial.
+- **Smart+ isn't mentioned:** confirm this with the company.
+overall: Ryze AI fits advertisers who manage several channels and have little time for regular checks. Specialists who prefer to direct each step should choose Pipeboard.
+:::
+
+## Alternatives for automation and bulk launches
+
+These two products are complete applications with an MCP connection as an addition.
+
+::: tool birch
+best: Pausing weak TikTok ads automatically
+Birch, formerly Revealbot, automates ads on TikTok, Meta, Google and Snapchat. You define rules with conditions and actions, and the software checks them as often as every 15 minutes. It's used by performance teams with continuous testing.
+A rule could pause a TikTok ad that has spent $25 without an add-to-cart event. It applies at any time and doesn't need an open chat, while TikTok's server depends on a request from your AI app. You can write rules in Claude through Birch's own MCP server and test them before activation. Stage, the launch tool, creates many TikTok ads from Google Sheets or Google Drive. Rules require the Pro plan at $99 a month for up to $10,000 in ad spend.
+* **Rule builder:** combines conditions with AND and OR.
+* **Stage:** launches batches of ads from a spreadsheet.
+* **Birch AI:** converts a description into a rule.
++ **Continuous control:** reacts within minutes when costs rise.
++ **One rule for four platforms:** thresholds can be applied consistently.
++ **Test before use:** a dry run shows which ads would be affected.
+- **Smart+ support isn't clear:** the pages reviewed don't describe it in detail.
+- **Higher cost with growth:** the price increases with ad spend.
+overall: Birch is best used in addition to an MCP connection. Choose it if you want existing campaigns to be monitored around the clock.
+:::
+
+::: tool admanage
+best: Agencies that launch hundreds of TikTok ads
+AdManage is a bulk launch platform for 15 ad channels, among them TikTok, Meta and Google. Media buyers load creatives, apply saved settings and publish them together. It also has reports, a comment inbox and an MCP server for Claude.
+You import files from Google Drive, Dropbox or Frame.io, match them to ad groups and check a preview of each ad. Names, links and text can be filled from templates. For TikTok, Spark Ads are supported. Compared with TikTok's server, this visual process is better suited to large batches, because errors are visible before the launch. The price is based on ad accounts: Essential costs $249.99 a month for one, and every additional account costs $129.99.
+* **Bulk launch:** publishes many ads in one operation.
+* **Naming templates:** apply a consistent structure.
+* **Automatic grouping:** recognizes formats from file names.
++ **Unlimited launches:** volume doesn't affect the price.
++ **Preview for every ad:** reduces mistakes before publishing.
++ **Comment inbox:** covers TikTok, Facebook and Instagram.
+- **Expensive for agencies:** the cost rises with every client account.
+- **Smart+ isn't mentioned:** ask for a demonstration first.
+overall: AdManage pays off for teams that launch large batches every week. Advertisers with a few new videos a month should choose Pipeboard.
+:::
+
+## Alternatives for reporting
+
+If you mainly need TikTok data, a reporting product can be simpler than a full campaign server.
+
+::: tool supermetrics
+best: TikTok reports with approval rules and customer data
+Supermetrics is a marketing data platform for AI assistants, spreadsheets, dashboards and data warehouses. It connects TikTok with other ad platforms, analytics, stores and CRM systems and is mainly used by marketing departments and agencies.
+It includes reporting for Smart+ and GMV Max, so automated campaigns appear in the same report as other channels. Campaign management is available from Claude and ChatGPT, but it has to be activated for each account. You decide which actions need approval and how far a budget may move, and new campaigns start paused. Starter includes only two data sources, so TikTok and Meta fill it completely. Growth, with seven, costs $177 a month when billed yearly.
+* **Detailed TikTok reports:** include automated and shop campaigns.
+* **Approval settings:** define rules for each type of change.
+* **Supermetrics Studio:** builds dashboards from a description.
++ **Reliable governance:** permissions and history are part of the product.
++ **Many destinations:** the same data feeds spreadsheets and dashboards.
++ **Customer data included:** ad costs can be compared with CRM results.
+- **Restricted entry plan:** one user and two sources.
+- **High cost for full coverage:** additional sources and users increase the price.
+overall: Supermetrics is the right choice for organizations that report on TikTok alongside other channels. Small advertisers can meet the same need with Windsor.ai.
 :::
 
 ::: tool windsor
-best: Cheap, simple TikTok numbers
-how: One question a week, and the answer saved in a sheet
-Windsor.ai can read TikTok next to a very long list of other marketing sources, and send all of it to a sheet or a dashboard. It can pause things and move budgets as well.
-What I like is how clearly it says no. Its docs tell you that new sales, lead and app campaigns aren't possible, and that you should make those in TikTok.
-There's a free plan for one account. If you only wanted reports, turn off the option to make changes when you connect, since it's on by default.
-+ Free for one account
-+ Easy to combine with other data
-+ Honest docs
-- App campaigns: no
-- 30 days of history on Free
-overall: Overall, fine for watching. Not for building.
+best: Affordable TikTok reporting across channels
+Windsor.ai transfers data from more than 350 sources to AI assistants, spreadsheets, warehouses and dashboards. TikTok can be combined with Meta, Google, Shopify, Google Analytics and other platforms. It's aimed at marketers and analysts who want to use their data in several places.
+In Claude or ChatGPT, you can ask questions about TikTok performance, pause ads and change budgets. The documentation states that new sales, lead and app campaigns can't be created on TikTok and refers users to TikTok itself. Permission to make changes is on by default when you connect, so deactivate it if you only want reports. The free plan covers one account with 30 days of history, and Basic provides three sources for $19 a month.
+* **Source combination:** places TikTok next to store and web data.
+* **Scheduled exports:** update spreadsheets and dashboards.
+* **Basic actions:** pause campaigns and adjust budgets.
++ **Lowest paid entry price here:** $19 a month for up to 75 accounts.
++ **Clear documentation:** the limits for TikTok campaigns are stated openly.
++ **Free plan:** sufficient for one TikTok account.
+- **No Smart+ creation:** new conversion campaigns have to be set up elsewhere.
+- **Write access is active at first:** you need to change it during setup.
+overall: Windsor.ai is a sensible choice if you want to analyze TikTok and not build campaigns. For both tasks, Opus Growth or Pipeboard is more complete.
 :::
 
-## Which way would I go?
+## Which alternative should you choose?
 
-Start with the campaigns you make, not with the tools.
+- **You create sales or lead campaigns:** choose a tool with documented Smart+ support. Pipeboard is best for volume, Markifact for approvals and Opus Growth for budget limits.
+- **You sell through TikTok Shop:** keep TikTok's own server, or use AdsMCP on Pro if you also want a comparison with Shopify.
+- **You need videos:** Punchy Mango generates them and builds the campaign.
+- **You want continuous monitoring:** add Birch to your existing connection.
+- **You only need reports:** Windsor.ai is the low-cost option, while Supermetrics offers stronger governance.
 
-**You sell something and want sales campaigns from the chat.** You need Smart+. That leaves **TikTok's own server**, **Pipeboard**, **Markifact**, **Opus Growth** and **AdsMCP** on the $79 plan. I'd choose Markifact for its approvals and Pipeboard for volume.
+You can also combine TikTok's server with a second tool. If you do, allow only one of them to change campaigns. Our guide to [connecting TikTok Ads to ChatGPT or Claude](/blog/how-to-connect-tiktok-ads-to-chatgpt-or-claude) describes the setup.
 
-**You're scared of the budget.** Opus Growth, because of the limits.
+## FAQ
 
-**You want to run ads, and there's no video.** Punchy Mango.
+### Is TikTok's Ads MCP server free?
 
-**You already have campaigns and nobody's watching them.** Birch.
+TikTok doesn't list a price for the server. You pay for your ads as usual, and your AI app may require a paid plan depending on how much you use it.
 
-**You only need to know what happened.** Windsor.ai, or Supermetrics if there's a CRM involved.
+### Can ChatGPT or Claude create TikTok ads?
 
-There's nothing wrong with two of them, either. TikTok's server for the TikTok-only stuff and one tool for everything else is a perfectly normal setup.
+Yes, through a connector with write access. TikTok's own server, Pipeboard, Markifact and several other tools can create campaigns. For sales, leads and app promotion, the connector has to support Smart+.
 
-By the way, I think Smart+ will make a lot of these tools feel the same after a while. TikTok picks the audience, TikTok sets the bids. The part that's left is what you show people, and that can't be automated away as easily as a bid can.
+### What is the best free alternative?
 
-So before you connect anything, watch your last five videos with the sound off. If you'd scroll past them, no server on this page is going to help. If you wouldn't, go and get them in front of somebody!
+Pipeboard offers 30 tool runs a week and supports Smart+. NotFair includes 300 operations a month with approvals, and Punchy Mango includes 15 tasks for one account. Windsor.ai's free plan is suitable for simple reports.
+
+### Do third-party tools support GMV Max?
+
+Only partly. AdsMCP lists it on the Pro plan, Pipeboard can display and edit existing campaigns, and Supermetrics reports on them. For complete TikTok Shop management, TikTok's own server or Ads Manager remains the best option.
+
+### Can I switch without losing my campaigns?
+
+Yes. Campaigns are stored in your TikTok ad account and not in the MCP server. Disconnect the old tool, connect the new one and ask it to list all active campaigns before you allow changes.

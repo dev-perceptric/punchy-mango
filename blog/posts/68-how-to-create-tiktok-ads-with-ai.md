@@ -3,313 +3,377 @@ title: How to create TikTok ads with AI
 keyword: create tiktok ads with ai
 kind: How to
 live: 2027-01-18T00:42:00Z
-desc: Create TikTok ads with AI in one weekend. Hooks, filming, captions, music, the AI label, Spark Ads and Smart+, with one example product and 12 tools to use.
+desc: Create TikTok ads with AI in eight steps, from hooks and filming to captions, music, the AI label, Spark Ads and Smart+ campaigns, plus 12 tools compared.
 ---
-Red wine on a white shirt. Three seconds of silence. Somebody whispers "oh no".
+TikTok ads need a strong opening and frequent new versions. AI is particularly useful for both. It can suggest 20 openings, shorten footage, add captions, translate a voiceover and create campaign drafts.
 
-You'd keep watching that, right? You don't know what it's for yet, and you don't care. You want to know if the shirt makes it.
+The most convincing part still has to be real. A demonstration, a customer question or a person who knows the product gives viewers a reason to continue watching. A completely generated video can work, but it often requires a label and may create less trust.
 
-I just described a TikTok ad that costs a glass of wine and an old shirt. Now compare it with how most businesses start: a logo flies in, there's upbeat music, and a voice says "Tired of stubborn stains?". Yes. And also tired of you.
+This guide explains how to develop, film, edit, label and launch TikTok ads with AI. It also covers the rule for external tools that has applied since January 1, 2027, and compares 12 tools for video production and campaign management. The tool information comes from the companies' websites, documentation and pricing pages as of December 2026.
 
-On TikTok, people don't mind ads nearly as much as they mind boredom. That's great news for small businesses, because being interesting is cheaper than being beautiful. And it's where AI can really help, since the thing you need most is *lots of tries*. Twenty openings. Five scripts. Four versions of the same clip.
+## What you need before you start
 
-So here's a plan for one weekend and about two weeks of ads. We'll write, film, cut, label and launch, with a made-up product, and I'll point out the places where TikTok has its own rules (it has a few). At the end you'll find 12 tools.
+- **A TikTok Ads Manager account:** with billing and business details completed.
+- **A phone:** a tripod or stable surface and daylight are helpful.
+- **A visible product benefit:** a result, comparison, process or answer that can be shown.
+- **Tracking:** the TikTok pixel or a store integration if you want to optimize for sales.
+- **A test budget:** at least $20 a day for each ad group.
 
-Old shirt ready? Let's go.
+**The example in this guide:** an online store sells a stain remover bar. A set of two costs $28, delivery is limited to the US, and the test budget is $300. The visible benefit is that it removes wine, tomato and grass stains.
 
-## The product: a bar of soap with an attitude
+## Step 1: Develop 20 openings
 
-**Grumbly Goat** is a stain remover bar that I've invented for this post. A set of two costs $28, it ships in the US, and there's a brother and sister behind it, Paz and Leo, who make it on weekends. They've got $300 for ads and one good trick: it takes out wine, coffee and grass, and you can *see* it happen.
+TikTok advises advertisers to communicate the main message within the **first three seconds**. Before you write complete scripts, compare different openings. Ask the AI for both the visual and the spoken part:
 
-If your product does something visible, TikTok likes you already. If it doesn't, don't give up. A tax advisor can't show a stain disappearing, but "three receipts I'd never throw away" is a video as well.
+::: prompt Create 20 TikTok openings
+Product: [name, function, price]
+Visible result: [what viewers can see]
+People in the video: [who and how they speak]
+Customer questions: [paste three real questions]
 
-## Friday evening: write 20 openings
+Develop 20 openings of no more than 3 seconds. For each one, describe the image, the spoken text and the on-screen text.
 
-Don't write scripts yet. Write first sentences and first pictures.
+Use these approaches:
+- a problem occurs in front of the camera
+- the result is shown first
+- a real customer question is answered
+- the product is compared with the usual method
+- a limitation is explained openly
 
-TikTok's own advice is to get people in the **first three seconds**. I'd say it's even shorter than that, but fine. AI is the perfect partner for this, because it doesn't get tired and it isn't offended when you throw away 17 out of 20.
-
-::: prompt Twenty ways to start a TikTok
-Product: [what it does, price]
-What you can SEE it do: [the visible moment]
-Who's in front of the camera: [real people, how they talk]
-
-Write 20 openings for TikTok ads, 3 seconds each. For each one: what we see, what we hear, what's written on the screen.
-
-Mix these types:
-- something goes wrong
-- the result first, then how it happened
-- a small argument between two people
-- a question a customer really asked: [paste 3]
-- a test where I might fail
-
-No questions like "Tired of...?" or "Did you know...?". No music cues. Nothing I'd need a studio for. Don't promise results that aren't in my notes.
+Avoid general questions such as "Tired of...?". Use only claims from my notes and list any claim that needs evidence. The scenes must be possible with a phone.
 :::
 
-Read them out loud. The ones you can't say with a straight face are out. For Grumbly Goat I'd keep these five:
+Choose five that differ in content. For the stain remover, these could be:
 
-1. Wine on the shirt, "oh no", silence.
-2. Leo: "It doesn't work on ink. Everyone asks. It doesn't."
-3. A football shirt, half clean and half green.
-4. Paz reads a one-star review out loud and then tries exactly that stain.
-5. "This bar is ugly, and we know."
+1. Red wine is spilled on a white shirt.
+2. The presenter says, "It doesn't remove ink. This is what it does remove."
+3. A shirt is shown with one clean and one stained half.
+4. A customer question about old tomato stains appears on screen.
+5. The product is compared with normal hand washing.
 
-Number two is my favorite. An ad that starts with what it *can't* do makes you believe the rest.
+## Step 2: Write one modular script
 
-## Saturday: film it, badly enough
+A modular script has several openings, one shared main part and one shared ending. Five openings therefore produce five ads without five complete productions.
 
-Phone, upright, near a window. TikTok recommends **9:16**, and that's the only setting you need to care about today.
+- **Opening, 3 seconds:** different in each version.
+- **Main part, 7 to 15 seconds:** the application and visible change.
+- **Ending, 3 to 5 seconds:** result, price and next step.
 
-Film each of the five openings, and then **one** middle part and **one** ending that fit all of them. That's the trick that saves the weekend. Five openings plus one shared middle makes five ads.
+TikTok's recommendations on length vary: one guide mentions 21 to 34 seconds, while a newer one recommends 9 to 15 seconds. Use the time required for the demonstration and remove everything that doesn't support it.
 
-- **Opening:** 3 seconds, different every time.
-- **Middle:** the bar, water, rubbing, the stain going. No cut, so that people can see it's real.
-- **Ending:** the clean shirt, "two bars, 28 dollars", and where to tap.
+## Step 3: Film with a phone
 
-How long should it be? TikTok can't quite decide. One of its guides recommends 21 to 34 seconds, and a newer playbook says 9 to 15. So make it as long as the stain takes, and cut everything that isn't the stain.
+1. Film vertically in **9:16**, ideally at 1080 x 1920 pixels or higher.
+2. Place the subject in the center and leave space on the right and at the bottom.
+3. Record the demonstration without a cut so that viewers can follow the result.
+4. Record all five openings and two versions of the ending.
+5. Record the original sound in a quiet room.
 
-And please don't let AI make the "after" picture. If the shirt gets clean on a computer, that isn't an ad, that's a trick, and it's the fastest way to refunds and an angry comment section.
+Don't use AI to create a before-and-after result. If the product didn't achieve the result, the ad is misleading. AI can improve light, remove background noise or adjust the framing.
 
-## Sunday: cut, captions, sound, label
+## Step 4: Edit, caption and check the safe areas
 
-### Captions and space
+Assemble one version, duplicate it and replace only the opening. Automatic captions save time, but check product names, numbers and negations. TikTok displays buttons on the right and the account name and caption at the bottom. Its templates show the available area.
 
-Turn on automatic captions and then read them, since AI hears "goat bar" and writes "go to bar". Keep text away from the edges. TikTok puts its buttons on the right and your caption at the bottom, and a longer caption covers more of the video. It has templates for the safe areas that you can lay on top.
+For standard, non-Spark ads, the ad caption can't contain clickable links, account mentions or hashtags. Put the offer in plain text and use the call-to-action button for the link.
 
-The caption for a normal ad can't have clickable links, @ names or hashtags in it. So "link in bio #cleantok" has to go.
+## Step 5: Use permitted music and the AI label
 
-### Sound
+Businesses can't use every popular song. For commercial content, choose the **Commercial Music Library**, original sound or music with a separate commercial license. This also applies to organic posts on a business account.
 
-TikTok says it's a place with the sound on, so an ad without sound is half an ad. But a business can't just grab the song of the week. For anything commercial you need the **Commercial Music Library**, and that's for ordinary posts by your business too, not only ads. Some tracks in there cost extra.
+TikTok requires disclosure when an ad was completely generated or significantly changed with AI. Activate **"This ad contains AI-generated content"** when you create it. Note three details:
 
-My advice? Use no music for the opening. The silence after the wine is better than any song.
+- After submission, the setting can only be changed together with the creative.
+- When you copy a campaign, the switch returns to off.
+- Automatic captions and simple cuts usually aren't significant changes. An artificial presenter or a realistic generated voice should be labeled.
 
-### The AI label
+TikTok can reject or restrict an ad without the required disclosure.
 
-If your ad is completely made by AI, or was changed a lot with it, TikTok wants you to say so. There's a switch for "This ad contains AI-generated content" when you make the ad. If you leave it out and they notice, the ad can be rejected or restricted.
+## Step 6: Choose the campaign type
 
-A few details that are easy to miss. After you've submitted the ad, you can't change the switch unless you change the video. And when you copy a campaign, it goes back to off.
+**The rule since January 1, 2027:** External tools that use TikTok's Marketing API can no longer create or copy manual campaigns for sales, leads or app promotion. These campaigns must use **Smart+**, TikTok's automated campaign type. Search campaigns are an exception. The rule doesn't apply to traffic, reach and video views.
 
-Cutting your own footage and adding captions isn't what this is about. An AI presenter, or an AI voice that sounds like a person, is another story, and I'd switch it on.
+The rule concerns connected tools. Before you subscribe to one, ask: "Can you create Smart+ campaigns for my goal, and can I review them before launch?"
 
-## Monday: choose the campaign (this is where AI tools hit a wall)
+For the $300 example, a test in two parts makes sense:
 
-Since January 1, 2027, there's a rule that decides which tool you can use. **New campaigns for sales, leads and app installs that come from outside tools have to be Smart+,** which is TikTok's automated type. The older manual kind can't be created that way anymore. For traffic, reach and video views, nothing changed.
+**Part 1: compare the openings with $100**
 
-It's only about tools that connect to TikTok. If you're building it by hand in TikTok Ads Manager, you still have the choice.
+- Goal: traffic
+- Ads: all five videos
+- Budget: $20 a day for five days
+- Evaluation: watch time, clicks and cost per click
 
-So before you pay for something, ask one question: "Can you create Smart+ campaigns for sales?". If the answer is long, it's no.
+**Part 2: check sales with $200**
 
-Now, Paz and Leo have $300 and five videos. I'd split it.
+- Goal: sales with Smart+
+- Ads: the two strongest videos
+- Budget: $25 a day for eight days
+- Evaluation: orders, cost per order and landing page conversion
 
-**Round one, $100: which opening works?** A simple traffic campaign, $20 a day for five days, with all five videos. TikTok's minimum is $20 a day for an ad group, so that's just enough. You want to see who gets watched and clicked.
+Clicks don't guarantee sales. The first test is only a low-cost way to exclude weak openings before the sales campaign.
 
-**Round two, $200: does it sell?** Take the best two videos into a Smart+ sales campaign for eight days at $25. For this one, the shop has to report purchases back to TikTok.
+## Step 7: Create a paused draft
 
-I know that traffic clicks aren't sales. People who click a lot don't always buy. But with this budget, it's a cheap way to throw out three bad videos before the expensive part.
+::: prompt Prepare a TikTok campaign for review
+Prepare this TikTok campaign and show the complete plan before you create anything.
 
-::: chat Sample chat with made-up numbers
-You: Here are the five videos after five days. Which two go on?
-Claude: “It doesn’t work on ink” kept people the longest, 9 seconds on average, and got 61 clicks for $24. The wine one got 48 clicks for $31. The football shirt got the most views but only 12 clicks.
-You: So the ink one and the wine one?
-Claude: Yes, those two. I’d keep the football opening for later, with the price said out loud earlier. It got attention and no action.
+Goal: [traffic / Smart+ sales / Smart+ leads]
+Country: [country]
+Budget: [amount] a day from [date] to [date]
+Conversion event: [purchase / form / none]
+Videos: [file names]
+Landing page: [URL]
+Caption: [text]
+Contains AI-generated content: [yes / no, by video]
+
+First check video format, length, landing page and tracking. State whether you'll create a Smart+ or manual campaign. After my approval, create everything paused and list the settings that were actually saved.
 :::
 
-### The learning part
+Then check country, goal, budget, schedule, landing page, AI label and preview in TikTok Ads Manager. Most ads are reviewed within 24 hours, so submit time-limited offers early.
 
-TikTok says a campaign needs about 50 conversions in around a week to learn. With $200 and a $28 set, they won't get there. So don't expect it to run like clockwork, and **don't change something every day** to help it. That makes it worse.
+## Step 8: Evaluate and replace the videos
 
-A review of a new ad can take up to 24 hours, by the way. Don't plan to launch at noon for a sale that starts at one.
+TikTok refers to about 50 conversions within roughly a week for the learning phase. Small tests often don't reach this number. Avoid daily changes, because they make the result harder to interpret.
 
-## Spark Ads: when a post is already good
+- **Low watch time:** change the opening.
+- **Good watch time, few clicks:** show the offer or next step earlier.
+- **Many clicks, few orders:** compare the landing page with the promise in the video.
+- **Results decline after two to four weeks:** keep the demonstration and film new openings.
 
-Say Leo's ink video goes up as an ordinary post and gets 80,000 views by itself. Don't upload it again as an ad. Turn *that post* into one.
+## When Spark Ads are the better choice
 
-That's a **Spark Ad**. It keeps the likes and comments, and it runs with the name of the account. It also works with other people's posts. A creator turns on the ad setting for the video, picks how long you may use it (7, 30, 60 or 365 days), and sends you a code.
+A Spark Ad promotes an existing TikTok post from your account or a creator's account. Likes, comments and views remain connected with the post. Use this format if a video already receives strong organic interest.
 
-Two things to keep in mind. The caption can't be edited after that, so check it first for typos. And in a Smart+ traffic campaign, you can't mix Spark Ads and normal ads.
+For a creator's video, the creator activates ad authorization, selects a period of 7, 30, 60 or 365 days and sends you a code. The caption can't be changed in the ad. Spark and non-Spark ads also can't be combined in a Smart+ traffic campaign.
 
-## Every two weeks: do it again
+## Common problems
 
-This is the bit where most people quit. TikTok recommends new videos every two to four weeks, because they wear out fast here. Your best ad will be a tired ad by next month.
+- **The ad was rejected:** check claims, music, before-and-after images, landing page and AI disclosure.
+- **The campaign doesn't spend:** verify the review status, budget and target cost.
+- **The tool returns an error for a sales campaign:** it may be trying to create the discontinued manual type. Request Smart+.
+- **Purchases are missing:** use TikTok's event tools to test the pixel and compare the result with your store.
 
-It sounds like a lot of work, but it isn't when you've got the system. Same middle, same ending, five new openings. That's 15 seconds of new film. Ask your customers in the comments which stain you should try next, and you'll never run out.
-
-## 12 AI tools for TikTok ads
-
-I've sorted them in the order you'd need them, from the camera to the campaign. For the launching ones, I looked for one thing first, and that's what they say about Smart+. This comes from their own pages, and TikTok changes things often, so ask again before you pay.
+## 12 AI tools for creating TikTok ads
 
 ::: names
 :::
 
-## For the video
+Four tools produce videos and eight support the campaign. For campaign tools, the comparison focuses on Smart+, approvals and controls.
+
+## Tools for video production
 
 ::: tool capcut
-best: Making five ads out of one Saturday of filming
-how: I'd build one project with the middle and ending, copy it five times and swap the opening.
-This is made for the "five starts, one ending" idea. You make the ad once, duplicate it, and change three seconds.
-It writes the captions, cleans up the sound and has templates for pretty much every trend. It also has AI video and voices, if you need a shot that you forgot to film.
-Free works for all of this. Pro is $19.99 a month with 1,200 credits.
-+ Fast for making versions
-+ Works on the phone you're filming with
-- No campaigns, only videos
-- Trendy templates get old in a week
-overall: Overall, this and an old shirt is all you need to begin.
+best: Creating several versions from one recording
+CapCut is a video editor for phones, desktop computers and browsers. It offers automatic captions, voiceovers, background removal, AI video generation and templates for vertical formats. It's suitable for beginners as well as regular content teams.
+The software supports the modular script from step 2. Edit one complete video, duplicate the project and exchange the opening scene. Then check captions and export five versions. EditPilot can suggest cuts and timing according to your description. For commercial use, select suitable music separately, because access in the editor doesn't confirm that a song can be used in an ad. The free plan covers basic editing, while Pro costs $19.99 a month and includes 1,200 AI credits.
+* **Caption generation:** creates and translates subtitles.
+* **EditPilot:** arranges scenes on the timeline.
+* **Sound tools:** reduce noise and add voiceovers.
++ **Fast versions:** repeated sections don't have to be edited again.
++ **Phone and desktop:** projects can be continued on another device.
++ **Low entry cost:** the free version is sufficient for a first test.
+- **No ad publishing:** the campaign requires another tool.
+- **Common templates:** ads can look similar to many other videos.
+overall: CapCut is the best choice for businesses that film their own demonstrations. For a digital presenter, HeyGen or Creatify is more suitable.
 :::
 
 ::: tool heygen
-best: A talking person when nobody wants to be filmed
-how: I'd write a script like a voice message, choose an upright format, and switch on the AI label.
-Paz and Leo are funny, so they don't need this. But say you sell accounting software and your whole team would rather quit than be on TikTok. HeyGen gives you a presenter who reads your script, in 175+ languages.
-On the free plan you can make three short videos a month with a watermark. That's enough to find out if it fits. Creator is $29 a month.
-It works from ChatGPT and Claude as well. I haven't seen a way to launch ads with it.
-+ A decent speaker without a camera
-+ The same video in other languages
-- TikTok viewers are quick to spot a digital person
-- You still need another tool for the campaign
-overall: Overall, good for explaining things, and the wrong tool for wine on a shirt.
+best: Explaining a product with a digital presenter
+HeyGen is an AI video platform with digital presenters, voices, translations and image-to-video models. Companies use it for marketing, training and international communication. It supports more than 175 languages and dialects.
+You enter a script, select a presenter and create a vertical video. This is useful for software, finance or education, where a spoken explanation matters more than a physical demonstration. The same script can then be translated for another market. Because the person is generated, activate TikTok's AI disclosure. The free plan allows three watermarked videos a month and is intended for personal tests. For ads, Creator costs $29 a month and includes 600 credits. HeyGen can also be operated from ChatGPT and Claude.
+* **AI avatars:** use ready-made presenters or your own likeness.
+* **Video translation:** adapts voice and lip movement.
+* **Video Agent:** develops a complete video from a request.
++ **No filming required:** suitable for teams without a presenter.
++ **International versions:** one message can be used in several countries.
++ **High output quality:** paid plans remove the watermark and export in 1080p.
+- **Less convincing for physical results:** real tests should be filmed.
+- **No campaign management:** videos must be uploaded elsewhere.
+overall: HeyGen is useful for explanations and translations. Products with a visible effect should be presented with real recordings.
 :::
 
 ::: tool creatify
-best: Lots of rough versions from a product link
-how: I'd use it on Friday, to see 10 ideas moving before I film the best two for real.
-You paste your product page, and Creatify builds videos with scripts and AI actors. I'd treat them as sketches. It's much easier to judge an idea when it moves.
-You can also run them as they are, from $15 a month. Then they need the label.
-Its agent can launch on TikTok too. Its pages didn't tell me how it deals with Smart+, so check that before you plan a sales campaign with it.
-+ Ideas you can watch instead of read
-+ Low price to start
-- Actors and scripts can feel a bit fake
-- Unclear how it handles the new campaign rule
-overall: Overall, a sketchbook that can also shoot the ad if it has to.
+best: Developing video drafts from a product page
+Creatify creates video ads from links, images and scripts. It offers AI actors, voiceovers, product scenes and editable templates. The platform is mainly aimed at ecommerce, app and agency teams that need many versions.
+Paste the product page, review the generated script and select a vertical format. The first results can serve as drafts to identify an effective opening before you film it yourself. Creatify's agent Max can also publish to TikTok after approval. Its public pages don't clearly explain how Smart+ is handled, so ask support before you plan a sales campaign. Standard is available for $15 a month with 55 credits. Generated actors require TikTok's AI label.
+* **URL to video:** uses information from a product page.
+* **AI actors:** present scripts in different styles.
+* **Competitor tracking:** follows ads on higher plans.
++ **Quick visual drafts:** ideas are easier to evaluate as videos.
++ **Creative variety:** openings and presenters can be changed.
++ **Affordable entry:** suitable for a small creative test.
+- **Uncertain Smart+ support:** the documentation should be clearer.
+- **Generic scripts possible:** claims and wording need editing.
+overall: Creatify is a good tool for drafts and presenter ads. Use another campaign tool if Smart+ support can't be confirmed.
 :::
 
 ::: tool pencil
-best: Teams who need TikTok, YouTube and Reels at the same time
-how: I'd put in the five openings, look at the predicted scores, and only drop the clear loser.
-Pencil makes pictures and videos with models from several companies and gives each ad a predicted score. It can publish to TikTok and a few others.
-I wouldn't believe a score over a real test. The ink opening would probably score badly, since it says what the product can't do.
-You get 50 generations for $14 a month.
-+ One place for many video models
-+ Costs little to try
-- Scores like what has worked before, not what's new
-- Not where I'd look after a running campaign
-overall: Overall, handy for making versions. Let real people pick the winner.
+best: Producing TikTok versions with different AI models
+Pencil is a generative advertising platform with models from Google, OpenAI, Runway and other providers. It creates text, images and videos and provides scores for ads. Large marketing teams are its main audience, but Core is also available to individuals.
+Upload product material and generate several openings or scenes with different models. The predicted score can help you sort drafts, although it's based on existing patterns and can't predict the reaction to a new idea reliably. TikTok is one of the supported publishing and reporting channels. The $14 plan contains 50 generations, and each request to a model normally uses one. Plan the versions before you start so that small corrections don't use the entire allowance.
+* **Model comparison:** creates the same idea with several systems.
+* **Predictive score:** supports the first selection.
+* **Asset library:** stores brand and product material.
++ **Flexible production:** images and videos are available in one plan.
++ **Adaptable to other channels:** the concept can also be used on YouTube.
++ **Performance tracking:** results are displayed after publication.
+- **Scores aren't tests:** only real users show which opening works.
+- **Small allowance:** Core isn't designed for extensive video production.
+overall: Pencil is suitable for teams that compare models and produce for several platforms. CapCut is simpler for a store with its own footage.
 :::
 
-## For the campaign
+## Tools for launching TikTok campaigns
 
 ::: tool tiktokmcp
-best: Building Smart+ campaigns in Claude, with no company in between
-how: I'd use the lighter version, and have it write down every setting before it creates anything.
-This is TikTok's official server. If TikTok adds a new campaign type or a new rule, this should know it first, and that's worth something on a platform that changes the rules on New Year's Day.
-You log in with your TikTok account, and you do that again every 30 days. There's no code.
-It won't hold you back, though. I found no draft folder and no spending limit of its own.
-+ All of TikTok, Smart+ included
-+ Direct from the source
-- No brakes besides your AI app's own question
-- Won't tell you that your video is boring
-overall: Overall, my first stop for launching, if you're careful with the word "yes".
+best: Creating Smart+ campaigns with TikTok's own server
+TikTok Ads MCP is TikTok's official connection for AI assistants. It provides around 400 functions for campaigns, creatives, audiences, reports and account management. No additional software provider is involved.
+After you sign in, an assistant such as Claude can prepare traffic, reach and Smart+ campaigns. As the official source, it reflects TikTok's API rules directly. Use the version with fewer tools if your assistant has difficulty selecting the correct function. The server doesn't document its own spending limit or approval step. Set your AI app to ask before every write action and use the prompt from step 7. The sign-in has to be renewed after 30 days.
+* **Smart+ functions:** support the current campaign structure.
+* **Creative management:** uploads and organizes videos.
+* **Reporting:** retrieves results for campaigns and ads.
++ **Official data access:** no intermediary receives the account data.
++ **Extensive settings:** almost every campaign area is covered.
++ **Quick adaptation:** API changes come from the platform itself.
+- **Little protection:** approvals depend on your AI application.
+- **No creative advice:** hooks and videos have to be developed elsewhere.
+overall: The official server is the best basis for experienced Claude users. Beginners should choose TikTok Ads Manager or a tool with a clear approval process.
 :::
 
 ::: tool mango
-best: Round one, the cheap test
-how: I'd bring the five videos, have it set up the $20 traffic campaign paused, and do the sales round in TikTok Ads Manager.
-In Punchy Mango you can do our plan by chatting. It creates campaigns for views, traffic, leads and sales on TikTok, always switched off at first. If you don't have a video, it can make one, and you see the cost before.
-The sales and lead ones are made as Smart+, so round two works here as well, once your TikTok tag counts sales. But it's **one video per campaign to start**, and you add the others one by one. No app campaigns either.
-It can still read the results of the last 90 days and tell you which ads were rejected.
-+ Can make the video and the test campaign
-+ A daily limit that starts at $50, which suits a small test
-- Videos go in one at a time
-- A video is a must, there's no way around it
-overall: Overall, a good way to go from no video to a paused campaign. If you test 20 videos a week, choose another one from this list.
+best: Creating a video and small test campaign in one chat
+Punchy Mango is an ad agent for TikTok and nine other platforms that you use in ChatGPT, Claude or Cursor (now Grok Build). It can generate videos, images and voiceovers and create campaigns for traffic, video views, sales and leads.
+For the first test, upload a video or have one created, approve the price and request a traffic campaign with a $20 daily budget. Sales and lead campaigns are created as Smart+ and require suitable tracking or an existing lead form. A new campaign begins with one video. The other four openings can be added individually, which is slower than a bulk upload. Everything remains paused until you activate it, and the account limit begins at $50 a day.
+* **Video generation:** offers several models with the price in advance.
+* **TikTok campaigns:** support traffic, views, sales and leads.
+* **Error check:** identifies rejected ads and broken links.
++ **Production and campaign together:** no transfer between two tools is needed.
++ **Suitable test limit:** the default protects small budgets.
++ **Confirmation before changes:** you review each action.
+- **One video at a time:** large creative tests require more work.
+- **No watch time report:** opening analysis has to take place in TikTok.
+overall: Punchy Mango suits small stores that need help with a first video and campaign. Teams with 20 versions a week need a bulk launch tool.
 :::
 
 ::: tool adsmcp
-best: Shopify shops where the numbers never match
-how: I'd connect the shop and ask on day eight how many of TikTok's sales were real orders.
-AdsMCP is all about TikTok. It does Smart+, audiences, rules and even comment moderation, which you'll want when the ink people arrive.
-The best part is the shop connection, because you see real Shopify orders beside TikTok's own count. For Grumbly Goat, that's the question that decides about the next $300.
-Changing things needs the $79 plan, and the $29 one only reads. And before it can write anything, you have to allow that yourself.
-+ Deep on TikTok, with shop orders next to it
-+ Handles comments too
-- Only for TikTok
-- You pay $79 before you can build anything
-overall: Overall, the specialist. Worth it when TikTok is your main channel.
+best: Comparing TikTok results with Shopify orders
+AdsMCP is a specialized TikTok Ads server for AI assistants. It provides 245 tools for campaigns, Smart+, creatives, audiences, rules, comments and reports. The target users are ecommerce brands and TikTok specialists.
+A connection with Shopify is particularly useful in the second part of the test. You can compare conversions reported by TikTok with orders in the store and calculate the actual cost per order. Comment moderation also helps when a demonstration receives many questions. The entry plan costs $29 a month and only reads data. Campaign creation and changes require Pro at $79, and you have to activate write access separately.
+* **Shopify comparison:** connects ad results and store orders.
+* **Automated rules:** react to defined performance conditions.
+* **Comment tools:** help to answer or hide comments.
++ **TikTok specialization:** functions go beyond simple campaign creation.
++ **Smart+ support:** suitable for current sales campaigns.
++ **Separate write permission:** reports can be used without risk of changes.
+- **Only one platform:** Meta and Google require another tool.
+- **Higher price for creation:** the $29 plan isn't sufficient.
+overall: AdsMCP is recommended for Shopify stores with TikTok as an important sales channel. For a small first test, the monthly price is high.
 :::
 
 ::: tool markifact
-best: Getting a Smart+ campaign approved from your phone
-how: I'd let its agent prepare round two and press the button in WhatsApp.
-Markifact can create Smart+ campaigns, and its own agent asks you before it does something. That question can come to Slack or WhatsApp.
-It also does the boring part afterwards. You could have it send you the views, clicks and sales of all five videos every morning.
-At $79 a month, it's a bit much for a $300 test.
-+ Smart+ with a yes in between
-+ Daily reports without asking
-- Costs more than a small test deserves
-- You set up the workflows yourself
-overall: Overall, better for someone who runs TikTok next to three other channels.
+best: Approving Smart+ campaigns in Slack or WhatsApp
+Markifact is an AI marketing agent and automation platform for ads, analytics and other business tools. It's used by agencies and marketing teams and connects with TikTok, Google, Meta and further channels.
+You can create Smart+ campaigns and define workflows, for example a daily report on spend, clicks and purchases for five videos. The Markifact agent requests approval before a write action, including in Slack or WhatsApp. This is useful when the person who approves the budget doesn't work in an ad tool. The $79 plan contains 3,000 credits. Set up the workflow once and test it with read-only actions before you include a launch.
+* **Scheduled workflows:** collect and distribute results.
+* **Chat approvals:** show planned changes outside the app.
+* **Cross-channel reports:** combine TikTok with other sources.
++ **Practical for teams:** creation and approval can be separated.
++ **Smart+ documented:** sales campaigns are supported.
++ **Flexible automation:** repeated tasks can be configured.
+- **Initial setup:** workflows need clear conditions.
+- **Expensive for one test:** the plan equals more than 25% of $300.
+overall: Markifact suits teams that run TikTok continuously and need approvals. A single small campaign can be managed more easily in TikTok Ads Manager.
 :::
 
 ::: tool adspirer
-best: Finding out what's wrong with a video before TikTok does
-how: I'd have it check the files on Sunday night, so Monday's launch doesn't fail over a format.
-Adspirer checks your video file before it's uploaded. Wrong size, wrong shape, too long, you know before and not after.
-It's also good at explaining why a TikTok campaign isn't spending. For sales campaigns I'd ask first, since I didn't find Smart+ in its TikTok docs.
-It's free for up to 15 tasks a month.
-+ Catches file problems early
-+ Free to try
-- No Smart+ in the docs I read
-- No picture-only or carousel ads on TikTok
-overall: Overall, a good helper for tests and checks, and a question mark for sales.
+best: Checking video files and delivery problems
+Adspirer is an AI agent for paid media with support for TikTok, Google, Meta, LinkedIn, Amazon and ChatGPT Ads. It works in ChatGPT, Claude, Slack and by email and keeps new campaigns paused for review.
+Before uploading, Adspirer checks aspect ratio, duration and other video requirements. This prevents technical errors after you've prepared the campaign. It can also investigate why ads don't receive impressions. On TikTok, it supports videos but not carousel or image-only ads. Its documentation doesn't mention Smart+ clearly, so request confirmation before you use it for sales or leads. The free plan includes 15 tasks a month, and Plus costs $49 monthly or $40 with yearly billing.
+* **Creative validation:** checks files before publication.
+* **Delivery diagnosis:** looks for obstacles in campaigns.
+* **Account memory:** stores targets and brand requirements.
++ **Prevents technical errors:** useful for several video files.
++ **Free testing:** no card is required.
++ **Works outside AI chats:** tasks can also be sent by email.
+- **Smart+ isn't documented:** sales campaigns need clarification.
+- **Video only on TikTok:** other formats aren't available.
+overall: Adspirer is useful for checks, reports and traffic campaigns. For sales on TikTok, choose a provider with documented Smart+ support.
 :::
 
 ::: tool opusg
-best: Sales campaigns with a hard limit on budget jumps
-how: I'd set up the sales round with it and leave the budget alone for the whole eight days.
-Opus Growth explains TikTok's new rule on its own site and can make Smart+ campaigns for website sales, leads and apps. New campaigns stay paused until you turn them on.
-A video that takes off makes you want to triple the budget at midnight. It'll stop you at 50% more, and at double within a day. You'll thank it in the morning.
-It's $49 a month after a week for free.
-+ Clear about what the new rule means
-+ Keeps your excitement under control
-- Doesn't replace a video editor
-- One TikTok account on the first plan
-overall: Overall, I'd trust it with round two, especially for people who know their own midnight decisions.
+best: Protecting sales tests from sudden budget increases
+Opus Growth is an ad management agent for Google, Meta, TikTok and other platforms. It works with ChatGPT, Claude and further assistants and is intended for founders, marketers and agencies.
+For the second part of the example, it can create a Smart+ sales campaign with the two best videos. The draft remains paused until it's activated. A built-in limit prevents a budget increase of more than 50% in one step or more than double within a day. This supports a consistent test when a video receives strong early results. The company also explains the new TikTok rule in its own documentation. Prices start at $49 a month after a 7-day trial.
+* **Smart+ campaigns:** cover website sales, leads and apps.
+* **Budget protection:** limits large increases.
+* **Paused creation:** allows review before launch.
++ **Up-to-date documentation:** the campaign rule is explained clearly.
++ **Controlled scaling:** prevents accidental large changes.
++ **Several platforms:** the same agent can manage Meta or Google.
+- **No video editor:** creatives have to be prepared beforehand.
+- **Account limits:** the first plan is intended for a small number of accounts.
+overall: Opus Growth is a good choice for sales campaigns with clear budget rules. It doesn't solve the problem of missing or weak videos.
 :::
 
 ::: tool pipeboard
-best: Cheap access to nearly every TikTok setting
-how: I'd write my two campaigns as a list of settings and have it build exactly that.
-Pipeboard supports Smart+ and the older campaign types that are still allowed. It's a precise tool. You say what you want, and it does that, and it doesn't add an opinion.
-On the free plan you have 30 runs a week and two ad accounts, and that covers our whole two-week plan if you don't chat too much.
-You'll need to know the words, like "ad group" and "bid", because it won't teach them to you.
-+ Possible for free at this size
-+ Smart+ is in there
-- No advice about videos or hooks
-- Easy to use up runs by asking around
-overall: Overall, the best deal for people who already speak TikTok Ads.
+best: Specifying TikTok settings precisely
+Pipeboard is an MCP platform for managing ads on 11 networks from an AI assistant. It focuses on direct access to campaign functions and is suitable for agencies and experienced advertisers.
+On TikTok, it supports Smart+ as well as the manual campaigns that are still permitted. Provide the exact goal, budget, optimization event, audience and creative, then have the server return the saved values. Pipeboard doesn't assess whether the hook is convincing. The free plan covers two ad accounts and 30 tool runs a week. One campaign can require several runs, so complete the plan in advance. Pro costs $29.90 a month and removes the weekly limit.
+* **Smart+ and manual traffic:** covers both parts of the example.
+* **Audience and budget settings:** can be defined in detail.
+* **Multi-network access:** uses similar commands on other platforms.
++ **Good free entry:** sufficient for a carefully planned test.
++ **Precise control:** suitable for users who know the settings.
++ **Low paid price:** unlimited runs cost less than many agents.
+- **No strategic support:** recommendations come only from your assistant.
+- **Technical wording:** beginners may enter incomplete instructions.
+overall: Pipeboard is the most economical option for experienced users who need Smart+. Beginners will benefit from more guidance elsewhere.
 :::
 
 ::: tool composio
-best: The odd jobs, like Spark codes and song checks
-how: I'd use it to apply the creator's code and to see if a track is allowed.
-Composio connects AI apps to more than 2,000 other apps, and its TikTok part has some actions that I didn't see in many places. It can apply a Spark code, check if you may use a song, and send an appeal when an ad was rejected.
-Don't expect a guide. It's more like a drawer full of little tools, and you need to know which one you're looking for.
-There's a free plan with 10,000 calls a month.
-+ Handles Spark codes and appeals
-+ Very generous for free
-- No plan, no advice, no hooks
-- Better with a bit of technical courage
-overall: Overall, nice to have next to one of the others.
+best: Handling Spark codes, music checks and appeals
+Composio connects AI assistants with more than 2,000 applications, including TikTok Ads, email and spreadsheets. It's a general integration platform and is mainly suited to technical users and teams that want to automate processes.
+Its TikTok actions include functions that many ad agents don't list, such as applying a Spark authorization code, checking music permission or submitting an appeal against a rejection. A process can also include other apps, for example to store the code from an email in a table. You have to define strategy, campaign settings and approval rules yourself. The free plan includes 10,000 tool calls a month for up to three people.
+* **Spark authorization:** adds approved creator posts.
+* **Music and appeal actions:** support compliance tasks.
+* **App connections:** link TikTok with internal processes.
++ **Unusual functions:** useful as a supplement to another tool.
++ **Generous free allowance:** sufficient for many small processes.
++ **Detailed permissions:** actions can be allowed or blocked.
+- **No advertising guidance:** it only carries out defined actions.
+- **Technical setup:** instructions and connections require care.
+overall: Composio is helpful for teams that frequently use Spark Ads and automate several apps. It isn't the easiest way to create a first campaign.
 :::
 
-## Pick two and start
+## Which combination should you choose?
 
-You need one for the video and one for the campaign. That's it.
+- **Small store with its own footage:** CapCut and TikTok Ads Manager.
+- **Work through Claude:** CapCut and TikTok's official server, with approval activated for every action.
+- **No video and little experience:** Punchy Mango, or Creatify for a presenter ad.
+- **Smart+ sales tests:** Opus Growth for budget protection or Pipeboard for a low price.
+- **Shopify as the main sales channel:** AdsMCP.
+- **Explanations in several languages:** HeyGen.
 
-For most small businesses, I'd go with **CapCut** and **TikTok's own server**, or TikTok Ads Manager by hand. If you like to test by chatting, **Punchy Mango** does both rounds, one video at a time. For lots of videos at once, look at **Opus Growth**, **Pipeboard** or **AdsMCP**, in that order if money's tight and in reverse if TikTok is your main thing. **HeyGen** or **Creatify** are for when there's really nobody who'll stand in front of a camera.
+To connect an assistant, follow our guide to [connecting TikTok Ads to ChatGPT or Claude](/blog/how-to-connect-tiktok-ads-to-chatgpt-or-claude).
 
-For the connecting part, there's a guide on [how to connect TikTok Ads to ChatGPT or Claude](/blog/how-to-connect-tiktok-ads-to-chatgpt-or-claude).
+## FAQ
 
-I think Smart+ is only the beginning. TikTok wants to choose the audience, the time and the budget for you, and you get to do the video. Honestly? That's a good trade for people with an ugly bar of soap and a sense of humor.
+### Can ChatGPT create TikTok ads?
 
-So go and ruin a shirt. For work.
+ChatGPT can develop hooks, scripts and captions. For finished videos or campaigns, it needs connected tools. Whether a tool can create sales campaigns depends on its Smart+ support.
+
+### Do I have to label AI-generated TikTok ads?
+
+Yes, if content was completely generated or significantly edited with AI. Use the disclosure switch in the ad settings. Basic editing and automatic captions normally don't require it.
+
+### How long should a TikTok ad be?
+
+For a simple demonstration, 9 to 20 seconds is a practical starting point. The first three seconds should show the main subject. Use a longer version only if it provides additional useful information.
+
+### How much budget do I need for TikTok ads?
+
+An ad group requires at least $20 a day. A small test with several videos can start at $100, but reliable sales data usually requires more. Base the amount on your product price and permitted cost per order.
+
+### What is the difference between Spark Ads and normal TikTok ads?
+
+Spark Ads promote an existing post and retain its likes and comments. Normal ads use an uploaded video that doesn't have to appear on a profile. Spark Ads are suitable for successful posts and creator partnerships.

@@ -3,322 +3,366 @@ title: How to create a Facebook ad campaign with AI
 keyword: create facebook ad campaign with ai
 kind: How to
 live: 2027-01-16T10:40:00Z
-desc: Create a Facebook ad campaign with AI from goal to paused draft. One worked example with audience, form, text and budget, the settings to check, and 12 tools.
+desc: Create a Facebook ad campaign with AI in eight steps, from goal, audience and budget to ad copy, final checks and the first two weeks, and compare 12 tools.
 ---
-I'd like to defend Facebook for a second.
+AI can write Facebook ads, produce images and build a complete campaign in a few minutes. The result still depends on decisions that only you can make: what a customer is worth, who the offer is for, how much you can spend and which claims are true.
 
-People keep telling me it's over, and then I look at who runs the local pages. The hardware store, the choir, the guy who fixes roofs. The customers of a lot of small businesses are right there, on a Tuesday evening, between a cousin's holiday photos and somebody selling a lawnmower.
+If you skip those decisions, the AI fills the gaps with general assumptions. You'll often get a traffic campaign, a broad location and several versions of the same message.
 
-And that's the thing to remember when you make an ad for it. Nobody opened Facebook to find you. On Google, people ask. Here, you interrupt. So a good Facebook campaign is mostly a polite and interesting interruption, shown to the right part of town.
+This guide covers the process from the goal to the first two weeks after launch, using one example. It also includes a brief you can copy, a checklist for the draft and a comparison of 12 tools. The information on the tools comes from their websites, documentation and pricing pages as of December 2026.
 
-AI can take over plenty of the work on this. It writes, it makes pictures, it fills in the campaign. But it needs you for a few decisions, and I want to show you exactly which ones, with one example from start to finish. After that there are 12 tools to do it with, from "click here" to "type it in a chat".
+## What you need before you start
 
-Lawnmower guy, move over.
+- **A Facebook Page and an ad account:** with a payment method and a role that allows you to create ads.
+- **One specific offer:** a product, service, date or price that people can act on.
+- **The value of a result:** your profit per sale, or the value of a lead multiplied by the share that becomes a customer.
+- **Real photos or videos:** at least three to five images of your product, team or location.
+- **Tracking:** the Meta pixel if you want sales on your website. Instant forms don't require it.
+- **An AI tool:** a general assistant is enough for the plan and the text. To build the campaign from the chat, you need a connected tool from the list below.
 
-## The example: teaching grown-ups to swim
+**The example in this guide:** a swim school offers a beginner course for adults. It costs $240, has 12 places and begins in five weeks. The advertising budget is $420, and the school wants names and phone numbers.
 
-Let's invent **Otter & Oar**, a small swim school in Boise, Idaho. They teach adults, in groups of six. A beginner course is eight evenings and costs $240. The next one starts in five weeks, and there are 12 open spots.
+## How a Facebook campaign is structured
 
-They've got $420 to spend. They want people to leave their name and phone number, and then Dana from the front desk calls them.
+- **Campaign:** contains the goal.
+- **Ad set:** contains the audience, location, placements, schedule and usually the budget.
+- **Ad:** contains the image or video, text, headline and link.
 
-I like this one because it's a bit delicate. Adults who can't swim often feel weird about it. If the ad is tactless, they'll scroll on, and Facebook might not even allow it. We'll get to that.
+A campaign can have several ad sets, and an ad set can have several ads. With a small budget, use one campaign, one ad set and three ads. If you divide $420 among five ad sets, none of them collects enough data.
 
-## A Facebook campaign has three drawers
+## Step 1: Choose the goal
 
-Everything you'll set lives in one of three places, and once you know which is which, Ads Manager stops feeling like an airplane cockpit.
+Meta offers six campaign goals: awareness, traffic, engagement, leads, app promotion and sales. Select the result your business needs, because Meta looks for people who are likely to take exactly that action. A traffic campaign finds people who click, and many of them won't buy.
 
-- **The campaign** holds the goal.
-- **The ad set** holds who, where, when and how much.
-- **The ad** holds what people see.
+The swim school needs contact details, so **leads** is correct. Next, choose where the lead is collected. An **instant form** opens inside Facebook and is suitable if your website is slow or has no form. Meta offers two main types:
 
-One campaign can have several ad sets, and each of those can have several ads. For $420, you need one campaign, **one ad set** and three ads. I mean it. Every tool will offer you more.
+- **More volume:** quick to complete, with more submissions.
+- **Higher intent:** adds a step in which people review their information before they send it.
 
-## Drawer 1: Choose the goal
+Choose higher intent when somebody has to call every lead. Add one or two questions that help with the follow-up, such as the preferred evening. More questions reduce the number of completed forms.
 
-Meta has six goals: awareness, traffic, engagement, leads, app promotion and sales.
+## Step 2: Define the audience and location
 
-The mistake here is to pick traffic because you "want people to visit the website". Facebook takes you at your word. It'll find people who like to click, and they'll click, and that's all they'll do.
+1. **Location:** set a radius around your address that customers would realistically travel. For a weekly course, 10 to 12 miles may be enough. Check whether Meta may also show ads to people outside your locations, and leave this off for a local service.
+2. **Age and language:** enter genuine requirements only. The course is for adults, so the minimum is 18.
+3. **Interests:** use them carefully. People interested in swimming can usually swim already, so this interest would point the campaign at the wrong group.
+4. **Exclusions:** ask the AI who shouldn't see the ad, such as current customers or applicants.
 
-Pick the thing you'd celebrate. Otter & Oar would celebrate a phone number, so it's **leads**.
+With Advantage+ audience, Meta treats many of your details as suggestions. Location and minimum age remain limits. For small local campaigns, a clear message and the correct radius matter more than a long list of interests.
 
-Then it asks where the lead should happen. On your site, by phone, in Messenger or in an **instant form**, which opens inside Facebook. The form is quicker for people, since they don't have to leave. For a swim school with a slow website I'd take the form.
+## Step 3: Set the budget and a stop limit
 
-There are two kinds that matter. **More volume** is quick to send. **Higher intent** adds a step where people look over their answers and confirm. Dana has to call everybody herself, and there are 12 spots. She doesn't need 90 names of people who tapped by accident. Higher intent it is.
+Use a **lifetime budget** if the campaign has a fixed end date. Meta doesn't spend more than this amount. With a daily budget, spending can vary from day to day.
 
-And add one or two questions that help her:
+The swim school sets $420 over 14 days, which is about $30 a day. The campaign ends three weeks before the course so that there's time for phone calls. Calculate a good and a poor scenario before you begin:
 
-- Which evening is better for you, Monday or Thursday?
-- How do you feel in water? (Never tried / I can float / I can swim a little)
+| Scenario | Cost per lead | Leads | Bookings at 1 in 3 | Revenue |
+|---|---|---|---|---|
+| Good | $14 | 30 | 10 | $2,400 |
+| Poor | $40 | 10 | 3 | $720 |
 
-Don't ask for ten things. Each one costs you people.
+These figures are examples and not benchmarks. Based on your own numbers, define the cost at which you'll stop the campaign or change the offer.
 
-## Drawer 2: Who, where and how much
+## Step 4: Write three ads with different reasons
 
-**Where:** a circle around the pool. Ask yourself how far *you'd* drive on a rainy Thursday for a beginner class. I'd say 12 miles. Meta says that it won't go past the locations you chose, unless you tick the option to reach more people who are likely to respond. For a pool, leave that alone.
+AI tools tend to rephrase one idea. "Learn to swim today" and "Start swimming now" are the same ad. Ask for three different reasons to respond:
 
-**Who:** adults, 18 and up, and I'd stop there. It's tempting to add interests like "swimming". But who's interested in swimming? People who can swim!
+1. **Reassurance:** "Everyone in the group is a beginner."
+2. **A specific situation:** "Go into the lake with your children this summer."
+3. **A clear first step:** "The first evening takes place where you can stand."
 
-That's a nice little trap, and AI walks right into it. Ask it who *shouldn't* see the ad, too.
+Meta recommends around 125 characters for the primary text, 40 for the headline and 25 for the description. The first line should make sense by itself, because longer text is shortened.
 
-**How much:** $420 as a **lifetime budget** over 14 days, so about $30 a day. Meta treats a lifetime budget as a hard cap, which a daily one isn't. The end date is three weeks before the course begins, and that gives Dana time to call people back.
+Avoid statements that imply knowledge about the reader's personal characteristics, such as age, health or finances. Meta's rules don't allow "Are you 45 and afraid of water?" Describe the course and not the person.
 
-Is that enough? Let's do the sum. If a name costs $14, they'd get 30. If every third person signs up, that's 10 out of 12 spots, and $2,400 for $420. If a name costs $40, they'd get ten and maybe three students. Then it's $720, and that's too close for comfort.
+## Step 5: Prepare images and videos
 
-Do this before you start, with your guess and your worst case. Write down the number where you'd stop.
+Use real photos where people will visit a place, meet a team or receive a product. AI is suitable for brightness, cropping, backgrounds and text overlays. An AI-generated pool that looks different from the real one creates false expectations.
 
-## Drawer 3: Write three ads that aren't the same ad
+Prepare two formats: 4:5 or 1:1 for the feed, and 9:16 for Stories and Reels. Meta may add an "AI info" label to content that was created or substantially edited with AI.
 
-AI's favorite trick is to give you five versions of one idea. "Learn to swim today!" "Start swimming now!" "Your swimming journey begins here!" That's one ad wearing five hats.
+## Step 6: Give the AI a complete brief
 
-You want three different *reasons*:
-
-1. **Not being the only one.** "Everyone in the group is starting from zero. That's the point."
-2. **A real moment.** "This summer, get in the lake with your kids."
-3. **Taking the fear out.** "First evening: we stay where you can stand."
-
-Now the delicate part. Meta doesn't allow ads that suggest you know something personal about the reader, like their age, their health or their money. "Are you 45 and still afraid of water?" is asking for trouble, and it's also just rude. Talk about the class, not about the person.
-
-Lengths: Meta recommends about 125 characters for the main text, 40 for the headline and 25 for the description. People see the first line or two and then "See more". So the first line has to work alone.
-
-For the second one, it could look like this:
-
-**Main text:** This summer, get in the lake with your kids. Eight evenings, six adults per group, warm pool. Starts in five weeks.
-
-**Headline:** Swim lessons for adults, Boise
-
-### The picture
-
-Please don't let AI invent your pool. If people come to the first evening and it looks different, you've started with a small lie.
-
-Take five photos on your phone. The shallow end, the teacher laughing, six towels on a bench. Use AI to make them brighter, cut them to size, or put a headline on. If AI made the picture, or changed a lot of it, Meta may add an "AI info" label to the ad. That's fine for a drawing. On a photo of "your" swimming pool, it looks bad.
-
-## Give it all to the AI
-
-This is the brief I'd use, and I'd use it with any tool from the list. It works in a normal chat as well, if you just want the text.
+This brief works in a general assistant and in connected ad tools:
 
 ::: prompt Facebook campaign brief
-Help me create one Facebook campaign. Show me the full plan first and build nothing until I say yes.
+Create a plan for one Facebook campaign. Show me the complete plan and wait for my approval before you build anything.
 
-Business: [what, where, price]
-What I want: [leads / sales / messages], and what one is worth to me: [$X]
-Offer and deadline: [course, sale, date]
-Area: [X miles around address]. Who should NOT see this: [...]
-Budget: [$X] in total from [date] to [date]
-Photos I have: [describe them]
-How we talk: [two sentences you'd really say to a customer]
+Business: [what you sell, location, price]
+Goal: [leads / sales / messages]. One result is worth [amount] to me.
+Offer and deadline: [offer, date, limited places]
+Location: [radius around address, or countries]
+Not intended for: [groups to exclude]
+Budget: [amount] in total, from [date] to [date]
+Available images or videos: [description]
+Examples of our wording: [two sentences]
 
 Rules:
-- One campaign, one ad set, 3 ads. Each ad needs a different reason to act, not different words.
-- Don't assume anything personal about the reader.
-- Only use facts from this brief. Mark every sentence you're not sure about.
-- Leave automatic changes to my pictures and texts off, or tell me which ones are on.
-- Create it paused.
+- One campaign, one ad set and three ads. Each ad needs a different reason to respond.
+- Primary text up to 125 characters, headline up to 40.
+- Make no assumptions about the reader's age, health or finances.
+- Use only facts from this brief and mark any statement you aren't sure about.
+- List every automatic creative enhancement that would be active.
+- Create everything paused.
 :::
 
-::: chat Sample chat with made-up numbers
-You: Here’s the brief. What’s missing?
-Claude: Two things. You didn’t say who answers the leads. If nobody can call on weekends, I’d write “We’ll call you on Monday” on the last page of the form. And you’ve got 12 spots, so at $14 per name you may be full before the budget is used up.
-You: Good point. What do we do when it’s full?
-Claude: Pause the ads, or change the text to a waiting list for the next course. I’d decide that now.
-:::
+Then ask a follow-up question: "Which information is missing, and what could go wrong with this plan?" In the example, a good answer would point out that somebody has to call the leads and that the ads should stop once the 12 places are filled.
 
-## Before you press the button
+## Step 7: Check the draft in Ads Manager
 
-Open the draft in Ads Manager, whatever you built it with, and go through these.
+Whichever tool you used, open the paused campaign in Meta Ads Manager:
 
-- **Is the budget "lifetime" and does it have an end date?**
-- **Is the circle on the map in the right place?** There's more than one Boise... okay, almost. But there are about thirty Springfields.
-- **Which creative enhancements are on?** Meta can change backgrounds, text and layout, and some of it can be on by default. Turn off what you don't want.
-- **Does your ad need a special category?** Jobs, housing, financial products and political topics do.
-- **Send yourself the form.** Does it arrive? Does anybody see it?
-- **Who calls, and how fast?** A lead from Tuesday is lukewarm on Friday.
+1. **Goal and conversion location:** leads and instant form, or sales and website.
+2. **Budget:** correct amount, lifetime or daily as planned, with an end date.
+3. **Location:** the map shows the correct city, as many place names exist more than once.
+4. **Creative enhancements:** turn off changes to text, image or music that you don't want.
+5. **Special ad category:** required for employment, housing, financial products, and social or political topics.
+6. **Preview:** check the feed, Stories and Reels versions.
+7. **Link or form:** submit a test and confirm that it reaches the right person.
 
-After you publish, most ads are reviewed within a day.
+Publish the campaign only when all seven points are correct. Meta reviews most ads within a day.
 
-## And then, don't touch it
+## Step 8: Manage the first two weeks
 
-This is the hardest step.
+Meta's delivery system needs time to learn. The company refers to about 50 results per ad set within a week. Small campaigns often don't reach that number and show "Learning limited". They can still work, although results are less stable.
 
-Meta needs time to learn who responds. Its help pages talk about roughly 50 results in a week for each ad set, and a campaign like this one will never get there. That's okay. "Learning limited" sounds like a school report, but it isn't a penalty. It just means that it can't tune itself perfectly.
+- **Days 1 to 4:** check delivery, comments and incoming leads. Avoid edits, because significant changes restart learning.
+- **Day 5:** if one ad spends most of the budget without results, pause it.
+- **Day 10:** ask the person who calls the leads about their quality.
+- **After day 14:** compare the cost per customer with your limit and create two new ads based on the best message.
 
-What does hurt is fiddling. If you change the picture on day two and the area on day four, it starts learning from the beginning. So:
+Contact new leads on the same day if possible. A delay of several days can make a good campaign look unsuccessful.
 
-- **Days 1 to 4:** only check that leads arrive. Answer the comments.
-- **Day 5:** if one ad gets nearly all the money and the results are fine, let it. If they're bad, pause that one.
-- **Day 10:** ask Dana. Not the dashboard. "Were these real people who want to swim?" is the best report you'll get.
-- **After day 14:** make two new ads based on the one that won.
+## Common problems
 
-If you prefer to look after all this from a chat, there's a post about [running Facebook ads from ChatGPT](/blog/how-to-run-facebook-ads-from-chatgpt).
+- **The ad was rejected:** read the reason in Ads Manager, correct the text, image or landing page, and submit it again. Request a review if you believe it's a mistake.
+- **There are many clicks but no leads:** compare the promise in the ad with the page or form, and reduce the number of questions.
+- **The budget isn't being spent:** the audience may be too small or the cost limit too low.
+- **The leads are unsuitable:** switch the form to higher intent and state the price in the ad.
 
-## 12 tools to make it with
-
-For a school like Otter & Oar, half of these would be too big. I've put them in anyway, because your business may not be a swim school. I went by the makers' own pages and docs, so take "how I'd use it" for what it is, a plan and not a diary.
+## 12 AI tools for creating Facebook campaigns
 
 ::: names
 :::
 
-::: tool zeely
-best: Shop owners who want to go from website to ad in one evening
-how: I'd use my own Meta account, make three ads and keep the simple campaign setup.
-Zeely starts with your site or product and makes picture and video ads from it. The $59 plan also has a basic setup for Meta campaigns, so you don't need a second tool.
-It's friendlier to products than to swimming lessons. A candle, a bag, a lamp, that's its world.
-You can run ads through Zeely's partner account, but then there's a $25 daily minimum, and support has to pause things for you. Connect your own.
-+ Ad and campaign in the same place
-+ Lots of styles to choose from
-- The step to the next plan is $375
-- The partner account takes control away
-overall: Overall, a comfortable first tool for small online shops.
+The tools differ mainly in how much they do for you: some provide a complete campaign, while others specialize in creative or in later optimization.
+
+## Tools for a first campaign
+
+::: tool metaads
+best: Learning how a Facebook campaign works
+Meta Ads Manager is Meta's own platform for ads on Facebook, Instagram, Messenger and Audience Network. It includes every goal, placement and format, along with AI functions for audiences, text and images. There's no fee besides your ad spend.
+You can follow the steps in this guide directly in its campaign editor. Write the texts in an AI assistant, upload your own images and build one ad set manually. Advantage+ then handles placements and much of the audience selection. This takes longer than a chat, but you see every setting and will find it easier to check the work of other tools later. For a campaign with a local radius, it's also the most reliable option.
+* **Instant forms:** build lead forms with your own questions.
+* **Radius targeting:** limits delivery to an area around an address.
+* **Text suggestions:** offer variations of your copy.
++ **Complete control:** no setting is hidden by another interface.
++ **No additional subscription:** the full budget goes to ads.
++ **Direct previews:** each placement can be checked before publishing.
+- **Many options:** a first campaign can take one or two hours.
+- **Enhancements need checking:** some may be active by default.
+overall: Create at least your first campaign in Ads Manager, especially for a local business. Use a connected tool once you understand the structure.
 :::
 
-::: tool metamcp
-best: Building it in Claude, straight from Meta
-how: I'd paste the brief, ask for the plan, and let it create everything paused.
-Meta's own server lets an AI app create campaigns, ad sets and ads, with no other company in between. It also handles audiences and tests for later.
-There's no friendly face on it. You get what your AI makes of it, so a clear brief is everything.
-Claude connects by signing in. With ChatGPT, Meta's guide sends you to a developer page first.
-+ New Meta features should show up here early
-+ No extra company with access to your account
-- You'll have to bring the pictures
-- No hand-holding for beginners
-overall: Overall, great if you already chat with Claude all day and know your three drawers.
+::: tool zeely
+best: Online stores that need creatives and a simple campaign
+Zeely is an AI ad tool for small businesses and creators. It turns a product or website into static ads, avatar videos and product clips, using more than 3,000 image references and 800 video references. It works in a web app, on mobile and through Slack.
+The process is guided: add a product, choose a style, edit the ad and continue to the Meta setup. Basic campaign setup is included in Create at $59 a month, so beginners don't need to start in Ads Manager. Bulk launches, templates and connections for up to five ad accounts require Launch at $375. Zeely also offers a partner ad account with a daily minimum of $25. Your own account gives you more control, particularly when you want to pause a campaign.
+* **Product to ad:** creates images and videos from a link or photo.
+* **AI avatars:** present the product in short videos.
+* **Basic Meta setup:** publishes the finished ads.
++ **Guided process:** production and launch follow a clear sequence.
++ **Large template selection:** provides starting points for many products.
++ **Multiple formats:** includes images, carousels and video.
+- **Expensive second level:** no plan exists between $59 and $375.
+- **Better for products than services:** a local course offers less visual material.
+overall: Zeely is a convenient choice for stores that need an ad and a simple campaign quickly. Local service providers should use Ads Manager.
 :::
 
 ::: tool plai
-best: Seeing a finished example before you have an opinion
-how: I'd let it read the website, and then argue with everything it filled in.
-Some people can't work from a blank form. Plai shows you a complete campaign with text, audience and pictures, and suddenly you've got lots of opinions. "No, not *that* photo."
-You can draft during the 7-day trial, but publishing needs a paid plan, from $97 a month.
-Next to Facebook, it covers Google, TikTok and LinkedIn, so the same swim course could go there too.
-+ You react instead of invent
-+ More than one platform
-- Nothing goes live during the trial
-- For one small campaign a month, it's expensive
-overall: Overall, a kind tool for anyone who freezes in front of empty boxes.
+best: Editing a finished proposal instead of starting from zero
+Plai is a marketing platform for small businesses and agencies. It creates campaigns for Meta, Google, TikTok, LinkedIn and other channels, and adds landing pages, social media planning and AI-generated creatives.
+You connect your website, choose a goal and receive a proposal with audience, text and images. You then change what doesn't fit. For Facebook, lead forms, Messenger, WhatsApp, calls and catalogs are supported. "Optimize for Me" can adjust ads and targeting after the launch, so decide whether you want that before you activate it. The 7-day trial lets you prepare campaigns but not publish them. The Brand plan costs $97 a month for one brand, with a fee of 2.5% on ad spend above $20,000.
+* **Campaign proposal:** fills in all levels from your website.
+* **Several campaign types:** cover leads, messages, calls and sales.
+* **Campaign import:** manages ads that were created elsewhere.
++ **Easy for beginners:** you review suggestions and don't face empty fields.
++ **Several channels:** the same offer can be used on Google or TikTok.
++ **Landing pages included:** useful if your website isn't suitable.
+- **No publishing during the trial:** you can't check delivery beforehand.
+- **High price for one campaign:** the fee may exceed 20% of a small budget.
+overall: Plai suits businesses that advertise every month on more than one channel. For a single campaign, the subscription isn't worthwhile.
 :::
 
-::: tool metaads
-best: Doing it yourself, with Meta's AI helping
-how: I'd write the texts elsewhere, build it by hand once, and check every switch.
-Ads Manager has more AI in it than people notice. It suggests text versions, can make backgrounds, and with the Advantage+ settings it picks audiences and placements for you.
-All of it is free, and every option Meta has is in there. That's the good part and the bad part.
-I'd do one campaign this way, even if you never do it again. You'll understand what the other eleven are doing for you.
-+ Costs nothing extra
-+ You see all the settings
-- Some helpers are on without you asking
-- Easy to get lost in
-overall: Overall, still the place where you should check everything, whatever you build it with.
-:::
+## Tools that build campaigns from a chat
 
-::: tool superscale
-best: Finding out what to say in the first place
-how: I'd have it read my reviews and give me five reasons people buy, before it makes a single picture.
-Superscale looks at your reviews and at what others in your market are advertising. Then it turns what it learned into pictures and videos, and puts them on Meta once you press the button.
-Think about it. The best line for the swim school is probably already in a Google review. "I was terrified and nobody laughed." You can't make that up.
-You pay in credits, and there are a few free ones every day.
-+ Starts with customers and not with slogans
-+ You publish each ad yourself
-- Only Meta and Google
-- Without reviews it has less to work with
-overall: Overall, my first pick if you have happy customers and no idea what to write.
+::: tool metamcp
+best: Creating a campaign in Claude with a direct Meta connection
+Meta's ads MCP server connects AI agents to Facebook and Instagram advertising. It can create campaigns, ad sets, ads, audiences and catalogs, and it provides reports and tests. Meta operates the server itself.
+Paste the brief into Claude, ask for the plan and have the approved version created paused. Your assistant is responsible for the strategy and wording, while the server carries out the technical steps. Images have to be ready beforehand. Setup is easier with Claude, where you sign in through a connector, than with ChatGPT, for which Meta's guide requires developer steps. Access is being introduced gradually, so your ad account may not be enabled yet.
+* **Campaign creation:** builds all three levels.
+* **Help Center search:** finds Meta's explanation of a setting.
+* **Tests and catalogs:** support more advanced campaigns later.
++ **No third company:** data moves between Meta and your AI app.
++ **Wide range of functions:** includes tools that many connectors lack.
++ **Account-level restrictions:** unwanted actions can be turned off at Meta.
+- **No guided process:** the quality depends on your brief.
+- **Limited availability:** not every account has access.
+overall: Meta's server is a good choice for experienced Claude users who know the campaign structure. Beginners need a tool with more guidance.
 :::
 
 ::: tool mango
-best: Making the picture and the paused campaign in one conversation
-how: I'd let it write the three reasons, start with one ad, add the other two, and fix the area in Ads Manager.
-With Punchy Mango you describe what you want in ChatGPT, Claude or Cursor. It writes the text, makes an image or a video if you need one (with the price up front), and creates the campaign switched off.
-For our example, though, there's a problem. It sets country, age and interests on Meta, and a 12-mile circle around a pool isn't one of those. So you'd have to change the location by hand before turning it on. If you sell to the whole country, that doesn't matter.
-A new campaign begins with one ad, and you add the others after that.
-+ Paused, with a daily limit you control
-+ You know what a picture costs before it's made
-- Not made for a small local radius
-- No split tests, product catalogs or customer lists
-overall: Overall, more for an online shop that ships everywhere than for a pool in Boise.
-:::
-
-::: tool madgicx
-best: People who'll be running Meta ads every month from now on
-how: I'd launch the campaign first and look at its advice after two weeks of numbers.
-Madgicx only manages Meta, and it's full of opinions about it. Which audience is getting tired, where the money's leaking, which ad should get more.
-It also has a tool for making ads, with ideas from the public Ad Library.
-A first campaign with $420 doesn't give it much to chew on. After three months it's a different story.
-+ Knows Meta better than the generalists
-+ Starts at $45 for small budgets
-- Needs some history to be useful
-- The price climbs with your spending
-overall: Overall, more of a second step than a first one.
-:::
-
-::: tool adespresso
-best: Testing three headlines against three pictures, properly
-how: I'd give it two pictures and two headlines, so four ads, and stop there.
-AdEspresso builds every combination of what you give it, and it tells you the number before it creates them. With three pictures, three headlines and two texts, that's 18 ads. For $420! You see the problem.
-That little number on the side is a better teacher than most courses.
-Its Starter plan covers up to $1,000 of ad spend a month.
-+ Clear tests with a clear winner
-+ Warns you about too many versions, just by counting
-- Won't come up with the ideas
-- Feels like an older tool
-overall: Overall, for the curious person who wants to know *why* something worked.
-:::
-
-::: tool omneky
-best: Ads that look like your brand in all sizes
-how: I'd give it the website, pick one look, and order that look in every format.
-Facebook shows your ad in the feed, in stories, in the right column and in places you've never clicked. Each one wants its own shape. Omneky makes them all from one idea, with your colors and fonts.
-It can launch on Meta too, and on a bunch of other channels.
-The small plan has 200 credits, and a good picture takes 7. So that's about 28 pictures.
-+ Every size without redoing the design
-+ Launches as well as designs
-- Credits set the pace
-- Campaign settings aren't its strong side
-overall: Overall, strong on looks, so-so on the drawers.
+best: Creating the ad and the paused campaign together
+Punchy Mango turns ChatGPT, Claude or Cursor (now Grok Build) into a workspace for paid ads. On Meta, it creates campaigns for sales, leads, traffic and views, produces images and videos, and checks running ads for problems.
+You can use the brief from step 6. The agent proposes text and settings, creates an image if required, shows its price, and builds the campaign paused after your approval. It begins with one ad, and the second and third are added afterwards. It can also create an instant form and list new leads. Location is set by country, so a radius around an address has to be entered in Ads Manager before launch. For the swim school, this is an important additional step.
+* **Complete setup:** covers goal, audience, budget, text and creative.
+* **Lead form:** collects contact details and displays them in the chat.
+* **Spending limit:** begins at $50 a day per ad account.
++ **Clear review:** you see the plan before anything is created.
++ **Production included:** a missing image isn't an obstacle.
++ **Free plan:** 15 tasks are enough to create a first campaign.
+- **No local radius:** city-based businesses have to complete the targeting manually.
+- **No tests or catalogs:** campaigns are limited to simple structures.
+overall: Punchy Mango is best for businesses that sell nationally and want to work in a chat. For local campaigns, Ads Manager is more direct.
 :::
 
 ::: tool pipeboard
-best: People who know what they want and want all of it
-how: I'd ask it to read the draft back to me, setting by setting.
-Pipeboard gives your AI app a long list of Meta actions. If Ads Manager can do it, there's a good chance that Pipeboard can as well, from targeting to budgets.
-It won't tell you if "swimming" is a silly interest. It'll just add it, very precisely.
-The free plan has 30 runs a week, so do your thinking before you start.
-+ Very complete
-+ New campaigns are paused by default
-- No opinions, good or bad
-- It assumes that you speak Meta
-overall: Overall, a power tool. Lovely in the right hands.
+best: Advanced users who want to control each setting by chat
+Pipeboard connects AI assistants with 11 ad platforms and offers more than 130 functions for Meta. It's aimed at agencies and advertisers who already know the terminology and want to work faster.
+After the campaign is built, ask the assistant to read back every setting from Meta and compare it with your brief. Targeting, budgets, bids, creatives and duplicates can be controlled precisely. Pipeboard won't point out that an interest is unsuitable, because the assessment comes from your AI assistant. New Meta campaigns are paused by default. The free plan includes 30 tool runs a week, and a campaign can use many of them, so prepare the plan before you start.
+* **Detailed targeting:** controls location, audience and placements.
+* **Creative upload:** adds images and videos from cloud folders.
+* **Campaign copies:** duplicate a structure in one step on paid plans.
++ **High precision:** most Ads Manager settings are available.
++ **Paused by default:** mistakes can be corrected before launch.
++ **Unlimited runs on paid plans:** extensive work doesn't raise the cost.
+- **No creative production:** images have to come from another tool.
+- **Technical knowledge required:** vague requests lead to vague settings.
+overall: Pipeboard is a strong choice for experienced advertisers with a clear plan. Beginners should start with Ads Manager or Zeely.
+:::
+
+## Tools for messages and creative
+
+::: tool superscale
+best: Finding ad messages in customer reviews
+Superscale is an AI app for creative strategy, ad production and media buying on Meta and Google. It works in Claude, ChatGPT and Grok and is used by consumer brands and agencies.
+It addresses step 4 of this guide. Superscale reads customer reviews, search queries and competitors' ads, identifies recurring reasons to buy and develops ads from them. It also uses your colors, typeface and photos. Before publication, you approve each ad with a button. The free plan includes three credits a day, and Pro costs €49 a month plus VAT for 100 credits. A new business without reviews benefits less, although the competitor analysis still works.
+* **Review analysis:** identifies common motives and wording.
+* **Competitor overview:** shows which messages are already widespread.
+* **Static and video ads:** apply the findings in your design.
++ **Evidence for ad ideas:** messages are based on customer statements.
++ **Production and launch:** no transfer to another tool is needed.
++ **Unlimited people:** colleagues can work in the same account.
+- **Two platforms only:** TikTok and LinkedIn aren't included.
+- **Credits limit video production:** clips use far more than images.
+overall: Superscale is the best choice if you have satisfied customers but no clear message. If your images and texts are finished, you don't need it.
+:::
+
+::: tool omneky
+best: Consistent ads in every Facebook placement
+Omneky generates image, video and avatar ads from brand assets and publishes them to nine channels, including Meta. Marketing teams use it to keep colors, fonts and tone consistent across many ads.
+It reads your website, creates a brand profile and produces one concept in up to 14 aspect ratios. That covers the feed, Stories, Reels and smaller placements without manual redesign. You can then launch the ads from Omneky or upload them yourself. The Lite plan has 200 credits, enough for about 28 HD images. Avatars and commercials require Standard at $99 a month. Audience, budget and form settings are less detailed than in Ads Manager, so check them there.
+* **Brand system:** stores logo, colors, fonts and voice.
+* **Format adaptation:** converts one design into 14 ratios.
+* **Channel launch:** publishes ads to Meta and other platforms.
++ **Uniform design:** suitable for teams with fixed brand guidelines.
++ **Cost shown in advance:** the app displays the credits for each creation.
++ **Expandable credits:** additional credits don't expire.
+- **Watermark in the trial:** test ads can't be used.
+- **Less campaign control:** complex setups require another tool.
+overall: Omneky is suitable for brands that need many sizes in a consistent style. For the plan and budget, combine it with Ads Manager.
+:::
+
+## Tools for testing and regular campaigns
+
+::: tool adespresso
+best: Structured tests of images and headlines
+AdEspresso creates, tests and analyzes Facebook and Instagram ads. It's an established tool with a focus on split tests and few AI functions. Small businesses and agencies use it to compare creative elements systematically.
+You enter several images, headlines and texts, and the software forms all combinations. The number of ads is displayed before creation. This is important, because three images, three headlines and two texts already produce 18 ads, too many for a $420 budget. With two images and two headlines, you get four. The Starter plan costs $49 a month and covers up to $1,000 in monthly ad spend. Ideas and texts have to come from you or an AI assistant.
+* **Combination testing:** creates ads from individual elements.
+* **Result breakdown:** shows which image or headline performed best.
+* **Automatic rules:** adjust ads based on performance.
++ **Clear findings:** elements can be evaluated separately.
++ **Visible test size:** prevents an accidental excess of variations.
++ **14-day trial:** long enough to prepare and run a small test.
+- **Spend limit on Starter:** larger budgets need the $99 plan.
+- **Little AI support:** it doesn't develop campaign ideas.
+overall: AdEspresso suits advertisers who want to learn which element makes a difference. It's not a tool for generating a complete campaign.
+:::
+
+::: tool madgicx
+best: Improving Meta campaigns after the first weeks
+Madgicx is an AI marketing platform that focuses on Facebook and Instagram. It analyzes accounts, recommends changes, develops new creatives and launches ads. It's mainly designed for online stores and agencies.
+For your first campaign, it provides concepts from the Ad Library and a launcher for several ads. Its main advantage appears later, when there's enough data to detect fatigue, inefficient audiences and opportunities to increase budgets. Recommendations include a reason and are applied after approval. The price starts at $45 a month for ad spend below $1,000, which would add about 10% to the cost of the example campaign. A trial makes most sense after two to four weeks of results.
+* **Account analysis:** finds inefficient spend and scaling potential.
+* **Ad Launcher:** publishes combinations of images and text.
+* **Reporting:** combines ad data with store results.
++ **Meta expertise:** functions are tailored to one advertising system.
++ **Clear next steps:** results are translated into recommended actions.
++ **Low initial price:** suitable for smaller regular budgets.
+- **Needs historical data:** a new account provides few insights.
+- **Increasing cost:** the subscription follows your ad spend.
+overall: Madgicx is a good second step for businesses with ongoing Meta campaigns. It's not necessary for a first test with one ad set.
 :::
 
 ::: tool adamigo
-best: A steady stream of suggestions after launch
-how: I'd approve its first ten ideas one by one and see how many I agree with.
-AdAmigo.ai makes ads in the style of the ones that already worked for you, puts them live on Meta or Google when you agree, and comes back the next day with more.
-So it needs an account with a bit of a past. Otter & Oar has nothing yet, and it'd be guessing just like you.
-From $99 a month per brand. That's a quarter of our example's whole budget.
-+ Learns from your own winners
-+ Shows the reason for each idea
-- Not much help for a brand-new account
-- The fee is big next to a small budget
-overall: Overall, worth it when Facebook is a monthly thing for you, not a one-off.
+best: Daily optimization proposals for Meta and Google
+AdAmigo.ai is an AI agent that designs, launches and optimizes ads on Meta and Google. It works in its own app and in Slack, and is priced per brand. Local businesses, stores and agencies are among its target groups.
+You can request a campaign in the chat, and the ads start paused. Autopilot then reviews the account every day and proposes changes such as pausing an ad, excluding search terms or creating a new version of a successful ad. By default, you approve each one. Entry costs $99 a month, includes two recommendations a day and is intended for accounts spending less than $2,000. Automatic application of approved change types requires the $349 plan.
+* **Chat agent:** creates campaigns and answers questions about results.
+* **Autopilot:** prepares a daily list of improvements.
+* **Creative credits:** cover about ten ads a month on Entry.
++ **Ongoing support:** optimization doesn't depend on your requests.
++ **Approval by default:** changes aren't applied automatically at first.
++ **Free team members:** included in every plan.
+- **Cost for small budgets:** $99 is almost a quarter of the example budget.
+- **Price per brand:** agencies pay for each client.
+overall: AdAmigo.ai is worth considering for businesses that advertise continuously. For one seasonal campaign, use Ads Manager or a tool with a free plan.
 :::
 
 ::: tool adsuploader
-best: When you have 40 pictures and a good campaign already
-how: I'd copy the settings of my best ad and drop the new files in.
-This is for later, or for agencies. Ads Uploader takes a folder of finished ads, sorts the sizes into the right spots, and launches them with the settings of one you already have.
-You can decide for each account if an AI may look, launch or edit. Launching is allowed from the start, so look at that before you connect it.
-It's $59 a month, or $44 if you pay for a year.
-+ Saves hours when there are lots of files
-+ Detailed rights for each ad account
-- Doesn't write or design for you
-- Pointless for three ads
-overall: Overall, brilliant for volume, and our swim school will never need it.
+best: Adding many finished ads to an existing campaign
+Ads Uploader is a specialized tool for uploading Meta ads in batches. It takes images, videos and carousels from a computer or cloud storage and applies the settings of an existing ad.
+It becomes relevant when your first campaign works and you have 20 or 40 new creatives. You select a successful ad as a template, assign the files and review the previews. This avoids repeated entry of links, buttons and tracking parameters. Claude and other agents can perform the same steps, with separate permissions for each account. Launching may be allowed at first, so check the agent settings. The Solo plan costs $59 a month for unlimited ad accounts.
+* **Batch upload:** creates many ads in one process.
+* **Template ad:** transfers proven settings.
+* **Permission settings:** restrict what an AI agent may do.
++ **Saves repeated work:** particularly useful for frequent tests.
++ **Fixed cost:** ad spend and volume don't affect the price.
++ **Trial without a card:** 7 days.
+- **No strategy or design:** you need finished ads and a clear structure.
+- **Unnecessary for small tests:** three ads are quicker to create manually.
+overall: Ads Uploader is a good addition for teams that produce many creatives. It isn't intended for creating a first campaign.
 :::
 
-## What I'd go with
+## Which tool should you choose?
 
-Selling products from a website? Start with **Zeely**, or use **Punchy Mango** if you're already in a chat all day and you sell to a whole country. For something local, like a school, a salon or a roofer, I'd build it in **Meta Ads Manager** and use a normal AI chat for the words. **Superscale** if you don't know what to say. **AdEspresso** if you want to test it cleanly. And **Madgicx** or **AdAmigo.ai** once it's working and you want more of it.
+- **Local business or first campaign:** Meta Ads Manager with an AI assistant for the text.
+- **Online store without a designer:** Zeely, or Punchy Mango if you prefer to work in a chat.
+- **Unclear message:** Superscale.
+- **Experienced advertiser:** Meta's MCP server or Pipeboard.
+- **Regular campaigns:** Madgicx for Meta, AdAmigo.ai for Meta and Google.
 
-I keep noticing that Meta takes over more of drawer two every year. It wants to find the people for you, and it's getting pretty good at that. So the ad itself is slowly becoming the targeting. If your text says "we stay where you can stand", the right people will stop scrolling.
+After the launch, you can manage the campaign from an AI assistant. The process is described in our guide to [running Facebook ads from ChatGPT](/blog/how-to-run-facebook-ads-from-chatgpt).
 
-Which means your best skill isn't clicking the right settings. It's knowing your customers well enough to say one true thing to them.
+## FAQ
 
-Now go take a picture of those towels.
+### Can ChatGPT create a Facebook ad campaign?
+
+ChatGPT can write the plan and texts without a connection. To create the campaign in your ad account, it needs a connected tool. Which connections are available depends on your ChatGPT plan.
+
+### How much should I spend on a first campaign?
+
+Choose an amount that can produce at least 10 to 20 results at a realistic cost. If you expect $15 per lead, that means $150 to $300. Don't spend more than you can afford to lose while you test an offer.
+
+### How many ads should I start with?
+
+Three ads with clearly different messages are sufficient for a small budget. More variations divide the data and delay a decision. Add new ads when you know which message works.
+
+### Is Advantage+ suitable for beginners?
+
+Yes. It reduces the number of targeting decisions and uses Meta's data. You should still set the correct location, budget, goal and creative enhancements yourself.
+
+### How long does it take before a campaign shows results?
+
+The first leads or sales can arrive within a day, but individual days are unreliable. Evaluate a small campaign after one to two weeks or after enough results to compare the ads. Correct technical errors immediately.

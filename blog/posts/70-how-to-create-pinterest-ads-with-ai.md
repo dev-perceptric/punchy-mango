@@ -3,330 +3,380 @@ title: How to create Pinterest ads with AI
 keyword: create pinterest ads with ai
 kind: How to
 live: 2027-01-18T17:30:00Z
-desc: Create Pinterest ads with AI, from the first Pin to a paused campaign. Sizes, titles, keywords, budget and tracking with one example shop, plus 12 tools.
+desc: Create Pinterest ads with AI in eight steps, including goals, Pin sizes, titles, keywords, tag, budget and a paused campaign, with 12 tools compared.
 ---
-Picture a Pinterest board called "hallway, one day". It's four years old. It has 61 Pins in it, and the hallway is still beige.
+People use Pinterest to plan future purchases, projects and events. They save ideas and often return to them weeks or months later. A good Pinterest ad therefore needs to be useful enough to save, and it should be measured over a longer period than an ad on Instagram or TikTok.
 
-I'd bet a thousand people have that exact board, and it explains the whole platform. People go to Pinterest to plan a thing they haven't bought yet. Sometimes they buy it on Thursday. Sometimes it takes four years and a new landlord. Either way, somebody's product ends up in that hallway, and it's probably going to be one they saved.
+AI can help with vertical images, titles, descriptions, keyword lists and campaign setup. The product itself, the goal and the budget still need to be defined by you.
 
-So a Pinterest ad has a strange and rather nice job. It doesn't have to interrupt anyone. It has to be worth keeping.
+This guide shows how to create a Pinterest campaign with AI, from selecting the objective to evaluating results after four weeks. It includes current formats, two prompts and a comparison of 12 tools, based on their websites, documentation and pricing pages as of December 2026.
 
-AI is useful for this, and I'll show you where: the pictures, the titles, a long list of search words, and putting the campaign together so it's off until you say otherwise. I'll also show you the one moment where I'd close the chat and use Pinterest's own screen, because it's faster.
+## What you need before you start
 
-We'll follow one small shop the whole way. Then I'll go over 12 tools.
+- **A Pinterest business account:** with access to Pinterest Ads Manager and a payment method.
+- **A website or store:** each Pin should lead to a suitable product or category page.
+- **Good source images:** ideally the product in use and not only on a white background.
+- **The Pinterest tag:** it measures visits, sign-ups and purchases after a click.
+- **A realistic budget:** calculate how many orders are required to cover the test.
 
-Beige hallway, your time has come.
+**The example in this guide:** an online store sells removable wallpaper for rental apartments. A roll costs $48, four samples cost $6, and an average room requires five rolls. The profit per room is $105 before advertising. With a budget of $420, the store needs four room orders to break even.
 
-## Meet the wallpaper people
+## Step 1: Select the correct objective
 
-**Moss Street** sells peel-and-stick wallpaper for renters. I invented it. A roll is $48, a pack of four samples is $6, and a normal room takes about five rolls. After printing and shipping, they keep around $105 from a room.
+Pinterest offers objectives for awareness, video views, consideration, leads, sales and app installs. Sales may appear to be the obvious choice, but automated optimization needs data. For Performance+ campaigns, Pinterest recommends sales or leads for businesses with **at least 50 conversions a week**. Businesses with fewer conversions should start with **consideration**.
 
-They've got $420 to try Pinterest for four weeks. So four rooms, and they're even. Remember that number, because it's a lot more useful than "engagement".
+The wallpaper store receives nine orders a week and therefore selects consideration. Within this objective, distinguish between two results:
 
-They've never advertised on Pinterest, and hardly anyone buys from their website each week. That second fact is going to decide the goal.
+- **Pin clicks:** a person opens a larger view of the Pin.
+- **Outbound clicks:** a person leaves Pinterest and visits your website.
 
-## Pick the goal by how many sales you already have
+Choose **outbound clicks** if you want visitors in your store. This optimization requires automatic bidding. According to Pinterest, billing is still based on the Pin click.
 
-Pinterest calls the goals objectives, and there's a list of them: awareness, video views, consideration, leads, sales, app installs. Most people see "Sales" and press it. I mean, who wouldn't?
+## Step 2: Install the Pinterest tag
 
-But look at what Pinterest says about its automated campaigns. Leads and sales work best with **50 or more conversions a week**. With fewer than that, it tells you to start with **consideration**, which goes for clicks.
+Set up tracking before you create the campaign, because the first data can take up to a day to appear.
 
-Moss Street has about nine orders a week. So consideration it is.
+1. Open Pinterest Ads Manager.
+2. Go to **Business > Conversions**.
+3. Connect a supported store platform or add the Pinterest tag manually. You can also send the installation instructions to a developer.
+4. Test page visit, add to cart and checkout.
+5. Confirm that the order value is transferred correctly.
 
-Inside consideration there's a second choice that's easy to miss:
+You need the tag even for a traffic campaign. Otherwise you can't determine whether visitors order samples or wallpaper later.
 
-- **Pin clicks:** someone taps your Pin to look at it bigger.
-- **Outbound clicks:** someone leaves Pinterest and lands on your website.
+## Step 3: Create suitable Pins
 
-You want outbound clicks. A person admiring your wallpaper in close-up is lovely, but the samples are on the website. Two details from Pinterest's help pages: you have to use its automatic bidding for this one, and you're billed for the Pin click either way.
+Pinterest recommends a **2:3 ratio at 1000 x 1500 pixels** for standard image ads. Taller images may be cropped in the feed. On a computer, PNG and JPEG files can be up to 20 MB. For video ads, 6 to 15 seconds are recommended.
 
-## Make Pins that someone would save
+Show the product in a realistic use case. AI can take a photo of the wallpaper and create a hallway, kitchen or children's room around it. Pattern, scale and color have to match the original. Compare both images at high magnification and ask for a new version if details have changed.
 
-### The shape
+If an image was significantly edited with AI, activate **"Mark as AI-Modified"** when you create the ad. Pinterest can also recognize and label AI content automatically.
 
-Pinterest recommends **2:3, so 1000 x 1500 pixels**. If you go taller, the bottom can get cut off in the feed. PNG or JPEG, up to 20 MB on a computer.
+For the example, four Pins are sufficient:
 
-There's a small detail in the specs that I liked. If your picture has a white background, Pinterest puts a very light gray layer over it, so that it doesn't melt into the app. So a product on pure white never looks quite as crisp as it does on your computer. One more reason to photograph the wall and not the roll.
+1. A narrow rental hallway with the wallpaper.
+2. A small kitchen with a different pattern.
+3. A short video that shows how the wallpaper is removed.
+4. Four samples with the price of $6.
 
-Video works too, and they recommend 6 to 15 seconds for an ad.
+## Step 4: Write titles and descriptions
 
-### The picture
+A Pinterest title can have up to **100 characters**, but often only the first 20 to 25 are visible in the feed. Put the use case first, for example "Renter-friendly hallway". A brand name can appear later.
 
-Here's what I'd have AI do for Moss Street. Take one honest photo of the real pattern on a real wall, and use AI to make the *room* around it: a narrow hallway, a rental kitchen, a kid's corner with a crooked lamp.
+The description can contain up to **800 characters**. It isn't displayed in ads, but Pinterest uses it to understand the topic and select suitable users. Write complete sentences with relevant search terms and avoid a plain list of keywords.
 
-What I wouldn't do is let it draw the wallpaper. If the fern has six leaves on the roll and nine in the ad, you'll be getting emails about ferns until spring. Zoom in and count.
+::: prompt Create Pinterest concepts and texts
+Product: [name, price, material, dimensions]
+Use cases: [rooms, occasions or projects]
+Customer language: [paste reviews or questions]
+Landing pages: [URLs]
 
-Pinterest has a toggle called **Mark as AI-Modified** when you make an ad. Use it for pictures like this. It can also detect AI by itself and add a label, so you're not hiding anything by leaving it off.
+Develop six Pinterest ad concepts. For each one, provide:
+1. A realistic 2:3 scene that uses my original product photo
+2. A title of up to 100 characters, with the use case in the first 25
+3. A description of 300 to 500 characters in complete sentences
+4. The most suitable landing page
+5. The customer's planning stage: inspiration, comparison or purchase
 
-### The words
-
-You get **100 characters** for the title, but only the first 20 to 25 or so may show in the feed. So "Moss Street Premium Removable" is a waste of the best spot you've got. "Renter-friendly hallway" fits, and it's what someone would think.
-
-Then there's the description, up to 800 characters. Nobody sees it on an ad. Pinterest says so itself. It reads the description to decide who gets the ad, so write it for the machine, in full normal sentences, with the things people search for.
-
-::: prompt Six Pins from one product
-Product: [what it is, price, what it's made of]
-Rooms or moments it's for: [list]
-Words my customers use: [paste a few reviews or emails]
-
-Give me six Pin ideas. For each one:
-1. The scene in one sentence, vertical 2:3, with my real product photo as the base.
-2. A title of up to 100 characters. The first 25 have to make sense alone.
-3. A description of 300 to 500 characters in normal sentences, with the words people would search for.
-4. Which page of my site it should link to.
-
-Three ideas for people who are just dreaming, three for people who are ready to order a sample. Don't change the product, and don't invent a discount, a review or a claim.
+Create three concepts for inspiration and three for people who are ready to order. Keep the product unchanged. Don't invent discounts, reviews, properties or guarantees.
 :::
 
-From that list I'd make these four for Moss Street: the hallway, the rental kitchen, "how it comes off again" (a short video, because it's the first thing renters worry about), and a flat picture of four samples for six dollars.
+Check whether a person can understand the title without the image and whether the landing page shows exactly the displayed product.
 
-## Give it words to search for
+## Step 5: Prepare the keyword list
 
-This is what makes Pinterest different from Instagram. People type things in. You can aim at those searches, and Pinterest recommends **at least 25 keywords** in an ad group.
+Pinterest is also a search platform. It recommends **at least 25 keywords** per ad group. Ask the AI for 40 terms in three groups: room or project, product type and specific features. Remove terms that don't match your offer.
 
-It's also the most boring job in this post, so give it to AI. Ask for 40, sorted by how close the person is to buying. Then throw out the silly ones yourself.
+For the wallpaper store, suitable terms include:
 
-For Moss Street, you'd get things like *renter friendly wallpaper*, *small hallway ideas*, *peel and stick kitchen*, *temporary wall decor*, *green botanical wallpaper bedroom*. Leave them on broad match to begin with. If you'd like to be picky, quotation marks mean phrase match, square brackets mean exact, and a minus in front blocks a search.
+- renter friendly wallpaper
+- small hallway ideas
+- peel and stick kitchen wallpaper
+- temporary wall decor
+- green botanical wallpaper bedroom
 
-I'd block *desktop wallpaper* and *phone wallpaper* on day one. Ask me how many people search for "wallpaper" and want a picture of a mountain. (All of them.)
+Start with broad match. For phrase match, use quotation marks, and for exact match, use square brackets. A minus sign excludes a term. "Desktop wallpaper" and "phone wallpaper" should be excluded from the beginning, because they describe digital images.
 
-For the rest of the audience, keep it simple. The United States, all genders, adults. The keywords are doing the aiming already.
+Combine the keywords with broad demographic settings. The keywords already identify interest, so further narrow restrictions could reduce delivery too much.
 
-## Put a number on it
+## Step 6: Define budget and duration
 
-Pinterest says there's no minimum budget for its automated campaigns, and there's a small lowest bid that depends on the country. So the real question is how much you need to learn something.
+The example store uses **$15 a day for 28 days**, a total of $420. Pinterest offers two types of daily budget:
 
-I'd set **$15 a day for 28 days**, and that's the $420. When you choose a daily budget, there are two kinds. A fixed one spends about the same every day. The Performance+ one treats your number as an average for the week, so you may see up to roughly $19 on a good day and less on the next. Both are fine. But you can't change the budget *type* after the ad group exists, so decide before.
+- **Fixed daily budget:** spending is similar every day.
+- **Performance+ daily budget:** the amount is treated as a weekly average, so some days can be about 25% higher.
 
-And please don't judge it after a weekend. For its automated Performance+ campaigns, Pinterest says that learning takes two weeks on average. I'd give a normal one at least that long, and I wouldn't change things in the meantime.
+You can't change the budget type after the ad group has been created. Select the fixed budget if you need a predictable amount every day. For Performance+ campaigns, Pinterest states an average learning time of about two weeks. Avoid major edits during this period.
 
-## The tag, before the money
+## Step 7: Create the campaign paused
 
-The **Pinterest tag** is a bit of code on your website that tells Pinterest what people did after the click. You'll find it in Ads Manager under Business and then Conversions. If your shop runs on one of the partner platforms, you connect it without touching code. Otherwise there's a button that emails the instructions to whoever does your website.
+A connected AI tool can now transfer the prepared information into the ad account:
 
-It can take a day until it shows up, so do it first.
+::: prompt Build a paused Pinterest campaign
+Prepare a Pinterest campaign with these settings:
 
-You need it even for a clicks campaign. In four weeks you'll want to know how many of those visitors ordered samples, and "I think it was a few" isn't an answer.
+Objective: consideration
+Optimization: outbound clicks with automatic bidding
+Budget: fixed, $15 a day, from [date] to [date]
+Audience: adults in the United States
+Keywords: [paste list with match types]
+Exclusions: [paste terms]
+Ads: [Pin links or files, titles, descriptions and landing pages]
+URL parameters: utm_source=pinterest&utm_medium=paid&utm_campaign=[name]
 
-## Let the AI build it, switched off
-
-Now everything's decided, and the typing part is short. This is what I'd paste into a connected AI:
-
-::: prompt Build it paused
-Create a Pinterest campaign and leave everything paused.
-
-Objective: consideration, outbound clicks, automatic bidding
-Budget: $15 a day, [start date] to [end date]
-Country: United States, adults, all genders
-Keywords: [paste the list]
-Pins: [four files or Pin links, with title, description and page]
-Every link ends with: ?utm_source=pinterest&utm_medium=paid&utm_campaign=renters
-
-Show me all settings in one list before you create anything. If a setting is out of your reach, name it and I'll do that part in Pinterest. And tell me if making a Pin will put it on my public board.
+Show the complete setup first. List every setting you can't create through your connection. State whether creating a Pin will publish it on a public board. After my approval, create the campaign, ad group and ads paused and read back the saved settings.
 :::
 
-That last line matters more than it looks. With some tools, the *campaign* is paused and the *Pin* is live on your board the moment it's made. So don't approve a Pin with a typo in it because "it's all paused anyway".
+**Important:** a paused campaign doesn't always mean that the Pin is private. Many connections create a public Pin first and then use it in the paused ad. Check images and text before you approve the Pin.
 
-::: chat Sample chat, invented to show the idea
-You: Anything you couldn't set?
-Claude: Two things. I can't add negative keywords, so "phone wallpaper" isn't blocked yet. And the video has no title in your list, so I left that Pin out.
-You: Title for the video: "It comes off again. Watch."
-Claude: Added, 26 characters. The campaign, the ad group and all four ads are paused.
-:::
+Open the campaign in Ads Manager afterwards and verify objective, budget type, dates, country, keywords, links and mobile preview. The review can take up to 24 hours. Changes to the creative or targeting may require another review.
 
-Then open Ads Manager and check five things with your own eyes: the objective, the daily number, the country, each link, and the way the pictures are cropped on a phone.
+### When Quick create is faster
 
-When you press go, the review can take **up to 24 hours**. If you edit the description or the targeting afterwards, it goes back in the line for another one. So read it twice now.
+If you only want to promote one Pin, use **Quick create** in Pinterest Ads Manager. You select a goal, Pin or link, age, location and daily budget. The remaining targeting is automatic. Pinterest recommends at least ten days for such a campaign. For several Pins, a detailed keyword list or separate audiences, a full campaign is more suitable.
 
-## When I'd just do it by hand
+## Step 8: Evaluate the results after four weeks
 
-If you've got one good Pin and one page to send people to, skip the AI for the building part.
+Look at these figures in order:
 
-Pinterest has something called **Quick create**. You choose a goal, pick the Pin or paste a link, set age and place, type a daily budget and publish. That's the whole thing. By the time you've connected a tool and explained your business to it, you'd be done. Pinterest recommends letting one of those run for at least 10 days.
+1. **Saves:** they show whether the idea is relevant for future planning.
+2. **Outbound clicks and cost per click:** they measure interest in the website.
+3. **Sample orders:** they are an early purchase signal.
+4. **Orders and revenue:** consider that customers may return weeks later.
 
-You give up the keywords, since everything beyond age and place is automatic. So here's my rule. **One Pin: Quick create. Several Pins, a long keyword list or a second audience: let AI build it.** And use AI for the pictures and titles in both cases.
+If one Pin receives many saves but few outbound clicks, make the product or next step clearer. If visitors arrive but don't order, check the landing page and shipping costs. Develop two new versions of the strongest concept before you increase the budget.
 
-## Four weeks later
+## Common problems
 
-Don't start with the clicks. Look at this order:
+- **The Pin receives few impressions:** check review status, bid, audience size and keywords.
+- **The image looks gray at the edges:** Pinterest adds a light overlay to white backgrounds. Use a room or colored background.
+- **The product is cropped:** export the image in 2:3 and keep important elements away from the edges.
+- **No conversions are visible:** test the tag and compare the UTM parameters with your store data.
+- **The AI tool can't exclude keywords:** add them manually in Ads Manager before activation.
 
-1. **Saves.** That's the hallway board. Someone wants to come back.
-2. **Outbound clicks,** and what one cost.
-3. **Sample orders** in your shop, from the links with the tag on the end.
-4. **Rooms.** The big orders come weeks after the samples.
-
-If the kitchen Pin gets saved a lot and the hallway one doesn't, you know what to make next. If nothing's saved, it's nearly always the picture and hardly ever the bid.
-
-## 12 tools for making and launching Pinterest ads
-
-First the ones for the pictures, then the ones for the campaign, then two for people who like to do it their own way. I read their docs and pricing pages for this. I didn't launch a campaign with each of them.
+## 12 AI tools for creating Pinterest ads
 
 ::: names
 :::
 
-## Making the Pin
+The first group creates images or videos. The second builds campaigns, while the third consists of direct and technical options.
+
+## Tools for Pin design
 
 ::: tool pomelli
-best: A style for your Pins when you don't have one
-how: I'd give it the shop's address, take the colors it finds, and ask for vertical room scenes.
-Six Pins that look like they came from six different companies don't add up to anything. Pomelli is Google's free experiment that reads your website and works out your fonts, colors and tone, and then makes pictures in that style.
-For Moss Street that means the hallway and the kitchen look related. Nice.
-Do count the leaves on the fern, though. Google says itself that product details can come out different.
-+ Costs nothing for now
-+ Pins that look like one family
-- Doesn't put anything on Pinterest
-- Only in the countries Google lists
-overall: Overall, a very good free afternoon before you spend the first dollar.
+best: Developing a consistent style from an existing website
+Pomelli is a free Google Labs experiment that analyzes a website and creates marketing visuals in a matching style. It's suitable for small stores without a designer that need several related images.
+Enter the store address, check the identified brand colors and request vertical scenes for different uses. The hallway and kitchen Pins can then share the same visual style. Google notes that product details may differ in generated images, which is particularly important for patterns, fabrics and furniture. Use a real product photo as a comparison and reject inaccurate results. Pomelli doesn't connect with Pinterest, so you need to download the images. It's available in selected countries only.
+* **Brand profile:** derives colors, fonts and tone from a website.
+* **Campaign themes:** suggest several visual directions.
+* **Text and image editing:** allows changes before export.
++ **Free starting point:** useful for first Pin concepts.
++ **Consistent series:** images belong to the same visual identity.
++ **No prompt knowledge:** suggestions are based on the website.
+- **Product accuracy varies:** each image requires a careful check.
+- **No Pinterest keywords:** search-related text must be created separately.
+overall: Pomelli is suitable for stores that need a visual direction before the campaign. Products with precise patterns should be shown mainly in real photos.
 :::
 
 ::: tool capcut
-best: The six-second "it comes off again" video
-how: I'd film one hand peeling one strip, cut it to eight seconds and put one line of text on it.
-For a short video Pin, you don't need a studio. You need a phone, a wall and CapCut.
-Cut it upright, keep the text big, and have it make sense without sound. The free version does all of that. Pro is $19.99 a month and mostly adds AI credits.
-+ Free is enough for a Pin
-+ Quick to make a second version
-- Its templates look like TikTok, and Pinterest is calmer than that
-- Knows nothing about campaigns
-overall: Overall, all you need for the video part.
+best: Producing short instructional and demonstration Pins
+CapCut is an editor for videos and images on mobile devices, computers and in the browser. It offers captions, voiceovers, AI effects and simple design functions, and is suitable for users without editing experience.
+For Pinterest, short instructions often work better than fast entertainment. The wallpaper store can show how a strip is removed, add a clear text in the first scene and export the vertical video. Keep it between 6 and 15 seconds and ensure that it can be understood without sound. Avoid templates with many effects, because the product should remain visible. The free plan is sufficient for this task. Pro costs $19.99 a month and mainly adds premium material and AI credits.
+* **Text overlays:** explain individual steps.
+* **Vertical formats:** adapt footage for mobile viewing.
+* **Image resolution tool:** improves small product photos.
++ **Easy tutorial production:** clips can be arranged quickly.
++ **Works with phone footage:** no professional equipment is required.
++ **Free basic version:** suitable for occasional Pins.
+- **Templates often follow TikTok trends:** they may not match Pinterest.
+- **Separate campaign tool required:** CapCut doesn't manage Pinterest ads.
+overall: CapCut is the best addition in this list for video Pins. If you only need product images, Pomelli or an integrated AI tool is more direct.
 :::
 
-## Building the campaign
+## Tools for creating Pinterest campaigns with AI
 
 ::: tool porter
-best: Doing the Pin and the campaign without paying
-how: I'd have it make one Pin first, look at it on the board, and only then ask for the campaign.
-Porter Metrics is a reporting tool that also builds on Pinterest. It publishes Pins, creates campaigns, adds keywords and audiences, and it asks you before each of those.
-It's also the one whose website tells you clearly that a Pin becomes public while the campaign sleeps. I trust a tool more when it warns me about itself.
-You can connect three accounts for free. The history stops at 30 days, so save your results somewhere before the four weeks are gone.
-+ Pins, keywords and campaign in one place
-+ Free for a shop this size
-- A month of history isn't much on Pinterest
-- Costs $15 per account a month after the free plan
-overall: Overall, this is where I'd send Moss Street first.
+best: Publishing Pins and campaigns with a free plan
+Porter Metrics is a marketing data platform with reports, research and campaign functions for more than 40 sources. It can be used in ChatGPT, Claude, spreadsheets and Data Studio and is aimed at small teams and agencies.
+On Pinterest, it can publish Pins, create campaigns, add keywords and define audiences after confirmation. Its documentation explains that a new Pin can be public although the associated campaign is paused. For the example, create and check the first Pin before you request the campaign. The free plan includes three accounts, unlimited actions and 30 days of history. Export results before the end of the four-week test. Paid accounts cost $15 a month and include unlimited history.
+* **Pin publishing:** adds images with title, description and link.
+* **Keyword targeting:** transfers a prepared list.
+* **Reporting:** compares Pinterest with store and analytics data.
++ **Complete free setup:** three accounts are sufficient for a small store.
++ **Confirmation before actions:** each creation can be reviewed.
++ **Useful documentation:** the difference between Pin and campaign status is clear.
+- **Limited history:** 30 days are short for Pinterest's planning cycle.
+- **Price rises by account:** several stores and channels increase the cost.
+overall: Porter Metrics is a good first choice for small businesses that want to build and evaluate campaigns by chat. Images should be prepared beforehand.
 :::
 
 ::: tool pipeboard
-best: Shops with a few hundred products
-how: I'd make a product group with only the botanical patterns and build one campaign around it.
-Once you've got more patterns than you can photograph, you need your product catalog in the ads. Pipeboard works with catalogs and product groups, and it shows you a preview of the ad before it exists.
-It wants precise orders. "Make something nice for spring" won't get you far. "One ad group, these 30 keywords, $15 a day, paused" will.
-+ Catalog campaigns, which few others do here
-+ You see the ad before you make it
-- Won't come up with ideas for you
-- The free plan's 30 weekly runs go fast
-overall: Overall, my pick as soon as the word "catalog" comes up.
+best: Catalog campaigns and detailed settings
+Pipeboard connects AI assistants with 11 advertising platforms. The Pinterest connection offers more than 40 functions for Pins, campaigns, catalogs, audiences and conversion data and is intended for users with advertising knowledge.
+An ecommerce store can select a product group, for example all botanical patterns, and build an ad group for these items. Pipeboard also creates a preview before the ad is published. Specify objective, match types, budget and links completely, because the tool doesn't develop a strategy itself. New campaigns should be created paused and checked in Pinterest. The free plan includes 30 runs a week and two accounts. Pro costs $29.90 a month and removes the run limit.
+* **Catalog access:** uses product groups in campaigns.
+* **Ad preview:** displays the Pin before creation.
+* **Conversion API:** sends events from a server to Pinterest.
++ **Extensive functions:** suitable for complex account structures.
++ **Good for large product ranges:** products don't have to be entered individually.
++ **Several platforms:** the same process can be used for other networks.
+- **Requires technical terms:** general requests provide unreliable settings.
+- **Limited free usage:** creation and checks consume several runs.
+overall: Pipeboard is the best option here for experienced teams with a product catalog. Small stores with four Pins can work more easily with Porter Metrics.
 :::
 
 ::: tool opusg
-best: Finding out *when* people start planning
-how: I'd ask when "renter friendly" searches go up, and start six weeks before that.
-On Pinterest, being early is half the work. Opus Growth can read Pinterest's trend data, so you can ask when a search begins to climb, and time your four weeks to it.
-It builds paused campaigns with keywords, and it can suggest words to block as well. But the Pin has to exist already. You publish that yourself.
-You get a week to try it, and then it's $49 a month.
-+ Knows the season for your search words
-+ Suggests negatives like "phone wallpaper"
-- You make and publish the Pins on your own
-- No free plan
-overall: Overall, great if your product has a season. Wallpaper does, by the way. People paint and paper when they move.
+best: Planning a campaign according to Pinterest trends
+Opus Growth is an AI agent for ads, analytics and marketing on several platforms, including Pinterest. It works in assistants such as ChatGPT and Claude and is suitable for founders, marketers and agencies.
+Its access to Pinterest trends is especially useful. You can ask when searches for terms such as "renter friendly wallpaper" normally increase and start several weeks earlier. Afterwards, Opus Growth can prepare a paused campaign with keywords and exclusions. It uses existing Pins, so image production and publishing have to be completed first. The Pro plan costs $49 a month after a 7-day trial. Large budget increases are restricted, which protects a test from accidental changes.
+* **Trend analysis:** shows the seasonal development of search terms.
+* **Keyword suggestions:** include terms to exclude.
+* **Campaign setup:** creates paused structures from existing Pins.
++ **Better timing:** useful for seasonal products.
++ **Budget protection:** limits sudden increases.
++ **Combined analysis:** Pinterest can be compared with website data.
+- **No Pin design:** creatives need another tool.
+- **No permanent free plan:** the test ends after seven days.
+overall: Opus Growth is recommended for products with seasonal demand. For a single campaign without trend analysis, a free tool is sufficient.
 :::
 
 ::: tool mango
-best: Starting with a product photo and nothing else
-how: I'd ask for two room pictures, check the price it shows, and have it build one paused traffic campaign.
-In Punchy Mango you make the picture and the campaign in the same chat. It shows what a picture costs before it makes one, builds the campaign paused, and won't go past a daily limit that begins at $50. Our $15 fits in there easily.
-On Pinterest it only does **traffic**. That happens to be the right goal for Moss Street, and it's the wrong one if you've got hundreds of sales a week. It starts you with one ad group and one ad, and you add the other Pins after that.
-There are no product catalogs, and it can't block search words, so you'd type *phone wallpaper* into Pinterest yourself.
-+ Picture and campaign in one conversation
-+ Every change waits for your yes
-- No sales or lead campaigns on Pinterest
-- No catalogs and no negative keywords
-overall: Overall, good for a small brand's first try, and not for a big shop.
+best: Generating a Pin image and traffic campaign together
+Punchy Mango combines image, video and campaign functions in ChatGPT, Claude or Cursor (now Grok Build). It supports Pinterest and nine other ad platforms and is aimed at small businesses.
+You can upload a product photo, request a room scene, approve the displayed cost and use the result in a paused traffic campaign. The $15 budget is below the standard daily limit of $50. Awareness and engagement are also available on Pinterest, but sales and lead campaigns aren't. Generated images use fixed ratios such as 4:5 or 9:16, so crop a vertical version to 2:3 before publishing. A campaign starts with one ad, and further Pins can be added. Exclude unsuitable keywords manually in Pinterest.
+* **Image generation:** develops scenes from product photos.
+* **Traffic campaign:** sets country, budget, link and creative.
+* **Results by campaign and ad:** available for up to 90 days.
++ **Few steps:** image and campaign are created in one process.
++ **Approval required:** cost and settings are shown beforehand.
++ **Free plan available:** 15 tasks a month support a first test.
+- **No sales objective:** unsuitable for established stores with many conversions.
+- **No catalog or negative keywords:** important ecommerce functions are missing.
+overall: Punchy Mango suits small brands that need images and a first traffic campaign. Stores with a large catalog should choose Pipeboard or Pinterest Ads Manager.
 :::
 
 ::: tool markifact
-best: Simple image ads that several people need to approve
-how: I'd let it draft the four Pins and send the approval to whoever owns the budget.
-Markifact writes the title, sets the link and prepares the image ad, and then it stops and waits for a person. It can also find your most-saved Pins first, which is a clever place to begin.
-Its Pinterest page only talks about single images. So the peeling video would need another way in.
-$79 a month is hard to justify for one small campaign, unless you use it for your other platforms too.
-+ Nothing gets written without approval
-+ Starts from Pins people already saved
-- No video or carousel going by its page
-- Pricey for Pinterest alone
-overall: Overall, better for an agency than for a wallpaper shop with $420.
+best: Approving image Pin campaigns within a team
+Markifact is an AI marketing agent for advertising, analytics and workflow automation. It connects with Pinterest and other marketing platforms and is mainly used by agencies and teams that need documented approvals.
+For Pinterest, it can evaluate saves, Pin clicks and return on ad spend and create image ads with title and link. One useful approach is to find the most saved organic Pins, prepare them as ads and send them to the budget owner for confirmation. The Pinterest page only describes single images, so clarify support for videos and carousels before you sign up. Pricing begins at $79 a month with 3,000 credits.
+* **Approval step:** stops before every write action.
+* **Pin analysis:** identifies content with many saves.
+* **Automated reports:** send results on a schedule.
++ **Suitable for client work:** responsibility for approval is clear.
++ **Uses existing evidence:** successful Pins can be reused.
++ **Cross-platform workflows:** Pinterest data can be combined with other sources.
+- **Limited documented formats:** only image ads are described.
+- **High cost for one channel:** the subscription is designed for broader use.
+overall: Markifact is recommended for agencies that already manage several channels with it. For a small Pinterest test, the price is difficult to justify.
 :::
 
 ::: tool ryze
-best: Turning product pages into Pins, lots of them
-how: I'd hand it ten pattern pages and only keep the Pins I'd save myself.
-You give Ryze AI your product links and it makes Pins from them and puts them on your boards. If you've got 40 patterns and no time, that's a big help.
-First go and find its approval settings. In its own app they begin on "skip", and I'd switch them to "ask" for everything that writes or deletes. A deleted board is gone.
-+ Fast way to fill empty boards
-+ No limit on ad accounts
-- Approvals are off at the start in its app
-- $89 a month once the free week is over
-overall: Overall, a good worker who needs to be told to knock first.
+best: Turning many product pages into Pins
+Ryze AI is an autonomous marketing agent for ads, creative and further marketing tasks. In addition to its main platforms Google, Meta, TikTok and LinkedIn, it offers a connection to Pinterest.
+You can provide several product pages and have Ryze create Pins and place them on suitable boards. This is useful for stores with many products and little organic content. The Pinterest connection has few but broad functions, including deletion. In Ryze's own app, approvals can be skipped by default, so require confirmation for publishing and deleting before you begin. The Paid Ads plan costs $89 a month and includes unlimited ad accounts after a 7-day trial.
+* **Product page analysis:** derives images and text for Pins.
+* **Board management:** organizes and publishes content.
+* **Multi-platform optimization:** manages other ad channels as well.
++ **Fast content creation:** many products can be prepared together.
++ **Flat price:** additional accounts don't raise the fee.
++ **Organic and paid use:** Pins can later be advertised.
+- **Default approvals need attention:** automatic actions may be public.
+- **Less depth for Pinterest:** campaign controls are limited compared with Pipeboard.
+overall: Ryze is suitable for stores that need many Pins and also use its other channels. For precise Pinterest campaigns, choose another tool from this list.
 :::
 
 ::: tool insightfulpipe
-best: Research on keywords and audiences
-how: I'd look up what's trending around "hallway" and let it add the good ones to a paused ad group.
-InsightfulPipe has trend and audience data for Pinterest, and it can add keywords and make audiences from your visitors. You decide for every single action if the AI is allowed to use it.
-New things start paused. Edits to something that's already running count right away, so switch budgets off until you're comfortable.
-It's $29.99 a month for eight accounts.
-+ Real search trends for your list of 40
-+ On and off switches for everything
-- Making Pins needs a second connection from them
-- Takes a bit of setup before it's yours
-overall: Overall, the one for people who enjoy the keyword part. There must be a few of you.
+best: Researching Pinterest keywords with controlled AI access
+InsightfulPipe connects marketing accounts with ChatGPT, Claude, Gemini and other AI applications. Users determine which actions are permitted in each account. The platform is aimed at individuals, teams and agencies.
+For Pinterest, you can analyze trends and audiences, compare keyword ideas and add selected terms to a paused ad group. Visitor audiences can also be created. Changes to active campaigns apply immediately, so block budget and status changes at first. Pins are published through a separate connection for organic Pinterest accounts. Starter costs $29.99 a month and includes eight connected accounts and one user.
+* **Trend and audience data:** support keyword selection.
+* **Action permissions:** can be defined for each account.
+* **Audience creation:** uses website visitors or other sources.
++ **Precise access control:** risky functions can remain blocked.
++ **Good research basis:** keyword ideas can be checked against data.
++ **Several accounts included:** suitable for a store with multiple channels.
+- **Separate Pin connection:** setup takes additional time.
+- **No free version:** only a trial is available.
+overall: InsightfulPipe is suitable for users who want to research keywords themselves and define exact permissions. Beginners may prefer Porter Metrics.
 :::
 
-## Doing it your own way
+## Direct and technical options
 
 ::: tool pinterestads
-best: One Pin, one page, ten minutes
-how: I'd use Quick create for the first try, and the custom way once I had my keywords.
-Pinterest Ads Manager is free, and it never argues with you about what it can't do. All goals are in there, and so are the previews, the keyword search with suggestions, and the tag.
-If you've uploaded a product catalog, its Performance+ creative can also make new backgrounds for your pictures with AI.
-It won't tell you that your title is boring. And making 12 versions of an ad by hand is a slow evening.
-+ Everything Pinterest offers, on day one
-+ Quick create really is quick
-- Lots of clicking for more than a few ads
-- Nobody checks your idea
-overall: Overall, still the best place to look at a campaign before it goes live, whatever you built it with.
+best: Creating one campaign with all official settings
+Pinterest Ads Manager is the platform's own advertising interface. It supports every objective, ad format, keyword function and catalog campaign and doesn't charge a software fee.
+For one Pin, Quick create is the fastest method. For the complete example, use the detailed campaign editor and add keywords, exclusions, dates and four ads. The previews show how a Pin is cropped. Stores with a product catalog can use Performance+ creative to generate backgrounds and adapt images to 2:3. Review examples before publication, because generated scenes may not suit the product. A general AI assistant can prepare titles and keywords that you copy into the editor.
+* **Quick create:** builds a simple campaign with few settings.
+* **Performance+ creative:** adapts catalog images with AI.
+* **Keyword tool:** shows suggestions and match types.
++ **All functions available:** you aren't limited by an external connection.
++ **Reliable final check:** saved settings and previews are visible.
++ **No subscription:** suitable for every budget.
+- **Manual work:** many versions take considerable time.
+- **Little individual guidance:** you must assess the concept yourself.
+overall: Pinterest Ads Manager is the best starting point for a first campaign. It should also be used to check drafts from every other tool.
 :::
 
 ::: tool pinterestmcp
-best: Bigger brands who can wait for an invitation
-how: I'd sign up for the beta now and forget about it until the email comes.
-This is Pinterest's own connection for AI apps. It makes Pins, campaigns and ads, knows the trending searches, and pauses new campaigns by itself. You can set the most it may spend per day inside Pinterest.
-But it's a closed beta, and it doesn't work with ChatGPT for now. The login runs out every 30 days as well.
-+ From the people who run the platform
-+ A budget limit on Pinterest's side
-- You need to be let in
-- No catalogs in its list of tools
-overall: Overall, the one to watch. I wouldn't plan next month around it.
+best: Official AI access for selected advertisers
+The Pinterest MCP server is Pinterest's own connection for AI agents. It's currently in closed beta and supports applications such as Claude, Cursor and VS Code. ChatGPT isn't supported at the moment.
+Approved users can create Pins, campaigns, ad groups and ads, retrieve results and check keywords and trends. New campaigns are paused automatically. In Pinterest Business Manager, you can also define a maximum daily budget for MCP access. This is a useful protection that many other servers don't offer. Access requires approval by Pinterest, and the authentication token has to be renewed after 30 days. Catalogs aren't included in the documented functions. No price is listed.
+* **Trend and keyword access:** retrieves official Pinterest data.
+* **Campaign creation:** covers all three campaign levels.
+* **Budget cap:** is defined outside the AI application.
++ **Direct Pinterest connection:** no additional provider processes the data.
++ **Good safety settings:** drafts and budget limits reduce risk.
++ **Broad API access:** campaigns and organic Pins are included.
+- **Closed beta:** immediate use isn't guaranteed.
+- **No ChatGPT or catalogs:** some stores need an alternative.
+overall: Apply for access if you use Claude and advertise regularly on Pinterest. Don't base an upcoming campaign on it until your account is approved.
 :::
 
 ::: tool composio
-best: Turning a pile of old Pins into ads in one go
-how: I'd give it the 20 Pins with the most saves and ask for 20 paused ads.
-Maybe you've been pinning for years, for free. Then your best ads already exist. Composio can take up to 30 of your Pins and make ads from them in a single step, and show you previews.
-It's a set of very exact actions with no opinion about any of them. You bring the plan.
-+ Up to 30 ads at once
-+ Generous when it comes to free use
-- No help with ideas or keywords
-- A little technical
-overall: Overall, brilliant for old accounts with many Pins, and pointless for new ones.
+best: Converting many existing Pins into ads
+Composio is an integration platform that connects AI agents with more than 2,000 applications. Its Pinterest Ads connection provides individual actions for campaigns, ads, previews and experiments and is suitable for technically experienced users.
+If your store has published Pins for a long time, identify those with the most saves or outbound clicks. Composio can create ads from up to 30 existing Pins in one action. Define the ad group, status and tracking links exactly and check a preview first. It can also use Pinterest's experiment function. The platform doesn't explain which Pins are suitable. Up to three people can use it free, with 10,000 tool calls a month.
+* **Bulk conversion:** turns existing Pins into ads.
+* **Preview action:** displays a Pin or image link.
+* **Experiments:** compare defined campaign versions.
++ **Efficient for established accounts:** existing content can be reused.
++ **High free limit:** suitable for extensive processes.
++ **Many app connections:** results can be sent to spreadsheets or reports.
+- **No marketing guidance:** selection and strategy remain your task.
+- **Technical operation:** exact IDs and settings may be necessary.
+overall: Composio is useful for businesses with a large collection of successful Pins. A new account should begin with Pinterest Ads Manager.
 :::
 
-## My advice, by situation
+## Which option should you choose?
 
-You've got one Pin? **Pinterest Ads Manager**, Quick create, done. You've got a small shop and want help from A to Z? **Porter Metrics** for free, or **Punchy Mango** if you need the pictures made as well. A big catalog means **Pipeboard**. A product with a season means **Opus Growth**. And **Composio** is for everybody who's been pinning since 2014.
+- **One Pin and one product page:** Quick create in Pinterest Ads Manager.
+- **Small store without a software budget:** Pomelli for ideas and Porter Metrics for the campaign.
+- **Product photo but no finished creative:** Punchy Mango for images and a traffic campaign.
+- **Large catalog:** Pipeboard or Pinterest Ads Manager.
+- **Seasonal products:** Opus Growth for trend analysis.
+- **Many successful organic Pins:** Composio.
+- **Approvals for clients:** Markifact.
 
-If the connecting part is what's stopping you, I've got a guide on [connecting Pinterest Ads to ChatGPT or Claude](/blog/how-to-connect-pinterest-ads-to-chatgpt-or-claude).
+If you want to use a chat, first follow our guide on [connecting Pinterest Ads to ChatGPT or Claude](/blog/how-to-connect-pinterest-ads-to-chatgpt-or-claude).
 
-My bet is that Pinterest will get more interesting for small shops, and not less. Everywhere else, an ad is dead after two days. Here it can sit in somebody's board and wait for them to get the keys.
+## FAQ
 
-So make something worth pinning. That hallway won't stay beige forever.
+### Can AI create Pinterest ads for free?
+
+Yes. Pomelli creates images in supported countries, and Porter Metrics offers a free campaign connection for three accounts. Pinterest Ads Manager has no software fee, but you pay for ad delivery.
+
+### What size should a Pinterest ad be?
+
+For standard image ads, use 1000 x 1500 pixels in a 2:3 ratio. Keep important text and products away from the edges. Videos should also be suitable for mobile viewing and last about 6 to 15 seconds.
+
+### How much do Pinterest ads cost?
+
+The cost depends on objective, country, competition and bid. For a first test, $10 to $20 a day over at least four weeks provides more useful information than a high budget over a weekend. Calculate the total from your permitted cost per order.
+
+### How long does Pinterest need to deliver results?
+
+Clicks can begin soon after approval, but the learning phase often takes around two weeks. Purchases may occur later because users save and compare ideas. Evaluate at least four weeks for products with a longer decision process.
+
+### Do Pinterest ads need keywords?
+
+Keywords are strongly recommended for search-related products. Use at least 25 suitable terms and exclude unrelated meanings. Quick create and Performance+ campaigns automate more of the targeting.
