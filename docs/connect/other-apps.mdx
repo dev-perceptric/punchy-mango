@@ -1,0 +1,106 @@
+---
+title: "Connect Cursor, Codex, Perplexity and other apps"
+sidebarTitle: "Other apps"
+description: "Add Punchy Mango to Claude Code, Codex, Cursor, Devin Desktop, OpenClaw, Perplexity or Manus with one link, then sign in with a code sent by email."
+---
+
+Punchy Mango works in any AI app that accepts a remote MCP link with OAuth sign-in. MCP is the standard that lets AI apps talk to other tools, and OAuth is the "sign in with your account" kind of login.
+
+Every app uses the same link:
+
+```text
+https://punchymango.com/mcp
+```
+
+Pick your app below. Each one ends with the same sign-in: type your email, enter the six numbers we send you, and press **Connect**.
+
+<Tabs>
+  <Tab title="Claude Code">
+    Paste this into your terminal:
+
+    ```bash
+    claude mcp add --transport http mango https://punchymango.com/mcp
+    ```
+
+    Then start Claude Code and type `/mcp`. Pick **mango**, choose **Authenticate**, and your browser opens for the sign-in.
+  </Tab>
+  <Tab title="Codex">
+    Paste this into your terminal to add it:
+
+    ```bash
+    codex mcp add mango --url https://punchymango.com/mcp
+    ```
+
+    Then start the sign-in, which opens your browser:
+
+    ```bash
+    codex mcp login mango
+    ```
+  </Tab>
+  <Tab title="Cursor">
+    Open `.cursor/mcp.json` in your home folder, or make the file if it isn't there. Paste this and save:
+
+    ```json
+    {
+      "mcpServers": {
+        "mango": {
+          "url": "https://punchymango.com/mcp"
+        }
+      }
+    }
+    ```
+
+    If the file already lists other servers, add only the `mango` part next to them so you keep the rest. Then open **Customize**, find **mango** in your MCP servers and connect it.
+  </Tab>
+  <Tab title="Devin Desktop">
+    Devin Desktop is the new name for Windsurf. Open **Customize**, press **MCPs** and open the config file. Paste this and save:
+
+    ```json
+    {
+      "mcpServers": {
+        "mango": {
+          "url": "https://punchymango.com/mcp",
+          "transport": "http"
+        }
+      }
+    }
+    ```
+
+    Go back to **MCPs** and press **Authenticate** next to mango.
+  </Tab>
+  <Tab title="OpenClaw">
+    Paste this into your terminal to add it:
+
+    ```bash
+    openclaw mcp add mango --url https://punchymango.com/mcp --transport streamable-http --auth oauth
+    ```
+
+    Then start the sign-in and open the page it gives you:
+
+    ```bash
+    openclaw mcp login mango
+    ```
+  </Tab>
+  <Tab title="Perplexity">
+    1. Press **Plugins** in the sidebar. Choose **Add custom**, then **Connector**, then **Add MCP connector**.
+    2. Name it **Punchy Mango** and paste the link as the **MCP server URL**. Under Advanced, choose **OAuth**.
+    3. Tick **I understand custom connectors can introduce risks** and press **Add**.
+  </Tab>
+  <Tab title="Manus">
+    1. Open **Connectors**, press **Create** and choose **Add MCP by URL**.
+    2. Name it **Punchy Mango**, paste the link as the **server URL** and save it.
+    3. Sign in when Manus asks you to.
+  </Tab>
+</Tabs>
+
+## Check that it works
+
+Start a new chat and ask "Which ad accounts can you see?" If your ad accounts come back, you're connected.
+
+These apps change their menus fairly often, so a button may have moved since we wrote this. If something doesn't match, look for the words "MCP" or "connector" in the app's settings, or write to [support@punchymango.com](mailto:support@punchymango.com) and we'll help you find it.
+
+## Disconnect an app
+
+Every app you've connected is listed on your [account page](https://punchymango.com/account). Press **Disconnect** next to one to end its access.
+
+Next up, [check your ads](/ads/check-your-ads) and see what comes back.

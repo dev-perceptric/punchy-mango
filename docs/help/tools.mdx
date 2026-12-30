@@ -1,0 +1,57 @@
+---
+title: "Tools your AI app can use"
+sidebarTitle: "Tool list"
+description: "See every tool Punchy Mango gives your AI app, what each one does, and which ones change something, so you can choose when the app should ask first."
+---
+
+When you connect Punchy Mango, your AI app gets a set of tools, which are the actions it can take for you. You don't need to know their names to use them. This list is for when your app asks permission for one, or lets you choose which ones need your OK.
+
+## Tools for your ads
+
+| Tool | What it does | Changes your ads? |
+| --- | --- | --- |
+| `connect_ads` | Gives you a link to connect an ad platform | No |
+| `ad_accounts` | Lists your ad accounts, daily limit and waiting changes | No |
+| `ad_results` | Shows campaign results | No |
+| `list_ads` | Shows single ads and the pages they link to | No |
+| `find_problems` | Looks for rejected ads, broken links and tracking trouble | No |
+| `suggest_changes` | Prepares changes for your yes | No, they wait |
+| `suggest_campaign` | Prepares a new campaign, or one more ad | No, it waits |
+| `lead_forms` | Lists your lead forms | No |
+| `suggest_lead_form` | Prepares a new lead form | No, it waits |
+| `leads` | Shows who filled in a lead form | No |
+| `approve_changes` | Sends the changes you said yes to | **Yes** |
+| `drop_changes` | Throws away waiting changes | No |
+
+<Tip>
+  If your app lets you set permissions for each tool, have it always ask before `approve_changes`. You may also want it to ask before `leads`, since that one shows people's personal details.
+</Tip>
+
+## Tools for making ads
+
+All of these except the first three use AI credit.
+
+| Tool | What it does |
+| --- | --- |
+| `list_models` | Lists the AI models with their prices and settings |
+| `credit` | Shows your plan, credit and tasks left |
+| `check` | Checks on something that's still being made |
+| `make_picture` | Makes a picture, or a new version of one |
+| `make_video` | Makes a short video with sound |
+| `make_talking_video` | Turns a photo and a script into a person talking |
+| `make_voice` | Reads words aloud |
+| `make_music` | Makes a song, a jingle or background music |
+| `make_sound` | Makes a sound effect |
+| `fix_picture` | Removes a background, doubles the size or makes an SVG |
+
+## Connection details
+
+These are for people setting up an app that isn't in our guides:
+
+| Setting | Value |
+| --- | --- |
+| Server URL | `https://punchymango.com/mcp` |
+| Transport | Streamable HTTP |
+| Sign-in | OAuth 2.1, found by the app automatically |
+
+If you'd like the steps for a specific app, [other apps](/connect/other-apps) is the place to go. And if yours doesn't connect, tell us which one it is at [support@punchymango.com](mailto:support@punchymango.com) so we can take a look.

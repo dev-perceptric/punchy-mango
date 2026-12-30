@@ -1,0 +1,49 @@
+---
+title: "Connect Punchy Mango to Claude"
+sidebarTitle: "Claude"
+description: "Add Punchy Mango to Claude as a custom connector, sign in with an email code, and choose which actions Claude has to ask you about before it acts."
+---
+
+With Punchy Mango connected, Claude can look at your ads, suggest changes and send the ones you approve. This works on every Claude plan, including Free.
+
+<Info>
+  Claude's Free plan has room for one custom connector, so you may need to remove another one first. On Team and Enterprise plans, an owner adds the connector for everyone, and then each person signs in.
+</Info>
+
+<Steps>
+  <Step title="Open your connectors">
+    Go to [claude.ai/customize/connectors](https://claude.ai/customize/connectors). Press **Add**, then **Add custom connector**.
+  </Step>
+  <Step title="Paste our link">
+    Paste this as the server URL and press **Continue**.
+
+    ```text
+    https://punchymango.com/mcp
+    ```
+  </Step>
+  <Step title="Add it">
+    Call it **Punchy Mango**, keep the sign-in method on **OAuth** and press **Add**.
+  </Step>
+  <Step title="Sign in">
+    Press **Connect** next to Punchy Mango. Type your email, enter the six numbers we send you, and press **Connect** again.
+  </Step>
+  <Step title="Say hello">
+    In a new chat, press **+**, then **Connectors**, and check that Punchy Mango is switched on. A connector can be connected and still be off in the chat you're in. Then ask:
+
+    ```text
+    Which ad accounts can you see?
+    ```
+  </Step>
+</Steps>
+
+## Have Claude ask before it sends changes
+
+Punchy Mango tells every AI app to send a change only after you've said yes to it. Claude can add a second check of its own, and we think it's worth having.
+
+Open Punchy Mango in your connectors and find the tool called **Send approved changes** (`approve_changes`). Set it so Claude always asks first. That way, Claude shows you a prompt each time, even in a long chat. The [list of tools](/help/tools) shows what the others do.
+
+## Disconnect Claude
+
+Open your [account page](https://punchymango.com/account), find Claude in the list of apps and press **Disconnect**. You can also remove the connector in Claude.
+
+Now you're ready to [check your ads](/ads/check-your-ads), and there's no wrong question to start with.
