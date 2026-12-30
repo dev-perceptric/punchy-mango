@@ -16,6 +16,7 @@ FAL_KEY=your-key npm start
 - Your account: http://localhost:8787/account
 - Terms, privacy and refunds: `/terms`, `/privacy`, `/refunds`
 - Blog: `/blog`. Posts are in `blog/posts`, tool facts and prices in `blog/tools.mjs`. Run `npm run blog` after a change and commit the pages it writes. A post with a `live` time stays hidden until then. `blog/make` picks the times and makes the pictures
+- Product docs: `docs`, a Mintlify site. Run `npx mint dev` in that folder to see it. When a price, plan or limit changes, change it there too
 - Connection for ChatGPT, Claude or Cursor: `http://localhost:8787/mcp`
 
 Sign in with any email address. On your own computer the code shows up in the terminal.

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "maple",
+  "name": "Punchy Mango",
+  "description": "Help and guides for Punchy Mango, the AI agent that runs your paid ads from inside the AI app you already use.",
+  "colors": { "primary": "#9A5B00", "light": "#FFC414", "dark": "#9A5B00" },
+  "logo": { "light": "/logo/wordmark.svg", "dark": "/logo/wordmark-light.svg", "href": "https://punchymango.com" },
+  "favicon": "/logo/favicon.svg",
+  "fonts": { "heading": { "family": "Commissioner" }, "body": { "family": "Hanken Grotesk" } },
+  "icons": { "library": "lucide" },
+  "navigation": {
+    "groups": [
+      { "group": "Get started", "pages": ["index", "quickstart"] },
+      { "group": "Connect your AI app", "pages": ["connect/chatgpt", "connect/claude", "connect/other-apps"] },
+      { "group": "Run your ads", "pages": ["ads/connect-ad-accounts", "ads/check-your-ads", "ads/approve-changes", "ads/create-campaigns", "ads/platforms", "ads/lead-forms"] },
+      { "group": "Make ads", "pages": ["studio/make-pictures-video-sound", "studio/models-and-prices"] },
+      { "group": "Your account", "pages": ["account/plans", "account/billing", "account/safety-and-privacy"] },
+      { "group": "Help", "pages": ["help/troubleshooting", "help/tools"] }
+    ]
+  },
+  "navbar": {
+    "links": [{ "label": "Support", "href": "mailto:support@punchymango.com" }],
+    "primary": { "type": "button", "label": "Get started", "href": "https://punchymango.com/start" }
+  },
+  "footer": {
+    "links": [
+      { "header": "Punchy Mango", "items": [{ "label": "Home", "href": "https://punchymango.com" }, { "label": "Pricing", "href": "https://punchymango.com/#pricing" }, { "label": "Blog", "href": "https://punchymango.com/blog" }] },
+      { "header": "Legal", "items": [{ "label": "Terms", "href": "https://punchymango.com/terms" }, { "label": "Privacy", "href": "https://punchymango.com/privacy" }, { "label": "Refunds", "href": "https://punchymango.com/refunds" }] }
+    ]
+  },
+  "contextual": { "options": ["copy", "chatgpt", "claude"] }
+}
