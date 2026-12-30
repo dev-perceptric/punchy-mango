@@ -3,213 +3,268 @@ title: 12 best AI ad tools for event organizers in 2027
 keyword: ai ads for events
 kind: Best tools
 live: 2027-03-27T12:19:00Z
-desc: Your event has to survive a group chat before anybody buys a ticket. 12 AI ad tools for event organizers, for concerts, workshops, festivals and talks.
+desc: Compare 12 AI ad tools for event organizers, from posters and ticket pages to Meta, Snapchat, Spotify and streaming TV ads, with prices and fees.
 ---
-"Anyone up for this?"
+Event advertising has a fixed end date. An online shop can improve a campaign for months, while an organizer may have two or three weeks to sell the remaining tickets.
 
-That's the most important message in event marketing, and you'll never see it. Somebody finds your event, likes it, and drops the link into a group chat with four friends. Then one of three things happens. "YES." Or "how much is it?" Or nothing at all, for two days, until someone posts a photo of their dog.
+Most guests also don't decide alone. One person finds the event and sends the link to friends, so the image, date, location and price have to be clear without an explanation.
 
-People don't buy a ticket. They buy two, or four, and that means they have to convince someone first. They're doing your marketing for you, in one line, with whatever your link looks like.
+The 12 tools below cover the main steps: creating a poster or video, selling tickets, reaching new guests and contacting previous buyers. Each review states which type of event the tool suits. We reviewed official product and pricing pages in December 2026, along with the FTC's guidance on ticket prices.
 
-So I'd ask of every tool on this page: does it help the link survive the group chat? A clear picture, a price without surprises, a date you can read at thumbnail size, and a reminder for the friend who said "let me check with Lena".
+## What to check before you advertise
 
-The 12 are sorted that way. What you send, where it lands, how you reach the first person in each group, and how to call back the groups that already came once.
+Send your ticket link to a few people on their phones and look at the preview. Four points matter most:
 
-I don't organize events. I read the companies' pages and the US rule on ticket prices, which matters more than you'd think.
+- **Image:** is the event recognizable at a small size?
+- **Date and place:** can people see both without opening the page?
+- **Price:** does the first price match the amount at checkout?
+- **Next step:** is the ticket button visible immediately?
 
-Is Lena coming or not?
+The price also has a legal side in the US. The FTC rule on unfair or deceptive fees covers live event tickets, including concerts, sports and theater. Ads and ticket pages must show the total price clearly from the beginning and more prominently than other prices. Taxes and certain optional or actual costs may be stated separately, but before payment. Vague names for fees aren't enough. Read the FTC's own questions and answers for your situation.
 
-## The test chat
+## What to look for in event marketing tools
 
-Here's an invented event. **The Big Dumpling** is a Saturday in an old market hall. 600 people learn to fold dumplings from eight grandmothers, and then eat what they made. $24.
-
-Before you pay for one ad, send your own ticket link to three friends in a chat, without a comment. Then look at it as they'd see it:
-
-- **Is there a picture,** and can you tell what it is when it's as small as a stamp?
-- **Does it say when and where** without a click?
-- **What's the price once you're at the end?** If it says $24 and turns into $29.80 at the checkout, the chat goes quiet.
-
-That last one is also the law for some of you. In the US, the FTC's rule on fees covers tickets for live events such as concerts, sports and theater. The full price has to be there from the beginning, ads included, and it has to stand out more than the other prices. Taxes and real extras may come later, but before people pay. And calling something a "convenience fee" doesn't explain it. (I'm not a lawyer. The FTC has its own page with questions and answers.)
-
-## What I was looking for
-
-- **Works with a date.** Many ad tools need weeks to learn something. You may have twelve days.
-- **Can see tickets.** Clicks don't fold dumplings.
-- **Fits the kind of event.** Some of these know only music. I'll tell you.
-- **Can be cancelled the day after.** One event a year shouldn't mean twelve monthly bills.
+- **Fast setup:** you need time for corrections before the event.
+- **Ticket tracking:** the ad platform should receive completed purchases and not only clicks.
+- **Local reach:** most events depend on people within a reasonable distance.
+- **Flexible contract:** an annual event doesn't need twelve monthly subscriptions.
+- **Event type:** some platforms only work for music or for large audiences.
 
 ## 12 best AI ad tools for event organizers
 
 ::: names
 :::
 
-## The thing they'll send
+| Tool | Best for | Starting price | Event size |
+|---|---|---|---|
+| Ideogram | Posters | $10 in credit | Any |
+| CapCut | Short videos | Free, Pro $19.99 a month | Any |
+| Eventbrite | Public ticketed events | Fees per ticket | Small to large |
+| Luma | Workshops and meetups | Free, 5% on paid tickets | Up to a few hundred |
+| Meta Ads Manager | Local advertising | Pay for ads | Any |
+| Snapchat Ads | Student and youth events | Pay for ads | Medium to large |
+| Spotify Ads | Concerts and festivals | $250 per campaign | Medium to large |
+| Vibe.co | Regional festivals | $15 to $35 per 1,000 views | Large |
+| Punchy Mango | Quick campaign changes | Free, then $29 a month | Small to medium |
+| Bandsintown | Live music | Free | Any concert |
+| Audience Republic | Year-round promoters | $98 a month | Regular events |
+| Hive | Venues with a large buyer list | Custom | Large |
+
+## Tools for posters and videos
 
 ::: tool ideogram
-best: A poster where the date is spelled right
-how: One poster for the wall, and a second one with five words for phones
-A poster is mostly text, and that's where a lot of AI pictures fall apart. Ideogram is known for getting words right, so "THE BIG DUMPLING, SATURDAY, MARKET HALL" can come out as exactly that.
-Make the phone version first. Name, day, place, that's all. The eight grandmothers get their credit on the big one.
-You can buy $10 of credit with no subscription, and it's good for a year. So for one event this might be the whole design budget.
-+ No monthly plan needed
-+ Letters you can read
-- Check every number yourself, always
-- It invents people, so don't let it draw your performers
-overall: Overall, a good poster for the price of half a ticket.
+best: Event posters with readable text
+Ideogram is an AI image generator with a strong focus on text and graphic design. You describe the poster and enter the exact words that should appear in the image.
+Create a phone version with the event name, date and location before you design a detailed poster. Short text is easier to read in ads and messages. You can buy $10 in credit without a subscription, and it's valid for a year, which suits a single event. Compare every date, name and price with your approved information, because generated text can still contain errors.
+* **Text in images:** places headlines and dates in the design.
+* **Style control:** adapts the poster to a theme or reference image.
+* **Several formats:** create vertical, square and wide versions.
++ **Pay as you go:** useful for organizers with few events.
++ **Fast design options:** compare several directions in an afternoon.
+- **Unsuitable for real performers:** use official photos of artists and speakers.
+- **Manual proofreading required:** a wrong date is an expensive mistake.
+overall: Ideogram is a good choice for text-based posters without a design budget. Organizers with fixed brand templates may work faster in their existing design program.
 :::
 
 ::: tool capcut
-best: Fifteen seconds that make people say "oh, that one!"
-how: Last year's phone clips, cut to: noise, faces, food, date
-If you've done this before, you've got videos. CapCut puts them together on a phone, with captions, in half an hour. The free plan is fine for that. Pro is $19.99.
-Show the crowd, not the stage. People in a group chat want to see themselves there. For the first edition, film the test run in the kitchen with six friends. It's more charming than a video made by AI of a party that never happened.
-+ Fast, and it lives on your phone
-+ Free for simple cuts
-- Popular songs in the app aren't automatically okay in ads
-- Everyone uses the same effects
-overall: Overall, the most useful half hour you'll spend.
+best: Short videos made from previous event footage
+CapCut is a video editor for phones, computers and the web. It includes captions, templates, music, effects and AI functions for shortening clips.
+Use material from an earlier event and show the audience, atmosphere and main activity within the first seconds. Add the date and location as text, since many people watch without sound. A 15-second vertical video can run on Instagram, Snapchat and TikTok. For a first event, film the preparation or a test session. The free version covers simple edits, and Pro costs $19.99 a month.
+* **Automatic captions:** turn an announcement or interview into on-screen text.
+* **Templates:** combine existing clips quickly.
+* **Multiple formats:** adapt the video to different placements.
++ **Works on a phone:** the team can edit during an event.
++ **Free basic version:** sufficient for many small organizers.
+- **Music rights:** popular tracks may not be allowed in ads.
+- **Common templates:** your video can look similar to others.
+overall: CapCut is suitable for nearly every organizer with usable phone footage. Large festivals may need a professional editor for their main campaign.
 :::
 
-## The page behind the link
+## Tools for event pages and tickets
 
 ::: tool eventbrite
-best: Public events with strangers, tickets and a door
-how: Showing the price with the fee in it, from the first screen
-Eventbrite does the page, the tickets and the check-in, and lots of people look there for something to do. A paid ticket costs 3.7% plus $1.79 in the US, and 2.9% for the payment. On our $24, that's about $3.40.
-It has its own ads as well. Your event shows up higher in its search, on its homepage and in the app. It'll use the title and picture you already have, so do the stamp test before you pay for that.
-+ People browse it with money in hand
-+ Ads right where they're choosing
-- Fees are felt on small tickets
-- Your event stands next to six others for the same Saturday
-overall: Overall, the default for public events, and a decent default.
+best: Public events that need ticket sales and extra visibility
+Eventbrite combines event pages, payments, attendee check-in and a public event directory. It supports in-person and online events of many types.
+People can discover your event through searches and recommendations on Eventbrite, and Eventbrite Ads can increase its visibility there. In the US, a paid ticket costs 3.7% plus $1.79, with another 2.9% for payment processing. On a $24 ticket, that's about $3.40. Include the fee in your displayed total and price calculation. Use a clear title and image first, because the ads use the information from your event page.
+* **Event marketplace:** reaches people who are looking for activities.
+* **Eventbrite Ads:** promote listings in search, on the homepage and near related events.
+* **Organizer App:** checks in guests and sells tickets on site.
+* **Sales reports:** show where buyers came from.
++ **Complete process:** page, payment and entry are connected.
++ **Suitable intent:** visitors are already looking for something to do.
++ **Free events supported:** useful for registrations.
+- **High share of cheap tickets:** the fixed fee matters below about $20.
+- **Competing listings:** other events appear on the same platform.
+overall: Eventbrite is a solid option for public events and new organizers. For a private community or workshop, Luma may be simpler and cheaper.
 :::
 
 ::: tool lumaevents
-best: Talks, workshops, meetups and dinners
-how: A page that looks finished after four minutes, and a waiting list that fills itself
-Luma makes event pages that look good in a chat without any work. It's free, with a 5% fee on paid tickets, and card fees on top. Luma Plus costs $59 a month when paid yearly and takes the 5% away.
-Reminders go out by email and text, and guests can see that something's happening again next month, because people follow your calendar. For smaller events that's worth more than one ad.
-Don't mix it up with the other Luma, the one that makes AI videos. Same name, different company.
-+ Looks nice without a designer
-+ Free events are free to run
-- Not made for 5,000 people and numbered seats
-- Many of its events are about tech, and it shows
-overall: Overall, what I'd choose for anything under 200 people.
+best: Workshops, meetups and community events
+Luma is a platform for event pages, invitations and registrations. It offers unlimited events and guests in the free version and works for in-person and online formats.
+The pages are easy to create and show the main details clearly when shared. Guests receive reminders by email, text or messaging app, and people can follow your calendar for later events. Paid tickets carry a 5% platform fee in addition to the card fee. Luma Plus costs $59 a month on yearly billing and removes the 5%. That's worthwhile from about $1,200 in monthly ticket sales. This product isn't related to the AI video generator with the same name.
+* **Event calendar:** collects followers across several events.
+* **Automatic reminders:** help reduce no-shows.
+* **Approval and waitlists:** control registrations.
+* **Coupons and group purchases:** support ticket campaigns.
++ **Free for free events:** there's no limit on guests.
++ **Clear event design:** little preparation is necessary.
++ **Good for a series:** guests can be invited again.
+- **Less suitable for complex venues:** large seating plans need specialized ticketing.
+- **Smaller public marketplace:** you still need your own promotion.
+overall: Luma is a strong choice for professional groups, communities and small workshops. Large concerts with reserved seats should use another ticket system.
 :::
 
-## Reaching the first friend
+## Advertising platforms
 
 ::: tool metaads
-best: Finding the person who organizes everybody else
-how: One ad for people nearby who love food, one for people who've already been on the ticket page
-Every group has one. The person who finds things. On Instagram you can reach a lot of them in one city for a small daily budget, and if your ticket page has the Meta tag, you can show another ad to people who looked and didn't buy.
-For events I'd keep it short and fairly loud. Two campaigns, not nine. Don't change them every day, because each big change makes the system start learning again, and you don't have the weeks.
-+ Small area, small budget, quick start
-+ Second reminder for the undecided
-- With 12 days left, it hardly has time to learn
-- You'll be competing with every other event this weekend
-overall: Overall, the main paid channel for most events with normal people.
+best: Selling tickets within a city or region
+Meta Ads Manager covers Facebook and Instagram. Organizers can target a local area, use video and image ads and optimize for purchases if the ticket page supports Meta's tracking.
+A simple structure is usually best for a short sales period. Use one campaign for people nearby and a second for visitors who opened the ticket page without buying. Start early enough to collect data and avoid major changes every day. With less than two weeks left, broader targeting and a clear offer are more useful than many small audiences. Ask your ticket provider how to install the tracking tag.
+* **Location targeting:** defines the area guests may travel from.
+* **Retargeting:** reminds people who viewed tickets.
+* **Reels and Stories:** show atmosphere in vertical video.
+* **Purchase optimization:** uses completed sales as a signal.
++ **Works for many events:** from a class to a festival.
++ **Flexible budget:** costs can be adjusted to remaining tickets.
+- **Short learning period:** a late campaign has little data.
+- **Weekend competition:** prices can rise around popular dates.
+overall: Meta is the first paid platform to consider for most consumer events. Highly specialized business events may find better audiences on LinkedIn.
 :::
 
 ::: tool snapads
-best: Student nights, club nights and anything after 10 pm
-how: A small circle around the campus, for the last five evenings
-If your guests are 19, their group chat is on Snapchat, and so is your ad. Snap's Ads Manager is free, has an assistant inside that helps you with the setup, and lets you pick a small area.
-Be careful with alcohol. Platforms have age rules for it, and so does your state. If the drinks are the main point of your ad, read those first.
-+ The ad sits in the app where they're planning the evening
-+ Gives beginners a hand
-- No good for grandmothers, or for most people over 35
-- You need upright video
-overall: Overall, exactly right for a few events and a waste for the others.
+best: Student events, clubs and youth festivals
+Snapchat's Ads Manager creates vertical image and video ads and offers local targeting. The platform is mainly relevant if your audience includes teenagers or young adults.
+For a student event, choose the area around the campus and nearby neighborhoods and increase the budget in the final week. Show people and atmosphere immediately, and make the date easy to read. An assistant in Ads Manager can help with setup. If alcohol is important to the event, check Snap's policy, the age settings and local law before you prepare the ad.
+* **Location and age settings:** limit ads to the intended audience.
+* **Vertical video:** fills the phone screen.
+* **Pixel tracking:** connects ads to ticket purchases on supported pages.
++ **Relevant for younger guests:** many use the app to communicate with friends.
++ **Self-service:** no agency or fixed contract is needed.
+- **Limited reach among older adults:** unsuitable for many cultural and business events.
+- **Specific creative required:** horizontal event videos need to be edited.
+overall: Snapchat is useful for events aimed at people under 30. For a mixed audience, begin with Meta.
 :::
 
 ::: tool spotifyads
-best: Concerts and festivals in one city
-how: 20 seconds of noise, the name, the day, "tickets on our site"
-Someone's listening to music and hears that there's live music. It can't fit better than that. Spotify starts at $250, and in some countries it writes and reads the script with AI at no cost.
-You can't click a sound while you're cycling. So use a name people remember and can search for. "The Big Dumpling" works. "Spring Culinary Experience Vol. 3" doesn't.
-+ Fits the mood of a concert perfectly
-+ Low minimum for real audio ads
-- Nearly nobody clicks
-- $250 is a lot for a workshop with 20 chairs
-overall: Overall, for music and big evenings. Small events can keep the money.
+best: Promoting concerts and festivals through audio
+Spotify Ads Manager offers audio, video and display ads for listeners of music and podcasts. You can target by location, age and interests.
+A 20-second ad can combine a music excerpt, the event name, city and date. Tell listeners where to find tickets, using a name that's easy to remember, because many aren't looking at the screen. The minimum is $250 per campaign. In supported countries, Spotify can create a script and voice with AI at no additional charge. Make sure that you have the rights to any music you use.
+* **Audio ads:** reach people between songs.
+* **Genre and location targeting:** connects a concert with suitable listeners.
+* **AI voiceovers:** remove the need for a recording studio.
++ **Relevant environment for music:** the message fits the listening situation.
++ **Low entry for audio:** no agency contract is required.
+- **Few direct clicks:** measure ticket sales during the campaign period as well.
+- **Minimum is high for small events:** it may exceed a workshop's whole budget.
+overall: Spotify is suitable for concerts, clubs and festivals with several hundred tickets. A small class should spend the money on local social ads.
 :::
 
 ::: tool vibeco
-best: A festival that a whole town should know about
-how: The last two weeks, only in households within 20 miles
-Vibe.co puts your spot on streaming TV, for $15 to $35 per 1,000 views and without a subscription. That's suddenly affordable for a town festival. And a television is a kind of group chat. Three people on a sofa, and one says "we should go".
-You won't be able to say how many tickets came from it. If you need that, stay with Instagram.
-+ Several people see it at the same moment
-+ No contract
-- Needs a spot that looks good on a big screen
-- Impossible to count cleanly
-overall: Overall, from about 2,000 tickets. For a dumpling day I'd only do it if the town sponsors it.
+best: Building regional awareness for large festivals
+Vibe.co lets you book and manage streaming TV ads online. It offers local, interest-based and retargeting audiences across more than 500 apps.
+The price is between $15 and $35 per 1,000 impressions, without a subscription or contract. A festival could run ads during the last two or three weeks to households within travel distance. You need a clear video that works on a large screen, and frequency should be limited. Vibe.co reports web visits and sales, but many guests will buy later on another device, so ticket attribution is incomplete.
+* **Geographic targeting:** reaches selected regions or postal areas.
+* **Household frequency:** limits repeated views.
+* **Vibe Studio:** helps produce a TV ad.
+* **App-level reports:** show where impressions were delivered.
++ **Visible to several people:** households often watch together.
++ **No annual commitment:** suitable for a short campaign.
+- **Video requirements:** simple phone clips may look poor on television.
+- **Difficult for small budgets:** you need enough reach to notice an effect.
+overall: Consider Vibe.co for festivals and events with thousands of tickets. Smaller organizers should use their full budget on platforms with direct ticket tracking.
 :::
 
 ::: tool mango
-best: Organizers who do the ads at 11 pm, in a chat window
-how: "Pause the ticket ad for Saturday, and draft one for the Sunday slots with $20 a day"
-Things change quickly before an event. Saturday's full, Sunday isn't. With Punchy Mango you say that in Claude, ChatGPT or Cursor (now Grok Build), and it prepares the change for you to approve. It makes pictures and short videos too, and works on Meta, TikTok, Snapchat, Reddit and others.
-It's no autopilot. It won't notice at 3 am that Saturday sold out, and it can't see the tickets unless your ticket page reports them to the ad platform. TikTok only works if you bring a video.
-You can use the free plan in a quiet month and pay $29 in the month before the event.
-+ Quick changes when time's short
-+ Pay for the one month you need it
-- Doesn't watch your sales
-- New campaigns start with one ad, so a big launch takes some back and forth
-overall: Overall, good for one-person teams. An agency with ten shows a week needs a real system.
+best: Small teams that need to change event ads quickly
+Punchy Mango adds an ad agent to ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms, among them Meta, TikTok, Snapchat and Reddit.
+It's useful when ticket availability changes. You can ask it to pause ads for a sold-out Saturday and prepare a Sunday campaign with a $20 daily budget. Each step waits for approval. The agent doesn't monitor ticket sales by itself, so you have to tell it when a date is full. It targets whole countries, which means that you need to set the city or radius in the ad platform before you activate an event campaign.
+* **Campaign changes:** pause ads or adjust daily budgets by message.
+* **Pictures and video:** adapt existing material for another date.
+* **Several platforms:** compare spend and purchases in one chat.
+* **Launch check:** finds broken links and rejected ads.
++ **Useful for short deadlines:** routine changes need little navigation.
++ **Can be paid for one month:** Plus costs $29 without a yearly contract.
++ **Controlled launch:** new campaigns remain paused at first.
+- **No city targeting:** this is a necessary manual step for most events.
+- **No live connection to your ticket system:** sold-out dates aren't detected.
+overall: Punchy Mango is a practical option for one-person teams that run a few local campaigns. Promoters with many shows a week need software with ticket data.
 :::
 
-## The groups that came last time
+## Tools for fans and previous guests
 
 ::: tool bandsintown
-best: Live music, before you pay for anything
-how: Adding the date so that fans of the act get a message
-Bandsintown tells people when an artist they follow is playing nearby. Signing up is free for artists and venues. For a concert, those are the warmest people you'll find, since they've asked for it.
-It depends on who's playing. A band with followers in your city brings you a crowd. A brand new band brings the drummer's parents.
-+ Free, and to people who care
-+ Takes a few minutes
-- Only for music
-- No followers, no messages
-overall: Overall, every concert should be on there. Dumplings, sadly, can't be.
+best: Informing fans about concerts
+Bandsintown is a concert discovery service. Artists, managers and venues can publish dates, and fans who follow an artist receive notifications about shows nearby.
+Add the concert as soon as tickets are available and check that the link opens the correct sales page. The service distributes tour dates to several platforms and offers tools for collecting fan contacts. Registration is free. The result depends heavily on the performer's existing followers in your area, so a new act needs additional promotion through local media or social ads.
+* **Fan notifications:** inform followers about nearby dates.
+* **Event distribution:** publishes tour dates in several places.
+* **Ticketing integrations:** connects with more than 80 systems.
++ **Reaches real fans:** people have chosen to follow the artist.
++ **Free basic service:** useful before any paid campaign.
+- **Only for live music:** other events can't use it.
+- **Dependent on artist popularity:** small acts may reach few people.
+overall: Every concert organizer should check that the artist's Bandsintown page is complete. It offers no benefit for conferences, courses or food events.
 :::
 
 ::: tool audiencerepublic
-best: Promoters who run events all year
-how: A presale sign-up first, then ads only to people who look like last year's guests
-Audience Republic is a marketing system for events. It connects to your ticket shop, keeps everybody who ever came in one list, sends email and texts, and shows which message sold tickets. On Plus ($163 a month), it can also pass those lists to Meta, Google and TikTok as audiences.
-A presale does something clever to a group chat. "I've got early access, who's in?" is a much stronger message than a link.
-+ Knows what a ticket is
-+ Presales and waiting lists are included
-- Costs more as your list grows
-- One event a year won't pay for it
-overall: Overall, from about one event a month. Then it starts to beat a normal newsletter tool.
+best: Promoters who run events throughout the year
+Audience Republic is a marketing platform for events. It combines a ticket buyer database with email, texts, presales and campaign reports, and connects to major ticketing systems.
+A typical campaign begins with presale registration. Registered fans receive early access, and later messages address people who attended similar events. Plans begin at $98 a month. Plus, at $163, can send audiences to Meta, Google and TikTok, so ads reach previous buyers or similar people. Prices rise with the number of contacts, so calculate the cost with your full list before you import it.
+* **Presales and waitlists:** collect interest before tickets are released.
+* **Ticket attribution:** connects email, text and ads with sales.
+* **Audience sync:** updates customer lists on ad platforms.
+* **Automated messages:** follow registration and purchase.
++ **Built around events:** dates and ticket history are part of the system.
++ **Reuses your audience:** each event adds data for the next one.
++ **Published starting prices:** easier to compare than many event systems.
+- **Weak value for one event a year:** regular fees continue between dates.
+- **Needs contacts:** the effect is limited without earlier ticket buyers.
+overall: Audience Republic is a good fit from about one event a month. An organizer with a single annual event can use the ticket provider's email tools.
 :::
 
 ::: tool hive
-best: Venues and festivals with a big list of old ticket buyers
-how: An email only to people who came to something similar
-Hive does email and texts for events. It pulls in buyers from ticket systems such as Ticketmaster, Tixr and Dice, and uses AI to help choose who gets what and to draft the campaign.
-The price depends on how many people are on your list and how many texts you send, and you need to ask. It's very close to Audience Republic. I'd let your ticket system decide, and take the one that connects best.
-+ Old buyers are your cheapest new buyers
-+ Unlimited emails on every plan
-- You can't see the price
-- Empty without a history of ticket sales
-overall: Overall, for venues. A first-time organizer has nobody to write to yet.
+best: Venues and festivals with a large ticket history
+Hive provides a CRM, email and text marketing for the event industry. More than 1,600 venues, promoters, artists and festivals use it, according to its website.
+It imports buyers from systems such as Ticketmaster, Tixr and Dice and uses AI to suggest audiences and draft campaigns. A venue can contact people who attended a similar artist or haven't visited for a year before it spends money on new reach. All plans include unlimited email sends. The price depends on subscribers, text volume and contract length and is provided after a call.
+* **Fan profiles:** combine purchases from different events.
+* **AI campaign suggestions:** propose groups and message drafts.
+* **Sales reports:** show ticket revenue by email or text campaign.
+* **Contests and registrations:** collect new contacts.
++ **Unlimited emails:** frequent announcements don't increase the send fee.
++ **Good use of past sales:** previous guests are easier to reach than strangers.
+- **No public prices:** a direct cost comparison isn't possible.
+- **Of little use without a buyer list:** new organizers have no data to import.
+overall: Hive suits active venues and promoters with thousands of contacts. Compare its ticketing integrations and quote with Audience Republic before you decide.
 :::
 
-## Who needs what
+## How to choose
 
-**A workshop for 20.** A **Luma** page and your own contacts. Don't buy ads until you've written to everyone you know.
+- **A workshop for 20 people:** create a Luma page and contact your existing network. Paid ads may not be necessary.
+- **A concert for 300 people:** publish it on Bandsintown, cut a video with CapCut and use Meta in the local area. Add Snapchat for a student audience.
+- **A public food or cultural event for 600 people:** use Ideogram for the poster, Eventbrite for tickets and one or two Meta campaigns. Punchy Mango can help if one person manages the ads.
+- **Regular concerts or club nights:** compare Audience Republic and Hive according to your ticket system.
+- **A regional festival:** contact previous buyers first, then add Spotify or Vibe.co for wider awareness.
 
-**A concert for 300.** **Bandsintown** the day it's announced, **CapCut** for the clip, **Meta** for the city. Add **Snapchat** if they're students.
+Set the maximum ad cost per ticket before you start. If a $24 ticket leaves $10 after fees and event costs, a cost of $6 per sale leaves $4. A person who buys four tickets justifies a higher cost per order. Since a mistake can use up a large part of a short campaign, complete a [check before the campaign goes live](/blog/how-to-check-a-campaign-before-it-goes-live).
 
-**The Big Dumpling.** An **Ideogram** poster, **Eventbrite** for the tickets, one Meta campaign (by hand, or through **Punchy Mango** if you're alone at 11 pm), and a photo of a grandmother laughing.
+## FAQ
 
-**A festival, or something every month.** **Audience Republic** or **Hive** first, then the louder things, **Spotify** and **Vibe.co**.
+### When should I start advertising an event?
 
-Your ads end on a fixed day, so a mistake in the first week hurts twice. I'd go through [this check before a campaign goes live](/blog/how-to-check-a-campaign-before-it-goes-live) with a pen.
+For small local events, four to six weeks is a useful period. Concerts and festivals often announce earlier and use a presale. Keep part of the budget for the final week, when many people decide.
 
-I'm curious what happens when everyone's AI starts planning evenings. "Find us something for Saturday, Lena doesn't eat meat." It'll need the same things as the chat: a date, a place, a true price. The boring information is going to be very glamorous soon.
+### What is the best platform for event ads?
 
-And if you see that a link of yours goes quiet, don't take it personally. Somebody probably just posted their dog.
+Meta is suitable for most consumer events because it combines local targeting, video and ticket tracking. Snapchat works for younger audiences, and Spotify fits concerts. For business events, also consider LinkedIn.
+
+### How much should I spend to promote an event?
+
+Calculate the margin per ticket and multiply an acceptable ad cost by the number of tickets you need to sell. With $6 per ticket and 200 missing sales, the limit is $1,200. Deduct tickets you expect to sell through your own contacts.
+
+### Can I create event posters with AI?
+
+Yes. Ideogram and other generators can create a poster from text instructions. Check all details, use authorized photos of performers and don't present generated crowds as pictures from your event.
+
+### Do ticket ads have to show fees?
+
+In the US, live event tickets must show the total price clearly, including mandatory fees, as soon as a price is displayed. Other countries have their own consumer rules. Check them before you publish the ad.

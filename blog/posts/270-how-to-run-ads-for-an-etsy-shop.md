@@ -3,301 +3,345 @@ title: How to run ads for an Etsy shop
 keyword: run ads for an etsy shop
 kind: How to
 live: 2027-03-27T01:10:00Z
-desc: How to run ads for an Etsy shop with Etsy Ads, Offsite Ads and Pinterest, what Etsy lets you track, a $5-a-day plan and 13 tools.
+desc: How to run ads for an Etsy shop: work out what a sale may cost, set up Etsy Ads, understand Offsite Ads, add Pinterest and track the results.
 ---
-Your Etsy shop might be running ads right now, and nobody asked you.
+An Etsy shop can be advertised in three ways. Etsy may already promote your products on other websites through Offsite Ads, you can buy placements inside Etsy, and you can send visitors from platforms such as Pinterest or Instagram.
 
-I'm not making a joke. Etsy advertises its sellers' products on Google, Facebook, Pinterest and other places, and every new shop is in by default. When one of those ads sells something, Etsy keeps 15% of the order. If you've ever seen "Offsite Ads fee" on your statement and wondered what you'd clicked on, that's it. You didn't click on anything.
+The costs and the available data differ for each. The main restriction is tracking: you can't install the Meta or Pinterest tag on an Etsy page, so those platforms never learn who bought something.
 
-So "how do I run ads for my Etsy shop?" is really three questions. There are the ads Etsy runs *for* you. There are the ads you buy *inside* Etsy. And there are the ads you'd make yourself on Pinterest or Instagram, which work differently here than for any other shop, because Etsy doesn't let you install the tracking everybody else relies on.
+This guide shows how to calculate an acceptable ad cost, choose listings, run a first campaign for about $5 a day and measure outside traffic. It also covers 13 useful tools. The rules come from Etsy's help pages and policies as they stood in December 2026. Check the current version in your account, because fees and conditions can change.
 
-I'll take them in that order. We'll use one small, invented shop, about $5 a day, and a notebook. I read Etsy's own help pages and policies for this (the rules change, so look at yours before you act), and the tools' websites. I don't have an Etsy shop.
+## What you need before you start
 
-Kettle on? Good. Let's sort this out.
+- **A shop that's at least 15 days old:** Etsy Ads isn't available before that.
+- **Listings that sell without ads:** two or three are enough.
+- **Your cost per order:** materials, packaging, postage, Etsy's fees and your working time.
+- **Two weeks of normal figures:** write down visits, orders and revenue as a baseline.
+- **Enough stock or production time:** late orders can damage your reviews.
 
-## The shop: Teacup Moss
+## Step 1: Calculate what a sale may cost
 
-**Teacup Moss** sells little crocheted sweaters for flower pots. Yes, sweaters. For pots. It's an imaginary shop and I'd buy one immediately.
+Take a shop that sells handmade plant pot covers for $28 plus $5 shipping. Its costs for one order look like this:
 
-- A sweater costs **$28**, plus **$5** shipping.
-- Yarn and box: **$6**. Postage: **$5**.
-- Etsy's fees in the US: $0.20 for the listing, 6.5% of the total including shipping, and 3% plus $0.25 for the payment. On $33 that comes to about **$3.60**.
+| Item | Amount |
+|---|---|
+| Customer pays | $33.00 |
+| Materials and packaging | $6.00 |
+| Postage | $5.00 |
+| Etsy fees in the US | about $3.60 |
+| Pay for working time | $10.00 |
+| Left for ads and profit | about $8.40 |
 
-$33 minus $14.60 leaves **$18.40**. But each one also takes 50 minutes to crochet, and I'd like to pay the person with the hook. If she takes $10 for that, **$8.40** is left for ads and profit.
+The Etsy fees consist of $0.20 for the listing, 6.5% of the total including shipping, and payment processing of 3% plus $0.25. If the shop wants to keep at least $3.40 per order, it can spend up to $5 on ads for each sale.
 
-So I'd pay up to **$5** in ads for a sale. Keep that number. With $5, almost everything you read about ads for online shops doesn't fit you, and that's okay.
+Do this calculation for each product. A low limit rules out many strategies that work for shops with more expensive items.
 
-## The ads Etsy runs without you
+## Step 2: Check your Offsite Ads
 
-These are called **Offsite Ads**, and this is how they work, according to Etsy:
+Etsy advertises sellers' listings on Google, Facebook, Pinterest and other sites. New shops are included by default. These conditions apply:
 
-- You pay only if someone clicks and then buys from your shop within **30 days**. It can be a different product.
-- The fee is **15%** of the order if your shop has never made $10,000 in a year. Above that, it's **12%**.
-- It's never more than $100 for one order.
-- Below $10,000, you can turn it off. Once you've passed that mark in any 365 days, you can't, for the lifetime of the shop.
-- You can't choose which listings get advertised.
+- You pay only when someone clicks an ad and then buys from your shop within 30 days, even if they buy a different product.
+- The fee is 15% of the order if your shop has made less than $10,000 in a 365-day period. After that, it's 12%.
+- The fee can't be higher than $100 for one order.
+- Shops below $10,000 can opt out. Once you reach that amount, participation is required for the lifetime of the shop.
+- You can't choose which listings are advertised.
 
-For Teacup Moss, 15% of $33 is **$4.95**. That's just under the $5 limit, and she only pays when there's a sale. So I'd leave it on. If your margin is thinner than that, put the fee into your prices or switch it off while you still can.
+In the example, 15% of $33 is $4.95, which is just within the $5 limit. This shop can stay in the program. If the fee exceeds your margin, adjust your prices or opt out while you're still able to.
 
-## The ads you buy inside Etsy
+## Step 3: Choose and improve two or three listings
 
-**Etsy Ads** move your listings up in Etsy's own search and category pages. You pay per click. This is the first thing I'd spend money on, for a boring reason: the person is already on Etsy, already logged in, and typing "plant pot cover" with a card on file.
+Etsy's own help page says that ads are unlikely to turn a low-demand listing into a top seller. Open your shop stats and look for products that already sell from normal search results. Then improve them before you pay for traffic:
 
-What Etsy's help page says:
+1. **First photo:** show the product in use, large and without text.
+2. **Title:** begin with words that buyers search for, such as "plant pot cover", and not with a product name you invented.
+3. **Description:** put size, material and shipping time in the first lines.
+4. **Tags:** use specific phrases for the product, occasion and recipient.
 
-- You have to wait 15 days after opening a shop.
-- The smallest budget is $1 a day. Every seller starts with a maximum of $25 a day, and Etsy recalculates that every week.
-- By default, **all** your listings are advertised. You can choose which ones instead, and you should.
-- You can't set what you'd pay for a click. Etsy decides that.
-- With a limit under $25 a day, every listing gets the "efficient spending" strategy. From $25 you can choose between more visibility, efficient, and cheaper clicks.
-- Etsy recommends letting a strategy run for at least 30 days before you judge it.
-
-And there's a sentence in there that I'd frame. Ads are "unlikely to turn a low-demand listing into a top seller". That's Etsy telling you not to buy ads for things nobody wants. Listen to Etsy.
-
-## Which listing gets the money?
-
-Not all of them. Open your stats and look for listings with **sales without ads**. Two or three will stand out. For Teacup Moss it's the mustard-yellow one, always the mustard-yellow one.
-
-Then fix those three before spending a cent:
-
-- **The first photo.** A pot, wearing the sweater, on a windowsill. No text and no collage.
-- **The size,** in the first two lines. "Fits pots from 4 to 5 inches wide."
-- **The words** people type. "plant pot cover", "crochet planter", "gift for plant lover". Not "Mr. Fern's Autumn Jacket", even though that's a great name.
+You can prepare the text with an AI assistant:
 
 ::: prompt Rewrite my Etsy listing
 Here's my listing: [title, tags, description]. It sells [product] for [price], and most people buy it as [use or gift].
 
-Here are the searches that brought people to my shop: [paste from Etsy stats]. Rewrite the title so the first words are what people type. Suggest 13 tags, with no word I can't prove (no "organic", no "handmade by a team" if it isn't). Put the size, material and shipping time in the first three lines. Then tell me what a buyer still wouldn't know after reading it.
+Here are the searches that brought people to my shop: [paste from Etsy stats]. Rewrite the title so that it starts with the words people search for. Suggest 13 tags and don't make any claim I can't prove. Put the size, material and shipping time in the first three lines. Then list what a buyer would still not know after reading it.
 :::
 
-## What Etsy lets you track
+## Step 4: Set up Etsy Ads
 
-This is where outside ads get tricky.
+Etsy Ads promote your listings in Etsy search, on category pages and in other places on the site and app. You pay for each click.
 
-If you had your own website, you'd put Meta's or Pinterest's tracking code on it. The platform would see the sale and look for more people like that. On Etsy you can't put your own code on the pages. What Etsy gives you is:
+1. Open **Etsy Ads** in Shop Manager.
+2. Set the daily budget. The minimum is $1, and new advertisers have a maximum of $25. For this plan, enter $5.
+3. Edit the list of advertised listings. By default, Etsy includes all of them, so turn off everything except your two or three selected products.
+4. Create an ad group if you want to compare a category or season separately. You can have up to 20 groups.
+5. Check the strategy. If your maximum budget is below $25, all listings use **Efficient spending**. From $25, you can choose between **Greater visibility**, **Efficient spending** and **Lower click cost** for each listing.
 
-- **Etsy's stats,** with visits, orders and where people came from.
-- **One field for Google Analytics.** It's under Settings, Options, Web Analytics. You paste your measurement ID there, the one that begins with G-. Data can take a day to show up.
-- **Share & Save.** You share links that look like *yourshopname.etsy.com*. If someone buys within 30 days, Etsy gives you back 4% of the order, and you can see clicks, orders and revenue from those links in your stats.
+You can't set your own bid. Etsy recommends running a strategy for at least 30 days before you evaluate it, so avoid daily changes.
 
-I looked for a field for Meta's pixel in Etsy's help pages and found none. Meta also says you mustn't put its pixel on websites you don't own, and etsy.com isn't yours. Pinterest is even clearer. It says most online stores on marketplaces "like Etsy" can't be claimed as your website.
+## Step 5: Prepare tracking for outside traffic
 
-So if you advertise on Pinterest or Instagram, choose **traffic** as the goal. A campaign for sales has nothing to learn from. The platform sees the click, then the curtain falls. You have to count on the other side of it.
+Before you advertise on Pinterest or Instagram, set up the data that Etsy makes available:
 
-One rule if you join Share & Save: its terms say you may not bid on search words with "Etsy" in them, or use the name in your search ad. If you ever try Google, keep to "crochet plant pot cover".
+- **Shop stats** show visits, orders and traffic sources.
+- **Google Analytics** can be connected under **Settings > Options > Web Analytics**. Enter the measurement ID that begins with "G-". Data may take a day to appear.
+- **Share & Save links** use the form *yourshopname.etsy.com*. If someone buys within 30 days, Etsy returns 4% of the order value, and the stats show clicks, orders and revenue from these links.
 
-## The first two months, $5 a day
+Etsy's help pages don't offer a field for a Meta pixel, and Meta doesn't permit you to place its pixel on websites you don't own. Pinterest says that most shops on marketplaces such as Etsy can't be claimed as your own website. That means you should choose **traffic** as the campaign goal on both platforms. A sales campaign wouldn't receive any purchase data.
 
-$5 a day is about **$150 a month**. At $5 per sale, that has to bring 30 extra sales a month. If you can't crochet 30 more sweaters, spend less. I mean it. Late orders hurt an Etsy shop more than missing ads do.
+The Share & Save terms also prohibit bidding on search terms that contain "Etsy" and using the name in search ads.
 
-**Before you start.** Write down two normal weeks: visits, orders, revenue.
+## Step 6: Follow an eight-week plan
 
-**Weeks 1 to 4.** $5 a day in Etsy Ads, on three listings. That's all. Look once a week. You'll want to change something on day four, and you shouldn't.
+A budget of $5 a day is about $150 a month. At $5 per sale, that requires 30 additional orders. If you can't make 30 more products, use a lower budget.
 
-**Week 5.** Compare spend with ad revenue, for each listing. A listing that got 60 clicks and no order comes off the list. Put a new one in.
+- **Weeks 1 to 4:** spend $5 a day on Etsy Ads for the selected listings. Record the results once a week without making changes.
+- **Week 5:** compare spend and ad revenue for each listing. Replace a product that had 60 or more clicks and no order.
+- **Weeks 5 to 8:** if your product is visual and people plan for it, move $2 a day to Pinterest. Promote a pin that has already been saved, and use your Share & Save link.
 
-**Weeks 5 to 8.** Move $2 of the $5 to Pinterest, if your thing is pretty and people plan for it. Promote a pin that people have already saved, with your Share & Save link behind it. Check the Share & Save part of your stats for orders.
+## Step 7: Review the results
 
-::: prompt Go through my Etsy month
+Look at total orders as well as orders credited to ads. This prompt helps you compare the periods:
+
+::: prompt Review my Etsy ads
 My normal two weeks before ads: [visits, orders, revenue]. Since then, per week: [visits, orders, revenue, Etsy Ads spend, orders from Etsy Ads, Offsite Ads fees, Share & Save orders].
 
-I keep [amount] per sale before ads. For each kind of ad, tell me what one sale cost me. Are total orders really up, or did ads only take credit for sales I had before? Show the math, and tell me if the numbers are too small to say.
+I keep [amount] per sale before ads. For each kind of ad, calculate the cost of one sale. Did total orders increase, or did ads mainly receive credit for sales I had before? Show the calculation and say if the numbers are too small for a conclusion.
 :::
 
-## Four reasons to pause
+Pause or change an ad in these cases:
 
-- **A listing has had 80 clicks from ads and no sale.** Take it off. It's the photo, the price or the thing.
-- **Orders from ads go up, and total orders don't.** You're paying for people who'd have found you.
-- **A sale costs more than you keep**, for a whole month.
-- **You're crocheting at 1 am.** Turn everything down. You can start again with one click.
+- **Many clicks and no sale:** after about 80 clicks, review the photo, price and product.
+- **More ad orders but the same total:** ads may be reaching people who would have bought anyway.
+- **A sale costs more than your limit for a month:** remove the weakest listing first.
+- **You can't ship on time:** reduce the budget until you catch up.
 
-## When it's time for your own shop
+## When your own website makes sense
 
-Etsy brings you people who trust Etsy. That's worth its fees while you're small.
+Etsy provides visitors and trust, which justifies its fees for many small shops. A separate website becomes useful when you want to run sales campaigns on Meta or Pinterest, because you can install their tags there. Consider it once 30 to 40 orders a month come from your own posts, pins or newsletters instead of Etsy's search. Our comparison of [ad platforms for ecommerce brands](/blog/best-ad-platforms-for-ecommerce-brands) explains the options you'd have then.
 
-But if you want to run real sales campaigns on Meta or Pinterest, you need a place where the tracking works. That's your own website. I'd think about it when 30 or 40 orders a month come from people *you* brought in, through your posts and pins. Not from Etsy's search. Until then, a second shop is a second job.
-
-If you're wondering which platform you'd use then, here's my list of [ad platforms for ecommerce brands](/blog/best-ad-platforms-for-ecommerce-brands).
-
-## 13 tools for an Etsy shop
+## 13 tools for advertising an Etsy shop
 
 ::: names
 :::
 
-## Inside Etsy
+## Tools for Etsy search and statistics
 
 ::: tool etsyads
-best: Your first ad money
-how: Three listings, $5 a day, hands off for 30 days
-You choose listings and a daily budget in Shop Manager, and Etsy does the rest. There are ad groups as well, so you can keep "yellow" and "Christmas" apart and see how each one does.
-It isn't a tool with many buttons. For someone who'd rather crochet, I'd call that a feature.
-+ Buyers who are already on Etsy
-+ Starts from $1 a day
-- You can't set a price per click
-- Advertises everything unless you tell it not to
-overall: Overall, start here. Many shops won't ever need more.
+best: A first campaign for an existing Etsy shop
+Etsy Ads is the advertising system built into Shop Manager. It places selected listings in search results and other areas of Etsy, and your ads are shown only in countries you ship to.
+It's the easiest paid option for a small shop, because the buyer is already on the marketplace and the sale is recorded next to the ad cost. You control the budget and the products, while Etsy handles bids and searches. Begin with proven listings and compare them after a month. New or unpopular items are better tested without ads first.
+* **Listing selection:** advertise only products with enough margin.
+* **Ad groups:** combine figures for a category or season.
+* **Performance view:** shows spend, clicks, orders and revenue.
++ **Small minimum:** you can start with $1 a day.
++ **Sales are tracked directly:** no tag or extra software is needed.
++ **Little work:** the setup has only a few decisions.
+- **No bid control:** Etsy determines the price per click.
+- **All listings are active at first:** you have to remove the unsuitable ones.
+overall: Start with Etsy Ads if your shop already has regular sales. Many small sellers won't need another ad platform.
 :::
 
 ::: tool erank
-best: Finding the words people type into Etsy
-how: Checking "pot sweater" against "plant pot cover"
-eRank is made for Etsy sellers. You look up a phrase, see how it does, and get ideas for tags. It also checks your listings for missing tags and spelling mistakes.
-The free plan has five lookups a day. That sounds stingy, and it's enough for three listings. Basic is $5.99 with 100 a day.
-+ Works for one shop without paying
-+ Speaks Etsy and not Google
-- Its numbers are estimates
-- Easy to spend an evening on tags and none on photos
-overall: Overall, do this before Etsy Ads. Better words help you with and without ads.
+best: Finding search terms for Etsy titles and tags
+eRank provides keyword research, listing checks and competitor data for Etsy sellers. You can connect your shop to see how its listings compare with what buyers search for.
+Use it in step 3 to compare phrases such as "plant pot cover" and "planter cozy" before you rewrite a title. The listing audit also finds missing tags and spelling mistakes. The free plan includes 5 keyword lookups and 5 audits a day for one shop, which is enough for a few products. Basic costs $5.99 a month and raises this to 100 lookups and 50 audits.
+* **Keyword tool:** estimates searches and competition.
+* **Listing audit:** checks tags, titles and spelling.
+* **Trend data:** shows terms that are currently popular.
++ **Specialized in Etsy:** the data fits the marketplace better than a Google tool.
++ **Usable without paying:** the daily limit suits a small shop.
++ **Helps unpaid search too:** better tags work without ads.
+- **Estimated figures:** treat them as a comparison and not as exact volumes.
+- **Doesn't manage ads:** changes are made in Etsy.
+overall: eRank is worth using before you activate Etsy Ads. A larger shop with hundreds of listings will need a paid plan.
 :::
 
 ::: tool googleanalytics
-best: A second opinion about where people come from
-how: Pasting my G- number into Etsy's settings
-It's the one outside tracking tool that Etsy has a field for. After that you can see if visitors come from Pinterest, a blog or a newsletter, and which listing they landed on.
-Etsy itself says it can't promise that the numbers are accurate or complete. So use it for direction, and Etsy's own stats for orders.
-+ Free
-+ Set up in ten minutes
-- Harder to read than Etsy's stats
-- Numbers show up with a delay
-overall: Overall, nice to have as soon as you send people from outside.
+best: Seeing where visitors from outside Etsy come from
+Google Analytics is a free service for analyzing website traffic. Etsy has a field for its measurement ID, so sellers can use it without access to the page code.
+It becomes useful when you add Pinterest, a blog or a newsletter to your marketing. You can compare the sources and see which listing people open first. Etsy points out that it can't guarantee accurate or complete data, so use its own stats for orders and revenue. If you only run Etsy Ads, you can leave this step out.
+* **Source reports:** group visits by platform or link.
+* **Landing pages:** show the first listing a person sees.
+* **Country and device data:** helps you check whether visitors match your market.
++ **Free setup:** it takes one ID in the shop settings.
++ **Independent comparison:** you can check platform clicks against visits.
+- **Less clear than shop stats:** the reports need some practice.
+- **Limited sales detail:** Etsy's statistics remain the reference.
+overall: Google Analytics is helpful for sellers with several outside sources. It isn't required for a first Etsy campaign.
 :::
 
-## Photos and words
+## Tools for photos and listing text
 
 ::: tool photoroom
-best: Clean pictures from a messy craft table
-how: Taking out the background and putting the pot on a plain wall
-You've got yarn everywhere. Photoroom removes it. Then you can add a calm background and a soft shadow, and do the same for all 20 listings.
-Don't let AI add stitches. Someone who crochets will see it in a second, and those are your customers.
-+ Quick on a phone
-+ Keeps the shop looking like one shop
-- From $12.99 a month after the trial
-- A plain wall can look a little too plain
-overall: Overall, great for shape and color. Your windowsill is still the better first photo.
+best: Clean and consistent product photos
+Photoroom edits product pictures on a phone or computer. It removes backgrounds, adds shadows, changes sizes and can process many images together.
+For an Etsy shop, use it to make a series of listings look consistent or to remove a messy workspace from the background. Keep the product itself unchanged, since buyers expect the item in the picture. A real photo in use is often better as the first image, with cut-out pictures as additional views. Pro costs $12.99 a month, or $7.50 on yearly billing, and includes 1,000 exports.
+* **Background remover:** separates the product from its surroundings.
+* **Batch editing:** applies the same style to several photos.
+* **Resize:** prepares images for listings and pins.
++ **Fast on a phone:** useful if you photograph products at home.
++ **Consistent shop design:** all listings can use the same background.
+- **Subscription after the trial:** check how many new photos you really need.
+- **AI edits need checking:** texture and color must match the real item.
+overall: Photoroom is useful for shops that add products often. With only a few listings, natural light and a phone may be sufficient.
 :::
 
 ::: tool claude
-best: Turning your notes into listings
-how: Giving it my stats and the first prompt above
-You make things. You don't write tags. Paste in what you know about the product and the searches from Etsy, and Claude writes a first version.
-Ask it what's missing, too. It might point out that you never mention if the sweater can be washed. (Can it?)
-+ Free for a few listings a day
-+ Asks questions a buyer would ask
-- Doesn't know what sells on Etsy this week
-- Too fond of the word "charming"
-overall: Overall, it writes, eRank checks, and you take out "charming".
+best: Writing and checking listing text
+Claude is an AI assistant that can write, edit and analyze text, photos and data. The free plan is enough for a small number of listings.
+Give it your product details, the terms from Etsy or eRank and the prompt from step 3. Then ask which questions a buyer would still have, for example about washing instructions or exact dimensions. It can also calculate the cost per sale from your weekly figures. It doesn't know current Etsy demand by itself, so provide the keywords and correct any statement that isn't true for your product.
+* **Listing drafts:** create titles, tags and descriptions.
+* **Photo feedback:** point out missing views or unclear details.
+* **Result analysis:** compares the weekly data you paste in.
++ **Flexible:** one tool for text and calculations.
++ **Free entry:** suitable for testing with one listing.
+- **Needs accurate input:** missing product facts can lead to wrong claims.
+- **Manual transfer:** you copy the result into Etsy.
+overall: Claude is a good choice for sellers who find writing difficult. Use a keyword tool alongside it.
 :::
 
 ::: tool pickfu
-best: Deciding on the first photo
-how: Pot on the windowsill, or pot in somebody's hands?
-Your first photo decides if an ad click happens at all. PickFu asks 50 strangers which one they'd choose and why, for about $50.
-Fifty dollars is ten days of your ad budget, so I'd only do it for the listing that earns the most.
-+ Quick answers in full sentences
-+ Pay once, no plan
-- They're not all plant people
-- Costs as much as a week or two of ads
-overall: Overall, once a year, for your best seller.
+best: Comparing two main photos before a larger campaign
+PickFu runs short surveys with real people. You upload two or more options, choose the audience and receive votes with written reasons.
+The first listing photo strongly affects whether someone clicks. A survey can show whether people prefer the item on a windowsill or in someone's hands, and why. Pricing starts at $1 per answer, so 50 responses cost about $50 before any special targeting. That's a third of a $150 monthly ad budget, which only makes sense for a product with many sales or a high price.
+* **Preference tests:** compare photos, names or packaging.
+* **Audience filters:** select people by age, country or habits.
+* **AI summary:** groups the most common comments.
++ **Reasons as well as votes:** the comments help you improve the picture.
++ **No subscription needed:** pay for one test.
+- **Expensive for low-priced goods:** the margin has to justify the survey.
+- **Opinions aren't purchases:** the final test takes place in your shop.
+overall: Use PickFu for a bestseller or before an expensive season. Otherwise, change one photo at a time and watch the click rate.
 :::
 
-## Pinterest, the friendliest neighbor
+## Tools for Pinterest and other outside traffic
 
 ::: tool pinteresttrends
-best: Knowing when people start looking for gifts
-how: Typing in "plant gifts" and looking for the climb
-People on Pinterest plan early. The curve shows you when a search wakes up, so you can have your pins ready a few weeks before.
-For the pot sweaters, there might be a hill before Mother's Day and a mountain before December. You'd start crocheting for both long before.
-+ Free
-+ Helps with stock as well as ads
-- Only shows what people do on Pinterest
-- Curves without real numbers
-overall: Overall, five minutes every month, and very pleasant ones.
+best: Planning products and pins for a season
+Pinterest Trends shows how interest in a search term changes over the year. It's free, although some functions require a Pinterest ad account.
+Enter terms such as "plant gifts" and note when the curve starts to rise. Prepare stock, listings and pins a few weeks before that point. For gifts, compare the weeks before Mother's Day and the December holidays. You can also use the suggested terms in pin titles. The tool shows relative interest and no exact number of searches, so it's better for timing than for sales forecasts.
+* **Yearly curves:** show repeated seasonal peaks.
+* **Term comparison:** displays several phrases together.
+* **Forecasts:** available for some searches.
++ **Free planning help:** useful even without paid pins.
++ **Early signal:** people often save ideas before they buy.
+- **Pinterest data only:** demand on Etsy can develop differently.
+- **No sales estimate:** a popular idea may not fit your product.
+overall: Pinterest Trends suits shops with seasonal or gift products. It's less relevant if demand is steady all year.
 :::
 
 ::: tool tailwind
-best: Posting pins while you're making things
-how: Three pins per listing, spread over a month
-Before you pay for a pin, find out which one people save. Tailwind makes and schedules them, so the account isn't silent for three weeks and then very loud on a Sunday.
-Use your shop link behind every pin.
-+ Finds a winner without ad money
-+ You can start for free
-- Making and scheduling costs $29.99 a month beyond the free start
-- Free pins take months, not days
-overall: Overall, good if Pinterest fits your thing and you never remember to post.
+best: Publishing pins regularly before you pay for ads
+Tailwind is a tool for creating and scheduling Pinterest content. It can suggest keywords, design pins and choose publishing times.
+Use it to publish several pins for each selected listing and find out which one people save. That pin is the best candidate for a paid campaign. You can begin free. The scheduling and creation product costs $29.99 a month, or $17.99 a month when paid yearly, and the keyword product is sold separately. Compare this with the $60 a month you'd spend on pins at $2 a day.
+* **SmartPin:** generates new pin drafts each week.
+* **SmartSchedule:** spaces out publications.
+* **Keyword research:** an optional product for Pinterest search terms.
++ **Tests without ad spend:** saves show which design works.
++ **Regular activity:** a month can be prepared in one session.
+- **Additional monthly cost:** high for a very small shop.
+- **Slow results:** unpaid pins can need months to attract visits.
+overall: Tailwind is a reasonable investment if Pinterest already sends visitors to your shop. Otherwise, schedule a few pins manually first.
 :::
 
 ::: tool pinterestads
-best: Paying for a pin that people already like
-how: $2 a day on the pin with the most saves, goal: traffic
-You can turn a normal pin into an ad. With an Etsy shop, choose traffic. The sales goals need a tag on the website, and you can't install one.
-Then look at Etsy's stats for what happened after the click.
-+ People there are looking for ideas and gifts
-+ Your pin can keep getting visits after the ad
-- It'll never know who bought
-- Slow. Give it two months.
-overall: Overall, the best outside platform for pretty, plannable things.
+best: Promoting visual products that people plan to buy
+Pinterest Ads promotes pins in search results, home feeds and related content. A free business account is required, and there's no platform fee in addition to the ad cost.
+Decorations, crafts, wedding items and gifts are good candidates. Choose a traffic goal and send people directly to the matching listing. Because the purchase takes place on Etsy, Pinterest can report clicks and saves but no orders. Compare the campaign dates with your Share & Save orders. Allow about two months, since many people save an idea and return later.
+* **Promoted pins:** use content that has already performed well.
+* **Keyword and interest targeting:** connects pins to searches and topics.
+* **Traffic campaigns:** work without a tag on your page.
++ **Relevant setting:** people come to Pinterest for ideas and products.
++ **Lasting visibility:** a saved pin can bring visits after the campaign.
+- **No sales optimization for Etsy pages:** the required tag can't be installed.
+- **Long evaluation period:** a one-week test says little.
+overall: Pinterest is usually the best outside platform for attractive, giftable products. Sellers of simple replacement parts should stay with search.
 :::
 
 ::: tool mango
-best: Making a pin and a small traffic campaign without learning Pinterest's ad screens
-how: One picture of the yellow sweater, one paused campaign
-Punchy Mango runs in ChatGPT, Claude or Cursor (now Grok Build). You can have it make a picture from your product photo, write the words, and build a traffic campaign for Pinterest or Meta that waits for your yes.
-It can't do anything about Etsy Ads. And its pictures come in 4:5 or 9:16, while Pinterest's favorite shape is 2:3, so check the crop.
-+ Pictures and campaign in the same chat
-+ Free plan for one ad account
-- No connection to your Etsy shop or its orders
-- Overkill for $2 a day, if you like doing it yourself
-overall: Overall, a help for the outside part only. If you stay inside Etsy, skip it.
+best: Preparing a pin and traffic campaign from a chat
+Punchy Mango is an advertising agent for ChatGPT, Claude or Cursor (now Grok Build). It can create ad material and set up campaigns on Pinterest, Meta and eight other platforms.
+For the Pinterest test in step 6, you can provide a product photo and ask for a picture, pin text and a paused traffic campaign. You then approve the launch. Images are available in 1:1, 4:5, 9:16 and 16:9, but not in Pinterest's recommended 2:3 format. It has no connection to Etsy, so you still manage Etsy Ads and count orders in your shop.
+* **Image creation:** shows the price before it generates a picture.
+* **Campaign setup:** creates traffic campaigns for confirmation.
+* **Results:** reports spend, clicks and cost per result.
++ **Fewer menus:** useful if you've never used Pinterest's ad manager.
++ **Creative and campaign together:** no transfer between two programs.
++ **Free plan:** covers one ad account with 15 monthly tasks.
+- **No Etsy integration:** it can't see listings, orders or Etsy Ads.
+- **More than you need for one pin:** a simple promotion can be done on Pinterest itself.
+overall: Consider Punchy Mango if you want to advertise outside Etsy and need help with setup. Leave it out if you only use Etsy Ads.
 :::
 
 ::: tool metaads
-best: Reaching people who didn't know that pots need sweaters
-how: A short video, traffic to one listing, for one week
-Nobody searches for a pot sweater. Somebody on Instagram has to see one. A video of a pot getting dressed is honestly perfect for that.
-But on Etsy you'd be running it half blind. Set a small amount, use your Share & Save link, and look at the orders.
-+ Good for funny, surprising things
-+ You can stop it after a few days
-- No sales goal without your own website
-- Clicks from people who only wanted to smile
-overall: Overall, a fun week, not a plan. Do it properly when you've got your own shop.
+best: Presenting unusual products to people who aren't searching
+Meta Ads Manager runs ads on Facebook and Instagram. It can reach people through interests and behavior, even if they don't yet know your type of product.
+A short video of the item being made or used can work better than a studio photo. Choose the traffic goal, link to one listing and set a fixed end date after one or two weeks. Judge the test by Share & Save orders and total sales, since Ads Manager can't see purchases on Etsy. A large number of cheap clicks doesn't prove interest in buying.
+* **Image, video and carousel ads:** show several uses or colors.
+* **Campaign end date:** limits the cost of a test.
+* **Audience controls:** select countries, ages and interests.
++ **Large reach:** suitable for products people discover by chance.
++ **Quick feedback:** clicks and comments arrive within days.
+- **No purchase data:** optimization stops at the visit.
+- **Risk of low-quality clicks:** curiosity can be mistaken for demand.
+overall: Meta is an optional short test for an Etsy shop. It becomes more useful once you sell through your own website.
 :::
 
-## The notebook, and what's next
+## Tools for records and growth
 
 ::: tool googlesheets
-best: The only complete picture you'll get
-how: One line per week, five numbers
-Etsy shows some of it, Pinterest shows some, Analytics shows a third version. So write it down yourself: visits, orders, revenue, what you spent, what you had to pay in fees.
-After eight weeks you'll know more about your shop's ads than any app could tell you.
-+ Free
-+ You'll notice the slow weeks before they become slow months
-- It's on you to fill it in
-- No pretty charts, unless you like making charts
-overall: Overall, Sunday evening, tea, five numbers.
+best: Combining Etsy, Pinterest and fee data in one place
+Google Sheets is a free online spreadsheet for personal Google accounts. It works on a phone and computer, and Gemini can help with formulas on eligible plans.
+Etsy, Pinterest and Google Analytics each show only part of the result. Create one row per week with visits, orders, revenue, ad spend and fees. Add your costs from step 1, and calculate profit after ads. After eight weeks, you can compare the period with your baseline. You don't need a paid reporting tool for this amount of data.
+* **Formulas:** calculate cost per sale and profit.
+* **Charts:** show weekly changes.
+* **Sharing:** gives a partner or accountant access.
++ **No additional cost:** a personal account is sufficient.
++ **Adapts to your products:** include the costs that apply to your shop.
+- **Manual entry:** figures have to be copied each week.
+- **Errors are easy to miss:** check formulas from time to time.
+overall: Every seller who pays for ads should keep a simple record like this. A larger shop can connect the data automatically later.
 :::
 
 ::: tool shopify
-best: The day you want sales campaigns that can learn
-how: Opening a second home once people ask for me by name
-With your own shop, you can add the tracking for Meta, Pinterest and Google, collect email addresses, and keep Etsy's 6.5%.
-You also lose the people who are just walking around on Etsy. From then on, every visitor is one you brought.
-+ Tracking works like it does for everyone else
-+ Your customers are yours
-- $39 a month, or $29 billed yearly
-- Nobody finds it by accident
-overall: Overall, a good second step and a lonely first one.
+best: Sellers who are ready for their own online shop
+Shopify provides a website, checkout, product management and payment processing. Basic costs $39 a month, or $29 on yearly billing.
+The advantage for advertising is that you can connect Meta, Pinterest and Google tracking and run campaigns that optimize for purchases. You also manage the customer relationship and email list yourself. In return, you lose Etsy's internal search traffic, so nearly every visitor has to come from your own marketing. Many sellers keep both shops and test the new one with a few bestsellers before moving the full range.
+* **Ad platform connections:** send purchases and product data.
+* **Email collection:** supports repeat sales.
+* **Online checkout:** accepts common payment methods.
++ **Complete ad tracking:** sales campaigns receive the necessary data.
++ **Independent brand:** you control the design and customer experience.
+- **Regular fixed cost:** you pay even without orders.
+- **No marketplace traffic:** visitors have to be acquired.
+overall: Shopify is a second step for shops with repeat customers or successful outside traffic. New sellers can test their products on Etsy first.
 :::
 
-## The short version
+## Common problems when advertising an Etsy shop
 
-For Teacup Moss, the whole plan fits on a sticky note:
+- **Etsy Ads aren't available:** the shop may be younger than 15 days. The dashboard shows a countdown.
+- **The budget isn't spent:** demand may be low, or the selected listings may not match enough searches. Review the titles and tags.
+- **There's an unexpected Offsite Ads fee:** the buyer clicked an ad within the last 30 days. The order can contain a different item from the one advertised.
+- **Pinterest reports clicks, but Etsy shows few visits:** the systems count differently, and Google Analytics can be delayed. Compare a full week.
+- **You're making sales without profit:** include working time, postage and fees in the calculation, then adjust the price or stop the listing.
 
-1. Leave **Offsite Ads** on, as long as 15% fits.
-2. Fix three listings with **eRank** and **Claude**.
-3. **Etsy Ads**, $5 a day, 30 days.
-4. Then $2 a day on a pin that's already popular, in **Pinterest Ads**, or through **Punchy Mango** if you want help with the picture.
-5. Five numbers every Sunday in **Google Sheets**.
+## FAQ
 
-What I like about small shops like this is that a perfect AI picture doesn't help the competition much. People go to Etsy because somebody made the thing. Crooked stitch, thank-you note, all of it. I think that'll be worth more in a few years.
+### Are Etsy Ads worth it for small shops?
 
-First job for tonight: open your statement and see what Offsite Ads cost you last month. And tell me honestly, does the fern look cold to you?
+They can be if a listing already sells and has enough margin. Set a limit per sale, advertise two or three products and wait 30 days. Don't use ads to rescue a product that nobody buys.
+
+### How much should I spend on Etsy Ads?
+
+You can start with $1 a day, but $3 to $5 gives you useful data sooner. Base the amount on your profit and production capacity. At a limit of $5 per sale, a budget of $150 needs to produce 30 orders.
+
+### Can I turn off Etsy Offsite Ads?
+
+Yes, if your shop has made less than $10,000 in a 365-day period. Once it reaches that level, participation is mandatory for the lifetime of the shop, at a fee of 12% per order from an ad.
+
+### Can I use the Meta pixel on Etsy?
+
+No. Etsy's help pages don't provide a field for it, and Meta requires you to control the website where the pixel is installed. Use a traffic campaign with a Share & Save link instead.
+
+### Is Pinterest or Instagram better for an Etsy shop?
+
+Pinterest is usually better for gifts, decoration and products that people plan to buy. Instagram suits unusual items that need a short demonstration. Test one platform at a time so that you can recognize its effect on orders.

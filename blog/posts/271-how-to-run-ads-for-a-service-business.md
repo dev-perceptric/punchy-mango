@@ -3,303 +3,329 @@ title: How to run ads for a service business
 keyword: run ads for a service business
 kind: How to
 live: 2027-03-27T02:31:00Z
-desc: How to run ads for a service business and fill your empty slots, with Google first, a cost per request, a ten-week plan and 13 tools.
+desc: How to run ads for a service business: plan by open appointments, set a limit per request, choose platforms, track repeat customers and know when to stop.
 ---
-You can't put a Thursday morning on a shelf.
+A service business sells time, and time can't be stored. An empty appointment on Thursday is lost revenue, but five requests for the same appointment don't help either. Ads therefore have to match your capacity.
 
-If you sell mugs and nobody buys one today, you've still got the mug. If you clean houses and nobody books you for Thursday at nine, that Thursday is gone. Forever. And if five people want the same Thursday, you can't make four more of them either.
+This guide is for services that customers compare carefully and often book again, such as cleaning, gardening, tutoring, bookkeeping or pet care. For urgent jobs, where the fastest answer usually wins, see our guide to [ads for a local business](/blog/how-to-run-ads-for-a-local-business-with-ai).
 
-That's what most advice about ads forgets when it talks about services. It treats customers like orders: more is better, scale it, go, go, go. But a service business is a calendar with holes in it. Ads should fill the holes and then be quiet.
+You'll plan a campaign from your open appointments, calculate what a request may cost, choose platforms and measure which ads bring repeat customers. The guide ends with 13 tools. Platform rules, functions and prices were taken from the providers' own websites and help centers in December 2026.
 
-So this post starts with the calendar. We'll count the holes, work out what filling one is worth, choose the platform, and set up the counting so that you know which ad brought a *regular* and not just a phone call. There's a ten-week plan, the points where I'd stop, and 13 tools.
+## What you need before you start
 
-I've written before about [ads for a local business](/blog/how-to-run-ads-for-a-local-business-with-ai), with a repairman and a broken fridge. That's an emergency, where you win by picking up. This one's for services people choose slowly and then keep: cleaning, gardening, bookkeeping, tutoring, dog walking.
+- **Your open appointments** for the next four weeks, with day, time and area.
+- **Your margin** for a first job and for a repeat visit.
+- **Your closing rate:** how many requests become a first job and how many become regular customers.
+- **A page with a price range** and a short request form.
+- **A person who answers** calls and messages, ideally within an hour.
 
-Got your calendar open? Then let's count.
+## Step 1: Calculate the value of a request
 
-## The company: Monday People
+Take a home cleaning company with four cleaners as an example:
 
-**Monday People** cleans homes. It's Rosa and four cleaners, and it only exists in this post. The numbers are mine.
+| Figure | Amount |
+|---|---|
+| Margin on a first cleaning | $55 |
+| Margin on a regular visit | $48 |
+| Visits by a regular customer in nine months | about 19 |
+| Margin from a regular customer | about $912 |
+| First jobs from 10 requests | 5 |
+| Regular customers from 10 requests | 2 |
 
-- The first clean is a big one: **$190**. After wages, supplies and driving, **$55** is left.
-- A regular pays **$150** every two weeks, and **$48** of that is left.
-- Regulars stay about nine months. That's around **19 visits**, so **$912**.
+Ten requests bring 5 × $55 plus 2 × $912, or about $2,100 over nine months. That's $210 per request. It doesn't mean that you should pay $210, because the ad cost is due now and the income arrives gradually.
 
-Now the funnel. Ten people ask for a price. Five book a first clean. **Two** become regulars.
+A limit of $45 is safer. Ten requests then cost $450. The first cleanings return $275, and the two regular customers cover the remaining $175 after about two visits each, which takes around four weeks.
 
-Ten requests therefore bring 5 times $55 and 2 times $912. That's $275 plus $1,824, or roughly **$2,100**. One request is worth $210, spread out over nine months.
+## Step 2: Plan the campaign around open appointments
 
-Tempting, right? "I can pay $200 per lead!" Please don't. You pay the ads this month and get the money in little pieces until winter. I'd set the limit at **$45 a request**. Then ten requests cost $450. The first cleans pay $275 of it back right away, and the two regulars cover the rest in about four weeks.
+Suppose the team can accept 14 more regular customers. With 2 regular customers per 10 requests, it needs 70 requests. At $45 each, the total budget is $3,150. When the places are filled, the campaign has reached its goal and can be reduced or paused.
 
-That's a business you can run without calling your bank.
-
-## Count the holes first
-
-Rosa's team could take **14 more regulars** every two weeks. Not 40. Fourteen.
-
-At two regulars per ten requests, that's 70 requests, and at $45 each, **$3,150**. That's the whole campaign. When the 14 slots are full, the ads go off or down to almost nothing.
-
-I like this way of planning a lot, since it gives you an end. Most people start ads with a daily budget and no idea when they're finished.
-
-It tells you *where* too. If Wednesday on the east side is full and Thursday on the west side is empty, advertise the west side and offer Thursday. Every cleaner who drives 25 minutes less is money you didn't have to earn.
+The calendar also shows where to advertise. If Wednesdays in the east are full and Thursdays in the west are open, promote Thursday appointments in the west. Shorter drives also improve your margin.
 
 ::: prompt Turn my calendar into an ad plan
 I run a [service] business. Here are my open slots for the next four weeks, with day, time and area: [paste]. A first job leaves me [amount], a regular visit leaves me [amount], and regulars stay about [months].
 
-Out of 10 people who ask for a price, [number] book and [number] become regulars. How many requests do I need to fill the slots? What's the most I can pay per request if I want the money back within [number] weeks? Which area and which days should the ads talk about, and which ones should they leave out?
+Out of 10 people who ask for a price, [number] book and [number] become regulars. How many requests do I need to fill the slots? What's the most I can pay per request if I want the money back within [number] weeks? Which areas and days should the ads mention, and which should they leave out?
 :::
 
-## Google first, and which kind
+## Step 3: Choose the platforms
 
-People look for a cleaner the way they look for a dentist. They ask a friend, and then they search. So it's Google, and you've got two choices there.
+1. **Local Services Ads:** check first whether Google lists your service in your country. House cleaning, moving, landscaping, tutoring and pet grooming are included in the US. You pay per lead and set an average weekly budget.
+2. **Google Search:** use it in addition, or as the main channel if your service isn't eligible. Focus on phrases that indicate repeat work, such as "biweekly cleaning service" or "weekly gardener near me".
+3. **Nextdoor, Facebook and Instagram:** add them for specific openings in a small area, for example "Three Thursday mornings available on the west side."
 
-**Local Services Ads** first, if you can get in. "House cleaning services" is on Google's US list, along with movers, landscapers, tutors, pet groomers and a long row of others. You pay per lead, you show up at the top with your stars, and Google checks your business before you get its badge. You set an average weekly budget.
+A person who searches for "one-time deep clean" can still be a good customer. Put these searches in a separate campaign with a lower limit, since their long-term value is different.
 
-**Search ads** next to it, or instead of it if your service isn't on the list. "house cleaning [town]", "biweekly cleaning service", "weekly cleaner near me".
+## Step 4: Prepare the page and form
 
-See the word *biweekly* in there? That's the person you want. "One time deep clean before party" is a lovely customer too, but she won't be there in April. I'd pay more for the first phrase and less for the second. That's a decision the machine can't make for you, unless you tell it about your regulars.
+Show a realistic price range, for example "Most two-bedroom homes cost $140 to $160 every two weeks." That discourages unsuitable requests before you pay for a long conversation. Add real photos of the team, reviews and information about insurance or background checks if you have them.
 
-**Facebook, Instagram and Nextdoor** come after that. They're good for one thing in particular: "We've got three Thursday mornings free on the west side." That's a small message for a small area, and it doesn't sound like an ad.
+Four questions are enough:
 
-## Ask four questions, then show a price
+1. Where are you located?
+2. How large is the home, garden or job?
+3. Do you need the service once, weekly or every two weeks?
+4. Which days suit you?
 
-What stops people from requesting a price is fear of the phone call that comes with it.
+The third answer helps you identify potential regular customers and respond to them first.
 
-So put a price on the page. "Most two-bedroom homes cost $140 to $160 every two weeks." You'll lose those who wanted $60, and that's wonderful, because they'd have cost you $45 each just to say no.
+## Step 5: Track more than the first request
 
-And keep the form short:
+Record three stages for every person:
 
-1. Where do you live? (ZIP or area)
-2. How many bedrooms and bathrooms?
-3. Once, every week, or every two weeks?
-4. Which days would work?
+- **Request:** a call, message or completed form.
+- **First job:** the appointment took place and was paid for.
+- **Regular customer:** the third visit took place.
 
-Question three is worth the whole form. It tells you who might become a regular before you've picked up the phone.
+Use a separate phone number for ads and save the source of each form. After two or three months, you can import completed first jobs or regular customers into Google Ads as conversions. The campaigns then have better information than form submissions alone.
 
-People are also letting a stranger into their home. So show the faces of the cleaners. Say if they're insured and checked, and only if it's true. One photo of Rosa's real team beats any AI picture of a smiling lady with a yellow glove.
+## Step 6: Run the campaign for ten weeks
 
-## What to track
+At $45 a day, this budget lasts 70 days:
 
-You need three moments, and only the last one matters in the end:
-
-- **Request:** a form or a call. This is what the ads see on day one.
-- **First job done.**
-- **Regular:** the third visit happened. (Second visits get cancelled a lot. Third ones are a habit.)
-
-Keep a list with the date, the source and these three steps. After a couple of months, feed the "regular" step back to Google, so it can look for people like that and not just for people who like forms.
-
-And use a separate phone number for the ads. In this business half of the requests are calls, and a report that doesn't know about calls is only telling you half of it.
-
-## Ten weeks for 14 slots
-
-I'd spend about **$45 a day**, so one request a day if things go to plan. 70 days, 70 requests, $3,150.
-
-**Week 1.** Apply for Local Services Ads, since the checks take a while. Start Search with $25 a day. Read every single search.
-
-**Week 2.** Call everybody back within an hour and write down what they ask first. Whatever it is, it belongs at the top of the page.
-
-**Weeks 3 and 4.** Local Services Ads join in. Compare the two by *first jobs*, not by requests.
-
-**Week 5.** First regulars. Which searches brought them? Give those more.
-
-**Weeks 6 to 8.** Add the "three Thursdays" message on Nextdoor or Facebook, only for the area with holes.
-
-**Week 9.** Turn the budget down as the calendar fills. Yes, *down*, while it's working. You've got two slots left.
-
-**Week 10.** Off, or $5 a day on your own name. Put the start date for the next round in the calendar, about when regulars usually leave.
+- **Week 1:** apply for Local Services Ads, because verification takes time. Start Search with $25 a day and check the search terms daily.
+- **Week 2:** return every request within an hour. Add answers to common questions to your page.
+- **Weeks 3 and 4:** activate Local Services Ads after approval. Compare both sources by completed first jobs.
+- **Week 5:** identify the searches that brought the first regular customers and move budget toward them.
+- **Weeks 6 to 8:** advertise the remaining openings by area on Nextdoor or Facebook.
+- **Week 9:** reduce the budget as the calendar fills.
+- **Week 10:** pause the campaigns or keep a small budget for your company name. Plan the next period around the time when customers usually leave.
 
 ::: prompt Which ads brought regulars?
 Here's my list: date, source, search words if I know them, one-time or regular, first job done (yes/no), third visit done (yes/no). [paste, no names]. Ad spend by source: [paste].
 
-For each source: cost per request, cost per first job, cost per regular. Leave out anybody who asked less than six weeks ago, because they can't be regulars yet. Which source would you turn down first, now that I only have [number] free slots left? Tell me where you're guessing.
+For each source, calculate the cost per request, first job and regular. Leave out people who asked less than six weeks ago, because they can't be regulars yet. Which source should I reduce first if I only have [number] free slots left? Mark any conclusion that's based on too little data.
 :::
 
-## When to turn it off early
+## Step 7: Know when to stop or change something
 
-- **15 requests and fewer than four bookings.** Stop, and listen to how the calls go. It's the price, the speed or the tone.
-- **People book once and don't come back.** The ads are fine. Ask three of them what was missing. That's a hard call to make, and it's worth more than $450 of ads.
-- **A request costs more than $70** for two weeks. Too many rivals, too wide an area, or words that are too general.
-- **A cleaner quits.** Pause it the same day. There's nothing worse than an ad for a slot you don't have.
+- **Fewer than 4 bookings from 15 requests:** review the price, response time and conversations before you buy more traffic.
+- **First jobs without repeat visits:** ask several customers for feedback. The cause is more likely the service or offer than the ad.
+- **A request costs more than $70 for two weeks:** narrow the area and remove general keywords. Our guide to [reducing the cost per lead on Google Ads](/blog/how-to-lower-your-cost-per-lead-on-google-ads) explains the process.
+- **You lose capacity:** if an employee leaves or is ill, pause the affected area on the same day.
 
 ## 13 tools for service business ads
-
-Sorted by what happens to a request. I know them from their own websites and help pages, and not from cleaning houses with them.
 
 ::: names
 :::
 
-## Getting the request
+## Platforms and tools for getting requests
 
 ::: tool localservices
-best: Services that are on Google's list
-how: Checking the list today and applying today
-There's no writing and no keywords. You choose your jobs and your area, set a weekly budget, and pay when someone calls, writes or books.
-Answer everything, even the ones you can't take. Google says that regularly missing calls or messages can affect where you show up.
-+ You pay for a person and not for a click
-+ The badge helps when strangers have to trust you
-- You wait until the checks are done
-- Not every service or country
-overall: Overall, if you're on the list, it goes first.
+best: Eligible services that want to pay per lead
+Google Local Services Ads are placed at the top of search results and show your name, rating and service area. People can call, send a message or, for some services, book directly.
+For recurring services, trust is as important as visibility, and the Google Verified badge can help with both. Choose only the job types you want and set the weekly budget according to your open appointments. Lower it when the calendar is nearly full. You can't bid more for weekly customers than for one-time jobs, so the form or first call has to identify them.
+* **Business checks:** Google verifies the company before ads start.
+* **Weekly budget:** can be adjusted to capacity.
+* **Reviews in the ad:** provide a reason to choose you.
++ **Payment for contacts:** a click without a request costs nothing.
++ **Simple upkeep:** there are no keywords or ad texts.
+- **Limited eligibility:** the list depends on service and country.
+- **Response matters:** missed calls or messages can reduce your visibility.
+overall: Apply first if your service is eligible. Combine it with Search when repeat customers are your main goal.
 :::
 
 ::: tool googleads
-best: Asking for the word "biweekly"
-how: Two campaigns, one for regulars and one for one-time jobs
-With Search you decide which words you want. So split it. The campaign for regulars gets most of the money, and the one for deep cleans gets a little.
-Turn on call buttons only when somebody's there to answer. A missed call costs the same as a good one.
-+ You can pay more for the customers who stay
-+ Easy to limit to the west side
-- You have to block "jobs", "salary" and "how to clean"
-- Takes a weekly look
-overall: Overall, more work than Local Services Ads, and you get more say.
+best: Targeting searches for recurring services
+Google Ads offers Search and other campaign types with detailed control over keywords, locations and schedules. It's available for services that Local Services Ads doesn't include, such as bookkeeping in many areas.
+Create one campaign for recurring work and one for single jobs, so that each has its own budget and target cost. Use words such as "weekly", "biweekly" or "monthly" in the first. Exclude searches for jobs, salaries and instructions. You can also schedule call assets for office hours and send all other visitors to the form.
+* **Keyword targeting:** separates one-time and recurring demand.
+* **Radius and postal code targeting:** follows your open areas.
+* **Offline conversion import:** adds first jobs and repeat customers.
++ **Budget by customer value:** you can invest more in recurring work.
++ **Fast adjustments:** areas and days can be changed at any time.
+- **Regular checks required:** irrelevant searches appear in every new campaign.
+- **Competition from directories:** large platforms often bid on the same terms.
+overall: Search is the most flexible channel for a service business. Reserve about half an hour a week for maintenance.
 :::
 
 ::: tool microsoftads
-best: Older customers on office computers and laptops
-how: Copying my Google campaign over with a small budget
-Bing is still where many Windows computers send people. Microsoft can import your Google campaigns, so it's a job for half an hour.
-Choose the custom import and set your own budget, about a fifth of what Google gets.
-+ Nearly no extra work
-+ Often forgotten by the competition
-- Fewer people, so it fills one or two slots, not 14
-- The import brings your mistakes along
-overall: Overall, a good little extra from week six.
+best: Additional searches from desktop users
+Microsoft Advertising covers Bing and partner search engines. Campaigns work much like those in Google Ads and can be imported from there.
+Many office and home computers with Windows open Bing by default. For services booked during the workday, including bookkeeping and office cleaning, that audience can be useful. Copy the campaign for recurring work with the custom import option and set a separate budget of about a fifth of your Google spend. It may fill one or two appointments, but probably not the whole calendar.
+* **Custom import:** transfers selected campaigns and settings.
+* **Device adjustments:** give desktop searches more weight.
+* **Company and industry targeting:** useful for business services.
++ **Low effort:** the Google structure can be reused.
++ **Often less competition:** some local companies don't advertise there.
+- **Limited searches:** small areas may receive very few clicks.
+- **Separate checks needed:** imported budgets and locations can be wrong.
+overall: Add Microsoft Advertising once Google produces regular customers at an acceptable cost. It's rarely the best first campaign.
 :::
 
 ::: tool nextdoor
-best: "Three Thursdays free on the west side"
-how: One post, one small ad, one neighborhood
-On Nextdoor people ask for cleaners by name. A message about specific days in a specific area fits in there without looking like advertising.
-It's prepaid, for up to 31 days. Take the shortest plan that covers your holes.
-+ The audience is a street, and that's what you want
-+ $5 a day is a normal budget
-- You pay ahead
-- One grumpy comment can follow you around
-overall: Overall, perfect for the last three slots.
+best: Filling the last openings in one neighborhood
+Nextdoor connects people who live near each other. Service providers can create a free business page, collect recommendations and buy local ads.
+It works well for a message with a specific area and day, such as "Two Tuesday appointments available in Oakwood." Neighbors often ask for cleaners, gardeners and pet sitters there. The ad budget is charged in advance and covers up to 31 days, so choose the shortest suitable period when you have only a few openings. Reply to public questions, because the answer is visible to other potential customers.
+* **Neighborhood selection:** limits the ad to nearby areas.
+* **Recommendations:** appear on the business page.
+* **Simple ad creation:** requires a picture, short text and link.
++ **Useful for small openings:** the audience can match one route.
++ **Personal context:** recommendations come from local residents.
+- **Prepayment:** less flexible than a daily budget.
+- **Small audience:** one neighborhood won't fill a large calendar.
+overall: Use Nextdoor for the final places or a new area. For higher volume, Google is more suitable.
 :::
 
 ::: tool mango
-best: Changing the ads as the calendar fills up
-how: Telling it on Friday which slots are left
-You can ask Punchy Mango, from ChatGPT, Claude or Cursor (now Grok Build), to write a new ad for "two Tuesdays left", lower the budget on Google and pause the one for the east side. It shows you each change first and waits for your yes.
-That small weekly job is what nobody does, so it's what I'd use it for. It doesn't know your calendar, though. You have to tell it. And it doesn't cover Local Services Ads or the words you want to block.
-+ Google, Meta and Microsoft in one place
-+ Won't change a budget behind your back
-- No negative keywords or search terms
-- Reads 90 days back at most, so keep your own list of regulars
-overall: Overall, useful for the Friday routine. It's a helper with the ads, and Rosa still runs the calendar.
+best: Adjusting ads each week as appointments fill up
+Punchy Mango lets you manage paid ads by chatting in ChatGPT, Claude or Cursor (now Grok Build). The AI agent works with Google, Meta, Microsoft and seven other platforms.
+A useful routine is to list your open appointments every Friday. Punchy Mango can then write a new ad, lower a budget or pause a campaign, and it asks for approval first. It doesn't know your calendar unless you provide it. New campaigns can only target entire countries, so define the town or radius in the ad platform before you activate one. Results go back 90 days, which is shorter than the life of a regular customer.
+* **Budget changes:** adjust several platforms in one conversation.
+* **New ad versions:** match text and pictures to current openings.
+* **Weekly review:** points out ads that were rejected, lead to a broken page or spend without requests.
++ **Quick weekly routine:** no need to open each ad manager for simple changes.
++ **Controlled changes:** nothing is saved without your confirmation.
++ **Try it free:** the first plan includes one account and 15 tasks a month.
+- **No postal code or radius targeting:** local settings remain manual work.
+- **No keyword exclusions:** search term maintenance stays in Google Ads.
+- **No customer data:** you need your own list for repeat visits.
+overall: Punchy Mango is useful for small companies that change their capacity often. It isn't a replacement for a booking system or CRM.
 :::
 
 ::: tool trueclicks
-best: Catching expensive nonsense in a small account
-how: Running its checks at the end of week two
-TrueClicks looks through a Google Ads account with more than 150 checks and tells you what's off. Broken page, wrong area, words that eat money.
-It's free up to $50,000 a month in ad spend. Monday People spends about $1,350, so there's a bit of room.
-+ Free for almost any small service
-+ You don't need to know what to look for
-- Not made for Facebook problems
-- Some advice is for much bigger accounts
-overall: Overall, a free second pair of eyes is hard to say no to.
+best: A free check for a small Google Ads account
+TrueClicks audits search advertising accounts and scores how well they're managed. It lists errors, missed opportunities and budget problems and can apply some corrections in bulk.
+A small service company can use it as a second opinion after the first two weeks of a campaign. The report may identify broken links, unsuitable settings or spend on weak terms. Accounts with up to $50,000 in monthly ad spend are free, so a campaign with about $1,350 a month is far below the limit. Not every recommendation applies to a local account with few conversions.
+* **Account score:** compares the setup with more than 100 practices.
+* **Issue list:** sorts problems by importance.
+* **Budget monitoring:** shows whether spending is on schedule.
++ **No cost for small advertisers:** the free limit is generous.
++ **Explains the problems:** useful if you're still learning.
+- **Doesn't analyze service quality:** it can't see bookings or repeat customers.
+- **Professional terminology:** many functions are designed for agencies.
+overall: TrueClicks is a sensible addition to Google Ads if nobody else reviews your account. It has little value for a company that only uses Nextdoor or Meta.
 :::
 
-## Not losing it again
+## Tools for handling requests
 
 ::: tool tally
-best: The four-question form
-how: Sending people who tick "every two weeks" to a different thank-you page
-Tally makes forms that feel short. You can add a hidden field that remembers which ad somebody came from, and that saves you the "how did you find us?" question.
-Unlimited forms and answers cost nothing under fair use.
-+ Free for this job
-+ Knows the source of each request
-- $24 a month if you want its logo gone
-- No calendar for booking by itself
-overall: Overall, I'd replace most contact pages on the internet with one of these.
+best: A short request form that records the ad source
+Tally is a form builder that works like a text document. You can add conditional questions, calculations and file uploads and embed the form in your website.
+For the four questions in step 4, the free plan is sufficient. A hidden field can store the campaign name from the link, so you don't have to ask how the person found you. You can also show a different final page to people who want regular visits. Forms and submissions are unlimited within the fair use rules, and Pro costs $24 a month if you want to remove Tally's branding.
+* **Hidden fields:** save the campaign or ad with each entry.
+* **Conditional logic:** adapts questions to the service.
+* **Partial submissions:** show unfinished requests, on the Pro plan.
++ **Free for most small companies:** no charge per request.
++ **Quick to edit:** a new question takes a minute.
+- **No appointment calendar of its own:** scheduling needs another tool.
+- **Your page still matters:** a good form doesn't replace prices and reviews.
+overall: Tally suits small businesses that want a better contact form without a new system. Companies with booking software should use its form if it stores the source.
 :::
 
 ::: tool clarity
-best: Finding out why people leave before question two
-how: Watching ten visits from phones
-Clarity records what visitors do on your page, for free. If everyone scrolls up and down and leaves, they were looking for a price.
-Ten recordings are enough. By the seventh you'll be talking to the screen.
-+ Free, without a bigger plan to sell you
-+ Shows the problem and not a percentage
-- Doesn't tell you what they were thinking
-- Needs a bit of code on your website
-overall: Overall, use it before you blame the ad.
+best: Understanding why visitors leave without a request
+Microsoft Clarity shows how people use your website through session recordings, heatmaps and AI summaries. Microsoft offers it free for any number of visits.
+If ads bring visitors but few requests, watch about ten sessions from phones. People may search for a price, miss the button or stop at a certain question. Correct one problem at a time and compare the number of requests in the following week. Clarity needs a short code on your website. Explain the recording in your privacy notice and follow the consent rules in your country.
+* **Session recordings:** replay a visit to your service page step by step.
+* **Heatmaps:** highlight sections that receive attention.
+* **AI summaries:** combine findings from many sessions.
++ **Unlimited use:** no paid plan is required.
++ **Specific evidence:** you see where people have difficulties.
+- **Doesn't explain intentions:** you may still need to ask customers.
+- **Not useful for calls:** it only covers website behavior.
+overall: Install Clarity before you change ads because of weak page results. With only a few visits a week, asking customers directly may teach you more.
 :::
 
 ::: tool callrail
-best: The half that phones
-how: A number for Google, another one for Nextdoor
-Each source gets its own number, so a call has a home. You can listen to the first 20 and hear which question comes up every time.
-You can mark which calls were good, too. That's what you want to send back to Google.
-+ Calls show up in your numbers at last
-+ Try it for 14 days
-- From $55 a month
-- Ask or announce before recording
-overall: Overall, worth it from about ten calls a week.
+best: Service businesses that receive most requests by phone
+CallRail provides separate phone numbers for ads, listings and web pages, and forwards calls to your normal line. It also stores texts and can transcribe conversations.
+In a service business, calls without source data make a campaign look weaker than it is. Assign a number to Google and another to Nextdoor, then mark which calls became first jobs. The transcripts show questions that belong on your page, such as prices or available days. The first plan, at $55 a month, has five numbers and 250 minutes, and you can try it for 14 days.
+* **Call source reports:** compare channels and campaigns.
+* **Lead qualification:** marks good and unsuitable calls.
+* **Google Ads connection:** sends call results as conversions.
++ **Closes a data gap:** phone requests become part of the comparison.
++ **Improves sales calls:** you can review missed or lost opportunities.
+- **Fixed cost:** hard to justify with only a few calls a month.
+- **Consent for recordings:** laws differ by state and country.
+overall: CallRail is worth considering from around ten calls a week. Below that, a separate number and a list can be enough.
 :::
 
 ::: tool podium
-best: Bigger services with nobody at the desk
-how: Letting its AI answer at 9 pm and offer two times
-Podium puts texts, calls and chat messages into one inbox, and its AI can answer and book.
-It starts at $399 a month, plus the AI. For Rosa that's nine requests' worth of ads. For a company with 30 people and calls going to voicemail every hour, it might be cheap.
-+ Answers when you're asleep
-+ You can set when a human takes over
-- Expensive for small teams
-- People may notice, and some will mind
-overall: Overall, not for five people. Ask again at 20.
+best: Larger service companies with many missed messages
+Podium combines calls, texts, web chat and reviews in one inbox. An AI employee, sold as an add-on, can answer leads and arrange appointments at any time.
+The system addresses slow responses, which can waste a large share of an ad budget. Core costs $399 a month and Pro $599, before the AI employee. For the cleaning company in this guide, $399 equals almost nine requests from ads. That's a high amount for a small team, but it may be reasonable for a company with several locations or a busy front desk.
+* **Shared inbox:** staff see the full conversation with a customer.
+* **AI lead response:** answers and qualifies new requests.
+* **Review management:** sends invitations and drafts replies.
+* **Automations:** follow up after missed calls or appointments.
++ **Many channels in one place:** fewer messages are overlooked.
++ **Coverage outside business hours:** useful if people inquire in the evening.
+- **Expensive for a small team:** the starting price is higher than many ad budgets.
+- **AI add-on priced separately:** request the total cost in writing.
+overall: Podium fits companies with a large number of daily requests. Small companies should first try a form, automatic text and clear responsibility.
 :::
 
-## Keeping the customer
+## Tools for repeat business
 
 ::: tool hubspot
-best: Knowing who asked, who booked and who stayed
-how: Three columns: request, first job, regular
-HubSpot has free tools for up to two users, and a simple board is all you need. Move people from left to right. Write down where they came from.
-Resist the other 400 features. They're very friendly and they want your weekend.
-+ Free at this size
-+ You see how many are stuck in the middle
-- Gets expensive when you grow into the paid plans
-- Someone has to move the cards
-overall: Overall, a spreadsheet with better manners.
+best: Following each request until it becomes repeat business
+HubSpot is a CRM with tools for sales, marketing and service. Its free version includes contacts, forms and a deal pipeline for up to two users.
+Set up the stages "Request", "First job" and "Regular customer" and record the ad source for each contact. At the end of the month, you can see where people drop out and which source brings long-term customers. Paid starter seats cost $20 a month. The larger marketing plans are far more expensive and aren't necessary for a process with three stages.
+* **Deal pipeline:** displays the three stages.
+* **Contact history:** stores calls, emails and notes.
+* **Tasks:** remind you to follow up on a quote.
++ **Free basic setup:** suitable for an owner and one colleague.
++ **Room to grow:** more functions can be added later.
+- **Many unnecessary options:** the interface can distract from a simple process.
+- **Records need updating:** wrong stages lead to wrong conclusions.
+overall: HubSpot is a good step when a spreadsheet becomes unclear. If your booking software already includes a CRM, use that one.
 :::
 
 ::: tool zapier
-best: Connecting the form, the list and your phone
-how: New request, text to Rosa, new card on the board
-A request that sits in an inbox until evening goes to somebody else. Zapier passes it on the moment it arrives. It connects thousands of apps, so your odd booking software is probably in there.
-Build one automation, not eleven.
-+ Saves the first hour, which is the one that counts
-+ Free plan for simple things
-- Bigger setups need a paid plan, from $19.99 a month billed yearly
-- When it breaks, it breaks quietly
-overall: Overall, set it up once and test it every month.
+best: Sending new requests to the right place immediately
+Zapier connects apps through automated workflows. It supports thousands of services, including forms, CRMs, calendars and messaging tools.
+A practical first workflow starts when someone submits a form. Zapier creates a HubSpot contact and sends you a message with the area and preferred day, so you can call within minutes. The free plan covers simple two-step automations. Workflows with several steps need a paid plan, which starts at $19.99 a month on yearly billing. Test each one monthly, since a changed form field can interrupt it.
+* **Form notifications:** forward requests to phone or chat.
+* **CRM updates:** create contacts without copying data.
+* **Filters:** treat recurring and one-time requests differently.
++ **Faster response:** supports the first hour after a request.
++ **Wide compatibility:** smaller booking systems are often supported.
+- **Task limits:** high volume increases the price.
+- **Failures can go unnoticed:** activate error notifications.
+overall: Zapier is useful if your form and CRM aren't connected directly. Check for a built-in integration before you pay for it.
 :::
 
 ::: tool nicejob
-best: Getting the review after the third visit
-how: Asking regulars, not first-timers
-Reviews are what make Local Services Ads work, and people forget to write them even when they love you. NiceJob asks for you after a job's done.
-I'd ask after the third visit. By then they've got something to say, like "they found the earring".
-+ Runs by itself
-+ Every new star helps each ad you buy
-- From $95 a month
-- You can do it by text message for free
-overall: Overall, start with your own thumbs. Pay for it when you've got more than 30 jobs a week.
+best: Requesting reviews after successful visits
+NiceJob automates review requests for service companies by text and email. It can also show reviews on your website and share them on social media.
+Reviews support every channel in this plan, especially Local Services Ads. Connect NiceJob to your job or accounting software and send the request after a completed visit. For recurring services, asking after the third visit often leads to more specific comments. Starter costs $95 a month. Pro costs $135 and adds referral and rebooking campaigns, which can also help fill open appointments without ads.
+* **Automatic requests:** follow a completed job.
+* **Review widgets:** display feedback on your page.
+* **Repeat campaigns:** remind past customers to book, on Pro.
++ **Continuous process:** reviews don't depend on someone's memory.
++ **Supports paid ads:** recent feedback strengthens your profile.
++ **Risk-free start:** the 14-day trial doesn't ask for a card.
+- **Cost for small teams:** you can send a review link yourself.
+- **Integration required for full automation:** otherwise jobs must be added manually.
+overall: NiceJob pays off mainly for companies with dozens of completed jobs a week. With fewer customers, a personal message is sufficient.
 :::
 
-## So, for Rosa's 14 Thursdays
+## Common problems in service campaigns
 
-- **First:** **Local Services Ads** and a page with a price and a **Tally** form.
-- **Next to it:** a campaign for regulars in **Google Ads**, with **TrueClicks** checking it. You could build it by chat with **Punchy Mango**.
-- **For every request:** **Zapier** to her phone, **HubSpot** for the three columns.
-- **For the last few slots:** **Nextdoor**.
-- **Then:** off. Enjoy it.
+- **There are many requests from outside your area:** check that location targeting is limited to people who are in the area, and state the towns on the page.
+- **Customers only ask for the price:** publish a range and explain what's included.
+- **The campaign receives almost no impressions:** the area or keyword list may be too small. Add nearby towns or related services that you can really deliver.
+- **You can't tell which channel works:** use separate numbers and form links from the first day.
 
-For the part about getting requests cheaper, there's a longer post on [lowering your cost per lead on Google Ads](/blog/how-to-lower-your-cost-per-lead-on-google-ads).
+## FAQ
 
-I can picture a calendar that buys its own ads. A slot opens up, a little ad goes out to six streets, someone says yes, and the ad disappears. We're not quite there. Today it's you, on a Friday, with a coffee.
+### How much should a service business spend on ads?
 
-But you know how many holes you've got now. Most of your competitors don't.
+Multiply the number of requests you need by the maximum cost per request. In the example, 70 requests at $45 result in $3,150 for ten weeks. Adjust the figure to your own margin and closing rate.
+
+### Which ads work best for a service business?
+
+Google Local Services Ads and Search usually reach people with a current need. Nextdoor and Meta are useful for specific openings, recognition and local offers. The best choice also depends on whether Google supports your service.
+
+### Should I pause ads when I'm fully booked?
+
+Yes, or reduce them to a small amount. Requests you can't accept cost money and disappoint potential customers. Restart early enough to refill places when regular customers leave.
+
+### How soon will ads bring regular customers?
+
+Requests can arrive in the first days, but repeat business takes longer to measure. Allow at least six weeks after a request before you decide whether the person has become a regular customer.
+
+### Do I need a website for service ads?
+
+Local Services Ads can work with your verified business profile. For Search and social ads, a simple page with prices, service area, reviews and a form is strongly recommended.

@@ -3,296 +3,342 @@ title: How to run ads for an online course
 keyword: run ads for an online course
 kind: How to
 live: 2027-03-27T19:04:00Z
-desc: How to run ads for an online course with a free first lesson, what an email address may cost, the claims to avoid, and 13 tools.
+desc: How to run ads for an online course: use a free lesson, calculate the cost per sign-up, choose a platform, set up tracking and judge the results.
 ---
-"I made $14,000 in a weekend with my course, and so can you!"
+People who see an ad for an online course usually have two questions: is this teacher credible, and will I finish the course? A short ad can rarely answer both.
 
-You've scrolled past that man. He's sitting in a car. He's always sitting in a car. And because of him, everyone who has a real course, about watercolor or taxes or fixing a sewing machine, has to start by proving they're not him.
+For courses above a low impulse price, a useful free lesson often works better than a direct sales ad. You pay for people who want to try the lesson, they see how you teach, and you offer the full course by email.
 
-I think that's the actual job of an ad for a course. People don't doubt that they'd like to learn it. They doubt you, and they doubt themselves. ("I've bought three courses. I've finished none.")
+This guide covers the calculation, the claims you should avoid, platform choice, tracking and a six-week plan with a $700 budget. It ends with 13 tools for producing, advertising and measuring a course. For the rules and product details, we consulted the FTC's and ad platforms' published guidance and the providers' websites in December 2026.
 
-An ad can't solve that in six seconds. A good free lesson can. So everything in this post is built around one: pay for people who want the free lesson, let them learn something real, and then offer the rest by email. We'll go through the math, the promises you can't make, the first platform, six weeks and a stopping point, for one invented course. After that, 13 tools.
+## What you need before you start
 
-What I know about the tools and the rules comes from reading them. I'm not selling you a course about courses, I promise.
+- **A finished course or a fixed release date.** Don't sell access without a clear delivery plan.
+- **A free lesson** that leads to a complete, visible result.
+- **A sign-up page** and an email tool.
+- **Your earnings per sale** after platform fees, card fees and refunds.
+- **Permission from students** whose results or quotes you want to use.
 
-Sit down, class. Phones away. (Except the one you're reading this on.)
+## Step 1: Calculate what a sign-up is worth
 
-## The course: Bind Your Own
+The example in this guide is a $149 course on bookbinding with four hours of video:
 
-**Bind Your Own** teaches you to make a real book by hand. Folding, sewing, a hard cover. Four hours of video, by Oskar, who has ink on everything he owns. Neither of them exists, and these numbers are made up:
+| Figure | Amount |
+|---|---|
+| Course price | $149 |
+| Platform and payment fees | about $16 |
+| Average left per sale after refunds | $126 |
+| Buyers from 100 free sign-ups | 4 |
+| Income from 100 sign-ups | $504 |
+| Value of one sign-up | $5.04 |
 
-- The course costs **$149**, once.
-- The course platform and the card company take about **$16**.
-- A few people ask for their money back. Count on **$126** per sale after that.
+At a cost of $3.50 per sign-up, $1.54 remains for profit and other costs. If 6 of 100 people buy, the value rises to $7.56. If only 1 buys, it falls to $1.26, and advertising is unlikely to pay off. Improving the lesson and the emails can therefore have a greater effect than changing the ad.
 
-Oskar's free lesson is "make a small notebook in 20 minutes, with a needle and three sheets of paper". People leave their email address for it. Out of 100 who do, **4** buy the course within three weeks.
+If you don't have a conversion rate yet, treat your first campaign as a test and set a fixed budget.
 
-So 100 addresses bring in 4 times $126, which is **$504**. An address is worth **$5.04**.
+## Step 2: Decide between a free lesson and a direct sale
 
-I'd aim for **$3.50**. That leaves a bit for Oskar.
+- **Use a free lesson** for a higher price, an unfamiliar teacher or a topic people discover by chance.
+- **Advertise the course directly** if it costs around $20 or if people are searching for this type of course.
 
-Now play with the 4. If the lesson's better and 6 buy, an address is worth $7.56, and suddenly you can afford ads that everyone else finds too expensive. If it's 1 out of 100, no ad platform can help you. **The free lesson is the lever here,** and it's the one thing you control completely.
-
-## Why not just advertise the course?
-
-You can. It's one step less. For a $19 course I'd do it.
-
-For $149, though, you'd be asking a stranger who's looking at her cousin's baby pictures to spend $149 on a person she's never heard of. Some will. Most need to see Oskar's hands first.
-
-There's one exception, and it's people who are **already searching** for a course. "Online bookbinding class" in Google is someone with her wallet half open. She can go directly to the course page.
-
-## Promises you shouldn't make
-
-This part's important, since teaching is full of big words.
-
-**Money.** If your course is about earning something, you're in the most watched corner of advertising. The US consumer agency, the FTC, has gone after coaching companies for income claims they couldn't back up. It has also said that a success story makes people think it's typical, and that a line like "results not typical" doesn't repair that. So if you'd like to say what students earn, you need real numbers from your real students. All of them, not the best three.
-
-**Speed.** TikTok lists "get money in 10 seconds" and "get slim legs right away" as examples of misleading claims. "Fluent in 30 days" is a cousin of those.
-
-**Deadlines.** "Only 3 spots left!" for a video course. Come on. There's no chair. If the price really goes up on Friday, say so. If it doesn't, don't.
-
-**Students.** Only use quotes from people who took the course and said yes to being quoted.
-
-What's left is what you can show. "In 20 minutes you'll have a notebook. Here's mine. It's a little crooked." I'd buy from that man.
-
-## The first platform
-
-For Bind Your Own it's **Instagram and Facebook**. Bookbinding is nice to look at, it's a hobby people didn't know they wanted, and the ad can be the first 15 seconds of the lesson.
-
-Your course might need something else:
-
-- **People search for it** ("Excel course", "real estate exam prep"): **Google Search** first.
-- **It's for a narrow group that argues a lot online** (mechanical keyboards, homelab, sourdough): try **Reddit**, politely.
-- **It's for people at work, and the company pays:** LinkedIn. But then $149 is too cheap for the clicks there.
-
-Choose one. A second platform before you know if the free lesson works is just a second bill.
+A good free lesson ends with something finished, for example a small notebook, a working spreadsheet or a short conversation in another language. It should also lead naturally to the paid course.
 
 ::: prompt Test my free lesson before I pay for ads
 My course: [topic], [price], for [who]. My idea for a free lesson: [idea], [minutes].
 
-Be a skeptical person who has bought three courses and finished none. Would you give your email address for this? What will you have in your hands when it's over? What would make you stop halfway? Suggest three other free lessons that end with something finished, and tell me which one leads most naturally to the paid course. Don't suggest webinars or PDFs with "7 secrets".
+Act as a critical buyer who has already bought three courses and finished none. Would you give your email address for this lesson? What will you have when it's over? What would make you stop halfway? Suggest three other free lessons that end with a finished result, and say which one leads most naturally to the paid course. Don't suggest webinars or a PDF of tips.
 :::
 
-## Make the counting work
+## Step 3: Check your claims
 
-There are two events you need, and they happen weeks apart:
+Education ads are reviewed closely when they promise money, speed or personal change.
 
-1. **Someone signs up for the lesson.** That's what the ads should aim for at the beginning, because there'll be enough of them.
-2. **Someone buys.** That's what you judge the ads by.
+- **Income:** the FTC has taken action against coaching companies that couldn't support their earnings claims. A single success story can imply a typical result, and a small "results not typical" note doesn't solve that. Use complete, verifiable student data or leave the claim out.
+- **Speed:** avoid promises such as "Fluent in 30 days". TikTok gives quick money and immediate weight loss as examples of misleading claims.
+- **Scarcity:** a recorded course has no limited seats. Mention a deadline only if the price or access really changes.
+- **Testimonials:** quote real students who have given their consent.
 
-If your course is on Teachable, there's a built-in connection for the Meta pixel and for Google Analytics, and its help pages recommend using that and not your own code. They mention two traps. Checkout pages don't take custom code. And if you pasted a pixel in by hand once, take it out before you switch on the built-in one, or you'll count people twice.
+Describe what people will learn and show the result. "Make a small notebook in 20 minutes" is specific and can be verified in the lesson.
 
-In your email tool, tag each new address with the ad it came from. Then in week five you can ask the question that counts: which ad brought *buyers*?
+## Step 4: Choose one platform
 
-## A budget for finding out
+1. **Facebook and Instagram** suit visual topics and hobbies that people don't actively search for.
+2. **Google Search** suits established needs, such as "Excel course" or "real estate exam preparation".
+3. **Reddit** can work for topics with active specialist communities.
+4. **LinkedIn** suits professional training with a high price, since clicks there are often expensive.
 
-You want at least 200 addresses, since 4% of 200 is 8 buyers. Below that, one enthusiastic aunt changes the result.
+Look up your subject in Keyword Planner before you decide. If enough people search for a course, start with Google and send them directly to the course page. Otherwise, use Meta with the free lesson. Add a second platform only after the lesson has produced sales.
 
-200 addresses at $3.50 is **$700**. I'd spend it over four weeks, so **$25 a day**, and use two more weeks for watching. If it goes exactly to plan, 8 sales leave $1,008, and you've made about $300 and learned a lot. If it doesn't go to plan, you've lost less than a bad weekend trip.
+## Step 5: Set up tracking and emails
 
-**Week 1.** One campaign, three videos: the finished notebook, Oskar's hands sewing, Oskar explaining in one sentence why anybody would do this.
+You need two separate events:
 
-**Week 2.** How many addresses *watch the lesson*? If half of them never open it, the first email is too slow or too long. It should arrive within a minute and contain one link.
+- **Lead:** a person signs up for the free lesson. Use this as the first campaign goal because it happens often enough.
+- **Purchase:** a person buys the course. Use this to judge the campaign.
 
-**Week 3.** The first buyers. Write to five people who watched everything and didn't buy, and ask them why not. Personally. They'll answer.
+On Teachable, use the built-in connections for the Meta pixel and Google Analytics. Its help pages explain that checkout pages don't accept custom code. If you've added a pixel manually, remove it before you activate the integration, or events may be counted twice.
 
-**Week 4.** Stop the ads. On purpose. Now wait.
-
-**Weeks 5 and 6.** People buy later than you'd think. Count again at the end of week six and only decide then.
+Save the name of the ad with every email address. The lesson should arrive within a minute, followed by a short series:
 
 ::: prompt Write the emails after the free lesson
 A person just signed up for my free lesson: [lesson]. The course is [course], [price]. Real questions students ask me: [list]. One student's story, used with permission: [story].
 
-Write five emails for 14 days. Email 1: only the link and one sentence. Email 2: help with the most common mistake. Email 3: the student's story. Email 4: what's in the course, what isn't, and who shouldn't buy it. Email 5: a plain last reminder. No countdowns, no fake scarcity, no income claims. Under 150 words each.
+Write five emails for 14 days. Email 1: the link and one sentence. Email 2: help with the most common mistake. Email 3: the student's story. Email 4: what's in the course, what isn't, and who shouldn't buy it. Email 5: a plain final reminder. Don't use countdowns, false scarcity or income claims. Keep each email under 150 words.
 :::
+
+## Step 6: Run a six-week test
+
+To evaluate a 4% conversion rate, aim for at least 200 sign-ups. At $3.50 each, that costs $700, or $25 a day for four weeks.
+
+- **Week 1:** start one campaign with three videos. Show the finished result, the work process and a short explanation of who the course is for.
+- **Week 2:** check how many people open the lesson. If fewer than half do, improve the first email and the link.
+- **Week 3:** ask people who watched the lesson but didn't buy what was missing.
+- **Week 4:** complete the planned spend and stop the campaign.
+- **Weeks 5 and 6:** continue the emails and count delayed purchases.
+
+If the assumptions are correct, 8 sales bring $1,008 after fees and refunds, which leaves about $300 after ad costs. A result of 4 or 12 sales is also possible with so few buyers, so don't treat a small test as exact proof.
+
+## Step 7: Evaluate buyers and not only sign-ups
 
 ::: prompt Should I turn the ads back on?
 Four weeks of ads, two weeks of waiting. Per ad: spend, sign-ups, people who watched the lesson, buyers, refunds. [paste]
 
-One sale leaves me [amount]. What did a buyer cost me per ad? Which ad had cheap sign-ups who never bought? If I started again tomorrow with [amount] a day, what would you keep, what would you drop, and what's the first thing you'd fix that isn't an ad?
+One sale leaves me [amount]. What did a buyer cost me per ad? Which ad had cheap sign-ups who never bought? If I started again tomorrow with [amount] a day, what should I keep and remove, and what should I improve outside the ads? Say where the numbers are too small.
 :::
 
-## Where I'd stop
+Use these signals to decide what to do next:
 
-- **100 addresses and no buyer.** Pause it. Look at the price, the lesson and the emails, in that order.
-- **An address costs over $7** after the first $200. The video or the promise is boring people.
-- **More than one in ten wants the money back.** Your ad promises a different course from the one you've made.
-- **It works, and it gets a bit more expensive each week.** That's normal, since the same people keep seeing it. New video, same lesson.
+- **100 sign-ups and no buyer:** pause and review the price, lesson and emails.
+- **More than $7 per sign-up after $200:** test another opening or a clearer lesson promise.
+- **More than 10% refunds:** the ad or course page may create the wrong expectation.
+- **Slowly rising costs:** the audience may have seen the ads often. Create a new video for the same lesson.
 
-## 13 tools for selling a course with ads
+## 13 tools for advertising an online course
 
 ::: names
 :::
 
-## The course and the free lesson
+## Tools for the course and free lesson
 
 ::: tool teachable
-best: A home for the course, with payments and tracking included
-how: Putting the free lesson in as its own small product
-Teachable hosts the videos, takes the payment, and lets people in. Starter is $39 a month and also keeps 7.5% of each sale. Builder is $89 without that fee.
-Here's the sum nobody does. On a $149 course, 7.5% is about $11. So from five sales a month, the more expensive plan is the cheaper one.
-+ Meta and Google tracking are built in
-+ Seven days to try it
-- That 7.5% on the small plan is easy to overlook
-- Your school looks a bit like other schools
-overall: Overall, a solid choice if you'd rather teach than build a website.
+best: Hosting and selling a course on one platform
+Teachable hosts online courses, coaching, memberships and digital downloads. It includes student access, payments, sales pages and basic marketing functions.
+You can publish the free lesson as its own product and send buyers to the full course later. Built-in pixel and Analytics connections make it suitable for paid traffic. Starter costs $39 a month plus 7.5% of each sale. Builder costs $89 without that transaction fee. For a $149 course, the fee is about $11, which makes Builder the cheaper plan from about five sales a month.
+* **Course pages and checkout:** connect the lesson to the paid offer.
+* **Abandoned cart emails:** follow up on unfinished purchases.
+* **Order bumps and coupons:** add offers at checkout.
+* **Mobile apps:** let students continue on a phone.
++ **Tracking integrations:** useful for Meta and Google campaigns.
++ **Several product types:** you can add coaching or downloads.
++ **7-day trial:** gives you time to test the process.
+- **Transaction fee on Starter:** it reduces the acceptable ad cost.
+- **Limited design control:** detailed page changes may require another tool.
+overall: Teachable is suitable for teachers who want payments and course access in one system. Compare total monthly costs before you choose a plan.
 :::
 
 ::: tool descript
-best: Teachers who say "um"
-how: Editing the 20-minute lesson by deleting words
-You record yourself, it turns into text, and when you delete a sentence, it's gone from the video. For someone who explains things for a living, that's how editing should have been all along.
-Oskar would also find his ads in there. The best 15 seconds of the lesson are usually an accident.
-+ One long lesson turns into several ads
-+ Free for an hour of video a month
-- Hands and needles still need a normal video cut
-- From $24 a month beyond that
-overall: Overall, I'd start here before buying a camera.
+best: Editing lessons and turning them into ads
+Descript is a video and audio editor based on a transcript. When you delete words from the text, the corresponding part of the recording is removed.
+That's practical for explanations, screen recordings and interviews. You can edit the free lesson, remove pauses and select several 15-second openings for ads. For manual work, such as drawing or bookbinding, you still need visual editing because the transcript doesn't describe every movement. The free version includes one media hour a month, and Hobbyist costs $24 on monthly billing with 10 hours.
+* **Text-based editing:** removes mistakes from spoken lessons.
+* **Studio Sound:** improves voice recordings.
+* **Create Clips:** suggests short sections from a longer video.
+* **Captions:** add text for viewers without sound.
++ **One source for several videos:** lesson and ads can share material.
++ **Accessible editor:** no knowledge of a complex timeline is required.
+- **Media limits:** long recordings use the monthly hours quickly.
+- **Less suited to silent demonstrations:** many cuts depend on the picture.
+overall: Descript is a strong choice for speakers, coaches and software teachers. Use a conventional video editor for detailed craft footage.
 :::
 
 ::: tool carrd
-best: One page with one promise
-how: Photo of the notebook, one sentence, one field
-The free lesson needs its own page. No menu, no "about", no logo wall. Carrd makes exactly that, and the $19-a-year plan has forms and your own domain.
-If your course platform makes nice pages, you can skip this.
-+ Costs about as much as lunch, for a year
-+ You can change the promise in two minutes
-- Not for selling the course itself
-- The free version has Carrd's name on it
-overall: Overall, great for testing three versions of the same promise.
+best: A simple sign-up page for the free lesson
+Carrd creates one-page websites with templates and a visual editor. It can be used for landing pages, forms and small personal sites.
+For this plan, you need a page with a title, a picture of the finished result, a short description and an email field. Pro Standard costs $19 a year and includes forms, a custom domain and connections to common email tools. You can duplicate the page to compare two different promises. Keep the full course page, videos and checkout on your course platform.
+* **Email forms:** send contacts to a connected provider.
+* **Responsive design:** adapts the page to phones.
+* **Analytics support:** adds Google Analytics on eligible plans.
++ **Low yearly price:** suitable for testing an idea.
++ **Clear structure:** one page keeps attention on the sign-up.
+- **Not a course platform:** student access and video lessons need another tool.
+- **Forms require a paid plan:** the free version is mainly useful for a draft.
+overall: Carrd is useful if your course platform's landing pages are too limited. If Teachable's page meets your needs, you can save one tool.
 :::
 
-## Finding the students
+## Tools for finding students
 
 ::: tool metaadlibrary
-best: Seeing how other teachers do it
-how: Searching for my subject plus "free class"
-Look up five courses in your field and write down what they promise. If they all say "learn from the best", you'll be the one who says "you'll have a notebook in 20 minutes".
-You'll meet the man in the car as well. Wave.
-+ Free and open
-+ Shows how long an ad has survived
-- Not who signed up, and not who bought
-- After 40 course ads you'll want to become a farmer
-overall: Overall, do it once, with a notepad.
+best: Researching how other course providers advertise
+The Meta Ad Library is a public database of ads on Facebook, Instagram and other Meta services. You can search by advertiser or keyword without an ad account.
+Look at five providers in your subject and record their offer, first sentence, lesson format and landing page. Note which claims appear repeatedly and which questions remain unanswered. An older active ad may be successful, but the library normally doesn't show sales, sign-ups or cost. Use the examples to understand the market and write your own text.
+* **Keyword search:** finds ads on a topic.
+* **Active status and start date:** show how long an ad has been running.
+* **Creative versions:** reveal different texts and formats.
++ **No cost or registration:** quick research for a first campaign.
++ **Direct examples:** view the complete ad and its destination.
+- **No performance data for most ads:** success remains an assumption.
+- **Risk of copying standard promises:** compare claims with the rules in step 3.
+overall: Use the library before you write your ads. It's a research source and can't replace a test with your own audience.
 :::
 
 ::: tool metaads
-best: Subjects that are nice to look at
-how: Sign-ups as the goal, three videos, $25 a day
-This is where I'd spend the $700. Send people to the page and count the sign-up there, rather than using a form inside Facebook. It costs a bit more per address. But someone who's seen your page remembers who you are when the email comes.
-+ Finds people who weren't looking for a hobby
-+ A phone video of your hands is enough
-- Cheap sign-ups aren't always buyers
-- You'll need a new video every few weeks
-overall: Overall, first choice for anything you can show.
+best: Visual subjects and hobbies people discover by chance
+Meta Ads Manager creates campaigns for Facebook, Instagram and other Meta placements. It supports video ads, lead goals and purchase tracking.
+For the six-week test, choose the leads goal and count sign-ups on your website. A form inside Meta may reduce the cost per contact, but people see less of your offer before they register. Let the three videos run in one ad set with a broad, relevant audience. After enough purchases, you can test a sales campaign that sends people directly to the course.
+* **Website lead campaigns:** optimize for completed registrations.
+* **Vertical video:** shows the lesson in Reels and Stories.
+* **Custom audiences:** exclude students and existing contacts.
++ **Finds new interest:** useful when people don't know the course exists.
++ **Simple production:** a clear phone recording can be sufficient.
++ **Several goals:** begin with leads and move to sales later.
+- **Lead quality varies:** cheap registrations may never open the lesson.
+- **Creative needs updates:** small audiences see the same ad repeatedly.
+overall: Meta is the best starting point for visual, consumer-oriented courses. Use Search first if your subject already has clear demand.
 :::
 
 ::: tool googleads
-best: Subjects that people search for by name
-how: A handful of phrases, straight to the course page
-"bookbinding class online", "learn bookbinding", "bookbinding course for beginners". There won't be many searches, and each one is worth more than ten sign-ups.
-Block "near me" if you've got no classroom, and "free" if you're sending people to the paid page.
-+ The closest thing to someone raising a hand
-+ Tiny budgets work
-- Small subjects have few searches
-- Big subjects have big schools with big budgets
-overall: Overall, run it on the side, all year.
+best: Courses that people actively search for
+Google Ads shows course offers to people who enter relevant queries. Search campaigns are the simplest type for testing demand with a controlled budget.
+Use specific phrases such as "bookbinding class online" or "beginner Excel course" and send visitors to the course page. Exclude "near me" if there's no classroom and "free" if you only advertise the paid course. Terms such as "certificate" or "degree" should also be excluded if you don't provide one. A small topic may receive only a few clicks a week, but it can run continuously.
+* **Phrase and exact match:** focus on course-related searches.
+* **Sitelinks:** lead to the curriculum, free lesson and FAQ.
+* **Purchase tracking:** connects a query to a course sale.
++ **Strong intent:** people are already looking for a way to learn.
++ **Suitable for direct sales:** a free lesson may not be necessary.
+- **Low volume for niche topics:** the budget may not be used.
+- **Expensive competition in professional subjects:** large schools bid on the same terms.
+overall: Google Ads fits exam preparation, software and career subjects. For a new or unusual hobby, combine a small Search campaign with Meta.
 :::
 
 ::: tool keywordplanner
-best: Finding out which of the two you've got
-how: Checking if anyone searches for my subject at all
-Do 30 people a month search for your subject or 30,000? That's the difference between "Instagram first" and "Google first", and you can look it up for free.
-Look at the words around it too. You may find that people don't say "bookbinding", they say "how to make a journal".
-+ Decides your first platform in ten minutes
-+ Good source of names for lessons
-- You need an ads account first
-- Vague numbers for small subjects
-overall: Overall, look here before you film anything.
+best: Checking demand before choosing a platform
+Google Keyword Planner estimates search volume and suggests related phrases. It's part of Google Ads and doesn't charge for use.
+Enter your subject with words such as "course", "class", "learn" and "online". A few dozen monthly searches suggest that Search will only be a small additional channel. Thousands indicate existing demand but probably also competition. Look for the language that beginners use. They may search for "how to make a journal" instead of "bookbinding", which can also be a better title for the free lesson.
+* **Related keywords:** reveal topics and beginner questions.
+* **Monthly ranges:** compare interest between subjects.
+* **Bid estimates:** help assess the likely click cost.
++ **Useful before production:** you can adjust the lesson to real demand.
++ **Free data source:** no campaign spend is needed for basic ranges.
+- **Requires a Google Ads account:** setup takes some time.
+- **Imprecise for niche topics:** treat low volumes as rough estimates.
+overall: Every course creator should check a subject here before paying for ads. Combine the figures with questions from students and online communities.
 :::
 
 ::: tool redditads
-best: Courses for people with a very specific obsession
-how: An ad that reads like a post, in two communities
-There's a community for nearly every craft, and people there can smell a marketer. So be plain. "I teach bookbinding. The first lesson's free, and here's what you'll make."
-Leave the comments on and answer them. That's half of what you're paying for.
-+ You can choose the community
-+ Honest questions, for free
-- Bad ads get told so, in public
-- Small communities run out quickly
-overall: Overall, second platform, and only if you'd post there anyway.
+best: Specialist subjects with active communities
+Reddit Ads can target communities, interests, keywords and locations. The platform is organized around subject groups, many of which discuss detailed questions about a hobby or profession.
+Choose two or three relevant communities and use direct language, for example "Free 20-minute bookbinding lesson. You'll need a needle and three sheets of paper." Enable comments only if someone can answer them. Participants often respond critically to exaggerated claims, but their questions can improve your lesson and page. Small communities have limited reach, so watch how quickly costs rise.
+* **Community targeting:** places ads near relevant discussions.
+* **Conversation ads:** appear between comments.
+* **Pixel tracking:** records registrations and purchases.
++ **Specific audiences:** suitable for narrow subjects.
++ **Direct feedback:** comments show missing information.
+- **Requires a factual tone:** standard sales copy often performs poorly.
+- **Limited size:** a small group can't support a large budget.
+overall: Reddit is a good second test for technical topics, crafts and hobbies. It isn't ideal if you can't respond to public comments.
 :::
 
 ::: tool mango
-best: Making more versions of the ad once the lesson works
-how: Three new openings a month, built and paused
-You use Punchy Mango through ChatGPT, Claude or Cursor (now Grok Build). It can write new openings, make a picture, a voice or a short video, and build the lead campaign on Meta, LinkedIn or Reddit. The price of a video is shown before it's made, and new campaigns stay off until you turn them on.
-It won't know who bought the course, only who signed up. So the big question from week six stays with you and your email tool.
-+ Saves you the ad screens
-+ Finds links that lead nowhere
-- AI hands sewing a book will look wrong, so film your own
-- $1 of credit on the free plan is gone after a few pictures
-overall: Overall, more useful in month three than in week one.
+best: Producing new ad versions after the lesson has proved itself
+Punchy Mango runs in ChatGPT, Claude or Cursor (now Grok Build) and helps with campaigns on ten ad platforms. It can write copy, produce media and prepare changes for your approval.
+In this plan, it becomes useful after the first test. Ask for three new openings based on the best ad, a voiceover or a short product video, and add them to a paused lead campaign on Meta, LinkedIn or Reddit. It can compare the cost per sign-up, but it doesn't know which subscribers later bought the course unless the ad platform receives that purchase. Use your email and course data for the final decision.
+* **New ad versions:** develop hooks, text and images from a brief.
+* **Voice and video creation:** states the cost before production.
+* **Campaign results:** compares ads over a chosen period.
++ **Less production work:** helps when ads need regular replacement.
++ **Direct campaign setup:** creative doesn't have to be moved manually.
++ **Plain-language explanations:** useful for teachers without ad training.
+- **Generated demonstrations may be wrong:** film your own hands or software screen.
+- **Small free creative credit:** $1 covers only a few images.
+overall: Punchy Mango is a useful addition for a course with working ads and too little new material. It can't replace a convincing lesson or student results.
 :::
 
-## The two weeks in between
+## Tools for emails and evaluation
 
 ::: tool customerio
-best: Emails that depend on what somebody did
-how: One email for people who watched, another for people who didn't
-Someone who finished the notebook needs a different email from someone who never pressed play. Customer.io can send messages based on that.
-It's free for 250 active people a month, then 2 cents for each, so the first test costs you a few dollars at most.
-+ Pay for what you use
-+ Reacts to people instead of the calendar
-- Needs a bit of setup to know who watched
-- More than you need for five plain emails
-overall: Overall, choose it if you like the idea of two paths. Otherwise, any email tool will do.
+best: Emails based on lesson activity
+Customer.io is a messaging platform for email, texts, push notifications and in-app messages. It uses customer data and events to decide who receives which message.
+You could send one sequence to people who finished the free lesson and another to those who never opened it. The course or video platform has to provide that activity through an integration, webhook or automation tool. Flex is free for up to 250 active profiles a month. Additional profiles cost $0.02 each, and emails are charged separately, so a test with 200 sign-ups remains inexpensive.
+* **Visual journeys:** build branches for different actions.
+* **Audience segments:** group people by source or progress.
+* **AI Agent:** helps create and analyze automations.
++ **Relevant follow-up:** messages can reflect real behavior.
++ **Low starting cost:** you pay according to use.
+- **Technical preparation:** activity data must reach the system.
+- **More complex than a newsletter tool:** unnecessary for one fixed sequence.
+overall: Choose Customer.io if you want different paths for active and inactive learners. A simple email tool is sufficient for five identical messages.
 :::
 
 ::: tool tally
-best: Asking why somebody didn't buy
-how: One question, sent on day 15
-"You watched the lesson and didn't take the course. What stopped you?" One field. Tally's free plan has unlimited forms and answers.
-You'll read "too expensive" a few times. Then you'll read "I wasn't sure if I need a sewing machine", and that's a line for your page.
-+ Free
-+ Takes someone 20 seconds
-- Few people answer
-- You need to be okay with the answers
-overall: Overall, the cheapest market research there is.
+best: Asking subscribers why they didn't buy
+Tally is an online form tool with a free plan for unlimited forms and responses under its fair use policy. You can create a form without programming knowledge.
+Send a short question around day 15 to people who watched the lesson but didn't enroll: "What stopped you from taking the course?" An open field often provides better information than a list of assumptions. Typical answers may concern price, time, equipment or level. If the same point appears several times, address it on the course page before you increase the ad budget.
+* **Open questions:** collect reasons in the person's own words.
+* **Email links:** open the form directly from your message.
+* **Hidden data fields:** save the lesson or ad source.
++ **No survey budget:** the free plan is enough for this task.
++ **Short preparation:** a form takes only a few minutes.
+- **Low response rates:** 200 sign-ups may produce only a few answers.
+- **Selective feedback:** people who respond may differ from the others.
+overall: Tally is useful after every course launch. Use the comments to find problems, but don't calculate precise percentages from a small number of replies.
 :::
 
 ::: tool clarity
-best: Watching people leave your course page
-how: Looking at five visits that ended at the price
-Clarity is free and shows recordings of what visitors did. On a course page, watch where they stop scrolling. It's often right before "what's included", because it's a wall of text.
-+ Free, with no limit you'd reach
-+ Shows you which parts nobody reads
-- It has to be added to the page
-- It won't work everywhere your course platform puts its checkout
-overall: Overall, one evening a month with this and some popcorn.
+best: Finding unclear sections on a course page
+Microsoft Clarity records website visits and shows them as replays and heatmaps. It's free and doesn't limit the number of visits.
+Watch several sessions from people who came through an ad and compare where they stop. If many leave before the curriculum or price, shorten the introduction and move the main information higher. Check the sign-up page and the course page separately, because visitors arrive with different expectations. Your course platform may restrict custom code, especially at checkout, so confirm where Clarity can be installed.
+* **Scroll maps:** show which part of the page people reach.
+* **Click maps:** reveal attempts to open unlinked elements.
+* **Session filters:** separate phone users and traffic sources.
++ **Free analysis:** no monthly plan is required.
++ **Concrete page improvements:** you can see where attention drops.
+- **No view of the email process:** delayed purchases need other data.
+- **May not cover checkout:** platform restrictions apply.
+overall: Clarity helps when visitors reach the page but don't register or enroll. Start with student conversations if you have very little traffic.
 :::
 
 ::: tool googleanalytics
-best: Checking where buyers really came from
-how: Comparing ad visitors with newsletter visitors
-Meta will tell you it sold six courses. Your email tool says four of those came from the newsletter. Analytics can't settle the fight, but it does show you both roads to the same page.
-+ Free
-+ Counts purchases with Teachable's built-in connection
-- Takes a while to learn
-- People who switch from phone to laptop look like two people
-overall: Overall, have it running from the first day, even if you only open it in week six.
+best: Comparing ads, email and other sources of sales
+Google Analytics collects website visits, events and purchases from different sources. The standard version is free and can be connected to Teachable.
+It provides a second view when Meta and your email tool both claim the same sale. A buyer may first click an ad, watch the lesson and purchase two weeks later through an email. Mark all links consistently, and then compare first visit, last source and total purchases. People who change devices or reject cookies can still appear as separate or unknown visitors.
+* **Traffic source reports:** compare paid, email and unpaid visits.
+* **E-commerce events:** record course purchases and values.
+* **Path analysis:** shows the pages people view in sequence.
++ **Independent of one ad platform:** all main channels can be included.
++ **Long-term record:** useful for later launches.
+- **Incomplete customer journeys:** consent and device changes affect the data.
+- **Requires practice:** important reports aren't always easy to find.
+overall: Activate Google Analytics before the first campaign, because past visits can't be added later. For a small test, a table of sign-ups and buyers remains the main reference.
 :::
 
-## What Oskar should do
+## Common problems with course ads
 
-- **Subject you can show:** a free lesson edited in **Descript**, a page in **Carrd**, and $700 in **Meta Ads Manager**.
-- **Subject people search for:** **Keyword Planner**, then **Google Ads**, straight to **Teachable**.
-- **A niche with its own language:** **Reddit**, slowly.
-- **It works and you're tired of making ads:** let **Punchy Mango** help with new versions, and keep filming your own hands.
-- **It doesn't sell:** put the money away and send people the **Tally** question.
+- **Many sign-ups, few lesson views:** shorten the first email, use one clear link and check delivery to spam folders.
+- **Many views, few purchases:** make the connection between the free and paid parts clearer, and explain what students will be able to do afterwards.
+- **Meta reports more sales than the course platform:** check for duplicate pixels and compare the attribution period.
+- **The ad is rejected:** look for income, health or speed claims in the ad and on the page.
+- **People ask for a certificate:** state clearly whether one is included and who recognizes it.
 
-If this would be your very first campaign, there's a gentler start in [how to run paid ads with no experience](/blog/how-to-run-paid-ads-with-no-experience).
+If this is your first campaign, read [how to run paid ads with no experience](/blog/how-to-run-paid-ads-with-no-experience) before you connect several tools.
 
-Anyone can get a free explanation of nearly everything from an AI now. So what's a course still good for? I'd say: somebody who's done it a thousand times, telling you which mistake you're about to make. That's hard to fake, and it looks great on camera.
+## FAQ
 
-And please, get out of the car.
+### How much does it cost to advertise an online course?
+
+A test needs enough sign-ups to produce several buyers. With $3.50 per sign-up and 200 people, the budget is $700. Your own amount depends on the course price, conversion rate and competition.
+
+### Which platform is best for selling online courses?
+
+Meta is suitable for visual subjects and personal interests. Google Search works well for topics people already want to study. LinkedIn can make sense for expensive professional training, and Reddit for specialist communities.
+
+### Is it better to advertise a free lesson or the course itself?
+
+Use a free lesson if the course is relatively expensive or people don't know you. Send visitors directly to the course when they search for it or the price is low. You can compare both routes by cost per buyer.
+
+### Are income claims allowed in course ads?
+
+Only if you can prove them and present them without implying an unrealistic typical result. Exceptional cases with a small disclaimer aren't sufficient in the US. Specific skills and work examples are usually safer.
+
+### How long should I test ads for a course?
+
+Plan about four weeks of ads and at least two more weeks for delayed purchases. The number of buyers matters more than the number of days. Extend or repeat the test if the result depends on only one or two sales.

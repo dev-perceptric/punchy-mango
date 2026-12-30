@@ -3,222 +3,270 @@ title: 12 best AI ad tools for nonprofits in 2027
 keyword: ai ad tools for nonprofits
 kind: Best tools
 live: 2027-03-27T03:56:00Z
-desc: Google gives nonprofits up to $10,000 a month in ads, and the hard part is using it. 12 AI ad tools for nonprofits, plus the grant rules in plain words.
+desc: Compare 12 AI ad tools for nonprofits, with the Google Ad Grants rules, donation platforms, paid social ads and advice for small and large teams.
 ---
-Google will give your nonprofit up to $10,000 a month for ads, and it's surprisingly difficult to spend it.
+Many nonprofits can receive up to $10,000 a month in free Google search ads, yet a large part of that budget often stays unused. The program has rules on targeting, tracking and account quality, and a single campaign for the organization's name rarely attracts enough searches.
 
-I know how that sounds. Free money, what a problem to have. But look at what a small charity does with it. Someone applies, gets accepted, makes one campaign called "Donate", spends $83 in the first month, forgets the password, and at some point there's an email saying the account has been switched off.
+Advertising is also only one part of the process. A visitor needs a clear page and a simple way to donate, volunteer or ask for help.
 
-It isn't laziness. The grant comes with homework. You've got to track something, keep people clicking, use certain kinds of bidding, and send visitors to pages that deserve them. Nobody tells you that on the page with the big number.
+This guide reviews 12 tools for these tasks: obtaining and maintaining the grant, collecting donations and running paid ads. It reflects the policies, plan pages and documentation that Google, Meta and the software companies had online in December 2026. For legal questions about fundraising, ask a qualified adviser.
 
-So this list starts there. How do you get the $10,000, keep it, and turn it into something you can count? After that come the donation pages, because a click on "Donate" that lands on a sad form from 2011 is a click for nothing. And at the end there are the ads you'd pay for yourself, and when they're worth a donor's money.
+## How Google Ad Grants works
 
-I read Google's and Meta's own policies and the tools' pages for this. I don't run a charity, and none of it is legal advice.
+Google Ad Grants gives eligible organizations free text ads on Google Search. These are the main conditions for the US:
 
-Shall we go and use up some of Google's money?
+- **Eligibility:** your organization needs 501(c)(3) status and is verified by Goodstack. Government bodies, hospitals and schools aren't eligible, although their charitable foundations may be. Organizations that only operate under a fiscal sponsor don't qualify.
+- **Click-through rate:** the account must reach at least 5% each month. It can be deactivated after two consecutive months below that level.
+- **Conversion tracking:** you have to record at least one meaningful conversion a month, such as a donation, volunteer registration or newsletter signup.
+- **Bidding:** newer accounts must use a conversion-based strategy. A simpler strategy is possible at first while you collect data.
+- **Structure:** use relevant locations and at least two sitelinks.
+- **Website:** you need your own domain with HTTPS, a clear description of the mission and working links.
 
-## Can you get it, and can you keep it?
+Accounts that only use Smart campaigns are exempt from the 5% rule, but they offer less control.
 
-This is from Google's own help pages. The US version, in short.
+### Why the budget often isn't used
 
-- **Who gets it.** Registered 501(c)(3) organizations, checked by a company called Goodstack. Not government bodies, hospitals or schools (their charitable foundations can qualify). If you're under somebody else's umbrella without your own status, it's a no for now.
-- **What it buys.** Text ads on Google Search. No pictures, no YouTube.
-- **5% of people have to click.** That's for the whole account, each month. Two months in a row below that, and it gets paused until you fix it.
-- **Count something real.** At least one meaningful result a month, such as a donation, a volunteer sign-up or a newsletter. "Visited the homepage" doesn't count.
-- **Let Google bid.** Newer accounts have to use bidding that aims for those results. You can begin with a simpler kind to collect some data, and then you switch.
-- **Aim the map.** A food bank shows its ads in its own town, and not in the whole country. You also need at least two extra links under your ads.
-- **Your own website,** with HTTPS, a clear mission and links that work.
+Few people search for a small charity by name. Take an organization that repairs bicycles for children. A campaign for "[name] donate" may receive a handful of searches. Terms such as "where to donate an old bike" or "free bike for kids near me" reach many more people and match real services. Each topic should have its own page and ad. Volunteers, item donors and newsletter subscribers can become financial supporters later.
 
-There's a way around part of the homework. Accounts that only use Google's Smart campaigns are free from the 5% rule. They also give you less to steer.
+## What to look for
 
-## Nobody searches for your name
-
-Here's why the $83 happens. **Second Wheel** (I invented it) repairs old bikes and gives them to kids. If they only advertise on "Second Wheel donate", four people a month will search for that, and three of them are on the board.
-
-But lots of people search "where to donate an old bike". "Free bike for kids near me". "How to fix a bike chain". Each of those is a person Second Wheel can really help, and each could have its own page. That's how a grant gets used: by answering questions, not by asking for money.
-
-Donations come later, from the woman who dropped off a rusty BMX and got a photo of the kid riding it.
-
-## My yardstick for this list
-
-- **Is it free, discounted, or paid from donations?** Someone gave you that $29. It should do something.
-- **Can a volunteer take it over?** They change every year.
-- **Does it lead to a result you can count?** For the grant you need that anyway.
-- **How big do you have to be?** I'll say when a tool wants a large organization.
+- **Total cost:** compare subscriptions, platform fees, donor tips and payment processing.
+- **Easy handover:** volunteers change, so accounts and instructions need to be transferable.
+- **Measurable actions:** the tool should help you track donations, registrations or requests.
+- **Suitable size:** some products only make sense with thousands of supporters.
+- **Donor trust:** check privacy, clear pricing and how the tool asks people for money.
 
 ## 12 best AI ad tools for nonprofits
 
 ::: names
 :::
 
-## Getting the grant and keeping it
+| Tool | Best for | Price | Size of organization |
+|---|---|---|---|
+| Google Ad Grants | Free search ads | Free if eligible | Any |
+| Google Keyword Planner | Finding search topics | Free | Any |
+| Google Analytics | Measuring conversions | Free | Any |
+| Dead Link Checker | Website maintenance | Free for manual checks | Any |
+| TrueClicks | Account review | Free up to $50,000 monthly spend | Any with Google Ads |
+| Givebutter | Free fundraising software | Free with optional tips | Small to medium |
+| Donorbox | Forms on your own website | Fees from 2.95% | Small to medium |
+| Fundraise Up | Optimized checkout | Share of donations | Large |
+| Meta Ads Manager | Stories and events | Pay for ads | Any |
+| Pomelli | Simple graphics | Free | Small |
+| Punchy Mango | Paid ads with a small team | Free, then $29 a month | Small |
+| Feathr | Ads and email together | Custom | Large |
+
+## Tools for Google Ad Grants
 
 ::: tool adgrants
-best: Every charity that has something people search for
-how: Four small campaigns, each answering one question
-You sign up for Google for Nonprofits, get checked, and then switch on Ad Grants. From then on you've got an account that looks like Google Ads, except that Google pays.
-Don't feel bad if you never reach $10,000. For a local group, $900 of the right searches is a great month. The number is a limit and not a goal.
-It's also not a machine for donations, whatever the webinars say. It's really good at volunteers, sign-ups, and people who need your help.
-+ A real advertising budget for free
-+ Forces you to track, and you should
-- Text only, and only on search
-- Goes to sleep if nobody looks after it
-overall: Overall, apply today. If you've got nothing people search for, fix that first.
+best: Nonprofits with services or topics that people search for
+Google Ad Grants is part of Google for Nonprofits. Accepted organizations receive a monthly budget of up to $10,000 for search ads and manage it in a Google Ads account.
+Create several small campaigns for volunteering, item donations, services and events. The full amount is a limit and doesn't have to be your target. A local group may get more value from $900 of relevant searches than from thousands of general clicks. Donations are possible, but the program is often more effective for finding volunteers and people who need your services. Assign a person who checks the account every month.
+* **Monthly ad credit:** covers text ads on Google Search.
+* **AI-supported campaigns:** help with ad text, bidding and reach.
+* **Certified agencies:** Google provides a directory for outside help.
++ **Substantial free budget:** allows you to test many topics.
++ **Reaches active interest:** people are searching for help or ways to contribute.
++ **Encourages measurement:** required conversions show what works.
+- **No image or video ads:** the grant is limited to search.
+- **Ongoing requirements:** neglected accounts can be paused.
+overall: Eligible organizations should apply before they pay for search ads. If nobody can maintain the account, start with one Smart campaign.
 :::
 
 ::: tool keywordplanner
-best: Finding questions you could answer
-how: Typing in "donate bike" and looking for the odd phrases further down
-This free Google tool shows what people search for near you and roughly how often. For paying advertisers it's about cost. For you it's about imagination, because you need many topics to use the grant.
-Make a list of 20 questions people ask you on the phone. Look each one up. The ones with some searches get a page.
-Leave out words that are too wide, like "charity" or "bike". People will see your ad and not click, and there goes your 5%.
-+ Free, and already in your account
-+ Gives your website a to-do list
-- Numbers for small towns are often blurry
-- Needs an evening with coffee
-overall: Overall, the best cure for an $83 month.
+best: Finding topics that use more of the grant
+Keyword Planner is a free tool inside Google Ads. It suggests search terms and estimates how often they're used in a chosen location.
+Begin with 20 questions that people regularly ask your organization, and enter each one. You'll see related phrases and can decide which topics need a page. Avoid single broad words such as "charity" or "bike", because they attract people with many different intentions and lower the click-through rate. In small towns, the figures can be too limited for an exact forecast, so also consider your phone calls and emails.
+* **Keyword ideas:** based on a term or your website.
+* **Location filter:** shows demand in your service area.
+* **Forecast:** estimates clicks and conversions for a plan.
++ **Included in your account:** no separate purchase is needed.
++ **Useful for your website:** the results can guide new pages.
+- **Broad estimates:** exact volumes are often hidden.
+- **Requires selection:** many suggestions won't match your mission.
+overall: Keyword Planner is particularly useful when you spend only a small part of the grant. It's less important after your main topics are established.
 :::
 
 ::: tool googleanalytics
-best: Counting the things Google wants you to count
-how: Three results: a form sent, a donation made, a phone number tapped
-The grant needs proof that something happened. Google Analytics is free and can send those moments over to your ads account.
-Choose results that mean something. If you count everyone who stayed for 30 seconds, you'll have wonderful reports and the same number of volunteers.
-It isn't a friendly program. Ask in your network for one person who's done it before and offer them a cake.
-+ Free, and made to work with Google Ads
-+ Shows which pages people leave
-- A lot of screens for three numbers
-- Set up wrong, it's confidently wrong
-overall: Overall, not optional if you want the grant.
+best: Recording the conversions required by the grant
+Google Analytics measures website visits and actions. You can connect it to an Ad Grants account and import selected events as conversions.
+Choose three or four actions that reflect your work, for example a completed volunteer form, a donation, a newsletter signup and a click on your phone number. Don't count every page visit, because that would give Google's bidding system the wrong goal. If donations take place on another domain, ask the provider how to track the completed payment. Document the setup for the next person who takes over.
+* **Key events:** mark the actions that matter to your organization.
+* **Google Ads link:** transfers these events to the campaigns.
+* **Page reports:** show where visitors leave.
++ **Free:** suitable for small and large websites.
++ **Supports grant compliance:** meaningful conversions are documented.
+- **Learning time:** the interface is extensive for a volunteer.
+- **Setup errors affect bidding:** test every event before you use it.
+overall: Most organizations with Ad Grants need Google Analytics or another conversion setup. Get experienced help once if nobody on your team has done it before.
 :::
 
 ::: tool deadlinkchecker
-best: Not losing the grant because of an old PDF
-how: One check on the first Monday of the month
-Charity websites grow like attics. There's a page for the 2019 summer fair in there, with four links to nothing. Google wants working links from grant accounts, and visitors do too.
-You type in your address, and it goes through up to 2,000 links for free. Then somebody fixes the list. That's the whole tool.
-+ Takes ten minutes
-+ Costs nothing for a normal site
-- Finds problems, doesn't fix them
-- Looks like it was made for the 2019 summer fair
-overall: Overall, give this job to the volunteer who likes ticking boxes.
+best: Finding broken pages on older nonprofit websites
+Dead Link Checker scans a website and lists links that no longer work. You can check one page or a whole site without installing anything.
+Nonprofit websites often contain old event pages, PDF files and partner links. Broken pages waste ad clicks and can conflict with the quality requirements for the grant. A free manual check covers up to 2,000 links, which is enough for many small organizations. Run it once a month and send the list to the person who edits the website. Automatic checks cost $9.95 a month for up to five websites.
+* **Website scan:** finds broken internal and external links.
+* **Error details:** shows the page and the type of problem.
+* **Scheduled reports:** available with the paid Auto Check.
++ **Very easy to use:** you only need the website address.
++ **Suitable for volunteers:** no access to the ad account is required.
+- **No repairs:** links have to be corrected on the website.
+- **Limited to technical links:** it doesn't judge content or page speed.
+overall: The free version is a practical monthly check for almost any organization. A paid plan is mainly useful for several websites.
 :::
 
 ::: tool trueclicks
-best: A second pair of eyes on the account
-how: Checking it before a new volunteer starts changing things
-TrueClicks looks through a Google Ads account and lists what's wrong: weak ads, messy settings, wasted searches. Accounts under $50,000 a month don't pay, so the grant fits in there easily.
-I didn't see a special check for the grant rules on its site. So use it for general tidiness, and go through Google's policy page yourself every few months.
-You can also connect it to ChatGPT and ask about the results in plain words.
-+ Free for accounts of your size
-+ Finds the boring mistakes
-- Not made for grants
-- Long lists can scare a beginner
-overall: Overall, a good free check-up twice a year.
+best: A second review of a Google Ads account
+TrueClicks analyzes Google Ads accounts and shows errors, wasted spend and possible improvements. It was developed for agencies and advertisers with several accounts but can also check a single one.
+Nonprofits can use it when a volunteer takes over an account or performance drops. The free tier applies to monthly spend of up to $50,000, which is well above the $10,000 grant. Its website doesn't mention specific checks for Ad Grants rules. You therefore still need to compare the click-through rate, conversions and structure with Google's policy page.
+* **Best practice checks:** examine settings, ads and keywords.
+* **Priority list:** shows which problems to solve first.
+* **ChatGPT connection:** lets you ask questions about the findings.
++ **Free for grant accounts:** the budget stays below the limit.
++ **Useful at handover:** gives a new person an overview.
+- **Not specialized in nonprofits:** some advice may not fit the grant.
+- **Detailed lists:** beginners need time to understand them.
+overall: Use TrueClicks as an additional check a few times a year. It can't confirm that you meet all grant conditions.
 :::
 
-## The page where people give
+## Donation and fundraising tools
 
 ::: tool givebutter
-best: Small organizations without a budget for software
-how: One donation page for one bike, with the price of that bike on it
-Givebutter gives you donation forms, events, a list of supporters and email. It costs nothing if your donors are asked for an optional tip. If you'd rather not ask for tips, you pay fees instead.
-Think about that choice for a minute. Some donors don't mind at all. Others find it odd to be asked for a second thing at the checkout.
-There's a paid upgrade from $29 a month with text messages and automatic emails.
-+ You can start tonight without a card
-+ Covers events and donors as well
-- The tip question isn't for everybody
-- So many features that people get lost
-overall: Overall, where I'd send a group with five people and no money.
+best: Small organizations that need free fundraising software
+Givebutter combines donation forms, campaign pages, events, a donor database and email. The free account includes unlimited users and contacts.
+It costs the organization nothing if donors can add an optional tip for the platform. If you turn tips off, you pay platform and processing fees instead. Discuss this with your team, because some donors may not expect a tip request after a donation. For ads, create a separate page for each purpose with a specific amount and result. Givebutter Plus starts at $29 a month on yearly billing and adds text messages, automated workflows and advanced reports.
+* **Donation pages:** match a campaign or project.
+* **Donor CRM:** stores contacts and gifts.
+* **Events and auctions:** included in the same account.
+* **AI functions:** help with campaign text, goals and donor information.
++ **Quick start:** no subscription is needed.
++ **Broad free version:** covers more than payment forms.
++ **Meta integration:** supports campaigns outside the platform.
+- **Tip model:** it may not suit every organization or donor.
+- **Many functions:** agree on a simple setup for volunteers.
+overall: Givebutter is a good first platform for groups without a software budget. Choose Donorbox if you mainly want a form inside your existing website.
 :::
 
 ::: tool donorbox
-best: A donation form on your own website, with monthly giving
-how: Asking for $15 a month and saying which part of a bike that buys
-Donorbox puts a form on the site you already have. The basic plan has no monthly price and takes between 2.95% and 3.95% of donations, and the card fees come on top. Pro is $150 a month, takes less, and brings more tracking.
-Here's the sum. If Pro saves you about 1.5%, it pays for itself from roughly $10,000 of donations a month. Below that, stay on the free one.
-+ People stay on your site
-+ Good at regular donations
-- The small percentages add up
-- Better tracking is in the expensive plan
-overall: Overall, for groups who like their website and only miss a proper form.
+best: Recurring donations on your own website
+Donorbox offers donation forms that you can embed in an existing website, along with hosted pages, events and a donor portal. More than 100,000 organizations use it, according to the company.
+Visitors from an ad can donate on your page without moving to a separate campaign platform. The Standard plan has no monthly price and charges fees between 2.95% and 3.95%. Pro costs $150 a month and reduces the fees to 1.75% to 2%. If you save about 1.5 percentage points, the plan covers its cost at around $10,000 in monthly donations. Pro also adds more tracking and analytics.
+* **UltraSwift checkout:** reduces the number of required fields.
+* **Monthly giving:** lets supporters choose a regular amount.
+* **Donor portal:** allows people to manage their donations.
+* **Jay·AI:** helps with donor data and messages on Pro.
++ **Works with your website:** the design and context stay familiar.
++ **Clear upgrade calculation:** the fee difference is published.
++ **Donors can cover fees:** more of the donation reaches your work.
+- **Percentage fees:** they rise with donation volume.
+- **Better tracking costs extra:** relevant if you depend on ads.
+overall: Donorbox suits organizations with a good website and a focus on regular donations. Very small groups may prefer Givebutter's tip-supported model.
 :::
 
 ::: tool fundraiseup
-best: Larger organizations with a lot of visitors on the donation page
-how: Letting it suggest amounts, and looking at the average gift after a month
-Fundraise Up uses AI on the checkout itself. It changes what's suggested to whom, with the aim that more people finish and give a little more. There's no fixed fee. It takes a share of the donations, and donors can choose to cover it.
-You begin with a demo. If 40 people a month see your donation page, there isn't much for an AI to learn from.
-I'd keep an eye on how pushy it feels. You want people to give again next year.
-+ You pay when it brings something in
-+ Works on the step where most people leave
-- No use without traffic
-- You can't simply sign up and try
-overall: Overall, for the big ones. Bring them your visitor numbers and ask hard questions.
+best: Large nonprofits that want to improve their checkout
+Fundraise Up is an online fundraising platform that uses AI to adjust the donation experience. It supports many payment methods, languages and recurring gifts.
+The system can suggest donation amounts based on data and remind visitors who haven't completed a gift. This becomes valuable when ads and email bring a large number of people to your donation page. There's no setup or subscription fee, because the company takes a share of donations, which donors can choose to cover. Ask how suggested amounts are determined, and monitor repeat donations as well as the average gift.
+* **AI-suggested amounts:** adapt the request to the visitor.
+* **Recurring upgrades:** invite one-time donors to give monthly.
+* **Website elements:** add buttons, reminders and goals.
+* **Integrations:** send data to CRM and analytics systems.
++ **No fixed subscription:** costs depend on donations.
++ **Focused on completed gifts:** improves an important step after the ad click.
++ **International payments:** useful for organizations with donors in several countries.
+- **Limited benefit with low traffic:** there's little data for optimization.
+- **Sales process required:** you begin with a demo.
+overall: Fundraise Up is suitable for established organizations with a high number of online donors. Smaller teams can start faster with Givebutter or Donorbox.
 :::
 
-## Ads that cost real money
+## Tools for paid ads and creative work
 
 ::: tool metaads
-best: Showing the kid on the bike
-how: $5 a day behind the one post that people already shared
-Nobody searches for a story. Facebook and Instagram are where people run into one, so they do the job the grant can't. You pay for this yourself, so start with a post that did well for free.
-Look at the rules before you write about social issues. Meta wants you to confirm who you are and to show "Paid for by" on those ads, and in the European Union they aren't allowed at all. A bike workshop is probably fine. A campaign about housing law probably isn't.
-+ Pictures and feelings, which search can't do
-+ Small daily amounts are possible
-- It's donors' money, so somebody will ask
-- Social topics need extra paperwork
-overall: Overall, for awareness and events. For "where can I volunteer", use the grant.
+best: Sharing stories and promoting events
+Meta Ads Manager reaches people on Facebook and Instagram through images and video. Unlike Ad Grants, these ads are paid for from your own budget.
+Use the platform for topics that people don't search for, such as an individual story, a fundraising event or a local appeal. Begin with a post that has already received a good response and set a small daily budget. Check whether your subject is a social issue under Meta's policy. Those ads require identity confirmation and a "Paid for by" disclaimer, and Meta doesn't allow them in the EU. General volunteer recruitment is often less affected than campaigns on legislation.
+* **Local audiences:** reach people near your organization.
+* **Lead and traffic goals:** collect registrations or send people to a page.
+* **Event promotion:** supports ticket sales and attendance.
++ **Visual format:** suitable for real projects and people.
++ **Flexible budget:** test with a small fixed amount.
+- **Uses unrestricted funds:** document the purpose and results.
+- **Additional rules for social topics:** approval can take time.
+overall: Meta complements search ads for awareness and events. Use the grant first for people who are already looking for your services.
 :::
 
 ::: tool pomelli
-best: Groups without a designer, so nearly all of them
-how: Making three simple designs and putting your own photo into each
-Pomelli is a free experiment by Google. It looks at your website, picks up your colors and style, and suggests posts and ad pictures.
-Please use your own people and places in them. An AI-made child with an AI-made smile, next to a request for money, is a very bad idea. If somebody finds out, they won't come back.
-On social issue ads, Meta also makes you say so when realistic people or events were made with AI.
-+ Free, and quick for posters and posts
-+ Keeps your colors together
-- Only in some countries
-- Tempting to use it for things that should be real
-overall: Overall, great for the frame around a real photo.
+best: Creating posts and graphics in your organization's style
+Pomelli is an experimental marketing tool from Google Labs. It analyzes your website and creates suggestions that use your colors, fonts and tone.
+It can help a volunteer produce event announcements, social posts or a simple ad without a designer. Insert real photos of your work and use the generated part for layout and text. Avoid AI-generated beneficiaries in fundraising ads, because people may believe that they're seeing someone you support. Meta also requires a disclosure when social issue ads contain realistic people or events created with AI. Availability depends on the country.
+* **Brand profile:** collects the visual style from your website.
+* **Campaign ideas:** suggests several posts for a topic.
+* **Editable graphics:** adjust text and images before you download them.
++ **Free experiment:** no design subscription is needed.
++ **Consistent appearance:** useful when several volunteers create posts.
+- **Limited availability:** some countries aren't supported.
+- **May change:** it's still a Google Labs product.
+overall: Pomelli is useful for small teams with few design skills. Keep an alternative for important campaigns, since an experiment can be changed or discontinued.
 :::
 
 ::: tool mango
-best: One staff member who does ads, email and the coffee machine
-how: "Check all my Meta ads for broken links and tell me what a sign-up cost in the last 30 days"
-Punchy Mango puts your ad accounts into Claude, ChatGPT or Cursor (now Grok Build). For a small team that means asking and answering in a chat, with nothing going live before somebody agrees. It can write a lead campaign for volunteers on Meta, picture included.
-Don't choose it for the grant account, though. The grant wants certain bid strategies, extra links and regular pruning of keywords, and it can't change bid strategies or do negative keywords. You'd be back in Google Ads anyway.
-The free plan is 15 tasks a month and one ad account. For $5 a day on Facebook, that's enough.
-+ Free at your size
-+ Someone new can take over without learning Ads Manager
-- Wrong tool for running Ad Grants
-- No logins for a team, so agree on who's in charge
-overall: Overall, for the paid ads of a small group, and only those.
+best: Small teams that run a few paid campaigns
+Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). Its agent reads results, prepares campaigns and creates images or videos after you approve the work.
+A nonprofit could use it to build a volunteer lead campaign on Meta, find broken links or compare the cost per registration for the last 30 days. It isn't suitable for managing Ad Grants. The program requires conversion-based bidding, sitelinks and careful keyword work, while Punchy Mango can't change bid strategies or add negative keywords. New campaigns also target a whole country, so set your town or region on the platform before activation.
+* **Meta lead campaigns:** include the ad, picture and form.
+* **Plain-language reports:** explain spend and results to colleagues.
+* **Confirmation step:** every change is shown before it's made.
++ **Easy for new staff:** fewer platform menus to learn.
++ **Free plan available:** suits one account with occasional changes.
++ **Independent of ad spend:** the subscription price stays the same.
+- **Not for Ad Grants maintenance:** important functions are missing.
+- **No team logins:** one person needs to be responsible for access.
+overall: Consider Punchy Mango for small paid campaigns outside the grant. Large teams that need shared access and donor records should choose another system.
 :::
 
 ::: tool feathr
-best: Associations and nonprofits with members, events and a marketing person
-how: Reminding people who started the donation form and walked away
-Feathr is built for nonprofits and associations. It does email and online ads together, brings back people who visited your site, can reach people around a certain place, and shows which campaign led to a member or a donation.
-It's a proper system with a demo and a custom price. I'd want to know the yearly total in the first call, and whether there's a person who'll use it on a normal Tuesday.
-+ Speaks your language: donors, members, attendees
-+ Email and ads in one place
-- No prices online
-- Too much for volunteers after work
-overall: Overall, for organizations with a list of thousands. Not for Second Wheel.
+best: Associations and larger nonprofits that combine ads and email
+Feathr is a marketing platform for nonprofits, associations and event teams. It connects digital ads, email, donation forms and website data in one contact record.
+A typical use is to remind people who began a donation or registration and didn't finish. Feathr can also find new audiences, target people around a location and show which campaign led to a gift, membership or ticket. It synchronizes with common CRM and association systems. Prices are quoted individually, so ask for the yearly software cost and the ad spend separately before you compare offers.
+* **Retargeting:** reaches people who visited your website.
+* **Email campaigns:** use the same audience data as ads.
+* **Attribution:** connects results to donations, members and attendees.
+* **Donation forms:** include recovery of unfinished gifts.
++ **Designed for the sector:** the reports use donations and memberships.
++ **Combined contact history:** less separate analysis is needed.
++ **Works for events and renewals:** not limited to fundraising.
+- **No public prices:** budget planning requires a demo.
+- **Needs dedicated staff:** occasional volunteer use won't justify it.
+overall: Feathr fits organizations with several thousand contacts and a marketing employee. Small groups should begin with free tools.
 :::
 
-## Where I'd start, by size
+## How to choose
 
-**You're five volunteers.** Get the **grant**, answer five questions with five pages, and use **Givebutter** for the money. Run the **link checker** once a month. Total cost: zero dollars and a cake for the **Google Analytics** person.
+- **Volunteer-run group:** apply for Ad Grants, use Keyword Planner to find five useful topics and accept donations through Givebutter. Check links monthly.
+- **Organization with one marketing employee:** add a small Meta campaign for stories or events. Punchy Mango can simplify the paid ads, and TrueClicks can review the grant account.
+- **Organization with a good website and regular donors:** compare Donorbox Standard and Pro using your actual monthly donations.
+- **Large nonprofit:** evaluate Fundraise Up for the donation process and Feathr for ads, email and attribution.
 
-**There's one paid person.** The same, plus a small **Meta** campaign with a real story. **Punchy Mango** can take the clicking out of that, and **TrueClicks** has a look at the grant account now and then.
+Write down who owns each account, where the conversions are defined and when checks are due. This makes a change of volunteers much easier. You can use our guide on [checking a campaign before it goes live](/blog/how-to-check-a-campaign-before-it-goes-live) as part of that routine.
 
-**You've got a team.** **Fundraise Up** or **Donorbox Pro** for the page, **Feathr** for the people who've already been there. At this size every percent on the donation form is worth a meeting.
+## FAQ
 
-For the volunteer who'll inherit the ads next year, it helps to have a fixed routine. I've written one down in [how to check a campaign before it goes live](/blog/how-to-check-a-campaign-before-it-goes-live).
+### How do nonprofits get free Google Ads?
 
-I think people will soon ask an AI "where can I bring my old bike?" and get one answer, not ten links. The groups with a clear page about exactly that will be the answer. So the homework from the grant pays off, even if the grant itself changes some day.
+Register with Google for Nonprofits, complete the verification and submit an activation request for Ad Grants. After approval, set up conversion tracking and create a campaign. Eligible organizations can receive up to $10,000 a month in search ads.
 
-Go and look up how much of your $10,000 you used last month. If it's $83, good. Now you know why.
+### Why isn't my nonprofit spending its full Google grant?
+
+The usual reasons are too few keywords, a small service area or campaigns that only use the organization's name. Add topics that people really search for and create a useful page for each. It isn't necessary to spend the full amount if there aren't enough relevant searches.
+
+### Can AI manage Google Ad Grants?
+
+Google's AI can assist with bids, ads and campaign suggestions. A person still has to define suitable conversions, review keywords and check the program rules. General ad agents may lack functions that the grant requires.
+
+### Should a nonprofit pay for Facebook ads?
+
+Paid ads can be reasonable for events, recruitment or stories that people wouldn't search for. Start with a small amount and define the result in advance. Compare the cost per volunteer, attendee or donor with your other activities.
+
+### Can nonprofits use AI images for fundraising?
+
+Use real photos for people, places and results, with the necessary consent. AI can help with layouts and neutral graphics. A generated image must not suggest that it shows an actual person you've helped.
