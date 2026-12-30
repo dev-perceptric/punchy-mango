@@ -3,297 +3,384 @@ title: How to connect Amazon Ads to ChatGPT or Claude
 keyword: connect amazon ads to chatgpt
 kind: How to
 live: 2027-01-03T00:36:00Z
-desc: How to give ChatGPT or Claude access to your Amazon Ads, which role you need, how Amazon's own server works, what to ask first, and 12 tools that connect the two.
+desc: Connect Amazon Ads to ChatGPT or Claude with Amazon's own MCP server or a ready-made tool. Includes roles, setup steps, prompts, fixes and 12 tools.
 ---
-Amazon knows which search terms ate your money last month. It'll happily tell you, too. You just have to request a report, wait, download it, open it, sort it and then remember what you were looking for.
+Amazon Ads provides detailed data on search terms, products and placements, but most of it arrives as reports you have to request, download and sort. With your account connected to ChatGPT or Claude, you can ask which search terms spent money without an order and get a list in the chat.
 
-That's why I think Amazon Ads is one of the best accounts to connect to ChatGPT or Claude. The answers are all in there. They're just buried under a pile of downloads.
+There are two ways to connect. Amazon runs its own MCP server in open beta, which requires approved API access. The alternative is a third-party tool that already has this access, so you only sign in and select your accounts.
 
-And Amazon has its own official server for this now, which sounds like the end of the story. It isn't quite. It's an open beta for people with approved API access, and getting that is a small project of its own. Most sellers will be happier with one of the tools that did that part already.
+This guide explains the permissions, both setup methods, the first prompts to use and the most common data problems. It also compares 12 tools, from specialists for Amazon sellers to general advertising and reporting products.
 
-So in this post I'll explain what Amazon's roles let you share, how the official server works, the easy way around it, the first questions I'd ask, and why your numbers might look wrong on day one (they're probably fine). At the end you'll find 12 tools, sorted by how much they know about Amazon.
+## Which method should you choose?
 
-Okay, sharpen your ACOS, here we go.
+| | Amazon's own server | Third-party tool |
+|---|---|---|
+| Requirements | Developer account and approved Ads API access | Account with the tool |
+| Setup | App registration, credentials and one connection per region | Sign in with Amazon |
+| Scope | Campaigns, reports, account settings and billing data | Depends on the product |
+| Seller data such as stock and orders | No | With some tools |
+| Best for | Agencies, developers and larger teams | Most sellers and small teams |
 
-## Check your Amazon access first
+MCP, or Model Context Protocol, is the standard that AI apps use to connect to other software. Both methods rely on it.
 
-Any tool you connect gets the access that you have, and nothing more. Amazon has three basic levels:
+## What you need before you start
 
-- **Viewer** can look at everything and change nothing.
-- **Editor** can change campaigns.
-- **Admin** can also manage who else gets in. On vendor accounts, that includes payments too.
+- **Access to the Amazon Ads account:** a connected tool receives the same rights as the user who signs in.
+- **The right role:** Viewer can read data, Editor can change campaigns, and Admin can also manage users. On vendor accounts, Admin includes payment settings. Sellers manage users and permissions in Seller Central.
+- **A list of your profiles:** Amazon keeps a separate advertising profile for each marketplace, with its own currency. Amazon.com and Amazon.de are two profiles.
+- **An AI app:** Claude's free plan supports one custom connector. ChatGPT offers its plugin directory on all plans and custom servers on Business, Enterprise and Edu.
 
-Amazon also lets you switch on narrower permissions, like only the advertising reports. If you're a seller, the people and their permissions are managed in Seller Central, so that's where to look when a colleague can't connect.
+For the first connection, use a Viewer login if possible. You can evaluate the answers without any risk to running campaigns.
 
-My suggestion is to make the first connection with a Viewer login if you have one spare. You'll get every answer you want, and the worst thing the AI can do is be wrong in a chat.
+## Method 1: Connect through a third-party tool
 
-Then there's the part that's really specific to Amazon: **profiles**. You don't have one ad account with countries inside. You have a profile for each marketplace, so amazon.com, amazon.de and amazon.co.uk each have their own, with their own currency. When you ask "how did we do last week?", the tool needs to know which one you mean.
+This is the faster route for most advertisers.
 
-During the sign-in, Amazon asks if the tool can see all your current and future accounts or only the ones you select. Pick the selected ones, especially if you run ads for clients. Just remember that you did it, because an account you left out doesn't give you an error later. It simply isn't there.
+### Step 1: Create an account and connect Amazon
 
-## The official way: Amazon's own server
+Choose a tool from the comparison below, create an account and select Amazon Ads. You'll be sent to Amazon's sign-in page. Amazon asks whether the tool may see all current and future accounts or only selected ones. Choose selected accounts, especially if you manage ads for clients.
 
-Amazon opened the beta of its Ads MCP server in February 2026. (MCP is the standard way for AI apps to plug into other software. Amazon's server is the socket.) It can read reports and create, change and delete campaigns, and it comes with ready-made jobs, like copying a campaign to another country.
+### Step 2: Add the tool to your AI app
 
-It's for partners with active API credentials, but you don't have to be an agency. Advertisers can apply directly. Here's roughly how it goes:
+- **Claude:** open Customize, then Connectors. Search for the tool, or choose Add custom connector and paste the address from its website.
+- **ChatGPT:** open Plugins and search for the tool. If it isn't listed, use the plus button and Add custom MCP server, if your plan includes it. The screens are described in our [ChatGPT guide for Google Ads](/blog/how-to-connect-google-ads-to-chatgpt).
 
-1. **Make an Amazon Developer account** and create a "Login with Amazon" app in it.
-2. **Apply for Ads API access** for that app. Amazon says the review can take up to one business day. Choose the app carefully, because you can't swap it for another one later.
-3. **Add your AI app's callback address** to the app's allowed return URLs. For Claude that's `https://claude.ai/api/mcp/auth_callback`. ChatGPT shows you its own when you set it up.
-4. **Add the server in Claude or ChatGPT** as a custom connector, with your app's client ID and secret in the advanced settings.
-5. **Sign in with Amazon** and approve the access.
+### Step 3: Verify the accounts
 
-There are three server addresses, and you need the one for your region: `https://advertising-ai.amazon.com/mcp` for North America, `advertising-ai-eu.amazon.com/mcp` for Europe and `advertising-ai-fe.amazon.com/mcp` for the Far East. If you sell in the US and Germany, that's two connections.
+Ask the assistant to list every account, marketplace and currency it can see. Then compare the last seven days of spend with the Amazon Ads console.
 
-Two small tips from Amazon's docs that will save you some swearing. Add the client secret, because without it the sign-in runs out after an hour. And if the full server feels slow or heavy (it has over 100 tools), there's a lite version with `/mcp/lite` at the end that does the same through just three.
+To remove access later, open Access and settings in Amazon Ads, find the third-party applications and remove the tool.
 
-If you've made it through that list without sighing, go for it. Everyone else, keep reading.
+## Method 2: Connect Amazon's own MCP server
 
-## The easy way: use a tool that already has access
+Amazon opened the beta on February 2, 2026. The server can run reports, create, update and delete campaigns, and copy campaigns to other countries. It's available to partners with active API credentials, and advertisers can apply for these directly.
 
-This is what I'd do. The company behind the tool already went through Amazon's approval, so you only do the signing in:
+### Step 1: Register an application
 
-1. Make an account with the tool.
-2. In Claude, open **Customize**, then **Connectors**, and either find the tool in the directory or add its address as a custom connector.
-3. In ChatGPT, look for it under **Plugins**. If it's not there, you'd need the option for adding a custom server, and that depends on your plan. I went through it click by click in [the guide for Google Ads](/blog/how-to-connect-google-ads-to-chatgpt), and the ChatGPT half is the same here.
-4. Sign in with Amazon when it sends you there, choose your ad accounts and come back.
+Create an Amazon Developer account and add a Login with Amazon security profile, which acts as your app.
 
-If you want to undo it one day, open Amazon Ads and look under **Access and settings** for the third-party applications. Remove the tool there, and it's out, whatever happens in ChatGPT or Claude.
+### Step 2: Request Ads API access
 
-## What I'd ask it first
+Apply for access for this app. Amazon states that the review can take up to one business day. Select the app carefully, because you can't replace it with another one later.
 
-Start with a question that proves it's looking at the right shop. Then get to the money.
+### Step 3: Add the callback address
 
-::: prompt First questions for an Amazon Ads account
-Only read, don't change anything.
+Add the address of your AI app to the allowed return URLs. For Claude, use `https://claude.ai/api/mcp/auth_callback`. ChatGPT displays its own address during setup.
 
-1. List every Amazon Ads account and marketplace you can see, with its currency.
-2. For [marketplace], show spend, sales and ACOS for the last 14 days.
-3. List the search terms that got at least 15 clicks and no orders in that time, with the campaign they came from.
-4. Tell me which of those are close to what I sell and which clearly aren't.
-5. Tell me what you couldn't see.
+### Step 4: Add the server
+
+Create a custom connector with the address for your region and enter the client ID and client secret in the advanced settings:
+
+- **North America:** `https://advertising-ai.amazon.com/mcp`
+- **Europe:** `https://advertising-ai-eu.amazon.com/mcp`
+- **Far East:** `https://advertising-ai-fe.amazon.com/mcp`
+
+If you advertise in the US and Germany, you need two connections. Include the client secret, because the session otherwise expires after an hour. The standard server has more than 100 tools. If that slows down your assistant, add `/lite` to the address for a version that uses three.
+
+### Step 5: Sign in and restrict actions
+
+Sign in with Amazon and approve the access. Because the server can delete campaigns, block that tool or set it to always ask in your AI app before you work with an Editor login.
+
+## Prompts to start with
+
+Begin with a read-only request that confirms the account and produces a useful result:
+
+::: prompt First Amazon Ads review
+Only read data. Don't change anything.
+
+1. List every Amazon Ads account and marketplace you can access, with its currency.
+2. For [marketplace], show spend, ad sales and ACOS for the last 14 complete days. State the attribution window.
+3. List search terms with at least 15 clicks and no orders in this period, with campaign, ad group and spend.
+4. Sort them into relevant, partly relevant and irrelevant for these products: [products].
+5. State which data you couldn't access.
 :::
 
-Number three is the classic Amazon question, and it's the reason a lot of people do this at all. Number four is where the AI earns its keep. A spreadsheet can find the terms with no orders. It can't tell you that "yoga mat bag" is a near miss for your yoga mat while "gym flooring" is a lost cause.
+Once these figures match the console, use follow-up questions such as:
 
-Once that works, keep a few of these in your notes:
+- **Search term harvesting:** which converting search terms from automatic campaigns don't have their own exact match keyword yet?
+- **Brand share:** how much of the budget goes to searches for our own brand?
+- **Placements:** how does ACOS at the top of search compare with other placements?
+- **Stock:** which advertised products have less than two weeks of inventory? This requires access to Seller Central data.
+- **Marketplaces:** how do the US and Germany compare when both are converted to dollars?
 
-- "Which auto campaigns found search terms that sell, and which of those don't have their own exact match keyword yet?"
-- "How much of my spend is on my own brand name?"
-- "Which products spend on ads while they're almost out of stock?" (You'll need a tool that also reads Seller Central.)
-- "What's my ACOS at the top of search compared with everywhere else?"
-- "Put the US and Germany next to each other, in dollars."
+When you're ready to make a change, ask for a preview first:
 
-## When the numbers look wrong
+::: prompt Negative keyword proposal
+Based on the irrelevant search terms above, propose negative exact keywords. For each one, show the campaign, ad group, clicks, spend and reason. Exclude anything that contains [brand and product names]. Wait for my approval before you add them.
+:::
 
-They'll look wrong at some point, and there are usually boring reasons for that.
+## Common problems
 
-**Reports take a while.** Amazon builds many reports in the background, and Pipeboard's docs say it can take anywhere from seconds to a few hours. If the AI says that the report isn't ready, it's not broken. Ask again after lunch.
-
-**You're comparing different windows.** Amazon can count sales within 7, 14 or 30 days of the click. If Campaign Manager uses one and the tool uses another, both are right and they won't match. Ask which window it used.
-
-**Yesterday isn't finished.** People click on Monday and buy on Thursday, so the last few days always look worse than they are. I wouldn't cut a bid because of a bad yesterday.
-
-**An account is missing.** Check that you picked it in the sign-in, and that you're connected to the right region.
-
-One more warning. There's no practice mode here. Adspirer's docs point out that Amazon has no sandbox for this, so a campaign you create from a chat is a real campaign. Ask for it paused.
+- **The report isn't ready:** Amazon generates many reports in the background. Depending on the size, this takes from seconds to a few hours. Repeat the request later.
+- **Sales don't match the console:** Amazon can attribute sales within 7, 14 or 30 days of a click. Make sure both sides use the same window.
+- **Recent ACOS looks too high:** customers often order days after the click. Avoid bid changes based on the last few days alone.
+- **An account is missing:** it wasn't selected during sign-in, or the connection points to a different region.
+- **Archived items can't be restored:** archiving is permanent on Amazon. Ask for a pause instead.
+- **A trial campaign is live:** Amazon has no test environment for this. Request new campaigns in a paused state and check them in the console.
 
 ## 12 tools that connect Amazon Ads to ChatGPT or Claude
 
-I put this list together from each company's docs, help pages and price list. I didn't hook them all up to a live seller account, so start with the free plans and trials.
+We compared the documentation, Amazon-specific pages and prices of each product in December 2026.
 
 ::: names
 :::
 
-## They live and breathe Amazon
+| Tool | Amazon ad types | Seller data | Changes campaigns |
+|---|---|---|---|
+| Marketplace Ad Pros | Products, Brands, Display, DSP | Yes | After opt-in |
+| Helium 10 | Sponsored ads | Yes | With approval |
+| Pipeboard | Products, Brands, Display; DSP on a second server | No | Yes |
+| Adspirer | Products, Brands, Display | No | Yes, new campaigns paused |
+| Markifact | Products, Brands, Display, TV | No | With approval |
+| Synter | Sponsored ads and DSP | No | From $20 a month |
+| Punchy Mango | New Sponsored Products campaigns | No | With approval |
+| Optmyzr | Sponsored ads | No | Through reviewed requests |
+| Windsor.ai | Reports; edits for Sponsored Products | Separate source | Limited |
+| Coupler.io | Reports for sponsored ads, DSP and TV | Separate source | Not yet |
+| Supermetrics | Reports | Separate source | No |
+| Amazon's MCP server | Full Ads API scope | No | Yes |
 
-These know about listings, stock and orders as well as ads.
+## Specialists for Amazon sellers
+
+These two combine advertising with product, stock and sales data.
 
 ::: tool marketplaceadpros
-best: Sellers who want ads and Seller Central in one chat
-how: The weekly plan for a month, to see if I'd miss it
-Marketplace Ad Pros is made for one thing, and it's this. It connects Amazon Ads and Seller or Vendor Central to ChatGPT and Claude, so the AI can see your campaigns, orders, listings and stock together.
-It's read-only until you switch editing on. After that it can work on bids, budgets, keywords and negatives across Sponsored Products, Brands, Display and DSP.
-I like the weekly price, by the way. Ten dollars to find out if a tool is for you is very fair. The catch is the limit of 500 AI questions a week, which sounds like a lot until a chatty AI starts breaking your one question into nine.
-+ Reads your orders and stock too
-+ Editing is off until you turn it on
-+ You can pay by the week
-- Only useful for Amazon
-- There's a weekly limit on questions
-overall: Overall, it's the most Amazon-shaped option for a normal seller.
+best: Sellers and vendors who want ads, listings and inventory in one connection
+Marketplace Ad Pros connects Amazon Ads and Seller or Vendor Central to Claude, ChatGPT and other MCP clients. It covers 23 marketplaces and groups several accounts under one brand, which helps companies that sell in more than one country.
+Because the connection includes orders and stock, the assistant can check whether a product is available before it recommends a higher bid. Access is read-only at first. After you enable editing, it can change bids, budgets, keywords, targeting and negatives, and you review each change. The AI Connect plan can be booked by the week for $10, which allows a proper evaluation. It includes 500 AI queries a week, and one question may use several of them.
+* **Seller Central access:** reads listings, orders, FBA and FBM stock.
+* **DSP support:** includes Amazon's programmatic campaigns.
+* **Change history:** records what was changed, when and by whom.
+* **Listing edits:** updates titles, bullets and descriptions after review.
++ **Broad Amazon context:** explains results that ad data alone can't.
++ **Weekly billing:** no long commitment for a first test.
++ **Unlimited seats:** colleagues and agencies can share access.
+- **Weekly query limit:** detailed analysis can use the allowance quickly.
+- **Amazon focus:** Google and Meta campaigns need another product.
+- **Automation costs more:** dashboards and daily recommendations start at $149 a month, billed yearly.
+overall: Marketplace Ad Pros is the best starting point for businesses that sell mainly on Amazon. Multi-channel advertisers may prefer a broader connection.
 :::
 
 ::: tool helium10
-best: Finding out why sales dropped, beyond the ads
-how: "My sales are down 20%. Was it ads, ranking or price?"
-A lot of sellers already pay for Helium 10, and its connector is included in the Diamond plan. That means keyword volumes, competitor rankings, profit and ad data can all answer the same question.
-That's bigger than ads, and I think it's how Amazon works in real life. Sometimes your campaign is fine and a competitor just took your organic spot.
-It can also change bids and budgets with your approval. Diamond comes with up to 1,000 connector calls. If you don't use the rest of Helium 10, it's a very expensive way to ask questions.
-+ Knows rankings, competitors and profit
-+ Included if you're on Diamond already
-+ Also covers Walmart and TikTok Shop data
-- Diamond is $359 a month at full price
-- The cheaper Platinum plan doesn't have it
-overall: Overall, switch it on today if you have Diamond. I wouldn't sign up just for this.
+best: Existing Diamond customers who need market data and ads together
+Helium 10 is a software suite for marketplace sellers with keyword research, product research, listing tools, profit tracking and advertising. Its MCP connector makes much of this data available in Claude, ChatGPT and other AI tools across 24 marketplaces.
+Its value lies in finding causes. If sales fall, the assistant can compare ad performance with keyword rankings, competitor activity and margins instead of looking only at ACOS. With your approval, it can also adjust bids and budgets. The connector is part of the Diamond plan, which costs $359 a month at the regular price and includes up to 1,000 connector calls. The Platinum plan doesn't include it.
+* **Keyword database:** search volume, trends and competitor rankings.
+* **Profit analysis:** reports margins by account and product.
+* **Brand Analytics:** uses Amazon's click and conversion data.
+* **Ad management:** applies approved bid and budget changes.
++ **Explains organic changes:** separates ranking losses from ad problems.
++ **More than 40 connected tools:** research and advertising use one connection.
++ **Several marketplaces:** also includes Walmart and TikTok Shop data.
+- **High price for ads alone:** most of the value comes from the full suite.
+- **Call limit:** automated workflows can reach the monthly allowance.
+overall: Activate the connector if you already pay for Diamond. For advertising questions only, Marketplace Ad Pros is considerably cheaper.
 :::
 
-## They read and change campaigns
+## Tools for managing campaigns
 
-Broader ad tools with proper Amazon support.
+These products aren't built only for Amazon, but they can edit campaigns from the chat.
 
 ::: tool pipeboard
-best: Most people who want to start this weekend
-how: Read-only for a week, then one small budget change
-Pipeboard has a separate server just for Amazon at `https://amazon-ads.mcp.pipeboard.co/`. It covers the sponsored ads, with 39 tools for reading and editing, and you don't need a developer app or a region address.
-It works on the free plan. You can limit which accounts it may touch, and there's a read-only option for when you're lending the connection to someone who gets excited easily.
-Be careful with archiving. On Amazon, archived means gone for good, and the docs say so clearly.
-+ No Amazon developer setup
-+ Free plan covers two ad accounts
-+ Access per account
-- Doesn't manage audiences
-- 30 runs a week go quickly on free
-overall: Overall, it's where I'd begin if I only wanted Amazon in my chat and nothing fancy.
+best: Straightforward campaign access without a developer application
+Pipeboard is an MCP service for 11 ad platforms. It provides a dedicated Amazon Ads server with 39 tools for Sponsored Products, Brands and Display, and a separate server for Amazon DSP and Marketing Cloud.
+You sign in with Amazon and add the address `https://amazon-ads.mcp.pipeboard.co/` to your AI app. After that, you can request reports, add negative keywords, check bid suggestions and set budget rules for events such as Prime Day. Pipeboard executes instructions but offers little advice, so you should know which optimization you want. Start with read-only access, because some actions, such as archiving, can't be reversed.
+* **Sponsored Products suggestions:** retrieves Amazon's bid and keyword recommendations.
+* **Budget rules:** raises budgets for a defined period.
+* **DSP connection:** uses the same login on a second server.
+* **Scoped tokens:** limits access by tool or account, depending on the plan.
++ **Quick setup:** no Amazon app or regional address is needed.
++ **Free entry:** two account slots and 30 tool runs a week.
++ **Unlimited paid use:** Pro doesn't charge per report.
+- **No Amazon audience tools:** remarketing audiences have to be managed elsewhere.
+- **No seller data:** stock and profit aren't available.
+- **No built-in approval queue:** use the confirmation settings in your AI app.
+overall: Pipeboard is a good first connection for advertisers who know Amazon Ads. Beginners who need recommendations should compare Marketplace Ad Pros.
 :::
 
 ::: tool adspirer
-best: Building Sponsored Products campaigns by talking
-how: One new campaign for one product, created paused
-Adspirer lists 61 tools for Amazon, across Sponsored Products, Brands and Display. It finds your region by itself, checks if a product is allowed to advertise before it builds anything, and makes every new campaign paused.
-That eligibility check sounds small. If you've ever spent half an hour on a campaign for a product that turned out to be suppressed, you know it isn't.
-For Sponsored Brands you need Brand Registry. That's Amazon's rule, so no tool gets you around it.
-+ New campaigns start paused
-+ Checks that the product can run ads
-+ Handles negative keywords
-- 15 free tasks a month won't cover a big account
-- No view of your stock or orders
-overall: Overall, this is the one for making campaigns, where most others are better at reading them.
+best: Creating new sponsored campaigns from a written brief
+Adspirer is an advertising agent for six platforms, including Amazon. Its 61 Amazon tools cover Sponsored Products, Sponsored Brands and Sponsored Display, and it detects your profiles in all three Amazon regions after one sign-in.
+Before it creates a campaign, Adspirer checks whether the product is eligible for advertising and reports the reason if it isn't. You can then target keywords, categories or specific competitor products and add negatives. New campaigns are always paused. Sponsored Brands also requires enrollment in Amazon Brand Registry. A campaign launch uses several of the monthly tasks, so the free plan is suitable for a test but not for regular work.
+* **Eligibility check:** identifies products that can't be advertised.
+* **Product targeting:** selects categories or competing ASINs.
+* **Negative keywords:** adds exclusions to campaigns and ad groups.
+* **Scheduled reviews:** checks accounts without a new prompt.
++ **Fewer setup errors:** problems appear before the campaign is built.
++ **One login for all regions:** no separate connection for Europe or Asia.
++ **Paused launches:** you can review bids in the console first.
+- **No stock or profit data:** check availability yourself before raising budgets.
+- **No DSP support documented:** the tools focus on sponsored ads.
+- **Task allowance:** Plus includes 150 a month.
+overall: Adspirer is the strongest option here for building campaigns in the chat. If you mainly need analysis, a reporting tool offers more questions for the price.
 :::
 
 ::: tool markifact
-best: Changing lots of bids with a last look first
-how: A list of 40 bid changes, approved in one go
-Markifact covers Sponsored Products, Brands, Display and even Sponsored TV. It can change up to 100 bids or budgets in one go, and each write needs your approval.
-Bulk plus approval is a nice mix for Amazon, because nobody has three keywords here. You have 900, and they all want attention.
-You pay with credits, and there's no lasting free plan. So figure out what you want from it before you start the trial.
-+ Up to 100 changes at once
-+ You approve every write
-+ Includes Sponsored TV
-- $79 a month after the trial credits
-- Watching credits is a chore
-overall: Overall, it's good for people who already know what to change and hate the clicking.
+best: Large batches of bid and budget changes with approval
+Markifact provides AI agents, automated workflows and an MCP connection for marketing teams. It's one of the few tools in this comparison that supports Sponsored TV in addition to Sponsored Products, Brands and Display.
+You can change up to 100 bids or budgets in one request. Markifact lists them for approval before anything is sent, which is practical for accounts with hundreds of targets. A workflow can also prepare a weekly search term review and send it to Slack or email. Creative files for Sponsored Brands can be taken from Google Drive or a link. Pro includes 3,000 credits and one user.
+* **Batch edits:** processes up to 100 changes per request.
+* **Approval requests:** arrive in the chat or in Slack.
+* **Workflows:** repeats reports and checks on a schedule.
+* **Sponsored TV:** creates and manages TV campaigns.
++ **Efficient for large accounts:** one review covers many keywords.
++ **No account limit:** useful for agencies with several sellers.
++ **Four ad formats:** more than most campaign tools here.
+- **No free plan:** you receive trial credits only.
+- **Single user on Pro:** teams need the $249 plan.
+- **No marketplace data:** inventory and margins aren't part of its Amazon connection.
+overall: Markifact suits specialists who know which bids to change and want to save manual work. It's less attractive for a seller with a handful of campaigns.
 :::
 
 ::: tool synter
-best: Brands that also buy through Amazon DSP
-how: Reports for free, and Solo only when I want to edit
-Synter connects sponsored ads and the DSP (that's Amazon's system for display and video ads on and off Amazon). Each marketplace is its own profile, which matches how Amazon thinks about it.
-Reading doesn't use credits, and changing things starts with the $20 Solo plan. That's cheap for a tool that touches DSP.
-It's more of a do-everything ad agent than an Amazon specialist, though. It won't notice that your main image is the actual problem.
-+ DSP and sponsored ads together
-+ Reports don't cost credits
-+ Low first paid plan
-- No Seller Central data that I could find
-- The product does so much that it takes a while to learn
-overall: Overall, it's worth a look if DSP is a real part of your budget.
+best: Brands that use both sponsored ads and Amazon DSP
+Synter is an AI media buying product with more than 30 ad platforms. For Amazon, it combines sponsored ads and DSP and treats each marketplace as a separate profile, as Amazon does.
+This makes it possible to compare retargeting through DSP with Sponsored Products without two exports. Synter also identifies search terms with spend and no orders and can add them as negative exact or phrase keywords. Reporting is free with the open source server. Changes require Solo, from $20 a month, and new campaigns are prepared in a paused state. Note that both ad types may claim the same sale, so don't add their results together.
+* **Combined reporting:** sponsored ads and DSP in one conversation.
+* **Search term analysis:** proposes negative keywords from wasted spend.
+* **Bid management:** changes bids on existing campaigns.
+* **Cross-channel comparison:** includes Google, Meta, retail media and connected TV.
++ **DSP at a low price:** specialist tools often reserve it for higher plans.
++ **Free analysis:** reading your account doesn't use credits.
++ **Room to expand:** other channels can be added later.
+- **No inventory or order data:** product context is missing.
+- **Broad interface:** it takes time to find the relevant functions.
+overall: Synter makes sense if DSP is part of your budget. Sellers who only use Sponsored Products will get more from a marketplace specialist.
 :::
 
 ::: tool mango
-best: Sellers who also advertise away from Amazon
-how: "Where did I waste money this month, on Amazon and on Meta?"
-Punchy Mango connects Amazon and nine other ad platforms to ChatGPT, Claude or Cursor through one address, `https://punchymango.com/mcp`. If you send people to your listing from Meta or TikTok, you can ask about both sides at once.
-It reads up to 90 days, looks for waste and rejected ads, and shows you each change before it happens. Each ad account also has a spending cap per day, $50 to begin with, and the AI has no way to lift it.
-New Amazon campaigns are the basic kind: Sponsored Products, with your products, some keywords and one bid. Now for the big gap. It can't read search term reports or add negative keywords. On Amazon that's half the job, so I wouldn't pick it as the only tool for a keyword-heavy account.
-+ Amazon next to nine other platforms
-+ You set the daily limit
-+ Free plan for one ad account
-- Only Sponsored Products for new campaigns
-- No search terms or negative keywords
-overall: Overall, go for it if Amazon is one of several places you advertise. If Amazon is the whole business, take a specialist.
+best: Sellers who also advertise on Meta, Google or TikTok
+Punchy Mango connects ten ad platforms, including Amazon, to ChatGPT, Claude and Cursor (now Grok Build). It's intended for small teams that manage several channels and want one place to compare them.
+On Amazon, it reads up to 90 days of spend, clicks and results by campaign, finds rejected ads and suggests pauses or budget changes. It can create paused Sponsored Products campaigns with selected products, automatic targeting or keywords, and a single bid. Every change requires your approval, and a daily limit of $50 per ad account applies until you raise it. Search term reports and negative keywords aren't available, which is a significant gap for ongoing Amazon optimization.
+* **Channel comparison:** shows Amazon next to nine other ad platforms.
+* **Basic Sponsored Products setup:** creates automatic and keyword campaigns.
+* **Spending limit:** can't be raised by the AI assistant.
+* **Creative production:** generates product images and videos at a displayed price.
++ **Approval built in:** it doesn't depend on settings in the AI app.
++ **Good for mixed budgets:** compare sending traffic to Amazon or to your own store.
++ **Free plan:** one ad account with 15 tasks a month.
+- **No search term management:** use the console or another tool.
+- **One campaign type:** Sponsored Brands and Display can't be created.
+- **No seller data:** stock, fees and profit aren't included.
+overall: Punchy Mango is useful when Amazon is one of several channels. It shouldn't be the only tool for a business that depends on Amazon keywords.
 :::
 
 ::: tool optmyzr
-best: Agencies that want rules more than chats
-how: Describing a rule in plain words and previewing what it catches
-Optmyzr is a big PPC tool that supports Amazon next to Google and Microsoft. Through its connector, Claude or ChatGPT can look at your accounts and set up its rule engine, for example "show me targets above 40% ACOS with 20 clicks".
-Every change becomes a request that somebody has to review in Optmyzr. For an agency that's really good, because there's a record of who said yes.
-Building new campaigns from the chat is only for Google, Microsoft and Meta. On Amazon you'll use it for analysis, rules and roll-ups across accounts.
-+ Rules you can use again and again
-+ Someone reviews each change
-+ Good across many accounts
-- Can't build Amazon campaigns from the chat
-- Costs more as your ad spend grows
-overall: Overall, it's a serious tool for people with more than one account to look after.
+best: Agencies that manage Amazon accounts with rules and approvals
+Optmyzr is a PPC management platform for Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Japan. Its MCP connection gives Claude and ChatGPT access to account analysis and to the Rule Engine.
+You can describe a rule in plain language, for example to find targets with more than 20 clicks and an ACOS above 40%. Optmyzr builds the logic, shows which items match and prepares the changes. They're then reviewed in Optmyzr, which creates a clear record for agencies. Creating complete campaigns from the chat isn't available for Amazon. The subscription price depends on monthly ad spend.
+* **Rule Engine:** applies reusable conditions to bids and targets.
+* **Staged changes:** collects proposals for review.
+* **Portfolio view:** compares several accounts and platforms.
+* **Scheduled automation:** runs checks daily, weekly or monthly, depending on the plan.
++ **Repeatable process:** the same rule works for all clients.
++ **Documented approvals:** decisions are recorded outside the chat.
++ **Search platforms combined:** Google and Microsoft are strong points.
+- **No Amazon campaign creation by chat:** use the console for launches.
+- **Spend-based price:** costs rise with your clients' budgets.
+overall: Optmyzr is a sound choice for agencies that already work with rules. Individual sellers will rarely use enough of it to justify the cost.
 :::
 
-## They're mostly for answers
-
-Pick one of these if you're happy to make the changes yourself.
+## Tools for reports and profitability
 
 ::: tool windsor
-best: Asking Amazon questions on ChatGPT's free plan
-how: The free plan, one marketplace, search terms only
-Windsor.ai has a ChatGPT plugin that it says works even on ChatGPT Free, and it can pull the search term report. So you could be sorting wasted search terms tonight without paying anybody.
-The free plan covers one source, one account and the last 30 days. For Amazon it can also make a few changes, like bids, budgets, keywords and negatives. That's only for Sponsored Products.
-+ Cheapest way to your search terms
-+ Works with ChatGPT Free
-+ Can add negative keywords
-- Edits are for Sponsored Products only
-- One account on the free plan
-overall: Overall, it's a great first test, and for a small shop it could be all you need.
+best: Low-cost search term analysis
+Windsor.ai sends data from more than 350 sources to AI assistants, spreadsheets and databases. Its app for ChatGPT also works with the free ChatGPT plan, according to the company, and there's a native connector for Claude.
+For Amazon, you can retrieve campaign results and the search term report and ask the assistant to group irrelevant terms. Limited edits are possible for Sponsored Products, including bids, budgets, keywords and negatives. The permanent free plan covers one source, one account and 30 days of history. Orders from Seller Central count as a separate source, so a profit analysis usually needs the Basic plan.
+* **Search term data:** available for analysis in the chat.
+* **Sponsored Products edits:** changes bids, budgets and negative keywords.
+* **Data blending:** combines Amazon with store or analytics data.
+* **Exports:** sends the same data to Google Sheets or a dashboard.
++ **Low cost:** paid plans start at $19 a month, billed yearly.
++ **Broad AI support:** works with Claude, ChatGPT and other assistants.
++ **Long history on paid plans:** up to 10 years.
+- **Limited campaign management:** Brands and Display can't be edited.
+- **Setup of permissions:** configure approval in your AI app before you allow changes.
+overall: Windsor.ai is a suitable first test for a small account. Growing sellers may soon need the inventory data and broader edits of a specialist.
 :::
 
 ::: tool coupler
-best: Finding out what you earn after ads
-how: Ad spend next to orders and product costs, once a week
-Coupler.io puts your Amazon Ads data next to Seller Central, Shopify or a sheet with your unit costs. Then the AI can work out TACOS (ad spend against all your sales, and not only the ones from ads).
-That's the number I'd watch. ACOS can look lovely while the business as a whole pays more every month for the same sales.
-It takes some setup, because you're building a small data flow first. It's not something you do while the kettle boils.
-+ Mixes ads with orders and costs
-+ Goes back up to 24 months
-+ Covers DSP and Sponsored TV
-- You build the flow before you can ask
-- The free plan has to be refreshed by hand
-overall: Overall, it answers "are we making money?" better than anything else in this group.
+best: Measuring profit and TACOS across ads and orders
+Coupler.io is a data platform that combines more than 400 business apps and makes the result available in dashboards, spreadsheets, data warehouses and AI tools. Amazon Ads can be joined with Seller Central, Shopify or a sheet containing product costs.
+This allows the assistant to calculate TACOS, which is ad spend divided by total sales, including organic sales. It's a better indicator of overall dependence on ads than ACOS. You first create a data flow and define metrics, then ask questions about the finished dataset. Coupler.io performs the calculation itself, so answers match your dashboard. Editing Amazon campaigns is announced on its website as coming soon.
+* **Blended datasets:** joins ad spend, orders and unit costs.
+* **Metric definitions:** saves your rules for revenue and profit.
+* **Scheduled refresh:** updates daily or hourly on paid plans.
+* **Report coverage:** includes sponsored ads, DSP and Sponsored TV.
++ **Consistent calculations:** the chat and dashboard use the same numbers.
++ **Unlimited questions in outside AI apps:** they aren't billed individually.
++ **Business view:** connects finance and advertising data.
+- **Preparation required:** the data flow has to be built first.
+- **Small free plan:** one account with manual refresh.
+- **Read-only for now:** campaign changes take place in Amazon Ads.
+overall: Coupler.io is the right tool for understanding whether advertising is profitable. It's unsuitable if you want to edit campaigns today.
 :::
 
 ::: tool supermetrics
-best: Teams that already report with it
-how: One question per report, always with dates
-Supermetrics can bring Amazon Ads into ChatGPT and Claude, and for Amazon it only reads. If your company already uses it for dashboards, you'd be asking about the same numbers everyone sees in the Monday meeting.
-It's picky about how you ask. Each question uses one type of report and needs a date range, and agency profiles aren't supported. Check in your Supermetrics account that Amazon is available for AI chats before you promise it to anyone.
-+ Can't change your campaigns
-+ Same numbers as your dashboards
-+ Lots of other sources
-- One report type per question
-- Agency profiles don't work
-overall: Overall, it's sensible if you have it already, and a lot of money if you don't.
+best: Companies that already use Supermetrics for reporting
+Supermetrics connects marketing and sales sources to spreadsheets, dashboards, warehouses and AI assistants. For Amazon Ads, it provides read access. Campaign changes are limited to other platforms.
+The benefit is consistency. Marketing teams can ask Claude or ChatGPT about the same data that feeds their existing reports. Each request uses one Amazon report type and needs a date range, so a question about campaigns and search terms takes two steps. Agency profiles aren't supported. Check in your account that Amazon Ads is available for the AI destination before you buy a plan for this purpose.
+* **Shared data source:** the chat and existing dashboards use one connection.
+* **Data transformation:** creates custom metrics and currency conversions.
+* **Many destinations:** includes Excel, Power BI and BigQuery.
++ **No risk of campaign edits:** Amazon access is read-only.
++ **Established reporting options:** useful for monthly management reports.
++ **Cross-channel sources:** Amazon can be compared with other ad platforms.
+- **Restricted queries:** one report type per question.
+- **No agency profiles:** this affects many service providers.
+- **Expensive for one source:** Starter begins at $44 a month, billed yearly.
+overall: Supermetrics is worthwhile if your company already pays for it. For a new Amazon-only connection, there are cheaper and more specialized products.
 :::
 
-## Straight from Amazon
+## Amazon's official server
 
 ::: tool amazonadsmcp
-best: Teams with API access and someone technical
-how: The lite address, with a login that can only view
-We covered the setup above, so here's my opinion of it. Amazon's own server reaches further than anyone else's, including account settings and billing, and new features will probably show up here first.
-It also makes you do the work: the app, the approval, one connection per region. And it's a beta, so things can move.
-If you run ads for a living and you've already got API access, I'd set it up tomorrow. Give it a Viewer login for the first week, because "delete campaign" is on the list of things it can do.
-+ Made by Amazon, with the most tools
-+ No other company gets your data
-+ Can copy campaigns to other countries
-- You need approved API access
-- One connection for each region
-overall: Overall, it's the best one on paper, and the wrong one for most people with a shop to run.
+best: Technical teams with approved API access
+The Amazon Ads MCP Server is Amazon's own connection for Claude, ChatGPT, Gemini and custom agents. It translates requests into Ads API calls and includes complete workflows for common tasks. It's in open beta, and Amazon doesn't list a price.
+A single request can create a full Sponsored Products campaign with ad group and ads or extend an existing campaign to another country. The server also reaches account settings and billing data, which third-party tools rarely offer. In return, you manage the application, credentials and regional connections yourself. It provides functions and data but no optimization advice, so the quality of the result depends on your prompts.
+* **Campaign workflows:** combines several setup steps into one action.
+* **Country expansion:** copies campaigns to additional marketplaces.
+* **Reporting:** runs performance queries through the Ads API.
+* **Lite version:** reduces the number of tools the assistant has to load.
++ **Direct connection:** no additional company processes your ad data.
++ **Widest advertising scope:** new API functions can be added by Amazon itself.
++ **No tool subscription listed:** you only need the AI app and API access.
+- **Approval process:** credentials are required before you can begin.
+- **Beta status:** features and setup may change.
+- **Separate regions:** Europe and North America need their own connections.
+overall: Amazon's server is the best option for teams with technical resources and API access. Most small sellers will be operational sooner with a third-party tool.
 :::
 
-## Which one should you connect?
+## Which Amazon Ads connection should you choose?
 
-- **If you've never done this before,** go with **Pipeboard** or **Windsor.ai**. Both cost nothing to try.
-- **If you sell on Amazon full time,** take **Marketplace Ad Pros**, or turn on **Helium 10**'s connector if you're paying for Diamond.
-- **If you want campaigns built for you,** use **Adspirer**. For big batches of edits, **Markifact**.
-- **If you care about profit after ads,** set up **Coupler.io**.
-- **If Amazon is only one of your channels,** **Punchy Mango** keeps them in one chat, or **Synter** if you buy DSP.
-- **If you have a developer and API access,** go straight to **Amazon's server**.
+- **Amazon is your main sales channel:** Marketplace Ad Pros, or Helium 10 if you already have Diamond.
+- **You want to edit campaigns at a low cost:** Pipeboard.
+- **You create campaigns often:** Adspirer.
+- **You manage many keywords or accounts:** Markifact for batches and Optmyzr for rules.
+- **You need to know the profit after ads:** Coupler.io.
+- **You run several ad channels:** Punchy Mango for basic management, or Synter if you use DSP.
+- **You have developers:** Amazon's own server.
 
-Amazon keeps adding to its own server, and I'd guess that the setup gets shorter. The day it's a normal "Sign in with Amazon" button, half of this list has a problem.
+Before you grant editing rights, run the first review prompt with a read-only login for a week. This shows whether the tool reports the correct marketplace, currency and attribution window.
 
-Until then, connect one, ask about those search terms with 15 clicks and no orders, and see what comes back. I have a feeling you'll be a bit annoyed, and then you'll save some money.
+## FAQ
+
+### Is Amazon's MCP server free?
+
+Amazon doesn't list a separate price for it. You need an Amazon Developer account, approved Ads API access and an AI app that supports custom connectors. Your ad spend and AI subscription are billed as usual.
+
+### Can ChatGPT create Amazon ads?
+
+Yes, if the connected tool supports it. Adspirer, Pipeboard, Markifact, Synter and Amazon's own server can create sponsored campaigns. Always ask for a paused campaign and check the bid, budget and products in Amazon Ads.
+
+### Can Claude see my inventory and orders?
+
+Not through Amazon Ads alone. You need a tool that also connects to Seller or Vendor Central, such as Marketplace Ad Pros or Helium 10. Coupler.io can combine both data sources after setup.
+
+### What is the difference between ACOS and TACOS?
+
+ACOS divides ad spend by the sales attributed to ads. TACOS divides ad spend by all sales, including organic ones. If ACOS is stable but TACOS rises, ads account for a growing share of your costs relative to total sales.
+
+### Is it safe to give an AI tool access to Amazon Ads?
+
+You can limit the risk with a Viewer role, selected accounts and confirmation for every change. Be particularly careful with delete and archive actions, because they can't be undone. Remove access in Amazon Ads as soon as you stop using a tool.

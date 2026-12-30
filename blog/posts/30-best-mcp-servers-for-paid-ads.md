@@ -3,251 +3,291 @@ title: 13 best MCP servers for paid ads
 keyword: best mcp servers for ads
 kind: Best tools
 live: 2027-01-04T10:30:00Z
-desc: MCP servers let ChatGPT and Claude work on your ad accounts. Here are 13 good ones, six of them made by the ad platforms, and when one connection beats five.
+desc: Compare 13 MCP servers for paid ads, including six from the ad platforms themselves, by supported networks, write access, approval steps, setup and price.
 ---
-"MCP server" sounds like a box in a basement with a blinking light and a guy named Dave who's allowed to touch it.
+An MCP server connects an AI assistant such as ChatGPT or Claude to your ad accounts. Once it's set up, you can ask for campaign results, find rejected ads or prepare budget changes without opening each ad manager.
 
-It's a web address. You paste it into ChatGPT or Claude, you sign in, and now the AI can see your ads. That's the whole mystery.
+The choice has grown quickly. Google, Meta, TikTok, Amazon, Microsoft and Snapchat now offer their own servers, while independent providers combine several platforms in one connection. They differ considerably in what they can change and how they protect your account.
 
-The harder part is choosing. In the last year or so, Google, Meta, TikTok, Amazon, Microsoft and Snapchat have all brought out their own. On top of that there's a pile of companies that put many ad platforms behind one address. And if you connect all of it, your AI has several hundred things it could do and no clue which one you mean.
+This guide compares 13 options. It's based on setup guides, tool lists, permission documentation and pricing pages available in December 2026.
 
-So the question I kept coming back to was this: do you want one connection for everything, or the official one for each platform? I think most people should start with one. But there are good reasons to go official too, and I'll get to those.
+## What is an MCP server for ads?
 
-This list comes from a lot of reading. Setup guides, help pages, pricing pages, the occasional GitHub project. I haven't spent real money through all 13, so take it as notes from a friend who read the manuals.
+MCP stands for Model Context Protocol. It's an open standard that defines how AI apps exchange data with other software. The server provides a list of tools, for example "get campaign report" or "update daily budget", and the AI assistant decides which one it needs for your request.
 
-Let's get to it.
+A server can be hosted or self-hosted. With a hosted server, you add a web address or select a plugin and sign in. A self-hosted server runs on your computer or cloud account, so you also manage credentials and updates.
 
-## What is an MCP server, in normal words?
+The AI model interprets the data and writes the answer. The server determines which data and actions are available. The same assistant can therefore produce a detailed audit with one server and only basic totals with another.
 
-MCP stands for Model Context Protocol. It's a shared way for AI apps to plug into other software, a bit like how USB let everyone stop owning 14 different cables.
+## Official or independent server?
 
-The "server" is the thing you plug into. For ads, it can usually do a few of these:
+**Official servers** come from the ad platforms. They usually support platform-specific functions in depth, and your data doesn't pass through an additional provider. Each one covers only its own network, though, so a comparison of Google and Meta requires two connections.
 
-- Read your results
-- Look for problems, like rejected ads or wasted money
-- Change budgets, or pause things
-- Build new campaigns
-- Make the actual pictures and videos (rare)
+**Independent servers** combine several platforms under one login. They're more practical for budget comparisons and often add approvals, automation or creative tools. In return, you give another company access to your accounts and may have to pay a subscription.
 
-ChatGPT or Claude does the talking and thinking. The server decides what's possible. Which is why the same question can get a brilliant answer with one server and a shrug with another.
+For one platform, start with the official server if its access and setup requirements suit you. For two or more, one independent server is usually easier to manage.
 
-## One connection or five?
+## What to look for
 
-Here's how I'd think about it.
-
-**The official ones** come from the ad platform itself. New features tend to show up there, and there's no other company in the middle. But each one only knows its own platform. Meta's server has never heard of your Google campaign.
-
-**The all-in-one ones** cover many platforms with one login. You can ask "where should my next $100 go?" and get an answer that includes all of them. The price is that you're trusting one more company, and it may not have every last feature.
-
-Then there are three smaller things I'd check on any of them:
-
-- **Can it only read, or also change stuff?** Both are fine. You just want to know before you find out.
-- **What does "free" mean?** Some count tasks, some count operations, some count credits. One question can use up several.
-- **Does it work in your AI app, on your plan?** OpenAI says that adding your own server is for Business, Enterprise and Edu workspaces on the web. Claude is more relaxed, and even its free plan lets you add one.
+- **Read and write access:** some servers only analyze data. Others can create campaigns, change budgets or delete ads.
+- **Protection against mistakes:** check for paused creation, previews, spending limits and account-level permissions. If a server has none, rely on the confirmation settings in your AI app.
+- **Supported AI app:** Claude's free plan allows one custom connector. In ChatGPT, custom servers depend on the plan, while plugins from the directory are available more widely.
+- **Usage limits:** providers count tasks, credits, runs or accounts. One question may require several tool calls.
+- **Number of tools:** a long list isn't automatically better. Too many tools can slow the assistant and make it choose the wrong function.
 
 ## 13 best MCP servers for ads
-
-Six of these come straight from the platforms, and seven cover several at once:
 
 ::: names
 :::
 
-::: tool mango
-best: Small businesses that want one login for everything
-how: Asking the same thing every Monday: what broke, and what's worth more money?
-Punchy Mango connects ChatGPT, Claude or Cursor to ten ad platforms with one address. Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple.
-It's also one of the few here that can make the ads. So "I need a campaign for my new hot sauce" can end with a picture, a short video, the text and a paused campaign, and not with homework.
-Let's say you spend $30 a day on Facebook and $20 on Google. You'd ask which one is doing better, notice that one ad was rejected on Thursday, and fix it in the same chat. Every change needs your yes, and there's a daily limit you set yourself.
-I'm putting it first because most people looking for this have a business to run and no wish to become an ads person. If you *are* an ads person, you'll hit the walls. There's no search terms report, no A/B testing, no catalogs and no logins for teammates.
-+ Ten platforms with one login
-+ Makes pictures, video and voice too
-+ Nothing goes live without your yes
-- Missing things experts use every day, like negative keywords
-- One person per account
-- Free is 15 tasks a month on one ad account
-overall: Overall, the easiest place to start if you run your own ads. Professionals should look at the next one.
-:::
+| Server | Platforms | Can it make changes? | Hosting |
+|---|---|---|---|
+| Pipeboard | 11 ad platforms | Yes | Hosted |
+| Punchy Mango | 10 ad platforms | Yes, with approval | Hosted |
+| Adspirer | 6 ad platforms | Yes, new campaigns paused | Hosted |
+| Markifact | 14 ad platforms and other apps | Yes, with approval | Hosted |
+| Synter | 30+ ad platforms | On paid plans | Hosted or self-hosted |
+| AdKit | 9 ad platforms | Yes, with drafts | Hosted |
+| Supermetrics | Ads, analytics and CRM | On selected platforms | Hosted |
+| Meta | Facebook and Instagram | Yes, with Meta's own limits | Hosted |
+| TikTok | TikTok | Yes | Hosted |
+| Google Ads | Google Ads | A few asset and keyword actions | Self-hosted |
+| Microsoft Advertising | Microsoft Ads | No | Hosted |
+| Amazon Ads | Amazon Ads | Yes | Hosted |
+| Snapchat Ads | Snapchat | No | Hosted |
+
+## Independent servers for several ad platforms
 
 ::: tool pipeboard
-best: Professionals who miss nothing and want everything
-how: One chat for the accounts, with read-only access for the junior people
-Pipeboard covers 11 ad platforms, and it's really deep on the big ones. We're talking more than 130 tools for Meta and more than 90 for TikTok.
-If there's an odd little setting you care about, chances are it's in here. It also has two platforms that hardly anyone else bothers with: Amazon DSP and AppLovin.
-It adds no opinion of its own. You'll get exactly what you asked for, so it helps to know what to ask for. Think of a huge kitchen without a single recipe in it.
-+ The deepest all-rounder
-+ No usage limits once you pay
-+ Has AppLovin and Amazon DSP
-- Doesn't make creatives or give tips
-- A new user might drown a little
-overall: Overall, if ads are your job, this should probably be your first try.
+best: Experienced advertisers who need detailed access to many platforms
+Pipeboard is a hosted MCP service for 11 ad platforms, including Meta, Google, TikTok, Amazon DSP and AppLovin. It serves agencies and in-house specialists who want their AI assistant to work directly with campaign settings.
+With more than 700 tools, it offers the most detailed all-round access among the independent servers here. You can connect the complete service or use separate addresses for individual platforms, which keeps the assistant's tool list shorter. Unlike Adspirer, Pipeboard doesn't lead you through a planning process. It's therefore most effective when you can describe the campaign structure and settings you want.
+* **Platform-specific servers:** loads only the functions needed for a network.
+* **Access tokens:** separates analysis from editing.
+* **Bulk operations:** updates large groups of campaigns or ads on higher plans.
+* **Activity logs:** shows which team member requested an action.
++ **Extensive functions:** covers settings that simpler servers leave out.
++ **Unlimited paid runs:** frequent use doesn't increase the bill.
++ **Free plan:** 30 runs a week are enough to check compatibility.
+- **Limited advice:** recommendations come mainly from the AI model.
+- **Slot-based pricing:** each additional account can increase the cost.
+overall: Pipeboard is the strongest choice for professionals who need depth on several platforms. Less experienced users may prefer a server with a guided process.
 :::
 
-::: tool metamcp
-best: Facebook and Instagram advertisers who got access
-how: Setting a budget rule in Business Suite, then letting the AI build
-Meta did a really thorough job here. Campaigns, creatives, audiences, catalogs, tests, tracking health, it's nearly all there, and Meta runs the server for you.
-The standout is the rules. You can tell Meta "no AI may set a budget above this", and Meta itself refuses anything higher. I'd love to see every platform copy that.
-It's an open beta, and not every ad account has been let in yet. So before you make plans, check if you see it in your Business Suite settings.
-+ Covers most of what Ads Manager does
-+ Budget rules that Meta enforces
-+ Easy to add in ChatGPT, Claude and Perplexity
-- Not every account has it
-- Can't compare Meta with your other ads
-overall: Overall, the best of the official ones, by quite a bit.
-:::
-
-::: tool markifact
-best: Ads plus all the other stuff marketers touch
-how: Joining ad spend with a Google Sheet of real sales
-Markifact goes wider than ads. It connects to more than 50 marketing platforms, so your AI can look at your campaigns, your analytics and your spreadsheet in the same conversation.
-Here's a good use for it. Your ads say 70 sales, your sheet says 52, and you'd like to know which campaign is telling stories. With an ads-only server, you'd be copying numbers back and forth.
-Whenever it wants to change something, it stops and asks. You can also build workflows that run by themselves.
-+ More than 50 connections, not only ads
-+ Asks before each change
-+ As many ad accounts as you like
-- Uses credits, and big reports cost more of them
-- One seat until you pay $249
-overall: Overall, great if your work happens in ads, sheets and Slack all at once.
-:::
-
-::: tool synter
-best: Ad platforms your other tools have never heard of
-how: Installing the free one and asking questions until I run out
-Synter works with more than 30 ad platforms. That includes TV ads, which I didn't expect to see in a chat window.
-You can install the open source version for free. It reads, checks and drafts, but can't launch or change anything. That's a wonderful way to learn how all this works, because the worst it can do is be wrong.
-To let it make changes, you need the hosted version for $20 a month. New campaigns stay paused until you say so.
-Thirty platforms is a lot of ground, so have a look at what it does on yours before you pay.
-+ The widest choice of platforms
-+ Free version that can't break anything
-+ Low price for one person
-- The free one needs a terminal
-- Some platforms get much less love than others
-overall: Overall, a smart first stop for technical people who advertise in unusual places.
-:::
-
-::: tool tiktokmcp
-best: TikTok-first brands
-how: The smaller tool set first, and the full one once I know what I'm doing
-TikTok came out with its own server last June, and it's huge. Around 400 tools, from bids and budgets to catalogs and TikTok's automated campaigns.
-Thankfully there's a lighter address with roughly 40 of them, and it looks up the others when needed. AI apps get confused by long lists, same as people in restaurants.
-You sign in with your normal TikTok for Business login. It's in Claude's marketplace, too.
-I haven't found an approval step or a spending limit in what TikTok writes about it, so the "ask me first" setting in your AI app is doing all the work.
-+ Nearly everything TikTok offers advertisers
-+ No developer account
-+ A lighter version for everyday use
-- No safety limits mentioned
-- Won't help with any other platform
-overall: Overall, very powerful, and I'd treat it with a bit of respect.
-:::
-
-::: tool supermetrics
-best: Companies where three departments argue about the numbers
-how: One question across ads, Analytics and the CRM before a big meeting
-Supermetrics has moved marketing data around for years, so its server is strongest when you want the full picture. Google, Meta, Microsoft, LinkedIn, TikTok, Snapchat and more, plus your CRM.
-It can change campaigns as well. You need to switch that on per account, choose who approves, and set a cap on how far a budget can move. It feels like it was built by people who have met a finance department.
-If you've got one shop and one campaign, it's too much. Two sources and one user for $44 a month doesn't go far.
-+ Ads and customer data in one answer
-+ Changes are off until you allow them
-+ A log of who changed what
-- Gets expensive with more sources
-- Not made for tiny teams
-overall: Overall, the grown-up choice for bigger marketing teams.
-:::
-
-::: tool adkit
-best: Small teams that want to look before anything goes out
-how: Everybody drafts, one person publishes
-AdKit covers nine ad platforms, and it puts a waiting room between the AI and your accounts. Changes land there as drafts, and you look at them in a normal app with a normal button.
-That's nicer than it sounds. A chat message saying "I'll create 6 ads" doesn't show you that the logo is cut off in number four.
-Teammates don't cost extra. One warning: a new project allows the agent to publish if someone tells it to. If that makes you nervous, set it to "Draft only".
-+ You can see the drafts, not only read about them
-+ Nine platforms
-+ Bring the whole team for one price
-- No Amazon or Snapchat
-- Only a week to try it for free
-overall: Overall, probably the most comfortable setup for three to ten people.
-:::
-
-::: tool googlemcp
-best: Technical people who want Google Ads reports
-how: As a question machine, with no plans to change anything
-Google's version is free and open source, and you run it yourself. It's great at reports, because the AI can ask for nearly any number Google has.
-On the changing side it's very modest. It can add negative keywords, labels and images. It can't pause a campaign or change a budget.
-You need Python and a Google Cloud project with API access. I like it, but I can't tell a florist to do that with a straight face.
-+ Free
-+ Almost any report you can think of
-+ Tests a change first, then asks
-- Can't edit campaigns, budgets or bids
-- You set it up and look after it
-overall: Overall, good for analysts and developers. For everybody else, an all-in-one is a lot less work.
+::: tool mango
+best: Small businesses that want simple controls across channels
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms through one address. It combines campaign management with image, video and voice generation, and it's designed for people who don't manage ads full time.
+Its server offers a small set of clear actions instead of hundreds of tools. It can compare campaign results, find rejected ads and broken links, adjust budgets and prepare new campaigns. The controls are part of the service: changes require approval, campaigns start paused and each ad account has a daily limit that the AI can't raise. The reports are limited to basic metrics for the last 90 days.
+* **Cross-platform review:** summarizes spend and results from all connected accounts.
+* **Creative generation:** offers 29 AI models with prices shown first.
+* **Campaign drafts:** creates a paused campaign with one ad set and ad.
++ **Consistent safeguards:** the same approval process applies on each platform.
++ **Less technical:** requests don't require knowledge of API settings.
++ **Clear pricing:** paid plans include unlimited tasks.
+- **Basic reporting:** age, placement and search term breakdowns are missing.
+- **No advanced tests or catalogs:** larger advertisers will need more functions.
+- **One user login:** teams can't assign separate permissions.
+overall: Punchy Mango is a suitable single connection for small companies that also need creatives. Specialists should choose Pipeboard or an official server for more control.
 :::
 
 ::: tool adspirer
-best: Launching something new on the big platforms
-how: A product launch on Google and Meta, from one short description
-Adspirer covers Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It's in both ChatGPT's app store and Claude's directory, so you don't even need to paste an address.
-What it does best is getting you from an idea to a campaign. It looks up keywords, forecasts what a budget could bring, checks your pictures are the right size and builds it all on pause.
-It counts tasks, though. Fifteen a month is what you get for free, and the $40 plan gives you 150 if you pay for the year. A chatty person can burn through that.
-+ Does the research before building
-+ Simple to install
-+ Checks your files before the platform rejects them
-- Every plan has a task limit
-- Leaves out Pinterest, Snapchat and Reddit
-overall: Overall, a really good builder. Just don't use up your tasks asking how yesterday went.
+best: Turning a brief into a researched campaign
+Adspirer is a hosted advertising agent for Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It's listed in the directories of ChatGPT and Claude, so most users don't need to enter a server address.
+The server includes a workflow for campaign creation, not only individual API functions. For Google Ads, it researches keywords and expected click prices before it builds the structure. For Meta, it checks media formats and creates the ad set and ads. The result remains paused for approval. Because a campaign can use 8 to 12 tasks, the allowance should be reserved for launches and optimization instead of simple reporting.
+* **Keyword and audience research:** prepares targeting before creation.
+* **Asset checks:** detects unsuitable image and video formats.
+* **Scheduled agents:** monitor accounts between conversations.
++ **More guidance:** helps with the plan as well as the settings.
++ **Simple installation:** available as a verified app.
++ **Approval inbox:** collects recommendations from scheduled work.
+- **Tasks are limited on each plan:** daily questions can become expensive.
+- **Fewer platforms:** Pinterest, Reddit and Snapchat aren't supported.
+overall: Adspirer is recommended for teams that launch campaigns frequently. If your main need is reporting, Supermetrics or Pipeboard is a better fit.
+:::
+
+::: tool markifact
+best: Connecting ads with spreadsheets, analytics and team tools
+Markifact offers an MCP server, AI agents and automated workflows for marketing teams. Its more than 50 integrations include 14 ad platforms, Google Analytics, Sheets and Slack.
+The assistant can work across these systems in one request. It could compare platform conversions with completed orders in a spreadsheet, prepare a budget change and send the proposal to a colleague for approval. Successful processes can be saved as scheduled workflows. This makes Markifact more flexible than a pure ads server, but it also means that credits and permissions need more planning.
+* **Workflow templates:** provides starting points for common reports and checks.
+* **Write approvals:** requests confirmation in the chat, Slack or email.
+* **Custom queries:** retrieves detailed platform data.
++ **Connects business data:** useful when ad platforms overstate sales.
++ **Unlimited ad accounts:** agencies don't pay per connection.
++ **Automation without code:** recurring tasks can run on a schedule.
+- **Usage-based credits:** complex workflows consume more of the allowance.
+- **Entry price:** Pro costs $79 for one seat.
+overall: Markifact is a good choice if advertising data has to move between several systems. For ad management alone, there are simpler and cheaper servers.
+:::
+
+::: tool synter
+best: Less common ad networks and a free read-only start
+Synter covers more than 30 ad platforms, including retail media, programmatic, connected TV and regional networks. It's available as an open source server for analysis and as a hosted product with campaign management.
+The free version provides 120 read-only tools under the MIT license. Developers can inspect the code and test reports without allowing edits. The hosted Solo plan adds campaign creation, bid changes and audience sync for $20 a month, with approval by the user. Before you subscribe, check the documentation for your specific network, because the available actions differ from one platform to another.
+* **Open source reports:** runs locally with your own credentials.
+* **CRM connection:** adds lead and deal data to campaign analysis.
+* **Audience transfer:** uses customer segments across several networks.
++ **Unusual platform coverage:** includes channels that aren't available in most servers.
++ **Transparent free code:** technical teams can review how it works.
++ **Paused campaigns:** new activity has to be enabled deliberately.
+- **Technical free version:** installation requires command-line knowledge.
+- **Uneven functions:** broad coverage doesn't mean equal depth.
+overall: Synter is worth considering for advertisers on specialized networks. Users who only advertise on Google and Meta can choose a more focused server.
+:::
+
+::: tool adkit
+best: Teams that review changes outside the chat
+AdKit is an ad management app and MCP server for nine platforms, including Meta, Google, TikTok, Reddit and X. AI assistants, team members and developers can use the same projects.
+Its draft system is the most relevant feature for teams. The AI prepares ads, but a colleague can open them in the browser and check images, text and targeting before publication. This provides a clearer review than a text summary in a chat. Permissions are set per ad account. New projects initially allow publishing, so change this to draft-only before several people begin to use the connection.
+* **Visual drafts:** displays complete ads before they're published.
+* **Command-line tool:** supports technical workflows.
+* **Competitor library:** stores ads for creative research.
++ **Unlimited members:** the whole team can participate.
++ **Combined web and AI access:** work isn't tied to one assistant.
++ **Fixed monthly cost:** there are no task or credit charges.
+- **No Amazon or Snapchat:** these channels need another connection.
+- **Short trial:** seven days are available before payment.
+overall: AdKit is an appropriate server for small teams with a fixed review process. Single users who only need chat access may not benefit from the web app.
+:::
+
+::: tool supermetrics
+best: Larger companies that need governed access to marketing data
+Supermetrics is a marketing data platform with an MCP server for AI assistants. It connects advertising, analytics, ecommerce and CRM sources and also sends the data to dashboards and warehouses.
+For companies with existing reporting standards, this helps the AI use the same definitions as the rest of the organization. Campaign management is available for several major platforms, but it's disabled until an administrator grants access. Budget limits and logs provide further control. Supermetrics is less suitable for quick campaign experiments, since the plans are based on data sources, accounts and users.
+* **Cross-source queries:** combines ad spend with CRM results.
+* **Custom metrics:** applies company definitions to reports.
+* **Permission controls:** allows changes only for selected accounts.
++ **Strong reporting background:** supports detailed marketing analysis.
++ **Audit records:** documents who requested campaign changes.
++ **Reusable data:** the same source can feed dashboards.
+- **Small entry plan:** Starter has two sources and one user.
+- **High cost for growing teams:** Growth starts at $177 a month, billed yearly.
+overall: Supermetrics suits companies that value data governance over a low price. Small advertisers will usually need only a direct ad connection.
+:::
+
+## Official servers from ad platforms
+
+::: tool metamcp
+best: Facebook and Instagram advertisers with beta access
+Meta hosts an official server for Facebook and Instagram ads. It covers reporting, campaigns, creatives, catalogs, conversion signals, A/B tests, lift studies and activity logs.
+Its account controls are stronger than those of the other official servers in this list. In the Business Suite settings, an administrator can prevent AI tools from creating campaigns or changing budgets and can define a maximum budget. Meta enforces these rules regardless of the AI app. The server is still in open beta, and access is being enabled gradually. If it's missing from your settings, use an independent server for now.
+* **Signal diagnostics:** checks the quality of tracking data.
+* **Experiments:** creates A/B tests and conversion lift studies.
+* **Catalog tools:** adds products and identifies feed errors.
+* **Budget rules:** sets limits within Meta.
++ **Deep platform integration:** supports areas that many third-party tools omit.
++ **Central permissions:** rules apply to every connected AI app.
++ **No third-party ad service:** Meta provides the server directly.
+- **Gradual rollout:** some accounts don't have access.
+- **Actions are allowed initially:** review the settings before the first request.
+overall: Meta's server should be the first choice for eligible advertisers who focus on Meta. Multi-channel teams still need another connection for comparisons.
+:::
+
+::: tool tiktokmcp
+best: Teams that need complete access to TikTok Ads
+TikTok introduced its official MCP server in June 2026. It supports campaign management, reports, audiences, creative assets, catalogs and Smart+ campaigns, and it's available as a verified plugin for Claude.
+The full version contains around 400 tools. A lighter version starts with about 40 and retrieves others when needed, which is better for normal use. You sign in with a TikTok for Business account and don't need a developer application. TikTok's documentation doesn't describe a separate approval queue or spending cap, so set all write tools to require confirmation in the AI app.
+* **Smart+ support:** creates and updates automated campaigns.
+* **Creative library:** searches videos, images and music in the account.
+* **Audience management:** works with saved and custom audiences.
++ **Direct access to new functions:** TikTok maintains the server itself.
++ **No developer setup:** normal business credentials are sufficient.
++ **Two tool sets:** you can choose between focused and complete access.
+- **Few built-in safeguards described:** your AI app has to provide confirmation.
+- **Regular sign-in:** the connection expires after 30 days.
+overall: The official server is the best technical match for TikTok-focused teams. If you need mandatory approvals, choose an independent service that includes them.
+:::
+
+::: tool googlemcp
+best: Detailed Google Ads analysis by technical teams
+Google's MCP server is an open source Python project for the Google Ads API. It can run locally or on Google Cloud and is intended for developers, analysts and technical agencies.
+It retrieves almost any combination of account, campaign, search term or conversion data. Its editing functions are deliberately limited to assets, video uploads, labels and negative keywords. Each change is validated first and applied only after confirmation. It can't create campaigns or modify bids and budgets. You need a Google Cloud project with approved production access, but developer tokens are no longer used.
+* **Detailed queries:** builds reports beyond the standard interface.
+* **Negative keyword lists:** updates shared exclusions.
+* **Audit records:** stores information about tool calls if configured.
++ **Free code:** there's no monthly server subscription.
++ **Data remains in your setup:** no independent ads service is involved.
++ **Configurable read-only mode:** prevents account changes completely.
+- **Installation effort:** Python and cloud settings are required.
+- **No budget management:** routine optimization needs another tool.
+overall: Google's server is excellent for flexible reports if you have technical support. Pipeboard or Adspirer is more practical for managing campaigns.
 :::
 
 ::: tool microsoftadsmcp
-best: Companies that live in Microsoft Copilot
-how: A weekly look at the Bing campaigns everybody forgot about
-Microsoft has an official server for its own ads, and it works with Copilot, ChatGPT and Claude. It's aimed at insights and account checks. "How did my Performance Max campaign do last week?" is the kind of question Microsoft shows.
-Microsoft's page talks about managing campaigns as well, but the examples and the setup guide are all about asking questions. So I'd assume reports, and be happy if it does more.
-Their guide says you don't need to be a developer. And then it has you install a command line tool and register an app. I'll let you decide how to feel about that.
-+ Straight from Microsoft
-+ Works with personal and work accounts
-- The setup isn't as friendly as they say
-- Not clear how much it can change
-overall: Overall, worth it if Bing brings you real customers and someone in IT owes you a favor.
+best: Read-only analysis of Microsoft Ads
+Microsoft provides a pilot MCP server for its advertising platform. It works with Copilot, ChatGPT and Claude and gives AI assistants access to campaigns, keywords, ads, policies and conversion goals.
+The server is useful for diagnosing changes in performance. It can retrieve up to 180 days of account changes with the responsible user and check whether UET tracking is active. It doesn't perform edits. ChatGPT and Claude users have to register an application through the Azure command line, which makes the setup more complex than for Meta or TikTok. In Visual Studio Code with GitHub Copilot, this registration already exists.
+* **Policy information:** lists disapproval reasons.
+* **Change history:** identifies when and by whom settings were changed.
+* **Conversion diagnostics:** reviews goals and tags.
++ **Safe for reviews:** no documented function can modify the account.
++ **Free pilot:** no separate fee is charged.
++ **Several AI apps:** it isn't restricted to Microsoft Copilot.
+- **App registration:** nontechnical users may need assistance.
+- **No optimization actions:** changes have to be made manually.
+overall: Microsoft's server is suitable for technical teams that want a reliable account review. Pipeboard offers a simpler path to campaign management.
 :::
 
 ::: tool amazonadsmcp
-best: Software companies and agencies with Amazon API access
-how: Taking a US campaign to Canada with one request
-Amazon's server has been in open beta since February 2026. It can create, change and delete campaigns, run reports, and even look at billing.
-What's clever is that Amazon packed whole jobs into single tools. Setting up a Sponsored Products campaign normally takes three steps or more. Here it's one, and you get something that's ready for your review.
-The catch is the door. It's for Amazon Ads partners who already have working API credentials. If you sell phone cases on Amazon by yourself, that's likely not you, and an all-in-one with Amazon support will get you there faster.
-+ Whole jobs in one step
-+ Works with ChatGPT, Claude and Gemini
-- You need API credentials first
-- Only Amazon ads
-overall: Overall, great for agencies that are already set up with Amazon. Everybody else, look at Pipeboard or Punchy Mango.
+best: Agencies and developers with Amazon Ads API access
+Amazon's MCP server has been available in open beta since February 2026. It supports campaign management, reporting, account settings and billing information for users with approved API credentials.
+Instead of exposing only separate API calls, the server combines common steps into larger actions. It can create a complete Sponsored Products campaign or copy a campaign to another marketplace. This is helpful for agencies that already operate an API integration. New users must first register an application and request access. North America, Europe and the Far East use different addresses, so international accounts need several connections.
+* **Complete campaign setup:** creates campaign, ad group and ads together.
+* **Marketplace expansion:** adapts existing campaigns for other countries.
+* **Lite mode:** reduces the server to a small set of flexible tools.
++ **Extensive Amazon functions:** includes areas such as billing.
++ **Fewer manual steps:** common workflows are combined.
++ **Several AI assistants:** supports Claude, ChatGPT and Gemini.
+- **API approval required:** this delays the first use.
+- **Can delete campaigns:** restrict this function in the AI app.
+overall: Amazon's server is a good choice for technical partners and agencies. Individual sellers can begin faster with Adspirer or Pipeboard.
 :::
 
 ::: tool snapmcp
-best: Snapchat advertisers who only want to look
-how: Checking if last month's Snap budget was worth it
-Snap's server is one of the newer official ones, and it's very upfront. The guide says right at the top that this version can only read. It can't create, change or delete anything.
-You don't need to apply or call an account manager. An admin approves the AI app once for your company, and then each person signs in with their own login.
-Snap also adds a warning I wish more companies wrote. An AI can be tricked by instructions hidden in a web page or a document it reads, so be careful what else you connect it to. That's good advice for every server on this list.
-+ Can't touch your campaigns
-+ No waiting list
-+ Works with ChatGPT, Claude and Gemini
-- Reports only, for now
-- An admin has to approve each app
-overall: Overall, zero risk to your budget and easy to set up. More platforms should start like this.
+best: Official Snapchat reports without the ability to edit
+Snap offers an MCP server for Snapchat Ads that supports ChatGPT, Claude and Gemini, among others. The current version is read-only and is intended for performance questions and account analysis.
+An organization administrator approves each AI app once. Team members then sign in with their own Snapchat account and receive access to the data they're allowed to see. The assistant can compare campaigns, ad squads and ads, but it can't pause them or change budgets. This makes the server appropriate for a first AI connection. Snap also warns about hidden instructions in external content, so avoid combining untrusted websites with sensitive account data.
+* **Campaign reports:** retrieves performance at several account levels.
+* **User permissions:** follows each person's existing Snapchat access.
+* **Central app approval:** gives administrators control over AI apps.
++ **No editing risk:** the server can't modify campaigns.
++ **No waiting list:** organizations can enable it themselves.
++ **Direct data source:** reports come from Snap without an ads intermediary.
+- **No campaign management:** optimization takes place in Ads Manager.
+- **Administrator required:** individual users can't approve the app alone.
+overall: Snap's server is well suited to safe reporting. If you want to create or adjust Snapchat ads by chat, choose a multi-platform server with write access.
 :::
 
-## So what would I connect?
+## How to choose an MCP server for ads
 
-If I had a small business with two or three ad platforms, I'd connect **Punchy Mango** and leave it at that.
+1. **List your ad platforms.** Exclude any server that doesn't cover the channels with most of your budget.
+2. **Decide between analysis and management.** A read-only server is sufficient if a person will make all changes in the ad manager.
+3. **Check the setup requirements.** API approvals and self-hosting are reasonable for technical teams, but they delay smaller companies.
+4. **Compare usage with the plan.** Estimate the number of accounts, users and requests in a normal month.
+5. **Test one account.** Compare spend and conversions with the platform, then create one paused campaign if you need write access.
 
-If ads were my job, I'd go with **Pipeboard**. In a company with a CRM and a finance team, **Supermetrics**. With a small team where someone else signs off, **AdKit**. For building new campaigns, **Adspirer**. And if I lived in spreadsheets, **Markifact**.
+For most specialists, Pipeboard offers the best balance of platforms and detail. Adspirer is better for guided campaign creation, AdKit for team reviews, and Supermetrics for company reporting. Punchy Mango is a simpler option for small businesses with several channels. If you advertise mainly on Meta or TikTok, begin with the official server.
 
-If I only advertised in one place, I'd go official. **Meta's** if I had access, **TikTok's** for TikTok, **Google's** if I was okay with the setup.
+Avoid connecting several servers with write access to the same ad account. The assistant may choose the wrong one or repeat an action. Our comparison of [AI tools for managing several ad platforms](/blog/best-ai-tools-for-managing-ads-on-several-platforms) also includes products that don't rely on MCP.
 
-What I wouldn't do is connect six at once. Two servers that can both change your Google budget is how you end up changing it twice. If you do keep more than one, say the name in your message, like "use Pipeboard for this".
+## FAQ
 
-There's a longer comparison in my post about [managing ads on several platforms](/blog/best-ai-tools-for-managing-ads-on-several-platforms), and it goes past MCP.
+### Are MCP servers for ads free?
 
-Where's this heading? I think in a year nobody will say "MCP server" anymore. You'll just press "connect" next to Google Ads, the way you do with a calendar, and the name will go back to the basement with Dave.
+Some are. Google's code is free, Synter has a free open source version, and Microsoft doesn't charge for its pilot. Several hosted services have limited free plans, but regular use or write access usually requires a subscription.
 
-Until then, pick one, connect it, and ask what you spent last week. That's a very small question, and I bet the answer surprises you.
+### Do I need to code to use an ads MCP server?
+
+Not with most hosted servers. You choose a plugin or add an address and sign in. Self-hosted servers, and some official ones, require command-line tools, API credentials or an app registration.
+
+### Is it safe to connect an ad account to an MCP server?
+
+It can be, if you limit accounts and permissions. Begin with read access, require confirmation for changes and review the provider's security information. Also remove connections you no longer use from both the AI app and the ad platform.
+
+### Which AI apps support ads MCP servers?
+
+ChatGPT, Claude, Cursor and several coding assistants support MCP. The available connection methods depend on the app and plan. Check the server's documentation for your specific app before you subscribe.
+
+### Can one MCP server compare Google Ads and Meta Ads?
+
+Yes, if it's an independent server that supports both. An official server can only access its own platform. You can also connect two official servers, but the assistant then has to align dates, currencies and conversion definitions.
