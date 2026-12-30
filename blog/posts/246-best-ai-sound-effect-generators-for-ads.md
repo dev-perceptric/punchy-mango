@@ -3,241 +3,292 @@ title: 12 best AI sound effect generators for ads (2027)
 keyword: ai sound effect generator for ads
 kind: Best tools
 live: 2027-03-18T14:21:00Z
-desc: The best AI sound effect generators for ads. Which ones work from a sentence, which from your video, what each license allows, and what a crunch costs.
+desc: Compare 12 AI sound effect generators and sound libraries for ads by input, timing, export and commercial license, with prompts for clean results.
 ---
-Close your eyes and think of a fizzy drink. You heard it, didn't you? The *tsss*, and then the little bubbles.
+A short sound can make a product easier to understand: the seal of a jar opening, a zipper closing or a drink being poured. Recording it properly requires equipment, a quiet room and time for editing.
 
-That's why I love sound effects in ads. One second of the right noise does more than a paragraph of text, and most small companies don't use any. They put some happy ukulele under the video and call it a day.
+AI sound effect generators create such sounds from a written description or add them to an existing video. They differ mainly in how you control the timing and whether you may use the result in paid advertising.
 
-It used to make sense. A good crunch meant a microphone, a quiet room, and a very patient person with a bag of celery. Now you can type "a loud crunch" and get four of them.
+This guide compares 12 options. Ten can generate sound, and two are libraries with recorded effects, which are often faster for everyday noises. The comparison is based on the providers' websites, documentation, licenses and pricing pages, read in December 2026. It doesn't rate the sound quality.
 
-I've collected 12 places to get sounds for an ad. Ten of them can make a new sound for you, and two are libraries of recorded ones, because sometimes the real thing is just better. I read their documents and licenses. I didn't sit there with headphones and compare crunches, so you won't find a "best sounding" prize here.
+## How AI sound effect generators work
 
-Let's make some noise.
+There are three methods:
 
-## Two ways to get a sound out of an AI
+- **Text to sound:** you describe a noise and receive an audio file. You place it in the video yourself. This suits single sounds that need to be exact.
+- **Video to sound:** you upload a clip, and the AI adds effects that match the movement. This saves time in scenes with many small actions.
+- **Video with sound:** the AI model creates picture and audio together. This only helps if you haven't produced the video yet.
 
-**From a sentence.** You write what you want to hear, and you get an audio file. You then put it in the right place in your video yourself.
+You can combine them. For example, use video to sound for the background and create the most important product sound separately.
 
-**From your video.** You upload the clip, the AI looks at it, and it adds a sound where something happens. The foot hits the floor, and there's a step. It's called video-to-sound, and it saves you the fiddly part.
+## What to check before you use a sound in an ad
 
-If you have one big moment in your ad, use the first way. If you have a lot of small movements, try the second.
+- **Commercial rights on your plan:** several free plans are limited to personal use.
+- **Paid advertising:** some licenses distinguish between social posts, client work and ads.
+- **Use after cancellation:** check whether a published ad may keep the sound after your subscription ends.
+- **Proof of license:** save the invoice, license file or a copy of the terms with the project.
+- **Separate audio tracks:** if you receive only a finished mix, you can't change the volume of one effect later.
+- **Length and format:** WAV is better for editing, while MP3 is sufficient for most final social videos.
 
-(If your video was made with one of the newer AI models, it may have sound already. Then you only need to replace the bad bits.)
-
-## The boring question that matters most
-
-Are you allowed to use it in an ad?
-
-A lot of free plans say no. It's never on the big button, it's in the small print of the pricing page. And "royalty-free" isn't the same as "do whatever you like". So before you fall in love with a sound, look for these:
-
-- **Commercial use** on the plan you're on, not on the plan above.
-- **Paid ads**, if they're mentioned separately. Some licenses cover social posts but not ads.
-- **What happens when you cancel.** Can the ad that's already running keep the sound?
-- **A file or an email** that proves it. Put it in the folder with the ad.
-
-## What do we want to hear?
-
-My example is a snack brand I've made up called *Loud Lunch*. They sell roasted chickpeas in a tin. The ad is eight seconds long: the tin pops open, a few chickpeas roll on a wooden table, somebody bites one, and a cat across the room looks up.
-
-So there are four sounds. A pop, a small roll, a huge crunch, and silence. Yes, silence is one of them. The cat only works if it's quiet.
-
-## Here are the best AI sound effect generators for ads:
+## 12 best AI sound effect generators for ads
 
 ::: names
 :::
 
-## Write it, and get a sound
+| Tool | Method | Best for | Commercial use starts at |
+|---|---|---|---|
+| ElevenLabs | Text to sound | Exact single effects | $6 a month |
+| Stable Audio | Text to sound | Commercial use on a free plan | Free |
+| Beatoven.ai | Text to sound | Documented licenses | Price shown after sign-up |
+| Punchy Mango | Text to sound | Ads created in a chat | From about 1 cent per sound |
+| Wondercraft | Text to sound, library | Audio ads with a timeline | $21 a month, billed yearly |
+| FlexClip | Text to sound, library | Simple video editing | Free, with 720p exports |
+| Mirelo | Video to sound | Finished silent videos | $20 a month or extra credits |
+| Krotos Studio | Performed, video to sound | Professional sound design | $49.99 a month for ads, billed yearly |
+| fal | Video and text to sound | Automated production | Pay per second |
+| PixVerse | Video with sound | New AI videos | Depends on the plan |
+| Epidemic Sound | Library | Licensed recordings | $16.99 a month, billed yearly |
+| Freesound | Library | Free recordings | Free, license per sound |
+
+## Generators that work from a description
 
 ::: tool elevenlabs
-best: Trying the same sound in four versions
-how: "One single loud crunch of a roasted chickpea, very close to the microphone, dry room"
-ElevenLabs is known for voices, but its sound effects are a proper tool of their own. You write a line, and you get four samples back. You can set a length of up to 30 seconds, and make a sound that loops, which is good for rain or a café.
-Their guide says that exact counts are hard. If you ask for three knocks, you may get two or four. So make one knock and copy it.
-The free plan has no commercial license. Starter, for $6 a month, does.
-+ Four tries at once
-+ Loops without a gap
-+ $6 is a fair price for a license
-- Not great at counting
-- You place the sound in the video yourself
-overall: Overall, the first one I'd open for a single, important sound.
-:::
-
-::: tool mango
-best: One sound for an ad that you're building in a chat anyway
-how: "Make a tin popping open, two seconds, and tell me the price first"
-Punchy Mango lets ChatGPT, Claude or Cursor (now Grok Build) run your ads, and it makes the parts for them too: pictures, video, voices, music and sounds. The sounds are made with ElevenLabs' model, from 1 to 30 seconds, and a short one starts at a cent. You see the price before you say yes.
-I like it for the order of things. Voice line, crunch and jingle in one place, and then the campaign.
-It doesn't put the crunch under your video at the right moment, though. You'll need an editor for that, CapCut for example.
-+ Starts at a cent, with $1 of credit on the free plan
-+ Voice, music and sound together
-- No editor, so no exact timing
-- It can't look at your video and guess the sounds
-overall: Overall, handy if you're there for the ads. Only for sounds, it's a detour.
+best: Creating one specific sound in several versions
+ElevenLabs is an audio platform for voices, music, dubbing and sound effects. Its effect generator is available in the browser and through an API. It's used for ads, videos, games and podcasts.
+You enter a description and receive four versions to choose from. The duration can be set to up to 30 seconds, and loops are possible for background sounds such as rain or a café. Describe one action per file. According to the documentation, exact counts are difficult, so generate one knock and repeat it in your editor. The free plan doesn't include a commercial license, while Starter does for $6 a month.
+* **Four versions per prompt:** shows different interpretations of the description.
+* **Adjustable duration:** creates short accents or longer ambience.
+* **Looping:** repeats background audio without an audible break.
++ **Precise single sounds:** material, distance and room can be described.
++ **Low cost for commercial use:** Starter is enough for occasional ads.
++ **Complete audio platform:** voiceover and music come from the same account.
+- **Manual placement:** a separate editor is needed to match picture and sound.
+- **No ads on Free:** paid use requires at least Starter.
+overall: ElevenLabs is the first tool to try for a single product sound. For a long clip with many movements, Mirelo needs less manual work.
 :::
 
 ::: tool stableaudio
-best: A license that's clear from the first day
-how: The rolling chickpeas, a bit too long, and then cut
-Stable Audio does music and sound effects, and Stability says it learned from licensed recordings. That's not a small thing if you work for a brand that asks questions.
-The nice surprise is in the plans. All of them come with a commercial license, also the free one, with 50 credits a month. There's also a small sound effect model that you can download and run yourself.
-+ Commercial license on the free plan
-+ Trained on licensed audio
-- Many people use it for music, and the site is built around that
-overall: Overall, start here if your budget is zero and you still want to sleep well.
-:::
-
-::: tool wondercraft
-best: Putting the sounds and the voice on one timeline
-how: Voice first, then the crunch right after the word "lunch"
-Wondercraft is an audio studio in the browser. It started with podcasts and does ads as well. You describe a sound and it makes one, or you pick from thousands that are there already. Then you move it on a timeline, next to your voice and music.
-For a radio-style ad or a podcast ad, that's exactly what you want.
-Creator is $21 a month when you pay for a year, and that's where the commercial rights start.
-+ Sounds, voice and music in one project
-+ A library for when the AI doesn't get it
-- Commercial rights only on paid plans
-- A bit much for a single pop
-overall: Overall, my pick for ads that people only hear.
+best: Commercial sound production without a subscription
+Stable Audio is an audio generator from Stability AI for music and sound effects. It works from written descriptions and also accepts audio as input. The company says that its models were trained on licensed recordings.
+Every plan includes a commercial license, including the free plan with 50 credits a month. That makes it a good starting point for small advertisers. Include the words "sound effect" in the prompt and specify the length, because the service is also designed for music. You can cut a longer result in your video editor. A smaller model for sound effects is available for developers who want to run it themselves.
+* **Music and effects:** produces both parts of an ad's soundtrack.
+* **Audio input:** uses an existing recording as a guide.
+* **Open model:** allows local generation with technical knowledge.
++ **Commercial rights on Free:** useful for tests and small campaigns.
++ **Licensed training data:** relevant for brands with internal guidelines.
++ **Unlimited downloads:** finished files don't have a separate download limit.
+- **Strong music focus:** effects may need several attempts.
+- **No video analysis:** you have to synchronize the sound yourself.
+overall: Stable Audio is the best option for commercial use without a monthly fee. Choose ElevenLabs if you want several short versions at once.
 :::
 
 ::: tool beatoven
-best: Music and a few noises from the same place
-how: A calm track, with the crunch as its own file
-Beatoven.ai is mostly for background music, and it can turn a sentence into a sound effect too. You get MP3 or WAV.
-With each download, you get a license by email. That's the proof I was talking about above. Beatoven stays the owner of the sound, and you get the right to use it.
-The prices aren't on the public site. You see them after you sign up, and I always find that a bit annoying.
-+ License in your inbox
-+ Music that fits next to it
-- No prices before you sign up
-- You don't own the sound
-overall: Overall, good if you need music anyway.
+best: Projects that need a separate license for each download
+Beatoven.ai creates background music and sound effects from text. Its sound effect function is called maestro Sound Effects. Downloads are available as MP3 or WAV, and the service is aimed at video creators, podcasters and companies.
+After each download, you receive a license by email. This simplifies documentation if a client or ad platform asks for proof. Beatoven.ai remains the owner of the audio, and you receive the right to use it in your content. You can pay per track or subscribe for a certain number of download minutes. The public website doesn't list prices, so create an account before you plan a larger project.
+* **Text-to-effect model:** generates single effects from a prompt.
+* **Editable music:** adjusts mood, length and instruments.
+* **MP3 and WAV export:** supports further work in video editors.
++ **License by email:** proof can be stored with each campaign.
++ **Fairly Trained certification:** musicians are compensated for contributed training material.
++ **Pay-per-track option:** a subscription isn't mandatory.
+- **Prices aren't public:** comparison is difficult before registration.
+- **No ownership transfer:** you receive a usage license.
+overall: Beatoven.ai fits agencies and brands that document every asset. For fast experiments, services with public prices are easier.
+:::
+
+::: tool mango
+best: Adding generated audio to an ad project in a chat
+Punchy Mango is an AI agent for creating and managing ads in ChatGPT, Claude or Cursor (now Grok Build). Along with images, videos, voices and music, it can generate sound effects. The effects come from an ElevenLabs model.
+You describe the sound, choose a length from 1 to 30 seconds and see the price before generation. Short effects start at about one cent. This is convenient if voiceover and visuals are created in the same conversation. The tool doesn't analyze your video and has no timeline. Export the audio and place it in an editor before you use the final video in a campaign.
+* **Sound generation:** creates effects from a written request.
+* **Voice and music:** provides further audio for the same ad.
+* **Campaign preparation:** builds a paused campaign with the finished video.
++ **Payment per effect:** useful if you rarely need sound.
++ **Price approval:** generation starts after you agree.
++ **Connected workflow:** ad copy, media and campaign share one conversation.
+- **No video editor:** mixing and synchronization need another tool.
+- **No automatic detection:** it can't add sounds based on movement in a clip.
+overall: Punchy Mango is useful when sound is one part of a complete ad project. A dedicated audio tool is better for detailed sound design.
+:::
+
+::: tool wondercraft
+best: Podcast, radio and video ads assembled on a timeline
+Wondercraft is an online studio for audio and video content. It includes AI voices, music, images and video models, a sound library and a timeline editor. Marketing teams, publishers and training departments use it.
+For an audio ad, you can write a script, generate a voice and place music and effects under the correct words. The Creator plan includes commercial rights and the effects library for $21 a month with yearly billing. AI-powered effect generation is listed with Pro, which starts at $42. Check first whether the library already has the sound you need.
+* **Timeline editor:** arranges voice, music and effects on separate layers.
+* **Sound library:** includes ready-made effects.
+* **AI effect generation:** creates missing sounds on Pro.
++ **Complete audio ad production:** no other editor is required.
++ **Independent tracks:** volume and timing remain adjustable.
++ **Team functions:** Pro includes up to three users.
+- **Generator on a higher plan:** Creator mainly provides library effects.
+- **Unnecessary for one sound:** the subscription covers a much larger workflow.
+overall: Wondercraft is a good choice for teams that regularly produce spoken ads. For individual effects, ElevenLabs costs less.
 :::
 
 ::: tool flexclip
-best: Making the sound where you cut the video
-how: Clip on the timeline, type "tin pops open", drag it to second one
-FlexClip is an online video editor with a sound effect generator built in. So there's no download, no upload, and no file called crunch_final_2.
-Its page says the sounds can be used for personal and business projects. The free plan exports in 720p, and Plus, at $19.99 a month, gives you 1080p without a watermark.
-+ Editor and generator in one
-+ Easy for beginners
-- 720p on the free plan
-- The sound part is one feature among a hundred
-overall: Overall, for people who don't want to learn two programs for eight seconds.
+best: Beginners who want to edit video and sound in one place
+FlexClip is a browser-based video editor with templates, stock media and AI functions. It includes a sound effect generator and a library of music and effects. The product is aimed at small businesses and users without editing experience.
+You can create the sound, drag it to the timeline and adjust the volume without leaving the editor. That's helpful for short product videos. FlexClip states that generated effects may be used for business projects. The free plan exports up to 720p. Plus provides 1080p without a watermark for $19.99 a month, or $11.99 with yearly billing.
+* **Integrated generator:** creates effects within the editing project.
+* **Media library:** offers more than 74,000 music tracks and effects.
+* **Video templates:** provide a structure for common ad formats.
++ **Simple synchronization:** sound can be moved directly under the image.
++ **Few tools required:** text, video and audio share one project.
++ **Accessible interface:** no professional audio knowledge is needed.
+- **Limited free quality:** finished ads usually need at least 1080p.
+- **Basic audio control:** it doesn't replace specialized sound software.
+overall: FlexClip suits beginners who need a complete video editor. If you already edit elsewhere, a separate generator is sufficient.
 :::
 
-## Upload the video, and get the sounds
+## Generators that analyze or create video
 
 ::: tool mirelo
-best: Lots of small movements in one clip
-how: The whole eight seconds in, and then checking if the cat is quiet
-Mirelo does one thing. It watches your video and adds the sounds. A clip can be up to 10 minutes long, it can keep the talking that's already there, and it can take out music that's baked in.
-It also works from ChatGPT and Claude, and there's a plugin for Premiere.
-The free plan has a watermark and isn't for commercial use. Creator is $20 a month, or you can buy a few extra credits at $1.40 per thousand, and then you may use the result commercially.
-+ Finds the right moment by itself
-+ Leaves your voice track alone
-- The free plan isn't for ads
-- Credits take a moment to understand
-overall: Overall, the most useful one here for AI videos that came out silent.
+best: Adding synchronized sound to a finished clip
+Mirelo generates sound effects and music for video. It analyzes a clip and places footsteps, impacts and ambience at the matching moments. It can be used in the browser, through an API, in Premiere and from assistants such as Claude and ChatGPT.
+You can upload an edited video of up to ten minutes. Mirelo keeps dialogue and can remove unwanted music that's already in the recording. This is useful for AI-generated clips with inconsistent sound. Free includes 5,000 credits a month, but exports have a watermark and aren't cleared for commercial use. Creator costs $20 a month. Free users can also buy extra credits to obtain commercial rights.
+* **Video-to-sound generation:** matches effects to visible actions.
+* **Dialogue preservation:** adds sound without replacing speech.
+* **Music removal:** separates unwanted background music.
++ **Less manual editing:** the timing comes from the video.
++ **Consistent sound across cuts:** a full edit can be processed at once.
++ **Several integrations:** works with editing software and AI assistants.
+- **No commercial use on basic Free:** ads need extra credits or a paid plan.
+- **Automatic interpretation:** important effects may still need to be replaced.
+overall: Mirelo is the strongest choice for finished videos with many movements. For a single distinctive product sound, a text-based generator offers better control.
 :::
 
 ::: tool krotos
-best: Making a sound by hand, but fast
-how: Moving the mouse until the crunch is as rude as I want it
-Krotos Studio is different. It's an app for Mac and Windows where you play sounds like an instrument. Footsteps, cloth, impacts, weather. You move, it makes noise, and you record it to your picture.
-Read the plans slowly. Studio, listed at $19.99 a month, is described for social and client work. The rights for ads are in Pro, listed at $49.99, and that's also where you get video-to-sound. Both prices are for a year at once, and they're often on sale.
-+ You're in control, and it's fun
-+ Plugins for Premiere and DaVinci
-- The rights for ads cost more
-- You'll need an hour to get into it
-overall: Overall, for people who edit every week and care about sound.
+best: Editors who want to perform and adjust sounds themselves
+Krotos Studio is sound design software for macOS and Windows. You create footsteps, fabric movement, impacts and environments with a mouse, keyboard or MIDI controller. Plugins connect it to Premiere Pro, DaVinci Resolve and audio workstations.
+The method gives you control over rhythm and intensity while the video plays. An automatic Video to Sound function is also available on Pro, with up to 100 videos a month. License differences are important: Studio covers social and client work, while Pro lists commercial rights for film, TV, games and ads. The regular price of Pro is $49.99 a month with yearly billing, and it's often on sale.
+* **Real-time performance:** creates effects in sync with the picture.
+* **Sound library:** Pro includes more than 55,000 WAV files.
+* **Editor plugins:** transfer sounds directly to the timeline.
++ **Detailed control:** each movement can be adjusted by hand.
++ **High-quality source files:** WAV recordings are part of the package.
++ **Clear rights on Pro:** advertising is named in the plan.
+- **Higher cost for ads:** the cheaper Studio plan doesn't list them.
+- **Requires practice:** performed sound takes longer than a written prompt.
+overall: Krotos Studio is worth the investment for editors who work on sound regularly. Small businesses with occasional ads should choose a simpler generator.
 :::
 
 ::: tool fal
-best: Hundreds of silent clips
-how: A small script that sends every clip through it over night
-fal rents out AI models to developers. One of them, called MMAudio V2, puts sound on a silent video, or makes a sound from a sentence. It costs a tenth of a cent per second. Our eight seconds would be less than one cent.
-You get the video back with the sound in it. Clips can be 1 to 30 seconds long.
-+ Almost free
-+ Works from a video and from text
-- It's for people who write code
-- One mixed track, so you can't just make the crunch louder
-overall: Overall, brilliant for a big pile of clips, and strange for just one.
+best: Developers who need sound for many videos
+fal provides API access to image, video and audio models from different companies. It doesn't use a mandatory monthly plan for these models. Developers can connect them to their own applications or test them in an online playground.
+MMAudio V2 is one of the models for sound effects. It adds audio to a silent clip or generates a sound from text. At a tenth of a cent per second, an eight-second clip costs less than one cent. The output is a video with a mixed audio track, so a single effect can't be adjusted afterwards. Check the license information on each model page before commercial use.
+* **Video-to-audio API:** processes many clips automatically.
+* **Text guidance:** describes sounds that should appear in the result.
+* **Clips of 1 to 30 seconds:** cover common short ad lengths.
++ **Very low cost per second:** suitable for large tests.
++ **Pay as you go:** you only pay for generated output.
++ **Choice of models:** the same integration can use further audio services.
+- **Developer-oriented:** a production workflow requires code.
+- **Limited editing:** separate audio layers aren't included with this model.
+overall: fal is useful for software teams that add sound automatically. Marketers with one finished video will reach the goal faster with Mirelo.
 :::
 
 ::: tool pixverse
-best: Clips that don't exist yet
-how: Making the cat with its sound on, and the crunch separately
-This one's a bit of a cheat. PixVerse makes videos, and its V7 model can make the sound with them. You turn it on or off for each clip.
-So if you're about to make the cat scene anyway, you could get the room, the purr and the paws on the floor in the same go. I'd still add the crunch on top from somewhere else, because that's the star.
-The free plan has a watermark, and the paid prices only show when you're logged in.
-+ Picture and sound fit together from the start
-+ You can switch the sound off
-- Doesn't help a video that's finished
-- Watermark on the free plan
-overall: Overall, worth knowing before you make a silent clip and then look for sounds.
+best: Creating a new AI video with matching audio
+PixVerse is an AI video platform with its own models, templates and editing functions. It can be used in the browser, through an agent or with command-line tools. Its V7 model generates longer scenes with sound.
+The method is only relevant when you still need the video. Describe the action and the audio together, for example a jar being opened followed by a short click. Audio can be switched on or off for a generation. If the main product sound isn't clear enough, replace it later with a separate recording or generated effect. The free plan has daily credits, a 540p resolution and a watermark.
+* **Native audio:** creates sound and movement in the same process.
+* **Prompt control:** describes action, camera and sound.
+* **Text or image input:** can start with an existing product photo.
++ **Good basic synchronization:** visible actions and sounds are generated together.
++ **No separate audio step for drafts:** ideas can be evaluated quickly.
++ **Daily free credits:** the function can be explored before payment.
+- **Not intended for finished clips:** it doesn't replace video-to-sound tools.
+- **Paid prices need a login:** public cost comparison is limited.
+overall: PixVerse makes sense if you want to generate both picture and sound. Use Mirelo or ElevenLabs for a video that already exists.
 :::
 
-## When a real recording is better
+## Libraries with recorded sounds
 
 ::: tool epidemicsound
-best: A clean sound with no doubts about ads
-how: Searching "crunch", and listening to 20 of them
-Epidemic Sound isn't a generator. It's a library with more than 250,000 recorded effects and lots of music. For everyday noises like doors, cars and rain, looking for one is often quicker than describing one.
-The Pro plan is $16.99 a month, billed yearly, and it covers digital ads and work for clients. The smaller Creator plan is meant for personal channels.
-+ Real recordings
-+ The plan says clearly that ads are included
-- You pay for the whole year to get that price
-- No chickpeas, probably. You'd take the celery
-overall: Overall, if you make ads every week, it's the most relaxed way to do this.
+best: Real recordings with a license for digital ads
+Epidemic Sound is a music and sound effect library for creators, brands and agencies. It offers more than 55,000 tracks and 250,000 sound effects and variations. Plugins are available for Adobe software and DaVinci Resolve.
+For common sounds such as doors, footsteps, rain or a car, searching is often faster than writing several prompts. Choose Pro for advertising, because it covers digital ads and client work. It costs $16.99 a month with yearly billing. Creator is intended for personal content and includes boosted posts. Read the conditions for videos that remain online after cancellation and save the relevant information with the campaign.
+* **Extensive effect library:** contains natural and designed sounds.
+* **Search by video:** suggests music that fits the content.
+* **Studio:** synchronizes music and effects with a clip.
++ **Predictable source material:** you hear the recording before you choose it.
++ **Advertising included on Pro:** the plan names digital ads.
++ **Music and effects together:** one license covers the full soundtrack.
+- **Yearly payment for the listed price:** short projects cost more per ad.
+- **No unlimited customization:** a recording may not match an unusual action exactly.
+overall: Epidemic Sound is a reliable choice for companies that publish videos regularly. For one unusual product sound, an AI generator is more flexible.
 :::
 
 ::: tool freesound
-best: Odd noises that nobody would think of selling
-how: "Tin lid", and then a strict look at the license
-Freesound is a big free collection. People from all over the world upload what they've recorded, and it's wonderful. Somebody has recorded their fridge.
-Each sound has its own license. CC0 means you can use it for anything. "Attribution" means you have to name the person, and that's hard in an 8-second ad. "NonCommercial" means no ads. So set the filter to CC0 before you listen, or you'll fall for the wrong one.
-+ Free
-+ The strangest sounds you'll ever hear
-- You have to check every single license
-- Quality goes from lovely to "recorded in a bucket"
-overall: Overall, great with the CC0 filter on, and risky without.
+best: Free recordings for users who check each license
+Freesound is a collaborative library with recordings from users around the world. It includes everyday noises, environments, instruments and experimental audio. After creating an account, you can download the files for free.
+Every sound has its own Creative Commons license. Use the CC0 filter for ads, because these files can be used without attribution. "Attribution" requires you to name the creator, which is difficult in a short ad. "NonCommercial" files aren't suitable for advertising. Save the page and license when you download a sound, and check whether the recording contains voices, music or brand sounds.
+* **License filter:** limits results to suitable usage rights.
+* **Detailed tags:** describe object, location and recording method.
+* **Community recordings:** include unusual noises that commercial libraries may lack.
++ **No download cost:** the library is free with an account.
++ **CC0 selection:** offers simple conditions for commercial projects.
++ **Original recordings:** useful as realistic background sound.
+- **Uneven quality:** noise level and format depend on the contributor.
+- **Manual legal check:** licenses differ from file to file.
+overall: Freesound is suitable for small budgets and careful research. Agencies with many projects save time with a commercial library.
 :::
 
-## How to describe a noise
+## How to write a sound effect prompt
 
-It's harder than it sounds. (Sorry.) People write "crunchy sound" and get something between gravel and cornflakes. Give it five things: what it is, how hard, how close, in which room, and how long.
+A useful description includes five points: the source, the intensity, the distance, the room and the length. Add what you don't want to hear.
 
-::: prompt One crunch, properly described
-A single bite into a dry roasted chickpea. Hard, loud crunch, then two smaller crumbs breaking.
-Very close to the microphone, like it's happening in your own mouth.
-Dry, quiet room, no echo.
-Length: 1 second. No music, no voice, no chewing afterwards.
+::: prompt Food product sound
+A single bite into a dry roasted chickpea. One hard, clear crunch, followed by two small crumbs breaking.
+Recorded very close to the microphone in a quiet, dry room without echo.
+Length: 1 second. No music, no voice and no chewing afterwards.
 :::
 
-The last line isn't a joke. Without it you may get the chewing, and nobody has ever bought a snack because of chewing.
+Describe combined actions as a sequence, such as "a small metal ring is pulled, a short hiss follows, then a soft hollow pop". For the best control, generate the three sounds separately.
 
-For the pop of the tin, ask for the parts: "a small metal ring pulled, short hiss, then a soft hollow pop." For the roll: "five small hard balls rolling on wood, slowing down, one falls off."
+## How to use sound effects in a video ad
 
-## Three tricks that cost nothing
+1. **Select one main sound.** It should support the product or the most important action.
+2. **Align it with the picture.** Place the start at the visible contact. Many editors move it one or two frames earlier if it feels late.
+3. **Lower the music briefly.** A reduction of about half a second makes a short effect easier to hear.
+4. **Check it on a phone.** Low frequencies are often barely audible through a small speaker.
+5. **Watch the ad without sound.** The message must remain clear, because many people keep their phone muted.
 
-**Put the sound a tiny bit early.** One or two frames before you see it. It feels tighter, and it's an old habit of editors.
+If the ad also needs spoken text, our guide explains how to [add a voiceover to a video ad with AI](/blog/how-to-add-a-voiceover-to-a-video-ad-with-ai).
 
-**Leave a hole before the big one.** Turn the music down for half a second, and then crunch. Loud only works next to quiet.
+## Which sound effect generator should you choose?
 
-**Watch it without sound as well.** Many people have their phone on mute. The ad has to work for them too, so the crunch should be a bonus and not the only explanation. If you want a voice in there as well, here's how to [add a voiceover to a video ad with AI](/blog/how-to-add-a-voiceover-to-a-video-ad-with-ai).
+- **One specific sound:** ElevenLabs
+- **A silent finished video:** Mirelo
+- **Commercial use for free:** Stable Audio, or CC0 recordings from Freesound
+- **A podcast or radio ad:** Wondercraft
+- **Professional manual control:** Krotos Studio Pro
+- **A licensed library for frequent use:** Epidemic Sound Pro
+- **Automated processing:** fal
+- **An ad created and launched in a chat:** Punchy Mango
 
-## Which one should you use?
+For a short product ad, two sources are usually enough: a generated effect for the product and a recording for the background.
 
-- Go with **ElevenLabs** if you need one great sound from a sentence.
-- Go with **Mirelo** if your video is finished and silent.
-- Go with **Stable Audio** if you need a commercial license and have no money.
-- Go with **Epidemic Sound** if you want a real recording and a license that names ads.
-- Go with **Wondercraft** if the ad is for podcasts or radio.
-- Go with **Krotos** if you want to do it with your own hands.
-- Go with **Punchy Mango** if you're making and launching the whole ad in a chat.
+## FAQ
 
-For Loud Lunch I'd make the crunch in ElevenLabs, take the pop from a library, and leave the cat alone. Three tools for eight seconds sounds silly, but the whole thing costs a few dollars.
+### Can you use AI-generated sound effects in commercial ads?
 
-Soon the video models will do most of this without being asked. Good. But they'll make the *expected* sound, the one everybody has. The rude, oversized, slightly ridiculous crunch is still something you'll have to ask for.
+Yes, if your plan grants commercial rights. ElevenLabs requires a paid plan, Mirelo requires a paid plan or extra credits, and Stable Audio includes a commercial license on every plan.
 
-So ask for it. Loudly.
+### What is the best free AI sound effect generator?
+
+Stable Audio is the clearest option for commercial use, because its free plan includes the license. ElevenLabs also has a free version, but only for noncommercial projects.
+
+### Can AI add sound effects to a video automatically?
+
+Yes. Mirelo, Krotos Studio Pro and models on fal can analyze a video and generate matching sound. Check the result for missing or incorrect effects, especially during the main product action.
+
+### Is royalty-free the same as copyright-free?
+
+No. Royalty-free means that you don't pay a fee for every use. The audio is still protected, and the license can limit advertising, resale or use after cancellation.
+
+### Do sound effects improve ad performance?
+
+There's no general guarantee. A clear sound can support a demonstration, but the effect depends on the product and audience. Compare a version with the effect to one without it if you have enough budget for a test.

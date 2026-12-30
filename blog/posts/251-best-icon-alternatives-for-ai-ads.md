@@ -3,261 +3,319 @@ title: 13 best Icon alternatives for AI ads in 2027
 keyword: icon ai ads alternatives
 kind: Alternatives
 live: 2027-03-20T19:48:00Z
-desc: Icon began as an AI ad maker and now sells ads made by people. 13 Icon alternatives, sorted by what you already have, from a product page to $1,000.
+desc: Icon now sells human-made UGC ads instead of an AI ad maker. Compare 13 Icon alternatives for AI actors, video editing, creators, research and ad launch.
 ---
-I went to icon.com to write about an AI ad maker, and the AI had left the building.
+Icon became known as an AI ad maker. Today, the company mainly sells UGC ads that are filmed and edited by people. The current offer includes six ads for $1,000 a month and is advertised with the words "no AI" and "100% real".
 
-"No AI / 100% real" is what it says now, right at the top. Six ads, filmed by human beings, for $1,000. Further down there's one line that explains it: "Icon originally launched as The AI Admaker."
+If you're looking for the original type of product, you need another AI ad tool. If you like the current service, you may want to compare its price and process with other creator platforms.
 
-So if you typed "Icon AI ads" into a search box, you're looking for something that isn't there any more. At least not in the shape you heard about. I'd be a bit confused too.
+This guide covers 13 Icon alternatives for both cases. They're grouped by task: AI video ads, editing of existing footage, content from real people, and ad research or launch. The facts come from the companies' websites and published prices, reviewed in December 2026.
 
-That makes this a strange alternatives post, and a more useful one, I hope. I can't just line up 13 copies of a thing that has changed its mind. Instead I'd like to ask you what you've already got. A product page? A phone full of clips? Happy customers? A thousand dollars? Each of those leads to a different tool, and most people have more in the drawer than they think.
+## What is Icon today?
 
-Everything about the companies comes from their own pages, and I'll say where it doesn't. No ads were filmed for this post, by humans or otherwise.
+[Icon](https://icon.com/) offers a managed creative service for brands. According to its website, the service works as follows:
 
-Open the drawer.
+1. You provide a brief and speak with a creative director.
+2. Icon writes six scripts, which you can review before payment.
+3. Two creators receive the product and film three different ads each.
+4. Human editors complete the videos and carry out revisions.
+5. You receive the final ads and raw footage within 12 to 16 days after the product arrives.
 
-## What happened to Icon?
+The website states: "Icon originally launched as The AI Admaker." The software still exists as Admaker 2.0. It supports the creative team and helps customers review, launch and analyze ads. It's now part of the service and not the main offer.
 
-Icon got famous in 2025, with well-known investors, an AI that was supposed to do your whole ad job, and a very expensive domain name. In March 2026, one tech site [reported](https://techstartups.com/2026/03/05/icon-the-ai-ad-startup-shuts-down-after-spending-12m-on-the-icon-com-domain/) that the website was behind a password and that the company seemed to have closed. The company hadn't announced anything like that, the article said so itself.
+In March 2026, a [technology publication reported](https://techstartups.com/2026/03/05/icon-the-ai-ad-startup-shuts-down-after-spending-12m-on-the-icon-com-domain/) that the website was protected by a password and that the company appeared to have closed. The report also said that there was no official announcement. The website is available again and accepts customers.
 
-Today the site's open again and selling. What [it sells](https://icon.com/) is this:
+## How much does Icon cost?
 
-- Two creators make three ads each. You get six different ideas.
-- Icon finds the people, ships your product, writes the scripts and does the editing.
-- You see six scripts before you're charged. Then it's $1,000 a month.
-- The ads take 12 to 16 days after your product arrives, and the final ads *and* the raw footage are yours.
-- There's a full refund if you don't love them.
+The standard package costs $1,000 a month for six ads, or about $167 per ad. You're charged after 72 hours, once you've had time to review the scripts. Icon promises unlimited human revisions and a full refund if you aren't satisfied. Larger packages and agency services have individual prices.
 
-The software isn't completely gone. It's called Admaker 2.0, it comes with the human ads, and it's for reviewing, launching and analyzing them.
+This is a reasonable price for a service that includes casting, scripts, shipping coordination, filming and editing. It's less suitable for a small test or a campaign that has to start this week.
 
-That's a fair offer, by the way. $167 for a scripted, filmed and edited ad is a good price. But it's not AI, it's not today, and it's not $30.
+## Why look for an Icon alternative?
 
-### About that "AI UGC is illegal" line
+- **You want AI-generated ads.** Icon's current package is based on real creators.
+- **You need results faster.** Delivery takes 12 to 16 days after the product arrives.
+- **Your budget is below $1,000.** Many AI and editing tools cost less than $100 a month.
+- **You already have footage.** In this case, an editor may be sufficient.
+- **You want to select creators yourself.** Marketplaces offer more control.
+- **You only need one software function.** Research, analysis and bulk launch are available separately.
 
-Icon's partner page has a suggestion for people who post about it: say that AI UGC has been illegal since June 9, 2026. Please don't repeat that one. What New York has is a law that asks for a clear notice when an ad uses AI-made performers ([here's the state's own announcement](https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protect-consumers-and-boost-ai-transparency-film-industry)). So it's "say it", and not "stop it".
+## AI actors and legal requirements
 
-If you advertise with invented people, put a label on it, and ask somebody who knows the rules where you live. That's cheap insurance.
+AI-generated performers aren't generally prohibited in advertising. New York, however, has introduced a law that requires clear disclosure when an ad uses synthetic performers. The state describes the rule in its [official announcement](https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protect-consumers-and-boost-ai-transparency-film-industry). Icon's partner material describes AI UGC as illegal, which doesn't reflect this difference.
 
-My example is Peelio, a silicone tube that peels garlic when you roll it. $11. It's fictional, though the smell on your fingers isn't.
+Check the rules in the regions where your ads appear. An AI actor also shouldn't claim to have bought, tested or benefited from a product. Such statements can mislead customers even if the video is labeled.
 
-## The 13 best Icon alternatives
+## What to compare
+
+- **Source of the content:** decide between AI actors, your own footage, customers and professional creators.
+- **Included work:** some services provide scripts and editing, while others only provide access to creators or software.
+- **Time until delivery:** AI needs minutes, while creator content normally takes one or more weeks.
+- **Usage rights:** check paid advertising, raw footage, duration and use after cancellation.
+- **Total price:** include creator fees, shipping, revisions and credits.
+- **Campaign functions:** finished video files, social publishing and paid ad management are separate steps.
+
+## 13 best Icon alternatives
 
 ::: names
 :::
 
-### What you have: a product page and nothing else
+| Tool | Category | Normal starting price | Main advantage |
+|---|---|---|---|
+| MakeUGC | AI ads | $59 a month | AI actors and product videos |
+| Arcads | AI ads | Shown after sign-up | Large selection of actors |
+| Punchy Mango | AI ads and campaigns | Free, Plus is $29 a month | Creation and campaign setup |
+| Submagic | Video editing | $19 a month | Captions and fast editing |
+| Descript | Video editing | Free, Hobbyist is $24 a month | Editing through text |
+| OpusClip | Video clipping | Free, Starter is $15 a month | Short clips from long videos |
+| Loox | Customer content | Free, Convert is $49.99 a month | Reviews with photos and videos |
+| Billo | Creator marketplace | $1,000 pack | Up to ten creator videos |
+| Insense | Creator marketplace | $650 trial month | Creator and partnership ads |
+| Soona | Photo and video studio | $149 per booking | Professional product footage |
+| Modash | Creator search | $199 a month, billed yearly | Direct creator relationships |
+| Foreplay | Ad research | $49 a month | Swipe files and briefs |
+| AdManage | Ad launch | $249.99 a month | Bulk publishing |
 
-This is where the *old* Icon would've been your friend.
+## Alternatives for AI-generated ads
 
 ::: tool makeugc
-best: The nearest thing to what Icon used to promise
-how: One script about smelly fingers, four different faces, 480p first to see if it's any good
-MakeUGC gives you AI actors who hold your product and talk. You write the script, or let the AI take it from your product page. There are cinematic clips and picture ads in there as well.
-Icon needs 12 days for six ads. This needs about two minutes per render, they say. What it can't do is *know* anything about garlic.
-Starter costs $59 a month, enough for 15 videos of ten seconds with the Seedance model. Exports stop at 720p on that plan.
-+ A batch of versions in one go
-+ You can clone yourself instead of borrowing a face
-+ $1 to get started
-- The examples on the site sound like fake customers, so write your own script
-- HD begins with the $79 plan
-overall: Overall, the direct answer to "I wanted AI ads, where did they go?"
+best: Creating AI actor videos from a script or product page
+MakeUGC generates UGC-style ads, product videos and image ads. You can choose an AI actor, create a digital version of yourself or start from a product link. The service is designed for ecommerce brands and agencies that need several versions.
+It's closest to the original idea of Icon as an AI ad maker. A script can be written manually or generated from the product page. Rendering takes about two minutes according to the company, compared with about two weeks for Icon's human ads. Starter costs $59 a month and includes 1,500 credits, enough for about 15 ten-second videos with the listed model. For higher resolution, choose Growth at $79.
+* **Product in hand:** shows an AI actor with the product.
+* **Batch generation:** creates several versions in one process.
+* **Integrated editor:** adds captions, music and additional shots.
++ **Fast production:** suitable for testing different hooks.
++ **Low entry cost:** the first use is available for $1.
++ **Several formats:** covers actor videos, product scenes and images.
+- **No real experience:** AI actors can't provide a genuine testimonial.
+- **Limited Starter quality:** exports are restricted to 720p.
+overall: MakeUGC is the most direct alternative for users who still want AI ads. For authentic customer statements, choose Loox or a creator service.
 :::
 
 ::: tool arcads
-best: Agencies that need the same ad with twenty different people
-how: The Peelio roll, once per kitchen, once per accent
-More than 1,000 AI actors live here, plus a big canvas where a team can connect scripts, scenes, translations and edits.
-Compared to the first Icon, it's much less "we do your marketing" and much more "here's a very good film set". You need to know what you want to say.
-The website has a free trial and no public prices, and that's a pity. I looked at its rules and at 13 other options in the [Arcads alternatives](/blog/best-arcads-alternatives) post, if you'd like the long version.
-+ A huge choice of faces
-+ Translations and versions in one place
-+ Made for teams
-- You find out the price after you've signed up
-- Special rules for what you can do with its actors later
-overall: Overall, strong if ads are your job. Heavy if garlic is.
+best: Agencies that need many actors and language versions
+Arcads is an AI video platform for UGC-style advertising. It offers more than 1,000 AI actors, different video models, captions and a workspace for producing variations. Marketing teams and agencies use it for TikTok, Meta and YouTube.
+Compared with Icon, Arcads gives you the software but not a creative director or human production team. You need to provide the message and review the quality yourself. In return, you can create many versions with different actors, scripts and openings. Translation into more than 35 languages is available. The website mentions a free trial, but the complete prices are visible only after registration.
+* **Actor library:** filters by age, style and environment.
+* **Batch creation:** combines several hooks, scripts and presenters.
+* **Lip synchronization:** adapts videos to new speech and languages.
++ **Large selection:** suitable for different target groups.
++ **Efficient localization:** one concept can be used in several markets.
++ **Team workflow:** scripts and variations remain in one workspace.
+- **Prices aren't public:** the cost is difficult to compare in advance.
+- **Usage conditions for actors:** agencies should read them before client work.
+overall: Arcads is a strong alternative for teams with a high demand for AI actor ads. Our guide to [Arcads alternatives](/blog/best-arcads-alternatives) compares further options.
 :::
 
 ::: tool mango
-best: The rest of the old promise, meaning the campaign
-how: "A 9:16 clip of the garlic rolling out of the tube, then a paused TikTok campaign for sales, $20 a day"
-Icon's first idea was that one AI does everything. The making, the launching, the looking after. Punchy Mango is closer to that idea than most, although it's quieter about it. It's a connection for ChatGPT, Claude or Cursor (now called Grok Build), and it handles ten ad platforms.
-It makes the clip, tells you the cost first, sets up the campaign switched off, and waits for your yes. If the goal is sales, get the tracking on your shop working first. Afterwards you can ask what's broken or wasting money.
-What's missing is a cast. You won't find a wall of actors to choose from, there's no editor, and it can't replace a real person who hates garlic smell.
-+ Free for one ad account
-+ Has a daily limit that the AI can't change
-+ The ad and the campaign in one conversation
-- No library of faces and no templates
-- For lots of ads you'd be typing all day
-overall: Overall, good if running the ads worries you more than filming them.
+best: Combining AI creatives with campaign management
+Punchy Mango is an AI ad agent that works through ChatGPT, Claude or Cursor (now Grok Build). It creates images, videos and voices and connects to ten advertising platforms. Small businesses can use it to prepare and check campaigns without a separate dashboard.
+The original Icon concept combined ad production with launch and analysis. Punchy Mango covers this process in a chat. It shows the price of a creative, prepares a paused campaign and waits for approval. It can later report results, broken links or possible waste when asked. There's no large library of actors and no visual editor. A talking avatar can be created from a photo, but real creator content has to come from another source.
+* **AI media:** creates different formats for an ad.
+* **Paused campaigns:** allow a complete check before launch.
+* **Performance questions:** summarize campaign results in plain language.
++ **Creation and launch together:** fewer files have to be transferred.
++ **Free entry:** includes one ad account and 15 tasks a month.
++ **Protected daily limit:** only the account owner can raise it.
+- **No actor catalog:** the selection of presenters is limited.
+- **Not made for large batches:** many variations require several requests.
+overall: Punchy Mango suits businesses that need help with campaigns as well as creatives. For a large number of presenter videos, MakeUGC or Arcads is more suitable.
 :::
 
-### What you have: clips on your phone
-
-You've filmed something already. I know you have. It's 40 seconds long, the light's bad, and it's better than you think.
+## Alternatives for editing your own footage
 
 ::: tool submagic
-best: Turning one shaky clip into something you can publish
-how: Me, a cutting board, six cloves, and captions so that nobody has to hear me
-Submagic takes your raw video, removes the silences, writes the captions and adds music, extra pictures and sound. You tell its AI editor what you want changed, in normal words.
-With Icon, a person does this, with unlimited changes. With Submagic it's $19 a month for 15 videos of up to two minutes, or $12 a month if you pay for the year.
-+ Your real hands, your real kitchen
-+ Captions in 118 languages
-+ Also posts and schedules
-- It polishes, it doesn't have ideas
-- The famous caption style is everywhere
-overall: Overall, my favorite first step in this whole post, because you'd be using something that's true.
+best: Turning a simple phone video into a short ad
+Submagic is an AI video editor for short vertical content. It removes silent sections and adds captions, music, sound and additional images. It's available in the browser and on mobile devices and is suitable for people without editing experience.
+If you already have a real product demonstration, you may not need Icon's complete production service. Upload the recording and describe the desired changes to the AI editor Iris. Starter costs $19 a month, or $12 with yearly billing, and includes 15 captioned videos of up to two minutes. The number of complete edits with Iris is lower, so check that limit separately.
+* **Automatic captions:** supports 118 languages.
+* **AI editing:** cuts pauses and adds visual elements.
+* **Publishing calendar:** schedules videos on social platforms.
++ **Uses real footage:** the product and presenter remain authentic.
++ **Simple corrections:** changes can be requested in a chat.
++ **Affordable plan:** suitable for a small number of ads.
+- **Own footage recommended:** the main function doesn't replace a creator.
+- **Standard styles:** popular caption designs can look similar to other videos.
+overall: Submagic is a sensible first alternative if you can film the product yourself. Icon is more suitable if you also need people, scripts and direction.
 :::
 
 ::: tool descript
-best: A longer story that has to get shorter
-how: The founder talks for six minutes, and I delete words until there are 30 seconds left
-Descript writes down everything that's said, and you cut the video by cutting the text. There's an AI helper for the boring part, it can fix the sound, and it can even replace a wrong word with your cloned voice.
-You use it for the kind of ad where a person explains why they made the thing. Icon would send you a creator for that. But the creator didn't invent Peelio.
-The free plan includes an hour of video per month. Hobbyist is $24, or $16 by the year.
-+ Cutting feels like writing
-+ Rescues bad sound
-+ Free to try properly
-- Slower for fast, funny cuts
-- Someone has to say something interesting
-overall: Overall, the tool for founders who can talk.
+best: Editing interviews and founder videos through text
+Descript is an audio and video editor that turns speech into a transcript. When you delete words from the text, the corresponding section is removed from the video. It's used for interviews, podcasts, training material and marketing.
+The method is helpful if a founder explains a product and the recording has to become a 30-second ad. The AI assistant can remove repetitions, improve audio and create short versions. Descript doesn't find creators or develop a complete advertising concept. You can process one hour of media a month for free. Hobbyist costs $24 per person, or $16 with yearly billing, and includes ten hours.
+* **Text-based editing:** changes the video through its transcript.
+* **Audio improvement:** reduces background noise.
+* **AI editing assistant:** carries out repeated tasks.
++ **Efficient for spoken content:** important statements are easy to find.
++ **Good correction functions:** weak audio can be improved.
++ **Useful free plan:** a small project can be edited before payment.
+- **Less suitable for fast visual edits:** complex effects need another program.
+- **No production service:** you provide the recording and message.
+overall: Descript is recommended for ads based on interviews or explanations. For fast product clips with captions, Submagic is simpler.
 :::
 
 ::: tool opusclip
-best: Old livestreams and long videos
-how: A 50-minute cooking stream in, the three garlic moments out
-Did somebody ever use your product in a long video? OpusClip watches it for you, finds parts that could stand alone, cuts them upright and adds captions.
-It's not a maker of ads. It's more like someone who goes through the attic. But every clip it finds has a real person in it, and that's what Icon's charging for.
-There's a free plan with a watermark, and Starter is $15 a month.
-+ You've paid for that footage already
-+ Reframes to vertical without cutting off heads
-+ Cheap
-- Needs long videos with some talking
-- Its score for "going viral" is a guess
-overall: Overall, look in the attic before you go shopping.
+best: Finding short ad ideas in long recordings
+OpusClip analyzes long videos and turns them into short vertical clips. It recognizes relevant moments, changes the framing and adds captions. Typical source material includes webinars, livestreams, interviews and product demonstrations.
+This can be an economical alternative to a new shoot if your company already has recordings. The clips contain real speakers and situations, but they may still need a clear opening and call to action. Free includes 60 credits a month and adds a watermark. The Starter plan raises this to 150 credits without a watermark for $15 a month. Before using a clip as an ad, make sure that everyone in the recording has agreed to paid advertising.
+* **Automatic clip selection:** suggests relevant sections.
+* **Vertical reframing:** keeps the speaker in the picture.
+* **Caption editor:** prepares videos for mobile viewing.
++ **Reuses existing content:** no new filming is necessary.
++ **Fast overview:** long recordings don't have to be watched completely.
++ **Low monthly price:** useful for regular content production.
+- **Suitable source required:** silent or short videos offer few options.
+- **Prediction isn't proof:** its ranking doesn't guarantee ad performance.
+overall: OpusClip is useful for companies with a video archive. If you don't have recordings, choose an AI generator or creator platform.
 :::
 
-### What you have: happy customers
+## Alternatives with customers and real creators
 
 ::: tool loox
-best: Getting real videos from people who paid
-how: An email two weeks after delivery: "Show us your worst garlic"
-Loox is a review app for Shopify. It asks your buyers for photos and videos at the right time, and offers them something for it. It has a community that tries products and records reviews, too.
-A creator can act surprised. A customer *was* surprised. If you ask them properly, and get their okay in writing, you've got ads that nobody can call fake.
-It's free for small shops. The Convert plan is $49.99 a month.
-+ The most believable people there are
-+ Works by itself after setup
-+ You get reviews for the shop as well
-- You wait for weeks
-- Half of the videos will be filmed next to a sink full of dishes (lovely, but still)
-overall: Overall, slow, honest, and the best thing in the drawer.
+best: Building a library of genuine customer videos
+Loox helps Shopify merchants collect product reviews. It sends automatic requests after a purchase and collects text, photos and videos. Merchants can offer incentives and display reviews on product pages and other channels.
+Icon commissions creators, while Loox helps you receive material from people who bought the product. This gives the content a different level of credibility. A connected sampling community is also available for video reviews. You need explicit permission before a customer review is used in a paid ad. The entry plan is free, and Convert costs $49.99 a month. The process requires patience because customers need time to receive and use the product.
+* **Automatic review requests:** contact customers after delivery.
+* **Photo and video collection:** creates visual evidence of product use.
+* **Store widgets:** display reviews during the buying process.
++ **Genuine customer experience:** suitable for credible testimonials.
++ **Continuous collection:** new content can arrive with every order.
++ **Additional store benefit:** reviews also support product pages.
+- **Unpredictable quality:** customers don't follow a professional script.
+- **Shopify focus:** other store systems are less suitable.
+overall: Loox is a good long-term source for stores with regular orders. For a campaign with a fixed date, Icon or Billo offers more predictable production.
 :::
 
-### What you have: about $1,000
-
-Now we're next to the *new* Icon.
-
 ::: tool billo
-best: More videos for the same thousand
-how: Five creators who cook, and no script longer than three lines
-A Billo pack starts at $1,000 and covers up to ten videos. You pick the people, write the brief with help from its data, and spend the balance over 12 months. No monthly fee.
-Icon gives you six ads and does the thinking. Billo gives you up to ten and you do more of it. I'd say it depends on whether you've briefed a creator before.
-+ No subscription
-+ Pick the faces yourself
-+ Refund for unused money within 30 days
-- More work than Icon
-- Extras come out of the same balance
-overall: Overall, the better deal for people who like choosing.
+best: Selecting creators without a monthly subscription
+Billo connects brands with creators for short advertising videos. You define the brief, select people and send the product. The platform manages communication and delivery and provides data on successful creative concepts.
+Its price is similar to Icon at the beginning, but the structure is different. A $1,000 pack covers up to ten videos, while Icon provides six completely managed ads for the same amount. With Billo, you do more of the planning and selection yourself. The balance is valid for 12 months, so the videos don't have to be ordered at once. Additional requirements can reduce the number of videos.
+* **Creator selection:** compares profiles and previous work.
+* **Brief builder:** defines message, scenes and format.
+* **Order management:** follows shipping, filming and approval.
++ **More videos per package:** up to ten are possible for $1,000.
++ **Flexible schedule:** the credit can be used over a year.
++ **Refund for unused money:** available within 30 days.
+- **More internal work:** creative direction isn't fully included.
+- **Extras use the balance:** the final number may be below ten.
+overall: Billo is preferable if you want to choose creators and distribute orders. Icon is easier if scripts and coordination should be handled for you.
 :::
 
 ::: tool insense
-best: A steady stream of creators, with ads from their accounts
-how: Two cooks a month, and the ads run under *their* names
-Insense has more than 140,000 creators, and says that you get applications in 48 hours and finished videos within two weeks. You get the raw footage too. Its strong side is partnership ads, where your ad runs as a post from the creator.
-It costs more than it looks. A trial month begins at $650, then it's $500 a month billed every quarter, a fee, and the creators on top.
-+ Ads from real accounts tend to look less like ads
-+ Creators in more than 57 countries
-+ They can run it for you as well
-- The trial turns into a quarterly plan unless you cancel 48 hours before
-- Too big for a single idea
-overall: Overall, for brands that'll do this every month.
+best: Ongoing creator campaigns and partnership ads
+Insense is a platform for UGC, influencer campaigns and creator advertising. It includes a marketplace with more than 140,000 creators from over 57 countries. Brands can manage campaigns themselves or book additional services.
+A particular advantage is the connection with Meta Partnership Ads and TikTok Spark Ads. These ads can run through a creator's account. According to Insense, applications arrive within 48 hours and content within 14 days. A trial month begins at $650, followed by plans from $500 a month with quarterly billing. Creator payments and a platform fee are added. Cancel at least 48 hours before the trial ends if you don't want to continue.
+* **Creator marketplace:** collects applications for a campaign.
+* **Partnership ads:** uses content through creator profiles.
+* **Contracts and payments:** manages rights and compensation.
++ **Suitable for regular production:** campaigns can be repeated.
++ **International selection:** creators are available in many markets.
++ **Raw footage available:** teams can edit further versions.
+- **Several cost components:** the subscription doesn't include creators.
+- **Quarterly commitment:** less suitable for a single test.
+overall: Insense fits brands that work with creators every month. For only one package of six ads, Icon has a clearer total price.
 :::
 
 ::: tool soona
-best: Perfect pictures of the product itself
-how: One studio booking, a garlic explosion in slow motion, two photos
-Soona is a studio you book online. You ship your thing, watch the shoot live, and buy only the shots you like. It's $149 for the booking, $39 per photo and $93 per video clip.
-There's nobody chatting to a phone camera here. It's clean and well lit. For Peelio I'd want exactly one of those: the skin coming off, very close.
-+ You say yes or no while they're shooting
-+ Fast editing
-+ Pay for what you keep
-- Not that raw, homemade feeling
-- Models and styling cost extra
-overall: Overall, one good clip from here can live inside ten other ads.
+best: High-quality product photos and short studio clips
+Soona is an online photo and video studio for ecommerce. You ship the product, book a production and follow the shoot remotely. The finished material can be used for product pages, marketplaces, social media and ads.
+Soona is a good alternative if Icon's creator style isn't what you need. A photographer films the product under controlled conditions, and you select the desired results during the session. A booking costs $149 without membership, each photo $39 and each video clip $93. Models, styling and other extras increase the price. The company provides edited files quickly, but your team still has to assemble the clips into a complete ad.
+* **Live shoot:** allows direct feedback during production.
+* **Individual purchase:** you only buy selected photos and clips.
+* **Asset management:** stores finished content in one library.
++ **Professional product presentation:** suitable for details and packaging.
++ **Transparent unit prices:** the basic cost can be estimated.
++ **Fast editing:** finished assets don't need a separate retoucher.
+- **Less personal than UGC:** the focus isn't a creator's experience.
+- **Additional production costs:** models and styling are charged separately.
+overall: Soona is suitable for reusable product footage. Choose Icon, Billo or Insense if a person should explain the product.
 :::
 
 ::: tool modash
-best: Finding the creators yourself
-how: "Home cooks who complain a lot, 10,000 followers or fewer"
-Icon and Billo bring their own people. With Modash you search all of Instagram, TikTok and YouTube, check who follows them, write to them, send them stuff and pay them.
-So you can build your own little gang of garlic people who'll work with you for years. It's also a real job, and you should know that before you start.
-$199 a month with yearly billing, and two weeks free without a card.
-+ You own the relationship
-+ Checks if the followers are real
-+ Commissions and gifts are handled there too
-- No scripts, no editing, no ads
-- Too much for a one-time test
-overall: Overall, for when creators become a channel and not an experiment.
+best: Building your own creator network
+Modash is a creator search and management platform for Instagram, TikTok and YouTube. It analyzes audiences, engagement and possible fake followers. Brands can contact creators, send gifts and manage payments or affiliate programs.
+Icon selects creators from its network, while Modash gives you the information to build direct relationships. This can reduce dependence on a marketplace over time. You're responsible for negotiation, briefs, usage rights and editing. Essentials costs $199 a month with yearly billing and supports two team members. A 14-day trial is available without a card and is enough to check whether suitable creators exist in your market.
+* **Creator search:** filters by audience, location and topic.
+* **Audience analysis:** evaluates follower quality and engagement.
+* **Collaboration management:** follows gifts, content and payments.
++ **Direct contact:** relationships aren't limited to one campaign.
++ **Large search area:** covers three important social platforms.
++ **Affiliate functions:** connects creators with sales.
+- **No finished ads:** scripts and editing are separate tasks.
+- **Yearly payment:** the listed price requires a longer commitment.
+overall: Modash is suitable for companies that want to make creator marketing a permanent channel. For a first video package, choose Icon or Billo.
 :::
 
-### What you have: finished ads, in a folder
-
-Some people liked Icon for its tools around the ads: the spy, the launcher, the reports. Those exist as separate things, and they've been doing it for years.
+## Alternatives for research and ad launch
 
 ::: tool foreplay
-best: Collecting ideas and turning them into a brief
-how: A board called "kitchen gadgets that shut up quickly"
-Foreplay saves ads from ad libraries, keeps them when they're switched off, writes down what's said, and turns the good ones into a storyboard. On the bigger plans it watches competitors and your own ads too.
-You could send that brief to any creator on this list, and it would be better than 90% of what they usually get. Well, that's my guess.
-$49 a month for one person, seven days free.
-+ Order in a mess of screenshots
-+ Great briefs
-+ Talks to Claude and ChatGPT
-- Doesn't make the ads
-- The team plan is $215
-overall: Overall, the thinking part of Icon without the filming.
+best: Organizing ad inspiration and writing creative briefs
+Foreplay is research software for creative teams. It saves ads from Meta, TikTok and LinkedIn libraries, organizes them in boards and transcribes videos. Teams can use the results to prepare scripts and briefs for designers or creators.
+It can replace the research part of Icon's workflow, but it doesn't produce the finished videos. The search function contains more than 100 million ads, and Spyder follows competitors. Basic costs $49 a month for one user. Workflow costs $215 for five users and adds analysis of one brand's own ads. A seven-day trial is available.
+* **Swipe File:** keeps ads permanently, even if they're no longer active.
+* **Brief builder:** turns references into a production plan.
+* **Competitor tracking:** documents new ads and messages.
++ **Clear organization:** screenshots and links don't get lost.
++ **Better preparation:** creators receive more specific instructions.
++ **AI integrations:** research can be used in Claude or ChatGPT.
+- **No content production:** another tool or creator is required.
+- **Expensive team plan:** the step from one to five users is large.
+overall: Foreplay is useful for teams that know how to produce ads but need better ideas and briefs. If you need finished videos, start with another option.
 :::
 
 ::: tool admanage
-best: Launching a mountain of ads at once
-how: Not for six. For 60, on a Friday, before the weekend
-AdManage takes files from Drive, Dropbox, Canva or Frame.io, gives them proper names, and launches them on up to 15 platforms. There are reports and an ad library, too.
-Icon itself lists AdManage as something it replaces. If you've got a hundred creatives a month from everywhere, I'd still want the specialist.
-It starts at $249.99 a month for a single ad account.
-+ Unlimited launches
-+ Nearly every platform you've heard of
-+ Knows what a naming rule is
-- A lot of money for a small shop
-- Extra accounts cost $129.99 each
-overall: Overall, only if uploading has become somebody's full-time job.
+best: Publishing large numbers of finished ads
+AdManage is software for uploading and launching ads in bulk. It supports 15 advertising platforms and imports files from Drive, Dropbox, Frame.io and other services. Performance teams use it to save manual work with names, links and placements.
+Icon also offers launch functions with Admaker 2.0, but AdManage specializes in this step. You can prepare many creatives, apply naming rules and check the preview before publication. Essential costs $249.99 a month and includes one ad account and two seats. Every additional account costs $129.99. The investment only makes sense if you regularly publish dozens or hundreds of ads.
+* **Bulk upload:** adds many creatives in one process.
+* **Naming rules:** create consistent campaign and ad names.
+* **File connections:** import media from common cloud services.
++ **Unlimited launches:** the price doesn't depend on ad volume.
++ **Many platforms:** one process covers 15 networks.
++ **Preview and status:** errors are easier to identify.
+- **High starting price:** not economical for a few ads.
+- **Additional account fees:** agencies need to calculate the total cost.
+overall: AdManage is suitable for teams whose main problem is the launch process. For only six new ads a month, the normal ad managers are sufficient.
 :::
 
-## What I'd pull out of the drawer for Peelio
+## Which Icon alternative should you choose?
 
-First the phone. Six cloves, one take, no talking, **Submagic** for the captions. That's an evening and $19.
+- **AI actor videos:** MakeUGC, or Arcads for larger teams
+- **AI creatives and campaign setup:** Punchy Mango
+- **Your own phone footage:** Submagic
+- **Interviews and founder videos:** Descript
+- **Webinars or livestreams:** OpusClip
+- **Content from customers:** Loox
+- **One package of creator videos:** Billo
+- **Monthly creator campaigns:** Insense
+- **Professional product footage:** Soona
+- **Your own creator network:** Modash
+- **Research and briefs:** Foreplay
+- **Large-scale publishing:** AdManage
 
-Then an email to the first 50 buyers, through **Loox**. I'd offer a second Peelio for a video.
+**Choose Icon** if you have $1,000 available, want real people in your ads and don't want to manage scripts, creators and editing. The script review before payment and the included raw footage are clear advantages.
 
-And if both of those die on the vine, I'd get **Icon** or **Billo** and let somebody with better lighting do it. $1,000 is a lot of garlic peelers (91 of them, to be exact), so I'd only do that when I know people want one.
+For a first test with a small budget, film a short product demonstration yourself and edit it with Submagic. If the message works, commission a professional version. This lowers the risk of paying for several ads before you know which argument interests customers.
 
-If you still want AI people: **MakeUGC** for a month, with a label, and no "this changed my life" in the script. An invented person hasn't used anything.
+## FAQ
 
-## Why did they change?
+### Is Icon still an AI ad maker?
 
-I don't know, and Icon doesn't really say on its homepage. But I do have a thought about it.
+Its main offer is now a human-made UGC service. Admaker 2.0 is included as software for reviewing, launching and analyzing ads.
 
-Making *an* ad with AI is easy now. Everybody has it. A real person with garlic on her hands, who sends a video from her real kitchen, has become the rare thing. So a company with lots of money looked at both and went for the rare one.
+### How much does Icon cost in 2027?
 
-I don't believe it's one or the other, though. AI for the shot you can't film. A person for the sentence that has to be true. The tools that understand both will be around for a while.
+The published price is $1,000 a month for six ads. This is about $167 per ad and includes scripts, creators, filming and editing.
 
-Now wash your hands.
+### What is the best AI alternative to Icon?
+
+MakeUGC is the closest option for AI actor videos from a script or product page. Arcads offers a larger selection for teams, and Punchy Mango adds campaign setup.
+
+### Is there a free Icon alternative?
+
+Descript, OpusClip, Loox and Punchy Mango have free plans. They cover different tasks and don't provide a free replacement for Icon's complete creator service.
+
+### Is AI UGC legal in ads?
+
+It can be legal, but disclosure rules may apply. New York requires a clear notice for synthetic performers in ads. Consumer protection laws also prohibit false testimonials and misleading claims.

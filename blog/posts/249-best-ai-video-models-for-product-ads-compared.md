@@ -3,262 +3,318 @@ title: 13 best AI video models for product ads compared (2027)
 keyword: best ai video model for product ads
 kind: Best tools
 live: 2027-03-19T12:03:00Z
-desc: The best AI video models for product ads, compared by price per second, length, sound, reference photos and license, with the cost of the same 6-second clip.
+desc: Compare 13 AI video models and tools for product ads by price per second, clip length, sound, reference images, resolution and commercial use.
 ---
-Sound is where AI video got interesting for me. A kettle that starts to steam is a nice clip. A kettle that starts to steam *and whistles* is an ad.
+An AI video model for product ads has a more difficult task than a model for general scenes. The product must keep its shape, color, label and proportions while the camera or a person moves.
 
-Most of the newer video models make the sound together with the picture now. You describe a kitchen, and you get the kitchen, the kettle and the whistle. Two years ago that was three tools and a long evening.
+The available models also differ considerably in price. A six-second clip in 720p costs between about $0.42 and $1.92 when you pay by the second. Maximum length, sound and the number of reference images vary as well.
 
-But they're not all like that, and the differences are the kind you only notice after paying. One stops at 15 seconds. One can't do more than 720p. One costs more than four times as much as another for the same six seconds.
+This comparison covers 13 options for product ads, including models, apps, an API platform and an ad agent. It uses technical documentation, product pages and price lists from December 2026. Visual quality isn't ranked, because the result depends strongly on the product and prompt.
 
-This post puts 13 of them next to each other: what a second costs, how long a clip can be, if there's sound, and how many photos of your product they accept. All of it comes from what the makers, and the platforms that rent these models out, have published. I haven't made the same clip in all of them, so I won't pretend to know which one looks best.
+## What is an AI video model?
 
-Kettle on? Good.
+An AI video model is the system that generates the moving image from text, photos, video or audio. An app is the interface through which you use it. The same model can be available in several apps and at different prices.
 
-## What makes a product ad harder than a normal clip
+For example, Kling 4.0 can be used in Kling's own app, through Runway's API or in other creative tools. Before you compare prices, check the exact model name, resolution and version.
 
-If you want a video of a fox in the snow, any fox will do. If you want a video of your kettle, it has to be *that* kettle, for the whole clip, from every angle the camera goes to.
+## What to look for in a video model for product ads
 
-So here's what I'd compare:
+- **Reference images:** several photos help the model understand the front, back and details of a product. Some models accept only one start image, while others accept 20 or more.
+- **Start and end frame:** these images define how a shot begins and ends. This is useful for product reveals and transitions.
+- **Sound:** many current models generate effects or speech with the video. Check whether you can turn the sound off.
+- **Clip length:** most ads consist of several short shots, so a six-second limit is often sufficient.
+- **Resolution:** 480p or 720p is enough for drafts. Use at least 1080p for the final version when it's available.
+- **Commercial rights:** free app plans often have a watermark or don't permit advertising.
+- **Total cost:** calculate drafts and failed versions in addition to the final clip.
 
-- **Reference photos.** Some models start from one picture. Others take 20 or 30, and that's much better for a product with a back side.
-- **Sound.** Is it included, and can you switch it off if you've got your own music?
-- **Length in one go.** A 15-second ad can be one long shot or five short ones. For most ads, short ones are fine.
-- **Size.** 1080p is what I'd want for the final. For drafts, 480p is plenty.
-- **Price per second.** You'll throw away more clips than you keep, so the draft price counts more than the final price.
-- **The license.** Many free plans don't allow ads. And some models can't be used by everyone, as you'll see.
+## What does a six-second product video cost?
 
-## The same six seconds, thirteen times
+The table shows the published price for six seconds at 720p or the closest available size. The amounts are calculated from per-second API prices and don't include taxes or input videos.
 
-Meet Black Forest... no wait, that's an actual AI company, and it's on the list. Meet *Pipe Up*, a kettle maker I've invented. They want one shot for their ad: a red kettle on a gas stove, steam, a hand reaches in, the whistle stops. Six seconds.
+| Model | Price for six seconds | Maximum clip length | Sound |
+|---|---|---|---|
+| Gemini Omni Flash (Flow) | $0.42 | 15 seconds, extendable | Yes |
+| PixVerse V7 | $0.43 | 60 seconds | Optional |
+| MiniMax H3 (Hailuo) | $0.48 | Depends on version | Yes |
+| Muse Video 2 | $0.48 | 30 seconds | Yes |
+| LTX-2.5 Fast | $0.54 | Depends on settings | Yes |
+| Wan (Happy Wan) | $0.60 | 45 seconds | Yes |
+| FLUX 3.1 Video Quality | $0.72 | About 20 seconds | Yes |
+| Runway Gen-4.5 | $0.72 | Depends on settings | Depends on workflow |
+| Grok Imagine Video 1.5 | $0.84 | 15 seconds | Yes |
+| Kling 4.0 | $0.94 | 30 seconds | Yes |
+| Seedance 2.6 | $1.92 | 30 seconds | Yes |
 
-This is what six seconds cost at 720p, or the closest size, by the published price per second:
+Luma isn't included because its app charges credits instead of a price per second. Punchy Mango provides several models and shows the individual price before generation.
 
-- **Gemini Omni Flash:** $0.42
-- **PixVerse V7:** $0.43
-- **MiniMax H3 and Muse Video 2:** $0.48
-- **LTX-2.5 Fast:** $0.54
-- **Wan:** $0.60
-- **FLUX 3.1 Video and Runway Gen-4.5:** $0.72
-- **Grok Imagine Video:** $0.84
-- **Kling 4.0:** $0.94
-- **Seedance 2.6:** $1.92
+A realistic project needs more than one attempt. Three drafts in 720p and one final clip in 1080p cost approximately:
 
-And because nobody keeps the first try, here's a more realistic order: three drafts at that size and then the final at 1080p. That's about $1.88 with Omni, $3.00 with Wan, $4.24 with Kling and $10.08 with Seedance.
+- **Gemini Omni Flash:** $1.88
+- **Wan:** $3.00
+- **Kling 4.0:** $4.24
+- **Seedance 2.6:** $10.08
 
-So even the expensive one is cheaper than lunch for two. If your ad then gets $500 of budget, choose the model that makes the kettle look right, and forget about the 40 cents.
+Compared with a media budget of several hundred dollars, these differences are small. Product accuracy is usually more important than saving a few cents per clip.
 
-## Here are the best AI video models for product ads:
+## 13 best AI video models and tools for product ads
 
 ::: names
 :::
 
-## If the product has to stay the same
+## Models for consistent products
 
 ::: tool seedance
-best: The one clip that'll get most of your budget
-how: Photos of the kettle, a recording of the real whistle, and one careful prompt
-Seedance 2.6 is ByteDance's model, and it's the priciest one here per second. What you get is a model that listens to a lot of things at once. You can give it pictures, video clips and audio as references, and on Runway's API the pictures and audio don't cost extra.
-It makes up to 30 seconds in one go, with sound, and goes up to 4K.
-For Pipe Up, I'd do the drafts somewhere cheap and use this for the last round. Runway has a minimum of $1.28 per video, so tiny clips don't save you much.
-+ Takes audio as a reference, so the whistle can be yours
-+ 30 seconds in one piece
-- About double the price of Kling at 720p
-- A clip in 4K costs $1.17 a second
-overall: Overall, for the final and not for playing around.
+best: Final product shots with detailed references
+Seedance 2.6 is a video model from ByteDance. It accepts text, images, video and audio and generates clips with sound. The model is available through several creative platforms and APIs, including Runway, and is suitable for ads with precise visual requirements.
+For a product ad, you can provide photos of the item, a reference for camera movement and an existing sound. A clip can last up to 30 seconds and have a resolution of up to 4K. On Runway, it costs $0.32 per second at 720p and $0.72 at 1080p. Each generation costs at least $1.28, so very short tests are comparatively expensive.
+* **Multimodal references:** combines product, movement and sound.
+* **Long clips:** creates up to 30 seconds in one generation.
+* **4K output:** provides high resolution for large formats.
++ **Detailed control:** different references can define separate elements.
++ **Free image and audio references:** Runway charges only for output and input video.
++ **Suitable for final versions:** resolution and length cover most ad formats.
+- **High price:** it's about twice as expensive as Kling 4.0 at 720p.
+- **Minimum charge:** short drafts don't reduce the cost proportionally.
+overall: Seedance 2.6 is recommended for a carefully planned final shot. Develop the scene with a less expensive model first.
 :::
 
 ::: tool wan
-best: Products with many details
-how: All the photos I've got, including the ugly one of the base
-The Wan models come from Alibaba. The newest family is called Happy Wan, and its site says you can add up to 20 reference files. A kettle from every side, the packaging, the kitchen, the person's hand.
-A clip can be 2 to 45 seconds, with sound. And at 5 cents a second for 480p, you can afford to be curious.
-There's an app at wan.video, and many other tools have it built in.
-+ Up to 20 references
-+ Up to 45 seconds
-+ 480p drafts for 30 cents
-- Several versions with similar names, so check which one you're buying
-overall: Overall, that's a lot of model for the money, and it's where I'd begin.
+best: Products with many important details
+Wan is Alibaba's family of video models. The current Happy Wan generation is available in the company's app and on several model platforms. It works with text, images, video and sound and is aimed at both creators and developers.
+Up to 20 reference files can show the product from different sides together with packaging, location and people. Clips can be 2 to 45 seconds long. On Runway, Happy Wan costs $0.05 per second at 480p, $0.10 at 720p and $0.20 at 1080p. This makes the same model practical for drafts and the final version. Prices in the wan.video app are calculated separately with credits.
+* **Many references:** improves the description of complex products.
+* **Audio generation:** adds sound to the scene.
+* **Three common resolutions:** supports drafts and final exports.
++ **Good price range:** a six-second draft costs about $0.30.
++ **Long duration:** complete demonstrations are possible in one clip.
++ **Wide availability:** several platforms offer the model.
+- **Confusing versions:** Wan, Happy Wan and Prime have different prices.
+- **Input video costs extra:** editing can double the calculated amount.
+overall: Wan is the best starting point for products that need several reference photos. Choose Kling if the start and end frame are more important.
 :::
 
 ::: tool pixverse
-best: One long, calm shot
-how: The whole boil, from quiet to whistle
-PixVerse V7 can go up to a full minute in one clip. That's the longest here. On Runway's API it takes up to 30 pictures, five clips and five audio files as references, and you can turn the sound on or off.
-Do you need a minute? For a paid ad, hardly ever. But a slow, single shot can be funny, exactly because everybody else is cutting every second.
-+ A minute in one take
-+ Sound with a switch
-+ Among the cheapest per second
-- Plans for its own app only show after you log in
-- A minute at 1080p is $8.52, so test it short first
-overall: Overall, for the rare ad that takes its time.
+best: Long, uninterrupted product scenes
+PixVerse is a video platform with an app, an agent and an API. Its V7 model creates clips of up to one minute. It's intended for social media videos, product scenes and creative effects.
+Through Runway, V7 accepts up to 30 images, five videos and five audio files as references. You can turn the sound on or off. One second costs about $0.07 at 720p and $0.14 at 1080p. A full minute in 1080p costs about $8.52, so check the scene in a short version first. The free app plan is limited to 540p with a watermark and isn't suitable for a finished ad.
+* **One-minute clips:** displays a longer process without a cut.
+* **Extensive references:** combines product, location and sound.
+* **Optional audio:** allows separate music and voiceover.
++ **Low API price:** suitable for several drafts.
++ **Up to 2K:** offers more than standard HD.
++ **Different interfaces:** can be used in an app or automated workflow.
+- **App prices aren't public:** paid plans appear only after login.
+- **Long clips are rarely necessary:** most ads work with shorter shots.
+overall: PixVerse V7 is a good choice for demonstrations that need one continuous shot. For short scenes, compare the product accuracy with Wan.
 :::
 
 ::: tool kling
-best: Smooth camera moves around the product
-how: First picture is the kettle, last picture is the empty hook
-With Kling 4.0 you can give the first and the last picture, and it works out what happens in between. That's very handy for products, since you decide where the shot ends.
-A clip is 3 to 30 seconds, and the sound is always part of it. The newer 4.5 goes to 45 seconds and has a cheap 480p version for drafts.
-In Kling's own app, the $10 plan includes commercial use and comes without a watermark.
-+ First and last picture
-+ Commercial use from the smallest paid plan
-- 4K is $0.55 a second
-- The free plan isn't for ads
-overall: Overall, the grown-up choice in the middle of the price list.
+best: Controlled camera movement and product reveals
+Kling AI is an app and model family from Kuaishou. It creates videos from text, images and references, with sound and different camera movements. The app is suitable for users who don't want to work with an API.
+Kling 4.0 supports a start and an end frame. You can, for example, begin with closed packaging and finish with the product beside it. Clips last 3 to 30 seconds. Kling 4.5 extends the limit to 45 seconds and offers inexpensive 480p drafts. Standard is listed at $10 a month with 660 credits. It includes commercial use and videos without a watermark, while the free plan isn't intended for ads.
+* **Start and end frame:** defines the beginning and conclusion.
+* **Draft mode:** checks movement before the final 1080p version.
+* **Integrated sound:** generates audio with the scene.
++ **Good shot control:** useful for openings, rotations and reveals.
++ **Affordable commercial plan:** paid use starts at $10 a month.
++ **App and API:** suitable for individuals and development teams.
+- **Higher price per second:** more expensive than Wan and PixVerse.
+- **Limited free use:** ads require a paid plan.
+overall: Kling is a strong general choice for planned product movements. If you mainly need inexpensive experiments, start with Hailuo.
 :::
 
-## If you want it cheap and quick
+## Models for low-cost drafts and social ads
 
 ::: tool hailuo
-best: Drafts, drafts and more drafts
-how: Eight versions at 480p, and then sleeping on it
-Hailuo is the app, and MiniMax H3 is the model inside it. The Lite version is 2.5 cents a second at 480p. A six-second idea costs you 15 cents.
-The normal version is 8 cents at 768p and 13 cents at 2K, and the first five pictures you send in are free. So for a kettle with four sides, you're covered.
-+ Very cheap drafts
-+ 2K for the final
-+ References can be text, pictures, video and audio
-- The app's plans are counted in credits, and that hides the price per second
-- With H3, H3 Max, Lite and Highspeed, you'll need the price page open
-overall: Overall, my first stop for trying things.
+best: Many inexpensive versions of an idea
+Hailuo is the video app from MiniMax, and H3 is the model family behind it. It generates and edits clips with text, images, video and audio. Users can choose between the app and developer access.
+H3 Lite costs $0.025 per second at 480p through the API, or about $0.15 for six seconds. The standard H3 version costs $0.08 at 768p and $0.13 at 2K. The first five reference images are free, which is sufficient for most simple products. The app uses subscriptions instead: Standard costs $14.99 a month and includes 1,000 credits.
+* **H3 Lite:** creates inexpensive drafts.
+* **2K version:** generates a sharper final result.
+* **Mixed references:** accepts different types of media.
++ **Low cost for tests:** several concepts can be compared.
++ **Free first images:** product references don't increase small jobs.
++ **App without programming:** suitable for marketers.
+- **Several model versions:** functions and prices must be compared carefully.
+- **Credits in the app:** the cost per second is less transparent than in the API.
+overall: Hailuo is a good option for developing and selecting ideas. For complex products with more than five references, consider Wan.
 :::
 
 ::: tool metamuse
-best: Clips that should look like somebody filmed them on a phone
-how: Kitchen, morning, messy counter, no studio light
-Muse Video 2 is Meta's model, for developers and inside other tools. 8 cents a second, one size, done. It makes 4 to 30 seconds with sound and takes up to 20 pictures.
-Two things to know. It only makes 720p. And it blocks famous people, which is fine, since your ad shouldn't have a stolen celebrity in it anyway.
-+ One simple price
-+ Up to 20 pictures as reference
-- 720p and nothing else
-- Music from your reference clip may not make it into the result
-overall: Overall, good for feeds, where most people watch on a small screen. Not for the big TV in the shop.
+best: Natural-looking clips for mobile feeds
+Muse Video 2 is a video model from Meta. It's offered through an API and integrated into some creative tools. The model generates sound and can use images, videos or audio as references.
+A clip can last 4 to 30 seconds and include up to 20 reference images. The price is simple: $0.08 per second of generated video, with audio and images included. Input video is also charged by the second. The output is limited to 720p. This can be sufficient for mobile feed ads, but it's a disadvantage for large placements or detailed product close-ups.
+* **Image references:** defines products, people, places or style.
+* **Video editing:** changes an existing clip with a description.
+* **Integrated audio:** creates dialogue and effects.
++ **Uniform price:** budget calculations are easy.
++ **Many references:** suitable for products with several details.
++ **Up to 30 seconds:** covers common ad lengths.
+- **720p only:** a higher native resolution isn't available.
+- **Developer access:** direct use requires technical knowledge.
+overall: Muse Video 2 fits simple mobile ads and automated production. For a high-resolution final version, use Kling, Wan or Seedance.
 :::
 
 ::: tool flow
-best: Trying it for free first
-how: Using up the free credits before I open the wallet
-Flow is Google's place for making videos, and Gemini Omni is the model. For developers it's 7 cents a second at 720p and about 10 cents at 1080p. In Flow you get 50 credits a day for free, and paid plans begin at $4.99 a month.
-A clip is 3 to 15 seconds with sound, and you can extend it to 30. You can also hand in a finished clip and ask for a change.
-+ Free credits every day
-+ Edits videos too
-+ Cheap at 1080p
-- 15 seconds, then you have to extend
-- Through the API there's no free version
-overall: Overall, the easiest one to start with if you've never done this.
+best: Beginners who want to test AI video for free
+Google Flow is a creative app for generating and editing video. It uses Google's Gemini Omni and Veo models and offers scene tools, image references and extensions. It works in the browser and doesn't require programming.
+The free version includes 50 credits per day. Clips last 3 to 15 seconds and can be extended to 30. You can also upload a video and describe a change. Paid plans start at $4.99 a month with 200 additional credits. Developers pay about $0.07 per second at 720p for Omni Flash. Check the rights and watermark conditions of your account before publishing the result as an ad.
+* **Daily free credits:** allow regular small tests.
+* **Conversational editing:** changes existing scenes with text.
+* **Clip extension:** continues a finished shot.
++ **Simple access:** no developer account is necessary.
++ **Low entry price:** larger allowances begin below $5 a month.
++ **Several Google models:** quality and speed can be compared.
+- **Limited clip length:** longer scenes require an extension.
+- **Credits vary by model:** the number of finished videos isn't fixed.
+overall: Google Flow is the easiest choice for a first product video. For strict consistency across many shots, choose a model with more references.
 :::
 
 ::: tool grokimagine
-best: Two people talking about the product
-how: "Is that yours or mine?" and then the whistle
-Grok Imagine Video 1.5 from xAI makes sound and moving lips by default, and it can give voices to up to three speakers. For a short kitchen scene with two people, that's nice to have in one step.
-Clips are 1 to 15 seconds. It's 14 cents a second at 720p, or 3 cents with the Lite version. If you work with several reference pictures, you only get up to 720p.
-+ Up to three voices
-+ A Lite version for next to nothing
-- 1080p is 25 cents a second
-- Lite's 1080p is enlarged from a smaller picture
-overall: Overall, look here if your ad has dialogue.
+best: Short scenes with several speakers
+Grok Imagine Video 1.5 is xAI's model for generating video from text, images and audio. It creates sound and synchronized lip movement by default. Developers can access it through an API, and the technology is also part of Grok products.
+The model can assign voices to up to three speakers. This is useful for a short conversation about a product, for example a question and an answer. Clips are 1 to 15 seconds long. The standard version costs $0.14 per second at 720p and $0.25 at 1080p. The Lite version costs $0.03 at 720p. Keep the dialogue short and check every word, because errors in speech are immediately noticeable.
+* **Dialogue generation:** produces voices with matching lip movement.
+* **Up to three speakers:** supports small conversations.
+* **Lite version:** lowers the cost of drafts.
++ **Picture and speech in one step:** separate lip sync isn't required.
++ **Transparent prices:** each resolution has a fixed amount.
++ **Very low draft cost:** six seconds in Lite cost $0.18 at 720p.
+- **Short maximum length:** longer ads need several clips.
+- **Limited resolution with references:** multiple images restrict output to 720p.
+overall: Grok Imagine is suitable for ads with dialogue. For product shots without speech, other models offer more reference options.
 :::
 
-## If you want control, or your own computer
+## Models for technical teams and precise control
 
 ::: tool ltx
-best: Companies that want to run the model themselves
-how: The API first, and our own machine once we know it's worth it
-LTX-2.5 comes from Lightricks, and you can download the model. That's rare. If your company makes less than $10 million a year, you can use it for ads without paying for a license. Above that, you need a paid agreement.
-Without a big computer, you can use their API from 9 cents a second. It can also turn an audio file into a video, or change the shape of a finished clip.
-+ You can download it
-+ Free license below $10 million in revenue
-+ 4K with the Pro version
-- Running it yourself is a job for someone technical
-overall: Overall, great for makers and tinkerers. For Pipe Up, a bit much.
+best: Companies that want to operate a model themselves
+LTX-2.5 is a video model from Lightricks. The model can be downloaded, adapted and operated on your own hardware. Lightricks also provides an API for companies that don't want to manage servers.
+Commercial use of the downloadable version is free for companies with less than $10 million in annual revenue. Larger companies need an agreement. Through the API, LTX-2.5 Fast costs $0.09 per second at 720p and $0.13 at 1080p. Pro costs $0.12 and $0.17. Additional functions change an existing video to another format or generate movement from audio, which can help when one ad needs several versions.
+* **Downloadable model:** allows operation on your own infrastructure.
+* **Video reframing:** creates additional formats from one clip.
+* **Audio to video:** matches the scene to a recording.
++ **High level of independence:** production doesn't have to rely on one app.
++ **Affordable Fast version:** suitable for drafts in 720p.
++ **Up to 4K:** available through the API.
+- **Technical requirements:** local operation needs suitable hardware and knowledge.
+- **License threshold:** larger companies need a paid agreement.
+overall: LTX-2.5 is a sensible option for software teams and companies with their own infrastructure. Marketers without technical support should use an app such as Flow or Kling.
 :::
 
 ::: tool flux
-best: Mixing many references in one clip
-how: Kettle photos, a clip of the hand, and the whistle as audio
-You may know FLUX from pictures (the price box here is about those). FLUX 3.1 also does video now. The quality mode is $0.12 a second at the small size and $0.22 at 1080p, and the fast mode is about 2 cents less. With references it's a bit more.
-You can give it up to eight files of all kinds. The sound is in sync with the picture, and if something fails, you don't pay for it.
-+ Failed tries are free
-+ Goes past 1080p
-- For developers, there's no simple app
-- Clips end at around 20 seconds
-overall: Overall, a good fit if you're making your pictures with FLUX already.
+best: Combining product references in an automated workflow
+FLUX is a model family from Black Forest Labs. It's known for image generation and now includes FLUX 3.1 Video. The model creates clips from text and images or from several reference files.
+Up to eight files can define the product, movement and sound. Quality mode costs $0.12 per second at the smallest size and $0.22 at 1080p. Fast mode costs about $0.02 less per second, and work with references costs slightly more. Clips can be about 20 seconds long. If you already create product images with FLUX, you can use the same provider for the next step.
+* **Reference to video:** combines several types of source material.
+* **Quality and Fast modes:** separate final clips from drafts.
+* **Synchronized audio:** matches sound and movement.
++ **No charge for failed jobs:** technical errors don't use the budget.
++ **Consistent provider:** images and video share one API account.
++ **More than 1080p:** higher resolution bands are available.
+- **Developer-oriented:** direct automation requires integration work.
+- **Limited price advantage for drafts:** Fast is only slightly cheaper.
+overall: FLUX 3.1 Video fits teams that already use FLUX in production. For individual ads, an app with a visual interface is more convenient.
 :::
 
 ::: tool runwayapi
-best: A ready-made way from product photos to an ad
-how: Six photos of the kettle, two pictures for the mood, 8 seconds
-Runway has its own model, Gen-4.5, and it also rents out many of the others on this page. All of them are paid with credits at a cent each. That's why I could compare them so easily.
-The best part for us is a recipe called Product Ad. You send in one to ten photos of the product and up to four for the style, and choose 4 to 15 seconds. Sound is off until you ask for it.
-+ A recipe made for product ads
-+ Lots of models with one account
-+ No subscription
-- It's an API, so you'll need somebody who codes
-- Gen-4.5 is $0.72 for six seconds, and others here are cheaper
-overall: Overall, if you've got a developer and 50 products, this is the one I'd show them.
+best: Creating product videos for a large catalog
+Runway's developer platform offers its own Gen-4.5 model and models from other companies. They include Kling, Seedance, PixVerse and Happy Wan. Developers can integrate all of them through one API.
+The Product Ad recipe is particularly relevant. It accepts one to ten product photos, up to four style images and a length of 4 to 15 seconds. A developer can connect it to a product database and create consistent videos for many items. One credit costs $0.01, and Gen-4.5 uses 12 credits per second. There's no mandatory subscription, but the platform isn't a replacement for Runway's visual editing app.
+* **Product Ad recipe:** provides a prepared process for ads.
+* **Model selection:** compares different providers with one integration.
+* **Usage-based billing:** charges for each generated second.
++ **Scalable production:** suitable for stores with many products.
++ **Clear price list:** cost can be calculated before a project.
++ **Several quality levels:** drafts and final clips can use different models.
+- **Programming required:** it isn't intended for manual work.
+- **Changing model list:** integrations have to be updated regularly.
+overall: Runway's API is the right choice for automated production with a developer. For a few videos, use the app of the selected model.
 :::
 
 ::: tool luma
-best: Playing with how the camera moves through several moments
-how: A picture for every second of the boil
-Ray3.2 from Luma can work with up to 16 key pictures in one clip. So you can say what the kettle looks like at the start, when the steam comes, when the hand arrives, and at the end.
-In the app, five seconds at 720p use 100 credits, and the $30 plan has 10,000. That's about 30 cents for a draft. At 1080p it's four times as much.
-I didn't find anything about sound for this model, so plan the whistle separately.
-+ Up to 16 key pictures
-+ Commercial use in the $30 plan
-- No word about sound
-- 1080p eats credits
-overall: Overall, for people who already know exactly what they want to see.
+best: Planning a shot with several keyframes
+Luma is a creative platform for images, video and brand content. Its Ray3.2 model focuses on camera control, natural movement and editing. The app is suitable for designers and creative teams, while an API is available for developers.
+Ray3.2 can use up to 16 keyframes. You can define how the product looks at the beginning, during its use and at the end. Five seconds at 720p use 100 credits, and the same clip at 1080p uses 400. Plus costs $30 a month with 10,000 credits and commercial use. That equals about 100 short drafts or 25 clips in 1080p.
+* **Up to 16 keyframes:** controls several moments in one shot.
+* **Video modification:** changes the appearance of existing footage.
+* **HDR output:** supports professional post-production.
++ **Precise storyboard control:** important positions are defined in advance.
++ **Commercial use from Plus:** no separate advertising plan is required.
++ **Additional models:** the subscription includes third-party options.
+- **High credit use at 1080p:** final clips cost four times as much as drafts.
+- **Sound not documented for Ray3.2:** plan effects and voice separately.
+overall: Luma is suitable for teams with a finished storyboard and exact visual requirements. For a fast video with sound, choose Kling, Wan or Flow.
 :::
 
-## The one that takes the clip to the ad account
+## A tool for creation and campaign setup
 
 ::: tool mango
-best: Making the clip and the campaign in the same chat
-how: A draft in H3 Max Turbo, then Kling, with the price on the table both times
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to your ad accounts. It isn't a video model. It gives you several of the ones above, like Kling 4.0, Seedance 2.6, Muse Video 2 and PixVerse V7, and says what a clip costs before it's made.
-After that, the same chat can put the video in a new TikTok or Meta campaign, paused, and it waits for your yes.
-There's a catch for products. Most of its video models start from **one** picture. If you want to use 20 reference photos, you'll have to go to the model directly.
-+ Price before every clip
-+ Voice, music and sound in the same place
-+ The clip ends up in a campaign and not in your downloads folder
-- One start picture, not twenty
-- $1 of free credit won't get you far with video
-overall: Overall, good if you'd like to get the ad out this week. If you're making a film about a kettle, use the model itself.
+best: Moving from a product video to a paused campaign
+Punchy Mango is an ad agent for ChatGPT, Claude and Cursor (now Grok Build). It doesn't provide its own video model but gives access to several existing ones, including Kling 4.0, Seedance 2.6, Muse Video 2 and PixVerse V7.
+You upload a product image, select a model and see the price before generation. The finished clip can then be used in a paused campaign, for example on Meta or TikTok. Voiceover, music and sound effects are available in the same conversation. Most video models start from only one image in this tool. If your product needs many references, create the clip directly with Wan or Seedance and add it to the campaign afterwards.
+* **Several video models:** compares price and suitability for each task.
+* **Additional media:** creates images, voices, music and sound.
+* **Campaign preparation:** adds the finished ad to a paused campaign.
++ **Price before generation:** you can choose a less expensive model before you confirm.
++ **Fewer transfers:** creation and publication use one conversation.
++ **Refund for failed generations:** credits are returned automatically.
+- **Limited reference images:** complex products may lose details.
+- **Small free allowance:** $1 of credit covers only a few drafts.
+overall: Punchy Mango is useful for small advertisers who want to create and launch simple product videos. Specialist platforms offer more control over the individual shot.
 :::
 
-## Write the prompt like you're giving stage directions
+## How to write a prompt for a product video
 
-Say what happens, in order. Then the camera. Then the sound. And one more thing at the end: what must *not* change.
+Describe the action in the correct order and define the camera, sound and product details. Also state what mustn't change.
 
-::: prompt Six seconds with a kettle
-Start from the attached photo. The product must stay exactly the same: shape, color, handle, spout, logo.
+::: prompt Six-second product video
+Use the attached photo as the start image. The product must keep the same shape, color, handle, spout and logo throughout the video.
 
-Second 0 to 2: the kettle stands on a gas stove, a thin line of steam starts.
-Second 2 to 4: the steam gets strong, a quiet whistle gets loud.
-Second 4 to 6: a hand in a blue sleeve comes in from the right and lifts the kettle. The whistle stops.
+0 to 2 seconds: The red kettle stands on a gas stove. A thin line of steam appears.
+2 to 4 seconds: The steam becomes stronger, and a quiet whistle becomes louder.
+4 to 6 seconds: A hand enters from the right and lifts the kettle by its handle. The whistle stops.
 
-Camera: still, at the height of the stove, slowly 5% closer.
-Sound: only the flame, the whistle, a click when the kettle is lifted. No music, no voice.
-Vertical, 9:16. No text in the picture.
+Camera: at stove height, almost still, with a slow and slight movement toward the product.
+Sound: gas flame, whistle and a soft click when the kettle is lifted. No music and no voice.
+Format: vertical 9:16. Realistic daylight. No text in the video.
 :::
 
-The "whistle stops" line is doing the work here. A sound that suddenly ends makes people look up, and that's free.
+Check the result frame by frame. Look at the logo, handles, buttons, hands and the number of parts. Don't show functions, sizes or results that the real product doesn't offer.
 
-If the bill is what worries you, I've written about [working out what an AI video ad really costs](/blog/how-to-work-out-what-an-ai-video-ad-costs), including the clips you throw away.
+## How to choose the right model
 
-## So, which one?
+- **First test without cost:** Google Flow
+- **Many cheap drafts:** Hailuo H3 Lite or Grok Imagine Lite
+- **Many reference photos:** Wan
+- **Start and end frame:** Kling
+- **High-quality final version with several inputs:** Seedance
+- **Dialogue between people:** Grok Imagine
+- **One continuous shot:** PixVerse
+- **Automated catalog videos:** Runway's API
+- **Operation on your own hardware:** LTX-2.5
+- **Creation and campaign in one chat:** Punchy Mango
 
-- Go with **Flow** if this is your first time.
-- Go with **Hailuo** if you want lots of cheap tries.
-- Go with **Wan** if you've got many photos of the product.
-- Go with **Seedance** if it's the big final and you want your own sound in it.
-- Go with **Grok Imagine** if people talk in the ad.
-- Go with **Runway's API** if you've got a developer and a whole catalog.
-- Go with **Punchy Mango** if the clip should turn into a running ad without five more tabs.
+If two models are suitable, use the same photos and prompt for both. Compare product accuracy first, then movement and price. Our guide shows how to [calculate the full cost of an AI video ad](/blog/how-to-work-out-what-an-ai-video-ad-costs), including rejected clips.
 
-And if you can't decide, take two of them and give both the same six seconds. That's a dollar or two. You'll know within ten minutes which one understands your product, and you'll know it better than any list can tell you, including this one.
+## FAQ
 
-I think in a year we'll stop asking about the model at all. It'll just be "the video button", like nobody asks which engine is in a taxi. Until then, it's fun to look under the hood.
+### What is the best AI video model for product ads?
 
-Mind the steam.
+Wan is a good general starting point because it combines up to 20 references with a moderate price. Kling is preferable for start and end frames, and Seedance offers extensive input options for final shots.
+
+### Which AI video model is the cheapest?
+
+Among the listed versions, Grok Imagine Lite costs $0.02 per second and H3 Lite costs $0.025, both at 480p. At 720p, Gemini Omni Flash and PixVerse V7 cost about $0.07 per second.
+
+### Can AI video models generate sound?
+
+Yes. Most models in this comparison generate sound effects, ambience or speech together with the picture. You can still replace the audio in a video editor.
+
+### Is 720p enough for a video ad?
+
+It can be sufficient for tests and small mobile placements. Use 1080p for the final version if the model supports it, especially if the product has fine details or text.
+
+### Can you use AI product videos commercially?
+
+This depends on the provider and plan. Free versions often have restrictions, while many paid plans and APIs permit commercial use. You also need the rights to the photos, voices and music you upload.
