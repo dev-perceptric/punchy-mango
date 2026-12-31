@@ -153,11 +153,11 @@ Rules act continuously, assistants help with a review, and analytics tools expla
 
 | Tool | Best for | Starting price | Can it pause ads? |
 |---|---|---|---|
+| Punchy Mango | Weekly review across ten platforms | Free, then $29 a month | After approval |
 | Meta automated rules | Facebook and Instagram | Free | Automatically |
 | Google Ads | Google campaigns | Free | Manually or by rule |
 | Birch | Rules on four platforms | $99 a month for rules | Automatically |
 | TheOptimizer | Rules based on tracker profit | $111 a month, billed yearly | Automatically |
-| Punchy Mango | Weekly review across ten platforms | Free, then $29 a month | After approval |
 | Claude | Evaluating pasted data | Free, then $20 a month | With a connector |
 | NotFair | Changes with an undo option | Free, then $99 a month | After a request |
 | Motion | Creative analysis | By quote | No |
@@ -165,6 +165,51 @@ Rules act continuously, assistants help with a review, and analytics tools expla
 | Opteo | Google Ads suggestions | $129 a month | After review |
 | Google Sheets | Rule calculation and log | Free | No |
 | Shopify | Calculating break-even | $29 a month, billed yearly | No |
+
+## For a review with confirmation
+
+::: tool mango
+best: Reviewing ads from several platforms in one conversation
+Punchy Mango is an AI agent for ad accounts that you use through ChatGPT, Claude or Cursor (now Grok Build). It covers ten platforms and can read results for up to the last 90 days.
+You provide the target, break-even cost and minimum spend, and the assistant lists suitable candidates. It can then prepare a pause, which is sent only after your approval. You can ask for the reason or for the result of another period first. It doesn't monitor ads in the background, so an expensive ad keeps running until you check. The daily account limit applies to budgets set through Punchy Mango and doesn't stop a running ad. Reports include spend, results, cost, return and clicks, but not frequency or impressions.
+* **Cross-platform list:** applies one decision rule to several accounts.
+* **Approval step:** displays the change before it's sent.
+* **Account check:** also looks for broken links and tracking problems.
++ **Explains the decision:** useful before you pause a borderline ad.
++ **Low-risk process:** nothing is paused without a yes.
++ **Free for one account:** 15 tasks a month cover a weekly review.
+- **No automatic action:** use platform rules for immediate protection.
+- **Limited fatigue data:** ad frequency has to be checked in the platform.
+overall: Punchy Mango suits a weekly review by a small team. Add an automated rule if ads can lose substantial amounts overnight.
+:::
+
+::: tool claude
+best: Testing your reasoning with exported data
+Claude is an AI assistant that can analyze a table, calculate thresholds and explain a decision. You can use it without connecting an ad account.
+Paste the export and the rule from this guide. Ask Claude to separate insufficient data from poor performance and to give one argument against each proposed pause. This helps you notice missing context. The free plan has usage limits, and Pro costs $20 a month. Actions in ad accounts require a connector, and its permissions should be set to ask first.
+* **Table analysis:** calculates cost, margin and spend multiples.
+* **Counterarguments:** checks whether another explanation is possible.
+* **Reusable instructions:** saves the rule in a project.
++ **No account access required:** suitable for confidential or simple reviews.
++ **Easy to adapt:** products can have different limits.
+- **Input-dependent:** missing days or incorrect exports affect the answer.
+- **Calculations need a check:** compare important figures with your spreadsheet.
+overall: Claude is a good option for structured thinking. It isn't an alert system and doesn't update pasted data.
+:::
+
+::: tool notfair
+best: Google advertisers who want to review and undo changes
+NotFair connects AI assistants to Google, Microsoft, ChatGPT, Meta, X, LinkedIn, Reddit and TikTok Ads. It's designed for marketers who want to analyze accounts and make changes from a chat.
+It keeps a history of changes. On Google Ads, you can undo a pause, and later analysis can compare what happened after a change. This makes it easier to learn from borderline decisions. An undo restores the setting but not the traffic lost in the meantime. The free plan has unlimited use for 7 days and then 300 operations a month for two accounts.
+* **Change history:** documents actions made through NotFair.
+* **Undo function:** reverses supported changes.
+* **Impact review:** compares performance after an action.
++ **Useful for learning:** you can check whether a pause improved results.
++ **Large free allowance:** suitable for a small account.
+- **Best developed for Google:** functions differ by platform.
+- **AI confirmation settings matter:** configure when changes are allowed.
+overall: NotFair is a sensible choice for teams that value traceability. Use a rule-based tool if pauses should happen automatically.
+:::
 
 ## For automatic rules
 
@@ -224,51 +269,6 @@ Its rules can combine ad cost with revenue from a tracker. This is helpful when 
 - **Five rules on Solo:** complex accounts need the Team plan.
 - **Requires a reliable tracker:** incorrect revenue leads to incorrect pauses.
 overall: TheOptimizer is useful for experienced media buyers with external tracking. A small store on Meta doesn't need this complexity.
-:::
-
-## For a review with confirmation
-
-::: tool mango
-best: Reviewing ads from several platforms in one conversation
-Punchy Mango is an AI agent for ad accounts that you use through ChatGPT, Claude or Cursor (now Grok Build). It covers ten platforms and can read results for up to the last 90 days.
-You provide the target, break-even cost and minimum spend, and the assistant lists suitable candidates. It can then prepare a pause, which is sent only after your approval. You can ask for the reason or for the result of another period first. It doesn't monitor ads in the background, so an expensive ad keeps running until you check. The daily account limit applies to budgets set through Punchy Mango and doesn't stop a running ad. Reports include spend, results, cost, return and clicks, but not frequency or impressions.
-* **Cross-platform list:** applies one decision rule to several accounts.
-* **Approval step:** displays the change before it's sent.
-* **Account check:** also looks for broken links and tracking problems.
-+ **Explains the decision:** useful before you pause a borderline ad.
-+ **Low-risk process:** nothing is paused without a yes.
-+ **Free for one account:** 15 tasks a month cover a weekly review.
-- **No automatic action:** use platform rules for immediate protection.
-- **Limited fatigue data:** ad frequency has to be checked in the platform.
-overall: Punchy Mango suits a weekly review by a small team. Add an automated rule if ads can lose substantial amounts overnight.
-:::
-
-::: tool claude
-best: Testing your reasoning with exported data
-Claude is an AI assistant that can analyze a table, calculate thresholds and explain a decision. You can use it without connecting an ad account.
-Paste the export and the rule from this guide. Ask Claude to separate insufficient data from poor performance and to give one argument against each proposed pause. This helps you notice missing context. The free plan has usage limits, and Pro costs $20 a month. Actions in ad accounts require a connector, and its permissions should be set to ask first.
-* **Table analysis:** calculates cost, margin and spend multiples.
-* **Counterarguments:** checks whether another explanation is possible.
-* **Reusable instructions:** saves the rule in a project.
-+ **No account access required:** suitable for confidential or simple reviews.
-+ **Easy to adapt:** products can have different limits.
-- **Input-dependent:** missing days or incorrect exports affect the answer.
-- **Calculations need a check:** compare important figures with your spreadsheet.
-overall: Claude is a good option for structured thinking. It isn't an alert system and doesn't update pasted data.
-:::
-
-::: tool notfair
-best: Google advertisers who want to review and undo changes
-NotFair connects AI assistants to Google, Microsoft, ChatGPT, Meta, X, LinkedIn, Reddit and TikTok Ads. It's designed for marketers who want to analyze accounts and make changes from a chat.
-It keeps a history of changes. On Google Ads, you can undo a pause, and later analysis can compare what happened after a change. This makes it easier to learn from borderline decisions. An undo restores the setting but not the traffic lost in the meantime. The free plan has unlimited use for 7 days and then 300 operations a month for two accounts.
-* **Change history:** documents actions made through NotFair.
-* **Undo function:** reverses supported changes.
-* **Impact review:** compares performance after an action.
-+ **Useful for learning:** you can check whether a pause improved results.
-+ **Large free allowance:** suitable for a small account.
-- **Best developed for Google:** functions differ by platform.
-- **AI confirmation settings matter:** configure when changes are allowed.
-overall: NotFair is a sensible choice for teams that value traceability. Use a rule-based tool if pauses should happen automatically.
 :::
 
 ## For understanding ad performance

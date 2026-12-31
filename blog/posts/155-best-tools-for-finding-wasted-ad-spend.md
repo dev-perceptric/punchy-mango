@@ -51,9 +51,9 @@ Take a pest control company with $6,000 in monthly ad spend. A review finds $480
 
 | Tool | Type of waste | Best for | Starting price |
 |---|---|---|---|
+| Punchy Mango | Ads without results and broken links | Small multi-platform accounts | Free, then $29 a month |
 | Google Ads | Irrelevant searches | Every Google advertiser | Free reports |
 | TheOptimizer | Weak placements | Native and display campaigns | $111 a month, billed yearly |
-| Punchy Mango | Ads without results and broken links | Small multi-platform accounts | Free, then $29 a month |
 | RedTrack | Unprofitable campaigns | Performance marketers | $141 a month, billed yearly |
 | Fraud Blocker | Invalid clicks | Small and medium-sized businesses | $79 a month |
 | ClickGuard | Invalid clicks | Detailed click analysis | $74 a month, billed yearly |
@@ -64,6 +64,22 @@ Take a pest control company with $6,000 in monthly ad spend. A review finds $480
 | Northbeam | Low additional value | Large ecommerce brands | Price on request |
 
 ## Tools for irrelevant searches and weak ads
+
+::: tool mango
+best: Finding ads without results in several accounts
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) with accounts on ten advertising platforms. You can request a review of spend and results, then approve corrections in the same chat.
+A simple question such as "Which ads spent more than $50 without a sale in the last 30 days?" provides a clear starting point. The tool also checks rejected ads, broken links and tracking. It explains the finding and proposes to pause an ad or move part of its budget. You need to consider whether each ad has had enough time. Search terms and individual visitors aren't available, so irrelevant searches and click fraud need other tools.
+* **Waste check:** lists spend without results across connected accounts.
+* **Broken link detection:** identifies ads that send people to unavailable pages.
+* **Approved budget changes:** reduce or pause spend after confirmation.
++ **One process for several platforms:** no manual exports are necessary.
++ **Practical next steps:** a correction can follow immediately.
++ **Free plan:** one account and 15 monthly tasks are sufficient for a basic check.
+- **No search query analysis:** Google's own report is still required.
+- **No bot protection:** it can't inspect or block visitors.
+- **Not automatic:** you have to start the review.
+overall: Punchy Mango is a good option for a monthly check of small accounts. It finds obvious waste but doesn't replace specialized search or fraud software.
+:::
 
 ::: tool googleads
 best: Removing irrelevant searches without another subscription
@@ -93,22 +109,6 @@ Native and display ads may run on hundreds of websites. TheOptimizer can block a
 - **Rules require experience:** early exclusions may remove useful placements.
 - **Limited entry plan:** five rules are quickly used in complex accounts.
 overall: TheOptimizer suits advertisers with large native, display or social campaigns. A business that only uses search ads doesn't need it.
-:::
-
-::: tool mango
-best: Finding ads without results in several accounts
-Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) with accounts on ten advertising platforms. You can request a review of spend and results, then approve corrections in the same chat.
-A simple question such as "Which ads spent more than $50 without a sale in the last 30 days?" provides a clear starting point. The tool also checks rejected ads, broken links and tracking. It explains the finding and proposes to pause an ad or move part of its budget. You need to consider whether each ad has had enough time. Search terms and individual visitors aren't available, so irrelevant searches and click fraud need other tools.
-* **Waste check:** lists spend without results across connected accounts.
-* **Broken link detection:** identifies ads that send people to unavailable pages.
-* **Approved budget changes:** reduce or pause spend after confirmation.
-+ **One process for several platforms:** no manual exports are necessary.
-+ **Practical next steps:** a correction can follow immediately.
-+ **Free plan:** one account and 15 monthly tasks are sufficient for a basic check.
-- **No search query analysis:** Google's own report is still required.
-- **No bot protection:** it can't inspect or block visitors.
-- **Not automatic:** you have to start the review.
-overall: Punchy Mango is a good option for a monthly check of small accounts. It finds obvious waste but doesn't replace specialized search or fraud software.
 :::
 
 ::: tool redtrack

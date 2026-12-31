@@ -147,23 +147,21 @@ TikTok assigns a conversion to the day of the ad interaction and not the day of 
 ::: names
 :::
 
-## TikTok's official connection
-
-::: tool tiktokmcp
-best: Businesses that only advertise on TikTok
-The TikTok for Business MCP server connects TikTok's advertising functions directly to AI assistants. It covers campaigns, Smart+, creatives, audiences, catalogs, reports and Business Center, and has a verified listing in Claude's directory.
-You sign in with your TikTok login and don't need another provider. New functions usually reach the official server first, and it offers the largest set of TikTok tools in this comparison. There's no draft area or spending limit of its own, so the confirmation settings in your AI app are important. The authorization has to be renewed every 30 days, and other ad platforms aren't included.
-* **Complete campaign access:** supports manual, Smart+ and Spark campaigns.
-* **Detailed reporting:** includes video, audience and placement data.
-* **Two server versions:** adjust how many tools the AI loads.
-+ **Direct connection:** no additional company has access to the account.
-+ **No price listed:** TikTok doesn't mention a fee.
-- **Monthly sign-in:** interrupts scheduled reports if you forget it.
-- **No guidance:** you need to know TikTok's campaign structure.
-overall: Start with the official server if TikTok is your main channel. Consider another tool if you need drafts, spending limits or several platforms.
-:::
-
 ## Tools for creating TikTok campaigns
+
+::: tool mango
+best: Creating the video and campaign together
+Punchy Mango is an AI agent for ads on TikTok and nine other platforms. It works in ChatGPT, Claude and Cursor (now Grok Build), and includes AI image, video and voice generation.
+You can start with product photos or a website, create a vertical video in the chat and prepare a paused campaign with it. The generation price appears before you confirm. Sales and lead campaigns use Smart+, while traffic and video view campaigns are also available. Sales campaigns need a TikTok tag that already records purchases, and the tool tells you if it's missing. App campaigns aren't supported.
+* **Video generation:** offers product clips, voice and AI presenters.
+* **Smart+ campaigns:** cover sales and lead goals.
+* **Daily limit:** begins at $50 per ad account and can only be raised by you.
++ **No finished video required:** reduces the work before a first campaign.
++ **Approval for each action:** new campaigns also remain paused.
+- **No customer lists or A/B tests:** limited for advanced TikTok teams.
+- **No Spark Ad research:** Markifact is better for organic posts.
+overall: Punchy Mango suits small businesses that need a video as well as a campaign. Teams that already have many videos should choose a tool with better testing functions.
+:::
 
 ::: tool markifact
 best: Turning organic posts into Spark Ads
@@ -221,18 +219,20 @@ For TikTok, you can use a library video or an existing post and add the text, bu
 overall: AdKit fits teams that want to review complete ads outside the chat. For Smart+ sales campaigns, verify its functions or use another tool.
 :::
 
-::: tool mango
-best: Creating the video and campaign together
-Punchy Mango is an AI agent for ads on TikTok and nine other platforms. It works in ChatGPT, Claude and Cursor (now Grok Build), and includes AI image, video and voice generation.
-You can start with product photos or a website, create a vertical video in the chat and prepare a paused campaign with it. The generation price appears before you confirm. Sales and lead campaigns use Smart+, while traffic and video view campaigns are also available. Sales campaigns need a TikTok tag that already records purchases, and the tool tells you if it's missing. App campaigns aren't supported.
-* **Video generation:** offers product clips, voice and AI presenters.
-* **Smart+ campaigns:** cover sales and lead goals.
-* **Daily limit:** begins at $50 per ad account and can only be raised by you.
-+ **No finished video required:** reduces the work before a first campaign.
-+ **Approval for each action:** new campaigns also remain paused.
-- **No customer lists or A/B tests:** limited for advanced TikTok teams.
-- **No Spark Ad research:** Markifact is better for organic posts.
-overall: Punchy Mango suits small businesses that need a video as well as a campaign. Teams that already have many videos should choose a tool with better testing functions.
+## TikTok's official connection
+
+::: tool tiktokmcp
+best: Businesses that only advertise on TikTok
+The TikTok for Business MCP server connects TikTok's advertising functions directly to AI assistants. It covers campaigns, Smart+, creatives, audiences, catalogs, reports and Business Center, and has a verified listing in Claude's directory.
+You sign in with your TikTok login and don't need another provider. New functions usually reach the official server first, and it offers the largest set of TikTok tools in this comparison. There's no draft area or spending limit of its own, so the confirmation settings in your AI app are important. The authorization has to be renewed every 30 days, and other ad platforms aren't included.
+* **Complete campaign access:** supports manual, Smart+ and Spark campaigns.
+* **Detailed reporting:** includes video, audience and placement data.
+* **Two server versions:** adjust how many tools the AI loads.
++ **Direct connection:** no additional company has access to the account.
++ **No price listed:** TikTok doesn't mention a fee.
+- **Monthly sign-in:** interrupts scheduled reports if you forget it.
+- **No guidance:** you need to know TikTok's campaign structure.
+overall: Start with the official server if TikTok is your main channel. Consider another tool if you need drafts, spending limits or several platforms.
 :::
 
 ## A connection for technical and administrative tasks

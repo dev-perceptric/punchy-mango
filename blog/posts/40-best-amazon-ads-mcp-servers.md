@@ -38,11 +38,11 @@ Advertising data and seller data come from two separate Amazon connections. A se
 | WisePPC | Profit per product | $45 a month plus 1% of ad spend | Yes | Yes |
 | DataDoe | Seller and Vendor Central | $97 a month | Yes | Yes |
 | Marketplace Ad Pros | Short-term access | $10 a week | Yes | Yes |
+| Punchy Mango | Amazon next to other ad platforms | Free, then $29 a month | No | Yes |
 | Amazon Ads MCP Server | Teams with API access | No price listed | No | Yes |
 | Adspirer | Product launches | Free, then $49 a month | No | Yes |
 | Pipeboard | Direct keyword and bid work | Free, then $29.90 a month | No | Yes |
 | Markifact | Agency approvals | $79 a month | No | Yes |
-| Punchy Mango | Amazon next to other ad platforms | Free, then $29 a month | No | Yes |
 | Synter | Sponsored ads and DSP | Free reads, then $20 a month | No | Yes |
 | Porter Metrics | Free reports | Free, then $15 an account | No | No |
 | Two Minute Reports | Client reporting | $97 a month | Yes | No |
@@ -105,6 +105,23 @@ overall: Marketplace Ad Pros is a sensible way to test AI on an existing Amazon 
 ## Servers for campaign management
 
 These servers focus on advertising. Several of them also support platforms outside Amazon.
+
+::: tool mango
+best: Sellers who also advertise on Google, Meta or TikTok
+Punchy Mango is an AI ad agent that works in Claude, ChatGPT and Cursor (now Grok Build). It connects Amazon and nine other ad platforms and can create images, videos and voiceovers.
+For Amazon, it shows spend, results and cost per result for up to 90 days and can compare them with other platforms. It creates paused Sponsored Products campaigns with keywords, products or automatic targeting and one bid. It can also pause campaigns or change budgets after you agree. A daily limit applies to every connected ad account. It starts at $50, and only you can raise it on the website. There are important gaps for Amazon specialists: search term reports, negative keywords and seller data aren't available.
+* **Cross-platform results:** place Amazon next to your other ad accounts.
+* **Sponsored Products setup:** creates a paused campaign from selected products.
+* **Account check:** looks for rejected ads, problems and wasted budget.
+* **Product creatives:** generates images and videos for use on other platforms.
++ **Every change needs approval:** nothing is edited automatically.
++ **Fixed spending limit:** the AI can't increase it.
++ **Free plan available:** one ad account with 15 tasks a month.
+- **No search term management:** you need Amazon's console for this work.
+- **One ad type for new campaigns:** Sponsored Brands and Display can't be created.
+- **No profit or stock data:** the assistant sees advertising results only.
+overall: Punchy Mango is suitable if Amazon is one of several advertising channels. For a business that sells mainly on Amazon, WisePPC, Adspirer or Pipeboard is a better choice.
+:::
 
 ::: tool amazonadsmcp
 best: Agencies and software teams with Amazon Ads API credentials
@@ -170,23 +187,6 @@ It can prepare up to 100 bid or budget changes in one request. The changes appea
 - **Credit-based pricing:** every report and change reduces the monthly allowance.
 - **Limited seats:** Pro includes one user, while Team costs $249 a month.
 overall: Markifact is a strong agency tool for controlled bulk edits. It's less useful for a single seller who wants to understand product profit.
-:::
-
-::: tool mango
-best: Sellers who also advertise on Google, Meta or TikTok
-Punchy Mango is an AI ad agent that works in Claude, ChatGPT and Cursor (now Grok Build). It connects Amazon and nine other ad platforms and can create images, videos and voiceovers.
-For Amazon, it shows spend, results and cost per result for up to 90 days and can compare them with other platforms. It creates paused Sponsored Products campaigns with keywords, products or automatic targeting and one bid. It can also pause campaigns or change budgets after you agree. A daily limit applies to every connected ad account. It starts at $50, and only you can raise it on the website. There are important gaps for Amazon specialists: search term reports, negative keywords and seller data aren't available.
-* **Cross-platform results:** place Amazon next to your other ad accounts.
-* **Sponsored Products setup:** creates a paused campaign from selected products.
-* **Account check:** looks for rejected ads, problems and wasted budget.
-* **Product creatives:** generates images and videos for use on other platforms.
-+ **Every change needs approval:** nothing is edited automatically.
-+ **Fixed spending limit:** the AI can't increase it.
-+ **Free plan available:** one ad account with 15 tasks a month.
-- **No search term management:** you need Amazon's console for this work.
-- **One ad type for new campaigns:** Sponsored Brands and Display can't be created.
-- **No profit or stock data:** the assistant sees advertising results only.
-overall: Punchy Mango is suitable if Amazon is one of several advertising channels. For a business that sells mainly on Amazon, WisePPC, Adspirer or Pipeboard is a better choice.
 :::
 
 ::: tool synter

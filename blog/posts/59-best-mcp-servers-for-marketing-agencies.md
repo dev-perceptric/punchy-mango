@@ -42,6 +42,7 @@ Prices are for monthly billing unless stated otherwise. They don't include ChatG
 
 | Tool | Best for | Suitable plan | Cost per client |
 |---|---|---|---|
+| Punchy Mango | One-person agencies | Agency, $199 | $19.90, with one login |
 | InsightfulPipe | Detailed employee permissions | Growth, $89.99 | $9 |
 | Opus Growth | Predictable cost with many clients | Agency, $99 | $9.90 |
 | Jumon | B2B advertising teams | Starter, $79 with yearly billing | $7.90 |
@@ -54,9 +55,85 @@ Prices are for monthly billing unless stated otherwise. They don't include ChatG
 | PaidSync | Shared task volume | Team, $249 | $24.90 |
 | Markifact | Reports and automation | Team, $249 | $24.90 |
 | Optmyzr | Formal approval processes | Based on ad spend | Individual |
-| Punchy Mango | One-person agencies | Agency, $199 | $19.90, with one login |
 
 The lowest cost doesn't automatically mean the best value. A client portal or white-label report can replace another subscription, while an agency that only needs analysis may not use those functions.
+
+## For client workspaces, reports and white-label services
+
+::: tool mango
+best: Consultants who manage a few small clients alone
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms. It creates images, videos and voiceovers and can use them in paused campaigns.
+A consultant can review one client's ads, prepare new media and set up a simple campaign in the same conversation. Each ad account has a separate daily limit that starts at $50. The Agency plan includes 25 accounts and unlimited tasks for $199, or $19.90 per client in our calculation. However, it doesn't offer separate logins or roles for the example's three employees. A freelancer with up to ten accounts can use Pro for $99.
+* **Account limits:** set a daily maximum for each client.
+* **Media production:** create ads for clients without design files.
+* **Performance check:** find spending, link and tracking problems.
++ **Creative included in the process:** reduce handoffs for small jobs.
++ **Approval for changes:** confirm every campaign action.
++ **Ten ad platforms:** useful for varied local clients.
+- **No team management:** employees can't receive individual access.
+- **No client portal or branded report:** prepare client communication elsewhere.
+overall: Punchy Mango is suitable for a freelance consultant with simple campaigns. An agency with several employees should choose a product with roles and logs.
+:::
+
+::: tool lemonado
+best: Keeping every client in a separate workspace
+Lemonado is an AI workspace for marketing teams and agencies. It connects business and marketing sources and can prepare analyses, dashboards and campaign work in the app, Slack or an AI assistant.
+Each client can have its own workspace with separate connections, metrics, instructions and history. Agency mode for up to 20 clients is part of AI-First, which costs $999 a month or $799 with yearly billing. With ten clients, the monthly rate is $99.90 each. The plan includes unlimited seats and 15,000 credits. A branded client portal, white labeling and single sign-on require the Enterprise plan, which has a custom price.
+* **Isolated workspaces:** no shared client context.
+* **Embedded dashboards:** show results in another website or tool.
+* **Scheduled routines:** repeat an analysis for each client.
++ **Strong separation:** clients don't depend on names in one list.
++ **Unlimited employees:** invite specialists and account managers.
++ **Several work environments:** use the web app, Slack or MCP.
+- **Expensive at a small scale:** ten clients only use half the allowance.
+- **Portal costs extra:** AI-First doesn't include the branded version.
+overall: Lemonado is appropriate for larger agencies with strict separation requirements. Smaller teams can organize clients at a lower cost with AdKit.
+:::
+
+::: tool ryze
+best: Selling AI marketing work under the agency's brand
+Ryze AI combines account analysis, campaign automation, creative work and reports. It supports the main ad platforms and has an agency package with white-label functions.
+You can use your own logo, colors, domain and sender address. Agency includes ten client workspaces, team roles, unlimited ad accounts and 3,000 credits for $279 a month. That is $27.90 per client. Each additional workspace costs $25, while the credits are shared. Define approval rules for every workspace before you connect Claude, because automated actions can affect several clients.
+* **White-label interface:** present the platform under your own brand.
+* **Client workspaces:** separate accounts, users and context.
+* **Marketing agents:** automate audits, reports and recurring reviews.
++ **Complete branding:** emails and domains can be customized.
++ **Unlimited ad accounts:** a client with many channels costs no more.
++ **Included client structure:** ten workspaces match the example exactly.
+- **Additional client cost:** $25 is charged for the eleventh workspace.
+- **Shared credits:** one active client can use a large part.
+overall: Ryze AI is a good choice if you offer software access as part of a paid service. If clients only receive a monthly PDF, Opus Growth is less expensive.
+:::
+
+::: tool markifact
+best: Automating client reports and work beyond advertising
+Markifact connects ad platforms with analytics, stores, documents, presentations and messaging tools. Agencies can build AI agents and scheduled workflows for each client.
+An agent might collect monthly results, create slides and send them to an account manager for approval. Team includes ten seats, 10,000 credits, a shared workspace and white-label connection pages for $249 a month, or $24.90 per client. A multi-account request can use one credit, but the total depends on your workflows. Test reporting, optimization and creative tasks separately during the trial.
+* **Client agents:** save instructions, sources and approval rules.
+* **Report production:** create sheets, documents and slides.
+* **Account permissions:** make selected clients read-only.
++ **Useful for full-service agencies:** covers steps beyond the ad account.
++ **Branded authorization:** clients can connect without a shared login.
++ **Many ready templates:** adapt a workflow instead of starting from an empty page.
+- **Usage needs monitoring:** automated work can increase credits.
+- **More than an ads connection:** simple campaign teams may not use it fully.
+overall: Markifact is the best option here for repeated reporting and cross-tool work. If you only need to edit ads, choose Pipeboard or Opus Growth.
+:::
+
+::: tool paidsync
+best: Sharing a large task allowance across clients
+PaidSync is an AI agent for paid media on 14 platforms. It provides audits, recommendations, campaign actions and reports in its own app and through ChatGPT or Claude.
+Team includes 10,000 tasks a month, 20 seats and unlimited brands for $249. The example costs $24.90 per client, while 20 clients would reduce it to about $12.50. Administrators can assign access, and each brand stores its own goals and instructions. Reads are grouped into task units, while changes use the allowance directly. The Pro plan includes ten brands for $99 but only one seat, so it doesn't fit three employees.
+* **Brand context:** keep goals and rules with each client.
+* **Daily priorities:** find accounts with important issues.
+* **Client reports:** provide results with agency branding.
++ **Suitable for growth:** brands don't increase the Team fee.
++ **Large user allowance:** 20 people can work together.
++ **Broad paid media support:** includes major search and social platforms.
+- **High initial price:** ten small clients may not use enough tasks.
+- **Task monitoring:** background work and employees share the total.
+overall: PaidSync becomes attractive with around 20 active clients. Smaller agencies should compare its recommendation features with the lower price of Opus Growth.
+:::
 
 ## For client access and predictable costs
 
@@ -180,83 +257,6 @@ Through its MCP connection, a user can ask an AI app to analyze an account or re
 - **Difficult price comparison:** obtain a quote for total ad spend.
 - **Extensive onboarding:** employees need to learn rules and policies.
 overall: Optmyzr is suitable for established agencies with several levels of responsibility. A three-person team should confirm that it needs this process before paying for the platform.
-:::
-
-## For client workspaces, reports and white-label services
-
-::: tool lemonado
-best: Keeping every client in a separate workspace
-Lemonado is an AI workspace for marketing teams and agencies. It connects business and marketing sources and can prepare analyses, dashboards and campaign work in the app, Slack or an AI assistant.
-Each client can have its own workspace with separate connections, metrics, instructions and history. Agency mode for up to 20 clients is part of AI-First, which costs $999 a month or $799 with yearly billing. With ten clients, the monthly rate is $99.90 each. The plan includes unlimited seats and 15,000 credits. A branded client portal, white labeling and single sign-on require the Enterprise plan, which has a custom price.
-* **Isolated workspaces:** no shared client context.
-* **Embedded dashboards:** show results in another website or tool.
-* **Scheduled routines:** repeat an analysis for each client.
-+ **Strong separation:** clients don't depend on names in one list.
-+ **Unlimited employees:** invite specialists and account managers.
-+ **Several work environments:** use the web app, Slack or MCP.
-- **Expensive at a small scale:** ten clients only use half the allowance.
-- **Portal costs extra:** AI-First doesn't include the branded version.
-overall: Lemonado is appropriate for larger agencies with strict separation requirements. Smaller teams can organize clients at a lower cost with AdKit.
-:::
-
-::: tool ryze
-best: Selling AI marketing work under the agency's brand
-Ryze AI combines account analysis, campaign automation, creative work and reports. It supports the main ad platforms and has an agency package with white-label functions.
-You can use your own logo, colors, domain and sender address. Agency includes ten client workspaces, team roles, unlimited ad accounts and 3,000 credits for $279 a month. That is $27.90 per client. Each additional workspace costs $25, while the credits are shared. Define approval rules for every workspace before you connect Claude, because automated actions can affect several clients.
-* **White-label interface:** present the platform under your own brand.
-* **Client workspaces:** separate accounts, users and context.
-* **Marketing agents:** automate audits, reports and recurring reviews.
-+ **Complete branding:** emails and domains can be customized.
-+ **Unlimited ad accounts:** a client with many channels costs no more.
-+ **Included client structure:** ten workspaces match the example exactly.
-- **Additional client cost:** $25 is charged for the eleventh workspace.
-- **Shared credits:** one active client can use a large part.
-overall: Ryze AI is a good choice if you offer software access as part of a paid service. If clients only receive a monthly PDF, Opus Growth is less expensive.
-:::
-
-::: tool markifact
-best: Automating client reports and work beyond advertising
-Markifact connects ad platforms with analytics, stores, documents, presentations and messaging tools. Agencies can build AI agents and scheduled workflows for each client.
-An agent might collect monthly results, create slides and send them to an account manager for approval. Team includes ten seats, 10,000 credits, a shared workspace and white-label connection pages for $249 a month, or $24.90 per client. A multi-account request can use one credit, but the total depends on your workflows. Test reporting, optimization and creative tasks separately during the trial.
-* **Client agents:** save instructions, sources and approval rules.
-* **Report production:** create sheets, documents and slides.
-* **Account permissions:** make selected clients read-only.
-+ **Useful for full-service agencies:** covers steps beyond the ad account.
-+ **Branded authorization:** clients can connect without a shared login.
-+ **Many ready templates:** adapt a workflow instead of starting from an empty page.
-- **Usage needs monitoring:** automated work can increase credits.
-- **More than an ads connection:** simple campaign teams may not use it fully.
-overall: Markifact is the best option here for repeated reporting and cross-tool work. If you only need to edit ads, choose Pipeboard or Opus Growth.
-:::
-
-::: tool paidsync
-best: Sharing a large task allowance across clients
-PaidSync is an AI agent for paid media on 14 platforms. It provides audits, recommendations, campaign actions and reports in its own app and through ChatGPT or Claude.
-Team includes 10,000 tasks a month, 20 seats and unlimited brands for $249. The example costs $24.90 per client, while 20 clients would reduce it to about $12.50. Administrators can assign access, and each brand stores its own goals and instructions. Reads are grouped into task units, while changes use the allowance directly. The Pro plan includes ten brands for $99 but only one seat, so it doesn't fit three employees.
-* **Brand context:** keep goals and rules with each client.
-* **Daily priorities:** find accounts with important issues.
-* **Client reports:** provide results with agency branding.
-+ **Suitable for growth:** brands don't increase the Team fee.
-+ **Large user allowance:** 20 people can work together.
-+ **Broad paid media support:** includes major search and social platforms.
-- **High initial price:** ten small clients may not use enough tasks.
-- **Task monitoring:** background work and employees share the total.
-overall: PaidSync becomes attractive with around 20 active clients. Smaller agencies should compare its recommendation features with the lower price of Opus Growth.
-:::
-
-::: tool mango
-best: Consultants who manage a few small clients alone
-Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms. It creates images, videos and voiceovers and can use them in paused campaigns.
-A consultant can review one client's ads, prepare new media and set up a simple campaign in the same conversation. Each ad account has a separate daily limit that starts at $50. The Agency plan includes 25 accounts and unlimited tasks for $199, or $19.90 per client in our calculation. However, it doesn't offer separate logins or roles for the example's three employees. A freelancer with up to ten accounts can use Pro for $99.
-* **Account limits:** set a daily maximum for each client.
-* **Media production:** create ads for clients without design files.
-* **Performance check:** find spending, link and tracking problems.
-+ **Creative included in the process:** reduce handoffs for small jobs.
-+ **Approval for changes:** confirm every campaign action.
-+ **Ten ad platforms:** useful for varied local clients.
-- **No team management:** employees can't receive individual access.
-- **No client portal or branded report:** prepare client communication elsewhere.
-overall: Punchy Mango is suitable for a freelance consultant with simple campaigns. An agency with several employees should choose a product with roles and logs.
 :::
 
 ## Which MCP server should your agency choose?

@@ -225,37 +225,22 @@ When a customer registers a return, Loop can offer another size, a different pro
 overall: Loop is useful for growing brands with many size exchanges. Until then, a form with clear return reasons is sufficient.
 :::
 
-## Fashion images
-
-::: tool fashn
-best: Showing additional colors or outfits on AI models
-FASHN is an AI image and video tool for fashion. It creates product photos, virtual try-ons, model images and short clips, and is available on the web, on phones and through an API.
-Start with a real photo shoot for fit and use FASHN for additional colors, poses or backgrounds. You can keep the same AI model across a campaign and request edits in plain language. Check sleeves, hems, patterns and length against the original garment, because an attractive image may still show the wrong cut. New users receive 10 credits. Basic costs $19 a month for 250 credits, and unused credits roll over for a limited time.
-* **Virtual try-on:** places a garment on a selected model.
-* **Consistent models:** uses the same person in several images.
-* **Fashion videos:** turns a selected image into a short clip.
-+ **Less repeated shooting:** additional looks can be produced later.
-+ **Made for clothing:** offers more suitable controls than a general image tool.
-- **Fit can be wrong:** AI images don't prove how an item sits.
-- **Review takes time:** details have to be checked in every image.
-overall: FASHN is a good addition to real product photography. Don't use it as the only source of images for clothing with a special fit.
-:::
-
-::: tool productstudio
-best: Preparing simple product photos inside Merchant Center
-Google Product Studio is a set of AI image tools in Merchant Center. It can remove or replace a background, improve resolution and create product scenes. Merchant Center and Product Studio are free.
-It suits folded items, shoes, bags and accessories photographed from the front. You can improve the image where your Shopping data is managed and add it to the product. Clothing on a moving person is more difficult, and Product Studio isn't a virtual fitting tool. According to Google, it's available everywhere except France and Russia. Video creation is limited to six countries.
-* **Background tools:** creates a plain or styled setting.
-* **Resolution improvement:** enlarges images that are too small.
-* **Merchant Center connection:** adds results to product listings.
-+ **No cost:** useful for basic corrections.
-+ **Direct workflow:** no additional file transfer for Google products.
-- **Limited fashion controls:** poses and fit can't be managed precisely.
-- **Country restrictions:** some functions aren't available everywhere.
-overall: Product Studio is sufficient for simple Google Shopping images. Choose FASHN if you need clothing on models.
-:::
-
 ## Ad platforms and campaign tools
+
+::: tool mango
+best: Reviewing ads against a pasted stock table
+Punchy Mango adds ad management to ChatGPT, Claude and Cursor (now Grok Build). It can read results, change campaigns and create images or videos for Meta, Google, Pinterest and seven other platforms.
+Paste your weekly stock table and ask which running ads promote products with missing sizes. It can prepare a pause or budget change, which is only applied after you approve it. You can then create a new ad for an item with complete stock. This doesn't happen automatically, because Punchy Mango isn't connected to your inventory. It also can't create Shopping or catalog campaigns, so those have to be managed in Google Ads and Meta.
+* **Ad and budget changes:** pauses ads or adjusts budgets after approval.
+* **Image creation:** produces new product scenes from uploaded photos.
+* **Result comparison:** shows spend and cost per purchase across platforms.
++ **Useful weekly routine:** stock and ad data can be discussed together.
++ **No unapproved changes:** you confirm each action.
+- **No product catalogs:** a major limitation for large fashion ranges.
+- **No live stock data:** you have to provide a current table.
+- **Google Search only:** Shopping campaigns aren't available.
+overall: Punchy Mango is suitable for small collections with individually created ads. Brands that depend on Shopping and catalog ads need other tools for the main campaigns.
+:::
 
 ::: tool googleads
 best: Shoppers searching for a specific garment
@@ -299,21 +284,6 @@ Create Pins for a complete situation, such as a linen outfit for a summer weddin
 overall: Pinterest is a sensible second or third channel for style-led brands. It isn't the best choice for clearing stock within a few days.
 :::
 
-::: tool mango
-best: Reviewing ads against a pasted stock table
-Punchy Mango adds ad management to ChatGPT, Claude and Cursor (now Grok Build). It can read results, change campaigns and create images or videos for Meta, Google, Pinterest and seven other platforms.
-Paste your weekly stock table and ask which running ads promote products with missing sizes. It can prepare a pause or budget change, which is only applied after you approve it. You can then create a new ad for an item with complete stock. This doesn't happen automatically, because Punchy Mango isn't connected to your inventory. It also can't create Shopping or catalog campaigns, so those have to be managed in Google Ads and Meta.
-* **Ad and budget changes:** pauses ads or adjusts budgets after approval.
-* **Image creation:** produces new product scenes from uploaded photos.
-* **Result comparison:** shows spend and cost per purchase across platforms.
-+ **Useful weekly routine:** stock and ad data can be discussed together.
-+ **No unapproved changes:** you confirm each action.
-- **No product catalogs:** a major limitation for large fashion ranges.
-- **No live stock data:** you have to provide a current table.
-- **Google Search only:** Shopping campaigns aren't available.
-overall: Punchy Mango is suitable for small collections with individually created ads. Brands that depend on Shopping and catalog ads need other tools for the main campaigns.
-:::
-
 ::: tool cropink
 best: Adding size, material or price information to catalog ads
 Cropink creates designed product images from a feed. It works with Shopify, Meta, XML and CSV sources and supports catalog ads on Facebook, Instagram, TikTok and Snapchat.
@@ -326,6 +296,36 @@ You define a template once and fill it with product data. A fashion brand could 
 - **High step after the free plan:** small brands may not need it.
 - **Needs good photos:** a template can't correct poor product images.
 overall: Cropink is worthwhile for brands with a large catalog and regular Meta spending. For 20 products, use the free plan or design ads individually.
+:::
+
+## Fashion images
+
+::: tool fashn
+best: Showing additional colors or outfits on AI models
+FASHN is an AI image and video tool for fashion. It creates product photos, virtual try-ons, model images and short clips, and is available on the web, on phones and through an API.
+Start with a real photo shoot for fit and use FASHN for additional colors, poses or backgrounds. You can keep the same AI model across a campaign and request edits in plain language. Check sleeves, hems, patterns and length against the original garment, because an attractive image may still show the wrong cut. New users receive 10 credits. Basic costs $19 a month for 250 credits, and unused credits roll over for a limited time.
+* **Virtual try-on:** places a garment on a selected model.
+* **Consistent models:** uses the same person in several images.
+* **Fashion videos:** turns a selected image into a short clip.
++ **Less repeated shooting:** additional looks can be produced later.
++ **Made for clothing:** offers more suitable controls than a general image tool.
+- **Fit can be wrong:** AI images don't prove how an item sits.
+- **Review takes time:** details have to be checked in every image.
+overall: FASHN is a good addition to real product photography. Don't use it as the only source of images for clothing with a special fit.
+:::
+
+::: tool productstudio
+best: Preparing simple product photos inside Merchant Center
+Google Product Studio is a set of AI image tools in Merchant Center. It can remove or replace a background, improve resolution and create product scenes. Merchant Center and Product Studio are free.
+It suits folded items, shoes, bags and accessories photographed from the front. You can improve the image where your Shopping data is managed and add it to the product. Clothing on a moving person is more difficult, and Product Studio isn't a virtual fitting tool. According to Google, it's available everywhere except France and Russia. Video creation is limited to six countries.
+* **Background tools:** creates a plain or styled setting.
+* **Resolution improvement:** enlarges images that are too small.
+* **Merchant Center connection:** adds results to product listings.
++ **No cost:** useful for basic corrections.
++ **Direct workflow:** no additional file transfer for Google products.
+- **Limited fashion controls:** poses and fit can't be managed precisely.
+- **Country restrictions:** some functions aren't available everywhere.
+overall: Product Studio is sufficient for simple Google Shopping images. Choose FASHN if you need clothing on models.
 :::
 
 ## Behavior, profit and account checks

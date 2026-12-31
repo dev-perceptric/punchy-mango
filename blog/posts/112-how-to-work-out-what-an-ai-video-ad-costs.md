@@ -150,6 +150,7 @@ The selection covers free allowances, credit plans, usage-based prices, a voice 
 |---|---|---|---|
 | Google Flow | Learning and tests | Free | Daily credits |
 | CapCut | Editing | Free | Monthly plan and credits |
+| Punchy Mango | Occasional ads in a chat | Free, then $29 a month | Price per creation |
 | Runway | Clearly stated output | $15 a month | Monthly credits |
 | Hailuo AI | Many simple clips | $14.99 a month | Monthly credits |
 | Kling AI | Realistic motion | $10 a month | Monthly credits |
@@ -157,7 +158,6 @@ The selection covers free allowances, credit plans, usage-based prices, a voice 
 | HeyGen | Presenters and clips | $29 a month | Monthly credits |
 | Creatify | Complete presenter ads | $15 a month | Monthly credits |
 | WaveSpeedAI | Exact usage costs | Pay per use | Seconds |
-| Punchy Mango | Occasional ads in a chat | Free, then $29 a month | Price per creation |
 | ElevenLabs | Voiceover | Free, $6 for commercial use | Monthly credits |
 | Icon | Real people | $1,000 for six ads | Finished ads |
 
@@ -191,6 +191,38 @@ In this calculation, CapCut can reduce editing to $0. Import the selected clips,
 - **Premium elements:** one paid effect can require Pro at export.
 - **Final price depends on the account:** region and offers can change it.
 overall: CapCut is a good default editor when you want to control production costs. Don't buy Pro until you know which paid feature you need.
+:::
+
+## Pay-as-you-go tools
+
+Usage-based prices avoid unused subscription credits. They're often better for occasional projects.
+
+::: tool mango
+best: Seeing the total before creating an occasional ad
+Punchy Mango adds image, video, voice, music and advertising tools to ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms and is aimed at small teams that want to create and prepare ads in one conversation.
+You can ask for the cost of several models before you generate. A five-second clip starts at $0.30, a picture at $0.02 and a voice line at about $0.01. The nine attempts in the example would cost $2.70 with the lowest-cost model. Failed creations are credited back, while a completed clip you don't like still counts. Purchased credit starts at $10 and doesn't expire, but monthly plan credit does. Final editing requires another program.
+* **Price confirmation:** appears before every creation.
+* **29 AI models:** cover pictures, video and audio.
+* **Campaign setup:** can place the result in a paused ad.
++ **Suitable for irregular use:** purchased credit remains available.
++ **One balance for several elements:** image, voice and clip are easy to add up.
+- **Minimum purchase:** you need to buy at least $10.
+- **No video editor:** cutting and captions add time elsewhere.
+overall: Punchy Mango fits occasional ads that will also be launched from a chat. For large video volumes, compare the per-second price with WaveSpeedAI or Hailuo.
+:::
+
+::: tool wavespeed
+best: Calculating the exact cost by second
+WaveSpeedAI provides more than 1,000 image, video, audio and language models through a website and an API. Developers can integrate the models, while creators can also use them in a browser or desktop app. There's no monthly fee.
+Video prices are listed per second, so step 2 is already done. HappyWan costs $0.05, Seedance 2.6 Flash $0.08 and the full Seedance 2.6 $0.38 at their normal starting rates. The final price can increase with resolution and settings. Generate drafts with an inexpensive model and compare one final version. Failed video tasks are refunded, but an unsuitable result from a completed task still costs money.
+* **Per-second prices:** displayed on the model page.
+* **Model comparison:** gives access to many providers from one balance.
+* **Browser generator:** works without programming.
++ **No subscription:** you pay nothing in a month without production.
++ **Simple budget:** duration and price are the main inputs.
+- **Technical presentation:** the large model list can be difficult for beginners.
+- **No complete ad process:** scripts, captions and campaign setup are separate.
+overall: WaveSpeedAI is the clearest option for people who want to pay only for generated seconds. Choose a presenter or ad platform if you need more guidance.
 :::
 
 ## Monthly credit plans
@@ -279,38 +311,6 @@ Its price page states what the monthly credits produce. Standard costs $15 and c
 - **Generated scenes are more expensive:** several attempts exceed Standard.
 - **One generation at a time:** the smallest plan slows larger batches.
 overall: Creatify is economical when a presenter carries the ad. For several cinematic product shots, choose a general video model.
-:::
-
-## Pay-as-you-go tools
-
-Usage-based prices avoid unused subscription credits. They're often better for occasional projects.
-
-::: tool wavespeed
-best: Calculating the exact cost by second
-WaveSpeedAI provides more than 1,000 image, video, audio and language models through a website and an API. Developers can integrate the models, while creators can also use them in a browser or desktop app. There's no monthly fee.
-Video prices are listed per second, so step 2 is already done. HappyWan costs $0.05, Seedance 2.6 Flash $0.08 and the full Seedance 2.6 $0.38 at their normal starting rates. The final price can increase with resolution and settings. Generate drafts with an inexpensive model and compare one final version. Failed video tasks are refunded, but an unsuitable result from a completed task still costs money.
-* **Per-second prices:** displayed on the model page.
-* **Model comparison:** gives access to many providers from one balance.
-* **Browser generator:** works without programming.
-+ **No subscription:** you pay nothing in a month without production.
-+ **Simple budget:** duration and price are the main inputs.
-- **Technical presentation:** the large model list can be difficult for beginners.
-- **No complete ad process:** scripts, captions and campaign setup are separate.
-overall: WaveSpeedAI is the clearest option for people who want to pay only for generated seconds. Choose a presenter or ad platform if you need more guidance.
-:::
-
-::: tool mango
-best: Seeing the total before creating an occasional ad
-Punchy Mango adds image, video, voice, music and advertising tools to ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms and is aimed at small teams that want to create and prepare ads in one conversation.
-You can ask for the cost of several models before you generate. A five-second clip starts at $0.30, a picture at $0.02 and a voice line at about $0.01. The nine attempts in the example would cost $2.70 with the lowest-cost model. Failed creations are credited back, while a completed clip you don't like still counts. Purchased credit starts at $10 and doesn't expire, but monthly plan credit does. Final editing requires another program.
-* **Price confirmation:** appears before every creation.
-* **29 AI models:** cover pictures, video and audio.
-* **Campaign setup:** can place the result in a paused ad.
-+ **Suitable for irregular use:** purchased credit remains available.
-+ **One balance for several elements:** image, voice and clip are easy to add up.
-- **Minimum purchase:** you need to buy at least $10.
-- **No video editor:** cutting and captions add time elsewhere.
-overall: Punchy Mango fits occasional ads that will also be launched from a chat. For large video volumes, compare the per-second price with WaveSpeedAI or Hailuo.
 :::
 
 ## Voice and human production

@@ -51,6 +51,7 @@ Keep at least one real photo and a drawing with measurements on every furniture 
 
 | Tool | Best for | Starting price | Suitable products |
 |---|---|---|---|
+| Punchy Mango | Images and campaign setup | Free plan, paid from $29/month | Small ranges |
 | Presti | AI room scenes | Free plan, Pro $49/month | Furniture and larger decor |
 | Soona | Real detail photos | $149 per shoot plus $39/photo | Small items and samples |
 | Google Product Studio | Free image backgrounds | Free | Freestanding decor |
@@ -60,9 +61,38 @@ Keep at least one real photo and a drawing with measurements on every furniture 
 | Meta Ads Manager | Discovery and retargeting | No platform fee | Most products |
 | Vibe.co | Regional streaming TV | No platform fee | Brands with showrooms |
 | Google Ads | Specific product searches | No platform fee | Furniture with clear features |
-| Punchy Mango | Images and campaign setup | Free plan, paid from $29/month | Small ranges |
 | Klaviyo | Follow-up during the decision | Free plan, Email from $20/month | Samples and saved baskets |
 | Google Analytics | Time until purchase | Free | All online stores |
+
+## Converting specific demand
+
+::: tool mango
+best: Creating visuals and paused campaigns for a small product range
+Punchy Mango combines image and video generation with campaign tools for ten ad platforms. You use it through ChatGPT, Claude or Cursor (now Grok Build).
+Provide real photos, dimensions and approved product information, then ask for different ad topics such as size, material and delivery. The assistant can compare the last 90 days, which is useful for a long buying period. It doesn't support product catalogs, so visitors won't automatically see the piece they viewed. On Pinterest, campaigns can target traffic, awareness or engagement. For a showroom, set the local area in the ad platform before activation because Punchy Mango only targets countries.
+* **Several image models:** creates scenes after showing the generation price.
+* **90-day results:** compares campaign costs over a longer period.
+* **Multichannel drafts:** prepares ads for Meta, Pinterest and Google.
++ **Creation and advertising together:** useful for a small marketing team.
++ **Approval before launch:** product images can be checked in detail.
+- **No catalog campaigns:** unsuitable for automatic ads across a large range.
+- **No guaranteed product scale:** general image models may change proportions.
+overall: Punchy Mango can work for a small furniture or decor range with good source photos. Larger retailers should use Cylindo for visuals and the ad platforms' catalog functions.
+:::
+
+::: tool googleads
+best: Reaching shoppers who search for dimensions and features
+Google Ads provides Search, Shopping and other campaign types. It's particularly relevant for people who already know the product category, size or material they need.
+Create focused groups for searches such as "94 inch oak dining table" and "table for eight people". The linked page should match these terms and show dimensions, delivery cost and lead time. Shopping campaigns also need accurate color, material and size data in the product feed. General terms such as "furniture" are expensive and unclear, so they shouldn't take most of a small budget.
+* **Search campaigns:** target individual sizes, materials and room needs.
+* **Shopping campaigns:** compare image, price and store in search results.
+* **Search term data:** reveals features that customers actually request.
++ **High purchase intent:** detailed searches often follow initial planning.
++ **Suitable for focused budgets:** you can begin with a few products.
+- **Large competitors on general terms:** marketplaces have wide reach.
+- **Dependent on product data:** missing dimensions reduce relevance.
+overall: Google Ads is the best first choice for products with clear search terms. New or unusual designs usually need Pinterest or Meta as well.
+:::
 
 ## Product images and visualization
 
@@ -178,36 +208,6 @@ A 30-second film could show the range, the service and the route to a showroom. 
 - **Good video necessary:** simple social clips may look unprofessional.
 - **Indirect effect:** sales are difficult to assign to one view.
 overall: Vibe.co is worth a test for regional furniture stores with a finished video and enough budget. Small online stores should usually begin elsewhere.
-:::
-
-## Converting specific demand
-
-::: tool googleads
-best: Reaching shoppers who search for dimensions and features
-Google Ads provides Search, Shopping and other campaign types. It's particularly relevant for people who already know the product category, size or material they need.
-Create focused groups for searches such as "94 inch oak dining table" and "table for eight people". The linked page should match these terms and show dimensions, delivery cost and lead time. Shopping campaigns also need accurate color, material and size data in the product feed. General terms such as "furniture" are expensive and unclear, so they shouldn't take most of a small budget.
-* **Search campaigns:** target individual sizes, materials and room needs.
-* **Shopping campaigns:** compare image, price and store in search results.
-* **Search term data:** reveals features that customers actually request.
-+ **High purchase intent:** detailed searches often follow initial planning.
-+ **Suitable for focused budgets:** you can begin with a few products.
-- **Large competitors on general terms:** marketplaces have wide reach.
-- **Dependent on product data:** missing dimensions reduce relevance.
-overall: Google Ads is the best first choice for products with clear search terms. New or unusual designs usually need Pinterest or Meta as well.
-:::
-
-::: tool mango
-best: Creating visuals and paused campaigns for a small product range
-Punchy Mango combines image and video generation with campaign tools for ten ad platforms. You use it through ChatGPT, Claude or Cursor (now Grok Build).
-Provide real photos, dimensions and approved product information, then ask for different ad topics such as size, material and delivery. The assistant can compare the last 90 days, which is useful for a long buying period. It doesn't support product catalogs, so visitors won't automatically see the piece they viewed. On Pinterest, campaigns can target traffic, awareness or engagement. For a showroom, set the local area in the ad platform before activation because Punchy Mango only targets countries.
-* **Several image models:** creates scenes after showing the generation price.
-* **90-day results:** compares campaign costs over a longer period.
-* **Multichannel drafts:** prepares ads for Meta, Pinterest and Google.
-+ **Creation and advertising together:** useful for a small marketing team.
-+ **Approval before launch:** product images can be checked in detail.
-- **No catalog campaigns:** unsuitable for automatic ads across a large range.
-- **No guaranteed product scale:** general image models may change proportions.
-overall: Punchy Mango can work for a small furniture or decor range with good source photos. Larger retailers should use Cylindo for visuals and the ad platforms' catalog functions.
 :::
 
 ## Supporting the buying decision

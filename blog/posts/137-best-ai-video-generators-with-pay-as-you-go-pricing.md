@@ -50,11 +50,11 @@ It's sensible to try ideas with a low-cost model in low resolution and to use th
 
 | Tool | Best for | Example price | Works without code? |
 |---|---|---|---|
+| Punchy Mango | Video and campaign from one chat | 5-second video from $0.30 | Yes |
 | WaveSpeedAI | Many models, simple start | HappyWan from $0.05 a second | Yes |
 | Magic Hour | Occasional use | 4,000 credits for $10, no expiry | Yes |
 | Martini | Producing and editing a full spot | $10 for 100 credits | Yes |
 | AdsTurbo | Finished product ads | 500 credits for $8.90 | Yes |
-| Punchy Mango | Video and campaign from one chat | 5-second video from $0.30 | Yes |
 | Google AI Studio | Google's video model with sound | About $0.07 a second at 720p | Partly |
 | fal | Developers who compare models | Kling 4.0 at $0.157 a second | No |
 | Replicate | Experiments with niche models | Wan 2.1 at $0.09 a second in 480p | Partly |
@@ -66,6 +66,23 @@ It's sensible to try ideas with a low-cost model in low resolution and to use th
 ## Tools with a web interface
 
 You can use these six in the browser or in a chat, without programming.
+
+::: tool mango
+best: Paying per clip and launching the ad from the same conversation
+Punchy Mango adds ad management and media generation to ChatGPT, Claude and Cursor (now Grok Build). It creates images, video, voice and music with 29 models and can use the results in campaigns on ten ad platforms.
+The price appears before each generation, and you decide whether to continue. Videos of 5 seconds start at $0.30. Ad creation is available on the free plan, which includes $1 of credit once. Further credit starts at $10 and doesn't expire, and failed jobs are refunded. Afterwards, the clip can go into a new paused campaign on Meta, TikTok or Pinterest, for example. Compared with WaveSpeedAI or fal, the choice of models is much smaller and there's no editor for combining clips.
+* **Price before generation:** you confirm the cost of each clip.
+* **Product photos as a reference:** the clip starts from your own image.
+* **Ad formats:** 1:1, 4:5, 9:16 and 16:9.
+* **Campaign setup:** prepares ads and waits for your approval.
++ **No plan needed for media:** you can buy credit on the free version.
++ **Direct use in ads:** no download and upload between tools.
++ **Creative and results together:** you can ask later which video performed better.
+- **No timeline:** longer ads have to be edited elsewhere.
+- **AI app required:** there's no separate video website.
+- **Ad account needed:** campaigns run through your own account on each platform.
+overall: Punchy Mango makes sense if the video is part of an ad campaign. If you only need clips or want to compare many models, choose a dedicated platform.
+:::
 
 ::: tool wavespeed
 best: Trying many video models without a subscription
@@ -129,23 +146,6 @@ Credit packs are available to everyone, with or without a plan, and stay valid f
 - **Holiday pricing:** the regular pack price isn't clear.
 - **Less control:** you can influence single shots less than in a model platform.
 overall: AdsTurbo is a practical choice for stores that need product ads a few times a year. Use reference ads only as a guide and don't copy another brand's work.
-:::
-
-::: tool mango
-best: Paying per clip and launching the ad from the same conversation
-Punchy Mango adds ad management and media generation to ChatGPT, Claude and Cursor (now Grok Build). It creates images, video, voice and music with 29 models and can use the results in campaigns on ten ad platforms.
-The price appears before each generation, and you decide whether to continue. Videos of 5 seconds start at $0.30. Ad creation is available on the free plan, which includes $1 of credit once. Further credit starts at $10 and doesn't expire, and failed jobs are refunded. Afterwards, the clip can go into a new paused campaign on Meta, TikTok or Pinterest, for example. Compared with WaveSpeedAI or fal, the choice of models is much smaller and there's no editor for combining clips.
-* **Price before generation:** you confirm the cost of each clip.
-* **Product photos as a reference:** the clip starts from your own image.
-* **Ad formats:** 1:1, 4:5, 9:16 and 16:9.
-* **Campaign setup:** prepares ads and waits for your approval.
-+ **No plan needed for media:** you can buy credit on the free version.
-+ **Direct use in ads:** no download and upload between tools.
-+ **Creative and results together:** you can ask later which video performed better.
-- **No timeline:** longer ads have to be edited elsewhere.
-- **AI app required:** there's no separate video website.
-- **Ad account needed:** campaigns run through your own account on each platform.
-overall: Punchy Mango makes sense if the video is part of an ad campaign. If you only need clips or want to compare many models, choose a dedicated platform.
 :::
 
 ::: tool geminitts

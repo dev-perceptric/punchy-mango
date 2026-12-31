@@ -135,6 +135,84 @@ The tools are grouped by how much they can change when you first connect them.
 ::: names
 :::
 
+## Tools that edit with a confirmation step
+
+These can manage Meta campaigns from the start. They differ in how a change is confirmed.
+
+::: tool mango
+best: Small advertisers who want new creative and campaign changes in one chat
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to your ad accounts and acts as an AI agent for them. It supports Meta and nine other ad platforms, checks accounts for problems, edits campaigns and produces images, video and voice.
+You sign in with your email and a six-digit code, ask it to connect Meta and choose the ad account from a link. Each change is prepared first and sent only after you say yes. New Meta campaigns start paused, with one ad set and one ad. Every ad account has a daily limit that begins at $50, and only you can raise it on the website. It's added by server address, so ChatGPT requires a Business, Enterprise or Edu workspace.
+* **Account check:** looks for rejected ads, broken links, tracking problems and wasted spend.
+* **Creative tools:** 29 AI models for images, video and voice, with the price shown first.
+* **Lead forms:** creates them on Meta and shows who signed up.
++ **Built-in approval:** the confirmation doesn't depend on ChatGPT's settings.
++ **Spending limit outside the chat:** the assistant can't raise it.
++ **No-cost entry:** the free plan covers one ad account with 15 tasks a month.
+- **Not for personal ChatGPT plans:** Free, Go and Plus users can't add it by address.
+- **No catalogs or customer lists:** this excludes many larger stores.
+overall: Punchy Mango fits small teams with a ChatGPT workspace that make their own ads. Stores that depend on catalog campaigns need a different connector.
+:::
+
+::: tool adsuploader
+best: Launching large numbers of Meta ads from ChatGPT
+Ads Uploader is a bulk launcher for Meta. You upload image and video files or import them from Google Drive, Dropbox or Frame.io, and it creates ads using the settings of one that already runs. It works in a web app and through ChatGPT, Claude or a command line.
+Its permissions are the most detailed here. Viewing an account, reading it, launching in it and editing it are four settings, and each ad account has its own. Launches and edits can be sent to an inbox for approval. Launching is allowed by default, so change it to require approval before you connect a client account. The ChatGPT app also works on personal plans.
+* **Bulk launch:** creates many ads in one run, including carousels and partnership ads.
+* **Size matching:** assigns 1:1, 4:5 and 9:16 files to the right placements.
+* **Agent Inbox:** holds the agent's launches and edits until you approve them.
++ **Permissions per account:** you can allow launches in one account and reading in another.
++ **Unlimited use:** ad accounts, spend and launches aren't capped.
++ **Works on ChatGPT Plus:** no workspace is needed.
+- **Open default:** the agent may launch until you change the setting.
+- **Meta only:** Google and TikTok need another tool.
+- **No free plan:** Solo costs $59 a month after a 7-day trial.
+overall: Ads Uploader is the best fit for teams that publish dozens of Meta ads a week. With a few ads a month, the subscription is hard to justify.
+:::
+
+::: tool adkit
+best: One business that wants drafts from an approved plugin
+AdKit connects nine ad platforms, including Meta, Google, TikTok and LinkedIn, to ChatGPT and other AI agents. It has an app in ChatGPT's directory, so setup means signing in and authorizing the connection on two screens.
+You choose one of four access levels: off, read-only, drafts, or drafts and publishing. New projects start at the last one. If you set it to drafts, ChatGPT prepares the change and you publish it in AdKit, where the before and after values are shown. The Single Project plan includes one ad account per platform, which is enough for one brand. A connection that isn't used for 90 days expires automatically.
+* **Draft review:** lists proposed changes outside the chat for approval.
+* **Bulk uploads:** builds ads from a set of up to 50 creatives in one request.
+* **Competitor tracking:** follows other brands' Meta ads and alerts you to new ones.
++ **Available in the directory:** no server address to paste.
++ **Automatic expiry:** old access doesn't stay open indefinitely.
++ **No seat fees:** team members are included in every plan.
+- **Publishing on by default:** change the access level before the first request.
+- **Trial only:** after 7 days, a plan costs $49 month to month.
+overall: AdKit works well for a business that wants drafts reviewed in a separate screen. Agencies need the larger plan for several Meta accounts.
+:::
+
+::: tool opusg
+best: Seeing a preview of every edit in the chat
+Opus Growth is an MCP server that links ad accounts and marketing tools to ChatGPT and other AI apps. It covers ten ad platforms, including Meta, along with Google Analytics, Tag Manager, Search Console and WordPress.
+For Meta, look for the "Meta Ads by Opus Growth" plugin. You mention it with @, ask to connect, sign in to Facebook and pick the ad account on a page from Opus Growth. When you ask for a change, ChatGPT shows a preview with the campaign, the action and the new value, and nothing happens until you confirm. New campaigns are created paused, and budget increases are capped in size.
+* **Change previews:** displays the exact edit in the conversation.
+* **Period comparisons:** shows how campaigns developed against an earlier date range.
+* **Tracking tools:** checks Tag Manager and Analytics when Meta conversions look wrong.
++ **Budget protection:** a typing error can't multiply a daily budget.
++ **Trial without a card:** 7 days to test the connection.
+- **One account per platform on Pro:** a second Meta account requires the $99 Agency plan.
+- **No creative production:** you bring your own images and videos.
+overall: Opus Growth is a good choice for managing existing campaigns carefully from the chat. It's less useful if your bottleneck is new creative.
+:::
+
+::: tool adspirer
+best: Connecting Meta and other platforms through one plugin
+Adspirer is an AI agent that plans, builds and monitors campaigns on Meta, Google, TikTok, LinkedIn, Amazon and ChatGPT Ads. It's listed in the ChatGPT directory and can also be used in Claude, Slack and by email.
+You connect Meta on Adspirer's website and then link Adspirer to ChatGPT. Search for "Adspirer Advertising Agents", because the company says an older listing with a similar name no longer works. From a short brief, it builds a Meta campaign with audience, copy and budget and leaves it paused for review. Work is counted in tasks. A performance report uses one, while building a campaign uses several, so the 15 free tasks are mainly a trial.
+* **Campaign building:** turns a written brief into a complete paused campaign.
+* **Memory:** keeps your targets and brand rules for later requests.
+* **Scheduled checks:** reviews pacing, tracking and performance.
++ **Quick to install:** available from the directory with a standard sign-in.
++ **Free plan with all six platforms:** no card required.
+- **Task limits:** Plus includes 150 a month for $49, or $40 billed yearly.
+- **Two similar listings:** installing the old one leads to a failed connection.
+overall: Adspirer is a practical choice if you build campaigns on several platforms. For daily questions about Meta alone, the task limit can be restrictive.
+:::
+
 ## Tools that start read-only
 
 These either can't edit Meta campaigns or keep that ability off until you enable it.
@@ -196,84 +274,6 @@ During sign-in, groas asks whether the assistant may make changes. If you leave 
 - **Workspace plan needed:** the custom server route isn't open to every ChatGPT user.
 - **No one-click undo for Meta:** you have to reverse changes yourself.
 overall: groas suits advertisers who need help a few times a month. If you check results daily, a flat plan is easier to budget for.
-:::
-
-## Tools that edit with a confirmation step
-
-These can manage Meta campaigns from the start. They differ in how a change is confirmed.
-
-::: tool adsuploader
-best: Launching large numbers of Meta ads from ChatGPT
-Ads Uploader is a bulk launcher for Meta. You upload image and video files or import them from Google Drive, Dropbox or Frame.io, and it creates ads using the settings of one that already runs. It works in a web app and through ChatGPT, Claude or a command line.
-Its permissions are the most detailed here. Viewing an account, reading it, launching in it and editing it are four settings, and each ad account has its own. Launches and edits can be sent to an inbox for approval. Launching is allowed by default, so change it to require approval before you connect a client account. The ChatGPT app also works on personal plans.
-* **Bulk launch:** creates many ads in one run, including carousels and partnership ads.
-* **Size matching:** assigns 1:1, 4:5 and 9:16 files to the right placements.
-* **Agent Inbox:** holds the agent's launches and edits until you approve them.
-+ **Permissions per account:** you can allow launches in one account and reading in another.
-+ **Unlimited use:** ad accounts, spend and launches aren't capped.
-+ **Works on ChatGPT Plus:** no workspace is needed.
-- **Open default:** the agent may launch until you change the setting.
-- **Meta only:** Google and TikTok need another tool.
-- **No free plan:** Solo costs $59 a month after a 7-day trial.
-overall: Ads Uploader is the best fit for teams that publish dozens of Meta ads a week. With a few ads a month, the subscription is hard to justify.
-:::
-
-::: tool adkit
-best: One business that wants drafts from an approved plugin
-AdKit connects nine ad platforms, including Meta, Google, TikTok and LinkedIn, to ChatGPT and other AI agents. It has an app in ChatGPT's directory, so setup means signing in and authorizing the connection on two screens.
-You choose one of four access levels: off, read-only, drafts, or drafts and publishing. New projects start at the last one. If you set it to drafts, ChatGPT prepares the change and you publish it in AdKit, where the before and after values are shown. The Single Project plan includes one ad account per platform, which is enough for one brand. A connection that isn't used for 90 days expires automatically.
-* **Draft review:** lists proposed changes outside the chat for approval.
-* **Bulk uploads:** builds ads from a set of up to 50 creatives in one request.
-* **Competitor tracking:** follows other brands' Meta ads and alerts you to new ones.
-+ **Available in the directory:** no server address to paste.
-+ **Automatic expiry:** old access doesn't stay open indefinitely.
-+ **No seat fees:** team members are included in every plan.
-- **Publishing on by default:** change the access level before the first request.
-- **Trial only:** after 7 days, a plan costs $49 month to month.
-overall: AdKit works well for a business that wants drafts reviewed in a separate screen. Agencies need the larger plan for several Meta accounts.
-:::
-
-::: tool opusg
-best: Seeing a preview of every edit in the chat
-Opus Growth is an MCP server that links ad accounts and marketing tools to ChatGPT and other AI apps. It covers ten ad platforms, including Meta, along with Google Analytics, Tag Manager, Search Console and WordPress.
-For Meta, look for the "Meta Ads by Opus Growth" plugin. You mention it with @, ask to connect, sign in to Facebook and pick the ad account on a page from Opus Growth. When you ask for a change, ChatGPT shows a preview with the campaign, the action and the new value, and nothing happens until you confirm. New campaigns are created paused, and budget increases are capped in size.
-* **Change previews:** displays the exact edit in the conversation.
-* **Period comparisons:** shows how campaigns developed against an earlier date range.
-* **Tracking tools:** checks Tag Manager and Analytics when Meta conversions look wrong.
-+ **Budget protection:** a typing error can't multiply a daily budget.
-+ **Trial without a card:** 7 days to test the connection.
-- **One account per platform on Pro:** a second Meta account requires the $99 Agency plan.
-- **No creative production:** you bring your own images and videos.
-overall: Opus Growth is a good choice for managing existing campaigns carefully from the chat. It's less useful if your bottleneck is new creative.
-:::
-
-::: tool mango
-best: Small advertisers who want new creative and campaign changes in one chat
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to your ad accounts and acts as an AI agent for them. It supports Meta and nine other ad platforms, checks accounts for problems, edits campaigns and produces images, video and voice.
-You sign in with your email and a six-digit code, ask it to connect Meta and choose the ad account from a link. Each change is prepared first and sent only after you say yes. New Meta campaigns start paused, with one ad set and one ad. Every ad account has a daily limit that begins at $50, and only you can raise it on the website. It's added by server address, so ChatGPT requires a Business, Enterprise or Edu workspace.
-* **Account check:** looks for rejected ads, broken links, tracking problems and wasted spend.
-* **Creative tools:** 29 AI models for images, video and voice, with the price shown first.
-* **Lead forms:** creates them on Meta and shows who signed up.
-+ **Built-in approval:** the confirmation doesn't depend on ChatGPT's settings.
-+ **Spending limit outside the chat:** the assistant can't raise it.
-+ **No-cost entry:** the free plan covers one ad account with 15 tasks a month.
-- **Not for personal ChatGPT plans:** Free, Go and Plus users can't add it by address.
-- **No catalogs or customer lists:** this excludes many larger stores.
-overall: Punchy Mango fits small teams with a ChatGPT workspace that make their own ads. Stores that depend on catalog campaigns need a different connector.
-:::
-
-::: tool adspirer
-best: Connecting Meta and other platforms through one plugin
-Adspirer is an AI agent that plans, builds and monitors campaigns on Meta, Google, TikTok, LinkedIn, Amazon and ChatGPT Ads. It's listed in the ChatGPT directory and can also be used in Claude, Slack and by email.
-You connect Meta on Adspirer's website and then link Adspirer to ChatGPT. Search for "Adspirer Advertising Agents", because the company says an older listing with a similar name no longer works. From a short brief, it builds a Meta campaign with audience, copy and budget and leaves it paused for review. Work is counted in tasks. A performance report uses one, while building a campaign uses several, so the 15 free tasks are mainly a trial.
-* **Campaign building:** turns a written brief into a complete paused campaign.
-* **Memory:** keeps your targets and brand rules for later requests.
-* **Scheduled checks:** reviews pacing, tracking and performance.
-+ **Quick to install:** available from the directory with a standard sign-in.
-+ **Free plan with all six platforms:** no card required.
-- **Task limits:** Plus includes 150 a month for $49, or $40 billed yearly.
-- **Two similar listings:** installing the old one leads to a failed connection.
-overall: Adspirer is a practical choice if you build campaigns on several platforms. For daily questions about Meta alone, the task limit can be restrictive.
 :::
 
 ## Tools with extra requirements

@@ -159,6 +159,52 @@ Write these conditions down before launch. The amounts belong to the example, so
 ::: names
 :::
 
+## Tools for running the campaigns
+
+::: tool mango
+best: Building and checking a small campaign from a chat
+Punchy Mango manages paid ads from ChatGPT, Claude or Cursor (now Grok Build). It works with ten platforms, including Meta, Google, TikTok and Pinterest, and generates images, video and voiceovers.
+For the test in this guide, you'd ask it to create one Meta sales campaign. It sets up one ad set with one ad, paused, and adds the other two ads one by one. A sales campaign requires a working tracking tag, so finish step 3 first. The daily limit of $50 per ad account covers the example's $40, and only you can raise it.
+* **Approval for every change:** nothing is sent to the ad account without your yes.
+* **Account check:** finds rejected ads, broken links and tracking problems.
+* **Creative tools:** 29 AI models, with the price shown before you start.
++ **Little setup:** no separate dashboard to learn.
++ **Protected budget:** the AI can't exceed the limit you set.
++ **Free trial of the workflow:** one ad account and 15 tasks a month.
+- **No catalogs or Shopping ads:** it isn't suitable for stores that rely on product feeds.
+- **No order data:** it can't read your Shopify sales.
+- **ChatGPT plan:** adding it by link requires Business, Enterprise or Edu. Claude's free plan works.
+overall: Punchy Mango suits stores with a few products that advertise on Meta and want to approve each step. A store with hundreds of products needs a tool that supports catalogs.
+:::
+
+::: tool metaads
+best: Full control over Facebook and Instagram campaigns
+Meta Ads Manager is Meta's own tool for creating, managing and measuring ads on Facebook, Instagram, Messenger and Audience Network. It's free, available on desktop and mobile, and contains every option that Meta offers to advertisers.
+Even if an AI builds the campaign, use Ads Manager for the final check and for emergencies. You'll need to find the campaign switch, the budget, the ad preview and the Delivery column. For a new store, a broad audience is usually sufficient, so most of your time should go into the ads.
+* **Advantage+ creative:** generates text, backgrounds and format changes.
+* **Delivery column:** shows learning status and warnings for worn-out ads.
+* **Catalog ads:** advertise products directly from your store's catalog.
++ **Complete feature set:** nothing on Meta requires another tool.
++ **Mobile app:** you can pause a campaign from your phone.
+- **Many settings:** beginners need time to find the relevant ones.
+- **Default enhancements:** some creative changes are active unless you turn them off.
+overall: Learn the basics of Ads Manager whichever tool you add. It's the most reliable place to verify what's really running.
+:::
+
+::: tool googleads
+best: Reaching people who already search for your product
+Google Ads is Google's platform for ads in Search, Shopping, YouTube, Gmail and partner sites. Stores mainly use Shopping campaigns and Performance Max, which take product titles, photos and prices from the store's product data.
+In the example, Google follows after the first month. If people already have a word for what you sell, it should come first. Shopping ads don't use a written headline, so the product title does the work: "Linen apron, cross back, deep pocket, sage" matches more searches than a product name. Google may spend up to twice the daily budget on a single day and balances it over the month. A budget of $15 a day is therefore limited to about $456 a month.
+* **Shopping campaigns:** show photo, price and store name in search results.
+* **Search terms report:** lists what people typed before they saw an ad.
+* **Negative keywords:** block searches that don't fit.
++ **High purchase intent:** many visitors already know what they want.
++ **Easy product import:** Shopify's Google app connects your catalog.
+- **Limited transparency:** Performance Max decides much of the placement itself.
+- **Depends on product data:** unclear titles reduce how often you appear.
+overall: Google Ads is the first choice for products with clear search demand. For unfamiliar products, start on social media.
+:::
+
 ## Tools for research and the product page
 
 ::: tool shopify
@@ -248,52 +294,6 @@ Paste the product page, ask for three different openings and compare them before
 - **Limited credits:** 55 a month don't cover many longer videos.
 - **One video at a time:** Standard allows a single generation at once.
 overall: Creatify is a practical choice if you lack video material. Stores that can film their product well should use it for variations only.
-:::
-
-## Tools for running the campaigns
-
-::: tool metaads
-best: Full control over Facebook and Instagram campaigns
-Meta Ads Manager is Meta's own tool for creating, managing and measuring ads on Facebook, Instagram, Messenger and Audience Network. It's free, available on desktop and mobile, and contains every option that Meta offers to advertisers.
-Even if an AI builds the campaign, use Ads Manager for the final check and for emergencies. You'll need to find the campaign switch, the budget, the ad preview and the Delivery column. For a new store, a broad audience is usually sufficient, so most of your time should go into the ads.
-* **Advantage+ creative:** generates text, backgrounds and format changes.
-* **Delivery column:** shows learning status and warnings for worn-out ads.
-* **Catalog ads:** advertise products directly from your store's catalog.
-+ **Complete feature set:** nothing on Meta requires another tool.
-+ **Mobile app:** you can pause a campaign from your phone.
-- **Many settings:** beginners need time to find the relevant ones.
-- **Default enhancements:** some creative changes are active unless you turn them off.
-overall: Learn the basics of Ads Manager whichever tool you add. It's the most reliable place to verify what's really running.
-:::
-
-::: tool mango
-best: Building and checking a small campaign from a chat
-Punchy Mango manages paid ads from ChatGPT, Claude or Cursor (now Grok Build). It works with ten platforms, including Meta, Google, TikTok and Pinterest, and generates images, video and voiceovers.
-For the test in this guide, you'd ask it to create one Meta sales campaign. It sets up one ad set with one ad, paused, and adds the other two ads one by one. A sales campaign requires a working tracking tag, so finish step 3 first. The daily limit of $50 per ad account covers the example's $40, and only you can raise it.
-* **Approval for every change:** nothing is sent to the ad account without your yes.
-* **Account check:** finds rejected ads, broken links and tracking problems.
-* **Creative tools:** 29 AI models, with the price shown before you start.
-+ **Little setup:** no separate dashboard to learn.
-+ **Protected budget:** the AI can't exceed the limit you set.
-+ **Free trial of the workflow:** one ad account and 15 tasks a month.
-- **No catalogs or Shopping ads:** it isn't suitable for stores that rely on product feeds.
-- **No order data:** it can't read your Shopify sales.
-- **ChatGPT plan:** adding it by link requires Business, Enterprise or Edu. Claude's free plan works.
-overall: Punchy Mango suits stores with a few products that advertise on Meta and want to approve each step. A store with hundreds of products needs a tool that supports catalogs.
-:::
-
-::: tool googleads
-best: Reaching people who already search for your product
-Google Ads is Google's platform for ads in Search, Shopping, YouTube, Gmail and partner sites. Stores mainly use Shopping campaigns and Performance Max, which take product titles, photos and prices from the store's product data.
-In the example, Google follows after the first month. If people already have a word for what you sell, it should come first. Shopping ads don't use a written headline, so the product title does the work: "Linen apron, cross back, deep pocket, sage" matches more searches than a product name. Google may spend up to twice the daily budget on a single day and balances it over the month. A budget of $15 a day is therefore limited to about $456 a month.
-* **Shopping campaigns:** show photo, price and store name in search results.
-* **Search terms report:** lists what people typed before they saw an ad.
-* **Negative keywords:** block searches that don't fit.
-+ **High purchase intent:** many visitors already know what they want.
-+ **Easy product import:** Shopify's Google app connects your catalog.
-- **Limited transparency:** Performance Max decides much of the placement itself.
-- **Depends on product data:** unclear titles reduce how often you appear.
-overall: Google Ads is the first choice for products with clear search demand. For unfamiliar products, start on social media.
 :::
 
 ## Tools for larger catalogs

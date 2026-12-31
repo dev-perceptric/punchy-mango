@@ -39,10 +39,10 @@ If several patterns apply, check tracking first. Otherwise, you may make creativ
 
 | Tool | What it audits | Uses AI | Starting price |
 |---|---|---|---|
+| Punchy Mango | Rejected ads, links, tracking and waste | Yes | Free, then $29 a month |
 | Lebesgue | Store, ads and profit | Yes | Free |
 | Madgicx | Meta campaigns and creatives | Yes | $45 a month |
 | AdAmigo.ai | Ongoing account optimization | Yes | $99 a month |
-| Punchy Mango | Rejected ads, links, tracking and waste | Yes | Free, then $29 a month |
 | Meta Ads Manager | Delivery, audience and placement results | Yes | Free |
 | Motion | Creative performance | Yes | Price on request |
 | WASK | Campaigns and weak ads | Yes | $25 a month |
@@ -55,6 +55,22 @@ If several patterns apply, check tracking first. Otherwise, you may make creativ
 ## Tools for a full account overview
 
 Choose one of these if you don't know the cause yet. They check several areas and help you decide what needs a detailed review.
+
+::: tool mango
+best: Quick checks for technical errors and wasted spend
+Punchy Mango brings advertising tools into ChatGPT, Claude and Cursor (now Grok Build). It works with ten ad platforms and can check accounts, create ads and change campaigns after confirmation.
+For a Facebook account, it checks whether ads have been rejected, links work, conversions are tracked and money was spent without a result. If it finds an unclear offer, it can also change the text of a Meta ad after you approve the new version. The analysis is limited to spend, results, cost per result, return and clicks for up to 90 days. It can't show age groups, placements or frequency, which are important for diagnosing creative fatigue.
+* **Four-part account check:** covers rejections, links, tracking and waste.
+* **Meta text changes:** correct a message without leaving the chat.
+* **Budget adjustments:** move money after you confirm the amounts.
++ **Quick to understand:** findings are explained in plain language.
++ **Short path to a correction:** the next action is prepared immediately.
++ **Free test:** one account and 15 monthly tasks cost nothing.
+- **Limited metrics:** reach, frequency and placement data are missing.
+- **No landing page behavior:** it can't show why visitors leave.
+- **Manual reviews only:** you have to request each check.
+overall: Punchy Mango is useful for a weekly check of a small account. Use Ads Manager, Motion or Clarity to investigate the cause in detail.
+:::
 
 ::: tool lebesgue
 best: Free ad audits for online stores
@@ -99,22 +115,6 @@ It works as a continuous audit. You review a limited number of recommendations, 
 - **Limited Entry plan:** active teams may reach the usage limits.
 - **No detailed historical report:** another tool is better for documenting an inherited account.
 overall: AdAmigo.ai suits owners who want regular guidance and can review it daily. It isn't necessary if you only need one audit.
-:::
-
-::: tool mango
-best: Quick checks for technical errors and wasted spend
-Punchy Mango brings advertising tools into ChatGPT, Claude and Cursor (now Grok Build). It works with ten ad platforms and can check accounts, create ads and change campaigns after confirmation.
-For a Facebook account, it checks whether ads have been rejected, links work, conversions are tracked and money was spent without a result. If it finds an unclear offer, it can also change the text of a Meta ad after you approve the new version. The analysis is limited to spend, results, cost per result, return and clicks for up to 90 days. It can't show age groups, placements or frequency, which are important for diagnosing creative fatigue.
-* **Four-part account check:** covers rejections, links, tracking and waste.
-* **Meta text changes:** correct a message without leaving the chat.
-* **Budget adjustments:** move money after you confirm the amounts.
-+ **Quick to understand:** findings are explained in plain language.
-+ **Short path to a correction:** the next action is prepared immediately.
-+ **Free test:** one account and 15 monthly tasks cost nothing.
-- **Limited metrics:** reach, frequency and placement data are missing.
-- **No landing page behavior:** it can't show why visitors leave.
-- **Manual reviews only:** you have to request each check.
-overall: Punchy Mango is useful for a weekly check of a small account. Use Ads Manager, Motion or Clarity to investigate the cause in detail.
 :::
 
 ::: tool metaads

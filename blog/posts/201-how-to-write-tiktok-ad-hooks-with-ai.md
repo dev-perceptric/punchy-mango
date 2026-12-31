@@ -239,6 +239,36 @@ Create tags for the five hook types and save examples according to the first act
 overall: Foreplay is a practical choice for teams that regularly brief creators. Occasional advertisers can save links and screenshots manually.
 :::
 
+## Testing and learning
+
+::: tool mango
+best: Launching selected TikTok hooks from an AI chat
+Punchy Mango connects ad accounts with ChatGPT, Claude and Cursor (now Grok Build). For TikTok, it can create Smart+ sales, lead, traffic and video view campaigns.
+A finished video is required. You can provide your edited hooks or generate a video in the chat after you see the price. The campaign is created paused with one ad, and additional versions are added separately. Later, compare spend, clicks and cost per result for each ad. Hook-specific 2-second and 6-second view rates have to be checked in TikTok Ads Manager. A sales campaign also needs a tracking tag on the website.
+* **Video generation:** creates new clips with several AI models.
+* **TikTok campaign setup:** connects creative, budget and country.
+* **Results by ad:** shows which version produces cheaper outcomes.
++ **One conversation from script to campaign:** fewer transfers are necessary.
++ **Paused creation:** each version can be reviewed before it spends money.
+- **No split test setup:** use TikTok for equal traffic distribution.
+- **Slow for ten versions:** every ad is added and approved individually.
+overall: Punchy Mango suits small teams that launch a few selected hooks. For detailed retention analysis, combine it with TikTok's reports.
+:::
+
+::: tool motion
+best: Comparing hook types across many ads
+Motion analyzes ad creatives from TikTok, Meta, YouTube and LinkedIn accounts. It displays each ad with its performance and groups ads by visual and message characteristics.
+With consistent names or AI tags, you can compare all sound hooks with all question hooks over several months. This produces broader findings than a comparison between two ads. It works best for accounts that release new videos every week and generate enough conversions. Professional has custom pricing. A free Community plan has been announced, but the site still lists a waiting list.
+* **Creative groups:** combine ads by hook, format or theme.
+* **Visual reports:** show videos next to retention and cost.
+* **Trend analysis:** identifies openings that lose effectiveness.
++ **Useful for creative planning:** results lead to clear production decisions.
++ **Several ad platforms:** teams can compare patterns across channels.
+- **No public main price:** contact sales for a quote.
+- **Requires sufficient volume:** small accounts can use a spreadsheet.
+overall: Motion suits brands and agencies with continuous video production. Introduce it when manual comparisons take too much time.
+:::
+
 ## Filming and editing
 
 ::: tool edits
@@ -339,36 +369,6 @@ For a hook, you can record the same short sentence in several moods, such as cal
 - **May sound less personal:** a real speaker can be more credible.
 - **Disclosure rules apply:** follow TikTok's requirements for AI audio.
 overall: ElevenLabs is a good addition for voiceover-based hooks. If the product sound is the central proof, record the real sound.
-:::
-
-## Testing and learning
-
-::: tool motion
-best: Comparing hook types across many ads
-Motion analyzes ad creatives from TikTok, Meta, YouTube and LinkedIn accounts. It displays each ad with its performance and groups ads by visual and message characteristics.
-With consistent names or AI tags, you can compare all sound hooks with all question hooks over several months. This produces broader findings than a comparison between two ads. It works best for accounts that release new videos every week and generate enough conversions. Professional has custom pricing. A free Community plan has been announced, but the site still lists a waiting list.
-* **Creative groups:** combine ads by hook, format or theme.
-* **Visual reports:** show videos next to retention and cost.
-* **Trend analysis:** identifies openings that lose effectiveness.
-+ **Useful for creative planning:** results lead to clear production decisions.
-+ **Several ad platforms:** teams can compare patterns across channels.
-- **No public main price:** contact sales for a quote.
-- **Requires sufficient volume:** small accounts can use a spreadsheet.
-overall: Motion suits brands and agencies with continuous video production. Introduce it when manual comparisons take too much time.
-:::
-
-::: tool mango
-best: Launching selected TikTok hooks from an AI chat
-Punchy Mango connects ad accounts with ChatGPT, Claude and Cursor (now Grok Build). For TikTok, it can create Smart+ sales, lead, traffic and video view campaigns.
-A finished video is required. You can provide your edited hooks or generate a video in the chat after you see the price. The campaign is created paused with one ad, and additional versions are added separately. Later, compare spend, clicks and cost per result for each ad. Hook-specific 2-second and 6-second view rates have to be checked in TikTok Ads Manager. A sales campaign also needs a tracking tag on the website.
-* **Video generation:** creates new clips with several AI models.
-* **TikTok campaign setup:** connects creative, budget and country.
-* **Results by ad:** shows which version produces cheaper outcomes.
-+ **One conversation from script to campaign:** fewer transfers are necessary.
-+ **Paused creation:** each version can be reviewed before it spends money.
-- **No split test setup:** use TikTok for equal traffic distribution.
-- **Slow for ten versions:** every ad is added and approved individually.
-overall: Punchy Mango suits small teams that launch a few selected hooks. For detailed retention analysis, combine it with TikTok's reports.
 :::
 
 ## How to choose

@@ -50,6 +50,7 @@ Staying makes sense if you spend less than $1,000 a month, use the grid and clie
 
 | Tool | Best for | Starting price | AdEspresso function it replaces |
 |---|---|---|---|
+| Punchy Mango | Work in an AI chat | Free, then $29 a month | Campaign creation |
 | Meta Ads Manager | Free split tests | Free | Testing, simple rules |
 | Birch | Automated rules | $99 a month for rules | Optimization, post boosting |
 | Madgicx | Meta analysis | $45 a month | Optimization, creative insight |
@@ -59,10 +60,58 @@ Staying makes sense if you spend less than $1,000 a month, use the grid and clie
 | Zeely | Beginners | $59 a month | Ad creation |
 | WASK | Google and Meta | $25 a month | Rules, ad creation |
 | Plai | Several channels | $97 a month | Campaign creation |
-| Punchy Mango | Work in an AI chat | Free, then $29 a month | Campaign creation |
 | LeadSync | Lead delivery | $24 a month | Lead sync |
 | Swydo | Client reports | $62 a month, billed yearly | PDF reports |
 | Metricool | Organic posts and ads | Free, then $25 a month | Post analysis |
+
+## For more channels
+
+These tools extend the work beyond Facebook and Instagram.
+
+::: tool mango
+best: Creating and managing ads in ChatGPT or Claude with approval
+Punchy Mango lets you run paid ads from a conversation in ChatGPT, Claude or Cursor (now Grok Build). It works with Meta and nine other ad platforms and can generate images, videos and voiceovers.
+You describe the campaign, choose or create an ad and approve the setup. It's created paused, with one ad set and one ad, and further ads are added one at a time. That's enough for a small campaign but doesn't replace a grid with dozens of combinations. The Plus plan costs $29 a month for three ad accounts with unlimited tasks. AdEspresso's Starter plan limits you to $1,000 in monthly spend, whereas this price doesn't depend on spend.
+* **Approval before changes:** you confirm every edit and every launch.
+* **Creative production:** makes images, clips and voiceovers and quotes the cost beforehand.
+* **Account check:** finds rejected ads, broken links and spend without results.
++ **Ten ad platforms:** the same instructions work beyond Meta.
++ **Daily spending limit:** starts at $50 per ad account, and the AI can't raise it.
++ **No cost to try:** the free plan covers one ad account with 15 tasks a month.
+- **No A/B tests:** AdEspresso's main function is missing.
+- **No client features:** there are no approval links, branded PDFs or teammate logins.
+overall: Punchy Mango is a practical choice for owners who want to create and manage ads in a chat. Teams that left AdEspresso for better testing should choose another option.
+:::
+
+::: tool wask
+best: Small advertisers who want Google and Meta in one tool
+WASK manages and optimizes Google and Meta campaigns and also supports OpenAI's ads. It offers workflow templates, an AI agent, a design area and tools for managing ad comments.
+Its workflows replace AdEspresso's rules. You choose a template or define conditions such as cost or click rate, then decide whether changes run automatically or need your confirmation. WASK can also redesign ads that perform poorly. The price follows your ad spend: $25 a month at $2,500, with unlimited Google and Meta accounts. That's half of AdEspresso's Starter price at a higher spend level.
+* **Optimization workflows:** combine conditions, actions and reports.
+* **WASK Agent:** answers questions and prepares tasks for your campaigns.
+* **Creative tools:** produce and revise images and videos.
++ **Low cost for small budgets:** suitable below $2,500 in monthly spend.
++ **No account limit:** useful for freelancers with several clients.
++ **Manual or automatic:** you choose the level of control.
+- **Limited AI credits:** 75 a month at the $2,500 level.
+- **Rising price:** the fee grows with ad spend.
+overall: WASK is the closest affordable replacement for a small business that also uses Google Ads. Heavy creative production will exceed its credits.
+:::
+
+::: tool plai
+best: Non-specialists who want to start on several platforms
+Plai helps businesses create ads, publish social posts and manage leads. It launches campaigns on Meta, Google, TikTok, LinkedIn and other platforms and includes landing pages and a content calendar.
+You connect your website and answer questions about your goal, and Plai prepares the campaign, texts and audience. The "Optimize for Me" option adjusts creatives and budgets afterwards. AdEspresso offers more control over single tests, while Plai covers more of a small company's weekly marketing. The Brand plan costs $97 a month for one brand. Spend above $20,000 a month carries an additional 2.5% fee.
+* **Multi-channel launch:** prepares ads for several platforms in one place.
+* **Creative Hub:** generates images, videos and AI presenters.
+* **Lead and landing page tools:** cover the steps after the click.
++ **Simple setup:** questions replace most of the technical settings.
++ **LinkedIn and TikTok included:** neither is available in AdEspresso.
++ **Posts and ads together:** one calendar for both.
+- **No publishing in the trial:** you can only prepare campaigns.
+- **Limited test detail:** it suits launches better than controlled experiments.
+overall: Plai works for businesses that want guided advertising on several channels. For systematic split tests on Meta, it isn't a direct replacement.
+:::
 
 ## For testing and optimization
 
@@ -175,55 +224,6 @@ You choose from image and video references, generate versions and launch them wi
 - **Very large plan step:** nothing is offered between $59 and $375.
 - **Few campaign options:** structured tests need another tool.
 overall: Zeely is a reasonable start for a small store that lacks creatives. Experienced advertisers will reach the limits of its first plan quickly.
-:::
-
-## For more channels
-
-These tools extend the work beyond Facebook and Instagram.
-
-::: tool wask
-best: Small advertisers who want Google and Meta in one tool
-WASK manages and optimizes Google and Meta campaigns and also supports OpenAI's ads. It offers workflow templates, an AI agent, a design area and tools for managing ad comments.
-Its workflows replace AdEspresso's rules. You choose a template or define conditions such as cost or click rate, then decide whether changes run automatically or need your confirmation. WASK can also redesign ads that perform poorly. The price follows your ad spend: $25 a month at $2,500, with unlimited Google and Meta accounts. That's half of AdEspresso's Starter price at a higher spend level.
-* **Optimization workflows:** combine conditions, actions and reports.
-* **WASK Agent:** answers questions and prepares tasks for your campaigns.
-* **Creative tools:** produce and revise images and videos.
-+ **Low cost for small budgets:** suitable below $2,500 in monthly spend.
-+ **No account limit:** useful for freelancers with several clients.
-+ **Manual or automatic:** you choose the level of control.
-- **Limited AI credits:** 75 a month at the $2,500 level.
-- **Rising price:** the fee grows with ad spend.
-overall: WASK is the closest affordable replacement for a small business that also uses Google Ads. Heavy creative production will exceed its credits.
-:::
-
-::: tool plai
-best: Non-specialists who want to start on several platforms
-Plai helps businesses create ads, publish social posts and manage leads. It launches campaigns on Meta, Google, TikTok, LinkedIn and other platforms and includes landing pages and a content calendar.
-You connect your website and answer questions about your goal, and Plai prepares the campaign, texts and audience. The "Optimize for Me" option adjusts creatives and budgets afterwards. AdEspresso offers more control over single tests, while Plai covers more of a small company's weekly marketing. The Brand plan costs $97 a month for one brand. Spend above $20,000 a month carries an additional 2.5% fee.
-* **Multi-channel launch:** prepares ads for several platforms in one place.
-* **Creative Hub:** generates images, videos and AI presenters.
-* **Lead and landing page tools:** cover the steps after the click.
-+ **Simple setup:** questions replace most of the technical settings.
-+ **LinkedIn and TikTok included:** neither is available in AdEspresso.
-+ **Posts and ads together:** one calendar for both.
-- **No publishing in the trial:** you can only prepare campaigns.
-- **Limited test detail:** it suits launches better than controlled experiments.
-overall: Plai works for businesses that want guided advertising on several channels. For systematic split tests on Meta, it isn't a direct replacement.
-:::
-
-::: tool mango
-best: Creating and managing ads in ChatGPT or Claude with approval
-Punchy Mango lets you run paid ads from a conversation in ChatGPT, Claude or Cursor (now Grok Build). It works with Meta and nine other ad platforms and can generate images, videos and voiceovers.
-You describe the campaign, choose or create an ad and approve the setup. It's created paused, with one ad set and one ad, and further ads are added one at a time. That's enough for a small campaign but doesn't replace a grid with dozens of combinations. The Plus plan costs $29 a month for three ad accounts with unlimited tasks. AdEspresso's Starter plan limits you to $1,000 in monthly spend, whereas this price doesn't depend on spend.
-* **Approval before changes:** you confirm every edit and every launch.
-* **Creative production:** makes images, clips and voiceovers and quotes the cost beforehand.
-* **Account check:** finds rejected ads, broken links and spend without results.
-+ **Ten ad platforms:** the same instructions work beyond Meta.
-+ **Daily spending limit:** starts at $50 per ad account, and the AI can't raise it.
-+ **No cost to try:** the free plan covers one ad account with 15 tasks a month.
-- **No A/B tests:** AdEspresso's main function is missing.
-- **No client features:** there are no approval links, branded PDFs or teammate logins.
-overall: Punchy Mango is a practical choice for owners who want to create and manage ads in a chat. Teams that left AdEspresso for better testing should choose another option.
 :::
 
 ## For leads, reports and posts

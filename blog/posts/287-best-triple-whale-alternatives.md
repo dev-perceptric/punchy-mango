@@ -63,6 +63,7 @@ As an example, consider a Shopify store with 700 orders and $9,000 in ad spend a
 | TrueProfit | Shopify profit | $35/month | Profit dashboard |
 | Lebesgue | Broad reporting for smaller stores | Free plan, paid from $79/month | Dashboard and AI |
 | Polar Analytics | Shared data for larger brands | Price on request | Dashboard and AI |
+| Punchy Mango | Managing ads through an AI assistant | Free plan, paid from $29/month | Part of the AI functions |
 | wetracked.io | Better conversion data in ad accounts | $49/month | Tracking |
 | Elevar | Server-side tracking | Free plan, paid from $225/month | Tracking |
 | RedTrack | Several stores and affiliate channels | $141/month, billed yearly | Attribution |
@@ -70,7 +71,6 @@ As an example, consider a Shopify store with 700 orders and $9,000 in ad spend a
 | Northbeam | High spend across several channels | Custom | Attribution and models |
 | Haus | Marketing experiments | Custom | Incrementality tests |
 | Motion | Creative analysis | Custom | Ad reports |
-| Punchy Mango | Managing ads through an AI assistant | Free plan, paid from $29/month | Part of the AI functions |
 | Google Analytics | Basic website reporting | Free | Channel reports |
 
 ## Profit and business reporting
@@ -115,6 +115,51 @@ Compared with Triple Whale, Polar is particularly relevant for companies that wa
 - **High starting cost:** small stores won't use the full scope.
 - **Sales process required:** you can't choose and start every plan directly.
 overall: Polar is suitable for growing brands with several teams and complex questions. For a founder who only checks daily profit, it's too extensive.
+:::
+
+## Experiments and creative analysis
+
+::: tool mango
+best: Checking results and preparing ad changes in ChatGPT or Claude
+Punchy Mango is an AI tool for managing ads on ten platforms, including Meta, Google and TikTok. It works in ChatGPT, Claude and Cursor, which is now called Grok Build.
+It replaces only a small part of Triple Whale. You can ask which ad sets spent money without a sale, check rejected ads and prepare a budget change or new campaign. The information comes from the ad platforms and covers up to 90 days. There is no store pixel, profit calculation or independent attribution. If Meta and Google both claim the same sale, Punchy Mango can't decide which one was responsible.
+* **Questions about campaigns:** summarizes spend, purchases and return.
+* **Change proposals:** prepares pauses, budgets and new ads for confirmation.
+* **Image and video creation:** produces new creative within the same conversation.
++ **Direct connection to action:** a finding can become a paused draft or approved change.
++ **Low entry cost:** the free plan covers one account and 15 monthly tasks.
+- **No store or profit data:** another tool is needed for financial reporting.
+- **No team logins:** each person needs a separate account.
+- **No scheduled alerts:** you have to request a check.
+overall: Punchy Mango fits small teams that mainly want to manage ads through an AI assistant. Don't choose it as a replacement for Triple Whale's attribution or dashboard.
+:::
+
+::: tool haus
+best: Measuring whether ads create additional sales
+Haus runs controlled marketing experiments. In a regional test, ads are shown in some areas and withheld in others, and the difference in sales is then compared.
+This answers another question than Triple Whale's pixel. Attribution describes the contacts before a purchase, while an experiment estimates how many purchases wouldn't have happened without the ads. Basics is intended for US brands on Shopify and Amazon. Core and Plus add more channels, international tests, analysts and marketing mix models. Prices are available after a demo. Stores with few orders may not receive a clear result.
+* **Regional experiments:** compares areas with and without advertising.
+* **Sales channel measurement:** includes Shopify and Amazon orders.
+* **Marketing mix model:** uses experiment results in higher plans.
++ **Evidence of additional effect:** doesn't depend only on clicks.
++ **Privacy-friendly method:** regional sales can be compared without individual tracking.
+- **Enough orders required:** small stores should expect uncertain results.
+- **Tests can cost sales:** advertising is reduced in selected areas.
+overall: Haus is suitable when a brand spends enough to question complete channels. It complements daily reporting and doesn't replace a profit dashboard.
+:::
+
+::: tool motion
+best: Finding out which creative ideas work
+Motion is a creative analytics service covering Meta, TikTok, YouTube and LinkedIn. It groups ads by topic, hook, format and performance and supports creative teams with AI tags and reports.
+Triple Whale also reports on ads, but Motion provides more help with the next production round. Teams can compare, for example, product demonstrations with customer reviews and see where viewers leave a video. It's useful when you publish many new ads each month. Professional has a custom price and unlimited seats, with a free trial. Our [Motion alternatives](/blog/best-motion-alternatives-for-creative-analytics) article covers similar products.
+* **Creative grouping:** compares ads by message, visual and format.
+* **AI tags:** recognizes themes and elements in videos.
+* **Competitor tracking:** collects current ads from selected brands.
++ **Useful for production teams:** reports lead to specific new versions.
++ **No fee per seat:** editors, writers and media buyers can use the same reports.
+- **No store profit:** financial decisions need another source.
+- **Limited value for few ads:** Ads Manager may be sufficient.
+overall: Motion is the right alternative if you mainly want to improve creative. It isn't intended for complete ecommerce reporting.
 :::
 
 ## Tracking and attribution
@@ -187,51 +232,6 @@ Its reports distinguish new and returning customers and include customer contact
 - **No public prices:** comparison depends on a sales offer.
 - **High data requirement:** small budgets provide limited reliable information.
 overall: Northbeam is an alternative for brands with specialists and significant ad spend. Stores with one or two channels usually don't need its measurement depth.
-:::
-
-## Experiments and creative analysis
-
-::: tool haus
-best: Measuring whether ads create additional sales
-Haus runs controlled marketing experiments. In a regional test, ads are shown in some areas and withheld in others, and the difference in sales is then compared.
-This answers another question than Triple Whale's pixel. Attribution describes the contacts before a purchase, while an experiment estimates how many purchases wouldn't have happened without the ads. Basics is intended for US brands on Shopify and Amazon. Core and Plus add more channels, international tests, analysts and marketing mix models. Prices are available after a demo. Stores with few orders may not receive a clear result.
-* **Regional experiments:** compares areas with and without advertising.
-* **Sales channel measurement:** includes Shopify and Amazon orders.
-* **Marketing mix model:** uses experiment results in higher plans.
-+ **Evidence of additional effect:** doesn't depend only on clicks.
-+ **Privacy-friendly method:** regional sales can be compared without individual tracking.
-- **Enough orders required:** small stores should expect uncertain results.
-- **Tests can cost sales:** advertising is reduced in selected areas.
-overall: Haus is suitable when a brand spends enough to question complete channels. It complements daily reporting and doesn't replace a profit dashboard.
-:::
-
-::: tool motion
-best: Finding out which creative ideas work
-Motion is a creative analytics service covering Meta, TikTok, YouTube and LinkedIn. It groups ads by topic, hook, format and performance and supports creative teams with AI tags and reports.
-Triple Whale also reports on ads, but Motion provides more help with the next production round. Teams can compare, for example, product demonstrations with customer reviews and see where viewers leave a video. It's useful when you publish many new ads each month. Professional has a custom price and unlimited seats, with a free trial. Our [Motion alternatives](/blog/best-motion-alternatives-for-creative-analytics) article covers similar products.
-* **Creative grouping:** compares ads by message, visual and format.
-* **AI tags:** recognizes themes and elements in videos.
-* **Competitor tracking:** collects current ads from selected brands.
-+ **Useful for production teams:** reports lead to specific new versions.
-+ **No fee per seat:** editors, writers and media buyers can use the same reports.
-- **No store profit:** financial decisions need another source.
-- **Limited value for few ads:** Ads Manager may be sufficient.
-overall: Motion is the right alternative if you mainly want to improve creative. It isn't intended for complete ecommerce reporting.
-:::
-
-::: tool mango
-best: Checking results and preparing ad changes in ChatGPT or Claude
-Punchy Mango is an AI tool for managing ads on ten platforms, including Meta, Google and TikTok. It works in ChatGPT, Claude and Cursor, which is now called Grok Build.
-It replaces only a small part of Triple Whale. You can ask which ad sets spent money without a sale, check rejected ads and prepare a budget change or new campaign. The information comes from the ad platforms and covers up to 90 days. There is no store pixel, profit calculation or independent attribution. If Meta and Google both claim the same sale, Punchy Mango can't decide which one was responsible.
-* **Questions about campaigns:** summarizes spend, purchases and return.
-* **Change proposals:** prepares pauses, budgets and new ads for confirmation.
-* **Image and video creation:** produces new creative within the same conversation.
-+ **Direct connection to action:** a finding can become a paused draft or approved change.
-+ **Low entry cost:** the free plan covers one account and 15 monthly tasks.
-- **No store or profit data:** another tool is needed for financial reporting.
-- **No team logins:** each person needs a separate account.
-- **No scheduled alerts:** you have to request a check.
-overall: Punchy Mango fits small teams that mainly want to manage ads through an AI assistant. Don't choose it as a replacement for Triple Whale's attribution or dashboard.
 :::
 
 ## Free basic reporting

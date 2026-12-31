@@ -36,6 +36,7 @@ This guide presents 13 Facebook Ads automation tools, grouped by the work they t
 
 | Tool | Automates | Starting price | Other platforms |
 |---|---|---|---|
+| Punchy Mango | Checks and changes on request | Free, then $29 a month | Nine others |
 | Meta's automated rules | Basic campaign rules | Free | Instagram |
 | Birch | Advanced rules and launches | $99 a month for rules | Google, TikTok, Snapchat |
 | WASK | Prepared optimization workflows | $25 a month at $2,500 in spend | Google |
@@ -48,7 +49,73 @@ This guide presents 13 Facebook Ads automation tools, grouped by the work they t
 | Madgicx | Optimization and creative | $45 a month | Reporting only |
 | AdAmigo.ai | Daily AI recommendations | $99 a month | Google |
 | AdStellar | Creative production and scaling | $500 a month | None |
-| Punchy Mango | Checks and changes on request | Free, then $29 a month | Nine others |
+
+## Tools for broader campaign automation
+
+::: tool mango
+best: Owners who want help with Meta ads and approval of each change
+Punchy Mango is an AI agent that runs inside ChatGPT, Claude or Cursor (now Grok Build). It works with Meta and nine other ad platforms and also creates images, videos and voiceovers.
+You request a check, and it reports rejected ads, broken links, tracking errors and spend without results. It then prepares a correction for approval. It can create Meta campaigns for sales, leads or traffic and show people who completed a lead form. This reduces manual work, but it isn't scheduled automation. It doesn't watch the account between requests, moderate comments or launch large batches.
+* **Account review:** explains problems and possible corrections.
+* **Creative replacement:** produces a new visual for an existing ad concept.
+* **Lead access:** lists new contacts from Meta forms.
+* **Daily limit:** caps spend by ad account and is controlled on the website.
++ **You retain control:** no campaign change is made silently.
++ **Useful without technical knowledge:** requests are written in plain language.
++ **Free plan:** supports one ad account with 15 tasks a month.
+- **No timed actions:** rules must be set in Ads Manager or another tool.
+- **One ad per new campaign:** more ads are added individually.
+- **No catalogs or split tests:** large stores need another product.
+overall: Punchy Mango is a good fit for one person who manages a modest account and wants guided changes. Choose Birch, Madgicx or AdAmigo.ai for continuous automation.
+:::
+
+::: tool madgicx
+best: Online stores that focus most of their budget on Meta
+Madgicx is a Meta advertising platform with optimization, creative production, launching and reporting. It can include Google, TikTok, Shopify and Klaviyo data in reports, but it only manages Meta campaigns.
+The AI identifies wasted spend, creative fatigue and scaling options. You can approve suggestions or define automated actions. When an ad loses performance, you can research successful formats and generate a replacement in the same product. The fee starts at $45 a month if you spend less than $1,000 and rises with your ad budget. Tracking and advanced creative analysis cost extra.
+* **AI media buyer:** explains recommended budget and campaign changes.
+* **Creative generation:** develops new ads from account and market data.
+* **Bulk launcher:** assigns creatives and copy to several ad sets.
+* **Client dashboards:** combine Meta with other sources.
++ **Several tasks in one account:** reduces changes between tools.
++ **Meta specialization:** suggestions address audience and creative problems.
++ **Flexible control:** use manual approval or automation.
+- **Add-ons raise the price:** Creative Insights costs $79 a month.
+- **Meta-only management:** other channels are limited to reporting.
+overall: Madgicx is a good all-in-one platform for stores with a strong focus on Meta. If you need only rules or launches, a specialized tool costs less.
+:::
+
+::: tool adamigo
+best: Marketing teams that want a daily list of recommended actions
+AdAmigo.ai is an AI advertising agent for Meta and Google. It creates ads, builds campaigns and reviews performance every day.
+Autopilot presents proposals such as pausing an ad set or testing a new version of a successful ad. Each one includes a reason and requires approval by default. The Entry plan costs $99 a month for one Meta and one Google account and is limited to two optimization recommendations a day. Automatic execution of approved change types requires Unlimited at $349. This means that full automation is expensive for an account spending $2,000 or $3,000 a month.
+* **Daily recommendations:** prioritize budget, audience and creative changes.
+* **Chat agent:** builds campaigns and reports on request.
+* **Creative credits:** produce image and video ads.
+* **Custom agents:** repeat defined tasks on the Unlimited plan.
++ **No rules to configure:** the agent begins with account analysis.
++ **Approval first:** automatic changes must be activated.
++ **Unlimited users:** team members don't add costs.
+- **Separate plan for every brand:** agencies need several workspaces.
+- **Less predictable than rules:** AI recommendations still need judgment.
+overall: AdAmigo.ai suits teams that prefer to approve suggestions over building automations. Advertisers with fixed conditions should use Birch.
+:::
+
+::: tool adstellar
+best: Brands that need large volumes of ads and have the budget to test them
+AdStellar combines AI creative production with Meta campaign management. It produces image ads, videos and content with AI presenters and can work through its app or Slack.
+The agent creates variations, launches campaigns, pauses weak ads and moves budget to stronger ones. The plan starts at $500 a month with 250,000 AI credits, enough for roughly 2,500 images according to the company. You should calculate how many variants your budget can test. If an ad needs $50 to produce a useful result, 100 ads require $5,000 in media spend.
+* **Creative generator:** makes images, videos and AI avatar ads from a product link.
+* **Campaign builder:** assembles audiences, copy and creative.
+* **Performance agent:** adjusts budgets and pauses ads.
+* **Winning ads library:** identifies elements with strong results.
++ **Complete creative cycle:** production, launch and analysis are connected.
++ **Unlimited accounts and users:** useful for larger teams.
++ **Trial credit:** $100 lets you evaluate real output.
+- **High minimum price:** unsuitable for small ad budgets.
+- **Quality control is necessary:** every claim and product detail needs a review.
+overall: AdStellar is appropriate when creative volume limits growth and the test budget is large. Smaller stores should consider Madgicx or separate tools.
+:::
 
 ## Tools for rules and optimization
 
@@ -194,73 +261,6 @@ You create a report template, connect the client's sources and schedule delivery
 - **No changes to campaigns:** it only reports and alerts.
 - **Data source limits:** costs rise as you connect more accounts.
 overall: Swydo is the right addition when reports consume several hours each month. A business with one ad account can usually rely on Meta's scheduled reports.
-:::
-
-## Tools for broader campaign automation
-
-::: tool madgicx
-best: Online stores that focus most of their budget on Meta
-Madgicx is a Meta advertising platform with optimization, creative production, launching and reporting. It can include Google, TikTok, Shopify and Klaviyo data in reports, but it only manages Meta campaigns.
-The AI identifies wasted spend, creative fatigue and scaling options. You can approve suggestions or define automated actions. When an ad loses performance, you can research successful formats and generate a replacement in the same product. The fee starts at $45 a month if you spend less than $1,000 and rises with your ad budget. Tracking and advanced creative analysis cost extra.
-* **AI media buyer:** explains recommended budget and campaign changes.
-* **Creative generation:** develops new ads from account and market data.
-* **Bulk launcher:** assigns creatives and copy to several ad sets.
-* **Client dashboards:** combine Meta with other sources.
-+ **Several tasks in one account:** reduces changes between tools.
-+ **Meta specialization:** suggestions address audience and creative problems.
-+ **Flexible control:** use manual approval or automation.
-- **Add-ons raise the price:** Creative Insights costs $79 a month.
-- **Meta-only management:** other channels are limited to reporting.
-overall: Madgicx is a good all-in-one platform for stores with a strong focus on Meta. If you need only rules or launches, a specialized tool costs less.
-:::
-
-::: tool adamigo
-best: Marketing teams that want a daily list of recommended actions
-AdAmigo.ai is an AI advertising agent for Meta and Google. It creates ads, builds campaigns and reviews performance every day.
-Autopilot presents proposals such as pausing an ad set or testing a new version of a successful ad. Each one includes a reason and requires approval by default. The Entry plan costs $99 a month for one Meta and one Google account and is limited to two optimization recommendations a day. Automatic execution of approved change types requires Unlimited at $349. This means that full automation is expensive for an account spending $2,000 or $3,000 a month.
-* **Daily recommendations:** prioritize budget, audience and creative changes.
-* **Chat agent:** builds campaigns and reports on request.
-* **Creative credits:** produce image and video ads.
-* **Custom agents:** repeat defined tasks on the Unlimited plan.
-+ **No rules to configure:** the agent begins with account analysis.
-+ **Approval first:** automatic changes must be activated.
-+ **Unlimited users:** team members don't add costs.
-- **Separate plan for every brand:** agencies need several workspaces.
-- **Less predictable than rules:** AI recommendations still need judgment.
-overall: AdAmigo.ai suits teams that prefer to approve suggestions over building automations. Advertisers with fixed conditions should use Birch.
-:::
-
-::: tool adstellar
-best: Brands that need large volumes of ads and have the budget to test them
-AdStellar combines AI creative production with Meta campaign management. It produces image ads, videos and content with AI presenters and can work through its app or Slack.
-The agent creates variations, launches campaigns, pauses weak ads and moves budget to stronger ones. The plan starts at $500 a month with 250,000 AI credits, enough for roughly 2,500 images according to the company. You should calculate how many variants your budget can test. If an ad needs $50 to produce a useful result, 100 ads require $5,000 in media spend.
-* **Creative generator:** makes images, videos and AI avatar ads from a product link.
-* **Campaign builder:** assembles audiences, copy and creative.
-* **Performance agent:** adjusts budgets and pauses ads.
-* **Winning ads library:** identifies elements with strong results.
-+ **Complete creative cycle:** production, launch and analysis are connected.
-+ **Unlimited accounts and users:** useful for larger teams.
-+ **Trial credit:** $100 lets you evaluate real output.
-- **High minimum price:** unsuitable for small ad budgets.
-- **Quality control is necessary:** every claim and product detail needs a review.
-overall: AdStellar is appropriate when creative volume limits growth and the test budget is large. Smaller stores should consider Madgicx or separate tools.
-:::
-
-::: tool mango
-best: Owners who want help with Meta ads and approval of each change
-Punchy Mango is an AI agent that runs inside ChatGPT, Claude or Cursor (now Grok Build). It works with Meta and nine other ad platforms and also creates images, videos and voiceovers.
-You request a check, and it reports rejected ads, broken links, tracking errors and spend without results. It then prepares a correction for approval. It can create Meta campaigns for sales, leads or traffic and show people who completed a lead form. This reduces manual work, but it isn't scheduled automation. It doesn't watch the account between requests, moderate comments or launch large batches.
-* **Account review:** explains problems and possible corrections.
-* **Creative replacement:** produces a new visual for an existing ad concept.
-* **Lead access:** lists new contacts from Meta forms.
-* **Daily limit:** caps spend by ad account and is controlled on the website.
-+ **You retain control:** no campaign change is made silently.
-+ **Useful without technical knowledge:** requests are written in plain language.
-+ **Free plan:** supports one ad account with 15 tasks a month.
-- **No timed actions:** rules must be set in Ads Manager or another tool.
-- **One ad per new campaign:** more ads are added individually.
-- **No catalogs or split tests:** large stores need another product.
-overall: Punchy Mango is a good fit for one person who manages a modest account and wants guided changes. Choose Birch, Madgicx or AdAmigo.ai for continuous automation.
 :::
 
 ## How to choose a Facebook Ads automation tool

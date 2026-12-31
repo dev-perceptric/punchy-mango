@@ -138,6 +138,86 @@ Do this after an unsuccessful trial and when an employee or agency that set up t
 ::: names
 :::
 
+## Tools with a custom server address
+
+These five use method 2. Check that the custom option is available before you create an account.
+
+::: tool mango
+best: Connecting Google Ads and later adding other ad platforms
+Punchy Mango works with ChatGPT, Claude and Cursor (now Grok Build). One server address provides access to ten ad platforms and AI creative models. It's designed for small businesses that want to manage ads in a conversation.
+Add `https://punchymango.com/mcp` as a custom server and sign in with an email address and 6-digit code. Then ask ChatGPT to connect Google Ads and follow the sign-in link. If you later add Meta or TikTok, you use the same plugin. It isn't listed in the ChatGPT directory. If your plan doesn't support custom servers, you can add the address in Claude, including on the free plan.
+* **Shared server address:** covers every supported ad platform.
+* **Email code sign-in:** doesn't require a new password.
+* **Confirmed actions:** wait for approval before they're sent.
++ **Simple expansion:** additional platforms don't need another ChatGPT plugin.
++ **Free account:** includes one ad account and 15 tasks a month.
++ **Spending protection:** starts with a daily limit of $50 per account.
+- **Dependent on ChatGPT's custom option:** not available to every user.
+- **Limited Google functions:** search campaigns only, without negative keywords.
+- **Basic reporting:** impressions and click-through rate aren't included.
+overall: Punchy Mango is a suitable connection for small businesses that plan to manage several platforms. Google Ads specialists need a connection with more search functions.
+:::
+
+::: tool pipeboard
+best: A connection that's technically limited to reading
+Pipeboard connects AI assistants to 11 ad platforms, among them Google Ads. It's a hosted service for agencies, advertisers and developers who want detailed access to account settings. It covers campaigns, keywords, bids, assets and reports, and works with ChatGPT, Claude and other assistants.
+Connect Google Ads in Pipeboard and copy the address from its ChatGPT instructions. One address now covers all platforms, and separate addresses for individual platforms are also available. Add `?read_only=true` to remove every function that creates, edits or deletes. Keep the slash before the question mark if the original address contains one. After a successful test, you can replace it with the standard address. Your ChatGPT plan has to support custom servers.
+* **Read-only address:** blocks changes at the connection level.
+* **Combined server:** offers all connected platforms through one address.
+* **Detailed tools:** support advanced Google Ads work after the test.
++ **Easy security test:** editing tools aren't visible to ChatGPT.
++ **Two accounts on Free:** allows a test with Google and another platform.
++ **Detailed setup help:** documentation includes frequent connection errors.
+- **No simple directory installation:** the server option is required.
+- **30 weekly runs on Free:** a request can use more than one.
+overall: Pipeboard is a very good choice for a careful technical test and later detailed work. Users without access to custom servers should choose Adspirer or Windsor.ai.
+:::
+
+::: tool superscale
+best: Connecting Google Ads and creating image or video ads
+Superscale creates and publishes ads for Google and Meta. It connects to ChatGPT, Claude and Grok and also provides its own app. Brands and agencies use it when they regularly need new creatives. It can also read Google search terms and prepare negative keywords.
+Add `https://mcp.superscale.ai/mcp`, sign in and provide your website so the agent can create a brand profile. Next, connect Google Ads. The first synchronization starts with recent data, and older periods may appear later. If the login can only read, a change card displays a request to reconnect with editing access. Full functionality in ChatGPT is intended for Business, Enterprise and Edu.
+* **Brand setup:** reads logo, colors and content from your website.
+* **Google Ads synchronization:** makes campaign data available to the agent.
+* **Change cards:** require an active publish decision.
++ **Clear setup guide:** explains the individual ChatGPT screens.
++ **Permission problems are visible:** the card shows when access is insufficient.
++ **Free daily credits:** allow an initial evaluation.
+- **Delayed history:** a long-term report may not be complete on the first day.
+- **Credits for questions:** analysis isn't free after the daily allowance.
+overall: Superscale is worthwhile if creatives are part of the project. For a pure data connection to search campaigns, choose Windsor.ai or TrueClicks.
+:::
+
+::: tool trueclicks
+best: Connecting ChatGPT to completed Google Ads audits
+TrueClicks monitors Google and Microsoft Ads with more than 150 checks. Its MCP connection makes findings and performance data available in ChatGPT. Freelancers, agencies and advertisers can use it as a quality control system.
+First connect Google Ads to TrueClicks and wait for the initial audit. Then activate developer mode in ChatGPT and add the custom connector according to the company's guide. It names Plus, Pro, Business, Enterprise and Edu as suitable plans. Ask ChatGPT to show the findings with the highest potential effect. Google Ads changes require a dry run and confirmation. The connection is included in the free plan for monthly ad spend up to $50,000.
+* **Audit access:** lets ChatGPT read completed checks.
+* **Landing page checks:** report links with errors.
+* **Test before change:** shows the expected Google Ads edit.
++ **No cost for most small accounts:** AI access isn't a paid extra.
++ **Consistent findings:** calculations are performed before the conversation.
++ **Unlimited search accounts:** connect several clients within the spend limit.
+- **Manual installation:** the tool isn't a simple directory plugin in ChatGPT.
+- **First audit takes time:** results aren't available immediately after sign-in.
+overall: TrueClicks is a strong free option for advertisers who want an audit as well as a connection. It isn't intended for creating new campaigns.
+:::
+
+::: tool groas
+best: A prepaid connection that begins as read-only
+groas is an AI agent for Google Ads and several other platforms. It's used through ChatGPT or Claude and charges credits for each job. Advertisers can request audits, optimize campaigns or use autopilot. It covers Microsoft, Meta, Snapchat, LinkedIn and ChatGPT Ads as well.
+Add the server address and choose the permission during sign-in. If you don't allow changes, groas only reads. To enable editing later, disconnect and sign in again. The company limits full ChatGPT use to Business, Enterprise and Edu, and only administrators can add it to a Business workspace. You need a payment card, but there's no subscription: $10 buys 100 credits, and each job displays its cost first.
+* **Permission during sign-in:** separates reading from editing.
+* **Cost preview:** shows the credits for a task.
+* **Google Ads audits:** analyze searches, bids and campaigns.
++ **No recurring charge:** suitable for a single investigation.
++ **Restricted by default:** edits need a deliberate choice.
++ **Unlimited accounts:** clients can be added without a higher plan.
+- **Changing access takes extra steps:** you have to reconnect.
+- **Restricted on personal plans:** changes aren't available there.
+overall: groas is a reasonable choice for occasional audits with prepaid credits. If you want to use the connection every day, compare its expected cost with a flat plan.
+:::
+
 ## Tools in the ChatGPT directory
 
 These seven use method 1, so you don't need to enter a server address.
@@ -245,86 +325,6 @@ If Google Ads is already connected to Optmyzr, you install the plugin and sign i
 - **Paid platform required:** the plugin isn't a separate free product.
 - **Designed for professionals:** setup of rules and roles takes time.
 overall: Optmyzr is the right connection for teams that already manage PPC in the platform. Others should start with a simpler plugin.
-:::
-
-## Tools with a custom server address
-
-These five use method 2. Check that the custom option is available before you create an account.
-
-::: tool pipeboard
-best: A connection that's technically limited to reading
-Pipeboard connects AI assistants to 11 ad platforms, among them Google Ads. It's a hosted service for agencies, advertisers and developers who want detailed access to account settings. It covers campaigns, keywords, bids, assets and reports, and works with ChatGPT, Claude and other assistants.
-Connect Google Ads in Pipeboard and copy the address from its ChatGPT instructions. One address now covers all platforms, and separate addresses for individual platforms are also available. Add `?read_only=true` to remove every function that creates, edits or deletes. Keep the slash before the question mark if the original address contains one. After a successful test, you can replace it with the standard address. Your ChatGPT plan has to support custom servers.
-* **Read-only address:** blocks changes at the connection level.
-* **Combined server:** offers all connected platforms through one address.
-* **Detailed tools:** support advanced Google Ads work after the test.
-+ **Easy security test:** editing tools aren't visible to ChatGPT.
-+ **Two accounts on Free:** allows a test with Google and another platform.
-+ **Detailed setup help:** documentation includes frequent connection errors.
-- **No simple directory installation:** the server option is required.
-- **30 weekly runs on Free:** a request can use more than one.
-overall: Pipeboard is a very good choice for a careful technical test and later detailed work. Users without access to custom servers should choose Adspirer or Windsor.ai.
-:::
-
-::: tool mango
-best: Connecting Google Ads and later adding other ad platforms
-Punchy Mango works with ChatGPT, Claude and Cursor (now Grok Build). One server address provides access to ten ad platforms and AI creative models. It's designed for small businesses that want to manage ads in a conversation.
-Add `https://punchymango.com/mcp` as a custom server and sign in with an email address and 6-digit code. Then ask ChatGPT to connect Google Ads and follow the sign-in link. If you later add Meta or TikTok, you use the same plugin. It isn't listed in the ChatGPT directory. If your plan doesn't support custom servers, you can add the address in Claude, including on the free plan.
-* **Shared server address:** covers every supported ad platform.
-* **Email code sign-in:** doesn't require a new password.
-* **Confirmed actions:** wait for approval before they're sent.
-+ **Simple expansion:** additional platforms don't need another ChatGPT plugin.
-+ **Free account:** includes one ad account and 15 tasks a month.
-+ **Spending protection:** starts with a daily limit of $50 per account.
-- **Dependent on ChatGPT's custom option:** not available to every user.
-- **Limited Google functions:** search campaigns only, without negative keywords.
-- **Basic reporting:** impressions and click-through rate aren't included.
-overall: Punchy Mango is a suitable connection for small businesses that plan to manage several platforms. Google Ads specialists need a connection with more search functions.
-:::
-
-::: tool superscale
-best: Connecting Google Ads and creating image or video ads
-Superscale creates and publishes ads for Google and Meta. It connects to ChatGPT, Claude and Grok and also provides its own app. Brands and agencies use it when they regularly need new creatives. It can also read Google search terms and prepare negative keywords.
-Add `https://mcp.superscale.ai/mcp`, sign in and provide your website so the agent can create a brand profile. Next, connect Google Ads. The first synchronization starts with recent data, and older periods may appear later. If the login can only read, a change card displays a request to reconnect with editing access. Full functionality in ChatGPT is intended for Business, Enterprise and Edu.
-* **Brand setup:** reads logo, colors and content from your website.
-* **Google Ads synchronization:** makes campaign data available to the agent.
-* **Change cards:** require an active publish decision.
-+ **Clear setup guide:** explains the individual ChatGPT screens.
-+ **Permission problems are visible:** the card shows when access is insufficient.
-+ **Free daily credits:** allow an initial evaluation.
-- **Delayed history:** a long-term report may not be complete on the first day.
-- **Credits for questions:** analysis isn't free after the daily allowance.
-overall: Superscale is worthwhile if creatives are part of the project. For a pure data connection to search campaigns, choose Windsor.ai or TrueClicks.
-:::
-
-::: tool trueclicks
-best: Connecting ChatGPT to completed Google Ads audits
-TrueClicks monitors Google and Microsoft Ads with more than 150 checks. Its MCP connection makes findings and performance data available in ChatGPT. Freelancers, agencies and advertisers can use it as a quality control system.
-First connect Google Ads to TrueClicks and wait for the initial audit. Then activate developer mode in ChatGPT and add the custom connector according to the company's guide. It names Plus, Pro, Business, Enterprise and Edu as suitable plans. Ask ChatGPT to show the findings with the highest potential effect. Google Ads changes require a dry run and confirmation. The connection is included in the free plan for monthly ad spend up to $50,000.
-* **Audit access:** lets ChatGPT read completed checks.
-* **Landing page checks:** report links with errors.
-* **Test before change:** shows the expected Google Ads edit.
-+ **No cost for most small accounts:** AI access isn't a paid extra.
-+ **Consistent findings:** calculations are performed before the conversation.
-+ **Unlimited search accounts:** connect several clients within the spend limit.
-- **Manual installation:** the tool isn't a simple directory plugin in ChatGPT.
-- **First audit takes time:** results aren't available immediately after sign-in.
-overall: TrueClicks is a strong free option for advertisers who want an audit as well as a connection. It isn't intended for creating new campaigns.
-:::
-
-::: tool groas
-best: A prepaid connection that begins as read-only
-groas is an AI agent for Google Ads and several other platforms. It's used through ChatGPT or Claude and charges credits for each job. Advertisers can request audits, optimize campaigns or use autopilot. It covers Microsoft, Meta, Snapchat, LinkedIn and ChatGPT Ads as well.
-Add the server address and choose the permission during sign-in. If you don't allow changes, groas only reads. To enable editing later, disconnect and sign in again. The company limits full ChatGPT use to Business, Enterprise and Edu, and only administrators can add it to a Business workspace. You need a payment card, but there's no subscription: $10 buys 100 credits, and each job displays its cost first.
-* **Permission during sign-in:** separates reading from editing.
-* **Cost preview:** shows the credits for a task.
-* **Google Ads audits:** analyze searches, bids and campaigns.
-+ **No recurring charge:** suitable for a single investigation.
-+ **Restricted by default:** edits need a deliberate choice.
-+ **Unlimited accounts:** clients can be added without a higher plan.
-- **Changing access takes extra steps:** you have to reconnect.
-- **Restricted on personal plans:** changes aren't available there.
-overall: groas is a reasonable choice for occasional audits with prepaid credits. If you want to use the connection every day, compare its expected cost with a flat plan.
 :::
 
 ## Google's own server

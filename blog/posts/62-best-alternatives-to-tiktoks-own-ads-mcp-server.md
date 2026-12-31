@@ -50,11 +50,11 @@ An alternative without Smart+ support can therefore still analyze, pause and edi
 
 | Tool | Best for | Starting price | New Smart+ campaigns |
 |---|---|---|---|
+| Punchy Mango | Businesses without a video | Free, then $29 a month | Yes: sales and leads |
 | Pipeboard | Large numbers of videos | Free, then $29.90 a month | Yes |
 | Markifact | Approvals and organic posts | $79 a month | Yes |
 | Opus Growth | Limits on budget changes | $49 a month | Yes: conversions, leads, apps |
 | AdsMCP | Shopify comparison | $29 a month, changes from $79 | Yes, on Pro |
-| Punchy Mango | Businesses without a video | Free, then $29 a month | Yes: sales and leads |
 | Adspirer | Video analysis | Free, then $49 a month | Not in its TikTok documentation |
 | AdKit | Draft review | $29 a month, billed yearly | Not mentioned |
 | NotFair | Free start | Free, then $99 a month | Not mentioned |
@@ -67,6 +67,23 @@ An alternative without Smart+ support can therefore still analyze, pause and edi
 ## Alternatives that create Smart+ campaigns
 
 These five products can replace TikTok's server for new sales or lead campaigns.
+
+::: tool mango
+best: Small businesses that need a TikTok video as well as a campaign
+Punchy Mango adds an AI agent for paid ads to ChatGPT, Claude or Cursor (now Grok Build). It covers TikTok and nine other platforms, checks accounts for problems, and creates images, videos and voiceovers with 29 AI models.
+TikTok ads need a video, and many small businesses don't have one. Punchy Mango can generate a vertical clip from a product photo, show the price beforehand and then create a paused campaign with it. Sales and lead campaigns are created as Smart+ and require a working TikTok tag on your site. Traffic and video view campaigns are available too. It supports far fewer TikTok functions than TikTok's own server: app campaigns, catalogs, GMV Max and customer list audiences aren't included.
+* **Video generation:** creates 9:16 clips and voiceovers in the chat.
+* **Approval for each change:** nothing is sent to TikTok without a yes.
+* **Daily limit:** starts at $50 per ad account, and only you can raise it.
+* **Account checks:** find rejected ads, broken links and tracking errors.
++ **Production and campaign together:** no separate video tool is needed.
++ **Ten platforms:** the same approval process applies everywhere.
++ **Free entry:** one ad account with 15 tasks a month.
+- **Limited TikTok functions:** it isn't suitable for TikTok Shop sellers.
+- **Production costs extra:** the free plan includes $1 of creative credit once.
+- **Simple results:** no watch time or audience breakdown.
+overall: Punchy Mango suits small businesses that are starting on TikTok and need help with the creative. Specialists and shop sellers will need Pipeboard, AdsMCP or TikTok's server.
+:::
 
 ::: tool pipeboard
 best: Teams that publish many TikTok videos
@@ -129,24 +146,7 @@ Its main addition to TikTok's own data is a comparison with Shopify and Google A
 + **Focused product:** setup and support material concentrate on TikTok.
 - **TikTok only:** it doesn't solve the multi-channel problem.
 - **Daily call limits:** 300 on Starter and 2,000 on Pro.
-overall: AdsMCP is recommended for Shopify brands that question TikTok's conversion figures. If you want to manage several platforms, choose one of the tools above.
-:::
-
-::: tool mango
-best: Small businesses that need a TikTok video as well as a campaign
-Punchy Mango adds an AI agent for paid ads to ChatGPT, Claude or Cursor (now Grok Build). It covers TikTok and nine other platforms, checks accounts for problems, and creates images, videos and voiceovers with 29 AI models.
-TikTok ads need a video, and many small businesses don't have one. Punchy Mango can generate a vertical clip from a product photo, show the price beforehand and then create a paused campaign with it. Sales and lead campaigns are created as Smart+ and require a working TikTok tag on your site. Traffic and video view campaigns are available too. It supports far fewer TikTok functions than TikTok's own server: app campaigns, catalogs, GMV Max and customer list audiences aren't included.
-* **Video generation:** creates 9:16 clips and voiceovers in the chat.
-* **Approval for each change:** nothing is sent to TikTok without a yes.
-* **Daily limit:** starts at $50 per ad account, and only you can raise it.
-* **Account checks:** find rejected ads, broken links and tracking errors.
-+ **Production and campaign together:** no separate video tool is needed.
-+ **Ten platforms:** the same approval process applies everywhere.
-+ **Free entry:** one ad account with 15 tasks a month.
-- **Limited TikTok functions:** it isn't suitable for TikTok Shop sellers.
-- **Production costs extra:** the free plan includes $1 of creative credit once.
-- **Simple results:** no watch time or audience breakdown.
-overall: Punchy Mango suits small businesses that are starting on TikTok and need help with the creative. Specialists and shop sellers will need Pipeboard, AdsMCP or TikTok's server.
+overall: AdsMCP is recommended for Shopify brands that question TikTok's conversion figures. If you want to manage several platforms, choose one of the other tools in this guide.
 :::
 
 ## Alternatives for analysis and drafts

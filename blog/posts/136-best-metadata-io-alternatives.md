@@ -50,6 +50,7 @@ Metadata.io remains a good choice if you run campaigns on several channels, have
 
 | Tool | Best for | Starting price | Launches ads? |
 |---|---|---|---|
+| Punchy Mango | Small teams that need ads made | Free, then $29 a month | Yes |
 | Demandbase | Large account-based programs | On request | Yes |
 | AdRoll | A gradual start with B2B ads | Pay as you go, ABM on request | Yes |
 | Influ2 | Reaching named contacts | On request | Yes |
@@ -62,7 +63,25 @@ Metadata.io remains a good choice if you run campaigns on several channels, have
 | LinkedIn Campaign Manager | LinkedIn only | Free | Yes |
 | Fibbler | LinkedIn attribution | $89 a month | No |
 | DemandSense | Control over LinkedIn delivery | $89 a month | Controls campaigns |
-| Punchy Mango | Small teams that need ads made | Free, then $29 a month | Yes |
+
+## For small teams without a media buyer
+
+::: tool mango
+best: Founders and small teams that need campaigns and ads from a chat
+Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It covers ten platforms, among them LinkedIn, Meta, Google, Reddit and Microsoft, and produces images and videos.
+It takes over the practical work and not the account-based strategy. You can create a paused LinkedIn or Meta campaign with a lead form, see who signed up, check results for the last 90 days and find ads that spend without leads. Each change needs your approval, and a daily limit applies to every ad account. There are no intent signals, no CRM connection and no customer list audiences, so it can't replace the core of Metadata.io for an ABM team.
+* **Lead forms:** creates them on LinkedIn and Meta and lists the leads.
+* **Creative production:** makes images, video and voice in the chat.
+* **Account check:** finds rejected ads, broken links and tracking errors.
+* **Fixed monthly price:** independent of ad spend.
++ **Quick start:** no demo or implementation is necessary.
++ **Low cost:** free for one ad account, then $29 a month.
++ **Approval for every change:** campaigns never start by themselves.
+- **No account targeting:** company and contact lists can't be uploaded.
+- **No pipeline reporting:** results end at the lead.
+- **One login:** teammates can't have separate access.
+overall: Punchy Mango suits very small B2B teams with simple lead campaigns. As soon as sales works with a target account list, choose one of the specialized tools.
+:::
 
 ## Account-based advertising platforms
 
@@ -268,25 +287,6 @@ It adds settings that Campaign Manager lacks. You can run ads during working hou
 - **LinkedIn only for controls:** other channels are limited to reporting.
 - **Needs continuous campaigns:** short tests bring little benefit.
 overall: DemandSense is a good choice for steady LinkedIn budgets with narrow audiences. It isn't intended for multi-channel campaigns.
-:::
-
-## For small teams without a media buyer
-
-::: tool mango
-best: Founders and small teams that need campaigns and ads from a chat
-Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It covers ten platforms, among them LinkedIn, Meta, Google, Reddit and Microsoft, and produces images and videos.
-It takes over the practical work and not the account-based strategy. You can create a paused LinkedIn or Meta campaign with a lead form, see who signed up, check results for the last 90 days and find ads that spend without leads. Each change needs your approval, and a daily limit applies to every ad account. There are no intent signals, no CRM connection and no customer list audiences, so it can't replace the core of Metadata.io for an ABM team.
-* **Lead forms:** creates them on LinkedIn and Meta and lists the leads.
-* **Creative production:** makes images, video and voice in the chat.
-* **Account check:** finds rejected ads, broken links and tracking errors.
-* **Fixed monthly price:** independent of ad spend.
-+ **Quick start:** no demo or implementation is necessary.
-+ **Low cost:** free for one ad account, then $29 a month.
-+ **Approval for every change:** campaigns never start by themselves.
-- **No account targeting:** company and contact lists can't be uploaded.
-- **No pipeline reporting:** results end at the lead.
-- **One login:** teammates can't have separate access.
-overall: Punchy Mango suits very small B2B teams with simple lead campaigns. As soon as sales works with a target account list, choose one of the specialized tools.
 :::
 
 ## Which Metadata.io alternative should you choose?

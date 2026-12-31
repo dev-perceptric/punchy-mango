@@ -34,6 +34,7 @@ These tools don't replace Google's Smart Bidding. They help you provide better d
 
 | Tool | Best for | Platforms in search | Starting price |
 |---|---|---|---|
+| Punchy Mango | Small multi-platform accounts | Google, Microsoft, Amazon, Apple | Free, then $29 a month |
 | Optmyzr | Custom rules and many accounts | Google, Microsoft, Amazon | By ad spend |
 | Opteo | Ready-made improvements | Google, Microsoft | $129 a month |
 | Adalysis | Detailed audits and ad tests | Google, Microsoft | $149 a month |
@@ -43,10 +44,89 @@ These tools don't replace Google's Smart Bidding. They help you provide better d
 | Adspirer | Building campaigns | Google, Amazon | Free, then $49 a month |
 | Opus Growth | Search terms in a chat | Google, Microsoft | $49 a month |
 | Ryze AI | Several accounts at a flat price | Google, Microsoft | $89 a month |
-| Punchy Mango | Small multi-platform accounts | Google, Microsoft, Amazon, Apple | Free, then $29 a month |
 | Google Ads MCP server | Developers | Google | Free |
 | Supermetrics | Reporting | Google, Microsoft | $44 a month, billed yearly |
 | Skai | Large retail advertisers | Search and retail media | $114,000 a year |
+
+## For building and managing PPC in an AI assistant
+
+These tools let you work with search campaigns in ChatGPT, Claude or a similar assistant.
+
+::: tool mango
+best: Owners who run simple search campaigns alongside other channels
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms, including Google, Microsoft, Amazon and Apple. It's an ads assistant for small businesses rather than a specialized PPC suite. It works entirely in the chat, so there's no separate dashboard to learn.
+For Google, it creates search campaigns, reports results and finds rejected ads or broken links. Microsoft campaigns are limited to search traffic, Amazon to Sponsored Products and Apple to App Store search. You approve each action. The absence of search term reports, negative keywords and bid strategies is a major limitation for PPC work. If search accounts for most of your spend, use it only together with a tool such as TrueClicks or Opus Growth.
+* **Search campaign builder:** prepares keywords and ads from a description.
+* **Ad and link check:** identifies ads that can't deliver properly.
+* **Simple results report:** displays spend, conversions and cost per result.
++ **Search and social together:** one assistant can cover both.
++ **Affordable plan:** $29 a month for three accounts.
++ **Strict daily maximum:** protects small budgets from incorrect entries.
+- **No core PPC optimization:** search terms, negatives and bids can't be managed.
+- **No Performance Max or Shopping:** Google support is limited to search.
+- **Not proactive:** it has no alerts or scheduled audits.
+overall: Punchy Mango is suitable for owners with a small search campaign and other ad channels. PPC professionals need one of the specialized products in this guide.
+:::
+
+::: tool adspirer
+best: Creating search and Performance Max campaigns from a brief
+Adspirer is an AI agent for Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. For Google, it supports Search, Performance Max, Shopping, Display, YouTube and Demand Gen. You can use it through ChatGPT, Claude, Slack or email.
+It researches keywords with volume and cost data before it creates ad groups and ads. You receive a paused campaign and can edit it before launch. This solves a different task than Opteo or TrueClicks, which mainly improve existing accounts. Adspirer can also analyze waste and manage negative keywords, but every action counts toward a monthly task limit. State the budget and maximum number of ad groups in your brief to avoid an excessive structure.
+* **Keyword research:** uses Google data on searches and click costs.
+* **Campaign creation:** prepares structure, keywords, copy and settings.
+* **Waste analysis:** detects expensive queries without conversions.
++ **Fast campaign setup:** a brief replaces many manual steps.
++ **Complete range of Google formats:** broader than most chat-based tools.
++ **Available on all ChatGPT plans:** installed as a directory plugin.
+- **Microsoft Ads isn't included:** teams using both networks need another product.
+- **Task allowance:** 150 on Plus can be too low for several active accounts.
+overall: Adspirer is the best choice here for launching new PPC campaigns. For ongoing quality control, combine it with TrueClicks.
+:::
+
+::: tool opusg
+best: Weekly search term work without a separate PPC interface
+Opus Growth connects Google Ads, Microsoft Ads and eight other ad platforms to an AI assistant. It also reads Google Analytics, Search Console and Tag Manager. Its audience includes small companies, consultants and agencies.
+In a chat, you can review search terms, approve negatives, check impression share and create Google Ads experiments. The assistant explains why it excluded an uncertain term from a negative list, which reduces the risk of blocking good traffic. Compared with Optmyzr, there are fewer specialist tools and no visual rule builder. The advantage is the simple combination of PPC, website and SEO data at $49 a month.
+* **Search term review:** separates clear waste from uncertain cases.
+* **Google Ads experiments:** test changes before full implementation.
+* **Conversion diagnosis:** checks tags and conversion actions.
++ **Controlled budget edits:** increases are limited by step and day.
++ **No separate usage fee:** ad management isn't measured in credits.
++ **SEO comparison:** identifies overlap between paid and organic searches.
+- **Work depends on your questions:** there's no list of daily tasks.
+- **One account per platform on Pro:** agencies need the $99 plan.
+overall: Opus Growth is recommended for small teams that prefer a chat to a PPC dashboard. Specialists with complex automation needs should compare Optmyzr.
+:::
+
+::: tool ryze
+best: Agencies that need regular checks across many small accounts
+Ryze AI audits and manages Google, Microsoft, Meta, TikTok and LinkedIn ads. The agent works in its own app and can also be reached from ChatGPT or Claude. Unlimited ad accounts are included in both standard plans.
+PPC audits cover negative keywords, Quality Score, placements, ad schedules and duplicate conversions. The agent estimates the value of each correction and waits for approval. For an agency, the flat subscription can be cheaper than products that charge by spend. The three workspaces on Paid Ads may not be sufficient to separate all clients, however, and each audit uses credits.
+* **Automated PPC audits:** search for waste and settings problems.
+* **Value estimates:** help to choose the next correction.
+* **Approval and rollback:** document and reverse changes.
++ **Cost doesn't follow spend:** suitable for growing budgets.
++ **Microsoft support:** covers both major search networks.
++ **Little manual analysis:** findings are available without a prompt.
+- **Less customizable than Optmyzr:** it isn't centered on user-written rules.
+- **Only a 7-day trial:** too short to judge long-term results.
+overall: Ryze AI is a good match for agencies that want prioritized checks for many accounts. Teams with their own optimization system gain more from Optmyzr.
+:::
+
+::: tool googlemcp
+best: Developers who want direct AI access to Google Ads data
+Google's Ads MCP server connects compatible AI assistants to the Google Ads API. It's open source, free and self-hosted. Developers, analysts and technical agencies can use it as a basis for their own tools.
+It answers precise questions about nearly all account data and can add negative keywords, labels and assets. Before a change, it creates a proposal that must be confirmed, and it warns about conflicts with active keywords. There are no recommendations, account scores or rules. Campaigns, budgets and bids can't be edited. In a PPC process, it's therefore a reporting component and not a management platform.
+* **API-based queries:** retrieve detailed campaign and keyword data.
+* **Negative keyword management:** supports shared lists and conflict warnings.
+* **Audit log:** records changes made through the server.
++ **No software fee:** use isn't restricted by a plan.
++ **Highly adaptable:** technical teams can include it in their own workflows.
++ **Official source:** developed by Google.
+- **Requires hosting and maintenance:** including API access and updates.
+- **Limited write functions:** essential campaign changes are missing.
+overall: Google's server is useful for technical teams with specific data questions. Other advertisers should use a hosted PPC product.
+:::
 
 ## For PPC specialists and agencies
 
@@ -148,86 +228,6 @@ For search, it creates the campaign and later pauses weak keywords or tests othe
 - **Limited transparency:** detailed reasons for optimizations aren't its focus.
 - **Restricted number of campaigns:** larger accounts need Advanced for $120.
 overall: Shown is a good introduction for owners who don't want to learn Google Ads first. PPC managers should choose a tool with more access to settings.
-:::
-
-## For building and managing PPC in an AI assistant
-
-These tools let you work with search campaigns in ChatGPT, Claude or a similar assistant.
-
-::: tool adspirer
-best: Creating search and Performance Max campaigns from a brief
-Adspirer is an AI agent for Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. For Google, it supports Search, Performance Max, Shopping, Display, YouTube and Demand Gen. You can use it through ChatGPT, Claude, Slack or email.
-It researches keywords with volume and cost data before it creates ad groups and ads. You receive a paused campaign and can edit it before launch. This solves a different task than Opteo or TrueClicks, which mainly improve existing accounts. Adspirer can also analyze waste and manage negative keywords, but every action counts toward a monthly task limit. State the budget and maximum number of ad groups in your brief to avoid an excessive structure.
-* **Keyword research:** uses Google data on searches and click costs.
-* **Campaign creation:** prepares structure, keywords, copy and settings.
-* **Waste analysis:** detects expensive queries without conversions.
-+ **Fast campaign setup:** a brief replaces many manual steps.
-+ **Complete range of Google formats:** broader than most chat-based tools.
-+ **Available on all ChatGPT plans:** installed as a directory plugin.
-- **Microsoft Ads isn't included:** teams using both networks need another product.
-- **Task allowance:** 150 on Plus can be too low for several active accounts.
-overall: Adspirer is the best choice here for launching new PPC campaigns. For ongoing quality control, combine it with TrueClicks.
-:::
-
-::: tool opusg
-best: Weekly search term work without a separate PPC interface
-Opus Growth connects Google Ads, Microsoft Ads and eight other ad platforms to an AI assistant. It also reads Google Analytics, Search Console and Tag Manager. Its audience includes small companies, consultants and agencies.
-In a chat, you can review search terms, approve negatives, check impression share and create Google Ads experiments. The assistant explains why it excluded an uncertain term from a negative list, which reduces the risk of blocking good traffic. Compared with Optmyzr, there are fewer specialist tools and no visual rule builder. The advantage is the simple combination of PPC, website and SEO data at $49 a month.
-* **Search term review:** separates clear waste from uncertain cases.
-* **Google Ads experiments:** test changes before full implementation.
-* **Conversion diagnosis:** checks tags and conversion actions.
-+ **Controlled budget edits:** increases are limited by step and day.
-+ **No separate usage fee:** ad management isn't measured in credits.
-+ **SEO comparison:** identifies overlap between paid and organic searches.
-- **Work depends on your questions:** there's no list of daily tasks.
-- **One account per platform on Pro:** agencies need the $99 plan.
-overall: Opus Growth is recommended for small teams that prefer a chat to a PPC dashboard. Specialists with complex automation needs should compare Optmyzr.
-:::
-
-::: tool ryze
-best: Agencies that need regular checks across many small accounts
-Ryze AI audits and manages Google, Microsoft, Meta, TikTok and LinkedIn ads. The agent works in its own app and can also be reached from ChatGPT or Claude. Unlimited ad accounts are included in both standard plans.
-PPC audits cover negative keywords, Quality Score, placements, ad schedules and duplicate conversions. The agent estimates the value of each correction and waits for approval. For an agency, the flat subscription can be cheaper than products that charge by spend. The three workspaces on Paid Ads may not be sufficient to separate all clients, however, and each audit uses credits.
-* **Automated PPC audits:** search for waste and settings problems.
-* **Value estimates:** help to choose the next correction.
-* **Approval and rollback:** document and reverse changes.
-+ **Cost doesn't follow spend:** suitable for growing budgets.
-+ **Microsoft support:** covers both major search networks.
-+ **Little manual analysis:** findings are available without a prompt.
-- **Less customizable than Optmyzr:** it isn't centered on user-written rules.
-- **Only a 7-day trial:** too short to judge long-term results.
-overall: Ryze AI is a good match for agencies that want prioritized checks for many accounts. Teams with their own optimization system gain more from Optmyzr.
-:::
-
-::: tool mango
-best: Owners who run simple search campaigns alongside other channels
-Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms, including Google, Microsoft, Amazon and Apple. It's an ads assistant for small businesses rather than a specialized PPC suite. It works entirely in the chat, so there's no separate dashboard to learn.
-For Google, it creates search campaigns, reports results and finds rejected ads or broken links. Microsoft campaigns are limited to search traffic, Amazon to Sponsored Products and Apple to App Store search. You approve each action. The absence of search term reports, negative keywords and bid strategies is a major limitation for PPC work. If search accounts for most of your spend, use it only together with a tool such as TrueClicks or Opus Growth.
-* **Search campaign builder:** prepares keywords and ads from a description.
-* **Ad and link check:** identifies ads that can't deliver properly.
-* **Simple results report:** displays spend, conversions and cost per result.
-+ **Search and social together:** one assistant can cover both.
-+ **Affordable plan:** $29 a month for three accounts.
-+ **Strict daily maximum:** protects small budgets from incorrect entries.
-- **No core PPC optimization:** search terms, negatives and bids can't be managed.
-- **No Performance Max or Shopping:** Google support is limited to search.
-- **Not proactive:** it has no alerts or scheduled audits.
-overall: Punchy Mango is suitable for owners with a small search campaign and other ad channels. PPC professionals need one of the specialized products in this guide.
-:::
-
-::: tool googlemcp
-best: Developers who want direct AI access to Google Ads data
-Google's Ads MCP server connects compatible AI assistants to the Google Ads API. It's open source, free and self-hosted. Developers, analysts and technical agencies can use it as a basis for their own tools.
-It answers precise questions about nearly all account data and can add negative keywords, labels and assets. Before a change, it creates a proposal that must be confirmed, and it warns about conflicts with active keywords. There are no recommendations, account scores or rules. Campaigns, budgets and bids can't be edited. In a PPC process, it's therefore a reporting component and not a management platform.
-* **API-based queries:** retrieve detailed campaign and keyword data.
-* **Negative keyword management:** supports shared lists and conflict warnings.
-* **Audit log:** records changes made through the server.
-+ **No software fee:** use isn't restricted by a plan.
-+ **Highly adaptable:** technical teams can include it in their own workflows.
-+ **Official source:** developed by Google.
-- **Requires hosting and maintenance:** including API access and updates.
-- **Limited write functions:** essential campaign changes are missing.
-overall: Google's server is useful for technical teams with specific data questions. Other advertisers should use a hosted PPC product.
 :::
 
 ## For reporting and enterprise teams

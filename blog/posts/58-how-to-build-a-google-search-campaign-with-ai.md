@@ -200,11 +200,11 @@ One tool can create the campaign and another can check it. The comparison below 
 
 | Tool | Best for | Starting price | Role in this process |
 |---|---|---|---|
+| Punchy Mango | Simple search and other channels | Free, then $29 a month | Paused creation |
 | Adsby | Guided setup | $19 a month, billed yearly | Research, creation and optimization |
 | Adspirer | Building in an AI chat | Free, then $40 a month, billed yearly | Research and paused creation |
 | Plai | Visual campaign builder | $97 a month | Keyword selection and creation |
 | Shown | Mostly automated setup | $29 a month | Creation and optimization |
-| Punchy Mango | Simple search and other channels | Free, then $29 a month | Paused creation |
 | AdAmigo.ai | Drafts and daily suggestions | $99 a month | Creation and optimization |
 | Google Ads | Full manual control | Free | Creation and management |
 | Google Ads Editor | Bulk review | Free | Import and checking |
@@ -215,6 +215,21 @@ One tool can create the campaign and another can check it. The comparison below 
 | TrueClicks | Account checks | Free up to $50,000 in spend | Audit after creation |
 
 ## Tools for creating the campaign
+
+::: tool mango
+best: Basic Search campaigns alongside ads on other platforms
+Punchy Mango lets you manage advertising from ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms and also creates media for social campaigns.
+On Google, it can prepare paused Search campaigns for sales, leads or traffic with keywords and ads. You approve changes in the chat, and a daily account limit applies. For the process above, you need to complete steps 4 and 8 elsewhere, because it doesn't add negatives or show search terms. It also doesn't manage bidding strategies. The main benefit is that the same tool can prepare a separate Meta or TikTok campaign.
+* **Paused Search setup:** create the initial campaign from a brief.
+* **Problem check:** find broken links and disapproved ads.
+* **Creative production:** prepare images or videos for other channels.
++ **Simple conversation:** no separate dashboard is needed.
++ **Spending control:** the initial limit is $50 a day.
++ **Multi-platform use:** reuse the brief outside Google.
+- **No negative keyword management:** add these directly in Google Ads.
+- **Fixed live ad text:** published Google ads can't be reworded through it.
+overall: Punchy Mango is suitable when Search is a small part of your marketing. If you expect frequent keyword work, Adspirer or NotFair is a better match.
+:::
 
 ::: tool adsby
 best: A guided search campaign for a small business
@@ -274,21 +289,6 @@ Enter your website and business information, then review the proposed Google cam
 - **Less control:** experienced advertisers may miss detailed settings.
 - **Commission for managed accounts:** calculate it as part of your budget.
 overall: Shown is an option for business owners who don't want to manage individual keywords. If you want to understand and adjust the structure, choose Adsby.
-:::
-
-::: tool mango
-best: Basic Search campaigns alongside ads on other platforms
-Punchy Mango lets you manage advertising from ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms and also creates media for social campaigns.
-On Google, it can prepare paused Search campaigns for sales, leads or traffic with keywords and ads. You approve changes in the chat, and a daily account limit applies. For the process above, you need to complete steps 4 and 8 elsewhere, because it doesn't add negatives or show search terms. It also doesn't manage bidding strategies. The main benefit is that the same tool can prepare a separate Meta or TikTok campaign.
-* **Paused Search setup:** create the initial campaign from a brief.
-* **Problem check:** find broken links and disapproved ads.
-* **Creative production:** prepare images or videos for other channels.
-+ **Simple conversation:** no separate dashboard is needed.
-+ **Spending control:** the initial limit is $50 a day.
-+ **Multi-platform use:** reuse the brief outside Google.
-- **No negative keyword management:** add these directly in Google Ads.
-- **Fixed live ad text:** published Google ads can't be reworded through it.
-overall: Punchy Mango is suitable when Search is a small part of your marketing. If you expect frequent keyword work, Adspirer or NotFair is a better match.
 :::
 
 ::: tool adamigo

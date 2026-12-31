@@ -150,6 +150,7 @@ To disconnect, remove Ads MCP at `accounts.snapchat.com/v2/manage-apps`. This en
 
 | Tool | Snapchat access | Starting price |
 |---|---|---|
+| Punchy Mango | Creates campaigns | Free, then $29 a month |
 | Snapchat Ads MCP server | Read-only | No price listed |
 | Two Minute Reports | Read-only | $81 a month, billed yearly |
 | Swydo | Read-only | $26 a month, billed yearly |
@@ -159,8 +160,100 @@ To disconnect, remove Ads MCP at `accounts.snapchat.com/v2/manage-apps`. This en
 | Markifact | Creates campaigns | $79 a month |
 | Pipeboard | Creates campaigns | Free, then $29.90 a month |
 | Supermetrics | Creates campaigns | $44 a month, billed yearly |
-| Punchy Mango | Creates campaigns | Free, then $29 a month |
 | Synter | Creates campaigns on paid plans | Free, then $20 a month |
+
+## Tools that create Snapchat campaigns
+
+::: tool mango
+best: Creating vertical videos and a first campaign
+Punchy Mango is an AI ad agent for ten platforms that works in ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns and produces images, videos and voiceovers.
+Snapchat requires vertical material, which many small businesses don't have. You can generate a 9:16 video from product photos, review its price before production and place it in a new campaign. Snapchat campaigns can aim for sales, traffic or video views. Sales campaigns require a tracking tag on your website. Everything is created paused, with one ad set and one ad, and each change waits for your approval. For lookalikes or special formats, Pipeboard or Markifact is more suitable.
+* **Vertical creatives:** made with a choice of 29 AI models.
+* **Problem check:** finds rejected ads and broken links.
+* **Daily limit:** starts at $50 and can be raised only on the website.
++ **No existing video needed:** production and setup share one chat.
++ **Mandatory approval:** applies to every edit.
++ **Free plan:** one ad account and 15 tasks a month.
+- **No customer list audiences:** retargeting options are limited.
+- **No Lenses or Collections:** it's intended for standard ads.
+- **Short history:** results cover up to 90 days.
+overall: Punchy Mango is useful for small businesses that want to test Snapchat without existing creatives. Experienced teams will need more targeting functions.
+:::
+
+::: tool opusg
+best: A first Snapchat campaign with technical checks
+Opus Growth is a hosted MCP server for ten ad platforms, analytics and website tools. It's available in ChatGPT and Claude and runs on servers in Germany.
+Before it creates a Snapchat campaign, it checks the video format and whether your pixel has enough data for the selected goal. If it doesn't, it lists goals you can use instead. It also detects unusual bids, for example a missing decimal point. Campaigns, ad squads and ads are all created paused, so you have to activate each level. The pixel itself has to be set up in Ads Manager. Pro costs $49 a month with unlimited use and one Snapchat account.
+* **Format and pixel checks:** run before anything is sent.
+* **Lookalike audiences:** created from your customer lists.
+* **Placement information:** identifies ad squads affected by the Spotlight change.
++ **Fewer rejected requests:** problems are explained in advance.
++ **Budget safeguards:** increases are limited per step and per day.
++ **No usage limit:** useful for detailed questions.
+- **No permanent free plan:** the trial lasts 7 days.
+- **No creative production:** you need finished images or videos.
+overall: Opus Growth is a strong choice for advertisers who are new to Snapchat campaigns. If you lack video material, combine it with a creative tool.
+:::
+
+::: tool markifact
+best: Story ads, Collections, Lenses and other special formats
+Markifact is an AI and workflow platform for marketing teams that supports 14 ad platforms. Its Snapchat functions cover more formats than the other tools in this guide.
+You can prepare image, video, Story, Collection, Lens, call, message and lead ads. You upload the files, Markifact builds the ad and every write action waits for approval in the chat or in Slack. It can also edit several ad squads together. Reports and changes cost one credit each, and Pro includes 3,000 credits for $79 a month. That's economical for several channels but expensive for a single Snapchat campaign.
+* **Broad format support:** includes ads that many connections omit.
+* **Bulk editing:** changes groups of ad squads after approval.
+* **Workflows:** automate reports or budget checks.
++ **Approvals are part of the product:** they don't depend on the AI app.
++ **Unlimited ad accounts:** suitable for agencies.
++ **Listed in Claude:** the connection takes few steps.
+- **Trial credits instead of a free plan:** continued use requires a subscription.
+- **One user on Pro:** teams pay $249 a month.
+overall: Choose Markifact if you use Snapchat's special formats or automate several channels. It's unnecessary for one standard video ad.
+:::
+
+::: tool pipeboard
+best: Copying proven ads to many ad squads
+Pipeboard connects 11 ad platforms to AI assistants and has more than 60 tools for Snapchat. They cover campaigns, creatives, audiences, pixels, custom conversions and reports.
+Its main advantage is speed in larger accounts. You can copy one ad to several ad squads, change many budgets in one request and create lookalikes from a customer list. Several Snapchat logins can be connected at the same time. Since bulk edits can also spread a mistake, ask the assistant for a list of planned changes first and set a budget limit in Pipeboard's settings. Some functions delete items, so ask it to pause instead.
+* **Ad duplication:** places a creative in several ad squads.
+* **Audience tools:** manage customer lists and lookalikes.
+* **Budget limits:** experimental, and set outside the chat.
++ **Detailed Snapchat coverage:** includes pixels and custom conversions.
++ **Unlimited runs from $29.90:** suited to frequent work.
++ **Several logins:** practical for client accounts.
+- **No approval queue:** you rely on the confirmations in your AI app.
+- **Limited free use:** 30 runs a week.
+overall: Pipeboard is a good option for experienced Snapchat advertisers with many ad squads. Beginners get more guidance from Opus Growth.
+:::
+
+::: tool supermetrics
+best: Larger teams with rules for campaign changes
+Supermetrics is a marketing data platform that connects ad, analytics and CRM data with AI assistants, dashboards and warehouses. It can also create and edit Snapchat campaigns.
+Editing is disabled until an administrator enables it for a specific account. The company can then define approvals, cap budget changes and review the history of all actions. Reports include swipe up rate, installs and story opens and can be combined with CRM data. The Starter plan begins at $44 a month, billed yearly, with one user and two data sources, so most teams with several channels need Growth from $177.
+* **Account-level write access:** controlled by an administrator.
+* **Approval rules:** define which changes need sign-off.
+* **Live dashboards:** built in Supermetrics Studio.
++ **Traceable changes:** the team shares one record.
++ **Data beyond advertising:** connects installs or leads with later sales.
++ **24/7 support:** included in the packages.
+- **Cost of additional sources:** a broad setup becomes expensive.
+- **Complex for one advertiser:** many controls are designed for teams.
+overall: Supermetrics is appropriate for companies with several users and formal approval rules. Small advertisers can manage Snapchat at lower cost.
+:::
+
+::: tool synter
+best: Comparing Snapchat with many other channels
+Synter is an AI media buying platform with connections to more than 30 ad platforms. It has plugins for Claude and Grok and works with ChatGPT, Cursor and other AI apps.
+Reports are free through its open source server, so you can compare Snapchat with Meta, TikTok or connected TV without a subscription. Paid plans can create campaigns, which remain paused until you approve them, and change budgets. The selection of Snapchat actions is smaller than in Pipeboard or Markifact. Solo costs $20 a month for one person and requires approval for each action.
+* **Cross-channel reports:** cover search, social, video and programmatic.
+* **Waste and pixel audits:** included in the read-only version.
+* **Campaign IDE:** plans campaigns from a website or brief.
++ **Free analysis:** no card is needed for the open source server.
++ **Low entry price for changes:** lower than the other tools that create campaigns.
++ **Wide platform choice:** new channels don't require a new product.
+- **Fewer Snapchat functions:** special formats aren't its strength.
+- **Technical language:** parts of the product are aimed at developers.
+overall: Synter fits advertisers who are deciding whether Snapchat deserves more budget than other channels. For detailed Snapchat work, use a more specialized tool.
+:::
 
 ## Read-only connections
 
@@ -240,100 +333,7 @@ Each change is first shown as a dry run and applied only after you confirm it. A
 + **One view of all channels:** Snapchat appears next to Meta, Google and TikTok.
 - **Existing campaigns only:** you create new ones in Ads Manager.
 - **Small free plan:** 30 tasks a month.
-overall: PaidSync is suitable for monitoring and adjusting active campaigns. To build ads in the chat, choose a tool from the next group.
-:::
-
-## Tools that create Snapchat campaigns
-
-::: tool opusg
-best: A first Snapchat campaign with technical checks
-Opus Growth is a hosted MCP server for ten ad platforms, analytics and website tools. It's available in ChatGPT and Claude and runs on servers in Germany.
-Before it creates a Snapchat campaign, it checks the video format and whether your pixel has enough data for the selected goal. If it doesn't, it lists goals you can use instead. It also detects unusual bids, for example a missing decimal point. Campaigns, ad squads and ads are all created paused, so you have to activate each level. The pixel itself has to be set up in Ads Manager. Pro costs $49 a month with unlimited use and one Snapchat account.
-* **Format and pixel checks:** run before anything is sent.
-* **Lookalike audiences:** created from your customer lists.
-* **Placement information:** identifies ad squads affected by the Spotlight change.
-+ **Fewer rejected requests:** problems are explained in advance.
-+ **Budget safeguards:** increases are limited per step and per day.
-+ **No usage limit:** useful for detailed questions.
-- **No permanent free plan:** the trial lasts 7 days.
-- **No creative production:** you need finished images or videos.
-overall: Opus Growth is a strong choice for advertisers who are new to Snapchat campaigns. If you lack video material, combine it with a creative tool.
-:::
-
-::: tool markifact
-best: Story ads, Collections, Lenses and other special formats
-Markifact is an AI and workflow platform for marketing teams that supports 14 ad platforms. Its Snapchat functions cover more formats than the other tools in this guide.
-You can prepare image, video, Story, Collection, Lens, call, message and lead ads. You upload the files, Markifact builds the ad and every write action waits for approval in the chat or in Slack. It can also edit several ad squads together. Reports and changes cost one credit each, and Pro includes 3,000 credits for $79 a month. That's economical for several channels but expensive for a single Snapchat campaign.
-* **Broad format support:** includes ads that many connections omit.
-* **Bulk editing:** changes groups of ad squads after approval.
-* **Workflows:** automate reports or budget checks.
-+ **Approvals are part of the product:** they don't depend on the AI app.
-+ **Unlimited ad accounts:** suitable for agencies.
-+ **Listed in Claude:** the connection takes few steps.
-- **Trial credits instead of a free plan:** continued use requires a subscription.
-- **One user on Pro:** teams pay $249 a month.
-overall: Choose Markifact if you use Snapchat's special formats or automate several channels. It's unnecessary for one standard video ad.
-:::
-
-::: tool pipeboard
-best: Copying proven ads to many ad squads
-Pipeboard connects 11 ad platforms to AI assistants and has more than 60 tools for Snapchat. They cover campaigns, creatives, audiences, pixels, custom conversions and reports.
-Its main advantage is speed in larger accounts. You can copy one ad to several ad squads, change many budgets in one request and create lookalikes from a customer list. Several Snapchat logins can be connected at the same time. Since bulk edits can also spread a mistake, ask the assistant for a list of planned changes first and set a budget limit in Pipeboard's settings. Some functions delete items, so ask it to pause instead.
-* **Ad duplication:** places a creative in several ad squads.
-* **Audience tools:** manage customer lists and lookalikes.
-* **Budget limits:** experimental, and set outside the chat.
-+ **Detailed Snapchat coverage:** includes pixels and custom conversions.
-+ **Unlimited runs from $29.90:** suited to frequent work.
-+ **Several logins:** practical for client accounts.
-- **No approval queue:** you rely on the confirmations in your AI app.
-- **Limited free use:** 30 runs a week.
-overall: Pipeboard is a good option for experienced Snapchat advertisers with many ad squads. Beginners get more guidance from Opus Growth.
-:::
-
-::: tool supermetrics
-best: Larger teams with rules for campaign changes
-Supermetrics is a marketing data platform that connects ad, analytics and CRM data with AI assistants, dashboards and warehouses. It can also create and edit Snapchat campaigns.
-Editing is disabled until an administrator enables it for a specific account. The company can then define approvals, cap budget changes and review the history of all actions. Reports include swipe up rate, installs and story opens and can be combined with CRM data. The Starter plan begins at $44 a month, billed yearly, with one user and two data sources, so most teams with several channels need Growth from $177.
-* **Account-level write access:** controlled by an administrator.
-* **Approval rules:** define which changes need sign-off.
-* **Live dashboards:** built in Supermetrics Studio.
-+ **Traceable changes:** the team shares one record.
-+ **Data beyond advertising:** connects installs or leads with later sales.
-+ **24/7 support:** included in the packages.
-- **Cost of additional sources:** a broad setup becomes expensive.
-- **Complex for one advertiser:** many controls are designed for teams.
-overall: Supermetrics is appropriate for companies with several users and formal approval rules. Small advertisers can manage Snapchat at lower cost.
-:::
-
-::: tool mango
-best: Creating vertical videos and a first campaign
-Punchy Mango is an AI ad agent for ten platforms that works in ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns and produces images, videos and voiceovers.
-Snapchat requires vertical material, which many small businesses don't have. You can generate a 9:16 video from product photos, review its price before production and place it in a new campaign. Snapchat campaigns can aim for sales, traffic or video views. Sales campaigns require a tracking tag on your website. Everything is created paused, with one ad set and one ad, and each change waits for your approval. For lookalikes or special formats, Pipeboard or Markifact is more suitable.
-* **Vertical creatives:** made with a choice of 29 AI models.
-* **Problem check:** finds rejected ads and broken links.
-* **Daily limit:** starts at $50 and can be raised only on the website.
-+ **No existing video needed:** production and setup share one chat.
-+ **Mandatory approval:** applies to every edit.
-+ **Free plan:** one ad account and 15 tasks a month.
-- **No customer list audiences:** retargeting options are limited.
-- **No Lenses or Collections:** it's intended for standard ads.
-- **Short history:** results cover up to 90 days.
-overall: Punchy Mango is useful for small businesses that want to test Snapchat without existing creatives. Experienced teams will need more targeting functions.
-:::
-
-::: tool synter
-best: Comparing Snapchat with many other channels
-Synter is an AI media buying platform with connections to more than 30 ad platforms. It has plugins for Claude and Grok and works with ChatGPT, Cursor and other AI apps.
-Reports are free through its open source server, so you can compare Snapchat with Meta, TikTok or connected TV without a subscription. Paid plans can create campaigns, which remain paused until you approve them, and change budgets. The selection of Snapchat actions is smaller than in Pipeboard or Markifact. Solo costs $20 a month for one person and requires approval for each action.
-* **Cross-channel reports:** cover search, social, video and programmatic.
-* **Waste and pixel audits:** included in the read-only version.
-* **Campaign IDE:** plans campaigns from a website or brief.
-+ **Free analysis:** no card is needed for the open source server.
-+ **Low entry price for changes:** lower than the other tools that create campaigns.
-+ **Wide platform choice:** new channels don't require a new product.
-- **Fewer Snapchat functions:** special formats aren't its strength.
-- **Technical language:** parts of the product are aimed at developers.
-overall: Synter fits advertisers who are deciding whether Snapchat deserves more budget than other channels. For detailed Snapchat work, use a more specialized tool.
+overall: PaidSync is suitable for monitoring and adjusting active campaigns. To build ads in the chat, choose a tool that creates Snapchat campaigns.
 :::
 
 ## Which Snapchat connection should you use?

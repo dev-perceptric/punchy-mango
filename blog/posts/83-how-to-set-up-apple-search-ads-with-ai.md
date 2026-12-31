@@ -242,10 +242,10 @@ Ask the provider whether both reading and writing already use the Platform API. 
 | Tool | Best for | Starting price | Apple Ads functions |
 |---|---|---|---|
 | Apple Ads | First campaigns | No fee, you pay for ads | Complete setup |
+| Punchy Mango | One simple campaign | Free, then $29 a month | New search campaigns |
 | Opus Growth | Setup without an API key | $49 a month | Campaigns, keywords and reports |
 | Hermoso | Long keyword lists | Free, then $29 a month | 44 functions, including bulk edits |
 | Sprites | Editable approval cards | $29 to $99 a month | Bids, budgets and keywords |
-| Punchy Mango | One simple campaign | Free, then $29 a month | New search campaigns |
 | Synter | Planning across channels | $20 a month for changes | Confirm availability first |
 | Adapty | Subscription-based optimization | Free up to $5,000 in monthly app revenue | Campaigns, revenue and rules |
 | AdPilot | RevenueCat users | Free, then $29 a month | Analysis and changes |
@@ -273,6 +273,21 @@ overall: Apple Ads is the best starting point for nearly every app. Additional s
 :::
 
 ## Tools for creating campaigns
+
+::: tool mango
+best: A simple search campaign alongside other channels
+Punchy Mango is an advertising agent with connections to ten platforms, including Apple Ads. It runs in ChatGPT, Claude and Cursor (now Grok Build) and is designed for small teams without a dedicated media buyer.
+For Apple, it can create a new App Store search campaign with one app, selected keywords and one bid. This is sufficient for a basic Category campaign. It can't create the Discovery structure described here because negative keywords aren't supported. Different starting bids per keyword and search term reports are also unavailable. You approve the proposed campaign, which remains paused until you activate it.
+* **Basic campaign setup:** uses one keyword list and bid.
+* **Account overview:** compares campaign results across platforms.
+* **Spending protection:** applies a daily limit to each account.
++ **Few setup decisions:** suitable for an initial category test.
++ **Free plan:** covers one ad account and 15 monthly tasks.
++ **Visible approval:** no campaign is created without confirmation.
+- **No Discovery management:** important weekly tasks remain manual.
+- **Limited bid structure:** all starting keywords receive the same value.
+overall: Punchy Mango is suitable for a basic Apple campaign if you already use it elsewhere. Choose Opus Growth or Hermoso for the complete structure.
+:::
 
 ::: tool opusg
 best: Creating campaigns with Sign in with Apple
@@ -318,21 +333,6 @@ Its Apple connection covers search terms, budgets, bids, keywords and negatives.
 - **Individual plan price:** costs aren't clear from the start.
 - **Less information about setup:** new campaign functions should be verified.
 overall: Sprites is a good choice for teams that want precise control over ongoing changes. For the initial structure, Opus Growth is better documented.
-:::
-
-::: tool mango
-best: A simple search campaign alongside other channels
-Punchy Mango is an advertising agent with connections to ten platforms, including Apple Ads. It runs in ChatGPT, Claude and Cursor (now Grok Build) and is designed for small teams without a dedicated media buyer.
-For Apple, it can create a new App Store search campaign with one app, selected keywords and one bid. This is sufficient for a basic Category campaign. It can't create the Discovery structure described here because negative keywords aren't supported. Different starting bids per keyword and search term reports are also unavailable. You approve the proposed campaign, which remains paused until you activate it.
-* **Basic campaign setup:** uses one keyword list and bid.
-* **Account overview:** compares campaign results across platforms.
-* **Spending protection:** applies a daily limit to each account.
-+ **Few setup decisions:** suitable for an initial category test.
-+ **Free plan:** covers one ad account and 15 monthly tasks.
-+ **Visible approval:** no campaign is created without confirmation.
-- **No Discovery management:** important weekly tasks remain manual.
-- **Limited bid structure:** all starting keywords receive the same value.
-overall: Punchy Mango is suitable for a basic Apple campaign if you already use it elsewhere. Choose Opus Growth or Hermoso for the complete structure.
 :::
 
 ::: tool synter

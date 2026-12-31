@@ -41,8 +41,8 @@ Before you decide against an agency, name one person for each of these tasks. Pl
 
 | Option | Replaces | Starting price | Best monthly ad budget |
 |---|---|---|---|
-| Shown | Basic campaign management | $29 a month | Under $1,500 |
 | Punchy Mango | Setup, creatives and reviews by chat | Free, Plus $29 a month | Under $1,500 and above |
+| Shown | Basic campaign management | $29 a month | Under $1,500 |
 | TrueClicks | Google Ads audit | Free up to $50,000 ad spend | Any Google budget |
 | Ryze AI | Ongoing account management | $89 a month | $1,500 to $10,000 |
 | Superscale | Creative strategy and ads | Free, Pro €49 a month | $1,500 to $10,000 |
@@ -60,21 +60,6 @@ The budget ranges are our estimate for a sensible relationship between cost and 
 
 Focus on one platform and two or three ads. High fixed fees and complex software have little chance of paying for themselves at this level.
 
-::: tool shown
-best: Owners who want campaigns managed with little involvement
-Shown manages advertising on Google, Microsoft, Meta, TikTok and X for small businesses. You enter information about your company, and the software suggests targeting, texts and creatives.
-It's the most direct substitute for basic management in the low-budget group. After launch, Shown can pause keywords, test ads and recommend other audiences. The $29 Starter plan covers three campaigns and 30 creatives. Connect your own ad accounts. If you advertise through Shown's accounts, the company adds 20% to the ad budget, which would mean another $160 on $800 of spend. Advanced users may miss detailed settings.
-* **Campaign creation:** prepares targeting, text and images together.
-* **Continuous optimization:** adjusts keywords and creatives after launch.
-* **Cross-channel dashboard:** compares campaigns from different platforms.
-+ **Suitable for beginners:** you don't need to learn each ad manager first.
-+ **Low fixed price:** Starter costs far less than an external manager.
-+ **Trial without a card:** you can inspect the workflow for seven days.
-- **Three campaigns on Starter:** companies with several services can reach the limit.
-- **Costly shared accounts:** the 20% surcharge makes your own account important.
-overall: Shown fits owners who would otherwise not advertise at all. If you want to review every strategic decision, select a tool with more control.
-:::
-
 ::: tool mango
 best: Owners who want to make decisions while AI does the setup
 Punchy Mango is an advertising app that you use inside ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms and combines campaign setup, creatives and account analysis.
@@ -88,6 +73,21 @@ You describe the offer and budget as you would in a briefing with an agency. The
 - **No proactive account manager:** you have to start each review.
 - **Google functions are limited:** it creates search campaigns but can't add negative keywords.
 overall: Punchy Mango is suited to small companies whose owner wants to stay involved. Choose Shown for less involvement or a freelancer if you need advice from a person.
+:::
+
+::: tool shown
+best: Owners who want campaigns managed with little involvement
+Shown manages advertising on Google, Microsoft, Meta, TikTok and X for small businesses. You enter information about your company, and the software suggests targeting, texts and creatives.
+It's the most direct substitute for basic management in the low-budget group. After launch, Shown can pause keywords, test ads and recommend other audiences. The $29 Starter plan covers three campaigns and 30 creatives. Connect your own ad accounts. If you advertise through Shown's accounts, the company adds 20% to the ad budget, which would mean another $160 on $800 of spend. Advanced users may miss detailed settings.
+* **Campaign creation:** prepares targeting, text and images together.
+* **Continuous optimization:** adjusts keywords and creatives after launch.
+* **Cross-channel dashboard:** compares campaigns from different platforms.
++ **Suitable for beginners:** you don't need to learn each ad manager first.
++ **Low fixed price:** Starter costs far less than an external manager.
++ **Trial without a card:** you can inspect the workflow for seven days.
+- **Three campaigns on Starter:** companies with several services can reach the limit.
+- **Costly shared accounts:** the 20% surcharge makes your own account important.
+overall: Shown fits owners who would otherwise not advertise at all. If you want to review every strategic decision, select a tool with more control.
 :::
 
 ::: tool trueclicks

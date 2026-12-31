@@ -48,6 +48,7 @@ A 4:5 crop from an 800-pixel square is only 640 x 800, which explains the higher
 |---|---|---|---|
 | Upscayl | Free local batches | Free | 16x |
 | Topaz Gigapixel | Professional photo work | $149 a year | 6x |
+| Punchy Mango | A single image for a new ad | About $0.24 per image | 2x |
 | Bigjpg | Artwork at low cost | Free, then $6 for 2 months | 16x |
 | ImgUpscaler | Small monthly volumes | Free, then $9.90 a month | 4x |
 | Upscale.media | One-time jobs | $7.99 for 36 credits | Depends on the file |
@@ -58,7 +59,6 @@ A 4:5 crop from an 800-pixel square is only 640 x 800, which explains the higher
 | Magnific | Texture in creative scenes | $20 a month | Depends on the model |
 | Krea | Comparing upscaling engines | Free, then $9 a month | Up to 22K |
 | Recraft | Logos and illustrations | Free, then $12 a month | Vector output |
-| Punchy Mango | A single image for a new ad | About $0.24 per image | 2x |
 
 ## Desktop software
 
@@ -92,6 +92,23 @@ Nine models cover different source problems, such as compressed files, low-resol
 - **Annual cost:** it's expensive for a single project.
 - **License condition:** larger companies can't rely on the standard license.
 overall: Topaz Gigapixel is suitable for studios and agencies that prepare images every week. Occasional users should try Upscayl first.
+:::
+
+## For an image that goes directly into an ad
+
+::: tool mango
+best: Enlarging one image while you prepare a campaign
+Punchy Mango is an AI agent for ads in ChatGPT, Claude and Cursor (now Grok Build). It creates images and videos, manages campaigns on ten platforms and includes simple tools for editing pictures.
+Its sharpening function doubles the size of an image and cleans up detail. It costs $0.24 per image, and the price appears before you approve it. An 800-pixel square becomes 1600 pixels wide, which is enough for Google's square format but slightly small for a Facebook 4:5 crop. If you generate a new image, choose a model with 2K or 4K output instead of enlarging it later.
+* **2x sharpening:** enlarges an attached or generated image.
+* **SVG conversion:** turns simple graphics into vector files for $0.06.
+* **Campaign connection:** uses the finished image in a paused ad.
++ **No separate export:** image and campaign are prepared in the same chat.
++ **Visible price:** each edit has to be approved.
++ **No subscription needed for one image:** creative work is paid from a balance.
+- **Only 2x:** very small originals need a stronger tool.
+- **Costly for catalogs:** 40 images would cost $9.60 and have to be handled individually.
+overall: Punchy Mango is convenient for a single image that's about to become an ad. For a folder of product photos, use a dedicated upscaler.
 :::
 
 ## Browser tools for small and medium volumes
@@ -248,23 +265,6 @@ A logo shouldn't usually be upscaled as a photo. If you convert it to a vector, 
 - **Not suitable for vectorizing photos:** complex textures lose their natural appearance.
 - **No commercial rights on Free:** ads need a paid plan.
 overall: Recraft is the best option here for logos and simple illustrations. Use another tool for photographic products.
-:::
-
-## For an image that goes directly into an ad
-
-::: tool mango
-best: Enlarging one image while you prepare a campaign
-Punchy Mango is an AI agent for ads in ChatGPT, Claude and Cursor (now Grok Build). It creates images and videos, manages campaigns on ten platforms and includes simple tools for editing pictures.
-Its sharpening function doubles the size of an image and cleans up detail. It costs $0.24 per image, and the price appears before you approve it. An 800-pixel square becomes 1600 pixels wide, which is enough for Google's square format but slightly small for a Facebook 4:5 crop. If you generate a new image, choose a model with 2K or 4K output instead of enlarging it later.
-* **2x sharpening:** enlarges an attached or generated image.
-* **SVG conversion:** turns simple graphics into vector files for $0.06.
-* **Campaign connection:** uses the finished image in a paused ad.
-+ **No separate export:** image and campaign are prepared in the same chat.
-+ **Visible price:** each edit has to be approved.
-+ **No subscription needed for one image:** creative work is paid from a balance.
-- **Only 2x:** very small originals need a stronger tool.
-- **Costly for catalogs:** 40 images would cost $9.60 and have to be handled individually.
-overall: Punchy Mango is convenient for a single image that's about to become an ad. For a folder of product photos, use a dedicated upscaler.
 :::
 
 ## What 40 product photos cost

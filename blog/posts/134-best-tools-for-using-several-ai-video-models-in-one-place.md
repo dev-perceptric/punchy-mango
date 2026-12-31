@@ -57,13 +57,13 @@ Judge the clips on three points: whether the product is still correct, whether t
 | Higgsfield | The newest models | Plus, $59 a month | Check the plan terms |
 | ImagineArt | Ready-made ad formats | Ultimate, $50 a month, billed yearly | Yes |
 | Picsart | Video plus photo editing | Pro, $15 a month | Check the plan terms |
+| Punchy Mango | Clip and campaign together | Every plan, paid per clip | Depends on the model |
 | Krea | Start and end frames | Pro, $42 a month | From Basic, $9 |
 | FLORA | Design teams | Starter, $18 per seat | Check the plan terms |
 | Figma Weave | Repeating a workflow | Starter, $17 a month, billed yearly | Every plan |
 | Comfy | Full technical control | Standard, $20 a month in the cloud | Depends on the model |
 | Martini | Ads with several shots | Indie, pay as you go | Every plan |
 | Runway | A few clips a month | Standard, $15 a month | Check the plan terms |
-| Punchy Mango | Clip and campaign together | Every plan, paid per clip | Depends on the model |
 
 ## Apps with a simple model menu
 
@@ -133,6 +133,57 @@ An ad rarely consists of a clip alone. You also need a cover image, a square ver
 overall: Picsart is good value for small shops that need images and clips. Teams with a defined production process will prefer a canvas tool.
 :::
 
+## Production tools with an editor or campaign features
+
+::: tool mango
+best: Going from a generated clip to a paused ad campaign
+Punchy Mango is an AI agent for paid ads in ChatGPT, Claude and Cursor (now Grok Build). Besides managing campaigns on ten platforms, it offers 29 models for images, video, voice, music and talking avatars.
+The video list includes Kling 4.5 Preview, Seedance 2.6, Gemini Omni Flash, HappyWan Prime and Muse Video 2. You describe the clip in the chat, see the price for the selected model and confirm it. Five seconds start at $0.30. If a job fails, the credit is returned. The finished clip can then be placed in a campaign on Meta, TikTok, Pinterest or another platform, paused until you approve it. It has no gallery that shows several models next to each other.
+* **Price before generation:** displayed for every clip.
+* **Four formats:** 1:1, 4:5, 9:16 and 16:9.
+* **Campaign setup:** creates a paused campaign with the finished clip.
+* **Voice and music:** made in the same conversation.
++ **Shortest path to a live ad:** no export or upload is needed.
++ **Pay per clip:** there's no monthly video allowance that expires.
++ **Cost control:** you approve each generation as well as each campaign.
+- **Weak for comparisons:** clips arrive one by one in the chat.
+- **No timeline:** cutting several shots together requires another tool.
+- **Smaller selection:** other apps here offer 50 to 100 models.
+overall: Punchy Mango is useful if the clip is meant to become an ad right away. For testing models or editing, choose OpenArt or Martini.
+:::
+
+::: tool martini
+best: Ads with several shots made by different models
+Martini is a workspace for AI video production. It combines image, video and audio models with a shared timeline and is used by filmmakers, studios and brands.
+You generate each shot with the model that suits it and cut the shots together in the same project. A demanding product shot can use an expensive model and a simple background shot a cheap one. Every model is available on every plan. You pay in olives, worth $0.10 each, and the price page lists the cost per second for each model. Indie has no monthly fee, but its projects are public. Private projects start with Pro at $30 a month, which includes 300 olives.
+* **Shared timeline:** several people can edit one sequence.
+* **3D camera control:** sets position, lens and movement.
+* **Shot history:** records the prompt, model and reference of each clip.
+* **XML export:** opens the cut in Premiere Pro, DaVinci Resolve, Final Cut Pro or CapCut.
++ **No restricted models:** the free plan has the same list as the paid ones.
++ **Credits last 12 months:** useful if you produce irregularly.
++ **Commercial license:** included even without a subscription.
+- **Public projects on Indie:** unsuitable before a product launch.
+- **Made for film work:** more than you need for a single clip.
+overall: Martini is a very good choice for ads with three or more shots. For one short product clip, use a menu app.
+:::
+
+::: tool runway
+best: A small monthly plan with every video model
+Runway develops its own video models, including Gen-4.5, and now also offers Kling, Seedance, HappyWan and others. It adds editing tools, an AI agent and Runway Ads, which connects to ad accounts.
+Its Standard plan is unusual, because $15 a month already includes all video models, no watermark and 4K upscaling. The limit is the amount: 625 credits equal about 52 seconds of Gen-4.5, five clips with Kling 4.5 Preview at 1080p, or four short ones with Seedance 2.6. You can't buy more credits on Standard. That option begins with Pro at $35. For two finished clips a month with a few attempts each, Standard is sufficient.
+* **Aleph 2.0:** edits an existing video from a text instruction.
+* **Runway Agent:** plans and creates a video in a conversation.
+* **Runway Ads:** makes new versions based on account results.
+* **Audio tools:** generate voice, music and sound effects.
++ **Full model access for $15:** most competitors charge more.
++ **Strong editing features:** you can correct a clip without starting again.
++ **Predictable cost:** Standard can't create extra charges.
+- **Under a minute of premium video:** serious testing needs a larger plan.
+- **Credits expire monthly:** rollover is limited to the Max plan.
+overall: Runway Standard is the best small plan for occasional clips. Frequent users should compare Pro with Martini's pay-as-you-go prices.
+:::
+
 ## Canvas apps for reusable workflows
 
 In these apps, you connect steps visually, for example a photo, a video model and an upscaler. Setup takes longer, but the workflow can be used again for the next product.
@@ -199,57 +250,6 @@ It offers the most control in this comparison. You can mask the product, generat
 - **Steep learning curve:** expect several days before regular use.
 - **Little guidance for ads:** formats and texts are up to you.
 overall: Comfy is the right tool for people who produce AI video professionally and like technical work. Others will get results faster with any other app here.
-:::
-
-## Production tools with an editor or campaign features
-
-::: tool martini
-best: Ads with several shots made by different models
-Martini is a workspace for AI video production. It combines image, video and audio models with a shared timeline and is used by filmmakers, studios and brands.
-You generate each shot with the model that suits it and cut the shots together in the same project. A demanding product shot can use an expensive model and a simple background shot a cheap one. Every model is available on every plan. You pay in olives, worth $0.10 each, and the price page lists the cost per second for each model. Indie has no monthly fee, but its projects are public. Private projects start with Pro at $30 a month, which includes 300 olives.
-* **Shared timeline:** several people can edit one sequence.
-* **3D camera control:** sets position, lens and movement.
-* **Shot history:** records the prompt, model and reference of each clip.
-* **XML export:** opens the cut in Premiere Pro, DaVinci Resolve, Final Cut Pro or CapCut.
-+ **No restricted models:** the free plan has the same list as the paid ones.
-+ **Credits last 12 months:** useful if you produce irregularly.
-+ **Commercial license:** included even without a subscription.
-- **Public projects on Indie:** unsuitable before a product launch.
-- **Made for film work:** more than you need for a single clip.
-overall: Martini is a very good choice for ads with three or more shots. For one short product clip, use a menu app.
-:::
-
-::: tool runway
-best: A small monthly plan with every video model
-Runway develops its own video models, including Gen-4.5, and now also offers Kling, Seedance, HappyWan and others. It adds editing tools, an AI agent and Runway Ads, which connects to ad accounts.
-Its Standard plan is unusual, because $15 a month already includes all video models, no watermark and 4K upscaling. The limit is the amount: 625 credits equal about 52 seconds of Gen-4.5, five clips with Kling 4.5 Preview at 1080p, or four short ones with Seedance 2.6. You can't buy more credits on Standard. That option begins with Pro at $35. For two finished clips a month with a few attempts each, Standard is sufficient.
-* **Aleph 2.0:** edits an existing video from a text instruction.
-* **Runway Agent:** plans and creates a video in a conversation.
-* **Runway Ads:** makes new versions based on account results.
-* **Audio tools:** generate voice, music and sound effects.
-+ **Full model access for $15:** most competitors charge more.
-+ **Strong editing features:** you can correct a clip without starting again.
-+ **Predictable cost:** Standard can't create extra charges.
-- **Under a minute of premium video:** serious testing needs a larger plan.
-- **Credits expire monthly:** rollover is limited to the Max plan.
-overall: Runway Standard is the best small plan for occasional clips. Frequent users should compare Pro with Martini's pay-as-you-go prices.
-:::
-
-::: tool mango
-best: Going from a generated clip to a paused ad campaign
-Punchy Mango is an AI agent for paid ads in ChatGPT, Claude and Cursor (now Grok Build). Besides managing campaigns on ten platforms, it offers 29 models for images, video, voice, music and talking avatars.
-The video list includes Kling 4.5 Preview, Seedance 2.6, Gemini Omni Flash, HappyWan Prime and Muse Video 2. You describe the clip in the chat, see the price for the selected model and confirm it. Five seconds start at $0.30. If a job fails, the credit is returned. The finished clip can then be placed in a campaign on Meta, TikTok, Pinterest or another platform, paused until you approve it. It has no gallery that shows several models next to each other.
-* **Price before generation:** displayed for every clip.
-* **Four formats:** 1:1, 4:5, 9:16 and 16:9.
-* **Campaign setup:** creates a paused campaign with the finished clip.
-* **Voice and music:** made in the same conversation.
-+ **Shortest path to a live ad:** no export or upload is needed.
-+ **Pay per clip:** there's no monthly video allowance that expires.
-+ **Cost control:** you approve each generation as well as each campaign.
-- **Weak for comparisons:** clips arrive one by one in the chat.
-- **No timeline:** cutting several shots together requires another tool.
-- **Smaller selection:** other apps here offer 50 to 100 models.
-overall: Punchy Mango is useful if the clip is meant to become an ad right away. For testing models or editing, choose OpenArt or Martini.
 :::
 
 ## How to choose

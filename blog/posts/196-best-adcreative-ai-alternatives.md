@@ -53,6 +53,7 @@ Stay with AdCreative.ai if you publish fewer than 20 designs a month, or if you 
 
 | Tool | Best for | Starting price | Publishes ads |
 |---|---|---|---|
+| Punchy Mango | Ads and campaigns in a chat | Free, then $29 a month | Yes, with approval |
 | Sivi | Editable designs | Free, then $16 a month, billed yearly | No |
 | The Brief | Banner sets for teams | $39 a month | On the $99 plan |
 | AdMakeAI | More image ads for $39 | 30 free credits, then $39 a month | No |
@@ -62,10 +63,68 @@ Stay with AdCreative.ai if you publish fewer than 20 designs a month, or if you 
 | Omneky | Launching on nine channels | $29 a month | Yes |
 | Superscale | Ads based on customer research | Free, then €49 a month | Meta and Google |
 | Pencil | Several AI models at a low price | $14 a month | Yes |
-| Punchy Mango | Ads and campaigns in a chat | Free, then $29 a month | Yes, with approval |
 | Atria | Creative research | $39 a month, billed yearly | From Core |
 | Quickads | Ad library and guided production | Free search, then $199 a month | Yes |
 | Holo | Approving ready-made content | $20.33 a month | On Scale |
+
+## For publishing and managing the ads
+
+::: tool mango
+best: Requesting an ad and its campaign in one conversation
+Punchy Mango adds an advertising agent to ChatGPT, Claude or Cursor (now Grok Build). It generates images, video and voice with 29 AI models and manages campaigns on ten ad platforms.
+You describe the creative, see its price and approve it. The agent can then place it in a paused campaign, where it waits until you turn it on. Afterwards, you can ask for results or a check for broken links and rejected ads. Compared with AdCreative.ai, the process covers more of the campaign but less of the design work. Each generated version costs credit, and there's no visual editor, brand kit screen or performance score.
+* **Creative models:** produce pictures, clips and voiceovers from the chat.
+* **Campaign creation:** works on platforms from Meta to Apple Ads.
+* **Account review:** identifies tracking problems and spend without results.
++ **No transfer of files:** an approved asset goes directly into an ad.
++ **Controlled spending:** each ad account has a daily limit.
++ **Free plan:** you can try one account before paying $29 a month.
+- **No layout editor:** exact positioning is difficult.
+- **Unsuitable for large batches:** ads are added one at a time.
+overall: Punchy Mango is useful for small teams that need a few ads launched with approval. High-volume design teams should keep AdCreative.ai or move to The Brief.
+:::
+
+::: tool omneky
+best: Generating and launching ads on many channels
+Omneky creates image, video and avatar ads from a link or brand assets and launches them on nine channels. These include Meta, Google, TikTok, Pinterest, Reddit, LinkedIn and OpenAI Ads.
+It extends the process beyond AdCreative.ai's download step. After launch, it compares creative elements across ads, so you can see whether a type of image or opening is connected with better results. It also works through Claude, ChatGPT and Slack. Lite starts at $29 a month with 200 credits for one brand. Avatars and professional video require Standard at $99. Ask for written confirmation of ownership rights, because its terms leave questions open.
+* **Multi-channel launch:** publishes from the creative workflow.
+* **Creative insights:** relates visual elements to results.
+* **14 aspect ratios:** cover common placements.
++ **Complete process:** production, launch and analysis are connected.
++ **Moderate entry price:** launching isn't limited to an enterprise plan.
+- **Small Lite allowance:** 200 credits go quickly with video.
+- **Rights need clarification:** settle this before producing brand assets.
+overall: Omneky is the most complete alternative for multi-channel advertisers. It's more than you need if another team handles campaigns.
+:::
+
+::: tool superscale
+best: Developing ads from reviews and market research
+Superscale covers customer research, static and video ad production and campaign management for Meta and Google. You use it from Claude, ChatGPT or Grok.
+AdCreative.ai begins with brand assets, while Superscale begins with the reason people buy. It analyzes reviews and category ads, proposes a concept and creates the assets for it. Nothing reaches an ad account until you press Publish. Pro costs €49 a month plus VAT with 100 credits, or about 65 ads. Research, video and media-buying messages use the same balance, so the number of ads depends on what else you ask for.
+* **Review analysis:** identifies frequent benefits and objections.
+* **Brand-based creatives:** generates static and video ads.
+* **Campaign management:** plans and publishes on Meta and Google.
++ **Better briefs:** concepts are connected to customer statements.
++ **Free daily credits:** three a day let you test it over time.
+- **Two ad platforms:** other channels need another tool.
+- **Shared credits:** extensive research leaves less for production.
+overall: Superscale is a good fit if your designs look professional but the message doesn't convince. If you already have a clear strategy, a production tool costs less.
+:::
+
+::: tool pencil
+best: Access to several AI models from one inexpensive plan
+Pencil is a generative advertising platform with models from OpenAI, Google, Adobe, Runway and Stability AI. It has self-serve plans and a separate enterprise version.
+It creates text, images, video and complete ads, then lets you launch and track them on Facebook, Instagram, TikTok, YouTube, LinkedIn and Google Display. On Core, $14 a month covers 50 generations. Every attempt counts, whereas AdCreative.ai charges for the final download. Ownership also differs from what the homepage suggests: under [the terms for the self-serve plans](https://trypencil.com/legals/pencil-core---terms-and-conditions), Pencil owns the outputs and grants you a perpetual license.
+* **Model choice:** compares results from several providers.
+* **AI agents:** guide text, image and video production.
+* **Ad tracking:** brings performance into the creative workspace.
++ **Lowest paid entry here:** $14 a month includes launch features.
++ **Several formats:** one plan covers image and video.
+- **Attempts are counted:** failed results use the allowance.
+- **License instead of ownership:** avoid using it for trademarks or logos.
+overall: Pencil is good value for small advertisers who accept the license terms. Businesses that require ownership should choose a tool that grants it explicitly.
+:::
 
 ## For editing designs after they're generated
 
@@ -153,65 +212,6 @@ The first step is similar to AdCreative.ai: you enter a URL instead of a long br
 - **Experimental status:** it isn't a stable basis for a team process.
 - **Limited availability:** some countries can't access it.
 overall: Try Pomelli before paying for a generator if it's available to you. Use a paid product once you need reliable output or collaboration.
-:::
-
-## For publishing and managing the ads
-
-::: tool omneky
-best: Generating and launching ads on many channels
-Omneky creates image, video and avatar ads from a link or brand assets and launches them on nine channels. These include Meta, Google, TikTok, Pinterest, Reddit, LinkedIn and OpenAI Ads.
-It extends the process beyond AdCreative.ai's download step. After launch, it compares creative elements across ads, so you can see whether a type of image or opening is connected with better results. It also works through Claude, ChatGPT and Slack. Lite starts at $29 a month with 200 credits for one brand. Avatars and professional video require Standard at $99. Ask for written confirmation of ownership rights, because its terms leave questions open.
-* **Multi-channel launch:** publishes from the creative workflow.
-* **Creative insights:** relates visual elements to results.
-* **14 aspect ratios:** cover common placements.
-+ **Complete process:** production, launch and analysis are connected.
-+ **Moderate entry price:** launching isn't limited to an enterprise plan.
-- **Small Lite allowance:** 200 credits go quickly with video.
-- **Rights need clarification:** settle this before producing brand assets.
-overall: Omneky is the most complete alternative for multi-channel advertisers. It's more than you need if another team handles campaigns.
-:::
-
-::: tool superscale
-best: Developing ads from reviews and market research
-Superscale covers customer research, static and video ad production and campaign management for Meta and Google. You use it from Claude, ChatGPT or Grok.
-AdCreative.ai begins with brand assets, while Superscale begins with the reason people buy. It analyzes reviews and category ads, proposes a concept and creates the assets for it. Nothing reaches an ad account until you press Publish. Pro costs €49 a month plus VAT with 100 credits, or about 65 ads. Research, video and media-buying messages use the same balance, so the number of ads depends on what else you ask for.
-* **Review analysis:** identifies frequent benefits and objections.
-* **Brand-based creatives:** generates static and video ads.
-* **Campaign management:** plans and publishes on Meta and Google.
-+ **Better briefs:** concepts are connected to customer statements.
-+ **Free daily credits:** three a day let you test it over time.
-- **Two ad platforms:** other channels need another tool.
-- **Shared credits:** extensive research leaves less for production.
-overall: Superscale is a good fit if your designs look professional but the message doesn't convince. If you already have a clear strategy, a production tool costs less.
-:::
-
-::: tool pencil
-best: Access to several AI models from one inexpensive plan
-Pencil is a generative advertising platform with models from OpenAI, Google, Adobe, Runway and Stability AI. It has self-serve plans and a separate enterprise version.
-It creates text, images, video and complete ads, then lets you launch and track them on Facebook, Instagram, TikTok, YouTube, LinkedIn and Google Display. On Core, $14 a month covers 50 generations. Every attempt counts, whereas AdCreative.ai charges for the final download. Ownership also differs from what the homepage suggests: under [the terms for the self-serve plans](https://trypencil.com/legals/pencil-core---terms-and-conditions), Pencil owns the outputs and grants you a perpetual license.
-* **Model choice:** compares results from several providers.
-* **AI agents:** guide text, image and video production.
-* **Ad tracking:** brings performance into the creative workspace.
-+ **Lowest paid entry here:** $14 a month includes launch features.
-+ **Several formats:** one plan covers image and video.
-- **Attempts are counted:** failed results use the allowance.
-- **License instead of ownership:** avoid using it for trademarks or logos.
-overall: Pencil is good value for small advertisers who accept the license terms. Businesses that require ownership should choose a tool that grants it explicitly.
-:::
-
-::: tool mango
-best: Requesting an ad and its campaign in one conversation
-Punchy Mango adds an advertising agent to ChatGPT, Claude or Cursor (now Grok Build). It generates images, video and voice with 29 AI models and manages campaigns on ten ad platforms.
-You describe the creative, see its price and approve it. The agent can then place it in a paused campaign, where it waits until you turn it on. Afterwards, you can ask for results or a check for broken links and rejected ads. Compared with AdCreative.ai, the process covers more of the campaign but less of the design work. Each generated version costs credit, and there's no visual editor, brand kit screen or performance score.
-* **Creative models:** produce pictures, clips and voiceovers from the chat.
-* **Campaign creation:** works on platforms from Meta to Apple Ads.
-* **Account review:** identifies tracking problems and spend without results.
-+ **No transfer of files:** an approved asset goes directly into an ad.
-+ **Controlled spending:** each ad account has a daily limit.
-+ **Free plan:** you can try one account before paying $29 a month.
-- **No layout editor:** exact positioning is difficult.
-- **Unsuitable for large batches:** ads are added one at a time.
-overall: Punchy Mango is useful for small teams that need a few ads launched with approval. High-volume design teams should keep AdCreative.ai or move to The Brief.
 :::
 
 ## For research and creative direction

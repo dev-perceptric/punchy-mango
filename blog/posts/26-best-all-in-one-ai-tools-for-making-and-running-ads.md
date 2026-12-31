@@ -37,6 +37,7 @@ The third stage is what justifies a combined product. Without it, you're paying 
 
 | Tool | Strongest stage | Launches on | Starting price |
 |---|---|---|---|
+| Punchy Mango | Creation and launch from a chat | Ten platforms | Free, then $29 a month |
 | Superscale | Research and creation | Meta, Google | Free, then €49 a month |
 | Creatify | Video creation | Meta, Google, TikTok, OpenAI and more | $15 a month |
 | Omneky | Creation in many formats | Nine channels | $29 a month |
@@ -47,9 +48,79 @@ The third stage is what justifies a combined product. Without it, you're paying 
 | AdAmigo.ai | Daily optimization | Meta, Google | $99 a month per brand |
 | Ryze AI | Optimization | Google, Meta, TikTok, LinkedIn, Microsoft | $89 a month |
 | AdKit | Research and launch | Nine platforms | $29 a month, billed yearly |
-| Punchy Mango | Creation and launch from a chat | Ten platforms | Free, then $29 a month |
 | Plai | Channel coverage | Meta, Google, TikTok, LinkedIn and 11 more | $97 a month |
 | Smartly | Creative automation at scale | Social, display and connected TV | Custom |
+
+## Tools that are strongest at launching and channel coverage
+
+These products are useful if you advertise on several platforms and want to manage them from one place.
+
+::: tool mango
+best: Creating ads and campaigns without leaving an AI assistant
+Punchy Mango is an AI agent for paid ads that you use in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten ad platforms and generates images, video, voiceovers, music and sound effects with 29 AI models.
+You ask for an ad, see the price, approve the generation and can then place the result in a new campaign. Images start at $0.02 and a short talking ad costs about $0.92. Campaigns are created paused with one ad set and one ad, and additional ads are added one at a time. For results, it reads up to 90 days of spend, clicks, cost per result and return. It doesn't rank creative elements or monitor accounts by itself, so you have to ask for the next iteration. Google campaigns are limited to search and don't use images.
+* **29 AI models:** covers image, video, voice, music and sound.
+* **Price before generation:** displays the cost of each asset.
+* **Campaign creation:** supports sales, leads, traffic, engagement or views, depending on the platform.
+* **Account checks:** detects rejected ads, broken links and tracking issues.
++ **Pay per creative:** you only pay for the assets you generate.
++ **Safeguards:** every change needs approval, and each account has a daily spending limit.
++ **Ten platforms:** from Meta and Google to Amazon and Apple.
+- **No creative dashboard or A/B tests:** comparisons take place in the chat.
+- **Slow for large batches:** ads can't be launched in bulk.
+- **No product catalogs:** unsuitable for stores with large feeds.
+overall: Punchy Mango suits small teams that already work in an AI assistant and launch a few ads at a time. For systematic creative testing, AdStellar or Madgicx is the better choice.
+:::
+
+::: tool adkit
+best: Teams that base new ads on competitor research
+AdKit combines an ad library, competitor tracking, an AI ad generator and a connection that lets Claude, ChatGPT and other agents manage campaigns. It covers nine platforms, including Meta, Google, TikTok, LinkedIn and Reddit.
+The workflow begins with research. You save ads from Meta, Google and LinkedIn, see how long they've been running and use them as references for your own version. Your AI agent then uploads the creatives and prepares campaigns as drafts, which you review in AdKit. Use reference ads for structure and ideas only, because copying another company's images or text can infringe its rights. Results are available through campaign reports. A dedicated creative analytics feature is still marked as coming soon.
+* **Ad library:** searches and saves competitor ads.
+* **AI ad generator:** creates new ads or adapts a reference.
+* **Bulk upload:** builds ads for several platforms from a batch of creatives.
+* **Draft review:** shows changes before publication.
++ **Research and launch combined:** the inspiration stays linked to the project.
++ **Flat pricing:** unlimited usage and team members.
++ **Wide platform support:** more than most creative tools.
+- **Creative analytics missing:** comparisons rely on your AI assistant.
+- **No free plan:** you have 7 days to evaluate it.
+- **Limited video production:** the generator focuses on static ads.
+overall: AdKit is good value for teams that study competitors and launch on several platforms. Those who need automated creative analysis should wait for that feature or choose Madgicx.
+:::
+
+::: tool plai
+best: Local businesses that want ads, posts and lead management together
+Plai helps small businesses and agencies run their marketing. It launches ads on Meta, Google, TikTok, LinkedIn and 11 other platforms, and it also includes social media scheduling, landing pages and a lead center.
+Creative production covers images, video, AI avatars and templates. After launch, the Optimize for Me feature reviews Meta and Google ads daily. It can write new creatives, remove weak audiences or keywords and shift budget automatically. Start with this feature off if you want to understand the account first. The Brand plan costs $97 a month for one brand and 50 AI creations. Ad spend above $20,000 a month adds a 2.5% fee.
+* **15 ad platforms:** one of the widest selections for small businesses.
+* **Optimize for Me:** changes ads and budgets on Meta and Google.
+* **Social scheduler:** publishes organic posts from the same workspace.
+* **Lead center:** collects inquiries from campaigns.
++ **Replaces several subscriptions:** ads, posts and leads share one login.
++ **Usable without media buying experience:** campaign creation is guided.
++ **White label for agencies:** included from the Agency plan.
+- **Percentage fee at higher spend:** applies above $20,000 a month.
+- **50 creations on Brand:** the next plan costs $297.
+- **Limited depth:** specialist tools provide more control per platform.
+overall: Plai is a sensible choice for local businesses that value convenience over detailed control. Large advertisers should calculate the spend-based fee first.
+:::
+
+::: tool smartly
+best: Enterprise teams with large catalogs and several markets
+Smartly is an advertising platform for large brands and agencies that brings creative production, media buying and measurement together. It covers the major social channels, display and connected TV and counts Samsung, Uber and Spotify among its customers.
+Creative teams design image and video templates that are filled from a product feed or data sheet. When a price or product changes, the ads are updated automatically. Media teams then launch and optimize campaigns across channels with rules and predictive budget allocation. This level of automation requires clean product data, defined processes and trained users, and Smartly supports onboarding with its own specialists. Pricing is available on request only.
+* **Dynamic templates:** produces ad versions from feeds.
+* **Automated campaigns:** creates, updates and archives ads from a source document.
+* **Predictive budget allocation:** moves spend across channels.
+* **Creative insights:** shows which elements contribute to results.
++ **Built for scale:** manages thousands of product ads.
++ **Creative and media on one platform:** teams work with the same data.
++ **Dedicated support:** customer success and creative specialists are available.
+- **No public pricing:** budget planning requires a sales conversation.
+- **Implementation effort:** it takes time and staff to set up.
+overall: Smartly is appropriate for international brands with dedicated creative and media teams. It's more than a small or mid-sized advertiser needs.
+:::
 
 ## Tools that are strongest at creating ads
 
@@ -167,7 +238,7 @@ Madgicx approaches the cycle from the analysis side. It identifies wasted spend 
 * **AI ad generator:** creates variations from a product or reference ad.
 * **Bulk ad launcher:** adds ads to several ad sets.
 * **Automation rules:** pauses ads and adjusts budgets under set conditions.
-+ **Strong performance analysis:** more detailed than the creative-first tools above.
++ **Strong performance analysis:** more detailed than the creative-first tools.
 + **Direct route to live ad sets:** new versions don't have to be exported.
 + **Shareable reports:** combines store and channel data.
 - **Price rises with spend:** calculate the cost at your expected budget.
@@ -207,78 +278,7 @@ Its main strength is account optimization. The agent looks for irrelevant search
 - **Creative is secondary:** expect fewer formats and controls.
 - **Usage credits:** intensive months may reach the limit.
 - **No free plan:** the trial lasts 7 days.
-overall: Ryze AI is a good fit if account efficiency matters more than creative volume. Brands that need a constant supply of videos should look at the first group.
-:::
-
-## Tools that are strongest at launching and channel coverage
-
-These products are useful if you advertise on several platforms and want to manage them from one place.
-
-::: tool adkit
-best: Teams that base new ads on competitor research
-AdKit combines an ad library, competitor tracking, an AI ad generator and a connection that lets Claude, ChatGPT and other agents manage campaigns. It covers nine platforms, including Meta, Google, TikTok, LinkedIn and Reddit.
-The workflow begins with research. You save ads from Meta, Google and LinkedIn, see how long they've been running and use them as references for your own version. Your AI agent then uploads the creatives and prepares campaigns as drafts, which you review in AdKit. Use reference ads for structure and ideas only, because copying another company's images or text can infringe its rights. Results are available through campaign reports. A dedicated creative analytics feature is still marked as coming soon.
-* **Ad library:** searches and saves competitor ads.
-* **AI ad generator:** creates new ads or adapts a reference.
-* **Bulk upload:** builds ads for several platforms from a batch of creatives.
-* **Draft review:** shows changes before publication.
-+ **Research and launch combined:** the inspiration stays linked to the project.
-+ **Flat pricing:** unlimited usage and team members.
-+ **Wide platform support:** more than most creative tools.
-- **Creative analytics missing:** comparisons rely on your AI assistant.
-- **No free plan:** you have 7 days to evaluate it.
-- **Limited video production:** the generator focuses on static ads.
-overall: AdKit is good value for teams that study competitors and launch on several platforms. Those who need automated creative analysis should wait for that feature or choose Madgicx.
-:::
-
-::: tool mango
-best: Creating ads and campaigns without leaving an AI assistant
-Punchy Mango is an AI agent for paid ads that you use in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten ad platforms and generates images, video, voiceovers, music and sound effects with 29 AI models.
-You ask for an ad, see the price, approve the generation and can then place the result in a new campaign. Images start at $0.02 and a short talking ad costs about $0.92. Campaigns are created paused with one ad set and one ad, and additional ads are added one at a time. For results, it reads up to 90 days of spend, clicks, cost per result and return. It doesn't rank creative elements or monitor accounts by itself, so you have to ask for the next iteration. Google campaigns are limited to search and don't use images.
-* **29 AI models:** covers image, video, voice, music and sound.
-* **Price before generation:** displays the cost of each asset.
-* **Campaign creation:** supports sales, leads, traffic, engagement or views, depending on the platform.
-* **Account checks:** detects rejected ads, broken links and tracking issues.
-+ **Pay per creative:** you only pay for the assets you generate.
-+ **Safeguards:** every change needs approval, and each account has a daily spending limit.
-+ **Ten platforms:** from Meta and Google to Amazon and Apple.
-- **No creative dashboard or A/B tests:** comparisons take place in the chat.
-- **Slow for large batches:** ads can't be launched in bulk.
-- **No product catalogs:** unsuitable for stores with large feeds.
-overall: Punchy Mango suits small teams that already work in an AI assistant and launch a few ads at a time. For systematic creative testing, AdStellar or Madgicx is the better choice.
-:::
-
-::: tool plai
-best: Local businesses that want ads, posts and lead management together
-Plai helps small businesses and agencies run their marketing. It launches ads on Meta, Google, TikTok, LinkedIn and 11 other platforms, and it also includes social media scheduling, landing pages and a lead center.
-Creative production covers images, video, AI avatars and templates. After launch, the Optimize for Me feature reviews Meta and Google ads daily. It can write new creatives, remove weak audiences or keywords and shift budget automatically. Start with this feature off if you want to understand the account first. The Brand plan costs $97 a month for one brand and 50 AI creations. Ad spend above $20,000 a month adds a 2.5% fee.
-* **15 ad platforms:** one of the widest selections for small businesses.
-* **Optimize for Me:** changes ads and budgets on Meta and Google.
-* **Social scheduler:** publishes organic posts from the same workspace.
-* **Lead center:** collects inquiries from campaigns.
-+ **Replaces several subscriptions:** ads, posts and leads share one login.
-+ **Usable without media buying experience:** campaign creation is guided.
-+ **White label for agencies:** included from the Agency plan.
-- **Percentage fee at higher spend:** applies above $20,000 a month.
-- **50 creations on Brand:** the next plan costs $297.
-- **Limited depth:** specialist tools provide more control per platform.
-overall: Plai is a sensible choice for local businesses that value convenience over detailed control. Large advertisers should calculate the spend-based fee first.
-:::
-
-::: tool smartly
-best: Enterprise teams with large catalogs and several markets
-Smartly is an advertising platform for large brands and agencies that brings creative production, media buying and measurement together. It covers the major social channels, display and connected TV and counts Samsung, Uber and Spotify among its customers.
-Creative teams design image and video templates that are filled from a product feed or data sheet. When a price or product changes, the ads are updated automatically. Media teams then launch and optimize campaigns across channels with rules and predictive budget allocation. This level of automation requires clean product data, defined processes and trained users, and Smartly supports onboarding with its own specialists. Pricing is available on request only.
-* **Dynamic templates:** produces ad versions from feeds.
-* **Automated campaigns:** creates, updates and archives ads from a source document.
-* **Predictive budget allocation:** moves spend across channels.
-* **Creative insights:** shows which elements contribute to results.
-+ **Built for scale:** manages thousands of product ads.
-+ **Creative and media on one platform:** teams work with the same data.
-+ **Dedicated support:** customer success and creative specialists are available.
-- **No public pricing:** budget planning requires a sales conversation.
-- **Implementation effort:** it takes time and staff to set up.
-overall: Smartly is appropriate for international brands with dedicated creative and media teams. It's more than a small or mid-sized advertiser needs.
+overall: Ryze AI is a good fit if account efficiency matters more than creative volume. Brands that need a constant supply of videos should look at the tools that are strongest at creating ads.
 :::
 
 ## How to choose an all-in-one ad tool

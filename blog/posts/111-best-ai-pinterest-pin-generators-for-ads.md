@@ -41,17 +41,71 @@ This list therefore uses a wider definition. It also includes image models and t
 
 | Tool | Best for | Starting price | 2:3 images |
 |---|---|---|---|
+| Punchy Mango | Images and paused Pinterest campaigns | Free, then $29 a month | No, 4:5 is closest |
 | Tailwind | Weekly Pin creation | Free, then $29.99 a month for creation | Yes |
 | Pin Generator | Online stores | $29.99 a month | Yes |
 | BlogToPin | Large content websites | $299 a year | Yes |
 | PinClicks | Keyword and competitor research | $29 a month | Doesn't create images |
 | GPT Image | New product scenes | About $0.03 for a tall image | Yes |
-| Punchy Mango | Images and paused Pinterest campaigns | Free, then $29 a month | No, 4:5 is closest |
 | Piktochart | Step-by-step Pins | Free, then $15 a month | Custom layout |
 | Placid | Template forms for teams | $19 a month | Your template |
 | Templated | Batches through an AI assistant | $39 a month | Your template |
 | Bannerbear | Automatic product Pins | $49 a month | Your template |
 | Pinterest Ads Manager | Catalog advertisers | Free tool | Yes, for eligible ads |
+
+## Tools for individual visuals
+
+Choose these when the ad needs a new scene, an explanation or a small number of different concepts.
+
+::: tool mango
+best: Creating an image and preparing a small Pinterest campaign in one chat
+Punchy Mango combines AI image, video and voice creation with ad management. It's available in ChatGPT, Claude and Cursor (now Grok Build), and connects to Pinterest and nine other ad platforms. It's intended for small teams that want to approve work without using several interfaces.
+You can request a product scene, see the price and select a version. Most images cost between 2 and 10 cents. The agent then prepares a paused Pinterest campaign for traffic, awareness or engagement. The main limitation is the format, because it offers 4:5 but no 2:3 output. You can supply a finished Pin from another tool instead. Sales campaigns with a product catalog have to be created in Pinterest Ads Manager.
+* **Image generation:** uses prompts and product references.
+* **Background removal:** cuts out a product for $0.03.
+* **Campaign preparation:** creates a paused campaign with one ad.
+* **Results by ad:** shows spend, clicks and cost per result.
++ **Image cost shown first:** you approve it before generation.
++ **Direct link to advertising:** no separate campaign setup is required.
++ **Approval for each change:** ads don't start without confirmation.
+- **No 2:3 generation:** the most common Pinterest format needs another source.
+- **No catalog or sales campaigns on Pinterest:** this limits online stores.
+- **No Pin scheduling:** it doesn't manage organic content.
+overall: Punchy Mango is suitable for a first Pinterest traffic test managed through a chat. Dedicated Pin tools are better for regular production.
+:::
+
+::: tool gptimage
+best: Creating a product scene directly in the Pinterest format
+GPT Image is OpenAI's image generation model. You can use it in ChatGPT or through the API to create images from prompts and reference photos. It's suitable for marketers who need individual scenes and for developers who want to automate production.
+Its portrait size of 1024 x 1536 pixels is exactly 2:3. Upload a clear product photo, describe the room or situation and reserve space for a headline. An image in this format costs roughly 3 to 4 cents through the API at medium or high quality, plus the cost of input. ChatGPT use is part of your ChatGPT plan. Generated text should stay short, and detailed patterns need a careful comparison with the original.
+* **Reference images:** guide the product, style and composition.
+* **Local edits:** change one part of a picture through a prompt.
+* **Portrait output:** requires no cropping for Pinterest.
+* **API access:** connects image creation to a product workflow.
++ **Correct aspect ratio:** you can use the full image.
++ **Flexible scenes:** one product can appear in several settings.
++ **Low cost for testing:** several API variations cost less than a dollar.
+- **Products can change:** repeating patterns and small labels are difficult.
+- **No Pinterest functions:** scheduling, keywords and links are separate.
+- **Manual work in ChatGPT:** large batches need technical setup.
+overall: GPT Image is the best option here for creating a new 2:3 product scene. For hundreds of consistent product Pins, choose a template tool.
+:::
+
+::: tool piktochart
+best: Instructional Pins with steps, comparisons or facts
+Piktochart is a design tool for infographics, reports, presentations and social graphics. Its AI can turn a topic, prompt or document into an editable layout. Marketing teams, educators and small businesses use it to explain information visually.
+This format suits Pinterest when people need instructions before they buy. For a home improvement product, a Pin could show the required tools, five installation steps and the finished result. Keep the text large enough for a phone. The free plan includes 60 AI credits and two PNG downloads. Pro costs $15 a month, or $10 with yearly billing, and provides unlimited PNG downloads. Saved brand colors and custom fonts require Business.
+* **AI infographic creation:** builds a first layout from your information.
+* **Editable templates:** let you adjust order, icons and text.
+* **Diagrams and timelines:** present processes clearly.
+* **Image generation:** adds illustrations to the design.
++ **Useful content:** instructions give people a reason to save the Pin.
++ **Easy corrections:** text and graphics remain editable.
++ **Affordable yearly plan:** suitable for occasional marketing work.
+- **Few free downloads:** two files are enough only for a test.
+- **No Pinterest publishing workflow:** export and upload the file yourself.
+overall: Piktochart is a good choice for educational Pins that support a product. It isn't the right tool for realistic lifestyle scenes.
+:::
 
 ## Tools made for Pinterest
 
@@ -121,60 +175,6 @@ It's included because the right wording affects both reach and relevance. Search
 - **No design feature:** it doesn't create Pins or text.
 - **Alerts need the higher plan:** AI label notices cost $49 a month.
 overall: PinClicks is worthwhile when you're entering a new topic or struggling to find the right message. You'll need another tool from this list to create the Pin.
-:::
-
-## Tools for individual visuals
-
-Choose these when the ad needs a new scene, an explanation or a small number of different concepts.
-
-::: tool gptimage
-best: Creating a product scene directly in the Pinterest format
-GPT Image is OpenAI's image generation model. You can use it in ChatGPT or through the API to create images from prompts and reference photos. It's suitable for marketers who need individual scenes and for developers who want to automate production.
-Its portrait size of 1024 x 1536 pixels is exactly 2:3. Upload a clear product photo, describe the room or situation and reserve space for a headline. An image in this format costs roughly 3 to 4 cents through the API at medium or high quality, plus the cost of input. ChatGPT use is part of your ChatGPT plan. Generated text should stay short, and detailed patterns need a careful comparison with the original.
-* **Reference images:** guide the product, style and composition.
-* **Local edits:** change one part of a picture through a prompt.
-* **Portrait output:** requires no cropping for Pinterest.
-* **API access:** connects image creation to a product workflow.
-+ **Correct aspect ratio:** you can use the full image.
-+ **Flexible scenes:** one product can appear in several settings.
-+ **Low cost for testing:** several API variations cost less than a dollar.
-- **Products can change:** repeating patterns and small labels are difficult.
-- **No Pinterest functions:** scheduling, keywords and links are separate.
-- **Manual work in ChatGPT:** large batches need technical setup.
-overall: GPT Image is the best option here for creating a new 2:3 product scene. For hundreds of consistent product Pins, choose a template tool.
-:::
-
-::: tool mango
-best: Creating an image and preparing a small Pinterest campaign in one chat
-Punchy Mango combines AI image, video and voice creation with ad management. It's available in ChatGPT, Claude and Cursor (now Grok Build), and connects to Pinterest and nine other ad platforms. It's intended for small teams that want to approve work without using several interfaces.
-You can request a product scene, see the price and select a version. Most images cost between 2 and 10 cents. The agent then prepares a paused Pinterest campaign for traffic, awareness or engagement. The main limitation is the format, because it offers 4:5 but no 2:3 output. You can supply a finished Pin from another tool instead. Sales campaigns with a product catalog have to be created in Pinterest Ads Manager.
-* **Image generation:** uses prompts and product references.
-* **Background removal:** cuts out a product for $0.03.
-* **Campaign preparation:** creates a paused campaign with one ad.
-* **Results by ad:** shows spend, clicks and cost per result.
-+ **Image cost shown first:** you approve it before generation.
-+ **Direct link to advertising:** no separate campaign setup is required.
-+ **Approval for each change:** ads don't start without confirmation.
-- **No 2:3 generation:** the most common Pinterest format needs another source.
-- **No catalog or sales campaigns on Pinterest:** this limits online stores.
-- **No Pin scheduling:** it doesn't manage organic content.
-overall: Punchy Mango is suitable for a first Pinterest traffic test managed through a chat. Dedicated Pin tools are better for regular production.
-:::
-
-::: tool piktochart
-best: Instructional Pins with steps, comparisons or facts
-Piktochart is a design tool for infographics, reports, presentations and social graphics. Its AI can turn a topic, prompt or document into an editable layout. Marketing teams, educators and small businesses use it to explain information visually.
-This format suits Pinterest when people need instructions before they buy. For a home improvement product, a Pin could show the required tools, five installation steps and the finished result. Keep the text large enough for a phone. The free plan includes 60 AI credits and two PNG downloads. Pro costs $15 a month, or $10 with yearly billing, and provides unlimited PNG downloads. Saved brand colors and custom fonts require Business.
-* **AI infographic creation:** builds a first layout from your information.
-* **Editable templates:** let you adjust order, icons and text.
-* **Diagrams and timelines:** present processes clearly.
-* **Image generation:** adds illustrations to the design.
-+ **Useful content:** instructions give people a reason to save the Pin.
-+ **Easy corrections:** text and graphics remain editable.
-+ **Affordable yearly plan:** suitable for occasional marketing work.
-- **Few free downloads:** two files are enough only for a test.
-- **No Pinterest publishing workflow:** export and upload the file yourself.
-overall: Piktochart is a good choice for educational Pins that support a product. It isn't the right tool for realistic lifestyle scenes.
 :::
 
 ## Tools for template-based production

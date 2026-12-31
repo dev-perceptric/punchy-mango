@@ -65,6 +65,53 @@ Two tabs under **Data Sources** matter most. **Test events** shows events while 
 overall: Use Events Manager for the final confirmation of every check. If you don't have access to the pixel, begin with one of the outside scanners.
 :::
 
+## Server tracking and ad results
+
+::: tool mango
+best: Finding ads affected by a tracking problem
+Punchy Mango is an AI agent for ad accounts that runs inside ChatGPT, Claude or Cursor (now Grok Build). It connects to Meta and nine other ad platforms and checks campaigns for problems.
+It approaches the issue from the ad account and not from the website. When you request a check, it looks for ads that spend without results, broken links, rejected ads and tracking faults. If several ads stopped recording sales on the same day, a website change is a more likely cause than the ads themselves. You can then compare that date with the History tab in Events Manager. Affected ads can be paused after you confirm. It doesn't scan website code, display single events or repair a pixel.
+* **Spend without results:** identifies campaigns to investigate first.
+* **Broken link check:** finds ads that lead to missing pages.
+* **Pause with approval:** stops spending while you repair the tracking.
++ **Shows the business impact:** connects a fault with ad spend.
++ **Beyond Meta:** covers ten platforms.
++ **Free plan:** includes one ad account.
+- **No event testing:** you still need a pixel tool.
+- **No continuous monitoring:** checks run when you ask for them.
+overall: Punchy Mango helps you recognize that tracking may be the problem and limit wasted spend. Use a dedicated checker to find the technical cause.
+:::
+
+::: tool stape
+best: Assessing whether you need server-side tracking
+Stape hosts server-side Google Tag Manager and related tracking services. Its free website tracking checker analyzes a public website and calculates a score from 0 to 100 for tracking quality.
+The report covers analytics, ad tags, cookie lifetime and page speed and indicates whether trackers run in the browser or through a server. It's therefore broader than a Meta check. Use it to decide whether browser restrictions are a relevant problem for your site, or to compare the setup before and after a change. The score is a guide, and a lower value doesn't automatically mean that purchases are missing. Hosting starts with a free plan for up to 10,000 requests, followed by Pro at $20 a month.
+* **Tracking score:** summarizes four areas.
+* **Web and server detection:** identifies how trackers are installed.
+* **Recommendations:** suggest improvements for the setup.
++ **Good overview:** includes cookies and performance.
++ **No access needed:** agencies can scan prospective clients' sites.
++ **Direct solution:** hosting and connectors are available from the same provider.
+- **Few Meta details:** it doesn't review each event.
+- **Estimates included:** lost data and spend are calculated, not measured.
+overall: Stape's checker is useful if you're considering server-side tracking. For a specific pixel error, start with PixelFly.
+:::
+
+::: tool elevar
+best: Stores that want to monitor the delivery of every order
+Elevar, now part of Audiense, is a server-side tracking platform for ecommerce. It collects store events and sends them to Meta, Google, Klaviyo and other destinations. It has a Shopify app and an API for other store systems.
+It isn't a pixel checker in the usual sense. It replaces much of the manual setup and records which conversions were delivered to each destination, so you can look up an order that's missing from Meta. This is relevant if tracking fails repeatedly after theme or app changes. The Base plan is free for up to 100 orders a month and two destinations. Core costs $225 a month for 2,000 orders, which is a large step for a growing store.
+* **Server-side events:** reduce dependence on browser tracking.
+* **Order-level logs:** show delivery by destination.
+* **Consent support:** works with several consent solutions.
++ **Continuous monitoring:** problems are visible without a manual scan.
++ **Several destinations:** one setup serves ads, analytics and email.
++ **Free for small stores:** full tracking for up to 100 orders.
+- **Large price increase:** there's no plan between $0 and $225.
+- **More than a check:** existing tracking may need to be changed.
+overall: Elevar is worthwhile for stores that spend a lot of time repairing tracking. For a one-time check, use one of the free tools in this guide.
+:::
+
 ## Checking events in your browser
 
 ::: tool metapixelhelper
@@ -191,53 +238,6 @@ The audit covers several pages and lets you include the landing page used in you
 - **No checkout test:** the purchase event remains open.
 - **Run by an agency:** the report also promotes its services.
 overall: Raintree Ads is a strong choice if your ads lead to separate landing pages. Use Events Manager to verify the points it can't confirm.
-:::
-
-## Server tracking and ad results
-
-::: tool stape
-best: Assessing whether you need server-side tracking
-Stape hosts server-side Google Tag Manager and related tracking services. Its free website tracking checker analyzes a public website and calculates a score from 0 to 100 for tracking quality.
-The report covers analytics, ad tags, cookie lifetime and page speed and indicates whether trackers run in the browser or through a server. It's therefore broader than a Meta check. Use it to decide whether browser restrictions are a relevant problem for your site, or to compare the setup before and after a change. The score is a guide, and a lower value doesn't automatically mean that purchases are missing. Hosting starts with a free plan for up to 10,000 requests, followed by Pro at $20 a month.
-* **Tracking score:** summarizes four areas.
-* **Web and server detection:** identifies how trackers are installed.
-* **Recommendations:** suggest improvements for the setup.
-+ **Good overview:** includes cookies and performance.
-+ **No access needed:** agencies can scan prospective clients' sites.
-+ **Direct solution:** hosting and connectors are available from the same provider.
-- **Few Meta details:** it doesn't review each event.
-- **Estimates included:** lost data and spend are calculated, not measured.
-overall: Stape's checker is useful if you're considering server-side tracking. For a specific pixel error, start with PixelFly.
-:::
-
-::: tool elevar
-best: Stores that want to monitor the delivery of every order
-Elevar, now part of Audiense, is a server-side tracking platform for ecommerce. It collects store events and sends them to Meta, Google, Klaviyo and other destinations. It has a Shopify app and an API for other store systems.
-It isn't a pixel checker in the usual sense. It replaces much of the manual setup and records which conversions were delivered to each destination, so you can look up an order that's missing from Meta. This is relevant if tracking fails repeatedly after theme or app changes. The Base plan is free for up to 100 orders a month and two destinations. Core costs $225 a month for 2,000 orders, which is a large step for a growing store.
-* **Server-side events:** reduce dependence on browser tracking.
-* **Order-level logs:** show delivery by destination.
-* **Consent support:** works with several consent solutions.
-+ **Continuous monitoring:** problems are visible without a manual scan.
-+ **Several destinations:** one setup serves ads, analytics and email.
-+ **Free for small stores:** full tracking for up to 100 orders.
-- **Large price increase:** there's no plan between $0 and $225.
-- **More than a check:** existing tracking may need to be changed.
-overall: Elevar is worthwhile for stores that spend a lot of time repairing tracking. For a one-time check, use the free tools above.
-:::
-
-::: tool mango
-best: Finding ads affected by a tracking problem
-Punchy Mango is an AI agent for ad accounts that runs inside ChatGPT, Claude or Cursor (now Grok Build). It connects to Meta and nine other ad platforms and checks campaigns for problems.
-It approaches the issue from the ad account and not from the website. When you request a check, it looks for ads that spend without results, broken links, rejected ads and tracking faults. If several ads stopped recording sales on the same day, a website change is a more likely cause than the ads themselves. You can then compare that date with the History tab in Events Manager. Affected ads can be paused after you confirm. It doesn't scan website code, display single events or repair a pixel.
-* **Spend without results:** identifies campaigns to investigate first.
-* **Broken link check:** finds ads that lead to missing pages.
-* **Pause with approval:** stops spending while you repair the tracking.
-+ **Shows the business impact:** connects a fault with ad spend.
-+ **Beyond Meta:** covers ten platforms.
-+ **Free plan:** includes one ad account.
-- **No event testing:** you still need a pixel tool.
-- **No continuous monitoring:** checks run when you ask for them.
-overall: Punchy Mango helps you recognize that tracking may be the problem and limit wasted spend. Use a dedicated checker to find the technical cause.
 :::
 
 ## Which checker should you use?

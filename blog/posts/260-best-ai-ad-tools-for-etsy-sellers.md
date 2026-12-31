@@ -48,6 +48,7 @@ Consider a shop with 60 printed maps at $34 each. Improving every listing at onc
 | Photoroom | Cleaner product photos | $12.99 a month | Images |
 | Placeit | Print-on-demand mockups | $7.47 a month, billed yearly | Images |
 | PickFu | Comparing main photos | $1 per response | Images |
+| Punchy Mango | Managing outside ads in a chat | Free, then $29 a month | Outside traffic |
 | eRank | Affordable keyword research | Free, then $5.99 a month | Titles and tags |
 | Marmalead | Seasonal keyword planning | $19 a month | Titles and tags |
 | Vela | Editing many listings | $29.95 a month | Titles and tags |
@@ -56,7 +57,6 @@ Consider a shop with 60 printed maps at $34 each. Improving every listing at onc
 | Pinterest Ads Manager | Gift and home products | Free to use | Outside traffic |
 | Pin Generator | Pins from listings | $29.99 a month | Outside traffic |
 | Edits | Process videos | Free | Outside traffic |
-| Punchy Mango | Managing outside ads in a chat | Free, then $29 a month | Outside traffic |
 
 ## For listing photos
 
@@ -104,6 +104,69 @@ Compare two possible main photos for a listing you plan to advertise. The writte
 - **Cost for small shops:** testing every listing isn't economical.
 - **No buying behavior:** preferences can differ from sales.
 overall: PickFu is worthwhile for the few listings that generate most of your revenue. For other listings, change one photo and compare your shop statistics.
+:::
+
+## For traffic from outside Etsy
+
+::: tool mango
+best: Small traffic campaigns on several ad platforms
+Punchy Mango is an AI agent for paid ads inside ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, including Pinterest, Meta and Reddit, and produces images, videos and voiceovers for campaigns.
+An Etsy seller can ask it to prepare a Pinterest traffic campaign for selected listings. You approve the images, text and budget, and the campaign is created paused. It can then report spend, clicks and cost per click. Sales campaigns on Meta, TikTok, Reddit and Snapchat need a tracking tag on your website, which isn't possible for Etsy's checkout. It doesn't manage Etsy Ads or edit listings either. It becomes more useful if you also have your own store.
+* **Traffic campaigns:** lead visitors to a listing or shop section.
+* **Ad creatives:** resize or create images for each platform.
+* **Budget limit:** each account starts with a maximum of $50 a day.
++ **One place for several platforms:** no need to learn each ads manager.
++ **Approval before changes:** campaigns don't start by themselves.
++ **Free plan:** suitable for a small first test.
+- **No Etsy connection:** listings and Etsy sales aren't available.
+- **Country targeting only:** it can't limit ads to a region or city.
+overall: Punchy Mango is an option for sellers who already advertise outside Etsy. If you only use Etsy Ads, choose Alura.
+:::
+
+::: tool pinterestads
+best: Home, wedding, gift and craft products
+Pinterest Ads Manager promotes Pins to people who search for ideas and products. It supports image, video, carousel and shopping formats and is available with a free business account.
+For an Etsy shop, choose a traffic goal and link each Pin to the matching listing or shop section. Publish Pins without a budget first and advertise those that receive saves and clicks. Because you can't add the Pinterest tag to Etsy, Pinterest won't report sales. Use Etsy's traffic statistics to compare visits and orders during the campaign. Many people save ideas well before they buy, so a short test doesn't show the full effect.
+* **Keyword targeting:** reaches people by search topic.
+* **Interest targeting:** covers areas such as home decor or weddings.
+* **Pin analytics:** shows saves and outbound clicks.
++ **Suitable for visual products:** items appear next to related ideas.
++ **Long life of organic Pins:** good content can continue to bring visits.
++ **Free account:** the budget goes to clicks.
+- **No sales tracking for Etsy:** profitability is difficult to prove.
+- **Slow buying process:** less suitable for urgent sales goals.
+overall: Pinterest is the most suitable outside channel for many Etsy categories. Start with free Pins and a small traffic budget.
+:::
+
+::: tool pingenerator
+best: Creating Pins from a larger number of listings
+Pin Generator creates and schedules posts for Pinterest and other social networks. It connects to online stores, including Etsy, and uses product photos, titles and links to prepare content.
+Choose a template, import listings and schedule the Pins over several weeks. A template post uses one credit, while an AI-designed post uses 12 to 24. The Pro plan costs $29.99 a month for 1,000 credits, which covers either many template Pins or about 40 to 80 AI posts. Review the designs, since repeated layouts can become less effective. You can create three posts for free to assess the results.
+* **Store import:** adds products without manual uploads.
+* **Templates:** apply one style to many listings.
+* **Scheduling:** distributes posts over time.
+* **Keyword research:** suggests Pinterest topics.
++ **Saves manual work:** useful for shops with many products.
++ **Correct links:** Pins lead to the imported listings.
++ **Several networks:** also publishes to Instagram and Facebook.
+- **High cost for beginners:** a small shop can create Pins by hand.
+- **AI posts use many credits:** choose them for selected products.
+overall: Pin Generator is useful after Pinterest has shown that it brings visitors. Alura's Growth plan may be cheaper if you need Etsy tools as well.
+:::
+
+::: tool edits
+best: Filming how a product is made
+Edits is Instagram's free video editing app for iPhone, Android and Mac. It includes a timeline, captions, green screen, AI image animation and export without a watermark.
+Process videos are a good format for handmade products. Film the material, one important production step and the finished item, and keep the clip to 10 to 20 seconds. You can use it on Instagram, in an ad and as the video in your Etsy listing. If the video is for advertising, check the license of any music, because songs available for personal posts may not be cleared for commercial use.
+* **Timeline editing:** trims and arranges clips precisely.
+* **Automatic captions:** explain steps without sound.
+* **Direct publishing:** sends finished videos to Instagram.
++ **Free without a watermark:** suitable for ads and listings.
++ **Phone-based workflow:** film and edit on one device.
++ **Authentic material:** shows the real item and maker.
+- **You need to film:** there's no automatic product video from a listing.
+- **Music restrictions:** commercial rights have to be checked.
+overall: Edits is a good free option for sellers who make their products themselves. Print-on-demand shops may find Placeit's video templates easier.
 :::
 
 ## For titles, tags and descriptions
@@ -185,69 +248,6 @@ The ads tool combines sales with your costs and fees and suggests which listings
 - **Accurate costs required:** missing material costs distort the result.
 - **Ads tool not in lower plans:** Free and Basic don't include it.
 overall: Alura is a strong choice once Etsy Ads becomes a regular expense. At $1 or $2 a day, a simple calculation is enough.
-:::
-
-## For traffic from outside Etsy
-
-::: tool pinterestads
-best: Home, wedding, gift and craft products
-Pinterest Ads Manager promotes Pins to people who search for ideas and products. It supports image, video, carousel and shopping formats and is available with a free business account.
-For an Etsy shop, choose a traffic goal and link each Pin to the matching listing or shop section. Publish Pins without a budget first and advertise those that receive saves and clicks. Because you can't add the Pinterest tag to Etsy, Pinterest won't report sales. Use Etsy's traffic statistics to compare visits and orders during the campaign. Many people save ideas well before they buy, so a short test doesn't show the full effect.
-* **Keyword targeting:** reaches people by search topic.
-* **Interest targeting:** covers areas such as home decor or weddings.
-* **Pin analytics:** shows saves and outbound clicks.
-+ **Suitable for visual products:** items appear next to related ideas.
-+ **Long life of organic Pins:** good content can continue to bring visits.
-+ **Free account:** the budget goes to clicks.
-- **No sales tracking for Etsy:** profitability is difficult to prove.
-- **Slow buying process:** less suitable for urgent sales goals.
-overall: Pinterest is the most suitable outside channel for many Etsy categories. Start with free Pins and a small traffic budget.
-:::
-
-::: tool pingenerator
-best: Creating Pins from a larger number of listings
-Pin Generator creates and schedules posts for Pinterest and other social networks. It connects to online stores, including Etsy, and uses product photos, titles and links to prepare content.
-Choose a template, import listings and schedule the Pins over several weeks. A template post uses one credit, while an AI-designed post uses 12 to 24. The Pro plan costs $29.99 a month for 1,000 credits, which covers either many template Pins or about 40 to 80 AI posts. Review the designs, since repeated layouts can become less effective. You can create three posts for free to assess the results.
-* **Store import:** adds products without manual uploads.
-* **Templates:** apply one style to many listings.
-* **Scheduling:** distributes posts over time.
-* **Keyword research:** suggests Pinterest topics.
-+ **Saves manual work:** useful for shops with many products.
-+ **Correct links:** Pins lead to the imported listings.
-+ **Several networks:** also publishes to Instagram and Facebook.
-- **High cost for beginners:** a small shop can create Pins by hand.
-- **AI posts use many credits:** choose them for selected products.
-overall: Pin Generator is useful after Pinterest has shown that it brings visitors. Alura's Growth plan may be cheaper if you need Etsy tools as well.
-:::
-
-::: tool edits
-best: Filming how a product is made
-Edits is Instagram's free video editing app for iPhone, Android and Mac. It includes a timeline, captions, green screen, AI image animation and export without a watermark.
-Process videos are a good format for handmade products. Film the material, one important production step and the finished item, and keep the clip to 10 to 20 seconds. You can use it on Instagram, in an ad and as the video in your Etsy listing. If the video is for advertising, check the license of any music, because songs available for personal posts may not be cleared for commercial use.
-* **Timeline editing:** trims and arranges clips precisely.
-* **Automatic captions:** explain steps without sound.
-* **Direct publishing:** sends finished videos to Instagram.
-+ **Free without a watermark:** suitable for ads and listings.
-+ **Phone-based workflow:** film and edit on one device.
-+ **Authentic material:** shows the real item and maker.
-- **You need to film:** there's no automatic product video from a listing.
-- **Music restrictions:** commercial rights have to be checked.
-overall: Edits is a good free option for sellers who make their products themselves. Print-on-demand shops may find Placeit's video templates easier.
-:::
-
-::: tool mango
-best: Small traffic campaigns on several ad platforms
-Punchy Mango is an AI agent for paid ads inside ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, including Pinterest, Meta and Reddit, and produces images, videos and voiceovers for campaigns.
-An Etsy seller can ask it to prepare a Pinterest traffic campaign for selected listings. You approve the images, text and budget, and the campaign is created paused. It can then report spend, clicks and cost per click. Sales campaigns on Meta, TikTok, Reddit and Snapchat need a tracking tag on your website, which isn't possible for Etsy's checkout. It doesn't manage Etsy Ads or edit listings either. It becomes more useful if you also have your own store.
-* **Traffic campaigns:** lead visitors to a listing or shop section.
-* **Ad creatives:** resize or create images for each platform.
-* **Budget limit:** each account starts with a maximum of $50 a day.
-+ **One place for several platforms:** no need to learn each ads manager.
-+ **Approval before changes:** campaigns don't start by themselves.
-+ **Free plan:** suitable for a small first test.
-- **No Etsy connection:** listings and Etsy sales aren't available.
-- **Country targeting only:** it can't limit ads to a region or city.
-overall: Punchy Mango is an option for sellers who already advertise outside Etsy. If you only use Etsy Ads, choose Alura.
 :::
 
 ## How to choose

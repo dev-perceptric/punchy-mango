@@ -64,13 +64,13 @@ Skai remains a strong choice if you spend several million dollars across retail,
 | Perpetua | Goal-based marketplace ads | $695 a month | Amazon, Walmart |
 | Teikametrics | Profit-based bidding | $149 a month | Amazon, Walmart, TikTok Shop |
 | Xnurta | Documented AI decisions | $1,000 a month | Amazon, Walmart, Criteo |
+| Punchy Mango | Small side brands and tests | Free, then $29 a month | Ten ad platforms |
 | Smartly | Creative and paid social at scale | On request | Social, display, video |
 | Pixis | AI-run brand campaigns | On request | Social and search |
 | Fluency | Many locations or accounts | On request | Search, social, programmatic |
 | Search Ads 360 | Enterprise paid search | On request | Search engines |
 | Optmyzr | Hands-on search teams | By ad spend | Search and shopping |
 | Synter | Many channels through an AI chat | $20 a month | 30+ ad platforms |
-| Punchy Mango | Small side brands and tests | Free, then $29 a month | Ten ad platforms |
 
 ## Alternatives for retail media
 
@@ -165,6 +165,41 @@ You define goals and limits, and the platform makes daily optimization decisions
 overall: Xnurta is worth considering if you want automation but need clear documentation. For broader sales and shelf functions, look at Pacvue or CommerceIQ.
 :::
 
+## Alternatives for smaller programs
+
+These two aren't enterprise suites. They suit a small brand, a new market or a limited test that doesn't justify a separate platform contract.
+
+::: tool mango
+best: A side brand or market test without a dedicated media team
+Punchy Mango adds ad management to ChatGPT, Claude or Cursor (now Grok Build). It connects to ten ad platforms, among them Google, Meta, TikTok and Amazon, and produces images, videos and voiceovers.
+It's far smaller in scope than Skai. A product manager can check results, create a paused campaign and approve budget changes in a chat. On Amazon, it creates Sponsored Products campaigns only, and Walmart, Instacart and other retailers aren't supported. The Plus plan costs $29 a month for three ad accounts and doesn't increase with ad spend. This makes it suitable for a pilot project alongside your main platform.
+* **Ad management in a chat:** reports results and prepares changes.
+* **Creative production:** shows the price of each image or video first.
+* **Approval and daily limit:** protect every connected ad account.
++ **Minimal introduction:** no separate campaign interface has to be learned.
++ **Fixed monthly fee:** independent of the test budget.
++ **Ads and campaigns together:** useful without a creative team.
+- **No enterprise functions:** forecasts, team roles and dashboards are missing.
+- **Limited retail media:** there's no digital shelf or multi-retailer planning.
+- **Short data history:** results are available for up to 90 days.
+overall: Punchy Mango can support a small brand or test, but it can't replace a full Skai program. For marketplace sellers, Teikametrics is the better low-cost option.
+:::
+
+::: tool synter
+best: Small teams that need access to many channels
+Synter connects AI assistants and its own campaign workspace to more than 30 ad platforms. They include search, social, connected TV, programmatic platforms and Amazon DSP.
+You enter a brief, review the media plan and approve the campaigns, which are created paused. The free server is limited to reading data and preparing drafts. Solo costs $20 a month, Team $149 and Scale, with continuous Autopilot, $500. That gives you unusual channel access at a low fixed price. In return, you don't receive the retailer data, forecasting and personal support of an enterprise platform.
+* **Media planning:** develops budgets and channels from a brief.
+* **Campaign IDE:** creates and edits campaigns across platforms.
+* **CRM connections:** compare ad results with sales data.
++ **Affordable access to TV and programmatic:** suitable for smaller tests.
++ **Risk-free analysis:** the free version doesn't change campaigns.
++ **Approval before launch:** a person reviews the plan.
+- **Different depth by platform:** verify the functions you need.
+- **Usage costs:** creative and AI work can require additional credits.
+overall: Synter is interesting for teams that need Skai's variety of channels but not its enterprise functions. Retail specialists will miss detailed shelf and category data.
+:::
+
 ## Alternatives for cross-channel campaigns
 
 ::: tool smartly
@@ -242,41 +277,6 @@ Your team translates its own bidding and quality rules into the Rule Engine and 
 - **Retail support is narrow:** Amazon is included, but not a broad retailer network.
 - **Requires expertise:** poor rules lead to poor changes.
 overall: Optmyzr is the best alternative for experienced teams whose Skai use is mostly search. It isn't a solution for retail planning across many networks.
-:::
-
-## Alternatives for smaller programs
-
-These two aren't enterprise suites. They suit a small brand, a new market or a limited test that doesn't justify a separate platform contract.
-
-::: tool synter
-best: Small teams that need access to many channels
-Synter connects AI assistants and its own campaign workspace to more than 30 ad platforms. They include search, social, connected TV, programmatic platforms and Amazon DSP.
-You enter a brief, review the media plan and approve the campaigns, which are created paused. The free server is limited to reading data and preparing drafts. Solo costs $20 a month, Team $149 and Scale, with continuous Autopilot, $500. That gives you unusual channel access at a low fixed price. In return, you don't receive the retailer data, forecasting and personal support of an enterprise platform.
-* **Media planning:** develops budgets and channels from a brief.
-* **Campaign IDE:** creates and edits campaigns across platforms.
-* **CRM connections:** compare ad results with sales data.
-+ **Affordable access to TV and programmatic:** suitable for smaller tests.
-+ **Risk-free analysis:** the free version doesn't change campaigns.
-+ **Approval before launch:** a person reviews the plan.
-- **Different depth by platform:** verify the functions you need.
-- **Usage costs:** creative and AI work can require additional credits.
-overall: Synter is interesting for teams that need Skai's variety of channels but not its enterprise functions. Retail specialists will miss detailed shelf and category data.
-:::
-
-::: tool mango
-best: A side brand or market test without a dedicated media team
-Punchy Mango adds ad management to ChatGPT, Claude or Cursor (now Grok Build). It connects to ten ad platforms, among them Google, Meta, TikTok and Amazon, and produces images, videos and voiceovers.
-It's far smaller in scope than Skai. A product manager can check results, create a paused campaign and approve budget changes in a chat. On Amazon, it creates Sponsored Products campaigns only, and Walmart, Instacart and other retailers aren't supported. The Plus plan costs $29 a month for three ad accounts and doesn't increase with ad spend. This makes it suitable for a pilot project alongside your main platform.
-* **Ad management in a chat:** reports results and prepares changes.
-* **Creative production:** shows the price of each image or video first.
-* **Approval and daily limit:** protect every connected ad account.
-+ **Minimal introduction:** no separate campaign interface has to be learned.
-+ **Fixed monthly fee:** independent of the test budget.
-+ **Ads and campaigns together:** useful without a creative team.
-- **No enterprise functions:** forecasts, team roles and dashboards are missing.
-- **Limited retail media:** there's no digital shelf or multi-retailer planning.
-- **Short data history:** results are available for up to 90 days.
-overall: Punchy Mango can support a small brand or test, but it can't replace a full Skai program. For marketplace sellers, Teikametrics is the better low-cost option.
 :::
 
 ## Which Skai alternative should you choose?

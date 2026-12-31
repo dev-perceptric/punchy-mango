@@ -111,6 +111,22 @@ For each source, calculate the cost per request, first job and regular. Leave ou
 
 ## Platforms and tools for getting requests
 
+::: tool mango
+best: Adjusting ads each week as appointments fill up
+Punchy Mango lets you manage paid ads by chatting in ChatGPT, Claude or Cursor (now Grok Build). The AI agent works with Google, Meta, Microsoft and seven other platforms.
+A useful routine is to list your open appointments every Friday. Punchy Mango can then write a new ad, lower a budget or pause a campaign, and it asks for approval first. It doesn't know your calendar unless you provide it. New campaigns can only target entire countries, so define the town or radius in the ad platform before you activate one. Results go back 90 days, which is shorter than the life of a regular customer.
+* **Budget changes:** adjust several platforms in one conversation.
+* **New ad versions:** match text and pictures to current openings.
+* **Weekly review:** points out ads that were rejected, lead to a broken page or spend without requests.
++ **Quick weekly routine:** no need to open each ad manager for simple changes.
++ **Controlled changes:** nothing is saved without your confirmation.
++ **Try it free:** the first plan includes one account and 15 tasks a month.
+- **No postal code or radius targeting:** local settings remain manual work.
+- **No keyword exclusions:** search term maintenance stays in Google Ads.
+- **No customer data:** you need your own list for repeat visits.
+overall: Punchy Mango is useful for small companies that change their capacity often. It isn't a replacement for a booking system or CRM.
+:::
+
 ::: tool localservices
 best: Eligible services that want to pay per lead
 Google Local Services Ads are placed at the top of search results and show your name, rating and service area. People can call, send a message or, for some services, book directly.
@@ -165,22 +181,6 @@ It works well for a message with a specific area and day, such as "Two Tuesday a
 - **Prepayment:** less flexible than a daily budget.
 - **Small audience:** one neighborhood won't fill a large calendar.
 overall: Use Nextdoor for the final places or a new area. For higher volume, Google is more suitable.
-:::
-
-::: tool mango
-best: Adjusting ads each week as appointments fill up
-Punchy Mango lets you manage paid ads by chatting in ChatGPT, Claude or Cursor (now Grok Build). The AI agent works with Google, Meta, Microsoft and seven other platforms.
-A useful routine is to list your open appointments every Friday. Punchy Mango can then write a new ad, lower a budget or pause a campaign, and it asks for approval first. It doesn't know your calendar unless you provide it. New campaigns can only target entire countries, so define the town or radius in the ad platform before you activate one. Results go back 90 days, which is shorter than the life of a regular customer.
-* **Budget changes:** adjust several platforms in one conversation.
-* **New ad versions:** match text and pictures to current openings.
-* **Weekly review:** points out ads that were rejected, lead to a broken page or spend without requests.
-+ **Quick weekly routine:** no need to open each ad manager for simple changes.
-+ **Controlled changes:** nothing is saved without your confirmation.
-+ **Try it free:** the first plan includes one account and 15 tasks a month.
-- **No postal code or radius targeting:** local settings remain manual work.
-- **No keyword exclusions:** search term maintenance stays in Google Ads.
-- **No customer data:** you need your own list for repeat visits.
-overall: Punchy Mango is useful for small companies that change their capacity often. It isn't a replacement for a booking system or CRM.
 :::
 
 ::: tool trueclicks

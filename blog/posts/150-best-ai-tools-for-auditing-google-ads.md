@@ -36,6 +36,7 @@ The result should be a short, ranked list of actions. If a report contains 80 fi
 
 | Tool | Audit type | Starting price | Can it make changes? |
 |---|---|---|---|
+| Punchy Mango | Problem check | Free, then $29 a month | Yes, after approval |
 | SEISO | Checklist | Free | No, Pro adds labels in Google Ads |
 | TrueClicks | Checklist and monitoring | Free up to $50,000 in spend | Yes, prepared fixes |
 | Adpulse | Checklist and monitoring | $33 a month | Yes |
@@ -45,10 +46,74 @@ The result should be a short, ranked list of actions. If a report contains 80 fi
 | Claude | Uploaded reports | Free, then $20 a month | Not without a connector |
 | AdLoop | Google Ads and Analytics | Free, then $39 a month | Yes, after approval |
 | InsightfulPipe | Questions across sources | $29.99 a month | Yes, if you allow it |
-| Punchy Mango | Problem check | Free, then $29 a month | Yes, after approval |
 | Ryze AI | Monitoring | $89 a month | Yes, after approval |
 | GoMarble | Cause analysis | $139 a month | From $399 a month |
 | Hawky | Creative analysis | Price on request | Yes, depending on level |
+
+## AI assistants for audit questions
+
+With these tools, the quality of the audit depends partly on your questions. Ask for account data and calculations behind every finding.
+
+::: tool mango
+best: Finding and correcting basic problems in one chat
+Punchy Mango lets you manage advertising from ChatGPT, Claude or Cursor (now Grok Build). It supports Google and nine other platforms for account checks, campaign setup and creative production.
+Its audit focuses on four areas: rejected ads, broken links, conversion tracking and spend without results. It reads up to 90 days of data and then proposes a specific action, such as pausing an ad or changing a budget. Each action needs your approval. The method is quick but not comprehensive. It has no access to search term reports, negative keywords or bid strategies, which are essential parts of a detailed Google Ads audit.
+* **Problem check:** examines four frequent causes of waste.
+* **Approved changes:** pauses ads and adjusts budgets after confirmation.
+* **Multi-platform review:** applies the same check to Meta and other channels.
++ **Direct follow-up:** you can act on a finding without opening another tool.
++ **Simple questions:** no detailed knowledge of Google Ads reports is needed.
++ **Free start:** the plan includes one account and 15 tasks a month.
+- **No search term analysis:** a major source of Google waste remains unchecked.
+- **Maximum of 90 days:** long-term trends aren't available.
+- **No fixed schedule:** you need to start every audit.
+overall: Punchy Mango is suitable for a quick check of small, multi-platform accounts. For a full Google Ads audit, combine it with TrueClicks or SEISO.
+:::
+
+::: tool claude
+best: Analyzing exported reports without account access
+Claude is an AI assistant that can read spreadsheets, calculate totals and explain findings. For an audit, you can upload reports from Google Ads without connecting the account to another company.
+Export campaigns, search terms, keywords and ads for the same period. Then ask for the costliest search terms without conversions, overlapping campaigns or a comparison with the previous month. Have Claude cite the relevant rows and calculate totals again. It can also explain why a pattern matters and prepare a negative keyword list. The analysis is limited to your files, so it can't detect a broken website or current ad rejection without additional tools.
+* **File analysis:** compares several reports in one conversation.
+* **Follow-up questions:** let you add margins, seasonality or business rules.
+* **Structured results:** produce a table with evidence and recommended actions.
++ **More privacy control:** you decide which columns to upload.
++ **Clear explanations:** suitable for users learning how to audit an account.
++ **Low cost:** the free plan can handle a small review.
+- **Calculations need checking:** the AI may interpret or total data incorrectly.
+- **Manual exports:** repeating the process every week takes time.
+overall: Claude is a good option for a careful, occasional audit. Choose AdLoop or TrueClicks if you need live data.
+:::
+
+::: tool adloop
+best: Comparing Google Ads with Google Analytics
+AdLoop connects Google Ads, Analytics, Tag Manager, Search Console and Merchant Center to assistants such as Claude and ChatGPT. It also supports Microsoft and Reddit Ads, while LinkedIn is read-only.
+This helps with a question that a normal account checklist can't answer: why do Google Ads and Analytics report different conversions? AdLoop can examine campaign and website data in the same conversation. Changes begin as test runs, and Google validates them before you confirm by clicking a card. You can use one account per platform for free, with 250 operations a month. Meta isn't supported, so you'd need another tool for a cross-channel audit.
+* **Conversion comparison:** examines differences between ads and website data.
+* **Search term review:** finds costs without conversions and checks proposed negatives.
+* **Budget cap:** prevents a daily budget above your chosen maximum.
++ **Wide access to Google data:** several causes can be checked together.
++ **Careful execution:** test runs are the default.
++ **Useful free plan:** one small account can be audited regularly.
+- **No Meta Ads:** the overview is incomplete for many advertisers.
+- **Questions required:** it doesn't replace a fixed audit checklist.
+overall: AdLoop is an excellent choice for technical questions about one Google account. Agencies with social campaigns should compare InsightfulPipe.
+:::
+
+::: tool insightfulpipe
+best: Read-only audits across ads and store data
+InsightfulPipe connects about 50 marketing platforms to Claude, ChatGPT, Gemini and other AI agents. The sources include Google and Microsoft Ads, Meta, Shopify, Klaviyo, Analytics and Search Console.
+Before the audit, set the Google Ads account to read-only. Permissions can also be changed for individual actions, which prevents the AI from fixing something too early. You can then combine sources, for example to find ads for products that are out of stock. The entry plan costs $29.99 a month and covers eight accounts with one user. InsightfulPipe provides access to data but no standard audit, so prepare a list of questions or use a prompt template.
+* **Action permissions:** allow or block each function per account.
+* **Store connection:** compares ads with inventory and product data.
+* **Cross-platform questions:** use several accounts in one analysis.
++ **Strong access control:** read-only mode is enforced outside the chat.
++ **Broader context:** advertising problems can be compared with sales and stock.
++ **Several accounts:** the entry plan covers more than one platform.
+- **No fixed method:** an incomplete prompt leads to an incomplete audit.
+- **One user on Starter:** teams need the $89.99 plan.
+overall: InsightfulPipe suits experienced users who want to control exactly what an AI may access. Beginners will get more guidance from SEISO or TrueClicks.
+:::
 
 ## Checklist audits for the whole account
 
@@ -144,71 +209,6 @@ Its brand search function is particularly relevant. When no rival advertises on 
 - **No public price:** you have to request a quote.
 - **Low value for unknown brands:** few searches mean little potential saving.
 overall: BrightBid is suitable for established brands that spend a significant amount on their own name. For a normal account audit, start with a free alternative.
-:::
-
-## AI assistants for audit questions
-
-With these tools, the quality of the audit depends partly on your questions. Ask for account data and calculations behind every finding.
-
-::: tool claude
-best: Analyzing exported reports without account access
-Claude is an AI assistant that can read spreadsheets, calculate totals and explain findings. For an audit, you can upload reports from Google Ads without connecting the account to another company.
-Export campaigns, search terms, keywords and ads for the same period. Then ask for the costliest search terms without conversions, overlapping campaigns or a comparison with the previous month. Have Claude cite the relevant rows and calculate totals again. It can also explain why a pattern matters and prepare a negative keyword list. The analysis is limited to your files, so it can't detect a broken website or current ad rejection without additional tools.
-* **File analysis:** compares several reports in one conversation.
-* **Follow-up questions:** let you add margins, seasonality or business rules.
-* **Structured results:** produce a table with evidence and recommended actions.
-+ **More privacy control:** you decide which columns to upload.
-+ **Clear explanations:** suitable for users learning how to audit an account.
-+ **Low cost:** the free plan can handle a small review.
-- **Calculations need checking:** the AI may interpret or total data incorrectly.
-- **Manual exports:** repeating the process every week takes time.
-overall: Claude is a good option for a careful, occasional audit. Choose AdLoop or TrueClicks if you need live data.
-:::
-
-::: tool adloop
-best: Comparing Google Ads with Google Analytics
-AdLoop connects Google Ads, Analytics, Tag Manager, Search Console and Merchant Center to assistants such as Claude and ChatGPT. It also supports Microsoft and Reddit Ads, while LinkedIn is read-only.
-This helps with a question that a normal account checklist can't answer: why do Google Ads and Analytics report different conversions? AdLoop can examine campaign and website data in the same conversation. Changes begin as test runs, and Google validates them before you confirm by clicking a card. You can use one account per platform for free, with 250 operations a month. Meta isn't supported, so you'd need another tool for a cross-channel audit.
-* **Conversion comparison:** examines differences between ads and website data.
-* **Search term review:** finds costs without conversions and checks proposed negatives.
-* **Budget cap:** prevents a daily budget above your chosen maximum.
-+ **Wide access to Google data:** several causes can be checked together.
-+ **Careful execution:** test runs are the default.
-+ **Useful free plan:** one small account can be audited regularly.
-- **No Meta Ads:** the overview is incomplete for many advertisers.
-- **Questions required:** it doesn't replace a fixed audit checklist.
-overall: AdLoop is an excellent choice for technical questions about one Google account. Agencies with social campaigns should compare InsightfulPipe.
-:::
-
-::: tool insightfulpipe
-best: Read-only audits across ads and store data
-InsightfulPipe connects about 50 marketing platforms to Claude, ChatGPT, Gemini and other AI agents. The sources include Google and Microsoft Ads, Meta, Shopify, Klaviyo, Analytics and Search Console.
-Before the audit, set the Google Ads account to read-only. Permissions can also be changed for individual actions, which prevents the AI from fixing something too early. You can then combine sources, for example to find ads for products that are out of stock. The entry plan costs $29.99 a month and covers eight accounts with one user. InsightfulPipe provides access to data but no standard audit, so prepare a list of questions or use a prompt template.
-* **Action permissions:** allow or block each function per account.
-* **Store connection:** compares ads with inventory and product data.
-* **Cross-platform questions:** use several accounts in one analysis.
-+ **Strong access control:** read-only mode is enforced outside the chat.
-+ **Broader context:** advertising problems can be compared with sales and stock.
-+ **Several accounts:** the entry plan covers more than one platform.
-- **No fixed method:** an incomplete prompt leads to an incomplete audit.
-- **One user on Starter:** teams need the $89.99 plan.
-overall: InsightfulPipe suits experienced users who want to control exactly what an AI may access. Beginners will get more guidance from SEISO or TrueClicks.
-:::
-
-::: tool mango
-best: Finding and correcting basic problems in one chat
-Punchy Mango lets you manage advertising from ChatGPT, Claude or Cursor (now Grok Build). It supports Google and nine other platforms for account checks, campaign setup and creative production.
-Its audit focuses on four areas: rejected ads, broken links, conversion tracking and spend without results. It reads up to 90 days of data and then proposes a specific action, such as pausing an ad or changing a budget. Each action needs your approval. The method is quick but not comprehensive. It has no access to search term reports, negative keywords or bid strategies, which are essential parts of a detailed Google Ads audit.
-* **Problem check:** examines four frequent causes of waste.
-* **Approved changes:** pauses ads and adjusts budgets after confirmation.
-* **Multi-platform review:** applies the same check to Meta and other channels.
-+ **Direct follow-up:** you can act on a finding without opening another tool.
-+ **Simple questions:** no detailed knowledge of Google Ads reports is needed.
-+ **Free start:** the plan includes one account and 15 tasks a month.
-- **No search term analysis:** a major source of Google waste remains unchecked.
-- **Maximum of 90 days:** long-term trends aren't available.
-- **No fixed schedule:** you need to start every audit.
-overall: Punchy Mango is suitable for a quick check of small, multi-platform accounts. For a full Google Ads audit, combine it with TrueClicks or SEISO.
 :::
 
 ## Continuous monitoring

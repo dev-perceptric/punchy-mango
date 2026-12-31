@@ -40,6 +40,7 @@ Then define the result you'll measure. If a sale takes five months, purchases wo
 | Microsoft Advertising | Search plus professional data | No practical minimum | Keywords and LinkedIn profile data |
 | StackAdapt | Account campaigns on many channels | About $5,000 a month recommended | Accounts, firmographics and intent |
 | Demandbase | Account-based marketing teams | Quote only | Accounts and buying groups |
+| Punchy Mango | Managing several platforms | Free, then $29 a month | Set per platform |
 | Google Ads | Active search demand | No minimum | Keywords |
 | G2 | Software buyers comparing products | $299 a month plus ads | Software category |
 | Quora Ads | Educational topics | $5 a day per campaign | Questions and topics |
@@ -47,7 +48,6 @@ Then define the result you'll measure. If a sale takes five months, purchases wo
 | Reddit Ads | Technical audiences | $5 a day | Communities and keywords |
 | Meta Ads Manager | Small business owners | Depends on goal | Interests, lists and lookalikes |
 | X Ads | Founders, media and finance | No minimum | Follower similarity and keywords |
-| Punchy Mango | Managing several platforms | Free, then $29 a month | Set per platform |
 
 ## Platforms that target by company or role
 
@@ -119,6 +119,25 @@ The platform identifies which accounts show interest and which people belong to 
 - **Long introduction:** data and processes have to be prepared.
 - **Too extensive for small teams:** much of the value depends on an active sales organization.
 overall: Demandbase fits companies with large contracts and an established sales team. Smaller companies can begin with a company list in LinkedIn.
+:::
+
+## For managing several platforms
+
+::: tool mango
+best: Small B2B teams that run campaigns on two or more networks
+Punchy Mango connects ad accounts to ChatGPT, Claude and Cursor (now Grok Build). For B2B, the relevant platforms are LinkedIn, Google, Microsoft, Meta and Reddit. TikTok, Pinterest, Snapchat, Amazon and Apple are supported too.
+You can compare the cost per lead between channels, prepare new campaigns and create ad images or video in the chat. Lead campaigns are available on LinkedIn, Meta, Google Search and Reddit, while Microsoft campaigns can only aim for traffic. The tool also creates lead forms on LinkedIn and Meta and shows who submitted them. Every campaign starts paused and every change needs approval. More precise B2B work still takes place in the ad platforms, because it can't upload company lists or show results by job title.
+* **Channel comparison:** shows spend and cost per result for up to 90 days.
+* **Lead forms:** creates forms and lists submissions on LinkedIn and Meta.
+* **Daily limit:** restricts spending for each ad account.
+* **Paused drafts:** new campaigns don't spend until you activate them.
++ **Less switching between accounts:** useful if one person manages all channels.
++ **Controlled changes:** nothing is sent without a yes.
++ **Creative included:** images and videos can be made in the same chat.
+- **No account lists:** account-based targeting isn't supported.
+- **No CRM connection:** it can't show which leads became customers.
+- **Limited search tools:** negative keywords must be added in Google Ads.
+overall: Punchy Mango reduces routine work for small teams with several channels. Companies with account-based programs need specialized software.
 :::
 
 ## Platforms that reach active buyers
@@ -239,25 +258,6 @@ Job information on Meta is limited and often outdated, so let the ad identify th
 - **Weak professional targeting:** company size and position are unreliable.
 - **More unqualified leads:** forms need screening and quick follow-up.
 overall: Meta can be the main platform if your customers are small businesses. For enterprise buyers, use it mainly for retargeting.
-:::
-
-## For managing several platforms
-
-::: tool mango
-best: Small B2B teams that run campaigns on two or more networks
-Punchy Mango connects ad accounts to ChatGPT, Claude and Cursor (now Grok Build). For B2B, the relevant platforms are LinkedIn, Google, Microsoft, Meta and Reddit. TikTok, Pinterest, Snapchat, Amazon and Apple are supported too.
-You can compare the cost per lead between channels, prepare new campaigns and create ad images or video in the chat. Lead campaigns are available on LinkedIn, Meta, Google Search and Reddit, while Microsoft campaigns can only aim for traffic. The tool also creates lead forms on LinkedIn and Meta and shows who submitted them. Every campaign starts paused and every change needs approval. More precise B2B work still takes place in the ad platforms, because it can't upload company lists or show results by job title.
-* **Channel comparison:** shows spend and cost per result for up to 90 days.
-* **Lead forms:** creates forms and lists submissions on LinkedIn and Meta.
-* **Daily limit:** restricts spending for each ad account.
-* **Paused drafts:** new campaigns don't spend until you activate them.
-+ **Less switching between accounts:** useful if one person manages all channels.
-+ **Controlled changes:** nothing is sent without a yes.
-+ **Creative included:** images and videos can be made in the same chat.
-- **No account lists:** account-based targeting isn't supported.
-- **No CRM connection:** it can't show which leads became customers.
-- **Limited search tools:** negative keywords must be added in Google Ads.
-overall: Punchy Mango reduces routine work for small teams with several channels. Companies with account-based programs need specialized software.
 :::
 
 ## How to choose the right mix

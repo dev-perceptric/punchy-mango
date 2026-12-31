@@ -72,6 +72,7 @@ These calculations use the public prices and don't include taxes or optional ser
 | Amazon Ads console | Managing a few campaigns | Free |
 | m19 | Automatic Sponsored Products | €49 a month |
 | WisePPC | Profit and ad data together | $45 a month plus 1% of ad spend |
+| Punchy Mango | Amazon beside other ad channels | Free, then $29 a month |
 | Scale Insights | Custom automation rules | $78 a month |
 | Teikametrics | Automated bidding with business data | $149 a month |
 | Ad Badger | Fixed fee and visible changes | $275 a month at $5,000 ad spend |
@@ -81,7 +82,6 @@ These calculations use the public prices and don't include taxes or optional ser
 | BidX | Software with optional service | €495 a month plus percentage |
 | Adspert | Amazon and eBay | €99 a month plus commission |
 | Xnurta | Large retail media accounts | $1,000 a month |
-| Punchy Mango | Amazon beside other ad channels | Free, then $29 a month |
 
 ## Alternatives for less than $3,000 in monthly ad spend
 
@@ -127,6 +127,22 @@ Perpetua focuses on achieving advertising goals. WisePPC first shows whether a p
 - **Manual decisions:** it's less automatic than Perpetua.
 - **Variable fee:** software costs rise with ad spend.
 overall: WisePPC is suitable if you don't know which products are actually profitable. Sellers who want fully automatic bidding should choose another product.
+:::
+
+## Alternative for a small Amazon campaign within a wider ad plan
+
+::: tool mango
+best: Starting Amazon ads beside social and search campaigns
+Punchy Mango is an AI agent for advertising on ten platforms, including Amazon, Google, Meta and TikTok. It works inside ChatGPT, Claude and Cursor (now Grok Build) and can also create images and videos.
+On Amazon, it reads results and creates new Sponsored Products campaigns. You can use products, keywords or automatic targeting with one bid. Each campaign is paused and requires approval. It doesn't replace Perpetua's continuous optimization, because it has no automatic target ACOS bidding, search term reports or negative keywords. Sponsored Brands, DSP and Walmart aren't supported either. It's therefore suitable when Amazon is only a small part of a brand's advertising. The free plan includes 15 tasks a month, and Plus costs $29.
+* **Sponsored Products setup:** creates a basic campaign in a conversation.
+* **Cross-platform results:** compares spend and sales across ten ad networks.
+* **Ad creative:** produces material for channels outside Amazon.
++ **Low fixed price:** ad spend doesn't change the subscription.
++ **Controlled changes:** no campaign starts without your confirmation.
+- **Not a full Amazon PPC tool:** essential keyword functions are missing.
+- **No Walmart or eBay:** marketplace sellers need another product.
+overall: Punchy Mango suits brands that mainly advertise on social or search platforms and want to add a simple Amazon campaign. Dedicated Amazon sellers should choose one of the other tools.
 :::
 
 ## Alternatives for $3,000 to $10,000 in ad spend
@@ -261,22 +277,6 @@ The software changes bids, budgets and targeting within limits set by your team.
 - **Not for small accounts:** the minimum price is $1,000.
 - **DSP needs the top plan:** full-funnel brands require a quote.
 overall: Xnurta is a serious option for companies with a large retail media budget. For Amazon alone, Atom11 can provide a lower and more predictable cost.
-:::
-
-## Alternative for a small Amazon campaign within a wider ad plan
-
-::: tool mango
-best: Starting Amazon ads beside social and search campaigns
-Punchy Mango is an AI agent for advertising on ten platforms, including Amazon, Google, Meta and TikTok. It works inside ChatGPT, Claude and Cursor (now Grok Build) and can also create images and videos.
-On Amazon, it reads results and creates new Sponsored Products campaigns. You can use products, keywords or automatic targeting with one bid. Each campaign is paused and requires approval. It doesn't replace Perpetua's continuous optimization, because it has no automatic target ACOS bidding, search term reports or negative keywords. Sponsored Brands, DSP and Walmart aren't supported either. It's therefore suitable when Amazon is only a small part of a brand's advertising. The free plan includes 15 tasks a month, and Plus costs $29.
-* **Sponsored Products setup:** creates a basic campaign in a conversation.
-* **Cross-platform results:** compares spend and sales across ten ad networks.
-* **Ad creative:** produces material for channels outside Amazon.
-+ **Low fixed price:** ad spend doesn't change the subscription.
-+ **Controlled changes:** no campaign starts without your confirmation.
-- **Not a full Amazon PPC tool:** essential keyword functions are missing.
-- **No Walmart or eBay:** marketplace sellers need another product.
-overall: Punchy Mango suits brands that mainly advertise on social or search platforms and want to add a simple Amazon campaign. Dedicated Amazon sellers should choose one of the other tools.
 :::
 
 ## Which Perpetua alternative should you choose?

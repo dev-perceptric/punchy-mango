@@ -160,6 +160,83 @@ You don't need all of these. A shop, an ad account, a video editor and an email 
 ::: names
 :::
 
+## Tools for running the ads
+
+::: tool mango
+best: Preparing creative and a paused Meta campaign from one chat
+Punchy Mango is an AI agent for managing and producing ads from ChatGPT, Claude or Cursor (now Grok Build). It connects to ten ad platforms, among them Meta, TikTok, Google and Pinterest, and generates images, video and voiceovers.
+For this guide, it can write the ad text, build a Meta sales campaign and check the link and tracking before anything goes live. The campaign needs a working tracking tag on your shop. It's created paused with one ad, and you add the other three videos one at a time. Each change waits for your approval. Afterwards you can ask for spend, results and cost per result for up to 90 days. It targets whole countries, which suits a brand that ships nationally.
+* **Account checks:** look for rejected ads, broken links and tracking problems.
+* **Creative generation:** 29 AI models, with the price shown before each job.
+* **Daily spending limit:** starts at $50 per ad account, and only you can raise it.
++ **Approval for each change:** nothing is published without a yes.
++ **Setup and creative together:** useful for a founder without a marketing team.
++ **Low cost to try:** the free plan includes one ad account and 15 monthly tasks.
+- **No new-customer reporting:** you still have to compare results with your shop.
+- **No catalogs or A/B tests:** a limitation for brands with many products.
+- **One ad at the start:** additional videos are separate steps.
+overall: Punchy Mango suits a small brand with a few products that wants to work from a chat. Brands with a large range need catalog ads and should use Ads Manager directly.
+:::
+
+::: tool metaads
+best: The first four-week test
+Meta Ads Manager is the free tool for creating and managing ads on Facebook, Instagram, Messenger and Audience Network. It covers campaign setup, audiences, budgets, creative options and reports.
+It's the recommended starting platform here because food is often bought on impulse and rarely searched for by brand. A sales campaign uses the purchases from your shop to find similar buyers, and one ad set can test all four videos. Results depend on correct tracking, so finish step 4 first and compare the reported purchases with your shop.
+* **Sales objective:** optimizes delivery for completed purchases.
+* **Breakdowns:** split results by age, country and placement.
+* **Advantage+ creative:** offers text versions, image changes and other edits you can switch on or off.
++ **Creates demand:** reaches people who don't know your product exists.
++ **Flexible budget:** $30 a day is enough for a structured test.
+- **Counts existing customers:** reported sales can include people who'd have ordered anyway.
+- **Automatic edits:** some creative changes can be active until you turn them off.
+- **Creative wears out:** plan new videos every few weeks.
+overall: Meta Ads Manager is the right first platform for most food brands with their own shop. Start elsewhere only if people already search for your product.
+:::
+
+::: tool tiktokads
+best: Paying to extend a post that already performs
+TikTok Ads Manager is TikTok's platform for in-feed videos, search ads and shopping ads. It's free to use, and its help pages set minimum budgets of $20 a day for an ad group and $50 a day for a campaign.
+Food suits the format, since preparation, sound and first tastes work well on video. The lower-risk approach is to publish your four videos as normal posts and pay only to promote one that performs better than the rest. One ad group costs about $600 a month at that minimum, so it's difficult to run next to the Meta test.
+* **Promoted posts:** put budget behind an existing video.
+* **Smart+ campaigns:** automate targeting and delivery for sales.
+* **TikTok Shop ads:** sell inside the app in countries where the shop is available.
++ **Free preliminary test:** organic posts show which idea works.
++ **Good fit for food:** the format favors movement and sound.
++ **Native appearance:** a promoted post keeps its look and comments.
+- **Higher minimum:** the daily floor is a large share of a small budget.
+- **High demand for new videos:** creative usually needs replacing sooner than on Meta.
+overall: TikTok is a good second platform for brands that already publish there. Without a video that has proven itself, spend the test budget on Meta.
+:::
+
+::: tool shopcampaigns
+best: Shopify stores that want to pay only for completed sales
+Shop Campaigns is Shopify's own ads program. It advertises your products in the Shop app, on shop.com and, if you allow it, on channels such as Meta, Google, Pinterest and ChatGPT. There's no subscription and no upfront budget.
+You set an average cost for a new customer and are charged when someone buys. The limit from step 1 can be entered directly, and you can use a different amount for returning customers. You need Shopify Payments, direct checkout in the Shop app and a store in a supported country. The charge isn't returned if a customer sends the order back.
+* **Cost per customer:** the average you're willing to pay, set by you.
+* **Separate audience pricing:** different amounts for new and returning buyers.
+* **Third-party placements:** optional ads on external channels without your own ad accounts.
++ **No spend without a sale:** views and clicks aren't charged.
++ **Matches your margin:** the main setting is the number you calculated.
+- **Little creative control:** Shopify generates the ads from your products.
+- **An average, not a maximum:** single customers can cost more than the amount you set.
+overall: Shop Campaigns is worth running next to Meta if your store qualifies. It isn't a way to learn about your audience or messages.
+:::
+
+::: tool instacartads
+best: Food brands that are already on store shelves
+Instacart Ads places products in search results and other positions on the Instacart marketplace and on more than 310 partner retail sites. It's built for brands whose products are sold by grocery stores in the US and Canada.
+It doesn't support the test in this guide, because it can't send buyers to your own shop. It becomes relevant when a retailer lists your product. A person who searches for "chili crisp" can then add yours to an existing grocery order, so shipping costs don't affect the sale. Sponsored products are charged per click, with a maximum you set. For automatic bidding, Instacart suggests a budget of more than $20 a day.
+* **Sponsored products:** appear when shoppers search or browse a category.
+* **Universal Campaigns:** distribute one budget across ad types with AI.
+* **New-to-brand reporting:** separates first-time buyers from existing ones.
++ **High purchase intent:** people see the ad while filling a cart.
++ **No parcel shipping:** low-priced items can work without a bundle.
++ **Separate count of new buyers:** the figure you need to judge the cost.
+- **Retail distribution required:** without a store listing you can't use it.
+- **Lower margin per item:** wholesale prices leave less for each click.
+overall: Instacart Ads is a strong channel for brands in grocery stores. Until you have a retail listing, leave it out.
+:::
+
 ## Tools for the shop, research and creative
 
 ::: tool shopify
@@ -233,83 +310,6 @@ For a food brand, its place is the product page and the bundle photo, where accu
 - **Extra costs:** models, styling and upgrades are added to the photo price.
 - **Shipping required:** perishable products need planning.
 overall: Soona makes sense for one set of lasting product photos. For weekly ad creative, your own footage is cheaper and faster.
-:::
-
-## Tools for running the ads
-
-::: tool metaads
-best: The first four-week test
-Meta Ads Manager is the free tool for creating and managing ads on Facebook, Instagram, Messenger and Audience Network. It covers campaign setup, audiences, budgets, creative options and reports.
-It's the recommended starting platform here because food is often bought on impulse and rarely searched for by brand. A sales campaign uses the purchases from your shop to find similar buyers, and one ad set can test all four videos. Results depend on correct tracking, so finish step 4 first and compare the reported purchases with your shop.
-* **Sales objective:** optimizes delivery for completed purchases.
-* **Breakdowns:** split results by age, country and placement.
-* **Advantage+ creative:** offers text versions, image changes and other edits you can switch on or off.
-+ **Creates demand:** reaches people who don't know your product exists.
-+ **Flexible budget:** $30 a day is enough for a structured test.
-- **Counts existing customers:** reported sales can include people who'd have ordered anyway.
-- **Automatic edits:** some creative changes can be active until you turn them off.
-- **Creative wears out:** plan new videos every few weeks.
-overall: Meta Ads Manager is the right first platform for most food brands with their own shop. Start elsewhere only if people already search for your product.
-:::
-
-::: tool tiktokads
-best: Paying to extend a post that already performs
-TikTok Ads Manager is TikTok's platform for in-feed videos, search ads and shopping ads. It's free to use, and its help pages set minimum budgets of $20 a day for an ad group and $50 a day for a campaign.
-Food suits the format, since preparation, sound and first tastes work well on video. The lower-risk approach is to publish your four videos as normal posts and pay only to promote one that performs better than the rest. One ad group costs about $600 a month at that minimum, so it's difficult to run next to the Meta test.
-* **Promoted posts:** put budget behind an existing video.
-* **Smart+ campaigns:** automate targeting and delivery for sales.
-* **TikTok Shop ads:** sell inside the app in countries where the shop is available.
-+ **Free preliminary test:** organic posts show which idea works.
-+ **Good fit for food:** the format favors movement and sound.
-+ **Native appearance:** a promoted post keeps its look and comments.
-- **Higher minimum:** the daily floor is a large share of a small budget.
-- **High demand for new videos:** creative usually needs replacing sooner than on Meta.
-overall: TikTok is a good second platform for brands that already publish there. Without a video that has proven itself, spend the test budget on Meta.
-:::
-
-::: tool mango
-best: Preparing creative and a paused Meta campaign from one chat
-Punchy Mango is an AI agent for managing and producing ads from ChatGPT, Claude or Cursor (now Grok Build). It connects to ten ad platforms, among them Meta, TikTok, Google and Pinterest, and generates images, video and voiceovers.
-For this guide, it can write the ad text, build a Meta sales campaign and check the link and tracking before anything goes live. The campaign needs a working tracking tag on your shop. It's created paused with one ad, and you add the other three videos one at a time. Each change waits for your approval. Afterwards you can ask for spend, results and cost per result for up to 90 days. It targets whole countries, which suits a brand that ships nationally.
-* **Account checks:** look for rejected ads, broken links and tracking problems.
-* **Creative generation:** 29 AI models, with the price shown before each job.
-* **Daily spending limit:** starts at $50 per ad account, and only you can raise it.
-+ **Approval for each change:** nothing is published without a yes.
-+ **Setup and creative together:** useful for a founder without a marketing team.
-+ **Low cost to try:** the free plan includes one ad account and 15 monthly tasks.
-- **No new-customer reporting:** you still have to compare results with your shop.
-- **No catalogs or A/B tests:** a limitation for brands with many products.
-- **One ad at the start:** additional videos are separate steps.
-overall: Punchy Mango suits a small brand with a few products that wants to work from a chat. Brands with a large range need catalog ads and should use Ads Manager directly.
-:::
-
-::: tool shopcampaigns
-best: Shopify stores that want to pay only for completed sales
-Shop Campaigns is Shopify's own ads program. It advertises your products in the Shop app, on shop.com and, if you allow it, on channels such as Meta, Google, Pinterest and ChatGPT. There's no subscription and no upfront budget.
-You set an average cost for a new customer and are charged when someone buys. The limit from step 1 can be entered directly, and you can use a different amount for returning customers. You need Shopify Payments, direct checkout in the Shop app and a store in a supported country. The charge isn't returned if a customer sends the order back.
-* **Cost per customer:** the average you're willing to pay, set by you.
-* **Separate audience pricing:** different amounts for new and returning buyers.
-* **Third-party placements:** optional ads on external channels without your own ad accounts.
-+ **No spend without a sale:** views and clicks aren't charged.
-+ **Matches your margin:** the main setting is the number you calculated.
-- **Little creative control:** Shopify generates the ads from your products.
-- **An average, not a maximum:** single customers can cost more than the amount you set.
-overall: Shop Campaigns is worth running next to Meta if your store qualifies. It isn't a way to learn about your audience or messages.
-:::
-
-::: tool instacartads
-best: Food brands that are already on store shelves
-Instacart Ads places products in search results and other positions on the Instacart marketplace and on more than 310 partner retail sites. It's built for brands whose products are sold by grocery stores in the US and Canada.
-It doesn't support the test in this guide, because it can't send buyers to your own shop. It becomes relevant when a retailer lists your product. A person who searches for "chili crisp" can then add yours to an existing grocery order, so shipping costs don't affect the sale. Sponsored products are charged per click, with a maximum you set. For automatic bidding, Instacart suggests a budget of more than $20 a day.
-* **Sponsored products:** appear when shoppers search or browse a category.
-* **Universal Campaigns:** distribute one budget across ad types with AI.
-* **New-to-brand reporting:** separates first-time buyers from existing ones.
-+ **High purchase intent:** people see the ad while filling a cart.
-+ **No parcel shipping:** low-priced items can work without a bundle.
-+ **Separate count of new buyers:** the figure you need to judge the cost.
-- **Retail distribution required:** without a store listing you can't use it.
-- **Lower margin per item:** wholesale prices leave less for each click.
-overall: Instacart Ads is a strong channel for brands in grocery stores. Until you have a retail listing, leave it out.
 :::
 
 ## Tools for repeat orders and profit

@@ -62,9 +62,9 @@ Check the rules in the regions where your ads appear. An AI actor also shouldn't
 
 | Tool | Category | Normal starting price | Main advantage |
 |---|---|---|---|
+| Punchy Mango | AI ads and campaigns | Free, Plus is $29 a month | Creation and campaign setup |
 | MakeUGC | AI ads | $59 a month | AI actors and product videos |
 | Arcads | AI ads | Shown after sign-up | Large selection of actors |
-| Punchy Mango | AI ads and campaigns | Free, Plus is $29 a month | Creation and campaign setup |
 | Submagic | Video editing | $19 a month | Captions and fast editing |
 | Descript | Video editing | Free, Hobbyist is $24 a month | Editing through text |
 | OpusClip | Video clipping | Free, Starter is $15 a month | Short clips from long videos |
@@ -77,6 +77,21 @@ Check the rules in the regions where your ads appear. An AI actor also shouldn't
 | AdManage | Ad launch | $249.99 a month | Bulk publishing |
 
 ## Alternatives for AI-generated ads
+
+::: tool mango
+best: Combining AI creatives with campaign management
+Punchy Mango is an AI ad agent that works through ChatGPT, Claude or Cursor (now Grok Build). It creates images, videos and voices and connects to ten advertising platforms. Small businesses can use it to prepare and check campaigns without a separate dashboard.
+The original Icon concept combined ad production with launch and analysis. Punchy Mango covers this process in a chat. It shows the price of a creative, prepares a paused campaign and waits for approval. It can later report results, broken links or possible waste when asked. There's no large library of actors and no visual editor. A talking avatar can be created from a photo, but real creator content has to come from another source.
+* **AI media:** creates different formats for an ad.
+* **Paused campaigns:** allow a complete check before launch.
+* **Performance questions:** summarize campaign results in plain language.
++ **Creation and launch together:** fewer files have to be transferred.
++ **Free entry:** includes one ad account and 15 tasks a month.
++ **Protected daily limit:** only the account owner can raise it.
+- **No actor catalog:** the selection of presenters is limited.
+- **Not made for large batches:** many variations require several requests.
+overall: Punchy Mango suits businesses that need help with campaigns as well as creatives. For a large number of presenter videos, MakeUGC or Arcads is more suitable.
+:::
 
 ::: tool makeugc
 best: Creating AI actor videos from a script or product page
@@ -106,21 +121,6 @@ Compared with Icon, Arcads gives you the software but not a creative director or
 - **Prices aren't public:** the cost is difficult to compare in advance.
 - **Usage conditions for actors:** agencies should read them before client work.
 overall: Arcads is a strong alternative for teams with a high demand for AI actor ads. Our guide to [Arcads alternatives](/blog/best-arcads-alternatives) compares further options.
-:::
-
-::: tool mango
-best: Combining AI creatives with campaign management
-Punchy Mango is an AI ad agent that works through ChatGPT, Claude or Cursor (now Grok Build). It creates images, videos and voices and connects to ten advertising platforms. Small businesses can use it to prepare and check campaigns without a separate dashboard.
-The original Icon concept combined ad production with launch and analysis. Punchy Mango covers this process in a chat. It shows the price of a creative, prepares a paused campaign and waits for approval. It can later report results, broken links or possible waste when asked. There's no large library of actors and no visual editor. A talking avatar can be created from a photo, but real creator content has to come from another source.
-* **AI media:** creates different formats for an ad.
-* **Paused campaigns:** allow a complete check before launch.
-* **Performance questions:** summarize campaign results in plain language.
-+ **Creation and launch together:** fewer files have to be transferred.
-+ **Free entry:** includes one ad account and 15 tasks a month.
-+ **Protected daily limit:** only the account owner can raise it.
-- **No actor catalog:** the selection of presenters is limited.
-- **Not made for large batches:** many variations require several requests.
-overall: Punchy Mango suits businesses that need help with campaigns as well as creatives. For a large number of presenter videos, MakeUGC or Arcads is more suitable.
 :::
 
 ## Alternatives for editing your own footage

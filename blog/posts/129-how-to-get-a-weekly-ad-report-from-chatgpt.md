@@ -148,9 +148,9 @@ When you create the scheduled task, choose to continue in the same chat if this 
 | Supermetrics | Existing reporting teams | $44 a month, billed yearly | ChatGPT, dashboards, sheets |
 | Data Bloo | Read-only access | Free, then $24.99 a month, billed yearly | ChatGPT, dashboards, slides |
 | InsightfulPipe | Detailed AI permissions | $29.99 a month | ChatGPT connection |
+| Punchy Mango | Results and simple account checks | Free, then $29 a month | Chat on request |
 | PaidSync | Reports plus corrections | Free, then $25 a month | ChatGPT and own app |
 | Adspirer | Reports plus new campaigns | Free, then $49 a month | ChatGPT plugin |
-| Punchy Mango | Results and simple account checks | Free, then $29 a month | Chat on request |
 | Swydo | Scheduled client reports | $62 a month, billed yearly | Email, PDF, dashboard |
 | Porter Metrics | Free dashboard for several platforms | Free, then $15 per account | Dashboard and chat |
 | Two Minute Reports | Google Sheets | $97 a month | Sheets and dashboard |
@@ -236,6 +236,21 @@ overall: InsightfulPipe suits businesses that want detailed technical control ov
 
 ## Tools for reports and campaign changes
 
+::: tool mango
+best: Combining weekly results with a basic account check
+Punchy Mango supports ten ad platforms, including Google, Meta, TikTok and LinkedIn. It works in ChatGPT, Claude and Cursor (now Grok Build), reports campaign results and can prepare corrections for your approval.
+The chat shows spend, results and cost per result for periods of up to 90 days. You can also ask for rejected ads, faulty links or tracking problems. Data by age, location or keyword isn't available, and there's no email report or dashboard. To add the connection by link in ChatGPT, you need a Business, Enterprise or Edu plan. The free version covers one ad account and disconnects it after 14 days without use. The example business would need Plus for $29 a month.
+* **Results across platforms:** uses the same basic metrics.
+* **Problem check:** looks for technical and delivery errors.
+* **Approved changes:** can pause ads or adjust budgets.
++ **Results and errors in one request:** useful for small teams.
++ **Unlimited tasks on Plus:** weekly questions don't use credits.
++ **Plain language:** no reporting interface has to be learned.
+- **Limited report detail:** audience and keyword analysis is missing.
+- **No own scheduler:** recurring delivery depends on the chat platform.
+overall: Punchy Mango suits owners who want a short overview and a check for problems. For detailed or client-ready reports, choose Swydo.
+:::
+
 ::: tool paidsync
 best: Turning a report into prioritized corrections
 PaidSync analyzes advertising accounts and ranks problems by their estimated effect on spend. It covers 14 ad platforms and works in its own app as well as in ChatGPT and Claude. The target group includes business owners, marketers and agencies.
@@ -264,21 +279,6 @@ A practical process is to run the report first and then ask for a draft of the a
 - **Small free allowance:** not enough for frequent analysis.
 - **More than a reporting tool:** the functions exceed the needs of passive readers.
 overall: Adspirer is worthwhile if reports regularly lead to new campaigns. For a weekly summary alone, the task-based price is less attractive.
-:::
-
-::: tool mango
-best: Combining weekly results with a basic account check
-Punchy Mango supports ten ad platforms, including Google, Meta, TikTok and LinkedIn. It works in ChatGPT, Claude and Cursor (now Grok Build), reports campaign results and can prepare corrections for your approval.
-The chat shows spend, results and cost per result for periods of up to 90 days. You can also ask for rejected ads, faulty links or tracking problems. Data by age, location or keyword isn't available, and there's no email report or dashboard. To add the connection by link in ChatGPT, you need a Business, Enterprise or Edu plan. The free version covers one ad account and disconnects it after 14 days without use. The example business would need Plus for $29 a month.
-* **Results across platforms:** uses the same basic metrics.
-* **Problem check:** looks for technical and delivery errors.
-* **Approved changes:** can pause ads or adjust budgets.
-+ **Results and errors in one request:** useful for small teams.
-+ **Unlimited tasks on Plus:** weekly questions don't use credits.
-+ **Plain language:** no reporting interface has to be learned.
-- **Limited report detail:** audience and keyword analysis is missing.
-- **No own scheduler:** recurring delivery depends on the chat platform.
-overall: Punchy Mango suits owners who want a short overview and a check for problems. For detailed or client-ready reports, choose Swydo.
 :::
 
 ## Tools that send or display reports without ChatGPT

@@ -36,10 +36,10 @@ For this list, a free plan has no end date and needs no payment to continue. It 
 
 | Tool | Free plan includes | Can it change ads? | Next plan |
 |---|---|---|---|
+| Punchy Mango | 15 tasks a month, 1 ad account | Yes | $29 a month |
 | TrueClicks | All features up to $50,000 in monthly ad spend | Yes, on Google | $249 a month |
 | Adzooma | Unlimited accounts, monthly reports | Yes | $69 a month |
 | PaidSync | 30 tasks a month, 1 brand | Yes | $25 a month |
-| Punchy Mango | 15 tasks a month, 1 ad account | Yes | $29 a month |
 | Adspirer | 15 tasks a month | Yes | $49 a month |
 | Pipeboard | 30 tool runs a week, 2 ad accounts | Yes | $29.90 a month |
 | Superscale | 3 credits a day, 2 brands | Yes, on Meta and Google | €49 a month plus VAT |
@@ -47,6 +47,74 @@ For this list, a free plan has no end date and needs no payment to continue. It 
 | Coupler.io | 1 account, 100 rows per run | No | $32 a month |
 | Synter | Open source, reports and drafts | No | $20 a month |
 | Google Ads MCP server | Open source, no usage limit | A few items | None |
+
+## Free AI agents that can manage ads
+
+These four connect to an AI assistant and can change campaigns on the free plan. The monthly allowance is the main difference.
+
+::: tool mango
+best: One ad account on any of ten platforms
+Punchy Mango is an AI agent that manages paid ads from ChatGPT, Claude or Cursor (now Grok Build). It supports Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it can also produce images, videos and voiceovers.
+The free plan includes one ad account, every supported platform and 15 tasks a month. A task is one review of your ads or one set of proposed changes. Approving a change and generating creative don't use tasks. You also receive $1 of creative credit once, which covers a few images or a voiceover but little video. If you don't use the plan for 14 days, your ad accounts are disconnected. Campaigns keep running, and you can reconnect them.
+* **Account review:** finds rejected ads, broken links, tracking faults and wasted spend.
+* **Campaign creation:** builds campaigns that stay paused until you turn them on.
+* **Creative studio:** shows the price of an image or video before it's made.
++ **Approval for every change:** the free plan has the same control as paid plans.
++ **Daily spending limit:** starts at $50 for the ad account, and the AI can't raise it.
++ **Broad platform choice:** Snapchat, Pinterest and Apple are included.
+- **Low task count:** 15 a month covers about three reviews a week.
+- **Disconnects when unused:** inconvenient if you check ads once a month.
+- **No search term tools:** you add negative keywords in Google Ads yourself.
+overall: Punchy Mango works well for one account that you review every week. If you need more tasks or search term reports for free, PaidSync is the better option.
+:::
+
+::: tool paidsync
+best: Finding and fixing wasted spend for one business
+PaidSync is an AI agent that reviews ad accounts, ranks problems by the money they cost and prepares the fixes. It works with 14 platforms, including Google, Meta and TikTok, and runs in its own app, Claude, ChatGPT and other AI tools.
+The free plan includes 30 tasks a month for one brand, with read and write access on every platform. When you work from Claude or ChatGPT, one change counts as a task, while up to four look-ups share one. A weekly review with a few look-ups and one or two fixes therefore fits comfortably. You can't add tasks on the free plan. Plus costs $25 a month for 150 tasks, and top-ups are $0.33 a task.
+* **Ranked fixes:** places the most expensive problem at the top.
+* **Approval cards:** show each change in the app before it runs.
+* **Undo:** reverses a change where the platform allows it.
+* **Before-and-after comparison:** checks the results of a change a week later.
++ **Efficient counting:** adding 20 negative keywords is a single task.
++ **Full platform access:** all 14 platforms are available without paying.
++ **No card required:** the plan has no end date.
+- **Stops at the limit:** you wait until next month or upgrade.
+- **One brand:** you need Pro at $99 a month for several.
+- **Short AI chat allowance:** the chat in PaidSync's own app is mostly a paid feature.
+overall: PaidSync is a strong free choice if you want an agent that tells you what to fix first. Daily use will require the Plus plan.
+:::
+
+::: tool adspirer
+best: Building one campaign a month from a brief
+Adspirer is an AI agent for planning, building and monitoring paid campaigns. It supports Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads, and you use it from ChatGPT, Claude, Slack or email.
+You get 15 tasks a month with access to all six platforms. A performance report uses one task, but creating a Google or Meta campaign uses 8 to 12. In practice, the free plan covers one new campaign a month and a few reports. The helper tools, such as the launch check, don't count. If you mainly want to monitor results, use your ad platform for that and keep the tasks for launches.
+* **Keyword research:** finds and groups search terms before the campaign is built.
+* **Ad copy:** writes headlines and descriptions from your brief.
+* **Paused launch:** leaves the finished campaign for you to review.
++ **Complete campaigns:** the free plan includes creation, not just reports.
++ **Works on every ChatGPT plan:** you don't need a workspace subscription.
++ **Free helper tools:** checks before a launch don't reduce the allowance.
+- **One larger job uses most of the month:** plan your tasks around launches.
+- **Missing platforms:** Pinterest, Snapchat and Reddit aren't supported.
+overall: Adspirer is the best free option for preparing a new campaign. It's less practical for regular questions about running ones.
+:::
+
+::: tool pipeboard
+best: Experienced advertisers with precise questions
+Pipeboard connects AI assistants to 11 ad platforms through a hosted MCP server. It gives Claude or ChatGPT more than 700 tools for reporting and campaign management and leaves the analysis to the assistant.
+Two ad accounts and 30 tool runs a week are free. A run is one command, and an assistant often needs three or four to answer a question. Expect around eight to ten answers a week. The weekly reset is an advantage over monthly plans, because you never wait long for new runs. Bulk edits, carousel ads and one-step campaign copies aren't included.
+* **Detailed access:** reads and edits settings that simpler agents don't reach.
+* **Read-only tokens:** let you start without giving permission to change ads.
+* **Analytics sources:** Google Analytics and Search Console don't use an account slot.
++ **Two accounts:** you can compare Google with Meta, for example.
++ **Weekly reset:** a busy day affects only the rest of that week.
++ **Moderate upgrade:** Pro costs $29.90 a month with unlimited runs.
+- **Runs go quickly:** a broad question can use several at once.
+- **No recommendations:** you need to know which data to request.
+- **No creative tools:** images and videos have to come from elsewhere.
+overall: Choose Pipeboard if you know ad platforms well and want detailed control. Beginners get more guidance from PaidSync or Adzooma.
+:::
 
 ## Free tools for auditing accounts
 
@@ -83,74 +151,6 @@ On the free plan, you can connect unlimited ad accounts, but the analysis runs o
 - **Hidden suggestions:** the full list is reserved for paid plans.
 - **No open questions:** you can't ask why a result changed.
 overall: Adzooma fits small businesses that want a simple periodic review. Active accounts need checks more often than once a month.
-:::
-
-## Free AI agents that can manage ads
-
-These four connect to an AI assistant and can change campaigns on the free plan. The monthly allowance is the main difference.
-
-::: tool paidsync
-best: Finding and fixing wasted spend for one business
-PaidSync is an AI agent that reviews ad accounts, ranks problems by the money they cost and prepares the fixes. It works with 14 platforms, including Google, Meta and TikTok, and runs in its own app, Claude, ChatGPT and other AI tools.
-The free plan includes 30 tasks a month for one brand, with read and write access on every platform. When you work from Claude or ChatGPT, one change counts as a task, while up to four look-ups share one. A weekly review with a few look-ups and one or two fixes therefore fits comfortably. You can't add tasks on the free plan. Plus costs $25 a month for 150 tasks, and top-ups are $0.33 a task.
-* **Ranked fixes:** places the most expensive problem at the top.
-* **Approval cards:** show each change in the app before it runs.
-* **Undo:** reverses a change where the platform allows it.
-* **Before-and-after comparison:** checks the results of a change a week later.
-+ **Efficient counting:** adding 20 negative keywords is a single task.
-+ **Full platform access:** all 14 platforms are available without paying.
-+ **No card required:** the plan has no end date.
-- **Stops at the limit:** you wait until next month or upgrade.
-- **One brand:** you need Pro at $99 a month for several.
-- **Short AI chat allowance:** the chat in PaidSync's own app is mostly a paid feature.
-overall: PaidSync is a strong free choice if you want an agent that tells you what to fix first. Daily use will require the Plus plan.
-:::
-
-::: tool mango
-best: One ad account on any of ten platforms
-Punchy Mango is an AI agent that manages paid ads from ChatGPT, Claude or Cursor (now Grok Build). It supports Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it can also produce images, videos and voiceovers.
-The free plan includes one ad account, every supported platform and 15 tasks a month. A task is one review of your ads or one set of proposed changes. Approving a change and generating creative don't use tasks. You also receive $1 of creative credit once, which covers a few images or a voiceover but little video. If you don't use the plan for 14 days, your ad accounts are disconnected. Campaigns keep running, and you can reconnect them.
-* **Account review:** finds rejected ads, broken links, tracking faults and wasted spend.
-* **Campaign creation:** builds campaigns that stay paused until you turn them on.
-* **Creative studio:** shows the price of an image or video before it's made.
-+ **Approval for every change:** the free plan has the same control as paid plans.
-+ **Daily spending limit:** starts at $50 for the ad account, and the AI can't raise it.
-+ **Broad platform choice:** Snapchat, Pinterest and Apple are included.
-- **Low task count:** 15 a month covers about three reviews a week.
-- **Disconnects when unused:** inconvenient if you check ads once a month.
-- **No search term tools:** you add negative keywords in Google Ads yourself.
-overall: Punchy Mango works well for one account that you review every week. If you need more tasks or search term reports for free, PaidSync is the better option.
-:::
-
-::: tool adspirer
-best: Building one campaign a month from a brief
-Adspirer is an AI agent for planning, building and monitoring paid campaigns. It supports Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads, and you use it from ChatGPT, Claude, Slack or email.
-You get 15 tasks a month with access to all six platforms. A performance report uses one task, but creating a Google or Meta campaign uses 8 to 12. In practice, the free plan covers one new campaign a month and a few reports. The helper tools, such as the launch check, don't count. If you mainly want to monitor results, use your ad platform for that and keep the tasks for launches.
-* **Keyword research:** finds and groups search terms before the campaign is built.
-* **Ad copy:** writes headlines and descriptions from your brief.
-* **Paused launch:** leaves the finished campaign for you to review.
-+ **Complete campaigns:** the free plan includes creation, not just reports.
-+ **Works on every ChatGPT plan:** you don't need a workspace subscription.
-+ **Free helper tools:** checks before a launch don't reduce the allowance.
-- **One larger job uses most of the month:** plan your tasks around launches.
-- **Missing platforms:** Pinterest, Snapchat and Reddit aren't supported.
-overall: Adspirer is the best free option for preparing a new campaign. It's less practical for regular questions about running ones.
-:::
-
-::: tool pipeboard
-best: Experienced advertisers with precise questions
-Pipeboard connects AI assistants to 11 ad platforms through a hosted MCP server. It gives Claude or ChatGPT more than 700 tools for reporting and campaign management and leaves the analysis to the assistant.
-Two ad accounts and 30 tool runs a week are free. A run is one command, and an assistant often needs three or four to answer a question. Expect around eight to ten answers a week. The weekly reset is an advantage over monthly plans, because you never wait long for new runs. Bulk edits, carousel ads and one-step campaign copies aren't included.
-* **Detailed access:** reads and edits settings that simpler agents don't reach.
-* **Read-only tokens:** let you start without giving permission to change ads.
-* **Analytics sources:** Google Analytics and Search Console don't use an account slot.
-+ **Two accounts:** you can compare Google with Meta, for example.
-+ **Weekly reset:** a busy day affects only the rest of that week.
-+ **Moderate upgrade:** Pro costs $29.90 a month with unlimited runs.
-- **Runs go quickly:** a broad question can use several at once.
-- **No recommendations:** you need to know which data to request.
-- **No creative tools:** images and videos have to come from elsewhere.
-overall: Choose Pipeboard if you know ad platforms well and want detailed control. Beginners get more guidance from PaidSync or Adzooma.
 :::
 
 ## Free tools for making ads

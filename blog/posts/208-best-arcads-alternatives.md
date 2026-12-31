@@ -58,8 +58,8 @@ One rule applies to all of them. An AI person can present features, prices and i
 | Creatify | Creating and launching | $15 a month | AI actors |
 | Koro | The Indian market | $11.99 a month | Indian AI actors |
 | TikTok Symphony | A free first test | Free | TikTok avatars |
-| Affogato AI | A permanent brand character | $24 a month | Your AI character |
 | Punchy Mango | A few videos plus campaigns | Free, Plus $29 a month | Generated people |
+| Affogato AI | A permanent brand character | $24 a month | Your AI character |
 | Argil | Founders and experts | $20 a month | A clone of you |
 | Captions | Editing your own footage | $29.99 a month | You, or AI |
 | Icon | Managed creator ads | $1,000 for 6 ads | Human creators |
@@ -150,21 +150,6 @@ overall: TikTok Symphony is a useful first test for companies already advertisin
 
 These products create people from a description, so you don't depend on a shared actor library.
 
-::: tool affogato
-best: Building one recognizable AI spokesperson
-Affogato AI, formerly RenderNet, is a studio for realistic AI characters. It creates images, videos and voiceovers and includes more than 120 AI models. A saved character keeps the same face in new scenes.
-Arcads is designed to provide many different people. Affogato is better if one presenter should appear in all ads, product images and social posts. That makes the character part of your brand, and nobody else gets the same face from a public list. Tell viewers that the person is AI-generated and don't invent a biography or customer experience. Standard costs $24 a month with 2,000 credits, and unused credits roll over up to 10,000.
-* **Saved characters:** remain consistent in photos, clips and voiceovers.
-* **Talking Head studio:** turns a script into a speaking video.
-* **Model comparison:** runs one idea with several image or video models.
-+ **Own brand figure:** creates recognition over several campaigns.
-+ **Works beyond video ads:** the character can appear in images and posts.
-+ **Flexible credits:** unused amounts aren't lost after one month.
-- **Preparation time:** you need several attempts to develop a good character.
-- **Many settings:** beginners may need longer than with a finished actor.
-overall: Affogato AI is suitable for brands that want one permanent presenter. If you test different target groups with different faces, use MakeUGC or Creatify.
-:::
-
 ::: tool mango
 best: A few generated videos and the campaigns around them
 Punchy Mango is an ad management agent that works in ChatGPT, Claude and Cursor (now Grok Build). It combines 29 AI models for images, video and audio with campaign tools for Meta, TikTok, Google and seven other platforms.
@@ -178,6 +163,21 @@ You describe the person, setting and action, see the price and generate the clip
 - **No actor library:** you have to describe the presenter.
 - **No batch tests:** large numbers of variations take longer.
 overall: Punchy Mango is an option for small businesses that need a few videos and help with the campaign. Creative teams with high volume should choose a specialized actor platform.
+:::
+
+::: tool affogato
+best: Building one recognizable AI spokesperson
+Affogato AI, formerly RenderNet, is a studio for realistic AI characters. It creates images, videos and voiceovers and includes more than 120 AI models. A saved character keeps the same face in new scenes.
+Arcads is designed to provide many different people. Affogato is better if one presenter should appear in all ads, product images and social posts. That makes the character part of your brand, and nobody else gets the same face from a public list. Tell viewers that the person is AI-generated and don't invent a biography or customer experience. Standard costs $24 a month with 2,000 credits, and unused credits roll over up to 10,000.
+* **Saved characters:** remain consistent in photos, clips and voiceovers.
+* **Talking Head studio:** turns a script into a speaking video.
+* **Model comparison:** runs one idea with several image or video models.
++ **Own brand figure:** creates recognition over several campaigns.
++ **Works beyond video ads:** the character can appear in images and posts.
++ **Flexible credits:** unused amounts aren't lost after one month.
+- **Preparation time:** you need several attempts to develop a good character.
+- **Many settings:** beginners may need longer than with a finished actor.
+overall: Affogato AI is suitable for brands that want one permanent presenter. If you test different target groups with different faces, use MakeUGC or Creatify.
 :::
 
 ## Videos with you as the presenter

@@ -68,6 +68,7 @@ Check the counts and claims before you copy the result into Google Ads.
 | StoryLab.ai | Your description | Free, then $15 a month | No |
 | Copy.ai | Text, page and persona | $29 a month | No |
 | Anyword | A/B test data and brand | $49 a month | No |
+| Punchy Mango | Conversation and website | Free, then $29 a month | Yes |
 | Jasper | Brand guidelines | $69 a month | No |
 | Adalysis | Keywords and ad results | $149 a month | Yes |
 | Optmyzr | Account results and templates | By ad spend | Yes |
@@ -75,7 +76,6 @@ Check the counts and claims before you copy the result into Google Ads.
 | Adsby | Website and keywords | $29 a month | Yes |
 | Shown | Business information | $29 a month | Yes |
 | Adspirer | Keyword Planner data | Free, then $49 a month | Yes |
-| Punchy Mango | Conversation and website | Free, then $29 a month | Yes |
 
 ## Copy generators without campaign management
 
@@ -156,57 +156,22 @@ A search ad agent creates headlines and descriptions for Google and Microsoft in
 overall: Jasper is suitable for established marketing teams with several channels. Individual advertisers will benefit more from a tool connected to Google Ads.
 :::
 
-## Generators that use existing account data
-
-::: tool googleads
-best: Free suggestions during campaign creation
-Google Ads includes AI assistance for search campaigns. Depending on account and language, you can create a campaign in a conversation or receive headline and description suggestions while editing an ad.
-You enter the landing page, review the proposed summary and select keywords and assets. AI Max can also use text customization to create additional lines from your landing page and existing ads during delivery. You can remove assets and set restrictions for generated text. Check this option carefully if prices, legal statements or approved terminology are important.
-* **Conversational setup:** suggests keywords, text, images and sitelinks.
-* **Ad strength:** identifies missing variety and relevance.
-* **Text customization:** creates further assets with AI Max.
-* **Asset reports:** show how text elements perform.
-+ **No additional fee:** you pay only for advertising.
-+ **Direct publication:** no transfer is necessary.
-+ **Account context:** suggestions can use the page and keywords.
-- **Uneven availability:** conversational features aren't offered to every account.
-- **Ad strength isn't a sales metric:** a high rating doesn't guarantee better results.
-overall: Google Ads should be the first generator you try. Use a specialized tool if you need research, brand control or bulk changes.
-:::
-
-::: tool adalysis
-best: Improving text in many existing ad groups
-Adalysis is a PPC platform for auditing, optimizing and automating Google and Microsoft Ads. Its ad tools are intended for specialists and agencies with established accounts.
-AI suggestions consider the keywords in an ad group and the content of the landing page. You choose headlines or descriptions and add them to responsive search ads in the account. Adalysis then compares ads and assets across ad groups, so you can decide whether the new copy improves performance. It costs $149 a month for up to $50,000 in ad spend and includes all functions.
-* **Contextual copy suggestions:** use keywords and page content.
-* **RSA asset manager:** finds and replaces one text across many ads.
-* **Automated tests:** evaluate ad performance in one or several groups.
-* **Consistency checks:** identify missing assets and unusual configurations.
-+ **Connects writing and testing:** results inform the next version.
-+ **Efficient bulk editing:** useful for accounts with many ad groups.
-+ **Two search platforms:** Google and Microsoft use the same process.
-- **Requires existing campaigns:** a new account has little data to analyze.
-- **Too extensive for copy alone:** the price covers a full PPC suite.
-overall: Adalysis is the best choice here for improving many active search ads. Beginners should start with Google Ads, Adsby or Adspirer.
-:::
-
-::: tool optmyzr
-best: Agencies that create structured ads from templates or data
-Optmyzr is a platform for managing and optimizing PPC accounts. It supports Google, Microsoft, Amazon and other ad networks and includes AI functions for copy and campaign creation.
-For existing ads, it evaluates assets and suggests headlines and descriptions based on account performance and tone. For new campaigns, templates and data feeds can produce ads for locations, products or clients. This is useful if each ad needs a different price or model name. All changes can be reviewed before publication. The fee depends on ad spend, and a 14-day trial is available.
-* **AI copy optimization:** proposes replacements for weak assets.
-* **Campaign Automator:** builds and updates ads from structured data.
-* **Templates:** repeat approved campaign structures.
-* **AI connection:** creates and reviews search campaigns from Claude or ChatGPT.
-+ **Uses account results:** suggestions don't rely only on a text prompt.
-+ **Suitable for large ranges:** product data can fill ad templates.
-+ **Reviewed implementation:** changes receive approval first.
-- **Learning effort:** feeds and templates need careful setup.
-- **High cost for small accounts:** copy generation doesn't justify a full subscription.
-overall: Optmyzr fits agencies and advertisers with many similar campaigns. For fast testing in existing ad groups, Adalysis is more focused.
-:::
-
 ## Generators that build complete search campaigns
+
+::: tool mango
+best: Beginners who want each search ad explained and approved
+Punchy Mango is an advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It creates Google Search campaigns and also works with Meta, TikTok, LinkedIn, Microsoft and five other platforms.
+You describe the offer and country, and it proposes keywords, ads, budget and settings. You can request shorter headlines or remove a claim before the paused campaign is created. Afterwards, it can check whether an ad was rejected or a link stopped working. Google texts can't be edited once an ad exists, so changes require a new ad. Negative keywords need to be added manually in Google Ads.
+* **Conversation-based drafts:** explain and revise each text.
+* **Search campaign setup:** creates keywords, ad and budget together.
+* **Ad review:** checks status, links and results on request.
++ **Easy for beginners:** settings are explained in plain language.
++ **Approval before creation:** you see the full proposal first.
++ **Free plan:** 15 monthly tasks cover a small campaign.
+- **No keyword volume data:** use Keyword Planner for demand and prices.
+- **Search campaigns only:** Performance Max and Shopping aren't available.
+overall: Punchy Mango suits a small business with one simple search campaign. Adspirer is better if keyword research and several Google formats are important.
+:::
 
 ::: tool semrush
 best: Developing ads from keyword and competitor research
@@ -271,19 +236,54 @@ It retrieves search volume, competition and bid estimates from Keyword Planner a
 overall: Adspirer is the best option here for users who want to build a researched search campaign in ChatGPT or Claude. If you only need 15 headlines, it's more than necessary.
 :::
 
-::: tool mango
-best: Beginners who want each search ad explained and approved
-Punchy Mango is an advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It creates Google Search campaigns and also works with Meta, TikTok, LinkedIn, Microsoft and five other platforms.
-You describe the offer and country, and it proposes keywords, ads, budget and settings. You can request shorter headlines or remove a claim before the paused campaign is created. Afterwards, it can check whether an ad was rejected or a link stopped working. Google texts can't be edited once an ad exists, so changes require a new ad. Negative keywords need to be added manually in Google Ads.
-* **Conversation-based drafts:** explain and revise each text.
-* **Search campaign setup:** creates keywords, ad and budget together.
-* **Ad review:** checks status, links and results on request.
-+ **Easy for beginners:** settings are explained in plain language.
-+ **Approval before creation:** you see the full proposal first.
-+ **Free plan:** 15 monthly tasks cover a small campaign.
-- **No keyword volume data:** use Keyword Planner for demand and prices.
-- **Search campaigns only:** Performance Max and Shopping aren't available.
-overall: Punchy Mango suits a small business with one simple search campaign. Adspirer is better if keyword research and several Google formats are important.
+## Generators that use existing account data
+
+::: tool googleads
+best: Free suggestions during campaign creation
+Google Ads includes AI assistance for search campaigns. Depending on account and language, you can create a campaign in a conversation or receive headline and description suggestions while editing an ad.
+You enter the landing page, review the proposed summary and select keywords and assets. AI Max can also use text customization to create additional lines from your landing page and existing ads during delivery. You can remove assets and set restrictions for generated text. Check this option carefully if prices, legal statements or approved terminology are important.
+* **Conversational setup:** suggests keywords, text, images and sitelinks.
+* **Ad strength:** identifies missing variety and relevance.
+* **Text customization:** creates further assets with AI Max.
+* **Asset reports:** show how text elements perform.
++ **No additional fee:** you pay only for advertising.
++ **Direct publication:** no transfer is necessary.
++ **Account context:** suggestions can use the page and keywords.
+- **Uneven availability:** conversational features aren't offered to every account.
+- **Ad strength isn't a sales metric:** a high rating doesn't guarantee better results.
+overall: Google Ads should be the first generator you try. Use a specialized tool if you need research, brand control or bulk changes.
+:::
+
+::: tool adalysis
+best: Improving text in many existing ad groups
+Adalysis is a PPC platform for auditing, optimizing and automating Google and Microsoft Ads. Its ad tools are intended for specialists and agencies with established accounts.
+AI suggestions consider the keywords in an ad group and the content of the landing page. You choose headlines or descriptions and add them to responsive search ads in the account. Adalysis then compares ads and assets across ad groups, so you can decide whether the new copy improves performance. It costs $149 a month for up to $50,000 in ad spend and includes all functions.
+* **Contextual copy suggestions:** use keywords and page content.
+* **RSA asset manager:** finds and replaces one text across many ads.
+* **Automated tests:** evaluate ad performance in one or several groups.
+* **Consistency checks:** identify missing assets and unusual configurations.
++ **Connects writing and testing:** results inform the next version.
++ **Efficient bulk editing:** useful for accounts with many ad groups.
++ **Two search platforms:** Google and Microsoft use the same process.
+- **Requires existing campaigns:** a new account has little data to analyze.
+- **Too extensive for copy alone:** the price covers a full PPC suite.
+overall: Adalysis is the best choice here for improving many active search ads. Beginners should start with Google Ads, Adsby or Adspirer.
+:::
+
+::: tool optmyzr
+best: Agencies that create structured ads from templates or data
+Optmyzr is a platform for managing and optimizing PPC accounts. It supports Google, Microsoft, Amazon and other ad networks and includes AI functions for copy and campaign creation.
+For existing ads, it evaluates assets and suggests headlines and descriptions based on account performance and tone. For new campaigns, templates and data feeds can produce ads for locations, products or clients. This is useful if each ad needs a different price or model name. All changes can be reviewed before publication. The fee depends on ad spend, and a 14-day trial is available.
+* **AI copy optimization:** proposes replacements for weak assets.
+* **Campaign Automator:** builds and updates ads from structured data.
+* **Templates:** repeat approved campaign structures.
+* **AI connection:** creates and reviews search campaigns from Claude or ChatGPT.
++ **Uses account results:** suggestions don't rely only on a text prompt.
++ **Suitable for large ranges:** product data can fill ad templates.
++ **Reviewed implementation:** changes receive approval first.
+- **Learning effort:** feeds and templates need careful setup.
+- **High cost for small accounts:** copy generation doesn't justify a full subscription.
+overall: Optmyzr fits agencies and advertisers with many similar campaigns. For fast testing in existing ad groups, Adalysis is more focused.
 :::
 
 ## How to choose a Google search ads generator

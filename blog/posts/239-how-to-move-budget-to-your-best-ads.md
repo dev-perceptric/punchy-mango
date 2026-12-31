@@ -171,6 +171,7 @@ Data tools prepare the comparison, ad platforms change the budget and automation
 
 | Tool | Suitable for | Starting price | Can it edit a budget? |
 |---|---|---|---|
+| Punchy Mango | One change across platforms | Free, then $29 a month | After approval |
 | Google Sheets | Manual calculation | Free | No |
 | Windsor.ai | Automatic data import | Free, then $23 a month | Not its main use |
 | Funnel | Data from many markets | From $300 a month, billed yearly | No |
@@ -178,12 +179,85 @@ Data tools prepare the comparison, ad platforms change the budget and automation
 | Shopify | Checking total sales | $29 a month, billed yearly | No |
 | Google Ads | Estimates and Google budgets | Free | Yes |
 | Meta Ads Manager | Distribution between ad sets | Free | Yes, automatically if selected |
-| Punchy Mango | One change across platforms | Free, then $29 a month | After approval |
 | Adspirer | Research and changes in a chat | Free, then $49 a month | After approval |
 | Optmyzr | Budget plans for many accounts | $209 a month, billed yearly | After review or by rule |
 | Birch | Rule-based budget steps | $99 a month for rules | Automatically |
 | AdStellar | Automated Meta campaigns | $500 a month | Yes |
 | Markifact | Workflows with approval | $79 a month | After approval |
+
+## For changing budgets
+
+::: tool mango
+best: Preparing a budget move between several platforms
+Punchy Mango connects ten ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It's aimed at small teams that want to review and change campaigns through a conversation.
+You can ask it to compare results for the last 28 days and prepare a $10 reduction on TikTok with a matching increase on Google. Both changes require confirmation. The daily limit for each ad account starts at $50 and can only be raised by you on the website, so larger accounts must adjust it first. The assistant doesn't create a budget forecast or monitor the campaign between conversations.
+* **Combined review:** reads spend and conversions across accounts.
+* **Prepared changes:** displays old and new budgets for approval.
+* **Daily account limit:** prevents an increase above your chosen amount.
++ **One process for both platforms:** source and destination can be changed together.
++ **Clear control:** each budget edit needs a yes.
++ **Suitable free plan for a first check:** includes one ad account.
+- **Two platforms need a paid plan:** Free only connects one account.
+- **No simulation:** calculate the marginal cost from past results.
+overall: Punchy Mango is practical for occasional budget moves between platforms. Continuous optimization needs platform automation or a rule-based product.
+:::
+
+::: tool googleads
+best: Estimating additional potential in Google campaigns
+Google Ads manages budgets for Search, Shopping, YouTube, Display and Performance Max. Budget simulations can show estimated clicks, cost and conversions at different amounts.
+Look at the difference between two points and not only at the highest result. If another $20 a day adds very few conversions, the campaign is approaching its limit. Before an increase, check brand searches, the target cost and lost impression share. Changes can be reversed quickly, but conversion delay may hide the full effect of a change for several days.
+* **Budget simulator:** estimates results at different budget levels.
+* **Limited by budget status:** identifies possible restrictions.
+* **Performance Planner:** develops plans for several campaigns.
++ **Direct access to search data:** estimates include current auctions.
++ **No additional cost:** functions are part of the account.
+- **Estimates aren't always available:** new campaigns need more data.
+- **Google only:** no comparison with other platforms.
+overall: Google Ads is the first place to check for additional search demand. Confirm every estimate with your own marginal cost.
+:::
+
+::: tool metaads
+best: Automatic budget distribution between Meta ad sets
+Meta Ads Manager controls campaigns on Facebook, Instagram and other Meta placements. You can set budgets by ad set or use Advantage+ campaign budget for the full campaign.
+With a shared campaign budget, Meta moves money continuously toward expected results. This is useful for ad sets with the same goal and similar value. Keep new audience or creative tests separate if they need guaranteed spend. Judge the total cost and not a small ad set in isolation, since additional spend there might have produced more expensive results.
+* **Advantage+ campaign budget:** distributes one amount automatically.
+* **Ad set limits:** defines minimum or maximum spend when needed.
+* **Automated rules:** changes budgets after conditions are met.
++ **Continuous adjustment:** no daily manual transfers are required.
++ **Less fragmented learning:** ad sets work with one total budget.
+- **Limited insight:** Meta doesn't explain every distribution decision.
+- **Unequal test spend:** new ad sets may receive little delivery.
+overall: Advantage+ campaign budget is useful for established Meta campaigns. Use separate budgets when a fair test is more important.
+:::
+
+::: tool adspirer
+best: Combining budget checks with keyword research
+Adspirer manages paid campaigns from an AI chat, Slack or email. Its six platforms are Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads.
+It can check pacing, identify waste and prepare a budget change. The keyword research is helpful if a successful Google campaign has reached its current search volume. In that case, new relevant keywords may be better than a higher budget. You can start with 15 free tasks a month. Plus costs $49 a month, or $40 with yearly billing, and includes 150 tasks.
+* **Pacing check:** compares spend with the planned budget.
+* **Saved targets:** considers earlier rules and decisions.
+* **Keyword research:** finds possible expansion for search campaigns.
++ **Broader than a budget editor:** can identify the reason for limited spend.
++ **Approval for important changes:** new campaigns remain paused.
+- **Task allowance:** frequent checks require a larger plan.
+- **Six platforms:** some channels need another tool.
+overall: Adspirer is a good choice for advertisers with a focus on Google. For more social platforms, compare its coverage with Punchy Mango.
+:::
+
+::: tool optmyzr
+best: Planning monthly budgets for many client accounts
+Optmyzr is a paid media management platform for agencies and in-house teams. It provides budget monitoring, optimization suggestions, reports and rules.
+You can combine campaigns into a budget group and compare expected month-end spend with the target. Suggestions show where money may be redistributed before you apply them. This is useful if several clients have fixed monthly amounts that mustn't be exceeded. The price starts at $209 a month with yearly billing and depends on ad spend. A 14-day trial is available without a card.
+* **Budget forecasts:** estimates spend at the end of the month.
+* **Optimization suggestions:** recommends distribution between campaigns.
+* **Rule Engine:** creates custom conditions and actions.
+* **Alerts:** reports unusual pacing.
++ **Strong monthly control:** suitable for fixed client budgets.
++ **Preview before changes:** recommendations can be reviewed.
+- **Large feature range:** new users need training time.
+- **Cost for small companies:** one campaign can be managed without it.
+overall: Optmyzr is recommended for agencies with recurring budget work. A small store can follow the same process in a spreadsheet.
+:::
 
 ## For comparing campaign data
 
@@ -256,80 +330,6 @@ Compare total ad spend with total orders before and after the budget change. If 
 - **Limited explanation:** total sales don't identify the exact cause.
 - **Slow signal:** small changes need several weeks.
 overall: Shopify should be part of every ecommerce budget review. Use it to confirm the total effect and platform data to choose the campaign.
-:::
-
-## For changing budgets
-
-::: tool googleads
-best: Estimating additional potential in Google campaigns
-Google Ads manages budgets for Search, Shopping, YouTube, Display and Performance Max. Budget simulations can show estimated clicks, cost and conversions at different amounts.
-Look at the difference between two points and not only at the highest result. If another $20 a day adds very few conversions, the campaign is approaching its limit. Before an increase, check brand searches, the target cost and lost impression share. Changes can be reversed quickly, but conversion delay may hide the full effect of a change for several days.
-* **Budget simulator:** estimates results at different budget levels.
-* **Limited by budget status:** identifies possible restrictions.
-* **Performance Planner:** develops plans for several campaigns.
-+ **Direct access to search data:** estimates include current auctions.
-+ **No additional cost:** functions are part of the account.
-- **Estimates aren't always available:** new campaigns need more data.
-- **Google only:** no comparison with other platforms.
-overall: Google Ads is the first place to check for additional search demand. Confirm every estimate with your own marginal cost.
-:::
-
-::: tool metaads
-best: Automatic budget distribution between Meta ad sets
-Meta Ads Manager controls campaigns on Facebook, Instagram and other Meta placements. You can set budgets by ad set or use Advantage+ campaign budget for the full campaign.
-With a shared campaign budget, Meta moves money continuously toward expected results. This is useful for ad sets with the same goal and similar value. Keep new audience or creative tests separate if they need guaranteed spend. Judge the total cost and not a small ad set in isolation, since additional spend there might have produced more expensive results.
-* **Advantage+ campaign budget:** distributes one amount automatically.
-* **Ad set limits:** defines minimum or maximum spend when needed.
-* **Automated rules:** changes budgets after conditions are met.
-+ **Continuous adjustment:** no daily manual transfers are required.
-+ **Less fragmented learning:** ad sets work with one total budget.
-- **Limited insight:** Meta doesn't explain every distribution decision.
-- **Unequal test spend:** new ad sets may receive little delivery.
-overall: Advantage+ campaign budget is useful for established Meta campaigns. Use separate budgets when a fair test is more important.
-:::
-
-::: tool mango
-best: Preparing a budget move between several platforms
-Punchy Mango connects ten ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It's aimed at small teams that want to review and change campaigns through a conversation.
-You can ask it to compare results for the last 28 days and prepare a $10 reduction on TikTok with a matching increase on Google. Both changes require confirmation. The daily limit for each ad account starts at $50 and can only be raised by you on the website, so larger accounts must adjust it first. The assistant doesn't create a budget forecast or monitor the campaign between conversations.
-* **Combined review:** reads spend and conversions across accounts.
-* **Prepared changes:** displays old and new budgets for approval.
-* **Daily account limit:** prevents an increase above your chosen amount.
-+ **One process for both platforms:** source and destination can be changed together.
-+ **Clear control:** each budget edit needs a yes.
-+ **Suitable free plan for a first check:** includes one ad account.
-- **Two platforms need a paid plan:** Free only connects one account.
-- **No simulation:** calculate the marginal cost from past results.
-overall: Punchy Mango is practical for occasional budget moves between platforms. Continuous optimization needs platform automation or a rule-based product.
-:::
-
-::: tool adspirer
-best: Combining budget checks with keyword research
-Adspirer manages paid campaigns from an AI chat, Slack or email. Its six platforms are Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads.
-It can check pacing, identify waste and prepare a budget change. The keyword research is helpful if a successful Google campaign has reached its current search volume. In that case, new relevant keywords may be better than a higher budget. You can start with 15 free tasks a month. Plus costs $49 a month, or $40 with yearly billing, and includes 150 tasks.
-* **Pacing check:** compares spend with the planned budget.
-* **Saved targets:** considers earlier rules and decisions.
-* **Keyword research:** finds possible expansion for search campaigns.
-+ **Broader than a budget editor:** can identify the reason for limited spend.
-+ **Approval for important changes:** new campaigns remain paused.
-- **Task allowance:** frequent checks require a larger plan.
-- **Six platforms:** some channels need another tool.
-overall: Adspirer is a good choice for advertisers with a focus on Google. For more social platforms, compare its coverage with Punchy Mango.
-:::
-
-::: tool optmyzr
-best: Planning monthly budgets for many client accounts
-Optmyzr is a paid media management platform for agencies and in-house teams. It provides budget monitoring, optimization suggestions, reports and rules.
-You can combine campaigns into a budget group and compare expected month-end spend with the target. Suggestions show where money may be redistributed before you apply them. This is useful if several clients have fixed monthly amounts that mustn't be exceeded. The price starts at $209 a month with yearly billing and depends on ad spend. A 14-day trial is available without a card.
-* **Budget forecasts:** estimates spend at the end of the month.
-* **Optimization suggestions:** recommends distribution between campaigns.
-* **Rule Engine:** creates custom conditions and actions.
-* **Alerts:** reports unusual pacing.
-+ **Strong monthly control:** suitable for fixed client budgets.
-+ **Preview before changes:** recommendations can be reviewed.
-- **Large feature range:** new users need training time.
-- **Cost for small companies:** one campaign can be managed without it.
-overall: Optmyzr is recommended for agencies with recurring budget work. A small store can follow the same process in a spreadsheet.
 :::
 
 ## For automatic budget changes

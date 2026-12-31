@@ -33,6 +33,7 @@ The terms "Bing Ads MCP server" and "Microsoft Advertising MCP server" describe 
 
 | Server | Best for | Starting price | Can edit | New campaign types |
 |---|---|---|---|---|
+| Punchy Mango | Small accounts on several platforms | Free, then $29 a month | Yes | Search for traffic |
 | Microsoft Advertising MCP | Official account analysis | No price listed | No | None |
 | MCP Microsoft Ads | Self-hosting with write access | Free | Optional | Search, Performance Max |
 | Pipeboard | Accounts with Google Import | Free, then $29.90 a month | Yes | Search |
@@ -44,8 +45,84 @@ The terms "Bing Ads MCP server" and "Microsoft Advertising MCP server" describe 
 | Jumon | Comparing Google and Microsoft | Free, then $79 billed yearly | Yes | Not specified |
 | AdKit | Search ad drafts | $29 a month, billed yearly | Yes, beta | Search |
 | Windsor.ai | Combined reports | Free, then $23 a month | Selected edits | No, only ad groups and ads |
-| Punchy Mango | Small accounts on several platforms | Free, then $29 a month | Yes | Search for traffic |
 | Ryze AI | Many client accounts | $89 a month | Yes | Not specified |
+
+## Servers for comparisons and smaller accounts
+
+::: tool mango
+best: Monitoring a small Microsoft account with other ad platforms
+Punchy Mango is an AI ad agent for small teams. It connects ten platforms, including Microsoft, Google and Meta, with Claude, ChatGPT and Cursor (now Grok Build).
+You can include Microsoft Ads in the same review as your other accounts. The assistant shows spend, results and cost per result for up to 90 days and checks for rejected ads, broken links and tracking problems. It can pause items or change budgets after your approval. New Microsoft campaigns are limited to search campaigns with a traffic goal. There's no search term report, negative keyword function or bid strategy control. An imported account with many broad keywords therefore needs an additional tool.
+* **Shared account review:** covers all connected platforms.
+* **Tracking and link checks:** identify technical problems.
+* **Daily spending limit:** starts at $50 and is controlled by you.
++ **Easy routine:** Microsoft doesn't require a separate process.
++ **Confirmed changes only:** the assistant always waits for your answer.
++ **Affordable:** a free plan is available, and Plus costs $29 a month.
+- **No detailed search optimization:** important keyword functions are missing.
+- **One new campaign type:** conversion-focused Microsoft campaigns aren't supported.
+overall: Punchy Mango is suitable for basic monitoring of a small account next to larger channels. If Microsoft is important to your business, choose PaidSync, Pipeboard or AdLoop.
+:::
+
+::: tool jumon
+best: Comparing Microsoft Ads and Google Ads for free
+Jumon is an MCP server for LinkedIn, Google, Meta, Microsoft, Reddit and Google Analytics. It works with Claude, ChatGPT, Cursor and other AI clients and is intended for paid media teams.
+Its free plan includes one account on each platform and unlimited read-only requests. You can therefore compare the same campaign on Microsoft and Google by cost per lead, conversion rate and volume. The login supports Microsoft and Google accounts. Jumon respects the user's ad account role, so a Viewer can't make changes. If the role allows edits, the action requires approval and appears in the change log. Without a subscription, you can make 50 changes during the first week and 15 a week after that.
+* **Cross-platform comparison:** uses the same questions for both search channels.
+* **Role-based access:** follows permissions from Microsoft Ads.
+* **Team workspace:** includes five members on the free plan.
++ **Unlimited free analysis:** suitable for monthly account reviews.
++ **Approval and history:** cover changes made through the AI.
++ **Simple login:** no Azure app is required.
+- **Limited free edits:** active campaign management needs a paid plan.
+- **Large price step:** the next plan is Starter at $79 a month with annual payment.
+overall: Jumon is the best free option for comparing Google and Microsoft. For frequent edits at a lower price, choose PaidSync.
+:::
+
+::: tool adkit
+best: Reviewing search ad texts before publication
+AdKit is a shared workspace for ad creation, drafts and campaign management. Its MCP connection supports nine ad platforms, although Microsoft Ads is still in beta.
+The assistant can prepare new responsive search ads, bids, budgets, negatives and campaigns. You review them in AdKit and publish the approved version. This is useful if old headlines were imported from Google and several people have to approve new copy. Before you begin, turn on Advanced Platform Access in the project settings. Also select draft access for the AI, because new projects allow publishing. Large reports may need to be split into shorter periods.
+* **Text ad drafts:** present proposed headlines and descriptions.
+* **Search campaign setup:** adds keywords and negatives.
+* **Shared review:** all project members can access the draft.
++ **Good workflow for copy approval:** colleagues don't need an AI account.
++ **No Azure registration:** access is managed through AdKit.
++ **Fixed price:** drafts and reports don't use credits.
+- **Beta support:** some functions may change.
+- **No image upload for Microsoft:** visual assets have to be added elsewhere.
+overall: AdKit is suitable for teams that mainly want to improve search ad copy. For extensive data analysis, Windsor.ai or PaidSync is a better option.
+:::
+
+::: tool windsor
+best: Combining Bing results with sales and analytics data
+Windsor.ai connects more than 350 data sources with AI assistants, spreadsheets, dashboards and databases. It works in Claude, ChatGPT and Microsoft Copilot.
+Its Microsoft Ads data can be combined with Google Ads, website analytics, a CRM or store sales. This helps you to determine whether Bing traffic produces customers and not only clicks. Selected changes are possible, such as pausing items, editing daily budgets and adding negatives. You can also create a paused ad group or responsive search ad in an existing campaign. Windsor.ai can't create Microsoft campaigns, add keywords or change keyword bids. Data may be cached for several hours, which makes the tool less useful for checking a change immediately.
+* **Combined reports:** add Microsoft to existing marketing data.
+* **Conversion fields:** include Microsoft's current qualified conversions.
+* **Copilot connection:** supports companies that use Microsoft 365.
++ **Low cost for reporting:** Basic is $23 a month, or $19 billed yearly.
++ **Large number of sources:** covers more than paid media.
++ **Free plan:** supports one source and one account.
+- **Delayed data:** not suitable for real-time checks.
+- **No new campaigns:** the basic structure has to exist in Microsoft Ads.
+overall: Windsor.ai is a good solution for regular reports across marketing and sales. Choose a dedicated ads server for detailed campaign management.
+:::
+
+::: tool ryze
+best: Freelancers who manage Microsoft Ads for several clients
+Ryze AI is an AI marketing platform for paid ads, SEO and websites. The Paid Ads plan includes unlimited ad accounts, an MCP connection and approval controls for changes.
+For Microsoft, it lists budgets, bid strategies and whether a campaign came from a Google import. It also provides search query and location reports. The assistant can create campaigns, change bids and budgets and add negatives. This makes it possible to run the same checklist for every client. Deleted Microsoft campaigns can't be restored, so set all delete functions in your AI app to require approval. Ryze also offers monitoring in its own interface.
+* **Import information:** identifies campaigns copied from Google.
+* **Search query reports:** support negative keyword reviews.
+* **Client-wide checks:** repeat the same analysis for all accounts.
++ **Unlimited accounts:** the cost per client falls as you grow.
++ **Fixed monthly price:** $89 isn't linked to ad spend.
++ **Additional automation:** works outside ChatGPT and Claude.
+- **Short test period:** you have seven days before the subscription begins.
+- **Too expensive for one small account:** several alternatives start below $30.
+overall: Ryze AI is a sensible option for freelancers with at least several active clients. For a single company, PaidSync or Pipeboard offers better value.
+:::
 
 ## Official and open source servers
 
@@ -175,83 +252,6 @@ On Microsoft Ads, Markifact creates search and Performance Max campaigns, includ
 - **Credits:** reports and changes use the monthly allowance.
 - **Expensive for Microsoft alone:** Pro costs $79 with one seat.
 overall: Markifact is a good fit for agencies that manage Performance Max campaigns or need automatic reviews. A small search account can use a less expensive tool.
-:::
-
-## Servers for comparisons and smaller accounts
-
-::: tool jumon
-best: Comparing Microsoft Ads and Google Ads for free
-Jumon is an MCP server for LinkedIn, Google, Meta, Microsoft, Reddit and Google Analytics. It works with Claude, ChatGPT, Cursor and other AI clients and is intended for paid media teams.
-Its free plan includes one account on each platform and unlimited read-only requests. You can therefore compare the same campaign on Microsoft and Google by cost per lead, conversion rate and volume. The login supports Microsoft and Google accounts. Jumon respects the user's ad account role, so a Viewer can't make changes. If the role allows edits, the action requires approval and appears in the change log. Without a subscription, you can make 50 changes during the first week and 15 a week after that.
-* **Cross-platform comparison:** uses the same questions for both search channels.
-* **Role-based access:** follows permissions from Microsoft Ads.
-* **Team workspace:** includes five members on the free plan.
-+ **Unlimited free analysis:** suitable for monthly account reviews.
-+ **Approval and history:** cover changes made through the AI.
-+ **Simple login:** no Azure app is required.
-- **Limited free edits:** active campaign management needs a paid plan.
-- **Large price step:** the next plan is Starter at $79 a month with annual payment.
-overall: Jumon is the best free option for comparing Google and Microsoft. For frequent edits at a lower price, choose PaidSync.
-:::
-
-::: tool adkit
-best: Reviewing search ad texts before publication
-AdKit is a shared workspace for ad creation, drafts and campaign management. Its MCP connection supports nine ad platforms, although Microsoft Ads is still in beta.
-The assistant can prepare new responsive search ads, bids, budgets, negatives and campaigns. You review them in AdKit and publish the approved version. This is useful if old headlines were imported from Google and several people have to approve new copy. Before you begin, turn on Advanced Platform Access in the project settings. Also select draft access for the AI, because new projects allow publishing. Large reports may need to be split into shorter periods.
-* **Text ad drafts:** present proposed headlines and descriptions.
-* **Search campaign setup:** adds keywords and negatives.
-* **Shared review:** all project members can access the draft.
-+ **Good workflow for copy approval:** colleagues don't need an AI account.
-+ **No Azure registration:** access is managed through AdKit.
-+ **Fixed price:** drafts and reports don't use credits.
-- **Beta support:** some functions may change.
-- **No image upload for Microsoft:** visual assets have to be added elsewhere.
-overall: AdKit is suitable for teams that mainly want to improve search ad copy. For extensive data analysis, Windsor.ai or PaidSync is a better option.
-:::
-
-::: tool windsor
-best: Combining Bing results with sales and analytics data
-Windsor.ai connects more than 350 data sources with AI assistants, spreadsheets, dashboards and databases. It works in Claude, ChatGPT and Microsoft Copilot.
-Its Microsoft Ads data can be combined with Google Ads, website analytics, a CRM or store sales. This helps you to determine whether Bing traffic produces customers and not only clicks. Selected changes are possible, such as pausing items, editing daily budgets and adding negatives. You can also create a paused ad group or responsive search ad in an existing campaign. Windsor.ai can't create Microsoft campaigns, add keywords or change keyword bids. Data may be cached for several hours, which makes the tool less useful for checking a change immediately.
-* **Combined reports:** add Microsoft to existing marketing data.
-* **Conversion fields:** include Microsoft's current qualified conversions.
-* **Copilot connection:** supports companies that use Microsoft 365.
-+ **Low cost for reporting:** Basic is $23 a month, or $19 billed yearly.
-+ **Large number of sources:** covers more than paid media.
-+ **Free plan:** supports one source and one account.
-- **Delayed data:** not suitable for real-time checks.
-- **No new campaigns:** the basic structure has to exist in Microsoft Ads.
-overall: Windsor.ai is a good solution for regular reports across marketing and sales. Choose a dedicated ads server for detailed campaign management.
-:::
-
-::: tool mango
-best: Monitoring a small Microsoft account with other ad platforms
-Punchy Mango is an AI ad agent for small teams. It connects ten platforms, including Microsoft, Google and Meta, with Claude, ChatGPT and Cursor (now Grok Build).
-You can include Microsoft Ads in the same review as your other accounts. The assistant shows spend, results and cost per result for up to 90 days and checks for rejected ads, broken links and tracking problems. It can pause items or change budgets after your approval. New Microsoft campaigns are limited to search campaigns with a traffic goal. There's no search term report, negative keyword function or bid strategy control. An imported account with many broad keywords therefore needs an additional tool.
-* **Shared account review:** covers all connected platforms.
-* **Tracking and link checks:** identify technical problems.
-* **Daily spending limit:** starts at $50 and is controlled by you.
-+ **Easy routine:** Microsoft doesn't require a separate process.
-+ **Confirmed changes only:** the assistant always waits for your answer.
-+ **Affordable:** a free plan is available, and Plus costs $29 a month.
-- **No detailed search optimization:** important keyword functions are missing.
-- **One new campaign type:** conversion-focused Microsoft campaigns aren't supported.
-overall: Punchy Mango is suitable for basic monitoring of a small account next to larger channels. If Microsoft is important to your business, choose PaidSync, Pipeboard or AdLoop.
-:::
-
-::: tool ryze
-best: Freelancers who manage Microsoft Ads for several clients
-Ryze AI is an AI marketing platform for paid ads, SEO and websites. The Paid Ads plan includes unlimited ad accounts, an MCP connection and approval controls for changes.
-For Microsoft, it lists budgets, bid strategies and whether a campaign came from a Google import. It also provides search query and location reports. The assistant can create campaigns, change bids and budgets and add negatives. This makes it possible to run the same checklist for every client. Deleted Microsoft campaigns can't be restored, so set all delete functions in your AI app to require approval. Ryze also offers monitoring in its own interface.
-* **Import information:** identifies campaigns copied from Google.
-* **Search query reports:** support negative keyword reviews.
-* **Client-wide checks:** repeat the same analysis for all accounts.
-+ **Unlimited accounts:** the cost per client falls as you grow.
-+ **Fixed monthly price:** $89 isn't linked to ad spend.
-+ **Additional automation:** works outside ChatGPT and Claude.
-- **Short test period:** you have seven days before the subscription begins.
-- **Too expensive for one small account:** several alternatives start below $30.
-overall: Ryze AI is a sensible option for freelancers with at least several active clients. For a single company, PaidSync or Pipeboard offers better value.
 :::
 
 ## How to choose a Microsoft Ads MCP server

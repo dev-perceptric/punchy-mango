@@ -38,6 +38,7 @@ Take a window repair company that spends $1,800 a month on Google. A search for 
 
 | Tool | Best for | Starting price | Can it change campaigns? |
 |---|---|---|---|
+| Punchy Mango | Simple search campaigns by chat | Free, paid from $29 a month | Yes, after approval |
 | Google Keyword Planner | Keyword research | Free | Creates campaigns from a plan |
 | Gemini Notebook | Customer language | Free | No |
 | Google Ads | Help inside the account | Free, plus ad spend | Yes |
@@ -47,10 +48,92 @@ Take a window repair company that spends $1,800 a month on Google. A search for 
 | TrueClicks | Account audits | Free up to $50,000 in spend | Yes, after approval |
 | ClickCease | Invalid clicks | $149 a month | Blocks traffic |
 | Adalysis | Ad testing and budgets | $149 a month | Yes |
-| Punchy Mango | Simple search campaigns by chat | Free, paid from $29 a month | Yes, after approval |
 | CallRail | Phone leads | $55 a month | No |
 | Google Analytics | Website behavior | Free | No |
 | Data Bloo | Reports | Free, paid from $8.33 a month | No |
+
+## Tools for optimization and protection
+
+The following tools identify waste, risks and possible improvements. Some also carry out changes.
+
+::: tool mango
+best: Managing a simple Google search campaign in a chat
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) with Google Ads and nine other ad platforms. It's designed for small businesses and marketers who want to check results and create campaigns without working in several ad managers.
+You can request search campaigns for sales, leads or traffic. The agent proposes keywords, text and a budget, then creates the approved campaign paused. For existing campaigns, it examines up to 90 days of data and looks for rejected ads, faulty links and spend without results. The limits are important for Google: Performance Max, negative keywords, search terms and changes to bid strategies aren't supported. The window company would still have to check irrelevant searches in Google Ads. The free plan includes one ad account and 15 tasks a month.
+* **Search campaign setup:** creates keywords, ads and budget.
+* **Account check:** lists problems and possible waste.
+* **Daily spending limit:** starts at $50 per account.
++ **Simple operation:** technical terms can be explained in the chat.
++ **Approval for each change:** nothing is modified without confirmation.
++ **Cross-platform view:** Google can be compared with Meta or Microsoft.
+- **No search term management:** an essential Google task remains manual.
+- **Live text can't be edited:** you need to create a new ad.
+overall: Punchy Mango is suitable for owners with a manageable search campaign and other ad channels. PPC specialists should choose Optmyzr, Adalysis or TrueClicks.
+:::
+
+::: tool optmyzr
+best: Professional optimization with individual rules
+Optmyzr is a platform for people who manage PPC accounts full time, in agencies or in-house. It supports Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Japan, with particularly extensive functions for Google Search and Shopping.
+Its Negative Keyword Finder identifies unsuitable searches, while the Rule Engine analyzes data according to your conditions. For example, you can list keywords that spent $80 without a conversion and then decide whether to pause them. The AI assistant Sidekick explains account data and helps with ad copy. Through MCP, Claude, ChatGPT and Gemini can read the account and prepare campaigns for approval. The price depends on monthly ad spend, and yearly billing is 30% cheaper. A 14-day trial is available without a card.
+* **Rule Engine:** runs analyses and actions on a schedule.
+* **Search term tools:** find negative keywords and new opportunities.
+* **Budget management:** monitors targets across several accounts.
+* **Sidekick:** answers questions within the platform.
++ **Extensive Google functions:** suitable for Search, Shopping and Performance Max.
++ **Flexible automation:** rules can reflect your own strategy.
++ **Change preview:** recommendations can be reviewed before use.
+- **Learning time:** the range of functions is demanding.
+- **Unnecessary for small accounts:** simple campaigns use only a fraction.
+overall: Optmyzr is the best choice in this list for professional PPC managers. Business owners with one campaign should begin with TrueClicks or Google's own functions.
+:::
+
+::: tool trueclicks
+best: Finding errors without a subscription in smaller accounts
+TrueClicks audits and monitors PPC accounts. It checks Google and Microsoft Ads accounts against established practices, calculates a score and prioritizes the findings. The target group consists of agencies and marketing teams.
+More than 150 checks look for problems such as conflicting negative keywords, limited budgets, faulty URLs or inefficient search phrases. Many findings can be corrected in TrueClicks after confirmation. The MCP server makes the same results available in Claude, ChatGPT and Copilot, so the assistant doesn't have to calculate everything from raw data. The free version covers accounts up to $50,000 in monthly ad spend. For the window company, it would therefore be free. Above this limit, prices start at $249 a month.
+* **Account audit:** evaluates structure, settings and performance.
+* **Budget monitoring:** compares spend with your target.
+* **MCP server:** provides verified findings to AI assistants.
+* **Bulk corrections:** resolve several similar problems.
++ **High free limit:** sufficient for most small and mid-sized businesses.
++ **Clear priorities:** important errors are listed first.
++ **Controlled changes:** Google Ads is only changed after approval.
+- **Technical terms:** beginners need some PPC knowledge.
+- **Score isn't profit:** a high value doesn't guarantee good results.
+overall: TrueClicks is the first external tool most Google advertisers should try. Optmyzr offers more depth if you need individual rules and automation.
+:::
+
+::: tool clickcease
+best: Protecting campaigns with high click prices
+ClickCease is click fraud protection for campaigns on Google, Meta and Microsoft. It's used by local services, law firms, software providers and agencies that pay for expensive clicks or receive fake form submissions.
+The software analyzes each visit and excludes suspicious IP addresses or users from further ads. Lead Shield examines forms in HubSpot and WordPress. This is important because a false lead counted as a conversion can also influence Google's bidding. Google filters invalid clicks itself and credits some of them. Add the "Invalid clicks" columns to your campaign report before you buy additional protection. The entry price of $149 a month covers 10,000 visits to the website, including visits that don't come from ads.
+* **Automatic blocking:** excludes suspicious visitors from ads.
+* **Lead Shield:** identifies fake or automated forms.
+* **AI agent recognition:** separates known assistants from harmful bots.
+* **Visit analysis:** displays country, keyword and reason for a block.
++ **Continuous protection:** suspicious clicks are handled immediately.
++ **Protection of conversion data:** fake leads can be identified.
++ **Several ad networks:** the same tool covers Google, Microsoft and Meta.
+- **High fixed cost:** not economical for low click prices.
+- **Benefit is hard to verify:** prevented clicks can only be estimated.
+overall: ClickCease is worth testing for legal, emergency and other services with expensive clicks. For low-cost traffic, Google's own filters are usually sufficient.
+:::
+
+::: tool adalysis
+best: Systematic ad tests and precise budget control
+Adalysis is an audit, optimization and automation platform for Google and Microsoft Ads, with additional connections for Meta and LinkedIn. It's aimed at specialists and agencies that make decisions from detailed data.
+Google combines headlines automatically but provides limited information about individual messages. Adalysis compares ads and elements across ad groups and shows when enough data is available for a decision. More than 100 checks also monitor account quality. Google may spend up to twice an average daily budget on some days. Adalysis can pause a campaign at a defined daily limit and reactivate it the next day. Every plan includes all functions, unlimited accounts and unlimited users, from $149 a month.
+* **Ad testing:** evaluates messages across several ad groups.
+* **Daily audits:** report errors and changes.
+* **Budget automation:** adjusts spend within defined limits.
+* **MCP server:** connects Google Ads data with AI assistants.
++ **Strong statistical approach:** decisions are based on sufficient data.
++ **One price for many accounts:** useful for agencies with a moderate total spend.
++ **30-day trial:** long enough to assess recommendations.
+- **Expensive for one small account:** the subscription must save a noticeable amount.
+- **Data-heavy interface:** it's intended for experienced users.
+overall: Adalysis suits specialists who test ads systematically and control budgets closely. Optmyzr is better for complex automation, while TrueClicks is less expensive.
+:::
 
 ## Tools for keywords, text and images
 
@@ -129,89 +212,6 @@ The program isn't an AI tool, but it's a useful connection between AI-generated 
 - **No recommendations:** performance analysis isn't its purpose.
 - **Technical interface:** beginners need an introduction.
 overall: Google Ads Editor belongs in every setup in which AI produces a large number of texts. For one small campaign, the browser version is sufficient.
-:::
-
-## Tools for optimization and protection
-
-The following tools identify waste, risks and possible improvements. Some also carry out changes.
-
-::: tool optmyzr
-best: Professional optimization with individual rules
-Optmyzr is a platform for people who manage PPC accounts full time, in agencies or in-house. It supports Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Japan, with particularly extensive functions for Google Search and Shopping.
-Its Negative Keyword Finder identifies unsuitable searches, while the Rule Engine analyzes data according to your conditions. For example, you can list keywords that spent $80 without a conversion and then decide whether to pause them. The AI assistant Sidekick explains account data and helps with ad copy. Through MCP, Claude, ChatGPT and Gemini can read the account and prepare campaigns for approval. The price depends on monthly ad spend, and yearly billing is 30% cheaper. A 14-day trial is available without a card.
-* **Rule Engine:** runs analyses and actions on a schedule.
-* **Search term tools:** find negative keywords and new opportunities.
-* **Budget management:** monitors targets across several accounts.
-* **Sidekick:** answers questions within the platform.
-+ **Extensive Google functions:** suitable for Search, Shopping and Performance Max.
-+ **Flexible automation:** rules can reflect your own strategy.
-+ **Change preview:** recommendations can be reviewed before use.
-- **Learning time:** the range of functions is demanding.
-- **Unnecessary for small accounts:** simple campaigns use only a fraction.
-overall: Optmyzr is the best choice in this list for professional PPC managers. Business owners with one campaign should begin with TrueClicks or Google's own functions.
-:::
-
-::: tool trueclicks
-best: Finding errors without a subscription in smaller accounts
-TrueClicks audits and monitors PPC accounts. It checks Google and Microsoft Ads accounts against established practices, calculates a score and prioritizes the findings. The target group consists of agencies and marketing teams.
-More than 150 checks look for problems such as conflicting negative keywords, limited budgets, faulty URLs or inefficient search phrases. Many findings can be corrected in TrueClicks after confirmation. The MCP server makes the same results available in Claude, ChatGPT and Copilot, so the assistant doesn't have to calculate everything from raw data. The free version covers accounts up to $50,000 in monthly ad spend. For the window company, it would therefore be free. Above this limit, prices start at $249 a month.
-* **Account audit:** evaluates structure, settings and performance.
-* **Budget monitoring:** compares spend with your target.
-* **MCP server:** provides verified findings to AI assistants.
-* **Bulk corrections:** resolve several similar problems.
-+ **High free limit:** sufficient for most small and mid-sized businesses.
-+ **Clear priorities:** important errors are listed first.
-+ **Controlled changes:** Google Ads is only changed after approval.
-- **Technical terms:** beginners need some PPC knowledge.
-- **Score isn't profit:** a high value doesn't guarantee good results.
-overall: TrueClicks is the first external tool most Google advertisers should try. Optmyzr offers more depth if you need individual rules and automation.
-:::
-
-::: tool clickcease
-best: Protecting campaigns with high click prices
-ClickCease is click fraud protection for campaigns on Google, Meta and Microsoft. It's used by local services, law firms, software providers and agencies that pay for expensive clicks or receive fake form submissions.
-The software analyzes each visit and excludes suspicious IP addresses or users from further ads. Lead Shield examines forms in HubSpot and WordPress. This is important because a false lead counted as a conversion can also influence Google's bidding. Google filters invalid clicks itself and credits some of them. Add the "Invalid clicks" columns to your campaign report before you buy additional protection. The entry price of $149 a month covers 10,000 visits to the website, including visits that don't come from ads.
-* **Automatic blocking:** excludes suspicious visitors from ads.
-* **Lead Shield:** identifies fake or automated forms.
-* **AI agent recognition:** separates known assistants from harmful bots.
-* **Visit analysis:** displays country, keyword and reason for a block.
-+ **Continuous protection:** suspicious clicks are handled immediately.
-+ **Protection of conversion data:** fake leads can be identified.
-+ **Several ad networks:** the same tool covers Google, Microsoft and Meta.
-- **High fixed cost:** not economical for low click prices.
-- **Benefit is hard to verify:** prevented clicks can only be estimated.
-overall: ClickCease is worth testing for legal, emergency and other services with expensive clicks. For low-cost traffic, Google's own filters are usually sufficient.
-:::
-
-::: tool adalysis
-best: Systematic ad tests and precise budget control
-Adalysis is an audit, optimization and automation platform for Google and Microsoft Ads, with additional connections for Meta and LinkedIn. It's aimed at specialists and agencies that make decisions from detailed data.
-Google combines headlines automatically but provides limited information about individual messages. Adalysis compares ads and elements across ad groups and shows when enough data is available for a decision. More than 100 checks also monitor account quality. Google may spend up to twice an average daily budget on some days. Adalysis can pause a campaign at a defined daily limit and reactivate it the next day. Every plan includes all functions, unlimited accounts and unlimited users, from $149 a month.
-* **Ad testing:** evaluates messages across several ad groups.
-* **Daily audits:** report errors and changes.
-* **Budget automation:** adjusts spend within defined limits.
-* **MCP server:** connects Google Ads data with AI assistants.
-+ **Strong statistical approach:** decisions are based on sufficient data.
-+ **One price for many accounts:** useful for agencies with a moderate total spend.
-+ **30-day trial:** long enough to assess recommendations.
-- **Expensive for one small account:** the subscription must save a noticeable amount.
-- **Data-heavy interface:** it's intended for experienced users.
-overall: Adalysis suits specialists who test ads systematically and control budgets closely. Optmyzr is better for complex automation, while TrueClicks is less expensive.
-:::
-
-::: tool mango
-best: Managing a simple Google search campaign in a chat
-Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) with Google Ads and nine other ad platforms. It's designed for small businesses and marketers who want to check results and create campaigns without working in several ad managers.
-You can request search campaigns for sales, leads or traffic. The agent proposes keywords, text and a budget, then creates the approved campaign paused. For existing campaigns, it examines up to 90 days of data and looks for rejected ads, faulty links and spend without results. The limits are important for Google: Performance Max, negative keywords, search terms and changes to bid strategies aren't supported. The window company would still have to check irrelevant searches in Google Ads. The free plan includes one ad account and 15 tasks a month.
-* **Search campaign setup:** creates keywords, ads and budget.
-* **Account check:** lists problems and possible waste.
-* **Daily spending limit:** starts at $50 per account.
-+ **Simple operation:** technical terms can be explained in the chat.
-+ **Approval for each change:** nothing is modified without confirmation.
-+ **Cross-platform view:** Google can be compared with Meta or Microsoft.
-- **No search term management:** an essential Google task remains manual.
-- **Live text can't be edited:** you need to create a new ad.
-overall: Punchy Mango is suitable for owners with a manageable search campaign and other ad channels. PPC specialists should choose Optmyzr, Adalysis or TrueClicks.
 :::
 
 ## Tools for measurement and reporting

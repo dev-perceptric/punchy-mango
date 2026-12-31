@@ -202,21 +202,6 @@ overall: Helium 10 is suitable for sellers who need growth after removing waste.
 
 ## Analyzing and changing campaigns in a chat
 
-::: tool marketplaceadpros
-best: A one-time search term review with ChatGPT or Claude
-Marketplace Ad Pros connects Amazon Ads, Seller Central and Vendor Central to Claude, ChatGPT and other AI clients. It works across 23 marketplaces and focuses on Amazon.
-You can ask which searches used money without producing an order and have the results prepared as negative keywords. The connection starts with read access, and you have to enable editing. Proposed changes still need your approval. A weekly plan for $10 is practical if you want to complete one thorough review, while continuous use costs $39 a month. The more expensive Optimization Suite adds dashboards, experiments and daily recommendations.
-* **Search term analysis:** finds clicks and spend without orders.
-* **Seller Central data:** adds inventory, listings and orders.
-* **Change log:** records edits to bids, budgets and keywords.
-+ **Short-term plan:** no need to commit for a year.
-+ **Controlled editing:** read access is the default.
-+ **Amazon-specific data:** more detailed than general ad connectors.
-- **You lead the analysis:** results depend on clear questions.
-- **Two different products:** automated recommendations require the Suite from $149 a month, billed yearly.
-overall: Marketplace Ad Pros is a good option for sellers who already use an AI app. If you want unattended bid changes, choose m19 or Ad Badger.
-:::
-
 ::: tool mango
 best: Reviewing Amazon campaigns together with other ad channels
 Punchy Mango is an AI agent for Amazon and nine other ad platforms. It works in ChatGPT, Claude and Cursor (now Grok Build) and also creates images, video and audio.
@@ -230,6 +215,21 @@ Ask for campaigns above your break-even ACoS over the last 60 or 90 days. It sho
 - **One bid per new campaign:** detailed keyword bidding needs another tool.
 - **No negative keywords:** irrelevant searches must be excluded in Amazon.
 overall: Punchy Mango suits sellers who advertise on several platforms. If Amazon is your only channel, use a specialist.
+:::
+
+::: tool marketplaceadpros
+best: A one-time search term review with ChatGPT or Claude
+Marketplace Ad Pros connects Amazon Ads, Seller Central and Vendor Central to Claude, ChatGPT and other AI clients. It works across 23 marketplaces and focuses on Amazon.
+You can ask which searches used money without producing an order and have the results prepared as negative keywords. The connection starts with read access, and you have to enable editing. Proposed changes still need your approval. A weekly plan for $10 is practical if you want to complete one thorough review, while continuous use costs $39 a month. The more expensive Optimization Suite adds dashboards, experiments and daily recommendations.
+* **Search term analysis:** finds clicks and spend without orders.
+* **Seller Central data:** adds inventory, listings and orders.
+* **Change log:** records edits to bids, budgets and keywords.
++ **Short-term plan:** no need to commit for a year.
++ **Controlled editing:** read access is the default.
++ **Amazon-specific data:** more detailed than general ad connectors.
+- **You lead the analysis:** results depend on clear questions.
+- **Two different products:** automated recommendations require the Suite from $149 a month, billed yearly.
+overall: Marketplace Ad Pros is a good option for sellers who already use an AI app. If you want unattended bid changes, choose m19 or Ad Badger.
 :::
 
 ::: tool wiseppc

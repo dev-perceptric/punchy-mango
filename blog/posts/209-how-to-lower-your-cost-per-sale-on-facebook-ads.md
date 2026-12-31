@@ -168,6 +168,53 @@ Set a realistic value. If your purchases cost $21 and you enter $8, delivery may
 ::: names
 :::
 
+## Setting limits and preparing changes
+
+::: tool mango
+best: Reviewing small ad sets and approving a list of fixes
+Punchy Mango is an AI agent that manages ads through ChatGPT, Claude or Cursor (now Grok Build). It covers Meta and nine other platforms and works from instructions in the chat.
+Ask it to list ad sets with spend and few sales, rejected ads or tracking problems from up to 90 days. It then prepares individual changes, and you approve or decline each one. That fits a weekly edit day. New campaigns are paused, so you can build the replacement before you turn off the old ad sets. It only checks when you ask, so use Meta's rules for the days in between.
+* **Account check:** finds wasted spend, rejected ads and tracking issues.
+* **Individual approvals:** separate each pause or budget change.
+* **Ad creation:** makes new images or videos if you need another concept.
++ **Structured edit day:** all proposed changes appear in one conversation.
++ **Protected budget:** a daily limit applies to each connected account.
++ **Small free plan:** one ad account and 15 tasks a month.
+- **No continuous alerts:** it doesn't monitor ads in the background.
+- **Few diagnostic metrics:** CPM, frequency and age or placement breakdowns have to come from Ads Manager.
+overall: Punchy Mango is helpful for small teams that know their target and want guided changes. Detailed Meta analysis still takes place in Ads Manager.
+:::
+
+::: tool metarules
+best: Stopping ads that spend too much without a sale
+This function belongs to Meta Ads Manager. Rules check campaigns, ad sets or ads and can send a notification, turn delivery off or adjust budgets and bids.
+They protect the account between weekly reviews. Create a rule for active ads with spend above three times your maximum cost and fewer than one purchase, and start with notification only. After a week, check whether the rule would have made the correct decision. You can then change the action to turning off the ad. An account supports up to 250 rules. Conditions within a rule are combined, so alternative conditions need separate rules.
+* **Notifications:** report a problem without changing the campaign.
+* **Scheduled checks:** apply a condition at the selected interval.
+* **Budget actions:** increase or reduce budgets within a limit.
++ **Free:** no external software or connection is necessary.
++ **Works between reviews:** you don't need to check ads every night.
++ **Easy basic setup:** suitable for simple spending limits.
+- **No business context:** a rule doesn't know that your checkout was offline.
+- **Limited logic:** complex combinations are difficult to build.
+overall: Set up at least one notification rule after the merge. Accounts that need nested conditions should compare Birch.
+:::
+
+::: tool birch
+best: Rules that consider longer periods and minimum sales
+Birch was called Revealbot until its rebranding and automates campaigns on Meta, Google, TikTok and Snapchat. Its rule builder combines conditions, custom metrics and time comparisons and can check them every 15 minutes.
+It can avoid reactions to small samples. For example, a rule may send a Slack message only if the seven-day cost is above $25 and the ad set has at least 20 purchases. Meta's own rules cover simple limits, but this kind of nested logic is easier in Birch. Rules aren't part of the $49 plan. They require Pro at $99 a month for up to $10,000 in monthly ad spend.
+* **AND/OR conditions:** define exceptions and minimum data.
+* **Period comparisons:** check today's result against earlier performance.
+* **Rule assistant:** creates a draft from a written instruction.
++ **Better protection from random changes:** conditions can require enough data.
++ **Several platforms:** one system covers four ad networks.
++ **Test period:** 14 days are free.
+- **Additional cost:** a small account may not save enough to justify it.
+- **Too many rules cause conflicts:** document each rule and its purpose.
+overall: Birch makes sense for accounts with several thousand dollars of monthly spend. For one campaign, start with Meta's free function.
+:::
+
 ## Diagnosing the account
 
 ::: tool metaads
@@ -228,53 +275,6 @@ For step 6, its analysis helps you separate audience and creative problems. If t
 - **Price depends on spend:** calculate the fee for your current budget.
 - **Meta changes only:** other ad platforms are mainly included for reporting.
 overall: Madgicx is suitable for active Meta advertisers who want regular recommendations. If you plan to make fewer changes, use it for the audit first.
-:::
-
-## Setting limits and preparing changes
-
-::: tool metarules
-best: Stopping ads that spend too much without a sale
-This function belongs to Meta Ads Manager. Rules check campaigns, ad sets or ads and can send a notification, turn delivery off or adjust budgets and bids.
-They protect the account between weekly reviews. Create a rule for active ads with spend above three times your maximum cost and fewer than one purchase, and start with notification only. After a week, check whether the rule would have made the correct decision. You can then change the action to turning off the ad. An account supports up to 250 rules. Conditions within a rule are combined, so alternative conditions need separate rules.
-* **Notifications:** report a problem without changing the campaign.
-* **Scheduled checks:** apply a condition at the selected interval.
-* **Budget actions:** increase or reduce budgets within a limit.
-+ **Free:** no external software or connection is necessary.
-+ **Works between reviews:** you don't need to check ads every night.
-+ **Easy basic setup:** suitable for simple spending limits.
-- **No business context:** a rule doesn't know that your checkout was offline.
-- **Limited logic:** complex combinations are difficult to build.
-overall: Set up at least one notification rule after the merge. Accounts that need nested conditions should compare Birch.
-:::
-
-::: tool birch
-best: Rules that consider longer periods and minimum sales
-Birch was called Revealbot until its rebranding and automates campaigns on Meta, Google, TikTok and Snapchat. Its rule builder combines conditions, custom metrics and time comparisons and can check them every 15 minutes.
-It can avoid reactions to small samples. For example, a rule may send a Slack message only if the seven-day cost is above $25 and the ad set has at least 20 purchases. Meta's own rules cover simple limits, but this kind of nested logic is easier in Birch. Rules aren't part of the $49 plan. They require Pro at $99 a month for up to $10,000 in monthly ad spend.
-* **AND/OR conditions:** define exceptions and minimum data.
-* **Period comparisons:** check today's result against earlier performance.
-* **Rule assistant:** creates a draft from a written instruction.
-+ **Better protection from random changes:** conditions can require enough data.
-+ **Several platforms:** one system covers four ad networks.
-+ **Test period:** 14 days are free.
-- **Additional cost:** a small account may not save enough to justify it.
-- **Too many rules cause conflicts:** document each rule and its purpose.
-overall: Birch makes sense for accounts with several thousand dollars of monthly spend. For one campaign, start with Meta's free function.
-:::
-
-::: tool mango
-best: Reviewing small ad sets and approving a list of fixes
-Punchy Mango is an AI agent that manages ads through ChatGPT, Claude or Cursor (now Grok Build). It covers Meta and nine other platforms and works from instructions in the chat.
-Ask it to list ad sets with spend and few sales, rejected ads or tracking problems from up to 90 days. It then prepares individual changes, and you approve or decline each one. That fits a weekly edit day. New campaigns are paused, so you can build the replacement before you turn off the old ad sets. It only checks when you ask, so use Meta's rules for the days in between.
-* **Account check:** finds wasted spend, rejected ads and tracking issues.
-* **Individual approvals:** separate each pause or budget change.
-* **Ad creation:** makes new images or videos if you need another concept.
-+ **Structured edit day:** all proposed changes appear in one conversation.
-+ **Protected budget:** a daily limit applies to each connected account.
-+ **Small free plan:** one ad account and 15 tasks a month.
-- **No continuous alerts:** it doesn't monitor ads in the background.
-- **Few diagnostic metrics:** CPM, frequency and age or placement breakdowns have to come from Ads Manager.
-overall: Punchy Mango is helpful for small teams that know their target and want guided changes. Detailed Meta analysis still takes place in Ads Manager.
 :::
 
 ## Checking whether sales are counted correctly

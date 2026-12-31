@@ -220,6 +220,53 @@ Instead of writing a prompt, you compare finished recordings and download the be
 overall: Epidemic Sound is a reliable solution for teams that produce ads all year. If you only need one effect, Freesound or a generator costs less.
 :::
 
+## Producing sound with video or complete audio ads
+
+::: tool mango
+best: Creating effects and the related social campaign in a chat
+Punchy Mango is used from ChatGPT, Claude or Cursor (now Grok Build). It manages ads on ten platforms and generates images, video, speech, music and sound effects.
+You can describe an effect of 1 to 30 seconds and see its price before production. Short effects start at $0.01. That makes it affordable to create several versions of the main sound. The files still have to be aligned in a video editor, since there's no timeline. After you export the finished ad, you can upload it and have a paused campaign prepared for platforms such as Meta or TikTok. Sending it to the platform requires your approval.
+* **Sound generation:** creates single effects from a prompt.
+* **Music and voice-over:** available in the same conversation.
+* **Campaign preparation:** uses the finished video in a new, paused ad.
++ **Visible cost:** you know the price of each attempt.
++ **Combined workflow:** production files and campaign setup stay together.
++ **Free account for testing:** includes $1 of creative credit once.
+- **No audio placement:** another editor is required.
+- **No video to sound:** effects aren't matched to movements automatically.
+overall: Punchy Mango is practical if you need a few effects and will run the ad on social platforms. For synchronized sound across a full video, use Mirelo.
+:::
+
+::: tool flow
+best: Generated scenes that need matching natural sound
+Google Flow generates video and images with Google's AI models. Veo 3.1 can produce audio together with the picture, including effects and atmosphere. A Google account is required.
+If a scene hasn't been produced yet, describe the desired sound in the video prompt. For example, request a suitcase zipper as the only audible sound. The timing usually matches better than with a separate file. However, picture and sound come from the same generation, so changing one can affect the other. For the central product sound, record or generate a separate effect and replace the original. The free tier offers 50 credits a day.
+* **Native audio:** creates sound while generating the video.
+* **Written clip edits:** change parts of an existing scene.
+* **Clip extension:** continues a shot on paid plans.
++ **Synchronized result:** no manual placement for simple scenes.
++ **Free experiments:** daily credits renew automatically.
++ **Useful for atmosphere:** rooms and movement sound connected.
+- **Limited separate control:** a good picture may have the wrong sound.
+- **Regional and age limits:** users must be at least 18.
+overall: Flow makes sense for new AI scenes with simple background sound. For finished footage, use Mirelo or a text generator.
+:::
+
+::: tool wondercraft
+best: Producing a complete audio ad with speech, music and effects
+Wondercraft is an AI studio for video and audio content. It combines voices, music, effects, images and avatars with an editable timeline. Its customers use it for training, promotion, podcasts and advertising.
+It fits this guide if you want to turn the video idea into a podcast or streaming audio ad. You can write or import the script, create several speakers and place effects between sentences. Without pictures, the first sound has to identify the situation, so test whether listeners understand it immediately. The free plan includes 150 credits. Creator costs $21 a month, billed yearly, and provides commercial rights.
+* **Audio timeline:** arranges speech, music and effects.
+* **Several voices:** supports dialogue in one ad.
+* **Script generation:** creates a draft from notes or documents.
++ **Complete audio production:** no separate mixing program is required.
++ **Commercial rights on Creator:** suitable for paid campaigns.
++ **Easy script changes:** update a voice without booking a speaker.
+- **Not a precise film editor:** frame-level effects belong elsewhere.
+- **Few free credits:** enough for a short evaluation only.
+overall: Wondercraft is a good option for podcast and radio versions. If the final ad is a video with existing footage, choose CapCut or Mirelo.
+:::
+
 ## Editing and mixing
 
 ::: tool capcut
@@ -265,53 +312,6 @@ Upload the video, add the effect files and adjust their position and volume. The
 - **Less precise audio work:** advanced mixing options are limited.
 - **Yearly price:** month-to-month billing costs more.
 overall: VEED is useful for teams that review short captioned ads together. If sound design is the main task, combine it with a specialized generator.
-:::
-
-## Producing sound with video or complete audio ads
-
-::: tool flow
-best: Generated scenes that need matching natural sound
-Google Flow generates video and images with Google's AI models. Veo 3.1 can produce audio together with the picture, including effects and atmosphere. A Google account is required.
-If a scene hasn't been produced yet, describe the desired sound in the video prompt. For example, request a suitcase zipper as the only audible sound. The timing usually matches better than with a separate file. However, picture and sound come from the same generation, so changing one can affect the other. For the central product sound, record or generate a separate effect and replace the original. The free tier offers 50 credits a day.
-* **Native audio:** creates sound while generating the video.
-* **Written clip edits:** change parts of an existing scene.
-* **Clip extension:** continues a shot on paid plans.
-+ **Synchronized result:** no manual placement for simple scenes.
-+ **Free experiments:** daily credits renew automatically.
-+ **Useful for atmosphere:** rooms and movement sound connected.
-- **Limited separate control:** a good picture may have the wrong sound.
-- **Regional and age limits:** users must be at least 18.
-overall: Flow makes sense for new AI scenes with simple background sound. For finished footage, use Mirelo or a text generator.
-:::
-
-::: tool wondercraft
-best: Producing a complete audio ad with speech, music and effects
-Wondercraft is an AI studio for video and audio content. It combines voices, music, effects, images and avatars with an editable timeline. Its customers use it for training, promotion, podcasts and advertising.
-It fits this guide if you want to turn the video idea into a podcast or streaming audio ad. You can write or import the script, create several speakers and place effects between sentences. Without pictures, the first sound has to identify the situation, so test whether listeners understand it immediately. The free plan includes 150 credits. Creator costs $21 a month, billed yearly, and provides commercial rights.
-* **Audio timeline:** arranges speech, music and effects.
-* **Several voices:** supports dialogue in one ad.
-* **Script generation:** creates a draft from notes or documents.
-+ **Complete audio production:** no separate mixing program is required.
-+ **Commercial rights on Creator:** suitable for paid campaigns.
-+ **Easy script changes:** update a voice without booking a speaker.
-- **Not a precise film editor:** frame-level effects belong elsewhere.
-- **Few free credits:** enough for a short evaluation only.
-overall: Wondercraft is a good option for podcast and radio versions. If the final ad is a video with existing footage, choose CapCut or Mirelo.
-:::
-
-::: tool mango
-best: Creating effects and the related social campaign in a chat
-Punchy Mango is used from ChatGPT, Claude or Cursor (now Grok Build). It manages ads on ten platforms and generates images, video, speech, music and sound effects.
-You can describe an effect of 1 to 30 seconds and see its price before production. Short effects start at $0.01. That makes it affordable to create several versions of the main sound. The files still have to be aligned in a video editor, since there's no timeline. After you export the finished ad, you can upload it and have a paused campaign prepared for platforms such as Meta or TikTok. Sending it to the platform requires your approval.
-* **Sound generation:** creates single effects from a prompt.
-* **Music and voice-over:** available in the same conversation.
-* **Campaign preparation:** uses the finished video in a new, paused ad.
-+ **Visible cost:** you know the price of each attempt.
-+ **Combined workflow:** production files and campaign setup stay together.
-+ **Free account for testing:** includes $1 of creative credit once.
-- **No audio placement:** another editor is required.
-- **No video to sound:** effects aren't matched to movements automatically.
-overall: Punchy Mango is practical if you need a few effects and will run the ad on social platforms. For synchronized sound across a full video, use Mirelo.
 :::
 
 ## FAQ

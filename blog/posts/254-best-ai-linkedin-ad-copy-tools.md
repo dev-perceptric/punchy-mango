@@ -62,6 +62,7 @@ Before you publish, read each ad without your company name. If it would fit anot
 |---|---|---|---|
 | LinkedIn Ad Library | Competitor research | Free | Research |
 | Wynter | Feedback from B2B buyers | Priced per test | Research and testing |
+| Punchy Mango | Placing copy from the chat | Free, then $29 a month | Publishing |
 | Claude | Detailed briefs and critique | Free, then $20 a month | Writing |
 | Campaign Manager | Quick variations | Free to use | Writing and publishing |
 | Copy.ai | Small teams sharing a tool | $29 a month | Writing |
@@ -71,7 +72,6 @@ Before you publish, read each ad without your company name. If it would fit anot
 | Hemingway Editor | Shorter sentences | Free | Editing |
 | Wordtune | Rewording single lines | Free, then $6.99 a month | Editing |
 | Adspirer | Building campaigns | Free, then $49 a month | Publishing |
-| Punchy Mango | Placing copy from the chat | Free, then $29 a month | Publishing |
 
 ## For research before you write
 
@@ -103,6 +103,39 @@ You choose the audience by title, seniority, industry and company size and submi
 - **High cost:** the yearly subscription starts at $20,000.
 - **B2B only:** its audiences are strongest in technology markets.
 overall: Wynter makes sense if one new customer is worth thousands of dollars. For smaller budgets, interview existing customers and use their wording.
+:::
+
+## For publishing the ads
+
+::: tool mango
+best: Writing and placing LinkedIn ads in one conversation
+Punchy Mango adds ad management to ChatGPT, Claude or Cursor (now Grok Build). The AI agent covers LinkedIn and nine other platforms and can produce images, videos and voiceovers for the ads.
+You develop the text with your AI assistant and then ask Punchy Mango to place it in a LinkedIn campaign for leads, traffic or video views. It can also create the lead form and show who filled it in. You see the complete setup and approve it before anything is sent. A new campaign is paused and contains one ad, and you add further versions one at a time. The quality of the copy depends on the assistant and your brief, since there are no templates or scores.
+* **Campaign creation:** sets up the audience, budget, text and creative.
+* **Lead forms:** creates forms and lists the leads.
+* **Ad images:** produces visuals in the shape you need.
++ **One workflow:** no copying from a document into Campaign Manager.
++ **Approval for each step:** changes need your confirmation.
++ **Free plan:** covers one ad account.
+- **No saved brand voice:** guidelines have to be kept in your AI app.
+- **No A/B tests:** compare the results of separate ads yourself.
+- **Limited goals:** message and event campaigns aren't available.
+overall: Punchy Mango suits small companies that already write in ChatGPT or Claude and want to publish from there. Teams that need scoring or shared guidelines should add Anyword or Jasper.
+:::
+
+::: tool adspirer
+best: Turning finished copy into a paused campaign
+Adspirer is an AI agent for paid media on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You give it instructions in ChatGPT, Claude, Slack or by email.
+For LinkedIn, provide your approved texts, the job titles, the budget and the landing page. Adspirer builds the campaign and leaves it paused for review. It can write copy too, but separate the two steps: agree on the message first and build second. Its memory keeps brand rules and past decisions, so you don't need to repeat them. The free plan has 15 tasks a month, and Plus costs $49, or $40 billed yearly, for 150.
+* **Campaign building:** creates the structure from a written brief.
+* **Memory:** stores targets, rules and earlier choices.
+* **Scheduled checks:** report on results after launch.
++ **Less manual setup:** useful for one campaign per decision-maker.
++ **Paused by default:** you can review text and targeting first.
++ **Several platforms:** the same message can be adapted for Google or Meta.
+- **Task limits:** building campaigns uses several tasks at once.
+- **Not a copy specialist:** there are no scores or readability checks.
+overall: Adspirer is a good choice if campaign setup takes more time than writing. For occasional ads, Campaign Manager is sufficient.
 :::
 
 ## For writing the copy
@@ -227,39 +260,6 @@ It's a practical choice when an ad is almost finished but one line sounds too fo
 - **No LinkedIn limits:** check the length separately.
 - **Sentence level only:** it won't improve an unclear offer.
 overall: Wordtune is good for final wording. It isn't an ad generator, so start with a finished idea.
-:::
-
-## For publishing the ads
-
-::: tool adspirer
-best: Turning finished copy into a paused campaign
-Adspirer is an AI agent for paid media on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You give it instructions in ChatGPT, Claude, Slack or by email.
-For LinkedIn, provide your approved texts, the job titles, the budget and the landing page. Adspirer builds the campaign and leaves it paused for review. It can write copy too, but separate the two steps: agree on the message first and build second. Its memory keeps brand rules and past decisions, so you don't need to repeat them. The free plan has 15 tasks a month, and Plus costs $49, or $40 billed yearly, for 150.
-* **Campaign building:** creates the structure from a written brief.
-* **Memory:** stores targets, rules and earlier choices.
-* **Scheduled checks:** report on results after launch.
-+ **Less manual setup:** useful for one campaign per decision-maker.
-+ **Paused by default:** you can review text and targeting first.
-+ **Several platforms:** the same message can be adapted for Google or Meta.
-- **Task limits:** building campaigns uses several tasks at once.
-- **Not a copy specialist:** there are no scores or readability checks.
-overall: Adspirer is a good choice if campaign setup takes more time than writing. For occasional ads, Campaign Manager is sufficient.
-:::
-
-::: tool mango
-best: Writing and placing LinkedIn ads in one conversation
-Punchy Mango adds ad management to ChatGPT, Claude or Cursor (now Grok Build). The AI agent covers LinkedIn and nine other platforms and can produce images, videos and voiceovers for the ads.
-You develop the text with your AI assistant and then ask Punchy Mango to place it in a LinkedIn campaign for leads, traffic or video views. It can also create the lead form and show who filled it in. You see the complete setup and approve it before anything is sent. A new campaign is paused and contains one ad, and you add further versions one at a time. The quality of the copy depends on the assistant and your brief, since there are no templates or scores.
-* **Campaign creation:** sets up the audience, budget, text and creative.
-* **Lead forms:** creates forms and lists the leads.
-* **Ad images:** produces visuals in the shape you need.
-+ **One workflow:** no copying from a document into Campaign Manager.
-+ **Approval for each step:** changes need your confirmation.
-+ **Free plan:** covers one ad account.
-- **No saved brand voice:** guidelines have to be kept in your AI app.
-- **No A/B tests:** compare the results of separate ads yourself.
-- **Limited goals:** message and event campaigns aren't available.
-overall: Punchy Mango suits small companies that already write in ChatGPT or Claude and want to publish from there. Teams that need scoring or shared guidelines should add Anyword or Jasper.
 :::
 
 ## How to choose

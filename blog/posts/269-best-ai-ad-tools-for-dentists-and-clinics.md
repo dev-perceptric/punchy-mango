@@ -38,10 +38,10 @@ For real patient photos, get written permission that specifically covers adverti
 
 | Tool | Best for | Starting price | Handles patient information |
 |---|---|---|---|
+| Punchy Mango | Simple campaigns by chat | Free, then $29 a month | No |
 | Google Business Profile | Local visibility | Free | No |
 | Google Ads | Patients who are searching | Pay per click | No |
 | Meta Ads Manager | Elective treatments | Pay for ads | No |
-| Punchy Mango | Simple campaigns by chat | Free, then $29 a month | No |
 | SmileFy | Smile previews | $129 a month | Yes |
 | Freshpaint | Privacy-focused ad tracking | Custom | Yes, with controls |
 | Jotform | HIPAA-enabled forms | $99 a month, billed yearly | Yes, on eligible plans |
@@ -54,6 +54,23 @@ For real patient photos, get written permission that specifically covers adverti
 ## Tools for attracting new patients
 
 These products address the public. Don't enter patient names, symptoms or treatment details in them.
+
+::: tool mango
+best: Practice managers who run a few standard campaigns
+Punchy Mango is an AI agent for ads. It connects accounts on ten platforms, including Google and Meta, to ChatGPT, Claude or Cursor (now Grok Build), so you can request reports and changes in plain language.
+For a practice, it can find the reason for a rejected ad, check links, write a new version and create a paused campaign. Use it only for public advertising and don't enter patient information. Avoid its Meta lead forms if they would collect health details. It can only target whole countries, so set the area around your practice in Google Ads or Ads Manager before activating a campaign.
+* **Rejected ad check:** explains the reason and suggests a correction.
+* **Campaign preparation:** search campaigns on Google and traffic campaigns on Meta.
+* **Creative tools:** produce images, short videos and voiceovers.
+* **Approval:** nothing changes until you confirm it.
++ **Accessible for non-specialists:** no need to know every menu.
++ **Useful for policy rejections:** a frequent issue in healthcare.
++ **Free entry:** one ad account and 15 tasks a month.
+- **No local radius:** you have to add it manually.
+- **Doesn't assess privacy compliance:** a working tag may still be unsuitable for a clinic.
+- **No negative keyword management:** use Google Ads for that.
+overall: Punchy Mango can save time for a small practice with simple campaigns. Larger groups will need healthcare-specific measurement next to it.
+:::
 
 ::: tool googlebusiness
 best: Local practices that want to be found and contacted on Google
@@ -99,23 +116,6 @@ It works best for services people consider over time, including aligners, whiten
 - **Strict content rules:** body image, before-and-after pictures and personal claims are reviewed closely.
 - **Incomplete measurement:** healthcare advertisers can't track like a shop.
 overall: Use Meta after search for elective or preventive services. It's a weak choice for emergencies.
-:::
-
-::: tool mango
-best: Practice managers who run a few standard campaigns
-Punchy Mango is an AI agent for ads. It connects accounts on ten platforms, including Google and Meta, to ChatGPT, Claude or Cursor (now Grok Build), so you can request reports and changes in plain language.
-For a practice, it can find the reason for a rejected ad, check links, write a new version and create a paused campaign. Use it only for public advertising and don't enter patient information. Avoid its Meta lead forms if they would collect health details. It can only target whole countries, so set the area around your practice in Google Ads or Ads Manager before activating a campaign.
-* **Rejected ad check:** explains the reason and suggests a correction.
-* **Campaign preparation:** search campaigns on Google and traffic campaigns on Meta.
-* **Creative tools:** produce images, short videos and voiceovers.
-* **Approval:** nothing changes until you confirm it.
-+ **Accessible for non-specialists:** no need to know every menu.
-+ **Useful for policy rejections:** a frequent issue in healthcare.
-+ **Free entry:** one ad account and 15 tasks a month.
-- **No local radius:** you have to add it manually.
-- **Doesn't assess privacy compliance:** a working tag may still be unsuitable for a clinic.
-- **No negative keyword management:** use Google Ads for that.
-overall: Punchy Mango can save time for a small practice with simple campaigns. Larger groups will need healthcare-specific measurement next to it.
 :::
 
 ::: tool smilefy

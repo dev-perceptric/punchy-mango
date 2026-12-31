@@ -54,6 +54,7 @@ The list of assumptions is important. It shows you what to check before the camp
 
 | Tool | Builds for | Starting price | Negative keywords in the build |
 |---|---|---|---|
+| Punchy Mango | 10 platforms | Free, then $29 a month | No |
 | Adspirer | 6 ad platforms | Free, then $49 a month | Not highlighted |
 | Adsby | Google | $29 a month | Suggested after launch |
 | Google Ads | Google | No monthly fee | Through your own setup |
@@ -63,10 +64,71 @@ The list of assumptions is important. It shows you what to check before the camp
 | Plai | 15 platforms | $97 a month | You can add them |
 | Synter | 30+ platforms | $20 a month | Not highlighted |
 | Ryze AI | Google, Meta, TikTok, LinkedIn | $89 a month | Suggested in audits |
-| Punchy Mango | 10 platforms | Free, then $29 a month | No |
 | AdStellar | Meta | $500 a month | Not applicable |
 | LinkedIn Campaign Manager | LinkedIn | No monthly fee | Not applicable |
 | Metadata | 12 B2B channels | On request | Not stated |
+
+## AI builders for several platforms
+
+::: tool mango
+best: Simple social campaigns that also need creative
+Punchy Mango is an AI agent for paid ads in ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms and combines campaign setup with image, video and voice production.
+You describe the campaign in the chat, and it prepares the audience, budget and ad for your approval. New campaigns are created paused with one ad set and one ad, and you add more ads one at a time. It can build sales and lead campaigns on Meta, TikTok, LinkedIn, Google Search and Reddit, while other platforms support fewer goals. If you have no image, it can create one in the same conversation. Google campaigns are limited to Search.
+* **Creative production:** offers 29 AI models with the price shown first.
+* **Goal selection:** covers traffic on most platforms and leads or sales on several.
+* **Safety settings:** each ad account has a daily limit that starts at $50.
++ **Brief to finished ad:** campaign and image come from the same chat.
++ **Every step needs approval:** you confirm the plan before it's created.
++ **Free plan:** 15 tasks a month for one ad account.
+- **Small starting structure:** testing several ads takes extra requests.
+- **Limited search options:** no negative keywords or bid strategies.
+overall: Punchy Mango is useful for a small social campaign when you don't have creative yet. For a detailed search structure, choose Adspirer or AdAmigo.ai.
+:::
+
+::: tool plai
+best: Guided campaign creation without writing prompts
+Plai is a marketing platform for small businesses and agencies. It creates ads and publishes them on Meta, Google, TikTok, LinkedIn and 11 other platforms, and it can schedule social posts.
+Plai reads your website and produces a campaign draft from a few words about the offer. For Google Search, you select suggested keyword groups from a menu, with phrase and exact match as the default. You can add negative keywords and have the ads rewritten to include your chosen terms. The 7-day trial lets you create and preview drafts. Publishing requires the Brand plan at $97 a month.
+* **Keyword groups:** organizes related searches for selection.
+* **Creative Hub:** produces images, videos and AI avatars.
+* **Optimize for Me:** adjusts Meta and Google ads after launch.
++ **Easy to start:** choices replace most manual entry.
++ **Many channels:** one interface for search, social and audio.
++ **Drafts before payment:** you can judge the quality during the trial.
+- **No launch in the trial:** you can't measure real performance.
+- **Fee on larger budgets:** 2.5% applies above $20,000 in monthly managed spend.
+overall: Plai works well for non-specialists who want one guided process across channels. If you only need Google campaigns, Adsby costs less.
+:::
+
+::: tool synter
+best: Planning the channel mix before creating campaigns
+Synter is an AI media buyer that covers more than 30 platforms, from Google and LinkedIn to connected TV. Its Campaign IDE accepts a prompt, a website or a media brief.
+It starts with a media plan that sets out channels, their role, budgets and timing. After you approve it, Synter prepares paused drafts for each platform. This is helpful when you haven't decided where to advertise. Its prompt guide recommends naming the account, action, budget and limits in each request. Solo costs $20 a month, and the open source server can also produce drafts without a subscription.
+* **Media planning:** compares channels before any campaign is built.
+* **Creative and pages:** generates ads and landing pages from the plan.
+* **Tracking setup:** adds and checks conversion events.
++ **Useful starting point:** covers the question of where to advertise.
++ **Low cost for one user:** all platforms are included in Solo.
++ **Separate approval of the plan:** you can correct the budget early.
+- **Complex for one channel:** the planning step may be unnecessary.
+- **Usage-based elements:** creative work uses the included credit.
+overall: Synter is a good fit for technical marketers who plan several channels. For one search campaign, use Adspirer or Adsby.
+:::
+
+::: tool ryze
+best: Campaign drafts with estimated results
+Ryze AI manages ads on Google, Meta, TikTok, LinkedIn and Microsoft through an AI agent. It's mainly used for audits and ongoing optimization, and also creates campaigns by chat.
+The example on its website shows a local business campaign with a daily budget, radius, opening hours and landing page. Next to the setup, it estimates monthly clicks and bookings based on local click prices. You can edit the draft or launch it. These estimates help you decide whether a budget is realistic, but they're forecasts, so compare them with actual results after two weeks.
+* **Forecast:** connects budget, expected clicks and conversion rate.
+* **Local settings:** includes radius and schedule in the draft.
+* **Continuous audits:** reviews the campaign after launch.
++ **Budget check before launch:** weak assumptions become visible early.
++ **Unlimited ad accounts:** useful for repeated client setups.
++ **Creation leads into management:** no change of tool after launch.
+- **Costly for a single build:** plans begin at $89 a month.
+- **No permanent free access:** the trial lasts 7 days.
+overall: Choose Ryze AI if you want a builder that also manages the campaign. If you only need a draft, there are cheaper tools here.
+:::
 
 ## AI builders for Google Search campaigns
 
@@ -163,68 +225,6 @@ Agent can create a Google Ads campaign from a client brief that you upload as a 
 - **AI usage limits:** tokens restrict extensive use.
 - **Professional audience:** you need to judge the quality of the draft.
 overall: Opteo is worth its price for agencies that build and maintain campaigns every week. Small advertisers can get a first campaign for much less.
-:::
-
-## AI builders for several platforms
-
-::: tool plai
-best: Guided campaign creation without writing prompts
-Plai is a marketing platform for small businesses and agencies. It creates ads and publishes them on Meta, Google, TikTok, LinkedIn and 11 other platforms, and it can schedule social posts.
-Plai reads your website and produces a campaign draft from a few words about the offer. For Google Search, you select suggested keyword groups from a menu, with phrase and exact match as the default. You can add negative keywords and have the ads rewritten to include your chosen terms. The 7-day trial lets you create and preview drafts. Publishing requires the Brand plan at $97 a month.
-* **Keyword groups:** organizes related searches for selection.
-* **Creative Hub:** produces images, videos and AI avatars.
-* **Optimize for Me:** adjusts Meta and Google ads after launch.
-+ **Easy to start:** choices replace most manual entry.
-+ **Many channels:** one interface for search, social and audio.
-+ **Drafts before payment:** you can judge the quality during the trial.
-- **No launch in the trial:** you can't measure real performance.
-- **Fee on larger budgets:** 2.5% applies above $20,000 in monthly managed spend.
-overall: Plai works well for non-specialists who want one guided process across channels. If you only need Google campaigns, Adsby costs less.
-:::
-
-::: tool synter
-best: Planning the channel mix before creating campaigns
-Synter is an AI media buyer that covers more than 30 platforms, from Google and LinkedIn to connected TV. Its Campaign IDE accepts a prompt, a website or a media brief.
-It starts with a media plan that sets out channels, their role, budgets and timing. After you approve it, Synter prepares paused drafts for each platform. This is helpful when you haven't decided where to advertise. Its prompt guide recommends naming the account, action, budget and limits in each request. Solo costs $20 a month, and the open source server can also produce drafts without a subscription.
-* **Media planning:** compares channels before any campaign is built.
-* **Creative and pages:** generates ads and landing pages from the plan.
-* **Tracking setup:** adds and checks conversion events.
-+ **Useful starting point:** covers the question of where to advertise.
-+ **Low cost for one user:** all platforms are included in Solo.
-+ **Separate approval of the plan:** you can correct the budget early.
-- **Complex for one channel:** the planning step may be unnecessary.
-- **Usage-based elements:** creative work uses the included credit.
-overall: Synter is a good fit for technical marketers who plan several channels. For one search campaign, use Adspirer or Adsby.
-:::
-
-::: tool ryze
-best: Campaign drafts with estimated results
-Ryze AI manages ads on Google, Meta, TikTok, LinkedIn and Microsoft through an AI agent. It's mainly used for audits and ongoing optimization, and also creates campaigns by chat.
-The example on its website shows a local business campaign with a daily budget, radius, opening hours and landing page. Next to the setup, it estimates monthly clicks and bookings based on local click prices. You can edit the draft or launch it. These estimates help you decide whether a budget is realistic, but they're forecasts, so compare them with actual results after two weeks.
-* **Forecast:** connects budget, expected clicks and conversion rate.
-* **Local settings:** includes radius and schedule in the draft.
-* **Continuous audits:** reviews the campaign after launch.
-+ **Budget check before launch:** weak assumptions become visible early.
-+ **Unlimited ad accounts:** useful for repeated client setups.
-+ **Creation leads into management:** no change of tool after launch.
-- **Costly for a single build:** plans begin at $89 a month.
-- **No permanent free access:** the trial lasts 7 days.
-overall: Choose Ryze AI if you want a builder that also manages the campaign. If you only need a draft, there are cheaper tools here.
-:::
-
-::: tool mango
-best: Simple social campaigns that also need creative
-Punchy Mango is an AI agent for paid ads in ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms and combines campaign setup with image, video and voice production.
-You describe the campaign in the chat, and it prepares the audience, budget and ad for your approval. New campaigns are created paused with one ad set and one ad, and you add more ads one at a time. It can build sales and lead campaigns on Meta, TikTok, LinkedIn, Google Search and Reddit, while other platforms support fewer goals. If you have no image, it can create one in the same conversation. Google campaigns are limited to Search.
-* **Creative production:** offers 29 AI models with the price shown first.
-* **Goal selection:** covers traffic on most platforms and leads or sales on several.
-* **Safety settings:** each ad account has a daily limit that starts at $50.
-+ **Brief to finished ad:** campaign and image come from the same chat.
-+ **Every step needs approval:** you confirm the plan before it's created.
-+ **Free plan:** 15 tasks a month for one ad account.
-- **Small starting structure:** testing several ads takes extra requests.
-- **Limited search options:** no negative keywords or bid strategies.
-overall: Punchy Mango is useful for a small social campaign when you don't have creative yet. For a detailed search structure, choose Adspirer or AdAmigo.ai.
 :::
 
 ## AI builders for Meta and B2B

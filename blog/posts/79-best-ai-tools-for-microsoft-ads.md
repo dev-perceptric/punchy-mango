@@ -28,6 +28,7 @@ Microsoft Ads appear on Bing and on partner search engines such as Yahoo and Duc
 
 | Tool | Best for | Starting price | Microsoft coverage |
 |---|---|---|---|
+| Punchy Mango | Simple traffic campaigns by chat | Free, then $29 a month | Search campaigns and checks |
 | Microsoft Advertising | Basic campaign management | No fee, you pay for ads | Complete |
 | Adalysis | Detailed audits and testing | $149 a month | Most Google features |
 | TrueClicks | Free account scores | Free up to $50,000 ad spend | Audits and fixes, read-only in AI chats |
@@ -37,10 +38,41 @@ Microsoft Ads appear on Bing and on partner search engines such as Yahoo and Duc
 | Search Ads 360 | Enterprise bidding | Custom | Cross-engine bid strategies |
 | Adspert | Automated bids for online sellers | €499 a month plus a share | Bids and keywords |
 | Adpulse | Agency budget control | $33 a month | Reports, budgets and optimizations |
-| Punchy Mango | Simple traffic campaigns by chat | Free, then $29 a month | Search campaigns and checks |
 | groas | Occasional work by an AI agent | $10 for 100 credits | Campaign management |
 | ClickCease | Suspicious clicks | $149 a month | Click protection |
 | Microsoft Clarity | Website behavior | Free | Landing pages, not campaigns |
+
+## For campaign management through AI
+
+::: tool mango
+best: Creating a simple traffic campaign in a chat
+Punchy Mango adds advertising functions to ChatGPT, Claude or Cursor (now Grok Build). Microsoft is one of ten platforms it covers. The product is aimed at small teams that want to approve changes individually.
+For Microsoft, it creates search campaigns with traffic as the goal. The campaign begins paused with one ad group and one ad, and you can add more ads. It also checks existing campaigns for rejected ads, broken links and spend without results. For ongoing search optimization, important features are missing: it can't show search terms, add negative keywords or change bid strategies.
+* **Campaign creation:** uses your keywords, text, country and budget.
+* **Account check:** reviews up to 90 days of results.
+* **Daily limit:** starts at $50 and is controlled by the account owner.
++ **Easy first setup:** suitable if you don't know the Microsoft interface.
++ **Approval for each change:** no automatic edits in the background.
++ **Free plan:** one account and 15 tasks a month.
+- **Traffic is the only goal:** sales and lead campaigns aren't offered on Microsoft.
+- **No search term management:** you need Microsoft Ads or another tool for that.
+overall: Punchy Mango can help small businesses launch a first Microsoft campaign and find basic errors. It isn't suitable as the main tool for PPC specialists.
+:::
+
+::: tool groas
+best: Paying only for occasional Microsoft Ads tasks
+groas is an AI agent for advertising, SEO and websites. It works through Claude, ChatGPT and other agents and supports Microsoft in addition to Google, Meta, LinkedIn, Snapchat and ChatGPT ads.
+You can request individual tasks or allow autonomous optimization within defined limits. Each job shows its credit price before it starts, and changes are logged. This is useful for an account that needs attention only a few times a month. The product description contains more detail about Google than Microsoft, so test a small task first. A payment of $10 buys 100 credits, without a subscription.
+* **Task-based work:** covers audits, campaign creation and edits.
+* **Autonomous mode:** adjusts campaigns according to your rules.
+* **Change history:** records actions and supports undo.
++ **No monthly fee:** inactive accounts don't create software costs.
++ **Flexible automation:** approval or autonomous execution is possible.
++ **Unlimited accounts:** you pay for work and not for each connection.
+- **Less transparent Microsoft coverage:** confirm the required actions first.
+- **Unpredictable monthly total:** frequent requests increase the cost.
+overall: groas suits advertisers with irregular tasks who are comfortable with AI agents. For fixed costs and detailed audits, choose another option.
+:::
 
 ## Microsoft's own platform
 
@@ -187,38 +219,6 @@ You can define a monthly target, and AutoPacing changes daily budgets to reach i
 - **Unclear Microsoft depth:** check important functions during the trial.
 - **Spend-based price:** costs rise with higher budgets.
 overall: Adpulse is a good choice for agencies with cross-platform budgets. Specialists who mainly need Microsoft search analysis should prefer Adalysis.
-:::
-
-## For campaign management through AI
-
-::: tool mango
-best: Creating a simple traffic campaign in a chat
-Punchy Mango adds advertising functions to ChatGPT, Claude or Cursor (now Grok Build). Microsoft is one of ten platforms it covers. The product is aimed at small teams that want to approve changes individually.
-For Microsoft, it creates search campaigns with traffic as the goal. The campaign begins paused with one ad group and one ad, and you can add more ads. It also checks existing campaigns for rejected ads, broken links and spend without results. For ongoing search optimization, important features are missing: it can't show search terms, add negative keywords or change bid strategies.
-* **Campaign creation:** uses your keywords, text, country and budget.
-* **Account check:** reviews up to 90 days of results.
-* **Daily limit:** starts at $50 and is controlled by the account owner.
-+ **Easy first setup:** suitable if you don't know the Microsoft interface.
-+ **Approval for each change:** no automatic edits in the background.
-+ **Free plan:** one account and 15 tasks a month.
-- **Traffic is the only goal:** sales and lead campaigns aren't offered on Microsoft.
-- **No search term management:** you need Microsoft Ads or another tool for that.
-overall: Punchy Mango can help small businesses launch a first Microsoft campaign and find basic errors. It isn't suitable as the main tool for PPC specialists.
-:::
-
-::: tool groas
-best: Paying only for occasional Microsoft Ads tasks
-groas is an AI agent for advertising, SEO and websites. It works through Claude, ChatGPT and other agents and supports Microsoft in addition to Google, Meta, LinkedIn, Snapchat and ChatGPT ads.
-You can request individual tasks or allow autonomous optimization within defined limits. Each job shows its credit price before it starts, and changes are logged. This is useful for an account that needs attention only a few times a month. The product description contains more detail about Google than Microsoft, so test a small task first. A payment of $10 buys 100 credits, without a subscription.
-* **Task-based work:** covers audits, campaign creation and edits.
-* **Autonomous mode:** adjusts campaigns according to your rules.
-* **Change history:** records actions and supports undo.
-+ **No monthly fee:** inactive accounts don't create software costs.
-+ **Flexible automation:** approval or autonomous execution is possible.
-+ **Unlimited accounts:** you pay for work and not for each connection.
-- **Less transparent Microsoft coverage:** confirm the required actions first.
-- **Unpredictable monthly total:** frequent requests increase the cost.
-overall: groas suits advertisers with irregular tasks who are comfortable with AI agents. For fixed costs and detailed audits, choose another option.
 :::
 
 ## For traffic quality and landing pages

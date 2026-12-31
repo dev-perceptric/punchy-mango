@@ -47,6 +47,7 @@ You may not need additional software if you run only a few campaigns. A shared s
 
 | Tool | Main function | Starting price | Can change both platforms |
 |---|---|---|---|
+| Punchy Mango | Approved changes in a chat | Free, then $29 a month | Yes |
 | Metricool | Social and ad overview | Free, then $25 a month | Mainly reporting |
 | Swydo | Combined client reports | $69 a month for reports | No |
 | CallRail | Call attribution | $55 a month | No |
@@ -56,9 +57,58 @@ You may not need additional software if you run only a few campaigns. A shared s
 | Adpulse | Client budget management | $33 a month at $3,000 in spend | Yes |
 | Shown | Automated campaigns | $29 a month | Yes |
 | Plai | Guided campaign setup | $97 a month | Yes |
-| Punchy Mango | Approved changes in a chat | Free, then $29 a month | Yes |
 | Adspirer | Campaign building in a chat | Free, then $49 a month | Yes |
 | Ryze AI | Autonomous management | $89 a month | Yes |
+
+## AI agents for Google and Facebook ads
+
+::: tool mango
+best: One person who wants to review and approve changes on both platforms
+Punchy Mango connects Google, Meta and eight other ad platforms to ChatGPT, Claude or Cursor (now Grok Build). It works as an advertising agent within the chat you already use.
+You can compare up to 90 days of results, find broken links or rejected ads and request a specific correction. The agent explains the change and waits for confirmation. Google support covers Search campaigns, and a new campaign on either platform begins with one ad set and one ad. Search terms and negative keywords must still be managed in Google Ads. Since the free plan covers one ad account, joint use requires Plus at $29 a month for three.
+* **Cross-account question:** compares spend and cost per result in one answer.
+* **Problem check:** identifies tracking, link and approval errors.
+* **Meta creatives:** generates images, videos and voiceovers.
+* **Account limits:** each account begins with a $50 daily maximum.
++ **No additional interface:** useful for people who already work in an AI chat.
++ **Same approval process:** Google and Meta changes require confirmation.
++ **Creative and campaign work:** both can be completed in one conversation.
+- **No dashboard or team access:** reporting to several people is limited.
+- **Incomplete Google optimization:** negative keywords require manual work.
+overall: Punchy Mango fits owner-managed accounts with a moderate number of campaigns. Agencies should use Adpulse, and search specialists should compare Adspirer.
+:::
+
+::: tool adspirer
+best: Google-focused advertisers that also run Meta campaigns
+Adspirer is an AI campaign manager for ChatGPT, Claude, Slack and other work environments. Besides Google and Meta, it covers TikTok, LinkedIn, Amazon and ChatGPT Ads.
+Its strongest function for this comparison is search planning. It uses Keyword Planner data, creates ad groups and text and can then prepare a related Meta campaign for the same offer. You review paused campaigns in the ad platforms. The free plan includes 15 tasks a month. Plus costs $49 monthly, or $40 with annual billing, for 150 tasks and one account per platform.
+* **Keyword research:** estimates demand and bids for Google campaigns.
+* **Meta campaign tools:** build audiences, single-image ads and carousels.
+* **Pacing and tracking checks:** find problems after launch.
+* **Stored brand context:** keeps goals and rules for later sessions.
++ **Thorough Google support:** includes Search, Performance Max and Shopping.
++ **Planning before launch:** cost data helps divide the budget.
++ **Free evaluation:** several research and review tasks are possible.
+- **Task limits:** creation and analysis share the monthly allowance.
+- **One account per platform on Plus:** multiple brands need another plan.
+overall: Adspirer is the better AI choice when Google receives most of your budget. For simple cross-platform checks and new Meta visuals, compare Punchy Mango.
+:::
+
+::: tool ryze
+best: Teams that want an AI agent to perform more work independently
+Ryze AI is a marketing agent designed to run Google and Meta accounts with little manual work. TikTok and LinkedIn are also supported. It finds waste, creates ads and suggests or performs account changes.
+You connect both accounts, define targets and review the proposed actions. The agent can compare channels, identify overlapping audiences and show costs by time of day. Approvals are especially important during the first weeks, when you still need to verify whether its decisions match your real sales. Paid Ads costs $89 a month for unlimited ad accounts, regardless of ad spend. The Agency plan costs $279 for ten client workspaces.
+* **Account audit:** estimates waste and prioritizes corrections.
+* **Creative suggestions:** produces new versions for weak ads.
+* **Competitor analysis:** uses ads from the Meta Ad Library.
+* **Approval cards:** let users accept or reject changes.
++ **Fixed monthly fee:** more spend doesn't increase the price.
++ **Unlimited accounts:** economical for several brands or locations.
++ **Broad automation:** covers analysis, creative and execution.
+- **No free plan:** the trial ends after 7 days.
+- **Autonomy requires oversight:** set budget limits and check real orders.
+overall: Ryze AI suits advertisers with enough data and activity to use an autonomous agent. Smaller accounts can begin with WASK or Punchy Mango at a lower price.
+:::
 
 ## Tools for reporting and attribution
 
@@ -204,56 +254,6 @@ For a local company, you can create Meta lead campaigns and Google Search campai
 - **Relatively high entry price:** simple accounts may not use all functions.
 - **No publishing in the trial:** ad performance can't be evaluated beforehand.
 overall: Plai is suitable for local businesses that use several marketing functions each month. Shown costs less if you only need campaign automation.
-:::
-
-## AI agents for Google and Facebook ads
-
-::: tool mango
-best: One person who wants to review and approve changes on both platforms
-Punchy Mango connects Google, Meta and eight other ad platforms to ChatGPT, Claude or Cursor (now Grok Build). It works as an advertising agent within the chat you already use.
-You can compare up to 90 days of results, find broken links or rejected ads and request a specific correction. The agent explains the change and waits for confirmation. Google support covers Search campaigns, and a new campaign on either platform begins with one ad set and one ad. Search terms and negative keywords must still be managed in Google Ads. Since the free plan covers one ad account, joint use requires Plus at $29 a month for three.
-* **Cross-account question:** compares spend and cost per result in one answer.
-* **Problem check:** identifies tracking, link and approval errors.
-* **Meta creatives:** generates images, videos and voiceovers.
-* **Account limits:** each account begins with a $50 daily maximum.
-+ **No additional interface:** useful for people who already work in an AI chat.
-+ **Same approval process:** Google and Meta changes require confirmation.
-+ **Creative and campaign work:** both can be completed in one conversation.
-- **No dashboard or team access:** reporting to several people is limited.
-- **Incomplete Google optimization:** negative keywords require manual work.
-overall: Punchy Mango fits owner-managed accounts with a moderate number of campaigns. Agencies should use Adpulse, and search specialists should compare Adspirer.
-:::
-
-::: tool adspirer
-best: Google-focused advertisers that also run Meta campaigns
-Adspirer is an AI campaign manager for ChatGPT, Claude, Slack and other work environments. Besides Google and Meta, it covers TikTok, LinkedIn, Amazon and ChatGPT Ads.
-Its strongest function for this comparison is search planning. It uses Keyword Planner data, creates ad groups and text and can then prepare a related Meta campaign for the same offer. You review paused campaigns in the ad platforms. The free plan includes 15 tasks a month. Plus costs $49 monthly, or $40 with annual billing, for 150 tasks and one account per platform.
-* **Keyword research:** estimates demand and bids for Google campaigns.
-* **Meta campaign tools:** build audiences, single-image ads and carousels.
-* **Pacing and tracking checks:** find problems after launch.
-* **Stored brand context:** keeps goals and rules for later sessions.
-+ **Thorough Google support:** includes Search, Performance Max and Shopping.
-+ **Planning before launch:** cost data helps divide the budget.
-+ **Free evaluation:** several research and review tasks are possible.
-- **Task limits:** creation and analysis share the monthly allowance.
-- **One account per platform on Plus:** multiple brands need another plan.
-overall: Adspirer is the better AI choice when Google receives most of your budget. For simple cross-platform checks and new Meta visuals, compare Punchy Mango.
-:::
-
-::: tool ryze
-best: Teams that want an AI agent to perform more work independently
-Ryze AI is a marketing agent designed to run Google and Meta accounts with little manual work. TikTok and LinkedIn are also supported. It finds waste, creates ads and suggests or performs account changes.
-You connect both accounts, define targets and review the proposed actions. The agent can compare channels, identify overlapping audiences and show costs by time of day. Approvals are especially important during the first weeks, when you still need to verify whether its decisions match your real sales. Paid Ads costs $89 a month for unlimited ad accounts, regardless of ad spend. The Agency plan costs $279 for ten client workspaces.
-* **Account audit:** estimates waste and prioritizes corrections.
-* **Creative suggestions:** produces new versions for weak ads.
-* **Competitor analysis:** uses ads from the Meta Ad Library.
-* **Approval cards:** let users accept or reject changes.
-+ **Fixed monthly fee:** more spend doesn't increase the price.
-+ **Unlimited accounts:** economical for several brands or locations.
-+ **Broad automation:** covers analysis, creative and execution.
-- **No free plan:** the trial ends after 7 days.
-- **Autonomy requires oversight:** set budget limits and check real orders.
-overall: Ryze AI suits advertisers with enough data and activity to use an autonomous agent. Smaller accounts can begin with WASK or Punchy Mango at a lower price.
 :::
 
 ## How to choose the right tool

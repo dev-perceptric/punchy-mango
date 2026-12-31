@@ -129,11 +129,11 @@ We compared the documentation, Amazon-specific pages and prices of each product 
 |---|---|---|---|
 | Marketplace Ad Pros | Products, Brands, Display, DSP | Yes | After opt-in |
 | Helium 10 | Sponsored ads | Yes | With approval |
+| Punchy Mango | New Sponsored Products campaigns | No | With approval |
 | Pipeboard | Products, Brands, Display; DSP on a second server | No | Yes |
 | Adspirer | Products, Brands, Display | No | Yes, new campaigns paused |
 | Markifact | Products, Brands, Display, TV | No | With approval |
 | Synter | Sponsored ads and DSP | No | From $20 a month |
-| Punchy Mango | New Sponsored Products campaigns | No | With approval |
 | Optmyzr | Sponsored ads | No | Through reviewed requests |
 | Windsor.ai | Reports; edits for Sponsored Products | Separate source | Limited |
 | Coupler.io | Reports for sponsored ads, DSP and TV | Separate source | Not yet |
@@ -180,6 +180,23 @@ overall: Activate the connector if you already pay for Diamond. For advertising 
 ## Tools for managing campaigns
 
 These products aren't built only for Amazon, but they can edit campaigns from the chat.
+
+::: tool mango
+best: Sellers who also advertise on Meta, Google or TikTok
+Punchy Mango connects ten ad platforms, including Amazon, to ChatGPT, Claude and Cursor (now Grok Build). It's intended for small teams that manage several channels and want one place to compare them.
+On Amazon, it reads up to 90 days of spend, clicks and results by campaign, finds rejected ads and suggests pauses or budget changes. It can create paused Sponsored Products campaigns with selected products, automatic targeting or keywords, and a single bid. Every change requires your approval, and a daily limit of $50 per ad account applies until you raise it. Search term reports and negative keywords aren't available, which is a significant gap for ongoing Amazon optimization.
+* **Channel comparison:** shows Amazon next to nine other ad platforms.
+* **Basic Sponsored Products setup:** creates automatic and keyword campaigns.
+* **Spending limit:** can't be raised by the AI assistant.
+* **Creative production:** generates product images and videos at a displayed price.
++ **Approval built in:** it doesn't depend on settings in the AI app.
++ **Good for mixed budgets:** compare sending traffic to Amazon or to your own store.
++ **Free plan:** one ad account with 15 tasks a month.
+- **No search term management:** use the console or another tool.
+- **One campaign type:** Sponsored Brands and Display can't be created.
+- **No seller data:** stock, fees and profit aren't included.
+overall: Punchy Mango is useful when Amazon is one of several channels. It shouldn't be the only tool for a business that depends on Amazon keywords.
+:::
 
 ::: tool pipeboard
 best: Straightforward campaign access without a developer application
@@ -246,23 +263,6 @@ This makes it possible to compare retargeting through DSP with Sponsored Product
 - **No inventory or order data:** product context is missing.
 - **Broad interface:** it takes time to find the relevant functions.
 overall: Synter makes sense if DSP is part of your budget. Sellers who only use Sponsored Products will get more from a marketplace specialist.
-:::
-
-::: tool mango
-best: Sellers who also advertise on Meta, Google or TikTok
-Punchy Mango connects ten ad platforms, including Amazon, to ChatGPT, Claude and Cursor (now Grok Build). It's intended for small teams that manage several channels and want one place to compare them.
-On Amazon, it reads up to 90 days of spend, clicks and results by campaign, finds rejected ads and suggests pauses or budget changes. It can create paused Sponsored Products campaigns with selected products, automatic targeting or keywords, and a single bid. Every change requires your approval, and a daily limit of $50 per ad account applies until you raise it. Search term reports and negative keywords aren't available, which is a significant gap for ongoing Amazon optimization.
-* **Channel comparison:** shows Amazon next to nine other ad platforms.
-* **Basic Sponsored Products setup:** creates automatic and keyword campaigns.
-* **Spending limit:** can't be raised by the AI assistant.
-* **Creative production:** generates product images and videos at a displayed price.
-+ **Approval built in:** it doesn't depend on settings in the AI app.
-+ **Good for mixed budgets:** compare sending traffic to Amazon or to your own store.
-+ **Free plan:** one ad account with 15 tasks a month.
-- **No search term management:** use the console or another tool.
-- **One campaign type:** Sponsored Brands and Display can't be created.
-- **No seller data:** stock, fees and profit aren't included.
-overall: Punchy Mango is useful when Amazon is one of several channels. It shouldn't be the only tool for a business that depends on Amazon keywords.
 :::
 
 ::: tool optmyzr

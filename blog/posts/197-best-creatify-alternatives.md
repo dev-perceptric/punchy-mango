@@ -52,6 +52,7 @@ Creatify remains a good choice if you create product videos regularly, need a la
 
 | Tool | Best for | Starting price | Difference from Creatify |
 |---|---|---|---|
+| Punchy Mango | Launching with approval | Free, then $29 a month | Stronger campaign controls |
 | HeyOz | Testing link-to-video | 3 free ads, then $19.99 a month | More guided ad formats |
 | Tagshop AI | Steady yearly production | $14 a month, billed yearly | Credits for a whole year |
 | Pippit | TikTok Shop sellers | Free daily credits, then $168 a year | TikTok trends and licensed music |
@@ -63,7 +64,36 @@ Creatify remains a good choice if you create product videos regularly, need a la
 | TopView | Avatars plus many models | $36 a month | More models in one plan |
 | invideo | Editing your own footage | $20 a month | Real multitrack timeline |
 | Hermoso | Posting and advertising widely | Free for 30 days, then $29 a month | 16 ad platforms |
-| Punchy Mango | Launching with approval | Free, then $29 a month | Stronger campaign controls |
+
+## For launching and managing ads
+
+::: tool mango
+best: Placing videos in campaigns with fixed spending controls
+Punchy Mango is an AI ad agent used through ChatGPT, Claude or Cursor (now Grok Build). It generates videos, images and voiceovers and manages campaigns on ten advertising platforms.
+You can use a video from Creatify or have one generated, with the price shown first. The agent then prepares a campaign, creates it paused after your approval and later checks for wasted spend, broken links and rejected ads. Creatify is clearly better at video production: it has actors, templates, ad cloning and an editor. Punchy Mango supports only search campaigns on Google, so it can't launch a YouTube video ad.
+* **Approval for changes:** no campaign is created or edited without a yes.
+* **Daily cap:** starts at $50 per ad account and can be raised only by the owner.
+* **Cross-platform results:** compares spend and cost per result for up to 90 days.
++ **Campaign oversight:** covers more than the launch step.
++ **Simple price:** Plus costs $29 a month without a share of ad spend.
+- **No actor library:** spokesperson ads require more preparation.
+- **No templates or product link import:** you describe the video in the chat.
+overall: Punchy Mango complements a video tool when campaign control is missing. As a direct replacement for Creatify's studio, it offers too little.
+:::
+
+::: tool hermoso
+best: Producing, posting and advertising from an AI assistant
+Hermoso connects creative production, social media and advertising to ChatGPT, Claude and other AI agents. The company lists 18 posting channels and 16 ad platforms.
+Like Creatify Max, it can create an ad and place it in a campaign. Its channel coverage is wider, and managing campaigns doesn't use credits. Creatify has the more specialized video studio and actor library. The free plan lasts 30 days and includes up to 165 credits. Starter costs $29 a month for 1,000 credits, which Hermoso estimates at 20 videos. It can also delete or change content, so set confirmation rules in your AI app.
+* **Multi-model creation:** generates images and video at the model's price.
+* **Campaign management:** runs ads across search, social and other platforms.
+* **Social publishing:** schedules posts and answers messages.
++ **Broad channel coverage:** more platforms than Creatify lists.
++ **Credits only for creation:** campaign work doesn't reduce the balance.
+- **Large feature set:** setup requires clear permissions and priorities.
+- **Temporary free plan:** it ends after 30 days.
+overall: Hermoso suits small teams that want to manage most marketing from a chat. If video quality is the priority, Creatify is more focused.
+:::
 
 ## For turning product links into ads
 
@@ -211,36 +241,6 @@ The editing agent reviews every clip and finds moments by description. You can a
 - **Fewer ad presets:** you need a structure for the ad.
 - **Costs per seat:** team use increases the price.
 overall: invideo is the right alternative for companies that already film content. Without footage, Creatify or HeyOz requires less work.
-:::
-
-## For launching and managing ads
-
-::: tool hermoso
-best: Producing, posting and advertising from an AI assistant
-Hermoso connects creative production, social media and advertising to ChatGPT, Claude and other AI agents. The company lists 18 posting channels and 16 ad platforms.
-Like Creatify Max, it can create an ad and place it in a campaign. Its channel coverage is wider, and managing campaigns doesn't use credits. Creatify has the more specialized video studio and actor library. The free plan lasts 30 days and includes up to 165 credits. Starter costs $29 a month for 1,000 credits, which Hermoso estimates at 20 videos. It can also delete or change content, so set confirmation rules in your AI app.
-* **Multi-model creation:** generates images and video at the model's price.
-* **Campaign management:** runs ads across search, social and other platforms.
-* **Social publishing:** schedules posts and answers messages.
-+ **Broad channel coverage:** more platforms than Creatify lists.
-+ **Credits only for creation:** campaign work doesn't reduce the balance.
-- **Large feature set:** setup requires clear permissions and priorities.
-- **Temporary free plan:** it ends after 30 days.
-overall: Hermoso suits small teams that want to manage most marketing from a chat. If video quality is the priority, Creatify is more focused.
-:::
-
-::: tool mango
-best: Placing videos in campaigns with fixed spending controls
-Punchy Mango is an AI ad agent used through ChatGPT, Claude or Cursor (now Grok Build). It generates videos, images and voiceovers and manages campaigns on ten advertising platforms.
-You can use a video from Creatify or have one generated, with the price shown first. The agent then prepares a campaign, creates it paused after your approval and later checks for wasted spend, broken links and rejected ads. Creatify is clearly better at video production: it has actors, templates, ad cloning and an editor. Punchy Mango supports only search campaigns on Google, so it can't launch a YouTube video ad.
-* **Approval for changes:** no campaign is created or edited without a yes.
-* **Daily cap:** starts at $50 per ad account and can be raised only by the owner.
-* **Cross-platform results:** compares spend and cost per result for up to 90 days.
-+ **Campaign oversight:** covers more than the launch step.
-+ **Simple price:** Plus costs $29 a month without a share of ad spend.
-- **No actor library:** spokesperson ads require more preparation.
-- **No templates or product link import:** you describe the video in the chat.
-overall: Punchy Mango complements a video tool when campaign control is missing. As a direct replacement for Creatify's studio, it offers too little.
 :::
 
 ## Which Creatify alternative should you choose?

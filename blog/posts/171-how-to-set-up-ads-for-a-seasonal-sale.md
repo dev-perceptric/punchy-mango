@@ -156,37 +156,21 @@ Repeat the fourth question after three to four weeks. A sale can move purchases 
 ::: names
 :::
 
-## Tools for planning
-
-::: tool pinteresttrends
-best: Choosing the dates for products with seasonal demand
-Pinterest Trends shows how searches on Pinterest develop over the year. It's free and available on the web. Some functions require a Pinterest ad account.
-Enter your product category before you fix the dates. If interest falls sharply in early September, a clearance sale in late August has better conditions than one two weeks later. The related searches also show which words people use, which helps with ad texts and pins. The data is most useful for visual topics that people plan in advance, such as clothing, home, travel, food and celebrations.
-* **Trend curves:** display changes in search interest over time.
-* **Related searches:** suggest terms and styles connected to a topic.
-* **Forecasts for selected topics:** give an indication of future interest.
-+ **Early signals:** many people use Pinterest to plan purchases.
-+ **Suitable for stock planning:** you can also use the curves before ordering products.
-- **Relative values:** the curves don't provide exact search volumes.
-- **Pinterest users only:** demand on Google or in your store can differ.
-overall: Use Pinterest Trends for seasonal and visual products. For technical products or services, last year's own sales data is more useful.
-:::
-
-::: tool googlesheets
-best: Managing the schedule and shutdown checklist
-Google Sheets is an online spreadsheet that several people can edit at the same time. It's free with a personal Google account. Business plans with Workspace start at $7 per user on a yearly commitment.
-It covers three parts of this process: the margin calculation, the list of locations and the daily comparison of spend with the plan. Add a status column and mark each item at the start and end of the sale. Gemini in Sheets can create the table or write formulas from a description, but you should verify the first results by hand. Copy the file for the next sale to keep dates, budgets and notes.
-* **Shared editing:** shows current entries to everyone involved.
-* **Gemini in Sheets:** creates tables, formulas and explanations.
-* **Mobile and offline access:** lets you complete the checklist from a phone.
-+ **Easy to adapt:** columns can follow your own process.
-+ **No training required:** most teams already know spreadsheets.
-- **No automatic action:** it doesn't change prices or stop ads.
-- **Manual data:** spend has to be entered unless you add a connector.
-overall: A shared spreadsheet is sufficient for most small sales. Large teams may prefer a project management tool with reminders.
-:::
-
 ## Tools for creating sale ads
+
+::: tool mango
+best: Preparing a small sale campaign and reviewing it before the start
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to ad accounts on up to ten platforms. It can write ads, produce images and videos and create campaigns from a chat.
+Give it the dates, total budget, page and sale texts and ask for a paused campaign. You check the draft before it reaches the platform. It adds one ad when it creates the campaign and further ads individually, so the three phases take several steps. During the sale, ask for spend, orders and cost per result for the last few days. It doesn't observe the campaign in the background. Set an end date and use a platform rule as a second safeguard.
+* **Link and rejection check:** finds technical problems before and during the sale.
+* **Creative production:** makes matching images in four ad formats.
+* **Approval before changes:** also applies to budget increases.
++ **Several platforms from one brief:** useful when you sell through more than one channel.
++ **Spending protection:** the daily limit per account starts at $50. Raise it on the website in time if your plan needs more.
+- **No catalog campaigns:** it isn't suitable for ads with hundreds of products.
+- **No automatic rules:** it can't stop an ad on its own when stock runs out.
+overall: Punchy Mango works well for a sale with a few products and several prepared ads. Larger stores should combine Confect with the platform's own tools.
+:::
 
 ::: tool superscale
 best: Finding customer questions for the middle phase
@@ -216,18 +200,34 @@ It solves a specific sale problem: hundreds of products need a consistent design
 overall: Confect suits stores with hundreds of sale products and an existing feed. For ten products or fewer, create individual ads.
 :::
 
-::: tool mango
-best: Preparing a small sale campaign and reviewing it before the start
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to ad accounts on up to ten platforms. It can write ads, produce images and videos and create campaigns from a chat.
-Give it the dates, total budget, page and sale texts and ask for a paused campaign. You check the draft before it reaches the platform. It adds one ad when it creates the campaign and further ads individually, so the three phases take several steps. During the sale, ask for spend, orders and cost per result for the last few days. It doesn't observe the campaign in the background. Set an end date and use a platform rule as a second safeguard.
-* **Link and rejection check:** finds technical problems before and during the sale.
-* **Creative production:** makes matching images in four ad formats.
-* **Approval before changes:** also applies to budget increases.
-+ **Several platforms from one brief:** useful when you sell through more than one channel.
-+ **Spending protection:** the daily limit per account starts at $50. Raise it on the website in time if your plan needs more.
-- **No catalog campaigns:** it isn't suitable for ads with hundreds of products.
-- **No automatic rules:** it can't stop an ad on its own when stock runs out.
-overall: Punchy Mango works well for a sale with a few products and several prepared ads. Larger stores should combine Confect with the platform's own tools.
+## Tools for planning
+
+::: tool pinteresttrends
+best: Choosing the dates for products with seasonal demand
+Pinterest Trends shows how searches on Pinterest develop over the year. It's free and available on the web. Some functions require a Pinterest ad account.
+Enter your product category before you fix the dates. If interest falls sharply in early September, a clearance sale in late August has better conditions than one two weeks later. The related searches also show which words people use, which helps with ad texts and pins. The data is most useful for visual topics that people plan in advance, such as clothing, home, travel, food and celebrations.
+* **Trend curves:** display changes in search interest over time.
+* **Related searches:** suggest terms and styles connected to a topic.
+* **Forecasts for selected topics:** give an indication of future interest.
++ **Early signals:** many people use Pinterest to plan purchases.
++ **Suitable for stock planning:** you can also use the curves before ordering products.
+- **Relative values:** the curves don't provide exact search volumes.
+- **Pinterest users only:** demand on Google or in your store can differ.
+overall: Use Pinterest Trends for seasonal and visual products. For technical products or services, last year's own sales data is more useful.
+:::
+
+::: tool googlesheets
+best: Managing the schedule and shutdown checklist
+Google Sheets is an online spreadsheet that several people can edit at the same time. It's free with a personal Google account. Business plans with Workspace start at $7 per user on a yearly commitment.
+It covers three parts of this process: the margin calculation, the list of locations and the daily comparison of spend with the plan. Add a status column and mark each item at the start and end of the sale. Gemini in Sheets can create the table or write formulas from a description, but you should verify the first results by hand. Copy the file for the next sale to keep dates, budgets and notes.
+* **Shared editing:** shows current entries to everyone involved.
+* **Gemini in Sheets:** creates tables, formulas and explanations.
+* **Mobile and offline access:** lets you complete the checklist from a phone.
++ **Easy to adapt:** columns can follow your own process.
++ **No training required:** most teams already know spreadsheets.
+- **No automatic action:** it doesn't change prices or stop ads.
+- **Manual data:** spend has to be entered unless you add a connector.
+overall: A shared spreadsheet is sufficient for most small sales. Large teams may prefer a project management tool with reminders.
 :::
 
 ## Tools for scheduling campaigns

@@ -192,55 +192,24 @@ Enter phrases such as "sell my house" and limit the results to your town and the
 overall: Use Keyword Planner once before launch and again when you add a town. It's a planning tool and doesn't show how your own ads perform.
 :::
 
-## Tools for the offer and landing page
-
-::: tool carrd
-best: A separate page for one seller offer
-Carrd is a website builder for simple, responsive one-page sites. It's suited to landing pages, profiles and sign-up forms and works without coding.
-It lets you test the seller offer without changing the brokerage's main site. Build the five sections from step 3, connect a subdomain and add a form. Pro Standard costs $19 a year and includes custom domains, forms and third-party embeds. Forms with photo uploads are easier to handle with an embedded form service. If the offer works, you can later rebuild the page on your main website.
-* **Templates:** dozens of one-page starting points.
-* **Forms:** contact and sign-up forms with links to email tools.
-* **Embeds:** adds videos, calendars and external forms.
-+ **Very low cost:** less for a year than one click-heavy day of ads.
-+ **Focused format:** a single page has no menu to distract visitors.
-+ **Free trial of Pro:** 7 days without a card.
-- **One page only:** it can't hold a searchable list of properties.
-- **Few testing functions:** there are no built-in A/B tests.
-overall: Carrd is a good choice for testing an offer quickly. Agencies with a flexible website can build the page there instead.
-:::
-
-::: tool loom
-best: Personal video valuations for homeowners
-Loom records your screen, camera and voice and gives you a link to share. It runs as a browser extension, a desktop app and a mobile app and includes trimming, transcripts and viewer information.
-It's a practical way to deliver the offer in step 3. Open the homeowner's photos and three comparable sales, record your explanation and send the link. The person sees who they'd be working with before a visit. The free plan includes 25 videos of up to five minutes. At 10 requests a month, you'd reach that limit in the third month, and Business costs $18 per user.
-* **Screen and camera recording:** shows documents and your face together.
-* **Viewer insights:** tell you whether the video was watched.
-* **Call to action:** adds a button, for example to book a visit.
-+ **Personal without travel:** a useful first contact before a visit.
-+ **Differentiates the offer:** automated valuations don't explain a price.
-+ **Free start:** enough for a test over several weeks.
-- **Takes time:** plan about 20 minutes per request with preparation.
-- **Price per user:** larger teams pay for each person who records.
-overall: Loom fits agents who are comfortable on camera and get a manageable number of requests. With hundreds of leads, use it only for serious sellers.
-:::
-
-::: tool boxbrownie
-best: Editing listing photos after you've won the client
-BoxBrownie is a photo editing service for property marketing. Human editors improve images, stage empty rooms, remove objects and create day-to-dusk versions, floor plans and renders.
-It's relevant after the signature, although good listings also support your next seller campaign. You order each edit individually: $1.60 for an image enhancement, $4 for day to dusk and $24 for a virtually staged room. Improving 20 photos and staging two rooms costs $80, which is easy to include in the marketing budget for a listing. Check your MLS rules on altered images and label virtual staging where required.
-* **Image enhancement:** corrects light, color and sky.
-* **Virtual staging:** furnishes empty rooms.
-* **Item removal:** takes out clutter or small objects.
-* **Floor plan redraws:** creates clean plans from sketches.
-+ **No subscription:** you pay for each order.
-+ **Human editing:** you can give written instructions.
-+ **Fast delivery:** standard edits within 24 hours and staging within 48.
-- **Not immediate:** AI tools produce drafts within minutes.
-- **Disclosure needed:** staged or changed photos can mislead without a label.
-overall: BoxBrownie is a dependable option for agencies that want consistent listing photos. It has no role in generating seller leads directly.
-:::
-
 ## Tools for running campaigns
+
+::: tool mango
+best: Writing ads and preparing campaigns with a housing label
+Punchy Mango is an AI agent for ad creation and management, used from ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms and also produces images, videos and voiceovers.
+It can create a lead campaign with a form on Meta and mark it as housing, after which no ages can be set. On Google it prepares search campaigns, but there's no equivalent label, so you have to follow the rules yourself. Location needs particular care: Punchy Mango targets whole countries only. Campaigns are created paused, and you must set your town or radius in Google Ads or Ads Manager before you activate them.
+* **Housing category:** available for Meta, TikTok and Reddit ads.
+* **Meta lead forms:** builds the form and lists the people who completed it.
+* **Ad production:** writes text and generates images or video.
+* **Approval step:** every change needs your confirmation.
++ **Fast preparation:** ads and campaigns on two platforms from one chat.
++ **Paused by default:** you have time to add the location and check the wording.
++ **Free plan:** sufficient for a first campaign.
+- **No local targeting:** towns and radius have to be added by hand.
+- **No search term or negative keyword functions:** use Google Ads or Opus Growth for these.
+- **No sales stages:** it can't follow a lead to a signed listing.
+overall: Punchy Mango helps small brokerages write and assemble their ads. You'll still need the ad platform for location settings and weekly search maintenance.
+:::
 
 ::: tool googleads
 best: Reaching homeowners who search for an agent
@@ -289,23 +258,6 @@ After you declare the housing category, the content of the ad does most of the t
 overall: Meta is a useful second channel for brokerages that can wait. Don't rely on it alone if you need listings this quarter.
 :::
 
-::: tool mango
-best: Writing ads and preparing campaigns with a housing label
-Punchy Mango is an AI agent for ad creation and management, used from ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms and also produces images, videos and voiceovers.
-It can create a lead campaign with a form on Meta and mark it as housing, after which no ages can be set. On Google it prepares search campaigns, but there's no equivalent label, so you have to follow the rules yourself. Location needs particular care: Punchy Mango targets whole countries only. Campaigns are created paused, and you must set your town or radius in Google Ads or Ads Manager before you activate them.
-* **Housing category:** available for Meta, TikTok and Reddit ads.
-* **Meta lead forms:** builds the form and lists the people who completed it.
-* **Ad production:** writes text and generates images or video.
-* **Approval step:** every change needs your confirmation.
-+ **Fast preparation:** ads and campaigns on two platforms from one chat.
-+ **Paused by default:** you have time to add the location and check the wording.
-+ **Free plan:** sufficient for a first campaign.
-- **No local targeting:** towns and radius have to be added by hand.
-- **No search term or negative keyword functions:** use Google Ads or Opus Growth for these.
-- **No sales stages:** it can't follow a lead to a signed listing.
-overall: Punchy Mango helps small brokerages write and assemble their ads. You'll still need the ad platform for location settings and weekly search maintenance.
-:::
-
 ::: tool nextdoor
 best: Local recognition around homes you've sold
 Nextdoor is a neighborhood network with verified local users. Businesses can create a free page, collect recommendations and run ads in selected areas through its Ads Manager.
@@ -319,6 +271,54 @@ For real estate, it works best after a sale. An ad or post about a recently sold
 - **Uneven activity:** some smaller towns have few active users.
 - **Payment in advance:** the monthly amount is charged at the start.
 overall: Nextdoor is a sensible extra channel in areas where you've already sold homes. Don't move budget there before Google works.
+:::
+
+## Tools for the offer and landing page
+
+::: tool carrd
+best: A separate page for one seller offer
+Carrd is a website builder for simple, responsive one-page sites. It's suited to landing pages, profiles and sign-up forms and works without coding.
+It lets you test the seller offer without changing the brokerage's main site. Build the five sections from step 3, connect a subdomain and add a form. Pro Standard costs $19 a year and includes custom domains, forms and third-party embeds. Forms with photo uploads are easier to handle with an embedded form service. If the offer works, you can later rebuild the page on your main website.
+* **Templates:** dozens of one-page starting points.
+* **Forms:** contact and sign-up forms with links to email tools.
+* **Embeds:** adds videos, calendars and external forms.
++ **Very low cost:** less for a year than one click-heavy day of ads.
++ **Focused format:** a single page has no menu to distract visitors.
++ **Free trial of Pro:** 7 days without a card.
+- **One page only:** it can't hold a searchable list of properties.
+- **Few testing functions:** there are no built-in A/B tests.
+overall: Carrd is a good choice for testing an offer quickly. Agencies with a flexible website can build the page there instead.
+:::
+
+::: tool loom
+best: Personal video valuations for homeowners
+Loom records your screen, camera and voice and gives you a link to share. It runs as a browser extension, a desktop app and a mobile app and includes trimming, transcripts and viewer information.
+It's a practical way to deliver the offer in step 3. Open the homeowner's photos and three comparable sales, record your explanation and send the link. The person sees who they'd be working with before a visit. The free plan includes 25 videos of up to five minutes. At 10 requests a month, you'd reach that limit in the third month, and Business costs $18 per user.
+* **Screen and camera recording:** shows documents and your face together.
+* **Viewer insights:** tell you whether the video was watched.
+* **Call to action:** adds a button, for example to book a visit.
++ **Personal without travel:** a useful first contact before a visit.
++ **Differentiates the offer:** automated valuations don't explain a price.
++ **Free start:** enough for a test over several weeks.
+- **Takes time:** plan about 20 minutes per request with preparation.
+- **Price per user:** larger teams pay for each person who records.
+overall: Loom fits agents who are comfortable on camera and get a manageable number of requests. With hundreds of leads, use it only for serious sellers.
+:::
+
+::: tool boxbrownie
+best: Editing listing photos after you've won the client
+BoxBrownie is a photo editing service for property marketing. Human editors improve images, stage empty rooms, remove objects and create day-to-dusk versions, floor plans and renders.
+It's relevant after the signature, although good listings also support your next seller campaign. You order each edit individually: $1.60 for an image enhancement, $4 for day to dusk and $24 for a virtually staged room. Improving 20 photos and staging two rooms costs $80, which is easy to include in the marketing budget for a listing. Check your MLS rules on altered images and label virtual staging where required.
+* **Image enhancement:** corrects light, color and sky.
+* **Virtual staging:** furnishes empty rooms.
+* **Item removal:** takes out clutter or small objects.
+* **Floor plan redraws:** creates clean plans from sketches.
++ **No subscription:** you pay for each order.
++ **Human editing:** you can give written instructions.
++ **Fast delivery:** standard edits within 24 hours and staging within 48.
+- **Not immediate:** AI tools produce drafts within minutes.
+- **Disclosure needed:** staged or changed photos can mislead without a label.
+overall: BoxBrownie is a dependable option for agencies that want consistent listing photos. It has no role in generating seller leads directly.
 :::
 
 ## Tools for calls and follow-up

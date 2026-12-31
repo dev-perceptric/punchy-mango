@@ -54,10 +54,10 @@ Staying with Canva is the right decision if your ads run on social media, you ne
 
 | Tool | Best for | Starting price | How you edit |
 |---|---|---|---|
+| Punchy Mango | Creatives plus campaigns | Free, then $29 a month | Prompts |
 | Snappa | Fast social graphics | Free, then $10 a month, billed yearly | Prompts |
 | Photoroom | Product photos | $12.99 a month | Photo editor and AI |
 | Sivi | Editable AI designs | Free, then $16 a month, billed yearly | Prompts and layers |
-| Punchy Mango | Creatives plus campaigns | Free, then $29 a month | Prompts |
 | Affinity | Professional design | Free for individuals | Full design software |
 | Photopea | Photoshop files | Free | Layers |
 | Linearity | Vector graphics and animation | Free, then $10 a month | Prompts and vectors |
@@ -68,6 +68,21 @@ Staying with Canva is the right decision if your ads run on social media, you ne
 | Bannerbear | API-based production | $49 a month | Data fields |
 
 ## For one person who needs ads quickly
+
+::: tool mango
+best: Making an ad and placing it on a platform Canva Grow doesn't support
+Punchy Mango is an advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos and voiceovers with 29 AI models and creates campaigns on ten platforms.
+It isn't a design editor. There are no templates, layers or fonts to choose, and changes are made through new instructions. It's an alternative to the publishing part of Canva Grow, with additional platforms such as Google, Pinterest, Reddit and Snapchat. You can also design in Canva and use Punchy Mango for the campaign. New campaigns are paused, and each change needs your approval. On Google, it only creates search campaigns, so image ads for the Display Network aren't possible.
+* **Image and video generation:** shows the price before it starts.
+* **Campaign creation:** prepares ads on ten platforms.
+* **Account checks:** finds rejected ads and broken links later.
++ **More platforms than Canva Grow:** useful if you advertise beyond social media.
++ **No separate design account:** works from your AI app.
++ **Free plan:** includes $1 of creative credit once.
+- **No manual editing:** exact logo or text placement requires a design tool.
+- **Four image shapes:** 1:1, 4:5, 9:16 and 16:9.
+overall: Punchy Mango complements a design tool more than it replaces one. It's a good addition if launching and managing ads takes more time than designing them.
+:::
 
 ::: tool snappa
 best: Creating simple ad graphics from a description
@@ -113,21 +128,6 @@ Many AI image tools return a flat picture, so a spelling mistake requires a new 
 - **Small free allowance:** enough for a short evaluation.
 - **Fewer media tools:** photo and video editing are more limited than in Canva.
 overall: Sivi suits users who like Canva's editing but want less familiar layouts. For large volumes, calculate the credits first.
-:::
-
-::: tool mango
-best: Making an ad and placing it on a platform Canva Grow doesn't support
-Punchy Mango is an advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos and voiceovers with 29 AI models and creates campaigns on ten platforms.
-It isn't a design editor. There are no templates, layers or fonts to choose, and changes are made through new instructions. It's an alternative to the publishing part of Canva Grow, with additional platforms such as Google, Pinterest, Reddit and Snapchat. You can also design in Canva and use Punchy Mango for the campaign. New campaigns are paused, and each change needs your approval. On Google, it only creates search campaigns, so image ads for the Display Network aren't possible.
-* **Image and video generation:** shows the price before it starts.
-* **Campaign creation:** prepares ads on ten platforms.
-* **Account checks:** finds rejected ads and broken links later.
-+ **More platforms than Canva Grow:** useful if you advertise beyond social media.
-+ **No separate design account:** works from your AI app.
-+ **Free plan:** includes $1 of creative credit once.
-- **No manual editing:** exact logo or text placement requires a design tool.
-- **Four image shapes:** 1:1, 4:5, 9:16 and 16:9.
-overall: Punchy Mango complements a design tool more than it replaces one. It's a good addition if launching and managing ads takes more time than designing them.
 :::
 
 ## For designers

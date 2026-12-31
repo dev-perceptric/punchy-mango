@@ -164,6 +164,64 @@ You don't need all of these tools. For a first campaign, a spreadsheet, a keywor
 ::: names
 :::
 
+### Tools for controlling the budget
+
+::: tool mango
+best: Checking results and preparing changes in a chat
+Punchy Mango connects ad accounts with ChatGPT, Claude or Cursor (now Grok Build). It summarizes spend and results from ten advertising platforms and prepares changes. The service is aimed at small companies that don't want to work in several ad managers.
+You can ask what an inquiry cost during the past two weeks and request a 20% increase. The change is carried out only after your confirmation. Each ad account also has a daily limit for planned budgets, which starts at $50 and can be raised only by the owner on the website. The limit doesn't override the platform rules, so a $12 Google campaign may still spend up to $24 on one day.
+* **Result overview:** shows spend, results and cost per result.
+* **Budget changes:** prepares increases or reductions for approval.
+* **Account limit:** restricts the total budget that can be planned.
++ **Protected maximum:** the AI assistant can't raise it.
++ **Free plan:** covers one account and 15 tasks a month.
+- **No automatic alerts:** you have to ask for the current status.
+- **Separate limits:** they apply per account and not across all platforms.
+overall: Punchy Mango is suitable for weekly checks and approved changes. Choose Birch or Adpulse if budgets should be monitored automatically.
+:::
+
+::: tool adpulse
+best: Keeping a monthly budget across several platforms
+Adpulse is management software for agencies and companies with several ad accounts. It combines campaigns from major platforms and provides tools for budgets, reports and performance checks. Its main benefit for this task is budget pacing.
+You define a monthly amount, and Adpulse compares it with the current spend. It can adjust daily budgets so that the total is distributed over the month. Automatic changes require careful settings, especially when campaigns have different priorities. The smallest plan costs $33 a month and covers $3,000 in ad spend. For the example budget of $365, the software would add about 9% to the cost.
+* **Budget pacing:** compares planned and actual monthly spend.
+* **Automatic adjustment:** changes daily budgets according to your settings.
+* **Account overview:** displays several platforms together.
++ **Clear monthly control:** useful for fixed client budgets.
++ **Unlimited users:** teams don't pay per person.
+- **High relative cost for small budgets:** manual checks may be sufficient.
+- **Setup required:** rules must match the campaign goals.
+overall: Adpulse makes sense for agencies or businesses with several campaigns. With one small campaign, use the platform settings and a spreadsheet.
+:::
+
+::: tool birch
+best: Automatic budget rules based on performance
+Birch automates advertising tasks on Meta, Google, TikTok and Snapchat. It was previously called Revealbot. Teams use it to change budgets, pause ads and receive notifications according to defined conditions.
+A rule can reduce a budget by 20% if the cost per inquiry stays above $20 for seven days. You can also set a minimum spend so that the rule doesn't react to a single result. Conditions are checked every 15 minutes, and the history documents each action. The $49 Essential plan has no automated rules, so this function requires Pro at $99 a month for up to $10,000 in monthly ad spend.
+* **Nested conditions:** combine cost, spend and time period.
+* **Budget actions:** increase or reduce amounts automatically.
+* **Action history:** explains when and why a rule ran.
++ **Consistent decisions:** the same criteria apply every day.
++ **Regular monitoring:** changes don't depend on manual checks.
+- **Rules require Pro:** the entry plan isn't sufficient.
+- **Risk of unsuitable rules:** limited data can trigger the wrong action.
+overall: Birch suits advertisers with several active ads and reliable data. New campaigns should first run without automatic budget changes.
+:::
+
+::: tool privacycards
+best: An additional payment limit for US advertisers
+Privacy provides virtual payment cards for people in the United States. You can create a separate card for one merchant and set a spending limit. The card is connected to your own bank account or debit card.
+For advertising, the card serves as a second safety limit in addition to the campaign budget. The example business could use a monthly limit of $400 for a planned budget of $365. Leave a small margin for taxes and different billing dates. If the limit is too low, a declined payment can interrupt all ads. The Personal plan is free and includes up to 12 new cards a month.
+* **Spending limit:** restricts payments per card.
+* **Merchant lock:** connects a card to one company.
+* **Pause function:** blocks further payments when necessary.
++ **Independent control:** the limit works outside the ad account.
++ **Free basic plan:** enough for one or two platforms.
+- **US only:** it isn't available to most international advertisers.
+- **Possible interruption:** a declined payment can stop delivery.
+overall: Privacy is useful as an emergency limit for US businesses. It should never replace a correct campaign budget.
+:::
+
 ### Tools for calculating the budget
 
 ::: tool keywordplanner
@@ -250,64 +308,6 @@ Add Microsoft only after the Google campaign has reached its target cost. An imp
 - **Lower volume:** local campaigns may receive few clicks.
 - **Additional control:** settings must be checked after the import.
 overall: Microsoft Advertising is a useful second search channel. It isn't necessary until your first campaign works reliably.
-:::
-
-### Tools for controlling the budget
-
-::: tool mango
-best: Checking results and preparing changes in a chat
-Punchy Mango connects ad accounts with ChatGPT, Claude or Cursor (now Grok Build). It summarizes spend and results from ten advertising platforms and prepares changes. The service is aimed at small companies that don't want to work in several ad managers.
-You can ask what an inquiry cost during the past two weeks and request a 20% increase. The change is carried out only after your confirmation. Each ad account also has a daily limit for planned budgets, which starts at $50 and can be raised only by the owner on the website. The limit doesn't override the platform rules, so a $12 Google campaign may still spend up to $24 on one day.
-* **Result overview:** shows spend, results and cost per result.
-* **Budget changes:** prepares increases or reductions for approval.
-* **Account limit:** restricts the total budget that can be planned.
-+ **Protected maximum:** the AI assistant can't raise it.
-+ **Free plan:** covers one account and 15 tasks a month.
-- **No automatic alerts:** you have to ask for the current status.
-- **Separate limits:** they apply per account and not across all platforms.
-overall: Punchy Mango is suitable for weekly checks and approved changes. Choose Birch or Adpulse if budgets should be monitored automatically.
-:::
-
-::: tool adpulse
-best: Keeping a monthly budget across several platforms
-Adpulse is management software for agencies and companies with several ad accounts. It combines campaigns from major platforms and provides tools for budgets, reports and performance checks. Its main benefit for this task is budget pacing.
-You define a monthly amount, and Adpulse compares it with the current spend. It can adjust daily budgets so that the total is distributed over the month. Automatic changes require careful settings, especially when campaigns have different priorities. The smallest plan costs $33 a month and covers $3,000 in ad spend. For the example budget of $365, the software would add about 9% to the cost.
-* **Budget pacing:** compares planned and actual monthly spend.
-* **Automatic adjustment:** changes daily budgets according to your settings.
-* **Account overview:** displays several platforms together.
-+ **Clear monthly control:** useful for fixed client budgets.
-+ **Unlimited users:** teams don't pay per person.
-- **High relative cost for small budgets:** manual checks may be sufficient.
-- **Setup required:** rules must match the campaign goals.
-overall: Adpulse makes sense for agencies or businesses with several campaigns. With one small campaign, use the platform settings and a spreadsheet.
-:::
-
-::: tool birch
-best: Automatic budget rules based on performance
-Birch automates advertising tasks on Meta, Google, TikTok and Snapchat. It was previously called Revealbot. Teams use it to change budgets, pause ads and receive notifications according to defined conditions.
-A rule can reduce a budget by 20% if the cost per inquiry stays above $20 for seven days. You can also set a minimum spend so that the rule doesn't react to a single result. Conditions are checked every 15 minutes, and the history documents each action. The $49 Essential plan has no automated rules, so this function requires Pro at $99 a month for up to $10,000 in monthly ad spend.
-* **Nested conditions:** combine cost, spend and time period.
-* **Budget actions:** increase or reduce amounts automatically.
-* **Action history:** explains when and why a rule ran.
-+ **Consistent decisions:** the same criteria apply every day.
-+ **Regular monitoring:** changes don't depend on manual checks.
-- **Rules require Pro:** the entry plan isn't sufficient.
-- **Risk of unsuitable rules:** limited data can trigger the wrong action.
-overall: Birch suits advertisers with several active ads and reliable data. New campaigns should first run without automatic budget changes.
-:::
-
-::: tool privacycards
-best: An additional payment limit for US advertisers
-Privacy provides virtual payment cards for people in the United States. You can create a separate card for one merchant and set a spending limit. The card is connected to your own bank account or debit card.
-For advertising, the card serves as a second safety limit in addition to the campaign budget. The example business could use a monthly limit of $400 for a planned budget of $365. Leave a small margin for taxes and different billing dates. If the limit is too low, a declined payment can interrupt all ads. The Personal plan is free and includes up to 12 new cards a month.
-* **Spending limit:** restricts payments per card.
-* **Merchant lock:** connects a card to one company.
-* **Pause function:** blocks further payments when necessary.
-+ **Independent control:** the limit works outside the ad account.
-+ **Free basic plan:** enough for one or two platforms.
-- **US only:** it isn't available to most international advertisers.
-- **Possible interruption:** a declined payment can stop delivery.
-overall: Privacy is useful as an emergency limit for US businesses. It should never replace a correct campaign budget.
 :::
 
 ### Tools for measuring results

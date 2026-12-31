@@ -122,6 +122,7 @@ This selection is based on each provider's Microsoft Ads documentation, permissi
 
 | Tool | Microsoft Ads access | Main strength | Free option |
 |---|---|---|---|
+| Punchy Mango | Read and write | Ten ad platforms | 15 tasks a month |
 | Microsoft Advertising MCP | Read-only | Official change and policy data | Yes |
 | TrueClicks | Read-only in the chat | Automated audits | Up to $50,000 monthly spend |
 | Coupler.io | Reports | Google and Microsoft in one dataset | One account |
@@ -132,73 +133,26 @@ This selection is based on each provider's Microsoft Ads documentation, permissi
 | Markifact | Read and write | Approved batch edits and workflows | Trial credits |
 | AdKit | Read and write, beta | Drafts | 7-day trial |
 | Synter | Read and write | Audience sync | Read-only server |
-| Punchy Mango | Read and write | Ten ad platforms | 15 tasks a month |
 | Windsor.ai | Reports and selected edits | Low-cost reporting | One account |
 | Supermetrics | Read and write | Permissions and CRM reporting | 14-day trial |
 
-## Tools for audits and analysis
-
-::: tool microsoftadsmcp
-best: Technical users who want free, official read access
-Microsoft Advertising MCP is Microsoft's pilot server for AI assistants. It works with ChatGPT, Claude, GitHub Copilot and other compatible apps, and it's intended for analysis and troubleshooting.
-The change history is its most useful function for accounts with several users. It covers 180 days and shows who made each change, which can explain a sudden increase in cost. The assistant can also check disapprovals, conversion goals and UET tags. Because the server can't edit anything, a person has to complete the recommended work in Microsoft Ads. The pilot status also means that commands or access rules may change.
-* **Policy details:** shows why an ad was disapproved and whether an appeal is possible.
-* **Conversion checks:** retrieves goals and UET tag status.
-* **Performance trends:** compares campaigns, ads and keywords over time.
-+ **No subscription:** Microsoft doesn't charge for the server.
-+ **No risk of edits:** all documented tools are read-only.
-+ **Longer history than most tools here:** useful for investigating older changes.
-- **Technical registration:** ChatGPT and Claude users need the Azure CLI.
-- **Microsoft only:** Google comparisons require another connection.
-overall: Microsoft's server is the best free source for account reviews if you can complete the registration. Choose another product if you want the AI to apply fixes.
-:::
-
-::: tool trueclicks
-best: Search advertisers who want automated audits at no cost
-TrueClicks monitors Google and Microsoft Ads accounts against more than 100 best practices and calculates a score. Its Claude and ChatGPT connection gives the assistant access to these findings as well as performance data.
-This helps if you don't know what to ask. TrueClicks identifies issues such as conflicting settings or budget risks, and the assistant can explain them and set priorities. In the chat, Microsoft accounts are read-only, so the corrections take place in Microsoft Ads. All features are free up to $50,000 in monthly ad spend, and there's no limit on users or accounts. Pricing then starts at $249 a month.
-* **Best practice checks:** reviews settings and campaigns continuously.
-* **Budget monitoring:** tracks spend against monthly targets.
-* **Account score:** shows changes in quality over time.
-+ **Findings are prepared in advance:** you don't depend on the assistant's own audit.
-+ **Generous free limit:** sufficient for most Microsoft-only accounts.
-+ **Google in the same system:** both search accounts can be compared.
-- **No Microsoft edits by chat:** fixes require manual work.
-- **Search focus:** it isn't designed for social campaigns.
-overall: TrueClicks is a strong first choice for diagnosing a neglected account. Pair it with your normal editor, or choose Pipeboard if you also want write access.
-:::
-
-::: tool coupler
-best: Reporting on Google and Microsoft as one search budget
-Coupler.io imports data from more than 400 business apps into spreadsheets, dashboards, warehouses and AI assistants. It offers more than 40 types of Microsoft Ads reports.
-You can combine Microsoft and Google campaigns in one dataset and add sales from a CRM. The assistant can then answer how much each search engine costs per customer, not just per tracked conversion. The combined dataset has to be prepared in Coupler.io first. The free plan includes only one connected account, so a Google comparison requires a paid plan. Direct editing of Microsoft campaigns is listed as coming soon.
-* **Data blending:** aligns columns from several ad platforms.
-* **Scheduled updates:** refreshes reports automatically on paid plans.
-* **Dashboard templates:** shows the same data outside the chat.
-+ **Reliable calculations:** totals are computed before the AI answers.
-+ **Suitable for management reports:** data can also go to Sheets or Looker Studio.
-+ **Long comparison periods:** useful for seasonal search demand.
-- **Not a campaign editor yet:** bids and keywords have to be changed elsewhere.
-- **More preparation than a direct connector:** you select reports and columns yourself.
-overall: Coupler.io is the right choice for deciding how to split a search budget. For disapprovals and daily campaign work, use a direct connection.
-:::
-
-::: tool windsor
-best: A low-cost reporting connection for a small account
-Windsor.ai connects more than 350 marketing and sales sources to AI tools, spreadsheets and databases. For Microsoft Ads, it provides around 150 dimensions and also works in ChatGPT, Claude and Copilot.
-Its focus is reporting, but a limited set of actions is available, such as pausing items, editing daily budgets and adding negative keywords. It can't create Microsoft campaigns, add keywords or change keyword bids. For that work, use Microsoft Ads or a dedicated campaign tool. Use the qualified conversions field in your prompts, because the documentation describes the older conversion field as outdated. Data may be several hours old, so Windsor.ai is less suitable for checking a change you've just made.
-* **Detailed reports:** covers devices, locations, search terms and audiences.
-* **Cross-channel data:** adds Google Ads, analytics or CRM results.
-* **Selected actions:** pauses items, updates daily budgets and adds negative keywords.
-+ **Permanent free plan:** one source and one account with 30 days of history.
-+ **Fast to connect:** native apps are available for major AI assistants.
-+ **Many users on paid plans:** Basic doesn't charge per seat.
-- **Incomplete campaign tools:** complex builds need another product.
-- **Delayed data:** it isn't intended for real-time checks.
-overall: Windsor.ai works well for a small account that needs regular questions answered. Advertisers who edit keywords every week should consider PaidSync or Opteo.
-:::
-
 ## Tools for managing Microsoft campaigns
+
+::: tool mango
+best: Including Microsoft in reviews of all ad channels
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) with ten ad platforms. It's aimed at small businesses that manage several channels and don't want to review each platform separately.
+For Microsoft, it reports spend, results and cost per result, and it finds disapproved ads, broken links and tracking problems. It can pause ads, adjust budgets and create a paused search campaign for website traffic. Each change needs approval, and a daily spending limit applies per ad account. It can't show search terms, add negative keywords or change bid strategies, so it covers monitoring better than detailed search optimization.
+* **Account checks:** looks for rejected ads and broken destination links.
+* **Channel overview:** compares Microsoft with Google, Meta and other platforms.
+* **Budget protection:** the daily limit can only be raised by the account owner.
++ **One review for several channels:** smaller accounts aren't overlooked.
++ **Approval for each change:** Microsoft bids and budgets stay as they are until you agree.
++ **Free plan:** enough for a weekly review of one Microsoft account.
+- **No search term tools:** keyword cleanup requires another product.
+- **Traffic campaigns only:** new Microsoft campaigns can't optimize for sales or leads.
+- **One login:** there are no separate accounts for teammates.
+overall: Punchy Mango is suitable for a small company with ads on several platforms. If Microsoft search is a major channel, use a specialist.
+:::
 
 ::: tool pipeboard
 best: Accounts that rely on Google Import
@@ -305,22 +259,6 @@ The audience sync is the main difference from other low-cost options. You can tr
 overall: Synter is a good option if customer data plays a role in your search strategy. For import problems, Pipeboard is more suitable.
 :::
 
-::: tool mango
-best: Including Microsoft in reviews of all ad channels
-Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) with ten ad platforms. It's aimed at small businesses that manage several channels and don't want to review each platform separately.
-For Microsoft, it reports spend, results and cost per result, and it finds disapproved ads, broken links and tracking problems. It can pause ads, adjust budgets and create a paused search campaign for website traffic. Each change needs approval, and a daily spending limit applies per ad account. It can't show search terms, add negative keywords or change bid strategies, so it covers monitoring better than detailed search optimization.
-* **Account checks:** looks for rejected ads and broken destination links.
-* **Channel overview:** compares Microsoft with Google, Meta and other platforms.
-* **Budget protection:** the daily limit can only be raised by the account owner.
-+ **One review for several channels:** smaller accounts aren't overlooked.
-+ **Approval for each change:** Microsoft bids and budgets stay as they are until you agree.
-+ **Free plan:** enough for a weekly review of one Microsoft account.
-- **No search term tools:** keyword cleanup requires another product.
-- **Traffic campaigns only:** new Microsoft campaigns can't optimize for sales or leads.
-- **One login:** there are no separate accounts for teammates.
-overall: Punchy Mango is suitable for a small company with ads on several platforms. If Microsoft search is a major channel, use a specialist.
-:::
-
 ::: tool supermetrics
 best: Companies with strict permissions and CRM reporting
 Supermetrics is an established marketing data platform with connections to ad networks, CRM systems, dashboards and AI assistants. It supports both Microsoft Ads reporting and campaign management.
@@ -334,6 +272,68 @@ Write access is disabled by default and has to be enabled for individual account
 - **Limited Starter plan:** two data sources and one user.
 - **Cost:** difficult to justify for a small Microsoft budget.
 overall: Supermetrics is a good choice for larger marketing teams. Small businesses can answer the same basic questions with Windsor.ai or Microsoft's server.
+:::
+
+## Tools for audits and analysis
+
+::: tool microsoftadsmcp
+best: Technical users who want free, official read access
+Microsoft Advertising MCP is Microsoft's pilot server for AI assistants. It works with ChatGPT, Claude, GitHub Copilot and other compatible apps, and it's intended for analysis and troubleshooting.
+The change history is its most useful function for accounts with several users. It covers 180 days and shows who made each change, which can explain a sudden increase in cost. The assistant can also check disapprovals, conversion goals and UET tags. Because the server can't edit anything, a person has to complete the recommended work in Microsoft Ads. The pilot status also means that commands or access rules may change.
+* **Policy details:** shows why an ad was disapproved and whether an appeal is possible.
+* **Conversion checks:** retrieves goals and UET tag status.
+* **Performance trends:** compares campaigns, ads and keywords over time.
++ **No subscription:** Microsoft doesn't charge for the server.
++ **No risk of edits:** all documented tools are read-only.
++ **Longer history than most tools here:** useful for investigating older changes.
+- **Technical registration:** ChatGPT and Claude users need the Azure CLI.
+- **Microsoft only:** Google comparisons require another connection.
+overall: Microsoft's server is the best free source for account reviews if you can complete the registration. Choose another product if you want the AI to apply fixes.
+:::
+
+::: tool trueclicks
+best: Search advertisers who want automated audits at no cost
+TrueClicks monitors Google and Microsoft Ads accounts against more than 100 best practices and calculates a score. Its Claude and ChatGPT connection gives the assistant access to these findings as well as performance data.
+This helps if you don't know what to ask. TrueClicks identifies issues such as conflicting settings or budget risks, and the assistant can explain them and set priorities. In the chat, Microsoft accounts are read-only, so the corrections take place in Microsoft Ads. All features are free up to $50,000 in monthly ad spend, and there's no limit on users or accounts. Pricing then starts at $249 a month.
+* **Best practice checks:** reviews settings and campaigns continuously.
+* **Budget monitoring:** tracks spend against monthly targets.
+* **Account score:** shows changes in quality over time.
++ **Findings are prepared in advance:** you don't depend on the assistant's own audit.
++ **Generous free limit:** sufficient for most Microsoft-only accounts.
++ **Google in the same system:** both search accounts can be compared.
+- **No Microsoft edits by chat:** fixes require manual work.
+- **Search focus:** it isn't designed for social campaigns.
+overall: TrueClicks is a strong first choice for diagnosing a neglected account. Pair it with your normal editor, or choose Pipeboard if you also want write access.
+:::
+
+::: tool coupler
+best: Reporting on Google and Microsoft as one search budget
+Coupler.io imports data from more than 400 business apps into spreadsheets, dashboards, warehouses and AI assistants. It offers more than 40 types of Microsoft Ads reports.
+You can combine Microsoft and Google campaigns in one dataset and add sales from a CRM. The assistant can then answer how much each search engine costs per customer, not just per tracked conversion. The combined dataset has to be prepared in Coupler.io first. The free plan includes only one connected account, so a Google comparison requires a paid plan. Direct editing of Microsoft campaigns is listed as coming soon.
+* **Data blending:** aligns columns from several ad platforms.
+* **Scheduled updates:** refreshes reports automatically on paid plans.
+* **Dashboard templates:** shows the same data outside the chat.
++ **Reliable calculations:** totals are computed before the AI answers.
++ **Suitable for management reports:** data can also go to Sheets or Looker Studio.
++ **Long comparison periods:** useful for seasonal search demand.
+- **Not a campaign editor yet:** bids and keywords have to be changed elsewhere.
+- **More preparation than a direct connector:** you select reports and columns yourself.
+overall: Coupler.io is the right choice for deciding how to split a search budget. For disapprovals and daily campaign work, use a direct connection.
+:::
+
+::: tool windsor
+best: A low-cost reporting connection for a small account
+Windsor.ai connects more than 350 marketing and sales sources to AI tools, spreadsheets and databases. For Microsoft Ads, it provides around 150 dimensions and also works in ChatGPT, Claude and Copilot.
+Its focus is reporting, but a limited set of actions is available, such as pausing items, editing daily budgets and adding negative keywords. It can't create Microsoft campaigns, add keywords or change keyword bids. For that work, use Microsoft Ads or a dedicated campaign tool. Use the qualified conversions field in your prompts, because the documentation describes the older conversion field as outdated. Data may be several hours old, so Windsor.ai is less suitable for checking a change you've just made.
+* **Detailed reports:** covers devices, locations, search terms and audiences.
+* **Cross-channel data:** adds Google Ads, analytics or CRM results.
+* **Selected actions:** pauses items, updates daily budgets and adds negative keywords.
++ **Permanent free plan:** one source and one account with 30 days of history.
++ **Fast to connect:** native apps are available for major AI assistants.
++ **Many users on paid plans:** Basic doesn't charge per seat.
+- **Incomplete campaign tools:** complex builds need another product.
+- **Delayed data:** it isn't intended for real-time checks.
+overall: Windsor.ai works well for a small account that needs regular questions answered. Advertisers who edit keywords every week should consider PaidSync or Opteo.
 :::
 
 ## Which Microsoft Ads connection should you choose?

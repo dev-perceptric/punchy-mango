@@ -59,6 +59,7 @@ The software plans start with five days for $1 and then renew at the full price.
 
 | Tool | Main task | Normal starting price | Replaces this part of QuickAds |
 |---|---|---|---|
+| Punchy Mango | Creation and campaigns | Free, Plus is $29 a month | Creation and publishing |
 | Meta Ad Library | Research | Free | Competitor search on Meta |
 | WinningHunter | Research | $49 a month | Ad library with store data |
 | Product Studio | Product images | Free | Simple product photos |
@@ -67,10 +68,56 @@ The software plans start with five days for $1 and then renew at the full price.
 | VidAU | AI video | $15 a month | Creative production |
 | Tagshop | UGC-style video | $14 a month, billed yearly | Avatar ads |
 | AdsTurbo | Video variations | $8.90 credit pack | Occasional video production |
-| Punchy Mango | Creation and campaigns | Free, Plus is $29 a month | Creation and publishing |
 | Synthesys | Video analysis and creation | $29 a month | Research-based video |
 | Superside Pro (Superads) | Performance analysis | $499 a month | Data-based concepts |
 | Billo | Real creator videos | $1,000 pack | Influencer production |
+
+## Alternatives for campaigns, analysis and creators
+
+::: tool mango
+best: Creating an ad and preparing the campaign in an AI chat
+Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It generates images, videos and voices, creates campaigns and summarizes results through a conversation. Ten advertising platforms are supported, including Meta, Google, TikTok and LinkedIn.
+QuickAds offers publishing to Meta and Google from $249 a month. Punchy Mango includes campaign setup on its free plan with one ad account, 15 tasks a month and $1 of creative credit. Plus costs $29 for three accounts and unlimited tasks. AI generation is paid separately with credits. There's no ad library, so you should complete competitor research first and then provide the chosen idea.
+* **AI creatives:** offers 29 models for visual and audio content.
+* **Campaign setup:** creates new campaigns in a paused state.
+* **Account review:** reports rejected ads, broken links and possible waste.
++ **Launch without a large plan:** campaign functions are available from Free.
++ **Approval for changes:** nothing is edited before you agree.
++ **Broad platform support:** more networks than QuickAds Scale.
+- **No competitor database:** Discover or another library is still needed.
+- **Additional creative costs:** credits aren't unlimited on paid plans.
+overall: Punchy Mango suits small teams that want to continue from an idea to a campaign. For research, storyboards and claims checks, QuickAds is the stronger product.
+:::
+
+::: tool superads
+best: Creating new concepts from your own performance data
+Superads is now called Superside Pro. It connects to advertising accounts, analyzes creatives and groups results by features such as message or format. It's intended for brands and agencies that already run a larger number of ads.
+QuickAds begins with market research, while Superside Pro uses your performance data together with competitors and social signals. It suggests concepts that can be completed by AI and professional designers. The price is $499 a month without additional fees for users, accounts or ad spend. Creative work by the Superside team is charged separately, with a fixed price before the work begins.
+* **Creative analysis:** explains results by visual and written elements.
+* **Concept suggestions:** connects account data with market signals.
+* **Design service:** produces selected concepts on request.
++ **Relevant recommendations:** ideas are based on your own ads.
++ **Unlimited seats:** larger teams can work together.
++ **14-day trial:** allows you to test it with real account data.
+- **High entry price:** it costs more than all self-service QuickAds plans.
+- **Data required:** new accounts receive less useful analysis.
+overall: Superside Pro is worth considering for established teams with many active ads. A new brand should first build performance data with a less expensive tool.
+:::
+
+::: tool billo
+best: Videos with real people and the physical product
+Billo is a marketplace for user-generated content. Brands create a brief, select creators and send them the product. The creators film demonstrations, testimonials or other short videos that can be used in advertising.
+QuickAds also offers creator content, but Billo specializes in it. The Essential pack costs $1,000 and covers up to ten videos. There's no monthly subscription, and the balance is valid for 12 months. In contrast to AI avatars, real creators can show handling, texture and their own experience. Plan enough time for selection, shipping, filming and corrections.
+* **Creator marketplace:** helps you find people who match the audience.
+* **Structured brief:** defines scenes, message and requirements.
+* **Creative analysis:** supports the evaluation of video content.
++ **Authentic product use:** creators can demonstrate the real item.
++ **No subscription:** the balance can be distributed over a year.
++ **Refund option:** unused money can be refunded within 30 days.
+- **High first payment:** small tests cost more than with AI.
+- **Longer production:** delivery and filming take time.
+overall: Billo is the right choice if credibility and a real demonstration are important. AI tools are more suitable for quick drafts and simple variations.
+:::
 
 ## Alternatives for ad research
 
@@ -211,53 +258,6 @@ This is similar to the research-based storyboards of QuickAds. The important dif
 - **Library on a higher plan:** complete research costs $119 a month.
 - **Strong video focus:** static ads play a secondary role.
 overall: Synthesys is a strong alternative for teams that mainly use video. If you also need images and pre-testing, QuickAds is more complete.
-:::
-
-## Alternatives for campaigns, analysis and creators
-
-::: tool mango
-best: Creating an ad and preparing the campaign in an AI chat
-Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It generates images, videos and voices, creates campaigns and summarizes results through a conversation. Ten advertising platforms are supported, including Meta, Google, TikTok and LinkedIn.
-QuickAds offers publishing to Meta and Google from $249 a month. Punchy Mango includes campaign setup on its free plan with one ad account, 15 tasks a month and $1 of creative credit. Plus costs $29 for three accounts and unlimited tasks. AI generation is paid separately with credits. There's no ad library, so you should complete competitor research first and then provide the chosen idea.
-* **AI creatives:** offers 29 models for visual and audio content.
-* **Campaign setup:** creates new campaigns in a paused state.
-* **Account review:** reports rejected ads, broken links and possible waste.
-+ **Launch without a large plan:** campaign functions are available from Free.
-+ **Approval for changes:** nothing is edited before you agree.
-+ **Broad platform support:** more networks than QuickAds Scale.
-- **No competitor database:** Discover or another library is still needed.
-- **Additional creative costs:** credits aren't unlimited on paid plans.
-overall: Punchy Mango suits small teams that want to continue from an idea to a campaign. For research, storyboards and claims checks, QuickAds is the stronger product.
-:::
-
-::: tool superads
-best: Creating new concepts from your own performance data
-Superads is now called Superside Pro. It connects to advertising accounts, analyzes creatives and groups results by features such as message or format. It's intended for brands and agencies that already run a larger number of ads.
-QuickAds begins with market research, while Superside Pro uses your performance data together with competitors and social signals. It suggests concepts that can be completed by AI and professional designers. The price is $499 a month without additional fees for users, accounts or ad spend. Creative work by the Superside team is charged separately, with a fixed price before the work begins.
-* **Creative analysis:** explains results by visual and written elements.
-* **Concept suggestions:** connects account data with market signals.
-* **Design service:** produces selected concepts on request.
-+ **Relevant recommendations:** ideas are based on your own ads.
-+ **Unlimited seats:** larger teams can work together.
-+ **14-day trial:** allows you to test it with real account data.
-- **High entry price:** it costs more than all self-service QuickAds plans.
-- **Data required:** new accounts receive less useful analysis.
-overall: Superside Pro is worth considering for established teams with many active ads. A new brand should first build performance data with a less expensive tool.
-:::
-
-::: tool billo
-best: Videos with real people and the physical product
-Billo is a marketplace for user-generated content. Brands create a brief, select creators and send them the product. The creators film demonstrations, testimonials or other short videos that can be used in advertising.
-QuickAds also offers creator content, but Billo specializes in it. The Essential pack costs $1,000 and covers up to ten videos. There's no monthly subscription, and the balance is valid for 12 months. In contrast to AI avatars, real creators can show handling, texture and their own experience. Plan enough time for selection, shipping, filming and corrections.
-* **Creator marketplace:** helps you find people who match the audience.
-* **Structured brief:** defines scenes, message and requirements.
-* **Creative analysis:** supports the evaluation of video content.
-+ **Authentic product use:** creators can demonstrate the real item.
-+ **No subscription:** the balance can be distributed over a year.
-+ **Refund option:** unused money can be refunded within 30 days.
-- **High first payment:** small tests cost more than with AI.
-- **Longer production:** delivery and filming take time.
-overall: Billo is the right choice if credibility and a real demonstration are important. AI tools are more suitable for quick drafts and simple variations.
 :::
 
 ## Which QuickAds alternative should you choose?

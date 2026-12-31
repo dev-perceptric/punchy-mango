@@ -50,6 +50,7 @@ Other countries use different claim lists and label rules. A sentence approved f
 
 | Tool | Best for | Starting price | Task |
 |---|---|---|---|
+| Punchy Mango | Checking rejected ads | Free plan, paid from $29/month | Campaigns |
 | Consensus | Finding studies | Free plan, Pro $20/month | Evidence |
 | Claude | Writing from approved claims | Free plan, Pro $20/month | Ad copy |
 | Foreplay | Collecting ad formats | $49/month | Research |
@@ -59,9 +60,67 @@ Other countries use different claim lists and label rules. A sentence approved f
 | Google Ads | Specific product searches | No platform fee | Advertising |
 | Meta Ads Manager | Product discovery | No platform fee | Advertising |
 | Amazon Ads | Purchases on Amazon | No platform fee | Advertising |
-| Punchy Mango | Checking rejected ads | Free plan, paid from $29/month | Campaigns |
 | Skio | Subscriptions | $599/month | Repeat orders |
 | Lebesgue | Customer value and profit | Free plan, paid from $79/month | Analysis |
+
+## Advertising platforms and campaign control
+
+::: tool mango
+best: Reviewing rejected ads and preparing replacements
+Punchy Mango brings ad accounts from ten platforms into ChatGPT, Claude or Cursor (now Grok Build). You can review rejections, campaign results and broken links by asking questions.
+Paste your approved claims into the conversation before you ask for a replacement ad. The assistant can list rejected ads with the reported reason and create a new version for your approval. It can also show which ads spend money without results. It has no built-in knowledge of your evidence and can't confirm that a sentence is lawful. The free plan covers one ad account and 15 tasks a month, while Plus costs $29.
+* **Rejection overview:** collects affected ads and reasons across accounts.
+* **Replacement drafts:** writes a new version from the wording you supply.
+* **Waste check:** compares spend, purchases and cost per result.
++ **Several platforms together:** Meta, Google and Amazon can be reviewed in one conversation.
++ **Human approval:** no replacement goes live without your confirmation.
+- **No legal assessment:** compliance has to be reviewed separately.
+- **No repeat purchase data:** it can't calculate customer lifetime value.
+- **No automatic warning:** you need to ask about new rejections.
+overall: Punchy Mango is useful for small teams that manage ads on several platforms. It should follow the claim review and can't replace it.
+:::
+
+::: tool googleads
+best: Reaching people who search for a specific supplement
+Google Ads offers Search and Shopping campaigns for products people already want to buy. For supplements, this can include searches for an ingredient, format, quantity or brand.
+Start with product terms such as "vitamin D drops" and avoid diseases or symptoms as keywords. Your ad and landing page should repeat verifiable facts, such as serving size and price. Compare the ingredients with Google's unsupported substances before you submit products. A rejected page can affect several ads, so check descriptions, reviews and downloadable information as well.
+* **Search campaigns:** display text ads for selected product terms.
+* **Shopping campaigns:** show images, prices and reviews from a product feed.
+* **Policy manager:** lists restrictions and offers appeals.
++ **Clear purchase intent:** product searches require less explanation.
++ **Control through keywords:** you can exclude medical search terms.
+- **Limited demand for new ingredients:** unfamiliar products have few searches.
+- **Website is reviewed too:** correcting only the ad may not solve a rejection.
+overall: Google Ads is a sensible first channel for supplements with established demand. New product types usually need explanation through video or social media as well.
+:::
+
+::: tool metaads
+best: Introducing a product as part of a daily routine
+Meta Ads Manager reaches people on Facebook and Instagram who aren't actively searching. This makes it relevant for new formats, flavors and product combinations.
+Set the minimum age to 18 and present the product through preparation, serving size or everyday use. Avoid questions such as "Do you suffer from exhaustion?", which imply a personal characteristic. Review automatic text suggestions and creative enhancements individually, because Meta's system doesn't know your approved claims. Measure new customers and their later orders in addition to the first purchase, especially if you offer subscriptions.
+* **Age settings:** limit delivery to permitted adults.
+* **Creator ads:** use content from a partner's profile.
+* **Creative testing:** compares presentations under controlled conditions.
++ **Good for unfamiliar products:** video can explain use and format.
++ **Wide range of formats:** images, Stories and Reels support one campaign.
+- **Rejections can be difficult to interpret:** the message may name only a general policy.
+- **Automatic changes carry risk:** generated text could add an unsupported benefit.
+overall: Meta suits brands that can explain a product without medical promises. If your main message depends on a disease, advertising there isn't an appropriate solution.
+:::
+
+::: tool amazonads
+best: Competing for product searches inside Amazon
+Amazon Ads promotes listings to shoppers on Amazon. Sponsored Products appears in search results and on product pages, and you pay when somebody clicks.
+Begin with exact combinations of ingredient, form and quantity. The search term report shows which wording leads to orders and which irrelevant terms you should exclude. Every bullet point, image and review excerpt on the listing should follow the same claim list as your website. Check Amazon's current product documentation and testing requirements before you send stock, because supplements are subject to additional controls.
+* **Sponsored Products:** promotes individual listings near relevant results.
+* **Search term report:** shows queries, clicks and orders.
+* **Product targeting:** places an ad near selected products or categories.
++ **Shoppers are close to a purchase:** they compare size, price and delivery.
++ **Direct sales measurement:** ad and order happen in the same system.
+- **Strong price competition:** similar products appear next to each other.
+- **Limited customer relationship:** Amazon controls much of the contact.
+overall: Amazon Ads is suitable for approved products with competitive prices and reviews. Brands that depend on subscriptions through their own store should calculate both channels separately.
+:::
 
 ## Research and approved copy
 
@@ -149,65 +208,6 @@ Create separate rules for spam, delivery questions and health topics. Questions 
 - **Health questions need people:** automated replies may give unsuitable advice.
 - **Meta channels only:** TikTok and Amazon comments need other processes.
 overall: CommentGuard is worthwhile when ads receive more comments than your team can check daily. Limit automatic answers to orders and delivery.
-:::
-
-## Advertising platforms and campaign control
-
-::: tool googleads
-best: Reaching people who search for a specific supplement
-Google Ads offers Search and Shopping campaigns for products people already want to buy. For supplements, this can include searches for an ingredient, format, quantity or brand.
-Start with product terms such as "vitamin D drops" and avoid diseases or symptoms as keywords. Your ad and landing page should repeat verifiable facts, such as serving size and price. Compare the ingredients with Google's unsupported substances before you submit products. A rejected page can affect several ads, so check descriptions, reviews and downloadable information as well.
-* **Search campaigns:** display text ads for selected product terms.
-* **Shopping campaigns:** show images, prices and reviews from a product feed.
-* **Policy manager:** lists restrictions and offers appeals.
-+ **Clear purchase intent:** product searches require less explanation.
-+ **Control through keywords:** you can exclude medical search terms.
-- **Limited demand for new ingredients:** unfamiliar products have few searches.
-- **Website is reviewed too:** correcting only the ad may not solve a rejection.
-overall: Google Ads is a sensible first channel for supplements with established demand. New product types usually need explanation through video or social media as well.
-:::
-
-::: tool metaads
-best: Introducing a product as part of a daily routine
-Meta Ads Manager reaches people on Facebook and Instagram who aren't actively searching. This makes it relevant for new formats, flavors and product combinations.
-Set the minimum age to 18 and present the product through preparation, serving size or everyday use. Avoid questions such as "Do you suffer from exhaustion?", which imply a personal characteristic. Review automatic text suggestions and creative enhancements individually, because Meta's system doesn't know your approved claims. Measure new customers and their later orders in addition to the first purchase, especially if you offer subscriptions.
-* **Age settings:** limit delivery to permitted adults.
-* **Creator ads:** use content from a partner's profile.
-* **Creative testing:** compares presentations under controlled conditions.
-+ **Good for unfamiliar products:** video can explain use and format.
-+ **Wide range of formats:** images, Stories and Reels support one campaign.
-- **Rejections can be difficult to interpret:** the message may name only a general policy.
-- **Automatic changes carry risk:** generated text could add an unsupported benefit.
-overall: Meta suits brands that can explain a product without medical promises. If your main message depends on a disease, advertising there isn't an appropriate solution.
-:::
-
-::: tool amazonads
-best: Competing for product searches inside Amazon
-Amazon Ads promotes listings to shoppers on Amazon. Sponsored Products appears in search results and on product pages, and you pay when somebody clicks.
-Begin with exact combinations of ingredient, form and quantity. The search term report shows which wording leads to orders and which irrelevant terms you should exclude. Every bullet point, image and review excerpt on the listing should follow the same claim list as your website. Check Amazon's current product documentation and testing requirements before you send stock, because supplements are subject to additional controls.
-* **Sponsored Products:** promotes individual listings near relevant results.
-* **Search term report:** shows queries, clicks and orders.
-* **Product targeting:** places an ad near selected products or categories.
-+ **Shoppers are close to a purchase:** they compare size, price and delivery.
-+ **Direct sales measurement:** ad and order happen in the same system.
-- **Strong price competition:** similar products appear next to each other.
-- **Limited customer relationship:** Amazon controls much of the contact.
-overall: Amazon Ads is suitable for approved products with competitive prices and reviews. Brands that depend on subscriptions through their own store should calculate both channels separately.
-:::
-
-::: tool mango
-best: Reviewing rejected ads and preparing replacements
-Punchy Mango brings ad accounts from ten platforms into ChatGPT, Claude or Cursor (now Grok Build). You can review rejections, campaign results and broken links by asking questions.
-Paste your approved claims into the conversation before you ask for a replacement ad. The assistant can list rejected ads with the reported reason and create a new version for your approval. It can also show which ads spend money without results. It has no built-in knowledge of your evidence and can't confirm that a sentence is lawful. The free plan covers one ad account and 15 tasks a month, while Plus costs $29.
-* **Rejection overview:** collects affected ads and reasons across accounts.
-* **Replacement drafts:** writes a new version from the wording you supply.
-* **Waste check:** compares spend, purchases and cost per result.
-+ **Several platforms together:** Meta, Google and Amazon can be reviewed in one conversation.
-+ **Human approval:** no replacement goes live without your confirmation.
-- **No legal assessment:** compliance has to be reviewed separately.
-- **No repeat purchase data:** it can't calculate customer lifetime value.
-- **No automatic warning:** you need to ask about new rejections.
-overall: Punchy Mango is useful for small teams that manage ads on several platforms. It should follow the claim review and can't replace it.
 :::
 
 ## Repeat orders and profit

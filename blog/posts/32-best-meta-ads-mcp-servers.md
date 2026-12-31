@@ -42,12 +42,12 @@ Meta states that using its MCP server isn't by itself likely to cause an account
 
 | Server | Type | Creates campaigns | Notable function |
 |---|---|---|---|
+| Punchy Mango | Hosted | Yes | AI creatives and required approval |
 | Meta Ads MCP server | Official, hosted | Yes | Budget rules enforced by Meta |
 | Pipeboard | Hosted | Yes | Duplication and bulk edits |
 | Superscale | Hosted | Yes | Store data and creative production |
 | Opus Growth | Hosted | Yes | Placement previews |
 | AdKit | Hosted | Yes | Visual drafts and competitor ads |
-| Punchy Mango | Hosted | Yes | AI creatives and required approval |
 | Markifact | Hosted | Yes | Catalog ads and workflows |
 | Windsor.ai | Hosted | Yes | Low-cost reporting |
 | groas | Hosted | Yes | Prepaid credits |
@@ -55,6 +55,40 @@ Meta states that using its MCP server isn't by itself likely to cause an account
 | ArmaVita | Open source | Yes | Change plans before edits |
 | meta-ads-mcp by mikusnuz | Open source | Yes | 134 tools with a simple installation |
 | Meta Ads Analyzer | Open source | No | Analysis guides for Claude Code |
+
+## Servers with creative tools
+
+::: tool mango
+best: Small businesses that need a simple ad and campaign
+Punchy Mango is an AI advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and offers a creative studio with 29 image, video and audio models.
+For Meta, it can prepare the text and visual, create a paused campaign and check for rejected ads, unavailable links or tracking problems. Campaign goals include sales, leads, traffic and views, and it can also create lead forms and show recent signups. Every change needs approval, and a separate daily limit protects each ad account. Performance data is limited to basic metrics for up to 90 days. Frequency, placement and age breakdowns aren't included.
+* **Creative studio:** displays the price before an image or video is generated.
+* **Lead forms:** creates forms and lists signups.
+* **Account checks:** looks for delivery and tracking issues.
++ **Simple campaign process:** suitable for users with little Ads Manager experience.
++ **Fixed safeguards:** approval and spending limits are enabled from the start.
++ **Additional channels:** the same creative can be used on other platforms.
+- **No catalog ads or A/B tests:** the options for larger stores are limited.
+- **No customer lists:** uploaded audiences aren't supported.
+- **Limited analysis:** creative fatigue can't be checked by frequency.
+overall: Punchy Mango suits small businesses with a manageable number of campaigns. Performance teams should select Pipeboard, Superscale or Meta's server.
+:::
+
+::: tool superscale
+best: Online stores that connect creative decisions with sales
+Superscale creates static and video ads and evaluates their performance on Meta and Google. It works in its own app and through Claude, ChatGPT and Grok, with a focus on ecommerce.
+The server can combine Meta metrics with Shopify orders and Google Analytics data. It identifies successful ads with declining results and helps you develop a replacement in the brand's style. Proposed campaign changes appear as cards and are only published after confirmation. This makes it more useful for ongoing creative testing than a server that only returns reports. Video generation can use a significant share of the monthly credits, however.
+* **Creative analysis:** shows which messages and formats perform well.
+* **Store data:** compares Meta conversions with Shopify sales.
+* **Competitor research:** reviews messages used by similar brands.
+* **Ad generation:** produces image and video variants.
++ **Direct path from result to new ad:** analysis and production use the same data.
++ **Clear publishing step:** changes remain proposals until approved.
++ **Free daily credits:** you can explore the product before paying.
+- **Limited to Meta and Google campaigns:** other ad networks need another tool.
+- **Costs per brand:** Pro includes two brands, and more are charged separately.
+overall: Superscale is the best fit for online stores that need new ads regularly. Advertisers without creative needs can use a less expensive reporting server.
+:::
 
 ## Meta's official server
 
@@ -152,40 +186,6 @@ For Meta, it can analyze performance, create campaigns and produce image ads bas
 - **No Meta undo:** incorrect edits have to be reversed manually.
 - **Narrower Meta support:** catalogs and tests are missing.
 overall: groas makes sense for occasional campaign work. Advertisers who manage Meta every day should choose a specialist or a flat-rate plan.
-:::
-
-## Servers with creative tools
-
-::: tool superscale
-best: Online stores that connect creative decisions with sales
-Superscale creates static and video ads and evaluates their performance on Meta and Google. It works in its own app and through Claude, ChatGPT and Grok, with a focus on ecommerce.
-The server can combine Meta metrics with Shopify orders and Google Analytics data. It identifies successful ads with declining results and helps you develop a replacement in the brand's style. Proposed campaign changes appear as cards and are only published after confirmation. This makes it more useful for ongoing creative testing than a server that only returns reports. Video generation can use a significant share of the monthly credits, however.
-* **Creative analysis:** shows which messages and formats perform well.
-* **Store data:** compares Meta conversions with Shopify sales.
-* **Competitor research:** reviews messages used by similar brands.
-* **Ad generation:** produces image and video variants.
-+ **Direct path from result to new ad:** analysis and production use the same data.
-+ **Clear publishing step:** changes remain proposals until approved.
-+ **Free daily credits:** you can explore the product before paying.
-- **Limited to Meta and Google campaigns:** other ad networks need another tool.
-- **Costs per brand:** Pro includes two brands, and more are charged separately.
-overall: Superscale is the best fit for online stores that need new ads regularly. Advertisers without creative needs can use a less expensive reporting server.
-:::
-
-::: tool mango
-best: Small businesses that need a simple ad and campaign
-Punchy Mango is an AI advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and offers a creative studio with 29 image, video and audio models.
-For Meta, it can prepare the text and visual, create a paused campaign and check for rejected ads, unavailable links or tracking problems. Campaign goals include sales, leads, traffic and views, and it can also create lead forms and show recent signups. Every change needs approval, and a separate daily limit protects each ad account. Performance data is limited to basic metrics for up to 90 days. Frequency, placement and age breakdowns aren't included.
-* **Creative studio:** displays the price before an image or video is generated.
-* **Lead forms:** creates forms and lists signups.
-* **Account checks:** looks for delivery and tracking issues.
-+ **Simple campaign process:** suitable for users with little Ads Manager experience.
-+ **Fixed safeguards:** approval and spending limits are enabled from the start.
-+ **Additional channels:** the same creative can be used on other platforms.
-- **No catalog ads or A/B tests:** the options for larger stores are limited.
-- **No customer lists:** uploaded audiences aren't supported.
-- **Limited analysis:** creative fatigue can't be checked by frequency.
-overall: Punchy Mango suits small businesses with a manageable number of campaigns. Performance teams should select Pipeboard, Superscale or Meta's server.
 :::
 
 ## Servers for reporting and existing campaigns

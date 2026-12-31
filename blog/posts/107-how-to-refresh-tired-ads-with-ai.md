@@ -186,13 +186,13 @@ Higher budgets and small audiences may require faster production. For TikTok per
 | Meta Ads Manager | Fatigue diagnosis | Free | Analysis |
 | Motion | Patterns across many ads | Custom price | Analysis |
 | Madgicx | Meta monitoring and new images | $45 a month | Analysis and creation |
+| Punchy Mango | Analysis and replacement by chat | Free, then $29 a month | Analysis and creation |
 | Foreplay | Research and briefs | $49 a month | Planning |
 | Atria | Variations of winning ads | $39 a month, billed yearly | Planning and creation |
 | Pencil | Selecting between many versions | $14 a month | Creation |
 | Runway | Performance-based video ads | $15 a month | Creation |
 | AdsTurbo | Low-cost video variations | $8.90 in credits | Creation |
 | TikTok Symphony | New TikTok openings | Free | Creation |
-| Punchy Mango | Analysis and replacement by chat | Free, then $29 a month | Analysis and creation |
 | Marpipe | New catalog designs | $199 a month | Creation |
 | Descript | Reusing recorded footage | Free, then $24 a month | Editing |
 
@@ -240,37 +240,21 @@ It covers the path from step 1 to step 6. You can find a declining ad, create a 
 overall: Madgicx fits Meta-focused stores with regular ad changes. Advertisers with several main platforms should consider a wider tool.
 :::
 
-## Tools for planning the next concept
-
-::: tool foreplay
-best: Finding references and preparing a precise creative brief
-Foreplay helps marketing teams save ads, organize research and create briefs. Its library includes examples from Meta, TikTok and LinkedIn, and higher plans track competitors and your own results.
-Use it in step 3 if new ideas remain too similar to the original ad. Compare how brands in other categories demonstrate quality, price or durability. Then add your message, scenes and production notes to a brief. Basic costs $49 a month after a seven-day trial. Atria is preferable if the software should also create the visual.
-* **Ad boards:** group references by message or format.
-* **Storyboards:** define scenes for a creator or editor.
-* **Competitor tracking:** follows new creatives on eligible plans.
-+ **Useful outside perspective:** other categories can suggest new structures.
-+ **Clear production handoff:** references and instructions stay connected.
-- **No complete ad generation:** another person or tool creates the file.
-- **Subscription for occasional research:** Meta's free Ad Library may be sufficient.
-overall: Foreplay is a good investment for teams that brief designers or creators regularly. Solo advertisers can start with free research.
-:::
-
-::: tool atria
-best: Creating new versions of an existing successful ad
-Atria connects ad research, analysis and AI creative production. Its strategist, Raya, reviews concepts and can suggest new messages, scripts and visual variations.
-The iteration function is particularly relevant for step 3. Provide the original ad, define what must stay the same and create versions with a different person, location or argument. Maker costs $39 a month on yearly billing but doesn't connect to an ad account. Core costs $129 and includes performance data from five accounts. Pencil is less expensive if you only need a limited number of generated assets.
-* **Ad iteration:** creates variations from your own creative.
-* **Raya:** turns results and research into suggestions.
-* **Script writing:** prepares new video concepts.
-+ **Planning and production combined:** ideas can be developed immediately.
-+ **Considers successful examples:** new versions have a clear reference.
-- **Performance access costs more:** Core is required.
-- **Complex for occasional use:** learning the platform takes time.
-overall: Atria suits teams that refresh several ads each month. For one or two new videos, a simpler editor is more economical.
-:::
-
 ## Tools for producing new versions
+
+::: tool mango
+best: Checking results and adding approved replacements in one conversation
+Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) access to ad accounts and creative models. It works with ten platforms, including Meta, Google and TikTok.
+Ask it to compare spend, results, clicks and cost per result over the last 90 days. It can also show whether other platforms declined at the same time. You can then generate a new image, clip or voice line and add an approved ad to the campaign. Frequency isn't available, so confirm fatigue in Meta Ads Manager. The free plan covers one ad account and includes $1 of creative credit.
+* **Cross-platform comparison:** helps separate one weak ad from a general decline.
+* **Creative generation:** shows the price of each image, voice line or clip.
+* **Ad replacement:** adds new versions after your approval.
++ **Short process:** analysis, production and setup take place together.
++ **Suitable for small accounts:** a few ads can be reviewed quickly.
+- **No detailed fatigue metrics:** frequency and hook reports are missing.
+- **No A/B test setup:** controlled experiments have to be created in the ad platform.
+overall: Punchy Mango suits accounts with about three to ten active ads. For a large creative archive, choose Motion.
+:::
 
 ::: tool pencil
 best: Creating and prioritizing several drafts before testing
@@ -328,20 +312,6 @@ Select an ad from the account or upload the file. Symphony can create an alterna
 overall: Symphony is the best first option for a small TikTok refresh. For Meta or YouTube, use a platform-independent editor.
 :::
 
-::: tool mango
-best: Checking results and adding approved replacements in one conversation
-Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) access to ad accounts and creative models. It works with ten platforms, including Meta, Google and TikTok.
-Ask it to compare spend, results, clicks and cost per result over the last 90 days. It can also show whether other platforms declined at the same time. You can then generate a new image, clip or voice line and add an approved ad to the campaign. Frequency isn't available, so confirm fatigue in Meta Ads Manager. The free plan covers one ad account and includes $1 of creative credit.
-* **Cross-platform comparison:** helps separate one weak ad from a general decline.
-* **Creative generation:** shows the price of each image, voice line or clip.
-* **Ad replacement:** adds new versions after your approval.
-+ **Short process:** analysis, production and setup take place together.
-+ **Suitable for small accounts:** a few ads can be reviewed quickly.
-- **No detailed fatigue metrics:** frequency and hook reports are missing.
-- **No A/B test setup:** controlled experiments have to be created in the ad platform.
-overall: Punchy Mango suits accounts with about three to ten active ads. For a large creative archive, choose Motion.
-:::
-
 ::: tool marpipe
 best: Refreshing the design of a complete product catalog
 Marpipe creates branded designs for dynamic product ads. It combines feed data with backgrounds, prices, labels and additional images and applies the design to many products.
@@ -368,6 +338,36 @@ Upload the complete footage from the original production and search for statemen
 - **Limited help without speech:** visual scenes have to be reviewed manually.
 - **Original footage required:** a finished ad provides fewer options.
 overall: Descript is useful for interviews, demonstrations and customer videos. If the ad consists mainly of product shots, choose AdsTurbo or CapCut.
+:::
+
+## Tools for planning the next concept
+
+::: tool foreplay
+best: Finding references and preparing a precise creative brief
+Foreplay helps marketing teams save ads, organize research and create briefs. Its library includes examples from Meta, TikTok and LinkedIn, and higher plans track competitors and your own results.
+Use it in step 3 if new ideas remain too similar to the original ad. Compare how brands in other categories demonstrate quality, price or durability. Then add your message, scenes and production notes to a brief. Basic costs $49 a month after a seven-day trial. Atria is preferable if the software should also create the visual.
+* **Ad boards:** group references by message or format.
+* **Storyboards:** define scenes for a creator or editor.
+* **Competitor tracking:** follows new creatives on eligible plans.
++ **Useful outside perspective:** other categories can suggest new structures.
++ **Clear production handoff:** references and instructions stay connected.
+- **No complete ad generation:** another person or tool creates the file.
+- **Subscription for occasional research:** Meta's free Ad Library may be sufficient.
+overall: Foreplay is a good investment for teams that brief designers or creators regularly. Solo advertisers can start with free research.
+:::
+
+::: tool atria
+best: Creating new versions of an existing successful ad
+Atria connects ad research, analysis and AI creative production. Its strategist, Raya, reviews concepts and can suggest new messages, scripts and visual variations.
+The iteration function is particularly relevant for step 3. Provide the original ad, define what must stay the same and create versions with a different person, location or argument. Maker costs $39 a month on yearly billing but doesn't connect to an ad account. Core costs $129 and includes performance data from five accounts. Pencil is less expensive if you only need a limited number of generated assets.
+* **Ad iteration:** creates variations from your own creative.
+* **Raya:** turns results and research into suggestions.
+* **Script writing:** prepares new video concepts.
++ **Planning and production combined:** ideas can be developed immediately.
++ **Considers successful examples:** new versions have a clear reference.
+- **Performance access costs more:** Core is required.
+- **Complex for occasional use:** learning the platform takes time.
+overall: Atria suits teams that refresh several ads each month. For one or two new videos, a simpler editor is more economical.
 :::
 
 ## Which tools should you use?

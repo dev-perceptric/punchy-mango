@@ -40,6 +40,7 @@ Two characteristics affect the choice of software:
 | SplitMetrics Acquire | Large keyword sets | Free up to $25,000 in ad spend | Yes |
 | MobileAction | Rule templates | Free up to $10,000 in ad spend | Yes |
 | Skai | Large cross-channel budgets | $114,000 a year | Yes |
+| Punchy Mango | Apple plus other ad platforms | Free, then $29 a month | Yes, after approval |
 | Appfigures | Competitor keywords | $349.99 a month for this feature | Yes |
 | Asodesk | Competitor research in an AI chat | Free, then $59 a month | No |
 | Astro | Low-cost keyword research | $9 a month, billed yearly | No |
@@ -47,7 +48,6 @@ Two characteristics affect the choice of software:
 | RevenueCat | Revenue by campaign | Free up to $2,500 in app revenue | No |
 | AppsFlyer | Several ad networks | 12,000 free conversions, then $0.07 each | No |
 | AdPilot | Apple Ads in a chat | Free, then $29 a month | On paid plans |
-| Punchy Mango | Apple plus other ad platforms | Free, then $29 a month | Yes, after approval |
 
 ## Tools for bids and campaign management
 
@@ -129,7 +129,42 @@ Its Apple Ads support includes campaign management, keyword discovery and report
 + **Dedicated support:** client success is included in Standard.
 - **Annual contract size:** unrealistic for most app companies.
 - **Less App Store research:** specialists offer more keyword and page data.
-overall: Skai is relevant only for large organizations where Apple is one of many channels. App-first teams will get more specialized functions from the platforms above.
+overall: Skai is relevant only for large organizations where Apple is one of many channels. App-first teams will get more specialized functions from the other platforms in this guide.
+:::
+
+## Tools that work in an AI chat
+
+::: tool mango
+best: App companies that also advertise their website or service elsewhere
+Punchy Mango is an AI advertising agent that you use in ChatGPT, Claude or Cursor. In addition to Apple Ads, it connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft and Amazon.
+On Apple, it reads up to 90 days of results and sets up new search campaigns with your app, a list of keywords and one bid. The campaign is created paused, and each action needs approval. It doesn't show results for individual keywords or activity after the install, so detailed optimization requires another tool. On the other platforms, it can create website traffic, lead or sales campaigns and generate the images and videos for them. App install campaigns are available only on Apple.
+* **Simple campaign setup:** collects app, keywords, bid and budget in the chat.
+* **Results overview:** compares spend and cost per result across platforms.
+* **Creative production:** makes visual ads for channels that need them.
+* **Account limit:** restricts daily spend and can't be raised by the AI.
++ **Confirmation for every change:** useful if you're new to Apple Ads.
++ **Nine other platforms:** relevant for businesses with an app and a website.
++ **Free plan:** one ad account and 15 tasks a month.
+- **Basic Apple functions:** no negative keywords, search terms or bid rules.
+- **No revenue attribution:** results end with the platform's reported conversions.
+overall: Punchy Mango is suitable when Apple Ads is a small part of your marketing. Use AppTweak, SplitMetrics or MobileAction for active keyword management.
+:::
+
+::: tool adpilot
+best: Independent developers who want to manage Apple Ads by conversation
+AdPilot is a hosted MCP server for Apple Ads. It connects your campaigns and RevenueCat data to ChatGPT, Claude, Cursor, Codex and other AI assistants.
+You can ask why a campaign isn't spending, which keywords cost more than they earned or whether a bid change helped. The free plan is read-only and covers one app with 30 days of history. Solo costs $29 a month and allows changes. You define limits for bids, spending and protected keywords in advance. Actions inside those limits run without a second approval, so begin with low values.
+* **Waste analysis:** compares ad spend with subscription revenue.
+* **Delivery checks:** identify reasons for low campaign activity.
+* **Change review:** evaluates results after an adjustment.
+* **Operating limits:** restrict bids, spend, countries and keywords.
++ **Knows Apple Ads in detail:** about 40 specialized functions.
++ **Revenue context:** RevenueCat data is included in the analysis.
++ **No share of ad spend:** plans have a flat price.
+- **No competitor keyword data:** research needs another source.
+- **Technical setup:** you create a signing key and connect it to Apple.
+- **Direct changes:** requests within your limits aren't held as drafts.
+overall: AdPilot is well suited to a solo developer with RevenueCat and one to three apps. Teams that prefer visual reports should choose a free campaign platform.
 :::
 
 ## Tools for keyword research
@@ -234,41 +269,6 @@ Several networks can claim the same install in their own reports. AppsFlyer appl
 - **Unnecessary for one channel:** Apple's attribution may be enough.
 - **Costs grow with installs:** 10,000 paid conversions would cost $700.
 overall: Use AppsFlyer when you advertise on several networks and need one count. An app that only runs Apple Ads should begin with RevenueCat or Adapty.
-:::
-
-## Tools that work in an AI chat
-
-::: tool adpilot
-best: Independent developers who want to manage Apple Ads by conversation
-AdPilot is a hosted MCP server for Apple Ads. It connects your campaigns and RevenueCat data to ChatGPT, Claude, Cursor, Codex and other AI assistants.
-You can ask why a campaign isn't spending, which keywords cost more than they earned or whether a bid change helped. The free plan is read-only and covers one app with 30 days of history. Solo costs $29 a month and allows changes. You define limits for bids, spending and protected keywords in advance. Actions inside those limits run without a second approval, so begin with low values.
-* **Waste analysis:** compares ad spend with subscription revenue.
-* **Delivery checks:** identify reasons for low campaign activity.
-* **Change review:** evaluates results after an adjustment.
-* **Operating limits:** restrict bids, spend, countries and keywords.
-+ **Knows Apple Ads in detail:** about 40 specialized functions.
-+ **Revenue context:** RevenueCat data is included in the analysis.
-+ **No share of ad spend:** plans have a flat price.
-- **No competitor keyword data:** research needs another source.
-- **Technical setup:** you create a signing key and connect it to Apple.
-- **Direct changes:** requests within your limits aren't held as drafts.
-overall: AdPilot is well suited to a solo developer with RevenueCat and one to three apps. Teams that prefer visual reports should choose a free campaign platform.
-:::
-
-::: tool mango
-best: App companies that also advertise their website or service elsewhere
-Punchy Mango is an AI advertising agent that you use in ChatGPT, Claude or Cursor. In addition to Apple Ads, it connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft and Amazon.
-On Apple, it reads up to 90 days of results and sets up new search campaigns with your app, a list of keywords and one bid. The campaign is created paused, and each action needs approval. It doesn't show results for individual keywords or activity after the install, so detailed optimization requires another tool. On the other platforms, it can create website traffic, lead or sales campaigns and generate the images and videos for them. App install campaigns are available only on Apple.
-* **Simple campaign setup:** collects app, keywords, bid and budget in the chat.
-* **Results overview:** compares spend and cost per result across platforms.
-* **Creative production:** makes visual ads for channels that need them.
-* **Account limit:** restricts daily spend and can't be raised by the AI.
-+ **Confirmation for every change:** useful if you're new to Apple Ads.
-+ **Nine other platforms:** relevant for businesses with an app and a website.
-+ **Free plan:** one ad account and 15 tasks a month.
-- **Basic Apple functions:** no negative keywords, search terms or bid rules.
-- **No revenue attribution:** results end with the platform's reported conversions.
-overall: Punchy Mango is suitable when Apple Ads is a small part of your marketing. Use AppTweak, SplitMetrics or MobileAction for active keyword management.
 :::
 
 ## How to choose the right setup

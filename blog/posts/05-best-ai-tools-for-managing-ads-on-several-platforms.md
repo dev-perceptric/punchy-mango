@@ -32,8 +32,8 @@ One limitation applies to every tool. Google and Meta each claim credit for sale
 
 | Tool | Best for | Starting price | Create campaigns, edit them or read data |
 |---|---|---|---|
-| Pipeboard | Detailed control on 11 platforms | Free, then $29.90 a month | Create and edit |
 | Punchy Mango | Small teams on up to ten platforms | Free, then $29 a month | Create and edit |
+| Pipeboard | Detailed control on 11 platforms | Free, then $29.90 a month | Create and edit |
 | AdKit | Teams that work with drafts | $49 a month, or $29 billed yearly | Create and edit |
 | Opus Growth | Ads with SEO and analytics | $49 a month | Create and edit |
 | PaidSync | Ranked fixes across channels | Free, then $25 a month | Create on most, edit on all |
@@ -279,8 +279,8 @@ Take a business with one account each on Google, Meta and TikTok and two people 
 
 | Tool | Monthly cost | Notes |
 |---|---|---|
-| Windsor.ai | $19, billed yearly | Three sources, mainly reporting |
 | Punchy Mango | $29 | Three accounts, one shared login |
+| Windsor.ai | $19, billed yearly | Three sources, mainly reporting |
 | AdKit | $49, or $29 billed yearly | Unlimited members |
 | Opus Growth | $49 | Unlimited members |
 | Pipeboard | $99 | Premium, because Pro has one seat |

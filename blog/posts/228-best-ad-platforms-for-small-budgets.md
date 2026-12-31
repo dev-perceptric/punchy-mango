@@ -41,6 +41,7 @@ If that's too long, measure an earlier step, such as a booked trial lesson or a 
 | Google Ads | Existing search demand | None | Depends on your click prices |
 | Microsoft Advertising | A second search channel | $0.05 a day | No fixed amount |
 | Amazon Ads | Products sold on Amazon | $1 a day | $10 a day to start |
+| Punchy Mango | Managing several platforms | Set by each platform | Not applicable |
 | Meta Ads Manager | Visual offers in a chosen area | Depends on country and goal | 5 times your target cost per result |
 | Nextdoor Ads | Neighborhood services | You choose | $3, $5 or $10 a day |
 | Reddit Ads | Niche communities | $5 a day | $100 a day for purchases |
@@ -49,7 +50,6 @@ If that's too long, measure an earlier step, such as a booked trial lesson or a 
 | Snapchat Ads | Younger customers | $5 a day | $20 to $50 a day |
 | Shop Campaigns | Shopify stores | No upfront budget | You set the cost per customer |
 | TikTok Ads | Businesses with regular video | $20 a day per ad group | More for conversion goals |
-| Punchy Mango | Managing several platforms | Set by each platform | Not applicable |
 
 ## Platforms where people already search
 
@@ -101,6 +101,24 @@ Amazon's FAQ allows budgets from $1 a day, while its guide suggests $10 for a fi
 - **Depends on the listing:** a product without reviews or clear photos will waste clicks.
 - **Amazon keeps the customer:** you can't build your own contact list from these orders.
 overall: Amazon Ads is a good use of $10 a day if you already sell there and know your profit per unit. It isn't a reason on its own to open an Amazon store.
+:::
+
+## For managing several platforms
+
+::: tool mango
+best: Small teams that advertise on two or more platforms
+Punchy Mango isn't an ad platform. It's an AI agent that connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple ad accounts to ChatGPT, Claude or Cursor (now Grok Build). You use it to compare results, create campaigns and make changes in a chat.
+For small budgets, the main benefit is control over spending. Every change needs your approval, new campaigns are created paused, and each ad account has a daily limit that starts at $50. Only you can raise it. The minimums of the ad platforms still apply, and the subscription has to be in proportion. The free plan covers one ad account and 15 tasks a month. Plus costs $29, which is a noticeable share of a $300 monthly budget. It targets whole countries only, so local businesses must set their town or radius in the ad platform before they activate a campaign.
+* **Combined results:** compares spend and cost per result across accounts for up to 90 days.
+* **Account checks:** finds broken links, rejected ads and spending without results.
+* **Daily limit:** blocks budgets above the amount you set for an ad account.
+* **Ad production:** generates images and video and shows the price first.
++ **Protection against typing errors:** a budget with an extra zero is stopped by the limit.
++ **Free plan available:** sufficient for a monthly check of one account.
+- **No local targeting:** areas smaller than a country have to be set elsewhere.
+- **Not every platform:** Nextdoor, Quora and Shop Campaigns aren't connected.
+- **Limited Google features:** it creates Search campaigns only and can't add negative keywords.
+overall: Punchy Mango is worth considering when you run at least two of its supported platforms. With one platform and a small local campaign, the free ads manager is enough.
 :::
 
 ## Platforms for a defined local or niche audience
@@ -232,24 +250,6 @@ You set the average amount you're willing to pay for a customer, and Shopify cha
 - **Little creative control:** you can't decide how each ad looks.
 - **Returns still cost money:** the fee remains due after a refund.
 overall: Eligible Shopify stores should try this before paying for clicks. It's less suitable for brands that want to test messages or control their presentation.
-:::
-
-## For managing several platforms
-
-::: tool mango
-best: Small teams that advertise on two or more platforms
-Punchy Mango isn't an ad platform. It's an AI agent that connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple ad accounts to ChatGPT, Claude or Cursor (now Grok Build). You use it to compare results, create campaigns and make changes in a chat.
-For small budgets, the main benefit is control over spending. Every change needs your approval, new campaigns are created paused, and each ad account has a daily limit that starts at $50. Only you can raise it. The minimums of the ad platforms still apply, and the subscription has to be in proportion. The free plan covers one ad account and 15 tasks a month. Plus costs $29, which is a noticeable share of a $300 monthly budget. It targets whole countries only, so local businesses must set their town or radius in the ad platform before they activate a campaign.
-* **Combined results:** compares spend and cost per result across accounts for up to 90 days.
-* **Account checks:** finds broken links, rejected ads and spending without results.
-* **Daily limit:** blocks budgets above the amount you set for an ad account.
-* **Ad production:** generates images and video and shows the price first.
-+ **Protection against typing errors:** a budget with an extra zero is stopped by the limit.
-+ **Free plan available:** sufficient for a monthly check of one account.
-- **No local targeting:** areas smaller than a country have to be set elsewhere.
-- **Not every platform:** Nextdoor, Quora and Shop Campaigns aren't connected.
-- **Limited Google features:** it creates Search campaigns only and can't add negative keywords.
-overall: Punchy Mango is worth considering when you run at least two of its supported platforms. With one platform and a small local campaign, the free ads manager is enough.
 :::
 
 ## How to choose a platform for your budget

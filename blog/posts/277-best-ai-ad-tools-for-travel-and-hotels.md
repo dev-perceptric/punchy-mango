@@ -37,11 +37,11 @@ In the US, the FTC's [rule on unfair or deceptive fees](https://www.ftc.gov/busi
 
 | Tool | Best for | Starting price | Direct booking on your site |
 |---|---|---|---|
+| Punchy Mango | Small teams without a specialist | Free, then $29 a month | Yes |
 | Google hotel ads | Appearing in Google's price comparison | Free links, then ad spend | Yes |
 | Triptease | Metasearch and rate parity | Sales quote | Yes |
 | Meta Ads Manager | Short trips and low season | Ad spend only | Yes |
 | Pinterest Ads | Early planning and weddings | Ad spend only | Yes |
-| Punchy Mango | Small teams without a specialist | Free, then $29 a month | Yes |
 | Expedia Group Advertising | Visibility on booking sites | Sales quote | No, for ads on its sites |
 | Sojern | Managed travel campaigns | Sales quote | Yes |
 | The Hotels Network | Website conversion | Free benchmark, then a quote | Yes |
@@ -53,6 +53,22 @@ In the US, the FTC's [rule on unfair or deceptive fees](https://www.ftc.gov/busi
 ## Metasearch and paid campaigns
 
 These tools show your hotel or trip to potential guests and send them to your website.
+
+::: tool mango
+best: Small hotels and tour operators that manage ads through a chat
+Punchy Mango works inside ChatGPT, Claude and Cursor (now Grok Build). It creates and checks campaigns on ten ad platforms, among them Meta, Google, Pinterest and Microsoft, and generates images, videos and voiceovers for them.
+A small hotel could ask for a Google Search campaign on its own name, so guests who already know it can find the official website. Tour operators can prepare Meta or Pinterest traffic campaigns in the same way. Everything starts paused and requires approval. Punchy Mango can only target entire countries. If you want guests from one region, change the location in the ad platform before activation. It isn't connected to hotel systems, so it doesn't know your rates or availability.
+* **Search campaigns:** drafts keywords, headlines and descriptions.
+* **Creative production:** creates ad images and videos from your photos.
+* **Results in plain language:** reports spend, results and cost per result for up to 90 days.
++ **Accessible for beginners:** you describe the task in your own words.
++ **Works beyond hotels:** no booking engine is needed.
++ **Controlled spending:** a daily limit starts at $50 per ad account.
+- **No hotel ads:** it can't use live rates or Hotel Center.
+- **No regional targeting:** nearby guests must be selected in the platform.
+- **No automatic pausing:** you have to stop ads when dates are full.
+overall: Punchy Mango is an option for small businesses that need simple campaigns and new visuals. Hotels that want rate-based advertising need Google hotel ads or Triptease.
+:::
 
 ::: tool hotelads
 best: Showing your direct rate next to the booking sites
@@ -116,22 +132,6 @@ Travelers often use the platform before they've chosen a place or date. That giv
 - **Slow results:** not suitable for filling rooms next week.
 - **Strong visuals needed:** ordinary business hotels have less to show.
 overall: Pinterest suits distinctive properties, wedding venues and destinations with long planning periods. City hotels with short booking windows should use search first.
-:::
-
-::: tool mango
-best: Small hotels and tour operators that manage ads through a chat
-Punchy Mango works inside ChatGPT, Claude and Cursor (now Grok Build). It creates and checks campaigns on ten ad platforms, among them Meta, Google, Pinterest and Microsoft, and generates images, videos and voiceovers for them.
-A small hotel could ask for a Google Search campaign on its own name, so guests who already know it can find the official website. Tour operators can prepare Meta or Pinterest traffic campaigns in the same way. Everything starts paused and requires approval. Punchy Mango can only target entire countries. If you want guests from one region, change the location in the ad platform before activation. It isn't connected to hotel systems, so it doesn't know your rates or availability.
-* **Search campaigns:** drafts keywords, headlines and descriptions.
-* **Creative production:** creates ad images and videos from your photos.
-* **Results in plain language:** reports spend, results and cost per result for up to 90 days.
-+ **Accessible for beginners:** you describe the task in your own words.
-+ **Works beyond hotels:** no booking engine is needed.
-+ **Controlled spending:** a daily limit starts at $50 per ad account.
-- **No hotel ads:** it can't use live rates or Hotel Center.
-- **No regional targeting:** nearby guests must be selected in the platform.
-- **No automatic pausing:** you have to stop ads when dates are full.
-overall: Punchy Mango is an option for small businesses that need simple campaigns and new visuals. Hotels that want rate-based advertising need Google hotel ads or Triptease.
 :::
 
 ## Travel media and managed campaigns

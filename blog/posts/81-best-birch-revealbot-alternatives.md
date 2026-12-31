@@ -60,6 +60,7 @@ A short inventory helps. Write down every rule you use, its purpose and the last
 
 | Tool | Best for | Starting price | Automation method |
 |---|---|---|---|
+| Punchy Mango | Manual checks in an AI chat | Free, then $29 a month | Approved changes, no rules |
 | Meta automated rules | Simple safeguards on Meta | Free | Basic rules |
 | WASK | Rule templates | $25 a month at $2,500 ad spend | Visual workflows |
 | TheOptimizer | Social and native ads | $159 a month | Advanced rules |
@@ -68,11 +69,58 @@ A short inventory helps. Write down every rule you use, its purpose and the last
 | Voluum | Affiliate and landing page campaigns | $119 a month | Automizer |
 | Madgicx | Meta recommendations | $45 a month | AI suggestions and rules |
 | AdAmigo | Automated Meta and Google management | $99 a month per brand | AI optimization |
-| Punchy Mango | Manual checks in an AI chat | Free, then $29 a month | Approved changes, no rules |
 | Adpulse | Monthly client budgets | $33 a month | Budget pacing |
 | Markifact | Marketing workflows | $79 a month | Agents and schedules |
 | AdManage | Bulk launches on many platforms | $249.99 a month | Launching with a few rules |
 | Ads Uploader | Bulk launches on Meta | $59 a month | Launching, no rules |
+
+## AI alternatives that suggest changes
+
+::: tool mango
+best: Small accounts with regular manual checks
+Punchy Mango works as an advertising agent inside ChatGPT, Claude or Cursor (now Grok Build). It connects ten ad platforms, including LinkedIn, Pinterest and Microsoft, which Birch doesn't cover. The focus is on small advertisers with a limited number of campaigns.
+It doesn't provide automated rules and doesn't monitor accounts in the background. Instead, you ask for a check, receive a list of problems and approve the necessary changes. It can identify expensive ads without results, rejected ads and broken links. A daily limit per account restricts spending through the agent and can be increased only by you on the website.
+* **Account analysis:** reviews campaign results for up to 90 days.
+* **Approved edits:** pause ads and adjust budgets in the chat.
+* **Ad production:** creates images, videos and voice content.
++ **Broad platform selection:** more channels than Birch.
++ **Fixed prices:** $29 a month for three ad accounts.
++ **No automation setup:** instructions can be written in plain language.
+- **No background actions:** nothing is paused while you're away.
+- **No custom metrics:** complex evaluation isn't supported.
+overall: Punchy Mango is suitable if a short daily check is enough. It isn't a replacement for businesses that depend on automatic rules.
+:::
+
+::: tool madgicx
+best: Meta advertisers who want recommendations and rules
+Madgicx specializes in Facebook and Instagram advertising. It combines account optimization, automation, ad creation and performance reports. Google, TikTok, Shopify and Klaviyo data can be displayed, while campaign management is limited to Meta.
+Birch waits for rules that you define. Madgicx additionally analyzes your account and explains which budget, ad or audience should be changed. You can approve the recommendation or automate suitable processes. This is helpful if you don't know the right thresholds yet. Prices start at $45 a month for less than $1,000 in ad spend and rise with the budget.
+* **AI recommendations:** identify waste and scaling opportunities.
+* **Automation:** runs predefined and custom actions on Meta.
+* **Ad generation:** develops variations from existing concepts.
+* **Cross-channel dashboard:** displays store and platform results.
++ **Less preparation:** the system provides concrete suggestions.
++ **Creative functions:** you need fewer additional tools.
++ **Rules on the first plan:** no separate automation tier.
+- **Meta is the only managed platform:** Google and TikTok remain read-only.
+- **Costs rise with spend:** compare the correct tier for your budget.
+overall: Madgicx is a strong alternative for Meta advertisers who need optimization ideas. Teams with precise rules on several platforms should stay with Birch.
+:::
+
+::: tool adamigo
+best: Daily Meta and Google optimization without writing rules
+AdAmigo is an AI agent that creates, launches and optimizes Meta and Google Ads. It considers account history, brand information and earlier tests. The service is designed for small teams and agencies that want to delegate regular campaign work.
+You set goals and limits, and Autopilot proposes daily changes with a reason and expected effect. You can approve them individually or permit automatic execution on the Unlimited plan. Unlike a Birch rule, the decision may differ from day to day. Entry costs $99 a month per brand and suits accounts with up to about $2,000 in ad spend. Unlimited costs $349.
+* **Daily Autopilot:** checks budgets, targeting and ads.
+* **Custom agents:** handle alerts, reports or stock-related tasks.
+* **Creative production:** develops and launches new variations.
++ **No rule maintenance:** goals replace detailed conditions.
++ **Explained suggestions:** you can follow the reason for a change.
++ **Price independent of spend:** useful for growing accounts on Unlimited.
+- **Expensive automatic mode:** requires the higher plan.
+- **Two platforms:** TikTok and Snapchat aren't available.
+overall: AdAmigo suits teams that want to delegate decisions within limits. If every action has to follow an exact condition, choose a rule engine.
+:::
 
 ## Direct alternatives with automated rules
 
@@ -173,54 +221,6 @@ The Automizer uses rules to pause campaigns, change bids or exclude weak traffic
 - **Additional automation fee:** calculate it before you compare plans.
 - **Demanding setup:** unnecessary for a basic online store.
 overall: Voluum is a suitable option for affiliate teams. Stores that mainly use Meta and Google should consider RedTrack or a direct rule tool first.
-:::
-
-## AI alternatives that suggest changes
-
-::: tool madgicx
-best: Meta advertisers who want recommendations and rules
-Madgicx specializes in Facebook and Instagram advertising. It combines account optimization, automation, ad creation and performance reports. Google, TikTok, Shopify and Klaviyo data can be displayed, while campaign management is limited to Meta.
-Birch waits for rules that you define. Madgicx additionally analyzes your account and explains which budget, ad or audience should be changed. You can approve the recommendation or automate suitable processes. This is helpful if you don't know the right thresholds yet. Prices start at $45 a month for less than $1,000 in ad spend and rise with the budget.
-* **AI recommendations:** identify waste and scaling opportunities.
-* **Automation:** runs predefined and custom actions on Meta.
-* **Ad generation:** develops variations from existing concepts.
-* **Cross-channel dashboard:** displays store and platform results.
-+ **Less preparation:** the system provides concrete suggestions.
-+ **Creative functions:** you need fewer additional tools.
-+ **Rules on the first plan:** no separate automation tier.
-- **Meta is the only managed platform:** Google and TikTok remain read-only.
-- **Costs rise with spend:** compare the correct tier for your budget.
-overall: Madgicx is a strong alternative for Meta advertisers who need optimization ideas. Teams with precise rules on several platforms should stay with Birch.
-:::
-
-::: tool adamigo
-best: Daily Meta and Google optimization without writing rules
-AdAmigo is an AI agent that creates, launches and optimizes Meta and Google Ads. It considers account history, brand information and earlier tests. The service is designed for small teams and agencies that want to delegate regular campaign work.
-You set goals and limits, and Autopilot proposes daily changes with a reason and expected effect. You can approve them individually or permit automatic execution on the Unlimited plan. Unlike a Birch rule, the decision may differ from day to day. Entry costs $99 a month per brand and suits accounts with up to about $2,000 in ad spend. Unlimited costs $349.
-* **Daily Autopilot:** checks budgets, targeting and ads.
-* **Custom agents:** handle alerts, reports or stock-related tasks.
-* **Creative production:** develops and launches new variations.
-+ **No rule maintenance:** goals replace detailed conditions.
-+ **Explained suggestions:** you can follow the reason for a change.
-+ **Price independent of spend:** useful for growing accounts on Unlimited.
-- **Expensive automatic mode:** requires the higher plan.
-- **Two platforms:** TikTok and Snapchat aren't available.
-overall: AdAmigo suits teams that want to delegate decisions within limits. If every action has to follow an exact condition, choose a rule engine.
-:::
-
-::: tool mango
-best: Small accounts with regular manual checks
-Punchy Mango works as an advertising agent inside ChatGPT, Claude or Cursor (now Grok Build). It connects ten ad platforms, including LinkedIn, Pinterest and Microsoft, which Birch doesn't cover. The focus is on small advertisers with a limited number of campaigns.
-It doesn't provide automated rules and doesn't monitor accounts in the background. Instead, you ask for a check, receive a list of problems and approve the necessary changes. It can identify expensive ads without results, rejected ads and broken links. A daily limit per account restricts spending through the agent and can be increased only by you on the website.
-* **Account analysis:** reviews campaign results for up to 90 days.
-* **Approved edits:** pause ads and adjust budgets in the chat.
-* **Ad production:** creates images, videos and voice content.
-+ **Broad platform selection:** more channels than Birch.
-+ **Fixed prices:** $29 a month for three ad accounts.
-+ **No automation setup:** instructions can be written in plain language.
-- **No background actions:** nothing is paused while you're away.
-- **No custom metrics:** complex evaluation isn't supported.
-overall: Punchy Mango is suitable if a short daily check is enough. It isn't a replacement for businesses that depend on automatic rules.
 :::
 
 ## Alternatives for budgets and workflows

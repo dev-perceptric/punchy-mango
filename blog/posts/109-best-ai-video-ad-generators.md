@@ -51,6 +51,7 @@ If you need three attempts for one good result, multiply the figure by three. A 
 
 | Generator | Best for | Starting price | What you receive |
 |---|---|---|---|
+| Punchy Mango | Video plus campaign setup | Free, then $29 a month | Clips, voice and paused ads |
 | Creatify | Ads from a product link | $15 a month | Finished ad with actor |
 | MakeUGC | Comparing presenters | $59 a month | Finished ad with actor |
 | Tagshop AI | A few actor ads each month | $14 a month, billed yearly | Finished ad with actor |
@@ -61,8 +62,45 @@ If you need three attempts for one good result, multiply the figure by three. A 
 | TopView | Access to many models | $36 a month | Clips and actor ads |
 | invideo | Editing by instruction | $20 a month | Full video |
 | Pictory | Videos from articles | $29 a month | Full video |
-| Punchy Mango | Video plus campaign setup | Free, then $29 a month | Clips, voice and paused ads |
 | Billo | Real demonstrations | $1,000 pack | Creator video |
+
+## For video with campaign setup or real people
+
+The final two solve different problems: publishing a generated ad and showing a genuine demonstration.
+
+::: tool mango
+best: Creating a short video and preparing its campaign in the same chat
+Punchy Mango provides AI video, image, voice, music and sound effect models inside ChatGPT, Claude and Cursor (now Grok Build). It also manages campaigns on ten ad platforms. The product is intended for small teams that want to create an ad and use it without moving between several tools.
+You upload a product photo, choose the motion and see the cost before generation. A five-second clip with sound starts at $0.30, while higher-quality models can cost up to $1.77. Voice lines start at about $0.01. After you approve the video, it can be added to a paused campaign on Meta, TikTok or another connected platform. There's no timeline, so precise cuts and on-screen text require a separate editor.
+* **Video models:** create clips from prompts or photos.
+* **Voice and music:** produce separate audio elements for the ad.
+* **Talking photo:** animates a supplied portrait with a script.
+* **Paused campaigns:** wait for your approval before anything runs.
++ **Price before each generation:** you can compare models before spending.
++ **Direct campaign connection:** the finished file doesn't need to be uploaded again.
++ **Several media types:** sound and image are available with video.
+- **No timeline or templates:** a multi-scene ad needs external editing.
+- **No actor library:** you provide the face for talking videos.
+- **Small free credit:** $1 covers only a few inexpensive clips.
+overall: Punchy Mango suits short product clips that should become paid ads quickly. For actor selection or detailed editing, use Creatify or invideo.
+:::
+
+::: tool billo
+best: Demonstrations that need a real person and the real product
+Billo is a creator marketplace for video ads. Brands write a brief, invite creators and receive filmed videos, with more than 5,000 vetted creators available. It also offers performance tools and managed services, but the packs can be bought without a subscription.
+A real demonstration is important when an ad shows a result, for example a cleaning product removing a stain. An AI model can create an attractive result that the product doesn't achieve. The Essential pack costs $1,000, covers up to 10 videos and remains valid for 12 months. Allow time for shipping, filming and corrections. AI tools can still produce alternative openings around the creator's footage.
+* **Creator selection:** lets you browse people before you buy.
+* **Direct messages:** clarify the brief with the creator.
+* **Partnership ads:** can run from the creator's account.
+* **Ad variations:** creates new versions from existing footage.
++ **Credible product use:** viewers see the item being handled.
++ **No monthly commitment:** packs don't renew automatically.
++ **Refund period:** unused funds can be returned within 30 days.
+- **High minimum purchase:** you need several video ideas to use a pack well.
+- **Slower production:** results take longer than AI generation.
+- **Quality varies by creator:** the brief and selection need attention.
+overall: Billo is the right choice when customers need proof that a product works. For early message testing, AI drafts are faster and cheaper.
+:::
 
 ## For ads with a person speaking
 
@@ -242,44 +280,6 @@ For advertising, it works best when the message matters more than a close view o
 - **Generic visuals:** stock clips can't show your exact product.
 - **Less suited to short sales ads:** you need to strengthen the opening and offer.
 overall: Pictory is a practical choice for tutorials and service explanations. Product brands should choose a tool that starts with product images.
-:::
-
-## For video with campaign setup or real people
-
-The final two solve different problems: publishing a generated ad and showing a genuine demonstration.
-
-::: tool mango
-best: Creating a short video and preparing its campaign in the same chat
-Punchy Mango provides AI video, image, voice, music and sound effect models inside ChatGPT, Claude and Cursor (now Grok Build). It also manages campaigns on ten ad platforms. The product is intended for small teams that want to create an ad and use it without moving between several tools.
-You upload a product photo, choose the motion and see the cost before generation. A five-second clip with sound starts at $0.30, while higher-quality models can cost up to $1.77. Voice lines start at about $0.01. After you approve the video, it can be added to a paused campaign on Meta, TikTok or another connected platform. There's no timeline, so precise cuts and on-screen text require a separate editor.
-* **Video models:** create clips from prompts or photos.
-* **Voice and music:** produce separate audio elements for the ad.
-* **Talking photo:** animates a supplied portrait with a script.
-* **Paused campaigns:** wait for your approval before anything runs.
-+ **Price before each generation:** you can compare models before spending.
-+ **Direct campaign connection:** the finished file doesn't need to be uploaded again.
-+ **Several media types:** sound and image are available with video.
-- **No timeline or templates:** a multi-scene ad needs external editing.
-- **No actor library:** you provide the face for talking videos.
-- **Small free credit:** $1 covers only a few inexpensive clips.
-overall: Punchy Mango suits short product clips that should become paid ads quickly. For actor selection or detailed editing, use Creatify or invideo.
-:::
-
-::: tool billo
-best: Demonstrations that need a real person and the real product
-Billo is a creator marketplace for video ads. Brands write a brief, invite creators and receive filmed videos, with more than 5,000 vetted creators available. It also offers performance tools and managed services, but the packs can be bought without a subscription.
-A real demonstration is important when an ad shows a result, for example a cleaning product removing a stain. An AI model can create an attractive result that the product doesn't achieve. The Essential pack costs $1,000, covers up to 10 videos and remains valid for 12 months. Allow time for shipping, filming and corrections. AI tools can still produce alternative openings around the creator's footage.
-* **Creator selection:** lets you browse people before you buy.
-* **Direct messages:** clarify the brief with the creator.
-* **Partnership ads:** can run from the creator's account.
-* **Ad variations:** creates new versions from existing footage.
-+ **Credible product use:** viewers see the item being handled.
-+ **No monthly commitment:** packs don't renew automatically.
-+ **Refund period:** unused funds can be returned within 30 days.
-- **High minimum purchase:** you need several video ideas to use a pack well.
-- **Slower production:** results take longer than AI generation.
-- **Quality varies by creator:** the brief and selection need attention.
-overall: Billo is the right choice when customers need proof that a product works. For early message testing, AI drafts are faster and cheaper.
 :::
 
 ## How to choose an AI video ad generator

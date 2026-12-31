@@ -170,6 +170,53 @@ The company emphasizes motion, camera control and stable tracking shots. That su
 overall: Kling is a good choice for one or two shots that need convincing movement. For simple backgrounds, Flow's free credits are sufficient.
 :::
 
+## Publishing and testing
+
+::: tool mango
+best: Producing clips, voice and music from one chat
+Punchy Mango is an AI agent for ads that works in ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms and includes a creative studio for images, video, speech, music and sound effects.
+For a YouTube ad, only the studio is relevant. You can request a scene in 16:9 or 9:16, see the price and approve it before production starts. A voice-over and background music can be created in the same conversation. The files then have to be combined in an editor such as VEED. Its Google connection creates search campaigns only, so you set up the YouTube campaign yourself. The vertical version can be used in a paused TikTok or Meta campaign.
+* **29 AI models:** cover pictures, video and sound.
+* **Price before production:** shown for every file.
+* **Separate audio files:** voice, music and effects can be mixed freely.
++ **Fewer subscriptions:** scenes and sound come from one tool.
++ **Works from a script:** the shot list and the clips stay in one conversation.
++ **Trial credit:** the free plan includes $1 once.
+- **No YouTube campaigns:** upload and setup happen in Google.
+- **No timeline editor:** cutting and captions need another product.
+overall: Punchy Mango suits advertisers who want to produce the parts from a chat and also advertise on social platforms. For a finished YouTube video in one tool, choose invideo or VEED.
+:::
+
+::: tool assetstudio
+best: Creating a basic video inside Google Ads
+Asset Studio is the creative workspace in Google Ads. It contains tools for generating and editing images, building videos from templates and adding a voice-over. There's no separate subscription.
+If you have photos but no footage, it offers the shortest route to a usable video. You choose a template, add product pictures, text, your logo and music from the library, and use the file in the campaign directly. Voice-over can be added to an existing video as well. The result follows a fixed structure, so you have less control over the opening than in a video editor. Writing your own image prompts requires an account that has run ads for at least 30 days.
+* **Video templates:** combine pictures, text, logo and music.
+* **Voice-over:** adds spoken text to a video.
+* **Product images:** create new scenes from your photos.
++ **No additional cost:** included in Google Ads.
++ **No file transfer:** videos are available for the campaign at once.
++ **Suitable without footage:** a few photos are enough.
+- **Limited timing control:** templates set the order and length.
+- **Waiting period for new accounts:** not every AI function is available immediately.
+overall: Asset Studio is a sensible first version for small budgets. Replace it with a filmed ad once you know that the offer works.
+:::
+
+::: tool googleads
+best: Running the ad and comparing openings
+Google Ads is the platform that places ads on YouTube, Google Search, Discover, Gmail and partner websites. Every advertiser needs it for YouTube, whichever tools make the video.
+After the upload, it provides the information you need to improve the ad. You can compare how many viewers reach 25%, 50%, 75% and 100% of each video, along with clicks and conversions. Run two versions that differ only in the opening. If their early retention differs clearly, you know which start to keep. The platform is free to use, and you pay for the ads. Reporting is detailed, but the number of campaign settings takes time to learn.
+* **Demand Gen campaigns:** cover YouTube, Shorts, Discover and Gmail.
+* **Retention figures:** show how far people watched.
+* **Conversion tracking:** connects ads with sales and leads.
++ **Original data:** no delay or conversion through another tool.
++ **Several bidding options:** choose views, impressions or conversions.
++ **Flexible budgets:** you can change or stop spending at any time.
+- **Complex setup:** default settings may widen the audience more than expected.
+- **Needs conversion data:** automated bidding works poorly without it.
+overall: Google Ads is required for this channel. Beginners should start with one campaign and two videos before they add audiences or formats.
+:::
+
 ## Voice and music
 
 ::: tool elevenlabs
@@ -262,53 +309,6 @@ Use it for a Shorts version in which a person explains the product. Its assistan
 - **Built for speech:** it adds little to silent product footage.
 - **Low assistant limit:** regular use requires Pro or Business.
 overall: Submagic is a good fit for founders and staff who speak to the camera. For a horizontal product ad, use VEED or invideo.
-:::
-
-## Publishing and testing
-
-::: tool assetstudio
-best: Creating a basic video inside Google Ads
-Asset Studio is the creative workspace in Google Ads. It contains tools for generating and editing images, building videos from templates and adding a voice-over. There's no separate subscription.
-If you have photos but no footage, it offers the shortest route to a usable video. You choose a template, add product pictures, text, your logo and music from the library, and use the file in the campaign directly. Voice-over can be added to an existing video as well. The result follows a fixed structure, so you have less control over the opening than in a video editor. Writing your own image prompts requires an account that has run ads for at least 30 days.
-* **Video templates:** combine pictures, text, logo and music.
-* **Voice-over:** adds spoken text to a video.
-* **Product images:** create new scenes from your photos.
-+ **No additional cost:** included in Google Ads.
-+ **No file transfer:** videos are available for the campaign at once.
-+ **Suitable without footage:** a few photos are enough.
-- **Limited timing control:** templates set the order and length.
-- **Waiting period for new accounts:** not every AI function is available immediately.
-overall: Asset Studio is a sensible first version for small budgets. Replace it with a filmed ad once you know that the offer works.
-:::
-
-::: tool googleads
-best: Running the ad and comparing openings
-Google Ads is the platform that places ads on YouTube, Google Search, Discover, Gmail and partner websites. Every advertiser needs it for YouTube, whichever tools make the video.
-After the upload, it provides the information you need to improve the ad. You can compare how many viewers reach 25%, 50%, 75% and 100% of each video, along with clicks and conversions. Run two versions that differ only in the opening. If their early retention differs clearly, you know which start to keep. The platform is free to use, and you pay for the ads. Reporting is detailed, but the number of campaign settings takes time to learn.
-* **Demand Gen campaigns:** cover YouTube, Shorts, Discover and Gmail.
-* **Retention figures:** show how far people watched.
-* **Conversion tracking:** connects ads with sales and leads.
-+ **Original data:** no delay or conversion through another tool.
-+ **Several bidding options:** choose views, impressions or conversions.
-+ **Flexible budgets:** you can change or stop spending at any time.
-- **Complex setup:** default settings may widen the audience more than expected.
-- **Needs conversion data:** automated bidding works poorly without it.
-overall: Google Ads is required for this channel. Beginners should start with one campaign and two videos before they add audiences or formats.
-:::
-
-::: tool mango
-best: Producing clips, voice and music from one chat
-Punchy Mango is an AI agent for ads that works in ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms and includes a creative studio for images, video, speech, music and sound effects.
-For a YouTube ad, only the studio is relevant. You can request a scene in 16:9 or 9:16, see the price and approve it before production starts. A voice-over and background music can be created in the same conversation. The files then have to be combined in an editor such as VEED. Its Google connection creates search campaigns only, so you set up the YouTube campaign yourself. The vertical version can be used in a paused TikTok or Meta campaign.
-* **29 AI models:** cover pictures, video and sound.
-* **Price before production:** shown for every file.
-* **Separate audio files:** voice, music and effects can be mixed freely.
-+ **Fewer subscriptions:** scenes and sound come from one tool.
-+ **Works from a script:** the shot list and the clips stay in one conversation.
-+ **Trial credit:** the free plan includes $1 once.
-- **No YouTube campaigns:** upload and setup happen in Google.
-- **No timeline editor:** cutting and captions need another product.
-overall: Punchy Mango suits advertisers who want to produce the parts from a chat and also advertise on social platforms. For a finished YouTube video in one tool, choose invideo or VEED.
 :::
 
 ## FAQ

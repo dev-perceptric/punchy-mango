@@ -179,6 +179,7 @@ If you already use a suitable editor, check its built-in voices first. A dedicat
 | CapCut | Voice and editing together | Free, Pro $19.99 a month |
 | Descript | Text corrections after recording | Free, then $24 a month |
 | VEED | Browser editing and subtitles | Free, then $13 a month, billed yearly |
+| Punchy Mango | Voiceover and campaign in a chat | Free, then $29 a month |
 | ElevenLabs | Expressive voices | $6 a month for commercial use |
 | Gemini TTS | Style descriptions at low cost | Pay as you go |
 | Typecast | Unlimited previews | Free, then $5 a month |
@@ -186,7 +187,6 @@ If you already use a suitable editor, check its built-in voices first. A dedicat
 | Altered | Your delivery with another voice | $30 a month, $90 with commercial license, billed yearly |
 | Murf | Explanatory voices and API | $10 trial credit, then usage-based |
 | Wondercraft | Voice, music and effects | Free, then $21 a month, billed yearly |
-| Punchy Mango | Voiceover and campaign in a chat | Free, then $29 a month |
 | Edits | Recording your own voice | Free |
 
 ## Video editors with voice functions
@@ -231,6 +231,50 @@ Upload the finished video, enter each voice line and place the generated audio o
 - **Annual credit pool:** heavy use early in the year reduces later production.
 - **Less voice direction:** specialized tools offer more control over emotion.
 overall: VEED suits marketing teams that value captions and simple collaboration. Choose ElevenLabs if the delivery of the voice is the main requirement.
+:::
+
+## Tools for complete audio ads and campaigns
+
+::: tool mango
+best: Creating voice lines together with an ad campaign
+Punchy Mango adds advertising functions to ChatGPT, Claude and Cursor (now Grok Build). It creates images, video, music and speech and connects to ten advertising platforms.
+You can develop the script, request several versions of a line and hear the audio in the same conversation. It uses voices from ElevenLabs, HeyGen and Google, with prices displayed before generation. Short lines start at about one cent. After you have edited the video, Punchy Mango can create a paused campaign for your approval. There is no manual timeline and no cloning of your own voice, so step 4 has to be completed in an editor.
+* **Several voice models:** compare providers without separate subscriptions.
+* **Style instructions:** describe the desired delivery for Google voices.
+* **Campaign creation:** uses the finished video on supported ad platforms.
++ **Low-cost variations:** individual lines can be generated again.
++ **Script and campaign together:** offer details stay in one conversation.
+- **No precise audio placement:** voice and music can't be moved on a timeline.
+- **No personal voice clone:** use ElevenLabs or Descript for this purpose.
+overall: Punchy Mango is suitable if you create an ad and also want to launch it from an AI chat. It should be combined with a video editor.
+:::
+
+::: tool wondercraft
+best: Producing video and audio versions of an ad
+Wondercraft combines voices, music, sound effects, images and video in one studio. Its projects range from business videos to podcasts and audio advertising.
+If you need the same message for a social video and a podcast, you can adapt the script and mix both versions in one place. Remember that an audio-only ad has to explain what the video shows. The timeline also helps balance speech and music without another audio program. Creator costs $21 a month with yearly billing and includes 1,000 credits, equal to up to 100 minutes of voiceover. It has full commercial rights and exports without a watermark.
+* **Audio mixing:** combines speech, music and effects on a timeline.
+* **AI models:** create voices as well as visual material.
+* **Editable workflows:** adapt a project for another format.
++ **Complete audio production:** music and voice remain in one project.
++ **Commercial rights included:** they begin with Creator.
+- **Best price requires yearly payment:** short projects can be more expensive.
+- **More functions than necessary:** a single voice file is easier in Narakeet.
+overall: Wondercraft is worthwhile if you produce audio ads as well as videos. For social clips alone, CapCut is easier.
+:::
+
+::: tool edits
+best: Recording a real voice for free
+Edits is Instagram's video creation app for iOS, Android and Mac. It includes recording, a timeline, captions and exports without a watermark.
+For small businesses, a real employee or founder can be a good alternative to an AI voice. Record each line in a quiet room with soft surfaces, place the phone close to the speaker and select the clearest take. You also avoid questions about AI voice labels and cloning rights. The music offered in the app needs a separate check, since availability for an organic Reel doesn't automatically include paid ads.
+* **Voice recording:** adds your own narration to the project.
+* **Precise timeline:** adjusts clips and audio on a phone.
+* **Text and captions:** make speech readable without sound.
++ **No software cost:** watermark-free exports are included.
++ **Authentic speaker:** customers hear a real person from the company.
+- **Recording quality matters:** noise and echo reduce clarity.
+- **Limited voice generation:** choose another tool for a full AI voice library.
+overall: Edits is the best starting point if someone on your team can speak clearly. Use an AI voice when you need many versions or languages.
 :::
 
 ## Dedicated AI voice generators
@@ -317,50 +361,6 @@ For a video ad, it fits calm explanations with a clear product benefit. You can 
 - **Two price systems:** studio plans and API usage have to be compared separately.
 - **Business tone:** it's less suited to exaggerated or humorous characters.
 overall: Murf is a sound option for professional explanations and automated production. A small team with one ad a month may prefer a simpler plan.
-:::
-
-## Tools for complete audio ads and campaigns
-
-::: tool wondercraft
-best: Producing video and audio versions of an ad
-Wondercraft combines voices, music, sound effects, images and video in one studio. Its projects range from business videos to podcasts and audio advertising.
-If you need the same message for a social video and a podcast, you can adapt the script and mix both versions in one place. Remember that an audio-only ad has to explain what the video shows. The timeline also helps balance speech and music without another audio program. Creator costs $21 a month with yearly billing and includes 1,000 credits, equal to up to 100 minutes of voiceover. It has full commercial rights and exports without a watermark.
-* **Audio mixing:** combines speech, music and effects on a timeline.
-* **AI models:** create voices as well as visual material.
-* **Editable workflows:** adapt a project for another format.
-+ **Complete audio production:** music and voice remain in one project.
-+ **Commercial rights included:** they begin with Creator.
-- **Best price requires yearly payment:** short projects can be more expensive.
-- **More functions than necessary:** a single voice file is easier in Narakeet.
-overall: Wondercraft is worthwhile if you produce audio ads as well as videos. For social clips alone, CapCut is easier.
-:::
-
-::: tool mango
-best: Creating voice lines together with an ad campaign
-Punchy Mango adds advertising functions to ChatGPT, Claude and Cursor (now Grok Build). It creates images, video, music and speech and connects to ten advertising platforms.
-You can develop the script, request several versions of a line and hear the audio in the same conversation. It uses voices from ElevenLabs, HeyGen and Google, with prices displayed before generation. Short lines start at about one cent. After you have edited the video, Punchy Mango can create a paused campaign for your approval. There is no manual timeline and no cloning of your own voice, so step 4 has to be completed in an editor.
-* **Several voice models:** compare providers without separate subscriptions.
-* **Style instructions:** describe the desired delivery for Google voices.
-* **Campaign creation:** uses the finished video on supported ad platforms.
-+ **Low-cost variations:** individual lines can be generated again.
-+ **Script and campaign together:** offer details stay in one conversation.
-- **No precise audio placement:** voice and music can't be moved on a timeline.
-- **No personal voice clone:** use ElevenLabs or Descript for this purpose.
-overall: Punchy Mango is suitable if you create an ad and also want to launch it from an AI chat. It should be combined with a video editor.
-:::
-
-::: tool edits
-best: Recording a real voice for free
-Edits is Instagram's video creation app for iOS, Android and Mac. It includes recording, a timeline, captions and exports without a watermark.
-For small businesses, a real employee or founder can be a good alternative to an AI voice. Record each line in a quiet room with soft surfaces, place the phone close to the speaker and select the clearest take. You also avoid questions about AI voice labels and cloning rights. The music offered in the app needs a separate check, since availability for an organic Reel doesn't automatically include paid ads.
-* **Voice recording:** adds your own narration to the project.
-* **Precise timeline:** adjusts clips and audio on a phone.
-* **Text and captions:** make speech readable without sound.
-+ **No software cost:** watermark-free exports are included.
-+ **Authentic speaker:** customers hear a real person from the company.
-- **Recording quality matters:** noise and echo reduce clarity.
-- **Limited voice generation:** choose another tool for a full AI voice library.
-overall: Edits is the best starting point if someone on your team can speak clearly. Use an AI voice when you need many versions or languages.
 :::
 
 ## Which voiceover tool should you choose?

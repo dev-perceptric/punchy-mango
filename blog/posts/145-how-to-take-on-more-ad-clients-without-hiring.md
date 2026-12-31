@@ -118,12 +118,12 @@ The tools are grouped by the hours they reduce.
 |---|---|---|---|
 | Swydo | Client reports | $62 a month, billed yearly | Data sources |
 | GoMarble | Performance analysis | $139 a month | Accounts, seats and ad spend |
+| Punchy Mango | Ads and paused campaigns | Free, then $29 a month | Ad accounts |
 | Adpulse | Budget and account checks | $33 a month | Ad spend |
 | Optmyzr | Search optimization | $209 a month, billed yearly | Ad spend |
 | Ryze AI | Audits and proposals | $89 a month | Workspaces and credits |
 | PaidSync | Prioritized fixes | Free, then $25 a month | Tasks, brands and seats |
 | Markifact | Workflows across tools | $79 a month | Credits and seats |
-| Punchy Mango | Ads and paused campaigns | Free, then $29 a month | Ad accounts |
 | Superscale | Research and ad production | Free, then €49 a month | Brands and credits |
 | Frame.io | Video feedback | Free, then $15 per person | Members |
 | Ziflow | Formal approvals | Free, then $199 a month, billed yearly | Users and workflow stages |
@@ -159,6 +159,65 @@ It reduces the preparation before a client call. Instead of comparing campaigns 
 - **Expensive for small teams:** useful capacity starts at $399.
 - **Three pricing limits:** accounts, seats and ad spend can each force an upgrade.
 overall: GoMarble is suitable for agencies whose clients expect detailed explanations and pay for them. For standard monthly reports, Swydo costs much less.
+:::
+
+## Tools for making and approving ads
+
+::: tool mango
+best: Solo consultants who produce ads and manage campaigns
+Punchy Mango is an AI agent for ads that runs in ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms, including Meta, Google, TikTok, LinkedIn and Amazon, and creates images, videos and voiceovers.
+It shortens the path from a brief to a paused campaign because creative and campaign setup happen in one chat. Every action needs approval, and each client account has its own daily limit that only a person can raise. The Agency plan includes 25 ad accounts for $199 a month. However, there are no separate logins, roles or client reports. Two people can't work with their own access, so it suits a freelancer better than a team.
+* **Campaign drafts:** start paused and are reviewed before launch.
+* **Ad production:** uses 29 AI models, with the price shown first.
+* **Account check:** finds rejected ads, broken links and tracking issues.
++ **Fewer steps per ad:** no export and upload between a design tool and the ad account.
++ **Protection for client budgets:** spending limits apply to each account.
+- **No teamwork features:** colleagues can't have their own logins.
+- **No client reporting:** you'll need Swydo or a similar tool.
+- **Limited search tools:** negative keywords and search terms aren't available.
+overall: Punchy Mango is useful for one person who handles both creative and media buying. Agencies with several people on the same account should choose another product.
+:::
+
+::: tool superscale
+best: Researching a new client and preparing the first ads
+Superscale is an AI marketing tool that studies customer reviews, competitors and market trends and turns the findings into static and video ads. It also analyzes and manages Meta and Google campaigns through Claude, ChatGPT and Grok.
+Its research is most valuable in the first weeks with a client, when you don't know the market yet. It summarizes what customers mention and which messages competitors use, then prepares ads in the client's style. Pro has two brands and 100 credits, enough for about 65 ads. Each further brand costs €29 a month, so 14 would come to €397 plus VAT. Limit it to clients that need many new ads.
+* **Review analysis:** finds recurring reasons to buy and objections.
+* **Competitor mapping:** compares messages and audiences on Meta.
+* **Brand-based ads:** use the client's colors, fonts and product photos.
++ **Shorter research phase:** useful angles are available before the first launch.
++ **Unlimited people:** colleagues share one credit balance.
+- **Price per brand:** covering the entire client list is expensive.
+- **Limited platforms:** campaign management covers Meta and Google.
+overall: Superscale is worth paying for with clients that need regular new creative. It's less practical as a standard tool for every small account.
+:::
+
+::: tool frameio
+best: Collecting precise feedback on video ads
+Frame.io is Adobe's platform for reviewing and sharing creative files. Clients and colleagues comment on videos, images and documents in one place, without versions sent by email.
+A comment is attached to an exact frame, so the editor knows what it refers to. You share a link, collect all notes in one place and upload the next version. The free plan includes two members, two projects and 2 GB of storage. An agency with nine or more clients will probably need Pro, which costs $15 per member and month and has unlimited projects.
+* **Frame-accurate comments:** connect feedback to a moment or range.
+* **Branded share pages:** present work under your agency's name on paid plans.
+* **Premiere integration:** shows notes inside the editing software.
++ **Clear instructions:** fewer questions about unclear feedback.
++ **Affordable for two people:** Pro costs $30 a month in total.
+- **Restricted free plan:** two projects don't cover a client list.
+- **No ad publishing:** approved files still have to be uploaded.
+overall: Frame.io is a sensible purchase if you produce video every month. For occasional image ads, a shared folder or your chat tool is sufficient.
+:::
+
+::: tool ziflow
+best: Clients with several approval stages
+Ziflow is an online proofing platform for marketing and creative teams. It tracks every version of videos, design files, PDFs and live web pages, with more than 1,200 file types supported.
+It helps when an ad must pass through marketing, legal and management. You define the order, and the system sends the proof to the next group after approval. Everyone can see where it's waiting. Reviewers don't need a paid license. The free plan has only one workflow stage. Standard, at $199 a month on yearly billing, allows two stages and 15 users, while Pro has three stages.
+* **Automated routing:** sends each proof to the right reviewer.
+* **ReviewAI:** checks work against a list and brand requirements.
+* **Version tracking:** keeps comments and decisions with each file.
++ **Documented decisions:** you can prove who approved an ad.
++ **Free reviewers:** client staff don't increase the cost.
+- **Expensive multi-stage reviews:** the first paid plan is $199.
+- **Too formal for small clients:** one decision-maker doesn't need a workflow.
+overall: Ziflow is appropriate for larger or regulated clients. If most clients have one contact person, use Frame.io or written approval by email.
 :::
 
 ## Tools for checking and optimizing accounts
@@ -231,65 +290,6 @@ It can replace several manual handovers. One workflow might check client budgets
 - **Second user is expensive:** the price rises from $79 to $249.
 - **Workflow maintenance:** changed files or accounts can require adjustments.
 overall: Markifact is a good choice for agencies with repeatable processes and someone who can build workflows.
-:::
-
-## Tools for making and approving ads
-
-::: tool mango
-best: Solo consultants who produce ads and manage campaigns
-Punchy Mango is an AI agent for ads that runs in ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms, including Meta, Google, TikTok, LinkedIn and Amazon, and creates images, videos and voiceovers.
-It shortens the path from a brief to a paused campaign because creative and campaign setup happen in one chat. Every action needs approval, and each client account has its own daily limit that only a person can raise. The Agency plan includes 25 ad accounts for $199 a month. However, there are no separate logins, roles or client reports. Two people can't work with their own access, so it suits a freelancer better than a team.
-* **Campaign drafts:** start paused and are reviewed before launch.
-* **Ad production:** uses 29 AI models, with the price shown first.
-* **Account check:** finds rejected ads, broken links and tracking issues.
-+ **Fewer steps per ad:** no export and upload between a design tool and the ad account.
-+ **Protection for client budgets:** spending limits apply to each account.
-- **No teamwork features:** colleagues can't have their own logins.
-- **No client reporting:** you'll need Swydo or a similar tool.
-- **Limited search tools:** negative keywords and search terms aren't available.
-overall: Punchy Mango is useful for one person who handles both creative and media buying. Agencies with several people on the same account should choose another product.
-:::
-
-::: tool superscale
-best: Researching a new client and preparing the first ads
-Superscale is an AI marketing tool that studies customer reviews, competitors and market trends and turns the findings into static and video ads. It also analyzes and manages Meta and Google campaigns through Claude, ChatGPT and Grok.
-Its research is most valuable in the first weeks with a client, when you don't know the market yet. It summarizes what customers mention and which messages competitors use, then prepares ads in the client's style. Pro has two brands and 100 credits, enough for about 65 ads. Each further brand costs €29 a month, so 14 would come to €397 plus VAT. Limit it to clients that need many new ads.
-* **Review analysis:** finds recurring reasons to buy and objections.
-* **Competitor mapping:** compares messages and audiences on Meta.
-* **Brand-based ads:** use the client's colors, fonts and product photos.
-+ **Shorter research phase:** useful angles are available before the first launch.
-+ **Unlimited people:** colleagues share one credit balance.
-- **Price per brand:** covering the entire client list is expensive.
-- **Limited platforms:** campaign management covers Meta and Google.
-overall: Superscale is worth paying for with clients that need regular new creative. It's less practical as a standard tool for every small account.
-:::
-
-::: tool frameio
-best: Collecting precise feedback on video ads
-Frame.io is Adobe's platform for reviewing and sharing creative files. Clients and colleagues comment on videos, images and documents in one place, without versions sent by email.
-A comment is attached to an exact frame, so the editor knows what it refers to. You share a link, collect all notes in one place and upload the next version. The free plan includes two members, two projects and 2 GB of storage. An agency with nine or more clients will probably need Pro, which costs $15 per member and month and has unlimited projects.
-* **Frame-accurate comments:** connect feedback to a moment or range.
-* **Branded share pages:** present work under your agency's name on paid plans.
-* **Premiere integration:** shows notes inside the editing software.
-+ **Clear instructions:** fewer questions about unclear feedback.
-+ **Affordable for two people:** Pro costs $30 a month in total.
-- **Restricted free plan:** two projects don't cover a client list.
-- **No ad publishing:** approved files still have to be uploaded.
-overall: Frame.io is a sensible purchase if you produce video every month. For occasional image ads, a shared folder or your chat tool is sufficient.
-:::
-
-::: tool ziflow
-best: Clients with several approval stages
-Ziflow is an online proofing platform for marketing and creative teams. It tracks every version of videos, design files, PDFs and live web pages, with more than 1,200 file types supported.
-It helps when an ad must pass through marketing, legal and management. You define the order, and the system sends the proof to the next group after approval. Everyone can see where it's waiting. Reviewers don't need a paid license. The free plan has only one workflow stage. Standard, at $199 a month on yearly billing, allows two stages and 15 users, while Pro has three stages.
-* **Automated routing:** sends each proof to the right reviewer.
-* **ReviewAI:** checks work against a list and brand requirements.
-* **Version tracking:** keeps comments and decisions with each file.
-+ **Documented decisions:** you can prove who approved an ad.
-+ **Free reviewers:** client staff don't increase the cost.
-- **Expensive multi-stage reviews:** the first paid plan is $199.
-- **Too formal for small clients:** one decision-maker doesn't need a workflow.
-overall: Ziflow is appropriate for larger or regulated clients. If most clients have one contact person, use Frame.io or written approval by email.
 :::
 
 ## Tools for documentation and onboarding

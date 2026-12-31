@@ -44,13 +44,13 @@ Since January 1, 2026, California has required a clear disclosure when a listing
 |---|---|---|
 | Claude | Checking wording | Free, then $20 a month |
 | ListingAI | Marketing one listing | First listing free, then $36 a month |
+| Punchy Mango | Creatives and small campaigns | Free, then $29 a month |
 | Virtual Staging AI | Regular staging | $16 a month, billed yearly |
 | BoxBrownie | Occasional edits by people | $1.60 per photo |
 | AutoReel | Videos from photos | Free, then $41 a month |
 | Meta Ads Manager | Listing and lead ads | Free, plus ad spend |
 | Google Ads | Homeowners planning to sell | Free, plus ad spend |
 | Opus Growth | Campaigns by chat | $49 a month |
-| Punchy Mango | Creatives and small campaigns | Free, then $29 a month |
 | Real Geeks | Managed ads with public prices | $399 a month plus $500 setup |
 | Ylopo | Teams with large databases | Price after a demo |
 | Luxury Presence | Personal brands | Price after a call |
@@ -86,6 +86,67 @@ Its descriptions go through a built-in fair-housing check, which the free plan a
 - **No ad management:** you publish campaigns elsewhere.
 - **Overlaps with a CRM:** you may already pay for contact management.
 overall: ListingAI offers the best value for individual agents with a few active listings. Agents who only need staging should compare the specialists below.
+:::
+
+## Running the ads
+
+::: tool mango
+best: Creating an ad and a small campaign in the same chat
+Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It creates images and videos, sets up campaigns on ten platforms and reports the results.
+It can mark ads as housing on Meta, TikTok and Reddit, and then age selection is disabled. State clearly in the first message that it's a housing ad and check the category before launch. It can also create a Meta lead form and list the people who completed it. Two steps remain manual: it targets whole countries only, so set the town or radius in the ad platform before you turn on the paused campaign. Housing ads on Google and LinkedIn have to be configured there too.
+* **Housing category:** available on Meta, TikTok and Reddit.
+* **Lead forms:** creates Meta forms and shows the entries.
+* **Creative tools:** prepares videos and graphics from your real photos.
++ **Approval required:** every campaign and change waits for your confirmation.
++ **Low entry cost:** one ad account is free, and Plus costs $29 a month.
++ **Review time before launch:** new campaigns are always paused.
+- **No local targeting:** an agent has to set the service area manually.
+- **No listing catalogs or customer lists:** larger retargeting campaigns need another tool.
+- **Limited housing support:** the category can't be set on every platform.
+overall: Punchy Mango works for agents who run occasional Meta campaigns and need help with creative. If local setup should happen in one step, use Ads Manager.
+:::
+
+::: tool metaads
+best: Promoting listings and collecting leads on Facebook and Instagram
+Meta Ads Manager is the free platform for creating campaigns on Facebook, Instagram and Messenger. It provides the housing category, lead forms and location targeting in one place.
+Select housing under special ad categories when you create the campaign. The remaining targeting is broad, so let the ad qualify people: state the price, town, number of bedrooms and viewing date. A lead form can ask about the time frame and whether the person has an agent. Turn off automatic image changes, because an altered photo may require a disclosure or misrepresent the property.
+* **Special ad category:** applies the targeting limits for housing.
+* **Instant forms:** collect contact details without a website.
+* **Carousel ads:** show several rooms or listings in one ad.
++ **Strong visual formats:** suited to property photos and video.
++ **No platform fee:** you pay only for advertising.
+- **Wide locations:** ads may reach towns outside your area.
+- **Variable lead quality:** forms are easy to submit without serious intent.
+overall: Every agent who advertises on Facebook should understand Ads Manager, even if another product prepares the campaign. Use Google when you want to reach people who are already searching.
+:::
+
+::: tool googleads
+best: Reaching homeowners who are considering a sale
+Google Ads places text ads in search results and also covers YouTube, Maps and display sites. Agents can use it for seller leads, buyer searches and their own name.
+Seller campaigns are often the clearest use. Target phrases such as "sell my house" or "home value" with your city, and send visitors to a page that offers one specific service. Don't use age, gender, parental status or ZIP codes for housing ads in the US and Canada. Click prices can be high because portals, investors and other agents compete for the same terms. Begin with a small keyword group and add negative keywords for rentals and jobs.
+* **Search campaigns:** respond to a stated need.
+* **Radius and city targeting:** limits the area within housing rules.
+* **Call assets:** allow people to phone directly from the ad.
++ **Clear intent:** the search shows what the person wants.
++ **No images needed:** useful between listings.
+- **Competitive terms:** a small budget may buy few clicks.
+- **Regular maintenance:** search terms need frequent review.
+overall: Google Ads is well suited to winning new sellers. For promoting an individual home, Meta usually offers better formats.
+:::
+
+::: tool opusg
+best: Managing Google and Meta campaigns from an AI assistant
+Opus Growth is an MCP server that connects ad accounts, analytics and other marketing tools to ChatGPT, Claude, Cursor and Grok. It's a general advertising product and not a real estate service.
+For housing campaigns on Meta, it asks you to declare the special ad category during setup, which reduces the risk of forgetting it. It then shows a preview and applies changes after you confirm. On Google, you can review the search terms that used your budget and add negative keywords from the chat. Pro costs $49 a month with one account per platform and unlimited use. You need to supply the photos and check the wording.
+* **Special category prompt:** covers housing during Meta campaign setup.
+* **Search term review:** finds irrelevant Google searches.
+* **Budget protection:** limits a single increase to 50%.
++ **Google and Meta together:** seller and listing campaigns share one report.
++ **Confirmation before changes:** you see a preview first.
++ **Flat price:** the fee doesn't depend on ad spend.
+- **No property features:** there's no listing feed or staging.
+- **No permanent free plan:** the trial lasts 7 days.
+overall: Opus Growth is a good match for agents who are comfortable with ChatGPT or Claude and run both main platforms. Agents who want full service should consider Real Geeks.
 :::
 
 ## Photos and video
@@ -132,67 +193,6 @@ Upload the photos or import them from Realtor.com, arrange them in the order of 
 - **Annual allowance:** extra videos cost $20 each on Essential.
 - **Generated movement:** scenes can misrepresent the space if unchecked.
 overall: AutoReel is practical for agents who have good photos and no video. It doesn't replace a filmed tour for buyers from other regions.
-:::
-
-## Running the ads
-
-::: tool metaads
-best: Promoting listings and collecting leads on Facebook and Instagram
-Meta Ads Manager is the free platform for creating campaigns on Facebook, Instagram and Messenger. It provides the housing category, lead forms and location targeting in one place.
-Select housing under special ad categories when you create the campaign. The remaining targeting is broad, so let the ad qualify people: state the price, town, number of bedrooms and viewing date. A lead form can ask about the time frame and whether the person has an agent. Turn off automatic image changes, because an altered photo may require a disclosure or misrepresent the property.
-* **Special ad category:** applies the targeting limits for housing.
-* **Instant forms:** collect contact details without a website.
-* **Carousel ads:** show several rooms or listings in one ad.
-+ **Strong visual formats:** suited to property photos and video.
-+ **No platform fee:** you pay only for advertising.
-- **Wide locations:** ads may reach towns outside your area.
-- **Variable lead quality:** forms are easy to submit without serious intent.
-overall: Every agent who advertises on Facebook should understand Ads Manager, even if another product prepares the campaign. Use Google when you want to reach people who are already searching.
-:::
-
-::: tool googleads
-best: Reaching homeowners who are considering a sale
-Google Ads places text ads in search results and also covers YouTube, Maps and display sites. Agents can use it for seller leads, buyer searches and their own name.
-Seller campaigns are often the clearest use. Target phrases such as "sell my house" or "home value" with your city, and send visitors to a page that offers one specific service. Don't use age, gender, parental status or ZIP codes for housing ads in the US and Canada. Click prices can be high because portals, investors and other agents compete for the same terms. Begin with a small keyword group and add negative keywords for rentals and jobs.
-* **Search campaigns:** respond to a stated need.
-* **Radius and city targeting:** limits the area within housing rules.
-* **Call assets:** allow people to phone directly from the ad.
-+ **Clear intent:** the search shows what the person wants.
-+ **No images needed:** useful between listings.
-- **Competitive terms:** a small budget may buy few clicks.
-- **Regular maintenance:** search terms need frequent review.
-overall: Google Ads is well suited to winning new sellers. For promoting an individual home, Meta usually offers better formats.
-:::
-
-::: tool opusg
-best: Managing Google and Meta campaigns from an AI assistant
-Opus Growth is an MCP server that connects ad accounts, analytics and other marketing tools to ChatGPT, Claude, Cursor and Grok. It's a general advertising product and not a real estate service.
-For housing campaigns on Meta, it asks you to declare the special ad category during setup, which reduces the risk of forgetting it. It then shows a preview and applies changes after you confirm. On Google, you can review the search terms that used your budget and add negative keywords from the chat. Pro costs $49 a month with one account per platform and unlimited use. You need to supply the photos and check the wording.
-* **Special category prompt:** covers housing during Meta campaign setup.
-* **Search term review:** finds irrelevant Google searches.
-* **Budget protection:** limits a single increase to 50%.
-+ **Google and Meta together:** seller and listing campaigns share one report.
-+ **Confirmation before changes:** you see a preview first.
-+ **Flat price:** the fee doesn't depend on ad spend.
-- **No property features:** there's no listing feed or staging.
-- **No permanent free plan:** the trial lasts 7 days.
-overall: Opus Growth is a good match for agents who are comfortable with ChatGPT or Claude and run both main platforms. Agents who want full service should consider Real Geeks.
-:::
-
-::: tool mango
-best: Creating an ad and a small campaign in the same chat
-Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It creates images and videos, sets up campaigns on ten platforms and reports the results.
-It can mark ads as housing on Meta, TikTok and Reddit, and then age selection is disabled. State clearly in the first message that it's a housing ad and check the category before launch. It can also create a Meta lead form and list the people who completed it. Two steps remain manual: it targets whole countries only, so set the town or radius in the ad platform before you turn on the paused campaign. Housing ads on Google and LinkedIn have to be configured there too.
-* **Housing category:** available on Meta, TikTok and Reddit.
-* **Lead forms:** creates Meta forms and shows the entries.
-* **Creative tools:** prepares videos and graphics from your real photos.
-+ **Approval required:** every campaign and change waits for your confirmation.
-+ **Low entry cost:** one ad account is free, and Plus costs $29 a month.
-+ **Review time before launch:** new campaigns are always paused.
-- **No local targeting:** an agent has to set the service area manually.
-- **No listing catalogs or customer lists:** larger retargeting campaigns need another tool.
-- **Limited housing support:** the category can't be set on every platform.
-overall: Punchy Mango works for agents who run occasional Meta campaigns and need help with creative. If local setup should happen in one step, use Ads Manager.
 :::
 
 ## Managed marketing platforms

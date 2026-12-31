@@ -181,6 +181,21 @@ With small numbers, extend the period. Five qualified leads can change by chance
 
 ## Tools for analyzing campaigns and audiences
 
+::: tool mango
+best: Finding wasted LinkedIn spend and approving corrections
+Punchy Mango connects ten ad platforms with ChatGPT, Claude or Cursor (now Grok Build). For LinkedIn, it can report results, prepare campaigns, create lead forms and suggest budget or status changes.
+In this workflow, it can compare spend and leads by campaign and propose pausing an ad with poor results. You can also view submitted leads and add your own quality criteria in the conversation. It doesn't provide the job title and industry breakdown from Demographics. Forms created through Punchy Mango aren't filled in automatically from profiles, so a form built in Campaign Manager may achieve a better completion rate.
+* **90-day analysis:** compares spend, results and cost per result.
+* **Lead access:** displays people who signed up through LinkedIn forms.
+* **Approved changes:** updates budgets or pauses ads after consent.
++ **Analysis and correction together:** fewer steps after a problem is found.
++ **Several platforms:** compare LinkedIn with Google or Meta results.
++ **Free entry:** one ad account can be connected without a paid plan.
+- **No demographic report:** audience quality must be checked in LinkedIn.
+- **No automatic monitoring:** cost increases appear only when you ask.
+overall: Punchy Mango helps small teams review costs and make approved changes. Companies that need account scoring or attribution should compare ZenABM and Fibbler.
+:::
+
 ::: tool linkedinads
 best: Finding unsuitable job functions, industries and company sizes
 LinkedIn Campaign Manager is the platform's own system for campaigns, targeting and reporting. Every advertiser uses it, and there's no software fee in addition to the ad spend.
@@ -224,21 +239,6 @@ You can use it to compare the cost per lead of ads, find sudden changes or prepa
 - **Beta status:** functions and access may change.
 - **Limited analysis:** professional demographics must be checked separately.
 overall: LinkedIn's plugin is suitable for ChatGPT users who only need campaign figures. Choose a different tool if you want AI to prepare edits.
-:::
-
-::: tool mango
-best: Finding wasted LinkedIn spend and approving corrections
-Punchy Mango connects ten ad platforms with ChatGPT, Claude or Cursor (now Grok Build). For LinkedIn, it can report results, prepare campaigns, create lead forms and suggest budget or status changes.
-In this workflow, it can compare spend and leads by campaign and propose pausing an ad with poor results. You can also view submitted leads and add your own quality criteria in the conversation. It doesn't provide the job title and industry breakdown from Demographics. Forms created through Punchy Mango aren't filled in automatically from profiles, so a form built in Campaign Manager may achieve a better completion rate.
-* **90-day analysis:** compares spend, results and cost per result.
-* **Lead access:** displays people who signed up through LinkedIn forms.
-* **Approved changes:** updates budgets or pauses ads after consent.
-+ **Analysis and correction together:** fewer steps after a problem is found.
-+ **Several platforms:** compare LinkedIn with Google or Meta results.
-+ **Free entry:** one ad account can be connected without a paid plan.
-- **No demographic report:** audience quality must be checked in LinkedIn.
-- **No automatic monitoring:** cost increases appear only when you ask.
-overall: Punchy Mango helps small teams review costs and make approved changes. Companies that need account scoring or attribution should compare ZenABM and Fibbler.
 :::
 
 ## Tools for more accurate target lists

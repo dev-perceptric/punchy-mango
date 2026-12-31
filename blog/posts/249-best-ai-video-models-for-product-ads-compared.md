@@ -123,6 +123,23 @@ Kling 4.0 supports a start and an end frame. You can, for example, begin with cl
 overall: Kling is a strong general choice for planned product movements. If you mainly need inexpensive experiments, start with Hailuo.
 :::
 
+## A tool for creation and campaign setup
+
+::: tool mango
+best: Moving from a product video to a paused campaign
+Punchy Mango is an ad agent for ChatGPT, Claude and Cursor (now Grok Build). It doesn't provide its own video model but gives access to several existing ones, including Kling 4.0, Seedance 2.6, Muse Video 2 and PixVerse V7.
+You upload a product image, select a model and see the price before generation. The finished clip can then be used in a paused campaign, for example on Meta or TikTok. Voiceover, music and sound effects are available in the same conversation. Most video models start from only one image in this tool. If your product needs many references, create the clip directly with Wan or Seedance and add it to the campaign afterwards.
+* **Several video models:** compares price and suitability for each task.
+* **Additional media:** creates images, voices, music and sound.
+* **Campaign preparation:** adds the finished ad to a paused campaign.
++ **Price before generation:** you can choose a less expensive model before you confirm.
++ **Fewer transfers:** creation and publication use one conversation.
++ **Refund for failed generations:** credits are returned automatically.
+- **Limited reference images:** complex products may lose details.
+- **Small free allowance:** $1 of credit covers only a few drafts.
+overall: Punchy Mango is useful for small advertisers who want to create and launch simple product videos. Specialist platforms offer more control over the individual shot.
+:::
+
 ## Models for low-cost drafts and social ads
 
 ::: tool hailuo
@@ -245,23 +262,6 @@ Ray3.2 can use up to 16 keyframes. You can define how the product looks at the b
 - **High credit use at 1080p:** final clips cost four times as much as drafts.
 - **Sound not documented for Ray3.2:** plan effects and voice separately.
 overall: Luma is suitable for teams with a finished storyboard and exact visual requirements. For a fast video with sound, choose Kling, Wan or Flow.
-:::
-
-## A tool for creation and campaign setup
-
-::: tool mango
-best: Moving from a product video to a paused campaign
-Punchy Mango is an ad agent for ChatGPT, Claude and Cursor (now Grok Build). It doesn't provide its own video model but gives access to several existing ones, including Kling 4.0, Seedance 2.6, Muse Video 2 and PixVerse V7.
-You upload a product image, select a model and see the price before generation. The finished clip can then be used in a paused campaign, for example on Meta or TikTok. Voiceover, music and sound effects are available in the same conversation. Most video models start from only one image in this tool. If your product needs many references, create the clip directly with Wan or Seedance and add it to the campaign afterwards.
-* **Several video models:** compares price and suitability for each task.
-* **Additional media:** creates images, voices, music and sound.
-* **Campaign preparation:** adds the finished ad to a paused campaign.
-+ **Price before generation:** you can choose a less expensive model before you confirm.
-+ **Fewer transfers:** creation and publication use one conversation.
-+ **Refund for failed generations:** credits are returned automatically.
-- **Limited reference images:** complex products may lose details.
-- **Small free allowance:** $1 of credit covers only a few drafts.
-overall: Punchy Mango is useful for small advertisers who want to create and launch simple product videos. Specialist platforms offer more control over the individual shot.
 :::
 
 ## How to write a prompt for a product video

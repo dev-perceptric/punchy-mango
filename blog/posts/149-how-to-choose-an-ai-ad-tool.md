@@ -138,10 +138,10 @@ Use this list to understand the categories and create a shortlist.
 
 | Tool | Main task | Level of control | Starting price |
 |---|---|---|---|
+| Punchy Mango | Building and making ads | Approval required | Free, then $29 a month |
 | AdCreative.ai | Making ads | You download and publish | $39 a month |
 | Superscale | Making ads | Approval required | Free, then €49 a month |
 | Adspirer | Building campaigns | Approval required | Free, then $49 a month |
-| Punchy Mango | Building and making ads | Approval required | Free, then $29 a month |
 | AdEspresso | Building and testing | You publish | $49 a month |
 | Shown | Building and monitoring | Automatic | $29 a month |
 | Birch | Monitoring | Automatic rules | $99 a month with rules |
@@ -151,6 +151,67 @@ Use this list to understand the categories and create a shortlist.
 | Motion | Analyzing creatives | Read-only | Price on request |
 | Windsor.ai | Reporting | Mainly read-only | Free, then $23 a month |
 | Smartly | Several tasks for enterprises | Configurable | Price on request |
+
+## Tools for building campaigns
+
+::: tool mango
+best: One person who creates, launches and checks ads in a chat
+Punchy Mango is an ads agent used through ChatGPT, Claude or Cursor (now Grok Build). It creates images, videos and voiceovers, builds campaigns on ten ad platforms and checks accounts for problems.
+It requires approval for every change and creates campaigns paused. A daily limit per ad account can only be raised by you. The $29 plan includes three ad accounts and unlimited tasks regardless of ad spend, while creative production is charged separately. This combination can replace two tools for one person, but it doesn't cover all five tasks. There are no automatic rules, dashboards or scheduled checks, and team members can't have their own logins.
+* **Creative models:** 29 options with the price shown in advance.
+* **Paused campaign setup:** keeps the last decision with you.
+* **Problem report:** covers rejected ads, links, tracking and wasted spend.
++ **Several tasks in one place:** creative and setup don't require separate apps.
++ **Stable subscription price:** a higher ad budget doesn't change it.
++ **Low-cost trial:** the free plan includes one account.
+- **No automatic monitoring:** you have to start each review.
+- **No team access:** agencies and larger companies need another product.
+- **Limited Google functions:** only search campaigns can be created.
+overall: Punchy Mango is a good fit for people who prefer an AI chat and want to approve every step. Choose Birch or Shown if ads need attention while you're away.
+:::
+
+::: tool adspirer
+best: Building campaigns from a written brief
+Adspirer turns instructions in ChatGPT, Claude, Slack or email into paid campaigns. It covers six platforms, including Google, Meta, TikTok and LinkedIn, and starts search campaigns with keyword research.
+It matches the approval model: campaigns are created paused and important changes wait for you. The price depends on tasks and not on ad spend. Doubling the budget therefore doesn't automatically increase the plan. Plus costs $49 a month, or $40 on yearly billing, for 150 tasks. Use one realistic campaign in your trial and record how many tasks it needs. Your campaigns stay in your own accounts after cancellation.
+* **Brief to campaign:** creates structure, targeting, keywords and copy.
+* **Account memory:** stores goals and brand rules.
+* **Scheduled reviews:** look for tracking, budget and performance issues.
++ **Time savings during setup:** many manual steps are combined.
++ **No percentage of ad spend:** costs are easier to plan as budgets grow.
++ **Free plan:** 15 tasks allow a first test.
+- **Not for menu users:** most work takes place in conversations.
+- **Task count:** exploratory questions compete with campaign work.
+overall: Adspirer is a good candidate if campaign setup takes most of your time. Teams that already have good campaigns but lack creatives need another category.
+:::
+
+::: tool adespresso
+best: Simple Meta ad tests with a second reviewer
+AdEspresso creates and compares Facebook and Instagram ads. It has its own web interface and focuses on split tests, campaign management, approvals and reports. AI plays a small role.
+It's a useful example of a case where AI isn't required. If your actual problem is that a partner or client needs to approve campaigns, its Plus plan solves this directly. The $49 Starter plan ends at $1,000 in monthly ad spend. The example shop would need Plus for $99 from the beginning, but that price also covers unlimited spend and up to 15 seats.
+* **Split tests:** compare text, headlines, images and audiences.
+* **Client approval:** sends a campaign for review before launch.
+* **Scheduled reports:** deliver selected results by email.
++ **No further spend levels on Plus:** growth doesn't change the plan.
++ **Shared access:** colleagues and clients can participate.
+- **No help with Google:** the tool covers Meta placements only.
+- **Limited AI:** ideas, copy and decisions remain manual.
+overall: AdEspresso is suitable for structured Meta tests and approvals. It isn't the right choice if you need ideas or automatic optimization.
+:::
+
+::: tool shown
+best: Owners who want to spend very little time on ads
+Shown runs ads for small businesses with little manual work. It creates copy and images, launches campaigns on Google, Microsoft, Meta, TikTok and X and continues to optimize them.
+This is the automatic model from Step 2. You provide business information, approve the setup and check results at regular intervals. The Starter plan costs $29 for three campaigns, and Advanced costs $120 for 20. Your ad budget doesn't affect the price if you use your own accounts. With Shown's accounts, a 20% commission is added, and leaving can be more difficult.
+* **Automated setup:** prepares targeting, copy and creative.
+* **Ongoing optimization:** pauses keywords and tests new ads.
+* **Central dashboard:** compares campaigns from several platforms.
++ **Large time saving:** several of the five tasks are combined.
++ **Simple for beginners:** no detailed ad manager knowledge is needed.
+- **Less transparency:** you make fewer decisions and learn less from them.
+- **Campaign limits:** a fourth campaign causes a large price increase.
+overall: Shown fits if lack of time is the main problem and the offer is simple. Avoid it if every change has to be explained and approved.
+:::
 
 ## Tools for making ads
 
@@ -180,67 +241,6 @@ Choose this type of tool if you don't know what the next ad should say. It studi
 - **Credit planning:** video-heavy teams reach the limit sooner.
 - **Two campaign platforms:** other channels need manual publishing.
 overall: Superscale suits brands with reviews and a regular need for new concepts. If you only need more sizes or color versions, AdCreative.ai is more direct.
-:::
-
-## Tools for building campaigns
-
-::: tool adspirer
-best: Building campaigns from a written brief
-Adspirer turns instructions in ChatGPT, Claude, Slack or email into paid campaigns. It covers six platforms, including Google, Meta, TikTok and LinkedIn, and starts search campaigns with keyword research.
-It matches the approval model: campaigns are created paused and important changes wait for you. The price depends on tasks and not on ad spend. Doubling the budget therefore doesn't automatically increase the plan. Plus costs $49 a month, or $40 on yearly billing, for 150 tasks. Use one realistic campaign in your trial and record how many tasks it needs. Your campaigns stay in your own accounts after cancellation.
-* **Brief to campaign:** creates structure, targeting, keywords and copy.
-* **Account memory:** stores goals and brand rules.
-* **Scheduled reviews:** look for tracking, budget and performance issues.
-+ **Time savings during setup:** many manual steps are combined.
-+ **No percentage of ad spend:** costs are easier to plan as budgets grow.
-+ **Free plan:** 15 tasks allow a first test.
-- **Not for menu users:** most work takes place in conversations.
-- **Task count:** exploratory questions compete with campaign work.
-overall: Adspirer is a good candidate if campaign setup takes most of your time. Teams that already have good campaigns but lack creatives need another category.
-:::
-
-::: tool mango
-best: One person who creates, launches and checks ads in a chat
-Punchy Mango is an ads agent used through ChatGPT, Claude or Cursor (now Grok Build). It creates images, videos and voiceovers, builds campaigns on ten ad platforms and checks accounts for problems.
-It requires approval for every change and creates campaigns paused. A daily limit per ad account can only be raised by you. The $29 plan includes three ad accounts and unlimited tasks regardless of ad spend, while creative production is charged separately. This combination can replace two tools for one person, but it doesn't cover all five tasks. There are no automatic rules, dashboards or scheduled checks, and team members can't have their own logins.
-* **Creative models:** 29 options with the price shown in advance.
-* **Paused campaign setup:** keeps the last decision with you.
-* **Problem report:** covers rejected ads, links, tracking and wasted spend.
-+ **Several tasks in one place:** creative and setup don't require separate apps.
-+ **Stable subscription price:** a higher ad budget doesn't change it.
-+ **Low-cost trial:** the free plan includes one account.
-- **No automatic monitoring:** you have to start each review.
-- **No team access:** agencies and larger companies need another product.
-- **Limited Google functions:** only search campaigns can be created.
-overall: Punchy Mango is a good fit for people who prefer an AI chat and want to approve every step. Choose Birch or Shown if ads need attention while you're away.
-:::
-
-::: tool adespresso
-best: Simple Meta ad tests with a second reviewer
-AdEspresso creates and compares Facebook and Instagram ads. It has its own web interface and focuses on split tests, campaign management, approvals and reports. AI plays a small role.
-It's a useful example of a case where AI isn't required. If your actual problem is that a partner or client needs to approve campaigns, its Plus plan solves this directly. The $49 Starter plan ends at $1,000 in monthly ad spend. The example shop would need Plus for $99 from the beginning, but that price also covers unlimited spend and up to 15 seats.
-* **Split tests:** compare text, headlines, images and audiences.
-* **Client approval:** sends a campaign for review before launch.
-* **Scheduled reports:** deliver selected results by email.
-+ **No further spend levels on Plus:** growth doesn't change the plan.
-+ **Shared access:** colleagues and clients can participate.
-- **No help with Google:** the tool covers Meta placements only.
-- **Limited AI:** ideas, copy and decisions remain manual.
-overall: AdEspresso is suitable for structured Meta tests and approvals. It isn't the right choice if you need ideas or automatic optimization.
-:::
-
-::: tool shown
-best: Owners who want to spend very little time on ads
-Shown runs ads for small businesses with little manual work. It creates copy and images, launches campaigns on Google, Microsoft, Meta, TikTok and X and continues to optimize them.
-This is the automatic model from Step 2. You provide business information, approve the setup and check results at regular intervals. The Starter plan costs $29 for three campaigns, and Advanced costs $120 for 20. Your ad budget doesn't affect the price if you use your own accounts. With Shown's accounts, a 20% commission is added, and leaving can be more difficult.
-* **Automated setup:** prepares targeting, copy and creative.
-* **Ongoing optimization:** pauses keywords and tests new ads.
-* **Central dashboard:** compares campaigns from several platforms.
-+ **Large time saving:** several of the five tasks are combined.
-+ **Simple for beginners:** no detailed ad manager knowledge is needed.
-- **Less transparency:** you make fewer decisions and learn less from them.
-- **Campaign limits:** a fourth campaign causes a large price increase.
-overall: Shown fits if lack of time is the main problem and the offer is simple. Avoid it if every change has to be explained and approved.
 :::
 
 ## Tools for monitoring campaigns

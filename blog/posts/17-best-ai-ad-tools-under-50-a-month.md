@@ -38,11 +38,11 @@ Every tool here meets two conditions. The entry plan costs less than $50 with mo
 
 | Tool | Best for | Monthly price | What the entry plan includes |
 |---|---|---|---|
+| Punchy Mango | Managing and making ads | $29 | 3 ad accounts, unlimited tasks |
 | Adsby | Google Ads upkeep | $29 | 1 ad account, 1 user |
 | Shown | Beginners | $29 | 3 campaigns, 30 creatives |
 | Synter | Many ad platforms | $20 | 1 seat, $20 of usage |
 | Pipeboard | Experienced advertisers | $29.90 | 3 ad accounts, unlimited runs |
-| Punchy Mango | Managing and making ads | $29 | 3 ad accounts, unlimited tasks |
 | Adspirer | Regular launches | $49 | 150 tasks |
 | AdKit | Competitor research | $49 | 1 brand, unlimited use |
 | Opus Growth | Local businesses | $49 | 1 account per platform |
@@ -55,6 +55,22 @@ Every tool here meets two conditions. The entry plan costs less than $50 with mo
 ## Tools for managing campaigns
 
 These build, check or adjust campaigns in your ad accounts.
+
+::: tool mango
+best: Managing ads and producing creatives with one subscription
+Punchy Mango is an AI agent for ads on ten platforms, including Meta, Google, TikTok, Pinterest and Amazon. It works inside ChatGPT, Claude and Cursor, and covers account checks, edits, new campaigns and creative production.
+Plus costs $29 a month and includes three ad accounts, unlimited tasks and $5 of monthly credit for creatives. Images start at $0.02 and a five-second video at $0.30, while a talking video ad costs about $0.92. That's enough for regular new images and a few videos. Adding it to ChatGPT by its link requires a Business, Enterprise or Edu workspace, but a free Claude account is sufficient.
+* **Account review:** checks for wasted spend, rejected ads and broken links.
+* **Creative studio:** makes images, video, voice and music in the chat.
+* **Paused campaigns:** creates each new campaign with one ad set and one ad.
++ **Two functions in one plan:** campaign work and creative production.
++ **Approval required:** no edit goes live without your confirmation.
++ **Daily limit per account:** starts at $50, and only you can raise it.
+- **No negative keywords:** irrelevant Google searches must be blocked elsewhere.
+- **Small creative credit:** regular video production costs extra.
+- **Conditions for sales campaigns:** Meta and TikTok need a tracking tag on your site.
+overall: Punchy Mango is a good choice if you need new ads as well as regular account checks. For a budget that goes mostly to Google Search, Adsby is a better fit.
+:::
 
 ::: tool adsby
 best: Improving a small Google Ads account every day
@@ -116,22 +132,6 @@ Pro costs $29.90 a month for three ad accounts, one person and unlimited use. It
 - **No guidance:** beginners won't know which changes to request.
 - **Creatives not included:** plan a second tool for images.
 overall: Pipeboard gives experienced users the most control for under $30. Without that experience, Shown or Adsby is easier.
-:::
-
-::: tool mango
-best: Managing ads and producing creatives with one subscription
-Punchy Mango is an AI agent for ads on ten platforms, including Meta, Google, TikTok, Pinterest and Amazon. It works inside ChatGPT, Claude and Cursor, and covers account checks, edits, new campaigns and creative production.
-Plus costs $29 a month and includes three ad accounts, unlimited tasks and $5 of monthly credit for creatives. Images start at $0.02 and a five-second video at $0.30, while a talking video ad costs about $0.92. That's enough for regular new images and a few videos. Adding it to ChatGPT by its link requires a Business, Enterprise or Edu workspace, but a free Claude account is sufficient.
-* **Account review:** checks for wasted spend, rejected ads and broken links.
-* **Creative studio:** makes images, video, voice and music in the chat.
-* **Paused campaigns:** creates each new campaign with one ad set and one ad.
-+ **Two functions in one plan:** campaign work and creative production.
-+ **Approval required:** no edit goes live without your confirmation.
-+ **Daily limit per account:** starts at $50, and only you can raise it.
-- **No negative keywords:** irrelevant Google searches must be blocked elsewhere.
-- **Small creative credit:** regular video production costs extra.
-- **Conditions for sales campaigns:** Meta and TikTok need a tracking tag on your site.
-overall: Punchy Mango is a good choice if you need new ads as well as regular account checks. For a budget that goes mostly to Google Search, Adsby is a better fit.
 :::
 
 ::: tool adspirer

@@ -40,10 +40,10 @@ As an example, an online store that needs 20 finished ads a month and keeps a qu
 
 | Tool | Best for | Starting price | What one image ad uses |
 |---|---|---|---|
+| Punchy Mango | Ads made and launched from a chat | Free, then $29 a month | From about $0.02 |
 | AdCreative.ai | Many drafts, few keepers | $39 a month | 1 credit per download |
 | Mintly | Low-cost static ads | $19 a month | 0.2 to 0.6 of a credit |
 | The Brief | Display banners in many sizes | $39 a month | No credits |
-| Punchy Mango | Ads made and launched from a chat | Free, then $29 a month | From about $0.02 |
 | Omneky | One concept in many formats | $29 a month | 7 credits in HD |
 | Pencil | Access to several AI models | $14 a month | 1 generation per attempt |
 | Quickads | Ad research before production | Free library, then $199 a month | Included in the plan |
@@ -52,6 +52,57 @@ As an example, an online store that needs 20 finished ads a month and keeps a qu
 | Simplified | Ads and organic posts together | Pay as you go | AI credits, varies |
 | Holo | Owners who want to approve only | $20.33 a month | 2 credits |
 | Waymark | TV and streaming spots | No public price | Unlimited drafts |
+
+## For making and launching ads in one place
+
+These products continue after the design is finished and can put the ad into a campaign.
+
+::: tool mango
+best: Small teams that want to create an ad and launch it from the same chat
+Punchy Mango is an AI agent for paid advertising that works inside ChatGPT, Claude and Cursor (now Grok Build). It generates images, video, voice and music and also manages campaigns on ten ad platforms, among them Meta, Google, TikTok, LinkedIn and Pinterest.
+You upload a product photo, describe the ad and choose from 29 AI models. The exact price appears before anything is generated. Images start at about 2 cents, and a model that keeps your product consistent costs around 10 cents. Failed jobs are refunded, but a picture you don't like is charged. Once you approve an image, you can ask for a campaign with it. The campaign is created paused, with one ad set and one ad.
+* **Product-based images:** uses your photo as the reference for new scenes.
+* **Four formats:** produces 1:1, 4:5, 9:16 and 16:9 images.
+* **Campaign setup:** prepares the ad, audience and budget for your approval.
+* **Image repair:** cuts out, sharpens or converts pictures for a few cents each.
++ **Pay per item:** creative work is charged individually and not in a monthly bundle.
++ **No manual upload:** the approved image goes directly into a paused ad.
++ **Free test:** new accounts get $1 of creative credit once.
+- **No visual editor:** small layout corrections require another request.
+- **No brand kit:** you state colors and fonts in your instructions.
+- **Ads are added one at a time:** launching dozens of versions takes longer than in a bulk tool.
+overall: Punchy Mango suits small teams that need a moderate number of ads and want help with the campaign as well. Designers who need templates and exact layouts should use The Brief.
+:::
+
+::: tool omneky
+best: Brands that need one concept in many formats and channels
+Omneky generates image ads, short commercials and avatar videos from your website and brand assets. It can launch them on nine channels, including Meta, Google, TikTok, LinkedIn and Reddit, and it works in its own app or through Claude and ChatGPT.
+The pricing table lists the credit cost of each format, so budgets are easy to estimate. An HD image ad uses 7 credits. The Lite plan includes 200 credits for $29, enough for 28 images at about $1 each. Resizing uses additional credits. The terms need attention: one section gives you the output, while a later one says Omneky owns the finished ads and licenses them to you during the term. Ask support whether you may keep running ads after canceling.
+* **14 aspect ratios:** covers most social and display placements for image ads.
+* **Brand system:** builds a set of colors, fonts and logo rules from your website.
+* **Agent and automations:** plan and produce ads from a written request.
++ **Published credit costs:** the price of every format is listed.
++ **Top-ups don't expire:** ten credits cost $1.
+- **Unclear ownership wording:** get written confirmation before a large campaign.
+- **Watermark during the trial:** it's removed when you pay.
+- **Avatars and commercials cost more:** they start with Standard at $99 a month.
+overall: Omneky is a good option for brands that need consistent ads in many formats. Clarify the ownership question first if you plan to use the ads long term.
+:::
+
+::: tool pencil
+best: Marketers who want several AI models in one inexpensive plan
+Pencil is a generative AI platform for marketing teams, with models from OpenAI, Google, Adobe, Runway and Stability AI. Most of its website addresses large companies, but the self-serve Core plan costs $14 a month and includes image, video and text generation.
+Core comes with 50 generations. In most cases, every interaction with a model counts, so a headline, an image and a revision use three. If each finished ad takes five or six generations, the plan covers eight to ten ads. You can score them and launch on Facebook, Instagram, TikTok, YouTube, Google Display and LinkedIn. Under the terms for Core and Growth, Pencil retains ownership of the output and grants you a permanent license to use it. The enterprise plan includes a transfer of rights.
+* **Model choice:** switches between providers without separate subscriptions.
+* **Predictive scores:** estimate the potential of a creative before launch.
+* **Browser editor:** changes text, images, video and HTML.
+* **Launch and tracking:** connects creatives to the main social platforms.
++ **Low entry price:** the cheapest paid plan in this comparison.
++ **Video included:** you don't need a higher plan for it.
+- **License instead of ownership:** avoid using the output as a logo or permanent brand asset.
+- **Small allowance:** revisions quickly reduce the 50 generations.
+overall: Pencil works well for a small number of ads made with changing AI models. Agencies that must transfer full rights to clients should ask about the enterprise terms.
+:::
 
 ## For producing many static ads
 
@@ -103,57 +154,6 @@ You design or generate one ad, let the software adapt it to other sizes, and the
 - **Publishing costs more:** Pro users download and upload files themselves.
 - **More manual work:** it rewards design experience.
 overall: The Brief is the best fit when banners and precise layouts are part of your weekly work. If you want finished ads without editing, choose a simpler generator.
-:::
-
-## For making and launching ads in one place
-
-These products continue after the design is finished and can put the ad into a campaign.
-
-::: tool mango
-best: Small teams that want to create an ad and launch it from the same chat
-Punchy Mango is an AI agent for paid advertising that works inside ChatGPT, Claude and Cursor (now Grok Build). It generates images, video, voice and music and also manages campaigns on ten ad platforms, among them Meta, Google, TikTok, LinkedIn and Pinterest.
-You upload a product photo, describe the ad and choose from 29 AI models. The exact price appears before anything is generated. Images start at about 2 cents, and a model that keeps your product consistent costs around 10 cents. Failed jobs are refunded, but a picture you don't like is charged. Once you approve an image, you can ask for a campaign with it. The campaign is created paused, with one ad set and one ad.
-* **Product-based images:** uses your photo as the reference for new scenes.
-* **Four formats:** produces 1:1, 4:5, 9:16 and 16:9 images.
-* **Campaign setup:** prepares the ad, audience and budget for your approval.
-* **Image repair:** cuts out, sharpens or converts pictures for a few cents each.
-+ **Pay per item:** creative work is charged individually and not in a monthly bundle.
-+ **No manual upload:** the approved image goes directly into a paused ad.
-+ **Free test:** new accounts get $1 of creative credit once.
-- **No visual editor:** small layout corrections require another request.
-- **No brand kit:** you state colors and fonts in your instructions.
-- **Ads are added one at a time:** launching dozens of versions takes longer than in a bulk tool.
-overall: Punchy Mango suits small teams that need a moderate number of ads and want help with the campaign as well. Designers who need templates and exact layouts should use The Brief.
-:::
-
-::: tool omneky
-best: Brands that need one concept in many formats and channels
-Omneky generates image ads, short commercials and avatar videos from your website and brand assets. It can launch them on nine channels, including Meta, Google, TikTok, LinkedIn and Reddit, and it works in its own app or through Claude and ChatGPT.
-The pricing table lists the credit cost of each format, so budgets are easy to estimate. An HD image ad uses 7 credits. The Lite plan includes 200 credits for $29, enough for 28 images at about $1 each. Resizing uses additional credits. The terms need attention: one section gives you the output, while a later one says Omneky owns the finished ads and licenses them to you during the term. Ask support whether you may keep running ads after canceling.
-* **14 aspect ratios:** covers most social and display placements for image ads.
-* **Brand system:** builds a set of colors, fonts and logo rules from your website.
-* **Agent and automations:** plan and produce ads from a written request.
-+ **Published credit costs:** the price of every format is listed.
-+ **Top-ups don't expire:** ten credits cost $1.
-- **Unclear ownership wording:** get written confirmation before a large campaign.
-- **Watermark during the trial:** it's removed when you pay.
-- **Avatars and commercials cost more:** they start with Standard at $99 a month.
-overall: Omneky is a good option for brands that need consistent ads in many formats. Clarify the ownership question first if you plan to use the ads long term.
-:::
-
-::: tool pencil
-best: Marketers who want several AI models in one inexpensive plan
-Pencil is a generative AI platform for marketing teams, with models from OpenAI, Google, Adobe, Runway and Stability AI. Most of its website addresses large companies, but the self-serve Core plan costs $14 a month and includes image, video and text generation.
-Core comes with 50 generations. In most cases, every interaction with a model counts, so a headline, an image and a revision use three. If each finished ad takes five or six generations, the plan covers eight to ten ads. You can score them and launch on Facebook, Instagram, TikTok, YouTube, Google Display and LinkedIn. Under the terms for Core and Growth, Pencil retains ownership of the output and grants you a permanent license to use it. The enterprise plan includes a transfer of rights.
-* **Model choice:** switches between providers without separate subscriptions.
-* **Predictive scores:** estimate the potential of a creative before launch.
-* **Browser editor:** changes text, images, video and HTML.
-* **Launch and tracking:** connects creatives to the main social platforms.
-+ **Low entry price:** the cheapest paid plan in this comparison.
-+ **Video included:** you don't need a higher plan for it.
-- **License instead of ownership:** avoid using the output as a logo or permanent brand asset.
-- **Small allowance:** revisions quickly reduce the 50 generations.
-overall: Pencil works well for a small number of ads made with changing AI models. Agencies that must transfer full rights to clients should ask about the enterprise terms.
 :::
 
 ## For ads based on research

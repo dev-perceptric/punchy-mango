@@ -38,11 +38,11 @@ The tools cover three tasks:
 
 | Tool | Main task | Publishes to | Starting price |
 |---|---|---|---|
+| Punchy Mango | Create and launch | Six social platforms | Free, then $29 a month |
 | Creatify | Create | Meta, TikTok, Snapchat, LinkedIn, Reddit and others | Free, then $15 a month |
 | Pencil | Create | Facebook, Instagram, TikTok, YouTube, LinkedIn | $14 a month |
 | Omneky | Create | Nine channels | $29 a month |
 | Atria | Research and create | Meta | $39 a month, billed yearly |
-| Punchy Mango | Create and launch | Six social platforms | Free, then $29 a month |
 | AdStellar | Create, launch and manage | Meta | $500 a month |
 | AdAmigo.ai | Manage | Meta | $99 a month |
 | Madgicx | Manage | Meta | $45 a month |
@@ -52,6 +52,42 @@ The tools cover three tasks:
 | Motion | Analyze | Reads Meta, TikTok, YouTube and LinkedIn | On request |
 | Hunch | Catalog and local ads | Meta and Snapchat, with TikTok feeds | On request |
 | Smartly | Enterprise production and buying | Major social platforms | On request |
+
+## Tools that create and launch
+
+These combine production with campaign management, so an ad doesn't need to move between products.
+
+::: tool mango
+best: Small teams that want to create and publish ads on several social networks
+Punchy Mango works in ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos and voice and manages campaigns on Meta, TikTok, LinkedIn, Pinterest, Snapchat and Reddit, as well as on search and marketplace platforms. It's intended for small businesses without a separate creative team.
+You describe an ad, choose a model based on the displayed price and review the result. The ad is then placed in a paused campaign and waits for approval. TikTok requires a video, and Pinterest campaigns are limited to traffic, awareness and engagement. The method is efficient for a few ads at a time. It isn't made for large tests, since ads are added individually and there's no template editor, brand board or creative report.
+* **29 generation models:** cover images, video and voice.
+* **Social campaign setup:** includes budgets, countries, ages and interests.
+* **Lead forms:** can be created for Meta and LinkedIn.
++ **One process for creation and launch:** no export or upload is necessary.
++ **Costs are visible in advance:** each image or clip has a displayed price.
++ **Free entry:** one ad account and $1 of generation credit.
+- **No visual editor:** changes have to be described in words.
+- **No creative analysis:** it can't group results by hook or format.
+- **Four aspect ratios:** 2:3 for Pinterest isn't available.
+overall: Punchy Mango is suitable for a small number of ads on several networks. Teams with many creatives should combine a production tool with Motion or Birch.
+:::
+
+::: tool adstellar
+best: High-volume creative testing on Meta
+AdStellar is an AI platform for producing, launching and optimizing Meta ads. It creates images, videos and presenter-style content and uses earlier results to select elements for new campaigns. Larger online stores and agencies are the main audience.
+It reports which headlines, images and audiences performed best across campaigns, then combines them into new ads. The launch tool can create dozens of combinations at once. This speed requires a matching media budget, because each version needs enough impressions and conversions. The subscription includes 250,000 credits, and an AI image uses about 100. Unlimited seats and ad accounts are useful for agencies with several established clients.
+* **Element ranking:** compares headlines, texts, images and audiences.
+* **Bulk launcher:** creates combinations and publishes them together.
+* **Slack agent:** accepts tasks and reports results.
++ **Learns from account history:** successful elements can be reused.
++ **Complete Meta process:** production, launch and scaling are connected.
++ **No seat or account fees:** the price covers the entire team.
+- **Entry price of $500:** too high for small advertisers.
+- **Meta only:** TikTok and LinkedIn aren't supported for launches.
+- **Weak basis for new accounts:** there's no history to learn from.
+overall: AdStellar is a good fit for Meta advertisers that already test many ads each month. Smaller budgets are better served by Creatify and a management tool.
+:::
 
 ## Tools for creating social ads
 
@@ -117,42 +153,6 @@ You collect successful ads on boards, analyze their structure and create your ow
 - **Significant price step:** ad account data starts at $129.
 - **Launches limited to Meta:** other channels need manual uploads.
 overall: Atria is recommended for teams with a weekly creative process. A small company with a few ads a month won't use the research functions enough.
-:::
-
-## Tools that create and launch
-
-These combine production with campaign management, so an ad doesn't need to move between products.
-
-::: tool mango
-best: Small teams that want to create and publish ads on several social networks
-Punchy Mango works in ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos and voice and manages campaigns on Meta, TikTok, LinkedIn, Pinterest, Snapchat and Reddit, as well as on search and marketplace platforms. It's intended for small businesses without a separate creative team.
-You describe an ad, choose a model based on the displayed price and review the result. The ad is then placed in a paused campaign and waits for approval. TikTok requires a video, and Pinterest campaigns are limited to traffic, awareness and engagement. The method is efficient for a few ads at a time. It isn't made for large tests, since ads are added individually and there's no template editor, brand board or creative report.
-* **29 generation models:** cover images, video and voice.
-* **Social campaign setup:** includes budgets, countries, ages and interests.
-* **Lead forms:** can be created for Meta and LinkedIn.
-+ **One process for creation and launch:** no export or upload is necessary.
-+ **Costs are visible in advance:** each image or clip has a displayed price.
-+ **Free entry:** one ad account and $1 of generation credit.
-- **No visual editor:** changes have to be described in words.
-- **No creative analysis:** it can't group results by hook or format.
-- **Four aspect ratios:** 2:3 for Pinterest isn't available.
-overall: Punchy Mango is suitable for a small number of ads on several networks. Teams with many creatives should combine a production tool with Motion or Birch.
-:::
-
-::: tool adstellar
-best: High-volume creative testing on Meta
-AdStellar is an AI platform for producing, launching and optimizing Meta ads. It creates images, videos and presenter-style content and uses earlier results to select elements for new campaigns. Larger online stores and agencies are the main audience.
-It reports which headlines, images and audiences performed best across campaigns, then combines them into new ads. The launch tool can create dozens of combinations at once. This speed requires a matching media budget, because each version needs enough impressions and conversions. The subscription includes 250,000 credits, and an AI image uses about 100. Unlimited seats and ad accounts are useful for agencies with several established clients.
-* **Element ranking:** compares headlines, texts, images and audiences.
-* **Bulk launcher:** creates combinations and publishes them together.
-* **Slack agent:** accepts tasks and reports results.
-+ **Learns from account history:** successful elements can be reused.
-+ **Complete Meta process:** production, launch and scaling are connected.
-+ **No seat or account fees:** the price covers the entire team.
-- **Entry price of $500:** too high for small advertisers.
-- **Meta only:** TikTok and LinkedIn aren't supported for launches.
-- **Weak basis for new accounts:** there's no history to learn from.
-overall: AdStellar is a good fit for Meta advertisers that already test many ads each month. Smaller budgets are better served by Creatify and a management tool.
 :::
 
 ## Tools for managing social campaigns

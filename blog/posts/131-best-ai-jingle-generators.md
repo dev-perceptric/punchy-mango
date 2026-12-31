@@ -43,9 +43,9 @@ Check whether commercial rights remain valid after you cancel. With many tools, 
 | AI Jingle Maker | Spoken jingles and custom sung jingles | $29 for one sung jingle | Yes, radio is named |
 | Easy-Peasy.AI | A simple jingle form | $8 a month, billed yearly | On paid plans |
 | MusicHero.ai | Paying for one song | $9.99 once | Yes, with the commercial license |
+| Punchy Mango | Jingle within an ad project | From about $0.15 per piece | Depends on the music model |
 | Suno | Songs with detailed control | $10 a month | For downloads on a paid plan |
 | ElevenLabs | Jingle and voice-over together | $6 a month for individuals | Online, not radio or TV |
-| Punchy Mango | Jingle within an ad project | From about $0.15 per piece | Depends on the music model |
 | Google Flow Music | Many versions | Free | No specific ad license found |
 | Treblo | Unlimited free songs | Free | No usage restrictions stated |
 | Musicful | Turning a melody into a song | $28.99 a month | From Standard |
@@ -99,6 +99,39 @@ Jingle mode produces a short piece with a beginning and an ending, so you don't 
 - **Pro needed for ads:** more expensive than several song generators.
 - **Client work costs extra:** agencies need Ultra.
 overall: Mubert is a strong choice for regular short video ads. For a single jingle, AI Jingle Maker or MusicHero.ai is more economical.
+:::
+
+## Tools for jingles, voices and complete ads
+
+::: tool mango
+best: Creating a jingle together with a video ad
+Punchy Mango is used in ChatGPT, Claude or Cursor (now Grok Build) to produce ads and manage campaigns. It offers different AI models for images, video, speech, sound effects and music, including songs with or without vocals.
+You can write several slogans in the chat, choose one and generate a jingle from it. Music starts at about $0.15 per piece, and the price is shown before production. Afterwards, the same project can include a voice-over, video and paused ad campaign. If you need an exact length, choose a model that supports it. The usage rights depend partly on the selected AI model, so check its terms before you use the music on radio or television.
+* **Music with or without vocals:** creates versions for different ads.
+* **Sound effects and voices:** complete the audio track.
+* **Video and campaign creation:** continues the project in the same chat.
++ **Payment per piece:** no separate music subscription is needed.
++ **Price known in advance:** each generation needs your approval.
++ **Connected ad process:** suitable for small marketing teams.
+- **No music editor:** sections and stems can't be edited individually.
+- **Rights vary by model:** there's no single certificate for all music.
+- **Small free credit:** $1 is provided once.
+overall: Punchy Mango is practical if the jingle is part of a new online ad. For detailed music editing, Suno and Loudly offer more functions.
+:::
+
+::: tool elevenlabs
+best: Producing a jingle and a voice-over with one account
+ElevenLabs combines AI voices, sound effects and music. Its music model creates instrumental pieces and songs with vocals. The company states that it was developed in partnership with artists, labels and publishers.
+For an online ad, you can generate the jingle, the spoken explanation and a sound effect with shared credits. Starter costs $6 a month and permits online commercial use. Pay close attention to the music terms: Free through Pro are intended for individuals, while companies with fewer than ten employees are assigned to Scale for $299 a month. Film, television and radio require an Enterprise agreement. Artist names and song titles aren't allowed in prompts.
+* **Eleven Music:** creates vocals and instrumentals from text.
+* **AI voices:** add a spoken message or call to action.
+* **Sound effects:** complete the production.
++ **Complete audio production:** no second provider is needed.
++ **Detailed license table:** shows the permitted uses for each plan.
++ **Affordable for individuals:** paid use starts at $6.
+- **Company plan is expensive:** even very small teams may need Scale.
+- **No radio or TV in self-service plans:** local radio ads need another tool.
+overall: ElevenLabs suits self-employed people who create online ads with voice and music. Companies should compare the license terms with Loudly and AI Jingle Maker first.
 :::
 
 ## AI song generators for sung jingles
@@ -193,39 +226,6 @@ For an agency, the Pro plan is the relevant option. It covers digital ad campaig
 - **Limited channels:** traditional media require additional rights.
 - **Pro is billed yearly at the low price:** calculate the total for the first year.
 overall: Loudly is a sensible choice for agencies with regular digital campaigns. If the jingle will run on radio, choose a provider with broadcast rights.
-:::
-
-## Tools for jingles, voices and complete ads
-
-::: tool elevenlabs
-best: Producing a jingle and a voice-over with one account
-ElevenLabs combines AI voices, sound effects and music. Its music model creates instrumental pieces and songs with vocals. The company states that it was developed in partnership with artists, labels and publishers.
-For an online ad, you can generate the jingle, the spoken explanation and a sound effect with shared credits. Starter costs $6 a month and permits online commercial use. Pay close attention to the music terms: Free through Pro are intended for individuals, while companies with fewer than ten employees are assigned to Scale for $299 a month. Film, television and radio require an Enterprise agreement. Artist names and song titles aren't allowed in prompts.
-* **Eleven Music:** creates vocals and instrumentals from text.
-* **AI voices:** add a spoken message or call to action.
-* **Sound effects:** complete the production.
-+ **Complete audio production:** no second provider is needed.
-+ **Detailed license table:** shows the permitted uses for each plan.
-+ **Affordable for individuals:** paid use starts at $6.
-- **Company plan is expensive:** even very small teams may need Scale.
-- **No radio or TV in self-service plans:** local radio ads need another tool.
-overall: ElevenLabs suits self-employed people who create online ads with voice and music. Companies should compare the license terms with Loudly and AI Jingle Maker first.
-:::
-
-::: tool mango
-best: Creating a jingle together with a video ad
-Punchy Mango is used in ChatGPT, Claude or Cursor (now Grok Build) to produce ads and manage campaigns. It offers different AI models for images, video, speech, sound effects and music, including songs with or without vocals.
-You can write several slogans in the chat, choose one and generate a jingle from it. Music starts at about $0.15 per piece, and the price is shown before production. Afterwards, the same project can include a voice-over, video and paused ad campaign. If you need an exact length, choose a model that supports it. The usage rights depend partly on the selected AI model, so check its terms before you use the music on radio or television.
-* **Music with or without vocals:** creates versions for different ads.
-* **Sound effects and voices:** complete the audio track.
-* **Video and campaign creation:** continues the project in the same chat.
-+ **Payment per piece:** no separate music subscription is needed.
-+ **Price known in advance:** each generation needs your approval.
-+ **Connected ad process:** suitable for small marketing teams.
-- **No music editor:** sections and stems can't be edited individually.
-- **Rights vary by model:** there's no single certificate for all music.
-- **Small free credit:** $1 is provided once.
-overall: Punchy Mango is practical if the jingle is part of a new online ad. For detailed music editing, Suno and Loudly offer more functions.
 :::
 
 ## How to write and create a jingle with AI

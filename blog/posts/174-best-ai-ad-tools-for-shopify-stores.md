@@ -39,10 +39,10 @@ A $149 app would therefore be too expensive in the first stage, but a small part
 
 | Tool | Best for | Starting price | Suitable from |
 |---|---|---|---|
+| Punchy Mango | Account checks and campaigns | Free, then $29 a month | First campaign |
 | Shop Campaigns | Paying per new customer | No fee before a sale | First orders |
 | Google Product Studio | Free product images | Free | First orders |
 | Zeely | Image and video ads | $59 a month | First orders with an ad budget |
-| Punchy Mango | Account checks and campaigns | Free, then $29 a month | First campaign |
 | TrueProfit | Net profit by product | $35 a month | About 100 orders |
 | Simprosys | Google and Microsoft feeds | $4.99 a month | First Shopping ads |
 | Klaviyo | Repeat purchases | Free, then $20 a month | First subscribers |
@@ -54,6 +54,21 @@ A $149 app would therefore be too expensive in the first stage, but a small part
 ## Tools for a new Shopify store
 
 At this stage, keep fixed costs low and learn which products and messages attract customers.
+
+::: tool mango
+best: Checking and running small campaigns from an AI chat
+Punchy Mango is an AI agent that connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, Google, TikTok, Pinterest and six other platforms and can create ad images and videos.
+You can ask it to look for rejected ads, broken product links, missing tracking and spend without sales. It then proposes a correction and waits for your approval. New campaigns are paused, and a daily spending limit applies to each ad account. There is no direct catalog campaign function. You can advertise a selected Shopify product with its page and images, but not a complete feed. Compare its results with Shopify orders, because it reads the figures from the ad platforms.
+* **Account check:** covers technical errors and ineffective spend.
+* **Creative production:** creates images, videos and voiceovers for individual products.
+* **Campaign drafts:** work across several platforms with the same approval process.
++ **Suitable free plan:** one ad account and 15 tasks a month cover a basic review.
++ **Protection against high budgets:** the account limit starts at $50 a day.
++ **No percentage of ad spend:** Plus has a flat price of $29 a month.
+- **No catalog or Shopping campaigns:** stores with many products need another tool.
+- **No profit calculation:** product costs and returns aren't included.
+overall: Punchy Mango is a good fit for store owners who promote a few products and want to approve each change. Feed-based advertisers should add Simprosys and use the ad platforms directly.
+:::
 
 ::: tool shopcampaigns
 best: Paying for ads only when a customer buys
@@ -98,21 +113,6 @@ For a new Shopify store, its main value is the number of creative versions you c
 - **High share of a small budget:** $59 exceeds the 10% rule below $590 in ad spend.
 - **Large upgrade step:** advanced launches cost $375 a month.
 overall: Zeely suits stores that have a budget for ads but no creative resources. If you already have usable photos, start with free image tools.
-:::
-
-::: tool mango
-best: Checking and running small campaigns from an AI chat
-Punchy Mango is an AI agent that connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, Google, TikTok, Pinterest and six other platforms and can create ad images and videos.
-You can ask it to look for rejected ads, broken product links, missing tracking and spend without sales. It then proposes a correction and waits for your approval. New campaigns are paused, and a daily spending limit applies to each ad account. There is no direct catalog campaign function. You can advertise a selected Shopify product with its page and images, but not a complete feed. Compare its results with Shopify orders, because it reads the figures from the ad platforms.
-* **Account check:** covers technical errors and ineffective spend.
-* **Creative production:** creates images, videos and voiceovers for individual products.
-* **Campaign drafts:** work across several platforms with the same approval process.
-+ **Suitable free plan:** one ad account and 15 tasks a month cover a basic review.
-+ **Protection against high budgets:** the account limit starts at $50 a day.
-+ **No percentage of ad spend:** Plus has a flat price of $29 a month.
-- **No catalog or Shopping campaigns:** stores with many products need another tool.
-- **No profit calculation:** product costs and returns aren't included.
-overall: Punchy Mango is a good fit for store owners who promote a few products and want to approve each change. Feed-based advertisers should add Simprosys and use the ad platforms directly.
 :::
 
 ## Tools for a growing store

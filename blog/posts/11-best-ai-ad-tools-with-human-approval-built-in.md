@@ -35,19 +35,100 @@ Human approval, also called human in the loop, means that the AI can analyze an 
 
 | Tool | Where approval happens | Setting to check |
 |---|---|---|
+| Punchy Mango | Confirmation in the chat | Daily limit on the website |
 | AdKit | Drafts in AdKit | New projects also allow publishing |
 | Optmyzr | Change requests in Optmyzr | Who can request, approve and apply |
 | AdEspresso | Client approval page | Mandatory only on Enterprise |
 | PaidSync | Cards in its app, confirmation in ChatGPT or Claude | Keep "Always ask" in the AI app |
 | Superscale | Publish card in the chat | Credits used for analysis |
 | Markifact | Its app, Slack, WhatsApp or email | Permission for the write tool in the AI app |
-| Punchy Mango | Confirmation in the chat | Daily limit on the website |
 | Opus Growth | Confirmation in the chat | Built-in budget caps |
 | Synter | Paused drafts | Autopilot on Scale |
 | Opteo | Suggestions in Opteo | Accounts with automatic settings |
 | AdAmigo.ai | Suggestions in its app | Auto-apply on Unlimited |
 | TrueClicks | Dry run and confirmation | Auto-apply options |
 | Google Ads MCP server | Proposal and matching confirmation | Read-only configuration |
+
+## Approval in the chat
+
+These tools confirm changes during a conversation. They're faster for one person but offer less separation between the AI and the approver.
+
+::: tool mango
+best: One person who wants chat approval with a separate spending limit
+Punchy Mango lets ChatGPT, Claude and Cursor (now Grok Build) manage ads on ten platforms and create new creatives. It's intended for small businesses in which one person is responsible for advertising. It has no app of its own for approvals; everything happens in the assistant.
+A change is prepared and held until you agree in the chat. New campaigns are also created paused. There's no independent approval button, so the assistant passes on your answer. Refer to the numbered item, for example "yes to 1 and 3, no to 2", instead of writing a general "yes". The daily limit provides a second control: it begins at $50 per ad account, applies after approval and can only be increased on the website. A request that exceeds it is refused.
+* **Held changes:** list the planned action before it's sent.
+* **Account limit:** restricts the total daily budget.
+* **Price confirmation:** displays the cost before an image or video is made.
++ **Control outside the conversation:** the AI can't raise the spending limit.
++ **Second review for new campaigns:** they have to be activated separately.
++ **Available free:** the process can be tested with one account.
+- **No approval button:** confirmation depends on a chat message.
+- **No individual team access:** clients and managers can't approve under their own login.
+- **Limited track record:** the product is new and has no published customer results.
+overall: Punchy Mango is suitable for an owner who approves personally and wants a fixed budget limit. It doesn't meet the needs of agencies with several approvers.
+:::
+
+::: tool superscale
+best: Approving ads and changes with a button in the assistant
+Superscale creates ads for Meta and Google and can manage selected campaign settings. It's used through Claude, ChatGPT, Grok or its own app. Brands and agencies with a regular demand for creatives are the target group.
+A proposed change appears as a card with a Publish button. The action isn't sent until you press it, which is more precise than a written confirmation. Because Superscale also creates the ad, the review has two parts: the content and the campaign setting. Check claims, price and link first, then the budget, audience and account. New Google campaigns start paused, so you have another opportunity to review them in the ad platform.
+* **Publish cards:** present each planned change with a button.
+* **Creative preview:** shows the ad before it's used.
+* **Paused Google campaigns:** require activation after creation.
++ **Specific confirmation:** the button belongs to one action.
++ **No separate application:** approval stays in the assistant.
++ **Free evaluation:** daily credits allow you to see the process.
+- **No formal team roles:** it's mainly suited to one responsible person.
+- **Only Meta and Google:** other channels need their own approval process.
+- **Credits for analysis:** questions reduce the monthly balance.
+overall: Superscale offers a good balance of convenience and control for one person. Teams that require two separate approvals should use Optmyzr.
+:::
+
+::: tool paidsync
+best: Approval cards combined with undo and a spending ceiling
+PaidSync analyzes and manages campaigns on 14 marketing platforms. It can be used in its own app and through ChatGPT or Claude. The product focuses on finding costly problems and preparing corrections. Free and paid plans are based on the number of tasks.
+The approval process differs by interface. In the PaidSync app, a card shows the old and new value, checks the change against your daily ceiling and waits for confirmation. In ChatGPT or Claude, many actions are previewed first, while the AI app's permission setting is the main human control. The company recommends keeping it on "Always ask". Budget changes of more than half require an additional confirmation.
+* **Approval cards:** show values, rule checks and the affected campaign.
+* **Daily ceiling:** restricts spending through the app.
+* **Change history:** records actions and offers undo where possible.
++ **Control before and after:** a mistake can be blocked or often reversed.
++ **Extra attention to large changes:** major budget moves need two confirmations.
++ **Read-only analysis is possible:** you can decline every proposed change.
+- **Weaker process in AI apps:** use its own app for sensitive changes.
+- **Second approver costs more:** several seats begin with the $249 Team plan.
+overall: PaidSync is a good choice for a single manager who values approval and undo. If a client or colleague has to approve, compare the Team plan with AdKit.
+:::
+
+::: tool opusg
+best: Preventing large budget changes even after confirmation
+Opus Growth connects ads, analytics and SEO tools to ChatGPT, Claude and other assistants. It supports ten ad platforms and is used by small companies, consultants and agencies. Google Analytics, Search Console and Tag Manager are part of the same connection.
+Before an edit, the assistant shows the current value and the planned value. You confirm it in the chat, and the action is recorded. The product then applies fixed limits: a budget may rise by at most 50% in one step and 100% within 24 hours, and it may fall by at most 80% in one step. A typing error that turns $50 into $500 would therefore be rejected. Larger changes have to be made directly in the ad platform.
+* **Value preview:** compares the setting before and after.
+* **Budget caps:** apply automatically to increases and reductions.
+* **Audit log:** stores actions by user and service.
++ **Protection from input errors:** approval alone can't bypass the cap.
++ **Permissions by service:** teammates can have different access.
++ **No setup for the limits:** they're active from the beginning.
+- **Chat confirmation:** there's no separate queue for a manager.
+- **Fixed limits can slow scaling:** a large planned increase needs several steps.
+overall: Opus Growth is recommended if incorrect budgets are your main concern. For a formal decision by another person, choose a tool with drafts or requests.
+:::
+
+::: tool synter
+best: Paused drafts across a wide range of channels
+Synter connects AI assistants to more than 30 ad platforms, including search, social, connected TV and programmatic. It's used by technical marketers and companies with a varied channel mix. It offers a planning workspace, plugins for Claude and Grok, and connections for coding tools.
+Reports can run without approval, while new campaigns and changes are prepared for confirmation. On Solo, you approve actions individually. The $500 Scale plan adds Autopilot, which can shift budgets without a new decision each time. Anyone who requires human approval should therefore check the active mode as well as the plan. The free open source server is another option: it can read, audit and draft, but it can't publish.
+* **Campaign drafts:** remain paused until release.
+* **Individual approvals:** apply to actions on Solo.
+* **Read-only server:** excludes live changes completely.
++ **Free safe mode:** useful for analysis without write access.
++ **Same method for many platforms:** also covers TV and retail media.
++ **Suitable for early planning:** drafts can be discussed before launch.
+- **Individual approval takes time:** many small changes create a long list.
+- **Autopilot changes the process:** review its limits before activation.
+overall: Synter is a good option for controlled planning across uncommon channels. Companies with strict approval rules should leave Autopilot disabled.
+:::
 
 ## Approval outside the chat
 
@@ -143,87 +224,6 @@ You begin with proposals that contain an action, a reason and an estimated effec
 - **Automation costs $349:** Entry remains more restricted.
 - **Two platforms:** approval for TikTok or LinkedIn needs another tool.
 overall: AdAmigo.ai fits businesses that want approval now and more automation later. If changes should always require a person, AdKit or Optmyzr offers a clearer process.
-:::
-
-## Approval in the chat
-
-These tools confirm changes during a conversation. They're faster for one person but offer less separation between the AI and the approver.
-
-::: tool superscale
-best: Approving ads and changes with a button in the assistant
-Superscale creates ads for Meta and Google and can manage selected campaign settings. It's used through Claude, ChatGPT, Grok or its own app. Brands and agencies with a regular demand for creatives are the target group.
-A proposed change appears as a card with a Publish button. The action isn't sent until you press it, which is more precise than a written confirmation. Because Superscale also creates the ad, the review has two parts: the content and the campaign setting. Check claims, price and link first, then the budget, audience and account. New Google campaigns start paused, so you have another opportunity to review them in the ad platform.
-* **Publish cards:** present each planned change with a button.
-* **Creative preview:** shows the ad before it's used.
-* **Paused Google campaigns:** require activation after creation.
-+ **Specific confirmation:** the button belongs to one action.
-+ **No separate application:** approval stays in the assistant.
-+ **Free evaluation:** daily credits allow you to see the process.
-- **No formal team roles:** it's mainly suited to one responsible person.
-- **Only Meta and Google:** other channels need their own approval process.
-- **Credits for analysis:** questions reduce the monthly balance.
-overall: Superscale offers a good balance of convenience and control for one person. Teams that require two separate approvals should use Optmyzr.
-:::
-
-::: tool mango
-best: One person who wants chat approval with a separate spending limit
-Punchy Mango lets ChatGPT, Claude and Cursor (now Grok Build) manage ads on ten platforms and create new creatives. It's intended for small businesses in which one person is responsible for advertising. It has no app of its own for approvals; everything happens in the assistant.
-A change is prepared and held until you agree in the chat. New campaigns are also created paused. There's no independent approval button, so the assistant passes on your answer. Refer to the numbered item, for example "yes to 1 and 3, no to 2", instead of writing a general "yes". The daily limit provides a second control: it begins at $50 per ad account, applies after approval and can only be increased on the website. A request that exceeds it is refused.
-* **Held changes:** list the planned action before it's sent.
-* **Account limit:** restricts the total daily budget.
-* **Price confirmation:** displays the cost before an image or video is made.
-+ **Control outside the conversation:** the AI can't raise the spending limit.
-+ **Second review for new campaigns:** they have to be activated separately.
-+ **Available free:** the process can be tested with one account.
-- **No approval button:** confirmation depends on a chat message.
-- **No individual team access:** clients and managers can't approve under their own login.
-- **Limited track record:** the product is new and has no published customer results.
-overall: Punchy Mango is suitable for an owner who approves personally and wants a fixed budget limit. It doesn't meet the needs of agencies with several approvers.
-:::
-
-::: tool paidsync
-best: Approval cards combined with undo and a spending ceiling
-PaidSync analyzes and manages campaigns on 14 marketing platforms. It can be used in its own app and through ChatGPT or Claude. The product focuses on finding costly problems and preparing corrections. Free and paid plans are based on the number of tasks.
-The approval process differs by interface. In the PaidSync app, a card shows the old and new value, checks the change against your daily ceiling and waits for confirmation. In ChatGPT or Claude, many actions are previewed first, while the AI app's permission setting is the main human control. The company recommends keeping it on "Always ask". Budget changes of more than half require an additional confirmation.
-* **Approval cards:** show values, rule checks and the affected campaign.
-* **Daily ceiling:** restricts spending through the app.
-* **Change history:** records actions and offers undo where possible.
-+ **Control before and after:** a mistake can be blocked or often reversed.
-+ **Extra attention to large changes:** major budget moves need two confirmations.
-+ **Read-only analysis is possible:** you can decline every proposed change.
-- **Weaker process in AI apps:** use its own app for sensitive changes.
-- **Second approver costs more:** several seats begin with the $249 Team plan.
-overall: PaidSync is a good choice for a single manager who values approval and undo. If a client or colleague has to approve, compare the Team plan with AdKit.
-:::
-
-::: tool opusg
-best: Preventing large budget changes even after confirmation
-Opus Growth connects ads, analytics and SEO tools to ChatGPT, Claude and other assistants. It supports ten ad platforms and is used by small companies, consultants and agencies. Google Analytics, Search Console and Tag Manager are part of the same connection.
-Before an edit, the assistant shows the current value and the planned value. You confirm it in the chat, and the action is recorded. The product then applies fixed limits: a budget may rise by at most 50% in one step and 100% within 24 hours, and it may fall by at most 80% in one step. A typing error that turns $50 into $500 would therefore be rejected. Larger changes have to be made directly in the ad platform.
-* **Value preview:** compares the setting before and after.
-* **Budget caps:** apply automatically to increases and reductions.
-* **Audit log:** stores actions by user and service.
-+ **Protection from input errors:** approval alone can't bypass the cap.
-+ **Permissions by service:** teammates can have different access.
-+ **No setup for the limits:** they're active from the beginning.
-- **Chat confirmation:** there's no separate queue for a manager.
-- **Fixed limits can slow scaling:** a large planned increase needs several steps.
-overall: Opus Growth is recommended if incorrect budgets are your main concern. For a formal decision by another person, choose a tool with drafts or requests.
-:::
-
-::: tool synter
-best: Paused drafts across a wide range of channels
-Synter connects AI assistants to more than 30 ad platforms, including search, social, connected TV and programmatic. It's used by technical marketers and companies with a varied channel mix. It offers a planning workspace, plugins for Claude and Grok, and connections for coding tools.
-Reports can run without approval, while new campaigns and changes are prepared for confirmation. On Solo, you approve actions individually. The $500 Scale plan adds Autopilot, which can shift budgets without a new decision each time. Anyone who requires human approval should therefore check the active mode as well as the plan. The free open source server is another option: it can read, audit and draft, but it can't publish.
-* **Campaign drafts:** remain paused until release.
-* **Individual approvals:** apply to actions on Solo.
-* **Read-only server:** excludes live changes completely.
-+ **Free safe mode:** useful for analysis without write access.
-+ **Same method for many platforms:** also covers TV and retail media.
-+ **Suitable for early planning:** drafts can be discussed before launch.
-- **Individual approval takes time:** many small changes create a long list.
-- **Autopilot changes the process:** review its limits before activation.
-overall: Synter is a good option for controlled planning across uncommon channels. Companies with strict approval rules should leave Autopilot disabled.
 :::
 
 ## Approval with a technical dry run

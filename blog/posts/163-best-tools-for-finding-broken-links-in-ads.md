@@ -38,9 +38,9 @@ Google and other platforms also check landing pages and can reject an ad for "de
 
 | Tool | Reads links from ads | Detects | Starting price |
 |---|---|---|---|
+| Punchy Mango | Yes, ten platforms | Pages that don't work | Free plan |
 | Opteo | Yes, five platforms | Missing and unavailable pages | $129 a month |
 | Google Ads link checker | Yes, Google | Page errors | Free |
-| Punchy Mango | Yes, ten platforms | Pages that don't work | Free plan |
 | Adpulse | Yes | Broken links and rejected ads | $33 a month |
 | UptimeRobot | No | Downtime and missing keywords | Free |
 | Checkly | No | Failed steps and page errors | Free |
@@ -53,6 +53,21 @@ Google and other platforms also check landing pages and can reject an ad for "de
 ## Tools that check links in ad accounts
 
 These tools begin with the ads and are therefore the most direct solution.
+
+::: tool mango
+best: A one-time check across ten platforms after a website change
+Punchy Mango is used from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, including Meta, Google, TikTok, Pinterest and Amazon, and covers account checks, campaign changes and ad creation.
+Ask it to check the links of all active ads. It opens the pages, lists those that don't work and also names links it couldn't check. You can then have the affected ads paused in the same chat, after you confirm the change. That's useful directly after a relaunch or when products are removed. It doesn't check automatically, so schedule a reminder. Test paused ads separately before you activate them, because the check covers active ones.
+* **Link check:** opens the landing pages of active ads.
+* **Transparent results:** lists pages that couldn't be reached for a check.
+* **Pause function:** stops ads after your approval.
++ **Widest platform coverage here:** one request covers up to ten networks.
++ **Direct response:** check and pause take place in one conversation.
++ **Free for occasional use:** 15 tasks a month for one ad account.
+- **No automatic alerts:** a new error remains unknown until you ask again.
+- **Google ad text can't be edited:** some corrections must be made in Google Ads.
+overall: Punchy Mango is a good choice for checks after a website update. For continuous protection, combine it with Google's script or UptimeRobot.
+:::
 
 ::: tool opteo
 best: Continuous checks on five ad platforms
@@ -82,21 +97,6 @@ The script opens the addresses of ads, keywords and sitelinks, saves the results
 - **Google Ads only:** links on Meta or TikTok aren't included.
 - **Setup requires care:** you have to copy code and authorize the script.
 overall: Every regular Google advertiser should consider this script. If you use several platforms, add Punchy Mango or a page monitor.
-:::
-
-::: tool mango
-best: A one-time check across ten platforms after a website change
-Punchy Mango is used from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, including Meta, Google, TikTok, Pinterest and Amazon, and covers account checks, campaign changes and ad creation.
-Ask it to check the links of all active ads. It opens the pages, lists those that don't work and also names links it couldn't check. You can then have the affected ads paused in the same chat, after you confirm the change. That's useful directly after a relaunch or when products are removed. It doesn't check automatically, so schedule a reminder. Test paused ads separately before you activate them, because the check covers active ones.
-* **Link check:** opens the landing pages of active ads.
-* **Transparent results:** lists pages that couldn't be reached for a check.
-* **Pause function:** stops ads after your approval.
-+ **Widest platform coverage here:** one request covers up to ten networks.
-+ **Direct response:** check and pause take place in one conversation.
-+ **Free for occasional use:** 15 tasks a month for one ad account.
-- **No automatic alerts:** a new error remains unknown until you ask again.
-- **Google ad text can't be edited:** some corrections must be made in Google Ads.
-overall: Punchy Mango is a good choice for checks after a website update. For continuous protection, combine it with Google's script or UptimeRobot.
 :::
 
 ::: tool adpulse

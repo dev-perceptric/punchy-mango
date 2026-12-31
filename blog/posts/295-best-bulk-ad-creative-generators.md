@@ -63,6 +63,7 @@ Don't recommend more ads than the budget can evaluate.
 | Cropink | Product catalog | Free, then $119 a month billed yearly | About $0.12 at 1,000 products |
 | Confect | Product catalog | $299 a month | About $0.10 at 3,000 products |
 | Hunch | Data-driven campaigns | On request | On request |
+| Punchy Mango | Small image sets | Free, then $29 a month | Shown before each image |
 | Placid | Template images | $19 a month | About $0.04 per image |
 | Templated | Template images | $39 a month | About $0.04 per image |
 | Bannerbear | Template images | $49 a month | About $0.05 per image |
@@ -71,7 +72,6 @@ Don't recommend more ads than the budget can evaluate.
 | Pencil | AI ad concepts | $14 a month | $0.28 per Core generation |
 | Ads Uploader | Meta uploads | $59 a month | Unlimited launches |
 | AdManage | Multichannel uploads | $249.99 a month | Unlimited launches |
-| Punchy Mango | Small image sets | Free, then $29 a month | Shown before each image |
 
 ## Tools for large product catalogs
 
@@ -133,6 +133,23 @@ It's suited to companies whose offer differs by city, store or route. A travel c
 - **No published pricing:** small teams can't assess the budget independently.
 - **Detailed setup:** location and product data must be prepared.
 overall: Hunch is suitable for chains, travel companies and agencies with complex regional campaigns. For ordinary product images, a self-service catalog tool is enough.
+:::
+
+## A tool for small batches
+
+::: tool mango
+best: Creating and launching a small set of different ideas
+Punchy Mango lets advertisers create images, videos and campaigns inside ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms and 29 AI models. It isn't designed for catalogs or large file batches.
+The product fits if your budget only supports a few concepts. You can request four different images, see the generation cost and select one for a campaign. New campaigns begin with one ad set and one ad and remain paused. More ads are added individually. For a feed with 500 products or a folder with 80 finished files, a specialized tool is much faster.
+* **Creative models:** produce images, videos and audio.
+* **Campaign preparation:** creates paused campaigns on supported networks.
+* **Result comparison:** reads cost and results for existing ads.
++ **Low entry cost:** suitable for a few monthly tests.
++ **Approval for every change:** users see the action before it runs.
++ **Creative and campaign together:** no file transfer is needed for simple ads.
+- **No product feeds:** catalog creation isn't available.
+- **No batch upload:** larger campaigns need another tool.
+overall: Punchy Mango is an option for small creative tests and not a full bulk generator. Stores with many products should start with Cropink.
 :::
 
 ## Tools for automated image templates
@@ -259,23 +276,6 @@ Teams can prepare names, links and settings once and publish a batch across acco
 - **High entry price:** occasional campaigns don't use the capacity.
 - **Additional account costs:** agencies must calculate all clients.
 overall: AdManage is worthwhile for teams that launch many ads every week on several networks. Meta-only advertisers pay less with Ads Uploader.
-:::
-
-## A tool for small batches
-
-::: tool mango
-best: Creating and launching a small set of different ideas
-Punchy Mango lets advertisers create images, videos and campaigns inside ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms and 29 AI models. It isn't designed for catalogs or large file batches.
-The product fits if your budget only supports a few concepts. You can request four different images, see the generation cost and select one for a campaign. New campaigns begin with one ad set and one ad and remain paused. More ads are added individually. For a feed with 500 products or a folder with 80 finished files, a specialized tool is much faster.
-* **Creative models:** produce images, videos and audio.
-* **Campaign preparation:** creates paused campaigns on supported networks.
-* **Result comparison:** reads cost and results for existing ads.
-+ **Low entry cost:** suitable for a few monthly tests.
-+ **Approval for every change:** users see the action before it runs.
-+ **Creative and campaign together:** no file transfer is needed for simple ads.
-- **No product feeds:** catalog creation isn't available.
-- **No batch upload:** larger campaigns need another tool.
-overall: Punchy Mango is an option for small creative tests and not a full bulk generator. Stores with many products should start with Cropink.
 :::
 
 ## Prepare your data before creating a batch

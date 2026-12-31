@@ -176,6 +176,7 @@ The following tools are grouped by the main way they limit access. Settings can 
 
 | Tool | Best for | Starting price | Main access control |
 |---|---|---|---|
+| Punchy Mango | One account and owner | Free, then $29 a month | Account selection and approval |
 | Google Ads MCP server | Direct Google connection | Free | Google role and read-only setting |
 | Meta Ads MCP server | Rules on Meta's side | No price listed | Actions per ad account |
 | TikTok for Business MCP server | Time-limited TikTok access | No price listed | TikTok role and 30-day sign-in |
@@ -186,8 +187,39 @@ The following tools are grouped by the main way they limit access. Settings can 
 | Windsor.ai | Reporting | Free, then $19 a month | Separate setting for changes |
 | GoMarble | Guaranteed read-only plan | $139 a month | Permissions by plan |
 | groas | Read-only by default | $10 for 100 credits | Permission at connection |
-| Punchy Mango | One account and owner | Free, then $29 a month | Account selection and approval |
 | Jumon | Existing platform roles | Free, then $79 a month, billed yearly | Platform role and approvals |
+
+## Tools for one account or a small team
+
+::: tool mango
+best: One business owner with a clearly selected ad account
+Punchy Mango connects Claude, ChatGPT and Cursor to ten ad platforms. It checks campaigns, prepares changes and creates images, videos and voiceovers. The product is designed for one person rather than a team with several roles.
+After you connect a platform, you select the ad accounts on a separate page. The free plan permits one. Every change needs approval, and a daily limit for each account can only be raised by you on the website. There's no dedicated read-only switch. To prevent all edits, connect with Read-only, Analyst or another viewing role on the platform.
+* **Account selection:** limits which ad accounts the AI can open.
+* **Change approval:** shows an action before it's sent.
+* **Spending limit:** starts at $50 a day outside the AI's control.
++ **Simple setup:** few settings need maintenance.
++ **Separate cost protection:** approval and spending limits work together.
++ **Free account test:** you can start with one connection.
+- **No team roles:** all work happens through one login.
+- **Reading depends on the platform role:** the tool has no own read-only mode.
+overall: Punchy Mango is suitable for an owner who manages one or a few accounts. A department needs AdKit, Synter or another product with user roles.
+:::
+
+::: tool jumon
+best: Small PPC teams that already use platform roles correctly
+Jumon is an ads MCP server for LinkedIn, Google, Reddit, Meta, Microsoft and Google Analytics. It works with Claude, ChatGPT, Gemini, Copilot and Cursor and is intended for PPC teams and agencies.
+The connection follows the permissions of the login. An Analyst on Meta can therefore use Jumon for reports but can't publish an ad. If editing is allowed, changes wait for approval and appear in a log. Free includes one account per platform, five seats and unlimited reading. After the first week, it permits 15 changes a week.
+* **Inherited roles:** use the access already defined by the ad platform.
+* **Approval requests:** hold changes before they're sent.
+* **Usage dashboard:** shows activity by team member.
++ **Unlimited reading on Free:** useful for a long test.
++ **Easy to understand:** the platform role remains decisive.
++ **Five free seats:** a team can evaluate it together.
+- **Restricted free changes:** 15 a week may not cover daily work.
+- **Large price step:** Starter costs $79 a month, billed yearly.
+overall: Jumon is a good free option for teams with well-managed user roles. If you need separate rules for every agent, choose AdKit.
+:::
 
 ## Official connections
 
@@ -343,38 +375,6 @@ During sign-in, you decide whether the AI may make changes. If you don't select 
 - **Reconnection needed:** you can't simply change the setting in the chat.
 - **Payment card required:** also when you start for free.
 overall: groas is appropriate if you want read-only access first and may automate work later. Review its rules before enabling autopilot.
-:::
-
-## Tools for one account or a small team
-
-::: tool mango
-best: One business owner with a clearly selected ad account
-Punchy Mango connects Claude, ChatGPT and Cursor to ten ad platforms. It checks campaigns, prepares changes and creates images, videos and voiceovers. The product is designed for one person rather than a team with several roles.
-After you connect a platform, you select the ad accounts on a separate page. The free plan permits one. Every change needs approval, and a daily limit for each account can only be raised by you on the website. There's no dedicated read-only switch. To prevent all edits, connect with Read-only, Analyst or another viewing role on the platform.
-* **Account selection:** limits which ad accounts the AI can open.
-* **Change approval:** shows an action before it's sent.
-* **Spending limit:** starts at $50 a day outside the AI's control.
-+ **Simple setup:** few settings need maintenance.
-+ **Separate cost protection:** approval and spending limits work together.
-+ **Free account test:** you can start with one connection.
-- **No team roles:** all work happens through one login.
-- **Reading depends on the platform role:** the tool has no own read-only mode.
-overall: Punchy Mango is suitable for an owner who manages one or a few accounts. A department needs AdKit, Synter or another product with user roles.
-:::
-
-::: tool jumon
-best: Small PPC teams that already use platform roles correctly
-Jumon is an ads MCP server for LinkedIn, Google, Reddit, Meta, Microsoft and Google Analytics. It works with Claude, ChatGPT, Gemini, Copilot and Cursor and is intended for PPC teams and agencies.
-The connection follows the permissions of the login. An Analyst on Meta can therefore use Jumon for reports but can't publish an ad. If editing is allowed, changes wait for approval and appear in a log. Free includes one account per platform, five seats and unlimited reading. After the first week, it permits 15 changes a week.
-* **Inherited roles:** use the access already defined by the ad platform.
-* **Approval requests:** hold changes before they're sent.
-* **Usage dashboard:** shows activity by team member.
-+ **Unlimited reading on Free:** useful for a long test.
-+ **Easy to understand:** the platform role remains decisive.
-+ **Five free seats:** a team can evaluate it together.
-- **Restricted free changes:** 15 a week may not cover daily work.
-- **Large price step:** Starter costs $79 a month, billed yearly.
-overall: Jumon is a good free option for teams with well-managed user roles. If you need separate rules for every agent, choose AdKit.
 :::
 
 ## Which tool should you choose?

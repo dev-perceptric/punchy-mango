@@ -249,6 +249,53 @@ Check search ads for changes in queries, impression share and landing page resul
 overall: Google Ads is necessary for diagnosing Google campaigns. Focus fatigue checks on visual campaigns and investigate search results differently.
 :::
 
+### Tools for the next creative
+
+::: tool mango
+best: Checking critical cost and preparing a new version
+Punchy Mango supports account analysis, creative production and campaign changes from ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms. Every change waits for approval.
+Ask for ads whose cost per customer is above your critical limit and compare the last 14 days with an earlier period. You can then request a replacement image or video and prepare a paused campaign. The system doesn't provide frequency or click-through rate, so it can't check the early limit in this guide. It also doesn't send automatic warnings, and history is limited to 90 days.
+* **Cost comparison:** reviews results across connected accounts.
+* **Media generation:** creates a new version after a price preview.
+* **Paused campaign draft:** lets you check settings before launch.
++ **Direct next action:** a finding can become a creative request.
++ **Several ad platforms:** useful for a combined cost review.
++ **User approval:** protects the campaign from unintended edits.
+- **No early warning:** relevant engagement metrics are missing.
+- **Manual start:** schedule the review in your own calendar.
+overall: Punchy Mango can help after a cost limit has been reached. Combine it with platform data for reliable early detection.
+:::
+
+::: tool claude
+best: Interpreting results and planning a different message
+Claude is an AI assistant for data analysis, writing and research. You can paste weekly results or upload a spreadsheet. The free plan is sufficient for occasional checks.
+Give Claude the baseline, account changes and the prompt from step four. Ask it to list alternative causes before it recommends a new ad. It can then use customer reviews and product information to develop different messages. The result is an analysis based on your input, so missing or incorrect data lead to an incorrect conclusion. It doesn't watch the ad account automatically.
+* **Table analysis:** calculates changes and highlights uncertainty.
+* **Creative briefs:** turn a customer benefit into new concepts.
+* **Review comparison:** finds repeated questions and objections.
++ **Flexible questions:** examine several possible causes.
++ **Analysis and copy together:** move from result to brief.
++ **No setup for a simple test:** paste a small dataset to begin.
+- **Data must be supplied:** a plain chat doesn't know your account.
+- **Calculations need checking:** compare important values with the source.
+overall: Claude is useful for one careful review and new message ideas. Use an automatic alert if you can't check the account regularly.
+:::
+
+::: tool foreplay
+best: Building a reference library for replacement ads
+Foreplay saves and organizes ads from several public ad libraries. Creative teams can create boards, analyze competitors and prepare briefs. Basic costs $49 a month for one user.
+Collect ads with different hooks, forms of proof and formats while your current creative still performs well. Add a note on why each example is relevant. When the early limit is reached, your team can create a new brief faster. Foreplay doesn't detect fatigue in your own ads on Basic. Its value lies in preparation, and you should adapt an idea without copying another company's work.
+* **Swipe File:** keeps selected ads in an organized collection.
+* **Discovery:** searches a large ad database.
+* **Briefs:** turn references into instructions for a designer.
++ **Faster creative preparation:** useful examples are already available.
++ **Wide source range:** covers more than one ad library.
++ **Persistent collection:** saved material remains accessible after an ad ends.
+- **Not a complete detection tool:** performance checks happen elsewhere.
+- **Monthly cost for references:** occasional users can save public ads manually.
+overall: Foreplay suits teams that produce new ads every month. A small company can begin with free ad libraries and a shared folder.
+:::
+
 ### Tools for records and reports
 
 ::: tool googlesheets
@@ -326,53 +373,6 @@ You can choose metrics and require a decline for several consecutive days. The e
 - **Unknown total cost:** no public plan comparison.
 - **Unnecessary for a small account:** setup may take more time than manual checks.
 overall: Segwise suits teams with many active creatives on several networks. For five ads, a sheet and Meta rule are enough.
-:::
-
-### Tools for the next creative
-
-::: tool claude
-best: Interpreting results and planning a different message
-Claude is an AI assistant for data analysis, writing and research. You can paste weekly results or upload a spreadsheet. The free plan is sufficient for occasional checks.
-Give Claude the baseline, account changes and the prompt from step four. Ask it to list alternative causes before it recommends a new ad. It can then use customer reviews and product information to develop different messages. The result is an analysis based on your input, so missing or incorrect data lead to an incorrect conclusion. It doesn't watch the ad account automatically.
-* **Table analysis:** calculates changes and highlights uncertainty.
-* **Creative briefs:** turn a customer benefit into new concepts.
-* **Review comparison:** finds repeated questions and objections.
-+ **Flexible questions:** examine several possible causes.
-+ **Analysis and copy together:** move from result to brief.
-+ **No setup for a simple test:** paste a small dataset to begin.
-- **Data must be supplied:** a plain chat doesn't know your account.
-- **Calculations need checking:** compare important values with the source.
-overall: Claude is useful for one careful review and new message ideas. Use an automatic alert if you can't check the account regularly.
-:::
-
-::: tool foreplay
-best: Building a reference library for replacement ads
-Foreplay saves and organizes ads from several public ad libraries. Creative teams can create boards, analyze competitors and prepare briefs. Basic costs $49 a month for one user.
-Collect ads with different hooks, forms of proof and formats while your current creative still performs well. Add a note on why each example is relevant. When the early limit is reached, your team can create a new brief faster. Foreplay doesn't detect fatigue in your own ads on Basic. Its value lies in preparation, and you should adapt an idea without copying another company's work.
-* **Swipe File:** keeps selected ads in an organized collection.
-* **Discovery:** searches a large ad database.
-* **Briefs:** turn references into instructions for a designer.
-+ **Faster creative preparation:** useful examples are already available.
-+ **Wide source range:** covers more than one ad library.
-+ **Persistent collection:** saved material remains accessible after an ad ends.
-- **Not a complete detection tool:** performance checks happen elsewhere.
-- **Monthly cost for references:** occasional users can save public ads manually.
-overall: Foreplay suits teams that produce new ads every month. A small company can begin with free ad libraries and a shared folder.
-:::
-
-::: tool mango
-best: Checking critical cost and preparing a new version
-Punchy Mango supports account analysis, creative production and campaign changes from ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms. Every change waits for approval.
-Ask for ads whose cost per customer is above your critical limit and compare the last 14 days with an earlier period. You can then request a replacement image or video and prepare a paused campaign. The system doesn't provide frequency or click-through rate, so it can't check the early limit in this guide. It also doesn't send automatic warnings, and history is limited to 90 days.
-* **Cost comparison:** reviews results across connected accounts.
-* **Media generation:** creates a new version after a price preview.
-* **Paused campaign draft:** lets you check settings before launch.
-+ **Direct next action:** a finding can become a creative request.
-+ **Several ad platforms:** useful for a combined cost review.
-+ **User approval:** protects the campaign from unintended edits.
-- **No early warning:** relevant engagement metrics are missing.
-- **Manual start:** schedule the review in your own calendar.
-overall: Punchy Mango can help after a cost limit has been reached. Combine it with platform data for reliable early detection.
 :::
 
 ## Weekly ad fatigue checklist

@@ -174,6 +174,65 @@ The tools follow the order of the steps above. A first test needs only a few of 
 ::: names
 :::
 
+## Campaigns and comments
+
+::: tool mango
+best: Preparing ads and checking results through a chat
+Punchy Mango connects ad accounts on ten platforms to ChatGPT, Claude or Cursor (now Grok Build). It prepares campaigns, checks problems and generates images, video and voice.
+For this workflow, you could upload tester videos and prepare a paused Meta sales campaign with one ad, then add the others. You can also ask why an ad was rejected and draft a corrected version. Use generated visuals for packaging and backgrounds, not for skin results. Each change needs approval, and a sales campaign requires a tracking tag on your website. It doesn't know whether customers buy again, so repeat orders have to come from your store data.
+* **Rejection check:** shows rejected ads and their reason.
+* **Creative tools:** produces product images and video with prices shown first.
+* **Cross-platform results:** compares spend and cost per purchase on Meta and TikTok.
++ **Clear approval step:** campaigns are paused when created.
++ **One place for changes and creative:** useful without a marketing team.
+- **No A/B tests:** you compare ads within the normal campaign.
+- **No legal claim check:** specialists still have to review sensitive statements.
+- **No catalogs:** larger ranges need another solution.
+overall: Punchy Mango suits small beauty brands that prefer a chat to several ad managers. It doesn't replace testers, regulatory review or repeat-order analysis.
+:::
+
+::: tool metaads
+best: The first sales test on Facebook and Instagram
+With Meta Ads Manager, you run campaigns on Facebook, Instagram, Messenger and Audience Network. It supports images, short videos, catalogs and ads from creator accounts.
+For the test above, create one sales campaign with three clearly different ads. Broad targeting is usually easier to evaluate than many small groups with $25 a day. Compare them by profit after ad spend. Before publishing, review automatic enhancements that brighten images or change text. Comments are visible to other customers, so assign somebody to answer questions about ingredients.
+* **Sales campaigns:** optimize for purchases tracked on your website.
+* **Partnership ads:** promote content from a creator's account.
+* **Placement preview:** checks how an ad appears in feeds, Stories and Reels.
++ **Flexible formats:** texture photos and user videos can run together.
++ **Suitable for small tests:** you can control spending each day.
+- **Strict appearance rules:** some before-and-after images may be rejected.
+- **Automatic changes:** enhancements need attention for beauty content.
+overall: Meta is a sensible starting platform for most online beauty brands. Its results depend on enough different, credible creative.
+:::
+
+::: tool tiktokads
+best: Promoting a demonstration that already works as a post
+TikTok Ads Manager runs video ads on TikTok. Advertisers can upload new videos or use Spark Ads, which promote an existing post from the brand or a creator with permission.
+Beauty products with a visible texture or application suit the format. Publish several clips first and promote the one with strong viewing time and relevant comments. An ad group needs at least $20 a day, and a campaign $50, according to TikTok. From January 1, 2027, new sales campaigns created by outside tools have to use Smart+. Check the cosmetics rules in every country you target, because they aren't identical.
+* **Spark Ads:** keep the post's profile, likes and comments.
+* **Smart+ campaigns:** automate targeting and delivery.
+* **AI content label:** discloses realistic generated material.
++ **Strong for demonstrations:** application and finish are easy to show.
++ **Organic test first:** a post can show interest before you spend.
+- **Higher minimum budgets:** $1,000 is used up quickly.
+- **Frequent new videos:** ads can lose effect within a short time.
+overall: Use TikTok as a second channel after a post has performed well. Begin with Meta if you have few videos or a small budget.
+:::
+
+::: tool commentguard
+best: Moderating questions and spam under beauty ads
+CommentGuard manages comments on Facebook and Instagram posts and ads in one inbox. It can hide spam automatically, draft replies with AI and give teammates limited access.
+Beauty ads often receive questions about allergens, skin types and shades. Save checked answers and let CommentGuard draft a reply, but send possible reactions or medical questions directly to a person. Don't hide all negative comments. A factual complaint may contain safety information. Starter costs $29 a month for up to 5,000 comments, with unlimited pages and team members, after a 7-day trial.
+* **Automatic filters:** hides spam links, offensive language and selected words.
+* **Reply drafts:** uses your FAQ and brand instructions.
+* **Dark post support:** includes comments on ads that aren't on your page.
++ **All comments in one place:** easier than checking each ad.
++ **Unlimited team access:** support and marketing can share the work.
+- **Facebook and Instagram only:** TikTok comments remain separate.
+- **Automation needs limits:** health questions require a trained person.
+overall: CommentGuard is worth adding when comments take more than a few minutes a day. During a small test, moderate them manually.
+:::
+
 ## Research and creators
 
 ::: tool claude
@@ -260,65 +319,6 @@ Beauty brands can use it for tins, bottles and tubes in a store or a static ad. 
 - **Fine print can change:** check labels at full size.
 - **No proof of effect:** generated scenes don't replace application photos.
 overall: Pebblely is a good low-cost option for packaging shots. Use real people for texture, color and results.
-:::
-
-## Campaigns and comments
-
-::: tool metaads
-best: The first sales test on Facebook and Instagram
-With Meta Ads Manager, you run campaigns on Facebook, Instagram, Messenger and Audience Network. It supports images, short videos, catalogs and ads from creator accounts.
-For the test above, create one sales campaign with three clearly different ads. Broad targeting is usually easier to evaluate than many small groups with $25 a day. Compare them by profit after ad spend. Before publishing, review automatic enhancements that brighten images or change text. Comments are visible to other customers, so assign somebody to answer questions about ingredients.
-* **Sales campaigns:** optimize for purchases tracked on your website.
-* **Partnership ads:** promote content from a creator's account.
-* **Placement preview:** checks how an ad appears in feeds, Stories and Reels.
-+ **Flexible formats:** texture photos and user videos can run together.
-+ **Suitable for small tests:** you can control spending each day.
-- **Strict appearance rules:** some before-and-after images may be rejected.
-- **Automatic changes:** enhancements need attention for beauty content.
-overall: Meta is a sensible starting platform for most online beauty brands. Its results depend on enough different, credible creative.
-:::
-
-::: tool tiktokads
-best: Promoting a demonstration that already works as a post
-TikTok Ads Manager runs video ads on TikTok. Advertisers can upload new videos or use Spark Ads, which promote an existing post from the brand or a creator with permission.
-Beauty products with a visible texture or application suit the format. Publish several clips first and promote the one with strong viewing time and relevant comments. An ad group needs at least $20 a day, and a campaign $50, according to TikTok. From January 1, 2027, new sales campaigns created by outside tools have to use Smart+. Check the cosmetics rules in every country you target, because they aren't identical.
-* **Spark Ads:** keep the post's profile, likes and comments.
-* **Smart+ campaigns:** automate targeting and delivery.
-* **AI content label:** discloses realistic generated material.
-+ **Strong for demonstrations:** application and finish are easy to show.
-+ **Organic test first:** a post can show interest before you spend.
-- **Higher minimum budgets:** $1,000 is used up quickly.
-- **Frequent new videos:** ads can lose effect within a short time.
-overall: Use TikTok as a second channel after a post has performed well. Begin with Meta if you have few videos or a small budget.
-:::
-
-::: tool mango
-best: Preparing ads and checking results through a chat
-Punchy Mango connects ad accounts on ten platforms to ChatGPT, Claude or Cursor (now Grok Build). It prepares campaigns, checks problems and generates images, video and voice.
-For this workflow, you could upload tester videos and prepare a paused Meta sales campaign with one ad, then add the others. You can also ask why an ad was rejected and draft a corrected version. Use generated visuals for packaging and backgrounds, not for skin results. Each change needs approval, and a sales campaign requires a tracking tag on your website. It doesn't know whether customers buy again, so repeat orders have to come from your store data.
-* **Rejection check:** shows rejected ads and their reason.
-* **Creative tools:** produces product images and video with prices shown first.
-* **Cross-platform results:** compares spend and cost per purchase on Meta and TikTok.
-+ **Clear approval step:** campaigns are paused when created.
-+ **One place for changes and creative:** useful without a marketing team.
-- **No A/B tests:** you compare ads within the normal campaign.
-- **No legal claim check:** specialists still have to review sensitive statements.
-- **No catalogs:** larger ranges need another solution.
-overall: Punchy Mango suits small beauty brands that prefer a chat to several ad managers. It doesn't replace testers, regulatory review or repeat-order analysis.
-:::
-
-::: tool commentguard
-best: Moderating questions and spam under beauty ads
-CommentGuard manages comments on Facebook and Instagram posts and ads in one inbox. It can hide spam automatically, draft replies with AI and give teammates limited access.
-Beauty ads often receive questions about allergens, skin types and shades. Save checked answers and let CommentGuard draft a reply, but send possible reactions or medical questions directly to a person. Don't hide all negative comments. A factual complaint may contain safety information. Starter costs $29 a month for up to 5,000 comments, with unlimited pages and team members, after a 7-day trial.
-* **Automatic filters:** hides spam links, offensive language and selected words.
-* **Reply drafts:** uses your FAQ and brand instructions.
-* **Dark post support:** includes comments on ads that aren't on your page.
-+ **All comments in one place:** easier than checking each ad.
-+ **Unlimited team access:** support and marketing can share the work.
-- **Facebook and Instagram only:** TikTok comments remain separate.
-- **Automation needs limits:** health questions require a trained person.
-overall: CommentGuard is worth adding when comments take more than a few minutes a day. During a small test, moderate them manually.
 :::
 
 ## Store, reviews and repeat orders

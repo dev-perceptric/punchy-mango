@@ -47,6 +47,7 @@ These are the most common text limits. Meta and LinkedIn allow longer text but m
 | Tool | Best for | Starting price | Made for ads? |
 |---|---|---|---|
 | Gemini Notebook | Finding customer language | Free | No |
+| Punchy Mango | Turning copy into campaigns | Free, Plus $29 a month | Yes |
 | Claude | Flexible writing with your own rules | Free, Pro $20 a month | No, but adaptable |
 | Copy.ai | Small teams sharing one account | $29 a month for 5 seats | Partly |
 | Jasper | Large sets of on-brand variations | $69 a month, $59 billed yearly | Yes |
@@ -57,7 +58,6 @@ These are the most common text limits. Meta and LinkedIn allow longer text but m
 | Wordtune | Rephrasing single sentences | Free, Advanced $6.99 billed yearly | No |
 | Grammarly | Final spelling and tone check | Free, Pro $12 billed yearly | No |
 | Hemingway Editor | Shortening difficult text | Free | No |
-| Punchy Mango | Turning copy into campaigns | Free, Plus $29 a month | Yes |
 
 ## Researching what to say
 
@@ -75,6 +75,25 @@ It isn't a typical copy generator, but it solves a common problem before writing
 - **Not suited to mass production:** variations are easier in another tool.
 - **Depends on your material:** without reviews or notes, it adds little.
 overall: Gemini Notebook is the best first step if your ads sound generic. Pair it with a writing tool.
+:::
+
+## Publishing the finished copy
+
+::: tool mango
+best: Creating campaigns directly from approved ad texts
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ad accounts on ten platforms. The AI app writes the copy, and Punchy Mango uses it to create the ads.
+Its benefit is the step after writing. You can select three texts, have a suitable image or video made and create a paused campaign on Meta, Google Search or LinkedIn. The first ad is created with the campaign, and further versions are added one at a time. After some days, you can compare spend, clicks and results by ad in the same chat. There's no performance score, and controlled A/B tests have to be set up in the ad platform.
+* **Campaign creation:** transfers texts, budget and link after your approval.
+* **Image and video models:** produce visuals for the same message.
+* **Result comparison:** shows which ad brought results at what cost.
+* **Account check:** finds rejected ads and broken links.
++ **No copying between tools:** draft and ad stay in one conversation.
++ **Several platforms:** the text can be adapted for each channel.
++ **Free for testing:** includes one ad account and 15 tasks a month.
+- **Writing quality depends on the AI app:** Punchy Mango isn't an editor.
+- **Live Google ads can't be reworded:** a new version is necessary.
+- **No predictions:** you see performance only after publication.
+overall: Punchy Mango is practical if you write and publish ads yourself. Teams that only deliver copy to a client or media buyer don't need it.
 :::
 
 ## Writing ad copy
@@ -241,25 +260,6 @@ It's well suited to longer ad texts on Meta and LinkedIn and to landing pages. P
 - **Limited value for short headlines:** it's made for sentences and paragraphs.
 - **No product knowledge:** it can't evaluate claims.
 overall: Hemingway is a useful free editor for longer ads and landing pages. Use Wordtune if you want direct alternatives.
-:::
-
-## Publishing the finished copy
-
-::: tool mango
-best: Creating campaigns directly from approved ad texts
-Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ad accounts on ten platforms. The AI app writes the copy, and Punchy Mango uses it to create the ads.
-Its benefit is the step after writing. You can select three texts, have a suitable image or video made and create a paused campaign on Meta, Google Search or LinkedIn. The first ad is created with the campaign, and further versions are added one at a time. After some days, you can compare spend, clicks and results by ad in the same chat. There's no performance score, and controlled A/B tests have to be set up in the ad platform.
-* **Campaign creation:** transfers texts, budget and link after your approval.
-* **Image and video models:** produce visuals for the same message.
-* **Result comparison:** shows which ad brought results at what cost.
-* **Account check:** finds rejected ads and broken links.
-+ **No copying between tools:** draft and ad stay in one conversation.
-+ **Several platforms:** the text can be adapted for each channel.
-+ **Free for testing:** includes one ad account and 15 tasks a month.
-- **Writing quality depends on the AI app:** Punchy Mango isn't an editor.
-- **Live Google ads can't be reworded:** a new version is necessary.
-- **No predictions:** you see performance only after publication.
-overall: Punchy Mango is practical if you write and publish ads yourself. Teams that only deliver copy to a client or media buyer don't need it.
 :::
 
 ## How to get better ad copy from any AI tool

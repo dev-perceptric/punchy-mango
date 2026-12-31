@@ -45,6 +45,7 @@ Define the decision in advance. For example: "If a completed upload costs less t
 
 || Startup tool | Use it for | Price from ||
 |---|---|---|
+| Punchy Mango | Ads and campaigns for a small team | Free, then $29 a month |
 | Meta Ad Library | Current competitor ads | Free |
 | SpyFu | Google keywords and ad history | $33 a month |
 | Wynter | Feedback from B2B buyers | Payment per test |
@@ -53,9 +54,82 @@ Define the decision in advance. For example: "If a completed upload costs less t
 | Reddit Ads | Specific communities | No platform fee |
 | Adspirer | Building search campaigns | Free, then $49 a month |
 | Synter | Many ad channels | Free read-only access, then $20 a month |
-| Punchy Mango | Ads and campaigns for a small team | Free, then $29 a month |
 | PostHog | Product activation and retention | Free, then usage-based |
 | Ramp | Cards and spending limits | Free, then $15 per user a month plus platform fee |
+
+## Tools for ad creation and campaigns
+
+Choose the campaign tool according to channel, team size and required control. You rarely need more than one from this group.
+
+::: tool mango
+best: Managing creative and campaigns with one or two people
+Punchy Mango is an ad agent for founders and small teams that use ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, including Meta, Google, TikTok, LinkedIn and Reddit.
+You can request several image or video versions, build a paused campaign and compare results in the same conversation. A daily limit protects each ad account, and every change needs approval. For the sample plan, create one campaign per phase and add the message variations as separate ads. The free plan offers 15 tasks a month for one account. Plus costs $29 and includes unlimited tasks for three accounts. The tool doesn't run statistical A/B tests or measure what users do inside your product.
+* **29 creative models:** produce images, video, voice and music at a price shown in advance.
+* **Campaign management:** creates and adjusts campaigns after confirmation.
+* **Performance review:** compares cost per result across platforms.
++ **Several functions together:** small teams need fewer separate subscriptions.
++ **Flat monthly price:** a larger ad budget doesn't increase the fee.
+- **No product analytics:** activation and retention need PostHog or another service.
+- **Limited Google functions:** it supports search campaigns but not search term exclusions.
+overall: Punchy Mango is suitable for founders who create and manage ads themselves. If Google Search is the main channel, Adspirer offers more detailed functions.
+:::
+
+::: tool superscale
+best: Producing several creative ideas from customer research
+Superscale is a creative and media platform that works in ChatGPT, Claude and Grok. It analyzes reviews, search behavior and competitor ads before it creates static and video ads for Meta and Google.
+This is useful when a startup has little design capacity but needs different messages for a test. Provide verified product information and ask for three concepts that address different customer problems. Then use the same visual quality for each version so the comparison remains fair. Free includes three credits a day. Pro costs €49 a month plus VAT and provides 100 monthly credits for two brands. Ads are only published after approval.
+* **Customer research:** summarizes reviews and market information.
+* **Ad production:** creates image and video formats in your brand style.
+* **Campaign publishing:** transfers approved work to Meta or Google.
++ **Research and design together:** concepts start with customer needs.
++ **Free daily credits:** a first test is possible without payment.
+- **Two ad platforms:** other channels need another workflow.
+- **Video uses more credits:** check the cost before producing many versions.
+overall: Superscale suits startups that need new creative ideas every week. If you already have ads and mainly need campaign management, compare the following tools.
+:::
+
+::: tool redditads
+best: Reaching people through specific interests and communities
+Reddit Ads Manager is the native advertising platform for Reddit. You can target communities, interests, keywords and locations and use formats such as images, videos and conversation ads.
+It can be a good test channel for startups in software, finance, gaming, hobbies and other specialized fields. Select communities where people already discuss the problem and write the ad in direct, factual language. Monitor comments, because objections can improve the landing page. Max campaigns automate more of the delivery and provide audience information. Reddit usually needs a longer evaluation period than search ads, since users aren't always ready to buy.
+* **Community targeting:** reaches users of selected subreddits.
+* **Conversation placements:** display ads beside relevant discussions.
+* **Max campaigns:** automate audience, creative and budget decisions.
++ **Specific audiences:** suitable for clearly defined interests.
++ **Direct feedback:** comments show questions and concerns.
+- **Critical audience:** exaggerated claims receive negative reactions.
+- **Slow conversions:** immediate purchases aren't the best success metric.
+overall: Reddit Ads is a good second channel for products with an active online community. Start with search ads if people already look for the solution by name.
+:::
+
+::: tool adspirer
+best: Building structured search campaigns with keyword research
+Adspirer is an AI agent for paid media in ChatGPT, Claude, Slack and other environments. Campaigns can run on Google, Meta, TikTok, LinkedIn, Amazon or ChatGPT Ads.
+For a startup without a search specialist, its keyword research and campaign setup are particularly relevant. You define the offer, location and maximum cost per click, and it creates ad groups, keywords and texts as a paused draft. It can also analyze search terms and identify wasted spend later. You can try it with 15 free tasks a month. Plus costs $49 with monthly billing or $40 with yearly billing and contains 150 tasks.
+* **Keyword planning:** groups searches by topic and intent.
+* **Campaign creation:** prepares settings and ads for approval.
+* **Search term analysis:** finds queries that need exclusion.
++ **Strong Google Ads functions:** more detailed than many general agents.
++ **Several work environments:** teams can use a chat or Slack.
+- **Task limits:** frequent questions can exhaust the lower plans.
+- **Selected platforms:** Reddit and Pinterest aren't part of the six channels.
+overall: Adspirer is a good choice for startups that want to test Google Search properly. For image and video production, another tool may be needed.
+:::
+
+::: tool synter
+best: Testing unusual or technical ad channels
+Synter covers more than 30 ad networks, from large search platforms to connected TV. It offers its own Campaign IDE, plugins for AI assistants, an API and an open source MCP server.
+A technical startup can begin with free read-only access to analyze accounts and prepare a media plan. Paid plans add campaign execution, and drafts stay paused until approval. Solo costs $20 a month for one user, while Team costs $149 for three. The large number of channels is an advantage for developer products, B2B and connected TV, but the available functions differ by platform. Confirm that your required objective can be created before you subscribe.
+* **Broad network support:** connects common and specialized channels.
+* **Technical interfaces:** MCP, CLI and API support custom processes.
+* **Preflight checks:** review audience, tracking and budget.
++ **Free analysis:** reporting doesn't require a paid plan.
++ **Affordable single-user access:** Solo supports campaign work for $20.
+- **Different channel depth:** not every integration offers the same functions.
+- **Autopilot is expensive:** continuous automation belongs to the $500 plan.
+overall: Synter suits technical teams that want flexibility and several channels. If you only use Meta and Google, a simpler product may be easier to manage.
+:::
 
 ## Tools for market research and message testing
 
@@ -115,80 +189,6 @@ Add a short form after registration and ask what problem the person wanted to so
 - **Optional answers:** only part of the users will respond.
 - **Manual interpretation:** you still have to group and evaluate comments.
 overall: Tally is one of the most cost-effective additions to a startup ad test. Use PostHog as well if you need to measure actual product behavior.
-:::
-
-## Tools for ad creation and campaigns
-
-Choose the campaign tool according to channel, team size and required control. You rarely need more than one from this group.
-
-::: tool superscale
-best: Producing several creative ideas from customer research
-Superscale is a creative and media platform that works in ChatGPT, Claude and Grok. It analyzes reviews, search behavior and competitor ads before it creates static and video ads for Meta and Google.
-This is useful when a startup has little design capacity but needs different messages for a test. Provide verified product information and ask for three concepts that address different customer problems. Then use the same visual quality for each version so the comparison remains fair. Free includes three credits a day. Pro costs €49 a month plus VAT and provides 100 monthly credits for two brands. Ads are only published after approval.
-* **Customer research:** summarizes reviews and market information.
-* **Ad production:** creates image and video formats in your brand style.
-* **Campaign publishing:** transfers approved work to Meta or Google.
-+ **Research and design together:** concepts start with customer needs.
-+ **Free daily credits:** a first test is possible without payment.
-- **Two ad platforms:** other channels need another workflow.
-- **Video uses more credits:** check the cost before producing many versions.
-overall: Superscale suits startups that need new creative ideas every week. If you already have ads and mainly need campaign management, compare the following tools.
-:::
-
-::: tool redditads
-best: Reaching people through specific interests and communities
-Reddit Ads Manager is the native advertising platform for Reddit. You can target communities, interests, keywords and locations and use formats such as images, videos and conversation ads.
-It can be a good test channel for startups in software, finance, gaming, hobbies and other specialized fields. Select communities where people already discuss the problem and write the ad in direct, factual language. Monitor comments, because objections can improve the landing page. Max campaigns automate more of the delivery and provide audience information. Reddit usually needs a longer evaluation period than search ads, since users aren't always ready to buy.
-* **Community targeting:** reaches users of selected subreddits.
-* **Conversation placements:** display ads beside relevant discussions.
-* **Max campaigns:** automate audience, creative and budget decisions.
-+ **Specific audiences:** suitable for clearly defined interests.
-+ **Direct feedback:** comments show questions and concerns.
-- **Critical audience:** exaggerated claims receive negative reactions.
-- **Slow conversions:** immediate purchases aren't the best success metric.
-overall: Reddit Ads is a good second channel for products with an active online community. Start with search ads if people already look for the solution by name.
-:::
-
-::: tool adspirer
-best: Building structured search campaigns with keyword research
-Adspirer is an AI agent for paid media in ChatGPT, Claude, Slack and other environments. Campaigns can run on Google, Meta, TikTok, LinkedIn, Amazon or ChatGPT Ads.
-For a startup without a search specialist, its keyword research and campaign setup are particularly relevant. You define the offer, location and maximum cost per click, and it creates ad groups, keywords and texts as a paused draft. It can also analyze search terms and identify wasted spend later. You can try it with 15 free tasks a month. Plus costs $49 with monthly billing or $40 with yearly billing and contains 150 tasks.
-* **Keyword planning:** groups searches by topic and intent.
-* **Campaign creation:** prepares settings and ads for approval.
-* **Search term analysis:** finds queries that need exclusion.
-+ **Strong Google Ads functions:** more detailed than many general agents.
-+ **Several work environments:** teams can use a chat or Slack.
-- **Task limits:** frequent questions can exhaust the lower plans.
-- **Selected platforms:** Reddit and Pinterest aren't part of the six channels.
-overall: Adspirer is a good choice for startups that want to test Google Search properly. For image and video production, another tool may be needed.
-:::
-
-::: tool synter
-best: Testing unusual or technical ad channels
-Synter covers more than 30 ad networks, from large search platforms to connected TV. It offers its own Campaign IDE, plugins for AI assistants, an API and an open source MCP server.
-A technical startup can begin with free read-only access to analyze accounts and prepare a media plan. Paid plans add campaign execution, and drafts stay paused until approval. Solo costs $20 a month for one user, while Team costs $149 for three. The large number of channels is an advantage for developer products, B2B and connected TV, but the available functions differ by platform. Confirm that your required objective can be created before you subscribe.
-* **Broad network support:** connects common and specialized channels.
-* **Technical interfaces:** MCP, CLI and API support custom processes.
-* **Preflight checks:** review audience, tracking and budget.
-+ **Free analysis:** reporting doesn't require a paid plan.
-+ **Affordable single-user access:** Solo supports campaign work for $20.
-- **Different channel depth:** not every integration offers the same functions.
-- **Autopilot is expensive:** continuous automation belongs to the $500 plan.
-overall: Synter suits technical teams that want flexibility and several channels. If you only use Meta and Google, a simpler product may be easier to manage.
-:::
-
-::: tool mango
-best: Managing creative and campaigns with one or two people
-Punchy Mango is an ad agent for founders and small teams that use ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, including Meta, Google, TikTok, LinkedIn and Reddit.
-You can request several image or video versions, build a paused campaign and compare results in the same conversation. A daily limit protects each ad account, and every change needs approval. For the sample plan, create one campaign per phase and add the message variations as separate ads. The free plan offers 15 tasks a month for one account. Plus costs $29 and includes unlimited tasks for three accounts. The tool doesn't run statistical A/B tests or measure what users do inside your product.
-* **29 creative models:** produce images, video, voice and music at a price shown in advance.
-* **Campaign management:** creates and adjusts campaigns after confirmation.
-* **Performance review:** compares cost per result across platforms.
-+ **Several functions together:** small teams need fewer separate subscriptions.
-+ **Flat monthly price:** a larger ad budget doesn't increase the fee.
-- **No product analytics:** activation and retention need PostHog or another service.
-- **Limited Google functions:** it supports search campaigns but not search term exclusions.
-overall: Punchy Mango is suitable for founders who create and manage ads themselves. If Google Search is the main channel, Adspirer offers more detailed functions.
 :::
 
 ## Tools for measuring results and controlling costs

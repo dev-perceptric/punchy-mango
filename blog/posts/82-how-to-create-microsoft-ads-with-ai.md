@@ -241,6 +241,7 @@ Also compare results from Bing with those from search partners. If partner sites
 
 | Tool | Best for | Starting price | Microsoft functions |
 |---|---|---|---|
+| Punchy Mango | A simple traffic campaign | Free, then $29 a month | Search campaigns for traffic |
 | Microsoft Advertising | Import and complete setup | No fee, you pay for ads | All |
 | Microsoft Advertising MCP | Official data access | No price listed | Reports and analysis |
 | PaidSync | Extensive campaign work by chat | Free, then $25 a month | Search and Performance Max |
@@ -248,46 +249,27 @@ Also compare results from Bing with those from search partners. If partner sites
 | Synter | Paid search with audiences | $20 a month for changes | Campaigns, keywords and audiences |
 | Pipeboard | Managing Google imports | Free, then $29.90 a month | Search and import jobs |
 | Jumon | Comparing Google and Microsoft | Free, then $79 a month, billed yearly | Reports and changes |
-| Punchy Mango | A simple traffic campaign | Free, then $29 a month | Search campaigns for traffic |
 | InsightfulPipe | Detailed permissions | $29.99 a month | 103 read and write actions |
 | AdKit | Reviewing ads as drafts | $49 a month | Beta |
 | Opus Growth | Search terms and rejected ads | $49 a month | Reports and approved changes |
 | Opteo | Several client accounts | $129 a month | Recommendations and changes |
 
-## Official Microsoft tools
-
-::: tool microsoftads
-best: Complete control over setup and imports
-Microsoft Advertising is the central interface for all Microsoft campaigns. It includes the Google import, Keyword Planner, conversion tracking and Copilot. It's suitable for every advertiser and remains necessary even if you use external software.
-You can complete all eight steps in this guide here. Copilot can suggest campaign text and answer questions, while the interface provides access to location intent, ad schedule, assets and import settings. Website-based suggestions can accelerate preparation, but check keywords and claims before use. This is the most direct option for a single campaign.
-* **Google import:** transfers existing campaign structures.
-* **Keyword Planner:** provides search estimates and ideas.
-* **Copilot:** assists with text and setup.
-* **UET management:** creates tags and conversion goals.
-+ **No missing campaign settings:** external tools often have gaps.
-+ **Free software:** the budget can go directly to ads.
-+ **Reliable final check:** displays what's actually stored in the account.
-- **Many options:** new users need time to find relevant settings.
-- **Budget suggestions require review:** more spend isn't always profitable.
-overall: Microsoft Advertising is the best choice for the first campaign and for imports. An additional tool is optional.
-:::
-
-::: tool microsoftadsmcp
-best: Asking questions about Microsoft Ads data with official access
-Microsoft Advertising MCP server connects account data with Copilot, Claude, ChatGPT and other compatible assistants. It's intended for companies and agencies that want to include Microsoft Ads in AI workflows.
-After setup, you can ask about campaign performance, Performance Max or account changes. The published examples focus on analysis, so use the normal interface for the campaign creation described in Step 7. Authentication requires an app registration and technical configuration. Because the product is new, functions and setup may change. Microsoft doesn't list a separate price.
-* **Conversational reports:** answer questions with current account data.
-* **Account audit:** checks results and possible problems.
-* **Assistant compatibility:** works with several MCP clients.
-+ **Direct Microsoft connection:** no external ad platform is needed.
-+ **Suitable for enterprise workflows:** can be integrated with Microsoft 365 Copilot.
-+ **Low change risk:** documented use is mainly reporting.
-- **Technical setup:** an administrator may be required.
-- **Not intended for this guide's setup process:** campaigns need another tool.
-overall: Microsoft's MCP server is useful for technical teams that need reports. Small companies should use Microsoft Advertising or a simpler connection.
-:::
-
 ## Tools for building search campaigns
+
+::: tool mango
+best: Launching a basic campaign without the Microsoft interface
+Punchy Mango supports paid advertising on ten platforms through ChatGPT, Claude and Cursor (now Grok Build). It's designed for small companies that need campaign creation, account checks and approval in one conversation.
+For Microsoft, it prepares a paused search campaign with keywords, one ad group and one ad. Further ads can be added. The available goal is traffic, so conversion-focused bidding isn't possible. Location details and negative keywords from Steps 2 and 4 should be checked in Microsoft Advertising. The tool also doesn't provide the search term report needed for Step 8.
+* **Campaign proposal:** shows the main settings before creation.
+* **Error check:** detects rejected ads and broken links.
+* **Cross-platform overview:** compares spend and results by campaign.
++ **Simple first launch:** suitable for users without Microsoft experience.
++ **Free plan:** 15 tasks a month for one ad account.
++ **Spending limit:** initially restricts the daily amount to $50.
+- **Traffic campaigns only:** less suitable for lead optimization.
+- **Missing search functions:** no negatives, search terms or bid strategies.
+overall: Punchy Mango is useful for a limited first test. PaidSync or AdLoop is more suitable if you want to optimize for inquiries.
+:::
 
 ::: tool paidsync
 best: Creating and optimizing a campaign largely in the chat
@@ -336,21 +318,6 @@ It can create paused Microsoft campaigns, manage keywords and synchronize audien
 overall: Synter is a good option for B2B marketers who work with audience lists. For a simple local campaign, AdLoop offers clearer checks.
 :::
 
-::: tool mango
-best: Launching a basic campaign without the Microsoft interface
-Punchy Mango supports paid advertising on ten platforms through ChatGPT, Claude and Cursor (now Grok Build). It's designed for small companies that need campaign creation, account checks and approval in one conversation.
-For Microsoft, it prepares a paused search campaign with keywords, one ad group and one ad. Further ads can be added. The available goal is traffic, so conversion-focused bidding isn't possible. Location details and negative keywords from Steps 2 and 4 should be checked in Microsoft Advertising. The tool also doesn't provide the search term report needed for Step 8.
-* **Campaign proposal:** shows the main settings before creation.
-* **Error check:** detects rejected ads and broken links.
-* **Cross-platform overview:** compares spend and results by campaign.
-+ **Simple first launch:** suitable for users without Microsoft experience.
-+ **Free plan:** 15 tasks a month for one ad account.
-+ **Spending limit:** initially restricts the daily amount to $50.
-- **Traffic campaigns only:** less suitable for lead optimization.
-- **Missing search functions:** no negatives, search terms or bid strategies.
-overall: Punchy Mango is useful for a limited first test. PaidSync or AdLoop is more suitable if you want to optimize for inquiries.
-:::
-
 ::: tool adkit
 best: Preparing ads that colleagues need to review
 AdKit manages ads on nine platforms through AI assistants. It saves proposed changes as drafts and lets teams set permissions for each ad account. It's suitable for marketers and agencies with an internal review process.
@@ -364,6 +331,39 @@ For Step 3, you can prepare responsive search ads and ask a subject specialist t
 - **Beta status:** availability and functions may change.
 - **Additional activation:** campaign work requires a project setting.
 overall: AdKit is helpful if ad approval is the main difficulty. For complete Microsoft management, a mature search tool is safer.
+:::
+
+## Official Microsoft tools
+
+::: tool microsoftads
+best: Complete control over setup and imports
+Microsoft Advertising is the central interface for all Microsoft campaigns. It includes the Google import, Keyword Planner, conversion tracking and Copilot. It's suitable for every advertiser and remains necessary even if you use external software.
+You can complete all eight steps in this guide here. Copilot can suggest campaign text and answer questions, while the interface provides access to location intent, ad schedule, assets and import settings. Website-based suggestions can accelerate preparation, but check keywords and claims before use. This is the most direct option for a single campaign.
+* **Google import:** transfers existing campaign structures.
+* **Keyword Planner:** provides search estimates and ideas.
+* **Copilot:** assists with text and setup.
+* **UET management:** creates tags and conversion goals.
++ **No missing campaign settings:** external tools often have gaps.
++ **Free software:** the budget can go directly to ads.
++ **Reliable final check:** displays what's actually stored in the account.
+- **Many options:** new users need time to find relevant settings.
+- **Budget suggestions require review:** more spend isn't always profitable.
+overall: Microsoft Advertising is the best choice for the first campaign and for imports. An additional tool is optional.
+:::
+
+::: tool microsoftadsmcp
+best: Asking questions about Microsoft Ads data with official access
+Microsoft Advertising MCP server connects account data with Copilot, Claude, ChatGPT and other compatible assistants. It's intended for companies and agencies that want to include Microsoft Ads in AI workflows.
+After setup, you can ask about campaign performance, Performance Max or account changes. The published examples focus on analysis, so use the normal interface for the campaign creation described in Step 7. Authentication requires an app registration and technical configuration. Because the product is new, functions and setup may change. Microsoft doesn't list a separate price.
+* **Conversational reports:** answer questions with current account data.
+* **Account audit:** checks results and possible problems.
+* **Assistant compatibility:** works with several MCP clients.
++ **Direct Microsoft connection:** no external ad platform is needed.
++ **Suitable for enterprise workflows:** can be integrated with Microsoft 365 Copilot.
++ **Low change risk:** documented use is mainly reporting.
+- **Technical setup:** an administrator may be required.
+- **Not intended for this guide's setup process:** campaigns need another tool.
+overall: Microsoft's MCP server is useful for technical teams that need reports. Small companies should use Microsoft Advertising or a simpler connection.
 :::
 
 ## Tools for imports, reports and optimization

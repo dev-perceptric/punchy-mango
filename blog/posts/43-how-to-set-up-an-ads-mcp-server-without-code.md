@@ -141,6 +141,7 @@ All servers in this list have a hosted version. "Directory" means that the provi
 
 | Server | Best for | Setup | Starting price |
 |---|---|---|---|
+| Punchy Mango | Ten platforms with one connection | Address | Free, then $29 a month |
 | TikTok Ads MCP Server | TikTok advertisers | Directory or address | Free |
 | TrueClicks | Google Ads checks | Directory | Free up to $50,000 ad spend |
 | Windsor.ai | Reports from many sources | Directory | Free, then $23 a month |
@@ -149,11 +150,103 @@ All servers in this list have a hosted version. "Directory" means that the provi
 | PaidSync | Frequent account questions | Directory or address | Free, then $25 a month |
 | AdKit | Draft-only work | Directory | $29 a month, billed yearly |
 | Pipeboard | Read-only access | Address | Free, then $29.90 a month |
-| Punchy Mango | Ten platforms with one connection | Address | Free, then $29 a month |
 | Superscale | Creating ads | Address | Free, then €49 a month |
 | Ryze AI | Several client accounts | Address | $89 a month |
 | Markifact | Recurring workflows | Address | $79 a month |
 | Meta Ads MCP | Meta ads in Claude | Address | No price listed |
+
+## Servers you add with a web address
+
+::: tool mango
+best: Connecting several ad platforms through one address
+Punchy Mango is an AI ad agent for small businesses and marketers who work in Claude, ChatGPT or Cursor (now Grok Build). It supports ten ad platforms and includes image, video and voice generation.
+Add `https://punchymango.com/mcp`, sign in with an email code and select your ad accounts. The same connection covers every supported platform, which is practical on Claude Free. The assistant can review results, find tracking problems and prepare simple campaigns. Every change waits for approval. Each account also has a daily spending limit, which starts at $50 and can't be increased by the AI. It provides basic results only, so you won't see keywords, audiences or impressions.
+* **Account review:** checks ads, links, tracking and spend.
+* **Creative tools:** produce images, videos and voiceovers.
+* **Lead access:** displays signups from Meta and LinkedIn forms.
++ **Short setup:** one server for all ad accounts.
++ **Clear budget protection:** the AI can't change the account limit.
++ **Free without a card:** includes one account and 15 tasks a month.
+- **Limited reports:** detailed optimization requires another tool.
+- **Custom plugin in ChatGPT:** check that your workspace supports it.
+- **No team logins:** everyone would have to share one account.
+overall: Punchy Mango is suitable for one person who manages several small ad accounts. Agencies and search specialists should compare Ryze AI, Pipeboard or TrueClicks.
+:::
+
+::: tool pipeboard
+best: Preventing changes through a read-only connection
+Pipeboard provides hosted MCP servers for major search and social ad platforms. It serves marketers and agencies that want detailed access without a developer application.
+You add a separate address for each ad platform. If you place `?read_only=true` at the end, the assistant receives only functions for viewing data. This is stronger than telling the AI not to change the account, because the write functions aren't available. A separate connection can be created later for editing. Claude Free supports one custom connector, so you'll have to choose one Pipeboard platform or use an AI plan with more connections.
+* **Technical read-only mode:** removes edit functions.
+* **Separate platform connections:** keep the available tools relevant.
+* **Detailed reports:** provide data for campaigns, ads and audiences.
++ **Strong protection for reports:** no campaign can be changed by mistake.
++ **No API application:** Pipeboard manages the platform access.
++ **Free test:** includes 30 runs a week and two account slots.
+- **Several connections for several platforms:** setup takes longer.
+- **Requires advertising knowledge:** the tool doesn't guide every decision.
+overall: Pipeboard is the best option for a secure read-only connection. Beginners who want campaign advice should choose Adspirer or TrueClicks.
+:::
+
+::: tool superscale
+best: Creating the first ads for a business
+Superscale is an AI marketing platform that develops ad ideas, images and videos. It connects with Google and Meta campaigns and can be used in Claude, ChatGPT and other MCP clients.
+Enter `https://mcp.superscale.ai/mcp` and connect your account. Superscale begins with your website and products and creates a brand profile. It can then suggest several creative concepts and prepare ads from them. In supported chat apps, changes and creatives appear as cards with buttons, which makes the review easier. The free plan provides three credits a day. Longer videos and frequent variations require more credits, so check the displayed cost before generation.
+* **Brand profile:** stores product details, tone and visual style.
+* **Creative concepts:** develop different messages from the same offer.
+* **Performance analysis:** uses previous results for new variations.
++ **Starts with your website:** a finished design isn't required.
++ **Visual approval:** you can compare assets directly.
++ **Daily free credits:** allow a small test over several days.
+- **Creation consumes credits:** Pro includes 100 a month.
+- **Not specialized in reports:** detailed account analysis is limited.
+overall: Superscale is the right starting point if you need ad creatives before you need campaign optimization. For existing campaigns, choose another server from this list.
+:::
+
+::: tool ryze
+best: Freelancers and agencies with many ad accounts
+Ryze AI is an AI marketing platform for ads, SEO and websites. Its Paid Ads plan covers Google, Meta, TikTok, LinkedIn and other connected services.
+One hosted address gives Claude or ChatGPT access to the connected accounts. The assistant can run the same audit for several clients and compare changes in spend and conversions. Edits require approval, and Ryze also has its own interface for ongoing work. The $89 plan includes unlimited ad accounts, so it becomes more economical as the number of clients grows. White labeling and separate client workspaces are part of the Agency plan at $279.
+* **Multi-client audits:** find similar problems across accounts.
+* **Store and analytics data:** adds revenue and website behavior.
+* **Automated monitoring:** runs in Ryze outside the AI chat.
++ **No account limit:** useful for freelancers and media buyers.
++ **Fixed monthly fee:** independent of ad spend.
++ **Approval for changes:** supports client control.
+- **Expensive for one account:** simpler tools cost much less.
+- **Trial only:** you have seven days to test the service.
+overall: Ryze AI is a practical option for people who manage several clients. A business with one ad account should start elsewhere.
+:::
+
+::: tool markifact
+best: Automating a report after testing it in a chat
+Markifact connects marketing platforms with AI agents, reports and visual workflows. It's designed for agencies and larger teams that repeat the same tasks.
+The setup begins with its hosted address and a browser login. You can test a report in Claude or ChatGPT and later rebuild it as a scheduled workflow. The visual editor lets you select a data source, add an AI step and send the result to Slack, email or a presentation. Write actions request approval. The initial connection is easy, but workflows, credits and separate agents take more time to learn than a basic chat connector.
+* **Visual workflow editor:** creates automations without code.
+* **Scheduled delivery:** sends reports at fixed times.
+* **Approval steps:** ask a selected person before a change.
++ **Suitable for recurring work:** reduces repeated prompts.
++ **Many destinations:** supports messages, sheets and presentations.
++ **Unlimited accounts:** pricing isn't based on client numbers.
+- **More to learn:** the platform is larger than a simple connector.
+- **Paid after the trial credits:** Pro starts at $79 a month.
+overall: Markifact is a good second step for teams that already know which reports they need. First-time users should begin with a simpler server.
+:::
+
+::: tool metamcp
+best: Claude users who advertise only on Meta
+Meta Ads MCP is Meta's official hosted server for Facebook and Instagram advertising. It supports reports, campaigns, product catalogs, tests and tracking checks.
+In Claude, you can add `https://mcp.facebook.com/ads`, sign in with Facebook and select a business portfolio. You don't need your own developer app. ChatGPT is different: Meta's documentation describes a setup with an app ID, which isn't suitable for a no-code connection. The initial permissions can be broad, so review the MCP settings in Business Settings immediately after connecting. Restrict write actions for each ad account if you only want reports.
+* **Direct Meta data:** doesn't pass through another marketing provider.
+* **Catalog tools:** support product-based campaigns.
+* **Account-level controls:** managed in Business Settings.
++ **Broad Meta coverage:** includes functions many other tools don't offer.
++ **Easy connection in Claude:** requires only the address and a login.
++ **Permissions outside the chat:** administrators can restrict access.
+- **Technical ChatGPT setup:** most users will need an alternative.
+- **Beta service:** features and availability can change.
+overall: Meta's server is a strong option for Claude users who need only Facebook and Instagram. For ChatGPT or other ad platforms, use a hosted third-party tool.
+:::
 
 ## Servers with a directory listing
 
@@ -261,99 +354,6 @@ Its access settings are easy to understand. You can choose no access, read-only,
 - **Safe mode isn't the default:** you have to select it yourself.
 - **Lower price requires annual payment:** the monthly plan starts at $49.
 overall: AdKit is a good solution for small teams that want visible approvals. If you only need performance data, it offers more functions than necessary.
-:::
-
-## Servers you add with a web address
-
-::: tool pipeboard
-best: Preventing changes through a read-only connection
-Pipeboard provides hosted MCP servers for major search and social ad platforms. It serves marketers and agencies that want detailed access without a developer application.
-You add a separate address for each ad platform. If you place `?read_only=true` at the end, the assistant receives only functions for viewing data. This is stronger than telling the AI not to change the account, because the write functions aren't available. A separate connection can be created later for editing. Claude Free supports one custom connector, so you'll have to choose one Pipeboard platform or use an AI plan with more connections.
-* **Technical read-only mode:** removes edit functions.
-* **Separate platform connections:** keep the available tools relevant.
-* **Detailed reports:** provide data for campaigns, ads and audiences.
-+ **Strong protection for reports:** no campaign can be changed by mistake.
-+ **No API application:** Pipeboard manages the platform access.
-+ **Free test:** includes 30 runs a week and two account slots.
-- **Several connections for several platforms:** setup takes longer.
-- **Requires advertising knowledge:** the tool doesn't guide every decision.
-overall: Pipeboard is the best option for a secure read-only connection. Beginners who want campaign advice should choose Adspirer or TrueClicks.
-:::
-
-::: tool mango
-best: Connecting several ad platforms through one address
-Punchy Mango is an AI ad agent for small businesses and marketers who work in Claude, ChatGPT or Cursor (now Grok Build). It supports ten ad platforms and includes image, video and voice generation.
-Add `https://punchymango.com/mcp`, sign in with an email code and select your ad accounts. The same connection covers every supported platform, which is practical on Claude Free. The assistant can review results, find tracking problems and prepare simple campaigns. Every change waits for approval. Each account also has a daily spending limit, which starts at $50 and can't be increased by the AI. It provides basic results only, so you won't see keywords, audiences or impressions.
-* **Account review:** checks ads, links, tracking and spend.
-* **Creative tools:** produce images, videos and voiceovers.
-* **Lead access:** displays signups from Meta and LinkedIn forms.
-+ **Short setup:** one server for all ad accounts.
-+ **Clear budget protection:** the AI can't change the account limit.
-+ **Free without a card:** includes one account and 15 tasks a month.
-- **Limited reports:** detailed optimization requires another tool.
-- **Custom plugin in ChatGPT:** check that your workspace supports it.
-- **No team logins:** everyone would have to share one account.
-overall: Punchy Mango is suitable for one person who manages several small ad accounts. Agencies and search specialists should compare Ryze AI, Pipeboard or TrueClicks.
-:::
-
-::: tool superscale
-best: Creating the first ads for a business
-Superscale is an AI marketing platform that develops ad ideas, images and videos. It connects with Google and Meta campaigns and can be used in Claude, ChatGPT and other MCP clients.
-Enter `https://mcp.superscale.ai/mcp` and connect your account. Superscale begins with your website and products and creates a brand profile. It can then suggest several creative concepts and prepare ads from them. In supported chat apps, changes and creatives appear as cards with buttons, which makes the review easier. The free plan provides three credits a day. Longer videos and frequent variations require more credits, so check the displayed cost before generation.
-* **Brand profile:** stores product details, tone and visual style.
-* **Creative concepts:** develop different messages from the same offer.
-* **Performance analysis:** uses previous results for new variations.
-+ **Starts with your website:** a finished design isn't required.
-+ **Visual approval:** you can compare assets directly.
-+ **Daily free credits:** allow a small test over several days.
-- **Creation consumes credits:** Pro includes 100 a month.
-- **Not specialized in reports:** detailed account analysis is limited.
-overall: Superscale is the right starting point if you need ad creatives before you need campaign optimization. For existing campaigns, choose another server from this list.
-:::
-
-::: tool ryze
-best: Freelancers and agencies with many ad accounts
-Ryze AI is an AI marketing platform for ads, SEO and websites. Its Paid Ads plan covers Google, Meta, TikTok, LinkedIn and other connected services.
-One hosted address gives Claude or ChatGPT access to the connected accounts. The assistant can run the same audit for several clients and compare changes in spend and conversions. Edits require approval, and Ryze also has its own interface for ongoing work. The $89 plan includes unlimited ad accounts, so it becomes more economical as the number of clients grows. White labeling and separate client workspaces are part of the Agency plan at $279.
-* **Multi-client audits:** find similar problems across accounts.
-* **Store and analytics data:** adds revenue and website behavior.
-* **Automated monitoring:** runs in Ryze outside the AI chat.
-+ **No account limit:** useful for freelancers and media buyers.
-+ **Fixed monthly fee:** independent of ad spend.
-+ **Approval for changes:** supports client control.
-- **Expensive for one account:** simpler tools cost much less.
-- **Trial only:** you have seven days to test the service.
-overall: Ryze AI is a practical option for people who manage several clients. A business with one ad account should start elsewhere.
-:::
-
-::: tool markifact
-best: Automating a report after testing it in a chat
-Markifact connects marketing platforms with AI agents, reports and visual workflows. It's designed for agencies and larger teams that repeat the same tasks.
-The setup begins with its hosted address and a browser login. You can test a report in Claude or ChatGPT and later rebuild it as a scheduled workflow. The visual editor lets you select a data source, add an AI step and send the result to Slack, email or a presentation. Write actions request approval. The initial connection is easy, but workflows, credits and separate agents take more time to learn than a basic chat connector.
-* **Visual workflow editor:** creates automations without code.
-* **Scheduled delivery:** sends reports at fixed times.
-* **Approval steps:** ask a selected person before a change.
-+ **Suitable for recurring work:** reduces repeated prompts.
-+ **Many destinations:** supports messages, sheets and presentations.
-+ **Unlimited accounts:** pricing isn't based on client numbers.
-- **More to learn:** the platform is larger than a simple connector.
-- **Paid after the trial credits:** Pro starts at $79 a month.
-overall: Markifact is a good second step for teams that already know which reports they need. First-time users should begin with a simpler server.
-:::
-
-::: tool metamcp
-best: Claude users who advertise only on Meta
-Meta Ads MCP is Meta's official hosted server for Facebook and Instagram advertising. It supports reports, campaigns, product catalogs, tests and tracking checks.
-In Claude, you can add `https://mcp.facebook.com/ads`, sign in with Facebook and select a business portfolio. You don't need your own developer app. ChatGPT is different: Meta's documentation describes a setup with an app ID, which isn't suitable for a no-code connection. The initial permissions can be broad, so review the MCP settings in Business Settings immediately after connecting. Restrict write actions for each ad account if you only want reports.
-* **Direct Meta data:** doesn't pass through another marketing provider.
-* **Catalog tools:** support product-based campaigns.
-* **Account-level controls:** managed in Business Settings.
-+ **Broad Meta coverage:** includes functions many other tools don't offer.
-+ **Easy connection in Claude:** requires only the address and a login.
-+ **Permissions outside the chat:** administrators can restrict access.
-- **Technical ChatGPT setup:** most users will need an alternative.
-- **Beta service:** features and availability can change.
-overall: Meta's server is a strong option for Claude users who need only Facebook and Instagram. For ChatGPT or other ad platforms, use a hosted third-party tool.
 :::
 
 ## Which server should you choose?

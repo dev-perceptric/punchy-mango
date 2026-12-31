@@ -56,6 +56,7 @@ Create three versions, place each under the finished cut and listen on a phone s
 |---|---|---|---|
 | Muzaic | A finished mix from your cut | Starter, $12 a month, billed yearly | Analyzes the video |
 | Epidemic Sound | Music by human artists | Pro, $16.99 a month, billed yearly | Analyzes the video |
+| Punchy Mango | Music for an ad you launch yourself | Paid per track | Set length with some models |
 | Mubert | Many tracks every month | Pro, $39 a month | Analyzes the video, or set length |
 | SOUNDRAW | Adjusting energy by section | Creator, $16.99 a month | Set length and intensity |
 | Stable Audio | Free commercial use | Free | Set length |
@@ -64,7 +65,6 @@ Create three versions, place each under the finished cut and listen on a phone s
 | Filmora | Editing and music together | Advanced, $59.99 a year | One-click length match |
 | CapCut | Cutting to the beat | Terms for AI music are unclear | Beat markers |
 | Artlist | Video, voice and music in one plan | AI Starter, $19.99 a month | Prompt or image |
-| Punchy Mango | Music for an ad you launch yourself | Paid per track | Set length with some models |
 
 ## Tools that analyze your video
 
@@ -100,6 +100,39 @@ You upload a video of up to four minutes. Studio finds the key moments and build
 - **Not exclusive:** other brands can use the same track.
 - **Entry plan excludes ads:** the lowest advertised price isn't the relevant one.
 overall: Epidemic Sound suits brands that want AI speed with licensed recordings. Choose a generator if the music must be unique.
+:::
+
+## Tools that cover the whole ad
+
+::: tool mango
+best: Adding music to an ad that you also launch from the chat
+Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns on ten platforms and creates images, video, voice, sound effects and music.
+You describe the track in the chat, for example "15 seconds, music box, no vocals, clean ending", and see the price before it's made. Some models keep to an exact length. A cheaper one costs around 15 cents and may need trimming. The tool doesn't analyze your video and has no timeline, so you combine sound and picture in an editor. Once the ad is finished, it can place it in a paused campaign.
+* **Length on request:** depends on the selected music model.
+* **Sound effects:** 1 to 30 seconds, priced individually.
+* **Voiceover:** created in the same conversation.
+* **Campaign setup:** finished ads are added after your approval.
++ **Pay per track:** suitable for occasional use.
++ **Price shown first:** no unexpected credit use.
++ **Connected to ad accounts:** saves the upload step at the end.
+- **No mixing:** you need a separate video editor.
+- **Rights depend on the model:** check the terms of the one you choose.
+overall: Punchy Mango is convenient if you already use it for campaigns. As a music generator, the specialized tools in this guide offer more control.
+:::
+
+::: tool artlist
+best: Producing video, voiceover and music on one plan
+Artlist offers AI tools for video, images, voice and music, along with a separate stock catalog. Its AI plans include models such as Kling, Seedance, ElevenLabs and Google's Lyria, which creates the music.
+You can generate the scenes, the narrator and the soundtrack in one account, and the license for AI plans covers commercial use. Music is created from a text or an image, with a length between 30 seconds and three minutes. A 15-second ad therefore needs trimming. AI Starter costs $19.99 a month for 16,500 credits, equal to up to 110 songs if you use them for nothing else. The catalog by human composers requires its own plan.
+* **AI music with Lyria:** works from a description or a picture.
+* **AI voiceover:** adds a narrator in the same project.
+* **Artlist Studio:** combines the generated material.
+* **MCP and plugins:** connect Artlist to other software.
++ **One license for all parts:** less paperwork for each ad.
++ **Many current models:** no separate video subscription.
+- **30-second minimum:** short ads have to be cut manually.
+- **Shared credits:** video uses them much faster than music.
+overall: Artlist makes sense if you also use its video and voice tools. For music alone, cheaper options are available.
 :::
 
 ## Tools that generate tracks from a prompt
@@ -216,39 +249,6 @@ You find it under **Audio** and then **AI music**. The generated track goes dire
 - **Unclear terms:** the rules for AI music in ads should be more precise.
 - **Final price after sign-in:** the public page is for reference only.
 overall: CapCut works well for quick TikTok ads. For larger campaigns, create the music in a tool with a documented ad license and import it.
-:::
-
-## Tools that cover the whole ad
-
-::: tool artlist
-best: Producing video, voiceover and music on one plan
-Artlist offers AI tools for video, images, voice and music, along with a separate stock catalog. Its AI plans include models such as Kling, Seedance, ElevenLabs and Google's Lyria, which creates the music.
-You can generate the scenes, the narrator and the soundtrack in one account, and the license for AI plans covers commercial use. Music is created from a text or an image, with a length between 30 seconds and three minutes. A 15-second ad therefore needs trimming. AI Starter costs $19.99 a month for 16,500 credits, equal to up to 110 songs if you use them for nothing else. The catalog by human composers requires its own plan.
-* **AI music with Lyria:** works from a description or a picture.
-* **AI voiceover:** adds a narrator in the same project.
-* **Artlist Studio:** combines the generated material.
-* **MCP and plugins:** connect Artlist to other software.
-+ **One license for all parts:** less paperwork for each ad.
-+ **Many current models:** no separate video subscription.
-- **30-second minimum:** short ads have to be cut manually.
-- **Shared credits:** video uses them much faster than music.
-overall: Artlist makes sense if you also use its video and voice tools. For music alone, cheaper options are available.
-:::
-
-::: tool mango
-best: Adding music to an ad that you also launch from the chat
-Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns on ten platforms and creates images, video, voice, sound effects and music.
-You describe the track in the chat, for example "15 seconds, music box, no vocals, clean ending", and see the price before it's made. Some models keep to an exact length. A cheaper one costs around 15 cents and may need trimming. The tool doesn't analyze your video and has no timeline, so you combine sound and picture in an editor. Once the ad is finished, it can place it in a paused campaign.
-* **Length on request:** depends on the selected music model.
-* **Sound effects:** 1 to 30 seconds, priced individually.
-* **Voiceover:** created in the same conversation.
-* **Campaign setup:** finished ads are added after your approval.
-+ **Pay per track:** suitable for occasional use.
-+ **Price shown first:** no unexpected credit use.
-+ **Connected to ad accounts:** saves the upload step at the end.
-- **No mixing:** you need a separate video editor.
-- **Rights depend on the model:** check the terms of the one you choose.
-overall: Punchy Mango is convenient if you already use it for campaigns. As a music generator, the specialized tools above offer more control.
 :::
 
 ## How to choose

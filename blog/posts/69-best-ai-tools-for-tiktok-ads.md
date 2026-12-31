@@ -29,6 +29,7 @@ An example illustrates the last point. A food brand sells a set for $32 and spen
 
 | Tool | Best for | Starting price | Main task |
 |---|---|---|---|
+| Punchy Mango | Campaigns through an AI assistant | Free, paid from $29 a month | Launch and analysis |
 | Exolyt | Trend and comment research | Free, paid from $400 a month | Research |
 | TikTok Symphony | Free video drafts from TikTok | Free | Production |
 | Insense | Creator videos and Spark Ads | $650 for the trial month | Production |
@@ -38,9 +39,76 @@ An example illustrates the last point. A food brand sells a set for $32 and spen
 | OpusClip | Clips from long videos | Free, paid from $15 a month | Editing |
 | ElevenLabs | Voiceovers and dubbing | Free, commercial use from $6 a month | Audio |
 | Metricool | Organic tests before advertising | Free, paid from $25 a month | Analysis |
-| Punchy Mango | Campaigns through an AI assistant | Free, paid from $29 a month | Launch and analysis |
 | Kitchn.io | Large numbers of ads | $529 a month | Bulk launch |
 | Birch | Automated budget rules | $99 a month with rules | Monitoring |
+
+## Tools for launch, measurement and optimization
+
+Once the videos are ready, these tools help with organic tests, campaigns and budget decisions.
+
+::: tool mango
+best: Launching a small TikTok campaign from an AI assistant
+Punchy Mango connects TikTok Ads and nine further ad platforms with Claude, ChatGPT and Cursor (now Grok Build). It can plan campaigns, create creatives and evaluate results in the same conversation.
+Give the agent your video, country, budget and goal. It presents the settings and creates the campaign paused after approval. Smart+ is used automatically for sales and leads. A sales campaign requires a TikTok pixel that records purchases. Later, you can ask which video has the lowest cost per order and which ad should be paused. This suits the food brand if it tests a few videos. Additional ads are added one at a time, and there's no A/B testing function or comment management.
+* **Smart+ setup:** supports sales and leads.
+* **Creative generation:** creates video and voice with a displayed cost.
+* **Result analysis:** covers up to 90 days.
+* **Approval:** applies to every campaign change.
++ **Little platform knowledge required:** settings are explained in the chat.
++ **Affordable for small accounts:** 15 tasks a month are free.
++ **Several channels:** TikTok and Meta results can be reviewed together.
+- **Not suitable for bulk uploads:** many versions take too long.
+- **Limited video data:** watch time isn't included in its reports.
+overall: Punchy Mango is a good option for small businesses with a few TikTok ads. High-volume creative teams should compare Kitchn.io.
+:::
+
+::: tool metricool
+best: Comparing organic response before paying for reach
+Metricool is a social media management and analytics tool. It plans posts, analyzes profiles and displays paid results from Meta, Google and TikTok Ads. It's suitable for small businesses, freelancers and agencies.
+Publish several video versions organically and compare watch behavior, comments and profile visits. The strongest version can then be used as a Spark Ad. Organic results don't prove that a video will sell, but they can identify weak openings before you spend money. Metricool shows both areas in one interface but doesn't create TikTok campaigns. The free plan supports one brand, up to 20 scheduled posts a month and 30 days of analysis. Starter begins at $25 for up to five brands.
+* **Content calendar:** schedules posts for several networks.
+* **Paid and organic reports:** display results together.
+* **Best time analysis:** suggests suitable publication times.
+* **Competitor comparison:** monitors selected profiles.
++ **Useful free version:** sufficient for one small brand.
++ **Clear organization:** content and results are in the same calendar.
++ **Good reporting for clients:** paid plans export PDF and presentation files.
+- **No campaign creation:** Spark Ads have to be launched in TikTok.
+- **Limited free history:** older results require a subscription.
+overall: Metricool is suitable for advertisers who publish organic content regularly. If you only use paid ads, TikTok Ads Manager provides more detailed information.
+:::
+
+::: tool kitchn
+best: Launching dozens of TikTok ads at the same time
+Kitchn.io is a campaign operations platform for large paid social teams. It publishes ads on TikTok, Meta, Snapchat and Pinterest and combines a spreadsheet interface with templates, automation and quality checks.
+Each row represents an ad. You add videos from a computer or Google Drive, enter texts and links and check previews before the entire group is launched. Rules can prevent publication if a naming convention, tracking parameter or other requirement is missing. Automatic creative enhancements remain deactivated until you select them. The first plan costs $529 a month for five ad accounts and up to 900 creative uploads. This price is only appropriate if manual publishing regularly takes many hours.
+* **Bulk table:** edits texts, links and settings together.
+* **Launch templates:** store repeated campaign structures.
+* **Quality checks:** stop incomplete ads.
+* **Drive import:** transfers finished videos directly.
++ **Considerable time savings:** useful for more than 20 ads a week.
++ **Fewer entry errors:** requirements are checked before publication.
++ **Multi-platform publishing:** the same process covers four networks.
+- **High price:** unsuitable for small budgets.
+- **No concept development:** videos and strategy must be available.
+overall: Kitchn.io is recommended for agencies and brands with a high volume of creatives. For fewer than 20 ads a week, TikTok Ads Manager is generally sufficient.
+:::
+
+::: tool birch
+best: Monitoring costs and adjusting budgets automatically
+Birch, formerly known as Revealbot, automates ads on TikTok, Meta, Google and Snapchat. Performance marketers use it for rules, notifications, reports and bulk management.
+You define a condition and an action. The food brand could request a message if the cost per order is above $15 for two days, or reduce the budget after a certain spend without sales. Birch can check conditions as often as every 15 minutes. Begin with notifications, because TikTok results fluctuate during the day and an early pause may stop a successful ad. Automation rules aren't included in the lowest plan, so the relevant entry price is $99 a month. A 14-day trial is available.
+* **Automation rules:** change status, budgets or bids.
+* **Slack and email notifications:** report defined events.
+* **Combined conditions:** consider spend, results and time period.
+* **Rule history:** documents each automatic action.
++ **Continuous monitoring:** results are checked even when nobody is working.
++ **Transparent logic:** you determine every condition.
++ **Useful across channels:** similar rules can be used on Meta and Google.
+- **Poor rules cause losses:** too little data leads to wrong decisions.
+- **Smart+ limits should be clarified:** public documentation provides few details.
+overall: Birch is useful if several ads run at the same time and clear target costs exist. With one or two videos, a regular manual check is sufficient.
+:::
 
 ## Tools for research and video production
 
@@ -176,74 +244,6 @@ For TikTok, write a short script in spoken language, generate several versions a
 - **Audio only as the main strength:** video editing requires another tool.
 - **License depends on the plan:** free results aren't permitted in commercial ads.
 overall: ElevenLabs is a useful addition for videos without a suitable speaker. If your product becomes more credible through a real person, use an original recording.
-:::
-
-## Tools for launch, measurement and optimization
-
-Once the videos are ready, these tools help with organic tests, campaigns and budget decisions.
-
-::: tool metricool
-best: Comparing organic response before paying for reach
-Metricool is a social media management and analytics tool. It plans posts, analyzes profiles and displays paid results from Meta, Google and TikTok Ads. It's suitable for small businesses, freelancers and agencies.
-Publish several video versions organically and compare watch behavior, comments and profile visits. The strongest version can then be used as a Spark Ad. Organic results don't prove that a video will sell, but they can identify weak openings before you spend money. Metricool shows both areas in one interface but doesn't create TikTok campaigns. The free plan supports one brand, up to 20 scheduled posts a month and 30 days of analysis. Starter begins at $25 for up to five brands.
-* **Content calendar:** schedules posts for several networks.
-* **Paid and organic reports:** display results together.
-* **Best time analysis:** suggests suitable publication times.
-* **Competitor comparison:** monitors selected profiles.
-+ **Useful free version:** sufficient for one small brand.
-+ **Clear organization:** content and results are in the same calendar.
-+ **Good reporting for clients:** paid plans export PDF and presentation files.
-- **No campaign creation:** Spark Ads have to be launched in TikTok.
-- **Limited free history:** older results require a subscription.
-overall: Metricool is suitable for advertisers who publish organic content regularly. If you only use paid ads, TikTok Ads Manager provides more detailed information.
-:::
-
-::: tool mango
-best: Launching a small TikTok campaign from an AI assistant
-Punchy Mango connects TikTok Ads and nine further ad platforms with Claude, ChatGPT and Cursor (now Grok Build). It can plan campaigns, create creatives and evaluate results in the same conversation.
-Give the agent your video, country, budget and goal. It presents the settings and creates the campaign paused after approval. Smart+ is used automatically for sales and leads. A sales campaign requires a TikTok pixel that records purchases. Later, you can ask which video has the lowest cost per order and which ad should be paused. This suits the food brand if it tests a few videos. Additional ads are added one at a time, and there's no A/B testing function or comment management.
-* **Smart+ setup:** supports sales and leads.
-* **Creative generation:** creates video and voice with a displayed cost.
-* **Result analysis:** covers up to 90 days.
-* **Approval:** applies to every campaign change.
-+ **Little platform knowledge required:** settings are explained in the chat.
-+ **Affordable for small accounts:** 15 tasks a month are free.
-+ **Several channels:** TikTok and Meta results can be reviewed together.
-- **Not suitable for bulk uploads:** many versions take too long.
-- **Limited video data:** watch time isn't included in its reports.
-overall: Punchy Mango is a good option for small businesses with a few TikTok ads. High-volume creative teams should compare Kitchn.io.
-:::
-
-::: tool kitchn
-best: Launching dozens of TikTok ads at the same time
-Kitchn.io is a campaign operations platform for large paid social teams. It publishes ads on TikTok, Meta, Snapchat and Pinterest and combines a spreadsheet interface with templates, automation and quality checks.
-Each row represents an ad. You add videos from a computer or Google Drive, enter texts and links and check previews before the entire group is launched. Rules can prevent publication if a naming convention, tracking parameter or other requirement is missing. Automatic creative enhancements remain deactivated until you select them. The first plan costs $529 a month for five ad accounts and up to 900 creative uploads. This price is only appropriate if manual publishing regularly takes many hours.
-* **Bulk table:** edits texts, links and settings together.
-* **Launch templates:** store repeated campaign structures.
-* **Quality checks:** stop incomplete ads.
-* **Drive import:** transfers finished videos directly.
-+ **Considerable time savings:** useful for more than 20 ads a week.
-+ **Fewer entry errors:** requirements are checked before publication.
-+ **Multi-platform publishing:** the same process covers four networks.
-- **High price:** unsuitable for small budgets.
-- **No concept development:** videos and strategy must be available.
-overall: Kitchn.io is recommended for agencies and brands with a high volume of creatives. For fewer than 20 ads a week, TikTok Ads Manager is generally sufficient.
-:::
-
-::: tool birch
-best: Monitoring costs and adjusting budgets automatically
-Birch, formerly known as Revealbot, automates ads on TikTok, Meta, Google and Snapchat. Performance marketers use it for rules, notifications, reports and bulk management.
-You define a condition and an action. The food brand could request a message if the cost per order is above $15 for two days, or reduce the budget after a certain spend without sales. Birch can check conditions as often as every 15 minutes. Begin with notifications, because TikTok results fluctuate during the day and an early pause may stop a successful ad. Automation rules aren't included in the lowest plan, so the relevant entry price is $99 a month. A 14-day trial is available.
-* **Automation rules:** change status, budgets or bids.
-* **Slack and email notifications:** report defined events.
-* **Combined conditions:** consider spend, results and time period.
-* **Rule history:** documents each automatic action.
-+ **Continuous monitoring:** results are checked even when nobody is working.
-+ **Transparent logic:** you determine every condition.
-+ **Useful across channels:** similar rules can be used on Meta and Google.
-- **Poor rules cause losses:** too little data leads to wrong decisions.
-- **Smart+ limits should be clarified:** public documentation provides few details.
-overall: Birch is useful if several ads run at the same time and clear target costs exist. With one or two videos, a regular manual check is sufficient.
 :::
 
 ## How to choose AI tools for TikTok ads

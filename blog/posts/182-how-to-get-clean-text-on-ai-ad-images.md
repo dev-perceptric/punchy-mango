@@ -154,11 +154,11 @@ Check two things first: whether the text stays editable, and whether you can cha
 
 | Tool | Best for | Starting price | Type of text |
 |---|---|---|---|
+| Punchy Mango | Comparing models in a chat | Free, then $29 a month | Generated |
 | Ideogram | Text within a scene | $10 in credits | Generated, can be split into layers |
 | GPT Image | Prompts with many conditions | About $0.025 an image | Generated |
 | Gemini | Changing text in a real photo | Free, then $4.99 a month | Generated |
 | Recraft | Posters and vector graphics | $12 a month for commercial use | Generated, vector export |
-| Punchy Mango | Comparing models in a chat | Free, then $29 a month | Generated |
 | Figma | Exact headlines and prices | Free | Text layers |
 | Sivi | AI layouts with editable text | Free, then $16 a month, billed yearly | Text layers |
 | Snappa | Edits by written instruction | Free, then $10 a month, billed yearly | Generated |
@@ -170,6 +170,22 @@ Check two things first: whether the text stays editable, and whether you can cha
 ## Image models that generate text
 
 Use these for signs, notes, packaging mockups and lettering that's part of the image.
+
+::: tool mango
+best: Testing the same text with different models before launching the ad
+Punchy Mango adds an advertising agent to ChatGPT, Claude and Cursor (now Grok Build). It generates images, video and audio with 29 AI models and manages campaigns on ten ad platforms. Ideogram and GPT Image are among the available models.
+You can request one scene from two models, compare the lettering and ask your assistant to transcribe the result. The price appears first, and images start at $0.02. It doesn't have a text layer, font selection or alignment tools. Export the image without a price, add the copy elsewhere and bring the finished file back for the campaign. Formats are limited to 1:1, 4:5, 9:16 and 16:9.
+* **Choice of models:** compares text quality within one conversation.
+* **Image corrections:** edits, sharpens and cuts out images.
+* **Paused campaigns:** can use the approved image in a new ad.
++ **Cost shown in advance:** each attempt can be approved separately.
++ **Creation and launch connected:** useful for small teams.
++ **Free test:** includes $1 of creative credit once.
+- **No typographic editor:** exact ad text requires another program.
+- **No automatic text control:** you have to request and verify the transcript.
+- **Limited formats:** 1.91:1 and 2:3 aren't available.
+overall: Punchy Mango is useful for scene text and campaign setup in one chat. Designers who need precise typography should start in Figma.
+:::
 
 ::: tool ideogram
 best: Generating readable scene text and correcting it later
@@ -229,22 +245,6 @@ The main benefit for text is vector output. You can open an SVG in an editor and
 - **Free plan unsuitable for ads:** it only allows a visual test.
 - **Not normal text:** wording changes need new shapes or a font.
 overall: Recraft is best when lettering is a central part of the design. For a product photo with a headline, Figma is simpler.
-:::
-
-::: tool mango
-best: Testing the same text with different models before launching the ad
-Punchy Mango adds an advertising agent to ChatGPT, Claude and Cursor (now Grok Build). It generates images, video and audio with 29 AI models and manages campaigns on ten ad platforms. Ideogram and GPT Image are among the available models.
-You can request one scene from two models, compare the lettering and ask your assistant to transcribe the result. The price appears first, and images start at $0.02. It doesn't have a text layer, font selection or alignment tools. Export the image without a price, add the copy elsewhere and bring the finished file back for the campaign. Formats are limited to 1:1, 4:5, 9:16 and 16:9.
-* **Choice of models:** compares text quality within one conversation.
-* **Image corrections:** edits, sharpens and cuts out images.
-* **Paused campaigns:** can use the approved image in a new ad.
-+ **Cost shown in advance:** each attempt can be approved separately.
-+ **Creation and launch connected:** useful for small teams.
-+ **Free test:** includes $1 of creative credit once.
-- **No typographic editor:** exact ad text requires another program.
-- **No automatic text control:** you have to request and verify the transcript.
-- **Limited formats:** 1.91:1 and 2:3 aren't available.
-overall: Punchy Mango is useful for scene text and campaign setup in one chat. Designers who need precise typography should start in Figma.
 :::
 
 ::: tool snappa

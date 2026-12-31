@@ -173,51 +173,21 @@ Most teams need only three of these at first: an ad platform, a way to forward l
 ::: names
 :::
 
-## Tools for research and audiences
-
-::: tool linkedinadlibrary
-best: Seeing what competitors offer before you write your own ads
-The LinkedIn Ad Library is LinkedIn's public search for ads that run on the platform. You can look up a company, a keyword or a country. It's a free source for competitive research, although LinkedIn built it for transparency.
-For lead generation, focus on the offer and not the design. Look up five competitors and note whether each promotes a demo, a guide, a webinar or a price. If all of them use the same offer, a different one will be easier to notice. Paste the results into your AI assistant and ask for a different angle.
-* **Company search:** lists the ads of a specific advertiser.
-* **Keyword and country filters:** help you find companies you didn't know.
-* **Ad archive:** keeps ads for about a year after they were last shown.
-+ **Free and public:** you don't need a paid account.
-+ **Shows complete ads:** text, format and call to action are visible.
-- **No results:** clicks, leads and costs aren't included.
-- **Few ads in small industries:** some niches have hardly any entries.
-overall: Use it at the start of every B2B campaign to compare offers. It can't tell you which of them bring in customers.
-:::
-
-::: tool clay
-best: Building a company list that ad platform filters can't describe
-Clay is a data and research platform for sales and marketing teams. It works like a table: each row is a company or person, and Clay fills the columns from more than 200 data and AI providers. Its AI agent can also read websites and answer your questions.
-In the example, LinkedIn can find logistics companies but not those that operate high racking and have no safety manager. Clay can research that row by row. You export the list and upload it to LinkedIn, where at least 300 people have to match. Test the method with around 50 companies first and check a sample by hand, because AI answers can be wrong. Sending audiences to ad platforms directly requires the Growth plan, from $495 a month.
-* **AI web research:** answers a custom question about every company on a list.
-* **Unlimited seats on Free:** colleagues can work in the same tables.
-* **Data marketplace:** combines several providers to find missing company or contact details.
-+ **Targeting beyond standard filters:** you define the criteria yourself.
-+ **Free test:** 500 actions and 100 data credits a month.
-- **Learning curve:** actions, credits and table logic take time to understand.
-- **Large step to direct sync:** lower plans need a manual export and upload.
-overall: Clay is a good choice when your market is small and hard to describe. If job function and industry are precise enough, you don't need it.
-:::
-
-::: tool primer
-best: Improving how many people on a list the ad platforms recognize
-Primer is a platform for B2B audiences and paid acquisition. It builds audiences from your own data or from its database of 300 million people and connects them with ad, website and CRM results across several channels.
-Many people sign up to social networks with a private email address, so a list of work emails is often matched only in part. Primer adds identity data to increase the match rate. It can also exclude existing customers and hold back a control group that doesn't see the ads, which shows whether the campaign made a difference. You can explore audiences for free, but syncing them to an ad platform requires a paid plan.
-* **Audience preview:** shows individual people and breakdowns before you activate a list.
-* **Automatic checks:** looks for problems in an audience before the sync.
-* **Exclusion audiences:** remove customers and unsuitable companies.
-+ **More of your list becomes usable:** important when the list is short.
-+ **Control groups:** a fairer measurement than counting clicks.
-- **No public prices:** you need to contact the company for paid plans.
-- **Free plan stops before activation:** audiences can't be sent to ad platforms.
-overall: Primer suits teams with a good target list and a low match rate. For a first test with a simple audience, LinkedIn's own filters are enough.
-:::
-
 ## Tools for running and managing campaigns
+
+::: tool mango
+best: One-person marketing teams that need the form, ad and image together
+Punchy Mango is an ad agent you use from Claude, ChatGPT or Cursor (now Grok Build). It manages campaigns on ten platforms, including LinkedIn, Google and Meta, and generates images, video and voiceovers.
+For lead generation, you describe the offer and the questions. It prepares a lead form and a campaign on LinkedIn or Meta, waits for your approval and creates the campaign paused. Later, you can ask who signed up. LinkedIn forms made this way don't prefill profile data. That lowers the number of submissions but also means every field is typed by hand. The initial limit of $50 a day per ad account has to be raised on the website before you can run LinkedIn's recommended $100.
+* **Lead forms on two platforms:** creates them on LinkedIn and Meta and lists the submissions.
+* **Google Search campaigns:** covers the second channel from this guide.
+* **Image generation:** makes ad visuals and shows the cost first.
++ **Approval on every change:** no campaign starts without your consent.
++ **Free start:** the first ad account costs nothing, with a limit of 15 tasks a month.
+- **No company lists:** audiences from Clay or Primer can't be uploaded.
+- **No team logins:** sales colleagues can't have their own access.
+overall: Punchy Mango suits small companies with a simple audience and limited time. Teams that target named accounts should use Campaign Manager or Jumon.
+:::
 
 ::: tool linkedinads
 best: Reaching specific roles in specific industries
@@ -262,20 +232,6 @@ You can ask for cost per lead across LinkedIn and Google in one question and app
 overall: Jumon is a strong option for B2B teams that work in Claude and use LinkedIn together with Google. If you also need ad creative, combine it with another tool.
 :::
 
-::: tool mango
-best: One-person marketing teams that need the form, ad and image together
-Punchy Mango is an ad agent you use from Claude, ChatGPT or Cursor (now Grok Build). It manages campaigns on ten platforms, including LinkedIn, Google and Meta, and generates images, video and voiceovers.
-For lead generation, you describe the offer and the questions. It prepares a lead form and a campaign on LinkedIn or Meta, waits for your approval and creates the campaign paused. Later, you can ask who signed up. LinkedIn forms made this way don't prefill profile data. That lowers the number of submissions but also means every field is typed by hand. The initial limit of $50 a day per ad account has to be raised on the website before you can run LinkedIn's recommended $100.
-* **Lead forms on two platforms:** creates them on LinkedIn and Meta and lists the submissions.
-* **Google Search campaigns:** covers the second channel from this guide.
-* **Image generation:** makes ad visuals and shows the cost first.
-+ **Approval on every change:** no campaign starts without your consent.
-+ **Free start:** the first ad account costs nothing, with a limit of 15 tasks a month.
-- **No company lists:** audiences from Clay or Primer can't be uploaded.
-- **No team logins:** sales colleagues can't have their own access.
-overall: Punchy Mango suits small companies with a simple audience and limited time. Teams that target named accounts should use Campaign Manager or Jumon.
-:::
-
 ::: tool demandsense
 best: Controlling when and how often a small audience sees LinkedIn ads
 DemandSense is a LinkedIn Ads platform for B2B marketers. It adds controls that Campaign Manager lacks and combines ad engagement, website visits and CRM activity for each company.
@@ -302,6 +258,50 @@ In this process, it's useful for the weekly review. You can ask which ad became 
 - **Reporting only:** campaigns have to be built elsewhere.
 - **Limited to ChatGPT:** there's no public LinkedIn connection for Claude.
 overall: The plugin is a sensible addition for ChatGPT users who want quick answers. For changes or other channels, use Jumon or another management tool.
+:::
+
+## Tools for research and audiences
+
+::: tool linkedinadlibrary
+best: Seeing what competitors offer before you write your own ads
+The LinkedIn Ad Library is LinkedIn's public search for ads that run on the platform. You can look up a company, a keyword or a country. It's a free source for competitive research, although LinkedIn built it for transparency.
+For lead generation, focus on the offer and not the design. Look up five competitors and note whether each promotes a demo, a guide, a webinar or a price. If all of them use the same offer, a different one will be easier to notice. Paste the results into your AI assistant and ask for a different angle.
+* **Company search:** lists the ads of a specific advertiser.
+* **Keyword and country filters:** help you find companies you didn't know.
+* **Ad archive:** keeps ads for about a year after they were last shown.
++ **Free and public:** you don't need a paid account.
++ **Shows complete ads:** text, format and call to action are visible.
+- **No results:** clicks, leads and costs aren't included.
+- **Few ads in small industries:** some niches have hardly any entries.
+overall: Use it at the start of every B2B campaign to compare offers. It can't tell you which of them bring in customers.
+:::
+
+::: tool clay
+best: Building a company list that ad platform filters can't describe
+Clay is a data and research platform for sales and marketing teams. It works like a table: each row is a company or person, and Clay fills the columns from more than 200 data and AI providers. Its AI agent can also read websites and answer your questions.
+In the example, LinkedIn can find logistics companies but not those that operate high racking and have no safety manager. Clay can research that row by row. You export the list and upload it to LinkedIn, where at least 300 people have to match. Test the method with around 50 companies first and check a sample by hand, because AI answers can be wrong. Sending audiences to ad platforms directly requires the Growth plan, from $495 a month.
+* **AI web research:** answers a custom question about every company on a list.
+* **Unlimited seats on Free:** colleagues can work in the same tables.
+* **Data marketplace:** combines several providers to find missing company or contact details.
++ **Targeting beyond standard filters:** you define the criteria yourself.
++ **Free test:** 500 actions and 100 data credits a month.
+- **Learning curve:** actions, credits and table logic take time to understand.
+- **Large step to direct sync:** lower plans need a manual export and upload.
+overall: Clay is a good choice when your market is small and hard to describe. If job function and industry are precise enough, you don't need it.
+:::
+
+::: tool primer
+best: Improving how many people on a list the ad platforms recognize
+Primer is a platform for B2B audiences and paid acquisition. It builds audiences from your own data or from its database of 300 million people and connects them with ad, website and CRM results across several channels.
+Many people sign up to social networks with a private email address, so a list of work emails is often matched only in part. Primer adds identity data to increase the match rate. It can also exclude existing customers and hold back a control group that doesn't see the ads, which shows whether the campaign made a difference. You can explore audiences for free, but syncing them to an ad platform requires a paid plan.
+* **Audience preview:** shows individual people and breakdowns before you activate a list.
+* **Automatic checks:** looks for problems in an audience before the sync.
+* **Exclusion audiences:** remove customers and unsuitable companies.
++ **More of your list becomes usable:** important when the list is short.
++ **Control groups:** a fairer measurement than counting clicks.
+- **No public prices:** you need to contact the company for paid plans.
+- **Free plan stops before activation:** audiences can't be sent to ad platforms.
+overall: Primer suits teams with a good target list and a low match rate. For a first test with a simple audience, LinkedIn's own filters are enough.
 :::
 
 ## Tools for follow-up and measurement

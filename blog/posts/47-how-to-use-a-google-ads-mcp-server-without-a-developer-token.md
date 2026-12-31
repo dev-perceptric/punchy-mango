@@ -147,6 +147,7 @@ If the first two requests work but the keyword request returns an approval error
 
 | Server | Best for | Cloud project needed | Starting price |
 |---|---|---|---|
+| Punchy Mango | Simple campaigns with a budget limit | No | Free, then $29 a month |
 | Pipeboard | Fast access with campaign controls | No | Free, then $29.90 a month |
 | PaidSync | Extensive Google Ads management | No | Free, then $25 a month |
 | Adspirer | Keyword research and new campaigns | No | Free, then $49 a month |
@@ -155,13 +156,27 @@ If the first two requests work but the keyword request returns an approval error
 | groas | Individual projects | No | $10 for 100 credits |
 | Ryze AI | Agencies with manager accounts | No | $89 a month |
 | Superscale | Visual ads for Google and Meta | No | Free, then €49 a month plus VAT |
-| Punchy Mango | Simple campaigns with a budget limit | No | Free, then $29 a month |
 | Windsor.ai | Google Ads data with other sources | No | Free, then $23 a month |
 | Supermetrics | Company reporting | No | $44 a month, billed yearly |
 | Optmyzr | Professional reviews and rules | No | Based on ad spend |
 | Google Ads MCP Server | Direct technical access | Yes | Free |
 
 ## Hosted servers for campaign management
+
+::: tool mango
+best: Small companies that want a clear daily spending limit
+Punchy Mango connects Google Ads and nine other platforms with ChatGPT, Claude and Cursor (now Grok Build). This AI ad agent focuses on simple reports, campaign setup and ad creation.
+You don't need to prepare Google API access. Add `https://punchymango.com/mcp`, sign in and choose an account. On Google, it creates paused search campaigns for sales, leads or website traffic. It also finds rejected ads, broken links, tracking problems and wasted spend. Each change waits for your approval, and a daily limit applies to the entire account. Search term reports, negative keywords, bid strategies and Performance Max aren't available, so it doesn't replace a specialized Google Ads tool.
+* **Account check:** looks for common technical and budget problems.
+* **Search campaign setup:** prepares a small campaign for review.
+* **Spending limit:** begins at $50 a day and can be raised only by you.
++ **Easy for beginners:** campaign settings are limited to essential decisions.
++ **Several platforms:** supports a business that also advertises elsewhere.
++ **Free entry:** includes one ad account and 15 tasks each month.
+- **No negative keyword management:** active search accounts need another tool.
+- **No Performance Max creation:** stores have fewer Google options.
+overall: Punchy Mango is suitable for owners and small teams with simple search campaigns. Advanced Google Ads users should choose PaidSync, Pipeboard or Optmyzr.
+:::
 
 ::: tool pipeboard
 best: Connecting Google Ads quickly without giving up detailed controls
@@ -267,21 +282,6 @@ Its hosted MCP server doesn't require a token or Google Cloud project. The assis
 - **Limited search functions:** not designed for detailed keyword work.
 - **Credits for several task types:** monthly capacity depends on usage.
 overall: Superscale is a good choice if missing creatives delay your Google campaigns. Search specialists should use Pipeboard, PaidSync or Optmyzr.
-:::
-
-::: tool mango
-best: Small companies that want a clear daily spending limit
-Punchy Mango connects Google Ads and nine other platforms with ChatGPT, Claude and Cursor (now Grok Build). This AI ad agent focuses on simple reports, campaign setup and ad creation.
-You don't need to prepare Google API access. Add `https://punchymango.com/mcp`, sign in and choose an account. On Google, it creates paused search campaigns for sales, leads or website traffic. It also finds rejected ads, broken links, tracking problems and wasted spend. Each change waits for your approval, and a daily limit applies to the entire account. Search term reports, negative keywords, bid strategies and Performance Max aren't available, so it doesn't replace a specialized Google Ads tool.
-* **Account check:** looks for common technical and budget problems.
-* **Search campaign setup:** prepares a small campaign for review.
-* **Spending limit:** begins at $50 a day and can be raised only by you.
-+ **Easy for beginners:** campaign settings are limited to essential decisions.
-+ **Several platforms:** supports a business that also advertises elsewhere.
-+ **Free entry:** includes one ad account and 15 tasks each month.
-- **No negative keyword management:** active search accounts need another tool.
-- **No Performance Max creation:** stores have fewer Google options.
-overall: Punchy Mango is suitable for owners and small teams with simple search campaigns. Advanced Google Ads users should choose PaidSync, Pipeboard or Optmyzr.
 :::
 
 ::: tool optmyzr

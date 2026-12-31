@@ -132,6 +132,57 @@ Complete the second step when you change tools too, because the old one keeps it
 ::: names
 :::
 
+## Connectors you add by address
+
+On Claude Free, you can use one of these at a time.
+
+::: tool mango
+best: Small businesses with a simple Google Search campaign
+Punchy Mango is an AI agent for ads on ten platforms that works in Claude, ChatGPT and Cursor (now Grok Build). It checks accounts, proposes changes, creates campaigns and produces ad creative.
+Add `https://punchymango.com/mcp` as a custom connector, sign in with your email and a six-digit code, and ask Claude to connect Google Ads. It looks for rejected ads, broken links, tracking problems and wasted spend, and then proposes corrections for your approval. On Google, it creates Search campaigns only. It works on Claude Free, and its own free plan includes one ad account and 15 tasks a month.
+* **Account review:** lists problems with a suggested fix.
+* **Budget protection:** the daily limit starts at $50, and only you can raise it.
+* **Other platforms included:** the same connector covers Meta, Microsoft and seven more.
++ **No cost to start:** both Claude and the connector have a free plan.
++ **Approval for each change:** independent of Claude's permission settings.
++ **Paused campaigns:** you turn them on after your review.
+- **No search term management:** negative keywords and search reports aren't supported.
+- **No bid strategy changes:** advanced accounts need another tool.
+- **Limited data window:** results go back up to 90 days.
+overall: Punchy Mango suits a small business that wants regular checks of a simple account. If search terms and bidding matter to you, choose Pipeboard, Superscale or Opus Growth.
+:::
+
+::: tool superscale
+best: Reviewing search terms and creating image ads
+Superscale is an AI tool for creative strategy, ad production and media buying on Google and Meta. It works in Claude, ChatGPT and Grok and connects to Analytics, Search Console and Shopify.
+You add `https://mcp.superscale.ai/mcp`, sign in and provide your website so that it can learn your brand. In Google Ads, it reads search terms and impression share and prepares negative keywords. Each change appears as a card that you publish or skip. If your Google login can't edit, the card asks you to reconnect. A new connection loads the last 30 days first, and older data follows.
+* **Change cards:** present each edit in the chat for a decision.
+* **Search term analysis:** identifies terms to exclude.
+* **Image ads:** produces assets for Performance Max and social campaigns.
++ **Easy to review:** you see each change separately.
++ **Daily free credits:** three a day without a card.
++ **Creative and data together:** useful for Google campaigns that need images.
+- **Delayed history:** a yearly report isn't available on the first day.
+- **Uses the custom connector:** Claude Free users can't add another one.
+- **Credits limit analysis:** an audit costs more than one day's free credits.
+overall: Superscale works well for small teams that need search term work and new images. For pure reporting, a directory connector is simpler.
+:::
+
+::: tool pipeboard
+best: Covering all ad platforms with one custom connector
+Pipeboard is an MCP service that connects Claude to 11 ad platforms. It has more than 700 tools and gives detailed access to Google Ads campaigns, keywords, bids and assets.
+It offers separate addresses for each platform and one for all of them: `https://ads.mcp.pipeboard.co/`. Use the combined address on Claude Free, and keep the final slash. If you add `?read_only=true`, the connection offers no editing tools. Most requests need an account ID, so include it in your message. The free plan has two ad accounts and 30 tool runs a week.
+* **Combined address:** one connector for every supported platform.
+* **Read-only version:** removes writing tools from Claude's list.
+* **Detailed editing:** manages keywords, bids and campaign settings.
++ **Best use of one custom connector:** adding platforms doesn't require another.
++ **Paused Google campaigns:** new ones wait for your review.
++ **Unlimited runs from $29.90:** suitable for daily work.
+- **Account IDs required:** less convenient if you manage many accounts.
+- **Small free allowance:** one question can use several runs.
+overall: Pipeboard is the best custom connector for experienced advertisers with several platforms. Beginners may prefer a tool that suggests what to do.
+:::
+
 ## Connectors in Claude's directory
 
 These don't use the one custom connector on Claude Free.
@@ -254,57 +305,6 @@ You link the ad accounts on Adspirer's website, not in the chat. If Claude repor
 - **Accounts linked separately:** setup continues on another website.
 - **Limited tasks:** frequent analysis uses them quickly.
 overall: Adspirer is the strongest option here for creating Google campaigns from Claude. For audits of existing campaigns, use TrueClicks.
-:::
-
-## Connectors you add by address
-
-On Claude Free, you can use one of these at a time.
-
-::: tool superscale
-best: Reviewing search terms and creating image ads
-Superscale is an AI tool for creative strategy, ad production and media buying on Google and Meta. It works in Claude, ChatGPT and Grok and connects to Analytics, Search Console and Shopify.
-You add `https://mcp.superscale.ai/mcp`, sign in and provide your website so that it can learn your brand. In Google Ads, it reads search terms and impression share and prepares negative keywords. Each change appears as a card that you publish or skip. If your Google login can't edit, the card asks you to reconnect. A new connection loads the last 30 days first, and older data follows.
-* **Change cards:** present each edit in the chat for a decision.
-* **Search term analysis:** identifies terms to exclude.
-* **Image ads:** produces assets for Performance Max and social campaigns.
-+ **Easy to review:** you see each change separately.
-+ **Daily free credits:** three a day without a card.
-+ **Creative and data together:** useful for Google campaigns that need images.
-- **Delayed history:** a yearly report isn't available on the first day.
-- **Uses the custom connector:** Claude Free users can't add another one.
-- **Credits limit analysis:** an audit costs more than one day's free credits.
-overall: Superscale works well for small teams that need search term work and new images. For pure reporting, a directory connector is simpler.
-:::
-
-::: tool pipeboard
-best: Covering all ad platforms with one custom connector
-Pipeboard is an MCP service that connects Claude to 11 ad platforms. It has more than 700 tools and gives detailed access to Google Ads campaigns, keywords, bids and assets.
-It offers separate addresses for each platform and one for all of them: `https://ads.mcp.pipeboard.co/`. Use the combined address on Claude Free, and keep the final slash. If you add `?read_only=true`, the connection offers no editing tools. Most requests need an account ID, so include it in your message. The free plan has two ad accounts and 30 tool runs a week.
-* **Combined address:** one connector for every supported platform.
-* **Read-only version:** removes writing tools from Claude's list.
-* **Detailed editing:** manages keywords, bids and campaign settings.
-+ **Best use of one custom connector:** adding platforms doesn't require another.
-+ **Paused Google campaigns:** new ones wait for your review.
-+ **Unlimited runs from $29.90:** suitable for daily work.
-- **Account IDs required:** less convenient if you manage many accounts.
-- **Small free allowance:** one question can use several runs.
-overall: Pipeboard is the best custom connector for experienced advertisers with several platforms. Beginners may prefer a tool that suggests what to do.
-:::
-
-::: tool mango
-best: Small businesses with a simple Google Search campaign
-Punchy Mango is an AI agent for ads on ten platforms that works in Claude, ChatGPT and Cursor (now Grok Build). It checks accounts, proposes changes, creates campaigns and produces ad creative.
-Add `https://punchymango.com/mcp` as a custom connector, sign in with your email and a six-digit code, and ask Claude to connect Google Ads. It looks for rejected ads, broken links, tracking problems and wasted spend, and then proposes corrections for your approval. On Google, it creates Search campaigns only. It works on Claude Free, and its own free plan includes one ad account and 15 tasks a month.
-* **Account review:** lists problems with a suggested fix.
-* **Budget protection:** the daily limit starts at $50, and only you can raise it.
-* **Other platforms included:** the same connector covers Meta, Microsoft and seven more.
-+ **No cost to start:** both Claude and the connector have a free plan.
-+ **Approval for each change:** independent of Claude's permission settings.
-+ **Paused campaigns:** you turn them on after your review.
-- **No search term management:** negative keywords and search reports aren't supported.
-- **No bid strategy changes:** advanced accounts need another tool.
-- **Limited data window:** results go back up to 90 days.
-overall: Punchy Mango suits a small business that wants regular checks of a simple account. If search terms and bidding matter to you, choose Pipeboard, Superscale or Opus Growth.
 :::
 
 ## Local server

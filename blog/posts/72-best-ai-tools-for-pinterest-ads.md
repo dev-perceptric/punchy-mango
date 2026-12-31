@@ -29,6 +29,7 @@ The tools are grouped in the order you'd use them: research, images, organic Pin
 
 | Tool | Best for | Starting price | Role in Pinterest ads |
 |---|---|---|---|
+| Punchy Mango | Checks and traffic campaigns by chat | Free, then $29 a month | Campaigns and checks |
 | Pinterest Trends | Timing a season | Free | Research |
 | PinClicks | Keyword volumes | $29 a month | Research |
 | Flair | Lifestyle scenes | Free, then $8 a month, billed yearly | Images |
@@ -37,9 +38,44 @@ The tools are grouped in the order you'd use them: research, images, organic Pin
 | Tailwind | Testing organic Pins | Free, then $14.99 a month | Pin creation and scheduling |
 | Shopify | Product sync and tracking | $29 a month, billed yearly | Catalog and tag |
 | Pinterest Ads | Running campaigns | No fee, you pay for ads | Campaigns |
-| Punchy Mango | Checks and traffic campaigns by chat | Free, then $29 a month | Campaigns and checks |
 | Windsor.ai | Comparing ads with orders | Free, then $19 a month | Reporting |
 | Microsoft Clarity | Landing page behavior | Free | Website analysis |
+
+## For creating and managing campaigns
+
+Pinterest's own Ads Manager remains the main place to run ads. A chat-based tool can help with checks and simpler campaigns.
+
+::: tool mango
+best: Account checks and traffic campaigns from an AI chat
+Punchy Mango is an AI agent for paid ads that you use in ChatGPT, Claude or Cursor (now Grok Build). It supports Pinterest and nine other platforms, including Meta, Google and TikTok. It's aimed at small teams that manage their own ads and want to approve each change.
+On Pinterest, it reads up to 90 days of results by campaign, ad set and ad, and it finds rejected ads, broken links and spend without results. It can create campaigns for traffic, awareness or engagement, which start paused after your approval. It doesn't offer sales or lead campaigns on Pinterest and has no access to catalogs. An online store would therefore run its main campaign in Pinterest Ads Manager and use Punchy Mango for checks or to promote a buying guide.
+* **Problem detection:** reviews ads, destination links and tracking on request.
+* **Traffic campaigns:** builds a paused campaign from a description in the chat.
+* **Image and video creation:** shows the price before anything is generated.
+* **Daily spending limit:** starts at $50 per ad account and can only be raised by you.
++ **Approval for every change:** the AI can't publish or edit without your confirmation.
++ **Several platforms in one chat:** useful if Pinterest is a secondary channel.
++ **Free plan:** one ad account and 15 tasks a month.
+- **No Pinterest sales campaigns:** the most important objective for stores is missing.
+- **No 2:3 images:** it produces 1:1, 4:5, 9:16 and 16:9, so you need another tool for the standard Pin format.
+overall: Punchy Mango is useful for small advertisers who want help with checks and traffic campaigns across several platforms. Stores that depend on Pinterest shopping ads should work directly in Ads Manager.
+:::
+
+::: tool pinterestads
+best: Sales and catalog campaigns with Pinterest's own automation
+Pinterest Ads Manager is the platform's tool for creating, paying for and measuring ads. Its automated campaign type is called Performance+ and covers consideration, leads and sales. It's available to every business account without a monthly fee.
+With Performance+, Pinterest handles bidding and most of the targeting, while you provide the budget, the creatives and optional signals such as keywords and interests. Stores can use their catalog, and AI can add backgrounds to product photos or adjust them to 2:3. According to Pinterest, sales campaigns work best with at least 50 conversions a week. With fewer, it recommends starting with the consideration objective. Allow about two weeks for learning before you judge the results.
+* **Performance+ campaigns:** automate bidding, targeting and budget distribution.
+* **Performance+ creative:** generates backgrounds and resizes catalog images.
+* **Keyword targeting:** reaches people by what they search for.
+* **Shopping ads:** use products from a connected catalog.
++ **Full feature access:** new formats and settings appear here first.
++ **No software cost:** the entire budget goes to ads.
++ **Little setup for stores:** a catalog and a tag are the main requirements.
+- **Whole catalog in sales campaigns:** Performance+ sales campaigns use all products, so remove unsuitable ones from the feed.
+- **Limited preview:** AI backgrounds are shown only as examples before publishing.
+overall: Pinterest Ads Manager should be the base for every sales campaign on the platform. The other tools in this guide prepare or evaluate what you run there.
+:::
 
 ## For keyword and trend research
 
@@ -163,42 +199,6 @@ After installation, the app creates product Pins from your store, keeps prices a
 - **Shopify stores only:** other shop systems need a different integration.
 - **Basic campaign options:** advanced targeting takes place in Pinterest.
 overall: If your store already runs on Shopify, install the Pinterest app before you look at paid tools. It isn't a reason to change your shop system.
-:::
-
-## For creating and managing campaigns
-
-Pinterest's own Ads Manager remains the main place to run ads. A chat-based tool can help with checks and simpler campaigns.
-
-::: tool pinterestads
-best: Sales and catalog campaigns with Pinterest's own automation
-Pinterest Ads Manager is the platform's tool for creating, paying for and measuring ads. Its automated campaign type is called Performance+ and covers consideration, leads and sales. It's available to every business account without a monthly fee.
-With Performance+, Pinterest handles bidding and most of the targeting, while you provide the budget, the creatives and optional signals such as keywords and interests. Stores can use their catalog, and AI can add backgrounds to product photos or adjust them to 2:3. According to Pinterest, sales campaigns work best with at least 50 conversions a week. With fewer, it recommends starting with the consideration objective. Allow about two weeks for learning before you judge the results.
-* **Performance+ campaigns:** automate bidding, targeting and budget distribution.
-* **Performance+ creative:** generates backgrounds and resizes catalog images.
-* **Keyword targeting:** reaches people by what they search for.
-* **Shopping ads:** use products from a connected catalog.
-+ **Full feature access:** new formats and settings appear here first.
-+ **No software cost:** the entire budget goes to ads.
-+ **Little setup for stores:** a catalog and a tag are the main requirements.
-- **Whole catalog in sales campaigns:** Performance+ sales campaigns use all products, so remove unsuitable ones from the feed.
-- **Limited preview:** AI backgrounds are shown only as examples before publishing.
-overall: Pinterest Ads Manager should be the base for every sales campaign on the platform. The other tools in this guide prepare or evaluate what you run there.
-:::
-
-::: tool mango
-best: Account checks and traffic campaigns from an AI chat
-Punchy Mango is an AI agent for paid ads that you use in ChatGPT, Claude or Cursor (now Grok Build). It supports Pinterest and nine other platforms, including Meta, Google and TikTok. It's aimed at small teams that manage their own ads and want to approve each change.
-On Pinterest, it reads up to 90 days of results by campaign, ad set and ad, and it finds rejected ads, broken links and spend without results. It can create campaigns for traffic, awareness or engagement, which start paused after your approval. It doesn't offer sales or lead campaigns on Pinterest and has no access to catalogs. An online store would therefore run its main campaign in Pinterest Ads Manager and use Punchy Mango for checks or to promote a buying guide.
-* **Problem detection:** reviews ads, destination links and tracking on request.
-* **Traffic campaigns:** builds a paused campaign from a description in the chat.
-* **Image and video creation:** shows the price before anything is generated.
-* **Daily spending limit:** starts at $50 per ad account and can only be raised by you.
-+ **Approval for every change:** the AI can't publish or edit without your confirmation.
-+ **Several platforms in one chat:** useful if Pinterest is a secondary channel.
-+ **Free plan:** one ad account and 15 tasks a month.
-- **No Pinterest sales campaigns:** the most important objective for stores is missing.
-- **No 2:3 images:** it produces 1:1, 4:5, 9:16 and 16:9, so you need another tool for the standard Pin format.
-overall: Punchy Mango is useful for small advertisers who want help with checks and traffic campaigns across several platforms. Stores that depend on Pinterest shopping ads should work directly in Ads Manager.
 :::
 
 ## For measuring results

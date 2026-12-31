@@ -140,10 +140,10 @@ For a single video, you don't need an external connection. Snapchat's **Instant 
 
 | Tool | Best for | Starting price | Function |
 |---|---|---|---|
+| Punchy Mango | From photo to paused campaign | Free, then $29 a month | Video and campaigns |
 | CapCut | Editing phone footage | Free | Video |
 | Creatify | Videos from a product page | $15 a month | Video |
 | Pencil | Teams with several channels | $14 a month | Video and images |
-| Punchy Mango | From photo to paused campaign | Free, then $29 a month | Video and campaigns |
 | Hermoso | Lead generation | Free, then $29 a month | Video and campaigns |
 | Opus Growth | Checks before launch | $49 a month | Campaigns |
 | Pipeboard | Many ad sets | Free, then $29.90 a month | Campaigns |
@@ -152,6 +152,38 @@ For a single video, you don't need an external connection. Snapchat's **Instant 
 | Snapchat Ads MCP (AI Shopping Feeds) | Developers | Free, open source | Campaigns |
 | Snapchat Ads Manager | One or two ads | No fee, you pay for ads | Campaigns |
 | Snapchat's official MCP server | Results by chat | No price listed | Reports |
+
+## Tools for video and campaigns
+
+::: tool mango
+best: Creating a clip from a photo and setting up a small campaign
+Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns on ten platforms, including Snapchat, and generates images, video, voice and music. It's meant for small teams without a separate production process.
+For this workflow, upload a product photo, request a 9:16 clip and confirm the displayed price. You can then create a paused campaign for traffic, video views or sales. It begins with one ad, and you add the second and third separately. Sales campaigns need the Snap Pixel. The initial daily limit of $50 covers both stages of the example.
+* **Photo to video:** offers several models with different prices.
+* **Voice and sound:** can be created in the same chat.
+* **Campaign preview:** shows settings before you approve them.
++ **Continuous process:** no transfer of files between video and campaign tools.
++ **Cost shown first:** you decide before a clip is generated.
++ **Controlled launch:** campaigns start paused and changes require consent.
+- **Ads are added individually:** inconvenient for large tests.
+- **Limited Snapchat options:** no lead forms, app campaigns or customer lists.
+overall: Punchy Mango is a good fit if you have a product photo but no video and want a small campaign. If your videos are already finished, Pipeboard is faster for many ads.
+:::
+
+::: tool hermoso
+best: Service businesses that want to collect leads
+Hermoso is an AI marketing platform for ChatGPT, Claude and other agents. According to the company, it publishes to 18 channels, manages ads on 16 platforms and generates videos with more than 100 models.
+It can create a short UGC-style video, set up a Snapchat campaign with a lead form and retrieve the submissions. That's useful for driving schools, gyms or courses, where a contact is more relevant than an immediate purchase. Campaign management doesn't use credits, but video generation does. Starter costs $29 a month with 1,000 credits. The free plan includes 165 credits and doesn't require a card.
+* **Snapchat lead forms:** create the form and collect results.
+* **UGC-style video:** produces clips in an informal format.
+* **Publishing:** covers organic posts and paid campaigns.
++ **Complete lead process:** video, form and contacts in one tool.
++ **No credit cost for campaign management:** checks and edits are included.
++ **Broad model selection:** suitable for different visual styles.
+- **Large range of functions:** finding the right settings takes time.
+- **Destructive actions are possible:** check requests to delete or change items.
+overall: Hermoso is suitable for service businesses that need leads and video. Stores with a simple product campaign may prefer a more focused tool.
+:::
 
 ## Tools for video production
 
@@ -198,38 +230,6 @@ You can create a Snapchat version and a TikTok version from the same material an
 - **Generations are used by revisions:** 50 aren't many for video testing.
 - **No stated Snapchat launch:** finished files have to be uploaded.
 overall: Pencil suits teams that produce ads for several channels each week. For a single product, Creatify or CapCut is easier.
-:::
-
-## Tools for video and campaigns
-
-::: tool mango
-best: Creating a clip from a photo and setting up a small campaign
-Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns on ten platforms, including Snapchat, and generates images, video, voice and music. It's meant for small teams without a separate production process.
-For this workflow, upload a product photo, request a 9:16 clip and confirm the displayed price. You can then create a paused campaign for traffic, video views or sales. It begins with one ad, and you add the second and third separately. Sales campaigns need the Snap Pixel. The initial daily limit of $50 covers both stages of the example.
-* **Photo to video:** offers several models with different prices.
-* **Voice and sound:** can be created in the same chat.
-* **Campaign preview:** shows settings before you approve them.
-+ **Continuous process:** no transfer of files between video and campaign tools.
-+ **Cost shown first:** you decide before a clip is generated.
-+ **Controlled launch:** campaigns start paused and changes require consent.
-- **Ads are added individually:** inconvenient for large tests.
-- **Limited Snapchat options:** no lead forms, app campaigns or customer lists.
-overall: Punchy Mango is a good fit if you have a product photo but no video and want a small campaign. If your videos are already finished, Pipeboard is faster for many ads.
-:::
-
-::: tool hermoso
-best: Service businesses that want to collect leads
-Hermoso is an AI marketing platform for ChatGPT, Claude and other agents. According to the company, it publishes to 18 channels, manages ads on 16 platforms and generates videos with more than 100 models.
-It can create a short UGC-style video, set up a Snapchat campaign with a lead form and retrieve the submissions. That's useful for driving schools, gyms or courses, where a contact is more relevant than an immediate purchase. Campaign management doesn't use credits, but video generation does. Starter costs $29 a month with 1,000 credits. The free plan includes 165 credits and doesn't require a card.
-* **Snapchat lead forms:** create the form and collect results.
-* **UGC-style video:** produces clips in an informal format.
-* **Publishing:** covers organic posts and paid campaigns.
-+ **Complete lead process:** video, form and contacts in one tool.
-+ **No credit cost for campaign management:** checks and edits are included.
-+ **Broad model selection:** suitable for different visual styles.
-- **Large range of functions:** finding the right settings takes time.
-- **Destructive actions are possible:** check requests to delete or change items.
-overall: Hermoso is suitable for service businesses that need leads and video. Stores with a simple product campaign may prefer a more focused tool.
 :::
 
 ## Tools for campaign setup

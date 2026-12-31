@@ -55,6 +55,7 @@ Adalysis remains the better choice if you regularly use its ad tests, n-gram ana
 
 | Tool | Best for | Starting price | Replaces which part of Adalysis |
 |---|---|---|---|
+| Punchy Mango | Small business owners | Free, then $29 a month | Basic account checks |
 | TrueClicks | Audits | Free up to $50,000 in spend | Checks and bulk fixes |
 | SEISO | Monthly audit reports | Free, then $99 a month | Audits |
 | Optmyzr | Custom automation | Based on ad spend | Rules and optimization |
@@ -67,7 +68,41 @@ Adalysis remains the better choice if you regularly use its ad tests, n-gram ana
 | GoMarble | Explaining changes | $139 a month | Performance analysis |
 | Swydo | Client reports | $62 a month, billed yearly | Reporting |
 | PaidSync | Audits by chat | Free, then $25 a month | Audits and search terms |
-| Punchy Mango | Small business owners | Free, then $29 a month | Basic account checks |
+
+## For audits and changes through a chat
+
+::: tool mango
+best: Business owners who need basic checks and help with changes
+Punchy Mango adds an advertising agent to ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms and is aimed at small teams that don't manage campaigns full time.
+You can ask it to find rejected ads, broken links, tracking problems or campaigns that spend without results. It explains the finding and prepares a change for approval. The price doesn't depend on ad spend: Plus costs $29 a month for three accounts. It reads up to 90 days of results, but it doesn't offer the main specialist functions of Adalysis. There's no search term report, negative keyword tool, bid strategy management or A/B testing.
+* **Account check:** looks for common faults and unproductive spend.
+* **Approval before changes:** every edit requires confirmation.
+* **Paused campaign creation:** prepares new search or social campaigns for review.
+* **Creative production:** makes replacement images and videos.
++ **Low learning effort:** questions are written in ordinary language.
++ **Fixed monthly price:** a higher ad budget doesn't raise the fee.
++ **Ten platforms:** also covers Amazon, Apple, TikTok and Pinterest.
+- **No advanced search tools:** it can't replace Adalysis for PPC specialists.
+- **Live Google ads can't be rewritten:** text changes require another method.
+- **No team access or dashboards:** agencies will need a separate reporting process.
+overall: Punchy Mango is an option for owners who found Adalysis too extensive for a small account. Anyone who uses n-grams, Quality Scores or ad tests should choose a specialist tool.
+:::
+
+::: tool paidsync
+best: Marketers who want prioritized findings and the option to act on them
+PaidSync is an AI agent for paid advertising on 14 platforms. It works in its own application and through Claude, ChatGPT and other assistants. It reviews accounts, estimates waste and prepares changes.
+You can ask why a search term was flagged, view the data and approve a list of negative keywords. This is more flexible than a fixed audit, but results may vary with the wording of a question. Use the scored account audit for regular comparisons. You can start with 30 free tasks a month. Plus costs $25 with 150 tasks, and Pro costs $99 with 1,000. Look-ups in an AI app are combined four to one task.
+* **Scored audit:** reviews spending, structure, budgets and ads.
+* **Search term cleanup:** finds waste and prepares negatives.
+* **Before-and-after comparison:** measures results following a change.
+* **Action log:** documents changes and possible reversals.
++ **Follow-up questions:** users can ask for evidence and alternatives.
++ **Broad coverage:** includes major search, social and retail platforms.
++ **Low-cost entry:** Plus is far below the Adalysis starting price.
+- **Task allowance:** extensive analysis uses the monthly quota.
+- **Less standardized work:** a chat needs clear prompts for comparable results.
+overall: PaidSync suits marketers who prefer questions and prepared fixes to dashboards. Specialists who need systematic ad tests should keep Adalysis.
+:::
 
 ## For account audits and optimization
 
@@ -248,41 +283,6 @@ You build a template, connect a client's data and schedule delivery. Changes to 
 - **No campaign optimization:** it shows results but doesn't change ads.
 - **Price per source:** more connected accounts increase the monthly fee.
 overall: Swydo is the better product if reporting is the only reason for your subscription. It should be combined with an audit tool if you also need recommendations.
-:::
-
-## For audits and changes through a chat
-
-::: tool paidsync
-best: Marketers who want prioritized findings and the option to act on them
-PaidSync is an AI agent for paid advertising on 14 platforms. It works in its own application and through Claude, ChatGPT and other assistants. It reviews accounts, estimates waste and prepares changes.
-You can ask why a search term was flagged, view the data and approve a list of negative keywords. This is more flexible than a fixed audit, but results may vary with the wording of a question. Use the scored account audit for regular comparisons. You can start with 30 free tasks a month. Plus costs $25 with 150 tasks, and Pro costs $99 with 1,000. Look-ups in an AI app are combined four to one task.
-* **Scored audit:** reviews spending, structure, budgets and ads.
-* **Search term cleanup:** finds waste and prepares negatives.
-* **Before-and-after comparison:** measures results following a change.
-* **Action log:** documents changes and possible reversals.
-+ **Follow-up questions:** users can ask for evidence and alternatives.
-+ **Broad coverage:** includes major search, social and retail platforms.
-+ **Low-cost entry:** Plus is far below the Adalysis starting price.
-- **Task allowance:** extensive analysis uses the monthly quota.
-- **Less standardized work:** a chat needs clear prompts for comparable results.
-overall: PaidSync suits marketers who prefer questions and prepared fixes to dashboards. Specialists who need systematic ad tests should keep Adalysis.
-:::
-
-::: tool mango
-best: Business owners who need basic checks and help with changes
-Punchy Mango adds an advertising agent to ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms and is aimed at small teams that don't manage campaigns full time.
-You can ask it to find rejected ads, broken links, tracking problems or campaigns that spend without results. It explains the finding and prepares a change for approval. The price doesn't depend on ad spend: Plus costs $29 a month for three accounts. It reads up to 90 days of results, but it doesn't offer the main specialist functions of Adalysis. There's no search term report, negative keyword tool, bid strategy management or A/B testing.
-* **Account check:** looks for common faults and unproductive spend.
-* **Approval before changes:** every edit requires confirmation.
-* **Paused campaign creation:** prepares new search or social campaigns for review.
-* **Creative production:** makes replacement images and videos.
-+ **Low learning effort:** questions are written in ordinary language.
-+ **Fixed monthly price:** a higher ad budget doesn't raise the fee.
-+ **Ten platforms:** also covers Amazon, Apple, TikTok and Pinterest.
-- **No advanced search tools:** it can't replace Adalysis for PPC specialists.
-- **Live Google ads can't be rewritten:** text changes require another method.
-- **No team access or dashboards:** agencies will need a separate reporting process.
-overall: Punchy Mango is an option for owners who found Adalysis too extensive for a small account. Anyone who uses n-grams, Quality Scores or ad tests should choose a specialist tool.
 :::
 
 ## Which Adalysis alternative should you choose?

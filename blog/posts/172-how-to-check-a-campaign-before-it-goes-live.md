@@ -147,6 +147,20 @@ No single tool covers all 21 points. Choose one for the area where mistakes woul
 
 ## Tools for budgets and settings
 
+::: tool mango
+best: Reading campaign settings back in plain language
+Punchy Mango is an AI agent for ad accounts on ten platforms and works in ChatGPT, Claude and Cursor (now Grok Build). It creates campaigns, checks accounts and makes ad images and videos.
+Its campaigns are always paused after creation, so there's time for the review. Ask it to read the budget, dates, links and texts from the account and compare them with your brief. It can also find broken links, rejected ads and tracking problems. After the launch, it checks spend and results when you ask. It can't show geographic results or place a test order, so check the location report in the ad platform and complete the purchase yourself.
+* **Account read-back:** retrieves the current campaign data for comparison.
+* **Technical check:** covers links, rejections and tracking.
+* **Approved corrections:** changes a budget or setting after your confirmation.
++ **Paused by default:** new campaigns can't start before you activate them.
++ **Budget protection:** a daily limit of $50 per account applies until you raise it.
+- **Not every setting is covered:** advanced options have to be checked in the ad platform.
+- **Uses tasks on Free:** the plan includes 15 a month for one ad account.
+overall: Punchy Mango is helpful for individuals who launch on several platforms and want the settings summarized. It supports the checklist but doesn't replace a customer test.
+:::
+
 ::: tool googleadseditor
 best: Reviewing many Google campaigns before they're posted
 Google Ads Editor is a free desktop program for creating and changing Google Ads campaigns. You work on a downloaded copy of the account and publish the changes when they're complete.
@@ -187,20 +201,6 @@ The draft list shows the planned changes with values such as budget, audience an
 - **Setting needs attention:** drafts-only access should be activated at the beginning.
 - **No free plan:** you pay after the trial even for occasional launches.
 overall: AdKit suits teams that build campaigns with AI and want a separate approval step. If you create ads directly in each platform, it adds an unnecessary system.
-:::
-
-::: tool mango
-best: Reading campaign settings back in plain language
-Punchy Mango is an AI agent for ad accounts on ten platforms and works in ChatGPT, Claude and Cursor (now Grok Build). It creates campaigns, checks accounts and makes ad images and videos.
-Its campaigns are always paused after creation, so there's time for the review. Ask it to read the budget, dates, links and texts from the account and compare them with your brief. It can also find broken links, rejected ads and tracking problems. After the launch, it checks spend and results when you ask. It can't show geographic results or place a test order, so check the location report in the ad platform and complete the purchase yourself.
-* **Account read-back:** retrieves the current campaign data for comparison.
-* **Technical check:** covers links, rejections and tracking.
-* **Approved corrections:** changes a budget or setting after your confirmation.
-+ **Paused by default:** new campaigns can't start before you activate them.
-+ **Budget protection:** a daily limit of $50 per account applies until you raise it.
-- **Not every setting is covered:** advanced options have to be checked in the ad platform.
-- **Uses tasks on Free:** the plan includes 15 a month for one ad account.
-overall: Punchy Mango is helpful for individuals who launch on several platforms and want the settings summarized. It supports the checklist but doesn't replace a customer test.
 :::
 
 ## Tools for texts and approvals

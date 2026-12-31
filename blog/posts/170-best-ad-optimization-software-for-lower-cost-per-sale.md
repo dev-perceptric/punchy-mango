@@ -41,6 +41,7 @@ Repeat the calculation with your own numbers. If fewer than 1% of visitors buy, 
 
 | Tool | Best for | Starting price | What it improves |
 |---|---|---|---|
+| Punchy Mango | Checks in small accounts | Free, then $29 a month | Waste and errors |
 | Stape | Missing conversions | Free, then $20 a month | Conversion data |
 | Microsoft Clarity | Finding page problems | Free | Conversion rate |
 | Replo | New landing pages | Free, then $119 a month | Conversion rate |
@@ -52,7 +53,66 @@ Repeat the calculation with your own numbers. If fewer than 1% of visitors buy, 
 | Madgicx | Meta advertisers | $45 a month | Budgets and creative |
 | Birch | Fixed cost limits | $99 a month for rules | Wasted spend |
 | groas | Hands-off optimization | $10 for 100 credits | Bids and landing pages |
-| Punchy Mango | Checks in small accounts | Free, then $29 a month | Waste and errors |
+
+## Tools for budgets and wasted spend
+
+These tools reduce cost per sale by moving money away from ads, keywords or campaigns that don't perform.
+
+::: tool mango
+best: Finding obvious waste in a small account
+Punchy Mango is an AI agent that checks and manages ads on ten platforms from ChatGPT, Claude or Cursor (now Grok Build). It also creates images and videos for new ads.
+Its account check looks for rejected ads, broken links, tracking problems and campaigns that spend without results. For many small accounts, these errors matter more than bid adjustments. It compares cost per result by campaign, ad set or ad for up to the last 90 days and prepares changes such as a pause or a lower budget. You approve each one. It doesn't handle bid strategies, negative keywords or search terms, so it can't replace a specialist tool for Google Ads.
+* **Waste check:** lists spend without results and technical errors.
+* **Budget changes:** are prepared in the chat and applied after approval.
+* **New creative:** replaces weak ads with images or videos.
++ **Low cost:** the free plan covers one account and 15 tasks a month.
++ **Ten ad platforms:** you can compare cost per result across channels.
+- **No search optimization:** keywords and bids need another product.
+- **No continuous monitoring:** it checks the account when you ask.
+overall: Punchy Mango is useful for small advertisers who need a regular check and simple corrections. Accounts with high search spend should prioritize Opteo or Adalysis.
+:::
+
+::: tool madgicx
+best: Improving budgets and creatives on Meta
+Madgicx is an AI ads manager for Facebook and Instagram. It combines optimization suggestions, ad creation, automation and reporting. Google, TikTok, Shopify and Klaviyo data can be added to its dashboards, but campaign management is limited to Meta.
+The software identifies wasted budget and ads with potential to scale, explains the reason and prepares changes for approval. It also lets you search competitor ads and create new variations, which helps when a rising cost per sale is caused by tired creatives. The Pro Complete plan starts at $45 a month for less than $1,000 in monthly ad spend. The price increases by spending tier, and additional tracking costs $49 for each account.
+* **AI recommendations:** suggest changes to budgets, audiences and ads.
+* **Automation tools:** pause or adjust ads according to conditions.
+* **Creative generator:** produces new variations from ad concepts.
++ **Covers spend and creative:** both are common causes of high Meta costs.
++ **Affordable entry for small spenders:** the first tier is below most competitors.
+- **Meta management only:** Google and TikTok campaigns can only be reported.
+- **Growing costs:** higher ad spend and add-ons increase the monthly price.
+overall: Madgicx is a good choice when Meta takes most of the budget. For a mixed account, Birch or Opteo offers wider management.
+:::
+
+::: tool birch
+best: Stopping ads at a defined cost limit
+Birch automates campaign tasks on Meta, Google, TikTok and Snapchat. Rules check your conditions as often as every 15 minutes and then pause ads, change budgets or send a notice.
+It suits advertisers who know the maximum they can pay for a sale. For a product with $60 of margin, a rule could pause an ad after $90 of spend without a purchase and increase the budget slowly when the cost stays below $45. Use a time window with enough data, otherwise a good ad may be stopped after a short weak period. Automated rules begin with the Pro plan at $99 a month for up to $10,000 of ad spend.
+* **Nested conditions:** combine cost, sales, time and comparisons in one rule.
+* **Custom metrics:** use your own calculations as a trigger.
+* **Run history:** documents every action and its reason.
++ **Consistent application:** the rule works outside office hours.
++ **Predictable behavior:** the software only follows the limits you set.
+- **No rules on Essential:** the $49 plan isn't suitable for this purpose.
+- **Knowledge required:** a poorly chosen limit can stop profitable ads.
+overall: Choose Birch if you have clear cost targets and want them enforced continuously. If you don't know why costs are high, analyze the account first.
+:::
+
+::: tool groas
+best: Delegating routine optimization to an AI agent
+groas is a marketing agent for ads, SEO and websites that you use in Claude, ChatGPT and other AI apps. It supports Google, Bing, Meta, Snapchat, LinkedIn and ChatGPT ads.
+You can request single jobs, such as pausing keywords without sales, or turn on Autopilot with a cost limit. It then adjusts bids, budgets, keywords and ads continuously and records each change. It can also create landing page versions that match the wording of each ad, so it works on both parts of the cost calculation. There's no subscription. Credits cost $10 for 100, and the price of a job is shown before it starts. Define a minimum number of sales as well as a cost limit, because an agent can reduce cost by reducing volume.
+* **Autopilot:** manages selected campaigns within your rules.
+* **Dynamic landing pages:** match page text to the ad.
+* **Competitor research:** collects ads and messages from other brands.
++ **No monthly fee:** you don't pay when you don't use it.
++ **Ads and pages together:** few tools on this list change both.
+- **Variable costs:** frequent automated work makes the monthly bill harder to plan.
+- **Requires clear limits:** Autopilot should start on a small part of the budget.
+overall: groas is worth considering if you want an agent to act and are prepared to review its log. Companies that need approval for each edit should choose Opteo or Punchy Mango.
+:::
 
 ## Tools for accurate conversion data
 
@@ -176,66 +236,6 @@ The Rule Engine lets a team define its own logic. An example is a rule that find
 - **Longer introduction:** useful rules take time to design and test.
 - **Higher starting cost:** small budgets won't justify the price.
 overall: Optmyzr is the best fit for experienced teams with many accounts or strict procedures. Opteo is simpler if you don't want to build rules.
-:::
-
-## Tools for budgets and wasted spend
-
-These tools reduce cost per sale by moving money away from ads, keywords or campaigns that don't perform.
-
-::: tool madgicx
-best: Improving budgets and creatives on Meta
-Madgicx is an AI ads manager for Facebook and Instagram. It combines optimization suggestions, ad creation, automation and reporting. Google, TikTok, Shopify and Klaviyo data can be added to its dashboards, but campaign management is limited to Meta.
-The software identifies wasted budget and ads with potential to scale, explains the reason and prepares changes for approval. It also lets you search competitor ads and create new variations, which helps when a rising cost per sale is caused by tired creatives. The Pro Complete plan starts at $45 a month for less than $1,000 in monthly ad spend. The price increases by spending tier, and additional tracking costs $49 for each account.
-* **AI recommendations:** suggest changes to budgets, audiences and ads.
-* **Automation tools:** pause or adjust ads according to conditions.
-* **Creative generator:** produces new variations from ad concepts.
-+ **Covers spend and creative:** both are common causes of high Meta costs.
-+ **Affordable entry for small spenders:** the first tier is below most competitors.
-- **Meta management only:** Google and TikTok campaigns can only be reported.
-- **Growing costs:** higher ad spend and add-ons increase the monthly price.
-overall: Madgicx is a good choice when Meta takes most of the budget. For a mixed account, Birch or Opteo offers wider management.
-:::
-
-::: tool birch
-best: Stopping ads at a defined cost limit
-Birch automates campaign tasks on Meta, Google, TikTok and Snapchat. Rules check your conditions as often as every 15 minutes and then pause ads, change budgets or send a notice.
-It suits advertisers who know the maximum they can pay for a sale. For a product with $60 of margin, a rule could pause an ad after $90 of spend without a purchase and increase the budget slowly when the cost stays below $45. Use a time window with enough data, otherwise a good ad may be stopped after a short weak period. Automated rules begin with the Pro plan at $99 a month for up to $10,000 of ad spend.
-* **Nested conditions:** combine cost, sales, time and comparisons in one rule.
-* **Custom metrics:** use your own calculations as a trigger.
-* **Run history:** documents every action and its reason.
-+ **Consistent application:** the rule works outside office hours.
-+ **Predictable behavior:** the software only follows the limits you set.
-- **No rules on Essential:** the $49 plan isn't suitable for this purpose.
-- **Knowledge required:** a poorly chosen limit can stop profitable ads.
-overall: Choose Birch if you have clear cost targets and want them enforced continuously. If you don't know why costs are high, analyze the account first.
-:::
-
-::: tool groas
-best: Delegating routine optimization to an AI agent
-groas is a marketing agent for ads, SEO and websites that you use in Claude, ChatGPT and other AI apps. It supports Google, Bing, Meta, Snapchat, LinkedIn and ChatGPT ads.
-You can request single jobs, such as pausing keywords without sales, or turn on Autopilot with a cost limit. It then adjusts bids, budgets, keywords and ads continuously and records each change. It can also create landing page versions that match the wording of each ad, so it works on both parts of the cost calculation. There's no subscription. Credits cost $10 for 100, and the price of a job is shown before it starts. Define a minimum number of sales as well as a cost limit, because an agent can reduce cost by reducing volume.
-* **Autopilot:** manages selected campaigns within your rules.
-* **Dynamic landing pages:** match page text to the ad.
-* **Competitor research:** collects ads and messages from other brands.
-+ **No monthly fee:** you don't pay when you don't use it.
-+ **Ads and pages together:** few tools on this list change both.
-- **Variable costs:** frequent automated work makes the monthly bill harder to plan.
-- **Requires clear limits:** Autopilot should start on a small part of the budget.
-overall: groas is worth considering if you want an agent to act and are prepared to review its log. Companies that need approval for each edit should choose Opteo or Punchy Mango.
-:::
-
-::: tool mango
-best: Finding obvious waste in a small account
-Punchy Mango is an AI agent that checks and manages ads on ten platforms from ChatGPT, Claude or Cursor (now Grok Build). It also creates images and videos for new ads.
-Its account check looks for rejected ads, broken links, tracking problems and campaigns that spend without results. For many small accounts, these errors matter more than bid adjustments. It compares cost per result by campaign, ad set or ad for up to the last 90 days and prepares changes such as a pause or a lower budget. You approve each one. It doesn't handle bid strategies, negative keywords or search terms, so it can't replace a specialist tool for Google Ads.
-* **Waste check:** lists spend without results and technical errors.
-* **Budget changes:** are prepared in the chat and applied after approval.
-* **New creative:** replaces weak ads with images or videos.
-+ **Low cost:** the free plan covers one account and 15 tasks a month.
-+ **Ten ad platforms:** you can compare cost per result across channels.
-- **No search optimization:** keywords and bids need another product.
-- **No continuous monitoring:** it checks the account when you ask.
-overall: Punchy Mango is useful for small advertisers who need a regular check and simple corrections. Accounts with high search spend should prioritize Opteo or Adalysis.
 :::
 
 ## How to choose

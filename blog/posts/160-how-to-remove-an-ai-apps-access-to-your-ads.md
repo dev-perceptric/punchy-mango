@@ -175,12 +175,12 @@ The following reviews focus on leaving a service and not on its overall quality.
 
 | Tool | Where to disconnect | Data deletion or special feature |
 |---|---|---|
+| Punchy Mango | Ads page and account page | Within 30 days of a request |
 | Google Ads | Google Account and Access and security | Ends access on the platform side |
 | Meta Ads Manager | Business integrations and Partners | Each person sees only their own apps |
 | Claude | Connectors page | Doesn't delete the other account |
 | Adspirer | Connections page | Within 90 days |
 | NotFair | NotFair website | Separate data deletion page |
-| Punchy Mango | Ads page and account page | Within 30 days of a request |
 | Pipeboard | Platform or account settings | Tokens deleted when access ends |
 | AdKit | Projects, then Integrations | Unused agents expire after 90 days |
 | HYPD | Account settings | 30 days, or 10 for LinkedIn |
@@ -188,6 +188,92 @@ The following reviews focus on leaving a service and not on its overall quality.
 | Supermetrics | Hub | Restorable for 30 days |
 | Coupler.io | Sources or Destinations | Removal is final |
 | Zapier | App Connections | Up to 100 connections at once |
+
+## Ad management tools
+
+::: tool mango
+best: Separate controls for ad accounts and AI apps
+Punchy Mango links ten ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns and also generates creatives.
+Ad accounts are disconnected on its ads page and AI apps on its account page. After you request account deletion, the data is removed within 30 days. It doesn't keep copies of campaigns or results. In Google's or Meta's list of apps, the connection can appear under the name of the technical provider mentioned in the privacy policy. On the free plan, ad accounts are disconnected automatically after 14 days without use.
+* **Ads page:** disconnects individual ad accounts.
+* **Account page:** ends access for each AI app.
+* **Automatic disconnection:** removes inactive accounts on the free plan.
++ **Little stored data:** campaign results aren't copied permanently.
++ **Defined period:** deletion follows within 30 days of a request.
+- **Different name on the platform:** the entry may be hard to recognize.
+- **Unexpected on the free plan:** after a break, you may have to reconnect.
+overall: Leaving Punchy Mango requires two pages and a check on the ad platform. Note the provider name in the privacy policy before you start.
+:::
+
+::: tool adspirer
+best: Clear instructions for ending each connection
+Adspirer is an AI agent for paid media on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It can be used from ChatGPT, Claude, Slack or email.
+Its documentation states that disconnecting the AI app doesn't disconnect your ad accounts. You do that on Adspirer's Connections page, and it also recommends removing access on the ad platform. If you created API keys, delete them on their own page. According to the company, data is deleted within 90 days. Scheduled checks stop when the accounts are disconnected, so recreate the ones you still need.
+* **Connections page:** lists linked ad accounts by platform.
+* **API key management:** lets you delete keys individually.
+* **Stated deletion period:** sets a maximum of 90 days.
++ **Precise documentation:** explains the difference between AI app and ad account.
++ **Recommends the platform check:** the most important step isn't left out.
+- **Long deletion period:** some other tools state 30 days.
+- **Keys managed separately:** they're easy to miss.
+overall: Adspirer documents the process well. Follow all three parts, and request faster deletion if your internal rules require it.
+:::
+
+::: tool notfair
+best: Disconnecting one AI app while keeping the ad accounts connected
+NotFair connects Google, Meta, Microsoft, LinkedIn, Reddit, TikTok, X and ChatGPT Ads to AI assistants. It lets an agent review accounts, make approved changes and measure their effect.
+If you disconnect NotFair in ChatGPT or Claude, only that app loses access. That's practical when you change assistants but want to keep using NotFair. To end the connection with an ad account, you have to sign in to NotFair and disconnect the platform there. A separate page explains how to request data deletion. Save the notes on earlier changes first if you still need them.
+* **Separate connections:** AI apps and ad platforms are managed individually.
+* **Data deletion page:** describes how to request removal.
+* **Change records:** store the result of previous actions.
++ **Flexible:** you can replace the assistant without setting up the ads again.
++ **Clear explanation:** the help text distinguishes the two connections.
+- **Additional step:** many users will expect one button to be enough.
+- **Records stay with the service:** learnings aren't transferred automatically.
+overall: NotFair is easy to leave if you know the two levels. Don't stop after removing it from your AI app.
+:::
+
+::: tool pipeboard
+best: Ending access from the platform or from the tool
+Pipeboard connects AI assistants to 11 ad platforms and provides detailed functions for campaigns, creatives and reports. It's used by brands, agencies and technical users.
+According to Pipeboard, stored access tokens are deleted when you revoke access on Facebook or Google or when you delete your account. Account deletion is available in the settings under "Danger zone". Because Google and Meta are separate connections, revoke each one. If you gave tokens to other agents or scripts, delete those as well, since they represent independent access.
+* **Self-service deletion:** the account can be removed without a support request.
+* **Token management:** shows tokens for assistants and automations.
+* **Separate platforms:** connections can be ended individually.
++ **Platform removal is respected:** revoked access also clears the stored token.
++ **Immediate control:** no email to support is needed.
+- **Several tokens possible:** custom setups need a careful review.
+- **One removal per platform:** disconnecting Google doesn't affect Meta.
+overall: Pipeboard offers a direct way to end access. Teams with custom agents should make a list of tokens first.
+:::
+
+::: tool adkit
+best: Agencies that remove one client but keep the others
+AdKit manages ads on nine platforms from AI assistants and saves changes as drafts. Projects contain the ad accounts, team members and permissions.
+Follow the correct order. First, unassign the ad account from all projects. Then remove the login on the Integrations page. If the login can't be removed, an account is probably still assigned to a project. AI agents and API keys are listed separately under Devices & Keys. An agent that hasn't been used for 90 days loses access automatically. Cancel the subscription separately.
+* **Project assignment:** removes one client account without affecting others.
+* **Devices & Keys:** displays all connected agents and keys.
+* **Automatic expiry:** ends unused agent access after 90 days.
++ **Suitable for client work:** accounts and people are organized by project.
++ **Safeguard for old agents:** forgotten connections don't remain active indefinitely.
+- **Fixed sequence:** the login can't be removed while accounts are assigned.
+- **Trial converts:** cancel before it ends if you don't want a paid plan.
+overall: AdKit handles client separation well once you know the order. Check open drafts before you remove an account.
+:::
+
+::: tool hypd
+best: Companies that need documented deletion periods
+HYPD connects Google, Meta, Microsoft and LinkedIn Ads as well as Google Analytics and Search Console to AI assistants. It starts with read-only access and adds permissions and client context.
+The company states that access ends immediately when you disconnect. Stored data is deleted within 30 days, or within 10 days for LinkedIn. The audit log is kept separately, so record which information remains and why. These details make it easier to answer questions from a data protection officer or client when you document the exit.
+* **Defined periods:** 30 days in general and 10 days for LinkedIn data.
+* **Audit log:** keeps a record of actions.
+* **Permission settings:** can restrict access without a complete disconnection.
++ **Specific commitments:** you can add exact periods to your documentation.
++ **Immediate end of access:** no waiting time after disconnection.
+- **Log is retained:** not all information disappears at the same time.
+- **Different rules by platform:** LinkedIn needs a separate entry in your records.
+overall: HYPD is a good example for teams with formal data requirements. Ask about the log if you need complete deletion.
+:::
 
 ## Ad platforms and AI apps
 
@@ -232,92 +318,6 @@ The connectors page shows what each service may do. In addition to disconnecting
 - **Only the first step:** it doesn't revoke platform access.
 - **Owner required on company plans:** members can't remove shared connectors themselves.
 overall: Review the connectors page every few months and block functions you don't need. To end access completely, you also need to disconnect the tool and the ad platform.
-:::
-
-## Ad management tools
-
-::: tool adspirer
-best: Clear instructions for ending each connection
-Adspirer is an AI agent for paid media on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It can be used from ChatGPT, Claude, Slack or email.
-Its documentation states that disconnecting the AI app doesn't disconnect your ad accounts. You do that on Adspirer's Connections page, and it also recommends removing access on the ad platform. If you created API keys, delete them on their own page. According to the company, data is deleted within 90 days. Scheduled checks stop when the accounts are disconnected, so recreate the ones you still need.
-* **Connections page:** lists linked ad accounts by platform.
-* **API key management:** lets you delete keys individually.
-* **Stated deletion period:** sets a maximum of 90 days.
-+ **Precise documentation:** explains the difference between AI app and ad account.
-+ **Recommends the platform check:** the most important step isn't left out.
-- **Long deletion period:** some other tools state 30 days.
-- **Keys managed separately:** they're easy to miss.
-overall: Adspirer documents the process well. Follow all three parts, and request faster deletion if your internal rules require it.
-:::
-
-::: tool notfair
-best: Disconnecting one AI app while keeping the ad accounts connected
-NotFair connects Google, Meta, Microsoft, LinkedIn, Reddit, TikTok, X and ChatGPT Ads to AI assistants. It lets an agent review accounts, make approved changes and measure their effect.
-If you disconnect NotFair in ChatGPT or Claude, only that app loses access. That's practical when you change assistants but want to keep using NotFair. To end the connection with an ad account, you have to sign in to NotFair and disconnect the platform there. A separate page explains how to request data deletion. Save the notes on earlier changes first if you still need them.
-* **Separate connections:** AI apps and ad platforms are managed individually.
-* **Data deletion page:** describes how to request removal.
-* **Change records:** store the result of previous actions.
-+ **Flexible:** you can replace the assistant without setting up the ads again.
-+ **Clear explanation:** the help text distinguishes the two connections.
-- **Additional step:** many users will expect one button to be enough.
-- **Records stay with the service:** learnings aren't transferred automatically.
-overall: NotFair is easy to leave if you know the two levels. Don't stop after removing it from your AI app.
-:::
-
-::: tool mango
-best: Separate controls for ad accounts and AI apps
-Punchy Mango links ten ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It manages campaigns and also generates creatives.
-Ad accounts are disconnected on its ads page and AI apps on its account page. After you request account deletion, the data is removed within 30 days. It doesn't keep copies of campaigns or results. In Google's or Meta's list of apps, the connection can appear under the name of the technical provider mentioned in the privacy policy. On the free plan, ad accounts are disconnected automatically after 14 days without use.
-* **Ads page:** disconnects individual ad accounts.
-* **Account page:** ends access for each AI app.
-* **Automatic disconnection:** removes inactive accounts on the free plan.
-+ **Little stored data:** campaign results aren't copied permanently.
-+ **Defined period:** deletion follows within 30 days of a request.
-- **Different name on the platform:** the entry may be hard to recognize.
-- **Unexpected on the free plan:** after a break, you may have to reconnect.
-overall: Leaving Punchy Mango requires two pages and a check on the ad platform. Note the provider name in the privacy policy before you start.
-:::
-
-::: tool pipeboard
-best: Ending access from the platform or from the tool
-Pipeboard connects AI assistants to 11 ad platforms and provides detailed functions for campaigns, creatives and reports. It's used by brands, agencies and technical users.
-According to Pipeboard, stored access tokens are deleted when you revoke access on Facebook or Google or when you delete your account. Account deletion is available in the settings under "Danger zone". Because Google and Meta are separate connections, revoke each one. If you gave tokens to other agents or scripts, delete those as well, since they represent independent access.
-* **Self-service deletion:** the account can be removed without a support request.
-* **Token management:** shows tokens for assistants and automations.
-* **Separate platforms:** connections can be ended individually.
-+ **Platform removal is respected:** revoked access also clears the stored token.
-+ **Immediate control:** no email to support is needed.
-- **Several tokens possible:** custom setups need a careful review.
-- **One removal per platform:** disconnecting Google doesn't affect Meta.
-overall: Pipeboard offers a direct way to end access. Teams with custom agents should make a list of tokens first.
-:::
-
-::: tool adkit
-best: Agencies that remove one client but keep the others
-AdKit manages ads on nine platforms from AI assistants and saves changes as drafts. Projects contain the ad accounts, team members and permissions.
-Follow the correct order. First, unassign the ad account from all projects. Then remove the login on the Integrations page. If the login can't be removed, an account is probably still assigned to a project. AI agents and API keys are listed separately under Devices & Keys. An agent that hasn't been used for 90 days loses access automatically. Cancel the subscription separately.
-* **Project assignment:** removes one client account without affecting others.
-* **Devices & Keys:** displays all connected agents and keys.
-* **Automatic expiry:** ends unused agent access after 90 days.
-+ **Suitable for client work:** accounts and people are organized by project.
-+ **Safeguard for old agents:** forgotten connections don't remain active indefinitely.
-- **Fixed sequence:** the login can't be removed while accounts are assigned.
-- **Trial converts:** cancel before it ends if you don't want a paid plan.
-overall: AdKit handles client separation well once you know the order. Check open drafts before you remove an account.
-:::
-
-::: tool hypd
-best: Companies that need documented deletion periods
-HYPD connects Google, Meta, Microsoft and LinkedIn Ads as well as Google Analytics and Search Console to AI assistants. It starts with read-only access and adds permissions and client context.
-The company states that access ends immediately when you disconnect. Stored data is deleted within 30 days, or within 10 days for LinkedIn. The audit log is kept separately, so record which information remains and why. These details make it easier to answer questions from a data protection officer or client when you document the exit.
-* **Defined periods:** 30 days in general and 10 days for LinkedIn data.
-* **Audit log:** keeps a record of actions.
-* **Permission settings:** can restrict access without a complete disconnection.
-+ **Specific commitments:** you can add exact periods to your documentation.
-+ **Immediate end of access:** no waiting time after disconnection.
-- **Log is retained:** not all information disappears at the same time.
-- **Different rules by platform:** LinkedIn needs a separate entry in your records.
-overall: HYPD is a good example for teams with formal data requirements. Ask about the log if you need complete deletion.
 :::
 
 ## Data and automation tools

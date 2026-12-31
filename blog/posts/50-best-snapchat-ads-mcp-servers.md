@@ -35,6 +35,7 @@ Snap says its reporting data can take around 48 hours to settle. Compare complet
 
 | Server | Best for | Starting price | Changes on Snapchat |
 |---|---|---|---|
+| Punchy Mango | First campaigns without a video | Free, then $29 a month | Create and edit |
 | Snapchat Ads MCP server | Official reports | No price listed | None |
 | Opus Growth | Launching with format checks | $49 a month | Create and edit |
 | Pipeboard | Large accounts | Free, then $29.90 a month | Create, edit and delete |
@@ -43,32 +44,29 @@ Snap says its reporting data can take around 48 hours to settle. Compare complet
 | Hermoso | Lead forms and video | Free, then $29 a month | Create, edit and delete |
 | groas | Occasional campaigns | $10 for 100 credits | Create and edit |
 | uplads | Bulk launches | €199 a month for Snapchat | Create and edit |
-| Punchy Mango | First campaigns without a video | Free, then $29 a month | Create and edit |
 | Windsor.ai | Reports with basic controls | Free, then $19 a month | Pause and set budgets |
 | PaidSync | Daily adjustments | Free, then $25 a month | Edit only |
 | Lemonado | Shared reports | $119 a month, billed yearly | Not clearly documented |
 | AI Shopping Feeds | Self-hosted control | Free | Create, edit and delete |
 
-## The official server
-
-::: tool snapmcp
-best: Secure reporting without a third-party vendor
-Snap launched its own Ads MCP server in August 2026. It connects Snapchat ad data directly to supported AI apps such as ChatGPT, Claude, Codex and Gemini CLI. The current version is read-only, and Snap has said that changes are planned.
-An administrator of your Snapchat organization approves each AI app once. Every user then signs in with their own Snapchat account. You can review campaigns, ad squads and ads and ask for comparisons, but you make any change in Ads Manager. Cursor isn't among the listed apps. Our guide to [connecting Snapchat Ads](/blog/how-to-connect-snapchat-ads-to-chatgpt-or-claude) explains the setup step by step.
-* **Full reporting structure:** reads campaigns, ad squads and ads.
-* **Organization approval:** controls which AI apps can connect.
-* **Personal sign-in:** uses each person's existing permissions.
-+ **Direct connection:** no additional company processes the data.
-+ **No accidental edits:** the server has no write functions.
-+ **Open access:** there's no beta application.
-- **Read-only:** a weak ad has to be paused elsewhere.
-- **Limited app list:** other MCP clients may not work.
-overall: Snap's server should be the starting point if you only need answers about Snapchat. You'll need another product to launch or edit campaigns.
-:::
-
 ## Servers for building Snapchat campaigns
 
 These five go beyond simple edits and can prepare new campaigns or formats.
+
+::: tool mango
+best: Starting on Snapchat without an existing vertical video
+Punchy Mango is an AI agent for creating and managing ads on ten platforms. It works in Claude, ChatGPT and Cursor (now Grok Build) and combines campaign tools with image, video, voice and music production.
+You can turn a product image into a 9:16 video, check the price before production and use the finished file in a paused campaign. Snapchat campaigns can aim for sales, traffic or video views. A sales campaign needs the Snap Pixel on your website. Each new campaign contains one ad set with one ad, and more ads can be added individually. Every change waits for approval.
+* **Vertical video production:** uses AI models inside the chat.
+* **Daily spending limit:** begins at $50 for each ad account.
+* **Account check:** identifies rejected ads and tracking faults.
++ **Complete starting process:** creative and campaign use one tool.
++ **Fixed safeguards:** new campaigns can't begin spending without approval.
++ **Free entry:** 15 tasks and $1 in one-time creative credit.
+- **Missing campaign types:** no app or lead campaigns on Snapchat.
+- **Limited data:** up to 90 days, without customer list audiences.
+overall: Punchy Mango is suitable for a small business preparing its first Snapchat campaign. Advertisers with large accounts will need Pipeboard's detail.
+:::
 
 ::: tool opusg
 best: Checking creatives and settings before a launch
@@ -131,19 +129,21 @@ Its Snapchat connection offers 26 functions. In addition to uploads, targeting, 
 overall: Hermoso fits businesses that want contact requests from Snapchat. Advertisers with finished videos and online sales can choose a more focused tool.
 :::
 
-::: tool mango
-best: Starting on Snapchat without an existing vertical video
-Punchy Mango is an AI agent for creating and managing ads on ten platforms. It works in Claude, ChatGPT and Cursor (now Grok Build) and combines campaign tools with image, video, voice and music production.
-You can turn a product image into a 9:16 video, check the price before production and use the finished file in a paused campaign. Snapchat campaigns can aim for sales, traffic or video views. A sales campaign needs the Snap Pixel on your website. Each new campaign contains one ad set with one ad, and more ads can be added individually. Every change waits for approval.
-* **Vertical video production:** uses AI models inside the chat.
-* **Daily spending limit:** begins at $50 for each ad account.
-* **Account check:** identifies rejected ads and tracking faults.
-+ **Complete starting process:** creative and campaign use one tool.
-+ **Fixed safeguards:** new campaigns can't begin spending without approval.
-+ **Free entry:** 15 tasks and $1 in one-time creative credit.
-- **Missing campaign types:** no app or lead campaigns on Snapchat.
-- **Limited data:** up to 90 days, without customer list audiences.
-overall: Punchy Mango is suitable for a small business preparing its first Snapchat campaign. Advertisers with large accounts will need Pipeboard's detail.
+## The official server
+
+::: tool snapmcp
+best: Secure reporting without a third-party vendor
+Snap launched its own Ads MCP server in August 2026. It connects Snapchat ad data directly to supported AI apps such as ChatGPT, Claude, Codex and Gemini CLI. The current version is read-only, and Snap has said that changes are planned.
+An administrator of your Snapchat organization approves each AI app once. Every user then signs in with their own Snapchat account. You can review campaigns, ad squads and ads and ask for comparisons, but you make any change in Ads Manager. Cursor isn't among the listed apps. Our guide to [connecting Snapchat Ads](/blog/how-to-connect-snapchat-ads-to-chatgpt-or-claude) explains the setup step by step.
+* **Full reporting structure:** reads campaigns, ad squads and ads.
+* **Organization approval:** controls which AI apps can connect.
+* **Personal sign-in:** uses each person's existing permissions.
++ **Direct connection:** no additional company processes the data.
++ **No accidental edits:** the server has no write functions.
++ **Open access:** there's no beta application.
+- **Read-only:** a weak ad has to be paused elsewhere.
+- **Limited app list:** other MCP clients may not work.
+overall: Snap's server should be the starting point if you only need answers about Snapchat. You'll need another product to launch or edit campaigns.
 :::
 
 ## Servers for launching and testing

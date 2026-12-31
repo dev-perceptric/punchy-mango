@@ -60,10 +60,10 @@ Use the official server if you advertise mainly on Facebook and Instagram, have 
 
 | Tool | Best for | Starting price | Main advantage over Meta's server |
 |---|---|---|---|
+| Punchy Mango | Small businesses without ad media | Free, then $29 a month | Media and campaigns on ten platforms |
 | Superscale | Ecommerce creatives | Free, then €49 a month plus VAT | Research, ads and store results |
 | Pipeboard | Bulk campaign changes | Free, then $29.90 a month | Duplication and 10 more platforms |
 | Birch | Rules throughout the day | $99 a month with rules | Checks every 15 minutes |
-| Punchy Mango | Small businesses without ad media | Free, then $29 a month | Media and campaigns on ten platforms |
 | Opus Growth | Meta and Google management | $49 a month | Previews and cross-channel data |
 | AdKit | Shared ad drafts | $29 a month, billed yearly | Team review and competitor tracking |
 | groas | Delegated campaign work | $10 for 100 credits | Optional autopilot |
@@ -75,21 +75,6 @@ Use the official server if you advertise mainly on Facebook and Instagram, have 
 | ArmaVita | Local open source use | Free | Full technical control |
 
 ## For creating ads and new variations
-
-::: tool superscale
-best: Online stores that want ad ideas based on reviews and sales
-Superscale is a creative and media buying product for Meta and Google. It works in Claude, ChatGPT and Grok and connects with Shopify, Google Analytics, Search Console and Klaviyo.
-Instead of starting in the ad account, it analyzes customer reviews, competitor ads and store products. It then creates static or video ads and links them with campaign results. Publishing requires approval. Meta's server offers more audience and catalog functions, but Superscale covers the work before a campaign exists. The free plan provides three credits a day and the first five ads. Pro costs €49 a month plus VAT.
-* **Review research:** identify product benefits in customers' own words.
-* **Brand creatives:** use saved colors, products and tone of voice.
-* **Store comparison:** place ad spend beside Shopify results.
-+ **Complete creative cycle:** research, production and analysis are connected.
-+ **Unlimited people:** colleagues don't require separate seats.
-+ **Approval before publishing:** check every ad first.
-- **Two ad platforms:** TikTok and other channels aren't covered.
-- **Credits for video:** longer clips use more of the allowance.
-overall: Superscale is the strongest alternative for ecommerce teams that need new concepts regularly. If you already have finished ads, Pipeboard provides broader campaign control.
-:::
 
 ::: tool mango
 best: Small businesses that need media and a simple Meta campaign
@@ -104,6 +89,21 @@ You can create an image, video or voiceover from a product description and use i
 - **Limited Meta features:** no catalog ads, customer lists or A/B tests.
 - **Media costs:** production uses credits in addition to the plan.
 overall: Punchy Mango is suitable for small businesses with straightforward campaigns. Experienced Meta advertisers will need more targeting and analysis functions.
+:::
+
+::: tool superscale
+best: Online stores that want ad ideas based on reviews and sales
+Superscale is a creative and media buying product for Meta and Google. It works in Claude, ChatGPT and Grok and connects with Shopify, Google Analytics, Search Console and Klaviyo.
+Instead of starting in the ad account, it analyzes customer reviews, competitor ads and store products. It then creates static or video ads and links them with campaign results. Publishing requires approval. Meta's server offers more audience and catalog functions, but Superscale covers the work before a campaign exists. The free plan provides three credits a day and the first five ads. Pro costs €49 a month plus VAT.
+* **Review research:** identify product benefits in customers' own words.
+* **Brand creatives:** use saved colors, products and tone of voice.
+* **Store comparison:** place ad spend beside Shopify results.
++ **Complete creative cycle:** research, production and analysis are connected.
++ **Unlimited people:** colleagues don't require separate seats.
++ **Approval before publishing:** check every ad first.
+- **Two ad platforms:** TikTok and other channels aren't covered.
+- **Credits for video:** longer clips use more of the allowance.
+overall: Superscale is the strongest alternative for ecommerce teams that need new concepts regularly. If you already have finished ads, Pipeboard provides broader campaign control.
 :::
 
 ::: tool adkit

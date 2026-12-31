@@ -51,11 +51,11 @@ A practical test is to record the advertised scene in the actual app. If that is
 | TikTok Symphony | Short videos for everyday apps | Free | Creative |
 | Segwise | Creative analysis | Price after a demo | Analysis |
 | Sensor Tower | Market and competitor research | Free account, paid by quote | Research |
+| Punchy Mango | A simple App Store campaign | Free, then $29 a month | Setup |
 | Google App campaigns | Android installs | Ad spend only | Buying |
 | Apple Ads | App Store searches | Ad spend only | Buying |
 | Meta Ads Manager | Apps that need explaining | Ad spend only | Buying |
 | Unity Ads | Reaching mobile gamers | Ad spend only | Buying |
-| Punchy Mango | A simple App Store campaign | Free, then $29 a month | Setup |
 | RevenueCat | Subscription revenue | Free up to $2,500 a month | Measurement |
 | Singular | Attribution across networks | Free up to 15,000 conversions | Measurement |
 
@@ -133,6 +133,20 @@ overall: Sensor Tower is valuable for studios entering a competitive category. I
 
 ## Buying installs
 
+::: tool mango
+best: Setting up a basic App Store search campaign by chat
+Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms, including Apple Ads, and creates images, video and voiceovers.
+For mobile apps, its campaign features are limited. It can create an App Store search campaign with an app, keywords and one bid, which is paused until you turn it on. It can't create install campaigns on Google, Meta or TikTok. You can still use it to generate video or image assets, with the price shown first, and upload them to those networks yourself. It targets whole countries, which is normally sufficient for the App Store.
+* **Apple campaign setup:** combines keywords, bid and budget for approval.
+* **Creative generation:** offers 29 models for different formats.
+* **Spend check:** compares cost and results for existing campaigns.
++ **Low effort for a first campaign:** no detailed knowledge of Apple Ads is needed.
++ **Protected budget:** only the owner can raise the daily account limit.
+- **No other install campaigns:** larger acquisition programs need the networks directly.
+- **No retention or revenue data:** use an attribution tool for those figures.
+overall: Punchy Mango is suitable for an independent developer with a small App Store budget. Game studios and multi-network teams need more specialized tools.
+:::
+
 ::: tool googleappcampaigns
 best: Reaching Android users across Google's services
 Google App campaigns promote an app on Search, Google Play, YouTube, Discover and partner apps from one campaign. You provide text, images, videos, a budget and a target bid.
@@ -187,20 +201,6 @@ You can optimize for installs, retention, events or return on ad spend. The crea
 - **Specialized network:** results for non-gaming apps can be weaker.
 - **Technical preparation:** event goals need correct attribution data.
 overall: Unity Ads is a sensible expansion for games that already have working creatives and tracking. It isn't the first channel for a small utility app.
-:::
-
-::: tool mango
-best: Setting up a basic App Store search campaign by chat
-Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms, including Apple Ads, and creates images, video and voiceovers.
-For mobile apps, its campaign features are limited. It can create an App Store search campaign with an app, keywords and one bid, which is paused until you turn it on. It can't create install campaigns on Google, Meta or TikTok. You can still use it to generate video or image assets, with the price shown first, and upload them to those networks yourself. It targets whole countries, which is normally sufficient for the App Store.
-* **Apple campaign setup:** combines keywords, bid and budget for approval.
-* **Creative generation:** offers 29 models for different formats.
-* **Spend check:** compares cost and results for existing campaigns.
-+ **Low effort for a first campaign:** no detailed knowledge of Apple Ads is needed.
-+ **Protected budget:** only the owner can raise the daily account limit.
-- **No other install campaigns:** larger acquisition programs need the networks directly.
-- **No retention or revenue data:** use an attribution tool for those figures.
-overall: Punchy Mango is suitable for an independent developer with a small App Store budget. Game studios and multi-network teams need more specialized tools.
 :::
 
 ## Measuring what happens after the install

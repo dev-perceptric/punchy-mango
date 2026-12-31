@@ -35,8 +35,8 @@ Compare the tools on these points:
 | Google Product Studio | Free clips for listings | Free | Short videos |
 | Photoroom | Clips from several photos | $34.99 a month | Clips and video ads |
 | Flair | Scenes you arrange yourself | Free for one video | Single clips |
-| Caspa | Products with people | $99 a month | Clips of 8 seconds |
 | Punchy Mango | Comparing models, then advertising | Pay per clip | Clips and campaigns |
+| Caspa | Products with people | $99 a month | Clips of 8 seconds |
 | Vizard | Complete ads from many photos | Free with a watermark | Edited ads |
 | ImagineArt | Ready-made ad styles | $13 a month, billed yearly | Styled ads |
 | Luma | Defined first and last frames | $30 a month | Single clips |
@@ -111,6 +111,21 @@ overall: Flair suits designers who mainly produce images and need an occasional 
 
 These products take more freedom with the photo. In return, they cover more of the advertising work.
 
+::: tool mango
+best: Testing one photo with several models and using the result in a campaign
+Punchy Mango is an AI agent for creating and managing ads inside ChatGPT, Claude or Cursor (now Grok Build). It includes 29 models for images, video and voice and connects to ten ad platforms.
+You upload the photo, describe the movement and choose a model or ask for a suggestion. The price appears before anything is generated and starts at $0.30 for five seconds. You can send the same photo to two or three models and keep the most accurate clip. Afterwards, it can place the clip in a paused campaign on Meta, TikTok, Pinterest and others. Google isn't an option here, because it only creates search campaigns there. Joining several clips requires a separate editor.
+* **Several video models:** available without separate subscriptions.
+* **Photo preparation:** removes backgrounds for $0.03 or sharpens for $0.24.
+* **Campaign creation:** builds an ad from the approved clip.
++ **Transparent pricing:** you confirm the cost of each generation.
++ **From photo to ad in one chat:** fewer files to move.
++ **No monthly plan for clips:** creative credit can be bought as needed.
+- **Text instructions only:** there's no canvas for positioning objects.
+- **No timeline:** you can't combine shots or edit captions.
+overall: Punchy Mango suits small advertisers who need a few clips and want to run them as ads. Teams that produce many videos will prefer a specialized studio.
+:::
+
 ::: tool caspa
 best: Showing a product in use with people or animals
 Caspa creates product photos and videos for e-commerce brands. From one phone photo, it generates scenes with models, hands, animals and different rooms, as well as infographics for marketplaces.
@@ -154,21 +169,6 @@ In the Ad Studio, you select your product and a format, such as an unboxing or a
 - **Basic model selection:** the best-known models cost more.
 - **Small credit allowance:** 14 clips are used quickly during testing.
 overall: ImagineArt is suitable for stores that want varied ad styles at a low price. For strict product accuracy, start with Claid.
-:::
-
-::: tool mango
-best: Testing one photo with several models and using the result in a campaign
-Punchy Mango is an AI agent for creating and managing ads inside ChatGPT, Claude or Cursor (now Grok Build). It includes 29 models for images, video and voice and connects to ten ad platforms.
-You upload the photo, describe the movement and choose a model or ask for a suggestion. The price appears before anything is generated and starts at $0.30 for five seconds. You can send the same photo to two or three models and keep the most accurate clip. Afterwards, it can place the clip in a paused campaign on Meta, TikTok, Pinterest and others. Google isn't an option here, because it only creates search campaigns there. Joining several clips requires a separate editor.
-* **Several video models:** available without separate subscriptions.
-* **Photo preparation:** removes backgrounds for $0.03 or sharpens for $0.24.
-* **Campaign creation:** builds an ad from the approved clip.
-+ **Transparent pricing:** you confirm the cost of each generation.
-+ **From photo to ad in one chat:** fewer files to move.
-+ **No monthly plan for clips:** creative credit can be bought as needed.
-- **Text instructions only:** there's no canvas for positioning objects.
-- **No timeline:** you can't combine shots or edit captions.
-overall: Punchy Mango suits small advertisers who need a few clips and want to run them as ads. Teams that produce many videos will prefer a specialized studio.
 :::
 
 ## Tools for creative movement

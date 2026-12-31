@@ -153,13 +153,13 @@ Google Ads and Tag Assistant are enough for the basic check. Add another product
 | Google Ads | Status and counting settings | Free |
 | Google Tag Assistant | Testing Google tags | Free |
 | Google Analytics | Following the visitor's path | Free |
+| Punchy Mango | Checking accounts on several platforms | Free, then $29 a month |
 | CallRail | Tracking and evaluating calls | $55 a month |
 | Zapier | Returning qualified leads to Google | Free, then $19.99 a month, billed yearly |
 | HubSpot | Recording leads and customers | Free for 2 users |
 | Elevar | Ecommerce events from a server | Free up to 100 orders |
 | Stape | Hosting server-side tags | Free up to 10,000 requests |
 | AdLoop | Comparing Ads, Analytics and tags in a chat | Free, then $39 a month |
-| Punchy Mango | Checking accounts on several platforms | Free, then $29 a month |
 | TrueClicks | Recurring Google Ads audits | Free up to $50,000 monthly spend |
 | Trackingplan | Monitoring visitor data | €89 a month |
 | Omnibug | Finding duplicate requests | Free |
@@ -206,6 +206,36 @@ Use DebugView or real-time data during your test and compare form starts with co
 - **Different counting rules:** direct comparison can cause confusion.
 - **Possible duplicates:** imported events can repeat a Google Ads action.
 overall: Use Analytics to explain a problem and Google Ads to manage bidding. Choose one of them as the primary source for each action.
+:::
+
+## For checks in an AI assistant
+
+::: tool mango
+best: Finding possible tracking problems across several ad platforms
+Punchy Mango connects ad accounts on ten platforms to ChatGPT, Claude and Cursor (now Grok Build). It reads campaign results, checks accounts and prepares changes for approval.
+In a Google Ads check, it can point out tracking problems or campaigns that spend money without results. The same request can include Meta, Microsoft and other connected accounts. The technical cause has to be found in Tag Assistant or on your website. Punchy Mango can't open Tag Manager, change primary and secondary conversions or import offline sales. It checks only when you ask, with results for the last 90 days at most.
+* **Account review:** combines tracking, links, rejected ads and wasted spend.
+* **Platform comparison:** shows spend and results in the same answer.
+* **Approved pauses:** stops a campaign after your confirmation.
++ **First overview for several accounts:** helps decide where to test.
++ **Free for a small check:** one account and 15 tasks a month.
+- **No conversion settings:** corrections are made in Google Ads.
+- **No permanent monitoring:** regular checks must be requested.
+overall: Punchy Mango suits advertisers who want a cross-platform overview. AdLoop offers more depth for Google tracking.
+:::
+
+::: tool adloop
+best: Comparing Google Ads, Analytics and Tag Manager in one conversation
+AdLoop connects advertising and analytics data to Claude, ChatGPT and other AI apps. It supports Google Ads, Analytics, Tag Manager, Search Console, Merchant Center, Microsoft, Reddit and LinkedIn.
+You can ask why Analytics and Google Ads show different totals or request an audit of the tracking setup. AdLoop can compare information from several sources and show possible causes. Changes to an ad account appear as a preview and need confirmation. The free plan covers one account per ad platform and 250 ad operations a month, while calls to Analytics and Tag Manager aren't limited.
+* **Tracking audit:** compares website code, Tag Manager and Analytics.
+* **Daily checks:** can send an email if tracking stops.
+* **Change preview:** displays every value before approval.
++ **Several data sources:** reduces manual comparison.
++ **Useful free plan:** includes the relevant Google services.
+- **Setup needed:** each source must be connected correctly.
+- **No TikTok or Pinterest support:** mixed social accounts need another tool.
+overall: AdLoop is particularly suitable for Google-focused teams that already work with an AI assistant. You still need to test each form and phone number yourself.
 :::
 
 ## For calls and qualified leads
@@ -281,36 +311,6 @@ Use it after the basic conversion setup is correct. A server doesn't fix a wrong
 - **Technical setup:** incorrect configuration can create duplicates.
 - **No sales verification:** the business result still needs to be checked.
 overall: Stape is a practical service for teams with Tag Manager experience. Others should first correct their standard tag.
-:::
-
-## For checks in an AI assistant
-
-::: tool adloop
-best: Comparing Google Ads, Analytics and Tag Manager in one conversation
-AdLoop connects advertising and analytics data to Claude, ChatGPT and other AI apps. It supports Google Ads, Analytics, Tag Manager, Search Console, Merchant Center, Microsoft, Reddit and LinkedIn.
-You can ask why Analytics and Google Ads show different totals or request an audit of the tracking setup. AdLoop can compare information from several sources and show possible causes. Changes to an ad account appear as a preview and need confirmation. The free plan covers one account per ad platform and 250 ad operations a month, while calls to Analytics and Tag Manager aren't limited.
-* **Tracking audit:** compares website code, Tag Manager and Analytics.
-* **Daily checks:** can send an email if tracking stops.
-* **Change preview:** displays every value before approval.
-+ **Several data sources:** reduces manual comparison.
-+ **Useful free plan:** includes the relevant Google services.
-- **Setup needed:** each source must be connected correctly.
-- **No TikTok or Pinterest support:** mixed social accounts need another tool.
-overall: AdLoop is particularly suitable for Google-focused teams that already work with an AI assistant. You still need to test each form and phone number yourself.
-:::
-
-::: tool mango
-best: Finding possible tracking problems across several ad platforms
-Punchy Mango connects ad accounts on ten platforms to ChatGPT, Claude and Cursor (now Grok Build). It reads campaign results, checks accounts and prepares changes for approval.
-In a Google Ads check, it can point out tracking problems or campaigns that spend money without results. The same request can include Meta, Microsoft and other connected accounts. The technical cause has to be found in Tag Assistant or on your website. Punchy Mango can't open Tag Manager, change primary and secondary conversions or import offline sales. It checks only when you ask, with results for the last 90 days at most.
-* **Account review:** combines tracking, links, rejected ads and wasted spend.
-* **Platform comparison:** shows spend and results in the same answer.
-* **Approved pauses:** stops a campaign after your confirmation.
-+ **First overview for several accounts:** helps decide where to test.
-+ **Free for a small check:** one account and 15 tasks a month.
-- **No conversion settings:** corrections are made in Google Ads.
-- **No permanent monitoring:** regular checks must be requested.
-overall: Punchy Mango suits advertisers who want a cross-platform overview. AdLoop offers more depth for Google tracking.
 :::
 
 ## For monitoring and technical checks

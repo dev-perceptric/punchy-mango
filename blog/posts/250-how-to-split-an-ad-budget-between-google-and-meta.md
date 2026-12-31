@@ -178,6 +178,50 @@ Most small businesses need Keyword Planner, a spreadsheet and the two ad platfor
 ::: names
 :::
 
+### Tools for managing both platforms
+
+::: tool mango
+best: Comparing and adjusting both channels in a chat
+Punchy Mango connects Google Ads, Meta and eight other platforms with ChatGPT, Claude or Cursor (now Grok Build). It can summarize spend, results and cost per result and prepare campaign changes. It's intended for small teams without a separate advertising specialist.
+You can ask it to compare the last month, reduce one daily budget and increase the other. The proposed amounts are shown before you confirm them. The daily limit applies to each ad account and starts at $50, so check the combined total yourself. On Google, campaign creation covers Search and not Shopping. The tool uses the platforms' reported conversions and doesn't remove duplicate orders.
+* **Common overview:** presents Google and Meta results together.
+* **Budget adjustment:** prepares changes on both accounts.
+* **Approval process:** carries out an action only after confirmation.
++ **Short workflow:** no switching between two ad managers is needed.
++ **Affordable access:** the free plan includes one account, and Plus includes three for $29.
+- **Two accounts require Plus:** Free isn't sufficient for a Google and Meta comparison.
+- **No independent attribution:** duplicate conversions must be checked separately.
+overall: Punchy Mango is helpful for carrying out a split that you've already calculated. Use a store report or analytics tool to verify the orders.
+:::
+
+::: tool synter
+best: Teams that plan to add more ad channels
+Synter is an AI-based platform for advertising management. It supports more than 30 advertising platforms, including search, social media and TV. Users can analyze campaigns and work with it through AI assistants.
+A free open-source version provides reports, checks and drafts without changing live accounts. This can be enough to compare Google and Meta. Solo costs $20 a month and is required for changes. The wide range of platforms is useful if Reddit, LinkedIn or connected TV may join the budget later. Some functions use additional credits, so check the total cost before you depend on them.
+* **Broad platform coverage:** combines common and specialized channels.
+* **Read-only version:** analyzes accounts without live changes.
+* **AI assistant connection:** answers questions about campaigns.
++ **Low-cost entry:** the free version supports reporting.
++ **Room for expansion:** more channels can be added later.
+- **Extra credits:** the monthly price doesn't cover every function.
+- **Large scope:** a simple two-channel plan may not need it.
+overall: Synter is suitable for marketers who want to manage more than Google and Meta. For a fixed two-platform budget, a simpler tool is sufficient.
+:::
+
+::: tool adpulse
+best: Maintaining separate monthly budgets for both platforms
+Adpulse supports agencies and advertisers with budget control, account checks and reports. It connects several advertising platforms and is available to an unlimited number of users. Its functions are particularly useful when monthly limits are fixed.
+You can assign $500 to Google and $900 to Meta and monitor the progress during the month. Adpulse can adjust daily budgets so that the spending remains close to the plan. It controls the split but doesn't prove that the percentages are ideal. The price starts at $33 a month for up to $3,000 in ad spend, with a 14-day trial.
+* **Budget targets:** define an amount for each platform.
+* **Automatic pacing:** distributes the remaining budget over the month.
+* **Alerts:** report accounts that spend too much or too little.
++ **Reliable budget process:** less manual calculation is needed.
++ **No fee per user:** agencies can include the whole team.
+- **No split recommendation by itself:** you need to define the target.
+- **Extra monthly cost:** very small accounts benefit less.
+overall: Adpulse is a good option when the split is settled and has to be maintained. Use a spreadsheet during the first test period.
+:::
+
 ### Planning tools
 
 ::: tool keywordplanner
@@ -236,50 +280,6 @@ In a budget split, Meta often receives the amount that Google Search can't use e
 - **Constant creative need:** ads can lose performance after repeated views.
 - **View-based results:** some reported conversions occur without a click.
 overall: Meta is the better place for a larger share when the product is new or highly visual. Evaluate it with store data and not only with its own report.
-:::
-
-### Tools for managing both platforms
-
-::: tool mango
-best: Comparing and adjusting both channels in a chat
-Punchy Mango connects Google Ads, Meta and eight other platforms with ChatGPT, Claude or Cursor (now Grok Build). It can summarize spend, results and cost per result and prepare campaign changes. It's intended for small teams without a separate advertising specialist.
-You can ask it to compare the last month, reduce one daily budget and increase the other. The proposed amounts are shown before you confirm them. The daily limit applies to each ad account and starts at $50, so check the combined total yourself. On Google, campaign creation covers Search and not Shopping. The tool uses the platforms' reported conversions and doesn't remove duplicate orders.
-* **Common overview:** presents Google and Meta results together.
-* **Budget adjustment:** prepares changes on both accounts.
-* **Approval process:** carries out an action only after confirmation.
-+ **Short workflow:** no switching between two ad managers is needed.
-+ **Affordable access:** the free plan includes one account, and Plus includes three for $29.
-- **Two accounts require Plus:** Free isn't sufficient for a Google and Meta comparison.
-- **No independent attribution:** duplicate conversions must be checked separately.
-overall: Punchy Mango is helpful for carrying out a split that you've already calculated. Use a store report or analytics tool to verify the orders.
-:::
-
-::: tool synter
-best: Teams that plan to add more ad channels
-Synter is an AI-based platform for advertising management. It supports more than 30 advertising platforms, including search, social media and TV. Users can analyze campaigns and work with it through AI assistants.
-A free open-source version provides reports, checks and drafts without changing live accounts. This can be enough to compare Google and Meta. Solo costs $20 a month and is required for changes. The wide range of platforms is useful if Reddit, LinkedIn or connected TV may join the budget later. Some functions use additional credits, so check the total cost before you depend on them.
-* **Broad platform coverage:** combines common and specialized channels.
-* **Read-only version:** analyzes accounts without live changes.
-* **AI assistant connection:** answers questions about campaigns.
-+ **Low-cost entry:** the free version supports reporting.
-+ **Room for expansion:** more channels can be added later.
-- **Extra credits:** the monthly price doesn't cover every function.
-- **Large scope:** a simple two-channel plan may not need it.
-overall: Synter is suitable for marketers who want to manage more than Google and Meta. For a fixed two-platform budget, a simpler tool is sufficient.
-:::
-
-::: tool adpulse
-best: Maintaining separate monthly budgets for both platforms
-Adpulse supports agencies and advertisers with budget control, account checks and reports. It connects several advertising platforms and is available to an unlimited number of users. Its functions are particularly useful when monthly limits are fixed.
-You can assign $500 to Google and $900 to Meta and monitor the progress during the month. Adpulse can adjust daily budgets so that the spending remains close to the plan. It controls the split but doesn't prove that the percentages are ideal. The price starts at $33 a month for up to $3,000 in ad spend, with a 14-day trial.
-* **Budget targets:** define an amount for each platform.
-* **Automatic pacing:** distributes the remaining budget over the month.
-* **Alerts:** report accounts that spend too much or too little.
-+ **Reliable budget process:** less manual calculation is needed.
-+ **No fee per user:** agencies can include the whole team.
-- **No split recommendation by itself:** you need to define the target.
-- **Extra monthly cost:** very small accounts benefit less.
-overall: Adpulse is a good option when the split is settled and has to be maintained. Use a spreadsheet during the first test period.
 :::
 
 ### Measurement and analysis tools

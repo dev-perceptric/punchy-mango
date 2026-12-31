@@ -33,6 +33,7 @@ Third-party tools launch through this API. If you advertise on TikTok, ask wheth
 
 | Tool | Best for | Launches on | Price for bulk launching |
 |---|---|---|---|
+| Punchy Mango | A few ads on several platforms | 10 platforms | $29 a month |
 | Ads Uploader | Flat-price Meta launches | Meta | $59 a month |
 | Birch | Launches from Google Sheets | Meta, TikTok, Snapchat | 50 uploads free, then $500 a month |
 | Kitchn.io | Quality control for agencies | Meta, TikTok, Snapchat, Pinterest | $529 a month |
@@ -46,7 +47,24 @@ Third-party tools launch through this API. If you advertise on TikTok, ask wheth
 | Zeely | Creating and launching together | Meta | $375 a month |
 | Hunch | Local and catalog ads | Meta, Snapchat | Custom |
 | Smartly | Global brands | Major social platforms | Custom |
-| Punchy Mango | A few ads on several platforms | 10 platforms | $29 a month |
+
+## For small launches on several platforms
+
+::: tool mango
+best: Launching a few ads on several platforms
+Punchy Mango is an AI agent that creates and manages ads from ChatGPT, Claude or Cursor (now Grok Build). It connects ten platforms, including Meta, Google, TikTok, Pinterest, Reddit and LinkedIn.
+It isn't a bulk uploader. Its advantage is speed when you have one offer, a few images and several channels. You describe the campaign once, and the agent writes the ads, creates missing images or sizes and prepares a paused campaign on each platform. Each campaign starts with one ad set and one ad, and more are added individually. For 40 finished videos, this would take longer than a launch sheet. Plus costs $29 a month for three ad accounts.
+* **Several platforms from one brief:** adapts the campaign to each channel.
+* **Creative generation:** produces images, video and voice, with the price shown first.
+* **Paused campaigns:** give you time to check links and settings.
++ **Low cost for small teams:** there's also a free plan with 15 tasks.
++ **Fills creative gaps:** you can start with a product photo.
++ **Two approval points:** one before creation and one before activation.
+- **No batch upload:** not suitable for large creative tests.
+- **No catalogs or A/B tests:** stores with many products need another tool.
+- **One ad at a time:** additional versions require separate steps.
+overall: Punchy Mango is useful for owners who want a small campaign on several platforms quickly. For regular batches of ten or more ads, choose Ads Uploader or AdKit.
+:::
 
 ## Dedicated bulk launch tools
 
@@ -270,24 +288,6 @@ Large teams use templates and data feeds to create campaigns for many countries.
 - **Long implementation:** data, templates and access need preparation.
 - **Too extensive for small teams:** you'd pay for functions you don't use.
 overall: Smartly is designed for global advertisers with dedicated teams. Mid-sized companies should compare Kitchn.io, AdManage and Hunch first.
-:::
-
-## For small launches on several platforms
-
-::: tool mango
-best: Launching a few ads on several platforms
-Punchy Mango is an AI agent that creates and manages ads from ChatGPT, Claude or Cursor (now Grok Build). It connects ten platforms, including Meta, Google, TikTok, Pinterest, Reddit and LinkedIn.
-It isn't a bulk uploader. Its advantage is speed when you have one offer, a few images and several channels. You describe the campaign once, and the agent writes the ads, creates missing images or sizes and prepares a paused campaign on each platform. Each campaign starts with one ad set and one ad, and more are added individually. For 40 finished videos, this would take longer than a launch sheet. Plus costs $29 a month for three ad accounts.
-* **Several platforms from one brief:** adapts the campaign to each channel.
-* **Creative generation:** produces images, video and voice, with the price shown first.
-* **Paused campaigns:** give you time to check links and settings.
-+ **Low cost for small teams:** there's also a free plan with 15 tasks.
-+ **Fills creative gaps:** you can start with a product photo.
-+ **Two approval points:** one before creation and one before activation.
-- **No batch upload:** not suitable for large creative tests.
-- **No catalogs or A/B tests:** stores with many products need another tool.
-- **One ad at a time:** additional versions require separate steps.
-overall: Punchy Mango is useful for owners who want a small campaign on several platforms quickly. For regular batches of ten or more ads, choose Ads Uploader or AdKit.
 :::
 
 ## How to launch a large batch without errors

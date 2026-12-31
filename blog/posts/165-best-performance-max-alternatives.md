@@ -47,9 +47,9 @@ A complete switch also resets part of the learning process. It's safer to test a
 
 | Alternative | Type | Best for | Price |
 |---|---|---|---|
+| Punchy Mango | AI ad agent | Simple Search campaigns and other platforms | Free, then $29 a month |
 | Google Ads | Other campaign types | Control by channel | Free to use |
 | Google Ads Editor | Campaign editor | Rebuilding large campaigns | Free |
-| Punchy Mango | AI ad agent | Simple Search campaigns and other platforms | Free, then $29 a month |
 | Producthero | Shopping tool | Product segments | €29 a month, segments €99 |
 | DataFeedWatch | Product feed tool | Better product data | $64 a month |
 | Adalysis | Google and Microsoft Ads tool | Analyzing overlap | $149 a month |
@@ -66,6 +66,21 @@ A complete switch also resets part of the learning process. It's safer to test a
 ## Alternatives within Google Ads
 
 These options keep you on Google but give you more influence over channels, keywords and products.
+
+::: tool mango
+best: Creating a controlled Search campaign without the Google Ads interface
+Punchy Mango is an advertising agent that you use in ChatGPT, Claude or Cursor (now Grok Build). It works with Google and nine other ad platforms and is intended for small businesses and marketers without a specialist team.
+You describe your offer, audience and budget, and it suggests keywords and ad text for a Google Search campaign. After you approve the plan, the campaign is created as paused. That can replace the search portion of a small Performance Max campaign. It doesn't support Shopping ads, product feeds, negative keywords or bid strategies, so stores need Google Ads for those tasks. The same conversation can also create campaigns on platforms such as Meta or Pinterest.
+* **Search campaign setup:** creates one ad set and one ad for review.
+* **Performance check:** finds spend without results and broken links.
+* **Creative generation:** produces images and videos for visual platforms.
++ **You approve each step:** the agent doesn't move budgets on its own.
++ **Easy cross-platform test:** compare Google with other networks in one chat.
++ **Free plan available:** one ad account and 15 tasks a month.
+- **No Shopping campaigns:** not a full replacement for online stores.
+- **No negative keywords:** you have to add them in Google Ads.
+overall: Punchy Mango is suitable for service businesses that need a simple Search campaign or want to try another platform. Stores with product ads should use standard Shopping.
+:::
 
 ::: tool googleads
 best: Replacing one broad campaign with separate Google campaigns
@@ -95,21 +110,6 @@ Download the account, create the new campaigns and copy settings, ads or product
 - **No strategic help:** you have to plan the campaigns yourself.
 - **Learning curve:** the interface is made for experienced users.
 overall: Google Ads Editor is a helpful tool for the transition, but it isn't a campaign alternative by itself. Combine it with standard Google Ads campaigns.
-:::
-
-::: tool mango
-best: Creating a controlled Search campaign without the Google Ads interface
-Punchy Mango is an advertising agent that you use in ChatGPT, Claude or Cursor (now Grok Build). It works with Google and nine other ad platforms and is intended for small businesses and marketers without a specialist team.
-You describe your offer, audience and budget, and it suggests keywords and ad text for a Google Search campaign. After you approve the plan, the campaign is created as paused. That can replace the search portion of a small Performance Max campaign. It doesn't support Shopping ads, product feeds, negative keywords or bid strategies, so stores need Google Ads for those tasks. The same conversation can also create campaigns on platforms such as Meta or Pinterest.
-* **Search campaign setup:** creates one ad set and one ad for review.
-* **Performance check:** finds spend without results and broken links.
-* **Creative generation:** produces images and videos for visual platforms.
-+ **You approve each step:** the agent doesn't move budgets on its own.
-+ **Easy cross-platform test:** compare Google with other networks in one chat.
-+ **Free plan available:** one ad account and 15 tasks a month.
-- **No Shopping campaigns:** not a full replacement for online stores.
-- **No negative keywords:** you have to add them in Google Ads.
-overall: Punchy Mango is suitable for service businesses that need a simple Search campaign or want to try another platform. Stores with product ads should use standard Shopping.
 :::
 
 ## Tools that add control to Performance Max

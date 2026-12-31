@@ -150,6 +150,79 @@ The tools follow the order of the steps above. Most launches need one or two fro
 ::: names
 :::
 
+## Tools for building the campaign
+
+::: tool mango
+best: Preparing creatives and a paused campaign in one chat
+Punchy Mango adds ad account management and creative production to ChatGPT, Claude or Cursor (now Grok Build). It works with ten platforms, including Meta, Google, TikTok, Pinterest and Reddit, and can produce images, videos and voiceovers.
+For a launch, you describe the product, goal and daily budget, and it prepares the campaign as a draft for your approval. It always creates campaigns paused, with one ad set and one ad. The second and third message are added one after the other. A daily limit of $50 per ad account applies from the start, which prevents a mistyped budget from becoming expensive. Later, you can ask for spend, results and cost per result by ad. Sales campaigns on Meta and TikTok need a working tracking tag.
+* **Campaign drafts:** show the settings before anything reaches the ad platform.
+* **Creative models:** 29 AI models with the price shown before generation.
+* **Tracking and link checks:** find problems that affect a new campaign.
++ **Safe first launch:** paused campaigns and a spending cap are standard.
++ **Fewer tools:** creative production and setup happen in the same conversation.
++ **Free plan:** one ad account, 15 tasks a month and $1 of creative credit once.
+- **No A/B tests or catalogs:** you compare ads manually and can't run catalog ads.
+- **Basic reporting:** click rate, frequency and audience breakdowns aren't included.
+overall: Punchy Mango suits founders who want to describe a campaign and check it before launch. Advertisers who want detailed control or charts should work in the ad platform.
+:::
+
+::: tool metaads
+best: Reaching people who don't know the product exists
+Meta Ads Manager is where you create and measure ads on Facebook, Instagram, Messenger and the Audience Network. It's the direct route to Meta's audience, and there's no fee beyond the ad spend.
+It suits products that need to be seen before people want them. Choose the Sales goal, connect your pixel and add the three ads from step 5 to one ad set. Meta then shifts delivery toward the ads that get better results, so the budget won't be split evenly. Before you publish, review the Advantage+ creative options. Some are active by default and can change the image or text, which makes it harder to say later which message worked.
+* **Sales campaigns:** optimize delivery for the purchase event you select.
+* **Advantage+ audience:** starts broad and adjusts targeting automatically.
+* **Learning status:** shows when an ad set is still collecting results.
++ **Suited to discovery:** people don't need to search for the product.
++ **No software cost:** the whole budget goes to the ads.
+- **Slow learning on small budgets:** few ad sets reach 50 results a week at $25 a day.
+- **Automatic creative changes:** you need to check and disable unwanted options.
+overall: Meta Ads Manager is the best first channel for visual products without search demand. If people already search for your product type, compare Google Ads first.
+:::
+
+::: tool googleads
+best: Reaching people who already look for a solution
+Google Ads places ads on Google Search, YouTube, Shopping, Gmail and partner sites. Campaigns can aim for sales, leads, visits or awareness, and you pay for the ads without a platform fee.
+For a new version of a familiar product, a small Search campaign reaches people with an existing need. Begin with a short list of specific phrases and review the search terms report every few days, because it shows the wording people actually typed. That information also improves your product page. Search gives you more insight at this stage than Performance Max, which combines many placements. Google currently offers new advertisers credits after they reach a minimum spend, for example $500 after spending $500 within 60 days.
+* **Search terms report:** lists searches that triggered your ads.
+* **Exact and phrase match:** keep a small budget on relevant searches.
+* **Search campaigns:** show text ads for the keywords you choose.
++ **High intent:** visitors are actively looking for something similar.
++ **Useful market data:** search terms reveal how people describe the problem.
+- **Needs demand:** without searches, the campaign won't spend.
+- **Click costs:** expensive terms can exceed the margin of a low-priced product.
+overall: Google Ads is the right start when Keyword Planner shows clear demand. For an unfamiliar product, add it after social ads have created interest.
+:::
+
+::: tool adspirer
+best: Building a search campaign from keyword research
+Adspirer turns a written brief into ad campaigns and monitors them afterwards. It covers Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads, and you can work with it in ChatGPT, Claude, Slack or by email.
+Its strength for a launch is the link between research and setup. It takes search volumes and click prices from Keyword Planner, groups the terms, writes ads and creates a paused campaign. This shortens the preparation if step 4 pointed to Google. Give it your maximum cost per order so it can filter out terms you can't afford. The free plan has 15 tasks a month, and a complete campaign uses several of them. The next plan has 150.
+* **Keyword research:** returns volume, competition and click price estimates.
+* **Paused campaigns:** the full structure waits for your review.
+* **Wasted spend analysis:** finds keywords with cost and no conversions after the launch.
++ **Less manual setup:** one brief produces ad groups, keywords and copy.
++ **All six platforms on the free plan:** you can test the process without a card.
+- **Task limits:** revisions during launch week use the monthly allowance.
+- **Smaller advantage on social:** keyword data doesn't help products without search demand.
+overall: Adspirer is a strong choice when people already search for your type of product. For a visual social launch, prioritize a creative tool.
+:::
+
+::: tool shown
+best: Founders who want the setup automated
+Shown is an advertising tool for small businesses without in-house experience. It writes the copy, creates images, selects targeting and publishes on Google, Microsoft, Meta, TikTok and X from its own dashboard.
+You enter information about the business and product, review the suggested campaigns and publish them. Shown then pauses keywords, tests new ads and suggests changes. That saves time, but the automation makes it harder to run the controlled three-message test in this guide, so note which ads it adds and when. Starter includes three campaigns and 30 creatives for $29 a month. Connect your own ad accounts, because using Shown's accounts adds a 20% fee to your media budget.
+* **Guided campaign creation:** turns business information into ads and targeting.
+* **Automatic optimization:** adjusts keywords and tests ads across channels.
+* **Shared dashboard:** compares results from all connected platforms.
++ **Little experience needed:** the product handles most settings.
++ **Trial without a card:** seven days to review the suggestions.
+- **Less insight:** it's harder to trace which decision improved the result.
+- **Fee on managed accounts:** 20% applies unless you use your own.
+overall: Shown fits founders who have no time to learn campaign management. If the main purpose of the launch is learning, a manual setup gives clearer answers.
+:::
+
 ## Tools for market research and your store
 
 ::: tool metaadlibrary
@@ -222,79 +295,6 @@ A new product often needs a video that shows it in use, and basic editing is ava
 - **Paid features are mixed in:** some effects need Pro when you export.
 - **Music rights:** commercial use has to be checked for each track.
 overall: CapCut covers the video work for most first campaigns. Teams that want generated footage should compare the AI credit costs first.
-:::
-
-## Tools for building the campaign
-
-::: tool metaads
-best: Reaching people who don't know the product exists
-Meta Ads Manager is where you create and measure ads on Facebook, Instagram, Messenger and the Audience Network. It's the direct route to Meta's audience, and there's no fee beyond the ad spend.
-It suits products that need to be seen before people want them. Choose the Sales goal, connect your pixel and add the three ads from step 5 to one ad set. Meta then shifts delivery toward the ads that get better results, so the budget won't be split evenly. Before you publish, review the Advantage+ creative options. Some are active by default and can change the image or text, which makes it harder to say later which message worked.
-* **Sales campaigns:** optimize delivery for the purchase event you select.
-* **Advantage+ audience:** starts broad and adjusts targeting automatically.
-* **Learning status:** shows when an ad set is still collecting results.
-+ **Suited to discovery:** people don't need to search for the product.
-+ **No software cost:** the whole budget goes to the ads.
-- **Slow learning on small budgets:** few ad sets reach 50 results a week at $25 a day.
-- **Automatic creative changes:** you need to check and disable unwanted options.
-overall: Meta Ads Manager is the best first channel for visual products without search demand. If people already search for your product type, compare Google Ads first.
-:::
-
-::: tool googleads
-best: Reaching people who already look for a solution
-Google Ads places ads on Google Search, YouTube, Shopping, Gmail and partner sites. Campaigns can aim for sales, leads, visits or awareness, and you pay for the ads without a platform fee.
-For a new version of a familiar product, a small Search campaign reaches people with an existing need. Begin with a short list of specific phrases and review the search terms report every few days, because it shows the wording people actually typed. That information also improves your product page. Search gives you more insight at this stage than Performance Max, which combines many placements. Google currently offers new advertisers credits after they reach a minimum spend, for example $500 after spending $500 within 60 days.
-* **Search terms report:** lists searches that triggered your ads.
-* **Exact and phrase match:** keep a small budget on relevant searches.
-* **Search campaigns:** show text ads for the keywords you choose.
-+ **High intent:** visitors are actively looking for something similar.
-+ **Useful market data:** search terms reveal how people describe the problem.
-- **Needs demand:** without searches, the campaign won't spend.
-- **Click costs:** expensive terms can exceed the margin of a low-priced product.
-overall: Google Ads is the right start when Keyword Planner shows clear demand. For an unfamiliar product, add it after social ads have created interest.
-:::
-
-::: tool mango
-best: Preparing creatives and a paused campaign in one chat
-Punchy Mango adds ad account management and creative production to ChatGPT, Claude or Cursor (now Grok Build). It works with ten platforms, including Meta, Google, TikTok, Pinterest and Reddit, and can produce images, videos and voiceovers.
-For a launch, you describe the product, goal and daily budget, and it prepares the campaign as a draft for your approval. It always creates campaigns paused, with one ad set and one ad. The second and third message are added one after the other. A daily limit of $50 per ad account applies from the start, which prevents a mistyped budget from becoming expensive. Later, you can ask for spend, results and cost per result by ad. Sales campaigns on Meta and TikTok need a working tracking tag.
-* **Campaign drafts:** show the settings before anything reaches the ad platform.
-* **Creative models:** 29 AI models with the price shown before generation.
-* **Tracking and link checks:** find problems that affect a new campaign.
-+ **Safe first launch:** paused campaigns and a spending cap are standard.
-+ **Fewer tools:** creative production and setup happen in the same conversation.
-+ **Free plan:** one ad account, 15 tasks a month and $1 of creative credit once.
-- **No A/B tests or catalogs:** you compare ads manually and can't run catalog ads.
-- **Basic reporting:** click rate, frequency and audience breakdowns aren't included.
-overall: Punchy Mango suits founders who want to describe a campaign and check it before launch. Advertisers who want detailed control or charts should work in the ad platform.
-:::
-
-::: tool adspirer
-best: Building a search campaign from keyword research
-Adspirer turns a written brief into ad campaigns and monitors them afterwards. It covers Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads, and you can work with it in ChatGPT, Claude, Slack or by email.
-Its strength for a launch is the link between research and setup. It takes search volumes and click prices from Keyword Planner, groups the terms, writes ads and creates a paused campaign. This shortens the preparation if step 4 pointed to Google. Give it your maximum cost per order so it can filter out terms you can't afford. The free plan has 15 tasks a month, and a complete campaign uses several of them. The next plan has 150.
-* **Keyword research:** returns volume, competition and click price estimates.
-* **Paused campaigns:** the full structure waits for your review.
-* **Wasted spend analysis:** finds keywords with cost and no conversions after the launch.
-+ **Less manual setup:** one brief produces ad groups, keywords and copy.
-+ **All six platforms on the free plan:** you can test the process without a card.
-- **Task limits:** revisions during launch week use the monthly allowance.
-- **Smaller advantage on social:** keyword data doesn't help products without search demand.
-overall: Adspirer is a strong choice when people already search for your type of product. For a visual social launch, prioritize a creative tool.
-:::
-
-::: tool shown
-best: Founders who want the setup automated
-Shown is an advertising tool for small businesses without in-house experience. It writes the copy, creates images, selects targeting and publishes on Google, Microsoft, Meta, TikTok and X from its own dashboard.
-You enter information about the business and product, review the suggested campaigns and publish them. Shown then pauses keywords, tests new ads and suggests changes. That saves time, but the automation makes it harder to run the controlled three-message test in this guide, so note which ads it adds and when. Starter includes three campaigns and 30 creatives for $29 a month. Connect your own ad accounts, because using Shown's accounts adds a 20% fee to your media budget.
-* **Guided campaign creation:** turns business information into ads and targeting.
-* **Automatic optimization:** adjusts keywords and tests ads across channels.
-* **Shared dashboard:** compares results from all connected platforms.
-+ **Little experience needed:** the product handles most settings.
-+ **Trial without a card:** seven days to review the suggestions.
-- **Less insight:** it's harder to trace which decision improved the result.
-- **Fee on managed accounts:** 20% applies unless you use your own.
-overall: Shown fits founders who have no time to learn campaign management. If the main purpose of the launch is learning, a manual setup gives clearer answers.
 :::
 
 ## Tools for tracking and follow-up

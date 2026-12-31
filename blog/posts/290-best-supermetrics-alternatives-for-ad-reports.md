@@ -62,13 +62,13 @@ Assume an agency has five clients. All of them advertise on Google and Meta, and
 | Porter Metrics | One company with few accounts | Free, then $12.50 per account | $162.50 |
 | Two Minute Reports | Reports in Google Sheets | $81 | $248 |
 | Data Bloo | Data Studio templates | Free, then $24.99 | About $42 |
+| Punchy Mango | One business | Free, then $29 month to month | Not intended for this case |
 | Coupler.io | Ads with sales and finance data | Free, then $24 | $99 |
 | AgencyAnalytics | Client portals | $20 per client | $100 |
 | Swydo | Scheduled client reports | $62 | About $74 |
 | Whatagraph | Larger agencies | $43 | Depends on the sources |
 | Funnel | Company-wide data | $300 | $300 or more |
 | InsightfulPipe | Questions across clients | $19.99 | $59.99 |
-| Punchy Mango | One business | Free, then $29 month to month | Not intended for this case |
 
 The prices don't include the time needed to build reports. A data connector and a finished client report are different products, even when they cost the same.
 
@@ -164,6 +164,38 @@ Before the data reaches the report, you can select columns, apply filters, join 
 overall: Coupler.io is a strong choice if ad results have to be compared with real sales. For pure advertising reports, a cheaper connector is sufficient.
 :::
 
+## Alternatives for reports in an AI chat
+
+::: tool mango
+best: One business that wants to check results and act on them
+Punchy Mango works inside ChatGPT, Claude and Cursor (now Grok Build) as an agent for paid ads. It connects to ten ad platforms, answers questions about results, prepares campaign changes and creates images, video and audio.
+It replaces only a small part of Supermetrics. You can ask for spend, results, cost per result, return and clicks per campaign, ad set or ad, for up to the last 90 days. If the check finds a rejected ad or a broken link, it can prepare the correction and apply it after you agree. There's no export to Sheets or Data Studio, no scheduled report and no client branding. Without paying, you can use it for one ad account and 15 tasks a month.
+* **Results in the chat:** summarizes several ad platforms in plain language.
+* **Account check:** looks for waste, tracking faults, broken links and rejected ads.
+* **Approved changes:** shows every edit before it's sent.
++ **Shorter path to a fix:** you don't need to switch tools after the analysis.
++ **No report setup:** useful if nobody reads the current dashboard.
++ **Free for one account:** enough for a weekly review.
+- **No dashboards or exports:** data can't be sent to other tools.
+- **Limited data:** 90 days and no impressions, click rate or keyword breakdown.
+overall: Punchy Mango can replace a weekly report for the owner of one business. Agencies and analysts should choose a dedicated reporting product.
+:::
+
+::: tool insightfulpipe
+best: Asking questions across many client accounts
+InsightfulPipe connects AI assistants to 50 marketing platforms and tools. These include Google Ads, Meta, TikTok, LinkedIn, Microsoft, Analytics, Shopify and Klaviyo. It works with Claude, ChatGPT and Gemini and is intended for marketers and agencies.
+Instead of opening a prepared dashboard, you ask for a comparison and the assistant retrieves the current data. You could request last month's results for all five clients and have a short summary written for each. The connection can also make changes, and you decide which actions are available for every account. Growth includes 35 accounts and six team members for $89.99 a month, or $59.99 with yearly billing. Scheduled PDF reports aren't its purpose.
+* **Action controls:** switch single read and write functions on or off.
+* **Client groups:** separate accounts by business.
+* **Research tools:** include ad libraries and website checks.
++ **Good value for many accounts:** extra accounts cost $2 a month on Growth.
++ **Flexible analysis:** follow-up questions don't require a new chart.
++ **Broad platform list:** advertising, stores, email and analytics.
+- **No fixed client report:** the answer depends on your request.
+- **No permanent free plan:** you can only start with a trial.
+overall: InsightfulPipe is useful for account managers who analyze results and write their own client messages. For identical monthly reports, use Swydo or AgencyAnalytics.
+:::
+
 ## Alternatives for client reports
 
 ::: tool agencyanalytics
@@ -226,38 +258,6 @@ Its focus is the preparation of data. You can standardize campaign names, conver
 - **High entry price:** too expensive for a few standard reports.
 - **Planning required:** plans combine features with purchased capacity.
 overall: Funnel is appropriate for companies with several markets, currencies or data teams. Small agencies should use a lighter reporting product.
-:::
-
-## Alternatives for reports in an AI chat
-
-::: tool insightfulpipe
-best: Asking questions across many client accounts
-InsightfulPipe connects AI assistants to 50 marketing platforms and tools. These include Google Ads, Meta, TikTok, LinkedIn, Microsoft, Analytics, Shopify and Klaviyo. It works with Claude, ChatGPT and Gemini and is intended for marketers and agencies.
-Instead of opening a prepared dashboard, you ask for a comparison and the assistant retrieves the current data. You could request last month's results for all five clients and have a short summary written for each. The connection can also make changes, and you decide which actions are available for every account. Growth includes 35 accounts and six team members for $89.99 a month, or $59.99 with yearly billing. Scheduled PDF reports aren't its purpose.
-* **Action controls:** switch single read and write functions on or off.
-* **Client groups:** separate accounts by business.
-* **Research tools:** include ad libraries and website checks.
-+ **Good value for many accounts:** extra accounts cost $2 a month on Growth.
-+ **Flexible analysis:** follow-up questions don't require a new chart.
-+ **Broad platform list:** advertising, stores, email and analytics.
-- **No fixed client report:** the answer depends on your request.
-- **No permanent free plan:** you can only start with a trial.
-overall: InsightfulPipe is useful for account managers who analyze results and write their own client messages. For identical monthly reports, use Swydo or AgencyAnalytics.
-:::
-
-::: tool mango
-best: One business that wants to check results and act on them
-Punchy Mango works inside ChatGPT, Claude and Cursor (now Grok Build) as an agent for paid ads. It connects to ten ad platforms, answers questions about results, prepares campaign changes and creates images, video and audio.
-It replaces only a small part of Supermetrics. You can ask for spend, results, cost per result, return and clicks per campaign, ad set or ad, for up to the last 90 days. If the check finds a rejected ad or a broken link, it can prepare the correction and apply it after you agree. There's no export to Sheets or Data Studio, no scheduled report and no client branding. Without paying, you can use it for one ad account and 15 tasks a month.
-* **Results in the chat:** summarizes several ad platforms in plain language.
-* **Account check:** looks for waste, tracking faults, broken links and rejected ads.
-* **Approved changes:** shows every edit before it's sent.
-+ **Shorter path to a fix:** you don't need to switch tools after the analysis.
-+ **No report setup:** useful if nobody reads the current dashboard.
-+ **Free for one account:** enough for a weekly review.
-- **No dashboards or exports:** data can't be sent to other tools.
-- **Limited data:** 90 days and no impressions, click rate or keyword breakdown.
-overall: Punchy Mango can replace a weekly report for the owner of one business. Agencies and analysts should choose a dedicated reporting product.
 :::
 
 ## Which Supermetrics alternative should you choose?

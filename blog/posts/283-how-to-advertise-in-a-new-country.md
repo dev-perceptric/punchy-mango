@@ -214,6 +214,65 @@ Search with local terms and compare around ten relevant ads. Record the price, d
 overall: The Ad Library is a good source for local offers and wording. Use several examples and not a single successful-looking ad.
 :::
 
+## Ads and localized video
+
+::: tool mango
+best: Preparing a paused campaign for language review
+Punchy Mango creates and manages ads through ChatGPT, Claude or Cursor (now Grok Build). It supports country targeting on ten ad platforms, which suits a national market test better than a local campaign.
+State the country, language, product page, price and daily budget and ask for a paused Google Search or Meta campaign. The assistant can also translate every ad back into English for your review. Give the draft to a native speaker before you approve activation. A daily account limit provides additional budget protection. Punchy Mango can't show Google search terms, add negative keywords or confirm legal requirements, so use Google Ads and specialists for those tasks.
+* **Country targeting:** creates a separate campaign for one market.
+* **Multilingual drafts:** writes ads and explains their meaning in English.
+* **Link and tracking checks:** looks for problems before you increase spend.
++ **Paused by default:** leaves time for a language review.
++ **Creative adaptation:** can produce new images or voiceovers.
++ **Free plan:** one ad account and a limited number of tasks for an initial test.
+- **No search term control:** ongoing optimization needs Google Ads.
+- **No catalogs:** international Shopping campaigns aren't supported.
+overall: Punchy Mango can simplify a first country campaign for small teams. Local language, tax and product knowledge still have to come from people who know the market.
+:::
+
+::: tool googleads
+best: Testing existing demand in one country
+Google Ads offers Search, Shopping, video and other campaign types. For a first market test, Search provides a direct view of how people look for a product and which offers they choose.
+Create a new campaign for one country and language with a small set of closely related keywords. Set the location to people in the country and use local ad text. Review search terms with a native speaker before you exclude them. Google doesn't automatically turn your existing campaign into a good local version. Shopping can follow after your product feed contains local prices and shipping information.
+* **Location options:** distinguish presence from general interest.
+* **Search term report:** displays the wording behind clicks.
+* **Shopping campaigns:** show local prices and product images.
++ **Measures demand directly:** suitable before larger awareness campaigns.
++ **Budget by country:** results are easy to separate.
+- **Limited space for text:** long languages need shorter wording.
+- **Extra fees in some markets:** compare invoices with campaign spend.
+overall: Google Search is the best first test when suitable search terms exist. For a product people don't know, start with a localized Meta video.
+:::
+
+::: tool metaads
+best: Introducing a product through localized images or videos
+Meta Ads Manager runs ads on Facebook and Instagram in many countries. It supports different languages, catalogs, videos, forms and creator content.
+Use a separate campaign for the first country so that spending and results remain clear. Begin with an ad that worked at home, then adapt voice, captions, measurements and price. Test a local version against it if you have enough budget. Comments also require attention in the new language. Check whether location fees apply and whether the product falls under a restricted category in that country.
+* **Country targeting:** controls where ads are delivered.
+* **Language versions:** adapts creative to the audience.
+* **Catalog ads:** uses products and prices from a localized feed.
++ **Creates new interest:** doesn't depend on existing searches.
++ **Reuses successful concepts:** existing creative can provide a starting point.
+- **More variables:** language, creative and product acceptance affect results together.
+- **Local moderation needed:** unanswered questions reduce trust.
+overall: Meta is a good second channel after a search test, or the first for visual products without search demand. Keep one country per campaign during the test.
+:::
+
+::: tool heygen
+best: Localizing an existing presenter video
+HeyGen creates avatar videos and translates existing footage. It can adapt speech and lip movement and lists support for more than 175 languages.
+Choose a short video with one speaker and few cultural references. Correct product names and technical terms, then let a native speaker watch the complete result. Prices and text already visible in the video have to be replaced separately. The free plan includes three videos a month of up to one minute, with a watermark. Creator costs $29 a month and removes HeyGen branding. Follow platform rules for labeling AI content.
+* **Video translation:** adapts voice and lip movement.
+* **Avatars:** produces a version without another recording.
+* **Voice options:** offers different languages and accents.
++ **Faster than a new recording:** useful for a small test.
++ **Consistent presenter:** the same person can appear in several countries.
+- **Review is essential:** names and expressions may be wrong.
+- **On-screen text stays separate:** captions and prices need editing.
+overall: HeyGen is suitable for testing a proven product video in another language. For a long-term market, compare it with a local presenter or creator.
+:::
+
 ## Translation and store setup
 
 ::: tool deepl
@@ -300,65 +359,6 @@ Filter visits by country and compare the new market with home. Look for visitors
 - **Consent reduces the sample:** some behavior remains unknown.
 - **No reason stated:** customer questions are still necessary.
 overall: Clarity is a good addition when a new market brings clicks but few orders. Combine it with interviews or messages from actual customers.
-:::
-
-## Ads and localized video
-
-::: tool googleads
-best: Testing existing demand in one country
-Google Ads offers Search, Shopping, video and other campaign types. For a first market test, Search provides a direct view of how people look for a product and which offers they choose.
-Create a new campaign for one country and language with a small set of closely related keywords. Set the location to people in the country and use local ad text. Review search terms with a native speaker before you exclude them. Google doesn't automatically turn your existing campaign into a good local version. Shopping can follow after your product feed contains local prices and shipping information.
-* **Location options:** distinguish presence from general interest.
-* **Search term report:** displays the wording behind clicks.
-* **Shopping campaigns:** show local prices and product images.
-+ **Measures demand directly:** suitable before larger awareness campaigns.
-+ **Budget by country:** results are easy to separate.
-- **Limited space for text:** long languages need shorter wording.
-- **Extra fees in some markets:** compare invoices with campaign spend.
-overall: Google Search is the best first test when suitable search terms exist. For a product people don't know, start with a localized Meta video.
-:::
-
-::: tool metaads
-best: Introducing a product through localized images or videos
-Meta Ads Manager runs ads on Facebook and Instagram in many countries. It supports different languages, catalogs, videos, forms and creator content.
-Use a separate campaign for the first country so that spending and results remain clear. Begin with an ad that worked at home, then adapt voice, captions, measurements and price. Test a local version against it if you have enough budget. Comments also require attention in the new language. Check whether location fees apply and whether the product falls under a restricted category in that country.
-* **Country targeting:** controls where ads are delivered.
-* **Language versions:** adapts creative to the audience.
-* **Catalog ads:** uses products and prices from a localized feed.
-+ **Creates new interest:** doesn't depend on existing searches.
-+ **Reuses successful concepts:** existing creative can provide a starting point.
-- **More variables:** language, creative and product acceptance affect results together.
-- **Local moderation needed:** unanswered questions reduce trust.
-overall: Meta is a good second channel after a search test, or the first for visual products without search demand. Keep one country per campaign during the test.
-:::
-
-::: tool heygen
-best: Localizing an existing presenter video
-HeyGen creates avatar videos and translates existing footage. It can adapt speech and lip movement and lists support for more than 175 languages.
-Choose a short video with one speaker and few cultural references. Correct product names and technical terms, then let a native speaker watch the complete result. Prices and text already visible in the video have to be replaced separately. The free plan includes three videos a month of up to one minute, with a watermark. Creator costs $29 a month and removes HeyGen branding. Follow platform rules for labeling AI content.
-* **Video translation:** adapts voice and lip movement.
-* **Avatars:** produces a version without another recording.
-* **Voice options:** offers different languages and accents.
-+ **Faster than a new recording:** useful for a small test.
-+ **Consistent presenter:** the same person can appear in several countries.
-- **Review is essential:** names and expressions may be wrong.
-- **On-screen text stays separate:** captions and prices need editing.
-overall: HeyGen is suitable for testing a proven product video in another language. For a long-term market, compare it with a local presenter or creator.
-:::
-
-::: tool mango
-best: Preparing a paused campaign for language review
-Punchy Mango creates and manages ads through ChatGPT, Claude or Cursor (now Grok Build). It supports country targeting on ten ad platforms, which suits a national market test better than a local campaign.
-State the country, language, product page, price and daily budget and ask for a paused Google Search or Meta campaign. The assistant can also translate every ad back into English for your review. Give the draft to a native speaker before you approve activation. A daily account limit provides additional budget protection. Punchy Mango can't show Google search terms, add negative keywords or confirm legal requirements, so use Google Ads and specialists for those tasks.
-* **Country targeting:** creates a separate campaign for one market.
-* **Multilingual drafts:** writes ads and explains their meaning in English.
-* **Link and tracking checks:** looks for problems before you increase spend.
-+ **Paused by default:** leaves time for a language review.
-+ **Creative adaptation:** can produce new images or voiceovers.
-+ **Free plan:** one ad account and a limited number of tasks for an initial test.
-- **No search term control:** ongoing optimization needs Google Ads.
-- **No catalogs:** international Shopping campaigns aren't supported.
-overall: Punchy Mango can simplify a first country campaign for small teams. Local language, tax and product knowledge still have to come from people who know the market.
 :::
 
 ## Recommended order

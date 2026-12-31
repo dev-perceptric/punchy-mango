@@ -36,9 +36,9 @@ Small businesses can choose between three approaches:
 
 | Tool | Best for | Starting price | Experience needed |
 |---|---|---|---|
+| Punchy Mango | Managing ads in ChatGPT or Claude | Free, then $29 a month | Basic |
 | Shown | First campaigns without prior knowledge | $29 a month | None |
 | Adzooma | A free account check | Free, then $69 a month | Basic |
-| Punchy Mango | Managing ads in ChatGPT or Claude | Free, then $29 a month | Basic |
 | PaidSync | A list of fixes in order of cost | Free, then $25 a month | Basic |
 | groas | Seasonal advertisers | $10 for 100 credits | Basic |
 | AdKit | Approving drafts | $49 a month, or $29 billed yearly | Some |
@@ -48,41 +48,6 @@ Small businesses can choose between three approaches:
 | Madgicx | Online stores on Meta | $45 a month | Some |
 | AdEspresso | Split tests on Facebook | $49 a month | Some |
 | Birch | Automated rules | $99 a month for rules | More |
-
-## Easiest to start with
-
-These two have their own website, need no AI assistant and are aimed at people without a marketing background.
-
-::: tool shown
-best: Owners who have never run an ad and want a guided process
-Shown is an advertising platform for small businesses. You describe your company, and it prepares the targeting, text and images for campaigns on Google, Microsoft, Meta, TikTok and X. Everything takes place in its own dashboard, so you don't need to learn each ad platform.
-After launch, Shown pauses weak keywords, creates ads for A/B tests and suggests new targeting. This is more automation than the other beginner options offer, but you also see less of the reasoning behind a change. Pay attention to one setting: if you connect your own ad accounts, there's no fee on your budget. If you use Shown's accounts, a 20% commission applies, which would be $200 on $1,000 of ads.
-* **Campaign creation:** generates copy, creatives and targeting from a business description.
-* **Ongoing optimization:** pauses keywords and tests additional ads.
-* **AI chat:** answers questions about strategy and campaigns.
-+ **No expertise required:** the interface avoids most platform terminology.
-+ **Five platforms in one dashboard:** results can be compared in one view.
-+ **Trial without a card:** you can prepare a campaign for seven days first.
-- **Three campaigns on Starter:** a fourth requires the $120 Advanced plan.
-- **Commission on managed accounts:** avoid it by using your own.
-overall: Shown is the simplest starting point for a business without advertising experience. If you want to understand and control each decision, choose an approval-based tool instead.
-:::
-
-::: tool adzooma
-best: A free check of Google, Microsoft and Facebook ads
-Adzooma is an ad management platform for Google, Microsoft and Meta. It gives each account a health score, lists opportunities and lets you manage campaigns from one screen. It's used by small businesses and by agencies with many smaller clients.
-The free plan supports unlimited ad accounts, a monthly report, three alerts and part of the suggestions. That's sufficient to discover an obvious problem, for example a sudden rise in spend. Treat the suggestions as a starting point and check whether a recommended budget increase makes sense for your business. More frequent reports begin with Silver for $69 a month, which is difficult to justify below about $1,000 in monthly ad spend.
-* **Health score:** summarizes the condition of each account.
-* **Opportunities:** lists possible improvements, many of which can be applied with a click.
-* **Custom alerts:** notify you by email or Slack about changes in cost or results.
-+ **Free without a time limit:** the plan isn't a trial.
-+ **Clear presentation:** scores and lists are easy to read.
-+ **Microsoft Ads included:** useful if you advertise on Bing.
-- **Infrequent free reports:** once a month, with a limited set of opportunities.
-- **Basic depth:** it doesn't analyze search terms as closely as specialist tools do.
-- **Three platforms:** TikTok, LinkedIn and Pinterest aren't available.
-overall: Adzooma is a reasonable first check for anyone with a running account. Its paid plans make sense mainly if you manage several accounts and want weekly reports.
-:::
 
 ## Ad management inside an AI assistant
 
@@ -163,6 +128,41 @@ For a local service, the combination is practical. You can see which searches co
 - **$49 minimum after the trial:** this is a large share of a $300 budget.
 - **No images or video:** creatives must be supplied.
 overall: Opus Growth is a strong choice for service businesses that rely on Google. Stores that mainly need new social ads should look at Superscale or Creatify.
+:::
+
+## Easiest to start with
+
+These two have their own website, need no AI assistant and are aimed at people without a marketing background.
+
+::: tool shown
+best: Owners who have never run an ad and want a guided process
+Shown is an advertising platform for small businesses. You describe your company, and it prepares the targeting, text and images for campaigns on Google, Microsoft, Meta, TikTok and X. Everything takes place in its own dashboard, so you don't need to learn each ad platform.
+After launch, Shown pauses weak keywords, creates ads for A/B tests and suggests new targeting. This is more automation than the other beginner options offer, but you also see less of the reasoning behind a change. Pay attention to one setting: if you connect your own ad accounts, there's no fee on your budget. If you use Shown's accounts, a 20% commission applies, which would be $200 on $1,000 of ads.
+* **Campaign creation:** generates copy, creatives and targeting from a business description.
+* **Ongoing optimization:** pauses keywords and tests additional ads.
+* **AI chat:** answers questions about strategy and campaigns.
++ **No expertise required:** the interface avoids most platform terminology.
++ **Five platforms in one dashboard:** results can be compared in one view.
++ **Trial without a card:** you can prepare a campaign for seven days first.
+- **Three campaigns on Starter:** a fourth requires the $120 Advanced plan.
+- **Commission on managed accounts:** avoid it by using your own.
+overall: Shown is the simplest starting point for a business without advertising experience. If you want to understand and control each decision, choose an approval-based tool instead.
+:::
+
+::: tool adzooma
+best: A free check of Google, Microsoft and Facebook ads
+Adzooma is an ad management platform for Google, Microsoft and Meta. It gives each account a health score, lists opportunities and lets you manage campaigns from one screen. It's used by small businesses and by agencies with many smaller clients.
+The free plan supports unlimited ad accounts, a monthly report, three alerts and part of the suggestions. That's sufficient to discover an obvious problem, for example a sudden rise in spend. Treat the suggestions as a starting point and check whether a recommended budget increase makes sense for your business. More frequent reports begin with Silver for $69 a month, which is difficult to justify below about $1,000 in monthly ad spend.
+* **Health score:** summarizes the condition of each account.
+* **Opportunities:** lists possible improvements, many of which can be applied with a click.
+* **Custom alerts:** notify you by email or Slack about changes in cost or results.
++ **Free without a time limit:** the plan isn't a trial.
++ **Clear presentation:** scores and lists are easy to read.
++ **Microsoft Ads included:** useful if you advertise on Bing.
+- **Infrequent free reports:** once a month, with a limited set of opportunities.
+- **Basic depth:** it doesn't analyze search terms as closely as specialist tools do.
+- **Three platforms:** TikTok, LinkedIn and Pinterest aren't available.
+overall: Adzooma is a reasonable first check for anyone with a running account. Its paid plans make sense mainly if you manage several accounts and want weekly reports.
 :::
 
 ## For producing new ads

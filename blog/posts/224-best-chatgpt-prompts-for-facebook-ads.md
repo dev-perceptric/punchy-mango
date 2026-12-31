@@ -203,6 +203,50 @@ Record the decision rule before you publish the test. This prevents you from sel
 ::: names
 :::
 
+## Tools that connect ChatGPT with Meta Ads
+
+::: tool mango
+best: Turning finished text into a paused Meta campaign
+Punchy Mango brings campaign management and creative production into an AI chat. It supports Meta and nine other ad platforms and works with ChatGPT, Claude and Cursor (now Grok Build).
+After prompts 5 to 8, it can generate the approved image or video and create the Meta campaign. It begins with one ad set and one paused ad. Further ads can be added individually. It also finds rejected ads and broken links and retrieves up to 90 days of results. There are no formal A/B tests or catalog ads, so use Ads Manager for those. In ChatGPT, setup requires a Business, Enterprise or Edu plan.
+* **Creative generation:** shows the price before it creates media.
+* **Campaign setup:** adds text, creative, budget and link.
+* **Account checks:** identify rejected ads and technical problems.
++ **Fewer manual transfers:** text and media go directly to the campaign.
++ **Approval for changes:** every step can be reviewed.
+- **No controlled split tests:** prompt 11 needs Ads Manager for an even split.
+- **No product catalogs:** unsuitable for stores that rely on dynamic ads.
+overall: Punchy Mango suits small businesses that create a few ads at a time. Large catalog advertisers should use Meta's own tools or a specialist.
+:::
+
+::: tool metamcp
+best: Direct access to Meta from an AI assistant
+Meta provides an ads MCP server that gives compatible assistants access to ad accounts. It covers campaigns, ad sets, ads, audiences, catalogs, tests and results.
+This removes the export from prompt 9. The assistant can retrieve the reporting period and compare ads in the conversation. It can also make changes if your permissions allow it. Set read-only access, approval requirements or a maximum budget in Meta's settings before you begin. Access is being introduced gradually, so it may not appear in your account. Google, TikTok and other platforms need separate connections.
+* **Performance data:** reads results at several campaign levels.
+* **Campaign functions:** creates and edits supported elements.
+* **Account controls:** apply limits on Meta's side.
++ **No additional ad platform:** the connection comes from Meta.
++ **Broad Meta functions:** includes audiences and tests.
+- **Not available everywhere:** some accounts still have to wait.
+- **Meta only:** it can't provide a cross-channel comparison.
+overall: Check for Meta's connection first if this is your only ad platform. Choose another tool if you need immediate access or several channels.
+:::
+
+::: tool pipeboard
+best: Read-only account analysis
+Pipeboard connects advertising platforms such as Meta, Google and TikTok to AI assistants. It supports reports, campaign creation and edits, with separate options for permissions.
+For prompts 9 and 10, use its read-only Meta server address. The assistant can then retrieve results but can't pause or change ads. This is a safer first step than relying on an instruction in the chat. The free plan supports two ad accounts and 30 tool runs a week. ChatGPT needs a Business, Enterprise or Edu workspace to add the custom address on the web. Pro costs $29.90 a month and removes the weekly run limit.
+* **Read-only connection:** technically prevents account changes.
+* **Campaign reports:** retrieve data by account, campaign or ad.
+* **Several platforms:** extend the process beyond Meta.
++ **Clear separation:** analysis and management can use different access.
++ **Useful free plan:** covers a short weekly review.
+- **Technical setup:** the correct server address is necessary.
+- **Free limit:** detailed questions can use several tool runs.
+overall: Pipeboard is a strong choice for advertisers who want analysis without write access. If you want help creating campaigns, consider the next option.
+:::
+
 ## Tools for research
 
 ::: tool metaadlibrary
@@ -289,50 +333,6 @@ Use it after prompt 5 to compare short and long text or several headlines. The s
 - **Prediction isn't a result:** your offer and audience remain important.
 - **Paid entry level:** expensive for occasional ads.
 overall: Anyword suits marketers who write and compare ads every week. For one campaign, ChatGPT and a small real test are sufficient.
-:::
-
-## Tools that connect ChatGPT with Meta Ads
-
-::: tool metamcp
-best: Direct access to Meta from an AI assistant
-Meta provides an ads MCP server that gives compatible assistants access to ad accounts. It covers campaigns, ad sets, ads, audiences, catalogs, tests and results.
-This removes the export from prompt 9. The assistant can retrieve the reporting period and compare ads in the conversation. It can also make changes if your permissions allow it. Set read-only access, approval requirements or a maximum budget in Meta's settings before you begin. Access is being introduced gradually, so it may not appear in your account. Google, TikTok and other platforms need separate connections.
-* **Performance data:** reads results at several campaign levels.
-* **Campaign functions:** creates and edits supported elements.
-* **Account controls:** apply limits on Meta's side.
-+ **No additional ad platform:** the connection comes from Meta.
-+ **Broad Meta functions:** includes audiences and tests.
-- **Not available everywhere:** some accounts still have to wait.
-- **Meta only:** it can't provide a cross-channel comparison.
-overall: Check for Meta's connection first if this is your only ad platform. Choose another tool if you need immediate access or several channels.
-:::
-
-::: tool pipeboard
-best: Read-only account analysis
-Pipeboard connects advertising platforms such as Meta, Google and TikTok to AI assistants. It supports reports, campaign creation and edits, with separate options for permissions.
-For prompts 9 and 10, use its read-only Meta server address. The assistant can then retrieve results but can't pause or change ads. This is a safer first step than relying on an instruction in the chat. The free plan supports two ad accounts and 30 tool runs a week. ChatGPT needs a Business, Enterprise or Edu workspace to add the custom address on the web. Pro costs $29.90 a month and removes the weekly run limit.
-* **Read-only connection:** technically prevents account changes.
-* **Campaign reports:** retrieve data by account, campaign or ad.
-* **Several platforms:** extend the process beyond Meta.
-+ **Clear separation:** analysis and management can use different access.
-+ **Useful free plan:** covers a short weekly review.
-- **Technical setup:** the correct server address is necessary.
-- **Free limit:** detailed questions can use several tool runs.
-overall: Pipeboard is a strong choice for advertisers who want analysis without write access. If you want help creating campaigns, consider the next option.
-:::
-
-::: tool mango
-best: Turning finished text into a paused Meta campaign
-Punchy Mango brings campaign management and creative production into an AI chat. It supports Meta and nine other ad platforms and works with ChatGPT, Claude and Cursor (now Grok Build).
-After prompts 5 to 8, it can generate the approved image or video and create the Meta campaign. It begins with one ad set and one paused ad. Further ads can be added individually. It also finds rejected ads and broken links and retrieves up to 90 days of results. There are no formal A/B tests or catalog ads, so use Ads Manager for those. In ChatGPT, setup requires a Business, Enterprise or Edu plan.
-* **Creative generation:** shows the price before it creates media.
-* **Campaign setup:** adds text, creative, budget and link.
-* **Account checks:** identify rejected ads and technical problems.
-+ **Fewer manual transfers:** text and media go directly to the campaign.
-+ **Approval for changes:** every step can be reviewed.
-- **No controlled split tests:** prompt 11 needs Ads Manager for an even split.
-- **No product catalogs:** unsuitable for stores that rely on dynamic ads.
-overall: Punchy Mango suits small businesses that create a few ads at a time. Large catalog advertisers should use Meta's own tools or a specialist.
 :::
 
 ## Tools for analysis and customer feedback

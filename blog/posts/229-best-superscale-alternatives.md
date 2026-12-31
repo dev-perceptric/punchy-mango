@@ -54,6 +54,7 @@ Stay with Superscale if you advertise on Meta and Google, value the research and
 
 | Alternative | Best for | Starting price | What it replaces |
 |---|---|---|---|
+| Punchy Mango | Ads on ten platforms with approval | Free, then $29 a month | Creative and campaigns |
 | Gemini Notebook | Analyzing your own reviews | Free | Research |
 | PickFu | Feedback from non-customers | $1 per answer | Research |
 | GetHookd | Studying competitor ads | $29 a month | Research and images |
@@ -66,7 +67,89 @@ Stay with Superscale if you advertise on Meta and Google, value the research and
 | AdKit | Drafts on nine platforms | $29 a month, billed yearly | Campaigns |
 | HYPD | Account audits | Free, then $19.99 a month | Analysis |
 | Hermoso | Ads, posts and messages | Free for 30 days, then $29 | Creative and campaigns |
-| Punchy Mango | Ads on ten platforms with approval | Free, then $29 a month | Creative and campaigns |
+
+## For running campaigns
+
+Choose one of these if you already know your message and need more platforms, stricter approvals or deeper analysis.
+
+::: tool mango
+best: Creating and managing ads on several platforms with fixed limits
+Punchy Mango is an AI agent for paid advertising in ChatGPT, Claude and Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it generates images, video and voice.
+You supply the message, and the agent prepares the creative and a paused campaign. The price of each generation is shown in advance, with 29 models to choose from. Changes are sent only after your approval, and a daily limit per ad account starts at $50. Superscale has the better research. Punchy Mango doesn't read customer reviews or analyze competitors' customers, so it needs a clear brief. Paid plans start at $29 a month with three ad accounts, and generation is charged separately from credit.
+* **Creative generation:** makes ads in square, portrait, vertical and widescreen formats.
+* **Account checks:** looks for rejected ads, broken links and wasted spend.
+* **Spending limit:** can only be raised by the account owner on the website.
++ **Ten platforms:** eight more than Superscale.
++ **Prices shown first:** you can compare models before generating.
++ **Permanent free plan:** one ad account and 15 tasks a month.
+- **No customer research:** reviews and discussions aren't analyzed.
+- **Limited search features:** no negative keywords or search term reports.
+- **Slower for large tests:** new campaigns start with one ad, and further ads are added individually.
+overall: Punchy Mango suits small teams with a clear message and several channels. Choose Superscale or a research tool if you still need to find the message.
+:::
+
+::: tool plai
+best: Agencies and small teams that want many channels in one app
+Plai is a marketing application for ads, social posts and leads. It launches campaigns on Meta, Google, TikTok, LinkedIn and other networks, and its Creative Hub produces images, videos, avatars and posts.
+You set up a brand with its website, products and ad accounts, create the content and publish it from one place. That solves two limits of Superscale: the number of platforms and the lack of a visual interface. The Optimize for Me setting adjusts budgets and creatives automatically, so decide in advance whether you want it on. One brand costs $97 a month. A fee of 2.5% applies to ad spend above $20,000 a month.
+* **Multi-channel launch:** publishes ads and social posts together.
+* **Optimize for Me:** changes budgets and creatives without a request.
+* **Brand workspaces:** separates users, assets and reports.
+* **White label:** lets agencies offer the platform under their own brand.
++ **Broad channel support:** covers networks that Superscale doesn't.
++ **Standard interface:** no prompts required.
+- **Higher price:** almost twice Superscale Pro for a single brand.
+- **Fee on larger budgets:** costs grow above $20,000 in monthly spend.
+- **Limited research:** customer reviews aren't part of the process.
+overall: Plai fits teams that want advertising and social posts in a conventional app. It's less suitable if you need detailed insight into customers.
+:::
+
+::: tool adkit
+best: Teams with finished creatives that want a strict review step
+AdKit connects ad accounts to Claude, ChatGPT and other AI agents. It supports nine platforms, including Meta, Google, TikTok, LinkedIn, Reddit, X, Microsoft, Pinterest and ChatGPT Ads. An ad library and a creative studio are included.
+It works in the same assistants as Superscale and concentrates on execution. You can hand over 50 creatives and have the ads built as drafts, then review them in AdKit and publish. Each ad account has its own permission level, from read-only to full access. The Single Project plan costs $29 a month on yearly billing, or $49 month to month, and use isn't measured in credits for campaign work.
+* **Draft review:** shows the exact change before publication.
+* **Bulk upload:** builds many ads from a set of files.
+* **Competitor alerts:** tracks Meta, Google and LinkedIn ads.
+* **Search data:** includes Keyword Planner and Search Console.
++ **Seven more platforms than Superscale:** all managed from the same chat.
++ **Unlimited team members:** included in both plans.
++ **Approval outside the chat:** a colleague can review without your AI account.
+- **No customer research:** it doesn't analyze reviews or discussions.
+- **One account per platform on the first plan:** several clients need the larger plan.
+overall: AdKit is a strong choice when creatives are ready and control matters. If you don't know what the next ad should say, it won't solve that problem.
+:::
+
+::: tool hypd
+best: Auditing accounts before investing in new creative
+HYPD gives AI assistants controlled access to marketing data. It connects Google Ads, Meta, LinkedIn, Microsoft, Amazon and TikTok accounts, along with Google Analytics, Merchant Center, Search Console and Tag Manager.
+It replaces the analysis side of Superscale. You can rank wasted spend, check conversion tracking or find the cause of a higher cost per sale. Goals, account structure and background information are saved per client, so each answer refers to the right targets. Access is read-only until you allow changes. HYPD doesn't produce images or videos. A free plan covers one account with a daily limit, and $19.99 a month covers three accounts.
+* **Saved context:** stores goals and key figures for each account.
+* **Prompt library:** offers workflows for audits and reports.
+* **Permission settings:** controls which accounts and actions are available.
+* **Client separation:** keeps each client's data apart.
++ **Low cost for analysis:** less than half the price of Superscale Pro.
++ **European hosting:** data is stored in the EU.
++ **Wide view of performance:** includes tracking, feed and landing page data.
+- **No creative production:** you need another tool for ads.
+- **Daily limit on the free plan:** extended audits may be interrupted.
+overall: HYPD is suitable if you used Superscale mainly for audits and reports. Combine it with a creative tool if you also need new ads.
+:::
+
+::: tool hermoso
+best: Managing ads, social posts and messages from an AI assistant
+Hermoso is a marketing service for ChatGPT, Claude and other agents. It creates images and videos, publishes to 18 social channels, runs campaigns on 16 ad platforms and answers comments and messages.
+Compared with Superscale, it covers many more tasks with less depth in strategy. Its Ad Spy ranks competitor ads by running time, and the studio develops a script and scenes from a prompt. Credits are used for rendering, while managing campaigns doesn't use any. Starter includes 1,000 credits for $29 a month. The free plan lasts 30 days and includes 165 credits. Because so many functions are available, begin with one channel and one task.
+* **Ad campaigns:** manages targeting and budgets on 16 platforms.
+* **Social scheduling:** publishes one piece of content to several channels.
+* **Inbox:** answers comments, direct messages and reviews.
++ **Very broad coverage:** advertising and organic marketing in one account.
++ **No model markup:** the company says it charges the providers' prices.
++ **Trial without a card:** 30 days to test it.
+- **Complex range of functions:** it takes time to decide what to use.
+- **Free access ends:** you need a paid plan after a month.
+overall: Hermoso is good value for a small team that wants to run most of its marketing from a chat. For careful message development, Superscale is more focused.
+:::
 
 ## For customer and competitor research
 
@@ -199,89 +282,6 @@ The system ranks your previous creatives, headlines and audiences by performance
 - **Requires history:** a new account gives it little to learn from.
 - **Meta only for launching:** Google campaigns stay outside the tool.
 overall: AdStellar makes sense for companies with a large Meta budget and frequent launches. New or small advertisers should choose a less expensive tool.
-:::
-
-## For running campaigns
-
-Choose one of these if you already know your message and need more platforms, stricter approvals or deeper analysis.
-
-::: tool plai
-best: Agencies and small teams that want many channels in one app
-Plai is a marketing application for ads, social posts and leads. It launches campaigns on Meta, Google, TikTok, LinkedIn and other networks, and its Creative Hub produces images, videos, avatars and posts.
-You set up a brand with its website, products and ad accounts, create the content and publish it from one place. That solves two limits of Superscale: the number of platforms and the lack of a visual interface. The Optimize for Me setting adjusts budgets and creatives automatically, so decide in advance whether you want it on. One brand costs $97 a month. A fee of 2.5% applies to ad spend above $20,000 a month.
-* **Multi-channel launch:** publishes ads and social posts together.
-* **Optimize for Me:** changes budgets and creatives without a request.
-* **Brand workspaces:** separates users, assets and reports.
-* **White label:** lets agencies offer the platform under their own brand.
-+ **Broad channel support:** covers networks that Superscale doesn't.
-+ **Standard interface:** no prompts required.
-- **Higher price:** almost twice Superscale Pro for a single brand.
-- **Fee on larger budgets:** costs grow above $20,000 in monthly spend.
-- **Limited research:** customer reviews aren't part of the process.
-overall: Plai fits teams that want advertising and social posts in a conventional app. It's less suitable if you need detailed insight into customers.
-:::
-
-::: tool adkit
-best: Teams with finished creatives that want a strict review step
-AdKit connects ad accounts to Claude, ChatGPT and other AI agents. It supports nine platforms, including Meta, Google, TikTok, LinkedIn, Reddit, X, Microsoft, Pinterest and ChatGPT Ads. An ad library and a creative studio are included.
-It works in the same assistants as Superscale and concentrates on execution. You can hand over 50 creatives and have the ads built as drafts, then review them in AdKit and publish. Each ad account has its own permission level, from read-only to full access. The Single Project plan costs $29 a month on yearly billing, or $49 month to month, and use isn't measured in credits for campaign work.
-* **Draft review:** shows the exact change before publication.
-* **Bulk upload:** builds many ads from a set of files.
-* **Competitor alerts:** tracks Meta, Google and LinkedIn ads.
-* **Search data:** includes Keyword Planner and Search Console.
-+ **Seven more platforms than Superscale:** all managed from the same chat.
-+ **Unlimited team members:** included in both plans.
-+ **Approval outside the chat:** a colleague can review without your AI account.
-- **No customer research:** it doesn't analyze reviews or discussions.
-- **One account per platform on the first plan:** several clients need the larger plan.
-overall: AdKit is a strong choice when creatives are ready and control matters. If you don't know what the next ad should say, it won't solve that problem.
-:::
-
-::: tool hypd
-best: Auditing accounts before investing in new creative
-HYPD gives AI assistants controlled access to marketing data. It connects Google Ads, Meta, LinkedIn, Microsoft, Amazon and TikTok accounts, along with Google Analytics, Merchant Center, Search Console and Tag Manager.
-It replaces the analysis side of Superscale. You can rank wasted spend, check conversion tracking or find the cause of a higher cost per sale. Goals, account structure and background information are saved per client, so each answer refers to the right targets. Access is read-only until you allow changes. HYPD doesn't produce images or videos. A free plan covers one account with a daily limit, and $19.99 a month covers three accounts.
-* **Saved context:** stores goals and key figures for each account.
-* **Prompt library:** offers workflows for audits and reports.
-* **Permission settings:** controls which accounts and actions are available.
-* **Client separation:** keeps each client's data apart.
-+ **Low cost for analysis:** less than half the price of Superscale Pro.
-+ **European hosting:** data is stored in the EU.
-+ **Wide view of performance:** includes tracking, feed and landing page data.
-- **No creative production:** you need another tool for ads.
-- **Daily limit on the free plan:** extended audits may be interrupted.
-overall: HYPD is suitable if you used Superscale mainly for audits and reports. Combine it with a creative tool if you also need new ads.
-:::
-
-::: tool hermoso
-best: Managing ads, social posts and messages from an AI assistant
-Hermoso is a marketing service for ChatGPT, Claude and other agents. It creates images and videos, publishes to 18 social channels, runs campaigns on 16 ad platforms and answers comments and messages.
-Compared with Superscale, it covers many more tasks with less depth in strategy. Its Ad Spy ranks competitor ads by running time, and the studio develops a script and scenes from a prompt. Credits are used for rendering, while managing campaigns doesn't use any. Starter includes 1,000 credits for $29 a month. The free plan lasts 30 days and includes 165 credits. Because so many functions are available, begin with one channel and one task.
-* **Ad campaigns:** manages targeting and budgets on 16 platforms.
-* **Social scheduling:** publishes one piece of content to several channels.
-* **Inbox:** answers comments, direct messages and reviews.
-+ **Very broad coverage:** advertising and organic marketing in one account.
-+ **No model markup:** the company says it charges the providers' prices.
-+ **Trial without a card:** 30 days to test it.
-- **Complex range of functions:** it takes time to decide what to use.
-- **Free access ends:** you need a paid plan after a month.
-overall: Hermoso is good value for a small team that wants to run most of its marketing from a chat. For careful message development, Superscale is more focused.
-:::
-
-::: tool mango
-best: Creating and managing ads on several platforms with fixed limits
-Punchy Mango is an AI agent for paid advertising in ChatGPT, Claude and Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it generates images, video and voice.
-You supply the message, and the agent prepares the creative and a paused campaign. The price of each generation is shown in advance, with 29 models to choose from. Changes are sent only after your approval, and a daily limit per ad account starts at $50. Superscale has the better research. Punchy Mango doesn't read customer reviews or analyze competitors' customers, so it needs a clear brief. Paid plans start at $29 a month with three ad accounts, and generation is charged separately from credit.
-* **Creative generation:** makes ads in square, portrait, vertical and widescreen formats.
-* **Account checks:** looks for rejected ads, broken links and wasted spend.
-* **Spending limit:** can only be raised by the account owner on the website.
-+ **Ten platforms:** eight more than Superscale.
-+ **Prices shown first:** you can compare models before generating.
-+ **Permanent free plan:** one ad account and 15 tasks a month.
-- **No customer research:** reviews and discussions aren't analyzed.
-- **Limited search features:** no negative keywords or search term reports.
-- **Slower for large tests:** new campaigns start with one ad, and further ads are added individually.
-overall: Punchy Mango suits small teams with a clear message and several channels. Choose Superscale or a research tool if you still need to find the message.
 :::
 
 ## Which Superscale alternative should you choose?

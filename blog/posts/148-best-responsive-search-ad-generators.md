@@ -43,10 +43,10 @@ Put all headlines in a list, select three at random and read them together. Repe
 
 | Tool | Best for | Starting price | Scale |
 |---|---|---|---|
+| Punchy Mango | First search campaigns | Free, then $29 a month | A few ads |
 | Claude | Writing varied headline sets | Free, then $20 a month | Single ads and small batches |
 | Adspirer | Complete search campaigns | Free, then $49 a month | Campaigns with several ad groups |
 | groas | Paying per task | $10 for 100 credits | Single campaigns |
-| Punchy Mango | First search campaigns | Free, then $29 a month | A few ads |
 | DataFeedWatch | Ads from a product feed | $64 a month | Thousands of products |
 | Fluency | Ads for many locations | Price on request | Hundreds of accounts |
 | Google Ads Editor | Bulk uploads | Free | Large spreadsheets |
@@ -59,6 +59,22 @@ Put all headlines in a list, select three at random and read them together. Repe
 ## Generators for new search ads
 
 Use these tools if you're starting a campaign or adding an ad group.
+
+::: tool mango
+best: Small advertisers creating their first Google search campaign
+Punchy Mango adds ad management for Google and nine other platforms to ChatGPT, Claude and Cursor (now Grok Build). It creates campaigns, reviews results and can produce images and videos for other channels.
+You develop the text with your AI assistant, and Punchy Mango creates the search campaign with keywords, headlines and descriptions. It shows the whole ad for approval and leaves the campaign paused. The first setup contains one ad, and you can add another afterwards. Finish the copy before you approve it, because Punchy Mango can't edit the text of an existing Google ad. A correction requires a new ad.
+* **Search campaign setup:** includes country, budget, keywords and responsive ad assets.
+* **Full preview:** displays the text and settings before creation.
+* **Daily spending limit:** begins at $50 per account and is controlled by you.
++ **Simple process:** writing and setup remain in one chat.
++ **Low launch risk:** campaigns don't start automatically.
++ **Free option:** 15 tasks a month are sufficient for a first campaign.
+- **No live text edits:** Google ads have to be recreated.
+- **No search term tools:** negative keywords must be added in Google Ads.
+- **Not designed for scale:** hundreds of ad groups need another product.
+overall: Punchy Mango is suitable for a small search campaign with a careful review. Teams that regularly replace assets should choose Optmyzr, Opteo or Google Ads Editor.
+:::
 
 ::: tool claude
 best: Creating a varied set of headlines from clear instructions
@@ -103,22 +119,6 @@ You can ask it to compare competitors' ads before it writes yours. If most of th
 - **Card required:** you need payment details even to begin.
 - **Less predictable for frequent use:** the total depends on the number of jobs.
 overall: groas is a practical option for occasional campaigns. Keep autopilot off until you've reviewed its ads and defined limits.
-:::
-
-::: tool mango
-best: Small advertisers creating their first Google search campaign
-Punchy Mango adds ad management for Google and nine other platforms to ChatGPT, Claude and Cursor (now Grok Build). It creates campaigns, reviews results and can produce images and videos for other channels.
-You develop the text with your AI assistant, and Punchy Mango creates the search campaign with keywords, headlines and descriptions. It shows the whole ad for approval and leaves the campaign paused. The first setup contains one ad, and you can add another afterwards. Finish the copy before you approve it, because Punchy Mango can't edit the text of an existing Google ad. A correction requires a new ad.
-* **Search campaign setup:** includes country, budget, keywords and responsive ad assets.
-* **Full preview:** displays the text and settings before creation.
-* **Daily spending limit:** begins at $50 per account and is controlled by you.
-+ **Simple process:** writing and setup remain in one chat.
-+ **Low launch risk:** campaigns don't start automatically.
-+ **Free option:** 15 tasks a month are sufficient for a first campaign.
-- **No live text edits:** Google ads have to be recreated.
-- **No search term tools:** negative keywords must be added in Google Ads.
-- **Not designed for scale:** hundreds of ad groups need another product.
-overall: Punchy Mango is suitable for a small search campaign with a careful review. Teams that regularly replace assets should choose Optmyzr, Opteo or Google Ads Editor.
 :::
 
 ## Tools for hundreds of ads

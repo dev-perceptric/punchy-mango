@@ -52,6 +52,7 @@ Omneky is still the right choice if you use five or more of its channels, need m
 
 | Tool | Best for | Starting price | Makes ads or launches them |
 |---|---|---|---|
+| Punchy Mango | Chat-based ads with approval | Free, then $29 a month | Both |
 | Madgicx | Meta-only stores | $45 a month | Both |
 | Superscale | Research-based ads | Free, then €49 a month | Both |
 | Shown | Automated small campaigns | $29 a month | Both |
@@ -62,9 +63,86 @@ Omneky is still the right choice if you use five or more of its channels, need m
 | Plai | Many channels in one app | $97 a month | Both |
 | Synter | TV and programmatic | Free to read, then $20 a month | Both |
 | Opus Growth | Ads, SEO and analytics | $49 a month | Launches and manages |
-| Punchy Mango | Chat-based ads with approval | Free, then $29 a month | Both |
 | Pixis | Larger consumer brands | Custom | Both |
 | Smartly | Global advertisers | Custom | Both |
+
+## For several platforms at a lower cost
+
+These tools cover four to ten channels and publish their prices.
+
+::: tool mango
+best: Small teams that want to create and launch ads from a chat, with approval
+Punchy Mango runs inside ChatGPT, Claude and Cursor (now Grok Build). It manages Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple campaigns, and it generates images, video, voice, music and sound effects.
+You can ask for a product video, see its price, approve it and then use it in a new campaign. The campaign is created paused with one ad set and one ad, and further ads are added individually. Each change needs your confirmation, and a daily spending limit applies to every ad account. Compared with Omneky, it adds Snapchat, Microsoft, Amazon and Apple but has no X or OpenAI Ads. It also lacks creative scores, a stored brand system and Omneky's 14 aspect ratios.
+* **Creative models:** 29 AI models, with the price shown before each generation.
+* **Account checks:** looks for rejected ads, broken links and tracking problems.
+* **Spending limit:** starts at $50 a day per account and can only be raised by the owner.
++ **Pay per creative:** occasional ads don't require a large credit package.
++ **Free plan:** one ad account, 15 tasks a month and $1 of creative credit once.
++ **Controlled changes:** new campaigns can't start spending without a separate decision.
+- **Few image formats:** 1:1, 4:5, 9:16 and 16:9 only.
+- **Google Search only:** it doesn't create Display or YouTube campaigns.
+overall: Punchy Mango fits a small team that makes a moderate number of ads for several platforms. For high creative volume and strict brand consistency, Omneky is the better product.
+:::
+
+::: tool pencil
+best: Testing many ad ideas on a small budget
+Pencil generates copy, images and video with models from OpenAI, Google, Adobe, Runway and others. The company mainly addresses large brands, but it also sells two self-service plans. Ads can be launched and tracked on Facebook, Instagram, TikTok, YouTube, LinkedIn, Google Display and DV360.
+This is the closest match to Omneky's workflow at a lower price. Core costs $14 a month and includes 50 generations, creative scores and launching. A generation is counted in most cases when you interact with an AI model, so revisions use the allowance as well. Reddit, Pinterest and X aren't on its channel list. Rights need attention here too: the terms for Core and Growth leave ownership with Pencil and give you a perpetual license, although the homepage advertises full ownership.
+* **Choice of models:** switches between image and video models from several companies.
+* **AI scores:** estimates how a creative may perform before launch.
+* **Launch and tracking:** publishes ads and reads the results.
++ **Low entry price:** about half of Omneky Lite, with video included.
++ **Room to grow:** Growth adds unlimited workspaces and 250 generations for $55.
+- **Small Core allowance:** 50 generations disappear quickly when you revise ads.
+- **No ownership on small plans:** contracts with IP assignment belong to the Pro plan.
+overall: Pencil is the first alternative to try if Omneky's price is the obstacle. If you need exclusive ownership, ask about Pro or choose another tool.
+:::
+
+::: tool adspirer
+best: Search campaigns that need keyword research and structure
+Adspirer plans, builds and monitors campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. It works in ChatGPT, Claude, Slack and email, and it's intended for small businesses, agencies and larger marketing teams.
+It covers the part of Google Ads that Omneky's creative approach doesn't address. You describe the offer and your cost limit, and Adspirer researches keywords, writes ads and creates the campaign paused. Scheduled agents can later review pacing and performance and send proposals for approval. You should bring your own images and videos, because creative production isn't the product's focus. Plus includes 150 tasks a month, and a new campaign uses several of them.
+* **Keyword research:** builds ad groups around researched search terms.
+* **Paused campaigns:** keeps new campaigns off until you've reviewed them.
+* **Saved context:** remembers targets, brand rules and earlier decisions.
++ **Complete search setup:** research, copy and structure come from one brief.
++ **Amazon Ads included:** useful for brands that also sell on the marketplace.
++ **Permanent free plan:** 15 tasks a month without payment.
+- **Task limits:** frequent questions and campaign launches share one allowance.
+- **Creative gap:** it won't replace Omneky's commercials and avatars.
+- **No Pinterest or Reddit:** both are available in Omneky.
+overall: Adspirer is a good choice when customers find you through search. If you mainly need new visuals, choose a creative tool instead.
+:::
+
+::: tool uplads
+best: Teams with finished creatives that lose time uploading them
+uplads is a bulk ad launcher for Meta, Google, TikTok, Snapchat, LinkedIn, Microsoft Advertising and Pinterest. It's made for agencies and in-house teams that already have designers or video editors and launch many ads each week.
+You upload files or import them from Dropbox, Google Drive or Frame.io. uplads groups the 4:5 and 9:16 versions of the same ad, applies your naming convention and creates every combination of creative and ad set. A launch can go out paused so that you can inspect it in Ads Manager. AI can write copy, and Claude or ChatGPT can prepare a launch as a draft. It doesn't generate visuals, so it replaces only the distribution half of Omneky.
+* **Placement grouping:** recognizes different sizes of one ad from the filenames.
+* **Bulk table editing:** changes names, copy and settings for a full batch.
+* **Enhancement control:** keeps Meta's automatic creative changes off by default.
++ **Unlimited launches:** the plans don't limit the number of ads.
++ **Trial on every plan:** seven days, no card needed.
+- **Meta only on Starter:** the 69€ plan excludes the six other platforms.
+- **Higher multi-channel price:** Growth costs 199€ a month before VAT.
+- **No image or video generation:** you need another source for creatives.
+overall: uplads is the right alternative if production already works and publishing is slow. Teams without a steady supply of creatives should look elsewhere.
+:::
+
+::: tool opusg
+best: Marketers who manage ads, analytics and SEO together
+Opus Growth connects ad and marketing accounts to ChatGPT, Claude, Grok, Cursor and other AI apps. It supports ten ad platforms, including Google, Meta, Microsoft, Snapchat and Apple, plus Google Analytics, Search Console, Tag Manager, Merchant Center and WordPress.
+It replaces Omneky's campaign side and none of its creative side. You can ask which campaigns lost efficiency, review search terms, check the landing page and prepare a correction in one conversation. Every change appears as a preview and is applied after you confirm it. The Pro plan has no usage credits, so repeated analysis doesn't raise the cost. It allows one account per platform, which is enough for a single company but not for an agency.
+* **Period comparisons:** shows which campaigns, ad groups or products improved or declined.
+* **Negative keywords:** proposes irrelevant searches and explains what it left out.
+* **Website and SEO tools:** crawls pages and edits WordPress content.
++ **Wider diagnosis:** ad results can be compared with tracking and website data.
++ **Unlimited use:** questions don't reduce a monthly allowance.
+- **No creative studio:** images and videos must come from another tool.
+- **Agency plan for clients:** more than one account per platform costs $99 a month.
+overall: Opus Growth helps when the ads themselves are adequate but tracking, keywords or pages hold back results. It needs a companion tool for creative work.
+:::
 
 ## For one to three ad platforms
 
@@ -129,84 +207,6 @@ Omneky produces new concepts, while Hunch produces accurate versions of one conc
 - **No public pricing:** you need a demo to get a quote.
 - **Requires structured data:** results depend on a clean feed or spreadsheet.
 overall: Hunch is the stronger option for local and catalog advertising at volume. A company with a few products will get more from Omneky or Pencil.
-:::
-
-## For several platforms at a lower cost
-
-These tools cover four to ten channels and publish their prices.
-
-::: tool pencil
-best: Testing many ad ideas on a small budget
-Pencil generates copy, images and video with models from OpenAI, Google, Adobe, Runway and others. The company mainly addresses large brands, but it also sells two self-service plans. Ads can be launched and tracked on Facebook, Instagram, TikTok, YouTube, LinkedIn, Google Display and DV360.
-This is the closest match to Omneky's workflow at a lower price. Core costs $14 a month and includes 50 generations, creative scores and launching. A generation is counted in most cases when you interact with an AI model, so revisions use the allowance as well. Reddit, Pinterest and X aren't on its channel list. Rights need attention here too: the terms for Core and Growth leave ownership with Pencil and give you a perpetual license, although the homepage advertises full ownership.
-* **Choice of models:** switches between image and video models from several companies.
-* **AI scores:** estimates how a creative may perform before launch.
-* **Launch and tracking:** publishes ads and reads the results.
-+ **Low entry price:** about half of Omneky Lite, with video included.
-+ **Room to grow:** Growth adds unlimited workspaces and 250 generations for $55.
-- **Small Core allowance:** 50 generations disappear quickly when you revise ads.
-- **No ownership on small plans:** contracts with IP assignment belong to the Pro plan.
-overall: Pencil is the first alternative to try if Omneky's price is the obstacle. If you need exclusive ownership, ask about Pro or choose another tool.
-:::
-
-::: tool adspirer
-best: Search campaigns that need keyword research and structure
-Adspirer plans, builds and monitors campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. It works in ChatGPT, Claude, Slack and email, and it's intended for small businesses, agencies and larger marketing teams.
-It covers the part of Google Ads that Omneky's creative approach doesn't address. You describe the offer and your cost limit, and Adspirer researches keywords, writes ads and creates the campaign paused. Scheduled agents can later review pacing and performance and send proposals for approval. You should bring your own images and videos, because creative production isn't the product's focus. Plus includes 150 tasks a month, and a new campaign uses several of them.
-* **Keyword research:** builds ad groups around researched search terms.
-* **Paused campaigns:** keeps new campaigns off until you've reviewed them.
-* **Saved context:** remembers targets, brand rules and earlier decisions.
-+ **Complete search setup:** research, copy and structure come from one brief.
-+ **Amazon Ads included:** useful for brands that also sell on the marketplace.
-+ **Permanent free plan:** 15 tasks a month without payment.
-- **Task limits:** frequent questions and campaign launches share one allowance.
-- **Creative gap:** it won't replace Omneky's commercials and avatars.
-- **No Pinterest or Reddit:** both are available in Omneky.
-overall: Adspirer is a good choice when customers find you through search. If you mainly need new visuals, choose a creative tool instead.
-:::
-
-::: tool uplads
-best: Teams with finished creatives that lose time uploading them
-uplads is a bulk ad launcher for Meta, Google, TikTok, Snapchat, LinkedIn, Microsoft Advertising and Pinterest. It's made for agencies and in-house teams that already have designers or video editors and launch many ads each week.
-You upload files or import them from Dropbox, Google Drive or Frame.io. uplads groups the 4:5 and 9:16 versions of the same ad, applies your naming convention and creates every combination of creative and ad set. A launch can go out paused so that you can inspect it in Ads Manager. AI can write copy, and Claude or ChatGPT can prepare a launch as a draft. It doesn't generate visuals, so it replaces only the distribution half of Omneky.
-* **Placement grouping:** recognizes different sizes of one ad from the filenames.
-* **Bulk table editing:** changes names, copy and settings for a full batch.
-* **Enhancement control:** keeps Meta's automatic creative changes off by default.
-+ **Unlimited launches:** the plans don't limit the number of ads.
-+ **Trial on every plan:** seven days, no card needed.
-- **Meta only on Starter:** the 69€ plan excludes the six other platforms.
-- **Higher multi-channel price:** Growth costs 199€ a month before VAT.
-- **No image or video generation:** you need another source for creatives.
-overall: uplads is the right alternative if production already works and publishing is slow. Teams without a steady supply of creatives should look elsewhere.
-:::
-
-::: tool opusg
-best: Marketers who manage ads, analytics and SEO together
-Opus Growth connects ad and marketing accounts to ChatGPT, Claude, Grok, Cursor and other AI apps. It supports ten ad platforms, including Google, Meta, Microsoft, Snapchat and Apple, plus Google Analytics, Search Console, Tag Manager, Merchant Center and WordPress.
-It replaces Omneky's campaign side and none of its creative side. You can ask which campaigns lost efficiency, review search terms, check the landing page and prepare a correction in one conversation. Every change appears as a preview and is applied after you confirm it. The Pro plan has no usage credits, so repeated analysis doesn't raise the cost. It allows one account per platform, which is enough for a single company but not for an agency.
-* **Period comparisons:** shows which campaigns, ad groups or products improved or declined.
-* **Negative keywords:** proposes irrelevant searches and explains what it left out.
-* **Website and SEO tools:** crawls pages and edits WordPress content.
-+ **Wider diagnosis:** ad results can be compared with tracking and website data.
-+ **Unlimited use:** questions don't reduce a monthly allowance.
-- **No creative studio:** images and videos must come from another tool.
-- **Agency plan for clients:** more than one account per platform costs $99 a month.
-overall: Opus Growth helps when the ads themselves are adequate but tracking, keywords or pages hold back results. It needs a companion tool for creative work.
-:::
-
-::: tool mango
-best: Small teams that want to create and launch ads from a chat, with approval
-Punchy Mango runs inside ChatGPT, Claude and Cursor (now Grok Build). It manages Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple campaigns, and it generates images, video, voice, music and sound effects.
-You can ask for a product video, see its price, approve it and then use it in a new campaign. The campaign is created paused with one ad set and one ad, and further ads are added individually. Each change needs your confirmation, and a daily spending limit applies to every ad account. Compared with Omneky, it adds Snapchat, Microsoft, Amazon and Apple but has no X or OpenAI Ads. It also lacks creative scores, a stored brand system and Omneky's 14 aspect ratios.
-* **Creative models:** 29 AI models, with the price shown before each generation.
-* **Account checks:** looks for rejected ads, broken links and tracking problems.
-* **Spending limit:** starts at $50 a day per account and can only be raised by the owner.
-+ **Pay per creative:** occasional ads don't require a large credit package.
-+ **Free plan:** one ad account, 15 tasks a month and $1 of creative credit once.
-+ **Controlled changes:** new campaigns can't start spending without a separate decision.
-- **Few image formats:** 1:1, 4:5, 9:16 and 16:9 only.
-- **Google Search only:** it doesn't create Display or YouTube campaigns.
-overall: Punchy Mango fits a small team that makes a moderate number of ads for several platforms. For high creative volume and strict brand consistency, Omneky is the better product.
 :::
 
 ## For the widest channel coverage

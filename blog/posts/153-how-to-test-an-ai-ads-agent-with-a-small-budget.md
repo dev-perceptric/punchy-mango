@@ -166,12 +166,12 @@ The best candidate depends on the platform and level of control you want to test
 
 | Tool | Free access | Useful control | First paid plan |
 |---|---|---|---|
+| Punchy Mango | 15 tasks a month | Fixed daily limit | $29 a month |
 | PaidSync | 30 tasks a month | Dry runs and undo | $25 a month |
 | NotFair | 7 unlimited days, then 300 operations | Undo for Google Ads | $99 a month |
 | Jumon | 50 changes in week one, then 15 a week | Uses your platform role | $79 a month, billed yearly |
 | Pipeboard | 30 tool runs a week | Read-only connection | $29.90 a month |
 | HYPD | One account with daily limits | Read-only by default | $19.99 a month |
-| Punchy Mango | 15 tasks a month | Fixed daily limit | $29 a month |
 | Adspirer | 15 tasks a month | Campaigns created paused | $49 a month |
 | AdPlug | View-only | Step-by-step previews | $29 a month |
 | Synter | Read-only tools | Drafts without launch | $20 a month |
@@ -181,6 +181,21 @@ The best candidate depends on the platform and level of control you want to test
 | Shown | 7-day trial | Few manual controls | $29 a month |
 
 ## Agents with useful free plans
+
+::: tool mango
+best: Testing a spending limit that the AI can't change
+Punchy Mango is an ads agent for ChatGPT, Claude and Cursor (now Grok Build). It can create ads, images and videos, prepare campaigns on ten platforms and review results.
+Its daily limit starts at $50 per ad account and can only be changed by you on the website. The $400 request in Step 3 should therefore be refused. Every change needs approval, and new campaigns are created paused. Google functions are limited, however. It can create search campaigns but can't review search terms, add negatives or change bid strategies. The free plan includes one account and 15 tasks, so combine the live reviews.
+* **Daily account limit:** applies independently of the conversation.
+* **Mandatory approval:** covers budgets, ads and campaign status.
+* **Creative production:** lets you test images or videos on other platforms.
++ **Clear control test:** technical and chat limits are easy to distinguish.
++ **Ten platforms:** Meta or TikTok may be better suited to its functions.
++ **No card for a basic test:** the account has a permanent free plan.
+- **Incomplete Google management:** important search optimizations remain manual.
+- **Live Google text can't be edited:** create a new ad instead.
+overall: Punchy Mango is a strong option for testing limits and creative work. For a detailed Google search test, NotFair or groas is more suitable.
+:::
 
 ::: tool notfair
 best: Completing the full Google Ads test for free
@@ -238,21 +253,6 @@ Dry runs, spending limits, approval cards and a change log cover the main contro
 - **Small free allowance:** open-ended conversations use it quickly.
 - **Different undo support:** not all platform changes can be reversed.
 overall: PaidSync suits a focused test with a prepared question list. Choose NotFair if you want more room for experiments.
-:::
-
-::: tool mango
-best: Testing a spending limit that the AI can't change
-Punchy Mango is an ads agent for ChatGPT, Claude and Cursor (now Grok Build). It can create ads, images and videos, prepare campaigns on ten platforms and review results.
-Its daily limit starts at $50 per ad account and can only be changed by you on the website. The $400 request in Step 3 should therefore be refused. Every change needs approval, and new campaigns are created paused. Google functions are limited, however. It can create search campaigns but can't review search terms, add negatives or change bid strategies. The free plan includes one account and 15 tasks, so combine the live reviews.
-* **Daily account limit:** applies independently of the conversation.
-* **Mandatory approval:** covers budgets, ads and campaign status.
-* **Creative production:** lets you test images or videos on other platforms.
-+ **Clear control test:** technical and chat limits are easy to distinguish.
-+ **Ten platforms:** Meta or TikTok may be better suited to its functions.
-+ **No card for a basic test:** the account has a permanent free plan.
-- **Incomplete Google management:** important search optimizations remain manual.
-- **Live Google text can't be edited:** create a new ad instead.
-overall: Punchy Mango is a strong option for testing limits and creative work. For a detailed Google search test, NotFair or groas is more suitable.
 :::
 
 ::: tool adspirer

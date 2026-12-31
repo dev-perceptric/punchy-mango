@@ -52,11 +52,11 @@ Describe the class, coaching and first visit. This also provides more useful inf
 
 | Tool | Best for | Starting price | Stage |
 |---|---|---|---|
+| Punchy Mango | Creating and checking campaigns | Free, then $29 a month | Reach |
 | Google Business Profile | Local searches | Free | Reach |
 | Meta Ads Manager | Trial offers for people nearby | Free to use | Reach |
 | Edits | Class videos | Free | Reach |
 | Spotify Ads Manager | Local audio ads | Ads from $250 | Reach |
-| Punchy Mango | Creating and checking campaigns | Free, then $29 a month | Reach |
 | LeadSync | Instant lead alerts | $24 a month | Follow-up |
 | Kilo | Gym marketing with automation | $150 a month, marketing from $375 | Follow-up |
 | PushPress | New and growing gyms | Free, plus payment fees | Management |
@@ -66,6 +66,21 @@ Describe the class, coaching and first visit. This also provides more useful inf
 | NiceJob | Automated reviews | $95 a month | Retention |
 
 ## For reaching people nearby
+
+::: tool mango
+best: Gym owners who want to create campaigns through a chat
+Punchy Mango is an AI agent for ten ad platforms. It works in ChatGPT, Claude or Cursor (now Grok Build) and can prepare Meta lead campaigns, Google Search campaigns, images and videos.
+You could ask it to compare the cost per lead of all Meta campaigns over the last 90 days or to prepare a form for a trial class. It also identifies rejected ads and broken links. Campaigns are created paused and can target whole countries only. For a local gym, you must set the radius in the ad platform before you turn them on. Attendance and memberships remain in your gym software.
+* **Lead forms:** creates forms and lists the submissions.
+* **Performance summaries:** explain spend, leads and costs.
+* **Creative tools:** generate ad images, clips and voiceovers.
++ **No dashboard training:** use normal language for the main tasks.
++ **Approval for every change:** you control publishing and budgets.
++ **Free plan:** covers one ad account and 15 tasks a month.
+- **No radius targeting:** local settings require an additional step.
+- **No lead follow-up:** it doesn't call or text prospects.
+overall: Punchy Mango is useful for setup, ad creation and performance checks. Combine it with LeadSync or gym software for follow-up.
+:::
 
 ::: tool googlebusiness
 best: Appearing when people search for a gym in the area
@@ -126,21 +141,6 @@ People often listen to music while walking, commuting or training, which matches
 - **Limited direct tracking:** trials are difficult to attribute.
 - **Large areas:** a city campaign may be too broad for one gym.
 overall: Spotify is suitable for gyms with several locations or an established local budget. It's not the first channel for a new studio.
-:::
-
-::: tool mango
-best: Gym owners who want to create campaigns through a chat
-Punchy Mango is an AI agent for ten ad platforms. It works in ChatGPT, Claude or Cursor (now Grok Build) and can prepare Meta lead campaigns, Google Search campaigns, images and videos.
-You could ask it to compare the cost per lead of all Meta campaigns over the last 90 days or to prepare a form for a trial class. It also identifies rejected ads and broken links. Campaigns are created paused and can target whole countries only. For a local gym, you must set the radius in the ad platform before you turn them on. Attendance and memberships remain in your gym software.
-* **Lead forms:** creates forms and lists the submissions.
-* **Performance summaries:** explain spend, leads and costs.
-* **Creative tools:** generate ad images, clips and voiceovers.
-+ **No dashboard training:** use normal language for the main tasks.
-+ **Approval for every change:** you control publishing and budgets.
-+ **Free plan:** covers one ad account and 15 tasks a month.
-- **No radius targeting:** local settings require an additional step.
-- **No lead follow-up:** it doesn't call or text prospects.
-overall: Punchy Mango is useful for setup, ad creation and performance checks. Combine it with LeadSync or gym software for follow-up.
 :::
 
 ## For following up with trial requests

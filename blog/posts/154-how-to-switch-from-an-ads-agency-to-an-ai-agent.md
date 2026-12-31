@@ -182,19 +182,77 @@ You don't need all of them. Most companies need one backup, one source of histor
 
 | Tool | Stage | Purpose | Starting price |
 |---|---|---|---|
+| Punchy Mango | From day 8 | Meta, creatives and simple campaigns | Free, then $29 a month |
 | Google Ads Editor | Before notice | Account backup | Free |
 | SEISO | Before notice | Review of agency work | Free |
 | Porter Metrics | Before notice | Historical reports | Free, then $15 per account |
 | Google Analytics | Entire process | Independent website data | Free |
 | Pipeboard | Days 1 to 7 | Read-only AI access | Free, then $29.90 a month |
 | Jumon | Handover | Overnight checks | Free, then $79 a month, billed yearly |
-| Punchy Mango | From day 8 | Meta, creatives and simple campaigns | Free, then $29 a month |
 | Opus Growth | From day 22 | Regular Google Ads work | $49 a month |
 | AdKit | From day 8 | Drafts for team approval | $49 a month |
 | Adspirer | From day 15 | New campaigns | Free, then $49 a month |
 | NotFair | After the switch | Measuring changes | Free, then $99 a month |
 | groas | After the switch | Greater automation | $10 for 100 credits |
 | AdAmigo.ai | After the switch | AI with optional human support | $99 a month |
+
+## AI agents for daily management
+
+::: tool mango
+best: Replacing agency work on Meta and other social platforms
+Punchy Mango is an advertising tool for ChatGPT, Claude and Cursor (now Grok Build). It creates images, videos and copy, launches campaigns on ten platforms and finds common account problems.
+It fits companies whose agency mainly created simple ads and managed small social campaigns. You approve every change, and the daily limit for each ad account can only be changed on the website. The example company would need to increase the $50 starting limit before it manages Google, where it spends about $87 a day. Google functions are also limited to search campaigns, without search term reports, negative keywords or bid strategy changes.
+* **Ad production:** creates several versions from a product description or image.
+* **Paused campaigns:** give you time to compare them with the rulebook.
+* **Problem check:** finds rejected ads, broken links and spend without results.
++ **Creative included in the process:** no separate design tool is needed for basic ads.
++ **Clear approval:** the agent can't publish without your confirmation.
+- **No substitute for a Google specialist:** important optimization functions are missing.
+- **No automatic warnings:** someone has to ask for a review every week.
+overall: Punchy Mango is a good replacement for basic Meta support. Combine it with Opus Growth or NotFair if Google search represents most of your budget.
+:::
+
+::: tool opusg
+best: Weekly optimization of Google search campaigns
+Opus Growth connects ten advertising platforms with ChatGPT and Claude. It covers Google, Meta, Microsoft, LinkedIn, TikTok and others and can also analyze websites and tracking.
+For Google, it reviews search terms, suggests negative keywords and manages budgets, ads and campaign settings. That covers a larger part of a typical agency's weekly work than a basic campaign tool. Changes show a preview, and budgets can't be increased by more than 50% in one step. Pro costs $49 a month for one account on each platform. A seven-day trial is available without a card.
+* **Search term review:** explains irrelevant queries and prepares exclusions.
+* **Budget protection:** limits the size of individual increases.
+* **Tracking access:** checks Analytics and Tag Manager settings.
++ **Detailed Google functions:** regular optimization can remain in the chat.
++ **Good price for one company:** several platforms are included.
+- **No permanent free plan:** the evaluation period is short.
+- **Limited creative production:** you still need images and videos.
+overall: Opus Growth is the best choice in this guide for companies replacing a Google Ads agency. Use another tool for regular creative work.
+:::
+
+::: tool adkit
+best: Keeping a second person in the approval process
+AdKit connects AI agents to Meta, Google, TikTok, LinkedIn and other ad accounts. It includes ad research, creative tools, campaign drafts and a shared publishing area.
+Agencies often have a second person who checks a campaign before launch. You can keep this process by allowing the AI to create drafts only. A colleague then reviews and publishes them in AdKit. Check the access level of every new project, because publishing may be active by default. The Single Project plan costs $49 on monthly billing. More projects cost $97.
+* **Draft-only access:** prevents direct publication by the agent.
+* **Team roles:** separate administrators, editors and viewers.
+* **Competitor ad research:** supports the creative brief.
++ **Clear responsibility:** creation and approval stay separate.
++ **Central campaign queue:** drafts don't get lost in different chats.
+- **Trial lasts one week:** test the approval process immediately.
+- **Requires regular checks:** unreviewed drafts delay campaigns.
+overall: AdKit fits companies where two people share responsibility for ads. A sole owner may prefer approval directly in the chat.
+:::
+
+::: tool adspirer
+best: Creating the first campaign without the agency
+Adspirer builds and manages campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You can work with it through an AI assistant, Slack, email or its own agent.
+It's useful in days 15 to 21, when you create a new campaign. The tool researches keywords and costs, prepares the structure and saves the result paused. Ask the agency for a short final review while it's still under contract. The free plan contains 15 tasks a month, enough for one careful setup. Plus costs $49 and includes 150 tasks for regular work.
+* **Keyword research:** combines ideas with search volume and bid data.
+* **Campaign creation:** prepares keywords, ads and settings together.
+* **Performance reviews:** continue after the launch.
++ **Strong setup process:** less manual work is needed for a new account.
++ **Several ways to work:** requests can come from a chat, Slack or email.
+- **Task allowance:** frequent questions reduce the volume for changes.
+- **Existing accounts need context:** provide the rulebook before each larger review.
+overall: Adspirer suits companies that will launch several new campaigns. If you mainly maintain existing search campaigns, Opus Growth is a closer match.
+:::
 
 ## Tools for the backup and handover
 
@@ -282,64 +340,6 @@ Problems can remain unnoticed during a handover because both sides expect the ot
 - **Limited free changes:** daily management may need a paid plan.
 - **Yearly billing:** the advertised Starter price requires payment for a full year.
 overall: Jumon is suitable for monitoring the transition and later management. If you only want a simple weekly report, Porter Metrics is enough.
-:::
-
-## AI agents for daily management
-
-::: tool mango
-best: Replacing agency work on Meta and other social platforms
-Punchy Mango is an advertising tool for ChatGPT, Claude and Cursor (now Grok Build). It creates images, videos and copy, launches campaigns on ten platforms and finds common account problems.
-It fits companies whose agency mainly created simple ads and managed small social campaigns. You approve every change, and the daily limit for each ad account can only be changed on the website. The example company would need to increase the $50 starting limit before it manages Google, where it spends about $87 a day. Google functions are also limited to search campaigns, without search term reports, negative keywords or bid strategy changes.
-* **Ad production:** creates several versions from a product description or image.
-* **Paused campaigns:** give you time to compare them with the rulebook.
-* **Problem check:** finds rejected ads, broken links and spend without results.
-+ **Creative included in the process:** no separate design tool is needed for basic ads.
-+ **Clear approval:** the agent can't publish without your confirmation.
-- **No substitute for a Google specialist:** important optimization functions are missing.
-- **No automatic warnings:** someone has to ask for a review every week.
-overall: Punchy Mango is a good replacement for basic Meta support. Combine it with Opus Growth or NotFair if Google search represents most of your budget.
-:::
-
-::: tool opusg
-best: Weekly optimization of Google search campaigns
-Opus Growth connects ten advertising platforms with ChatGPT and Claude. It covers Google, Meta, Microsoft, LinkedIn, TikTok and others and can also analyze websites and tracking.
-For Google, it reviews search terms, suggests negative keywords and manages budgets, ads and campaign settings. That covers a larger part of a typical agency's weekly work than a basic campaign tool. Changes show a preview, and budgets can't be increased by more than 50% in one step. Pro costs $49 a month for one account on each platform. A seven-day trial is available without a card.
-* **Search term review:** explains irrelevant queries and prepares exclusions.
-* **Budget protection:** limits the size of individual increases.
-* **Tracking access:** checks Analytics and Tag Manager settings.
-+ **Detailed Google functions:** regular optimization can remain in the chat.
-+ **Good price for one company:** several platforms are included.
-- **No permanent free plan:** the evaluation period is short.
-- **Limited creative production:** you still need images and videos.
-overall: Opus Growth is the best choice in this guide for companies replacing a Google Ads agency. Use another tool for regular creative work.
-:::
-
-::: tool adkit
-best: Keeping a second person in the approval process
-AdKit connects AI agents to Meta, Google, TikTok, LinkedIn and other ad accounts. It includes ad research, creative tools, campaign drafts and a shared publishing area.
-Agencies often have a second person who checks a campaign before launch. You can keep this process by allowing the AI to create drafts only. A colleague then reviews and publishes them in AdKit. Check the access level of every new project, because publishing may be active by default. The Single Project plan costs $49 on monthly billing. More projects cost $97.
-* **Draft-only access:** prevents direct publication by the agent.
-* **Team roles:** separate administrators, editors and viewers.
-* **Competitor ad research:** supports the creative brief.
-+ **Clear responsibility:** creation and approval stay separate.
-+ **Central campaign queue:** drafts don't get lost in different chats.
-- **Trial lasts one week:** test the approval process immediately.
-- **Requires regular checks:** unreviewed drafts delay campaigns.
-overall: AdKit fits companies where two people share responsibility for ads. A sole owner may prefer approval directly in the chat.
-:::
-
-::: tool adspirer
-best: Creating the first campaign without the agency
-Adspirer builds and manages campaigns on Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You can work with it through an AI assistant, Slack, email or its own agent.
-It's useful in days 15 to 21, when you create a new campaign. The tool researches keywords and costs, prepares the structure and saves the result paused. Ask the agency for a short final review while it's still under contract. The free plan contains 15 tasks a month, enough for one careful setup. Plus costs $49 and includes 150 tasks for regular work.
-* **Keyword research:** combines ideas with search volume and bid data.
-* **Campaign creation:** prepares keywords, ads and settings together.
-* **Performance reviews:** continue after the launch.
-+ **Strong setup process:** less manual work is needed for a new account.
-+ **Several ways to work:** requests can come from a chat, Slack or email.
-- **Task allowance:** frequent questions reduce the volume for changes.
-- **Existing accounts need context:** provide the rulebook before each larger review.
-overall: Adspirer suits companies that will launch several new campaigns. If you mainly maintain existing search campaigns, Opus Growth is a closer match.
 :::
 
 ## Tools for the months after the switch

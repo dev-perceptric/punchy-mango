@@ -66,13 +66,13 @@ Motion remains a strong choice if you produce many ads a month on Meta, TikTok, 
 | Data Studio | Custom dashboards | Free | No |
 | Porter Metrics | Data from many platforms | Free, then $12.50 per account, billed yearly | Yes |
 | Lebesgue | Store profit and ad audits | Free, then $79 a month | On higher plans |
+| Punchy Mango | Small teams on several platforms | Free, then $29 a month | With approval |
 | Superside Pro | Creative reports at a fixed price | $499 a month | Creates new ads |
 | Hawky | Analysis of ad elements | Custom | On the highest plan |
 | Segwise | Apps and games | Custom | Creates new ads |
 | Northbeam | Cross-channel attribution | Custom | Sends signals to platforms |
 | Haus | Incrementality tests | Custom | No |
 | Polar Analytics | Store and marketing data | Price on request | With approval |
-| Punchy Mango | Small teams on several platforms | Free, then $29 a month | With approval |
 | GoMarble | Reports with next steps | $139 a month | From $399 a month |
 | Markifact | Automated reporting workflows | $79 a month | With approval |
 
@@ -136,6 +136,57 @@ Motion focuses on the features of an ad. Lebesgue adds product cost, discounts, 
 - **Made for stores:** service and B2B advertisers will miss relevant data.
 - **Creative analysis isn't the center:** tags are less detailed than in Motion.
 overall: Lebesgue suits small and medium stores that need a wider business view. Choose Superside Pro if creative reports are your main requirement.
+:::
+
+## Tools that connect reports with the next action
+
+These tools are useful if your analysis is clear but the next ad takes too long.
+
+::: tool mango
+best: Small teams that want an answer and a new ad in one chat
+Punchy Mango is an AI ad agent that works inside ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms and can read results, create media and prepare campaigns.
+You can ask which ads generated sales in the last 30 days, which ones spent money without a result, and then request a new image based on the best ad. The new ad stays paused until you approve it. The analysis is much simpler than Motion's. There are no visual dashboards, automatic tags, retention curves or attribution models, and it can't separate results by age or placement. History is limited to 90 days.
+* **Plain-language results:** compares spend, purchases and cost by ad.
+* **Media creation:** produces new images, videos and voiceovers.
+* **Launch preparation:** adds ads to campaigns after confirmation.
+* **Waste check:** points out ads with spend and no result.
++ **Low entry price:** the free plan covers one account, and Plus costs $29 a month.
++ **More ad platforms than Motion lists:** includes Google, Pinterest and Reddit.
++ **Short path to the next test:** no export to a separate production tool.
+- **No shareable creative dashboard:** unsuitable for larger review meetings.
+- **Limited evidence for causes:** it can show results but not isolate the effective element.
+- **No team logins:** shared work needs coordination.
+overall: Punchy Mango is an option for individuals and small teams with a few dozen ads. For 200 new ads a month, Motion or another specialized platform is a better choice.
+:::
+
+::: tool gomarble
+best: Weekly analysis with prepared account changes
+GoMarble's AI agents take over recurring analysis for paid media teams. They examine account performance, create reports, follow competitors and suggest actions for review.
+It's a useful alternative if your team wants an explanation of a change and a proposed response. Copilot costs $139 a month and is limited to read-only work for up to $50,000 in monthly ad spend. Operator costs $399 and can launch campaigns, change budgets and pause ads with approval, for up to $500,000. Creative breakdowns are included, but Motion offers more visual reporting for a dedicated creative team.
+* **Scheduled reports:** arrive in tools such as Slack or email.
+* **Root cause analysis:** connects a decline with campaigns or creatives.
+* **Competitor monitoring:** collects new ads from the Meta Ad Library.
+* **Audit trail:** records agent actions on Operator.
++ **Clear approval process:** changes are reviewed before publication.
++ **Reports include recommendations:** the next step is easier to assign.
+- **Higher plan needed for actions:** Copilot can't edit accounts.
+- **Spend limits:** growing advertisers may have to upgrade.
+overall: GoMarble suits performance teams that need regular analysis and controlled changes. If you only want creative reports, compare its cost with Superside Pro.
+:::
+
+::: tool markifact
+best: Automating recurring creative reports
+Markifact connects AI agents and automated workflows with more than 50 marketing platforms. It can analyze data, prepare campaigns and request approval in chat or Slack.
+Use it to send the five best and weakest ads to your team every Monday, together with a proposed change. The process has to be defined once and can then run on a schedule. Unlike Motion, Markifact doesn't provide a specialized view of video frames or creative tags. Pro starts at $79 a month with 3,000 credits and one user. Team starts at $249 with more credits and shared work.
+* **Workflow builder:** combines data, conditions and messages.
+* **Scheduled agents:** repeat an analysis without a new request.
+* **Execution log:** records completed steps.
+* **Chat access:** lets you start the same tasks from ChatGPT or Claude.
++ **No charge per ad account:** suitable for several small clients.
++ **Many integrations:** reports can include more than ad data.
+- **Requires a defined process:** unclear instructions lead to weak reports.
+- **Credit usage varies:** estimate the number of monthly actions.
+overall: Markifact is a good choice when creating the report takes most of your time. Teams that need to understand complex creative patterns should use a specialized analytics tool.
 :::
 
 ## Tools for detailed creative analysis
@@ -236,57 +287,6 @@ Its reports help you compare ads with orders, returns, inventory and margin. Tha
 - **Extensive setup:** plan time for definitions and checks.
 - **Not specialized in ad creative:** detailed video tags need another tool.
 overall: Polar is a good fit for growing stores with inconsistent data in several systems. It's too extensive if you only want to compare ads.
-:::
-
-## Tools that connect reports with the next action
-
-These tools are useful if your analysis is clear but the next ad takes too long.
-
-::: tool mango
-best: Small teams that want an answer and a new ad in one chat
-Punchy Mango is an AI ad agent that works inside ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms and can read results, create media and prepare campaigns.
-You can ask which ads generated sales in the last 30 days, which ones spent money without a result, and then request a new image based on the best ad. The new ad stays paused until you approve it. The analysis is much simpler than Motion's. There are no visual dashboards, automatic tags, retention curves or attribution models, and it can't separate results by age or placement. History is limited to 90 days.
-* **Plain-language results:** compares spend, purchases and cost by ad.
-* **Media creation:** produces new images, videos and voiceovers.
-* **Launch preparation:** adds ads to campaigns after confirmation.
-* **Waste check:** points out ads with spend and no result.
-+ **Low entry price:** the free plan covers one account, and Plus costs $29 a month.
-+ **More ad platforms than Motion lists:** includes Google, Pinterest and Reddit.
-+ **Short path to the next test:** no export to a separate production tool.
-- **No shareable creative dashboard:** unsuitable for larger review meetings.
-- **Limited evidence for causes:** it can show results but not isolate the effective element.
-- **No team logins:** shared work needs coordination.
-overall: Punchy Mango is an option for individuals and small teams with a few dozen ads. For 200 new ads a month, Motion or another specialized platform is a better choice.
-:::
-
-::: tool gomarble
-best: Weekly analysis with prepared account changes
-GoMarble's AI agents take over recurring analysis for paid media teams. They examine account performance, create reports, follow competitors and suggest actions for review.
-It's a useful alternative if your team wants an explanation of a change and a proposed response. Copilot costs $139 a month and is limited to read-only work for up to $50,000 in monthly ad spend. Operator costs $399 and can launch campaigns, change budgets and pause ads with approval, for up to $500,000. Creative breakdowns are included, but Motion offers more visual reporting for a dedicated creative team.
-* **Scheduled reports:** arrive in tools such as Slack or email.
-* **Root cause analysis:** connects a decline with campaigns or creatives.
-* **Competitor monitoring:** collects new ads from the Meta Ad Library.
-* **Audit trail:** records agent actions on Operator.
-+ **Clear approval process:** changes are reviewed before publication.
-+ **Reports include recommendations:** the next step is easier to assign.
-- **Higher plan needed for actions:** Copilot can't edit accounts.
-- **Spend limits:** growing advertisers may have to upgrade.
-overall: GoMarble suits performance teams that need regular analysis and controlled changes. If you only want creative reports, compare its cost with Superside Pro.
-:::
-
-::: tool markifact
-best: Automating recurring creative reports
-Markifact connects AI agents and automated workflows with more than 50 marketing platforms. It can analyze data, prepare campaigns and request approval in chat or Slack.
-Use it to send the five best and weakest ads to your team every Monday, together with a proposed change. The process has to be defined once and can then run on a schedule. Unlike Motion, Markifact doesn't provide a specialized view of video frames or creative tags. Pro starts at $79 a month with 3,000 credits and one user. Team starts at $249 with more credits and shared work.
-* **Workflow builder:** combines data, conditions and messages.
-* **Scheduled agents:** repeat an analysis without a new request.
-* **Execution log:** records completed steps.
-* **Chat access:** lets you start the same tasks from ChatGPT or Claude.
-+ **No charge per ad account:** suitable for several small clients.
-+ **Many integrations:** reports can include more than ad data.
-- **Requires a defined process:** unclear instructions lead to weak reports.
-- **Credit usage varies:** estimate the number of monthly actions.
-overall: Markifact is a good choice when creating the report takes most of your time. Teams that need to understand complex creative patterns should use a specialized analytics tool.
 :::
 
 ## Which Motion alternative should you choose?

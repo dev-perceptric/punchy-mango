@@ -61,6 +61,7 @@ Check the length in Google Ads or a spreadsheet. In Excel and Google Sheets, `=L
 | Keyword Tool | Find search phrases | Free, Pro from $68 billed yearly | No |
 | Google Keyword Planner | Check search volume | Free | No |
 | SpyFu | Study competitors' ads | $33 a month | Not its main task |
+| Punchy Mango | Create the paused campaign | Free, Plus $29 a month | Through your AI app |
 | Microsoft Copilot | Write and revise in a chat | Free | Yes |
 | Ahrefs Google Ads Copy Generator | Create quick ideas | Free | Yes |
 | StoryLab.ai | Generate lists of headlines | Free, Pro $15 a month | Yes |
@@ -69,7 +70,6 @@ Check the length in Google Ads or a spreadsheet. In Excel and Google Sheets, `=L
 | Adalysis | Test live ads | $149 a month | Yes |
 | Karooya | Preview combinations | Free preview tool | No |
 | PPC Ad Editor | Preview and approve ads | Free, Studio $149 a month | Yes |
-| Punchy Mango | Create the paused campaign | Free, Plus $29 a month | Through your AI app |
 
 ## Finding words for your headlines
 
@@ -119,6 +119,72 @@ An ad that a company has used for a long time may work well, although you can't 
 - **Estimates only:** success of an ad isn't visible.
 - **Limited local coverage:** small budgets may not appear.
 overall: SpyFu is worth one month in a competitive market. For a niche with few advertisers, searching Google manually is enough.
+:::
+
+## Testing, previewing and publishing headlines
+
+::: tool mango
+best: Creating a search campaign from headlines in an AI chat
+Punchy Mango lets ChatGPT, Claude or Cursor (now Grok Build) work with your ad accounts on Google and nine other platforms. The AI app writes the headlines, and Punchy Mango transfers the approved version to Google Ads.
+You can ask for the four headline types, remove weak lines and then create a campaign with keywords, descriptions and budget. It stays paused until you activate it. Later, you can check results by campaign, ad group and ad or find out whether Google rejected an ad. Data for single headlines isn't available, so use Google's asset report for that. The text of a live Google ad can't be edited through Punchy Mango either, so a change means creating a new ad.
+* **Search campaign setup:** uses the headlines from your conversation.
+* **Approval step:** shows the full content before creation.
+* **Rejected ad check:** reports the problem and the affected ad.
+* **Other platforms:** can adapt the message for social ads.
++ **No manual transfer:** useful for owners who avoid the Google Ads editor.
++ **Free plan:** enough to create a first campaign.
++ **Safe start:** no spend before activation.
+- **No headline report:** detailed analysis stays in Google Ads.
+- **Search campaigns only on Google:** Performance Max and Display aren't available.
+overall: Punchy Mango is helpful when the headlines are ready and you want to create the campaign in the same chat. For writing alone, a free assistant is sufficient.
+:::
+
+::: tool adalysis
+best: Replacing weak headlines with account data
+Adalysis is PPC management software for Google and Microsoft Ads. It audits accounts, monitors performance and has a strong focus on ad testing.
+It becomes useful after your ads have collected enough clicks. The software compares ads, reports significant differences and can suggest new text with AI. You can then replace a weak message for a documented reason instead of rewriting the complete ad. The price starts at $149 a month for up to $50,000 in monthly ad spend and includes all accounts and users. For a small campaign, Google's asset report provides a simpler answer at no cost.
+* **Ad testing:** compares versions across ad groups.
+* **AI text suggestions:** create replacements for weak ads.
+* **Audits and alerts:** find missing or disapproved ads.
+* **Bulk editing:** changes many ads in one process.
++ **Decisions from your data:** better than a general score.
++ **Unlimited accounts:** attractive for agencies.
++ **Long trial:** 30 days to collect results.
+- **High price for one account:** too expensive for small budgets.
+- **Needs traffic:** tests with few clicks show little.
+overall: Adalysis is best for agencies and larger accounts with many live ads. New advertisers don't need it to write their first 15 headlines.
+:::
+
+::: tool karooya
+best: Checking headline combinations without an account
+Karooya provides software for negative keywords and a separate free preview tool for responsive search ads. The preview shows how headlines, descriptions and assets look on desktop and mobile.
+Enter your lines and compare different orders. This quickly reveals repeated information, such as "New Tires in Your Driveway" beside "We Come to Your Driveway". You can also share the preview with a colleague. It doesn't write or rate text, so use it after an AI generator. The prices on Karooya's website relate to the negative keyword tool, which isn't necessary for the preview.
+* **Desktop and mobile view:** shows both common layouts.
+* **Asset preview:** includes sitelinks and other additions.
+* **Shareable link:** helps with a simple review.
+* **Editable fields:** updates the ad while you type.
++ **Completely free preview:** no subscription is needed.
++ **Shows repetition clearly:** more useful than a list of lines.
++ **Fast:** suitable for a last check.
+- **No AI writing:** content must come from another source.
+- **Manual combinations:** it can't show every version automatically.
+overall: Use Karooya's preview before publishing any larger set of headlines. It's simple, but it finds problems that generators miss.
+:::
+
+::: tool ppcadeditor
+best: Getting headlines approved by clients or managers
+PPC Ad Editor creates realistic ad mockups for Google, Microsoft, Meta, LinkedIn and other platforms. It's intended for agencies and teams with an approval process.
+Its AI assistant, Albert, drafts an ad from a business description or website. The editor marks headlines that are too long and updates the preview while you type. Reviewers can comment on a specific line through a link and don't need an account. According to the website, the formats, sharing and comments are included in the free plan, while Studio costs $149 a month for the complete approval process. Only one AI draft is free without signing in.
+* **Fifteen formats:** adapts previews to several channels.
+* **Length check:** reports headlines above the limit.
+* **Line comments:** collect precise feedback.
+* **Export:** prepares approved ads for Google Ads Editor.
++ **Clear review process:** avoids comments in several spreadsheets.
++ **Useful free editor:** available without a full subscription.
++ **No access to the ad account needed:** suitable for proposals.
+- **Expensive Studio plan:** mainly worthwhile for agencies.
+- **No performance prediction:** approval doesn't mean the ad will work.
+overall: PPC Ad Editor is the best option if several people must approve an ad. For your own small campaign, Karooya's preview is enough.
 :::
 
 ## Writing headlines with AI
@@ -201,72 +267,6 @@ This is the most direct option, because the editor counts characters, shows a pr
 - **Generic suggestions:** important facts may be missing.
 - **Automated text needs control:** review the settings and results.
 overall: Google Ads should be your final editor. Prepare your own facts and main ideas before you accept suggestions.
-:::
-
-## Testing, previewing and publishing headlines
-
-::: tool adalysis
-best: Replacing weak headlines with account data
-Adalysis is PPC management software for Google and Microsoft Ads. It audits accounts, monitors performance and has a strong focus on ad testing.
-It becomes useful after your ads have collected enough clicks. The software compares ads, reports significant differences and can suggest new text with AI. You can then replace a weak message for a documented reason instead of rewriting the complete ad. The price starts at $149 a month for up to $50,000 in monthly ad spend and includes all accounts and users. For a small campaign, Google's asset report provides a simpler answer at no cost.
-* **Ad testing:** compares versions across ad groups.
-* **AI text suggestions:** create replacements for weak ads.
-* **Audits and alerts:** find missing or disapproved ads.
-* **Bulk editing:** changes many ads in one process.
-+ **Decisions from your data:** better than a general score.
-+ **Unlimited accounts:** attractive for agencies.
-+ **Long trial:** 30 days to collect results.
-- **High price for one account:** too expensive for small budgets.
-- **Needs traffic:** tests with few clicks show little.
-overall: Adalysis is best for agencies and larger accounts with many live ads. New advertisers don't need it to write their first 15 headlines.
-:::
-
-::: tool karooya
-best: Checking headline combinations without an account
-Karooya provides software for negative keywords and a separate free preview tool for responsive search ads. The preview shows how headlines, descriptions and assets look on desktop and mobile.
-Enter your lines and compare different orders. This quickly reveals repeated information, such as "New Tires in Your Driveway" beside "We Come to Your Driveway". You can also share the preview with a colleague. It doesn't write or rate text, so use it after an AI generator. The prices on Karooya's website relate to the negative keyword tool, which isn't necessary for the preview.
-* **Desktop and mobile view:** shows both common layouts.
-* **Asset preview:** includes sitelinks and other additions.
-* **Shareable link:** helps with a simple review.
-* **Editable fields:** updates the ad while you type.
-+ **Completely free preview:** no subscription is needed.
-+ **Shows repetition clearly:** more useful than a list of lines.
-+ **Fast:** suitable for a last check.
-- **No AI writing:** content must come from another source.
-- **Manual combinations:** it can't show every version automatically.
-overall: Use Karooya's preview before publishing any larger set of headlines. It's simple, but it finds problems that generators miss.
-:::
-
-::: tool ppcadeditor
-best: Getting headlines approved by clients or managers
-PPC Ad Editor creates realistic ad mockups for Google, Microsoft, Meta, LinkedIn and other platforms. It's intended for agencies and teams with an approval process.
-Its AI assistant, Albert, drafts an ad from a business description or website. The editor marks headlines that are too long and updates the preview while you type. Reviewers can comment on a specific line through a link and don't need an account. According to the website, the formats, sharing and comments are included in the free plan, while Studio costs $149 a month for the complete approval process. Only one AI draft is free without signing in.
-* **Fifteen formats:** adapts previews to several channels.
-* **Length check:** reports headlines above the limit.
-* **Line comments:** collect precise feedback.
-* **Export:** prepares approved ads for Google Ads Editor.
-+ **Clear review process:** avoids comments in several spreadsheets.
-+ **Useful free editor:** available without a full subscription.
-+ **No access to the ad account needed:** suitable for proposals.
-- **Expensive Studio plan:** mainly worthwhile for agencies.
-- **No performance prediction:** approval doesn't mean the ad will work.
-overall: PPC Ad Editor is the best option if several people must approve an ad. For your own small campaign, Karooya's preview is enough.
-:::
-
-::: tool mango
-best: Creating a search campaign from headlines in an AI chat
-Punchy Mango lets ChatGPT, Claude or Cursor (now Grok Build) work with your ad accounts on Google and nine other platforms. The AI app writes the headlines, and Punchy Mango transfers the approved version to Google Ads.
-You can ask for the four headline types, remove weak lines and then create a campaign with keywords, descriptions and budget. It stays paused until you activate it. Later, you can check results by campaign, ad group and ad or find out whether Google rejected an ad. Data for single headlines isn't available, so use Google's asset report for that. The text of a live Google ad can't be edited through Punchy Mango either, so a change means creating a new ad.
-* **Search campaign setup:** uses the headlines from your conversation.
-* **Approval step:** shows the full content before creation.
-* **Rejected ad check:** reports the problem and the affected ad.
-* **Other platforms:** can adapt the message for social ads.
-+ **No manual transfer:** useful for owners who avoid the Google Ads editor.
-+ **Free plan:** enough to create a first campaign.
-+ **Safe start:** no spend before activation.
-- **No headline report:** detailed analysis stays in Google Ads.
-- **Search campaigns only on Google:** Performance Max and Display aren't available.
-overall: Punchy Mango is helpful when the headlines are ready and you want to create the campaign in the same chat. For writing alone, a free assistant is sufficient.
 :::
 
 ## A simple process for 15 good headlines

@@ -52,6 +52,7 @@ Staying with WordStream makes sense if you want a free check once or twice a yea
 
 | Tool | Best for | Starting price | Replaces |
 |---|---|---|---|
+| Punchy Mango | Checks and ad creation in a chat | Free, then $29 a month | Report and repairs |
 | TrueClicks | Continuous account audits | Free up to $50,000 monthly ad spend | Grader |
 | SEISO | Free monthly reports | Free, then $99 a month | Grader |
 | Adzooma | Google, Meta and Microsoft in one report | Free, then $69 a month | Grader |
@@ -62,9 +63,60 @@ Staying with WordStream makes sense if you want a free check once or twice a yea
 | Semrush | Competitors' keywords | $99 a month | Keyword tool |
 | PaidSync | Ranked fixes | Free, then $25 a month | Report and repairs |
 | Adspirer | Building campaigns | Free, then $49 a month | Report and repairs |
-| Punchy Mango | Checks and ad creation in a chat | Free, then $29 a month | Report and repairs |
 | Shown | Automated campaigns | $29 a month | Managed service |
 | BrightBid | Software with specialists | Quote | Managed service |
+
+## For fixing problems and managing campaigns yourself
+
+These products connect to your ad accounts and work through a chat. They're alternatives for people who've read enough reports and want the next step prepared.
+
+::: tool mango
+best: Small businesses that need account checks and new ads
+Punchy Mango adds an advertising agent to ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms, including Google, Meta, Microsoft, TikTok and LinkedIn, and combines campaign management with image, video and voice creation.
+You ask for a check, and it reviews up to 90 days of results. It reports rejected ads, broken links, tracking problems and spend without results, then prepares a correction for your approval. Compared with WordStream's graders, it covers more platforms and can act on what it finds. It doesn't produce a score or benchmarks, and search advertising is a weak area: it can't show search terms or add negative keywords. On the free plan, you can connect one ad account and use 15 tasks a month.
+* **Account check:** looks for errors and wasted spend on request.
+* **Approval step:** nothing is changed without your confirmation.
+* **Creative production:** offers 29 AI models and shows the cost first.
+* **Daily limit:** starts at $50 per ad account and can only be raised by you.
++ **Works in a familiar app:** there's no separate dashboard to learn.
++ **Fixed monthly price:** the fee doesn't rise with ad spend.
+- **Limited keyword work:** Google specialists will need another tool.
+- **No automatic monitoring:** you have to request each check.
+- **No score:** it's harder to track progress as one number.
+overall: Punchy Mango suits owners who advertise on several platforms and also need creatives. It isn't a direct replacement for the grader or the keyword tool.
+:::
+
+::: tool paidsync
+best: Audit findings that come with a prepared correction
+PaidSync is an AI agent for paid advertising on 14 platforms, including Google, Meta, Microsoft, LinkedIn and TikTok. It works in its own app and in assistants such as Claude and ChatGPT. Agencies, online stores and local businesses are its main audiences.
+It reads connected accounts, ranks problems by the money involved and writes the change. For example, it can list search terms without conversions and prepare them as negative keywords. In the app, you approve each fix before it's applied, and changes are logged with an undo option where possible. That goes further than WordStream's list of recommendations. The free plan has 30 tasks a month and Plus has 150 for $25, with one task covering either a change or four lookups.
+* **Scored account audit:** covers search terms, budgets, bids and Quality Score.
+* **Negative keywords:** adds selected terms as one change.
+* **Slack reports:** sends daily summaries and alerts.
++ **Money-based ranking:** larger problems appear first.
++ **Low entry price:** Plus includes unlimited ad accounts.
++ **Wide platform coverage:** useful when Google is only one of your channels.
+- **Small free allowance:** a thorough audit can use many of the 30 tasks.
+- **One seat below Team:** shared work costs $249 a month.
+- **No industry benchmark:** it doesn't compare you with similar companies.
+overall: PaidSync is a good fit if you want recommendations and corrections in one place. Choose a grader if you need a score to show someone else.
+:::
+
+::: tool adspirer
+best: Turning keyword research into a finished campaign
+Adspirer creates and monitors campaigns on six platforms: Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You use the agent in ChatGPT, Claude, Slack or email. It's intended for teams that launch campaigns and don't want to work through each platform's setup screens.
+WordStream's keyword tool ends with a list. Adspirer retrieves live volume and cost data from Google Keyword Planner, groups the terms, writes headlines within Google's length limits and creates a paused campaign. You review it before launch. It can also find keywords that spent money without conversions and show the actual search terms. The free plan includes 15 tasks a month, and Plus costs $49 for 150. A full launch uses several tasks.
+* **Keyword research:** provides volume, cost and competition for a business description.
+* **Campaign creation:** supports Search, Performance Max, Display and other Google formats.
+* **Wasted spend analysis:** applies your own threshold to keywords.
+* **Memory:** stores targets and brand rules for later work.
++ **Less manual setup:** research, ad text and structure are created together.
++ **Safe starting status:** new campaigns are paused.
++ **No deletion:** the agent can't delete existing campaigns.
+- **Usage limits:** frequent questions and launches share one allowance.
+- **Clear briefs required:** vague instructions lead to more revisions.
+overall: Adspirer is the best choice here for launching new search campaigns. If your campaigns already exist and only need checking, an audit tool is simpler.
+:::
 
 ## Alternatives to the Google Ads grader
 
@@ -196,58 +248,6 @@ WordStream suggests keywords related to a phrase. Semrush's Advertising Research
 - **Separate toolkits:** an existing SEO plan may not include these features.
 - **High price for keyword ideas alone:** the value lies in the competitor data.
 overall: Semrush is worth considering before a larger launch in a crowded market. Small local advertisers rarely need this level of competitor research.
-:::
-
-## For fixing problems and managing campaigns yourself
-
-These products connect to your ad accounts and work through a chat. They're alternatives for people who've read enough reports and want the next step prepared.
-
-::: tool paidsync
-best: Audit findings that come with a prepared correction
-PaidSync is an AI agent for paid advertising on 14 platforms, including Google, Meta, Microsoft, LinkedIn and TikTok. It works in its own app and in assistants such as Claude and ChatGPT. Agencies, online stores and local businesses are its main audiences.
-It reads connected accounts, ranks problems by the money involved and writes the change. For example, it can list search terms without conversions and prepare them as negative keywords. In the app, you approve each fix before it's applied, and changes are logged with an undo option where possible. That goes further than WordStream's list of recommendations. The free plan has 30 tasks a month and Plus has 150 for $25, with one task covering either a change or four lookups.
-* **Scored account audit:** covers search terms, budgets, bids and Quality Score.
-* **Negative keywords:** adds selected terms as one change.
-* **Slack reports:** sends daily summaries and alerts.
-+ **Money-based ranking:** larger problems appear first.
-+ **Low entry price:** Plus includes unlimited ad accounts.
-+ **Wide platform coverage:** useful when Google is only one of your channels.
-- **Small free allowance:** a thorough audit can use many of the 30 tasks.
-- **One seat below Team:** shared work costs $249 a month.
-- **No industry benchmark:** it doesn't compare you with similar companies.
-overall: PaidSync is a good fit if you want recommendations and corrections in one place. Choose a grader if you need a score to show someone else.
-:::
-
-::: tool adspirer
-best: Turning keyword research into a finished campaign
-Adspirer creates and monitors campaigns on six platforms: Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads. You use the agent in ChatGPT, Claude, Slack or email. It's intended for teams that launch campaigns and don't want to work through each platform's setup screens.
-WordStream's keyword tool ends with a list. Adspirer retrieves live volume and cost data from Google Keyword Planner, groups the terms, writes headlines within Google's length limits and creates a paused campaign. You review it before launch. It can also find keywords that spent money without conversions and show the actual search terms. The free plan includes 15 tasks a month, and Plus costs $49 for 150. A full launch uses several tasks.
-* **Keyword research:** provides volume, cost and competition for a business description.
-* **Campaign creation:** supports Search, Performance Max, Display and other Google formats.
-* **Wasted spend analysis:** applies your own threshold to keywords.
-* **Memory:** stores targets and brand rules for later work.
-+ **Less manual setup:** research, ad text and structure are created together.
-+ **Safe starting status:** new campaigns are paused.
-+ **No deletion:** the agent can't delete existing campaigns.
-- **Usage limits:** frequent questions and launches share one allowance.
-- **Clear briefs required:** vague instructions lead to more revisions.
-overall: Adspirer is the best choice here for launching new search campaigns. If your campaigns already exist and only need checking, an audit tool is simpler.
-:::
-
-::: tool mango
-best: Small businesses that need account checks and new ads
-Punchy Mango adds an advertising agent to ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms, including Google, Meta, Microsoft, TikTok and LinkedIn, and combines campaign management with image, video and voice creation.
-You ask for a check, and it reviews up to 90 days of results. It reports rejected ads, broken links, tracking problems and spend without results, then prepares a correction for your approval. Compared with WordStream's graders, it covers more platforms and can act on what it finds. It doesn't produce a score or benchmarks, and search advertising is a weak area: it can't show search terms or add negative keywords. On the free plan, you can connect one ad account and use 15 tasks a month.
-* **Account check:** looks for errors and wasted spend on request.
-* **Approval step:** nothing is changed without your confirmation.
-* **Creative production:** offers 29 AI models and shows the cost first.
-* **Daily limit:** starts at $50 per ad account and can only be raised by you.
-+ **Works in a familiar app:** there's no separate dashboard to learn.
-+ **Fixed monthly price:** the fee doesn't rise with ad spend.
-- **Limited keyword work:** Google specialists will need another tool.
-- **No automatic monitoring:** you have to request each check.
-- **No score:** it's harder to track progress as one number.
-overall: Punchy Mango suits owners who advertise on several platforms and also need creatives. It isn't a direct replacement for the grader or the keyword tool.
 :::
 
 ## Alternatives to LocaliQ's managed service

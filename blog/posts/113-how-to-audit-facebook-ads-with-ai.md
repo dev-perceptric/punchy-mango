@@ -166,10 +166,10 @@ The tools are grouped by the part of the audit they support. You can complete th
 
 | Tool | Best for | Starting price | Can change ads |
 |---|---|---|---|
+| Punchy Mango | Account errors in a chat | Free, then $29 a month | With approval |
 | Meta Ads Manager | Tracking and manual review | Free | Yes |
 | RedTrack | Tracking across channels | $169 a month | With rules |
 | Ryze AI | Several client accounts | $89 a month | With approval |
-| Punchy Mango | Account errors in a chat | Free, then $29 a month | With approval |
 | Meta Ads Analyzer | Free analysis with Claude Code | Free | No |
 | Pipeboard | Detailed custom questions | Free, then $29.90 a month | Yes |
 | Meta's ads MCP server | Direct access to Meta data | No price listed | Yes |
@@ -182,6 +182,23 @@ The tools are grouped by the part of the audit they support. You can complete th
 ## Tools for tracking and account checks
 
 Use this group for step 1 and for problems that affect the whole account.
+
+::: tool mango
+best: Finding rejected ads, broken links and wasted spend in one check
+Punchy Mango adds advertising functions to ChatGPT, Claude or Cursor (now Grok Build). It works with Meta and nine other platforms and can review results, prepare account changes and create new images or videos. Its main users are small teams and business owners who prefer a conversation to Ads Manager.
+It's useful for steps 1, 5 and 6. The check covers up to 90 days and looks for tracking problems, rejected ads, links that don't work and spend without results. You approve each correction individually. It provides results by campaign, ad set and ad, but not by placement or age, so the breakdown analysis in step 4 needs Ads Manager. Catalog campaigns aren't supported.
+* **Technical check:** combines ads, links and tracking.
+* **Fix proposals:** show what would change before approval.
+* **Replacement creative:** makes images and videos with a stated price.
+* **Account spending limit:** begins at $50 a day.
++ **Clear next steps:** findings and corrections stay in one chat.
++ **No unapproved edits:** each change requires confirmation.
++ **Free monthly use:** one account and 15 tasks are included.
+- **No detailed breakdowns:** frequency, placement and age data are missing.
+- **No dashboard:** you can't create a permanent visual report.
+- **No A/B tests:** formal experiments have to be set up in Meta.
+overall: Punchy Mango suits owners who want to find and correct common errors. For a deep analysis of creative or delivery, combine it with Ads Manager.
+:::
 
 ::: tool metaads
 best: Confirming the audit in Meta's own interface
@@ -228,23 +245,6 @@ Its checks include possible duplicate conversions, creative fatigue, audience ov
 - **Credit allowance:** intensive agent use is limited.
 - **Less economical for one store:** the fee is aimed at regular management.
 overall: Ryze AI fits agencies that need repeatable audits across clients. For one small account, Ads Manager and an AI assistant cost less.
-:::
-
-::: tool mango
-best: Finding rejected ads, broken links and wasted spend in one check
-Punchy Mango adds advertising functions to ChatGPT, Claude or Cursor (now Grok Build). It works with Meta and nine other platforms and can review results, prepare account changes and create new images or videos. Its main users are small teams and business owners who prefer a conversation to Ads Manager.
-It's useful for steps 1, 5 and 6. The check covers up to 90 days and looks for tracking problems, rejected ads, links that don't work and spend without results. You approve each correction individually. It provides results by campaign, ad set and ad, but not by placement or age, so the breakdown analysis in step 4 needs Ads Manager. Catalog campaigns aren't supported.
-* **Technical check:** combines ads, links and tracking.
-* **Fix proposals:** show what would change before approval.
-* **Replacement creative:** makes images and videos with a stated price.
-* **Account spending limit:** begins at $50 a day.
-+ **Clear next steps:** findings and corrections stay in one chat.
-+ **No unapproved edits:** each change requires confirmation.
-+ **Free monthly use:** one account and 15 tasks are included.
-- **No detailed breakdowns:** frequency, placement and age data are missing.
-- **No dashboard:** you can't create a permanent visual report.
-- **No A/B tests:** formal experiments have to be set up in Meta.
-overall: Punchy Mango suits owners who want to find and correct common errors. For a deep analysis of creative or delivery, combine it with Ads Manager.
 :::
 
 ## Tools for questions about account data

@@ -193,21 +193,6 @@ overall: Hemingway is a useful final check that takes a minute. It isn't needed 
 
 ## For asking the ad account directly
 
-::: tool metamcp
-best: Reports without an export or a third company
-Meta's ads MCP server is a hosted connection between Meta ads and AI agents. Once it's added to an assistant that supports it, such as Claude, you can ask for results in the chat.
-This removes step 1. You can ask for last month's spend and bookings and give the writing rules from step 2 in the same message. The server also reads tracking quality and the activity log, so it can show whether a change in the account explains a change in results. It can edit campaigns too. If you only want reports, block the editing functions in your assistant and in Meta's Business Settings.
-* **Reporting tools:** retrieve results for campaigns, ad sets and ads.
-* **Activity log:** lists changes made in the account.
-* **Signal checks:** show the condition of your tracking data.
-+ **Direct connection:** data goes from Meta to your assistant.
-+ **More context than a CSV:** settings and history are included.
-- **Not available everywhere:** Meta is adding ad accounts gradually.
-- **Technical documentation:** the guides address developers.
-- **Meta data only:** you can't add Google or your booking system.
-overall: Try Meta's server if your account has access and you report regularly. Otherwise, the export gives you the same main figures.
-:::
-
 ::: tool mango
 best: A plain summary combined with a check for problems
 Punchy Mango is an AI agent for paid ads on Meta and nine other platforms. You use it in ChatGPT, Claude or Cursor (now Grok Build), and it reads up to 90 days of results.
@@ -221,6 +206,21 @@ Ask it to explain the last 30 days in five sentences and to list anything that's
 - **No shareable report:** clients can't open a page or a chart.
 - **Limited metrics:** no reach, frequency, or breakdown by age and place.
 overall: Punchy Mango suits owners who want to understand and fix their own account. For regular reports to other people, choose Data Bloo or Porter Metrics.
+:::
+
+::: tool metamcp
+best: Reports without an export or a third company
+Meta's ads MCP server is a hosted connection between Meta ads and AI agents. Once it's added to an assistant that supports it, such as Claude, you can ask for results in the chat.
+This removes step 1. You can ask for last month's spend and bookings and give the writing rules from step 2 in the same message. The server also reads tracking quality and the activity log, so it can show whether a change in the account explains a change in results. It can edit campaigns too. If you only want reports, block the editing functions in your assistant and in Meta's Business Settings.
+* **Reporting tools:** retrieve results for campaigns, ad sets and ads.
+* **Activity log:** lists changes made in the account.
+* **Signal checks:** show the condition of your tracking data.
++ **Direct connection:** data goes from Meta to your assistant.
++ **More context than a CSV:** settings and history are included.
+- **Not available everywhere:** Meta is adding ad accounts gradually.
+- **Technical documentation:** the guides address developers.
+- **Meta data only:** you can't add Google or your booking system.
+overall: Try Meta's server if your account has access and you report regularly. Otherwise, the export gives you the same main figures.
 :::
 
 ::: tool metaanalyzer

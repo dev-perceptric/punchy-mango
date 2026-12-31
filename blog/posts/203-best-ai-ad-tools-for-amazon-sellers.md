@@ -48,6 +48,7 @@ The campaign changes from a loss to a profit without a different bid. To get the
 | PickFu | Testing main images | From $1 per answer | Images |
 | Soona | Professional product photos | $149 plus $39 per photo | Images |
 | Ecomtent | Content for larger catalogs | $599 a month | Images and listings |
+| Punchy Mango | Amazon plus other ad platforms | Free, then $29 a month | Campaigns |
 | ZonGuru Helix | Rewriting one listing | $49 once or $149 a month | Listings |
 | Data Dive | Niche and keyword research | $39 a month | Research |
 | sellerboard | Profit and stock planning | $15 a month, billed yearly | Finance |
@@ -55,7 +56,6 @@ The campaign changes from a loss to a profit without a different bid. To get the
 | Amazon Ads console | Campaign basics and full control | Ad spend only | Campaigns |
 | Marketplace Ad Pros | Managing Amazon Ads in a chat | $10 a week | Campaigns |
 | Helium 10 | An all-in-one seller suite | $129 a month | Several |
-| Punchy Mango | Amazon plus other ad platforms | Free, then $29 a month | Campaigns |
 | Levanta | Creator and affiliate sales | Price after a demo | External traffic |
 
 ## Product images
@@ -100,6 +100,64 @@ You can improve several parts of a listing together and publish approved content
 - **Too expensive for small sellers:** a monthly plan covers 25 products.
 - **Factual review is necessary:** AI can change measurements or details.
 overall: Ecomtent fits established brands with many weak listings. For one product, combine Soona, PickFu and a single ZonGuru rebuild.
+:::
+
+## Amazon Ads and campaign management
+
+::: tool mango
+best: Managing a simple Amazon campaign alongside other channels
+Punchy Mango is an advertising agent in ChatGPT, Claude or Cursor (now Grok Build). It works with Amazon, Meta, Google, Pinterest and six other platforms.
+On Amazon, it can create a Sponsored Products campaign with keywords or automatic targeting and one bid. It's paused until you approve and activate it. You can also compare spend and results from Amazon with other channels in the same conversation. Search term reports, negative keywords and advanced bid strategies aren't available. These functions are essential for detailed Amazon optimization, so use Amazon's console or a specialist for ongoing work.
+* **Sponsored Products setup:** creates a basic campaign from a chat.
+* **Cross-platform results:** compares up to 90 days of ad data.
+* **Creative production:** makes images and videos for channels outside Amazon.
++ **Useful for several platforms:** one conversation covers ten ad networks.
++ **Clear cost control:** new campaigns start paused with a daily account limit.
+- **Limited Amazon functions:** no search term or negative keyword management.
+- **No stock or profit data:** combine it with sellerboard.
+overall: Punchy Mango suits sellers who also advertise on Meta, Google or Pinterest. If you use only Amazon Ads, Marketplace Ad Pros is the better choice.
+:::
+
+::: tool amazonads
+best: Running Sponsored Products with full control
+The Amazon Ads console manages Sponsored Products, Sponsored Brands, Sponsored Display and other formats. There's no software fee, and it provides Amazon's most complete set of campaign controls.
+For a new product, begin with an automatic campaign and review the search term report after about two weeks. Move relevant terms with orders into a manual campaign and add unsuitable searches as negative keywords. The successful terms can also improve the listing, because they show how customers describe the product. Amazon's creative tools can produce images and videos for formats that support them.
+* **Automatic targeting:** discovers searches and products.
+* **Search term reports:** connect customer searches with clicks and orders.
+* **AI creative tools:** generate images and videos for selected ad types.
++ **All main functions included:** no external platform is required.
++ **Best source of customer searches:** the data comes from actual ad activity.
+- **Manual work increases with catalog size:** frequent bid changes take time.
+- **Suggested bids ignore your margin:** calculate your own limit.
+overall: Every seller should understand the Amazon Ads console before adding automation. It's sufficient for a small number of products and campaigns.
+:::
+
+::: tool marketplaceadpros
+best: Managing Amazon campaigns in Claude or ChatGPT
+Marketplace Ad Pros connects Amazon Ads and Seller Central or Vendor Central to AI assistants. It provides access to campaigns, search terms, orders, inventory and listings.
+You can ask for searches with high spend and no orders, then approve them as negative keywords. The tool can also consider stock before it suggests a higher budget. Editing is disabled until you turn it on. AI Connect costs $10 a week or $39 a month and includes 500 questions a week. The more automated Optimization Suite starts at $179 a month and is intended for sellers who want ongoing campaign management.
+* **Search term analysis:** finds waste and new keyword opportunities.
+* **Inventory context:** relates campaign decisions to available stock.
+* **Approved changes:** updates bids, budgets, keywords and negatives.
++ **Specialized in Amazon:** it covers more functions than general ad assistants.
++ **Weekly payment:** you can evaluate it with limited cost.
+- **Usage limit:** detailed analyses consume weekly questions.
+- **Requires clear instructions:** users should understand Amazon metrics.
+overall: Marketplace Ad Pros is the strongest option here for Amazon Ads in an AI chat. It's a better fit than Punchy Mango for detailed optimization.
+:::
+
+::: tool helium10
+best: Combining research, rankings and advertising in one suite
+Helium 10 is a large software suite for Amazon and other marketplaces. It includes product and keyword research, listing tools, rank tracking, inventory data and advertising functions.
+Its advantage is context. If ad sales decline, you can check whether a competitor changed its price, the organic position fell or the listing lost relevance. Platinum costs $129 a month and covers the basics. Diamond costs $359 and adds the AI connector, the AI agent and broader ad management. Calculate which functions you'll use, because two smaller tools may cost considerably less.
+* **Keyword research:** finds demand and competitor rankings.
+* **Rank tracking:** shows changes in organic visibility.
+* **Ads management:** offers rules, analysis and campaign tools on higher plans.
++ **Broad data set:** listing, market and advertising information are connected.
++ **Helpful for finding causes:** it considers more than campaign metrics.
+- **High price for AI functions:** the connector requires Diamond.
+- **Large interface:** new users need time to find the relevant tools.
+overall: Helium 10 suits full-time sellers who use several modules every week. If you need only profit data or a listing rewrite, choose a specialist.
 :::
 
 ## Listing text and keyword research
@@ -160,64 +218,6 @@ You can ask which advertised products may run out within ten days or which items
 - **One user in the plan:** a team needs an agreed access process.
 - **More data than beginners need:** simple dashboards are easier to read.
 overall: DataDoe suits experienced sellers with recurring questions that sellerboard can't answer. Start with the 14-day trial and a defined list of reports.
-:::
-
-## Amazon Ads and campaign management
-
-::: tool amazonads
-best: Running Sponsored Products with full control
-The Amazon Ads console manages Sponsored Products, Sponsored Brands, Sponsored Display and other formats. There's no software fee, and it provides Amazon's most complete set of campaign controls.
-For a new product, begin with an automatic campaign and review the search term report after about two weeks. Move relevant terms with orders into a manual campaign and add unsuitable searches as negative keywords. The successful terms can also improve the listing, because they show how customers describe the product. Amazon's creative tools can produce images and videos for formats that support them.
-* **Automatic targeting:** discovers searches and products.
-* **Search term reports:** connect customer searches with clicks and orders.
-* **AI creative tools:** generate images and videos for selected ad types.
-+ **All main functions included:** no external platform is required.
-+ **Best source of customer searches:** the data comes from actual ad activity.
-- **Manual work increases with catalog size:** frequent bid changes take time.
-- **Suggested bids ignore your margin:** calculate your own limit.
-overall: Every seller should understand the Amazon Ads console before adding automation. It's sufficient for a small number of products and campaigns.
-:::
-
-::: tool marketplaceadpros
-best: Managing Amazon campaigns in Claude or ChatGPT
-Marketplace Ad Pros connects Amazon Ads and Seller Central or Vendor Central to AI assistants. It provides access to campaigns, search terms, orders, inventory and listings.
-You can ask for searches with high spend and no orders, then approve them as negative keywords. The tool can also consider stock before it suggests a higher budget. Editing is disabled until you turn it on. AI Connect costs $10 a week or $39 a month and includes 500 questions a week. The more automated Optimization Suite starts at $179 a month and is intended for sellers who want ongoing campaign management.
-* **Search term analysis:** finds waste and new keyword opportunities.
-* **Inventory context:** relates campaign decisions to available stock.
-* **Approved changes:** updates bids, budgets, keywords and negatives.
-+ **Specialized in Amazon:** it covers more functions than general ad assistants.
-+ **Weekly payment:** you can evaluate it with limited cost.
-- **Usage limit:** detailed analyses consume weekly questions.
-- **Requires clear instructions:** users should understand Amazon metrics.
-overall: Marketplace Ad Pros is the strongest option here for Amazon Ads in an AI chat. It's a better fit than Punchy Mango for detailed optimization.
-:::
-
-::: tool helium10
-best: Combining research, rankings and advertising in one suite
-Helium 10 is a large software suite for Amazon and other marketplaces. It includes product and keyword research, listing tools, rank tracking, inventory data and advertising functions.
-Its advantage is context. If ad sales decline, you can check whether a competitor changed its price, the organic position fell or the listing lost relevance. Platinum costs $129 a month and covers the basics. Diamond costs $359 and adds the AI connector, the AI agent and broader ad management. Calculate which functions you'll use, because two smaller tools may cost considerably less.
-* **Keyword research:** finds demand and competitor rankings.
-* **Rank tracking:** shows changes in organic visibility.
-* **Ads management:** offers rules, analysis and campaign tools on higher plans.
-+ **Broad data set:** listing, market and advertising information are connected.
-+ **Helpful for finding causes:** it considers more than campaign metrics.
-- **High price for AI functions:** the connector requires Diamond.
-- **Large interface:** new users need time to find the relevant tools.
-overall: Helium 10 suits full-time sellers who use several modules every week. If you need only profit data or a listing rewrite, choose a specialist.
-:::
-
-::: tool mango
-best: Managing a simple Amazon campaign alongside other channels
-Punchy Mango is an advertising agent in ChatGPT, Claude or Cursor (now Grok Build). It works with Amazon, Meta, Google, Pinterest and six other platforms.
-On Amazon, it can create a Sponsored Products campaign with keywords or automatic targeting and one bid. It's paused until you approve and activate it. You can also compare spend and results from Amazon with other channels in the same conversation. Search term reports, negative keywords and advanced bid strategies aren't available. These functions are essential for detailed Amazon optimization, so use Amazon's console or a specialist for ongoing work.
-* **Sponsored Products setup:** creates a basic campaign from a chat.
-* **Cross-platform results:** compares up to 90 days of ad data.
-* **Creative production:** makes images and videos for channels outside Amazon.
-+ **Useful for several platforms:** one conversation covers ten ad networks.
-+ **Clear cost control:** new campaigns start paused with a daily account limit.
-- **Limited Amazon functions:** no search term or negative keyword management.
-- **No stock or profit data:** combine it with sellerboard.
-overall: Punchy Mango suits sellers who also advertise on Meta, Google or Pinterest. If you use only Amazon Ads, Marketplace Ad Pros is the better choice.
 :::
 
 ## Traffic from creators

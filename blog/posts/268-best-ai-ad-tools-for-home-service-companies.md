@@ -44,8 +44,8 @@ Take a heating company as an example. An emergency visit brings in $380, a yearl
 | Thumbtack | Filling open days | Pay per lead | Marketplace |
 | Nextdoor Ads | Work in one neighborhood | $3 a day suggested | Ad platform |
 | Microsoft Advertising | Extra search volume | Pay per click | Ad platform |
-| CompanyCam | Before-and-after photos | $63 a month, billed yearly | Ad material |
 | Punchy Mango | Running ads from a chat | Free, then $29 a month | Ad management |
+| CompanyCam | Before-and-after photos | $63 a month, billed yearly | Ad material |
 | ClickCease | Expensive search markets | $149 a month | Click protection |
 | CallRail | Call tracking | $55 a month | Measurement |
 | Hatch | Answering leads and open estimates | Custom | Follow-up |
@@ -132,22 +132,6 @@ overall: Use Microsoft Advertising to extend a profitable Google account. It isn
 
 ## Tools for creating and controlling ads
 
-::: tool companycam
-best: Collecting before-and-after photos from every job
-CompanyCam is a photo documentation app for contractors. Crews take pictures and videos on site, and the app adds the time and location and stores them in the right project.
-Large projects are sold on proof, and real photos show your work better than generated images. Ask crews to take the same three pictures on each job: before, during and after. The office can then select material for ads, the website and the Google profile. CompanyCam also offers a portfolio and a separate Marketing Suite that turns projects into videos and posts. Core costs $63 a month for one user, billed yearly, and Crew $119 for three.
-* **Before-and-after images:** combines two photos in one picture.
-* **AI reports:** turns photos and voice notes into a shareable document.
-* **Project galleries:** give customers access to their photos.
-* **Offline mode:** syncs when a connection is available.
-+ **Constant supply of material:** ads can show recent local work.
-+ **Easy for crews:** it works much like a normal camera.
-+ **More than marketing:** the records help with disputes and handovers.
-- **No ad management:** you publish the photos elsewhere.
-- **Permission needed:** ask homeowners before you use pictures of their property.
-overall: CompanyCam is a strong choice for roofing, flooring, painting and remodeling. Companies that mainly do emergency repairs will use fewer photos.
-:::
-
 ::: tool mango
 best: Small offices that want to manage ads from ChatGPT or Claude
 Punchy Mango is an AI agent for paid ads that connects ChatGPT, Claude or Cursor (now Grok Build) to accounts on ten platforms. An office manager can ask for results, pause campaigns or prepare new ads in plain language.
@@ -163,6 +147,22 @@ Typical requests are "Pause the emergency campaign" or "Show the cost per lead o
 - **No negative keywords or search terms:** you still need Google Ads for weekly maintenance.
 - **No Local Services Ads:** leads from that format aren't visible.
 overall: Punchy Mango helps small teams with quick changes and new creative. It isn't sufficient as the only tool for a local search account.
+:::
+
+::: tool companycam
+best: Collecting before-and-after photos from every job
+CompanyCam is a photo documentation app for contractors. Crews take pictures and videos on site, and the app adds the time and location and stores them in the right project.
+Large projects are sold on proof, and real photos show your work better than generated images. Ask crews to take the same three pictures on each job: before, during and after. The office can then select material for ads, the website and the Google profile. CompanyCam also offers a portfolio and a separate Marketing Suite that turns projects into videos and posts. Core costs $63 a month for one user, billed yearly, and Crew $119 for three.
+* **Before-and-after images:** combines two photos in one picture.
+* **AI reports:** turns photos and voice notes into a shareable document.
+* **Project galleries:** give customers access to their photos.
+* **Offline mode:** syncs when a connection is available.
++ **Constant supply of material:** ads can show recent local work.
++ **Easy for crews:** it works much like a normal camera.
++ **More than marketing:** the records help with disputes and handovers.
+- **No ad management:** you publish the photos elsewhere.
+- **Permission needed:** ask homeowners before you use pictures of their property.
+overall: CompanyCam is a strong choice for roofing, flooring, painting and remodeling. Companies that mainly do emergency repairs will use fewer photos.
 :::
 
 ::: tool clickcease

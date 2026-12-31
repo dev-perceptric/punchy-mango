@@ -157,67 +157,35 @@ When you don't need a connected AI tool: if you only want to promote one existin
 
 | Tool | Best for | Starting price | Suggests communities? |
 |---|---|---|---|
+| Punchy Mango | Reddit as one of several channels | Free, then $29 a month | No |
 | AdLoop | First campaigns | Free, then $39 a month | Yes |
 | Opus Growth | From website to campaign | $49 a month | Yes |
 | Markifact | Community and keyword research | $79 a month | Yes, with member numbers |
 | Synter | Low-cost campaign building | $20 a month | No |
 | Pipeboard | Promoting existing posts | Free, then $29.90 a month | No |
 | AdKit | Reviewing ad drafts | $49 a month | No |
-| Punchy Mango | Reddit as one of several channels | Free, then $29 a month | No |
 | Jumon | Teams with different roles | Free, then $79 a month, billed yearly | Not its focus |
 | mcp-server-reddit-ads | Developers | Free, open source | No |
 | Reddit Ads Manager | One or two ads | No fee, you pay for ads | Search and estimates |
 | Composio | Individual actions and comments | Free | No |
 | Porter Metrics | Reporting | Free, then $15 per account a month | No |
 
-## Tools that help with targeting
-
-::: tool adloop
-best: Finding suitable communities for a first campaign
-AdLoop connects ChatGPT, Claude and other AI apps with Google Ads, Microsoft Ads and Reddit Ads, plus Google Analytics and related tools. It's intended for small companies and marketers who want to analyze and edit accounts in a chat.
-For step 2, you can enter your website or a known community, and AdLoop suggests related ones with an estimate of the audience size. It also checks whether your Reddit Pixel has recorded the event you want to optimize for. Changes appear as a preview and need a click on the approval card by default. The free plan covers one Reddit account and 250 operations a month.
-* **Community suggestions:** based on a website or an existing community.
-* **Audience estimate:** shows the approximate reach before you build.
-* **Pixel check:** identifies missing conversion events.
-+ **Useful for beginners:** covers the most difficult part of Reddit targeting.
-+ **Clear approval:** a message in the chat isn't enough unless you allow it.
-+ **Budget ceiling:** your daily limit in the dashboard can't be exceeded.
-- **Few ad platforms:** Meta, TikTok and LinkedIn aren't supported.
-- **No customer list audiences on Reddit:** you'd upload those in Ads Manager.
-overall: AdLoop is the best starting point if you don't know which communities to target. Advertisers with a proven list can use a simpler builder.
-:::
-
-::: tool opusg
-best: Going from a product page to a paused campaign
-Opus Growth connects ten ad platforms and several analytics tools to AI assistants. It's aimed at small teams and agencies that manage campaigns, tracking and websites.
-It can suggest communities from your website or find similar ones. It then builds the Reddit campaign, shows a preview and leaves it paused. Max campaigns are supported too, which is useful if you want Reddit to combine headlines and images. A budget increase is limited to 50% per step. To change a headline, you need to create a new post, because Reddit ads are based on posts.
-* **Community research:** uses your page or an example as a starting point.
-* **Max campaigns:** creates Reddit's automated campaign type.
-* **Preview:** shows the complete change before confirmation.
-+ **Covers several steps:** research, campaign and evaluation in one place.
-+ **Unlimited requests:** suitable for testing many ideas.
-+ **Budget protection:** prevents large increases by mistake.
-- **Paid after the trial:** you have 7 days to evaluate it before the $49 plan starts.
-- **No image creation:** you have to supply the visuals.
-overall: Opus Growth is suitable if you want help from research to launch and also manage tracking. For one small test, AdLoop's free plan is more economical.
-:::
-
-::: tool markifact
-best: Comparing a large number of communities and keywords
-Markifact automates marketing work with AI agents, workflows and an MCP connection. It supports Reddit along with 13 other ad platforms and is used mostly by agencies and larger teams.
-You enter a topic and receive communities with their member numbers and matching keywords. This makes it easier to exclude groups that are too broad. Markifact then creates ads in Reddit's usual formats and requests approval for each change. It can also publish an organic post that you later turn into an ad. The Pro plan costs $79 a month, which is high compared with a test budget of $350.
-* **Community search:** displays relevant groups with their size.
-* **Keyword ideas:** support a separate keyword ad group.
-* **Post first, promote later:** tests a topic organically.
-+ **Detailed selection:** better suited to extensive research than AdKit or Synter.
-+ **Flexible approval:** decisions can be made in chat, Slack or email.
-+ **Unlimited ad accounts:** useful for agencies.
-- **Expensive for occasional use:** only worthwhile with regular campaigns.
-- **Credits:** research and changes both use the monthly balance.
-overall: Markifact is a strong option when Reddit is an important channel for you or your clients. Small stores should begin with a cheaper tool.
-:::
-
 ## Tools for building from your plan
+
+::: tool mango
+best: Testing Reddit alongside other ad platforms
+Punchy Mango is an AI agent that manages ads on ten platforms from ChatGPT, Claude or Cursor (now Grok Build). It's designed for small companies that want to approve every change and also need images or videos.
+On Reddit, it creates campaigns for traffic, video views, leads or sales. Sales campaigns require the Reddit Pixel. It starts with one paused ad and adds the second headline in a separate step. The example budget of $25 a day is below its initial limit of $50 per account. You need to bring your own communities, and results are shown by campaign, ad group and ad but not by community.
+* **Four campaign goals:** cover the most common uses on Reddit.
+* **Image creation:** generates or edits visuals and shows the cost first.
+* **Error detection:** reports rejected Reddit ads, dead links and missing tracking.
++ **Approval for each step:** no change is sent without your consent.
++ **Same process on other platforms:** practical for a comparison with Meta.
++ **Free plan:** sufficient for one small campaign.
+- **No community research or reports:** important information has to come from Ads Manager.
+- **No A/B test feature:** you compare the two headlines manually.
+overall: Punchy Mango is suitable for a small additional test on Reddit. For intensive work with communities, choose AdLoop or Markifact.
+:::
 
 ::: tool synter
 best: Creating and verifying campaigns at a low monthly price
@@ -264,21 +232,6 @@ The preview is particularly useful on Reddit, where the wording needs careful re
 overall: AdKit suits teams that want to review the wording and design of Reddit ads together. It adds less value if finding an audience is your main difficulty.
 :::
 
-::: tool mango
-best: Testing Reddit alongside other ad platforms
-Punchy Mango is an AI agent that manages ads on ten platforms from ChatGPT, Claude or Cursor (now Grok Build). It's designed for small companies that want to approve every change and also need images or videos.
-On Reddit, it creates campaigns for traffic, video views, leads or sales. Sales campaigns require the Reddit Pixel. It starts with one paused ad and adds the second headline in a separate step. The example budget of $25 a day is below its initial limit of $50 per account. You need to bring your own communities, and results are shown by campaign, ad group and ad but not by community.
-* **Four campaign goals:** cover the most common uses on Reddit.
-* **Image creation:** generates or edits visuals and shows the cost first.
-* **Error detection:** reports rejected Reddit ads, dead links and missing tracking.
-+ **Approval for each step:** no change is sent without your consent.
-+ **Same process on other platforms:** practical for a comparison with Meta.
-+ **Free plan:** sufficient for one small campaign.
-- **No community research or reports:** important information has to come from Ads Manager.
-- **No A/B test feature:** you compare the two headlines manually.
-overall: Punchy Mango is suitable for a small additional test on Reddit. For intensive work with communities, choose AdLoop or Markifact.
-:::
-
 ::: tool jumon
 best: Teams in which not everyone may publish
 Jumon connects LinkedIn, Google, Reddit, Meta, Microsoft and Google Analytics to Claude and other AI clients. It focuses on B2B teams and agencies that need controlled access.
@@ -307,6 +260,53 @@ Three levels determine what the AI may do. The read level only retrieves data. T
 - **Technical maintenance:** you're responsible for setup and updates.
 - **Small project:** there's no company support or service guarantee.
 overall: This server is a good option for developers who need strict limits. For everyone else, a hosted tool is easier to maintain.
+:::
+
+## Tools that help with targeting
+
+::: tool adloop
+best: Finding suitable communities for a first campaign
+AdLoop connects ChatGPT, Claude and other AI apps with Google Ads, Microsoft Ads and Reddit Ads, plus Google Analytics and related tools. It's intended for small companies and marketers who want to analyze and edit accounts in a chat.
+For step 2, you can enter your website or a known community, and AdLoop suggests related ones with an estimate of the audience size. It also checks whether your Reddit Pixel has recorded the event you want to optimize for. Changes appear as a preview and need a click on the approval card by default. The free plan covers one Reddit account and 250 operations a month.
+* **Community suggestions:** based on a website or an existing community.
+* **Audience estimate:** shows the approximate reach before you build.
+* **Pixel check:** identifies missing conversion events.
++ **Useful for beginners:** covers the most difficult part of Reddit targeting.
++ **Clear approval:** a message in the chat isn't enough unless you allow it.
++ **Budget ceiling:** your daily limit in the dashboard can't be exceeded.
+- **Few ad platforms:** Meta, TikTok and LinkedIn aren't supported.
+- **No customer list audiences on Reddit:** you'd upload those in Ads Manager.
+overall: AdLoop is the best starting point if you don't know which communities to target. Advertisers with a proven list can use a simpler builder.
+:::
+
+::: tool opusg
+best: Going from a product page to a paused campaign
+Opus Growth connects ten ad platforms and several analytics tools to AI assistants. It's aimed at small teams and agencies that manage campaigns, tracking and websites.
+It can suggest communities from your website or find similar ones. It then builds the Reddit campaign, shows a preview and leaves it paused. Max campaigns are supported too, which is useful if you want Reddit to combine headlines and images. A budget increase is limited to 50% per step. To change a headline, you need to create a new post, because Reddit ads are based on posts.
+* **Community research:** uses your page or an example as a starting point.
+* **Max campaigns:** creates Reddit's automated campaign type.
+* **Preview:** shows the complete change before confirmation.
++ **Covers several steps:** research, campaign and evaluation in one place.
++ **Unlimited requests:** suitable for testing many ideas.
++ **Budget protection:** prevents large increases by mistake.
+- **Paid after the trial:** you have 7 days to evaluate it before the $49 plan starts.
+- **No image creation:** you have to supply the visuals.
+overall: Opus Growth is suitable if you want help from research to launch and also manage tracking. For one small test, AdLoop's free plan is more economical.
+:::
+
+::: tool markifact
+best: Comparing a large number of communities and keywords
+Markifact automates marketing work with AI agents, workflows and an MCP connection. It supports Reddit along with 13 other ad platforms and is used mostly by agencies and larger teams.
+You enter a topic and receive communities with their member numbers and matching keywords. This makes it easier to exclude groups that are too broad. Markifact then creates ads in Reddit's usual formats and requests approval for each change. It can also publish an organic post that you later turn into an ad. The Pro plan costs $79 a month, which is high compared with a test budget of $350.
+* **Community search:** displays relevant groups with their size.
+* **Keyword ideas:** support a separate keyword ad group.
+* **Post first, promote later:** tests a topic organically.
++ **Detailed selection:** better suited to extensive research than AdKit or Synter.
++ **Flexible approval:** decisions can be made in chat, Slack or email.
++ **Unlimited ad accounts:** useful for agencies.
+- **Expensive for occasional use:** only worthwhile with regular campaigns.
+- **Credits:** research and changes both use the monthly balance.
+overall: Markifact is a strong option when Reddit is an important channel for you or your clients. Small stores should begin with a cheaper tool.
 :::
 
 ## Tools for direct setup, comments and reports

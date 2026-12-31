@@ -176,6 +176,84 @@ You don't need all of these. The selection is grouped by task and based on each 
 ::: names
 :::
 
+## Tools for managing campaigns
+
+::: tool mango
+best: Founders who want to create campaigns from an AI app
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to ten ad platforms. It's meant for small teams that manage ads alongside other work.
+For this guide, it can create a paused Google Search campaign from your product details, check for broken landing pages and tracking errors and compare results by campaign and ad. It can also prepare images and campaigns for LinkedIn, Meta or Reddit if you add a channel later. Two parts of Step 3 and Step 7 aren't covered: it doesn't show search terms and can't add negative keywords. Use Google Ads or Opus Growth for those.
+* **Campaign setup:** drafts keywords, ads and budget for your approval.
+* **Account check:** finds rejected ads, dead links and missing tracking.
+* **Creative tools:** makes images and videos for social campaigns.
+* **Spending limit:** restricts the daily budget per ad account.
++ **Approval before changes:** new campaigns stay paused until you decide.
++ **Several channels:** one connection for search and social ads.
++ **Free to test:** up to 15 tasks a month for one ad account.
+- **No search term management:** a second tool is necessary for Google.
+- **No upload of paying customers:** payment data must reach Google another way.
+overall: Punchy Mango is helpful for setup and for later tests on social platforms. It shouldn't be the only tool for a Google Search campaign.
+:::
+
+::: tool googleads
+best: Reaching people who are searching for your type of software
+Google Ads is the platform where the search campaign runs. You need it regardless of which AI tool you add.
+For SaaS, check the list of conversions first. Only trials or, better, activated users should be marked as primary. If a page view counts as a conversion, automatic bidding optimizes for the wrong goal. Google's AI features can suggest keywords and texts and answer questions about the account. Review recommendations to raise the budget or expand keywords carefully, since you have little data in the first weeks.
+* **Search campaigns:** show ads for selected terms.
+* **Conversion import:** accepts Analytics events and offline payments.
+* **Search terms report:** lists actual searches.
+* **Ask Advisor:** explains results and settings in supported accounts.
++ **High intent:** reaches people at the time of research.
++ **Complete control:** all settings and reports are available.
+- **Complex interface:** wrong defaults are easy to overlook.
+- **Competitive prices:** established software categories can be expensive.
+overall: Google Ads is the right first channel for most SaaS products with existing demand. Use the other tools to set it up and review it.
+:::
+
+::: tool opusg
+best: Reviewing search terms from an AI chat
+Opus Growth is an MCP server that connects advertising, analytics and SEO accounts to ChatGPT, Claude, Cursor and other AI apps.
+It covers the most frequent task of the first week. You can ask which searches cost money without a trial, and it prepares negative keywords for your approval. Because Google Analytics and Search Console can be connected too, you can also compare paid and organic results for the same term. That helps software companies avoid paying for searches they already win. It costs $49 a month for one ad account per platform.
+* **Search term analysis:** finds irrelevant queries and their cost.
+* **Change preview:** shows negatives and match types before applying them.
+* **Analytics data:** adds behavior after the click.
+* **Several ad platforms:** can include Meta, LinkedIn or Reddit later.
++ **Negative keywords in chat:** not every ad connector offers this.
++ **Trial without a card:** seven days with your own account.
+- **No free plan:** you pay from the second week.
+- **No image or video creation:** creatives need another tool.
+overall: Opus Growth is a strong choice if Google Search is your main channel. For a single small campaign, the reports in Google Ads may be enough.
+:::
+
+::: tool trueclicks
+best: A free technical check of the search account
+TrueClicks is audit and management software for Google and Microsoft Ads. It compares an account with more than 100 best practices and gives it a score.
+Connect it before launch and again after a few weeks. It can find broken links, conflicting settings, budget limits and structural errors that a founder may overlook. The free plan covers ad spend of up to $50,000 a month, far above the budget in our example. Findings still need context. The tool can't know that trials from last week may turn into customers later.
+* **Account score:** summarizes the state of the account.
+* **Prioritized findings:** explain issues and possible effects.
+* **Bulk fixes:** correct similar errors together.
+* **AI access:** answers questions through an MCP connection.
++ **Free for small budgets:** all important checks are included.
++ **Independent view:** complements Google's own recommendations.
+- **Technical language:** some findings require PPC knowledge.
+- **Only search platforms:** it doesn't audit LinkedIn or Reddit.
+overall: TrueClicks is worth connecting for any SaaS company with a Google Ads account. Work on errors first and don't chase the score itself.
+:::
+
+::: tool notfair
+best: Measuring the effect of a campaign change
+NotFair connects Claude, ChatGPT and other AI agents to Google Ads, Meta, LinkedIn, Reddit and further platforms. It's especially detailed for Google Ads.
+It records changes and compares results before and after. In a SaaS account, where the effect appears with a delay, that log prevents wrong conclusions. If you paused a keyword two weeks ago, you can ask what happened to trials since then. Many Google changes can be undone. With only a few trials a week, a difference may still be coincidence, so look at clicks and activation as well.
+* **Change history:** keeps a record of decisions and results.
+* **Search term tools:** finds and applies negative keywords.
+* **Batch changes:** handles several edits in one approval.
+* **Undo:** reverses supported Google Ads changes.
++ **Good fit for long sales cycles:** past changes remain traceable.
++ **Free plan:** 300 operations a month after an unlimited first week.
+- **High next price:** Growth costs $99 a month, or $950 a year.
+- **Technical answers:** results are easier to use with some PPC knowledge.
+overall: NotFair is a good alternative to Opus Growth if a change history matters to you. The free plan is enough to test one small account.
+:::
+
 ## Tools for research, pages and copy
 
 ::: tool keywordplanner
@@ -236,84 +314,6 @@ You can provide support messages, reviews and call notes and ask for repeated pr
 - **No own market data:** search volumes need another source.
 - **Verification needed:** claims and calculations must be reviewed.
 overall: Claude is a good general assistant for a small SaaS team. ChatGPT can do the same work if you already use it.
-:::
-
-## Tools for managing campaigns
-
-::: tool googleads
-best: Reaching people who are searching for your type of software
-Google Ads is the platform where the search campaign runs. You need it regardless of which AI tool you add.
-For SaaS, check the list of conversions first. Only trials or, better, activated users should be marked as primary. If a page view counts as a conversion, automatic bidding optimizes for the wrong goal. Google's AI features can suggest keywords and texts and answer questions about the account. Review recommendations to raise the budget or expand keywords carefully, since you have little data in the first weeks.
-* **Search campaigns:** show ads for selected terms.
-* **Conversion import:** accepts Analytics events and offline payments.
-* **Search terms report:** lists actual searches.
-* **Ask Advisor:** explains results and settings in supported accounts.
-+ **High intent:** reaches people at the time of research.
-+ **Complete control:** all settings and reports are available.
-- **Complex interface:** wrong defaults are easy to overlook.
-- **Competitive prices:** established software categories can be expensive.
-overall: Google Ads is the right first channel for most SaaS products with existing demand. Use the other tools to set it up and review it.
-:::
-
-::: tool opusg
-best: Reviewing search terms from an AI chat
-Opus Growth is an MCP server that connects advertising, analytics and SEO accounts to ChatGPT, Claude, Cursor and other AI apps.
-It covers the most frequent task of the first week. You can ask which searches cost money without a trial, and it prepares negative keywords for your approval. Because Google Analytics and Search Console can be connected too, you can also compare paid and organic results for the same term. That helps software companies avoid paying for searches they already win. It costs $49 a month for one ad account per platform.
-* **Search term analysis:** finds irrelevant queries and their cost.
-* **Change preview:** shows negatives and match types before applying them.
-* **Analytics data:** adds behavior after the click.
-* **Several ad platforms:** can include Meta, LinkedIn or Reddit later.
-+ **Negative keywords in chat:** not every ad connector offers this.
-+ **Trial without a card:** seven days with your own account.
-- **No free plan:** you pay from the second week.
-- **No image or video creation:** creatives need another tool.
-overall: Opus Growth is a strong choice if Google Search is your main channel. For a single small campaign, the reports in Google Ads may be enough.
-:::
-
-::: tool trueclicks
-best: A free technical check of the search account
-TrueClicks is audit and management software for Google and Microsoft Ads. It compares an account with more than 100 best practices and gives it a score.
-Connect it before launch and again after a few weeks. It can find broken links, conflicting settings, budget limits and structural errors that a founder may overlook. The free plan covers ad spend of up to $50,000 a month, far above the budget in our example. Findings still need context. The tool can't know that trials from last week may turn into customers later.
-* **Account score:** summarizes the state of the account.
-* **Prioritized findings:** explain issues and possible effects.
-* **Bulk fixes:** correct similar errors together.
-* **AI access:** answers questions through an MCP connection.
-+ **Free for small budgets:** all important checks are included.
-+ **Independent view:** complements Google's own recommendations.
-- **Technical language:** some findings require PPC knowledge.
-- **Only search platforms:** it doesn't audit LinkedIn or Reddit.
-overall: TrueClicks is worth connecting for any SaaS company with a Google Ads account. Work on errors first and don't chase the score itself.
-:::
-
-::: tool mango
-best: Founders who want to create campaigns from an AI app
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to ten ad platforms. It's meant for small teams that manage ads alongside other work.
-For this guide, it can create a paused Google Search campaign from your product details, check for broken landing pages and tracking errors and compare results by campaign and ad. It can also prepare images and campaigns for LinkedIn, Meta or Reddit if you add a channel later. Two parts of Step 3 and Step 7 aren't covered: it doesn't show search terms and can't add negative keywords. Use Google Ads or Opus Growth for those.
-* **Campaign setup:** drafts keywords, ads and budget for your approval.
-* **Account check:** finds rejected ads, dead links and missing tracking.
-* **Creative tools:** makes images and videos for social campaigns.
-* **Spending limit:** restricts the daily budget per ad account.
-+ **Approval before changes:** new campaigns stay paused until you decide.
-+ **Several channels:** one connection for search and social ads.
-+ **Free to test:** up to 15 tasks a month for one ad account.
-- **No search term management:** a second tool is necessary for Google.
-- **No upload of paying customers:** payment data must reach Google another way.
-overall: Punchy Mango is helpful for setup and for later tests on social platforms. It shouldn't be the only tool for a Google Search campaign.
-:::
-
-::: tool notfair
-best: Measuring the effect of a campaign change
-NotFair connects Claude, ChatGPT and other AI agents to Google Ads, Meta, LinkedIn, Reddit and further platforms. It's especially detailed for Google Ads.
-It records changes and compares results before and after. In a SaaS account, where the effect appears with a delay, that log prevents wrong conclusions. If you paused a keyword two weeks ago, you can ask what happened to trials since then. Many Google changes can be undone. With only a few trials a week, a difference may still be coincidence, so look at clicks and activation as well.
-* **Change history:** keeps a record of decisions and results.
-* **Search term tools:** finds and applies negative keywords.
-* **Batch changes:** handles several edits in one approval.
-* **Undo:** reverses supported Google Ads changes.
-+ **Good fit for long sales cycles:** past changes remain traceable.
-+ **Free plan:** 300 operations a month after an unlimited first week.
-- **High next price:** Growth costs $99 a month, or $950 a year.
-- **Technical answers:** results are easier to use with some PPC knowledge.
-overall: NotFair is a good alternative to Opus Growth if a change history matters to you. The free plan is enough to test one small account.
 :::
 
 ## Tools for measuring trials and customers

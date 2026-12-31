@@ -38,6 +38,7 @@ Look for these capabilities:
 
 | Tool | Best for | Starting price | You start with |
 |---|---|---|---|
+| Punchy Mango | Video and campaign in a chat | Free, then $29 a month | Text or image |
 | TikTok Symphony | Free TikTok-only ads | Free | Link, text or existing ad |
 | Pippit | TikTok Shop sellers | Free, then $168 a year | Link, photos or a trend |
 | Creatify | Product and presenter ads | $15 a month | Product link or photo |
@@ -46,9 +47,41 @@ Look for these capabilities:
 | AdsTurbo | Versions of a proven ad | $8.90 for a credit pack | Finished ad |
 | Predis.ai | Ads plus competitor research | $45 a month | Link, text or image |
 | TopView | Access to many models | $36 a month | Text, photos or a reference |
-| Punchy Mango | Video and campaign in a chat | Free, then $29 a month | Text or image |
 | CapCut | Manual editing | Free, then $19.99 a month | Your own recordings |
 | invideo | Editing long recordings | $20 a month | Footage, script or text |
+
+## For generated scenes and campaigns
+
+::: tool mango
+best: Making a clip and preparing the TikTok campaign in one conversation
+Punchy Mango is an agent for paid advertising inside ChatGPT, Claude and Cursor (now Grok Build). It manages ads on TikTok and nine other platforms and generates images, video, voice and music.
+You describe the scene, and it states the price before it starts, from $0.30 for a five-second clip. With the finished video, it can create a paused TikTok campaign: sales and lead campaigns as Smart+, or traffic, reach and video views. You approve the campaign before it's created and can later ask for results by ad. It has no video editor and no trend library. If you want to combine generated scenes with your own footage, do that in CapCut first.
+* **Clip generation:** offers several video models with a price per clip.
+* **TikTok campaign setup:** creates one ad group with one ad and adds more later.
+* **Results in the chat:** shows spend, clicks and cost per result.
++ **Fewer transfers:** the finished video goes directly into the campaign.
++ **Pay per clip:** creative costs are visible before you confirm.
++ **Protected budget:** new campaigns are paused, with a daily limit per ad account.
+- **No editing timeline:** cuts and captions need another tool.
+- **No templates or trends:** you have to bring the idea.
+- **Tracking required for sales:** a TikTok pixel must be installed.
+overall: Punchy Mango suits small advertisers who want production and campaign setup in one place. Creative teams that need templates or detailed editing should choose Creatify or CapCut.
+:::
+
+::: tool topview
+best: Trying several video models for one opening scene
+TopView is a broad AI video platform. It offers current video and image models, talking avatars, product clips and a function that recreates the style of a reference video.
+It's helpful when a scene can't be filmed, for example an unusual setting or a complex camera movement. You can enter the same prompt in several models and use the best result for the first two seconds, followed by real footage of the product. The Plus plan costs $36 a month and includes 100 credits. TopView translates that into 142 seconds of Seedance 2.5 video, which makes the cost easier to estimate. Yearly plans are much cheaper, but discounts change often.
+* **Model selection:** includes Seedance, Kling, Muse Video and others.
+* **Product avatars:** show an AI person with your product.
+* **Video remake:** transfers a style or structure to new content.
++ **Wide choice:** you can compare models without several subscriptions.
++ **Cost shown in seconds:** useful for planning a batch.
++ **Suitable for effects:** creates scenes that would be expensive to film.
+- **Changing offers:** compare the regular price and the billing period.
+- **Failed attempts cost credits:** complex scenes often need several tries.
+overall: TopView is a good addition for advertisers who need striking openings. For simple product demonstrations, a phone recording is cheaper and more credible.
+:::
 
 ## For ads from a product page
 
@@ -166,39 +199,6 @@ For TikTok ads, its competitor analysis is a useful starting point. You select a
 - **Short trial:** three days are hardly enough for a proper test.
 - **Automatic posting costs more:** it isn't part of Core.
 overall: Predis.ai suits small teams that manage social media and simple ads together. Specialists who only need ad versions will get more from AdsTurbo.
-:::
-
-## For generated scenes and campaigns
-
-::: tool topview
-best: Trying several video models for one opening scene
-TopView is a broad AI video platform. It offers current video and image models, talking avatars, product clips and a function that recreates the style of a reference video.
-It's helpful when a scene can't be filmed, for example an unusual setting or a complex camera movement. You can enter the same prompt in several models and use the best result for the first two seconds, followed by real footage of the product. The Plus plan costs $36 a month and includes 100 credits. TopView translates that into 142 seconds of Seedance 2.5 video, which makes the cost easier to estimate. Yearly plans are much cheaper, but discounts change often.
-* **Model selection:** includes Seedance, Kling, Muse Video and others.
-* **Product avatars:** show an AI person with your product.
-* **Video remake:** transfers a style or structure to new content.
-+ **Wide choice:** you can compare models without several subscriptions.
-+ **Cost shown in seconds:** useful for planning a batch.
-+ **Suitable for effects:** creates scenes that would be expensive to film.
-- **Changing offers:** compare the regular price and the billing period.
-- **Failed attempts cost credits:** complex scenes often need several tries.
-overall: TopView is a good addition for advertisers who need striking openings. For simple product demonstrations, a phone recording is cheaper and more credible.
-:::
-
-::: tool mango
-best: Making a clip and preparing the TikTok campaign in one conversation
-Punchy Mango is an agent for paid advertising inside ChatGPT, Claude and Cursor (now Grok Build). It manages ads on TikTok and nine other platforms and generates images, video, voice and music.
-You describe the scene, and it states the price before it starts, from $0.30 for a five-second clip. With the finished video, it can create a paused TikTok campaign: sales and lead campaigns as Smart+, or traffic, reach and video views. You approve the campaign before it's created and can later ask for results by ad. It has no video editor and no trend library. If you want to combine generated scenes with your own footage, do that in CapCut first.
-* **Clip generation:** offers several video models with a price per clip.
-* **TikTok campaign setup:** creates one ad group with one ad and adds more later.
-* **Results in the chat:** shows spend, clicks and cost per result.
-+ **Fewer transfers:** the finished video goes directly into the campaign.
-+ **Pay per clip:** creative costs are visible before you confirm.
-+ **Protected budget:** new campaigns are paused, with a daily limit per ad account.
-- **No editing timeline:** cuts and captions need another tool.
-- **No templates or trends:** you have to bring the idea.
-- **Tracking required for sales:** a TikTok pixel must be installed.
-overall: Punchy Mango suits small advertisers who want production and campaign setup in one place. Creative teams that need templates or detailed editing should choose Creatify or CapCut.
 :::
 
 ## For your own recordings

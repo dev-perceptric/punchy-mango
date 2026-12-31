@@ -42,8 +42,8 @@ Playground and Figma Weave allow commercial use on their free plans.
 | Ideogram | Labels and headlines | $10 in credits | Yes |
 | GPT Image | Detailed instructions | About $0.025 an image | Yes |
 | Recraft | Illustrations and vectors | $12 a month for ads | Paid plans |
-| Gemini | Editing real photos | Free, 2K from $4.99 a month | See Google's terms |
 | Punchy Mango | Comparing models | From about $0.02 an image | Yes |
+| Gemini | Editing real photos | Free, 2K from $4.99 a month | See Google's terms |
 | Bria | Licensed training data | 100 free images, then from $0.018 | Yes, with indemnification |
 | Krea | Visual experimentation | $9 a month for ads | Paid plans |
 | OpenArt | Recurring characters | $34 a month for ads | From Plus |
@@ -102,21 +102,6 @@ overall: Recraft is the best choice here for illustrated brands and scalable gra
 
 ## For images of your real product
 
-::: tool gemini
-best: Changing the setting of an existing product photo
-Google's Gemini app includes the Nano Banana 3 image model. It generates pictures and edits uploaded photos through written instructions, so you don't need design software.
-Upload a clean product photo and name one change, such as a new surface or softer light. Then state which parts must remain the same. You can continue with further edits in the chat, although a new conversation for each scene helps to avoid gradual changes to the product. Free downloads are limited to 1K. Google AI Plus costs $4.99 a month and raises this to 2K. All images contain an invisible SynthID watermark.
-* **Conversational editing:** adjusts background, lighting, angle or objects.
-* **Object selection:** targets one part of the picture.
-* **Format changes:** adapts an image to tall, square or wide formats.
-+ **Easy to learn:** instructions are written in ordinary language.
-+ **Based on real photos:** the product doesn't have to be described from the beginning.
-+ **Inexpensive upgrade:** $4.99 a month is enough for 2K downloads.
-- **Usage limits vary:** it's difficult to plan a fixed monthly volume.
-- **No batch process:** 50 product versions require considerable manual work.
-overall: Gemini is a good starting point for small businesses with their own product photos. For catalogs, use a tool with batch processing or an API.
-:::
-
 ::: tool mango
 best: Comparing several image models before launching an ad
 Punchy Mango is an AI agent for advertising in ChatGPT, Claude and Cursor (now Grok Build). It doesn't have its own image model. It provides access to models such as Ideogram, Nano Banana, GPT Image, FLUX, Seedream and Krea through one balance.
@@ -132,6 +117,21 @@ You can request the same product scene from two or three models and compare them
 - **No design canvas:** provider features such as Ideogram's text layers aren't available.
 - **Small starting credit:** $1 is used quickly at 4K.
 overall: Punchy Mango suits advertisers who want to try different models and use the result in a campaign. Designers who need precise editing should work in the model's own application.
+:::
+
+::: tool gemini
+best: Changing the setting of an existing product photo
+Google's Gemini app includes the Nano Banana 3 image model. It generates pictures and edits uploaded photos through written instructions, so you don't need design software.
+Upload a clean product photo and name one change, such as a new surface or softer light. Then state which parts must remain the same. You can continue with further edits in the chat, although a new conversation for each scene helps to avoid gradual changes to the product. Free downloads are limited to 1K. Google AI Plus costs $4.99 a month and raises this to 2K. All images contain an invisible SynthID watermark.
+* **Conversational editing:** adjusts background, lighting, angle or objects.
+* **Object selection:** targets one part of the picture.
+* **Format changes:** adapts an image to tall, square or wide formats.
++ **Easy to learn:** instructions are written in ordinary language.
++ **Based on real photos:** the product doesn't have to be described from the beginning.
++ **Inexpensive upgrade:** $4.99 a month is enough for 2K downloads.
+- **Usage limits vary:** it's difficult to plan a fixed monthly volume.
+- **No batch process:** 50 product versions require considerable manual work.
+overall: Gemini is a good starting point for small businesses with their own product photos. For catalogs, use a tool with batch processing or an API.
 :::
 
 ::: tool bria

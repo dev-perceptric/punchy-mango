@@ -51,6 +51,7 @@ Staying with Smartly is the right decision if you produce ads for several market
 
 | Tool | Replaces in Smartly | Best for | Starting price |
 |---|---|---|---|
+| Punchy Mango | Small-scale creative and media | Small businesses | Free, then $29 a month |
 | Hunch | Creative and media on social | Large catalogs and local ads | Custom |
 | Pixis | Creative and media | AI-led campaign management | Custom |
 | Skai | Media | Retail media and search | $114,000 a year |
@@ -63,7 +64,42 @@ Staying with Smartly is the right decision if you produce ads for several market
 | Kitchn.io | Bulk launching | High-volume launch teams | $529 a month |
 | Birch | Rules | Performance teams | $99 a month for rules |
 | Omneky | Creative and launching | Teams without designers | $29 a month |
-| Punchy Mango | Small-scale creative and media | Small businesses | Free, then $29 a month |
+
+## Lower-cost tools for small teams
+
+::: tool mango
+best: Small businesses that need a few ads and simple campaigns
+Punchy Mango is an AI agent that creates ads and manages campaigns from ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, among them Meta, Google, TikTok, LinkedIn and Pinterest.
+It covers a small part of what Smartly does. You describe an offer, review the generated images or video and have a campaign prepared for each platform. New campaigns contain one ad set and one ad and stay paused until you approve them. Later, the account check identifies rejected ads, broken links and spend without results. There's no product feed, catalog campaign, template import or user management, so it isn't suited to a large assortment.
+* **Creative generation:** offers 29 AI models for images, video and voice and shows the cost in advance.
+* **Campaign setup:** supports sales, leads or traffic goals, depending on the platform.
+* **Approval:** every change waits for your confirmation.
+* **Spending limit:** caps the daily budget of each ad account.
++ **Accessible price:** free for one account and $29 a month for three.
++ **Ten platforms:** broader than most low-cost tools.
++ **No implementation project:** you work in an AI app you already know.
+- **No feeds or catalogs:** a main reason to buy Smartly isn't covered.
+- **No team accounts:** colleagues can't have their own logins.
+- **Manual pace:** it doesn't optimize between requests.
+overall: Punchy Mango is an option for owners who found Smartly while searching for help with a small budget. Retailers with a large catalog should choose Confect, Hunch or Smartly.
+:::
+
+::: tool omneky
+best: Teams that need many new ads and have no designer
+Omneky generates image, video and avatar ads from a website link or brand assets. It launches them on nine channels, including Meta, Google, TikTok, LinkedIn and Pinterest.
+After launch, it compares the performance of each version and uses the results for the next round. That's similar to Smartly's creative cycle at a much smaller scale. The difference lies in production: Smartly multiplies a designer's template, while Omneky creates the layout itself. Lite costs $29 a month with 200 credits, enough for about 28 HD images. Commercials and avatar videos require the $99 Standard plan.
+* **Brand system:** takes logos, colors, fonts and tone from your site.
+* **14 image formats:** adapts one idea to different placements.
+* **Launch agent:** proposes a media plan and publishes ads.
+* **Creative insights:** show which versions and elements perform.
++ **Low starting price:** suitable for a first test of automated creative.
++ **Production and launch together:** no separate upload step.
++ **Works in ChatGPT and Claude:** you can brief it from a chat.
+- **Credit limits:** video uses the monthly allowance quickly.
+- **Less exact layouts:** strict design rules need a template-based tool.
+- **Watermark during the trial:** test ads can't be used as final versions.
+overall: Omneky is a sensible choice for small marketing teams that need a steady supply of new ads. Brands with detailed layout rules should consider Confect or Bannerflow.
+:::
 
 ## Platforms for creative and media
 
@@ -255,42 +291,6 @@ Rules check campaigns every 15 minutes and can pause ads, change budgets, duplic
 - **No ad design:** creative production remains separate.
 - **No TV or programmatic channels:** four platforms are supported.
 overall: Birch is a cost-effective replacement if rules and budget changes were your main interest in Smartly. Combine it with Confect or Marpipe if you also need catalog design.
-:::
-
-## Lower-cost tools for small teams
-
-::: tool omneky
-best: Teams that need many new ads and have no designer
-Omneky generates image, video and avatar ads from a website link or brand assets. It launches them on nine channels, including Meta, Google, TikTok, LinkedIn and Pinterest.
-After launch, it compares the performance of each version and uses the results for the next round. That's similar to Smartly's creative cycle at a much smaller scale. The difference lies in production: Smartly multiplies a designer's template, while Omneky creates the layout itself. Lite costs $29 a month with 200 credits, enough for about 28 HD images. Commercials and avatar videos require the $99 Standard plan.
-* **Brand system:** takes logos, colors, fonts and tone from your site.
-* **14 image formats:** adapts one idea to different placements.
-* **Launch agent:** proposes a media plan and publishes ads.
-* **Creative insights:** show which versions and elements perform.
-+ **Low starting price:** suitable for a first test of automated creative.
-+ **Production and launch together:** no separate upload step.
-+ **Works in ChatGPT and Claude:** you can brief it from a chat.
-- **Credit limits:** video uses the monthly allowance quickly.
-- **Less exact layouts:** strict design rules need a template-based tool.
-- **Watermark during the trial:** test ads can't be used as final versions.
-overall: Omneky is a sensible choice for small marketing teams that need a steady supply of new ads. Brands with detailed layout rules should consider Confect or Bannerflow.
-:::
-
-::: tool mango
-best: Small businesses that need a few ads and simple campaigns
-Punchy Mango is an AI agent that creates ads and manages campaigns from ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, among them Meta, Google, TikTok, LinkedIn and Pinterest.
-It covers a small part of what Smartly does. You describe an offer, review the generated images or video and have a campaign prepared for each platform. New campaigns contain one ad set and one ad and stay paused until you approve them. Later, the account check identifies rejected ads, broken links and spend without results. There's no product feed, catalog campaign, template import or user management, so it isn't suited to a large assortment.
-* **Creative generation:** offers 29 AI models for images, video and voice and shows the cost in advance.
-* **Campaign setup:** supports sales, leads or traffic goals, depending on the platform.
-* **Approval:** every change waits for your confirmation.
-* **Spending limit:** caps the daily budget of each ad account.
-+ **Accessible price:** free for one account and $29 a month for three.
-+ **Ten platforms:** broader than most low-cost tools.
-+ **No implementation project:** you work in an AI app you already know.
-- **No feeds or catalogs:** a main reason to buy Smartly isn't covered.
-- **No team accounts:** colleagues can't have their own logins.
-- **Manual pace:** it doesn't optimize between requests.
-overall: Punchy Mango is an option for owners who found Smartly while searching for help with a small budget. Retailers with a large catalog should choose Confect, Hunch or Smartly.
 :::
 
 ## Which Smartly alternative should you choose?

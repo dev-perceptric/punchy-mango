@@ -144,12 +144,12 @@ Free tests are useful here, because edge quality depends strongly on the product
 | Pixelcut | Quick single images | Free, then $10 a month | Refine brush |
 | Photoroom | Regular product photography | $12.99 a month | Editor tools |
 | Claid | Cutouts plus light correction | $9 a month | Mostly automatic |
+| Punchy Mango | Cutout and ad in one chat | Free, then $29 a month | Written instructions |
 | Clipping Magic | Hair, fur and fibers | $3.99 a month | Hair brush and scalpel |
 | Photopea | Free manual work | Free | Refine Edge and masks |
 | Affinity | Detailed layouts and shadows | Free | Manual masks |
 | Pebblely | New product scenes | $9 a month | Limited |
 | Product Studio | Google Shopping images | Free | Limited |
-| Punchy Mango | Cutout and ad in one chat | Free, then $29 a month | Written instructions |
 | Figma | Work inside an ad design | Free, with limits | Basic |
 | Bria | Automated catalog work | $0.018 an image | API options |
 | Soona | New professional photos | $149 a booking | Studio editing |
@@ -201,6 +201,53 @@ It's most useful when a store receives images from several suppliers. A workflow
 overall: Claid is a good choice when background removal is only one part of a photo repair. It isn't the best option for careful manual cutouts.
 :::
 
+## Tools that also create a new scene
+
+::: tool mango
+best: Preparing a cutout, scene and paused ad in one conversation
+Punchy Mango is used inside ChatGPT, Claude or Cursor (now Grok Build) and is mainly built for advertising. In addition to managing campaigns on ten platforms, it edits and generates images, videos and audio.
+Send the product photo, request a cutout and review it on a contrasting background. A cutout costs $0.03, shown before the work starts. You can then create a scene in 1:1, 4:5, 9:16 or 16:9 and prepare a campaign. Every campaign stays paused until you review it. There's no brush for correcting individual fibers, and photos are handled one at a time. Repair complex outlines in Photopea or Clipping Magic first.
+* **Background removal:** creates a transparent product file.
+* **Sharpening:** doubles image size for $0.24.
+* **Ad setup:** uses the approved image in a new campaign.
++ **Low cost per cutout:** suitable for occasional work.
++ **Fewer handovers:** the image and campaign stay in one chat.
++ **Approval at each stage:** you check the result before launch.
+- **No manual edge editor:** corrections depend on written requests.
+- **Not made for catalogs:** there's no batch process for product photos.
+overall: Punchy Mango is useful when a simple cutout is part of making an ad. For catalog photography or fine edges, choose a specialist.
+:::
+
+::: tool pebblely
+best: Placing small packaged products in simple scenes
+Pebblely is an AI product photo generator. It removes the original background and places the item in a new environment. You can choose from ready-made themes or write a description.
+It works best when the product stands on a clear surface, such as cosmetics, candles, jars or packaged food. Upload the photo, adjust the size and position, and generate several backgrounds. Lite costs $9 a month for 30 images. Bulk generation starts with Basic, which includes 200 images for $19. For products with openings or fibers, prepare the cutout in another program first, because Pebblely has little manual edge correction.
+* **Background themes:** provide more than 40 starting points on Lite.
+* **Custom prompts:** describe materials, colors and light.
+* **Bulk generation:** applies scenes to several products on Basic and Pro.
++ **Easy to learn:** a photo, a theme and a position are enough.
++ **Clear monthly limits:** plans count finished images.
++ **Useful for seasonal variations:** one product photo can support several themes.
+- **Limited edge editing:** defects need another tool.
+- **Not suited to every shape:** large, tall or hanging products can be difficult.
+overall: Pebblely is a good option for small shops with packaged goods. It isn't intended for precise background removal alone.
+:::
+
+::: tool productstudio
+best: Improving images for products in Google Merchant Center
+Product Studio is a set of AI tools within Google Merchant Center. It removes backgrounds, creates scenes, increases image resolution and can generate videos in selected countries. It's also available through the Google & YouTube app on Shopify.
+You can edit an image where the product data is already managed. For Shopping ads, remove a distracting background, check the product and save the new image to the listing. Google notes that results can vary and that product details need review. The scene function works best with items centered in the frame. Use another editor if you need to paint edges or place text.
+* **Background removal:** prepares a plain product image.
+* **Resolution increase:** improves small source images.
+* **Scene creation:** offers several versions from a text prompt.
++ **No additional price:** a Merchant Center account is free too.
++ **Close to the product feed:** fewer files need to be moved.
++ **Shopify access:** store owners can use a familiar workspace.
+- **Requires a Google product setup:** it isn't a general photo editor.
+- **Little manual control:** fine fibers are difficult to correct.
+overall: Try Product Studio first if the image is for Google Shopping. For social ads or complex products, use a more flexible editor.
+:::
+
 ## Tools for difficult edges
 
 ::: tool clippingmagic
@@ -246,53 +293,6 @@ You can create the cutout with selection tools and masks, then build the complet
 - **AI removal needs Canva:** the free version relies on manual selection.
 - **More to learn:** it's a complete design program.
 overall: Affinity suits designers who want full control over an important ad. Beginners who only need a transparent PNG should use a specialist tool.
-:::
-
-## Tools that also create a new scene
-
-::: tool pebblely
-best: Placing small packaged products in simple scenes
-Pebblely is an AI product photo generator. It removes the original background and places the item in a new environment. You can choose from ready-made themes or write a description.
-It works best when the product stands on a clear surface, such as cosmetics, candles, jars or packaged food. Upload the photo, adjust the size and position, and generate several backgrounds. Lite costs $9 a month for 30 images. Bulk generation starts with Basic, which includes 200 images for $19. For products with openings or fibers, prepare the cutout in another program first, because Pebblely has little manual edge correction.
-* **Background themes:** provide more than 40 starting points on Lite.
-* **Custom prompts:** describe materials, colors and light.
-* **Bulk generation:** applies scenes to several products on Basic and Pro.
-+ **Easy to learn:** a photo, a theme and a position are enough.
-+ **Clear monthly limits:** plans count finished images.
-+ **Useful for seasonal variations:** one product photo can support several themes.
-- **Limited edge editing:** defects need another tool.
-- **Not suited to every shape:** large, tall or hanging products can be difficult.
-overall: Pebblely is a good option for small shops with packaged goods. It isn't intended for precise background removal alone.
-:::
-
-::: tool productstudio
-best: Improving images for products in Google Merchant Center
-Product Studio is a set of AI tools within Google Merchant Center. It removes backgrounds, creates scenes, increases image resolution and can generate videos in selected countries. It's also available through the Google & YouTube app on Shopify.
-You can edit an image where the product data is already managed. For Shopping ads, remove a distracting background, check the product and save the new image to the listing. Google notes that results can vary and that product details need review. The scene function works best with items centered in the frame. Use another editor if you need to paint edges or place text.
-* **Background removal:** prepares a plain product image.
-* **Resolution increase:** improves small source images.
-* **Scene creation:** offers several versions from a text prompt.
-+ **No additional price:** a Merchant Center account is free too.
-+ **Close to the product feed:** fewer files need to be moved.
-+ **Shopify access:** store owners can use a familiar workspace.
-- **Requires a Google product setup:** it isn't a general photo editor.
-- **Little manual control:** fine fibers are difficult to correct.
-overall: Try Product Studio first if the image is for Google Shopping. For social ads or complex products, use a more flexible editor.
-:::
-
-::: tool mango
-best: Preparing a cutout, scene and paused ad in one conversation
-Punchy Mango is used inside ChatGPT, Claude or Cursor (now Grok Build) and is mainly built for advertising. In addition to managing campaigns on ten platforms, it edits and generates images, videos and audio.
-Send the product photo, request a cutout and review it on a contrasting background. A cutout costs $0.03, shown before the work starts. You can then create a scene in 1:1, 4:5, 9:16 or 16:9 and prepare a campaign. Every campaign stays paused until you review it. There's no brush for correcting individual fibers, and photos are handled one at a time. Repair complex outlines in Photopea or Clipping Magic first.
-* **Background removal:** creates a transparent product file.
-* **Sharpening:** doubles image size for $0.24.
-* **Ad setup:** uses the approved image in a new campaign.
-+ **Low cost per cutout:** suitable for occasional work.
-+ **Fewer handovers:** the image and campaign stay in one chat.
-+ **Approval at each stage:** you check the result before launch.
-- **No manual edge editor:** corrections depend on written requests.
-- **Not made for catalogs:** there's no batch process for product photos.
-overall: Punchy Mango is useful when a simple cutout is part of making an ad. For catalog photography or fine edges, choose a specialist.
 :::
 
 ## Tools for teams and larger projects

@@ -179,9 +179,9 @@ You may need three functions: text, music and editing. The list is therefore div
 || Jingle tool | Main use | Price from ||
 |---|---|---|
 | Claude | Lyrics and prompts | Free |
+| Punchy Mango | Music within an ad workflow | From $0.15 per song |
 | Suno | Full vocals and section editing | $10 a month for commercial use |
 | ElevenLabs | Exact length and structure | From $6 a month for individuals |
-| Punchy Mango | Music within an ad workflow | From $0.15 per song |
 | Google Flow Music | Changing voice, style or language | Free, then $8 a month |
 | Mubert | Short sung tracks | $39 a month for own ads |
 | MusicHero.ai | One licensed song | $9.99 per song |
@@ -209,6 +209,20 @@ overall: Claude is a good starting point if you only have a business name and an
 
 ## Tools for sung jingles
 
+::: tool mango
+best: Creating a jingle while preparing the ad campaign
+Punchy Mango adds media production and advertising functions to ChatGPT, Claude and Cursor (now Grok Build). It connects to ten advertising platforms and offers several AI models for music, images, video and voice.
+You can develop the lyrics in the conversation, receive a price and generate several music versions. Songs start at about $0.15, while a model with exact length costs more. The finished ad can then be added to a paused campaign that you approve separately. Punchy Mango doesn't provide an audio editor or stem separation, so the short versions from step 5 have to be created elsewhere. Also check the terms of the selected music model.
+* **Vocal and instrumental music:** supports different ad concepts.
+* **Exact-length model:** creates tracks for a defined placement.
+* **Campaign tools:** connect the finished ad with a supported platform.
++ **Pay per version:** music doesn't require an additional monthly plan.
++ **Shared context:** offer, script and lyrics remain in one place.
+- **No waveform editing:** cuts and fades need another application.
+- **Model-dependent rights:** there isn't one identical license for every result.
+overall: Punchy Mango is suitable for fast online campaigns with several creative formats. For a complex musical arrangement, use a dedicated music platform.
+:::
+
 ::: tool suno
 best: Realistic vocals with editable song sections
 Suno is an AI music platform for songs with voices and instruments. You can provide lyrics, define a style, exclude elements and edit individual sections.
@@ -235,20 +249,6 @@ This makes it suitable for a 12-second track with a defined beginning and ending
 - **Complex license table:** the inexpensive plan doesn't suit every company.
 - **No broadcast use in standard plans:** radio campaigns need another agreement.
 overall: ElevenLabs is a strong option for precise online jingles. Companies should select it only after they have confirmed the license for their size and channel.
-:::
-
-::: tool mango
-best: Creating a jingle while preparing the ad campaign
-Punchy Mango adds media production and advertising functions to ChatGPT, Claude and Cursor (now Grok Build). It connects to ten advertising platforms and offers several AI models for music, images, video and voice.
-You can develop the lyrics in the conversation, receive a price and generate several music versions. Songs start at about $0.15, while a model with exact length costs more. The finished ad can then be added to a paused campaign that you approve separately. Punchy Mango doesn't provide an audio editor or stem separation, so the short versions from step 5 have to be created elsewhere. Also check the terms of the selected music model.
-* **Vocal and instrumental music:** supports different ad concepts.
-* **Exact-length model:** creates tracks for a defined placement.
-* **Campaign tools:** connect the finished ad with a supported platform.
-+ **Pay per version:** music doesn't require an additional monthly plan.
-+ **Shared context:** offer, script and lyrics remain in one place.
-- **No waveform editing:** cuts and fades need another application.
-- **Model-dependent rights:** there isn't one identical license for every result.
-overall: Punchy Mango is suitable for fast online campaigns with several creative formats. For a complex musical arrangement, use a dedicated music platform.
 :::
 
 ::: tool flowmusic

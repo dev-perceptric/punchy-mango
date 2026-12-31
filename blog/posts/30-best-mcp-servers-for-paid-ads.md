@@ -42,8 +42,8 @@ For one platform, start with the official server if its access and setup require
 
 | Server | Platforms | Can it make changes? | Hosting |
 |---|---|---|---|
-| Pipeboard | 11 ad platforms | Yes | Hosted |
 | Punchy Mango | 10 ad platforms | Yes, with approval | Hosted |
+| Pipeboard | 11 ad platforms | Yes | Hosted |
 | Adspirer | 6 ad platforms | Yes, new campaigns paused | Hosted |
 | Markifact | 14 ad platforms and other apps | Yes, with approval | Hosted |
 | Synter | 30+ ad platforms | On paid plans | Hosted or self-hosted |
@@ -57,22 +57,6 @@ For one platform, start with the official server if its access and setup require
 | Snapchat Ads | Snapchat | No | Hosted |
 
 ## Independent servers for several ad platforms
-
-::: tool pipeboard
-best: Experienced advertisers who need detailed access to many platforms
-Pipeboard is a hosted MCP service for 11 ad platforms, including Meta, Google, TikTok, Amazon DSP and AppLovin. It serves agencies and in-house specialists who want their AI assistant to work directly with campaign settings.
-With more than 700 tools, it offers the most detailed all-round access among the independent servers here. You can connect the complete service or use separate addresses for individual platforms, which keeps the assistant's tool list shorter. Unlike Adspirer, Pipeboard doesn't lead you through a planning process. It's therefore most effective when you can describe the campaign structure and settings you want.
-* **Platform-specific servers:** loads only the functions needed for a network.
-* **Access tokens:** separates analysis from editing.
-* **Bulk operations:** updates large groups of campaigns or ads on higher plans.
-* **Activity logs:** shows which team member requested an action.
-+ **Extensive functions:** covers settings that simpler servers leave out.
-+ **Unlimited paid runs:** frequent use doesn't increase the bill.
-+ **Free plan:** 30 runs a week are enough to check compatibility.
-- **Limited advice:** recommendations come mainly from the AI model.
-- **Slot-based pricing:** each additional account can increase the cost.
-overall: Pipeboard is the strongest choice for professionals who need depth on several platforms. Less experienced users may prefer a server with a guided process.
-:::
 
 ::: tool mango
 best: Small businesses that want simple controls across channels
@@ -88,6 +72,22 @@ Its server offers a small set of clear actions instead of hundreds of tools. It 
 - **No advanced tests or catalogs:** larger advertisers will need more functions.
 - **One user login:** teams can't assign separate permissions.
 overall: Punchy Mango is a suitable single connection for small companies that also need creatives. Specialists should choose Pipeboard or an official server for more control.
+:::
+
+::: tool pipeboard
+best: Experienced advertisers who need detailed access to many platforms
+Pipeboard is a hosted MCP service for 11 ad platforms, including Meta, Google, TikTok, Amazon DSP and AppLovin. It serves agencies and in-house specialists who want their AI assistant to work directly with campaign settings.
+With more than 700 tools, it offers the most detailed all-round access among the independent servers here. You can connect the complete service or use separate addresses for individual platforms, which keeps the assistant's tool list shorter. Unlike Adspirer, Pipeboard doesn't lead you through a planning process. It's therefore most effective when you can describe the campaign structure and settings you want.
+* **Platform-specific servers:** loads only the functions needed for a network.
+* **Access tokens:** separates analysis from editing.
+* **Bulk operations:** updates large groups of campaigns or ads on higher plans.
+* **Activity logs:** shows which team member requested an action.
++ **Extensive functions:** covers settings that simpler servers leave out.
++ **Unlimited paid runs:** frequent use doesn't increase the bill.
++ **Free plan:** 30 runs a week are enough to check compatibility.
+- **Limited advice:** recommendations come mainly from the AI model.
+- **Slot-based pricing:** each additional account can increase the cost.
+overall: Pipeboard is the strongest choice for professionals who need depth on several platforms. Less experienced users may prefer a server with a guided process.
 :::
 
 ::: tool adspirer

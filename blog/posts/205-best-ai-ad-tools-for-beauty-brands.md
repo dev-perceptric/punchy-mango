@@ -36,6 +36,7 @@ A practical rule follows from this: use AI for packaging, backgrounds, research 
 
 | Tool | Best for | Starting price | Shows real skin? |
 |---|---|---|---|
+| Punchy Mango | Campaigns and rejected ads | Free, Plus $29 a month | Uses your material |
 | Claude | Checking claims | Free, Pro $20 a month | No, text and analysis |
 | Foreplay | Ad research and briefs | $49 a month | No |
 | Flair | Packaging images | Free, Pro $8 billed yearly | No, AI images |
@@ -47,7 +48,38 @@ A practical rule follows from this: use AI for packaging, backgrounds, research 
 | Okendo | Detailed reviews | On request | Customer photos |
 | Klaviyo | Repeat orders | Free, then $20 a month | No |
 | Pinterest Ads Manager | Routines and inspiration | Ad spend only | Uses your material |
-| Punchy Mango | Campaigns and rejected ads | Free, Plus $29 a month | Uses your material |
+
+## Running the campaigns
+
+::: tool mango
+best: Small brands that want to approve each ad change
+Punchy Mango manages ads from ChatGPT, Claude or Cursor (now Grok Build). It connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and also makes images, videos and voiceovers.
+The account check is useful in this category, because it lists rejected ads together with broken links and tracking problems. You can revise the text in the same chat, using the claim list you gave your assistant. New campaigns are created paused, and no change is sent before you approve it. Use its image models for packaging or backgrounds and not for skin results. It doesn't decide whether a claim is legally allowed.
+* **Rejected ad check:** finds ads that a platform has stopped.
+* **Paused campaigns:** give you time to review text, image and targeting.
+* **Creative models:** show the price of an image or video before production.
++ **Review step for claims:** each ad needs your approval.
++ **Ten platforms:** covers the main channels for beauty.
++ **Fixed fee:** the price doesn't rise with your ad spend.
+- **No product catalogs:** it can't build catalog ads for a large shade range.
+- **No A/B test function:** you have to compare results by ad yourself.
+overall: Punchy Mango suits small beauty teams that already work in an AI app. Brands with many products and formal creative tests need more specialized tools.
+:::
+
+::: tool pinterestads
+best: Reaching people who are planning a routine or look
+Pinterest Ads Manager is the platform's own tool for creating and measuring ads. Beauty brands can advertise images, videos and products to people who collect ideas for skincare, hair, nails or makeup.
+Content that explains something fits the platform well, such as the order of a four-step routine or a makeup look for a wedding. Performance+ automates bidding and targeting for eligible campaigns and can add AI backgrounds to catalog products. Preview those backgrounds before you publish them. People often save a Pin and buy later, so measure results over several weeks. There's no monthly fee, and you pay only for the ads.
+* **Performance+:** automates parts of targeting, bidding and creative.
+* **Shopping ads:** use products from your catalog.
+* **Audience insights:** show interests of people who engage with your content.
++ **Early in the decision:** users are looking for ideas and products.
++ **Good for education:** routines and shade guides work as a single image.
++ **No software cost:** the ad budget goes into media.
+- **Slower feedback:** a short test can underestimate the result.
+- **Strong visuals required:** plain packaging images may not explain enough.
+overall: Pinterest is a good second channel for beauty brands with helpful visual content. For quick sales from a new offer, start with Meta or TikTok.
+:::
 
 ## Research and claim checks
 
@@ -207,38 +239,6 @@ Beauty products run out, which makes the second order predictable. If a serum la
 - **Costs increase with the list:** paid plans depend on active profiles.
 - **Content needs care:** too many reminders lead to unsubscribes.
 overall: Klaviyo should be set up early by any beauty brand with refillable or recurring products. It doesn't replace advertising for new customers.
-:::
-
-## Running the campaigns
-
-::: tool pinterestads
-best: Reaching people who are planning a routine or look
-Pinterest Ads Manager is the platform's own tool for creating and measuring ads. Beauty brands can advertise images, videos and products to people who collect ideas for skincare, hair, nails or makeup.
-Content that explains something fits the platform well, such as the order of a four-step routine or a makeup look for a wedding. Performance+ automates bidding and targeting for eligible campaigns and can add AI backgrounds to catalog products. Preview those backgrounds before you publish them. People often save a Pin and buy later, so measure results over several weeks. There's no monthly fee, and you pay only for the ads.
-* **Performance+:** automates parts of targeting, bidding and creative.
-* **Shopping ads:** use products from your catalog.
-* **Audience insights:** show interests of people who engage with your content.
-+ **Early in the decision:** users are looking for ideas and products.
-+ **Good for education:** routines and shade guides work as a single image.
-+ **No software cost:** the ad budget goes into media.
-- **Slower feedback:** a short test can underestimate the result.
-- **Strong visuals required:** plain packaging images may not explain enough.
-overall: Pinterest is a good second channel for beauty brands with helpful visual content. For quick sales from a new offer, start with Meta or TikTok.
-:::
-
-::: tool mango
-best: Small brands that want to approve each ad change
-Punchy Mango manages ads from ChatGPT, Claude or Cursor (now Grok Build). It connects Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and also makes images, videos and voiceovers.
-The account check is useful in this category, because it lists rejected ads together with broken links and tracking problems. You can revise the text in the same chat, using the claim list you gave your assistant. New campaigns are created paused, and no change is sent before you approve it. Use its image models for packaging or backgrounds and not for skin results. It doesn't decide whether a claim is legally allowed.
-* **Rejected ad check:** finds ads that a platform has stopped.
-* **Paused campaigns:** give you time to review text, image and targeting.
-* **Creative models:** show the price of an image or video before production.
-+ **Review step for claims:** each ad needs your approval.
-+ **Ten platforms:** covers the main channels for beauty.
-+ **Fixed fee:** the price doesn't rise with your ad spend.
-- **No product catalogs:** it can't build catalog ads for a large shade range.
-- **No A/B test function:** you have to compare results by ad yourself.
-overall: Punchy Mango suits small beauty teams that already work in an AI app. Brands with many products and formal creative tests need more specialized tools.
 :::
 
 ## How to choose for your brand

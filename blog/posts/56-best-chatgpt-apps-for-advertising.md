@@ -41,6 +41,7 @@ Don't use **Allow all actions** for a live ad account. Add a spending limit on t
 
 | Plugin | Best for | Starting price | Can it change ads? |
 |---|---|---|---|
+| Punchy Mango | Creatives and simple campaigns | Free, then $29 a month | Yes |
 | ChatGPT Ads Manager | Ads in ChatGPT | No price listed | Yes |
 | LinkedIn Ads | LinkedIn results | No price listed | No |
 | X Ads | X campaigns | No price listed | Yes |
@@ -54,7 +55,53 @@ Don't use **Allow all actions** for a live ad account. Add a spending limit on t
 | Opus Growth | Google and Meta management | $49 a month | Yes |
 | AdKit | Ad research and drafts | $29 a month, billed yearly | Yes |
 | Hermoso | Video creation and publishing | Free, then $29 a month | Yes |
-| Punchy Mango | Creatives and simple campaigns | Free, then $29 a month | Yes |
+
+## For ad ideas, images and videos
+
+::: tool mango
+best: Small workspaces that need ad creative and campaign setup
+Punchy Mango manages ads on ten platforms and generates images, videos and voiceovers. It's designed for small businesses that want to create a campaign without using several separate tools.
+It isn't available in ChatGPT's directory. Add `https://punchymango.com/mcp` as a custom server in a Business, Enterprise or Edu workspace. You can then review an account, approve a creative cost and prepare a paused campaign with one ad. More ads can be added separately. Every change needs confirmation, and a daily account limit starts at $50. Plus costs $29 a month and includes three accounts with unlimited tasks.
+* **29 creative models:** select image, video or voice generation.
+* **Campaign creation:** use the result on supported ad platforms.
+* **Problem review:** find rejected ads, broken links and wasted spend.
++ **Combined process:** create the media and campaign in one place.
++ **Protected spending limit:** ChatGPT can't increase it.
++ **Simple free evaluation:** connect one account for 15 tasks a month.
+- **Workspace requirement:** personal ChatGPT plans can't add it by link.
+- **Limited expert functions:** no search term reports, catalogs or A/B tests.
+overall: Punchy Mango fits a small company with a ChatGPT workspace and basic campaign needs. If you want a directory installation or detailed optimization, choose another option.
+:::
+
+::: tool adkit
+best: Researching competitor ads and preparing new drafts
+AdKit combines an ad library, competitor monitoring and campaign management. It connects to AI assistants and supports major search and social ad platforms.
+Use ChatGPT to find ads from a competitor, identify the offer and format and prepare an original version for your brand. The draft can then be reviewed in AdKit and published to a connected platform. For each project, permissions can limit an agent to reading or drafting. A plan for one project costs $49 a month, or $29 with yearly billing, after a seven-day trial.
+* **Competitor tracking:** follow new ads on Meta, Google and LinkedIn.
+* **Draft review:** edit an ad before it's published.
+* **Project permissions:** choose reading, drafting or publishing.
++ **Research linked to production:** useful examples stay with the project.
++ **Unlimited teammates:** colleagues can review the draft.
++ **Performance data included:** compare the result after launch.
+- **One account per platform:** the entry plan has a clear limit.
+- **Originality needs attention:** competitor ads should provide direction, not text to copy.
+overall: AdKit is suitable for teams that need regular ad concepts and a review process. Hermoso is a better choice if finished presenter videos are the priority.
+:::
+
+::: tool hermoso
+best: Producing video ads and preparing their campaigns
+Hermoso creates images, videos and other marketing content from a website, product photo or reference ad. It also connects to 16 ad platforms and social media channels.
+In ChatGPT, you can request a presenter-style product video, revise the script and use the result in a paused campaign. The listing states that posts and campaign activation require an instruction from you. Paid plans use credits, and video needs more than a still image, so estimate the cost of several versions first. The free plan includes 165 credits, of which 30 are available at the beginning.
+* **Presenter videos:** turn a product and script into a short ad.
+* **Reference ads:** use an existing format as creative direction.
+* **Campaign publishing:** prepare ads on the main social and search platforms.
++ **Complete creative process:** research, script and media are connected.
++ **Many channels:** adapt a campaign to several destinations.
++ **Free test:** review output before choosing a plan.
+- **Credit use varies:** video tests can consume the balance quickly.
+- **Very broad product:** some teams won't need its social or website functions.
+overall: Hermoso is the best option here for frequent video production. Check generated product details carefully, especially labels, packaging and claims.
+:::
 
 ## Official apps from ad platforms
 
@@ -231,53 +278,6 @@ You can review ad text, search terms, audiences or budgets and compare the curre
 - **No permanent free plan:** the trial ends after seven days.
 - **Two similar plugins:** select the correct listing during installation.
 overall: Opus Growth fits advertisers who want detailed Google or Meta functions with previews. Choose the smaller Meta plugin if you don't need the other sources.
-:::
-
-## For ad ideas, images and videos
-
-::: tool adkit
-best: Researching competitor ads and preparing new drafts
-AdKit combines an ad library, competitor monitoring and campaign management. It connects to AI assistants and supports major search and social ad platforms.
-Use ChatGPT to find ads from a competitor, identify the offer and format and prepare an original version for your brand. The draft can then be reviewed in AdKit and published to a connected platform. For each project, permissions can limit an agent to reading or drafting. A plan for one project costs $49 a month, or $29 with yearly billing, after a seven-day trial.
-* **Competitor tracking:** follow new ads on Meta, Google and LinkedIn.
-* **Draft review:** edit an ad before it's published.
-* **Project permissions:** choose reading, drafting or publishing.
-+ **Research linked to production:** useful examples stay with the project.
-+ **Unlimited teammates:** colleagues can review the draft.
-+ **Performance data included:** compare the result after launch.
-- **One account per platform:** the entry plan has a clear limit.
-- **Originality needs attention:** competitor ads should provide direction, not text to copy.
-overall: AdKit is suitable for teams that need regular ad concepts and a review process. Hermoso is a better choice if finished presenter videos are the priority.
-:::
-
-::: tool hermoso
-best: Producing video ads and preparing their campaigns
-Hermoso creates images, videos and other marketing content from a website, product photo or reference ad. It also connects to 16 ad platforms and social media channels.
-In ChatGPT, you can request a presenter-style product video, revise the script and use the result in a paused campaign. The listing states that posts and campaign activation require an instruction from you. Paid plans use credits, and video needs more than a still image, so estimate the cost of several versions first. The free plan includes 165 credits, of which 30 are available at the beginning.
-* **Presenter videos:** turn a product and script into a short ad.
-* **Reference ads:** use an existing format as creative direction.
-* **Campaign publishing:** prepare ads on the main social and search platforms.
-+ **Complete creative process:** research, script and media are connected.
-+ **Many channels:** adapt a campaign to several destinations.
-+ **Free test:** review output before choosing a plan.
-- **Credit use varies:** video tests can consume the balance quickly.
-- **Very broad product:** some teams won't need its social or website functions.
-overall: Hermoso is the best option here for frequent video production. Check generated product details carefully, especially labels, packaging and claims.
-:::
-
-::: tool mango
-best: Small workspaces that need ad creative and campaign setup
-Punchy Mango manages ads on ten platforms and generates images, videos and voiceovers. It's designed for small businesses that want to create a campaign without using several separate tools.
-It isn't available in ChatGPT's directory. Add `https://punchymango.com/mcp` as a custom server in a Business, Enterprise or Edu workspace. You can then review an account, approve a creative cost and prepare a paused campaign with one ad. More ads can be added separately. Every change needs confirmation, and a daily account limit starts at $50. Plus costs $29 a month and includes three accounts with unlimited tasks.
-* **29 creative models:** select image, video or voice generation.
-* **Campaign creation:** use the result on supported ad platforms.
-* **Problem review:** find rejected ads, broken links and wasted spend.
-+ **Combined process:** create the media and campaign in one place.
-+ **Protected spending limit:** ChatGPT can't increase it.
-+ **Simple free evaluation:** connect one account for 15 tasks a month.
-- **Workspace requirement:** personal ChatGPT plans can't add it by link.
-- **Limited expert functions:** no search term reports, catalogs or A/B tests.
-overall: Punchy Mango fits a small company with a ChatGPT workspace and basic campaign needs. If you want a directory installation or detailed optimization, choose another option.
 :::
 
 ## Which ChatGPT app should you choose?

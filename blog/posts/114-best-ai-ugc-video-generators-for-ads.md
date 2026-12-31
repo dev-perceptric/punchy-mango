@@ -55,12 +55,12 @@ Video counts are the providers' estimates. The number falls when you choose long
 | Arcads | Large creative tests | Shown after registration | Depends on plan |
 | MakeUGC | Predictable cost per video | $59 a month | From $3.93 per 10 seconds |
 | Tagshop AI | Small annual budget | $168 a year | Up to 60 videos a year |
+| Punchy Mango | Video and campaign setup in a chat | Free, then $29 a month | Price shown per clip |
 | HeyOz | First tests and templates | 3 free ads, then $19.99 a month | Up to 10 videos a month |
 | Synthesys | Rebuilding ad structures | $29 a month | About 8 ads a month |
 | VidAU | Choice of video models | $15 a month | Up to 50 videos a month |
 | Affogato AI | One recurring presenter | $24 a month | 2,000 credits a month |
 | Koro | Audiences in India | $11.99 a month | 45 credits a month |
-| Punchy Mango | Video and campaign setup in a chat | Free, then $29 a month | Price shown per clip |
 | Insense | Real creators and usage rights | $650 for a trial month | Up to 10 creators |
 | Icon | Managed production with people | $1,000 | 6 ads |
 
@@ -113,6 +113,26 @@ The Starter plan costs $168 a year, equal to $14 a month. It includes 600 credit
 - **Annual payment:** the full plan is charged in advance.
 - **Limited storage:** files don't remain available permanently.
 overall: Tagshop AI fits stores with a small, steady need for ads. Choose a monthly plan from another provider if you expect to produce many versions at once.
+:::
+
+## Creating UGC videos and campaigns in one place
+
+If you only need a few versions, the ability to continue directly to the ad campaign can matter more than a large actor library.
+
+::: tool mango
+best: Simple UGC-style demos that go directly into a campaign
+With Punchy Mango, you create ad images and videos in ChatGPT, Claude or Cursor (now Grok Build) and then set up the campaign in the same conversation. It supports ten advertising platforms, including Meta, TikTok, Snapchat and Pinterest.
+For a UGC-style ad, you can describe hands using a product or animate a photo of a presenter. A five-second clip starts at $0.30, and a talking photo of about nine seconds costs around $0.92. The price appears before generation. The tool doesn't have an actor library, UGC templates or a timeline, so each scene requires a clear description. New campaigns are created paused and need your confirmation before they start.
+* **Clips from product photos:** use an uploaded image as the first frame.
+* **Talking photos:** combine a portrait, script and voice.
+* **Model selection:** compares several video generators by price.
+* **Campaign preparation:** adds the video, text and budget.
++ **Cost before production:** you can decide on each clip separately.
++ **No upload between tools:** the finished file is available for the ad.
++ **Credits for failed videos:** the charge is returned.
+- **No actor selection:** you need a photo or detailed description.
+- **No editor:** scenes and captions must be combined elsewhere.
+overall: Punchy Mango suits small advertisers who want one or two simple demos and help with the campaign. It isn't a replacement for an actor platform with batch production.
 :::
 
 ## Tools that use proven ad structures
@@ -201,26 +221,6 @@ You choose an actor, edit the script and generate a UGC-style clip or product de
 - **Limited international value:** other markets have a smaller selection.
 - **Credits need calculation:** video cost varies by mode.
 overall: Koro is the clear choice in this comparison for campaigns in India. For audiences in several regions, select a tool with an international actor library.
-:::
-
-## Creating UGC videos and campaigns in one place
-
-If you only need a few versions, the ability to continue directly to the ad campaign can matter more than a large actor library.
-
-::: tool mango
-best: Simple UGC-style demos that go directly into a campaign
-With Punchy Mango, you create ad images and videos in ChatGPT, Claude or Cursor (now Grok Build) and then set up the campaign in the same conversation. It supports ten advertising platforms, including Meta, TikTok, Snapchat and Pinterest.
-For a UGC-style ad, you can describe hands using a product or animate a photo of a presenter. A five-second clip starts at $0.30, and a talking photo of about nine seconds costs around $0.92. The price appears before generation. The tool doesn't have an actor library, UGC templates or a timeline, so each scene requires a clear description. New campaigns are created paused and need your confirmation before they start.
-* **Clips from product photos:** use an uploaded image as the first frame.
-* **Talking photos:** combine a portrait, script and voice.
-* **Model selection:** compares several video generators by price.
-* **Campaign preparation:** adds the video, text and budget.
-+ **Cost before production:** you can decide on each clip separately.
-+ **No upload between tools:** the finished file is available for the ad.
-+ **Credits for failed videos:** the charge is returned.
-- **No actor selection:** you need a photo or detailed description.
-- **No editor:** scenes and captions must be combined elsewhere.
-overall: Punchy Mango suits small advertisers who want one or two simple demos and help with the campaign. It isn't a replacement for an actor platform with batch production.
 :::
 
 ## Services with real creators

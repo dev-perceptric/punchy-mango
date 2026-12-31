@@ -40,6 +40,7 @@ There are two methods, and the difference matters in advertising:
 | Clipping Magic | Hair, fur and precise control | $3.99 a month | Keep, remove, hair and scalpel tools |
 | withoutBG | Private product photos | Free, or €10 for 100 credits | Keep and remove brush |
 | Photopea | Glass and manual work | Free | Full set of masks and brushes |
+| Punchy Mango | Turning a cutout into an ad | From $0.03 per image | Written instructions |
 | Pixelcut | Quick single cutouts | Free, then $10 a month | Refine brush |
 | Gemini | Unusual instructions | Free, then $4.99 a month | Written instructions |
 | Erase.bg | Occasional use | $6 for 10 credits | Limited |
@@ -49,7 +50,6 @@ There are two methods, and the difference matters in advertising:
 | Bria | Automation by API | $0.018 per image | Guided by a prompt |
 | Picsart | Social posts and graphics | $15 a month | In the editor |
 | Recraft | Illustrations and vectors | $12 a month | Not a focus |
-| Punchy Mango | Turning a cutout into an ad | From $0.03 per image | Written instructions |
 
 ## For difficult edges and precise control
 
@@ -102,6 +102,21 @@ overall: Photopea is best for a few demanding images and users with some editing
 
 ## For individual photos
 
+::: tool mango
+best: Using a cutout directly in a new ad campaign
+Punchy Mango is an AI agent for creating and managing ads in ChatGPT, Claude and Cursor (now Grok Build). It includes background removal among its image tools and supports ten ad platforms. The cutout tool uses a Bria model and starts at $0.03 per image.
+You attach a photo, see the price and approve the cutout. In the same chat, you can request a new scene and add the finished image to a paused campaign, for example on Meta or Pinterest. That saves moving files between tools. The editing options are limited, however. There's no brush for a faulty edge, so you'd describe the correction or repair the image in another tool.
+* **Background removal:** creates a transparent cutout from an attached photo.
+* **Scene generation:** places the product in a new setting with a choice of models.
+* **Campaign creation:** uses the approved image in a paused ad.
++ **Price before each edit:** no credits are spent without your approval.
++ **Pay per image:** occasional cutouts don't need their own subscription.
++ **Complete ad process:** image, text and campaign stay in one conversation.
+- **No manual edge tools:** fur and fine details are difficult to correct.
+- **One image at a time:** it isn't designed for catalog processing.
+overall: Punchy Mango makes sense if the cutout is the first step of a new ad. For background removal alone, a specialized tool offers more control.
+:::
+
 ::: tool pixelcut
 best: Fast cutouts without creating an account
 Pixelcut is an image and video platform for online sellers and small businesses. It offers background removal, upscaling, retouching, shadows and AI product scenes on the web and on mobile devices. More than 70 million people use it, according to the company.
@@ -130,21 +145,6 @@ Written instructions help when a normal tool can't know what belongs to the prod
 - **Possible product changes:** logos and small details need a careful check.
 - **Manual workflow:** each photo has to be reviewed individually.
 overall: Gemini is helpful for unusual cases that automatic removers misunderstand. Avoid it if every original pixel of the product must stay the same.
-:::
-
-::: tool mango
-best: Using a cutout directly in a new ad campaign
-Punchy Mango is an AI agent for creating and managing ads in ChatGPT, Claude and Cursor (now Grok Build). It includes background removal among its image tools and supports ten ad platforms. The cutout tool uses a Bria model and starts at $0.03 per image.
-You attach a photo, see the price and approve the cutout. In the same chat, you can request a new scene and add the finished image to a paused campaign, for example on Meta or Pinterest. That saves moving files between tools. The editing options are limited, however. There's no brush for a faulty edge, so you'd describe the correction or repair the image in another tool.
-* **Background removal:** creates a transparent cutout from an attached photo.
-* **Scene generation:** places the product in a new setting with a choice of models.
-* **Campaign creation:** uses the approved image in a paused ad.
-+ **Price before each edit:** no credits are spent without your approval.
-+ **Pay per image:** occasional cutouts don't need their own subscription.
-+ **Complete ad process:** image, text and campaign stay in one conversation.
-- **No manual edge tools:** fur and fine details are difficult to correct.
-- **One image at a time:** it isn't designed for catalog processing.
-overall: Punchy Mango makes sense if the cutout is the first step of a new ad. For background removal alone, a specialized tool offers more control.
 :::
 
 ## For occasional use with credits

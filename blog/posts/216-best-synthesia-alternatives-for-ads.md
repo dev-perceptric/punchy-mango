@@ -59,6 +59,7 @@ Staying is reasonable in three cases. You have a custom avatar and the person sh
 | HeyGen | AI presenters in ads | Free, then $29 a month | Presenter |
 | Elai | Turning slides into video | Free minute, then $29 a month | Presenter |
 | Colossyan | Customer training | Free, then $59 a month, billed yearly | Presenter |
+| Punchy Mango | Running the finished ads | Free, then $29 a month | Campaign management |
 | Vyond | Topics that are hard to film | $58 a month, billed yearly | Animated characters |
 | FlexClip | Short text ads | Free, then $19.99 a month | Text and stock clips |
 | Guidde | Software demos | Free, then $29 a month | Your screen |
@@ -67,7 +68,6 @@ Staying is reasonable in three cases. You have a custom avatar and the person sh
 | CapCut | Editing your own footage | Free, then $19.99 a month | Real clips |
 | Waymark | Local TV commercials | No public price | Your website's images |
 | Wondercraft | Podcast and radio ads | Free, then $21 a month, billed yearly | Audio |
-| Punchy Mango | Running the finished ads | Free, then $29 a month | Campaign management |
 
 ## AI presenters
 
@@ -116,6 +116,25 @@ It's often recommended as a Synthesia alternative, and for training that's justi
 - **Restriction on advertising:** it can create the same problem that made you leave Synthesia.
 - **Downloads start with Professional:** unlimited MP4 files require $59 a month on a yearly plan.
 overall: Choose Colossyan for training and customer education. It isn't a suitable first choice for paid social ads.
+:::
+
+## Launching and managing the ads
+
+::: tool mango
+best: Putting finished videos into campaigns and checking the results
+Punchy Mango manages paid ads through ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms, among them Meta, LinkedIn, Google, TikTok and Reddit. It isn't a presenter video platform, so it complements the other tools on this list.
+Synthesia ends with a video file. Punchy Mango covers the following steps: it can place a video in a new campaign, check whether the link works and report spend and results for up to 90 days. New campaigns stay paused, and every change needs your approval. It can also generate short clips, images and voiceovers with 29 AI models and shows the price first. For longer explainers with slides, you'll need one of the video tools above.
+* **Campaign creation:** prepares a paused campaign with one ad and adds further ads individually.
+* **Account check:** looks for rejected ads, dead links and faulty tracking after launch.
+* **Creative generation:** produces video, images, voice and music from a chat.
+* **Daily limit:** caps spending at $50 per ad account at first, until you raise it.
++ **Connects creative and campaign:** no manual upload to every platform.
++ **Approval before changes:** the AI can't publish or edit without a yes.
++ **Free to evaluate:** the free plan covers one ad account with 15 tasks a month.
+- **No long presenter videos:** it can't replace Synthesia for training or explainers.
+- **No customer list audiences:** a limitation for business-to-business campaigns.
+- **One login:** teammates can't have their own accounts.
+overall: Add Punchy Mango if you have the video and need help running it. If you're only looking for a presenter, start with HeyGen.
 :::
 
 ## Animation and templates
@@ -248,25 +267,6 @@ If your customers listen to podcasts or the radio at work, an audio ad avoids th
 - **Harder to measure:** you need codes, separate pages or customer surveys.
 - **Yearly billing for $21:** this is the price per month on a yearly plan.
 overall: Wondercraft suits advertisers whose customers can be reached by audio. For presenter videos as a main format, HeyGen has more to offer.
-:::
-
-## Launching and managing the ads
-
-::: tool mango
-best: Putting finished videos into campaigns and checking the results
-Punchy Mango manages paid ads through ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms, among them Meta, LinkedIn, Google, TikTok and Reddit. It isn't a presenter video platform, so it complements the other tools on this list.
-Synthesia ends with a video file. Punchy Mango covers the following steps: it can place a video in a new campaign, check whether the link works and report spend and results for up to 90 days. New campaigns stay paused, and every change needs your approval. It can also generate short clips, images and voiceovers with 29 AI models and shows the price first. For longer explainers with slides, you'll need one of the video tools above.
-* **Campaign creation:** prepares a paused campaign with one ad and adds further ads individually.
-* **Account check:** looks for rejected ads, dead links and faulty tracking after launch.
-* **Creative generation:** produces video, images, voice and music from a chat.
-* **Daily limit:** caps spending at $50 per ad account at first, until you raise it.
-+ **Connects creative and campaign:** no manual upload to every platform.
-+ **Approval before changes:** the AI can't publish or edit without a yes.
-+ **Free to evaluate:** the free plan covers one ad account with 15 tasks a month.
-- **No long presenter videos:** it can't replace Synthesia for training or explainers.
-- **No customer list audiences:** a limitation for business-to-business campaigns.
-- **One login:** teammates can't have their own accounts.
-overall: Add Punchy Mango if you have the video and need help running it. If you're only looking for a presenter, start with HeyGen.
 :::
 
 ## Which Synthesia alternative should you choose?

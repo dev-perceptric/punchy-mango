@@ -154,11 +154,11 @@ Dedicated converters are fastest for a simple logo. Editors take more time, but 
 
 | Tool | Best for | Price | Main function |
 |---|---|---|---|
+| Punchy Mango | Conversion before ad creation | Free, then $29 a month | Conversion in chat |
 | Vectorizer.AI | Accurate automatic conversion | Free preview, $9.99 a month to download | Tracing |
 | Vector Magic | Correcting a trace visually | Free preview, $9.95 a month or $295 once | Tracing |
 | Recraft | Logo variations and illustrations | Free, business use from $12 a month | Generation and tracing |
 | Kittl | Merchandise and typography | Free, then $19 a month | Design |
-| Punchy Mango | Conversion before ad creation | Free, then $29 a month | Conversion in chat |
 | VTracer | Free multicolor tracing | Free | Tracing |
 | SVGcode | Free simple tracing | Free | Tracing |
 | Inkscape | Tracing and path correction | Free | Vector editing |
@@ -169,6 +169,21 @@ Dedicated converters are fastest for a simple logo. Editors take more time, but 
 | SVGOMG | Smaller SVG files for websites | Free | Optimization |
 
 ## Online converters and design tools
+
+::: tool mango
+best: Preparing a simple logo file before creating an ad
+Punchy Mango is an AI agent for advertising that works in ChatGPT, Claude and Cursor (now Grok Build). It can convert images to SVG and also create ads, edit photos and prepare campaigns on ten platforms.
+You attach the cleaned logo and request an SVG with the correct colors. The conversion costs $0.06, and the price is shown before you approve it. Afterward, you can use the logo while preparing an image for a paused campaign. There's no visual path editor, so inspect the SVG in Inkscape or Figma. If the lettering is inaccurate, replace it there before you create further files.
+* **SVG conversion:** turns simple artwork into scalable shapes.
+* **Image preparation:** can sharpen a small source or remove its background.
+* **Connected ad work:** uses the approved file in later creatives.
++ **Low individual cost:** suitable for one simple conversion.
++ **No file handover:** logo and ad can be prepared in the same chat.
++ **Price approval:** you decide before the conversion begins.
+- **No manual points:** curves can't be corrected directly.
+- **Separate inspection required:** a chat preview isn't sufficient.
+overall: Punchy Mango is convenient if you already use it for ads. For a complex logo, choose a dedicated converter with a detailed preview.
+:::
 
 ::: tool vectorizer
 best: Turning a low-resolution logo into precise shapes
@@ -228,21 +243,6 @@ After converting the symbol, you can rebuild the text and create a wide, stacked
 - **Limited free AI use:** tokens aren't renewed each month.
 - **More than a converter:** the interface takes time to learn.
 overall: Kittl suits brands that will create merchandise from the logo. Use a smaller tool if you only need an SVG.
-:::
-
-::: tool mango
-best: Preparing a simple logo file before creating an ad
-Punchy Mango is an AI agent for advertising that works in ChatGPT, Claude and Cursor (now Grok Build). It can convert images to SVG and also create ads, edit photos and prepare campaigns on ten platforms.
-You attach the cleaned logo and request an SVG with the correct colors. The conversion costs $0.06, and the price is shown before you approve it. Afterward, you can use the logo while preparing an image for a paused campaign. There's no visual path editor, so inspect the SVG in Inkscape or Figma. If the lettering is inaccurate, replace it there before you create further files.
-* **SVG conversion:** turns simple artwork into scalable shapes.
-* **Image preparation:** can sharpen a small source or remove its background.
-* **Connected ad work:** uses the approved file in later creatives.
-+ **Low individual cost:** suitable for one simple conversion.
-+ **No file handover:** logo and ad can be prepared in the same chat.
-+ **Price approval:** you decide before the conversion begins.
-- **No manual points:** curves can't be corrected directly.
-- **Separate inspection required:** a chat preview isn't sufficient.
-overall: Punchy Mango is convenient if you already use it for ads. For a complex logo, choose a dedicated converter with a detailed preview.
 :::
 
 ## Free tracing and editing tools

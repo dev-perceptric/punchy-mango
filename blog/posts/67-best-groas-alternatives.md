@@ -55,9 +55,9 @@ A managed service is also available from $3,000 a month. In this version, the gr
 | AdAmigo.ai | Daily Google and Meta optimization | $99 a month | Approval, auto-apply from $349 |
 | Opteo | Agencies with many accounts | $129 a month | Mostly approval |
 | Shown | Beginners | $29 a month | Automatic optimization |
+| Punchy Mango | Approval for every change | Free, paid from $29 a month | Approval only |
 | GoMarble | Agent teams with permissions | $139 a month, read-only | Approval settings for each agent |
 | Synter | Many ad platforms | $20 a month | Approval, autopilot from $500 |
-| Punchy Mango | Approval for every change | Free, paid from $29 a month | Approval only |
 | Adsby | Affordable Google optimization | $29 a month | Approval |
 | BrightBid | Software with specialists | Custom | Software or managed |
 | Albert | Large companies | Custom | Autonomous |
@@ -149,6 +149,21 @@ overall: Synter is a good alternative if groas supports too few channels. For Go
 
 These options have a lower entry price or require less knowledge of Google Ads.
 
+::: tool mango
+best: Requiring approval for every campaign change
+Punchy Mango is an ad tool for ChatGPT, Claude and Cursor (now Grok Build). It works with ten platforms, including Google, Meta, TikTok, Pinterest and Reddit. In addition to campaign management, it generates images, videos and voiceovers.
+Like groas, it's operated through your own AI assistant. The main difference is autonomy: Punchy Mango has no autopilot, and every change requires confirmation. A daily limit per ad account can only be raised by a person on the website. For Google, it creates search campaigns and reports ads, links or spend that need attention. It doesn't support Performance Max, negative keywords or bid strategies. The Plus plan costs $29 a month for three accounts, and the free plan includes 15 tasks.
+* **Confirmation:** required before launches, pauses and budget changes.
+* **Problem search:** examines the last 90 days or less.
+* **Creative tools:** produce ads for several channels.
++ **High level of control:** no campaign runs without your decision.
++ **Additional social platforms:** includes channels that groas lacks.
++ **Fixed plan prices:** campaign work isn't charged by task.
+- **Basic Google functions:** specialists will miss important controls.
+- **Not hands-off:** nothing is optimized without a request.
+overall: Choose Punchy Mango if you want approvals and support for several networks. For extensive Google Ads management, groas remains the more suitable tool.
+:::
+
 ::: tool googleads
 best: Using automation without additional software
 Google Ads offers automated bidding, broad campaign automation and an integrated AI assistant. Every tool in this list that works with Google campaigns ultimately depends on this system. For small accounts, the integrated functions may already be sufficient.
@@ -193,21 +208,6 @@ After you describe the business, Shown prepares and launches a campaign and then
 - **Limited campaigns:** Starter allows three.
 - **Few specialist settings:** advanced users have less control.
 overall: Shown is suitable for beginners who want to delegate most of the work. Experienced Google advertisers should choose a tool with more detailed controls.
-:::
-
-::: tool mango
-best: Requiring approval for every campaign change
-Punchy Mango is an ad tool for ChatGPT, Claude and Cursor (now Grok Build). It works with ten platforms, including Google, Meta, TikTok, Pinterest and Reddit. In addition to campaign management, it generates images, videos and voiceovers.
-Like groas, it's operated through your own AI assistant. The main difference is autonomy: Punchy Mango has no autopilot, and every change requires confirmation. A daily limit per ad account can only be raised by a person on the website. For Google, it creates search campaigns and reports ads, links or spend that need attention. It doesn't support Performance Max, negative keywords or bid strategies. The Plus plan costs $29 a month for three accounts, and the free plan includes 15 tasks.
-* **Confirmation:** required before launches, pauses and budget changes.
-* **Problem search:** examines the last 90 days or less.
-* **Creative tools:** produce ads for several channels.
-+ **High level of control:** no campaign runs without your decision.
-+ **Additional social platforms:** includes channels that groas lacks.
-+ **Fixed plan prices:** campaign work isn't charged by task.
-- **Basic Google functions:** specialists will miss important controls.
-- **Not hands-off:** nothing is optimized without a request.
-overall: Choose Punchy Mango if you want approvals and support for several networks. For extensive Google Ads management, groas remains the more suitable tool.
 :::
 
 ::: tool plai

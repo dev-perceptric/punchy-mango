@@ -35,12 +35,12 @@ If the text contains a price, date or legal condition, choose an editable design
 
 | Tool | Best for | Type of text | Starting price |
 |---|---|---|---|
+| Punchy Mango | Images for a live campaign | Generated | Free, then $29 a month |
 | Ideogram | Headlines as part of an image | Generated, layers available | From $10, pay as you go |
 | GPT Image | Corrections by conversation | Generated | About $0.025 per square image |
 | FLUX | Control over text position | Generated | From $0.015 per image |
 | Recraft | Posters and vector graphics | Generated or vector | Free for personal use, then $12 a month |
 | Muse Image | Low-cost variations | Generated | $0.01 per image |
-| Punchy Mango | Images for a live campaign | Generated | Free, then $29 a month |
 | Gemini | Editing existing photos | Generated | Free, then $4.99 a month |
 | Sivi | Complete editable ads | Editable | Free, then $16 a month, billed yearly |
 | Kittl | Decorative typography | Editable | Free, then $19 a month |
@@ -52,6 +52,22 @@ If the text contains a price, date or legal condition, choose an editable design
 ## AI models that generate text in the image
 
 These tools are suited to creative scenes. Always proofread the full image after each edit.
+
+::: tool mango
+best: Creating ad images and using them in a campaign
+Punchy Mango adds ad creation and campaign management to ChatGPT, Claude and Cursor (now Grok Build). It offers 29 models for images, video and voice, including models that are suitable for short text.
+Ask for the exact wording and compare the preview with your original text. The cost appears before generation. Afterward, the image can be used in a new campaign, which starts paused and requires approval. For changing offers, it's better to keep the price in the ad headline and create an image without text. There are no font controls or editable layers, and four image formats are available: 1:1, 4:5, 9:16 and 16:9.
+* **Model selection:** uses Ideogram, GPT Image and other generators.
+* **Campaign connection:** turns the image into a new ad.
+* **Price preview:** shows the generation cost first.
+* **Image tools:** removes backgrounds and increases resolution.
++ **Short path to launch:** creation and campaign setup share one chat.
++ **Flexible model choice:** you aren't limited to one text style.
++ **Paused campaigns:** leave time for proofreading.
+- **No text editor:** corrections require another image edit.
+- **Limited formats:** a 1.91:1 banner must be created elsewhere.
+overall: Punchy Mango is suitable for simple image ads that will be launched directly. For exact typography, prepare the final design in another tool.
+:::
 
 ::: tool ideogram
 best: Short headlines that belong to the scene
@@ -125,22 +141,6 @@ Meta lists posters, diagrams and infographics with rendered words as possible us
 - **Developer access:** a separate application is needed for regular design work.
 - **Limited final control:** generated letters can't be edited as text.
 overall: Muse Image is useful for inexpensive variations. Choose an editor with real text layers for the final version.
-:::
-
-::: tool mango
-best: Creating ad images and using them in a campaign
-Punchy Mango adds ad creation and campaign management to ChatGPT, Claude and Cursor (now Grok Build). It offers 29 models for images, video and voice, including models that are suitable for short text.
-Ask for the exact wording and compare the preview with your original text. The cost appears before generation. Afterward, the image can be used in a new campaign, which starts paused and requires approval. For changing offers, it's better to keep the price in the ad headline and create an image without text. There are no font controls or editable layers, and four image formats are available: 1:1, 4:5, 9:16 and 16:9.
-* **Model selection:** uses Ideogram, GPT Image and other generators.
-* **Campaign connection:** turns the image into a new ad.
-* **Price preview:** shows the generation cost first.
-* **Image tools:** removes backgrounds and increases resolution.
-+ **Short path to launch:** creation and campaign setup share one chat.
-+ **Flexible model choice:** you aren't limited to one text style.
-+ **Paused campaigns:** leave time for proofreading.
-- **No text editor:** corrections require another image edit.
-- **Limited formats:** a 1.91:1 banner must be created elsewhere.
-overall: Punchy Mango is suitable for simple image ads that will be launched directly. For exact typography, prepare the final design in another tool.
 :::
 
 ::: tool gemini

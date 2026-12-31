@@ -46,11 +46,11 @@ Conversions matter most. A campaign with many clicks and no conversions costs mo
 
 | Tool | Best for | Runs ads | Price from |
 |---|---|---|---|
+| Punchy Mango | Managing ads in ChatGPT or Claude | Yes | Free, then $29 a month |
 | Shown | Leaving the work to software | Yes | $29 a month |
 | Google Ads | Learning in the original platform | Yes | Free, plus ad spend |
 | Pomelli | A first brand style | No | Free |
 | Adsby | Learning Google Ads step by step | Yes | $29 a month |
-| Punchy Mango | Managing ads in ChatGPT or Claude | Yes | Free, then $29 a month |
 | Plai | Seeing a complete draft campaign | Yes, on paid plans | $97 a month |
 | Superscale | Finding a message | Yes | Free, then €49 a month |
 | Creatify | Video ads without filming | Yes | Free, then $15 a month |
@@ -60,6 +60,22 @@ Conversions matter most. A campaign with many clicks and no conversions costs mo
 | AdEspresso | Learning to test on Meta | Yes | $49 a month |
 
 ## Tools that set up and manage campaigns
+
+::: tool mango
+best: Asking questions about your ads in plain language
+Punchy Mango is an AI agent for advertising on Meta, Google, TikTok and seven other platforms. You use it in Claude, ChatGPT or Cursor (now Grok Build) and don't need to learn a separate dashboard.
+You can ask what a result means, have the account checked for rejected ads or broken links, or describe a new campaign. The agent shows you the complete campaign first and creates it paused after you agree. Each ad account starts with a daily limit of $50 that the AI can't raise. If you're unsure, connect a login that can only view the account. The free plan includes 15 tasks a month and is easiest to use in Claude. In ChatGPT, adding it by link requires a workspace plan.
+* **Plain-language answers:** explains spend, results and problems.
+* **Account check:** finds faults that a beginner might overlook.
+* **Image and video creation:** shows the price before generation.
++ **Low financial risk:** limits and paused campaigns prevent surprises.
++ **Free to begin:** no subscription is needed for the first questions.
++ **Several platforms:** you can compare channels in one chat.
+- **You start the conversation:** there are no lessons or guided screens.
+- **Tracking tag for sales goals:** sales campaigns on most social platforms need one first.
+- **Limited with personal ChatGPT plans:** Claude is the simpler option.
+overall: Punchy Mango is a good choice if you already use an AI assistant and like asking questions. For a process with fixed steps, Adsby or Shown is easier to follow.
+:::
 
 ::: tool shown
 best: Beginners who don't want to manage ads themselves
@@ -107,22 +123,6 @@ Each day, you receive a few suggestions, such as a search term to exclude, a key
 - **Short trial:** 7 days provide little data for a new account.
 - **Advertising terms remain:** you need the basic vocabulary.
 overall: Adsby is the best choice here for beginners who want to become confident with Google Ads. For social platforms, consider AdEspresso.
-:::
-
-::: tool mango
-best: Asking questions about your ads in plain language
-Punchy Mango is an AI agent for advertising on Meta, Google, TikTok and seven other platforms. You use it in Claude, ChatGPT or Cursor (now Grok Build) and don't need to learn a separate dashboard.
-You can ask what a result means, have the account checked for rejected ads or broken links, or describe a new campaign. The agent shows you the complete campaign first and creates it paused after you agree. Each ad account starts with a daily limit of $50 that the AI can't raise. If you're unsure, connect a login that can only view the account. The free plan includes 15 tasks a month and is easiest to use in Claude. In ChatGPT, adding it by link requires a workspace plan.
-* **Plain-language answers:** explains spend, results and problems.
-* **Account check:** finds faults that a beginner might overlook.
-* **Image and video creation:** shows the price before generation.
-+ **Low financial risk:** limits and paused campaigns prevent surprises.
-+ **Free to begin:** no subscription is needed for the first questions.
-+ **Several platforms:** you can compare channels in one chat.
-- **You start the conversation:** there are no lessons or guided screens.
-- **Tracking tag for sales goals:** sales campaigns on most social platforms need one first.
-- **Limited with personal ChatGPT plans:** Claude is the simpler option.
-overall: Punchy Mango is a good choice if you already use an AI assistant and like asking questions. For a process with fixed steps, Adsby or Shown is easier to follow.
 :::
 
 ::: tool plai

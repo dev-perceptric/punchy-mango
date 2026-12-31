@@ -117,6 +117,23 @@ According to the provider, areas that aren't mentioned stay unchanged over sever
 overall: Seedream is a good choice for realistic product scenes with several edits. Pick a multi-model tool if you don't want to work with an API platform.
 :::
 
+## Access to several models in one place
+
+::: tool mango
+best: Comparing models and using the result in an ad campaign
+Punchy Mango isn't an image model. It's an AI agent for ads that works in ChatGPT, Claude and Cursor (now Grok Build). It includes 29 models for images, video and audio, among them Seedream, Nano Banana, GPT Image, Ideogram, Krea and FLUX.
+You can send the same product photos and prompt to two models and see the price of each generation first. After you've chosen a version, it can prepare a campaign on one of ten ad platforms and leave it paused. That's practical if you don't want separate API accounts. You have less technical control than with direct access, for instance no bounding boxes or custom pixel sizes.
+* **Model choice:** switches between providers in one conversation.
+* **Cost display:** shows the amount before every generation.
+* **Campaign creation:** transfers the selected image to a paused ad.
++ **One balance for several models:** no separate subscriptions are required.
++ **Refund for failed generations:** technical failures don't use credit.
++ **From image to campaign:** files don't have to be moved between tools.
+- **Four formats:** 1:1, 4:5, 9:16 and 16:9, without 1.91:1.
+- **Small free allowance:** creative credit of $1 is included once.
+overall: Punchy Mango suits advertisers who want to compare models and launch the result. Developers and design teams that need full control should access a model directly.
+:::
+
 ## Models for text, design and brand style
 
 ::: tool ideogram
@@ -224,23 +241,6 @@ You can try it in MAI Labs, which is described as a limited preview, and it acce
 - **Token prices from Microsoft:** the company doesn't state a cost per image.
 - **Fewer references:** several competitors accept ten or more.
 overall: MAI-Image is worth testing in companies that already use Microsoft services. Others will find clearer prices and simpler access elsewhere.
-:::
-
-## Access to several models in one place
-
-::: tool mango
-best: Comparing models and using the result in an ad campaign
-Punchy Mango isn't an image model. It's an AI agent for ads that works in ChatGPT, Claude and Cursor (now Grok Build). It includes 29 models for images, video and audio, among them Seedream, Nano Banana, GPT Image, Ideogram, Krea and FLUX.
-You can send the same product photos and prompt to two models and see the price of each generation first. After you've chosen a version, it can prepare a campaign on one of ten ad platforms and leave it paused. That's practical if you don't want separate API accounts. You have less technical control than with direct access, for instance no bounding boxes or custom pixel sizes.
-* **Model choice:** switches between providers in one conversation.
-* **Cost display:** shows the amount before every generation.
-* **Campaign creation:** transfers the selected image to a paused ad.
-+ **One balance for several models:** no separate subscriptions are required.
-+ **Refund for failed generations:** technical failures don't use credit.
-+ **From image to campaign:** files don't have to be moved between tools.
-- **Four formats:** 1:1, 4:5, 9:16 and 16:9, without 1.91:1.
-- **Small free allowance:** creative credit of $1 is included once.
-overall: Punchy Mango suits advertisers who want to compare models and launch the result. Developers and design teams that need full control should access a model directly.
 :::
 
 ## How to test models with your own product

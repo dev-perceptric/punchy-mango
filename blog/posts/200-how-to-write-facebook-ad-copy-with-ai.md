@@ -236,6 +236,64 @@ Use it after the first draft to prevent other ads from determining your ideas to
 overall: Meta Ad Library is useful in every copy process. It shows what to avoid as clearly as what others are testing.
 :::
 
+## Launching and testing
+
+::: tool mango
+best: Moving finished copy into a paused campaign
+Punchy Mango is an AI ad agent used in ChatGPT, Claude or Cursor (now Grok Build). It creates ads, builds campaigns and reports results for Meta and nine other platforms.
+After you approve a draft in the chat, it can combine the text with an existing visual or generate a new one at a stated price. It then creates a paused Meta campaign with one ad, and you can add further versions individually. This removes copying between applications. It doesn't predict which copy will perform best and can't set up Meta A/B tests.
+* **Campaign creation:** uses your text, audience and budget.
+* **Image and video generation:** supplies a visual if you don't have one.
+* **Results by ad:** compares cost and purchases after launch.
++ **Direct route from draft to ad:** context stays in the same conversation.
++ **Approval for each change:** nothing is edited without confirmation.
+- **No copy scoring:** use judgment or a separate tool to select drafts.
+- **Ads are added individually:** large batches take longer.
+overall: Punchy Mango is useful if you already write in a chat assistant and find Ads Manager inconvenient. For bulk uploads, Ads Uploader is more suitable.
+:::
+
+::: tool metaads
+best: Publishing and comparing different text options
+Meta Ads Manager is the official tool for creating and managing ads on Facebook and Instagram. It's free to use, and you pay only for advertising.
+You can add several primary texts and headlines to one ad and let Meta select combinations. For a clearer comparison between two angles, use separate ads or the built-in A/B test. Ads Manager also generates text suggestions. Review each one and check the active enhancements, because some can adjust your visual or combine text in ways you didn't plan.
+* **Multiple text options:** add variations within one ad.
+* **A/B tests:** compare ads with separate audiences.
+* **Placement previews:** show where text will be shortened.
++ **Complete controls:** all official settings and reports are available.
++ **No software fee:** text suggestions and tests are included.
+- **Combined texts are harder to evaluate:** the exact cause of a result may remain unclear.
+- **Many default settings:** automatic changes need attention.
+overall: Ads Manager is the required final step for most advertisers. It's sufficient for launching a small number of ads each month.
+:::
+
+::: tool adsuploader
+best: Launching a large number of finished versions
+Ads Uploader is a bulk creation tool for Meta ads. It imports creatives from a computer, Google Drive, Dropbox or Frame.io and applies settings from an existing ad.
+It becomes relevant when you've approved 20 or more combinations and manual entry takes too long. Texts, images and formats can be assigned in one batch, including separate files for square and vertical placements. You can also use it through an AI agent. Solo costs $59 a month or $44 with yearly billing and includes unlimited ad accounts.
+* **Bulk launch:** creates many ads from one setup.
+* **Settings templates:** copy the configuration of an existing ad.
+* **Format matching:** assigns files to appropriate placements.
++ **Considerable time savings:** especially with many text and image combinations.
++ **No spend-based fee:** the price stays the same as budgets increase.
+- **No quality control for copy:** errors can be repeated across all ads.
+- **Unnecessary for small tests:** two ads are quicker to create manually.
+overall: Ads Uploader is a good choice for agencies and high-volume stores. Finalize and check the text before importing it.
+:::
+
+::: tool adespresso
+best: Structured split tests with client approval
+AdEspresso manages and tests Facebook and Instagram ads. It creates combinations from text, visuals and audiences and reports their results in a simpler view than many native tools.
+Use it to compare two angles with the same image, audience and offer. An approval function on the Plus plan is helpful when a client or partner has to check the copy first. Starter costs $49 a month and allows up to $1,000 in monthly ad spend. Plus removes the spend limit and costs $99. A 14-day trial is available.
+* **Split tests:** combine selected headlines, texts and images.
+* **Campaign approval:** lets clients confirm ads on Plus.
+* **Scheduled reports:** send regular result summaries.
++ **Easy comparison:** it's clear which element is being tested.
++ **Suitable for client work:** view-only access and approval are available.
+- **Spend cap on Starter:** growing accounts have to upgrade.
+- **Limited AI features:** writing assistance isn't its main strength.
+overall: AdEspresso fits agencies and advertisers that test regularly. If you run only a few tests a year, use Meta's free option.
+:::
+
 ## Writing, scoring and editing
 
 ::: tool jasper
@@ -292,64 +350,6 @@ It fits step 4, when the idea is already clear but one line is too long. Compare
 - **No understanding of the full ad:** review the context yourself.
 - **Can remove character:** repeated rewriting may produce standard language.
 overall: Wordtune is a convenient editing tool, particularly on the free plan. It shouldn't be used to develop the original message.
-:::
-
-## Launching and testing
-
-::: tool metaads
-best: Publishing and comparing different text options
-Meta Ads Manager is the official tool for creating and managing ads on Facebook and Instagram. It's free to use, and you pay only for advertising.
-You can add several primary texts and headlines to one ad and let Meta select combinations. For a clearer comparison between two angles, use separate ads or the built-in A/B test. Ads Manager also generates text suggestions. Review each one and check the active enhancements, because some can adjust your visual or combine text in ways you didn't plan.
-* **Multiple text options:** add variations within one ad.
-* **A/B tests:** compare ads with separate audiences.
-* **Placement previews:** show where text will be shortened.
-+ **Complete controls:** all official settings and reports are available.
-+ **No software fee:** text suggestions and tests are included.
-- **Combined texts are harder to evaluate:** the exact cause of a result may remain unclear.
-- **Many default settings:** automatic changes need attention.
-overall: Ads Manager is the required final step for most advertisers. It's sufficient for launching a small number of ads each month.
-:::
-
-::: tool mango
-best: Moving finished copy into a paused campaign
-Punchy Mango is an AI ad agent used in ChatGPT, Claude or Cursor (now Grok Build). It creates ads, builds campaigns and reports results for Meta and nine other platforms.
-After you approve a draft in the chat, it can combine the text with an existing visual or generate a new one at a stated price. It then creates a paused Meta campaign with one ad, and you can add further versions individually. This removes copying between applications. It doesn't predict which copy will perform best and can't set up Meta A/B tests.
-* **Campaign creation:** uses your text, audience and budget.
-* **Image and video generation:** supplies a visual if you don't have one.
-* **Results by ad:** compares cost and purchases after launch.
-+ **Direct route from draft to ad:** context stays in the same conversation.
-+ **Approval for each change:** nothing is edited without confirmation.
-- **No copy scoring:** use judgment or a separate tool to select drafts.
-- **Ads are added individually:** large batches take longer.
-overall: Punchy Mango is useful if you already write in a chat assistant and find Ads Manager inconvenient. For bulk uploads, Ads Uploader is more suitable.
-:::
-
-::: tool adsuploader
-best: Launching a large number of finished versions
-Ads Uploader is a bulk creation tool for Meta ads. It imports creatives from a computer, Google Drive, Dropbox or Frame.io and applies settings from an existing ad.
-It becomes relevant when you've approved 20 or more combinations and manual entry takes too long. Texts, images and formats can be assigned in one batch, including separate files for square and vertical placements. You can also use it through an AI agent. Solo costs $59 a month or $44 with yearly billing and includes unlimited ad accounts.
-* **Bulk launch:** creates many ads from one setup.
-* **Settings templates:** copy the configuration of an existing ad.
-* **Format matching:** assigns files to appropriate placements.
-+ **Considerable time savings:** especially with many text and image combinations.
-+ **No spend-based fee:** the price stays the same as budgets increase.
-- **No quality control for copy:** errors can be repeated across all ads.
-- **Unnecessary for small tests:** two ads are quicker to create manually.
-overall: Ads Uploader is a good choice for agencies and high-volume stores. Finalize and check the text before importing it.
-:::
-
-::: tool adespresso
-best: Structured split tests with client approval
-AdEspresso manages and tests Facebook and Instagram ads. It creates combinations from text, visuals and audiences and reports their results in a simpler view than many native tools.
-Use it to compare two angles with the same image, audience and offer. An approval function on the Plus plan is helpful when a client or partner has to check the copy first. Starter costs $49 a month and allows up to $1,000 in monthly ad spend. Plus removes the spend limit and costs $99. A 14-day trial is available.
-* **Split tests:** combine selected headlines, texts and images.
-* **Campaign approval:** lets clients confirm ads on Plus.
-* **Scheduled reports:** send regular result summaries.
-+ **Easy comparison:** it's clear which element is being tested.
-+ **Suitable for client work:** view-only access and approval are available.
-- **Spend cap on Starter:** growing accounts have to upgrade.
-- **Limited AI features:** writing assistance isn't its main strength.
-overall: AdEspresso fits agencies and advertisers that test regularly. If you run only a few tests a year, use Meta's free option.
 :::
 
 ## How to choose

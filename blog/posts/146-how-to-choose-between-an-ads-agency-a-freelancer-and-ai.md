@@ -124,19 +124,92 @@ The list contains examples of each approach, ordered roughly from most to least 
 
 | Option | Type | Starting price | Your part of the work |
 |---|---|---|---|
+| Punchy Mango | AI agent in a chat | Free, then $29 a month | Decisions and approval |
 | WebFX | Agency | $750 a month | Goals, feedback and approval |
 | goLance | Freelancer marketplace | Hourly rates | Selection and briefing |
 | BrightBid | Software and specialists | Price on request | Goals and final decisions |
 | groas | Software or full service | $10 in credits | Depends on the model |
 | AdAmigo.ai | Software, optional media buyer | $99 a month | Reviewing proposals |
 | Shown | Automated campaigns | $29 a month | Business details and checks |
-| Punchy Mango | AI agent in a chat | Free, then $29 a month | Decisions and approval |
 | Adspirer | AI campaign builder | Free, then $49 a month | Brief and approval |
 | Google Ads | Ad platform | Free to use | All campaign work |
 | Claude | AI assistant | Free, then $20 a month | Questions and verification |
 | SEISO | Account audit | Free | Fixing the findings |
 | TrueClicks | Account monitoring | Free up to $50,000 in spend | Fixing or delegating issues |
 | Adzooma | Audits and alerts | Free, then $69 a month | Reviewing suggestions |
+
+## AI tools for running campaigns
+
+::: tool mango
+best: Owners who want AI to do the work but keep every decision
+Punchy Mango is an AI agent that manages ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms and can also create images, videos and voiceovers.
+You ask for an account review, a new campaign or a change, and it prepares the action for approval. New campaigns start paused. A daily limit for each ad account begins at $50 and can only be raised by you. This is a practical setup if you have two hours a week and want to learn. It doesn't replace expert advice, and there's no separate login for a freelancer. Someone reviewing the work needs access through the ad platform.
+* **Account review:** finds rejected ads, broken links and spend without results.
+* **Campaign setup:** prepares paused campaigns across ten platforms.
+* **Creative production:** shows the cost before making an asset.
++ **Controlled risk:** approval and spending limits are always active.
++ **Free plan:** one ad account and 15 monthly tasks allow a basic test.
++ **Campaigns and creative together:** useful for a business without a designer.
+- **Requires regular attention:** nothing improves if you don't open the chat.
+- **Limited Google features:** negative keywords and search terms have to be handled in Google Ads.
+overall: Punchy Mango suits owners with time and an interest in learning. If you want someone else to take responsibility for results, choose a freelancer or agency.
+:::
+
+::: tool shown
+best: Small businesses with little time for campaign management
+Shown is an automated ad service for Google, Microsoft, Meta, TikTok and X. It's intended for small businesses without advertising experience and includes AI copy, banners and targeting.
+You describe your business, review the proposed campaign and publish it. The system then pauses keywords, creates new ad tests and suggests audiences. It requires less daily attention than a chat-based agent, but it doesn't offer personal business advice. Starter costs $29 a month and includes three campaigns. Connect your own ad accounts. If you use Shown's accounts, a 20% commission is added to the ad budget.
+* **Campaign wizard:** prepares targeting, text and creative.
+* **Automatic optimization:** adjusts campaigns after launch.
+* **Shared dashboard:** compares results across platforms.
++ **Low time requirement:** suitable if you can't work on ads every day.
++ **Affordable start:** the entry plan includes creative production.
+- **Less control:** detailed settings aren't its main focus.
+- **Commission on managed accounts:** it can cost more than the subscription.
+overall: Shown is the closest low-cost alternative to handing over campaign work. Choose a person if you need strategic advice.
+:::
+
+::: tool adspirer
+best: Preparing search campaigns that an expert can review
+Adspirer covers paid campaigns on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. You brief it in ChatGPT, Claude, Slack or email, and it plans, builds and monitors campaigns.
+For Google Search, it researches keywords and costs before creating ad groups and ads. The finished campaign stays paused, so a freelancer can inspect it in Google Ads. That combination limits the paid expert hours. The free plan has 15 monthly tasks. Plus has 150 for $49 a month, or $40 on yearly billing, and creating a campaign uses several tasks.
+* **Keyword research:** checks demand before the campaign is built.
+* **Paused campaign creation:** leaves time for an external review.
+* **Recurring checks:** monitor pacing, performance and tracking.
++ **Strong preparation:** research, structure and copy are combined.
++ **Easy connection:** listed in the ChatGPT and Claude directories.
+- **Task allowance:** several launches a month can exhaust a small plan.
+- **No personal consultant:** strategic questions still need experience.
+overall: Adspirer works well with occasional freelance support, especially for search ads. It's not the right option if you don't want to review campaigns.
+:::
+
+::: tool googleads
+best: Learning campaign management without another subscription
+Google Ads is Google's platform for search, shopping, YouTube, display and other campaigns. You can create and optimize ads yourself, supported by recommendations and an AI assistant in the account.
+There's no management fee, and you get direct access to every setting. That makes it the cheapest option on paper, but also the one with the steepest learning curve. Google's recommendations can be useful for technical problems. Review suggestions to raise budgets or add broader targeting carefully, since Google earns more when you spend more. New US advertisers may qualify for ad credit after reaching a minimum spend.
+* **Keyword Planner:** estimates search demand and click prices.
+* **Search terms report:** shows many of the queries that triggered ads.
+* **Google Ads Editor:** allows larger changes offline.
++ **Complete control:** new functions are available here first.
++ **No management fee:** the whole budget goes into ads.
+- **Time-consuming:** beginners need several hours for a sound setup.
+- **Conflict of interest:** recommendations may favor higher spending.
+overall: Google Ads is suitable if you want to learn and run a simple campaign yourself. Pay for a short expert review before spending a larger budget.
+:::
+
+::: tool claude
+best: Comparing proposals and preparing questions
+Claude is an AI assistant for writing, analysis and document work. It can read proposals, contracts, spreadsheets and reports, and it can connect to ad accounts through additional tools.
+Before you hire anyone, give it all quotes and ask for a table of services, exclusions, notice periods and ownership of accounts. It can also calculate how many additional sales each offer requires. After the decision, it helps you interpret reports. Remove confidential information if you've agreed not to share it. Claude can't verify a provider's reputation from a proposal, so ask for references yourself.
+* **Document comparison:** finds differences and missing details.
+* **Cost calculations:** include fees, ad budget and your time.
+* **Connectors:** link supported ad tools to the conversation.
++ **Low cost:** the free plan is sufficient for a few proposals.
++ **Better preparation:** you can enter a sales call with specific questions.
+- **No responsibility:** it can overlook or misinterpret a clause.
+- **No ad management by itself:** you need a connected tool.
+overall: Claude is helpful during the selection, whatever you choose. Have a lawyer review contracts with significant obligations.
+:::
 
 ## Agencies, freelancers and mixed models
 
@@ -208,79 +281,6 @@ The software learns from past results and shows a reason and expected effect for
 - **Price per brand:** several businesses multiply the cost.
 - **Two platforms:** Google and Meta only.
 overall: AdAmigo.ai fits advertisers who want less manual work and may need a specialist later. It's less suitable for a one-off campaign.
-:::
-
-## AI tools for running campaigns
-
-::: tool shown
-best: Small businesses with little time for campaign management
-Shown is an automated ad service for Google, Microsoft, Meta, TikTok and X. It's intended for small businesses without advertising experience and includes AI copy, banners and targeting.
-You describe your business, review the proposed campaign and publish it. The system then pauses keywords, creates new ad tests and suggests audiences. It requires less daily attention than a chat-based agent, but it doesn't offer personal business advice. Starter costs $29 a month and includes three campaigns. Connect your own ad accounts. If you use Shown's accounts, a 20% commission is added to the ad budget.
-* **Campaign wizard:** prepares targeting, text and creative.
-* **Automatic optimization:** adjusts campaigns after launch.
-* **Shared dashboard:** compares results across platforms.
-+ **Low time requirement:** suitable if you can't work on ads every day.
-+ **Affordable start:** the entry plan includes creative production.
-- **Less control:** detailed settings aren't its main focus.
-- **Commission on managed accounts:** it can cost more than the subscription.
-overall: Shown is the closest low-cost alternative to handing over campaign work. Choose a person if you need strategic advice.
-:::
-
-::: tool mango
-best: Owners who want AI to do the work but keep every decision
-Punchy Mango is an AI agent that manages ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms and can also create images, videos and voiceovers.
-You ask for an account review, a new campaign or a change, and it prepares the action for approval. New campaigns start paused. A daily limit for each ad account begins at $50 and can only be raised by you. This is a practical setup if you have two hours a week and want to learn. It doesn't replace expert advice, and there's no separate login for a freelancer. Someone reviewing the work needs access through the ad platform.
-* **Account review:** finds rejected ads, broken links and spend without results.
-* **Campaign setup:** prepares paused campaigns across ten platforms.
-* **Creative production:** shows the cost before making an asset.
-+ **Controlled risk:** approval and spending limits are always active.
-+ **Free plan:** one ad account and 15 monthly tasks allow a basic test.
-+ **Campaigns and creative together:** useful for a business without a designer.
-- **Requires regular attention:** nothing improves if you don't open the chat.
-- **Limited Google features:** negative keywords and search terms have to be handled in Google Ads.
-overall: Punchy Mango suits owners with time and an interest in learning. If you want someone else to take responsibility for results, choose a freelancer or agency.
-:::
-
-::: tool adspirer
-best: Preparing search campaigns that an expert can review
-Adspirer covers paid campaigns on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. You brief it in ChatGPT, Claude, Slack or email, and it plans, builds and monitors campaigns.
-For Google Search, it researches keywords and costs before creating ad groups and ads. The finished campaign stays paused, so a freelancer can inspect it in Google Ads. That combination limits the paid expert hours. The free plan has 15 monthly tasks. Plus has 150 for $49 a month, or $40 on yearly billing, and creating a campaign uses several tasks.
-* **Keyword research:** checks demand before the campaign is built.
-* **Paused campaign creation:** leaves time for an external review.
-* **Recurring checks:** monitor pacing, performance and tracking.
-+ **Strong preparation:** research, structure and copy are combined.
-+ **Easy connection:** listed in the ChatGPT and Claude directories.
-- **Task allowance:** several launches a month can exhaust a small plan.
-- **No personal consultant:** strategic questions still need experience.
-overall: Adspirer works well with occasional freelance support, especially for search ads. It's not the right option if you don't want to review campaigns.
-:::
-
-::: tool googleads
-best: Learning campaign management without another subscription
-Google Ads is Google's platform for search, shopping, YouTube, display and other campaigns. You can create and optimize ads yourself, supported by recommendations and an AI assistant in the account.
-There's no management fee, and you get direct access to every setting. That makes it the cheapest option on paper, but also the one with the steepest learning curve. Google's recommendations can be useful for technical problems. Review suggestions to raise budgets or add broader targeting carefully, since Google earns more when you spend more. New US advertisers may qualify for ad credit after reaching a minimum spend.
-* **Keyword Planner:** estimates search demand and click prices.
-* **Search terms report:** shows many of the queries that triggered ads.
-* **Google Ads Editor:** allows larger changes offline.
-+ **Complete control:** new functions are available here first.
-+ **No management fee:** the whole budget goes into ads.
-- **Time-consuming:** beginners need several hours for a sound setup.
-- **Conflict of interest:** recommendations may favor higher spending.
-overall: Google Ads is suitable if you want to learn and run a simple campaign yourself. Pay for a short expert review before spending a larger budget.
-:::
-
-::: tool claude
-best: Comparing proposals and preparing questions
-Claude is an AI assistant for writing, analysis and document work. It can read proposals, contracts, spreadsheets and reports, and it can connect to ad accounts through additional tools.
-Before you hire anyone, give it all quotes and ask for a table of services, exclusions, notice periods and ownership of accounts. It can also calculate how many additional sales each offer requires. After the decision, it helps you interpret reports. Remove confidential information if you've agreed not to share it. Claude can't verify a provider's reputation from a proposal, so ask for references yourself.
-* **Document comparison:** finds differences and missing details.
-* **Cost calculations:** include fees, ad budget and your time.
-* **Connectors:** link supported ad tools to the conversation.
-+ **Low cost:** the free plan is sufficient for a few proposals.
-+ **Better preparation:** you can enter a sales call with specific questions.
-- **No responsibility:** it can overlook or misinterpret a clause.
-- **No ad management by itself:** you need a connected tool.
-overall: Claude is helpful during the selection, whatever you choose. Have a lawyer review contracts with significant obligations.
 :::
 
 ## Tools for checking the work

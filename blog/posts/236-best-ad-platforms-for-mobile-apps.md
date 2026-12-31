@@ -42,6 +42,7 @@ Allow at least two weeks for the setup. Reddit, for example, wants to receive ap
 |---|---|---|---|
 | Apple Ads | iOS app searches | No minimum | None for basic use |
 | Google App campaigns | Android and broad Google reach | 50 times the target install cost per day | Firebase, Google Play or a partner |
+| Punchy Mango | Apple Ads setup and creatives | Free, then $29 a month | None for Apple campaigns |
 | Meta Ads Manager | Consumer apps with strong video | About 50 target events a week | Meta SDK or a partner |
 | TikTok Ads | Visual and entertaining apps | From $20 a day per ad group | Measurement partner |
 | Snapchat Ads | Younger users | From $5, better $30 a day | Partner or server connection |
@@ -51,7 +52,6 @@ Allow at least two weeks for the setup. Reddit, for example, wants to receive ap
 | AppLovin Ads | Games and proven apps | 15 to 20 conversions a day | Measurement partner |
 | Unity Ads | Mobile games | $50 to $100 a day in major markets | Measurement partner |
 | Moloco Ads | Large app marketing programs | From $300 a day | Measurement partner |
-| Punchy Mango | Apple Ads setup and creatives | Free, then $29 a month | None for Apple campaigns |
 
 ## App store and search campaigns
 
@@ -88,6 +88,25 @@ You can aim for installs, actions in the app or users with a certain expected va
 - **Little transparency:** you have limited control over searches and placements.
 - **High learning budget:** small daily amounts often give unclear results.
 overall: Google App campaigns are the main choice for Android. Developers with less than about $50 a day should first improve the store listing or test a narrower channel.
+:::
+
+## For Apple Ads setup and creative production
+
+::: tool mango
+best: Small teams that need App Store campaigns and ad material
+Punchy Mango is an AI agent for ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and generates images, vertical videos and voiceovers. Its app campaign support is limited to Apple Ads.
+It can prepare a new App Store search campaign with an app, keywords and one bid. The campaign is paused until you approve and activate it. On Google, Meta, TikTok, Snapchat and Reddit, it can't create app install campaigns, although you can use its videos there. Results in connected accounts can be reviewed as spend and conversions. AppLovin, Unity, Moloco, X and Quora aren't connected, and there's no information about retention inside your app.
+* **Apple Ads campaigns:** creates search campaigns from a chat request.
+* **Creative generation:** offers 29 models and shows the cost first.
+* **Account overview:** compares spend on connected platforms.
+* **Spending limit:** restricts the daily amount per ad account.
++ **Suitable for small Apple tests:** a limited keyword campaign can be prepared quickly.
++ **Vertical video for several channels:** supports regular creative tests.
++ **Approval required:** no campaign begins without a decision.
+- **Only Apple for app campaigns:** other install campaigns need the original platforms.
+- **No negative keywords:** unsuitable App Store searches must be excluded in Apple Ads.
+- **No app analytics:** you need a measurement partner for user quality.
+overall: Punchy Mango can support an Apple Ads launch and creative production. It isn't a complete user acquisition platform.
 :::
 
 ## Social platforms
@@ -225,25 +244,6 @@ The entry requirements are much higher than on social platforms. A new app campa
 - **High minimum spend:** early-stage teams are excluded in practice.
 - **Strong dependence on data:** incomplete events lead to weak optimization.
 overall: Moloco fits established app companies that need an additional growth channel. Small developers should complete profitable tests elsewhere first.
-:::
-
-## For Apple Ads setup and creative production
-
-::: tool mango
-best: Small teams that need App Store campaigns and ad material
-Punchy Mango is an AI agent for ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and generates images, vertical videos and voiceovers. Its app campaign support is limited to Apple Ads.
-It can prepare a new App Store search campaign with an app, keywords and one bid. The campaign is paused until you approve and activate it. On Google, Meta, TikTok, Snapchat and Reddit, it can't create app install campaigns, although you can use its videos there. Results in connected accounts can be reviewed as spend and conversions. AppLovin, Unity, Moloco, X and Quora aren't connected, and there's no information about retention inside your app.
-* **Apple Ads campaigns:** creates search campaigns from a chat request.
-* **Creative generation:** offers 29 models and shows the cost first.
-* **Account overview:** compares spend on connected platforms.
-* **Spending limit:** restricts the daily amount per ad account.
-+ **Suitable for small Apple tests:** a limited keyword campaign can be prepared quickly.
-+ **Vertical video for several channels:** supports regular creative tests.
-+ **Approval required:** no campaign begins without a decision.
-- **Only Apple for app campaigns:** other install campaigns need the original platforms.
-- **No negative keywords:** unsuitable App Store searches must be excluded in Apple Ads.
-- **No app analytics:** you need a measurement partner for user quality.
-overall: Punchy Mango can support an Apple Ads launch and creative production. It isn't a complete user acquisition platform.
 :::
 
 ## Which platform fits your daily budget?

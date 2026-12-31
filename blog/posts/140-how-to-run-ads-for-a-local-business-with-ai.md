@@ -203,6 +203,22 @@ overall: Local Services Ads are the best first test for most eligible trades. An
 
 ## Tools for creating and managing ads
 
+::: tool mango
+best: Managing Google and Facebook ads in one AI chat
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to Google, Meta and eight other ad platforms. It can create campaigns, images and lead forms after your approval.
+For local companies, it's most useful if you advertise on both Google and Facebook. You could prepare a paused search campaign for a repair service or an Instagram ad for a salon in the same conversation. Regular checks can find a broken booking page or a rejected ad. Three limits matter here. It targets whole countries, so set your town or radius in Google Ads or Meta Ads Manager before you switch the paused campaign on. It also can't add negative keywords, and results aren't available by town or distance.
+* **Campaign drafts:** prepares keywords, ads and a budget, with the country as the location.
+* **Lead forms:** creates forms on Meta and shows new contacts.
+* **Image creation:** adapts a real photo for ad formats.
+* **Daily spending limit:** starts at $50 for each ad account.
++ **Search and social together:** no second management tool for basic tasks.
++ **Changes need consent:** nothing is published without your approval.
+- **No town or radius targeting:** you have to complete this step in the ad platform.
+- **No negative keywords:** important for ongoing search campaigns.
+- **No Local Services Ads:** these remain in Google's own interface.
+overall: Punchy Mango can help with ads and checks if you use several channels and set the local area yourself. For search only, AdLoop or Adsby is better.
+:::
+
 ::: tool adsby
 best: Owners who want guidance with their own Google campaign
 Adsby is software for creating and optimizing Google Ads and analyzing Meta Ads. It's intended for small companies and freelancers without a large PPC team.
@@ -246,22 +262,6 @@ You describe the business, and the software prepares targeting, copy and images.
 - **Less transparency:** decisions aren't always easy to follow.
 - **Commission without your own account:** increases the real cost.
 overall: Shown suits owners who would otherwise not advertise at all. Review costs and calls yourself, even with automatic optimization.
-:::
-
-::: tool mango
-best: Managing Google and Facebook ads in one AI chat
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to Google, Meta and eight other ad platforms. It can create campaigns, images and lead forms after your approval.
-For local companies, it's most useful if you advertise on both Google and Facebook. You could prepare a paused search campaign for a repair service or an Instagram ad for a salon in the same conversation. Regular checks can find a broken booking page or a rejected ad. Three limits matter here. It targets whole countries, so set your town or radius in Google Ads or Meta Ads Manager before you switch the paused campaign on. It also can't add negative keywords, and results aren't available by town or distance.
-* **Campaign drafts:** prepares keywords, ads and a budget, with the country as the location.
-* **Lead forms:** creates forms on Meta and shows new contacts.
-* **Image creation:** adapts a real photo for ad formats.
-* **Daily spending limit:** starts at $50 for each ad account.
-+ **Search and social together:** no second management tool for basic tasks.
-+ **Changes need consent:** nothing is published without your approval.
-- **No town or radius targeting:** you have to complete this step in the ad platform.
-- **No negative keywords:** important for ongoing search campaigns.
-- **No Local Services Ads:** these remain in Google's own interface.
-overall: Punchy Mango can help with ads and checks if you use several channels and set the local area yourself. For search only, AdLoop or Adsby is better.
 :::
 
 ::: tool metaads

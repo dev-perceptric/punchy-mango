@@ -61,6 +61,7 @@ Use only facts from this message. Don't add claims or discounts.
 | The Brief | Complete banner sets with HTML5 | $39 a month | Yes |
 | Bannerflow | Live international campaigns | On request | Yes |
 | Celtra | Enterprise creative operations | On request | Yes |
+| Punchy Mango | Source images | Free, then $29 a month | No |
 | Sivi | Editable AI layouts | Free, then $16 a month billed yearly | Yes, on paid plans |
 | AdCreative.ai | Many static versions | $39 a month | Common ad formats |
 | Snappa | Simple graphics from prompts | Free, then $10 a month billed yearly | Mainly social and wide formats |
@@ -69,7 +70,6 @@ Use only facts from this message. Don't add claims or discounts.
 | Pencil | Generation and launch | $14 a month | Ad platform formats |
 | Figma | Manual control by designers | Free, then $16 a month | Yes |
 | Bannerbear | Banners from data | $49 a month | Yes, by template |
-| Punchy Mango | Source images | Free, then $29 a month | No |
 
 ## Dedicated banner platforms
 
@@ -116,6 +116,68 @@ Central teams can define brand rules and modules, while local teams adapt approv
 - **Sales process required:** you can't start with a small public plan.
 - **Organizational effort:** teams need common rules and responsibilities.
 overall: Celtra is appropriate for enterprises that want to standardize creative production. Companies with one designer and one market should choose a self-service product.
+:::
+
+## Tools for Google Ads, design and automation
+
+::: tool mango
+best: Creating a background or product image for later banner design
+Punchy Mango is an ads agent that creates images, video and audio in ChatGPT, Claude and Cursor (now Grok Build). It also manages campaigns on ten ad platforms, with an approval step for each change.
+Its role in banner production is limited to the source image. You can generate a product scene with empty space for text, remove a background for $0.03 or enlarge an image. Available formats are 1:1, 4:5, 9:16 and 16:9, so you finish the banner in Sivi, Figma or The Brief. On Google, it creates search campaigns and no display campaigns. The source image can also be used in a paused social campaign.
+* **29 AI models:** cover images, video and audio.
+* **Background removal:** prepares products for different layouts.
+* **Price preview:** shows the cost before an image is created.
++ **Useful image preparation:** several editing steps are available in one chat.
++ **Transparent creative costs:** no unexpected generation charge.
++ **Reusable for social ads:** the image isn't limited to banners.
+- **No standard banner sizes or HTML5:** another design tool is necessary.
+- **No display campaign setup:** upload and placement remain manual.
+overall: Punchy Mango can supply images but doesn't replace a banner generator. It's mainly relevant if you also use it for social or search campaigns.
+:::
+
+::: tool assetstudio
+best: Supplying responsive display ads with product images
+Asset Studio is included in Google Ads and generates or edits images for campaigns. You can use product photos, add a written scene and save the result in the asset library. There's no separate fee.
+It doesn't create a traditional set of banners. Instead, you prepare wide and square images without text, and Google combines them with headlines and logos in responsive ads. This saves design work and covers many placements. The trade-off is limited control over the final arrangement. New accounts may have to run ads for 30 days before they can enter their own image prompts, and unused generated images are removed after 14 days.
+* **Product scenes:** place an item in a new setting.
+* **Asset library:** makes images available across campaigns.
+* **AI markings:** adds invisible identification to generated images.
++ **Included in the ad account:** no export or upload is needed.
++ **Broad automatic coverage:** Google adapts the ad to available spaces.
++ **Suitable for small budgets:** all funds can go toward media.
+- **No fixed design:** text and image positions vary.
+- **Restricted to Google's environment:** other networks may need separate banners.
+overall: Asset Studio is the simplest solution for responsive Google ads. If legal text or design positions must stay fixed, create your own banners.
+:::
+
+::: tool figma
+best: Designers who need precise control over every size
+Figma is a collaborative design platform for interfaces, graphics and marketing material. It runs in a browser or desktop app and offers free and paid plans. AI functions can assist with images and design tasks.
+Create one frame per banner size and use components for the logo, button and other repeated elements. When you update a component, its instances can change across the set. This is useful for legal text, prices and detailed typography. You still make the layout decisions yourself, so production takes longer than in Sivi. Static files can be exported directly, while HTML5 animation requires additional tools or development.
+* **Components:** update repeated elements together.
+* **Side-by-side frames:** show inconsistencies between sizes.
+* **Image expansion:** extends a background with Figma AI.
++ **Exact pixel control:** any custom dimension is possible.
++ **Good review process:** colleagues can comment in the design.
++ **Free start:** a small banner set doesn't require a full seat.
+- **Design skills needed:** AI doesn't automatically complete the entire set.
+- **No built-in ad serving:** files have to be exported and uploaded.
+overall: Figma is best for designers with fixed brand rules. Marketers without design experience should start with a generated Sivi layout.
+:::
+
+::: tool bannerbear
+best: Automatically creating banners when data changes
+Bannerbear generates images, videos and PDF files from templates. Data can come from an API, forms or connections with more than 50 applications. It's intended for companies that produce the same design many times with different information.
+You define the size and variable fields once. A new row in Airtable or an event in another system can then create a banner with the current product, price or date. Separate templates are needed for fundamentally different proportions. The visual concept doesn't come from automation, so it should be approved first. The first paid plan costs $49 a month for 1,000 API credits and 200 AI credits.
+* **Template API:** inserts text and images into a fixed design.
+* **App integrations:** start production from existing data.
+* **Workflow function:** combines several image or video steps.
++ **Reliable repetition:** every result follows the approved template.
++ **Little manual work after setup:** useful for daily changes.
++ **Works beyond banners:** also creates PDFs and videos.
+- **Requires technical planning:** data fields and error cases must be defined.
+- **Limited creative variation:** a weak template remains weak at scale.
+overall: Bannerbear suits stores, property portals and publishers with regular data updates. For one campaign, a visual editor is faster.
 :::
 
 ## AI tools for generating layouts
@@ -193,68 +255,6 @@ This makes it one of the few tools in this group that connects generation with d
 - **Few monthly generations on Core:** edits and versions add up.
 - **License terms need attention:** Pencil retains ownership of outputs on the self-service plans.
 overall: Pencil suits marketers who want to test concepts quickly. It isn't the most precise choice for a finished set of standard banners.
-:::
-
-## Tools for Google Ads, design and automation
-
-::: tool assetstudio
-best: Supplying responsive display ads with product images
-Asset Studio is included in Google Ads and generates or edits images for campaigns. You can use product photos, add a written scene and save the result in the asset library. There's no separate fee.
-It doesn't create a traditional set of banners. Instead, you prepare wide and square images without text, and Google combines them with headlines and logos in responsive ads. This saves design work and covers many placements. The trade-off is limited control over the final arrangement. New accounts may have to run ads for 30 days before they can enter their own image prompts, and unused generated images are removed after 14 days.
-* **Product scenes:** place an item in a new setting.
-* **Asset library:** makes images available across campaigns.
-* **AI markings:** adds invisible identification to generated images.
-+ **Included in the ad account:** no export or upload is needed.
-+ **Broad automatic coverage:** Google adapts the ad to available spaces.
-+ **Suitable for small budgets:** all funds can go toward media.
-- **No fixed design:** text and image positions vary.
-- **Restricted to Google's environment:** other networks may need separate banners.
-overall: Asset Studio is the simplest solution for responsive Google ads. If legal text or design positions must stay fixed, create your own banners.
-:::
-
-::: tool figma
-best: Designers who need precise control over every size
-Figma is a collaborative design platform for interfaces, graphics and marketing material. It runs in a browser or desktop app and offers free and paid plans. AI functions can assist with images and design tasks.
-Create one frame per banner size and use components for the logo, button and other repeated elements. When you update a component, its instances can change across the set. This is useful for legal text, prices and detailed typography. You still make the layout decisions yourself, so production takes longer than in Sivi. Static files can be exported directly, while HTML5 animation requires additional tools or development.
-* **Components:** update repeated elements together.
-* **Side-by-side frames:** show inconsistencies between sizes.
-* **Image expansion:** extends a background with Figma AI.
-+ **Exact pixel control:** any custom dimension is possible.
-+ **Good review process:** colleagues can comment in the design.
-+ **Free start:** a small banner set doesn't require a full seat.
-- **Design skills needed:** AI doesn't automatically complete the entire set.
-- **No built-in ad serving:** files have to be exported and uploaded.
-overall: Figma is best for designers with fixed brand rules. Marketers without design experience should start with a generated Sivi layout.
-:::
-
-::: tool bannerbear
-best: Automatically creating banners when data changes
-Bannerbear generates images, videos and PDF files from templates. Data can come from an API, forms or connections with more than 50 applications. It's intended for companies that produce the same design many times with different information.
-You define the size and variable fields once. A new row in Airtable or an event in another system can then create a banner with the current product, price or date. Separate templates are needed for fundamentally different proportions. The visual concept doesn't come from automation, so it should be approved first. The first paid plan costs $49 a month for 1,000 API credits and 200 AI credits.
-* **Template API:** inserts text and images into a fixed design.
-* **App integrations:** start production from existing data.
-* **Workflow function:** combines several image or video steps.
-+ **Reliable repetition:** every result follows the approved template.
-+ **Little manual work after setup:** useful for daily changes.
-+ **Works beyond banners:** also creates PDFs and videos.
-- **Requires technical planning:** data fields and error cases must be defined.
-- **Limited creative variation:** a weak template remains weak at scale.
-overall: Bannerbear suits stores, property portals and publishers with regular data updates. For one campaign, a visual editor is faster.
-:::
-
-::: tool mango
-best: Creating a background or product image for later banner design
-Punchy Mango is an ads agent that creates images, video and audio in ChatGPT, Claude and Cursor (now Grok Build). It also manages campaigns on ten ad platforms, with an approval step for each change.
-Its role in banner production is limited to the source image. You can generate a product scene with empty space for text, remove a background for $0.03 or enlarge an image. Available formats are 1:1, 4:5, 9:16 and 16:9, so you finish the banner in Sivi, Figma or The Brief. On Google, it creates search campaigns and no display campaigns. The source image can also be used in a paused social campaign.
-* **29 AI models:** cover images, video and audio.
-* **Background removal:** prepares products for different layouts.
-* **Price preview:** shows the cost before an image is created.
-+ **Useful image preparation:** several editing steps are available in one chat.
-+ **Transparent creative costs:** no unexpected generation charge.
-+ **Reusable for social ads:** the image isn't limited to banners.
-- **No standard banner sizes or HTML5:** another design tool is necessary.
-- **No display campaign setup:** upload and placement remain manual.
-overall: Punchy Mango can supply images but doesn't replace a banner generator. It's mainly relevant if you also use it for social or search campaigns.
 :::
 
 ## Check the requirements for HTML5 before you subscribe

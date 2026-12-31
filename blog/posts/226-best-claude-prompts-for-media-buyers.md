@@ -203,51 +203,21 @@ Suggest an update for "Previous problems and decisions" in the client brief and 
 ::: names
 :::
 
-## Tools for analysis and data
-
-::: tool claude
-best: Storing client context and running all 12 prompts
-Claude is an AI assistant for text, documents, images, data and connected applications. Projects, skills and connectors make it suitable for repeated media buying tasks.
-Create the client brief as project instructions and upload the current media plan. Use a separate conversation for each task to keep the result easy to review. Free includes usage limits every five hours and every week. Pro costs $20 a month and is more practical for daily work across several accounts. Claude can calculate with uploaded data, but you should ask it to show formulas and missing rows.
-* **Projects:** store files and instructions by client.
-* **Skills:** repeat a defined process.
-* **Connectors:** retrieve data or work in external tools.
-+ **Strong document comparison:** suitable for plans, policies and settings.
-+ **Flexible inputs:** you can begin with a CSV file.
-- **Usage limits:** large files and long conversations use them faster.
-- **Answers need verification:** a plausible explanation may still be wrong.
-overall: Claude is the central tool for this process. Add data connections only when manual uploads take too much time.
-:::
-
-::: tool supermetrics
-best: Detailed historical data from advertising platforms
-Supermetrics collects marketing data for spreadsheets, dashboards, warehouses and AI chats. It connects advertising, analytics and other marketing sources to Claude.
-Use it for creative analysis or attribution reviews that cover a complete quarter. You can request specific dimensions and periods instead of exporting several files. Supermetrics also offers actions in supported ad platforms, so separate analysis permission from campaign changes. Starter costs from $44 a month with yearly billing and includes two sources, two accounts per source and one user. Growth starts at $177 a month and is more suitable for several clients.
-* **Marketing connectors:** retrieve campaign and analytics data.
-* **Historical reporting:** supports longer comparisons.
-* **Claude connection:** answers questions from connected sources.
-+ **Works with existing reports:** the same data can also go to Sheets or a dashboard.
-+ **Broad source selection:** helpful for cross-channel accounts.
-- **Starter is limited:** two sources aren't enough for many media buyers.
-- **Costs increase with scope:** users, sources and accounts affect the price.
-overall: Supermetrics is a good choice for agencies that need detailed marketing data. If ad and order data must be combined, compare it with Coupler.io.
-:::
-
-::: tool coupler
-best: Combining advertising, store and CRM results
-Coupler.io transfers and combines data from more than 400 applications. It supports ad platforms, stores, CRM and finance systems and can provide the prepared data to Claude.
-For prompt 8, create a dataset with ad spend, platform conversions and actual orders. Define the time zone and refund rules before you schedule it. Claude then works with the same prepared numbers each week. The $32 Starter plan has one user and three connected accounts. Active costs $132 and raises the limit to 15 accounts and unlimited users. Check whether an additional account is more economical than moving to the next plan.
-* **Data blending:** joins ad costs, orders and deals.
-* **Scheduled refresh:** updates data without a manual export.
-* **AI integration:** makes the dataset available to Claude.
-+ **Connects revenue with spend:** useful for client reporting.
-+ **Consistent calculations:** formulas remain part of the data process.
-- **Preparation required:** incorrect joins produce incorrect results.
-- **Limited Starter plan:** one client may already use three accounts.
-overall: Coupler.io is the strongest option here for comparing platform and business data. For a single ad platform, a CSV is sufficient.
-:::
-
 ## Tools for campaign management
+
+::: tool mango
+best: Managing small client accounts across several platforms
+Punchy Mango gives Claude access to advertising accounts on ten platforms, including Meta, Google, TikTok and LinkedIn. It also provides creative generation and checks for rejected ads, broken links, tracking and wasted spend.
+Use it for the daily account check, simple launch reviews and changes that need approval. Campaigns are created paused, and a daily limit applies to each ad account. Agency costs $199 a month for 25 ad accounts. The tool isn't suitable for every media buying task. It doesn't manage bid strategies, search terms, customer lists or formal A/B tests, and results go back no more than 90 days.
+* **Cross-platform results:** compare spend, results and cost.
+* **Account diagnosis:** finds technical and performance issues.
+* **Approved actions:** update campaigns, budgets and supported ad elements.
++ **One connection for small accounts:** avoids several separate management tools.
++ **Built-in spending control:** the agent can't increase the daily limit.
+- **Limited advanced controls:** complex accounts need the native platforms.
+- **No team logins:** colleagues can't have individual roles.
+overall: Punchy Mango suits freelancers with several straightforward accounts. For enterprise clients or detailed search campaigns, choose more specialized software.
+:::
 
 ::: tool markifact
 best: Agencies that need separate access and approvals
@@ -305,18 +275,48 @@ If prompt 2 finds the same issue every week, define a rule. For example, pause a
 overall: Use Birch for repeated decisions with clear conditions. Keep Claude for tasks that require interpretation or comparison.
 :::
 
-::: tool mango
-best: Managing small client accounts across several platforms
-Punchy Mango gives Claude access to advertising accounts on ten platforms, including Meta, Google, TikTok and LinkedIn. It also provides creative generation and checks for rejected ads, broken links, tracking and wasted spend.
-Use it for the daily account check, simple launch reviews and changes that need approval. Campaigns are created paused, and a daily limit applies to each ad account. Agency costs $199 a month for 25 ad accounts. The tool isn't suitable for every media buying task. It doesn't manage bid strategies, search terms, customer lists or formal A/B tests, and results go back no more than 90 days.
-* **Cross-platform results:** compare spend, results and cost.
-* **Account diagnosis:** finds technical and performance issues.
-* **Approved actions:** update campaigns, budgets and supported ad elements.
-+ **One connection for small accounts:** avoids several separate management tools.
-+ **Built-in spending control:** the agent can't increase the daily limit.
-- **Limited advanced controls:** complex accounts need the native platforms.
-- **No team logins:** colleagues can't have individual roles.
-overall: Punchy Mango suits freelancers with several straightforward accounts. For enterprise clients or detailed search campaigns, choose more specialized software.
+## Tools for analysis and data
+
+::: tool claude
+best: Storing client context and running all 12 prompts
+Claude is an AI assistant for text, documents, images, data and connected applications. Projects, skills and connectors make it suitable for repeated media buying tasks.
+Create the client brief as project instructions and upload the current media plan. Use a separate conversation for each task to keep the result easy to review. Free includes usage limits every five hours and every week. Pro costs $20 a month and is more practical for daily work across several accounts. Claude can calculate with uploaded data, but you should ask it to show formulas and missing rows.
+* **Projects:** store files and instructions by client.
+* **Skills:** repeat a defined process.
+* **Connectors:** retrieve data or work in external tools.
++ **Strong document comparison:** suitable for plans, policies and settings.
++ **Flexible inputs:** you can begin with a CSV file.
+- **Usage limits:** large files and long conversations use them faster.
+- **Answers need verification:** a plausible explanation may still be wrong.
+overall: Claude is the central tool for this process. Add data connections only when manual uploads take too much time.
+:::
+
+::: tool supermetrics
+best: Detailed historical data from advertising platforms
+Supermetrics collects marketing data for spreadsheets, dashboards, warehouses and AI chats. It connects advertising, analytics and other marketing sources to Claude.
+Use it for creative analysis or attribution reviews that cover a complete quarter. You can request specific dimensions and periods instead of exporting several files. Supermetrics also offers actions in supported ad platforms, so separate analysis permission from campaign changes. Starter costs from $44 a month with yearly billing and includes two sources, two accounts per source and one user. Growth starts at $177 a month and is more suitable for several clients.
+* **Marketing connectors:** retrieve campaign and analytics data.
+* **Historical reporting:** supports longer comparisons.
+* **Claude connection:** answers questions from connected sources.
++ **Works with existing reports:** the same data can also go to Sheets or a dashboard.
++ **Broad source selection:** helpful for cross-channel accounts.
+- **Starter is limited:** two sources aren't enough for many media buyers.
+- **Costs increase with scope:** users, sources and accounts affect the price.
+overall: Supermetrics is a good choice for agencies that need detailed marketing data. If ad and order data must be combined, compare it with Coupler.io.
+:::
+
+::: tool coupler
+best: Combining advertising, store and CRM results
+Coupler.io transfers and combines data from more than 400 applications. It supports ad platforms, stores, CRM and finance systems and can provide the prepared data to Claude.
+For prompt 8, create a dataset with ad spend, platform conversions and actual orders. Define the time zone and refund rules before you schedule it. Claude then works with the same prepared numbers each week. The $32 Starter plan has one user and three connected accounts. Active costs $132 and raises the limit to 15 accounts and unlimited users. Check whether an additional account is more economical than moving to the next plan.
+* **Data blending:** joins ad costs, orders and deals.
+* **Scheduled refresh:** updates data without a manual export.
+* **AI integration:** makes the dataset available to Claude.
++ **Connects revenue with spend:** useful for client reporting.
++ **Consistent calculations:** formulas remain part of the data process.
+- **Preparation required:** incorrect joins produce incorrect results.
+- **Limited Starter plan:** one client may already use three accounts.
+overall: Coupler.io is the strongest option here for comparing platform and business data. For a single ad platform, a CSV is sufficient.
 :::
 
 ## Tools for creative work

@@ -58,6 +58,7 @@ Staying with Pacvue makes sense if you use many retailers, need revenue recovery
 | Skai | Retail, search and social | From $114,000 a year | The complete media platform |
 | CommerceIQ | Shelf, content and media | Quote | Commerce operations |
 | Stackline | Category and competitor data | Quote | Market insights and ads |
+| Punchy Mango | Ads outside retail media | Free, then $29 a month | No core Pacvue module |
 | Flywheel | Global managed programs | Quote | Platform and team |
 | Quartile | Mid-size brands that need service | Quote | Media operations |
 | Xnurta | AI-led retail campaigns | From $1,000 a month | Bidding and budgets |
@@ -66,7 +67,6 @@ Staying with Pacvue makes sense if you use many retailers, need revenue recovery
 | Jungle Scout | Amazon category research | Quote | Market insights |
 | Amazon Ads MCP server | Custom Amazon workflows | No price listed | Selected Amazon tasks |
 | Marketplace Ad Pros | Amazon analysis in an AI chat | $39 a month | Ad questions and small changes |
-| Punchy Mango | Ads outside retail media | Free, then $29 a month | No core Pacvue module |
 
 ## Full retail media and commerce platforms
 
@@ -113,6 +113,23 @@ The market view is the main reason to compare it with Pacvue. A category manager
 - **Limited public ad detail:** connections and controls need confirmation.
 - **Quote required:** the site doesn't show a starting price.
 overall: Choose Stackline if market share is the main question in your weekly meetings. Pacvue is easier to justify if daily media management comes first.
+:::
+
+## An addition for campaigns outside retail media
+
+::: tool mango
+best: Preparing social and search ads next to a retail program
+Punchy Mango is an AI agent for Meta, Google, TikTok, Pinterest, Reddit and five other ad platforms. It runs in ChatGPT, Claude and Cursor (now Grok Build). It can also create the images and videos for an ad.
+It isn't a direct Pacvue replacement. Its Amazon function is limited to Sponsored Products with one bid, and other retailers aren't supported. A retail brand could use it for a small social campaign, a check for broken links or additional ad images. Every change needs approval, and new campaigns stay paused. For team permissions, DSP, share of voice or bidding rules, you need another system.
+* **Social and search campaigns:** complement the retailer accounts.
+* **Creative production:** turns a product photo into additional ad versions.
+* **Account checks:** find rejected ads, broken links and wasted spend.
++ **Easy test:** a free plan is available for one ad account.
++ **No fee based on spend:** plans have fixed prices.
++ **Clear approval step:** the user confirms every change.
+- **Little retail media coverage:** no Walmart, Target, Instacart or Kroger.
+- **Unsuitable for large teams:** separate user logins aren't available.
+overall: Consider Punchy Mango only for smaller campaigns outside Pacvue. For retail media itself, select one of the specialized platforms in this guide.
 :::
 
 ## Alternatives with a service team
@@ -241,23 +258,6 @@ For a Pacvue user, it's most relevant as a smaller tool for daily questions. You
 - **No other retailers:** Walmart, Target and Instacart aren't covered.
 - **Query limit:** large teams need to plan their usage.
 overall: Marketplace Ad Pros is useful for Amazon-only brands or as a second analysis tool. It can't manage a broad retail media program.
-:::
-
-## An addition for campaigns outside retail media
-
-::: tool mango
-best: Preparing social and search ads next to a retail program
-Punchy Mango is an AI agent for Meta, Google, TikTok, Pinterest, Reddit and five other ad platforms. It runs in ChatGPT, Claude and Cursor (now Grok Build). It can also create the images and videos for an ad.
-It isn't a direct Pacvue replacement. Its Amazon function is limited to Sponsored Products with one bid, and other retailers aren't supported. A retail brand could use it for a small social campaign, a check for broken links or additional ad images. Every change needs approval, and new campaigns stay paused. For team permissions, DSP, share of voice or bidding rules, you need another system.
-* **Social and search campaigns:** complement the retailer accounts.
-* **Creative production:** turns a product photo into additional ad versions.
-* **Account checks:** find rejected ads, broken links and wasted spend.
-+ **Easy test:** a free plan is available for one ad account.
-+ **No fee based on spend:** plans have fixed prices.
-+ **Clear approval step:** the user confirms every change.
-- **Little retail media coverage:** no Walmart, Target, Instacart or Kroger.
-- **Unsuitable for large teams:** separate user logins aren't available.
-overall: Consider Punchy Mango only for smaller campaigns outside Pacvue. For retail media itself, select one of the specialized platforms above.
 :::
 
 ## Questions for the first demo

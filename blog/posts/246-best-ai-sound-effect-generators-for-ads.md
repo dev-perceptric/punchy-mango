@@ -37,10 +37,10 @@ You can combine them. For example, use video to sound for the background and cre
 
 | Tool | Method | Best for | Commercial use starts at |
 |---|---|---|---|
+| Punchy Mango | Text to sound | Ads created in a chat | From about 1 cent per sound |
 | ElevenLabs | Text to sound | Exact single effects | $6 a month |
 | Stable Audio | Text to sound | Commercial use on a free plan | Free |
 | Beatoven.ai | Text to sound | Documented licenses | Price shown after sign-up |
-| Punchy Mango | Text to sound | Ads created in a chat | From about 1 cent per sound |
 | Wondercraft | Text to sound, library | Audio ads with a timeline | $21 a month, billed yearly |
 | FlexClip | Text to sound, library | Simple video editing | Free, with 720p exports |
 | Mirelo | Video to sound | Finished silent videos | $20 a month or extra credits |
@@ -51,6 +51,21 @@ You can combine them. For example, use video to sound for the background and cre
 | Freesound | Library | Free recordings | Free, license per sound |
 
 ## Generators that work from a description
+
+::: tool mango
+best: Adding generated audio to an ad project in a chat
+Punchy Mango is an AI agent for creating and managing ads in ChatGPT, Claude or Cursor (now Grok Build). Along with images, videos, voices and music, it can generate sound effects. The effects come from an ElevenLabs model.
+You describe the sound, choose a length from 1 to 30 seconds and see the price before generation. Short effects start at about one cent. This is convenient if voiceover and visuals are created in the same conversation. The tool doesn't analyze your video and has no timeline. Export the audio and place it in an editor before you use the final video in a campaign.
+* **Sound generation:** creates effects from a written request.
+* **Voice and music:** provides further audio for the same ad.
+* **Campaign preparation:** builds a paused campaign with the finished video.
++ **Payment per effect:** useful if you rarely need sound.
++ **Price approval:** generation starts after you agree.
++ **Connected workflow:** ad copy, media and campaign share one conversation.
+- **No video editor:** mixing and synchronization need another tool.
+- **No automatic detection:** it can't add sounds based on movement in a clip.
+overall: Punchy Mango is useful when sound is one part of a complete ad project. A dedicated audio tool is better for detailed sound design.
+:::
 
 ::: tool elevenlabs
 best: Creating one specific sound in several versions
@@ -95,21 +110,6 @@ After each download, you receive a license by email. This simplifies documentati
 - **Prices aren't public:** comparison is difficult before registration.
 - **No ownership transfer:** you receive a usage license.
 overall: Beatoven.ai fits agencies and brands that document every asset. For fast experiments, services with public prices are easier.
-:::
-
-::: tool mango
-best: Adding generated audio to an ad project in a chat
-Punchy Mango is an AI agent for creating and managing ads in ChatGPT, Claude or Cursor (now Grok Build). Along with images, videos, voices and music, it can generate sound effects. The effects come from an ElevenLabs model.
-You describe the sound, choose a length from 1 to 30 seconds and see the price before generation. Short effects start at about one cent. This is convenient if voiceover and visuals are created in the same conversation. The tool doesn't analyze your video and has no timeline. Export the audio and place it in an editor before you use the final video in a campaign.
-* **Sound generation:** creates effects from a written request.
-* **Voice and music:** provides further audio for the same ad.
-* **Campaign preparation:** builds a paused campaign with the finished video.
-+ **Payment per effect:** useful if you rarely need sound.
-+ **Price approval:** generation starts after you agree.
-+ **Connected workflow:** ad copy, media and campaign share one conversation.
-- **No video editor:** mixing and synchronization need another tool.
-- **No automatic detection:** it can't add sounds based on movement in a clip.
-overall: Punchy Mango is useful when sound is one part of a complete ad project. A dedicated audio tool is better for detailed sound design.
 :::
 
 ::: tool wondercraft

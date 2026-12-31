@@ -54,6 +54,7 @@ The table also shows which type of tool you need. High returns require a differe
 
 || Ecommerce tool | Main task | Price from ||
 |---|---|---|
+| Punchy Mango | Campaigns through an AI assistant | Free, then $29 a month |
 | Loop | Reducing refunds and analyzing returns | Free for eligible stores, Returns from $340 a month |
 | Polar Analytics | Central ecommerce data | Price on request |
 | Haus | Incrementality tests | Custom |
@@ -65,7 +66,70 @@ The table also shows which type of tool you need. High returns require a differe
 | Hunch | Automated social catalog campaigns | Custom |
 | Botika | AI photos of clothing on models | $20 a month, billed yearly |
 | Insense | Videos from real creators | $650 for a trial month |
-| Punchy Mango | Campaigns through an AI assistant | Free, then $29 a month |
+
+## Tools for product data and sales channels
+
+Accurate product data determines which items can appear and how much budget they receive.
+
+::: tool mango
+best: Managing smaller campaigns in one conversation
+Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) direct access to advertising functions. It supports ten platforms and creates images, videos, voiceovers and campaigns.
+For an ecommerce team, it can compare spend and sales by channel, identify rejected ads or missing tracking and prepare a new campaign for a selected product. Changes need approval, and new campaigns begin as paused. Subscription prices don't depend on ad spend, with three ad accounts included for $29 a month and ten for $99. It isn't a replacement for a feed or margin tool. Catalog campaigns, customer lists, automated tests and team logins aren't available.
+* **Cross-channel analysis:** compares the last 90 days of ad results.
+* **Problem detection:** finds broken pages, rejected ads and ineffective spend.
+* **Creative production:** uses product references for new images and videos.
++ **Low entry price:** the free plan includes one ad account and 15 tasks a month.
++ **Several platforms:** a smaller team doesn't need a separate assistant for each network.
++ **Approval before changes:** budgets and campaigns remain under your control.
+- **No catalog automation:** large product ranges need Marpipe, Hunch or native tools.
+- **Limited team functions:** separate roles and logins aren't included.
+overall: Punchy Mango suits smaller ecommerce teams with several channels and individually promoted products. Brands with a large catalog should use it only for separate campaigns and checks.
+:::
+
+::: tool producthero
+best: Separating successful and unprofitable Shopping products
+Producthero combines a Google Comparison Shopping Service with tools for product titles, prices and campaign segmentation. It's especially relevant for European merchants and is now being integrated into Channable.
+Its segmentation divides products into groups such as heroes, sidekicks, villains and zombies based on their performance. You can then give bestsellers more budget and test items without impressions in a separate campaign. This provides more control over Performance Max and standard Shopping. The website lists Premium CSS from €29 a month and Pro with segmentation at €99 per shop. Confirm the current conditions because one help section on the same website still mentions €39 for Premium.
+* **Product segmentation:** assigns labels according to sales and cost.
+* **Title optimization:** improves product information for Google.
+* **Price benchmarking:** compares your offers with competitors.
++ **Clear campaign structure:** weak products no longer remain hidden.
++ **Moderate price:** Pro is affordable for a medium-sized catalog.
++ **European CSS advantage:** participating merchants can benefit from the CSS model.
+- **Focus on Google:** it doesn't manage social or marketplace campaigns.
+- **Transition to Channable:** new customers should check the future account setup.
+overall: Producthero is a good choice for European brands with several hundred Shopping products. For feeds across many destinations, compare Feedonomics.
+:::
+
+::: tool feedonomics
+best: Outsourcing complex product feeds
+Feedonomics manages product data for advertising platforms, marketplaces and AI search. It supports more than 2,000 destinations and combines software with a full-service team.
+This solves problems that appear when every channel requires different categories, sizes, titles and availability data. AI can add missing attributes, while specialists adapt rules and correct errors. For ads, complete data improves eligibility and product matching. The price depends on the catalog, channels and service level and is only available on request. Ask whether setup, new destinations, urgent changes and order synchronization are included in the offer.
+* **Feed transformation:** adapts one source to many formats.
+* **AI enrichment:** completes product attributes.
+* **Order synchronization:** connects marketplaces with commerce systems.
++ **Less internal work:** the provider monitors and corrects feeds.
++ **Large channel selection:** expansion doesn't require a new feed product.
++ **Suitable for extensive catalogs:** complex rules can be processed automatically.
+- **No public price:** comparison requires an individual quote.
+- **Dependence on a provider:** document important rules for a later change.
+overall: Feedonomics suits large brands and retailers with thousands of products. A small Shopify store can solve the same basic task with a low-cost feed app.
+:::
+
+::: tool pacvue
+best: Managing advertising across many online retailers
+Pacvue addresses companies whose products are sold by many online retailers. It connects advertising, sales, market and profitability data across more than 100 retailers.
+It's relevant when products are sold through Amazon, Walmart, Instacart and other retailers as well as an own store. Teams can plan budgets, set rules and compare the performance of each retailer in one system. Additional functions identify revenue lost through shortages, deductions or operational errors. The price is provided after a demo. In the demo, request your most important retailers and confirm which functions work there, because a data connection doesn't always include campaign editing.
+* **Retail media management:** plans and optimizes campaigns.
+* **Pacvue Agent:** creates analyses and recommendations.
+* **Revenue recovery:** finds amounts that retailers may owe.
++ **Broad retailer coverage:** it reduces separate interfaces.
++ **Sales and ads together:** stock and market share can influence decisions.
++ **Agency functions:** large teams can manage multiple brands.
+- **Enterprise focus:** setup and price aren't intended for small budgets.
+- **Different retailer capabilities:** every integration has to be checked.
+overall: Pacvue is one of the main options for brands with significant retail media spending. If you only sell on Amazon, a specialized PPC tool is usually more economical.
+:::
 
 ## Tools for profit and measurement
 
@@ -129,70 +193,6 @@ It evaluates profit per visitor, not just conversion rate. A lower price may cre
 - **Shopify focus:** other store systems aren't the main target group.
 - **Sensitive price tests:** customers may notice different prices.
 overall: Intelligems is a strong option for Shopify brands with enough visitors for controlled tests. With low traffic, begin with a simple offer change over separate periods.
-:::
-
-## Tools for product data and sales channels
-
-Accurate product data determines which items can appear and how much budget they receive.
-
-::: tool producthero
-best: Separating successful and unprofitable Shopping products
-Producthero combines a Google Comparison Shopping Service with tools for product titles, prices and campaign segmentation. It's especially relevant for European merchants and is now being integrated into Channable.
-Its segmentation divides products into groups such as heroes, sidekicks, villains and zombies based on their performance. You can then give bestsellers more budget and test items without impressions in a separate campaign. This provides more control over Performance Max and standard Shopping. The website lists Premium CSS from €29 a month and Pro with segmentation at €99 per shop. Confirm the current conditions because one help section on the same website still mentions €39 for Premium.
-* **Product segmentation:** assigns labels according to sales and cost.
-* **Title optimization:** improves product information for Google.
-* **Price benchmarking:** compares your offers with competitors.
-+ **Clear campaign structure:** weak products no longer remain hidden.
-+ **Moderate price:** Pro is affordable for a medium-sized catalog.
-+ **European CSS advantage:** participating merchants can benefit from the CSS model.
-- **Focus on Google:** it doesn't manage social or marketplace campaigns.
-- **Transition to Channable:** new customers should check the future account setup.
-overall: Producthero is a good choice for European brands with several hundred Shopping products. For feeds across many destinations, compare Feedonomics.
-:::
-
-::: tool feedonomics
-best: Outsourcing complex product feeds
-Feedonomics manages product data for advertising platforms, marketplaces and AI search. It supports more than 2,000 destinations and combines software with a full-service team.
-This solves problems that appear when every channel requires different categories, sizes, titles and availability data. AI can add missing attributes, while specialists adapt rules and correct errors. For ads, complete data improves eligibility and product matching. The price depends on the catalog, channels and service level and is only available on request. Ask whether setup, new destinations, urgent changes and order synchronization are included in the offer.
-* **Feed transformation:** adapts one source to many formats.
-* **AI enrichment:** completes product attributes.
-* **Order synchronization:** connects marketplaces with commerce systems.
-+ **Less internal work:** the provider monitors and corrects feeds.
-+ **Large channel selection:** expansion doesn't require a new feed product.
-+ **Suitable for extensive catalogs:** complex rules can be processed automatically.
-- **No public price:** comparison requires an individual quote.
-- **Dependence on a provider:** document important rules for a later change.
-overall: Feedonomics suits large brands and retailers with thousands of products. A small Shopify store can solve the same basic task with a low-cost feed app.
-:::
-
-::: tool pacvue
-best: Managing advertising across many online retailers
-Pacvue addresses companies whose products are sold by many online retailers. It connects advertising, sales, market and profitability data across more than 100 retailers.
-It's relevant when products are sold through Amazon, Walmart, Instacart and other retailers as well as an own store. Teams can plan budgets, set rules and compare the performance of each retailer in one system. Additional functions identify revenue lost through shortages, deductions or operational errors. The price is provided after a demo. In the demo, request your most important retailers and confirm which functions work there, because a data connection doesn't always include campaign editing.
-* **Retail media management:** plans and optimizes campaigns.
-* **Pacvue Agent:** creates analyses and recommendations.
-* **Revenue recovery:** finds amounts that retailers may owe.
-+ **Broad retailer coverage:** it reduces separate interfaces.
-+ **Sales and ads together:** stock and market share can influence decisions.
-+ **Agency functions:** large teams can manage multiple brands.
-- **Enterprise focus:** setup and price aren't intended for small budgets.
-- **Different retailer capabilities:** every integration has to be checked.
-overall: Pacvue is one of the main options for brands with significant retail media spending. If you only sell on Amazon, a specialized PPC tool is usually more economical.
-:::
-
-::: tool mango
-best: Managing smaller campaigns in one conversation
-Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) direct access to advertising functions. It supports ten platforms and creates images, videos, voiceovers and campaigns.
-For an ecommerce team, it can compare spend and sales by channel, identify rejected ads or missing tracking and prepare a new campaign for a selected product. Changes need approval, and new campaigns begin as paused. Subscription prices don't depend on ad spend, with three ad accounts included for $29 a month and ten for $99. It isn't a replacement for a feed or margin tool. Catalog campaigns, customer lists, automated tests and team logins aren't available.
-* **Cross-channel analysis:** compares the last 90 days of ad results.
-* **Problem detection:** finds broken pages, rejected ads and ineffective spend.
-* **Creative production:** uses product references for new images and videos.
-+ **Low entry price:** the free plan includes one ad account and 15 tasks a month.
-+ **Several platforms:** a smaller team doesn't need a separate assistant for each network.
-+ **Approval before changes:** budgets and campaigns remain under your control.
-- **No catalog automation:** large product ranges need Marpipe, Hunch or native tools.
-- **Limited team functions:** separate roles and logins aren't included.
-overall: Punchy Mango suits smaller ecommerce teams with several channels and individually promoted products. Brands with a large catalog should use it only for separate campaigns and checks.
 :::
 
 ## Tools for product ads and creative content

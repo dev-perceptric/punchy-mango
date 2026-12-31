@@ -144,10 +144,10 @@ Compare cost per lead or sale, not only clicks. With small numbers, wait before 
 | Synthesia | Explainers with your own avatar | Free, then $19 a month | Stock and your own |
 | D-ID | Animating one photo | $16 a month for commercial use | Stock and photo |
 | VEED | Avatar plus editing | $13 a month, billed yearly | Stock and your own |
+| Punchy Mango | Occasional clips | Free, then $29 a month | From one photo |
 | Creatify | Complete product ads | $15 a month | 300 actors on Standard |
 | Zeely | Avatars plus Meta campaigns | $59 a month | 1,000+ and your own |
 | TopView | Comparing styles | $36 a month | Several avatar types |
-| Punchy Mango | Occasional clips | Free, then $29 a month | From one photo |
 | ElevenLabs | Voices | Free, then $6 a month | Voice only |
 | Descript | Editing real recordings | Free, then $24 a month | Photo avatar on Business |
 | Submagic | Captions and cuts | $19 a month | Included as an extra |
@@ -213,6 +213,20 @@ overall: VEED is practical if you want one subscription for avatars and editing.
 
 ## Ad makers with avatars
 
+::: tool mango
+best: Businesses that need an occasional avatar clip and the campaign for it
+Punchy Mango lets you create ads and manage campaigns from ChatGPT, Claude or Cursor (now Grok Build). It produces images, video and voices and manages campaigns on ten ad platforms.
+For an avatar ad, you provide a portrait and a script. The clip is generated with a HeyGen model, and voices come from ElevenLabs, HeyGen or Google. Nine seconds cost about $0.92, and the exact price is shown first. After you approve the video, you can request a campaign on Meta, TikTok or LinkedIn. It's created paused and needs your approval, and a daily spending limit applies to the ad account. You're responsible for obtaining the consent of the person in the photo.
+* **Photo and script to video:** needs no filmed recording.
+* **Voice selection:** includes several providers and styles.
+* **Campaign creation:** sets up a paused ad with the finished clip.
++ **Payment per clip:** no avatar subscription is needed.
++ **Short path to the campaign:** video and ad setup share one conversation.
+- **No avatar library:** there are no stock presenters or saved twins.
+- **No editing timeline:** combining clips requires another program.
+overall: Punchy Mango is suitable for a few short avatar ads that go directly into a campaign. Frequent avatar production calls for HeyGen or a similar studio.
+:::
+
 ::: tool creatify
 best: Online stores that want a complete ad with a presenter
 Creatify generates video ads from a product link. It writes scripts, adds AI actors, footage and captions and can publish to Meta, Google, TikTok and other platforms. It's designed for ecommerce brands and agencies.
@@ -253,20 +267,6 @@ That range is helpful if you haven't decided on a style. The same script can be 
 - **Frequent promotions:** the regular price is difficult to identify.
 - **Complex selection:** choosing among models and tools takes time.
 overall: TopView suits marketers who want to compare formats before settling on one. For a fixed presenter and a simple process, use HeyGen.
-:::
-
-::: tool mango
-best: Businesses that need an occasional avatar clip and the campaign for it
-Punchy Mango lets you create ads and manage campaigns from ChatGPT, Claude or Cursor (now Grok Build). It produces images, video and voices and manages campaigns on ten ad platforms.
-For an avatar ad, you provide a portrait and a script. The clip is generated with a HeyGen model, and voices come from ElevenLabs, HeyGen or Google. Nine seconds cost about $0.92, and the exact price is shown first. After you approve the video, you can request a campaign on Meta, TikTok or LinkedIn. It's created paused and needs your approval, and a daily spending limit applies to the ad account. You're responsible for obtaining the consent of the person in the photo.
-* **Photo and script to video:** needs no filmed recording.
-* **Voice selection:** includes several providers and styles.
-* **Campaign creation:** sets up a paused ad with the finished clip.
-+ **Payment per clip:** no avatar subscription is needed.
-+ **Short path to the campaign:** video and ad setup share one conversation.
-- **No avatar library:** there are no stock presenters or saved twins.
-- **No editing timeline:** combining clips requires another program.
-overall: Punchy Mango is suitable for a few short avatar ads that go directly into a campaign. Frequent avatar production calls for HeyGen or a similar studio.
 :::
 
 ## Voice and editing tools

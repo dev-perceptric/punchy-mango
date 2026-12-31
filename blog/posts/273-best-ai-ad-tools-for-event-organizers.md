@@ -39,13 +39,13 @@ The price also has a legal side in the US. The FTC rule on unfair or deceptive f
 |---|---|---|---|
 | Ideogram | Posters | $10 in credit | Any |
 | CapCut | Short videos | Free, Pro $19.99 a month | Any |
+| Punchy Mango | Quick campaign changes | Free, then $29 a month | Small to medium |
 | Eventbrite | Public ticketed events | Fees per ticket | Small to large |
 | Luma | Workshops and meetups | Free, 5% on paid tickets | Up to a few hundred |
 | Meta Ads Manager | Local advertising | Pay for ads | Any |
 | Snapchat Ads | Student and youth events | Pay for ads | Medium to large |
 | Spotify Ads | Concerts and festivals | $250 per campaign | Medium to large |
 | Vibe.co | Regional festivals | $15 to $35 per 1,000 views | Large |
-| Punchy Mango | Quick campaign changes | Free, then $29 a month | Small to medium |
 | Bandsintown | Live music | Free | Any concert |
 | Audience Republic | Year-round promoters | $98 a month | Regular events |
 | Hive | Venues with a large buyer list | Custom | Large |
@@ -80,41 +80,23 @@ Use material from an earlier event and show the audience, atmosphere and main ac
 overall: CapCut is suitable for nearly every organizer with usable phone footage. Large festivals may need a professional editor for their main campaign.
 :::
 
-## Tools for event pages and tickets
-
-::: tool eventbrite
-best: Public events that need ticket sales and extra visibility
-Eventbrite combines event pages, payments, attendee check-in and a public event directory. It supports in-person and online events of many types.
-People can discover your event through searches and recommendations on Eventbrite, and Eventbrite Ads can increase its visibility there. In the US, a paid ticket costs 3.7% plus $1.79, with another 2.9% for payment processing. On a $24 ticket, that's about $3.40. Include the fee in your displayed total and price calculation. Use a clear title and image first, because the ads use the information from your event page.
-* **Event marketplace:** reaches people who are looking for activities.
-* **Eventbrite Ads:** promote listings in search, on the homepage and near related events.
-* **Organizer App:** checks in guests and sells tickets on site.
-* **Sales reports:** show where buyers came from.
-+ **Complete process:** page, payment and entry are connected.
-+ **Suitable intent:** visitors are already looking for something to do.
-+ **Free events supported:** useful for registrations.
-- **High share of cheap tickets:** the fixed fee matters below about $20.
-- **Competing listings:** other events appear on the same platform.
-overall: Eventbrite is a solid option for public events and new organizers. For a private community or workshop, Luma may be simpler and cheaper.
-:::
-
-::: tool lumaevents
-best: Workshops, meetups and community events
-Luma is a platform for event pages, invitations and registrations. It offers unlimited events and guests in the free version and works for in-person and online formats.
-The pages are easy to create and show the main details clearly when shared. Guests receive reminders by email, text or messaging app, and people can follow your calendar for later events. Paid tickets carry a 5% platform fee in addition to the card fee. Luma Plus costs $59 a month on yearly billing and removes the 5%. That's worthwhile from about $1,200 in monthly ticket sales. This product isn't related to the AI video generator with the same name.
-* **Event calendar:** collects followers across several events.
-* **Automatic reminders:** help reduce no-shows.
-* **Approval and waitlists:** control registrations.
-* **Coupons and group purchases:** support ticket campaigns.
-+ **Free for free events:** there's no limit on guests.
-+ **Clear event design:** little preparation is necessary.
-+ **Good for a series:** guests can be invited again.
-- **Less suitable for complex venues:** large seating plans need specialized ticketing.
-- **Smaller public marketplace:** you still need your own promotion.
-overall: Luma is a strong choice for professional groups, communities and small workshops. Large concerts with reserved seats should use another ticket system.
-:::
-
 ## Advertising platforms
+
+::: tool mango
+best: Small teams that need to change event ads quickly
+Punchy Mango adds an ad agent to ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms, among them Meta, TikTok, Snapchat and Reddit.
+It's useful when ticket availability changes. You can ask it to pause ads for a sold-out Saturday and prepare a Sunday campaign with a $20 daily budget. Each step waits for approval. The agent doesn't monitor ticket sales by itself, so you have to tell it when a date is full. It targets whole countries, which means that you need to set the city or radius in the ad platform before you activate an event campaign.
+* **Campaign changes:** pause ads or adjust daily budgets by message.
+* **Pictures and video:** adapt existing material for another date.
+* **Several platforms:** compare spend and purchases in one chat.
+* **Launch check:** finds broken links and rejected ads.
++ **Useful for short deadlines:** routine changes need little navigation.
++ **Can be paid for one month:** Plus costs $29 without a yearly contract.
++ **Controlled launch:** new campaigns remain paused at first.
+- **No city targeting:** this is a necessary manual step for most events.
+- **No live connection to your ticket system:** sold-out dates aren't detected.
+overall: Punchy Mango is a practical option for one-person teams that run a few local campaigns. Promoters with many shows a week need software with ticket data.
+:::
 
 ::: tool metaads
 best: Selling tickets within a city or region
@@ -174,20 +156,38 @@ The price is between $15 and $35 per 1,000 impressions, without a subscription o
 overall: Consider Vibe.co for festivals and events with thousands of tickets. Smaller organizers should use their full budget on platforms with direct ticket tracking.
 :::
 
-::: tool mango
-best: Small teams that need to change event ads quickly
-Punchy Mango adds an ad agent to ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms, among them Meta, TikTok, Snapchat and Reddit.
-It's useful when ticket availability changes. You can ask it to pause ads for a sold-out Saturday and prepare a Sunday campaign with a $20 daily budget. Each step waits for approval. The agent doesn't monitor ticket sales by itself, so you have to tell it when a date is full. It targets whole countries, which means that you need to set the city or radius in the ad platform before you activate an event campaign.
-* **Campaign changes:** pause ads or adjust daily budgets by message.
-* **Pictures and video:** adapt existing material for another date.
-* **Several platforms:** compare spend and purchases in one chat.
-* **Launch check:** finds broken links and rejected ads.
-+ **Useful for short deadlines:** routine changes need little navigation.
-+ **Can be paid for one month:** Plus costs $29 without a yearly contract.
-+ **Controlled launch:** new campaigns remain paused at first.
-- **No city targeting:** this is a necessary manual step for most events.
-- **No live connection to your ticket system:** sold-out dates aren't detected.
-overall: Punchy Mango is a practical option for one-person teams that run a few local campaigns. Promoters with many shows a week need software with ticket data.
+## Tools for event pages and tickets
+
+::: tool eventbrite
+best: Public events that need ticket sales and extra visibility
+Eventbrite combines event pages, payments, attendee check-in and a public event directory. It supports in-person and online events of many types.
+People can discover your event through searches and recommendations on Eventbrite, and Eventbrite Ads can increase its visibility there. In the US, a paid ticket costs 3.7% plus $1.79, with another 2.9% for payment processing. On a $24 ticket, that's about $3.40. Include the fee in your displayed total and price calculation. Use a clear title and image first, because the ads use the information from your event page.
+* **Event marketplace:** reaches people who are looking for activities.
+* **Eventbrite Ads:** promote listings in search, on the homepage and near related events.
+* **Organizer App:** checks in guests and sells tickets on site.
+* **Sales reports:** show where buyers came from.
++ **Complete process:** page, payment and entry are connected.
++ **Suitable intent:** visitors are already looking for something to do.
++ **Free events supported:** useful for registrations.
+- **High share of cheap tickets:** the fixed fee matters below about $20.
+- **Competing listings:** other events appear on the same platform.
+overall: Eventbrite is a solid option for public events and new organizers. For a private community or workshop, Luma may be simpler and cheaper.
+:::
+
+::: tool lumaevents
+best: Workshops, meetups and community events
+Luma is a platform for event pages, invitations and registrations. It offers unlimited events and guests in the free version and works for in-person and online formats.
+The pages are easy to create and show the main details clearly when shared. Guests receive reminders by email, text or messaging app, and people can follow your calendar for later events. Paid tickets carry a 5% platform fee in addition to the card fee. Luma Plus costs $59 a month on yearly billing and removes the 5%. That's worthwhile from about $1,200 in monthly ticket sales. This product isn't related to the AI video generator with the same name.
+* **Event calendar:** collects followers across several events.
+* **Automatic reminders:** help reduce no-shows.
+* **Approval and waitlists:** control registrations.
+* **Coupons and group purchases:** support ticket campaigns.
++ **Free for free events:** there's no limit on guests.
++ **Clear event design:** little preparation is necessary.
++ **Good for a series:** guests can be invited again.
+- **Less suitable for complex venues:** large seating plans need specialized ticketing.
+- **Smaller public marketplace:** you still need your own promotion.
+overall: Luma is a strong choice for professional groups, communities and small workshops. Large concerts with reserved seats should use another ticket system.
 :::
 
 ## Tools for fans and previous guests

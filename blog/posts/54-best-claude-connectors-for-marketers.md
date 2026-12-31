@@ -49,6 +49,7 @@ Pay special attention to customer data. Connect only the accounts that are neces
 
 | Connector | Best for | Starting price | Main actions |
 |---|---|---|---|
+| Punchy Mango | Ad creation and campaigns | Free, then $29 a month | Create ads and manage campaigns |
 | HubSpot | CRM and lead marketing | Free, then $20 per seat a month | Search and update CRM records |
 | Klaviyo | Email for online stores | Free, then $20 a month | Analyze flows and create campaigns |
 | Ahrefs | SEO research | $129 a month | Research keywords, links and competitors |
@@ -59,9 +60,58 @@ Pay special attention to customer data. Connect only the accounts that are neces
 | Figma | Design files | Free, then $16 a month | Read and create design content |
 | Shopify | Store data | $29 a month, billed yearly | Analyze sales and manage products |
 | Supermetrics | Combined reports | $44 a month, billed yearly | Query marketing sources |
-| Punchy Mango | Ad creation and campaigns | Free, then $29 a month | Create ads and manage campaigns |
 | Notion | Brand and campaign knowledge | Free, then $10 per seat a month | Read and create pages |
 | Zapier | Apps without a connector | Free, then $19.99 a month, billed yearly | Run actions and build automations |
+
+## Store, reporting and advertising connectors
+
+These products answer commercial questions. Use reading access first, because some can also change products, discounts or advertising.
+
+::: tool mango
+best: Creating ads and managing campaigns from Claude
+Punchy Mango covers paid advertising on ten platforms, including Meta, Google, TikTok and LinkedIn. It's intended for small businesses and marketers who prepare both the creative and the campaign.
+It isn't in the directory. Add `https://punchymango.com/mcp` as a custom connector, which uses the single custom slot on Claude Free. You can ask for an account review of up to 90 days, generate an image or video and create a paused campaign. Changes require approval, and creative costs appear first. Free includes 15 tasks a month, while Plus removes the task limit for $29.
+* **Creative production:** choose from 29 image, video and voice models.
+* **Campaign setup:** prepare a paused campaign with one ad set and ad.
+* **Account review:** find rejected ads, broken links and wasted spend.
++ **Creative and campaign together:** no file transfer between two tools.
++ **Daily spending limit:** only the account owner can increase it.
++ **Ten channels:** one connection covers search and social ads.
+- **Manual connector setup:** you have to enter the server address.
+- **Limited advanced management:** no product catalogs, customer lists or search terms.
+- **Few reporting metrics:** impressions and click-through rate aren't available.
+overall: Punchy Mango is a practical choice for small teams that need ads as well as campaign setup. Performance specialists may need more detailed controls.
+:::
+
+::: tool shopify
+best: Analyzing products, customers and discounts
+Shopify is an ecommerce platform for online stores and physical retail. With its Claude connector, store teams can work with orders, products, inventory and customer information.
+Ask which products grew over the last 60 days, which items have enough stock for a campaign or how a discount affected order value. Claude can also add products and create discount codes. Require approval for these functions and check the percentage, start and end date. You need a Shopify subscription after the trial, but the regular reports are included from Basic.
+* **Sales analysis:** compare products, periods and customer groups.
+* **Inventory questions:** exclude low-stock products from campaign plans.
+* **Discount creation:** prepare a code with limits and dates.
++ **Reliable sales source:** orders come from the store, not an ad platform.
++ **Useful for planning:** combine product demand and available stock.
++ **Can complete store tasks:** no need to copy each value.
+- **Sensitive changes:** a wrong discount affects real orders immediately.
+- **Shopify stores only:** the data isn't available from another store system.
+overall: Every Shopify marketing team should consider this connector early. Keep product and discount changes under approval.
+:::
+
+::: tool supermetrics
+best: Teams that need the same data in Claude and existing reports
+Supermetrics collects data from more than 200 marketing, sales and analytics sources. It can send that data to Claude, spreadsheets, warehouses and BI tools.
+Use it to compare spend, website sessions and revenue in one report or to investigate a value from a dashboard. Some ad platforms also support campaign management, but write access is disabled until you turn it on for each account. Starter costs $44 a month with yearly billing for two sources and one user. Growth includes seven sources and costs $177.
+* **Cross-source queries:** combine results from advertising and business tools.
+* **Shared definitions:** use consistent fields in chat and dashboards.
+* **Report creation:** turn an analysis into a recurring view.
++ **Large source selection:** suitable for a complex marketing setup.
++ **Existing destinations supported:** keep your current reporting tools.
++ **Controlled editing:** changes require separate permission.
+- **Large price increase:** seven sources cost much more than two.
+- **Data preparation needed:** inconsistent campaign names still affect reports.
+overall: Supermetrics fits teams with established reporting needs and several data sources. A smaller business should compare lower-priced connectors first.
+:::
 
 ## CRM and email connectors
 
@@ -191,56 +241,6 @@ You can use it to find inconsistent headlines in a campaign file, list missing a
 - **Low allowance without a full seat:** large files can use it quickly.
 - **Requires organized files:** unclear layers and components reduce quality.
 overall: Figma's connector is suitable when a team already keeps campaign designs there. For simple ads without a design system, a dedicated creative tool is easier.
-:::
-
-## Store, reporting and advertising connectors
-
-These products answer commercial questions. Use reading access first, because some can also change products, discounts or advertising.
-
-::: tool shopify
-best: Analyzing products, customers and discounts
-Shopify is an ecommerce platform for online stores and physical retail. With its Claude connector, store teams can work with orders, products, inventory and customer information.
-Ask which products grew over the last 60 days, which items have enough stock for a campaign or how a discount affected order value. Claude can also add products and create discount codes. Require approval for these functions and check the percentage, start and end date. You need a Shopify subscription after the trial, but the regular reports are included from Basic.
-* **Sales analysis:** compare products, periods and customer groups.
-* **Inventory questions:** exclude low-stock products from campaign plans.
-* **Discount creation:** prepare a code with limits and dates.
-+ **Reliable sales source:** orders come from the store, not an ad platform.
-+ **Useful for planning:** combine product demand and available stock.
-+ **Can complete store tasks:** no need to copy each value.
-- **Sensitive changes:** a wrong discount affects real orders immediately.
-- **Shopify stores only:** the data isn't available from another store system.
-overall: Every Shopify marketing team should consider this connector early. Keep product and discount changes under approval.
-:::
-
-::: tool supermetrics
-best: Teams that need the same data in Claude and existing reports
-Supermetrics collects data from more than 200 marketing, sales and analytics sources. It can send that data to Claude, spreadsheets, warehouses and BI tools.
-Use it to compare spend, website sessions and revenue in one report or to investigate a value from a dashboard. Some ad platforms also support campaign management, but write access is disabled until you turn it on for each account. Starter costs $44 a month with yearly billing for two sources and one user. Growth includes seven sources and costs $177.
-* **Cross-source queries:** combine results from advertising and business tools.
-* **Shared definitions:** use consistent fields in chat and dashboards.
-* **Report creation:** turn an analysis into a recurring view.
-+ **Large source selection:** suitable for a complex marketing setup.
-+ **Existing destinations supported:** keep your current reporting tools.
-+ **Controlled editing:** changes require separate permission.
-- **Large price increase:** seven sources cost much more than two.
-- **Data preparation needed:** inconsistent campaign names still affect reports.
-overall: Supermetrics fits teams with established reporting needs and several data sources. A smaller business should compare lower-priced connectors first.
-:::
-
-::: tool mango
-best: Creating ads and managing campaigns from Claude
-Punchy Mango covers paid advertising on ten platforms, including Meta, Google, TikTok and LinkedIn. It's intended for small businesses and marketers who prepare both the creative and the campaign.
-It isn't in the directory. Add `https://punchymango.com/mcp` as a custom connector, which uses the single custom slot on Claude Free. You can ask for an account review of up to 90 days, generate an image or video and create a paused campaign. Changes require approval, and creative costs appear first. Free includes 15 tasks a month, while Plus removes the task limit for $29.
-* **Creative production:** choose from 29 image, video and voice models.
-* **Campaign setup:** prepare a paused campaign with one ad set and ad.
-* **Account review:** find rejected ads, broken links and wasted spend.
-+ **Creative and campaign together:** no file transfer between two tools.
-+ **Daily spending limit:** only the account owner can increase it.
-+ **Ten channels:** one connection covers search and social ads.
-- **Manual connector setup:** you have to enter the server address.
-- **Limited advanced management:** no product catalogs, customer lists or search terms.
-- **Few reporting metrics:** impressions and click-through rate aren't available.
-overall: Punchy Mango is a practical choice for small teams that need ads as well as campaign setup. Performance specialists may need more detailed controls.
 :::
 
 ## Knowledge and automation connectors

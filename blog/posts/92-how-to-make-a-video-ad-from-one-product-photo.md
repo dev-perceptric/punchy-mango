@@ -153,11 +153,11 @@ Export settings for most vertical ads:
 |---|---|---|---|
 | Photoroom | Photo and video | $34.99 a month | Video starts with Max |
 | Claid | Photo preparation | $9 a month | 5 seconds of video use 60 credits |
+| Punchy Mango | Assets and campaign | Free, then $29 a month | No timeline editor |
 | Runway | Video generation | $15 a month | 625 credits |
 | Pika | Short effects | $10 a month | Commercial license on paid plans |
 | Luma | Start and end images | $30 a month | 720p clip costs 100 credits |
 | Google Flow | Free experiments | Free | 50 credits a day |
-| Punchy Mango | Assets and campaign | Free, then $29 a month | No timeline editor |
 | Creatify | Complete product ads | $15 a month | Creates script and voice |
 | TopView | Several models | $36 a month | 100 credits on Plus |
 | invideo | Editing by instruction | $20 a month | Includes a timeline |
@@ -194,68 +194,6 @@ For a video ad, its main role is the first frame. The company emphasizes the pre
 - **Limited video allowance:** Essentials covers about eight short clips.
 - **No complete ad layout:** text and offers need another editor.
 overall: Claid is a good first step for products with important labels or textures. If your photo is already clean, start directly with a video tool.
-:::
-
-## Tools for generating product clips
-
-::: tool runway
-best: Detailed control of camera, scene and product movement
-Runway is a creative platform with its own and third-party models for images, video and audio. It serves creators, agencies and marketing teams.
-You can use the prepared photo as a reference, develop scenes with Runway Agent and generate several versions at the same time. Paid plans also include Runway Ads, which publishes approved ads to connected accounts and compares their results. Standard costs $15 a month for 625 credits. According to Runway, that equals about 52 seconds with Gen-4.5 or 104 seconds with Gen-4 Turbo. Test movement with the faster model first.
-* **Image to video:** starts a clip from your product photo.
-* **Runway Agent:** helps with concepts, scenes and revisions.
-* **4K upscaling:** improves the final resolution.
-+ **Broad creative control:** suitable for several different shots.
-+ **No watermark on Standard:** clips can be used in finished ads.
-+ **Several models:** you can compare results in one project.
-- **Learning effort:** advanced controls take practice.
-- **Failed versions use credits:** product accuracy still varies.
-overall: Runway is the best option here for users who want creative control and produce videos regularly. For one simple ad, Photoroom requires less work.
-:::
-
-::: tool pika
-best: Short product effects and quick variations
-Pika is a video creation platform with a studio and separate apps for specific tasks. It's available on the web, for iPhone and as a ChatGPT plugin.
-The Product Ad app combines a product image with your brief, while Product Shot improves the original image first. Other tools extend a clip, change its color or create a matching soundtrack. This task-based structure is helpful if you don't want to configure a complex scene. For ads you need Starter, which has 600 credits and commercial rights for $10 a month. The number of clips depends strongly on the model, from about 60 with Pika H3 Flex to five with Seedance 2.5 Draft.
-* **Product Ad:** generates a video from an image and brief.
-* **Extend Video:** adds frames to a clip that is too short.
-* **Pika Soundtrack:** creates music and effects for the image.
-+ **Affordable paid plan:** suitable for a small number of product ads.
-+ **Focused apps:** each task has a clear starting point.
-+ **Commercial use on Starter:** finished clips can run as ads.
-- **Free plan excludes ads:** it has no commercial license.
-- **Limited clips with expensive models:** compare credit use before generation.
-overall: Pika is a good choice for simple movements and effects. Products with complex details are easier to control with start and end images in Luma.
-:::
-
-::: tool luma
-best: Products that must match a defined start and end image
-Luma provides AI agents and models for video, images, audio and text. Its Ray models support image-to-video generation, editing and different aspect ratios.
-Keyframes are useful when you have two accurate product photos. The first image defines the beginning and the second the result, so the model only creates the transition. A five-second clip costs 100 credits at 720p and 400 at 1080p with Ray3.2. Plus includes 10,000 credits for $30 a month. You could therefore create several 720p drafts and use the higher resolution only for selected shots.
-* **Keyframes:** define the first and last image.
-* **Reframe:** adapts an existing video to another format.
-* **Modify:** changes light or scene while keeping the original motion.
-+ **More control over transformations:** real photos limit unwanted changes.
-+ **Economical drafts:** 720p uses one quarter of the 1080p credits.
-+ **Commercial use included:** available from Plus.
-- **Second photo recommended:** one image doesn't provide the full advantage.
-- **Higher monthly price:** Pika and Runway cost less for occasional use.
-overall: Luma is a strong option when product shape matters and you can photograph a start and end position. For one image and a small budget, try Google Flow first.
-:::
-
-::: tool flow
-best: Learning image-to-video generation without a subscription
-Google Flow is a creative studio with Google's Omni, Veo and Nano Banana models. It creates and edits images and videos and can combine clips in projects.
-Upload the product photo as a frame or reference, describe one movement and compare the generated versions. Some models also produce synchronized audio, such as pouring water. The free plan provides 50 credits a day, so you can develop the three shots over several days. Google AI Plus adds 200 monthly credits for $4.99. Availability and features differ by country, and users must be at least 18 years old.
-* **Frames to Video:** connects supplied images with movement.
-* **Ingredients to Video:** uses references for product and scene.
-* **Scenebuilder:** combines and extends clips.
-+ **Daily free allowance:** useful for prompt practice.
-+ **Native sound:** effects can be generated with the clip.
-+ **Image tools included:** the first frame can be prepared in the same project.
-- **No advertising workflow:** targeting and campaign creation aren't covered.
-- **Limited daily credits:** several final videos need a paid plan.
-overall: Google Flow is the most accessible place to try the method in this guide. Companies with regular production should compare Runway's team features.
 :::
 
 ## Tools for creating a complete ad
@@ -318,6 +256,68 @@ Upload your generated clips and real product footage, then ask the agent to arra
 - **Wide range of functions:** beginners need time to find the relevant tools.
 - **Not limited to advertising:** you have to define the ad structure yourself.
 overall: invideo suits users who want to generate and edit in one place. If you already have finished clips, the free version of CapCut may be sufficient.
+:::
+
+## Tools for generating product clips
+
+::: tool runway
+best: Detailed control of camera, scene and product movement
+Runway is a creative platform with its own and third-party models for images, video and audio. It serves creators, agencies and marketing teams.
+You can use the prepared photo as a reference, develop scenes with Runway Agent and generate several versions at the same time. Paid plans also include Runway Ads, which publishes approved ads to connected accounts and compares their results. Standard costs $15 a month for 625 credits. According to Runway, that equals about 52 seconds with Gen-4.5 or 104 seconds with Gen-4 Turbo. Test movement with the faster model first.
+* **Image to video:** starts a clip from your product photo.
+* **Runway Agent:** helps with concepts, scenes and revisions.
+* **4K upscaling:** improves the final resolution.
++ **Broad creative control:** suitable for several different shots.
++ **No watermark on Standard:** clips can be used in finished ads.
++ **Several models:** you can compare results in one project.
+- **Learning effort:** advanced controls take practice.
+- **Failed versions use credits:** product accuracy still varies.
+overall: Runway is the best option here for users who want creative control and produce videos regularly. For one simple ad, Photoroom requires less work.
+:::
+
+::: tool pika
+best: Short product effects and quick variations
+Pika is a video creation platform with a studio and separate apps for specific tasks. It's available on the web, for iPhone and as a ChatGPT plugin.
+The Product Ad app combines a product image with your brief, while Product Shot improves the original image first. Other tools extend a clip, change its color or create a matching soundtrack. This task-based structure is helpful if you don't want to configure a complex scene. For ads you need Starter, which has 600 credits and commercial rights for $10 a month. The number of clips depends strongly on the model, from about 60 with Pika H3 Flex to five with Seedance 2.5 Draft.
+* **Product Ad:** generates a video from an image and brief.
+* **Extend Video:** adds frames to a clip that is too short.
+* **Pika Soundtrack:** creates music and effects for the image.
++ **Affordable paid plan:** suitable for a small number of product ads.
++ **Focused apps:** each task has a clear starting point.
++ **Commercial use on Starter:** finished clips can run as ads.
+- **Free plan excludes ads:** it has no commercial license.
+- **Limited clips with expensive models:** compare credit use before generation.
+overall: Pika is a good choice for simple movements and effects. Products with complex details are easier to control with start and end images in Luma.
+:::
+
+::: tool luma
+best: Products that must match a defined start and end image
+Luma provides AI agents and models for video, images, audio and text. Its Ray models support image-to-video generation, editing and different aspect ratios.
+Keyframes are useful when you have two accurate product photos. The first image defines the beginning and the second the result, so the model only creates the transition. A five-second clip costs 100 credits at 720p and 400 at 1080p with Ray3.2. Plus includes 10,000 credits for $30 a month. You could therefore create several 720p drafts and use the higher resolution only for selected shots.
+* **Keyframes:** define the first and last image.
+* **Reframe:** adapts an existing video to another format.
+* **Modify:** changes light or scene while keeping the original motion.
++ **More control over transformations:** real photos limit unwanted changes.
++ **Economical drafts:** 720p uses one quarter of the 1080p credits.
++ **Commercial use included:** available from Plus.
+- **Second photo recommended:** one image doesn't provide the full advantage.
+- **Higher monthly price:** Pika and Runway cost less for occasional use.
+overall: Luma is a strong option when product shape matters and you can photograph a start and end position. For one image and a small budget, try Google Flow first.
+:::
+
+::: tool flow
+best: Learning image-to-video generation without a subscription
+Google Flow is a creative studio with Google's Omni, Veo and Nano Banana models. It creates and edits images and videos and can combine clips in projects.
+Upload the product photo as a frame or reference, describe one movement and compare the generated versions. Some models also produce synchronized audio, such as pouring water. The free plan provides 50 credits a day, so you can develop the three shots over several days. Google AI Plus adds 200 monthly credits for $4.99. Availability and features differ by country, and users must be at least 18 years old.
+* **Frames to Video:** connects supplied images with movement.
+* **Ingredients to Video:** uses references for product and scene.
+* **Scenebuilder:** combines and extends clips.
++ **Daily free allowance:** useful for prompt practice.
++ **Native sound:** effects can be generated with the clip.
++ **Image tools included:** the first frame can be prepared in the same project.
+- **No advertising workflow:** targeting and campaign creation aren't covered.
+- **Limited daily credits:** several final videos need a paid plan.
+overall: Google Flow is the most accessible place to try the method in this guide. Companies with regular production should compare Runway's team features.
 :::
 
 ## Tools for sound and final editing

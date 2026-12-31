@@ -143,6 +143,7 @@ The tools are grouped by the step they support. A free assistant, Keyword Planne
 |---|---|---|---|
 | Claude | Customer language | Free | No, unless connected to a data source |
 | Keyword Tool | Autocomplete phrases | Free, Pro from $68 a month billed yearly | Pro only |
+| Punchy Mango | Building the campaign | Free, then $29 a month | No |
 | Google Keyword Planner | Volumes and bid ranges | Free | Yes |
 | Google Trends | Seasons | Free | Relative interest only |
 | Search Console | Your existing queries | Free | Your own impressions |
@@ -153,7 +154,6 @@ The tools are grouped by the step they support. A free assistant, Keyword Planne
 | Google Sheets | Sorting and deciding | Free | No |
 | Karooya | Negative keywords | $300 for six months | Uses your search terms |
 | Adspirer | Research and campaign building | Free, then $49 a month | Yes, from Keyword Planner |
-| Punchy Mango | Building the campaign | Free, then $29 a month | No |
 
 ## Finding ideas
 
@@ -185,6 +185,38 @@ Because the phrases come from autocomplete, they reflect searches people have ma
 - **No numbers for free:** volume and click prices require Pro.
 - **Many informational results:** you'll need to remove questions with no intent to buy.
 overall: The free version is a worthwhile addition to an AI brainstorm. Pro makes sense if you research keywords every week.
+:::
+
+## Building the campaign
+
+::: tool mango
+best: Turning a finished keyword list into a paused search campaign
+Punchy Mango is an AI agent for paid ads that runs inside ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms, including Google, and combines campaign setup with account checks and the production of images, video and audio.
+It fits at the end of this process. You provide the selected keywords with match types, the landing page and a daily budget, and it prepares a Google search campaign with ad texts. It shows the plan first and creates the campaign paused after you agree. Location targeting covers whole countries only, so a local company has to set its city or radius in Google Ads before switching the campaign on. Negative keywords also have to be entered there. Results are reported per campaign, ad group and ad, not per keyword.
+* **Search campaign setup:** creates the campaign, ad group, keywords and one ad.
+* **Approval step:** waits for your agreement before each change.
+* **Daily limit:** starts at $50 per ad account and can only be raised by you.
++ **Simple handover:** an approved list becomes a campaign without forms.
++ **Protected against early spending:** campaigns start paused.
++ **Free plan:** one ad account and 15 tasks a month.
+- **No keyword figures:** volumes and prices must come from another tool.
+- **No negative keywords or search terms:** that work stays in Google Ads.
+overall: Punchy Mango suits small advertisers who have chosen their keywords and want help with the setup. For research or search term management, use Adspirer or Google Ads.
+:::
+
+::: tool adspirer
+best: Researching prices and creating the campaign in one conversation
+Adspirer is an AI agent for paid advertising that works in ChatGPT, Claude, Slack and email. It supports Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads, and it plans, builds and reviews campaigns from written instructions.
+It's the only campaign builder on this list that also retrieves data from Keyword Planner. You can ask for volumes, click estimates and competition, remove unsuitable terms in the chat and then have the search campaign created. It's paused until you approve it. After the launch, Adspirer can read the search terms and add negative keywords. Do your own selection before it builds, because its example campaign on the website contains 126 keywords. You can try the workflow on the free plan, which allows 15 tasks a month.
+* **Live keyword data:** volume, click price and competition for a term or a business description.
+* **Ad text within limits:** writes headlines and descriptions to Google's character counts.
+* **Search term analysis:** shows the original searches behind your clicks.
++ **Fewer transfers:** research, texts and campaign stay in one place.
++ **Paused campaigns:** nothing runs before you've reviewed it.
++ **Covers maintenance:** negative keywords can be added from the chat.
+- **Task limits:** detailed research reduces the monthly allowance.
+- **Easy to accept too many keywords:** give it a maximum number.
+overall: Adspirer is the most complete option here for people who want to work in a chat. If you enjoy working in Google Ads directly, Keyword Planner provides the same data at no cost.
 :::
 
 ## Checking demand and prices
@@ -326,38 +358,6 @@ It supports the work that follows Step 6. The tool evaluates clicks, cost and co
 - **Nothing to analyze at launch:** it needs existing search data.
 - **Six-month billing:** you can't subscribe for one month.
 overall: Karooya is useful for accounts with many search terms and little time for reviews. New advertisers should begin with the free Search terms report.
-:::
-
-## Building the campaign
-
-::: tool adspirer
-best: Researching prices and creating the campaign in one conversation
-Adspirer is an AI agent for paid advertising that works in ChatGPT, Claude, Slack and email. It supports Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads, and it plans, builds and reviews campaigns from written instructions.
-It's the only campaign builder on this list that also retrieves data from Keyword Planner. You can ask for volumes, click estimates and competition, remove unsuitable terms in the chat and then have the search campaign created. It's paused until you approve it. After the launch, Adspirer can read the search terms and add negative keywords. Do your own selection before it builds, because its example campaign on the website contains 126 keywords. You can try the workflow on the free plan, which allows 15 tasks a month.
-* **Live keyword data:** volume, click price and competition for a term or a business description.
-* **Ad text within limits:** writes headlines and descriptions to Google's character counts.
-* **Search term analysis:** shows the original searches behind your clicks.
-+ **Fewer transfers:** research, texts and campaign stay in one place.
-+ **Paused campaigns:** nothing runs before you've reviewed it.
-+ **Covers maintenance:** negative keywords can be added from the chat.
-- **Task limits:** detailed research reduces the monthly allowance.
-- **Easy to accept too many keywords:** give it a maximum number.
-overall: Adspirer is the most complete option here for people who want to work in a chat. If you enjoy working in Google Ads directly, Keyword Planner provides the same data at no cost.
-:::
-
-::: tool mango
-best: Turning a finished keyword list into a paused search campaign
-Punchy Mango is an AI agent for paid ads that runs inside ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms, including Google, and combines campaign setup with account checks and the production of images, video and audio.
-It fits at the end of this process. You provide the selected keywords with match types, the landing page and a daily budget, and it prepares a Google search campaign with ad texts. It shows the plan first and creates the campaign paused after you agree. Location targeting covers whole countries only, so a local company has to set its city or radius in Google Ads before switching the campaign on. Negative keywords also have to be entered there. Results are reported per campaign, ad group and ad, not per keyword.
-* **Search campaign setup:** creates the campaign, ad group, keywords and one ad.
-* **Approval step:** waits for your agreement before each change.
-* **Daily limit:** starts at $50 per ad account and can only be raised by you.
-+ **Simple handover:** an approved list becomes a campaign without forms.
-+ **Protected against early spending:** campaigns start paused.
-+ **Free plan:** one ad account and 15 tasks a month.
-- **No keyword figures:** volumes and prices must come from another tool.
-- **No negative keywords or search terms:** that work stays in Google Ads.
-overall: Punchy Mango suits small advertisers who have chosen their keywords and want help with the setup. For research or search term management, use Adspirer or Google Ads.
 :::
 
 ## FAQ

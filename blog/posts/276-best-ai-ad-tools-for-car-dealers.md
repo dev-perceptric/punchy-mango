@@ -47,10 +47,10 @@ This applies to automated ads as well. Check which price field your feed sends a
 |---|---|---|---|
 | Spyne | Photos and tours | Sales quote | Yes |
 | Phyron | Automatic video | Sales quote | Yes |
+| Punchy Mango | Simple campaigns and ad checks | Free, then $29 a month | No |
 | Google vehicle ads | Buyers who are searching | Ad spend only | Yes |
 | Meta Ads Manager | Inventory ads on social media | Ad spend only | Yes, with a catalog |
 | Fullpath | Customer data and campaigns | Sales quote | Yes |
-| Punchy Mango | Simple campaigns and ad checks | Free, then $29 a month | No |
 | CarGurus | Price-conscious shoppers | Sales quote | Yes |
 | Cars.com | Listings, reviews and website | Sales quote | Yes |
 | Lotlinx | Aging inventory | Sales quote | Yes |
@@ -96,6 +96,22 @@ overall: Phyron suits dealers with at least 100 cars that want video throughout 
 ## Inventory ads and campaign management
 
 These products bring your cars to buyers on search, social media and other channels.
+
+::: tool mango
+best: Small dealers that manage a few simple campaigns themselves
+Punchy Mango is an AI agent for paid ads that you use inside ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, including Meta, Google, Microsoft and TikTok, and can produce images, videos and voiceovers for ads.
+Its scope for dealers is narrow. It doesn't support catalogs, so it can't create vehicle ads or inventory ads. It can prepare a Google Search campaign or a Meta lead form campaign for the dealership, and it finds ads that link to pages that no longer exist, which happens often when cars are sold. It targets whole countries only. Before you switch on a paused campaign, you have to set your local area in the ad platform. Meta campaigns about financing can be marked as credit ads.
+* **Account check:** lists broken links, rejected ads, tracking problems and wasted spend.
+* **Meta lead forms:** creates the form and shows who signed up.
+* **Approval before changes:** each action needs your confirmation.
++ **Low cost:** there's a free plan for one ad account, and Plus is $29 a month.
++ **Quick answers:** you can ask for the cost per lead over the last 30 days.
++ **Budget protection:** a daily limit per account starts at $50, and only you can raise it.
+- **No vehicle catalogs:** it can't advertise individual cars from your feed.
+- **No local targeting:** city or radius must be added manually in the ad platform.
+- **No negative keywords:** ongoing search optimization has to be done in Google Ads.
+overall: Punchy Mango can handle checks and simple lead campaigns next to your inventory ads. It isn't a replacement for a dealer advertising system.
+:::
 
 ::: tool vehicleads
 best: Reaching people who search for a specific type of car
@@ -144,22 +160,6 @@ The platform combines records from your CRM, dealer management system, website a
 - **New owner:** ask how products, contracts and integrations may change under Cox.
 - **No public prices:** costs are only available through sales.
 overall: Fullpath is suitable for franchise dealers and groups with a lot of customer data. An independent dealer with 60 cars won't use enough of it.
-:::
-
-::: tool mango
-best: Small dealers that manage a few simple campaigns themselves
-Punchy Mango is an AI agent for paid ads that you use inside ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, including Meta, Google, Microsoft and TikTok, and can produce images, videos and voiceovers for ads.
-Its scope for dealers is narrow. It doesn't support catalogs, so it can't create vehicle ads or inventory ads. It can prepare a Google Search campaign or a Meta lead form campaign for the dealership, and it finds ads that link to pages that no longer exist, which happens often when cars are sold. It targets whole countries only. Before you switch on a paused campaign, you have to set your local area in the ad platform. Meta campaigns about financing can be marked as credit ads.
-* **Account check:** lists broken links, rejected ads, tracking problems and wasted spend.
-* **Meta lead forms:** creates the form and shows who signed up.
-* **Approval before changes:** each action needs your confirmation.
-+ **Low cost:** there's a free plan for one ad account, and Plus is $29 a month.
-+ **Quick answers:** you can ask for the cost per lead over the last 30 days.
-+ **Budget protection:** a daily limit per account starts at $50, and only you can raise it.
-- **No vehicle catalogs:** it can't advertise individual cars from your feed.
-- **No local targeting:** city or radius must be added manually in the ad platform.
-- **No negative keywords:** ongoing search optimization has to be done in Google Ads.
-overall: Punchy Mango can handle checks and simple lead campaigns next to your inventory ads. It isn't a replacement for a dealer advertising system.
 :::
 
 ## Listing sites

@@ -53,6 +53,7 @@ There's no additional fee. You pay for the ads, as with any Meta campaign. The a
 
 | Alternative | What it changes | Best for | Starting price |
 |---|---|---|---|
+| Punchy Mango | Channel comparison and ad creation | Small teams on several platforms | Free, then $29 a month |
 | Meta Ads Manager | Manual audience, placements, budget | First step for everyone | Free |
 | Meta automated rules | Stops and alerts | Protecting automated campaigns | Free |
 | Ads Uploader | Structure of creative tests | Many new ads | $59 a month |
@@ -61,61 +62,27 @@ There's no additional fee. You pay for the ads, as with any Meta campaign. The a
 | Motion | Creative decisions | Teams with many ads | On request |
 | AdAmigo.ai | Daily optimization | Owners who want an agent | $99 a month per brand |
 | Confect | Catalog design | Large product ranges | $299 a month |
-| Punchy Mango | Channel comparison and ad creation | Small teams on several platforms | Free, then $29 a month |
 | Google Performance Max | Platform | Products people search for | Ad spend only |
 | Pinterest Performance+ | Platform | Home, fashion and food | Ad spend only |
 | LinkedIn Accelerate | Platform | B2B companies | Ad spend only |
 | Microsoft Performance Max | Platform | A second search market | Ad spend only |
 
-## More control inside Meta
-
-::: tool metaads
-best: Setting audience, placements or budget yourself without a new tool
-Meta Ads Manager is the standard interface for ads on Facebook, Instagram, Messenger and the Audience Network. The manual settings remain available next to Advantage+, so the nearest alternative needs no new account.
-You can define a fixed audience, select placements individually and give each ad set its own budget. It isn't necessary to replace everything: you could keep automatic placements and only restrict the audience. Manual control makes sense when you know something Meta can't infer, for example that a product is legal in only three states or relevant to one profession. Without such a reason, broad automated targeting is often the better starting point.
-* **Original audience options:** set firm limits on who can see an ad.
-* **Manual placements:** exclude positions that don't suit your creative.
-* **Ad set budgets:** reserve money for each test or region.
-* **A/B testing:** compares an automated campaign with a manual one.
-+ **No additional cost:** all settings are part of the ad account.
-+ **Gradual change:** single automated parts can be switched off.
-+ **Fair comparison:** the built-in test separates the two groups.
-- **More maintenance:** budgets and audiences need regular review.
-- **Narrow audiences wear out:** small groups see the same ads more often.
-overall: Start here before you buy anything. A manual campaign in an A/B test shows whether more control improves your results at all.
-:::
-
-::: tool metarules
-best: Adding limits to an Advantage+ campaign
-Automated rules are a free function in Meta Ads Manager. They check campaigns, ad sets and ads at set intervals and then send a notification or carry out an action.
-They don't replace Advantage+ but restrict it. Meta distributes budget based on expected results, while a rule only checks the limit you defined. Two useful examples are pausing an ad that has spent $80 without a purchase and sending a message when the cost per purchase exceeds $30. Begin with notifications to see how often a rule would act. An ad account can have up to 250 rules, and they also apply to ads created by colleagues.
-* **Actions:** pause ads, change budgets or adjust bids.
-* **Notifications:** report a problem without changing anything.
-* **Account-wide scope:** covers work by the whole team.
-+ **Quick to set up:** no connection or subscription is needed.
-+ **Combines with automation:** Advantage+ can continue within your limits.
-+ **Predictable:** the same condition always leads to the same action.
-- **Simple conditions:** all conditions have to be true, so "or" requires another rule.
-- **Strict limits can backfire:** ads may be stopped before they have enough data.
-overall: Automated rules are the best free addition if you're generally satisfied with Advantage+ but want a safeguard. For complex logic, use Birch.
-:::
-
-::: tool adsuploader
-best: Testing many creatives in ad sets you control
-Ads Uploader launches Meta ads in batches. It imports files from a computer, Google Drive or Dropbox and copies the settings of an existing ad to all new ones.
-It addresses the problem of uneven tests. If Advantage+ gives most of the budget to two of 20 ads, you can place ads in separate ad sets with their own budgets. That structure takes a lot of time by hand, and the tool creates it in one batch. It also assigns square, portrait and vertical files to the matching placements. The strategy remains your responsibility, since Ads Uploader doesn't decide which ads to test or stop.
-* **Copied settings:** new ads use a proven configuration.
-* **Format matching:** sorts 1:1, 4:5 and 9:16 files.
-* **Agent access:** starts launches from ChatGPT or Claude.
-+ **Practical manual testing:** a large batch no longer takes hours.
-+ **Flat price:** unlimited ad accounts for one user.
-+ **Works with any structure:** you decide on campaigns and ad sets.
-- **No analysis:** results have to be evaluated elsewhere.
-- **Publishing allowed at first:** review the agent permissions before use.
-overall: Ads Uploader suits teams that want a controlled test plan and produce many creatives. It offers little to advertisers with a few new ads a month.
-:::
-
 ## Tools for rules, analysis and creative
+
+::: tool mango
+best: Comparing Meta with other channels and creating ads in a chat
+Punchy Mango brings campaign management into ChatGPT, Claude or Cursor (now Grok Build). It covers Meta and nine other platforms and generates images, videos and voiceovers.
+It's an alternative for people who find Ads Manager time-consuming. You can ask how Meta performed compared with TikTok or Google, identify rejected ads and wasted spend, and create a new campaign. Each change needs approval, and campaigns start paused with one ad set and one ad. For advertisers who want detailed manual control, it's less suitable, because catalogs, customer lists and A/B tests aren't available. You'd therefore set up a formal test against Advantage+ in Ads Manager.
+* **Channel comparison:** shows spend, results and cost per result by platform.
+* **Creative generation:** makes new versions of a successful ad.
+* **Account check:** looks for rejected ads, broken links and tracking faults.
++ **View beyond Meta:** helps you decide where to move budget.
++ **Safe setup:** approval, paused campaigns and a daily limit per account.
++ **Free plan:** covers one ad account and 15 tasks a month.
+- **Few advanced Meta settings:** it doesn't replace Ads Manager for specialists.
+- **No built-in experiments:** differences between campaigns aren't tested statistically.
+overall: Punchy Mango suits small teams that want simpler campaign work on several platforms. For more precise targeting on Meta, use manual campaigns.
+:::
 
 ::: tool birch
 best: Automation based on rules you can read
@@ -192,19 +159,52 @@ It complements Advantage+ catalog ads more than it replaces them. Meta still sel
 overall: Confect is worthwhile for established stores that want to keep Advantage+ and improve their catalog ads. It doesn't give you more control over targeting.
 :::
 
-::: tool mango
-best: Comparing Meta with other channels and creating ads in a chat
-Punchy Mango brings campaign management into ChatGPT, Claude or Cursor (now Grok Build). It covers Meta and nine other platforms and generates images, videos and voiceovers.
-It's an alternative for people who find Ads Manager time-consuming. You can ask how Meta performed compared with TikTok or Google, identify rejected ads and wasted spend, and create a new campaign. Each change needs approval, and campaigns start paused with one ad set and one ad. For advertisers who want detailed manual control, it's less suitable, because catalogs, customer lists and A/B tests aren't available. You'd therefore set up a formal test against Advantage+ in Ads Manager.
-* **Channel comparison:** shows spend, results and cost per result by platform.
-* **Creative generation:** makes new versions of a successful ad.
-* **Account check:** looks for rejected ads, broken links and tracking faults.
-+ **View beyond Meta:** helps you decide where to move budget.
-+ **Safe setup:** approval, paused campaigns and a daily limit per account.
-+ **Free plan:** covers one ad account and 15 tasks a month.
-- **Few advanced Meta settings:** it doesn't replace Ads Manager for specialists.
-- **No built-in experiments:** differences between campaigns aren't tested statistically.
-overall: Punchy Mango suits small teams that want simpler campaign work on several platforms. For more precise targeting on Meta, use manual campaigns.
+## More control inside Meta
+
+::: tool metaads
+best: Setting audience, placements or budget yourself without a new tool
+Meta Ads Manager is the standard interface for ads on Facebook, Instagram, Messenger and the Audience Network. The manual settings remain available next to Advantage+, so the nearest alternative needs no new account.
+You can define a fixed audience, select placements individually and give each ad set its own budget. It isn't necessary to replace everything: you could keep automatic placements and only restrict the audience. Manual control makes sense when you know something Meta can't infer, for example that a product is legal in only three states or relevant to one profession. Without such a reason, broad automated targeting is often the better starting point.
+* **Original audience options:** set firm limits on who can see an ad.
+* **Manual placements:** exclude positions that don't suit your creative.
+* **Ad set budgets:** reserve money for each test or region.
+* **A/B testing:** compares an automated campaign with a manual one.
++ **No additional cost:** all settings are part of the ad account.
++ **Gradual change:** single automated parts can be switched off.
++ **Fair comparison:** the built-in test separates the two groups.
+- **More maintenance:** budgets and audiences need regular review.
+- **Narrow audiences wear out:** small groups see the same ads more often.
+overall: Start here before you buy anything. A manual campaign in an A/B test shows whether more control improves your results at all.
+:::
+
+::: tool metarules
+best: Adding limits to an Advantage+ campaign
+Automated rules are a free function in Meta Ads Manager. They check campaigns, ad sets and ads at set intervals and then send a notification or carry out an action.
+They don't replace Advantage+ but restrict it. Meta distributes budget based on expected results, while a rule only checks the limit you defined. Two useful examples are pausing an ad that has spent $80 without a purchase and sending a message when the cost per purchase exceeds $30. Begin with notifications to see how often a rule would act. An ad account can have up to 250 rules, and they also apply to ads created by colleagues.
+* **Actions:** pause ads, change budgets or adjust bids.
+* **Notifications:** report a problem without changing anything.
+* **Account-wide scope:** covers work by the whole team.
++ **Quick to set up:** no connection or subscription is needed.
++ **Combines with automation:** Advantage+ can continue within your limits.
++ **Predictable:** the same condition always leads to the same action.
+- **Simple conditions:** all conditions have to be true, so "or" requires another rule.
+- **Strict limits can backfire:** ads may be stopped before they have enough data.
+overall: Automated rules are the best free addition if you're generally satisfied with Advantage+ but want a safeguard. For complex logic, use Birch.
+:::
+
+::: tool adsuploader
+best: Testing many creatives in ad sets you control
+Ads Uploader launches Meta ads in batches. It imports files from a computer, Google Drive or Dropbox and copies the settings of an existing ad to all new ones.
+It addresses the problem of uneven tests. If Advantage+ gives most of the budget to two of 20 ads, you can place ads in separate ad sets with their own budgets. That structure takes a lot of time by hand, and the tool creates it in one batch. It also assigns square, portrait and vertical files to the matching placements. The strategy remains your responsibility, since Ads Uploader doesn't decide which ads to test or stop.
+* **Copied settings:** new ads use a proven configuration.
+* **Format matching:** sorts 1:1, 4:5 and 9:16 files.
+* **Agent access:** starts launches from ChatGPT or Claude.
++ **Practical manual testing:** a large batch no longer takes hours.
++ **Flat price:** unlimited ad accounts for one user.
++ **Works with any structure:** you decide on campaigns and ad sets.
+- **No analysis:** results have to be evaluated elsewhere.
+- **Publishing allowed at first:** review the agent permissions before use.
+overall: Ads Uploader suits teams that want a controlled test plan and produce many creatives. It offers little to advertisers with a few new ads a month.
 :::
 
 ## Automated campaigns on other platforms

@@ -51,6 +51,7 @@ The checklist looks more efficient in the ad account. The price request produces
 
 | Tool | Best for | Starting price | Stage |
 |---|---|---|---|
+| Punchy Mango | Lead campaigns for small teams | Free, then $29 a month | Setup and creatives |
 | LinkedIn Ads | Job and company targeting | Ad spend only | Reach |
 | Microsoft Ads | Search on work computers | Ad spend only | Demand capture |
 | Apollo | Contact and company data | Free, then $49 a seat, billed yearly | Audience research |
@@ -59,10 +60,56 @@ The checklist looks more efficient in the ad account. The price request produces
 | Influ2 | Ads to named contacts | Quote | Open opportunities |
 | Jumon | Cross-channel account management | Free, then $79 a month, billed yearly | Campaign management |
 | Metadata | Automated B2B experiments | Quote | Campaigns and revenue |
-| Punchy Mango | Lead campaigns for small teams | Free, then $29 a month | Setup and creatives |
 | Leadfeeder | Companies that visit without a form | Free, then $79 a month, billed yearly | Website intent |
 | Chili Piper | Immediate meeting booking | $1,250 a month | Lead handling |
 | HockeyStack | Attribution across long sales cycles | Quote | Measurement |
+
+## Tools for campaign management
+
+::: tool mango
+best: Launching a small lead campaign with ads and forms
+Punchy Mango is an AI agent for paid ads on ten platforms. It works through ChatGPT, Claude and Cursor (now Grok Build), and can create campaign drafts, images, videos and voiceovers. Every change requires confirmation.
+A small team can prepare a lead campaign for Meta, LinkedIn, TikTok, Google Search or Reddit in one chat. The tool can create lead forms on Meta and LinkedIn and show their submissions. LinkedIn forms made this way don't fill in profile data automatically. This may reduce completions, but gives prospects more time to consider their answers. You need to assess quality and record sales results in your own CRM.
+* **Campaign preparation:** creates the ad, copy and paused structure.
+* **Lead access:** displays submissions from Meta and LinkedIn forms.
+* **Account checks:** finds rejected ads, broken forms and tracking problems.
++ **Low entry cost:** useful before you invest in a B2B platform.
++ **Creative included:** no separate design tool is required for a simple test.
++ **Clear cost control:** daily limits and approvals apply to each account.
+- **No contact list upload:** account-based campaigns need another tool.
+- **No CRM or revenue data:** it can't identify the best leads automatically.
+overall: Punchy Mango fits small teams with a clear offer and simple targeting. Companies with a defined account list should prefer Primer, Demandbase or LinkedIn's native tools.
+:::
+
+::: tool jumon
+best: Managing LinkedIn, search and social from an AI chat
+Jumon connects LinkedIn, Google, Reddit, Meta and Microsoft Ads as well as Google Analytics 4 with Claude and other AI clients. It can read data, prepare campaigns and make approved changes. Shared workspaces support small marketing teams.
+Use it to compare cost and lead volume by channel, review audience settings or build a new campaign draft. For B2B, the combination of LinkedIn and search is more relevant than a tool focused only on Meta. The free plan includes one account per platform and 15 changes a week after an initial allowance. Starter provides 25 connected accounts and unlimited approved changes for $948 a year, or $79 a month.
+* **Cross-channel analysis:** answers questions over connected accounts.
+* **Campaign creation:** includes LinkedIn and Google workflows.
+* **Change history:** records what the AI edited.
++ **Suitable platform mix:** covers the main B2B ad channels.
++ **Useful free test:** reading data isn't limited.
++ **Team access:** several people can work with one connection.
+- **No sales attribution by itself:** connect lead quality from the CRM separately.
+- **Weekly free limit:** larger campaign builds need a paid plan.
+overall: Jumon is a practical choice for B2B teams that run several channels and already use an AI assistant. If you only use LinkedIn, Campaign Manager may be sufficient.
+:::
+
+::: tool metadata
+best: Testing audiences, offers and ads against sales results
+Metadata, or metadata.io, automates B2B campaigns across up to 12 channels. It can build audiences, ad creatives and landing pages, then manage budgets and optimization. Integrations with systems such as Salesforce and HubSpot provide sales data.
+The value comes from testing several combinations and judging them by opportunities or revenue. A campaign with fewer leads can receive more budget if more of them become deals. That requires reliable CRM stages and enough volume for comparison. Your team defines goals, budgets and approval rules. Pricing depends on channels, managed ad spend and the selected scope, so request a complete annual estimate.
+* **Audience and creative experiments:** test several campaign combinations.
+* **Automated budget control:** uses performance to adjust campaigns.
+* **CRM integration:** connects media data with pipeline.
++ **Optimization beyond form fills:** lead quality can influence decisions.
++ **Complete campaign process:** audiences, ads and pages belong to one product.
++ **Configurable approval:** important changes can remain under human control.
+- **Needs sufficient data:** occasional deals don't provide enough evidence.
+- **Unclear budget at first:** no standard prices are published.
+overall: Metadata suits established B2B programs with several campaigns and clean CRM data. For a first offer, use a simpler setup.
+:::
 
 ## Platforms for reaching B2B buyers
 
@@ -156,53 +203,6 @@ Its main use begins after a company has shown interest. A technical reviewer can
 - **Needs known contacts:** it isn't a first source of leads.
 - **Quote only:** no entry price is available.
 overall: Influ2 is useful for high-value deals with several decision-makers. For new customer discovery, start with LinkedIn or search ads.
-:::
-
-## Tools for campaign management
-
-::: tool jumon
-best: Managing LinkedIn, search and social from an AI chat
-Jumon connects LinkedIn, Google, Reddit, Meta and Microsoft Ads as well as Google Analytics 4 with Claude and other AI clients. It can read data, prepare campaigns and make approved changes. Shared workspaces support small marketing teams.
-Use it to compare cost and lead volume by channel, review audience settings or build a new campaign draft. For B2B, the combination of LinkedIn and search is more relevant than a tool focused only on Meta. The free plan includes one account per platform and 15 changes a week after an initial allowance. Starter provides 25 connected accounts and unlimited approved changes for $948 a year, or $79 a month.
-* **Cross-channel analysis:** answers questions over connected accounts.
-* **Campaign creation:** includes LinkedIn and Google workflows.
-* **Change history:** records what the AI edited.
-+ **Suitable platform mix:** covers the main B2B ad channels.
-+ **Useful free test:** reading data isn't limited.
-+ **Team access:** several people can work with one connection.
-- **No sales attribution by itself:** connect lead quality from the CRM separately.
-- **Weekly free limit:** larger campaign builds need a paid plan.
-overall: Jumon is a practical choice for B2B teams that run several channels and already use an AI assistant. If you only use LinkedIn, Campaign Manager may be sufficient.
-:::
-
-::: tool metadata
-best: Testing audiences, offers and ads against sales results
-Metadata, or metadata.io, automates B2B campaigns across up to 12 channels. It can build audiences, ad creatives and landing pages, then manage budgets and optimization. Integrations with systems such as Salesforce and HubSpot provide sales data.
-The value comes from testing several combinations and judging them by opportunities or revenue. A campaign with fewer leads can receive more budget if more of them become deals. That requires reliable CRM stages and enough volume for comparison. Your team defines goals, budgets and approval rules. Pricing depends on channels, managed ad spend and the selected scope, so request a complete annual estimate.
-* **Audience and creative experiments:** test several campaign combinations.
-* **Automated budget control:** uses performance to adjust campaigns.
-* **CRM integration:** connects media data with pipeline.
-+ **Optimization beyond form fills:** lead quality can influence decisions.
-+ **Complete campaign process:** audiences, ads and pages belong to one product.
-+ **Configurable approval:** important changes can remain under human control.
-- **Needs sufficient data:** occasional deals don't provide enough evidence.
-- **Unclear budget at first:** no standard prices are published.
-overall: Metadata suits established B2B programs with several campaigns and clean CRM data. For a first offer, use a simpler setup.
-:::
-
-::: tool mango
-best: Launching a small lead campaign with ads and forms
-Punchy Mango is an AI agent for paid ads on ten platforms. It works through ChatGPT, Claude and Cursor (now Grok Build), and can create campaign drafts, images, videos and voiceovers. Every change requires confirmation.
-A small team can prepare a lead campaign for Meta, LinkedIn, TikTok, Google Search or Reddit in one chat. The tool can create lead forms on Meta and LinkedIn and show their submissions. LinkedIn forms made this way don't fill in profile data automatically. This may reduce completions, but gives prospects more time to consider their answers. You need to assess quality and record sales results in your own CRM.
-* **Campaign preparation:** creates the ad, copy and paused structure.
-* **Lead access:** displays submissions from Meta and LinkedIn forms.
-* **Account checks:** finds rejected ads, broken forms and tracking problems.
-+ **Low entry cost:** useful before you invest in a B2B platform.
-+ **Creative included:** no separate design tool is required for a simple test.
-+ **Clear cost control:** daily limits and approvals apply to each account.
-- **No contact list upload:** account-based campaigns need another tool.
-- **No CRM or revenue data:** it can't identify the best leads automatically.
-overall: Punchy Mango fits small teams with a clear offer and simple targeting. Companies with a defined account list should prefer Primer, Demandbase or LinkedIn's native tools.
 :::
 
 ## Tools for website visitors, meetings and measurement

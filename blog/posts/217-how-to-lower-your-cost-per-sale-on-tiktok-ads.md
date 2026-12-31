@@ -155,9 +155,39 @@ This way, the replacement is ready before the cost per sale passes your limit.
 
 ## 13 tools for lowering your TikTok cost per sale
 
-The first group helps you find the cause, the second and third produce new videos, and the last manages campaigns.
+The first group manages campaigns, the second helps you find the cause, and the last two produce new videos.
 
 ::: names
+:::
+
+## Managing the campaign
+
+::: tool mango
+best: Checking results and preparing the next ad in one conversation
+Punchy Mango brings ad management into ChatGPT, Claude and Cursor (now Grok Build). It works with TikTok and nine other platforms, reads up to 90 days of results and generates images, video and audio.
+Ask which TikTok videos became more expensive, then have it create a replacement or use your own file. It shows the price of generated video first and submits a change only after your approval. New sales campaigns are paused Smart+ campaigns and need TikTok's tracking tag on your website. Results cover spend, sales, cost per sale and clicks. For 2-second views, you still need TikTok Ads Manager.
+* **TikTok account check:** finds expensive ads, rejections and tracking problems.
+* **Video generation:** offers several AI models with prices shown in advance.
+* **Ad creation:** adds videos to a campaign one at a time.
++ **Analysis leads to action:** you can prepare a replacement in the same chat.
++ **Controlled spending:** approval and a daily account limit are built in.
+- **No video retention data:** the first two seconds need a separate check.
+- **No A/B tests:** compare videos within the campaign.
+overall: Punchy Mango suits small teams that want help with both analysis and production. Teams focused on detailed creative data need Motion as well.
+:::
+
+::: tool tiktokmcp
+best: Managing TikTok directly from an AI app
+TikTok for Business MCP server is TikTok's official connection for AI apps such as Claude. It covers campaign management, reports, audiences and creative tasks, and access follows the role of your TikTok login.
+Use it to request the figures for step 2 or prepare a Smart+ campaign without another company in between. The sign-in has to be renewed every 30 days. TikTok's description doesn't mention a draft mode or a separate spending limit, so set your AI app to ask before each writing action. During the learning phase, limit your requests to reports.
+* **Performance reports:** retrieve data for campaigns, groups and ads.
+* **Campaign tools:** create and edit advertising.
+* **Audience and creative tools:** cover more than basic reporting.
++ **Official source:** data goes directly between TikTok and your AI app.
++ **Broad functions:** suited to experienced advertisers.
+- **Few documented safeguards:** permissions in the AI app are essential.
+- **TikTok only:** other channels need separate connections.
+overall: Choose the official server if you know TikTok campaigns well and want direct access. Beginners should prefer read-only access or built-in approvals.
 :::
 
 ## Finding the cause
@@ -318,36 +348,6 @@ You publish a brief, choose from the applicants and typically receive content wi
 - **Several costs:** subscription, marketplace fee and creators are separate.
 - **Automatic renewal:** the next plan is billed quarterly.
 overall: Insense suits brands with a monthly creator budget. For a one-time test, Billo is simpler.
-:::
-
-## Managing the campaign
-
-::: tool mango
-best: Checking results and preparing the next ad in one conversation
-Punchy Mango brings ad management into ChatGPT, Claude and Cursor (now Grok Build). It works with TikTok and nine other platforms, reads up to 90 days of results and generates images, video and audio.
-Ask which TikTok videos became more expensive, then have it create a replacement or use your own file. It shows the price of generated video first and submits a change only after your approval. New sales campaigns are paused Smart+ campaigns and need TikTok's tracking tag on your website. Results cover spend, sales, cost per sale and clicks. For 2-second views, you still need TikTok Ads Manager.
-* **TikTok account check:** finds expensive ads, rejections and tracking problems.
-* **Video generation:** offers several AI models with prices shown in advance.
-* **Ad creation:** adds videos to a campaign one at a time.
-+ **Analysis leads to action:** you can prepare a replacement in the same chat.
-+ **Controlled spending:** approval and a daily account limit are built in.
-- **No video retention data:** the first two seconds need a separate check.
-- **No A/B tests:** compare videos within the campaign.
-overall: Punchy Mango suits small teams that want help with both analysis and production. Teams focused on detailed creative data need Motion as well.
-:::
-
-::: tool tiktokmcp
-best: Managing TikTok directly from an AI app
-TikTok for Business MCP server is TikTok's official connection for AI apps such as Claude. It covers campaign management, reports, audiences and creative tasks, and access follows the role of your TikTok login.
-Use it to request the figures for step 2 or prepare a Smart+ campaign without another company in between. The sign-in has to be renewed every 30 days. TikTok's description doesn't mention a draft mode or a separate spending limit, so set your AI app to ask before each writing action. During the learning phase, limit your requests to reports.
-* **Performance reports:** retrieve data for campaigns, groups and ads.
-* **Campaign tools:** create and edit advertising.
-* **Audience and creative tools:** cover more than basic reporting.
-+ **Official source:** data goes directly between TikTok and your AI app.
-+ **Broad functions:** suited to experienced advertisers.
-- **Few documented safeguards:** permissions in the AI app are essential.
-- **TikTok only:** other channels need separate connections.
-overall: Choose the official server if you know TikTok campaigns well and want direct access. Beginners should prefer read-only access or built-in approvals.
 :::
 
 ## Which tools should you start with?

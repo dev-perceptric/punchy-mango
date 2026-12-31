@@ -142,6 +142,7 @@ The servers are grouped by what most buyers need first: an official connection, 
 
 | Server | Best for | Starting price | How changes are approved |
 |---|---|---|---|
+| Punchy Mango | Owners who need a spending limit | Free, then $29 a month | Every change needs a yes |
 | Google Ads MCP server | Technical Google analysis | Free | Proposal and confirmation in the chat |
 | Meta Ads MCP server | Meta-only advertisers | No price listed | Rules in Meta and your AI app |
 | Porter Metrics | A free start with reports | Free, then $15 per account | Confirmation in the chat |
@@ -149,12 +150,72 @@ The servers are grouped by what most buyers need first: an official connection, 
 | Pipeboard | Experienced media buyers | Free, then $29.90 a month | Settings in your AI app |
 | Adspirer | Building campaigns | Free, then $40 a month, billed yearly | Paused campaigns to review |
 | AdLoop | Search advertisers | Free, then $39 a month | Preview with a click to apply |
-| Punchy Mango | Owners who need a spending limit | Free, then $29 a month | Every change needs a yes |
 | AdKit | Teams that review drafts | $29 a month, billed yearly | Drafts in AdKit |
 | Markifact | Agencies with separate clients | $79 a month | Approval in chat or Slack |
 | Optmyzr | Professional PPC teams | Based on ad spend | Requests in Optmyzr |
 | InsightfulPipe | Permissions per action | $29.99 a month | Action switches |
 | PaidSync | Comparing several platforms | Free, then $25 a month | Dry run or approval card |
+
+## Servers with approval at the center
+
+Each of these products asks before a change, but the approval happens in a different place.
+
+::: tool mango
+best: Business owners who want one connection and a fixed spending limit
+Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms, including Google, Meta, TikTok, Pinterest and Amazon. It checks accounts, prepares changes, creates campaigns and also produces images, videos and voiceovers for ads.
+In step 4, approval happens in the chat, and every change needs it. In step 5, there's a daily limit for each ad account, which starts at $50 and can only be raised by you on the website. New campaigns are paused. Check step 1 closely, because negative keywords, search terms, bid strategies and catalogs aren't supported. For ChatGPT, you need Business, Enterprise or Edu, while Claude Free is enough.
+* **Account check:** finds rejected ads, broken links, tracking faults and waste.
+* **Creative production:** shows the price before a file is made.
+* **Ten platforms:** use one server address.
++ **Limit outside the chat:** the AI can't increase it.
++ **Consistent approval:** no change bypasses your confirmation.
+- **Limited search functions:** specialists will miss important controls.
+- **No team logins:** approval can't be assigned to a colleague.
+overall: Punchy Mango suits one person who runs ads on a few platforms and values strict limits. Search specialists and larger teams should choose AdLoop or AdKit.
+:::
+
+::: tool adkit
+best: Teams in which one person prepares and another publishes
+AdKit connects AI agents to nine ad platforms: Meta, Google, TikTok, Reddit, LinkedIn, X, Microsoft, Pinterest and ChatGPT Ads. It also includes an ad library, competitor tracking and an AI ad generator.
+For step 4, the agent creates drafts that appear in AdKit. A teammate can review and publish them without joining the conversation. You set read-only, drafts-only or full access for each ad account. A new project allows publishing at first, so change this during setup. Some platforms also need Advanced Platform Access for a wider set of functions. Members are unlimited on both plans.
+* **Draft queue:** collects pending campaigns and edits.
+* **Access levels:** set separately for each ad account.
+* **Team roles:** admin, write or read-only.
++ **Real separation of duties:** drafting and publishing can belong to different people.
++ **No seat fee:** useful when clients or managers review work.
++ **Flat price for several brands:** $49 a month, billed yearly, with unlimited accounts.
+- **Publishing starts enabled:** drafts-only has to be selected.
+- **Different maturity by platform:** some connections are in beta.
+overall: AdKit has the most practical review process here for a small team. A single owner may prefer to approve changes in the chat.
+:::
+
+::: tool markifact
+best: Agencies that need a defined connection for each client
+Markifact offers AI agents, automated workflows and an MCP connection for more than 50 marketing platforms, 14 of them for ads. It's aimed at marketers and agencies that repeat the same reports and campaign tasks.
+You can create connections that contain only the accounts of one client, which supports step 2 and step 4 at the same time. Changes wait for an approval in the chat or in Slack and are recorded in an execution log. For step 7, calculate with credits: each report, list or change uses one. Pro includes 3,000 a month for $79.
+* **Separate agents:** keep instructions and accounts by client.
+* **Scheduled workflows:** send recurring reports and alerts.
+* **Execution log:** shows completed runs for 7 or 30 days.
++ **Approval outside the AI app:** chat settings aren't the only safeguard.
++ **Unlimited ad accounts:** the fee doesn't depend on the client list.
+- **Single user on Pro:** ten seats cost $249 a month.
+- **Setup time:** agents and workflows have to be configured.
+overall: Markifact is a good match for agencies that need client separation and repeatable processes. For one store, the structure is more than necessary.
+:::
+
+::: tool optmyzr
+best: PPC teams with an established review process
+Optmyzr is a PPC management platform with optimization, audit, reporting and budget tools. Its MCP connection makes data from Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Japan available in Claude, ChatGPT and other AI apps.
+Changes requested through the AI are staged in Optmyzr, checked against your policies and reviewed by a person. This makes step 4 especially strict. You're buying a complete platform, though, not only a connection. For step 7, use the slider on its pricing page, because the fee depends on your monthly ad spend. The trial lasts 14 days without a card.
+* **Staged changes:** appear in Optmyzr with policy checks.
+* **Rule Engine:** automates conditions and actions you define.
+* **Account analysis:** compares performance across accounts.
++ **Formal approval:** an AI request can't go live directly.
++ **Complete PPC toolkit:** audits, budgets and reports are included.
+- **Price depends on spend:** there's no simple flat rate.
+- **Learning effort:** the platform has many functions beyond MCP.
+overall: Optmyzr is appropriate for professionals who want AI inside an existing PPC process. It's too extensive for a small account that needs occasional checks.
+:::
 
 ## Official servers from the ad platforms
 
@@ -265,67 +326,6 @@ It gives a detailed answer to step 4. You see the account, campaign and new valu
 - **Few ad platforms:** Meta and TikTok aren't supported.
 - **Daily limit on Free:** at most 100 operations a day.
 overall: AdLoop is a careful choice for accounts built around search. If Meta is an important channel, you'll need another server.
-:::
-
-## Servers with approval at the center
-
-Each of these products asks before a change, but the approval happens in a different place.
-
-::: tool mango
-best: Business owners who want one connection and a fixed spending limit
-Punchy Mango connects ChatGPT, Claude and Cursor (now Grok Build) to ten ad platforms, including Google, Meta, TikTok, Pinterest and Amazon. It checks accounts, prepares changes, creates campaigns and also produces images, videos and voiceovers for ads.
-In step 4, approval happens in the chat, and every change needs it. In step 5, there's a daily limit for each ad account, which starts at $50 and can only be raised by you on the website. New campaigns are paused. Check step 1 closely, because negative keywords, search terms, bid strategies and catalogs aren't supported. For ChatGPT, you need Business, Enterprise or Edu, while Claude Free is enough.
-* **Account check:** finds rejected ads, broken links, tracking faults and waste.
-* **Creative production:** shows the price before a file is made.
-* **Ten platforms:** use one server address.
-+ **Limit outside the chat:** the AI can't increase it.
-+ **Consistent approval:** no change bypasses your confirmation.
-- **Limited search functions:** specialists will miss important controls.
-- **No team logins:** approval can't be assigned to a colleague.
-overall: Punchy Mango suits one person who runs ads on a few platforms and values strict limits. Search specialists and larger teams should choose AdLoop or AdKit.
-:::
-
-::: tool adkit
-best: Teams in which one person prepares and another publishes
-AdKit connects AI agents to nine ad platforms: Meta, Google, TikTok, Reddit, LinkedIn, X, Microsoft, Pinterest and ChatGPT Ads. It also includes an ad library, competitor tracking and an AI ad generator.
-For step 4, the agent creates drafts that appear in AdKit. A teammate can review and publish them without joining the conversation. You set read-only, drafts-only or full access for each ad account. A new project allows publishing at first, so change this during setup. Some platforms also need Advanced Platform Access for a wider set of functions. Members are unlimited on both plans.
-* **Draft queue:** collects pending campaigns and edits.
-* **Access levels:** set separately for each ad account.
-* **Team roles:** admin, write or read-only.
-+ **Real separation of duties:** drafting and publishing can belong to different people.
-+ **No seat fee:** useful when clients or managers review work.
-+ **Flat price for several brands:** $49 a month, billed yearly, with unlimited accounts.
-- **Publishing starts enabled:** drafts-only has to be selected.
-- **Different maturity by platform:** some connections are in beta.
-overall: AdKit has the most practical review process here for a small team. A single owner may prefer to approve changes in the chat.
-:::
-
-::: tool markifact
-best: Agencies that need a defined connection for each client
-Markifact offers AI agents, automated workflows and an MCP connection for more than 50 marketing platforms, 14 of them for ads. It's aimed at marketers and agencies that repeat the same reports and campaign tasks.
-You can create connections that contain only the accounts of one client, which supports step 2 and step 4 at the same time. Changes wait for an approval in the chat or in Slack and are recorded in an execution log. For step 7, calculate with credits: each report, list or change uses one. Pro includes 3,000 a month for $79.
-* **Separate agents:** keep instructions and accounts by client.
-* **Scheduled workflows:** send recurring reports and alerts.
-* **Execution log:** shows completed runs for 7 or 30 days.
-+ **Approval outside the AI app:** chat settings aren't the only safeguard.
-+ **Unlimited ad accounts:** the fee doesn't depend on the client list.
-- **Single user on Pro:** ten seats cost $249 a month.
-- **Setup time:** agents and workflows have to be configured.
-overall: Markifact is a good match for agencies that need client separation and repeatable processes. For one store, the structure is more than necessary.
-:::
-
-::: tool optmyzr
-best: PPC teams with an established review process
-Optmyzr is a PPC management platform with optimization, audit, reporting and budget tools. Its MCP connection makes data from Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Japan available in Claude, ChatGPT and other AI apps.
-Changes requested through the AI are staged in Optmyzr, checked against your policies and reviewed by a person. This makes step 4 especially strict. You're buying a complete platform, though, not only a connection. For step 7, use the slider on its pricing page, because the fee depends on your monthly ad spend. The trial lasts 14 days without a card.
-* **Staged changes:** appear in Optmyzr with policy checks.
-* **Rule Engine:** automates conditions and actions you define.
-* **Account analysis:** compares performance across accounts.
-+ **Formal approval:** an AI request can't go live directly.
-+ **Complete PPC toolkit:** audits, budgets and reports are included.
-- **Price depends on spend:** there's no simple flat rate.
-- **Learning effort:** the platform has many functions beyond MCP.
-overall: Optmyzr is appropriate for professionals who want AI inside an existing PPC process. It's too extensive for a small account that needs occasional checks.
 :::
 
 ## Servers for detailed permissions or a broad test

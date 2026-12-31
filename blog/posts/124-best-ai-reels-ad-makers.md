@@ -38,6 +38,7 @@ A Reel that works on your profile can't always be used as an ad. According to Me
 
 | Tool | Best for | Starting price without a watermark | Best starting material |
 |---|---|---|---|
+| Punchy Mango | Missing shots and campaign setup | Pay per clip | Text or images |
 | Edits | Free editing for Instagram | Free | Short phone clips |
 | InShot | Mobile editing with sound cleanup | Price shown in the app | Short phone clips |
 | Mojo | Animated templates | $14.99 a month | Photos and text |
@@ -46,9 +47,40 @@ A Reel that works on your profile can't always be used as an ad. According to Me
 | VEED | Branded browser editing | $13 a month, billed yearly | Clips and scripts |
 | Kapwing | Editing in a team | $24 a month | Horizontal or shared footage |
 | Descript | Editing by transcript | $24 a month | Interviews and speech |
-| Punchy Mango | Missing shots and campaign setup | Pay per clip | Text or images |
 | Captions | Editing by instruction | $29.99 a month | Raw talking footage |
 | Meta Ads Manager | Final checks | Free | Finished video |
+
+## For missing footage and publishing
+
+::: tool mango
+best: Adding a missing shot or voice and preparing the Meta campaign
+Punchy Mango is an ad agent for ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos, voices and music and manages ads on Meta and nine other platforms.
+It complements the editors in this guide. You describe a scene that you didn't film, confirm the price and download the clip, which costs from $0.30 for five seconds. After you've put everything together elsewhere, you can use the finished video for a Meta campaign. The agent sets the country, budget and text and creates the campaign paused, once you approve it. It can't cut clips or add captions, so an editor is still necessary.
+* **Vertical video generation:** produces 9:16 clips from text or a photo.
+* **Voiceovers:** turn a short script into speech.
+* **Campaign setup:** prepares the ad set, ad and country.
++ **No extra video subscription:** you pay for each generated clip.
++ **Approval at two points:** before generation and before anything is sent to Meta.
++ **Results in the same chat:** you can check spend and cost per result later.
+- **No editing functions:** cuts, captions and safe zones are handled elsewhere.
+- **AI scenes aren't proof:** use real footage for the product itself.
+overall: Punchy Mango is useful for advertisers who have most of the footage and also want help with the campaign. It isn't a replacement for a video editor.
+:::
+
+::: tool metaads
+best: Checking the finished video before you publish
+Meta Ads Manager is where Reels ads are uploaded, reviewed and published. It's free and also offers Advantage+ creative functions that change text, music, backgrounds and formats.
+Before you publish, open the Reels preview and activate the safe zone display. It shows whether Instagram's buttons cover a price or face. You can then use a separate version for Reels and another for the feed. Review the Advantage+ settings one by one, because some may be active by default. Turn off music or visual changes that don't fit your ad. Meta marks functions that use AI and may add an "AI info" label to the ad.
+* **Placement preview:** displays the ad as a Reel, Story and feed post.
+* **Safe zone display:** marks areas covered by the interface.
+* **Advantage+ creative:** produces variations of text and media.
++ **Prevents common errors:** you see covered text before you pay for views.
++ **No additional account:** it's part of the normal publishing process.
++ **Different media per placement:** Reels don't have to use the feed version.
+- **Not a full editor:** major changes require another tool.
+- **Automatic changes:** you need to check what Meta may alter.
+overall: Every Reels ad goes through Ads Manager or a connected tool, so use its preview as the final check. Create the video itself in one of the other tools.
+:::
 
 ## For short phone clips and photos
 
@@ -193,38 +225,6 @@ A colleague can open the project through a link, correct the text or replace a c
 - **Free plan unsuitable for ads:** exports show a watermark.
 - **Extra cost for individuals:** collaboration is its main advantage.
 overall: Kapwing is a good fit for small marketing teams. If you work alone on short clips, choose Edits or VEED.
-:::
-
-## For missing footage and publishing
-
-::: tool mango
-best: Adding a missing shot or voice and preparing the Meta campaign
-Punchy Mango is an ad agent for ChatGPT, Claude and Cursor (now Grok Build). It generates images, videos, voices and music and manages ads on Meta and nine other platforms.
-It complements the editors in this guide. You describe a scene that you didn't film, confirm the price and download the clip, which costs from $0.30 for five seconds. After you've put everything together elsewhere, you can use the finished video for a Meta campaign. The agent sets the country, budget and text and creates the campaign paused, once you approve it. It can't cut clips or add captions, so an editor is still necessary.
-* **Vertical video generation:** produces 9:16 clips from text or a photo.
-* **Voiceovers:** turn a short script into speech.
-* **Campaign setup:** prepares the ad set, ad and country.
-+ **No extra video subscription:** you pay for each generated clip.
-+ **Approval at two points:** before generation and before anything is sent to Meta.
-+ **Results in the same chat:** you can check spend and cost per result later.
-- **No editing functions:** cuts, captions and safe zones are handled elsewhere.
-- **AI scenes aren't proof:** use real footage for the product itself.
-overall: Punchy Mango is useful for advertisers who have most of the footage and also want help with the campaign. It isn't a replacement for a video editor.
-:::
-
-::: tool metaads
-best: Checking the finished video before you publish
-Meta Ads Manager is where Reels ads are uploaded, reviewed and published. It's free and also offers Advantage+ creative functions that change text, music, backgrounds and formats.
-Before you publish, open the Reels preview and activate the safe zone display. It shows whether Instagram's buttons cover a price or face. You can then use a separate version for Reels and another for the feed. Review the Advantage+ settings one by one, because some may be active by default. Turn off music or visual changes that don't fit your ad. Meta marks functions that use AI and may add an "AI info" label to the ad.
-* **Placement preview:** displays the ad as a Reel, Story and feed post.
-* **Safe zone display:** marks areas covered by the interface.
-* **Advantage+ creative:** produces variations of text and media.
-+ **Prevents common errors:** you see covered text before you pay for views.
-+ **No additional account:** it's part of the normal publishing process.
-+ **Different media per placement:** Reels don't have to use the feed version.
-- **Not a full editor:** major changes require another tool.
-- **Automatic changes:** you need to check what Meta may alter.
-overall: Every Reels ad goes through Ads Manager or a connected tool, so use its preview as the final check. Create the video itself in one of the other tools.
 :::
 
 ## How to plan a Reels ad before you edit

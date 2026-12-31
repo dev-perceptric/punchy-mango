@@ -152,6 +152,83 @@ Small tests rarely provide statistical certainty. Repeat the best concept with a
 
 The tools are divided into production, campaign setup and analysis. Most small businesses need one production tool and one way to publish.
 
+## Tools for creating and publishing campaigns
+
+::: tool mango
+best: Turning a product photo into a paused Instagram campaign
+Punchy Mango is used in ChatGPT, Claude or Cursor (now Grok Build). It generates ad creatives and manages campaigns on ten platforms, including Meta with Instagram. It's intended for small businesses and marketers who prefer to work through a conversation.
+For the example store, you could upload the product photo, request a 4:5 version with a different background and approve the displayed price. The agent then prepares a sales campaign for the United States and creates it paused with the first ad. The other two are added afterwards. The Meta pixel has to record purchases already. It can't select the best sections of a ten-minute recording, so prepare that video in CapCut and then upload it.
+* **29 AI models:** generate images, video, music and voices.
+* **Campaign creation:** sets goal, country, budget and link.
+* **Performance check:** shows spend, results and cost per result.
++ **Short process:** the image doesn't have to be exported and uploaded again.
++ **Transparent creative cost:** the price is shown before generation.
++ **Review before launch:** settings and ads stay inactive until you turn them on.
+- **No video editor:** raw recordings require another tool.
+- **No watch time analysis:** Reels have to be evaluated in Ads Manager.
+overall: Punchy Mango suits stores with good photos that want help with both the ad and the campaign. For video-focused advertising, combine it with an editor.
+:::
+
+::: tool metaads
+best: Final control over formats and placements
+Meta Ads Manager is the official interface for ads on Instagram and Facebook. It contains all campaign goals, placements, partnership ads and creative enhancements. You don't pay a subscription, only the cost of your ads.
+In step 7, it's the most reliable place to check a campaign. You can assign a vertical video to Reels and Stories and a 4:5 image to the feed within the same ad. The preview shows where text is covered. The creative section also displays which automatic changes are active. Meta's own AI can extend backgrounds, write text variations and animate images. Use these functions deliberately and check each result.
+* **Placement-specific media:** uses a suitable file in each location.
+* **Partnership ads:** include approved creator content.
+* **Safe area preview:** displays covered sections before publishing.
++ **Official and complete:** all Instagram ad settings are available.
++ **No tool fee:** suitable for small tests.
++ **Exact previews:** problems are visible before launch.
+- **Complex interface:** beginners need time to find the settings.
+- **Automatic suggestions:** larger budgets or audiences may not suit your test.
+overall: Use Ads Manager to check every campaign, even if another tool created it. It's also sufficient for publishing three simple ads.
+:::
+
+::: tool adkit
+best: Using competitor research for new image ads
+AdKit combines an ad library, competitor tracking, an AI studio and campaign management on nine platforms. It can be used directly or through assistants such as Claude and ChatGPT. Small teams and agencies are its main target groups.
+Before you write the brief, save ads from similar stores and compare openings, offers and image composition. The AI studio can then create your own version, and the finished ad is stored as a draft for review. Set the project to drafts only if an assistant shouldn't publish. The focus is on static ads and research, so AdKit doesn't replace an editor for production videos. The Single Project plan includes one ad account per platform and costs $29 a month with yearly billing.
+* **Ad search:** finds examples by brand, format and platform.
+* **Launch alerts:** report new ads from followed competitors.
+* **Draft management:** collects ads until you publish them.
++ **Research linked to production:** examples are available while you design.
++ **Unlimited use:** reports and drafts aren't restricted by credits.
++ **Expandable:** the same project can include Google or TikTok.
+- **Limited video editing:** raw material needs a separate tool.
+- **No free plan:** you have 7 days to test it.
+overall: AdKit is suitable if you develop ads from market research and want to review them as drafts. If you only need a video editor, choose CapCut.
+:::
+
+::: tool adstellar
+best: Testing many variations with a large Meta budget
+AdStellar is an AI media buyer for Instagram and Facebook. It generates image, video and avatar ads, combines them with texts and audiences, launches campaigns and adjusts budgets based on results.
+The platform analyzes earlier ads and ranks creatives, headlines and audiences. New campaigns can then be built from the strongest elements. This requires sufficient data and budget. In the example with $250, dozens of variations would receive only a few dollars each. One plan is available from $500 a month, including 250,000 AI credits and unlimited users and accounts. The approach itself is transferable: record the best opening, image and offer in a simple table and use them in the next test.
+* **Element ranking:** compares creatives, texts and audiences.
+* **Bulk launch:** publishes many combinations.
+* **Budget adjustment:** shifts spend between campaigns.
++ **Learning from existing data:** new ads use proven elements.
++ **Complete process:** production, launch and optimization are included.
++ **Unlimited team size:** additional users don't increase the price.
+- **High fixed cost:** unsuitable for small budgets.
+- **Large data requirement:** new accounts have little to analyze.
+overall: AdStellar is intended for brands with high Meta spend and frequent tests. Small stores should begin with three manually selected concepts.
+:::
+
+::: tool hunch
+best: Automated ads from a large product catalog
+Hunch is a creative and media platform for paid social teams. It connects product feeds and other data with image and video templates and publishes ads on Meta, Snapchat and TikTok. It's designed for retailers, travel companies and agencies.
+You import a design from Figma or Photoshop, define dynamic areas and connect a product feed. Hunch then creates an ad for each item with image, name and current price. When the data changes, the ad is updated as well. This replaces the plain catalog view with a branded design. For a store with one journal in four colors, manual ads are faster. With several hundred products, automation saves a considerable amount of work.
+* **Dynamic templates:** fill designs with feed data.
+* **Local versions:** adapt text, price or location for each market.
+* **Image to video:** animates product templates.
++ **Current information:** price changes are transferred to the ads.
++ **Consistent catalog design:** every product follows the same template.
++ **Existing designs can be used:** Figma and Photoshop files are supported.
+- **No public price:** you need to request an offer.
+- **Setup required:** product data and templates have to be prepared.
+overall: Hunch is suitable for large catalogs and several markets. Businesses with a small product range don't need this level of automation.
+:::
+
 ## Tools for producing videos and images
 
 ::: tool capcut
@@ -227,83 +304,6 @@ You upload brand assets, describe the concept and generate variations for Instag
 - **Every revision counts:** 50 generations are used quickly.
 - **Enterprise focus:** many functions and documents are aimed at large teams.
 overall: Pencil is useful for marketers who want to compare models and evaluate variations. Beginners will find CapCut or Creatify easier to use.
-:::
-
-## Tools for creating and publishing campaigns
-
-::: tool metaads
-best: Final control over formats and placements
-Meta Ads Manager is the official interface for ads on Instagram and Facebook. It contains all campaign goals, placements, partnership ads and creative enhancements. You don't pay a subscription, only the cost of your ads.
-In step 7, it's the most reliable place to check a campaign. You can assign a vertical video to Reels and Stories and a 4:5 image to the feed within the same ad. The preview shows where text is covered. The creative section also displays which automatic changes are active. Meta's own AI can extend backgrounds, write text variations and animate images. Use these functions deliberately and check each result.
-* **Placement-specific media:** uses a suitable file in each location.
-* **Partnership ads:** include approved creator content.
-* **Safe area preview:** displays covered sections before publishing.
-+ **Official and complete:** all Instagram ad settings are available.
-+ **No tool fee:** suitable for small tests.
-+ **Exact previews:** problems are visible before launch.
-- **Complex interface:** beginners need time to find the settings.
-- **Automatic suggestions:** larger budgets or audiences may not suit your test.
-overall: Use Ads Manager to check every campaign, even if another tool created it. It's also sufficient for publishing three simple ads.
-:::
-
-::: tool mango
-best: Turning a product photo into a paused Instagram campaign
-Punchy Mango is used in ChatGPT, Claude or Cursor (now Grok Build). It generates ad creatives and manages campaigns on ten platforms, including Meta with Instagram. It's intended for small businesses and marketers who prefer to work through a conversation.
-For the example store, you could upload the product photo, request a 4:5 version with a different background and approve the displayed price. The agent then prepares a sales campaign for the United States and creates it paused with the first ad. The other two are added afterwards. The Meta pixel has to record purchases already. It can't select the best sections of a ten-minute recording, so prepare that video in CapCut and then upload it.
-* **29 AI models:** generate images, video, music and voices.
-* **Campaign creation:** sets goal, country, budget and link.
-* **Performance check:** shows spend, results and cost per result.
-+ **Short process:** the image doesn't have to be exported and uploaded again.
-+ **Transparent creative cost:** the price is shown before generation.
-+ **Review before launch:** settings and ads stay inactive until you turn them on.
-- **No video editor:** raw recordings require another tool.
-- **No watch time analysis:** Reels have to be evaluated in Ads Manager.
-overall: Punchy Mango suits stores with good photos that want help with both the ad and the campaign. For video-focused advertising, combine it with an editor.
-:::
-
-::: tool adkit
-best: Using competitor research for new image ads
-AdKit combines an ad library, competitor tracking, an AI studio and campaign management on nine platforms. It can be used directly or through assistants such as Claude and ChatGPT. Small teams and agencies are its main target groups.
-Before you write the brief, save ads from similar stores and compare openings, offers and image composition. The AI studio can then create your own version, and the finished ad is stored as a draft for review. Set the project to drafts only if an assistant shouldn't publish. The focus is on static ads and research, so AdKit doesn't replace an editor for production videos. The Single Project plan includes one ad account per platform and costs $29 a month with yearly billing.
-* **Ad search:** finds examples by brand, format and platform.
-* **Launch alerts:** report new ads from followed competitors.
-* **Draft management:** collects ads until you publish them.
-+ **Research linked to production:** examples are available while you design.
-+ **Unlimited use:** reports and drafts aren't restricted by credits.
-+ **Expandable:** the same project can include Google or TikTok.
-- **Limited video editing:** raw material needs a separate tool.
-- **No free plan:** you have 7 days to test it.
-overall: AdKit is suitable if you develop ads from market research and want to review them as drafts. If you only need a video editor, choose CapCut.
-:::
-
-::: tool adstellar
-best: Testing many variations with a large Meta budget
-AdStellar is an AI media buyer for Instagram and Facebook. It generates image, video and avatar ads, combines them with texts and audiences, launches campaigns and adjusts budgets based on results.
-The platform analyzes earlier ads and ranks creatives, headlines and audiences. New campaigns can then be built from the strongest elements. This requires sufficient data and budget. In the example with $250, dozens of variations would receive only a few dollars each. One plan is available from $500 a month, including 250,000 AI credits and unlimited users and accounts. The approach itself is transferable: record the best opening, image and offer in a simple table and use them in the next test.
-* **Element ranking:** compares creatives, texts and audiences.
-* **Bulk launch:** publishes many combinations.
-* **Budget adjustment:** shifts spend between campaigns.
-+ **Learning from existing data:** new ads use proven elements.
-+ **Complete process:** production, launch and optimization are included.
-+ **Unlimited team size:** additional users don't increase the price.
-- **High fixed cost:** unsuitable for small budgets.
-- **Large data requirement:** new accounts have little to analyze.
-overall: AdStellar is intended for brands with high Meta spend and frequent tests. Small stores should begin with three manually selected concepts.
-:::
-
-::: tool hunch
-best: Automated ads from a large product catalog
-Hunch is a creative and media platform for paid social teams. It connects product feeds and other data with image and video templates and publishes ads on Meta, Snapchat and TikTok. It's designed for retailers, travel companies and agencies.
-You import a design from Figma or Photoshop, define dynamic areas and connect a product feed. Hunch then creates an ad for each item with image, name and current price. When the data changes, the ad is updated as well. This replaces the plain catalog view with a branded design. For a store with one journal in four colors, manual ads are faster. With several hundred products, automation saves a considerable amount of work.
-* **Dynamic templates:** fill designs with feed data.
-* **Local versions:** adapt text, price or location for each market.
-* **Image to video:** animates product templates.
-+ **Current information:** price changes are transferred to the ads.
-+ **Consistent catalog design:** every product follows the same template.
-+ **Existing designs can be used:** Figma and Photoshop files are supported.
-- **No public price:** you need to request an offer.
-- **Setup required:** product data and templates have to be prepared.
-overall: Hunch is suitable for large catalogs and several markets. Businesses with a small product range don't need this level of automation.
 :::
 
 ## Tools for research and analysis

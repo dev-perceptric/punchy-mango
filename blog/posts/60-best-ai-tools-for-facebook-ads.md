@@ -34,18 +34,87 @@ This guide covers 12 tools in the order you'd use them: research and copy, creat
 
 | Tool | Best for | Starting price | Changes your ad account |
 |---|---|---|---|
+| Punchy Mango | Managing ads from a chat | Free, then $29 a month | Yes, after approval |
 | Meta Ad Library | Competitor research | Free | No |
 | Foreplay | Saving ads and writing briefs | $49 a month | No |
 | Claude | Copy from customer language | Free, then $20 a month | Only with a connector |
 | AdCreative.ai | Many image variations | $39 a month | Mainly a creative tool |
 | Pomelli | Small businesses without a designer | Free | No |
 | Meta Ads Manager | Building campaigns | Free | Yes |
-| Punchy Mango | Managing ads from a chat | Free, then $29 a month | Yes, after approval |
 | Madgicx | Meta-focused stores | $45 a month | Yes |
 | Meta automated rules | Basic budget protection | Free | Yes, by rule |
 | NapoleonCat | Comments under ads | $79 a month, inbox from $89 | No, comments only |
 | Zapier | Lead follow-up | Free, then $19.99 a month, billed yearly | No |
 | Motion | Creative analysis | Custom price | Mainly reporting |
+
+## For building and managing campaigns
+
+These four tools work inside your ad account. Two come from Meta and two are third-party products.
+
+::: tool mango
+best: Creating and checking small Facebook campaigns in ChatGPT or Claude
+Punchy Mango is an AI agent for paid ads that you use through ChatGPT, Claude or Cursor (now Grok Build). It manages Facebook and Instagram ads along with nine other platforms, and it can also create images, videos and voiceovers for them.
+You describe a campaign in the chat, for example a lead campaign for one country with a budget of $20 a day. The agent shows the settings, waits for your approval and creates the campaign paused, so you can still inspect it in Ads Manager. It can build a Facebook lead form and list the people who completed it. Each new campaign begins with one ad set and one ad, and further ads are added individually. For a large creative test, Madgicx is faster because it launches ads in bulk.
+* **Account check:** looks for rejected ads, broken links, tracking problems and wasted spend.
+* **Lead forms:** creates forms and shows new leads in the chat.
+* **Creative tools:** generate images, video and voice, with the cost shown beforehand.
+* **Daily limit:** starts at $50 per ad account and can only be raised by you.
++ **Clear approval step:** no change reaches Facebook before you confirm it.
++ **Free plan for one account:** includes 15 tasks a month.
++ **One conversation for several jobs:** creative, setup and checks don't require separate tools.
+- **No catalogs or A/B tests:** this limits its use for larger stores.
+- **Basic reports:** results cover up to 90 days, without frequency or click rate.
+- **No team access:** colleagues can't have their own logins.
+overall: Punchy Mango suits small businesses that want to manage Facebook ads without learning all of Ads Manager. Stores with catalogs or extensive testing should choose Madgicx.
+:::
+
+::: tool metaads
+best: Creating Facebook campaigns with Meta's own automation
+Meta Ads Manager is the standard tool for creating, managing and measuring ads on Facebook, Instagram, Messenger and Audience Network. It includes Meta's Advantage+ features, which automate audiences, placements and budget distribution, as well as AI tools for text and images.
+For sales, leads and app campaigns, Advantage+ settings are active from the beginning. You define the goal, budget, location and ad, and Meta decides who sees it. That suits advertisers without targeting experience. The creative enhancements require more attention. They can add text versions, backgrounds, music or animation, and Meta states that some may be on by default. Review the list and the previews for every ad, and turn off anything that changes your message.
+* **Advantage+ audience:** uses your targeting as a suggestion and looks for people likely to respond.
+* **Instant forms:** collect leads inside Facebook without a landing page.
+* **Creative enhancements:** adjust text, images and video for different viewers.
+* **A/B tests:** compare two versions under controlled conditions.
++ **Complete feature set:** new formats and campaign settings appear here first.
++ **No subscription:** you only pay for the ads.
++ **Works for beginners:** default audience and placement settings reduce the number of decisions.
+- **Many settings:** an unwanted enhancement or location is easy to overlook.
+- **Platform perspective:** recommendations often involve higher budgets or more automation.
+overall: Ads Manager is essential for Facebook advertising, even if you use other tools with it. Learn its basic structure first, so that you can check what another product changes.
+:::
+
+::: tool madgicx
+best: Online stores that spend most of their budget on Meta
+Madgicx is an AI platform for Facebook and Instagram advertising. It combines account optimization, creative production, bulk launching and reporting. Results from Google Ads, TikTok, Shopify and Klaviyo can be added to its dashboard, but it only manages Meta campaigns.
+Its AI reviews your account, identifies wasted spend and opportunities to scale, explains each recommendation and carries out the changes you approve. For new ads, you can search the Ad Library, recreate a concept for your own brand and launch several versions at once. The price depends on your monthly ad spend and starts at $45 below $1,000. Server-side tracking costs an additional $49 a month per account, and the Creative Insights add-on costs $79, so calculate the full package before you compare it.
+* **AI media buyer:** recommends budget changes and pauses, with reasons.
+* **Ad concepts:** adapts ideas from the Ad Library to your brand.
+* **Ad Launcher:** publishes multiple Facebook and Instagram ads together.
+* **Combined dashboard:** displays store, email and ad results in one view.
++ **Meta specialization:** recommendations address Facebook-specific issues such as creative fatigue.
++ **Covers production and management:** an insight can lead directly to a new ad.
++ **Accessible entry price:** small accounts pay the lowest rate.
+- **Cost increases with spend:** growth in your ad budget raises the subscription.
+- **Paid extras:** tracking and creative analysis aren't part of the base price.
+- **Few insights for small accounts:** one campaign with two ads offers little to analyze.
+overall: Madgicx is a strong choice for stores that run many Facebook ads and want recommendations as well as production. For a single local campaign, it offers more than you need.
+:::
+
+::: tool metarules
+best: Pausing expensive ads without another subscription
+Automated rules are a feature of Meta Ads Manager. They check campaigns, ad sets or ads against conditions you define and then send a notification, turn an item off or adjust a budget or bid. They use fixed logic and not AI, and you can create up to 250 rules per ad account.
+A useful first rule pauses an ad after a certain amount of spend without a result. If a lead is worth $30 to your business, $60 without a lead may be a reasonable threshold. Begin with a notification and compare it with your own judgment for two weeks before you allow the rule to act. Rules apply at the level of the ad account, so they also cover campaigns that a colleague creates or that another tool builds.
+* **Conditions:** use cost per result, spend, frequency, return on ad spend and other metrics.
+* **Actions:** notify you, pause items, or change budgets and bids.
+* **Schedules:** run rules continuously or at the times you set.
++ **Included in Ads Manager:** there's nothing to install or connect.
++ **Predictable:** a rule only acts when its condition is met.
++ **Independent of the creator:** it protects every campaign in the selected scope.
+- **Limited logic:** conditions can't be combined with "or", so you may need several rules.
+- **Requires maintenance:** old rules remain active until you turn them off.
+overall: Set up at least one spending rule in every Facebook ad account. If you need complex conditions or rules across platforms, consider a dedicated automation tool.
+:::
 
 ## For research and copy
 
@@ -135,75 +204,6 @@ The advantage for Facebook ads is speed. You don't have to write detailed prompt
 - **Regional availability:** it only works in the countries that Google lists.
 - **Inaccurate product details:** generated images may alter small features of a product.
 overall: Pomelli is a sensible first choice for small businesses without a designer. If you need large volumes, scoring or a store connection, AdCreative.ai is better equipped.
-:::
-
-## For building and managing campaigns
-
-These four tools work inside your ad account. Two come from Meta and two are third-party products.
-
-::: tool metaads
-best: Creating Facebook campaigns with Meta's own automation
-Meta Ads Manager is the standard tool for creating, managing and measuring ads on Facebook, Instagram, Messenger and Audience Network. It includes Meta's Advantage+ features, which automate audiences, placements and budget distribution, as well as AI tools for text and images.
-For sales, leads and app campaigns, Advantage+ settings are active from the beginning. You define the goal, budget, location and ad, and Meta decides who sees it. That suits advertisers without targeting experience. The creative enhancements require more attention. They can add text versions, backgrounds, music or animation, and Meta states that some may be on by default. Review the list and the previews for every ad, and turn off anything that changes your message.
-* **Advantage+ audience:** uses your targeting as a suggestion and looks for people likely to respond.
-* **Instant forms:** collect leads inside Facebook without a landing page.
-* **Creative enhancements:** adjust text, images and video for different viewers.
-* **A/B tests:** compare two versions under controlled conditions.
-+ **Complete feature set:** new formats and campaign settings appear here first.
-+ **No subscription:** you only pay for the ads.
-+ **Works for beginners:** default audience and placement settings reduce the number of decisions.
-- **Many settings:** an unwanted enhancement or location is easy to overlook.
-- **Platform perspective:** recommendations often involve higher budgets or more automation.
-overall: Ads Manager is essential for Facebook advertising, even if you use other tools with it. Learn its basic structure first, so that you can check what another product changes.
-:::
-
-::: tool mango
-best: Creating and checking small Facebook campaigns in ChatGPT or Claude
-Punchy Mango is an AI agent for paid ads that you use through ChatGPT, Claude or Cursor (now Grok Build). It manages Facebook and Instagram ads along with nine other platforms, and it can also create images, videos and voiceovers for them.
-You describe a campaign in the chat, for example a lead campaign for one country with a budget of $20 a day. The agent shows the settings, waits for your approval and creates the campaign paused, so you can still inspect it in Ads Manager. It can build a Facebook lead form and list the people who completed it. Each new campaign begins with one ad set and one ad, and further ads are added individually. For a large creative test, Madgicx is faster because it launches ads in bulk.
-* **Account check:** looks for rejected ads, broken links, tracking problems and wasted spend.
-* **Lead forms:** creates forms and shows new leads in the chat.
-* **Creative tools:** generate images, video and voice, with the cost shown beforehand.
-* **Daily limit:** starts at $50 per ad account and can only be raised by you.
-+ **Clear approval step:** no change reaches Facebook before you confirm it.
-+ **Free plan for one account:** includes 15 tasks a month.
-+ **One conversation for several jobs:** creative, setup and checks don't require separate tools.
-- **No catalogs or A/B tests:** this limits its use for larger stores.
-- **Basic reports:** results cover up to 90 days, without frequency or click rate.
-- **No team access:** colleagues can't have their own logins.
-overall: Punchy Mango suits small businesses that want to manage Facebook ads without learning all of Ads Manager. Stores with catalogs or extensive testing should choose Madgicx.
-:::
-
-::: tool madgicx
-best: Online stores that spend most of their budget on Meta
-Madgicx is an AI platform for Facebook and Instagram advertising. It combines account optimization, creative production, bulk launching and reporting. Results from Google Ads, TikTok, Shopify and Klaviyo can be added to its dashboard, but it only manages Meta campaigns.
-Its AI reviews your account, identifies wasted spend and opportunities to scale, explains each recommendation and carries out the changes you approve. For new ads, you can search the Ad Library, recreate a concept for your own brand and launch several versions at once. The price depends on your monthly ad spend and starts at $45 below $1,000. Server-side tracking costs an additional $49 a month per account, and the Creative Insights add-on costs $79, so calculate the full package before you compare it.
-* **AI media buyer:** recommends budget changes and pauses, with reasons.
-* **Ad concepts:** adapts ideas from the Ad Library to your brand.
-* **Ad Launcher:** publishes multiple Facebook and Instagram ads together.
-* **Combined dashboard:** displays store, email and ad results in one view.
-+ **Meta specialization:** recommendations address Facebook-specific issues such as creative fatigue.
-+ **Covers production and management:** an insight can lead directly to a new ad.
-+ **Accessible entry price:** small accounts pay the lowest rate.
-- **Cost increases with spend:** growth in your ad budget raises the subscription.
-- **Paid extras:** tracking and creative analysis aren't part of the base price.
-- **Few insights for small accounts:** one campaign with two ads offers little to analyze.
-overall: Madgicx is a strong choice for stores that run many Facebook ads and want recommendations as well as production. For a single local campaign, it offers more than you need.
-:::
-
-::: tool metarules
-best: Pausing expensive ads without another subscription
-Automated rules are a feature of Meta Ads Manager. They check campaigns, ad sets or ads against conditions you define and then send a notification, turn an item off or adjust a budget or bid. They use fixed logic and not AI, and you can create up to 250 rules per ad account.
-A useful first rule pauses an ad after a certain amount of spend without a result. If a lead is worth $30 to your business, $60 without a lead may be a reasonable threshold. Begin with a notification and compare it with your own judgment for two weeks before you allow the rule to act. Rules apply at the level of the ad account, so they also cover campaigns that a colleague creates or that another tool builds.
-* **Conditions:** use cost per result, spend, frequency, return on ad spend and other metrics.
-* **Actions:** notify you, pause items, or change budgets and bids.
-* **Schedules:** run rules continuously or at the times you set.
-+ **Included in Ads Manager:** there's nothing to install or connect.
-+ **Predictable:** a rule only acts when its condition is met.
-+ **Independent of the creator:** it protects every campaign in the selected scope.
-- **Limited logic:** conditions can't be combined with "or", so you may need several rules.
-- **Requires maintenance:** old rules remain active until you turn them off.
-overall: Set up at least one spending rule in every Facebook ad account. If you need complex conditions or rules across platforms, consider a dedicated automation tool.
 :::
 
 ## For leads, comments and analysis

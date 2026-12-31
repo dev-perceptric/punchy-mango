@@ -118,54 +118,22 @@ Use these signals to decide what to do next:
 ::: names
 :::
 
-## Tools for the course and free lesson
-
-::: tool teachable
-best: Hosting and selling a course on one platform
-Teachable hosts online courses, coaching, memberships and digital downloads. It includes student access, payments, sales pages and basic marketing functions.
-You can publish the free lesson as its own product and send buyers to the full course later. Built-in pixel and Analytics connections make it suitable for paid traffic. Starter costs $39 a month plus 7.5% of each sale. Builder costs $89 without that transaction fee. For a $149 course, the fee is about $11, which makes Builder the cheaper plan from about five sales a month.
-* **Course pages and checkout:** connect the lesson to the paid offer.
-* **Abandoned cart emails:** follow up on unfinished purchases.
-* **Order bumps and coupons:** add offers at checkout.
-* **Mobile apps:** let students continue on a phone.
-+ **Tracking integrations:** useful for Meta and Google campaigns.
-+ **Several product types:** you can add coaching or downloads.
-+ **7-day trial:** gives you time to test the process.
-- **Transaction fee on Starter:** it reduces the acceptable ad cost.
-- **Limited design control:** detailed page changes may require another tool.
-overall: Teachable is suitable for teachers who want payments and course access in one system. Compare total monthly costs before you choose a plan.
-:::
-
-::: tool descript
-best: Editing lessons and turning them into ads
-Descript is a video and audio editor based on a transcript. When you delete words from the text, the corresponding part of the recording is removed.
-That's practical for explanations, screen recordings and interviews. You can edit the free lesson, remove pauses and select several 15-second openings for ads. For manual work, such as drawing or bookbinding, you still need visual editing because the transcript doesn't describe every movement. The free version includes one media hour a month, and Hobbyist costs $24 on monthly billing with 10 hours.
-* **Text-based editing:** removes mistakes from spoken lessons.
-* **Studio Sound:** improves voice recordings.
-* **Create Clips:** suggests short sections from a longer video.
-* **Captions:** add text for viewers without sound.
-+ **One source for several videos:** lesson and ads can share material.
-+ **Accessible editor:** no knowledge of a complex timeline is required.
-- **Media limits:** long recordings use the monthly hours quickly.
-- **Less suited to silent demonstrations:** many cuts depend on the picture.
-overall: Descript is a strong choice for speakers, coaches and software teachers. Use a conventional video editor for detailed craft footage.
-:::
-
-::: tool carrd
-best: A simple sign-up page for the free lesson
-Carrd creates one-page websites with templates and a visual editor. It can be used for landing pages, forms and small personal sites.
-For this plan, you need a page with a title, a picture of the finished result, a short description and an email field. Pro Standard costs $19 a year and includes forms, a custom domain and connections to common email tools. You can duplicate the page to compare two different promises. Keep the full course page, videos and checkout on your course platform.
-* **Email forms:** send contacts to a connected provider.
-* **Responsive design:** adapts the page to phones.
-* **Analytics support:** adds Google Analytics on eligible plans.
-+ **Low yearly price:** suitable for testing an idea.
-+ **Clear structure:** one page keeps attention on the sign-up.
-- **Not a course platform:** student access and video lessons need another tool.
-- **Forms require a paid plan:** the free version is mainly useful for a draft.
-overall: Carrd is useful if your course platform's landing pages are too limited. If Teachable's page meets your needs, you can save one tool.
-:::
-
 ## Tools for finding students
+
+::: tool mango
+best: Producing new ad versions after the lesson has proved itself
+Punchy Mango runs in ChatGPT, Claude or Cursor (now Grok Build) and helps with campaigns on ten ad platforms. It can write copy, produce media and prepare changes for your approval.
+In this plan, it becomes useful after the first test. Ask for three new openings based on the best ad, a voiceover or a short product video, and add them to a paused lead campaign on Meta, LinkedIn or Reddit. It can compare the cost per sign-up, but it doesn't know which subscribers later bought the course unless the ad platform receives that purchase. Use your email and course data for the final decision.
+* **New ad versions:** develop hooks, text and images from a brief.
+* **Voice and video creation:** states the cost before production.
+* **Campaign results:** compares ads over a chosen period.
++ **Less production work:** helps when ads need regular replacement.
++ **Direct campaign setup:** creative doesn't have to be moved manually.
++ **Plain-language explanations:** useful for teachers without ad training.
+- **Generated demonstrations may be wrong:** film your own hands or software screen.
+- **Small free creative credit:** $1 covers only a few images.
+overall: Punchy Mango is a useful addition for a course with working ads and too little new material. It can't replace a convincing lesson or student results.
+:::
 
 ::: tool metaadlibrary
 best: Researching how other course providers advertise
@@ -238,19 +206,51 @@ Choose two or three relevant communities and use direct language, for example "F
 overall: Reddit is a good second test for technical topics, crafts and hobbies. It isn't ideal if you can't respond to public comments.
 :::
 
-::: tool mango
-best: Producing new ad versions after the lesson has proved itself
-Punchy Mango runs in ChatGPT, Claude or Cursor (now Grok Build) and helps with campaigns on ten ad platforms. It can write copy, produce media and prepare changes for your approval.
-In this plan, it becomes useful after the first test. Ask for three new openings based on the best ad, a voiceover or a short product video, and add them to a paused lead campaign on Meta, LinkedIn or Reddit. It can compare the cost per sign-up, but it doesn't know which subscribers later bought the course unless the ad platform receives that purchase. Use your email and course data for the final decision.
-* **New ad versions:** develop hooks, text and images from a brief.
-* **Voice and video creation:** states the cost before production.
-* **Campaign results:** compares ads over a chosen period.
-+ **Less production work:** helps when ads need regular replacement.
-+ **Direct campaign setup:** creative doesn't have to be moved manually.
-+ **Plain-language explanations:** useful for teachers without ad training.
-- **Generated demonstrations may be wrong:** film your own hands or software screen.
-- **Small free creative credit:** $1 covers only a few images.
-overall: Punchy Mango is a useful addition for a course with working ads and too little new material. It can't replace a convincing lesson or student results.
+## Tools for the course and free lesson
+
+::: tool teachable
+best: Hosting and selling a course on one platform
+Teachable hosts online courses, coaching, memberships and digital downloads. It includes student access, payments, sales pages and basic marketing functions.
+You can publish the free lesson as its own product and send buyers to the full course later. Built-in pixel and Analytics connections make it suitable for paid traffic. Starter costs $39 a month plus 7.5% of each sale. Builder costs $89 without that transaction fee. For a $149 course, the fee is about $11, which makes Builder the cheaper plan from about five sales a month.
+* **Course pages and checkout:** connect the lesson to the paid offer.
+* **Abandoned cart emails:** follow up on unfinished purchases.
+* **Order bumps and coupons:** add offers at checkout.
+* **Mobile apps:** let students continue on a phone.
++ **Tracking integrations:** useful for Meta and Google campaigns.
++ **Several product types:** you can add coaching or downloads.
++ **7-day trial:** gives you time to test the process.
+- **Transaction fee on Starter:** it reduces the acceptable ad cost.
+- **Limited design control:** detailed page changes may require another tool.
+overall: Teachable is suitable for teachers who want payments and course access in one system. Compare total monthly costs before you choose a plan.
+:::
+
+::: tool descript
+best: Editing lessons and turning them into ads
+Descript is a video and audio editor based on a transcript. When you delete words from the text, the corresponding part of the recording is removed.
+That's practical for explanations, screen recordings and interviews. You can edit the free lesson, remove pauses and select several 15-second openings for ads. For manual work, such as drawing or bookbinding, you still need visual editing because the transcript doesn't describe every movement. The free version includes one media hour a month, and Hobbyist costs $24 on monthly billing with 10 hours.
+* **Text-based editing:** removes mistakes from spoken lessons.
+* **Studio Sound:** improves voice recordings.
+* **Create Clips:** suggests short sections from a longer video.
+* **Captions:** add text for viewers without sound.
++ **One source for several videos:** lesson and ads can share material.
++ **Accessible editor:** no knowledge of a complex timeline is required.
+- **Media limits:** long recordings use the monthly hours quickly.
+- **Less suited to silent demonstrations:** many cuts depend on the picture.
+overall: Descript is a strong choice for speakers, coaches and software teachers. Use a conventional video editor for detailed craft footage.
+:::
+
+::: tool carrd
+best: A simple sign-up page for the free lesson
+Carrd creates one-page websites with templates and a visual editor. It can be used for landing pages, forms and small personal sites.
+For this plan, you need a page with a title, a picture of the finished result, a short description and an email field. Pro Standard costs $19 a year and includes forms, a custom domain and connections to common email tools. You can duplicate the page to compare two different promises. Keep the full course page, videos and checkout on your course platform.
+* **Email forms:** send contacts to a connected provider.
+* **Responsive design:** adapts the page to phones.
+* **Analytics support:** adds Google Analytics on eligible plans.
++ **Low yearly price:** suitable for testing an idea.
++ **Clear structure:** one page keeps attention on the sign-up.
+- **Not a course platform:** student access and video lessons need another tool.
+- **Forms require a paid plan:** the free version is mainly useful for a draft.
+overall: Carrd is useful if your course platform's landing pages are too limited. If Teachable's page meets your needs, you can save one tool.
 :::
 
 ## Tools for emails and evaluation

@@ -182,6 +182,53 @@ In this process, its profile is most useful as a check. Enter your address and c
 overall: Pomelli is a useful first look for small companies without brand guidelines.
 :::
 
+## Tools for storing and publishing
+
+::: tool mango
+best: Moving an approved text into a campaign without rewriting it
+Punchy Mango is an agent for managing and creating ads from ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and can also generate images, video and voiceovers.
+Because it runs in your AI app, it can use the voice file you saved there. You write and correct the ad in the chat, approve the final text, and Punchy Mango creates a paused campaign with it. It has no brand voice function of its own. Without a file in your project, it depends on whatever you write in the prompt.
+* **Campaign creation from the chat:** uses the approved text for a new paused campaign.
+* **Approval before each change:** shows what will be sent to the ad platform.
+* **Image and voice models:** produce matching creatives and display the price first.
++ **No copy and paste:** the approved wording is what goes into the ad.
++ **Several channels:** one voice file can serve ten ad platforms.
++ **Free to try:** 15 tasks a month with one connected ad account.
+- **No stored voice:** the rules have to come from your AI app.
+- **Live Google ads can't be reworded:** check the text before you create the campaign.
+overall: Punchy Mango is a sensible last step for small teams that already write in ChatGPT or Claude. For managing brand rules across a department, Jasper is the better fit.
+:::
+
+::: tool notion
+best: Keeping one current voice file for people and AI tools
+Notion combines documents, databases and project pages in one workspace. Teams use it as an internal knowledge base, and AI apps such as Claude and ChatGPT can read its pages through Notion MCP.
+Create one page for the voice file and link it from your campaign templates. When a rule changes, you edit that page and the next AI request reads the new version, as long as you tell the assistant to open it first. The free plan is made for individuals, and Plus costs $10 per seat a month.
+* **Page history and comments:** show how a rule developed and why.
+* **Notion MCP:** lets connected AI apps read and update selected content.
+* **Databases:** organize approved ads by channel, product and date.
++ **One source for everyone:** people and AI use the same page.
++ **Works with several assistants:** you can change the AI app and keep the file.
++ **Free for one person:** enough for a founder or freelancer.
+- **Not automatic:** the assistant must be told to read the page.
+- **Needs an owner:** outdated pages are copied into new ads.
+overall: Notion is a practical home for the voice file if your team already uses it. A single user can store the file directly in a Claude project.
+:::
+
+::: tool figma
+best: Giving the text a consistent visual frame
+Figma is a design tool that runs in the browser. Designers and marketers use it for layouts, templates and shared component libraries, including ad images in different formats.
+A voice also depends on how the words look. Calm, factual copy loses its effect in a crowded layout with several badges. Create one template per ad format with your font, text sizes and maximum number of lines. The free plan is enough for a few templates, and a full seat on Professional costs $16 a month.
+* **Text styles:** define fonts and sizes once for every template.
+* **Components:** update a logo or button in all ads together.
+* **Shared files:** let writers and designers comment on the same layout.
++ **Consistent appearance:** ads look related even when different people make them.
++ **Exact text:** no spelling errors caused by image generation.
++ **Free entry:** small companies can begin without a paid seat.
+- **Design knowledge required:** someone has to build the first templates.
+- **No opinion on copy:** it doesn't check tone or claims.
+overall: Figma completes a brand voice for teams that make their own ad images. If you only run text ads, you can leave it out.
+:::
+
 ## Tools for writing in your voice
 
 ::: tool claude
@@ -289,53 +336,6 @@ After you've written an ad in your voice, compare it with a conventional version
 - **May favor common styles:** a high score isn't proof that the text sounds like you.
 - **Own data costs extra:** learning from your past campaigns requires the Business plan.
 overall: Anyword is helpful if you publish enough ads to compare versions regularly.
-:::
-
-## Tools for storing and publishing
-
-::: tool notion
-best: Keeping one current voice file for people and AI tools
-Notion combines documents, databases and project pages in one workspace. Teams use it as an internal knowledge base, and AI apps such as Claude and ChatGPT can read its pages through Notion MCP.
-Create one page for the voice file and link it from your campaign templates. When a rule changes, you edit that page and the next AI request reads the new version, as long as you tell the assistant to open it first. The free plan is made for individuals, and Plus costs $10 per seat a month.
-* **Page history and comments:** show how a rule developed and why.
-* **Notion MCP:** lets connected AI apps read and update selected content.
-* **Databases:** organize approved ads by channel, product and date.
-+ **One source for everyone:** people and AI use the same page.
-+ **Works with several assistants:** you can change the AI app and keep the file.
-+ **Free for one person:** enough for a founder or freelancer.
-- **Not automatic:** the assistant must be told to read the page.
-- **Needs an owner:** outdated pages are copied into new ads.
-overall: Notion is a practical home for the voice file if your team already uses it. A single user can store the file directly in a Claude project.
-:::
-
-::: tool figma
-best: Giving the text a consistent visual frame
-Figma is a design tool that runs in the browser. Designers and marketers use it for layouts, templates and shared component libraries, including ad images in different formats.
-A voice also depends on how the words look. Calm, factual copy loses its effect in a crowded layout with several badges. Create one template per ad format with your font, text sizes and maximum number of lines. The free plan is enough for a few templates, and a full seat on Professional costs $16 a month.
-* **Text styles:** define fonts and sizes once for every template.
-* **Components:** update a logo or button in all ads together.
-* **Shared files:** let writers and designers comment on the same layout.
-+ **Consistent appearance:** ads look related even when different people make them.
-+ **Exact text:** no spelling errors caused by image generation.
-+ **Free entry:** small companies can begin without a paid seat.
-- **Design knowledge required:** someone has to build the first templates.
-- **No opinion on copy:** it doesn't check tone or claims.
-overall: Figma completes a brand voice for teams that make their own ad images. If you only run text ads, you can leave it out.
-:::
-
-::: tool mango
-best: Moving an approved text into a campaign without rewriting it
-Punchy Mango is an agent for managing and creating ads from ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and can also generate images, video and voiceovers.
-Because it runs in your AI app, it can use the voice file you saved there. You write and correct the ad in the chat, approve the final text, and Punchy Mango creates a paused campaign with it. It has no brand voice function of its own. Without a file in your project, it depends on whatever you write in the prompt.
-* **Campaign creation from the chat:** uses the approved text for a new paused campaign.
-* **Approval before each change:** shows what will be sent to the ad platform.
-* **Image and voice models:** produce matching creatives and display the price first.
-+ **No copy and paste:** the approved wording is what goes into the ad.
-+ **Several channels:** one voice file can serve ten ad platforms.
-+ **Free to try:** 15 tasks a month with one connected ad account.
-- **No stored voice:** the rules have to come from your AI app.
-- **Live Google ads can't be reworded:** check the text before you create the campaign.
-overall: Punchy Mango is a sensible last step for small teams that already write in ChatGPT or Claude. For managing brand rules across a department, Jasper is the better fit.
 :::
 
 ## Which tools do you need?

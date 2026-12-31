@@ -60,6 +60,7 @@ If the data isn't sufficient, explain what is missing.
 | Meta automated rules | Your own limits | Notification or action | Free |
 | TikTok Ads Manager | Signals in Smart Creative | Automatic rotation | Free |
 | Google Sheets | Your own formula | Colored status | Free |
+| Punchy Mango | Results on request | None | Free, then $29 a month |
 | Segwise | Custom trend rules | Email and Slack | On request |
 | GoMarble | AI analysis of ad performance | Reports and Slack | From $139 a month |
 | Hawky | Frequency and click trends | Fatigue alert | On request |
@@ -67,7 +68,6 @@ If the data isn't sufficient, explain what is missing.
 | Birch | Rules and fatigue reports | Message or action | Rules from $99 a month |
 | n8n | Your own workflow | Any connected channel | From $20 a month billed yearly |
 | Motion | Creative comparisons | No fatigue alarm found | On request |
-| Punchy Mango | Results on request | None | Free, then $29 a month |
 
 ## Free tools in ad platforms and spreadsheets
 
@@ -131,6 +131,68 @@ Create one row for each ad and week. Store the average click-through rate from t
 overall: A sheet is suitable for fewer than about 20 important ads. Larger accounts benefit from automatic data collection and alerts.
 :::
 
+## Tools for individual rules and workflows
+
+::: tool mango
+best: Reviewing cost changes on demand
+Punchy Mango brings account analysis and ad creation into ChatGPT, Claude and Cursor (now Grok Build). Ten advertising platforms are supported. You can request results for up to 90 days and prepare a new campaign with approval.
+Compare the last 14 days with an earlier period to find ads with a higher cost per result. The product can then create another image or video. It doesn't show frequency or click-through rate, and it doesn't monitor accounts in the background. This makes it unsuitable as an early fatigue detector. The answer also depends on enough results in both periods.
+* **Cross-platform check:** compares cost and results in one request.
+* **Creative production:** develops a replacement in the chat.
+* **Approval process:** prevents changes without confirmation.
++ **Simple questions:** no dashboard configuration is necessary.
++ **Fast next step:** analysis can lead directly to a new draft.
++ **Free starting plan:** supports occasional checks.
+- **No automatic alerts:** users have to start every analysis.
+- **Missing early metrics:** frequency and click-through rate aren't available.
+overall: Punchy Mango is suitable for a manual cost review and a new creative. Use Meta rules, Segwise or Birch for actual fatigue alerts.
+:::
+
+::: tool birch
+best: Turning a fatigue signal into a campaign action
+Birch is an automation platform for Meta, Google, TikTok and Snapchat ads that was previously called Revealbot. Users define conditions, schedules and actions. The platform also offers reports and AI routines.
+You can create an early alert based on frequency and click-through rate, then add a second rule that lowers the budget after cost rises. Its workspace includes a view for fatigued ads, and the Creative fatigue watcher routine ranks ads that need replacement. You need the Pro plan for automated rules, at $99 a month for accounts with up to $10,000 in ad spend. Essential costs less but doesn't include these rules.
+* **Custom conditions:** combine metrics and periods.
+* **Automatic actions:** send alerts, pause ads or change budgets.
+* **Creative fatigue routine:** prioritizes replacements.
++ **Flexible reaction:** warnings and actions can be separated.
++ **Several platforms:** one system covers four major networks.
++ **Frequent checks:** useful for higher daily budgets.
+- **Rules need careful testing:** an incorrect condition can pause good ads.
+- **Pro plan required:** the lowest price doesn't cover automation.
+overall: Birch is a good choice for experienced media buyers who want a rule to trigger an action. Beginners should start with notifications only.
+:::
+
+::: tool n8n
+best: Building a detection process around your own data
+n8n connects applications and automates workflows. It can retrieve ad data, calculate changes, use an AI model and send a message. The company offers a cloud service and self-hosting.
+Set the workflow to run every morning, store each ad's baseline in a table and compare the latest results. If the values cross your limit for three days, send the ad name and calculation to Slack. The cloud plan costs $20 a month with yearly billing for 2,500 executions. n8n is more adaptable than a prepared detector, but you have to maintain the API connections and error handling.
+* **Scheduled workflow:** checks data without a manual export.
+* **Custom logic:** uses formulas, conditions or code.
+* **AI summary:** explains the most important changes.
++ **Any suitable metric:** detection isn't limited to a predefined score.
++ **Several notification options:** use Slack, email or another app.
++ **Low software cost:** unlimited steps belong to each execution.
+- **Technical knowledge needed:** incorrect data can remain unnoticed.
+- **No prepared fatigue model:** baseline and rules are your responsibility.
+overall: n8n is appropriate for technical teams with special requirements. Marketing teams without developer support should choose a dedicated product.
+:::
+
+::: tool motion
+best: Analyzing patterns behind declining creatives
+Motion is a creative analytics platform for ads on Meta, TikTok, YouTube and LinkedIn. It groups ads by visual style, hook, format and other characteristics. Teams use it to plan creative tests.
+This helps after you suspect fatigue. You can compare whether one video is declining or whether several ads with the same message show the same trend. Motion then provides a basis for the next creative brief. We found no specific automatic fatigue alarm in its public documentation, so it shouldn't be your only monitoring tool. The Professional plan has custom pricing and unlimited seats.
+* **AI tagging:** groups creatives by content.
+* **Visual reports:** show media beside performance.
+* **Frame analysis:** connects video moments with viewer response.
++ **Better replacement decisions:** shows which ideas are already overused.
++ **Easy team review:** reports are understandable for designers.
++ **Detailed creative comparison:** goes beyond campaign metrics.
+- **No published fatigue alert:** checks depend on the user.
+- **Custom price:** direct comparison requires a sales contact.
+overall: Motion is useful for explaining and replacing declining ads. Combine it with a separate alert if early detection is the main goal.
+:::
+
 ## Dedicated creative analysis tools
 
 ::: tool segwise
@@ -191,68 +253,6 @@ The company lists ad fatigue detection as one of its functions. However, the pub
 - **Detection method isn't fully documented:** test the alerts before relying on them.
 - **Primary focus on Meta:** other networks are mainly included in reporting.
 overall: Madgicx is worthwhile if you also need its automation and creative functions. For fatigue detection alone, the method at Segwise is clearer.
-:::
-
-## Tools for individual rules and workflows
-
-::: tool birch
-best: Turning a fatigue signal into a campaign action
-Birch is an automation platform for Meta, Google, TikTok and Snapchat ads that was previously called Revealbot. Users define conditions, schedules and actions. The platform also offers reports and AI routines.
-You can create an early alert based on frequency and click-through rate, then add a second rule that lowers the budget after cost rises. Its workspace includes a view for fatigued ads, and the Creative fatigue watcher routine ranks ads that need replacement. You need the Pro plan for automated rules, at $99 a month for accounts with up to $10,000 in ad spend. Essential costs less but doesn't include these rules.
-* **Custom conditions:** combine metrics and periods.
-* **Automatic actions:** send alerts, pause ads or change budgets.
-* **Creative fatigue routine:** prioritizes replacements.
-+ **Flexible reaction:** warnings and actions can be separated.
-+ **Several platforms:** one system covers four major networks.
-+ **Frequent checks:** useful for higher daily budgets.
-- **Rules need careful testing:** an incorrect condition can pause good ads.
-- **Pro plan required:** the lowest price doesn't cover automation.
-overall: Birch is a good choice for experienced media buyers who want a rule to trigger an action. Beginners should start with notifications only.
-:::
-
-::: tool n8n
-best: Building a detection process around your own data
-n8n connects applications and automates workflows. It can retrieve ad data, calculate changes, use an AI model and send a message. The company offers a cloud service and self-hosting.
-Set the workflow to run every morning, store each ad's baseline in a table and compare the latest results. If the values cross your limit for three days, send the ad name and calculation to Slack. The cloud plan costs $20 a month with yearly billing for 2,500 executions. n8n is more adaptable than a prepared detector, but you have to maintain the API connections and error handling.
-* **Scheduled workflow:** checks data without a manual export.
-* **Custom logic:** uses formulas, conditions or code.
-* **AI summary:** explains the most important changes.
-+ **Any suitable metric:** detection isn't limited to a predefined score.
-+ **Several notification options:** use Slack, email or another app.
-+ **Low software cost:** unlimited steps belong to each execution.
-- **Technical knowledge needed:** incorrect data can remain unnoticed.
-- **No prepared fatigue model:** baseline and rules are your responsibility.
-overall: n8n is appropriate for technical teams with special requirements. Marketing teams without developer support should choose a dedicated product.
-:::
-
-::: tool motion
-best: Analyzing patterns behind declining creatives
-Motion is a creative analytics platform for ads on Meta, TikTok, YouTube and LinkedIn. It groups ads by visual style, hook, format and other characteristics. Teams use it to plan creative tests.
-This helps after you suspect fatigue. You can compare whether one video is declining or whether several ads with the same message show the same trend. Motion then provides a basis for the next creative brief. We found no specific automatic fatigue alarm in its public documentation, so it shouldn't be your only monitoring tool. The Professional plan has custom pricing and unlimited seats.
-* **AI tagging:** groups creatives by content.
-* **Visual reports:** show media beside performance.
-* **Frame analysis:** connects video moments with viewer response.
-+ **Better replacement decisions:** shows which ideas are already overused.
-+ **Easy team review:** reports are understandable for designers.
-+ **Detailed creative comparison:** goes beyond campaign metrics.
-- **No published fatigue alert:** checks depend on the user.
-- **Custom price:** direct comparison requires a sales contact.
-overall: Motion is useful for explaining and replacing declining ads. Combine it with a separate alert if early detection is the main goal.
-:::
-
-::: tool mango
-best: Reviewing cost changes on demand
-Punchy Mango brings account analysis and ad creation into ChatGPT, Claude and Cursor (now Grok Build). Ten advertising platforms are supported. You can request results for up to 90 days and prepare a new campaign with approval.
-Compare the last 14 days with an earlier period to find ads with a higher cost per result. The product can then create another image or video. It doesn't show frequency or click-through rate, and it doesn't monitor accounts in the background. This makes it unsuitable as an early fatigue detector. The answer also depends on enough results in both periods.
-* **Cross-platform check:** compares cost and results in one request.
-* **Creative production:** develops a replacement in the chat.
-* **Approval process:** prevents changes without confirmation.
-+ **Simple questions:** no dashboard configuration is necessary.
-+ **Fast next step:** analysis can lead directly to a new draft.
-+ **Free starting plan:** supports occasional checks.
-- **No automatic alerts:** users have to start every analysis.
-- **Missing early metrics:** frequency and click-through rate aren't available.
-overall: Punchy Mango is suitable for a manual cost review and a new creative. Use Meta rules, Segwise or Birch for actual fatigue alerts.
 :::
 
 ## How to set up a useful fatigue alert

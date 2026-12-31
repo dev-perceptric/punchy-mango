@@ -58,6 +58,7 @@ Prepare an alternative even if you decide to stay.
 
 | Tool | Best for | Starting price | Marin function it can replace |
 |---|---|---|---|
+| Punchy Mango | Smaller accounts | Free, then $29 a month | Simple cross-channel overview |
 | Skai | Complete enterprise platform | $114,000 a year | Search, social, retail, forecasts |
 | Search Ads 360 | Bidding on several search engines | On request | Search bidding |
 | Smartly | International social campaigns | On request | Social management |
@@ -70,7 +71,39 @@ Prepare an alternative even if you decide to stay.
 | NinjaCat | Agency reporting | On request | Reports and budget monitoring |
 | Supermetrics | Data for sheets and BI | $44 a month, billed yearly | Data exports |
 | Markifact | AI workflows with approvals | $79 a month | Recurring tasks |
-| Punchy Mango | Smaller accounts | Free, then $29 a month | Simple cross-channel overview |
+
+## AI tools for smaller teams and recurring tasks
+
+::: tool mango
+best: Small accounts that no longer need an enterprise platform
+Punchy Mango brings campaign management for ten ad platforms into ChatGPT, Claude or Cursor (now Grok Build). It reports spend and results, identifies problems such as rejected ads and creates new campaigns with images or videos.
+It can be sufficient if your Marin account contains only a few standard campaigns. You compare platforms in a chat and approve every change. Plus costs $29 a month for three ad accounts, while Agency covers 25 for $199. The functions are much narrower than Marin's: there are no bidding strategies, forecasts, bulk sheets, dashboards or separate user accounts. Google Ads support is limited to search campaigns.
+* **Cross-platform results:** shows spend, results and cost per result.
+* **Ad production:** creates images, videos and voiceovers.
+* **Daily change limit:** restricts new spend for each account.
++ **Low fixed cost:** ad spend has no effect on the price.
++ **Easy introduction:** suited to teams without a PPC specialist.
++ **Creative included:** new ads can be created in the same chat.
+- **No professional bidding:** large search accounts can't be migrated.
+- **No team administration:** agencies must consider the missing user roles.
+- **Limited history:** results cover up to 90 days.
+overall: Punchy Mango is an option for small advertisers whose requirements have become simpler. Teams with large keyword accounts should choose Optmyzr or Adalysis.
+:::
+
+::: tool markifact
+best: Automating checks and changes with team approvals
+Markifact combines AI agents, workflows and data connections for more than 50 marketing platforms. It can analyze performance, prepare campaigns and send reports. Teams use it on the website, in ChatGPT or Claude or through Slack.
+You can recreate recurring Marin tasks as a workflow, for example a weekly search term check with approval by a manager. The result is documented in a log. Pro costs $79 a month with 3,000 credits and one seat, while Team costs $249 with 10,000 credits and ten seats. There's no limit on ad accounts. A complex bidding or forecasting model isn't included, so Markifact is better suited to operational work.
+* **Workflow templates:** cover reports, checks and campaign tasks.
+* **Slack approvals:** request permission before a change.
+* **Execution logs:** document completed actions.
++ **Flexible processes:** can be adapted to the team's routine.
++ **No price based on ad spend:** growth in media budget doesn't change the plan.
++ **Trial credits:** the first workflow can be tested without a card.
+- **Consumption of credits:** frequent reports reduce the monthly allowance.
+- **Setup is your responsibility:** each process needs clear instructions.
+overall: Markifact is suitable for teams that want to replace manual routines with controlled AI workflows. For algorithmic bidding, compare Search Ads 360 or Skai.
+:::
 
 ## Complete platforms for larger companies
 
@@ -241,39 +274,6 @@ For Marin customers, it's useful as a safety measure before the actual migration
 - **Additional sources cost more:** complex setups exceed the entry price.
 - **Reports aren't created automatically:** structure and definitions must be planned.
 overall: Supermetrics is a useful first step for almost any Marin migration. It doesn't replace bidding or advanced budget optimization.
-:::
-
-## AI tools for smaller teams and recurring tasks
-
-::: tool markifact
-best: Automating checks and changes with team approvals
-Markifact combines AI agents, workflows and data connections for more than 50 marketing platforms. It can analyze performance, prepare campaigns and send reports. Teams use it on the website, in ChatGPT or Claude or through Slack.
-You can recreate recurring Marin tasks as a workflow, for example a weekly search term check with approval by a manager. The result is documented in a log. Pro costs $79 a month with 3,000 credits and one seat, while Team costs $249 with 10,000 credits and ten seats. There's no limit on ad accounts. A complex bidding or forecasting model isn't included, so Markifact is better suited to operational work.
-* **Workflow templates:** cover reports, checks and campaign tasks.
-* **Slack approvals:** request permission before a change.
-* **Execution logs:** document completed actions.
-+ **Flexible processes:** can be adapted to the team's routine.
-+ **No price based on ad spend:** growth in media budget doesn't change the plan.
-+ **Trial credits:** the first workflow can be tested without a card.
-- **Consumption of credits:** frequent reports reduce the monthly allowance.
-- **Setup is your responsibility:** each process needs clear instructions.
-overall: Markifact is suitable for teams that want to replace manual routines with controlled AI workflows. For algorithmic bidding, compare Search Ads 360 or Skai.
-:::
-
-::: tool mango
-best: Small accounts that no longer need an enterprise platform
-Punchy Mango brings campaign management for ten ad platforms into ChatGPT, Claude or Cursor (now Grok Build). It reports spend and results, identifies problems such as rejected ads and creates new campaigns with images or videos.
-It can be sufficient if your Marin account contains only a few standard campaigns. You compare platforms in a chat and approve every change. Plus costs $29 a month for three ad accounts, while Agency covers 25 for $199. The functions are much narrower than Marin's: there are no bidding strategies, forecasts, bulk sheets, dashboards or separate user accounts. Google Ads support is limited to search campaigns.
-* **Cross-platform results:** shows spend, results and cost per result.
-* **Ad production:** creates images, videos and voiceovers.
-* **Daily change limit:** restricts new spend for each account.
-+ **Low fixed cost:** ad spend has no effect on the price.
-+ **Easy introduction:** suited to teams without a PPC specialist.
-+ **Creative included:** new ads can be created in the same chat.
-- **No professional bidding:** large search accounts can't be migrated.
-- **No team administration:** agencies must consider the missing user roles.
-- **Limited history:** results cover up to 90 days.
-overall: Punchy Mango is an option for small advertisers whose requirements have become simpler. Teams with large keyword accounts should choose Optmyzr or Adalysis.
 :::
 
 ## How to migrate from Marin Software

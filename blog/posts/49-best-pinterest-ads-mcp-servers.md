@@ -37,18 +37,111 @@ Every Pinterest ad promotes a Pin. This has a practical consequence: a Pin publi
 
 | Server | Best for | Starting price | Can it create Pins? |
 |---|---|---|---|
+| Punchy Mango | Creating the images and videos | Free, then $29 a month | As part of an ad |
 | Pipeboard | Catalogs and shopping campaigns | Free, then $29.90 a month | Yes |
 | Pinterest MCP server | Trend and keyword research | No price listed | Yes |
 | Porter Metrics | A free start | Free, then $15 per account | Yes |
 | InsightfulPipe | Keywords and audiences | $29.99 a month | With a second server |
 | Markifact | Approved single-image ads | $79 a month | Single images |
-| Punchy Mango | Creating the images and videos | Free, then $29 a month | As part of an ad |
 | Ryze AI | Pins from product pages | $89 a month | Yes |
 | AdKit | Reusing Pins you advertise | $29 a month, billed yearly | No |
 | getmcpads | Self-hosted access | Free | Yes |
 | Two Minute Reports | Reporting on saves | $81 a month, billed yearly | No |
 | Synter | Pinterest within a larger media mix | Free to read, then $20 a month | No |
 | PaidSync | Budget and bid changes | Free, then $25 a month | No |
+
+## Servers for research and creative work
+
+::: tool mango
+best: Small brands that need new Pinterest images or videos
+Punchy Mango is an AI agent for ten ad platforms that works in Claude, ChatGPT and Cursor. It combines campaign management with image, video and voice production, using 29 AI models.
+On Pinterest, it can create campaigns for traffic, awareness or engagement. If you only have a product photo on a white background, you can produce new scenes first, see the cost before you start and use the approved file in a paused campaign. Its account check also finds rejected ads and broken links from the last 90 days. The tallest standard image formats are 4:5 and 9:16, because 2:3 isn't offered. Results cover spend, clicks and cost per result, not saves.
+* **Creative studio:** makes images and videos from a product photo.
+* **Link check:** finds ads that lead to missing pages.
+* **Daily limit:** starts at $50 per ad account and is raised only by you.
++ **Solves a lack of creatives:** no separate image tool is needed.
++ **Approval for every change:** campaigns start paused.
++ **Free test:** 15 monthly tasks are enough to prepare a first campaign.
+- **No shopping functions:** catalogs and customer lists aren't supported.
+- **Basic Pinterest reporting:** no saves, keywords or audience breakdowns.
+overall: Punchy Mango is appropriate for a small product range without ready-made creatives. Stores with a catalog should use Pipeboard.
+:::
+
+::: tool insightfulpipe
+best: Finding seasonal keywords and controlling who can change what
+InsightfulPipe connects AI apps to more than 50 marketing tools. Its Pinterest Ads connection has 29 read actions and 16 write actions and is suited to marketers who want precise control over the AI's access.
+You can look up trending keywords and audience insights, add keywords to an ad group and create visitor or customer list audiences. New campaigns are paused. Edits to active budgets and bids take effect immediately, so turn those actions off for accounts that need a review. Creating Pins and boards uses a separate Pinterest server that's included in the same plan. Starter costs $29.99 a month for eight accounts.
+* **Trend search:** finds keywords before the season starts.
+* **Audience creation:** uses website visitors or customer lists.
+* **Action controls:** allow or block each function per account.
++ **Good research functions:** trends and audience insights come together.
++ **No campaign deletion:** the ads server doesn't offer it.
++ **Room for several accounts:** eight on the smallest plan.
+- **Immediate edits:** active campaigns change without a paused step.
+- **Two servers for the full process:** Pins are handled separately.
+overall: InsightfulPipe is a good option for keyword-led campaigns and mixed permissions. Review the action settings before the first live change.
+:::
+
+::: tool markifact
+best: Turning proven images into ads with an approval step
+Markifact automates marketing work through AI agents, repeatable workflows and MCP. Pinterest is one of more than 50 integrations, next to other ad platforms, analytics tools, spreadsheets and stores.
+Its Pinterest reports include saves, Pin clicks and return on ad spend. You can identify the images with the best results and prepare a single-image ad with a title and link. Nothing is written to Pinterest until you approve the request. The documented creation function covers single images, so it's not suitable for video, carousel or collection campaigns. The Pro plan's 3,000 monthly credits also cover reports.
+* **Pin performance reports:** compare saves, clicks and return.
+* **Image ad creation:** prepares the Pin, text and destination.
+* **Scheduled workflows:** send recurring results by Slack or email.
++ **Mandatory approval:** covers every write action.
++ **Unlimited ad accounts:** useful for agencies.
++ **Automation beyond Pinterest:** the same plan covers other channels.
+- **One creative format:** only single-image ads are described.
+- **High cost for one platform:** $79 a month is hard to justify for Pinterest alone.
+overall: Markifact suits teams with strong product photos and several marketing channels. Advertisers who rely on video should choose Porter or getmcpads.
+:::
+
+::: tool ryze
+best: Creating Pins from existing product pages
+Ryze AI is an AI marketer for ads, SEO and websites. It focuses on Google, Meta, TikTok, LinkedIn and Microsoft and adds Pinterest through its wider set of integrations. You can use it in its own app or connect it to Claude.
+The Pinterest connection has four broad tools: two read data, one writes and one deletes. They cover ads, Pins and boards. You can provide product links and have Pins created, or ask which ad groups to pause. Check approvals before you start, because Ryze's own app begins with approvals skipped, and deleted Pins or boards can't be restored. The Paid Ads plan costs $89 a month with unlimited ad accounts.
+* **Pins from links:** uses product pages as the source.
+* **Board management:** organizes and edits boards from the chat.
+* **Account recommendations:** explain which ad groups need attention.
++ **Organic and paid work:** Pins, boards and ads are covered.
++ **Flat fee:** suitable for agencies with several accounts.
++ **Ads are archived:** the server doesn't delete them.
+- **Risky initial setting:** approvals need to be enabled in the app.
+- **High price for one account:** Pinterest alone won't justify it.
+overall: Ryze AI can save time for agencies that promote many product pages. Set write and delete actions to require approval first.
+:::
+
+::: tool adkit
+best: Teams that already have Pins and want to review ad drafts
+AdKit manages campaigns on nine ad platforms through AI agents. Pinterest is supported as a beta. The product also includes competitor tracking, an ad library and creative tools for other parts of the workflow.
+AdKit can report on Pinterest, pause ads, change budgets, copy ad groups and draft ads from Pins you already advertise. A successful ad group can therefore be copied for another country with a different budget, then checked as a draft. New Pins can't be created yet. You have to enable Advanced Platform Access in the project, and drafts-only mode if a person should always publish.
+* **Draft review:** shows pending ads and edits in AdKit.
+* **Ad group copies:** reuse a working structure for a new audience.
+* **Access levels:** choose reading, drafting or publishing per account.
++ **Suitable for teams:** members are unlimited on both plans.
++ **Low yearly price:** one project costs $29 a month.
++ **Several platforms:** Meta and Google use the same process.
+- **No Pin creation:** new images must be published elsewhere.
+- **Beta status:** functions may still change.
+overall: AdKit works well when a designer publishes Pins and a marketer manages the ads. It's not a complete Pinterest production tool.
+:::
+
+::: tool mcpads
+best: Developers who want organic Pins, ads and catalogs in one server
+getmcpads publishes an open source Pinterest Ads MCP server under the Apache 2.0 license. It runs on your own computer with your own Pinterest credentials. A separate hosted product is available for people who don't want to maintain it.
+The server includes 30 read tools and 34 write tools. Writing is disabled at first, and enabled changes need a confirmation. Recent versions add negative keywords, customer lists, audiences and previews. You can compare organic and paid Pins to decide which content deserves a budget. Installation requires a supported Node.js version, a Pinterest developer app and an access token.
+* **Trend and keyword tools:** support research and targeting.
+* **Catalog access:** covers products as well as campaigns.
+* **Long reports:** split periods above 185 days into several jobs.
+* **Video uploads:** wait until Pinterest has processed the file.
++ **Free and transparent:** you can inspect the code.
++ **Safe starting point:** write access must be enabled.
++ **Long-term analysis:** useful for Pinterest's slow purchase cycle.
+- **Technical installation:** your developer app needs Pinterest's approval.
+- **Local use:** ChatGPT and other web apps need the hosted product.
+overall: getmcpads offers the most depth without a subscription. Choose it only if someone can maintain credentials and updates.
+:::
 
 ## Servers for complete Pinterest campaigns
 
@@ -98,99 +191,6 @@ On Pinterest, it can publish image, carousel or video Pins, create the campaign 
 - **Limited free history:** 30 days is short for Pinterest.
 - **Archiving is permanent:** ask to pause a campaign if you may need it again.
 overall: Porter offers the best free starting point for complete campaigns. Choose Pipeboard if your work depends on product groups.
-:::
-
-## Servers for research and creative work
-
-::: tool insightfulpipe
-best: Finding seasonal keywords and controlling who can change what
-InsightfulPipe connects AI apps to more than 50 marketing tools. Its Pinterest Ads connection has 29 read actions and 16 write actions and is suited to marketers who want precise control over the AI's access.
-You can look up trending keywords and audience insights, add keywords to an ad group and create visitor or customer list audiences. New campaigns are paused. Edits to active budgets and bids take effect immediately, so turn those actions off for accounts that need a review. Creating Pins and boards uses a separate Pinterest server that's included in the same plan. Starter costs $29.99 a month for eight accounts.
-* **Trend search:** finds keywords before the season starts.
-* **Audience creation:** uses website visitors or customer lists.
-* **Action controls:** allow or block each function per account.
-+ **Good research functions:** trends and audience insights come together.
-+ **No campaign deletion:** the ads server doesn't offer it.
-+ **Room for several accounts:** eight on the smallest plan.
-- **Immediate edits:** active campaigns change without a paused step.
-- **Two servers for the full process:** Pins are handled separately.
-overall: InsightfulPipe is a good option for keyword-led campaigns and mixed permissions. Review the action settings before the first live change.
-:::
-
-::: tool markifact
-best: Turning proven images into ads with an approval step
-Markifact automates marketing work through AI agents, repeatable workflows and MCP. Pinterest is one of more than 50 integrations, next to other ad platforms, analytics tools, spreadsheets and stores.
-Its Pinterest reports include saves, Pin clicks and return on ad spend. You can identify the images with the best results and prepare a single-image ad with a title and link. Nothing is written to Pinterest until you approve the request. The documented creation function covers single images, so it's not suitable for video, carousel or collection campaigns. The Pro plan's 3,000 monthly credits also cover reports.
-* **Pin performance reports:** compare saves, clicks and return.
-* **Image ad creation:** prepares the Pin, text and destination.
-* **Scheduled workflows:** send recurring results by Slack or email.
-+ **Mandatory approval:** covers every write action.
-+ **Unlimited ad accounts:** useful for agencies.
-+ **Automation beyond Pinterest:** the same plan covers other channels.
-- **One creative format:** only single-image ads are described.
-- **High cost for one platform:** $79 a month is hard to justify for Pinterest alone.
-overall: Markifact suits teams with strong product photos and several marketing channels. Advertisers who rely on video should choose Porter or getmcpads.
-:::
-
-::: tool mango
-best: Small brands that need new Pinterest images or videos
-Punchy Mango is an AI agent for ten ad platforms that works in Claude, ChatGPT and Cursor. It combines campaign management with image, video and voice production, using 29 AI models.
-On Pinterest, it can create campaigns for traffic, awareness or engagement. If you only have a product photo on a white background, you can produce new scenes first, see the cost before you start and use the approved file in a paused campaign. Its account check also finds rejected ads and broken links from the last 90 days. The tallest standard image formats are 4:5 and 9:16, because 2:3 isn't offered. Results cover spend, clicks and cost per result, not saves.
-* **Creative studio:** makes images and videos from a product photo.
-* **Link check:** finds ads that lead to missing pages.
-* **Daily limit:** starts at $50 per ad account and is raised only by you.
-+ **Solves a lack of creatives:** no separate image tool is needed.
-+ **Approval for every change:** campaigns start paused.
-+ **Free test:** 15 monthly tasks are enough to prepare a first campaign.
-- **No shopping functions:** catalogs and customer lists aren't supported.
-- **Basic Pinterest reporting:** no saves, keywords or audience breakdowns.
-overall: Punchy Mango is appropriate for a small product range without ready-made creatives. Stores with a catalog should use Pipeboard.
-:::
-
-::: tool ryze
-best: Creating Pins from existing product pages
-Ryze AI is an AI marketer for ads, SEO and websites. It focuses on Google, Meta, TikTok, LinkedIn and Microsoft and adds Pinterest through its wider set of integrations. You can use it in its own app or connect it to Claude.
-The Pinterest connection has four broad tools: two read data, one writes and one deletes. They cover ads, Pins and boards. You can provide product links and have Pins created, or ask which ad groups to pause. Check approvals before you start, because Ryze's own app begins with approvals skipped, and deleted Pins or boards can't be restored. The Paid Ads plan costs $89 a month with unlimited ad accounts.
-* **Pins from links:** uses product pages as the source.
-* **Board management:** organizes and edits boards from the chat.
-* **Account recommendations:** explain which ad groups need attention.
-+ **Organic and paid work:** Pins, boards and ads are covered.
-+ **Flat fee:** suitable for agencies with several accounts.
-+ **Ads are archived:** the server doesn't delete them.
-- **Risky initial setting:** approvals need to be enabled in the app.
-- **High price for one account:** Pinterest alone won't justify it.
-overall: Ryze AI can save time for agencies that promote many product pages. Set write and delete actions to require approval first.
-:::
-
-::: tool adkit
-best: Teams that already have Pins and want to review ad drafts
-AdKit manages campaigns on nine ad platforms through AI agents. Pinterest is supported as a beta. The product also includes competitor tracking, an ad library and creative tools for other parts of the workflow.
-AdKit can report on Pinterest, pause ads, change budgets, copy ad groups and draft ads from Pins you already advertise. A successful ad group can therefore be copied for another country with a different budget, then checked as a draft. New Pins can't be created yet. You have to enable Advanced Platform Access in the project, and drafts-only mode if a person should always publish.
-* **Draft review:** shows pending ads and edits in AdKit.
-* **Ad group copies:** reuse a working structure for a new audience.
-* **Access levels:** choose reading, drafting or publishing per account.
-+ **Suitable for teams:** members are unlimited on both plans.
-+ **Low yearly price:** one project costs $29 a month.
-+ **Several platforms:** Meta and Google use the same process.
-- **No Pin creation:** new images must be published elsewhere.
-- **Beta status:** functions may still change.
-overall: AdKit works well when a designer publishes Pins and a marketer manages the ads. It's not a complete Pinterest production tool.
-:::
-
-::: tool mcpads
-best: Developers who want organic Pins, ads and catalogs in one server
-getmcpads publishes an open source Pinterest Ads MCP server under the Apache 2.0 license. It runs on your own computer with your own Pinterest credentials. A separate hosted product is available for people who don't want to maintain it.
-The server includes 30 read tools and 34 write tools. Writing is disabled at first, and enabled changes need a confirmation. Recent versions add negative keywords, customer lists, audiences and previews. You can compare organic and paid Pins to decide which content deserves a budget. Installation requires a supported Node.js version, a Pinterest developer app and an access token.
-* **Trend and keyword tools:** support research and targeting.
-* **Catalog access:** covers products as well as campaigns.
-* **Long reports:** split periods above 185 days into several jobs.
-* **Video uploads:** wait until Pinterest has processed the file.
-+ **Free and transparent:** you can inspect the code.
-+ **Safe starting point:** write access must be enabled.
-+ **Long-term analysis:** useful for Pinterest's slow purchase cycle.
-- **Technical installation:** your developer app needs Pinterest's approval.
-- **Local use:** ChatGPT and other web apps need the hosted product.
-overall: getmcpads offers the most depth without a subscription. Choose it only if someone can maintain credentials and updates.
 :::
 
 ## Servers for reporting and adjustments

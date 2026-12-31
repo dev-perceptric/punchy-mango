@@ -42,9 +42,9 @@ An avatar can't truthfully say that it bought a product or completed a course. U
 
 | Tool | Best for | Starting price | Use in ads |
 |---|---|---|---|
+| Punchy Mango | Short clips from a photo | Free, then $29 a month | Use an approved photo |
 | Zeely | Avatar video and Meta campaign | $59 a month | Designed for ads |
 | JoggAI | Many minutes with your own avatar | Free, then $24 a month billed yearly | Paid plan recommended |
-| Punchy Mango | Short clips from a photo | Free, then $29 a month | Use an approved photo |
 | Argil | Expert videos | $20 a month | Commercial use included |
 | AI Studios | Avatars that hold a product | Free, then $29 a month | Confirm plan rights |
 | Vidnoz | Free avatar tests | Free, then $26.99 a month | Free use with watermark |
@@ -57,6 +57,23 @@ An avatar can't truthfully say that it bought a product or completed a course. U
 ## AI avatar generators designed for ads
 
 These options focus on marketing videos, social media or product demonstrations.
+
+::: tool mango
+best: Creating one short talking clip and preparing the ad in the same chat
+Punchy Mango provides ad creation and campaign management through ChatGPT, Claude and Cursor (now Grok Build). It can turn an uploaded portrait and script into a talking photo with a HeyGen model and add the result to a campaign.
+The price is based on the clip. A video of about nine seconds costs approximately $0.92, and the amount is shown before you confirm. This is useful for a small number of ads, because you don't need a separate avatar subscription. There is no library of presenters and no process for recording a complete digital twin. You need an approved photo or create a new character image first.
+* **Portrait animation:** synchronizes a photo with speech.
+* **Voice options:** support several text-to-speech providers.
+* **Campaign preparation:** adds the clip to a paused ad.
+* **Image generation:** creates a synthetic presenter if needed.
++ **Known clip price:** production costs are visible in advance.
++ **Simple transition to an ad:** no manual download is necessary.
++ **Unused purchased credit remains:** it doesn't expire.
+- **No avatar library:** the process requires more preparation.
+- **No scene editor:** longer videos have to be edited elsewhere.
+- **Not suitable for long presentations:** the cost grows with every clip.
+overall: Punchy Mango fits advertisers who need one or two short videos and a campaign. Choose HeyGen or JoggAI for a personal avatar you'll use every week.
+:::
 
 ::: tool zeely
 best: Small businesses that want an avatar video and a Meta campaign
@@ -88,23 +105,6 @@ Its yearly Starter plan costs the equivalent of $24 a month and includes up to 1
 - **Annual payment:** the lowest price requires a yearly plan.
 - **Complex pricing:** premium functions use credits at different rates.
 overall: JoggAI is a good value for founders and creators who will use their own avatar often. For one short ad, a pay-per-clip option is more economical.
-:::
-
-::: tool mango
-best: Creating one short talking clip and preparing the ad in the same chat
-Punchy Mango provides ad creation and campaign management through ChatGPT, Claude and Cursor (now Grok Build). It can turn an uploaded portrait and script into a talking photo with a HeyGen model and add the result to a campaign.
-The price is based on the clip. A video of about nine seconds costs approximately $0.92, and the amount is shown before you confirm. This is useful for a small number of ads, because you don't need a separate avatar subscription. There is no library of presenters and no process for recording a complete digital twin. You need an approved photo or create a new character image first.
-* **Portrait animation:** synchronizes a photo with speech.
-* **Voice options:** support several text-to-speech providers.
-* **Campaign preparation:** adds the clip to a paused ad.
-* **Image generation:** creates a synthetic presenter if needed.
-+ **Known clip price:** production costs are visible in advance.
-+ **Simple transition to an ad:** no manual download is necessary.
-+ **Unused purchased credit remains:** it doesn't expire.
-- **No avatar library:** the process requires more preparation.
-- **No scene editor:** longer videos have to be edited elsewhere.
-- **Not suitable for long presentations:** the cost grows with every clip.
-overall: Punchy Mango fits advertisers who need one or two short videos and a campaign. Choose HeyGen or JoggAI for a personal avatar you'll use every week.
 :::
 
 ::: tool argil

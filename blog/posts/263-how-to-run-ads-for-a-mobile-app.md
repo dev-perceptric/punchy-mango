@@ -217,6 +217,68 @@ Show 50 participants two versions of the first screenshot and ask which app they
 overall: PickFu is a practical check before you change an important screenshot. Confirm the result with store data later.
 :::
 
+### For Apple campaigns
+
+::: tool mango
+best: Creating Apple search campaigns through a chat
+Punchy Mango is an AI agent for paid ads in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms and can create new App Store search campaigns with an app, keywords and one bid.
+Provide your researched keyword list, countries and budget. The agent shows the settings before it creates a paused campaign. It can later compare spend and results and prepare images or videos for other channels. It doesn't create app install campaigns for Google, Meta or TikTok. Negative keywords and revenue tracking also require other tools, so export subscription data if you want to compare it in the chat.
+* **Campaign creation:** builds App Store search campaigns from instructions.
+* **Performance reports:** summarize the last 90 days or less.
+* **Creative generation:** produces images, videos and voiceovers.
++ **Simple first setup:** no knowledge of the Apple Ads menus is needed.
++ **Clear approval process:** you confirm each change.
++ **Spending limit:** new accounts start at $50 a day.
+- **Apple app campaigns only:** installs on other networks aren't supported.
+- **No revenue connection:** it can't recognize paying customers.
+overall: Punchy Mango is suitable for developers who want assistance with a first Apple campaign. Use Adapty or AppTweak for detailed optimization.
+:::
+
+::: tool appleads
+best: Reaching people who search in the App Store
+Apple Ads is Apple's advertising platform for apps. It offers placements in search results, on the Search and Today tabs and on product pages.
+Search results are the most useful starting point because keywords show clear intent. You set a maximum bid per tap, target countries and a daily budget. The ad uses your store page, and custom product pages can present suitable screenshots for different topics. Review search terms weekly and transfer good ones to exact match. Keep other placements separate, as they reach people at an earlier stage.
+* **Keyword campaigns:** support exact and broad match.
+* **Search Match:** finds additional searches automatically.
+* **Custom product pages:** adapt screenshots to the ad group.
++ **High installation intent:** people are already in the App Store.
++ **Good keyword control:** bids and terms are transparent.
++ **No fixed fee:** you pay for the ads.
+- **No Android reach:** you need a second channel for Google Play.
+- **Limited revenue data:** subscriptions require external tracking.
+overall: Apple Ads should be the first channel for most new iPhone apps. Focus on a small list of relevant keywords.
+:::
+
+::: tool apptweak
+best: Automating bids and comparing organic results
+AppTweak is a platform for app store optimization and Apple Ads. Its Campaign Manager supports reporting, bid rules, custom product page tests and keyword management.
+Rules can lower a bid when the cost per install exceeds a limit. You can also check whether your app already ranks well for a keyword before you raise the ad bid. Campaign Manager is free up to $25,000 in monthly Apple Ads spend and includes 10 rules and one seat. The broader ASO tools cost extra, starting at $79 a month with annual billing.
+* **Automation rules:** adjust campaigns based on results.
+* **Organic comparison:** considers rankings and paid traffic.
+* **AI agents:** answer questions on app pages and ads.
++ **High free spending limit:** covers most small developers.
++ **Less manual bidding:** useful for many keywords.
++ **Room for expansion:** includes extensive market data.
+- **Separate subscriptions:** ads and ASO have different plans.
+- **Sufficient data needed:** rules aren't useful in the first days.
+overall: AppTweak is worthwhile after about a month of campaign data. Beginners should first understand their manual results.
+:::
+
+::: tool aisfapple
+best: Developers who want open-source access to Apple Ads
+The Apple Ads MCP by AI Shopping Feeds is a free server that connects Apple Ads with local AI applications such as Claude Desktop, Cursor or Codex. It contains 89 tools for reports and campaign changes.
+You can request poor keywords, search terms and impression share or prepare new campaigns. Safety functions include dry runs, limits for bid increases, confirmation for major actions and an audit log. A read-only mode is useful for the first weeks. You need your own Apple Ads API credentials and have to maintain the server. The project uses Apple's current Platform API.
+* **Broad API access:** covers campaigns, keywords, ads and reports.
+* **Read-only mode:** prevents account changes.
+* **Negative keywords:** can be managed directly.
++ **Free and open source:** no subscription is required.
++ **Detailed safety settings:** reduce the risk of incorrect actions.
++ **Suitable for automation:** works with developer tools.
+- **Local setup only:** it isn't ready for ChatGPT or the Claude website.
+- **No commercial support:** you handle updates and errors.
+overall: This server is a strong option for technical teams. Developers who don't want to maintain software should use Apple Ads or a hosted tool.
+:::
+
 ### For revenue and attribution
 
 ::: tool revenuecat
@@ -264,68 +326,6 @@ You need it when more than one network contributes to installs. The platform app
 - **Technical setup:** the SDK and events need planning.
 - **Unnecessary for one channel:** a subscription tool may be enough.
 overall: Singular becomes important when you add Meta, Google or TikTok to Apple Ads. Prepare the integration a few weeks earlier.
-:::
-
-### For Apple campaigns
-
-::: tool appleads
-best: Reaching people who search in the App Store
-Apple Ads is Apple's advertising platform for apps. It offers placements in search results, on the Search and Today tabs and on product pages.
-Search results are the most useful starting point because keywords show clear intent. You set a maximum bid per tap, target countries and a daily budget. The ad uses your store page, and custom product pages can present suitable screenshots for different topics. Review search terms weekly and transfer good ones to exact match. Keep other placements separate, as they reach people at an earlier stage.
-* **Keyword campaigns:** support exact and broad match.
-* **Search Match:** finds additional searches automatically.
-* **Custom product pages:** adapt screenshots to the ad group.
-+ **High installation intent:** people are already in the App Store.
-+ **Good keyword control:** bids and terms are transparent.
-+ **No fixed fee:** you pay for the ads.
-- **No Android reach:** you need a second channel for Google Play.
-- **Limited revenue data:** subscriptions require external tracking.
-overall: Apple Ads should be the first channel for most new iPhone apps. Focus on a small list of relevant keywords.
-:::
-
-::: tool apptweak
-best: Automating bids and comparing organic results
-AppTweak is a platform for app store optimization and Apple Ads. Its Campaign Manager supports reporting, bid rules, custom product page tests and keyword management.
-Rules can lower a bid when the cost per install exceeds a limit. You can also check whether your app already ranks well for a keyword before you raise the ad bid. Campaign Manager is free up to $25,000 in monthly Apple Ads spend and includes 10 rules and one seat. The broader ASO tools cost extra, starting at $79 a month with annual billing.
-* **Automation rules:** adjust campaigns based on results.
-* **Organic comparison:** considers rankings and paid traffic.
-* **AI agents:** answer questions on app pages and ads.
-+ **High free spending limit:** covers most small developers.
-+ **Less manual bidding:** useful for many keywords.
-+ **Room for expansion:** includes extensive market data.
-- **Separate subscriptions:** ads and ASO have different plans.
-- **Sufficient data needed:** rules aren't useful in the first days.
-overall: AppTweak is worthwhile after about a month of campaign data. Beginners should first understand their manual results.
-:::
-
-::: tool mango
-best: Creating Apple search campaigns through a chat
-Punchy Mango is an AI agent for paid ads in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms and can create new App Store search campaigns with an app, keywords and one bid.
-Provide your researched keyword list, countries and budget. The agent shows the settings before it creates a paused campaign. It can later compare spend and results and prepare images or videos for other channels. It doesn't create app install campaigns for Google, Meta or TikTok. Negative keywords and revenue tracking also require other tools, so export subscription data if you want to compare it in the chat.
-* **Campaign creation:** builds App Store search campaigns from instructions.
-* **Performance reports:** summarize the last 90 days or less.
-* **Creative generation:** produces images, videos and voiceovers.
-+ **Simple first setup:** no knowledge of the Apple Ads menus is needed.
-+ **Clear approval process:** you confirm each change.
-+ **Spending limit:** new accounts start at $50 a day.
-- **Apple app campaigns only:** installs on other networks aren't supported.
-- **No revenue connection:** it can't recognize paying customers.
-overall: Punchy Mango is suitable for developers who want assistance with a first Apple campaign. Use Adapty or AppTweak for detailed optimization.
-:::
-
-::: tool aisfapple
-best: Developers who want open-source access to Apple Ads
-The Apple Ads MCP by AI Shopping Feeds is a free server that connects Apple Ads with local AI applications such as Claude Desktop, Cursor or Codex. It contains 89 tools for reports and campaign changes.
-You can request poor keywords, search terms and impression share or prepare new campaigns. Safety functions include dry runs, limits for bid increases, confirmation for major actions and an audit log. A read-only mode is useful for the first weeks. You need your own Apple Ads API credentials and have to maintain the server. The project uses Apple's current Platform API.
-* **Broad API access:** covers campaigns, keywords, ads and reports.
-* **Read-only mode:** prevents account changes.
-* **Negative keywords:** can be managed directly.
-+ **Free and open source:** no subscription is required.
-+ **Detailed safety settings:** reduce the risk of incorrect actions.
-+ **Suitable for automation:** works with developer tools.
-- **Local setup only:** it isn't ready for ChatGPT or the Claude website.
-- **No commercial support:** you handle updates and errors.
-overall: This server is a strong option for technical teams. Developers who don't want to maintain software should use Apple Ads or a hosted tool.
 :::
 
 ### For other channels and creatives

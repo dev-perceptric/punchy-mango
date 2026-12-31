@@ -34,8 +34,8 @@ Compare each result with the physical product before publishing it. Check the sh
 | Claid | Photo correction and series | $9 a month | $0.07 for an AI photoshoot |
 | Caspa | People using a product | $59 a month | $0.24 in 2K |
 | Flair | Manual scene layout | Free, then $8 a month | $0.33 on Pro+ |
-| Pixelcut | Small editing tasks | Free, then $10 a month | Depends on the model |
 | Punchy Mango | Photo to paused ad | Free, then $29 a month | About $0.10 with a product photo |
+| Pixelcut | Small editing tasks | Free, then $10 a month | Depends on the model |
 | Botika | Fashion collections | $20 a month, billed yearly | $0.70 in 2K |
 | Modelia | Monthly fashion production | Free, then €30 a month | €0.60 |
 | Soona | Real studio photography | $149 per shoot | $39 plus the studio fee |
@@ -135,20 +135,6 @@ overall: Flair is appropriate for designers who want control over every object. 
 
 These two products cover a wider process than scene generation alone.
 
-::: tool pixelcut
-best: Making small corrections and exporting without a watermark
-Pixelcut is an image and video platform for sellers. It includes background removal, object erasing, image enlargement, product scenes and a selection of third-party AI models. It's available on phones and in browsers.
-Its Product Studio treats the uploaded item as the fixed part of the image and builds studio, lifestyle or model scenes around it. It's also useful for removing a price sticker, extending a background or improving resolution. The free plan exports without a watermark. Pro costs $10 a month with 600 credits and includes the commercial license and three team members. Photoroom has a clearer focus on consistent store images.
-* **Product Studio:** creates several scene types from one upload.
-* **Object eraser:** removes small distractions from a photo.
-* **Upscaler:** increases the size of finished images.
-+ **Three users on Pro:** inexpensive for a small team.
-+ **Many correction tools:** reduces the need for a separate editor.
-- **Commercial rights on Pro:** don't assume that the free version is sufficient for ads.
-- **Variable credit costs:** the number of images depends on the selected model.
-overall: Pixelcut is a versatile, inexpensive editor for frequent small tasks. For uniform catalog photos, Photoroom or Claid is a stronger choice.
-:::
-
 ::: tool mango
 best: Creating a product image and using it in a paused ad
 Punchy Mango adds advertising functions to ChatGPT, Claude and Cursor (now Grok Build). It can generate images from product photos and manage campaigns on ten platforms, including Meta, Google and Pinterest.
@@ -161,6 +147,20 @@ You upload a photo, describe the setting and receive a price before generation. 
 - **No scene templates:** you have to describe the desired result.
 - **Unsuitable for large batches:** hundreds of products need a catalog tool.
 overall: Punchy Mango is useful if the photo is part of a wider ad process. If you only need product images, Photoroom or Claid provides better editing controls.
+:::
+
+::: tool pixelcut
+best: Making small corrections and exporting without a watermark
+Pixelcut is an image and video platform for sellers. It includes background removal, object erasing, image enlargement, product scenes and a selection of third-party AI models. It's available on phones and in browsers.
+Its Product Studio treats the uploaded item as the fixed part of the image and builds studio, lifestyle or model scenes around it. It's also useful for removing a price sticker, extending a background or improving resolution. The free plan exports without a watermark. Pro costs $10 a month with 600 credits and includes the commercial license and three team members. Photoroom has a clearer focus on consistent store images.
+* **Product Studio:** creates several scene types from one upload.
+* **Object eraser:** removes small distractions from a photo.
+* **Upscaler:** increases the size of finished images.
++ **Three users on Pro:** inexpensive for a small team.
++ **Many correction tools:** reduces the need for a separate editor.
+- **Commercial rights on Pro:** don't assume that the free version is sufficient for ads.
+- **Variable credit costs:** the number of images depends on the selected model.
+overall: Pixelcut is a versatile, inexpensive editor for frequent small tasks. For uniform catalog photos, Photoroom or Claid is a stronger choice.
 :::
 
 ## For clothing

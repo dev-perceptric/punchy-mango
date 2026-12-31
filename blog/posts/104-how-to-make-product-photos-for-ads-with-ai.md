@@ -162,13 +162,13 @@ Test three different products first. Include one with a difficult material or an
 | Photoroom | Clean images in batches | $12.99 a month | Preparation |
 | Claid | Restoring weak photos | $9 a month | Preparation |
 | Pixelcut | Small corrections | Free, then $10 a month | Preparation |
+| Punchy Mango | From photo to ad | Free, then $29 a month | Ad creation |
 | Pebblely | Simple themed scenes | $9 a month | Scene |
 | Flair | Controlled layouts | Free, then $8 a month | Scene |
 | Google Product Studio | Merchant Center users | Free | Scene |
 | Asset Studio | Google Ads accounts | Free | Scene |
 | Caspa | People and lifestyle scenes | $59 a month | Product in use |
 | Soona | Real studio photos | $149 per shoot | Product in use |
-| Punchy Mango | From photo to ad | Free, then $29 a month | Ad creation |
 | Pomelli | Images in a brand style | Free | Scene |
 | Confect | Large catalogs | $299 a month | Ad creation |
 
@@ -214,6 +214,36 @@ It's practical for the corrections in step 3. You can remove a price tag, extend
 - **License depends on the plan:** check commercial rights before publication.
 - **Extensive menu:** the right function can take time to find.
 overall: Pixelcut fits sellers who need many quick corrections. If you process a standardized catalog, Photoroom is more focused.
+:::
+
+## For turning product photos into ads
+
+::: tool mango
+best: Moving from a reference photo to a prepared ad
+Punchy Mango is available in ChatGPT, Claude and Cursor (now Grok Build). It gives an AI assistant tools to create ad images and manage campaigns on platforms such as Meta, Pinterest and Google.
+Paste the product description from step 2, attach reference photos and approve the displayed generation price. Some models accept up to ten references. Background removal costs $0.03 and sharpening costs $0.24. An approved photo can then be placed in a paused campaign. The tool doesn't have batch processing for a large catalog, unlike Photoroom or Confect.
+* **Reference-based generation:** uses several views of the same product.
+* **Background removal and sharpening:** prepares files for ads.
+* **Campaign setup:** connects the finished photo with text and audience settings.
++ **One process for photo and ad:** fewer files have to be transferred.
++ **Transparent generation costs:** the price is stated beforehand.
+- **Text-based control only:** objects can't be moved on a canvas.
+- **One product at a time:** large series take longer.
+overall: Punchy Mango suits businesses that need a few images for an immediate campaign. A large online store should use a batch tool.
+:::
+
+::: tool confect
+best: Applying a consistent design to hundreds of catalog products
+Confect creates dynamic catalog ads from a product feed. It adds prices, labels and brand elements to existing photos and supports Meta, TikTok, Pinterest and other channels.
+It becomes relevant after the image review, when a whole range is ready for advertising. A design can be assigned by product group and scheduled for a promotion. Changes in the feed update the ad. Local costs $299 a month for one market and up to 3,000 products, with a 30-day trial. Confect doesn't replace good source photos, so prepare them in Photoroom or Claid first.
+* **Dynamic templates:** apply feed information to every ad.
+* **Scheduling:** activates seasonal designs for a defined period.
+* **Product rules:** show different layouts for selected categories.
++ **Efficient for large catalogs:** no manual design is needed for each item.
++ **Current prices:** product data is updated automatically.
+- **Expensive for small ranges:** a few products don't require the system.
+- **Source photo quality remains visible:** poor images need correction beforehand.
+overall: Confect is intended for stores with a well-maintained catalog. For fewer than 20 products, individual ads are normally sufficient.
 :::
 
 ## For generating backgrounds and scenes
@@ -316,36 +346,6 @@ This is the reliable option for step 5 when fit, texture or operation has to be 
 - **Higher production cost:** additional services are priced separately.
 - **Lead time:** shipping and planning are necessary.
 overall: Soona is appropriate for an important or high-priced product. For routine background changes, it isn't cost-effective.
-:::
-
-## For turning product photos into ads
-
-::: tool mango
-best: Moving from a reference photo to a prepared ad
-Punchy Mango is available in ChatGPT, Claude and Cursor (now Grok Build). It gives an AI assistant tools to create ad images and manage campaigns on platforms such as Meta, Pinterest and Google.
-Paste the product description from step 2, attach reference photos and approve the displayed generation price. Some models accept up to ten references. Background removal costs $0.03 and sharpening costs $0.24. An approved photo can then be placed in a paused campaign. The tool doesn't have batch processing for a large catalog, unlike Photoroom or Confect.
-* **Reference-based generation:** uses several views of the same product.
-* **Background removal and sharpening:** prepares files for ads.
-* **Campaign setup:** connects the finished photo with text and audience settings.
-+ **One process for photo and ad:** fewer files have to be transferred.
-+ **Transparent generation costs:** the price is stated beforehand.
-- **Text-based control only:** objects can't be moved on a canvas.
-- **One product at a time:** large series take longer.
-overall: Punchy Mango suits businesses that need a few images for an immediate campaign. A large online store should use a batch tool.
-:::
-
-::: tool confect
-best: Applying a consistent design to hundreds of catalog products
-Confect creates dynamic catalog ads from a product feed. It adds prices, labels and brand elements to existing photos and supports Meta, TikTok, Pinterest and other channels.
-It becomes relevant after the image review, when a whole range is ready for advertising. A design can be assigned by product group and scheduled for a promotion. Changes in the feed update the ad. Local costs $299 a month for one market and up to 3,000 products, with a 30-day trial. Confect doesn't replace good source photos, so prepare them in Photoroom or Claid first.
-* **Dynamic templates:** apply feed information to every ad.
-* **Scheduling:** activates seasonal designs for a defined period.
-* **Product rules:** show different layouts for selected categories.
-+ **Efficient for large catalogs:** no manual design is needed for each item.
-+ **Current prices:** product data is updated automatically.
-- **Expensive for small ranges:** a few products don't require the system.
-- **Source photo quality remains visible:** poor images need correction beforehand.
-overall: Confect is intended for stores with a well-maintained catalog. For fewer than 20 products, individual ads are normally sufficient.
 :::
 
 ## Which tool should you use first?

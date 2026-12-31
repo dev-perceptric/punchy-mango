@@ -44,6 +44,7 @@ A delivery statement such as "Arrives in 9 to 14 days" may reduce the conversion
 
 | Tool | Best for | Regular starting price | Area |
 |---|---|---|---|
+| Punchy Mango | Small product tests by chat | Free, then $29 a month | Campaigns |
 | Meta Ad Library | Checking active ads | Free | Research |
 | WinningHunter | Ads and store research | $49 a month | Research |
 | Dropship.io | Store and sales tracking | $39 a month | Research |
@@ -52,10 +53,39 @@ A delivery statement such as "Arrives in 9 to 14 days" may reduce the conversion
 | Photoroom | Images from a product sample | $12.99 a month | Creative |
 | Creatify | Video drafts from product links | $15 a month | Creative |
 | Meta Ads Manager | Facebook and Instagram sales | Ad spend only | Campaigns |
-| Punchy Mango | Small product tests by chat | Free, then $29 a month | Campaigns |
 | CommentGuard | Shipping questions and spam | $29 a month | Support |
 | Loox | Photo and video reviews | Free, then $49.99 a month | Reviews |
 | TrueProfit | Net profit for Shopify | $35 a month | Reporting |
+
+## Campaigns
+
+::: tool mango
+best: Running a few controlled product tests from one chat
+Punchy Mango brings ad management into ChatGPT, Claude or Cursor (now Grok Build). It creates ads, sets up campaigns and analyzes results on ten advertising platforms.
+For a store with one to five products, you can describe the offer, choose or generate a visual and create a paused campaign. The agent can later compare spend, purchases and cost by ad and identify broken links or rejected ads. The daily limit begins at $50 for each account, and only the owner can raise it. Punchy Mango doesn't support product catalogs and doesn't know supplier costs or refunds.
+* **Campaign preparation:** combines product link, creative and budget.
+* **Ad generation:** creates images and videos at a price shown in advance.
+* **Account checks:** find tracking problems, waste and inactive links.
++ **Fixed subscription:** software cost doesn't rise with ad spend.
++ **Controlled launch:** you confirm every campaign and change.
+- **No catalog ads:** large product ranges need another tool.
+- **No net profit data:** add refunds and product costs separately.
+overall: Punchy Mango suits small stores that want to test a limited number of products. For larger catalogs, use Meta or Google directly.
+:::
+
+::: tool metaads
+best: Testing products people don't actively search for
+Meta Ads Manager creates campaigns for Facebook and Instagram. It's particularly relevant for visual products that customers discover while browsing.
+Use a sales objective with purchase tracking and test a few clearly different ads. Meta can find potential buyers from broad targeting, but it needs enough conversion data. Don't judge a $44 product after $18 in ad spend. At the same time, define a maximum test cost before launch. Include the correct delivery time in the ad or prominently on the product page, because poor feedback can affect future delivery.
+* **Sales campaigns:** optimize for purchases in your store.
+* **Broad targeting:** uses conversion signals to find buyers.
+* **Creative testing:** compares different demonstrations and offers.
++ **Good for impulse purchases:** images and videos can create demand.
++ **No software fee:** the complete platform is available to every advertiser.
+- **Sensitive to customer feedback:** fulfillment problems can reduce reach.
+- **Requires a sufficient test budget:** individual sales aren't a stable result.
+overall: Meta is a suitable first channel for many consumer products. If people already search for the exact item, compare it with Google Shopping.
+:::
 
 ## Product research
 
@@ -159,36 +189,6 @@ Upload your own clips and create versions that focus on different uses or buyer 
 - **Supplier images remain generic:** weak source material leads to similar ads.
 - **Limited credits:** frequent product changes increase the cost.
 overall: Creatify is useful in the test phase. Once a product sells reliably, add real demonstrations and customer videos.
-:::
-
-## Campaigns
-
-::: tool metaads
-best: Testing products people don't actively search for
-Meta Ads Manager creates campaigns for Facebook and Instagram. It's particularly relevant for visual products that customers discover while browsing.
-Use a sales objective with purchase tracking and test a few clearly different ads. Meta can find potential buyers from broad targeting, but it needs enough conversion data. Don't judge a $44 product after $18 in ad spend. At the same time, define a maximum test cost before launch. Include the correct delivery time in the ad or prominently on the product page, because poor feedback can affect future delivery.
-* **Sales campaigns:** optimize for purchases in your store.
-* **Broad targeting:** uses conversion signals to find buyers.
-* **Creative testing:** compares different demonstrations and offers.
-+ **Good for impulse purchases:** images and videos can create demand.
-+ **No software fee:** the complete platform is available to every advertiser.
-- **Sensitive to customer feedback:** fulfillment problems can reduce reach.
-- **Requires a sufficient test budget:** individual sales aren't a stable result.
-overall: Meta is a suitable first channel for many consumer products. If people already search for the exact item, compare it with Google Shopping.
-:::
-
-::: tool mango
-best: Running a few controlled product tests from one chat
-Punchy Mango brings ad management into ChatGPT, Claude or Cursor (now Grok Build). It creates ads, sets up campaigns and analyzes results on ten advertising platforms.
-For a store with one to five products, you can describe the offer, choose or generate a visual and create a paused campaign. The agent can later compare spend, purchases and cost by ad and identify broken links or rejected ads. The daily limit begins at $50 for each account, and only the owner can raise it. Punchy Mango doesn't support product catalogs and doesn't know supplier costs or refunds.
-* **Campaign preparation:** combines product link, creative and budget.
-* **Ad generation:** creates images and videos at a price shown in advance.
-* **Account checks:** find tracking problems, waste and inactive links.
-+ **Fixed subscription:** software cost doesn't rise with ad spend.
-+ **Controlled launch:** you confirm every campaign and change.
-- **No catalog ads:** large product ranges need another tool.
-- **No net profit data:** add refunds and product costs separately.
-overall: Punchy Mango suits small stores that want to test a limited number of products. For larger catalogs, use Meta or Google directly.
 :::
 
 ## Support, reviews and profit

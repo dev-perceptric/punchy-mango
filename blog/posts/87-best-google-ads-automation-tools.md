@@ -36,6 +36,7 @@ Before you automate it, check your conversion tracking. If a page view is counte
 
 | Tool | Automates | Starting price | Approval or control |
 |---|---|---|---|
+| Punchy Mango | Account checks and fixes on request | Free, then $29 a month | Every change needs approval |
 | Google Ads | Bids, rules and scripts | No fee | Your settings |
 | Birch | Multi-condition rules | $99 a month for rules | Your rules |
 | Optmyzr | Complex account workflows | $209 a month, billed yearly | Preview or schedule |
@@ -48,7 +49,57 @@ Before you automate it, check your conversion tracking. If a page view is counte
 | Zapier | Lead and conversion data | Free, then $19.99 a month | Your workflow |
 | ClickCease | Click fraud protection | $149 a month | Automatic |
 | groas | Complete campaigns | $10 in credits | Optional autopilot |
-| Punchy Mango | Account checks and fixes on request | Free, then $29 a month | Every change needs approval |
+
+## Tools for leads and complete campaigns
+
+::: tool mango
+best: Finding and correcting account problems on request
+Punchy Mango is an AI agent for paid ads in ChatGPT, Claude and Cursor (now Grok Build). It connects Google Ads and nine other platforms, including Meta, Microsoft and LinkedIn.
+It isn't automation in the same sense as the other products, because it doesn't monitor the account between requests. When you ask for a check, it looks for rejected ads, broken links, tracking problems and spend without results, and prepares a correction. You approve each change individually. It can also create paused Google search campaigns. Negative keywords, search term reports, bid strategies and scheduled rules aren't available, so it complements a specialized tool.
+* **Account check:** reviews delivery, links, tracking and wasted spend.
+* **Prepared fixes:** explain the change before you confirm it.
+* **Search campaign setup:** creates ad groups, keywords and ads from a brief.
+* **Cross-platform results:** summarizes up to 90 days of performance.
++ **Low risk of unwanted changes:** nothing is applied without approval.
++ **Several platforms in one check:** useful for small teams.
++ **Free plan:** includes one ad account and 15 tasks a month.
+- **No continuous work:** you need to start every check.
+- **Search only on Google:** Performance Max, Shopping and Display campaigns can't be created.
+- **No live ad text edits:** existing Google ad copy can't be changed.
+overall: Punchy Mango is helpful for owners who want guided account checks and final control. It isn't suitable as your only tool for ongoing automation.
+:::
+
+::: tool zapier
+best: Lead generation companies that close sales outside the website
+Zapier connects more than 10,000 apps, including Google Ads, CRMs, spreadsheets and form tools. You create automated workflows without code or describe them to an AI assistant.
+For Google Ads, the most valuable use is offline conversion tracking. When a lead becomes a customer in your CRM, a workflow can send the sale and its value back to Google. Smart Bidding then has better information than a form submission. The setup requires you to approve Zapier as a data partner and activate enhanced conversions for leads. The free plan includes 100 tasks a month and two-step workflows. Professional starts at $19.99 a month, billed yearly, with 750 tasks.
+* **Offline conversions:** send qualified leads or sales to Google Ads.
+* **Lead transfer:** adds new contacts to a CRM or spreadsheet.
+* **Customer Match:** updates contact lists used for targeting.
+* **Notifications:** inform the sales team about new inquiries.
++ **Improves bidding data:** Google can optimize for customers with value.
++ **Large app directory:** works with most common CRMs.
++ **Free test:** a simple workflow can be tried without a subscription.
+- **Technical details matter:** missing click or contact data prevents a match.
+- **Success messages can mislead:** a completed workflow doesn't confirm that Google matched the lead.
+overall: Zapier should be a priority if you sell by phone, quote or appointment. Stores that already track purchases online don't need it for conversions.
+:::
+
+::: tool groas
+best: Advertisers who want an AI agent to run whole campaigns
+groas connects AI assistants with Google, Microsoft, Meta, Snapchat, LinkedIn and ChatGPT Ads. It also covers websites, search optimization and competitor research.
+It can create and manage Search, Performance Max and Demand Gen campaigns. Autopilot is off by default. If you activate it, you define a goal and budget, and groas adjusts the campaign within your rules. Each action appears in a change log with an explanation, and supported edits can be undone. Pricing is usage-based: $10 buys 100 credits, and the cost appears before a job. A managed service starts at $3,000 a month.
+* **Campaign autopilot:** adjusts search terms, ads and budgets.
+* **Change log:** documents actions and reasons.
+* **Competitor data:** analyzes ads and landing pages.
+* **Unlimited access:** accounts, brands and users aren't limited.
++ **Broadest automation here:** covers creation as well as maintenance.
++ **No fixed fee:** suitable for irregular use.
++ **Reversible edits:** many mistakes can be corrected quickly.
+- **Less direct control:** continuous changes require clear goals and regular review.
+- **Variable cost:** heavy use is harder to budget.
+overall: groas suits experienced advertisers who can judge automated decisions. Begin with a small campaign and compare it with your current results.
+:::
 
 ## Tools for rules and account maintenance
 
@@ -217,57 +268,6 @@ The Labelizer places products in groups according to clicks and sales. Its group
 - **Segmentation requires Pro:** the €29 plan mainly covers the shopping service.
 - **Product transition:** new customers are directed to Channable.
 overall: Producthero is attractive for European stores with large catalogs. Stores elsewhere should begin with DataFeedWatch.
-:::
-
-## Tools for leads and complete campaigns
-
-::: tool zapier
-best: Lead generation companies that close sales outside the website
-Zapier connects more than 10,000 apps, including Google Ads, CRMs, spreadsheets and form tools. You create automated workflows without code or describe them to an AI assistant.
-For Google Ads, the most valuable use is offline conversion tracking. When a lead becomes a customer in your CRM, a workflow can send the sale and its value back to Google. Smart Bidding then has better information than a form submission. The setup requires you to approve Zapier as a data partner and activate enhanced conversions for leads. The free plan includes 100 tasks a month and two-step workflows. Professional starts at $19.99 a month, billed yearly, with 750 tasks.
-* **Offline conversions:** send qualified leads or sales to Google Ads.
-* **Lead transfer:** adds new contacts to a CRM or spreadsheet.
-* **Customer Match:** updates contact lists used for targeting.
-* **Notifications:** inform the sales team about new inquiries.
-+ **Improves bidding data:** Google can optimize for customers with value.
-+ **Large app directory:** works with most common CRMs.
-+ **Free test:** a simple workflow can be tried without a subscription.
-- **Technical details matter:** missing click or contact data prevents a match.
-- **Success messages can mislead:** a completed workflow doesn't confirm that Google matched the lead.
-overall: Zapier should be a priority if you sell by phone, quote or appointment. Stores that already track purchases online don't need it for conversions.
-:::
-
-::: tool groas
-best: Advertisers who want an AI agent to run whole campaigns
-groas connects AI assistants with Google, Microsoft, Meta, Snapchat, LinkedIn and ChatGPT Ads. It also covers websites, search optimization and competitor research.
-It can create and manage Search, Performance Max and Demand Gen campaigns. Autopilot is off by default. If you activate it, you define a goal and budget, and groas adjusts the campaign within your rules. Each action appears in a change log with an explanation, and supported edits can be undone. Pricing is usage-based: $10 buys 100 credits, and the cost appears before a job. A managed service starts at $3,000 a month.
-* **Campaign autopilot:** adjusts search terms, ads and budgets.
-* **Change log:** documents actions and reasons.
-* **Competitor data:** analyzes ads and landing pages.
-* **Unlimited access:** accounts, brands and users aren't limited.
-+ **Broadest automation here:** covers creation as well as maintenance.
-+ **No fixed fee:** suitable for irregular use.
-+ **Reversible edits:** many mistakes can be corrected quickly.
-- **Less direct control:** continuous changes require clear goals and regular review.
-- **Variable cost:** heavy use is harder to budget.
-overall: groas suits experienced advertisers who can judge automated decisions. Begin with a small campaign and compare it with your current results.
-:::
-
-::: tool mango
-best: Finding and correcting account problems on request
-Punchy Mango is an AI agent for paid ads in ChatGPT, Claude and Cursor (now Grok Build). It connects Google Ads and nine other platforms, including Meta, Microsoft and LinkedIn.
-It isn't automation in the same sense as the other products, because it doesn't monitor the account between requests. When you ask for a check, it looks for rejected ads, broken links, tracking problems and spend without results, and prepares a correction. You approve each change individually. It can also create paused Google search campaigns. Negative keywords, search term reports, bid strategies and scheduled rules aren't available, so it complements a specialized tool.
-* **Account check:** reviews delivery, links, tracking and wasted spend.
-* **Prepared fixes:** explain the change before you confirm it.
-* **Search campaign setup:** creates ad groups, keywords and ads from a brief.
-* **Cross-platform results:** summarizes up to 90 days of performance.
-+ **Low risk of unwanted changes:** nothing is applied without approval.
-+ **Several platforms in one check:** useful for small teams.
-+ **Free plan:** includes one ad account and 15 tasks a month.
-- **No continuous work:** you need to start every check.
-- **Search only on Google:** Performance Max, Shopping and Display campaigns can't be created.
-- **No live ad text edits:** existing Google ad copy can't be changed.
-overall: Punchy Mango is helpful for owners who want guided account checks and final control. It isn't suitable as your only tool for ongoing automation.
 :::
 
 ## Which Google Ads automation tool should you choose?

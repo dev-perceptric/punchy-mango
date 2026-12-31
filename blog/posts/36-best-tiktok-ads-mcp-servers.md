@@ -35,12 +35,12 @@ The servers on this list fall into two groups. Some only read data. Others can a
 
 | Server | Best for | Starting price | Smart+ campaigns |
 |---|---|---|---|
+| Punchy Mango | Advertisers without a video | Free, then $29 a month | Sales and leads |
 | TikTok for Business | TikTok-only advertisers | No price listed | Yes |
 | AdsMCP | Online stores on TikTok | $29 a month, read-only | On the $79 plan |
 | Pipeboard | High creative volume | Free, then $29.90 a month | Yes |
 | Markifact | Spark Ads from organic posts | $79 a month | Yes |
 | Opus Growth | Limits on budget increases | $49 a month | Conversions, leads and apps |
-| Punchy Mango | Advertisers without a video | Free, then $29 a month | Sales and leads |
 | AdKit | Team review of drafts | $29 a month, billed yearly | Not documented |
 | Adspirer | Video checks and fatigue | Free, then $49 a month | Not documented |
 | NotFair | Testing on a free plan | Free, then $99 a month | Not documented |
@@ -49,47 +49,26 @@ The servers on this list fall into two groups. Some only read data. Others can a
 | Windsor.ai | Low-cost reporting | Free, then $23 a month | No new ones |
 | TikTok Ads MCP by ysntony | Self-hosted, read-only access | Free | Read-only |
 
-## Servers built only for TikTok
-
-These two don't connect other ad platforms, but they cover TikTok's functions in the most detail.
-
-::: tool tiktokmcp
-best: Businesses that advertise mainly or only on TikTok
-The TikTok for Business MCP server is TikTok's official connection for AI assistants. It covers campaign management, bidding, reports, audiences, creatives and catalogs, and it has a verified listing in Claude's marketplace. Other compatible apps can connect through a server address. You sign in with a TikTok for Business login and don't need a developer account.
-TikTok offers two addresses. The layered version starts with about 40 tools and loads others when a request needs them, while the flat version provides around 400 at once. For most users, the layered one is easier for the assistant to work with. Smart+ is supported, and new TikTok features should reach this server early. We found no approval step or spending limit in its documentation, so set your AI app to ask before every tool that writes.
-* **Campaign and bid management:** creates and edits campaigns, including Smart+ ads.
-* **Catalog tools:** read and manage product feeds, product sets and catalog videos.
-* **Integrated reports:** return results by campaign, audience and video.
-* **Two server versions:** let you choose how many tools the assistant sees.
-+ **Direct connection:** no additional company stores or processes your TikTok data.
-+ **Widest function set:** around 400 tools, more than any other server listed here.
-+ **Simple access:** no developer app or API key is required.
-- **No built-in safeguards described:** approvals depend on your AI app.
-- **TikTok only:** comparisons with Meta or Google need a second tool.
-- **Authorization expires:** you have to sign in again every 30 days.
-overall: Start with TikTok's server if it's your main channel and you're comfortable with setting permissions yourself. Teams that need drafts, spending limits or several platforms should choose another option.
-:::
-
-::: tool adsmcp
-best: Online stores that spend most of their budget on TikTok
-AdsMCP is a hosted server for TikTok Ads that works with Claude, ChatGPT and Codex. It provides 245 tools approved by TikTok for its app, of which 121 only read data. They cover campaigns, catalog ads, audiences, comment moderation, pixels, automated rules and offline events.
-Its focus is on finding out why revenue changed. You can compare TikTok's reported purchases with Shopify orders and Google Analytics sessions that you provide, which helps to separate a tracking problem from a weak campaign. The plan determines what the assistant may do. The trial and the $29 Starter plan are read-only. The $79 Pro plan adds 124 writing tools for budgets, Smart+, GMV Max and audiences, and these stay off until the account owner enables them.
-* **Attribution check:** compares TikTok purchases with store orders and sessions.
-* **Catalog ads:** 42 tools for product feeds and dynamic ads.
-* **Comment moderation:** reads and manages comments on ads.
-* **GMV Max and Smart+:** campaign management for TikTok Shop and automated sales campaigns.
-+ **Write access is opt-in:** you can evaluate the reports without risk of a change.
-+ **Built for stores:** catalog, pixel and order questions are covered in one tool.
-+ **Trial without a card:** 14 days on one ad account.
-- **Starter can't edit:** managing campaigns costs $79 a month.
-- **Daily limits:** 300 tool calls on Starter and 2,000 on Pro.
-- **No other platforms:** Meta and Google data stay separate.
-overall: AdsMCP is the best fit for stores that need TikTok detail and want to check attribution. A business with small TikTok budgets can get basic reports from TikTok's own server.
-:::
-
 ## Servers for creating campaigns and ads
 
 These tools cover several ad platforms and document support for Smart+, so they can build new sales or lead campaigns.
+
+::: tool mango
+best: Advertisers who don't have a finished video
+Punchy Mango manages ads on TikTok and nine other platforms from ChatGPT, Claude or Cursor (now Grok Build). It's an AI ad agent with a built-in studio that generates images, videos and voiceovers with 29 AI models.
+Most servers on this list expect you to bring a video. Here, you can create a vertical clip in the chat, see the price before it's made and use it in a new campaign. Sales and lead campaigns are created as Smart+, and traffic and video view campaigns are available too. A new campaign contains one ad set with one ad and is always paused, and further ads are added individually. It has no function for finding organic posts, so Markifact is the better choice for Spark Ads.
+* **Video creation:** produces 9:16 clips with optional voice.
+* **Paused campaigns:** nothing starts until you approve it.
+* **Account check:** looks for rejected TikTok ads, broken links and missing tracking.
+* **Daily limit:** starts at $50 per ad account and can only be raised by the owner.
++ **Video and campaign in one tool:** a first test doesn't need a separate editor.
++ **Every change needs a yes:** the approval can't be turned off in the chat.
++ **Free plan:** 15 tasks a month and one ad account.
+- **No app campaigns:** these need TikTok's server, Opus Growth or another tool.
+- **No catalogs, customer lists or A/B tests:** this limits larger stores.
+- **Basic results view:** it shows spend, results and clicks, without watch time.
+overall: Punchy Mango fits small businesses that want to start on TikTok without existing videos. Teams that already have footage and need detailed video metrics should choose another server.
+:::
 
 ::: tool pipeboard
 best: Teams that test many videos every week
@@ -142,21 +121,42 @@ On TikTok, it supports Smart+ campaigns for website conversions, leads and app i
 overall: Opus Growth suits small teams that run lead or conversion campaigns and want firm limits. Stores that depend on catalog ads should compare AdsMCP.
 :::
 
-::: tool mango
-best: Advertisers who don't have a finished video
-Punchy Mango manages ads on TikTok and nine other platforms from ChatGPT, Claude or Cursor (now Grok Build). It's an AI ad agent with a built-in studio that generates images, videos and voiceovers with 29 AI models.
-Most servers on this list expect you to bring a video. Here, you can create a vertical clip in the chat, see the price before it's made and use it in a new campaign. Sales and lead campaigns are created as Smart+, and traffic and video view campaigns are available too. A new campaign contains one ad set with one ad and is always paused, and further ads are added individually. It has no function for finding organic posts, so Markifact is the better choice for Spark Ads.
-* **Video creation:** produces 9:16 clips with optional voice.
-* **Paused campaigns:** nothing starts until you approve it.
-* **Account check:** looks for rejected TikTok ads, broken links and missing tracking.
-* **Daily limit:** starts at $50 per ad account and can only be raised by the owner.
-+ **Video and campaign in one tool:** a first test doesn't need a separate editor.
-+ **Every change needs a yes:** the approval can't be turned off in the chat.
-+ **Free plan:** 15 tasks a month and one ad account.
-- **No app campaigns:** these need TikTok's server, Opus Growth or another tool.
-- **No catalogs, customer lists or A/B tests:** this limits larger stores.
-- **Basic results view:** it shows spend, results and clicks, without watch time.
-overall: Punchy Mango fits small businesses that want to start on TikTok without existing videos. Teams that already have footage and need detailed video metrics should choose another server.
+## Servers built only for TikTok
+
+These two don't connect other ad platforms, but they cover TikTok's functions in the most detail.
+
+::: tool tiktokmcp
+best: Businesses that advertise mainly or only on TikTok
+The TikTok for Business MCP server is TikTok's official connection for AI assistants. It covers campaign management, bidding, reports, audiences, creatives and catalogs, and it has a verified listing in Claude's marketplace. Other compatible apps can connect through a server address. You sign in with a TikTok for Business login and don't need a developer account.
+TikTok offers two addresses. The layered version starts with about 40 tools and loads others when a request needs them, while the flat version provides around 400 at once. For most users, the layered one is easier for the assistant to work with. Smart+ is supported, and new TikTok features should reach this server early. We found no approval step or spending limit in its documentation, so set your AI app to ask before every tool that writes.
+* **Campaign and bid management:** creates and edits campaigns, including Smart+ ads.
+* **Catalog tools:** read and manage product feeds, product sets and catalog videos.
+* **Integrated reports:** return results by campaign, audience and video.
+* **Two server versions:** let you choose how many tools the assistant sees.
++ **Direct connection:** no additional company stores or processes your TikTok data.
++ **Widest function set:** around 400 tools, more than any other server listed here.
++ **Simple access:** no developer app or API key is required.
+- **No built-in safeguards described:** approvals depend on your AI app.
+- **TikTok only:** comparisons with Meta or Google need a second tool.
+- **Authorization expires:** you have to sign in again every 30 days.
+overall: Start with TikTok's server if it's your main channel and you're comfortable with setting permissions yourself. Teams that need drafts, spending limits or several platforms should choose another option.
+:::
+
+::: tool adsmcp
+best: Online stores that spend most of their budget on TikTok
+AdsMCP is a hosted server for TikTok Ads that works with Claude, ChatGPT and Codex. It provides 245 tools approved by TikTok for its app, of which 121 only read data. They cover campaigns, catalog ads, audiences, comment moderation, pixels, automated rules and offline events.
+Its focus is on finding out why revenue changed. You can compare TikTok's reported purchases with Shopify orders and Google Analytics sessions that you provide, which helps to separate a tracking problem from a weak campaign. The plan determines what the assistant may do. The trial and the $29 Starter plan are read-only. The $79 Pro plan adds 124 writing tools for budgets, Smart+, GMV Max and audiences, and these stay off until the account owner enables them.
+* **Attribution check:** compares TikTok purchases with store orders and sessions.
+* **Catalog ads:** 42 tools for product feeds and dynamic ads.
+* **Comment moderation:** reads and manages comments on ads.
+* **GMV Max and Smart+:** campaign management for TikTok Shop and automated sales campaigns.
++ **Write access is opt-in:** you can evaluate the reports without risk of a change.
++ **Built for stores:** catalog, pixel and order questions are covered in one tool.
++ **Trial without a card:** 14 days on one ad account.
+- **Starter can't edit:** managing campaigns costs $79 a month.
+- **Daily limits:** 300 tool calls on Starter and 2,000 on Pro.
+- **No other platforms:** Meta and Google data stay separate.
+overall: AdsMCP is the best fit for stores that need TikTok detail and want to check attribution. A business with small TikTok budgets can get basic reports from TikTok's own server.
 :::
 
 ## Servers for review, checks and account management

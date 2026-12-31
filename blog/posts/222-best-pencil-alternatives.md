@@ -53,11 +53,11 @@ Stay with Core if you make a moderate number of ads and use its supported channe
 
 | Alternative | Best for | Starting price | Pencil product it replaces |
 |---|---|---|---|
+| Punchy Mango | Campaign management in a chat | Free, then $29 a month | Core or Growth |
 | AdCreative.ai | Many static variations | $39 a month | Core or Growth |
 | Omneky | Launching on more channels | $29 a month | Core or Growth |
 | FLORA | Visual exploration | Free, then $18 a month | Core or Growth |
 | Figma Weave | Repeatable workflows | Free, then $17 a month, billed yearly | Core or Growth |
-| Punchy Mango | Campaign management in a chat | Free, then $29 a month | Core or Growth |
 | Motion | Creative analysis | Custom price | Insights |
 | Superside Pro | Concepts from ad data | $499 a month | Growth |
 | Marpipe | Product catalog ads | Free, then $199 a month | Feed production |
@@ -70,6 +70,21 @@ Stay with Core if you make a moderate number of ads and use its supported channe
 ## Alternatives to Pencil Core and Growth
 
 These products can be started without an enterprise contract and suit individuals or small teams.
+
+::: tool mango
+best: Solo advertisers who need more help after the ads are created
+Punchy Mango is an AI agent for ads on ten platforms. It works in ChatGPT, Claude and Cursor (now Grok Build) and creates images, video and audio with 29 models.
+Compared with Pencil, it puts more emphasis on managing campaigns. You can create an image, see its price first and add it to a paused campaign. Later, the agent can look for broken links, rejected ads, tracking problems and spend without results. Changes require approval, and each ad account has a daily limit. Creative production is less structured. There's no score, visual library or workspace for comparing dozens of versions. On Google, it only creates search campaigns, while Pencil lists YouTube and Google Display.
+* **Chat-based creation:** produces media from prompts and reference photos.
+* **Campaign checks:** identify technical and performance problems.
+* **Paused launches:** hold new campaigns until you activate them.
++ **More platforms:** includes Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple.
++ **Ongoing management:** covers budgets, status and supported edits after launch.
+- **No predictive score:** you need campaign results to compare ads.
+- **Limited batch production:** Pencil is better for many creative variations.
+- **No Google Display or YouTube creation:** a disadvantage for those channels.
+overall: Punchy Mango suits owners who need support with campaigns as well as creative. If making and scoring variations is the priority, stay with Pencil.
+:::
 
 ::: tool adcreative
 best: Creating many image ads and downloading only the best
@@ -126,21 +141,6 @@ You create a process once, for example product photo, background, lighting, logo
 - **Setup effort:** the first workflow takes time.
 - **No advertising functions:** launching and results require another tool.
 overall: Figma Weave is a good choice for designers who repeat the same production steps. For quick ads without setup, Pencil is easier.
-:::
-
-::: tool mango
-best: Solo advertisers who need more help after the ads are created
-Punchy Mango is an AI agent for ads on ten platforms. It works in ChatGPT, Claude and Cursor (now Grok Build) and creates images, video and audio with 29 models.
-Compared with Pencil, it puts more emphasis on managing campaigns. You can create an image, see its price first and add it to a paused campaign. Later, the agent can look for broken links, rejected ads, tracking problems and spend without results. Changes require approval, and each ad account has a daily limit. Creative production is less structured. There's no score, visual library or workspace for comparing dozens of versions. On Google, it only creates search campaigns, while Pencil lists YouTube and Google Display.
-* **Chat-based creation:** produces media from prompts and reference photos.
-* **Campaign checks:** identify technical and performance problems.
-* **Paused launches:** hold new campaigns until you activate them.
-+ **More platforms:** includes Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple.
-+ **Ongoing management:** covers budgets, status and supported edits after launch.
-- **No predictive score:** you need campaign results to compare ads.
-- **Limited batch production:** Pencil is better for many creative variations.
-- **No Google Display or YouTube creation:** a disadvantage for those channels.
-overall: Punchy Mango suits owners who need support with campaigns as well as creative. If making and scoring variations is the priority, stay with Pencil.
 :::
 
 ## Alternatives for growing performance teams

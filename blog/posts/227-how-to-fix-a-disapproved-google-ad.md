@@ -183,6 +183,20 @@ Google Ads contains the official reason and the appeal function. Additional tool
 
 ## Tools for finding and tracking disapprovals
 
+::: tool mango
+best: Checking disapproved ads and links in an AI chat
+Punchy Mango connects Google Ads and nine other platforms to ChatGPT, Claude or Cursor (now Grok Build). It can retrieve ad status, campaign results, broken links and tracking issues.
+Ask for all disapproved Google ads and their destinations. The answer helps you separate text problems from pages that don't open. It can also prepare a replacement Google Search campaign, which stays paused until you approve it. However, it can't edit the text of an existing Google ad or submit a policy appeal. Use Google Ads for those actions. Checks run on request, so it doesn't provide automatic alerts.
+* **Ad status:** lists disapproved items in a conversation.
+* **Link check:** tests final destinations.
+* **Tracking review:** identifies missing or incorrect information.
++ **Quick overview:** no custom report is required.
++ **Several ad platforms:** useful if the same page appears in other campaigns.
+- **No live Google text edits:** direct correction isn't available.
+- **No appeal function:** the final step remains in Google Ads.
+overall: Punchy Mango suits owners who want to find problems across several platforms. It isn't the right tool for editing many existing Google ads.
+:::
+
 ::: tool googleads
 best: Finding the official reason and submitting an appeal
 Google Ads is the main platform for creating and managing ads on Google Search, YouTube and other Google services. It provides policy details, ad editing, appeals and an AI advisor.
@@ -223,20 +237,6 @@ Connect the account and review the list of high-priority problems. Landing page 
 - **No policy decision:** Google remains responsible for approval.
 - **Focused on experienced users:** some recommendations need PPC knowledge.
 overall: TrueClicks is a strong free addition for prevention. For an immediate text correction, start in Google Ads.
-:::
-
-::: tool mango
-best: Checking disapproved ads and links in an AI chat
-Punchy Mango connects Google Ads and nine other platforms to ChatGPT, Claude or Cursor (now Grok Build). It can retrieve ad status, campaign results, broken links and tracking issues.
-Ask for all disapproved Google ads and their destinations. The answer helps you separate text problems from pages that don't open. It can also prepare a replacement Google Search campaign, which stays paused until you approve it. However, it can't edit the text of an existing Google ad or submit a policy appeal. Use Google Ads for those actions. Checks run on request, so it doesn't provide automatic alerts.
-* **Ad status:** lists disapproved items in a conversation.
-* **Link check:** tests final destinations.
-* **Tracking review:** identifies missing or incorrect information.
-+ **Quick overview:** no custom report is required.
-+ **Several ad platforms:** useful if the same page appears in other campaigns.
-- **No live Google text edits:** direct correction isn't available.
-- **No appeal function:** the final step remains in Google Ads.
-overall: Punchy Mango suits owners who want to find problems across several platforms. It isn't the right tool for editing many existing Google ads.
 :::
 
 ## Tools for correcting ad text

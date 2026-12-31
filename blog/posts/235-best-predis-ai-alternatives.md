@@ -57,6 +57,7 @@ Stay with Predis.ai if you use its images, videos and calendar every week and wo
 | Simplified | A similar all-in-one platform | Free to start, pay per use | Yes |
 | Holo | Largely automated content | $20.33 a month | Yes |
 | Pippit | Product videos plus publishing | Free daily credits | Yes |
+| Punchy Mango | Running paid campaigns | Free, then $29 a month | No |
 | Pomelli | Free campaign ideas | Free | No |
 | Kittl | Distinctive graphic design | Free, then $19 a month | No |
 | Tailwind | Pinterest content | Free to start | Pinterest only |
@@ -66,7 +67,6 @@ Stay with Predis.ai if you use its images, videos and calendar every week and wo
 | Metricool | Scheduling and reports | Free, then $25 a month | Yes |
 | Buffer | Simple scheduling | Free, then $5 per channel | Yes |
 | Later | Visual social media planning | $18.75 a month, billed yearly | Yes |
-| Punchy Mango | Running paid campaigns | Free, then $29 a month | No |
 
 ## Closest replacements for Predis.ai
 
@@ -119,6 +119,25 @@ It covers the video and publishing parts of Predis.ai. You can select a model, u
 - **Yearly payment:** less flexible for a short project.
 - **Less useful for text-based channels:** its strengths are image and video.
 overall: Pippit is a good replacement if product videos are the main reason you use Predis.ai. For a detailed content strategy, it offers less support.
+:::
+
+## For paid campaigns
+
+::: tool mango
+best: Teams that need to launch and manage ads after creating them
+Punchy Mango is an AI agent for paid advertising that works in ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and can produce images, video and voiceovers.
+It replaces a different part of the process than a social media calendar. You can create an ad, prepare the campaign with an audience and budget, and review the results in the same chat. Campaigns start paused, and each change must be approved. The generation price is shown first. The Plus plan costs $29 a month with three ad accounts, while credit for ads is separate. Organic posts can't be planned or published, so Punchy Mango doesn't cover the weekly content schedule.
+* **Campaign setup:** works on Meta, Google, TikTok, Pinterest and six other platforms.
+* **Ad generation:** offers 29 models for image, video and voice.
+* **Performance check:** finds rejected ads, broken links and spend without results.
+* **Daily limit:** protects each ad account from excessive budgets.
++ **Closes the gap after creative production:** the ad can become a paused campaign directly.
++ **Spending controls:** the assistant can't raise the limit.
++ **Free plan:** covers 15 tasks a month with one ad account.
+- **No organic scheduling:** a separate social media tool is required.
+- **No visual brand editor:** style instructions are given in the chat.
+- **No catalog campaigns:** large product ranges need the ad platform's own tools.
+overall: Punchy Mango is useful if paid campaigns are the missing part of your work. For regular social posts, choose one of the integrated or scheduling tools.
 :::
 
 ## For ideas and graphic design
@@ -263,25 +282,6 @@ You arrange images and videos in a calendar, preview the profile and choose sugg
 - **Limited AI allowance:** Starter isn't designed for high-volume generation.
 - **Approvals cost more:** collaboration requires the higher plan.
 overall: Later suits brands with finished visual content and a planned feed. Metricool is stronger for reports across several brands.
-:::
-
-## For paid campaigns
-
-::: tool mango
-best: Teams that need to launch and manage ads after creating them
-Punchy Mango is an AI agent for paid advertising that works in ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and can produce images, video and voiceovers.
-It replaces a different part of the process than a social media calendar. You can create an ad, prepare the campaign with an audience and budget, and review the results in the same chat. Campaigns start paused, and each change must be approved. The generation price is shown first. The Plus plan costs $29 a month with three ad accounts, while credit for ads is separate. Organic posts can't be planned or published, so Punchy Mango doesn't cover the weekly content schedule.
-* **Campaign setup:** works on Meta, Google, TikTok, Pinterest and six other platforms.
-* **Ad generation:** offers 29 models for image, video and voice.
-* **Performance check:** finds rejected ads, broken links and spend without results.
-* **Daily limit:** protects each ad account from excessive budgets.
-+ **Closes the gap after creative production:** the ad can become a paused campaign directly.
-+ **Spending controls:** the assistant can't raise the limit.
-+ **Free plan:** covers 15 tasks a month with one ad account.
-- **No organic scheduling:** a separate social media tool is required.
-- **No visual brand editor:** style instructions are given in the chat.
-- **No catalog campaigns:** large product ranges need the ad platform's own tools.
-overall: Punchy Mango is useful if paid campaigns are the missing part of your work. For regular social posts, choose one of the integrated or scheduling tools.
 :::
 
 ## Which Predis.ai alternative should you choose?

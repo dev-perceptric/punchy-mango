@@ -34,6 +34,7 @@ With the percentage example, an online store that spends $3,000 in March pays $2
 
 | Tool | Monthly price | Share of $3,000 | Share of $12,000 | Main limit |
 |---|---|---|---|---|
+| Punchy Mango | $29 | 1.0% | 0.2% | 3 ad accounts |
 | Ryze AI | $89 | 3.0% | 0.7% | Credits, workspaces |
 | Markifact | $79 | 2.6% | 0.7% | Credits, 1 seat |
 | AdKit | $49 | 1.6% | 0.4% | 1 account per platform |
@@ -41,12 +42,93 @@ With the percentage example, an online store that spends $3,000 in March pays $2
 | Opus Growth | $49 | 1.6% | 0.4% | 1 account per platform |
 | Adspirer | $49 | 1.6% | 0.4% | 150 tasks |
 | Pipeboard | $29.90 | 1.0% | 0.2% | 3 ad accounts |
-| Punchy Mango | $29 | 1.0% | 0.2% | 3 ad accounts |
 | groas | From $10 | Varies | Varies | Credits per job |
 | Adsby | $29 | 1.0% | 0.2% | 1 ad account |
 | Adzooma | $69 | 2.3% | 0.6% | Weekly reports |
 | Ads Uploader | $59 | 2.0% | 0.5% | Meta only |
 | AdEspresso Plus | $99 | 3.3% | 0.8% | Facebook and Instagram |
+
+## Flat fees for one advertiser
+
+These have lower entry prices and suit a single business.
+
+::: tool mango
+best: Small budgets spread across several platforms
+Punchy Mango is an AI agent that checks and manages ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms and generates images, video and audio for ads.
+Plus costs $29 a month with three ad accounts and unlimited tasks, and each additional account is $10. Creative work uses a separate credit balance, with the price shown first. Higher budgets need one extra step: every ad account starts with a daily limit of $50, which you raise on the website. At $12,000 a month, you spend about $400 a day, so adjust it before launch. New campaigns begin with a single ad, which makes larger setups slow.
+* **Change approval:** every edit is shown to you before it's sent.
+* **Account checks:** reports broken links, rejected ads and wasted spend.
+* **Creative models:** 29 options for images, video and voice.
++ **No task limit on paid plans:** check accounts as often as you need.
++ **Ten platforms:** adding a channel doesn't require another tool.
++ **Free plan:** one ad account and 15 monthly tasks.
+- **Weak for large search accounts:** no search terms, negative keywords or bid strategies.
+- **No teammate logins:** the plan belongs to one user.
+- **Limited campaign structure:** no catalogs or A/B tests.
+overall: Punchy Mango offers good value for one person who runs modest campaigns on several platforms. If most of a $12,000 budget goes to Google Search, choose Adsby or Opus Growth.
+:::
+
+::: tool adspirer
+best: Launching campaigns in irregular bursts
+Adspirer is an AI agent that builds and monitors campaigns on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. You brief it in ChatGPT, Claude, Slack or by email.
+The company describes its pricing as based on the work and not on the size of the budget. Plus costs $49 a month for 150 tasks and Pro $99 for 600. A report uses one task and a Google or Meta campaign 8 to 12, so Plus allows several launches along with weekly reviews. A large account may still lead you to a higher plan, because it produces more questions and more changes.
+* **Campaign creation:** includes keywords, copy, budget and structure.
+* **Pacing checks:** compares actual spend with the plan.
+* **Performance dashboards:** displays results inside the chat.
++ **Budget-neutral:** a larger daily budget doesn't use more tasks.
++ **Free plan:** 15 tasks a month to test your workflow.
++ **Lower yearly price:** Plus falls to $40 a month.
+- **Bulk operations on Pro:** Plus is meant for single changes.
+- **Uneven use:** daily questions can take up the full allowance.
+overall: Adspirer works best if launches make up most of your workload. For constant reporting, choose a tool with unlimited use.
+:::
+
+::: tool pipeboard
+best: A large budget that runs through a few accounts
+Pipeboard is an MCP service that gives AI assistants detailed access to 11 ad platforms, including Amazon DSP and AppLovin. It supplies the data and the editing tools, and your assistant does the analysis.
+Pro costs $29.90 a month for three ad account slots with unlimited use, and extra slots cost $10. An advertiser with one Google and one Meta account pays the same at $12,000 or $120,000 a month. Google Analytics and Search Console don't take a slot. Bulk edits start with Premium at $99, so check whether you need them before you compare the entry price.
+* **Extensive toolset:** covers bids, assets, targeting and schedules.
+* **Token permissions:** restricts access to chosen accounts.
+* **Paused campaigns:** new Meta campaigns don't start on their own.
++ **Unlimited runs:** paid plans don't count your requests.
++ **Small steps:** one more account costs $10, not a new plan.
++ **Low cost at scale:** 0.2% of a $12,000 budget.
+- **No proactive advice:** someone on the team needs advertising knowledge.
+- **One person on Pro:** team seats start with Premium.
+overall: Pipeboard is hard to beat on price for experienced advertisers with a few large accounts. Teams that expect recommendations should look at PaidSync or Ryze AI.
+:::
+
+::: tool groas
+best: Paying nothing in months without ad work
+groas is an AI marketing agent for Google, Meta, Microsoft, Snapchat, LinkedIn and ChatGPT Ads, as well as SEO and landing pages. It runs inside ChatGPT, Claude and other AI tools.
+There's no subscription. You buy credits, starting at $10 for 100, and see the price of a job before you approve it. Accounts, brands and teammates are unlimited, and every feature is available from the start. The price isn't linked to ad spend, but it isn't fixed either. If your accounting requires the same amount each month, set your own spending limit or choose a subscription.
+* **Autopilot:** adjusts bids, budgets and keywords within your rules.
+* **Competitor research:** collects rival ads and landing pages.
+* **Page editing:** creates landing page versions that match an ad.
++ **No cost while inactive:** useful for seasonal businesses.
++ **Prices before each job:** you decide case by case.
++ **All features included:** there are no plan levels.
+- **Hard to forecast:** a month with many jobs can exceed a flat plan.
+- **Card at sign-up:** required even though starting is free.
+- **No TikTok Ads:** the platform isn't on its list.
+overall: groas suits businesses that advertise for part of the year. With continuous campaigns, a fixed plan gives you more certainty.
+:::
+
+::: tool adsby
+best: Daily Google Ads optimization on a small bill
+Adsby is an optimization tool for Google and Meta Ads that also uses Google Analytics data. You work in its dashboard or through an MCP connection with an AI assistant.
+It analyzes campaigns every day and proposes negative keywords, bid changes and ads to pause. You apply the ones you agree with. Launch costs $29 a month for one ad account and one user. If you run Google and Meta, you need two accounts and therefore Growth at $49, which allows five accounts and five people. Meta campaigns can be analyzed, but building new ones is announced as coming soon.
+* **Search term cleanup:** finds irrelevant searches and suggests exclusions.
+* **Alerts:** reports budget spikes and broken links.
+* **Campaign builder:** creates Google campaigns with keywords and copy.
++ **Direct search savings:** negative keywords are part of the first plan.
++ **Growth is reasonably priced:** $20 more for four additional accounts.
++ **Works without an AI app:** the dashboard is complete by itself.
+- **Limited Meta support:** no campaign creation yet.
+- **No free plan:** the trial lasts 7 days.
+- **Two ad platforms:** Microsoft and TikTok aren't covered.
+overall: Adsby is the best low-cost option for businesses that rely on Google Search. Social advertisers will get little from it.
+:::
 
 ## Flat fees for several accounts and teams
 
@@ -127,88 +209,6 @@ Ad management isn't metered on any plan, and neither are team members. Pro costs
 - **SEO credits are separate:** regular SEO work needs an add-on or a higher plan.
 - **No Amazon Ads:** marketplace sellers need another tool.
 overall: Opus Growth is the best flat fee option here for a team that manages one account per platform. Freelancers with several clients should start at the Agency plan.
-:::
-
-## Flat fees for one advertiser
-
-These have lower entry prices and suit a single business.
-
-::: tool adspirer
-best: Launching campaigns in irregular bursts
-Adspirer is an AI agent that builds and monitors campaigns on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. You brief it in ChatGPT, Claude, Slack or by email.
-The company describes its pricing as based on the work and not on the size of the budget. Plus costs $49 a month for 150 tasks and Pro $99 for 600. A report uses one task and a Google or Meta campaign 8 to 12, so Plus allows several launches along with weekly reviews. A large account may still lead you to a higher plan, because it produces more questions and more changes.
-* **Campaign creation:** includes keywords, copy, budget and structure.
-* **Pacing checks:** compares actual spend with the plan.
-* **Performance dashboards:** displays results inside the chat.
-+ **Budget-neutral:** a larger daily budget doesn't use more tasks.
-+ **Free plan:** 15 tasks a month to test your workflow.
-+ **Lower yearly price:** Plus falls to $40 a month.
-- **Bulk operations on Pro:** Plus is meant for single changes.
-- **Uneven use:** daily questions can take up the full allowance.
-overall: Adspirer works best if launches make up most of your workload. For constant reporting, choose a tool with unlimited use.
-:::
-
-::: tool pipeboard
-best: A large budget that runs through a few accounts
-Pipeboard is an MCP service that gives AI assistants detailed access to 11 ad platforms, including Amazon DSP and AppLovin. It supplies the data and the editing tools, and your assistant does the analysis.
-Pro costs $29.90 a month for three ad account slots with unlimited use, and extra slots cost $10. An advertiser with one Google and one Meta account pays the same at $12,000 or $120,000 a month. Google Analytics and Search Console don't take a slot. Bulk edits start with Premium at $99, so check whether you need them before you compare the entry price.
-* **Extensive toolset:** covers bids, assets, targeting and schedules.
-* **Token permissions:** restricts access to chosen accounts.
-* **Paused campaigns:** new Meta campaigns don't start on their own.
-+ **Unlimited runs:** paid plans don't count your requests.
-+ **Small steps:** one more account costs $10, not a new plan.
-+ **Low cost at scale:** 0.2% of a $12,000 budget.
-- **No proactive advice:** someone on the team needs advertising knowledge.
-- **One person on Pro:** team seats start with Premium.
-overall: Pipeboard is hard to beat on price for experienced advertisers with a few large accounts. Teams that expect recommendations should look at PaidSync or Ryze AI.
-:::
-
-::: tool mango
-best: Small budgets spread across several platforms
-Punchy Mango is an AI agent that checks and manages ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms and generates images, video and audio for ads.
-Plus costs $29 a month with three ad accounts and unlimited tasks, and each additional account is $10. Creative work uses a separate credit balance, with the price shown first. Higher budgets need one extra step: every ad account starts with a daily limit of $50, which you raise on the website. At $12,000 a month, you spend about $400 a day, so adjust it before launch. New campaigns begin with a single ad, which makes larger setups slow.
-* **Change approval:** every edit is shown to you before it's sent.
-* **Account checks:** reports broken links, rejected ads and wasted spend.
-* **Creative models:** 29 options for images, video and voice.
-+ **No task limit on paid plans:** check accounts as often as you need.
-+ **Ten platforms:** adding a channel doesn't require another tool.
-+ **Free plan:** one ad account and 15 monthly tasks.
-- **Weak for large search accounts:** no search terms, negative keywords or bid strategies.
-- **No teammate logins:** the plan belongs to one user.
-- **Limited campaign structure:** no catalogs or A/B tests.
-overall: Punchy Mango offers good value for one person who runs modest campaigns on several platforms. If most of a $12,000 budget goes to Google Search, choose Adsby or Opus Growth.
-:::
-
-::: tool groas
-best: Paying nothing in months without ad work
-groas is an AI marketing agent for Google, Meta, Microsoft, Snapchat, LinkedIn and ChatGPT Ads, as well as SEO and landing pages. It runs inside ChatGPT, Claude and other AI tools.
-There's no subscription. You buy credits, starting at $10 for 100, and see the price of a job before you approve it. Accounts, brands and teammates are unlimited, and every feature is available from the start. The price isn't linked to ad spend, but it isn't fixed either. If your accounting requires the same amount each month, set your own spending limit or choose a subscription.
-* **Autopilot:** adjusts bids, budgets and keywords within your rules.
-* **Competitor research:** collects rival ads and landing pages.
-* **Page editing:** creates landing page versions that match an ad.
-+ **No cost while inactive:** useful for seasonal businesses.
-+ **Prices before each job:** you decide case by case.
-+ **All features included:** there are no plan levels.
-- **Hard to forecast:** a month with many jobs can exceed a flat plan.
-- **Card at sign-up:** required even though starting is free.
-- **No TikTok Ads:** the platform isn't on its list.
-overall: groas suits businesses that advertise for part of the year. With continuous campaigns, a fixed plan gives you more certainty.
-:::
-
-::: tool adsby
-best: Daily Google Ads optimization on a small bill
-Adsby is an optimization tool for Google and Meta Ads that also uses Google Analytics data. You work in its dashboard or through an MCP connection with an AI assistant.
-It analyzes campaigns every day and proposes negative keywords, bid changes and ads to pause. You apply the ones you agree with. Launch costs $29 a month for one ad account and one user. If you run Google and Meta, you need two accounts and therefore Growth at $49, which allows five accounts and five people. Meta campaigns can be analyzed, but building new ones is announced as coming soon.
-* **Search term cleanup:** finds irrelevant searches and suggests exclusions.
-* **Alerts:** reports budget spikes and broken links.
-* **Campaign builder:** creates Google campaigns with keywords and copy.
-+ **Direct search savings:** negative keywords are part of the first plan.
-+ **Growth is reasonably priced:** $20 more for four additional accounts.
-+ **Works without an AI app:** the dashboard is complete by itself.
-- **Limited Meta support:** no campaign creation yet.
-- **No free plan:** the trial lasts 7 days.
-- **Two ad platforms:** Microsoft and TikTok aren't covered.
-overall: Adsby is the best low-cost option for businesses that rely on Google Search. Social advertisers will get little from it.
 :::
 
 ## Flat fees without an AI agent as the main feature

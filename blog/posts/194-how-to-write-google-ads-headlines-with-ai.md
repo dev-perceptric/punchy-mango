@@ -222,51 +222,21 @@ Transcripts are a strong source for headlines, because callers state their main 
 overall: CallRail makes sense for service businesses that depend on calls. For online stores, reviews and chat messages provide the same information.
 :::
 
-## Writing: drafts, counting and previews
-
-::: tool claude
-best: Producing focused drafts from a detailed brief
-Claude is a general AI assistant that writes and edits text, reads files and works with long instructions. It's available on the web, on desktop and on mobile.
-Headline writing consists mainly of constraints, and Claude can follow a list of permitted facts, banned phrases and formats across several requests. Save the fact sheet and search groups in a project, then run the three prompts separately. Ask it to point out headlines that a competitor could also use. The character count still needs a formula, because language models work with word fragments and not letters.
-* **Projects:** keep the fact sheet available for each ad group.
-* **File reading:** analyzes exported reports and lists of reviews.
-* **Revision by instruction:** changes one part of a line and keeps the rest.
-+ **Good control through instructions:** exclusions and tone can be defined precisely.
-+ **Usable for free:** the free plan is enough for a small campaign.
-- **Unreliable counting:** check every line in a spreadsheet.
-- **No search data:** it doesn't know real volumes without a connected source.
-overall: Claude is a good default for drafting. Any capable assistant will work if you supply the same fact sheet and prompts.
-:::
-
-::: tool googlesheets
-best: Checking length and keeping a record of tests
-Google Sheets is Google's online spreadsheet, free with a personal account. Gemini features can fill tables and write formulas from a written request.
-For this process, set up one row per headline with columns for ad group, purpose, length, publishing date and outcome. The LEN function measures the characters, and conditional formatting can mark any line over 30. A shared sheet also gives colleagues a place to approve wording before it's published. The finished table can be imported into Google Ads Editor, so nothing has to be typed twice.
-* **LEN formula:** counts every character, including spaces.
-* **Conditional formatting:** highlights lines above the limit.
-* **Comments:** collect approval next to each headline.
-+ **Exact results:** it removes the most common error in AI drafts.
-+ **Long-term record:** you can avoid repeating failed ideas.
-- **Manual upkeep:** results have to be added regularly.
-- **No ad preview:** you don't see headlines in combination.
-overall: Google Sheets is essential for this process and costs nothing. Use it with whichever AI tool writes the drafts.
-:::
-
-::: tool ppcadeditor
-best: Showing realistic previews to a client or manager
-PPC Ad Editor creates mockups of ads for Google, Meta, LinkedIn and other channels. Its AI assistant, Albert, drafts an ad from a business description or a website.
-Enter your headlines and descriptions to see how they look as a search ad. This makes repetition and awkward combinations easier to spot than in a list. You can share a link for comments and export the result as a file for Google Ads Editor. The free plan covers mockups and one AI-generated ad. Formal approvals are part of Studio, which starts at $149 a month and is intended for agencies.
-* **Ad previews:** cover 15 formats on nine channels.
-* **Review links:** collect comments without a login to the ad account.
-* **File export:** prepares the ad for import into Google Ads.
-+ **Better reviews:** stakeholders see an ad and not a spreadsheet.
-+ **No account needed to start:** the editor can be tested immediately.
-- **Expensive approvals:** the paid plan isn't meant for one small business.
-- **No publishing:** you import the exported file yourself.
-overall: PPC Ad Editor is useful when someone else has to approve the ad. If you work alone, the preview in Google Ads is sufficient.
-:::
-
 ## Publishing: campaigns and maintenance
+
+::: tool mango
+best: Using approved headlines in a first search campaign
+Punchy Mango is an ad management agent that runs in ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms and can also create images and video for the other channels.
+You write and check the headlines with your assistant, then ask it to build a Google search campaign with your keywords, link and daily budget. It's created paused after you approve it. For the cleaning company, one step remains in Google Ads: Punchy Mango targets whole countries only, so set Columbus as the location before you switch the campaign on. It can't edit the text of a live Google ad either, which means that step 7 also takes place in Google Ads.
+* **Search campaigns:** support traffic, leads and sales as goals.
+* **Approval step:** shows the text and budget before anything is created.
+* **Rejection check:** finds disapproved ads and broken links.
++ **Same argument on other channels:** the message can be reused for Meta or LinkedIn.
++ **Low-cost test:** one ad account and 15 monthly tasks are free.
+- **No search term or negative keyword tools:** you manage both in Google Ads.
+- **No local targeting:** city and radius settings are manual.
+overall: Punchy Mango suits small advertisers who plan to use several platforms. For ongoing Google search management, choose Adspirer or work directly in Google Ads.
+:::
 
 ::: tool googleads
 best: Publishing small campaigns and reading asset results
@@ -310,20 +280,6 @@ It combines several steps of this guide. It researches keywords with their click
 overall: Adspirer is the most complete option here for building new Google search campaigns. It offers little advantage if you only want to replace a few headlines.
 :::
 
-::: tool mango
-best: Using approved headlines in a first search campaign
-Punchy Mango is an ad management agent that runs in ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms and can also create images and video for the other channels.
-You write and check the headlines with your assistant, then ask it to build a Google search campaign with your keywords, link and daily budget. It's created paused after you approve it. For the cleaning company, one step remains in Google Ads: Punchy Mango targets whole countries only, so set Columbus as the location before you switch the campaign on. It can't edit the text of a live Google ad either, which means that step 7 also takes place in Google Ads.
-* **Search campaigns:** support traffic, leads and sales as goals.
-* **Approval step:** shows the text and budget before anything is created.
-* **Rejection check:** finds disapproved ads and broken links.
-+ **Same argument on other channels:** the message can be reused for Meta or LinkedIn.
-+ **Low-cost test:** one ad account and 15 monthly tasks are free.
-- **No search term or negative keyword tools:** you manage both in Google Ads.
-- **No local targeting:** city and radius settings are manual.
-overall: Punchy Mango suits small advertisers who plan to use several platforms. For ongoing Google search management, choose Adspirer or work directly in Google Ads.
-:::
-
 ::: tool notfair
 best: Checking whether a headline change improved results
 NotFair connects AI agents to Google, Microsoft, Meta, LinkedIn, TikTok, Reddit, X and ChatGPT Ads. It analyzes accounts, prepares changes and asks for approval before applying them.
@@ -336,6 +292,50 @@ Its value for headlines comes after publication. You can ask it to compare the p
 - **Correlation isn't proof:** season and budget also affect the comparison.
 - **Large price step:** heavy use leads to the $99 plan.
 overall: NotFair is helpful if you change ads often and want a history of the effect. It isn't necessary for writing the first version.
+:::
+
+## Writing: drafts, counting and previews
+
+::: tool claude
+best: Producing focused drafts from a detailed brief
+Claude is a general AI assistant that writes and edits text, reads files and works with long instructions. It's available on the web, on desktop and on mobile.
+Headline writing consists mainly of constraints, and Claude can follow a list of permitted facts, banned phrases and formats across several requests. Save the fact sheet and search groups in a project, then run the three prompts separately. Ask it to point out headlines that a competitor could also use. The character count still needs a formula, because language models work with word fragments and not letters.
+* **Projects:** keep the fact sheet available for each ad group.
+* **File reading:** analyzes exported reports and lists of reviews.
+* **Revision by instruction:** changes one part of a line and keeps the rest.
++ **Good control through instructions:** exclusions and tone can be defined precisely.
++ **Usable for free:** the free plan is enough for a small campaign.
+- **Unreliable counting:** check every line in a spreadsheet.
+- **No search data:** it doesn't know real volumes without a connected source.
+overall: Claude is a good default for drafting. Any capable assistant will work if you supply the same fact sheet and prompts.
+:::
+
+::: tool googlesheets
+best: Checking length and keeping a record of tests
+Google Sheets is Google's online spreadsheet, free with a personal account. Gemini features can fill tables and write formulas from a written request.
+For this process, set up one row per headline with columns for ad group, purpose, length, publishing date and outcome. The LEN function measures the characters, and conditional formatting can mark any line over 30. A shared sheet also gives colleagues a place to approve wording before it's published. The finished table can be imported into Google Ads Editor, so nothing has to be typed twice.
+* **LEN formula:** counts every character, including spaces.
+* **Conditional formatting:** highlights lines above the limit.
+* **Comments:** collect approval next to each headline.
++ **Exact results:** it removes the most common error in AI drafts.
++ **Long-term record:** you can avoid repeating failed ideas.
+- **Manual upkeep:** results have to be added regularly.
+- **No ad preview:** you don't see headlines in combination.
+overall: Google Sheets is essential for this process and costs nothing. Use it with whichever AI tool writes the drafts.
+:::
+
+::: tool ppcadeditor
+best: Showing realistic previews to a client or manager
+PPC Ad Editor creates mockups of ads for Google, Meta, LinkedIn and other channels. Its AI assistant, Albert, drafts an ad from a business description or a website.
+Enter your headlines and descriptions to see how they look as a search ad. This makes repetition and awkward combinations easier to spot than in a list. You can share a link for comments and export the result as a file for Google Ads Editor. The free plan covers mockups and one AI-generated ad. Formal approvals are part of Studio, which starts at $149 a month and is intended for agencies.
+* **Ad previews:** cover 15 formats on nine channels.
+* **Review links:** collect comments without a login to the ad account.
+* **File export:** prepares the ad for import into Google Ads.
++ **Better reviews:** stakeholders see an ad and not a spreadsheet.
++ **No account needed to start:** the editor can be tested immediately.
+- **Expensive approvals:** the paid plan isn't meant for one small business.
+- **No publishing:** you import the exported file yourself.
+overall: PPC Ad Editor is useful when someone else has to approve the ad. If you work alone, the preview in Google Ads is sufficient.
 :::
 
 ## How to choose

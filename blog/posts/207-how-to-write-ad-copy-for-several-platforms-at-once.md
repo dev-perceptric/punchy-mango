@@ -205,53 +205,6 @@ A platform needs more than a suitable text length. It also needs the right image
 overall: Simplified suits small businesses that don't have a designer. Search campaigns benefit less from it.
 :::
 
-## Checking and approving
-
-::: tool googlesheets
-best: Managing versions, character counts and approvals
-Google Sheets is an online spreadsheet for shared tables and calculations. It works in the browser and on mobile devices, and Gemini can create formulas or explain errors.
-It's the best place for the master table in step 5. Create columns for platform, field, text, length, price, status and approval. Conditional formatting can highlight texts above the limit. Filters show only one platform at a time, and the version history tells you who changed a price. When a campaign changes later, edit the sheet first and the ad platform second.
-* **LEN formula:** counts characters reliably.
-* **Filters and dropdowns:** organize platforms and approval status.
-* **Version history:** restores earlier entries.
-+ **Free with a Google account:** no additional software is needed.
-+ **Easy collaboration:** colleagues can comment on individual cells.
-+ **Suitable for bulk work:** many ad tools accept structured files.
-- **No visual preview:** a correct length doesn't show how an ad looks.
-- **Manual maintenance:** the sheet doesn't know when someone edits an ad directly.
-overall: Google Sheets belongs in almost every multi-platform copy process. Teams with formal client approval should add a preview tool.
-:::
-
-::: tool ppcadeditor
-best: Seeing and sharing realistic ad previews
-PPC Ad Editor shows how text and images appear in different ad formats. It covers 15 formats, including Google responsive search ads, Meta, LinkedIn and Microsoft.
-Paste a text from your table, and the preview changes while you type. The editor marks fields that are too long. You can then send a link to a colleague or client, who comments directly next to the ad and doesn't need an account. That's clearer than approving rows in a spreadsheet. Editing, sharing, comments and export are free. Recorded approval requires Studio Pro, which starts at $149 a month.
-* **Live previews:** show each format while you edit.
-* **Length warnings:** identify texts that exceed a limit.
-* **Export for Google Ads Editor:** transfers approved search ads as a file.
-+ **Extensive free version:** all formats are available.
-+ **Simple feedback:** reviewers comment through a link.
-+ **Fewer surprises:** problems with layout are visible before launch.
-- **High price for approvals:** Studio Pro is mainly interesting for agencies.
-- **No direct publishing:** you import the exported file yourself.
-overall: PPC Ad Editor is a useful free addition for anyone who writes ads for several formats. Agencies with regular client approvals can consider the paid plan.
-:::
-
-::: tool buffer
-best: Trying a message in organic posts before you advertise it
-Buffer schedules and publishes social media posts. Its AI Assistant can rewrite, shorten or expand a text and adjust it for networks such as LinkedIn, Instagram, Threads and X.
-You can use Buffer for a low-cost comparison of ideas. Publish two different benefits as normal posts on your channels and look at comments, clicks and saves. The result is only a rough indication, since your followers already know the company. It can still help you choose which angle deserves an ad budget. The free plan includes three channels, up to 10 scheduled posts per channel and the AI Assistant. Buffer doesn't create search ads.
-* **Channel-specific versions:** adapt one post for each network.
-* **Publishing calendar:** schedules the test posts.
-* **Post analytics:** compare reactions to different messages.
-+ **No media cost:** ideas can be shown to an existing audience first.
-+ **AI on the free plan:** no paid account is needed for rewriting.
-+ **Low entry price:** Essentials costs $5 per channel a month, billed yearly.
-- **Made for organic posts:** ad fields and campaign settings are missing.
-- **Limited evidence:** small channels provide little data.
-overall: Buffer is helpful if you already have active social channels. Without followers, move directly to a small paid test.
-:::
-
 ## Publishing and managing the ads
 
 ::: tool mango
@@ -343,6 +296,53 @@ After publication, it helps you compare how the same message performed in posts 
 - **Gaps in ad coverage:** Pinterest and LinkedIn ads need separate reports.
 - **Limited depth:** detailed search term work takes place elsewhere.
 overall: Metricool is a good addition for companies that publish and advertise regularly. It isn't the right tool for writing or launching a complete set of ads.
+:::
+
+## Checking and approving
+
+::: tool googlesheets
+best: Managing versions, character counts and approvals
+Google Sheets is an online spreadsheet for shared tables and calculations. It works in the browser and on mobile devices, and Gemini can create formulas or explain errors.
+It's the best place for the master table in step 5. Create columns for platform, field, text, length, price, status and approval. Conditional formatting can highlight texts above the limit. Filters show only one platform at a time, and the version history tells you who changed a price. When a campaign changes later, edit the sheet first and the ad platform second.
+* **LEN formula:** counts characters reliably.
+* **Filters and dropdowns:** organize platforms and approval status.
+* **Version history:** restores earlier entries.
++ **Free with a Google account:** no additional software is needed.
++ **Easy collaboration:** colleagues can comment on individual cells.
++ **Suitable for bulk work:** many ad tools accept structured files.
+- **No visual preview:** a correct length doesn't show how an ad looks.
+- **Manual maintenance:** the sheet doesn't know when someone edits an ad directly.
+overall: Google Sheets belongs in almost every multi-platform copy process. Teams with formal client approval should add a preview tool.
+:::
+
+::: tool ppcadeditor
+best: Seeing and sharing realistic ad previews
+PPC Ad Editor shows how text and images appear in different ad formats. It covers 15 formats, including Google responsive search ads, Meta, LinkedIn and Microsoft.
+Paste a text from your table, and the preview changes while you type. The editor marks fields that are too long. You can then send a link to a colleague or client, who comments directly next to the ad and doesn't need an account. That's clearer than approving rows in a spreadsheet. Editing, sharing, comments and export are free. Recorded approval requires Studio Pro, which starts at $149 a month.
+* **Live previews:** show each format while you edit.
+* **Length warnings:** identify texts that exceed a limit.
+* **Export for Google Ads Editor:** transfers approved search ads as a file.
++ **Extensive free version:** all formats are available.
++ **Simple feedback:** reviewers comment through a link.
++ **Fewer surprises:** problems with layout are visible before launch.
+- **High price for approvals:** Studio Pro is mainly interesting for agencies.
+- **No direct publishing:** you import the exported file yourself.
+overall: PPC Ad Editor is a useful free addition for anyone who writes ads for several formats. Agencies with regular client approvals can consider the paid plan.
+:::
+
+::: tool buffer
+best: Trying a message in organic posts before you advertise it
+Buffer schedules and publishes social media posts. Its AI Assistant can rewrite, shorten or expand a text and adjust it for networks such as LinkedIn, Instagram, Threads and X.
+You can use Buffer for a low-cost comparison of ideas. Publish two different benefits as normal posts on your channels and look at comments, clicks and saves. The result is only a rough indication, since your followers already know the company. It can still help you choose which angle deserves an ad budget. The free plan includes three channels, up to 10 scheduled posts per channel and the AI Assistant. Buffer doesn't create search ads.
+* **Channel-specific versions:** adapt one post for each network.
+* **Publishing calendar:** schedules the test posts.
+* **Post analytics:** compare reactions to different messages.
++ **No media cost:** ideas can be shown to an existing audience first.
++ **AI on the free plan:** no paid account is needed for rewriting.
++ **Low entry price:** Essentials costs $5 per channel a month, billed yearly.
+- **Made for organic posts:** ad fields and campaign settings are missing.
+- **Limited evidence:** small channels provide little data.
+overall: Buffer is helpful if you already have active social channels. Without followers, move directly to a small paid test.
 :::
 
 ## Which combination should you use?

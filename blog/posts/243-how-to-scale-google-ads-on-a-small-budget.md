@@ -148,6 +148,50 @@ For each task, name the action, the number to check afterwards and the point at 
 
 A tool should cost clearly less than it saves. With $750 in monthly ad spend, begin with the free ones.
 
+## AI assistants for your account
+
+::: tool mango
+best: Managing a small budget on Google and other platforms
+Punchy Mango brings campaign management and ad creation into ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms, among them Google, Meta and Microsoft. On Google, it works with search campaigns only.
+It can show spend, results and cost per result, find broken links or tracking problems, and change a budget after you approve it. Each ad account has a daily limit that starts at $50, which leaves room for the $33 in this example. It can't read search terms, add negative keywords or change bid strategies, so Steps 1 and 4 remain in Google Ads. It also targets whole countries only. A local business has to set its area in Google Ads before switching on a paused campaign.
+* **Account check:** finds rejected ads, broken links and campaigns that spend without results.
+* **Budget edits:** are sent only after your confirmation.
+* **Ad creation:** produces images and videos for other platforms.
++ **Several platforms together:** useful once Meta or Microsoft is added.
++ **Free plan:** covers one ad account and 15 tasks a month.
+- **Missing search functions:** it can't do the most important optimization in this guide.
+- **No local targeting:** city, radius and region settings have to be made elsewhere.
+overall: Punchy Mango is an option for expanding to other platforms with approved changes. For improving a Google Search campaign, use Google Ads, Adspirer or NotFair.
+:::
+
+::: tool adspirer
+best: Keyword work and new search campaigns from a chat
+Adspirer connects ChatGPT, Claude and other assistants to six ad platforms, including Google Ads. It's designed for businesses and agencies that prefer a chat to the campaign menus.
+For a small account, it can review search terms, suggest negative keywords and research a new service. It creates campaigns paused, so you can check keywords and location before activation. Free users get 15 tasks a month. That covers one short review a week, but building a campaign uses several tasks. The next plan costs $49 a month, or $40 with yearly billing.
+* **Keyword research:** includes search volume and expected click costs.
+* **Campaign creation:** prepares ad groups, ads and budgets.
+* **Search term review:** identifies queries without results.
++ **Strong search focus:** it covers the most important work in this guide.
++ **Usable free plan:** no payment details are needed.
+- **Limited tasks:** long conversations use the allowance quickly.
+- **Paid plan is high for small spend:** $49 equals almost two days of advertising.
+overall: Adspirer is the most suitable assistant on this list for Google Search work. Users who prefer standard reports can do the same tasks in Google Ads.
+:::
+
+::: tool notfair
+best: Testing changes and comparing the result
+NotFair connects AI assistants such as Claude and ChatGPT with Google Ads and seven other ad platforms. It can read reports, prepare changes and apply them after approval.
+It records the figures before a change and compares them later, which supports the two-week check in Step 5. Common Google Ads changes can also be undone. The free plan offers unlimited use for seven days and 300 operations a month afterwards, for two ad accounts. With only 15 conversions a week, a before-and-after comparison is an indication and not proof.
+* **Search term analysis:** finds unsuitable queries and proposes negatives.
+* **Change tracking:** compares performance before and after an edit.
+* **Undo function:** reverses many Google Ads changes.
++ **Room on the free plan:** 300 operations are enough for a weekly review.
++ **Traceable decisions:** you can see what changed and when.
+- **High next price:** Growth costs $99 a month with monthly billing.
+- **Strongest on Google:** other platforms have fewer functions.
+overall: NotFair is a good free choice for advertisers who want to document each step. Its paid plan is difficult to justify on $25 a day.
+:::
+
 ## Free tools from Google and Microsoft
 
 ::: tool googleads
@@ -304,50 +348,6 @@ Without call tracking, a keyword that brings five phone jobs can look unsuccessf
 - **Fixed monthly cost:** it only pays off with a sufficient number of calls.
 - **Legal requirements:** callers may have to be informed about recording.
 overall: CallRail is valuable when phone calls are the main result of your ads. Shops with online bookings or purchases don't need it.
-:::
-
-## AI assistants for your account
-
-::: tool adspirer
-best: Keyword work and new search campaigns from a chat
-Adspirer connects ChatGPT, Claude and other assistants to six ad platforms, including Google Ads. It's designed for businesses and agencies that prefer a chat to the campaign menus.
-For a small account, it can review search terms, suggest negative keywords and research a new service. It creates campaigns paused, so you can check keywords and location before activation. Free users get 15 tasks a month. That covers one short review a week, but building a campaign uses several tasks. The next plan costs $49 a month, or $40 with yearly billing.
-* **Keyword research:** includes search volume and expected click costs.
-* **Campaign creation:** prepares ad groups, ads and budgets.
-* **Search term review:** identifies queries without results.
-+ **Strong search focus:** it covers the most important work in this guide.
-+ **Usable free plan:** no payment details are needed.
-- **Limited tasks:** long conversations use the allowance quickly.
-- **Paid plan is high for small spend:** $49 equals almost two days of advertising.
-overall: Adspirer is the most suitable assistant on this list for Google Search work. Users who prefer standard reports can do the same tasks in Google Ads.
-:::
-
-::: tool notfair
-best: Testing changes and comparing the result
-NotFair connects AI assistants such as Claude and ChatGPT with Google Ads and seven other ad platforms. It can read reports, prepare changes and apply them after approval.
-It records the figures before a change and compares them later, which supports the two-week check in Step 5. Common Google Ads changes can also be undone. The free plan offers unlimited use for seven days and 300 operations a month afterwards, for two ad accounts. With only 15 conversions a week, a before-and-after comparison is an indication and not proof.
-* **Search term analysis:** finds unsuitable queries and proposes negatives.
-* **Change tracking:** compares performance before and after an edit.
-* **Undo function:** reverses many Google Ads changes.
-+ **Room on the free plan:** 300 operations are enough for a weekly review.
-+ **Traceable decisions:** you can see what changed and when.
-- **High next price:** Growth costs $99 a month with monthly billing.
-- **Strongest on Google:** other platforms have fewer functions.
-overall: NotFair is a good free choice for advertisers who want to document each step. Its paid plan is difficult to justify on $25 a day.
-:::
-
-::: tool mango
-best: Managing a small budget on Google and other platforms
-Punchy Mango brings campaign management and ad creation into ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms, among them Google, Meta and Microsoft. On Google, it works with search campaigns only.
-It can show spend, results and cost per result, find broken links or tracking problems, and change a budget after you approve it. Each ad account has a daily limit that starts at $50, which leaves room for the $33 in this example. It can't read search terms, add negative keywords or change bid strategies, so Steps 1 and 4 remain in Google Ads. It also targets whole countries only. A local business has to set its area in Google Ads before switching on a paused campaign.
-* **Account check:** finds rejected ads, broken links and campaigns that spend without results.
-* **Budget edits:** are sent only after your confirmation.
-* **Ad creation:** produces images and videos for other platforms.
-+ **Several platforms together:** useful once Meta or Microsoft is added.
-+ **Free plan:** covers one ad account and 15 tasks a month.
-- **Missing search functions:** it can't do the most important optimization in this guide.
-- **No local targeting:** city, radius and region settings have to be made elsewhere.
-overall: Punchy Mango is an option for expanding to other platforms with approved changes. For improving a Google Search campaign, use Google Ads, Adspirer or NotFair.
 :::
 
 ## Which tools should you start with?

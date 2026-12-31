@@ -234,9 +234,9 @@ If a campaign is no longer useful, pause it. Archiving can't be reversed on Amaz
 | Amazon Ads | First campaigns | No fee, you pay for ads | Complete campaign management |
 | Windsor.ai | Reading reports in a chat | Free, then $19 a month | Data access |
 | Kuudo | Developers | Free and open source | Amazon Ads API |
+| Punchy Mango | Sellers with other ad channels | Free, then $29 a month | New Sponsored Products campaigns |
 | Adspirer | Building campaigns by chat | Free, then $49 a month | Setup and search terms |
 | Pipeboard | Budget rules | Free, then $29.90 a month | Campaign actions |
-| Punchy Mango | Sellers with other ad channels | Free, then $29 a month | New Sponsored Products campaigns |
 | Markifact | Bulk changes | $79 a month | Operations across ad types |
 | WisePPC | Profit by product | $45 a month plus 1% of ad spend | Ads and Seller Central |
 | Marketplace Ad Pros | Ads and inventory | $10 a week or $39 a month | Marketplace data in AI chats |
@@ -293,6 +293,21 @@ overall: Kuudo is worthwhile for technical teams with specific requirements. Ind
 
 ## For creating and editing campaigns with AI
 
+::: tool mango
+best: Adding an Amazon campaign to other advertising channels
+Punchy Mango is an AI ad agent that runs in ChatGPT, Claude and Cursor (now Grok Build). It manages ten advertising platforms and is suitable for small sellers who also promote products on channels such as Google or Meta.
+On Amazon, it creates new Sponsored Products campaigns with selected products and either automatic targeting or keywords. One bid applies to the complete campaign. You approve the plan, and the campaign starts paused. The software can't add negative keywords or read search term reports, so Steps 4 and 7 of this guide have to be completed in Amazon's console.
+* **Sponsored Products setup:** prepares targeting, budget and bid.
+* **Cross-channel results:** compares Amazon with other platforms.
+* **Spending ceiling:** the agent can't exceed the daily amount you allow.
++ **Simple automatic campaign:** few settings are necessary.
++ **Consistent approval process:** every change is confirmed.
++ **Free entry:** 15 tasks and one ad account.
+- **No search term optimization:** an essential Amazon function is missing.
+- **Limited bid control:** no individual keyword bids during creation.
+overall: Punchy Mango is suitable for a simple start when Amazon is only one channel. For regular optimization, choose Adspirer or an Amazon specialist.
+:::
+
 ::: tool adspirer
 best: Creating both campaigns in one conversation
 Adspirer is an AI advertising tool for ChatGPT, Claude and other assistants. It supports Amazon together with Google, Meta, TikTok, LinkedIn and ChatGPT Ads. It's aimed at marketers who want to plan and execute campaigns in a chat.
@@ -322,21 +337,6 @@ You can create Sponsored Products campaigns, update bids and define budget rules
 - **Requires subject knowledge:** beginners receive less guidance.
 - **Separate profit analysis necessary:** Seller Central data isn't the main focus.
 overall: Pipeboard is a good choice for specialists who need flexible actions and rules. Beginners will find Adspirer easier for the first setup.
-:::
-
-::: tool mango
-best: Adding an Amazon campaign to other advertising channels
-Punchy Mango is an AI ad agent that runs in ChatGPT, Claude and Cursor (now Grok Build). It manages ten advertising platforms and is suitable for small sellers who also promote products on channels such as Google or Meta.
-On Amazon, it creates new Sponsored Products campaigns with selected products and either automatic targeting or keywords. One bid applies to the complete campaign. You approve the plan, and the campaign starts paused. The software can't add negative keywords or read search term reports, so Steps 4 and 7 of this guide have to be completed in Amazon's console.
-* **Sponsored Products setup:** prepares targeting, budget and bid.
-* **Cross-channel results:** compares Amazon with other platforms.
-* **Spending ceiling:** the agent can't exceed the daily amount you allow.
-+ **Simple automatic campaign:** few settings are necessary.
-+ **Consistent approval process:** every change is confirmed.
-+ **Free entry:** 15 tasks and one ad account.
-- **No search term optimization:** an essential Amazon function is missing.
-- **Limited bid control:** no individual keyword bids during creation.
-overall: Punchy Mango is suitable for a simple start when Amazon is only one channel. For regular optimization, choose Adspirer or an Amazon specialist.
 :::
 
 ::: tool markifact

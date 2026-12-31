@@ -39,11 +39,11 @@ As an example, take a business with $1,500 a month for ads. A daily budget of $5
 | Meta Ads Manager | Automatic stop | One Meta ad account | Free |
 | Google Ads | Monthly maximum per budget | Campaigns in a shared budget | Free |
 | Microsoft Advertising | Daily stop | Campaigns in a shared budget | Free |
+| Punchy Mango | Cap on AI changes | Ten platforms | Free |
 | TrueClicks | Alert | Google, Microsoft and Meta | Free up to $50,000 in monthly spend |
 | Opteo | Automatic stop | One Google Ads account | $129 a month |
 | Adpulse | Pacing and automatic stop | Nine platforms | $33 a month |
 | AdLoop | Cap on AI changes | Google, Microsoft, Reddit | Free |
-| Punchy Mango | Cap on AI changes | Ten platforms | Free |
 | Privacy | Payment block | One card | Free |
 | Mercury | Payment block | Business account | Free |
 | Ramp | Payment block | Company cards | Free |
@@ -98,6 +98,40 @@ That import is also the most common budgeting mistake. Google budgets are copied
 overall: Use one small shared budget and check it after each import. For a combined view with Google, TrueClicks or Adpulse is more suitable.
 :::
 
+## Limits for AI assistants
+
+These limits apply to the changes an AI prepares. They don't restrict what a person does in the ad platform.
+
+::: tool mango
+best: A daily cap for AI changes on ten ad platforms
+Punchy Mango is an AI agent for creating and managing ads from ChatGPT, Claude and Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple.
+Each ad account has a daily spending limit that starts at $50. The AI can't raise it. You do that yourself on the website. Each change also needs approval, and new campaigns are created paused, so a wrong budget is visible before it has any effect. The limit doesn't apply to changes made directly in Ads Manager and doesn't add up several ad accounts. For a business with $1,500 a month, the default matches the plan almost exactly.
+* **Limit per ad account:** active from the start, without setup.
+* **Approval step:** shows the new budget before it's sent.
+* **Spend check:** finds campaigns that cost money without results.
++ **Safe default:** you raise the limit when you need more, and not the other way around.
++ **Wide platform coverage:** the same rule applies on ten platforms.
++ **Protected setting:** no instruction in the chat can change it.
+- **Only covers its own changes:** other users and tools aren't restricted.
+- **No pacing:** it doesn't distribute a monthly budget or send alerts.
+overall: Punchy Mango is suitable if your main concern is an AI assistant that sets budgets. Add a platform limit for everything that happens outside the chat.
+:::
+
+::: tool adloop
+best: Capping the budgets an AI can set on Google, Microsoft and Reddit
+AdLoop connects Google Ads, Microsoft Advertising, Reddit Ads, Google Analytics and Tag Manager to Claude, ChatGPT and other AI apps. It's intended for people who want to create and edit campaigns from the chat.
+You set the highest permitted daily budget in AdLoop's own dashboard. The AI can't set a budget above it, whatever the prompt says. Changes also have to be unlocked once in the dashboard, and in Claude and ChatGPT each one is confirmed on a card. By default, typing "yes" isn't enough. Since the cap applies to individual budgets, several campaigns can still add up to more than your total.
+* **Daily budget cap:** is stored outside the conversation.
+* **Test run:** Google checks a change before it can be applied.
+* **Change history:** lists every edit with its date and values.
++ **Independent of the prompt:** a misunderstood instruction can't exceed the cap.
++ **Two separate safeguards:** the budget limit and the confirmation card.
++ **Free plan:** one account per platform and 250 operations a month.
+- **No Meta or TikTok:** paid social is only covered through Reddit.
+- **No monthly total:** existing campaigns continue at their current budgets.
+overall: AdLoop is a careful choice for search advertisers who let an AI edit campaigns. It doesn't replace an account limit on the platform.
+:::
+
 ## Software that monitors or stops spend
 
 These products look at a monthly total across campaigns, and in some cases across platforms.
@@ -145,40 +179,6 @@ Its budget features work on two levels. AutoPacing adjusts daily budgets within 
 - **Automatic changes:** incorrect limits lead to incorrect budgets, so check the setup.
 - **Price depends on ad spend:** $33 a month covers $3,000 in spend and rises from there.
 overall: Adpulse is the strongest option for advertisers on three or more platforms. If you only use Google, Opteo offers a simpler account-wide pause.
-:::
-
-## Limits for AI assistants
-
-These limits apply to the changes an AI prepares. They don't restrict what a person does in the ad platform.
-
-::: tool adloop
-best: Capping the budgets an AI can set on Google, Microsoft and Reddit
-AdLoop connects Google Ads, Microsoft Advertising, Reddit Ads, Google Analytics and Tag Manager to Claude, ChatGPT and other AI apps. It's intended for people who want to create and edit campaigns from the chat.
-You set the highest permitted daily budget in AdLoop's own dashboard. The AI can't set a budget above it, whatever the prompt says. Changes also have to be unlocked once in the dashboard, and in Claude and ChatGPT each one is confirmed on a card. By default, typing "yes" isn't enough. Since the cap applies to individual budgets, several campaigns can still add up to more than your total.
-* **Daily budget cap:** is stored outside the conversation.
-* **Test run:** Google checks a change before it can be applied.
-* **Change history:** lists every edit with its date and values.
-+ **Independent of the prompt:** a misunderstood instruction can't exceed the cap.
-+ **Two separate safeguards:** the budget limit and the confirmation card.
-+ **Free plan:** one account per platform and 250 operations a month.
-- **No Meta or TikTok:** paid social is only covered through Reddit.
-- **No monthly total:** existing campaigns continue at their current budgets.
-overall: AdLoop is a careful choice for search advertisers who let an AI edit campaigns. It doesn't replace an account limit on the platform.
-:::
-
-::: tool mango
-best: A daily cap for AI changes on ten ad platforms
-Punchy Mango is an AI agent for creating and managing ads from ChatGPT, Claude and Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple.
-Each ad account has a daily spending limit that starts at $50. The AI can't raise it. You do that yourself on the website. Each change also needs approval, and new campaigns are created paused, so a wrong budget is visible before it has any effect. The limit doesn't apply to changes made directly in Ads Manager and doesn't add up several ad accounts. For a business with $1,500 a month, the default matches the plan almost exactly.
-* **Limit per ad account:** active from the start, without setup.
-* **Approval step:** shows the new budget before it's sent.
-* **Spend check:** finds campaigns that cost money without results.
-+ **Safe default:** you raise the limit when you need more, and not the other way around.
-+ **Wide platform coverage:** the same rule applies on ten platforms.
-+ **Protected setting:** no instruction in the chat can change it.
-- **Only covers its own changes:** other users and tools aren't restricted.
-- **No pacing:** it doesn't distribute a monthly budget or send alerts.
-overall: Punchy Mango is suitable if your main concern is an AI assistant that sets budgets. Add a platform limit for everything that happens outside the chat.
 :::
 
 ## Cards that block a payment

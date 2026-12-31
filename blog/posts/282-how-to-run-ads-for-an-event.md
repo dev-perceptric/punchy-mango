@@ -193,51 +193,22 @@ The artist or venue adds the concert and ticket link, and Bandsintown can publis
 overall: Every concert should be listed if its artists use Bandsintown. It complements advertising but rarely fills a venue alone.
 :::
 
-## Posters and videos
-
-::: tool recraft
-best: Creating one visual style for posters and social media
-Recraft generates images, vector graphics and mockups. It can create editable SVG files and keep a custom style across several designs, which is useful for printed posters and digital ads.
-Create an illustration or background first, then add the date, venue and legal text in a design tool. Use the same colors and main image across all formats so people recognize the event. Check instruments, hands and text for mistakes. The free plan doesn't include commercial rights. Basic costs $12 a month and provides 1,000 credits and commercial use.
-* **Vector generation:** creates artwork that can be enlarged without loss.
-* **Custom styles:** repeats colors and illustration techniques.
-* **Mockups:** shows a design on posters or merchandise.
-+ **Suitable for print and digital:** one design can be used in many sizes.
-+ **Editable files:** a designer can correct details.
-- **Commercial use requires payment:** free images aren't enough for an event.
-- **Event details need manual control:** generated text may contain errors.
-overall: Recraft is a good option for illustrated event branding. If the performer or location is the main attraction, use real photography first.
-:::
-
-::: tool mojo
-best: Animated date and location information for Stories
-Mojo is a mobile app with animated templates for Stories, Reels and other social posts. You add photos, short text, fonts and colors and export the result from your phone.
-It works well for reminders, program changes and practical information in the last days. Create one design with separate versions for date, venue and ticket link, then adjust the message each week. The Pro plan is $14.99 for a single month, while a yearly plan works out at $4.99 a month. AI videos and other functions belong to a more expensive plan, so check whether standard templates are enough for one event.
-* **Animated templates:** present the date, place and price as moving text.
-* **Event branding:** keeps your colors, font and logo the same in every reminder.
-* **Social formats:** creates vertical and square versions.
-+ **Fast updates:** useful when details change on site.
-+ **No editing experience needed:** text and images are simple to replace.
-- **Common template style:** adjust the design to avoid a generic look.
-- **Monthly price is relatively high:** compare it with the length of your campaign.
-overall: Mojo is practical for short announcements and countdowns. Use CapCut when you want to edit recordings of a performer or venue.
-:::
-
-::: tool capcut
-best: Editing rehearsal or venue footage
-CapCut offers video and photo editing on phones, computers and the web. It includes a timeline, captions, templates and AI tools, and its basic functions are free.
-For an event, combine a clear opening scene with the performer, location, date and one reason to attend. Record sound separately if the phone microphone is overloaded by live music. Export a clean version without the date as well, so you can update the text for later stages. Songs in CapCut aren't automatically licensed for ads. Use the performer's approved recording or other licensed music.
-* **Automatic captions:** makes speech understandable without sound.
-* **Timeline editing:** controls clips, text and audio.
-* **Format changes:** adapts video for Stories, feeds and web.
-+ **Low production cost:** phone recordings are often enough.
-+ **Quick versions:** one clip can support several campaign stages.
-- **Music rights need attention:** library songs may cause a rejection.
-- **Manual work remains:** you still have to select strong scenes.
-overall: CapCut is sufficient for most local event videos. Large festivals with many language and format versions may need a professional workflow.
-:::
-
 ## Advertising platforms
+
+::: tool mango
+best: Preparing several ad stages in one conversation
+Punchy Mango creates ads and checks campaign results through ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, including Meta, Google and TikTok, and can produce images and videos.
+You can write the messages for all stages and prepare paused campaigns before ticket sales start. Local events require an additional step: Punchy Mango can only target countries. Set the city, region or radius in Meta or Google before you activate anything. Add the end time there and check that the ticket goal is correct. The tool can later report cost per result, but it doesn't know total ticket sales or alert you when an event sells out.
+* **Copy versions:** creates different messages for fans and new visitors.
+* **Creative tools:** makes poster scenes, short videos and voiceovers.
+* **Paused drafts:** leaves time to check every campaign setting.
++ **Several stages at once:** useful when the plan is ready early.
++ **Plain results:** compares ad cost across connected platforms.
++ **Approval required:** ads don't start without your confirmation.
+- **No city or radius targeting:** this must be corrected in the ad platform.
+- **No automatic monitoring:** you have to ask for results and pause ads.
+overall: Punchy Mango can reduce writing and setup work for small organizers. For a strictly local campaign, only use it if you're comfortable checking the location in the ad manager.
+:::
 
 ::: tool metaads
 best: Selling tickets to people in a defined area
@@ -309,19 +280,48 @@ Create a business page, publish the practical details and target the area around
 overall: Nextdoor is a good addition for events aimed at residents. Check whether enough people use it in your neighborhood.
 :::
 
-::: tool mango
-best: Preparing several ad stages in one conversation
-Punchy Mango creates ads and checks campaign results through ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, including Meta, Google and TikTok, and can produce images and videos.
-You can write the messages for all stages and prepare paused campaigns before ticket sales start. Local events require an additional step: Punchy Mango can only target countries. Set the city, region or radius in Meta or Google before you activate anything. Add the end time there and check that the ticket goal is correct. The tool can later report cost per result, but it doesn't know total ticket sales or alert you when an event sells out.
-* **Copy versions:** creates different messages for fans and new visitors.
-* **Creative tools:** makes poster scenes, short videos and voiceovers.
-* **Paused drafts:** leaves time to check every campaign setting.
-+ **Several stages at once:** useful when the plan is ready early.
-+ **Plain results:** compares ad cost across connected platforms.
-+ **Approval required:** ads don't start without your confirmation.
-- **No city or radius targeting:** this must be corrected in the ad platform.
-- **No automatic monitoring:** you have to ask for results and pause ads.
-overall: Punchy Mango can reduce writing and setup work for small organizers. For a strictly local campaign, only use it if you're comfortable checking the location in the ad manager.
+## Posters and videos
+
+::: tool recraft
+best: Creating one visual style for posters and social media
+Recraft generates images, vector graphics and mockups. It can create editable SVG files and keep a custom style across several designs, which is useful for printed posters and digital ads.
+Create an illustration or background first, then add the date, venue and legal text in a design tool. Use the same colors and main image across all formats so people recognize the event. Check instruments, hands and text for mistakes. The free plan doesn't include commercial rights. Basic costs $12 a month and provides 1,000 credits and commercial use.
+* **Vector generation:** creates artwork that can be enlarged without loss.
+* **Custom styles:** repeats colors and illustration techniques.
+* **Mockups:** shows a design on posters or merchandise.
++ **Suitable for print and digital:** one design can be used in many sizes.
++ **Editable files:** a designer can correct details.
+- **Commercial use requires payment:** free images aren't enough for an event.
+- **Event details need manual control:** generated text may contain errors.
+overall: Recraft is a good option for illustrated event branding. If the performer or location is the main attraction, use real photography first.
+:::
+
+::: tool mojo
+best: Animated date and location information for Stories
+Mojo is a mobile app with animated templates for Stories, Reels and other social posts. You add photos, short text, fonts and colors and export the result from your phone.
+It works well for reminders, program changes and practical information in the last days. Create one design with separate versions for date, venue and ticket link, then adjust the message each week. The Pro plan is $14.99 for a single month, while a yearly plan works out at $4.99 a month. AI videos and other functions belong to a more expensive plan, so check whether standard templates are enough for one event.
+* **Animated templates:** present the date, place and price as moving text.
+* **Event branding:** keeps your colors, font and logo the same in every reminder.
+* **Social formats:** creates vertical and square versions.
++ **Fast updates:** useful when details change on site.
++ **No editing experience needed:** text and images are simple to replace.
+- **Common template style:** adjust the design to avoid a generic look.
+- **Monthly price is relatively high:** compare it with the length of your campaign.
+overall: Mojo is practical for short announcements and countdowns. Use CapCut when you want to edit recordings of a performer or venue.
+:::
+
+::: tool capcut
+best: Editing rehearsal or venue footage
+CapCut offers video and photo editing on phones, computers and the web. It includes a timeline, captions, templates and AI tools, and its basic functions are free.
+For an event, combine a clear opening scene with the performer, location, date and one reason to attend. Record sound separately if the phone microphone is overloaded by live music. Export a clean version without the date as well, so you can update the text for later stages. Songs in CapCut aren't automatically licensed for ads. Use the performer's approved recording or other licensed music.
+* **Automatic captions:** makes speech understandable without sound.
+* **Timeline editing:** controls clips, text and audio.
+* **Format changes:** adapts video for Stories, feeds and web.
++ **Low production cost:** phone recordings are often enough.
++ **Quick versions:** one clip can support several campaign stages.
+- **Music rights need attention:** library songs may cause a rejection.
+- **Manual work remains:** you still have to select strong scenes.
+overall: CapCut is sufficient for most local event videos. Large festivals with many language and format versions may need a professional workflow.
 :::
 
 ## Planning and guest communication

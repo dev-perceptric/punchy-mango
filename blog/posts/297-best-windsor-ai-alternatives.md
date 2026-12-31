@@ -71,13 +71,13 @@ You should also stay if your current sheets and dashboards work reliably and you
 | Funnel | Central preparation of marketing data | $300 a month billed yearly | Higher entry cost |
 | Improvado | Enterprise data management | $100 a month for MCP Only | Full plans from $20,000 a year |
 | n8n | Individual automated workflows | $20 a month billed yearly | 2,500 runs |
+| Punchy Mango | Campaign checks and creative | Free, then $29 a month | 3 ad accounts on Plus |
 | DashThis | Finished client reports | $44 a month billed yearly | 3 dashboards and 15 sources |
 | Databox | Shared company metrics | $399 a month billed yearly | 30 sources and 10 users |
 | Data Studio | Free dashboards | Free | External sources may need a connector |
 | Pipeboard | Detailed campaign changes | Free, then $29.90 a month | 3 account slots on Pro |
 | Adspirer | Campaign creation in AI assistants | Free, then $40 a month billed yearly | Monthly task allowance |
 | Synter | Many advertising platforms | $20 a month | 1 seat on Solo |
-| Punchy Mango | Campaign checks and creative | Free, then $29 a month | 3 ad accounts on Plus |
 
 ## Alternatives for transferring marketing data
 
@@ -156,54 +156,22 @@ A workflow can retrieve ad data every morning, compare it with a target, prepare
 overall: n8n suits teams with technical experience and special requirements. For a standard ad report, a connector is faster to introduce.
 :::
 
-## Alternatives for dashboards and reports
-
-::: tool dashthis
-best: Creating reports that clients can understand quickly
-DashThis is a reporting platform for agencies and marketing teams. It connects more than 30 sources and creates branded dashboards with notes, targets and scheduled delivery. ChatGPT and Claude can also access the reports.
-Unlike Windsor.ai, DashThis focuses on the final presentation. Use a template, connect the source and select the metrics that matter to the client. Individual costs $44 a month, billed yearly, for three dashboards and 15 sources. Professional includes ten dashboards for $139. The number of dashboards can become the main limit if you need separate reports for every client.
-* **Report templates:** provide layouts for common channels.
-* **Written comments:** explain results directly in the dashboard.
-* **DashThis AI:** summarizes performance and suggests edits.
-+ **Quick client reporting:** little design work is needed.
-+ **Unlimited users:** access isn't limited by paid seats.
-+ **More sources on the entry plan:** useful for several channels.
-- **Limited data export role:** it doesn't replace a warehouse connector.
-- **Dashboard limits:** agencies need a larger plan as they grow.
-overall: DashThis is our recommendation if Windsor.ai delivers the right data but clients need better reports. Keep a connector if you also feed a database.
-:::
-
-::: tool databox
-best: Monitoring company goals across several departments
-Databox is a business intelligence platform with dashboards, goals, metric definitions and AI analysis. It connects more than 130 tools, databases and spreadsheets. Marketing, sales and management can use the same figures.
-Its strength is the shared definition of metrics. A term such as "qualified lead" can be documented and used in every report. Genie, the AI analyst, then works with these definitions. Business costs $399 a month with annual billing for ten users, 30 sources and 1,500 AI credits. This is more than Windsor.ai, but the plan covers visual analysis and business goals as well as access to data.
-* **Metric library:** documents calculations and responsible people.
-* **Goals:** compare current results with targets.
-* **Genie:** explains changes in response to questions.
-+ **Broad company view:** marketing isn't isolated from sales.
-+ **Dashboards and AI together:** reduces the number of separate tools.
-+ **Trial without a card:** 14 days are available for evaluation.
-- **High starting price:** unsuitable for one simple marketing report.
-- **Limited users on Business:** larger teams need another agreement.
-overall: Databox is suitable for companies that need common definitions across teams. For client PDFs, DashThis is simpler and cheaper.
-:::
-
-::: tool datastudio
-best: Building free dashboards with Google data
-Data Studio is Google's browser-based reporting tool, formerly known as Looker Studio. Users create charts, tables and filters and share the finished page. The standard version is free.
-Google Ads, Analytics, Search Console and Google Sheets can be connected directly. Companies that only use Google products may therefore not need Windsor.ai at all. Meta, TikTok and other external sources often require a partner connector. Windsor.ai can fill this role, so the two products can also be combined. Data Studio Pro costs $9 per user and project each month and adds support and administration.
-* **Drag-and-drop editor:** creates individual reports.
-* **Interactive filters:** let readers choose dates, campaigns and regions.
-* **Data blending:** combines selected fields from different sources.
-+ **No base fee:** viewers and editors can use it for free.
-+ **Strong Google integration:** direct connections cover many common reports.
-+ **Flexible sharing:** publish internally or with a link.
-- **Additional connector costs:** external platforms may not be included.
-- **Manual design:** you need to build and maintain the layout.
-overall: Data Studio is the first alternative to try if you only need Google reports. It's also a useful addition when Windsor.ai lacks a finished dashboard.
-:::
-
 ## Alternatives for managing campaigns with AI
+
+::: tool mango
+best: Finding campaign problems and preparing corrections
+Punchy Mango is an AI agent for advertising work in ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and also creates images, videos and audio. It's intended for small businesses, marketers and agencies.
+Ask it to find rejected ads, broken links, missing tracking or campaigns that spend without results. It can prepare a correction, but nothing changes without approval. This is more action-oriented than a report from Windsor.ai. However, it only reads ad accounts and up to 90 days of selected results. There's no connection to CRM or Analytics and no export to a dashboard. Three ad accounts are included in the $29 Plus plan.
+* **Account checks:** identify delivery, link and tracking problems.
+* **Campaign changes:** prepare budgets, pauses and new campaigns.
+* **Creative generation:** supplies media for the next ad.
++ **Clear approval step:** the user controls each change.
++ **Spending limits:** reduce the risk of incorrect budget changes.
++ **Several creative models:** cover different media types.
+- **Short data history:** unsuitable for multi-year analysis.
+- **No reporting destinations:** existing sheets need another service.
+overall: Punchy Mango can replace campaign analysis and simple account work in a chat. It isn't a replacement for Windsor.ai's data transfers.
+:::
 
 ::: tool pipeboard
 best: Experienced advertisers who need extensive platform controls
@@ -250,19 +218,51 @@ Teams can prepare one media plan for several networks and approve changes before
 overall: Synter is relevant if your problem is an unusual advertising channel. For standard Google and Meta reporting, Windsor.ai is more appropriate.
 :::
 
-::: tool mango
-best: Finding campaign problems and preparing corrections
-Punchy Mango is an AI agent for advertising work in ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and also creates images, videos and audio. It's intended for small businesses, marketers and agencies.
-Ask it to find rejected ads, broken links, missing tracking or campaigns that spend without results. It can prepare a correction, but nothing changes without approval. This is more action-oriented than a report from Windsor.ai. However, it only reads ad accounts and up to 90 days of selected results. There's no connection to CRM or Analytics and no export to a dashboard. Three ad accounts are included in the $29 Plus plan.
-* **Account checks:** identify delivery, link and tracking problems.
-* **Campaign changes:** prepare budgets, pauses and new campaigns.
-* **Creative generation:** supplies media for the next ad.
-+ **Clear approval step:** the user controls each change.
-+ **Spending limits:** reduce the risk of incorrect budget changes.
-+ **Several creative models:** cover different media types.
-- **Short data history:** unsuitable for multi-year analysis.
-- **No reporting destinations:** existing sheets need another service.
-overall: Punchy Mango can replace campaign analysis and simple account work in a chat. It isn't a replacement for Windsor.ai's data transfers.
+## Alternatives for dashboards and reports
+
+::: tool dashthis
+best: Creating reports that clients can understand quickly
+DashThis is a reporting platform for agencies and marketing teams. It connects more than 30 sources and creates branded dashboards with notes, targets and scheduled delivery. ChatGPT and Claude can also access the reports.
+Unlike Windsor.ai, DashThis focuses on the final presentation. Use a template, connect the source and select the metrics that matter to the client. Individual costs $44 a month, billed yearly, for three dashboards and 15 sources. Professional includes ten dashboards for $139. The number of dashboards can become the main limit if you need separate reports for every client.
+* **Report templates:** provide layouts for common channels.
+* **Written comments:** explain results directly in the dashboard.
+* **DashThis AI:** summarizes performance and suggests edits.
++ **Quick client reporting:** little design work is needed.
++ **Unlimited users:** access isn't limited by paid seats.
++ **More sources on the entry plan:** useful for several channels.
+- **Limited data export role:** it doesn't replace a warehouse connector.
+- **Dashboard limits:** agencies need a larger plan as they grow.
+overall: DashThis is our recommendation if Windsor.ai delivers the right data but clients need better reports. Keep a connector if you also feed a database.
+:::
+
+::: tool databox
+best: Monitoring company goals across several departments
+Databox is a business intelligence platform with dashboards, goals, metric definitions and AI analysis. It connects more than 130 tools, databases and spreadsheets. Marketing, sales and management can use the same figures.
+Its strength is the shared definition of metrics. A term such as "qualified lead" can be documented and used in every report. Genie, the AI analyst, then works with these definitions. Business costs $399 a month with annual billing for ten users, 30 sources and 1,500 AI credits. This is more than Windsor.ai, but the plan covers visual analysis and business goals as well as access to data.
+* **Metric library:** documents calculations and responsible people.
+* **Goals:** compare current results with targets.
+* **Genie:** explains changes in response to questions.
++ **Broad company view:** marketing isn't isolated from sales.
++ **Dashboards and AI together:** reduces the number of separate tools.
++ **Trial without a card:** 14 days are available for evaluation.
+- **High starting price:** unsuitable for one simple marketing report.
+- **Limited users on Business:** larger teams need another agreement.
+overall: Databox is suitable for companies that need common definitions across teams. For client PDFs, DashThis is simpler and cheaper.
+:::
+
+::: tool datastudio
+best: Building free dashboards with Google data
+Data Studio is Google's browser-based reporting tool, formerly known as Looker Studio. Users create charts, tables and filters and share the finished page. The standard version is free.
+Google Ads, Analytics, Search Console and Google Sheets can be connected directly. Companies that only use Google products may therefore not need Windsor.ai at all. Meta, TikTok and other external sources often require a partner connector. Windsor.ai can fill this role, so the two products can also be combined. Data Studio Pro costs $9 per user and project each month and adds support and administration.
+* **Drag-and-drop editor:** creates individual reports.
+* **Interactive filters:** let readers choose dates, campaigns and regions.
+* **Data blending:** combines selected fields from different sources.
++ **No base fee:** viewers and editors can use it for free.
++ **Strong Google integration:** direct connections cover many common reports.
++ **Flexible sharing:** publish internally or with a link.
+- **Additional connector costs:** external platforms may not be included.
+- **Manual design:** you need to build and maintain the layout.
+overall: Data Studio is the first alternative to try if you only need Google reports. It's also a useful addition when Windsor.ai lacks a finished dashboard.
 :::
 
 ## How to move from Windsor.ai without losing reports

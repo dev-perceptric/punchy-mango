@@ -28,6 +28,7 @@ Avoid services that publish automated replies from accounts that appear to be pr
 
 | Tool | Best for | Starting price | Role in Reddit ads |
 |---|---|---|---|
+| Punchy Mango | Small teams on several platforms | Free, then $29 a month | Campaigns by chat |
 | Reddit Pro | First research | Free | Trends, communities and profile |
 | F5Bot | Simple keyword alerts | Free for personal use, $49.99 a month for business | Monitoring |
 | Syften | Fast alerts for small teams | $29.95 a month | Monitoring |
@@ -36,10 +37,58 @@ Avoid services that publish automated replies from accounts that appear to be pr
 | Claude | Analyzing comments | Free, then $20 a month | Research and copy |
 | Hemingway | Clear wording | Free | Copy editing |
 | Reddit Ads Manager | Running campaigns | No fee, you pay for ads | Campaigns |
-| Punchy Mango | Small teams on several platforms | Free, then $29 a month | Campaigns by chat |
 | Jumon | Teams with different permissions | Free, then $79 a month, billed yearly | Campaigns by chat |
 | Primer | B2B target lists | On request | Audiences |
 | Notion | Approved answers | Free, then $10 per user a month | Comment preparation |
+
+## For running campaigns
+
+::: tool mango
+best: Managing a few Reddit campaigns with other ad channels
+Punchy Mango is an AI agent for paid advertising in ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms and combines account checks, campaign changes and creative production. It's intended for small teams that want to approve every action.
+It can create Reddit campaigns for sales, leads, traffic or video views. You see the plan and text before approval, and the campaign starts paused with one ad. It also finds spend without results, rejected ads and broken links in up to 90 days of data. Community research and comment monitoring aren't included. For these tasks, combine it with Reddit Pro or Syften.
+* **Campaign preview:** displays targeting, budget and ad text.
+* **Performance check:** compares spend and results by campaign.
+* **Image creation:** generates visuals after showing the price.
++ **No unapproved changes:** useful for a public advertising format.
++ **Several channels:** Reddit can be compared with nine other platforms.
++ **Free plan:** one ad account and 15 tasks a month.
+- **No comment access:** you need to follow discussions on Reddit.
+- **Limited testing features:** no A/B tests or community breakdowns.
+overall: Punchy Mango suits small businesses that use Reddit as an additional channel. For community analysis, choose a specialized tool.
+:::
+
+::: tool redditads
+best: Community-based campaigns with full control
+Reddit Ads Manager is the platform's official campaign tool. It offers targeting by community, keyword and interest, several ad formats and performance reports. You pay for ads, with no additional software charge.
+After your research, create a small campaign with the most relevant communities. You can check the estimated audience and preview each ad. Reddit's Max campaigns use AI to manage targeting, bids, budgets and creative combinations. They provide reports on responding audiences but aren't available in every account. A manual campaign gives you more information about the communities you selected, while Max requires less setup.
+* **Community targeting:** reaches members and recent visitors.
+* **Keyword targeting:** places ads near relevant conversations.
+* **Max campaigns:** automate targeting and creative testing.
+* **Comment control:** can be set for each ad.
++ **Complete range of formats:** external tools support only some of them.
++ **Audience estimate:** available before the campaign starts.
++ **No subscription:** useful for small tests.
+- **Max access is limited:** the function is still in beta.
+- **Repeated setup takes time:** many ad groups require manual work.
+overall: Use Reddit Ads Manager for your first campaign and for final checks. An external tool is mainly useful when you manage several campaigns or platforms.
+:::
+
+::: tool jumon
+best: Teams that need separate rights to read and edit
+Jumon connects Claude and other AI clients to Reddit, LinkedIn, Google, Meta, Microsoft and Google Analytics. It's designed for B2B marketing teams and agencies that work on accounts together.
+Permissions follow the role of each connected ad account user. One person can analyze results without being able to change campaigns, while another can prepare ads for approval. Because Reddit doesn't allow the text of a running ad to be edited, Jumon can create a corrected version and replace the old one. The free plan includes one Reddit account and unlimited reading. After the first week, 15 write actions a week are available.
+* **Role-based control:** applies existing account permissions.
+* **Ad replacement:** corrects text without manual reconstruction.
+* **Test mode:** simulates actions before use.
+* **Usage dashboard:** shows activity by team member.
++ **Suitable for collaboration:** five users are included on Free.
++ **B2B platform selection:** Reddit and LinkedIn can be managed together.
++ **Price independent of spend:** paid plans have a fixed fee.
+- **Few free changes:** not enough for frequent campaign tests.
+- **No visual production:** images have to be created elsewhere.
+overall: Jumon is the better choice when several people work on B2B campaigns. Individual advertisers can use a simpler product.
+:::
 
 ## For research and monitoring
 
@@ -155,55 +204,6 @@ Reddit users respond better to clear information than to polished slogans. Paste
 - **No Reddit knowledge:** it can't judge community expectations.
 - **No fact checking:** a clear sentence can still be incorrect.
 overall: Hemingway is a helpful final check for ad text. It can't replace research or a good offer.
-:::
-
-## For running campaigns
-
-::: tool redditads
-best: Community-based campaigns with full control
-Reddit Ads Manager is the platform's official campaign tool. It offers targeting by community, keyword and interest, several ad formats and performance reports. You pay for ads, with no additional software charge.
-After your research, create a small campaign with the most relevant communities. You can check the estimated audience and preview each ad. Reddit's Max campaigns use AI to manage targeting, bids, budgets and creative combinations. They provide reports on responding audiences but aren't available in every account. A manual campaign gives you more information about the communities you selected, while Max requires less setup.
-* **Community targeting:** reaches members and recent visitors.
-* **Keyword targeting:** places ads near relevant conversations.
-* **Max campaigns:** automate targeting and creative testing.
-* **Comment control:** can be set for each ad.
-+ **Complete range of formats:** external tools support only some of them.
-+ **Audience estimate:** available before the campaign starts.
-+ **No subscription:** useful for small tests.
-- **Max access is limited:** the function is still in beta.
-- **Repeated setup takes time:** many ad groups require manual work.
-overall: Use Reddit Ads Manager for your first campaign and for final checks. An external tool is mainly useful when you manage several campaigns or platforms.
-:::
-
-::: tool mango
-best: Managing a few Reddit campaigns with other ad channels
-Punchy Mango is an AI agent for paid advertising in ChatGPT, Claude or Cursor (now Grok Build). It supports ten ad platforms and combines account checks, campaign changes and creative production. It's intended for small teams that want to approve every action.
-It can create Reddit campaigns for sales, leads, traffic or video views. You see the plan and text before approval, and the campaign starts paused with one ad. It also finds spend without results, rejected ads and broken links in up to 90 days of data. Community research and comment monitoring aren't included. For these tasks, combine it with Reddit Pro or Syften.
-* **Campaign preview:** displays targeting, budget and ad text.
-* **Performance check:** compares spend and results by campaign.
-* **Image creation:** generates visuals after showing the price.
-+ **No unapproved changes:** useful for a public advertising format.
-+ **Several channels:** Reddit can be compared with nine other platforms.
-+ **Free plan:** one ad account and 15 tasks a month.
-- **No comment access:** you need to follow discussions on Reddit.
-- **Limited testing features:** no A/B tests or community breakdowns.
-overall: Punchy Mango suits small businesses that use Reddit as an additional channel. For community analysis, choose a specialized tool.
-:::
-
-::: tool jumon
-best: Teams that need separate rights to read and edit
-Jumon connects Claude and other AI clients to Reddit, LinkedIn, Google, Meta, Microsoft and Google Analytics. It's designed for B2B marketing teams and agencies that work on accounts together.
-Permissions follow the role of each connected ad account user. One person can analyze results without being able to change campaigns, while another can prepare ads for approval. Because Reddit doesn't allow the text of a running ad to be edited, Jumon can create a corrected version and replace the old one. The free plan includes one Reddit account and unlimited reading. After the first week, 15 write actions a week are available.
-* **Role-based control:** applies existing account permissions.
-* **Ad replacement:** corrects text without manual reconstruction.
-* **Test mode:** simulates actions before use.
-* **Usage dashboard:** shows activity by team member.
-+ **Suitable for collaboration:** five users are included on Free.
-+ **B2B platform selection:** Reddit and LinkedIn can be managed together.
-+ **Price independent of spend:** paid plans have a fixed fee.
-- **Few free changes:** not enough for frequent campaign tests.
-- **No visual production:** images have to be created elsewhere.
-overall: Jumon is the better choice when several people work on B2B campaigns. Individual advertisers can use a simpler product.
 :::
 
 ## For B2B audiences and comment preparation

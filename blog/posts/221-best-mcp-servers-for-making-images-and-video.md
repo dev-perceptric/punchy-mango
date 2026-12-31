@@ -57,9 +57,9 @@ This prompt is an instruction and not a technical spending limit. For prepaid se
 | WaveSpeedAI | Cost estimates | Per image or second | Prepaid use |
 | Replicate | Open and specialist models | Set by model | Pay for use |
 | Krea | Shared team workspace | Free, then $9 a month | Units or API balance |
+| Punchy Mango | Creating and launching ads | Free, then $29 a month | Separate creative credit |
 | Higgsfield | Ready-made ad workflows | Free, then $19 a month | Plan credits |
 | Creatify | Product link to video ad | Free, then $15 a month | Plan credits |
-| Punchy Mango | Creating and launching ads | Free, then $29 a month | Separate creative credit |
 | Runway | Scenes with several shots | Free, then $15 a month | Plan credits |
 | HeyGen | Presenter videos | Free, then $29 a month | Plan credits |
 | invideo | Editing footage | $20 a month | Plan credits |
@@ -132,6 +132,22 @@ overall: Krea suits teams that switch between chat and a visual workspace. Devel
 
 These products add ad formats, product links or campaign functions.
 
+::: tool mango
+best: Producing an ad and adding it to a campaign in one conversation
+Punchy Mango is an AI agent for advertising on ten platforms, including Meta, TikTok, Google, LinkedIn and Pinterest. It works in ChatGPT, Claude and Cursor (now Grok Build) and includes a creative studio.
+You can generate images, video, voice, music and sound effects with 29 models. The price appears before generation. After you approve the result, the same connection can place it in a paused campaign. This removes the separate download and upload step. Images are available in 1:1, 4:5, 9:16 and 16:9. The free plan includes $1 of creative credit once, while larger volumes are paid separately from the monthly task allowance.
+* **Creative models:** cover still images, clips and audio.
+* **Image editing:** removes backgrounds and increases resolution.
+* **Paused ad creation:** connects finished creative to a campaign.
++ **Creation and advertising together:** fewer tools for small teams.
++ **Clear cost approval:** you see a price before each generation.
++ **Account results available:** helps decide which ad needs a new version.
+- **Four image formats:** no 2:3 or 1.91:1 output.
+- **No custom product training:** consistency depends on reference images.
+- **Limited value without ads:** a general media service offers more creative choice.
+overall: Punchy Mango suits small businesses that create and manage their own ads. If you only need media files, choose fal or Krea.
+:::
+
 ::: tool higgsfield
 best: Repeatable workflows for social ads
 Higgsfield is an AI studio for images, video, sound and 3D. Its server includes complete workflows in addition to individual models and is available for Claude, ChatGPT and other clients.
@@ -159,22 +175,6 @@ Give it a product link, and it collects photos, text and branding to create shor
 - **Product details need checking:** AI can alter labels, colors or proportions.
 - **Limited use outside marketing:** it isn't a general film tool.
 overall: Creatify is the best choice for online stores that want video ads from existing product pages. For cinematic scenes, choose Runway.
-:::
-
-::: tool mango
-best: Producing an ad and adding it to a campaign in one conversation
-Punchy Mango is an AI agent for advertising on ten platforms, including Meta, TikTok, Google, LinkedIn and Pinterest. It works in ChatGPT, Claude and Cursor (now Grok Build) and includes a creative studio.
-You can generate images, video, voice, music and sound effects with 29 models. The price appears before generation. After you approve the result, the same connection can place it in a paused campaign. This removes the separate download and upload step. Images are available in 1:1, 4:5, 9:16 and 16:9. The free plan includes $1 of creative credit once, while larger volumes are paid separately from the monthly task allowance.
-* **Creative models:** cover still images, clips and audio.
-* **Image editing:** removes backgrounds and increases resolution.
-* **Paused ad creation:** connects finished creative to a campaign.
-+ **Creation and advertising together:** fewer tools for small teams.
-+ **Clear cost approval:** you see a price before each generation.
-+ **Account results available:** helps decide which ad needs a new version.
-- **Four image formats:** no 2:3 or 1.91:1 output.
-- **No custom product training:** consistency depends on reference images.
-- **Limited value without ads:** a general media service offers more creative choice.
-overall: Punchy Mango suits small businesses that create and manage their own ads. If you only need media files, choose fal or Krea.
 :::
 
 ## Servers for video

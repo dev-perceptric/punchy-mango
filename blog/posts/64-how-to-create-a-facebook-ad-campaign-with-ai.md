@@ -147,6 +147,53 @@ Contact new leads on the same day if possible. A delay of several days can make 
 
 The tools differ mainly in how much they do for you: some provide a complete campaign, while others specialize in creative or in later optimization.
 
+## Tools that build campaigns from a chat
+
+::: tool mango
+best: Creating the ad and the paused campaign together
+Punchy Mango turns ChatGPT, Claude or Cursor (now Grok Build) into a workspace for paid ads. On Meta, it creates campaigns for sales, leads, traffic and views, produces images and videos, and checks running ads for problems.
+You can use the brief from step 6. The agent proposes text and settings, creates an image if required, shows its price, and builds the campaign paused after your approval. It begins with one ad, and the second and third are added afterwards. It can also create an instant form and list new leads. Location is set by country, so a radius around an address has to be entered in Ads Manager before launch. For the swim school, this is an important additional step.
+* **Complete setup:** covers goal, audience, budget, text and creative.
+* **Lead form:** collects contact details and displays them in the chat.
+* **Spending limit:** begins at $50 a day per ad account.
++ **Clear review:** you see the plan before anything is created.
++ **Production included:** a missing image isn't an obstacle.
++ **Free plan:** 15 tasks are enough to create a first campaign.
+- **No local radius:** city-based businesses have to complete the targeting manually.
+- **No tests or catalogs:** campaigns are limited to simple structures.
+overall: Punchy Mango is best for businesses that sell nationally and want to work in a chat. For local campaigns, Ads Manager is more direct.
+:::
+
+::: tool metamcp
+best: Creating a campaign in Claude with a direct Meta connection
+Meta's ads MCP server connects AI agents to Facebook and Instagram advertising. It can create campaigns, ad sets, ads, audiences and catalogs, and it provides reports and tests. Meta operates the server itself.
+Paste the brief into Claude, ask for the plan and have the approved version created paused. Your assistant is responsible for the strategy and wording, while the server carries out the technical steps. Images have to be ready beforehand. Setup is easier with Claude, where you sign in through a connector, than with ChatGPT, for which Meta's guide requires developer steps. Access is being introduced gradually, so your ad account may not be enabled yet.
+* **Campaign creation:** builds all three levels.
+* **Help Center search:** finds Meta's explanation of a setting.
+* **Tests and catalogs:** support more advanced campaigns later.
++ **No third company:** data moves between Meta and your AI app.
++ **Wide range of functions:** includes tools that many connectors lack.
++ **Account-level restrictions:** unwanted actions can be turned off at Meta.
+- **No guided process:** the quality depends on your brief.
+- **Limited availability:** not every account has access.
+overall: Meta's server is a good choice for experienced Claude users who know the campaign structure. Beginners need a tool with more guidance.
+:::
+
+::: tool pipeboard
+best: Advanced users who want to control each setting by chat
+Pipeboard connects AI assistants with 11 ad platforms and offers more than 130 functions for Meta. It's aimed at agencies and advertisers who already know the terminology and want to work faster.
+After the campaign is built, ask the assistant to read back every setting from Meta and compare it with your brief. Targeting, budgets, bids, creatives and duplicates can be controlled precisely. Pipeboard won't point out that an interest is unsuitable, because the assessment comes from your AI assistant. New Meta campaigns are paused by default. The free plan includes 30 tool runs a week, and a campaign can use many of them, so prepare the plan before you start.
+* **Detailed targeting:** controls location, audience and placements.
+* **Creative upload:** adds images and videos from cloud folders.
+* **Campaign copies:** duplicate a structure in one step on paid plans.
++ **High precision:** most Ads Manager settings are available.
++ **Paused by default:** mistakes can be corrected before launch.
++ **Unlimited runs on paid plans:** extensive work doesn't raise the cost.
+- **No creative production:** images have to come from another tool.
+- **Technical knowledge required:** vague requests lead to vague settings.
+overall: Pipeboard is a strong choice for experienced advertisers with a clear plan. Beginners should start with Ads Manager or Zeely.
+:::
+
 ## Tools for a first campaign
 
 ::: tool metaads
@@ -192,53 +239,6 @@ You connect your website, choose a goal and receive a proposal with audience, te
 - **No publishing during the trial:** you can't check delivery beforehand.
 - **High price for one campaign:** the fee may exceed 20% of a small budget.
 overall: Plai suits businesses that advertise every month on more than one channel. For a single campaign, the subscription isn't worthwhile.
-:::
-
-## Tools that build campaigns from a chat
-
-::: tool metamcp
-best: Creating a campaign in Claude with a direct Meta connection
-Meta's ads MCP server connects AI agents to Facebook and Instagram advertising. It can create campaigns, ad sets, ads, audiences and catalogs, and it provides reports and tests. Meta operates the server itself.
-Paste the brief into Claude, ask for the plan and have the approved version created paused. Your assistant is responsible for the strategy and wording, while the server carries out the technical steps. Images have to be ready beforehand. Setup is easier with Claude, where you sign in through a connector, than with ChatGPT, for which Meta's guide requires developer steps. Access is being introduced gradually, so your ad account may not be enabled yet.
-* **Campaign creation:** builds all three levels.
-* **Help Center search:** finds Meta's explanation of a setting.
-* **Tests and catalogs:** support more advanced campaigns later.
-+ **No third company:** data moves between Meta and your AI app.
-+ **Wide range of functions:** includes tools that many connectors lack.
-+ **Account-level restrictions:** unwanted actions can be turned off at Meta.
-- **No guided process:** the quality depends on your brief.
-- **Limited availability:** not every account has access.
-overall: Meta's server is a good choice for experienced Claude users who know the campaign structure. Beginners need a tool with more guidance.
-:::
-
-::: tool mango
-best: Creating the ad and the paused campaign together
-Punchy Mango turns ChatGPT, Claude or Cursor (now Grok Build) into a workspace for paid ads. On Meta, it creates campaigns for sales, leads, traffic and views, produces images and videos, and checks running ads for problems.
-You can use the brief from step 6. The agent proposes text and settings, creates an image if required, shows its price, and builds the campaign paused after your approval. It begins with one ad, and the second and third are added afterwards. It can also create an instant form and list new leads. Location is set by country, so a radius around an address has to be entered in Ads Manager before launch. For the swim school, this is an important additional step.
-* **Complete setup:** covers goal, audience, budget, text and creative.
-* **Lead form:** collects contact details and displays them in the chat.
-* **Spending limit:** begins at $50 a day per ad account.
-+ **Clear review:** you see the plan before anything is created.
-+ **Production included:** a missing image isn't an obstacle.
-+ **Free plan:** 15 tasks are enough to create a first campaign.
-- **No local radius:** city-based businesses have to complete the targeting manually.
-- **No tests or catalogs:** campaigns are limited to simple structures.
-overall: Punchy Mango is best for businesses that sell nationally and want to work in a chat. For local campaigns, Ads Manager is more direct.
-:::
-
-::: tool pipeboard
-best: Advanced users who want to control each setting by chat
-Pipeboard connects AI assistants with 11 ad platforms and offers more than 130 functions for Meta. It's aimed at agencies and advertisers who already know the terminology and want to work faster.
-After the campaign is built, ask the assistant to read back every setting from Meta and compare it with your brief. Targeting, budgets, bids, creatives and duplicates can be controlled precisely. Pipeboard won't point out that an interest is unsuitable, because the assessment comes from your AI assistant. New Meta campaigns are paused by default. The free plan includes 30 tool runs a week, and a campaign can use many of them, so prepare the plan before you start.
-* **Detailed targeting:** controls location, audience and placements.
-* **Creative upload:** adds images and videos from cloud folders.
-* **Campaign copies:** duplicate a structure in one step on paid plans.
-+ **High precision:** most Ads Manager settings are available.
-+ **Paused by default:** mistakes can be corrected before launch.
-+ **Unlimited runs on paid plans:** extensive work doesn't raise the cost.
-- **No creative production:** images have to come from another tool.
-- **Technical knowledge required:** vague requests lead to vague settings.
-overall: Pipeboard is a strong choice for experienced advertisers with a clear plan. Beginners should start with Ads Manager or Zeely.
 :::
 
 ## Tools for messages and creative

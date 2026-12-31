@@ -181,18 +181,93 @@ The tools below differ in the part of the audit they cover. Some run fixed check
 
 | Tool | Best for | Starting price | Can make changes |
 |---|---|---|---|
+| Punchy Mango | Errors across several platforms | Free, then $29 a month | With approval |
 | TrueClicks | Complete automated audit | Free up to $50,000 monthly ad spend | Yes |
 | Adalysis | Recurring specialist audits | $149 a month | Yes |
 | Adzooma | Beginners | Free, then $69 a month | Yes |
 | Opteo | Prepared improvements | $129 a month | Yes |
 | groas | One-time audit by chat | $10 for 100 credits | Yes |
 | NotFair | Reviewing later results | Free, then $99 a month | Yes |
-| Punchy Mango | Errors across several platforms | Free, then $29 a month | With approval |
 | Google Ads MCP server | Direct data access | Free | A few types |
 | Optmyzr | Change history and teams | Based on ad spend | Yes |
 | Google Ads | Manual verification | Free | Yes |
 | Google Ads Editor | Bulk corrections | Free | Yes |
 | Microsoft Clarity | Landing page behavior | Free | No |
+
+## Tools for questions and approved changes
+
+With these products, the audit takes place in an AI assistant. The quality of the result depends on your instructions and on the data the tool can read.
+
+::: tool mango
+best: Finding errors in Google and other ad accounts with one request
+Punchy Mango works inside ChatGPT, Claude and Cursor (now Grok Build). It manages paid ads on ten platforms and also creates images and videos. Its account check covers rejected ads, broken links, tracking problems and spend without results.
+For Google Ads, it can support steps 2, 5 and 6. It explains what it finds, prepares a correction and waits for your approval. It reads up to 90 days of campaign, ad group and ad results. The important gap is step 3: search term reports, negative keywords and bid strategies aren't available. Combine it with TrueClicks or the Google Ads interface for those parts.
+* **Error check:** covers ads, links and tracking in one review.
+* **Correction proposals:** show the change before it's sent.
+* **Several platforms:** applies the same process to Meta, Microsoft and others.
++ **Mandatory confirmation:** the assistant can't apply a fix by itself.
++ **Free access:** covers one ad account and 15 tasks a month.
+- **No search term data:** an important source of wasted Google spend is missing.
+- **No edits to live Google ad text:** you have to make those changes elsewhere.
+- **No scheduled checks:** the audit begins when you ask for it.
+overall: Punchy Mango is helpful for businesses that need a simple check across several channels. It isn't sufficient as the only tool for a full Google Ads audit.
+:::
+
+::: tool groas
+best: A detailed audit without a monthly subscription
+groas connects AI assistants to advertising, SEO and competitor data. It works with Google, Microsoft, Meta and other platforms, and can report on accounts, make changes or run on autopilot if you allow it.
+For a single audit, the pricing is practical: $10 buys 100 credits, and each job displays its cost before it starts. Ask it to separate branded and non-branded searches, because people looking for your company name can make overall performance appear better than it is. It can also block irrelevant terms and adjust bids. Keep autopilot off during the audit and approve corrections separately.
+* **Search term analysis:** finds queries with cost and no conversions.
+* **Competitor data:** collects rival ads and landing pages.
+* **Change log:** records actions and supports undo for many edits.
++ **Pay per task:** suitable for occasional, detailed work.
++ **Cost shown first:** you can decide whether an analysis is worth it.
+- **Card required:** you must add one even to connect and look around.
+- **Autopilot needs care:** it can make changes according to your rules.
+overall: groas is a good option for a one-time Google Ads audit with an AI assistant. If you audit frequently, compare the credit cost with a fixed subscription.
+:::
+
+::: tool notfair
+best: Checking whether an approved change improved results
+NotFair is a connector for managing ads and search data in AI assistants. It covers Google, Microsoft, Meta, LinkedIn, Reddit, TikTok, X and ChatGPT Ads. It can diagnose accounts, prepare changes and work with analytics data.
+Its particular value comes after the audit. NotFair can review a change and compare the result, and supported Google Ads edits can be undone. Add a review date to each item in your fix list and ask about it then. The free plan includes every feature without a limit for seven days, followed by 300 operations a month and two ad accounts. That allowance is sufficient for many small, monthly audits.
+* **Search term and keyword reports:** provide evidence for negative keywords.
+* **Batch operations:** prepares several related edits together.
+* **Change history:** keeps a record for later evaluation.
++ **Useful free plan:** no credit card is needed.
++ **Approval before changes:** edits are previewed in the assistant.
+- **Large price step:** monthly billing for Growth is $99.
+- **Few accounts for free:** agencies will need the paid plan.
+overall: NotFair suits advertisers who want to document and review their decisions. It's less useful if you want a standard audit report without asking questions.
+:::
+
+::: tool googlemcp
+best: Technical users who want detailed data directly from Google
+The Google Ads MCP server is an open source connection between AI assistants and the Google Ads API. It can retrieve and analyze account data, manage labels and negative keywords, create assets and upload videos. You host it yourself.
+It gives you access to details that are useful in steps 2 to 4, such as conversion settings and search terms. There are no prepared audit rules, so the assistant needs precise prompts. You can configure read-only mode, which is appropriate here. Setup requires Python, authentication and a Google Cloud project. The server can't change campaign budgets or structure, and supported edits use a propose-and-confirm process.
+* **Account queries:** retrieve specific fields and date ranges.
+* **Read-only configuration:** removes write access during the audit.
+* **Negative keyword tools:** support approved search term changes.
++ **Direct connection:** no third-party ad platform processes the data.
++ **No subscription:** the software is free.
+- **Developer setup:** authentication is the difficult part.
+- **No recommendations:** you have to define what counts as a problem.
+overall: Google's MCP server suits developers and experienced analysts. Other users will complete the audit faster with a hosted tool.
+:::
+
+::: tool optmyzr
+best: Investigating changes in accounts managed by a team
+Optmyzr is a PPC management platform for Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Ads. It includes audits, reports, budget tools, rules and AI assistance.
+It's particularly relevant for step 4. Its AI connection compares periods, breaks down a metric and reads the account's change history. If several people edit campaigns, you can check what happened before a decline. Suggested corrections become change requests that a person reviews. Pricing depends on monthly ad spend, and yearly billing reduces it by 30%. The 14-day trial doesn't require a credit card.
+* **PPC Investigator:** shows which factors influenced a metric.
+* **Account audits:** apply reusable checks and templates.
+* **Change requests:** separate a recommendation from its approval.
++ **Strong explanation of changes:** connects results with account history.
++ **Suitable for teams:** proposals can be reviewed before use.
+- **No simple starting price:** you need to select an ad spend level.
+- **Large feature set:** occasional users may find it difficult to learn.
+overall: Optmyzr is a strong choice when multiple people manage a complex account. Small businesses usually need fewer features and a clearer entry price.
+:::
 
 ## Tools with automated checks
 
@@ -252,81 +327,6 @@ It's strongest in step 6 of this guide. Each improvement includes supporting dat
 - **Expensive for a one-time audit:** it makes more sense with weekly use.
 - **Risk of routine approvals:** you still need to judge each suggestion.
 overall: Opteo is a good choice if findings remain unresolved because nobody has time to implement them. It doesn't replace the conversion check in step 2.
-:::
-
-## Tools for questions and approved changes
-
-With these products, the audit takes place in an AI assistant. The quality of the result depends on your instructions and on the data the tool can read.
-
-::: tool groas
-best: A detailed audit without a monthly subscription
-groas connects AI assistants to advertising, SEO and competitor data. It works with Google, Microsoft, Meta and other platforms, and can report on accounts, make changes or run on autopilot if you allow it.
-For a single audit, the pricing is practical: $10 buys 100 credits, and each job displays its cost before it starts. Ask it to separate branded and non-branded searches, because people looking for your company name can make overall performance appear better than it is. It can also block irrelevant terms and adjust bids. Keep autopilot off during the audit and approve corrections separately.
-* **Search term analysis:** finds queries with cost and no conversions.
-* **Competitor data:** collects rival ads and landing pages.
-* **Change log:** records actions and supports undo for many edits.
-+ **Pay per task:** suitable for occasional, detailed work.
-+ **Cost shown first:** you can decide whether an analysis is worth it.
-- **Card required:** you must add one even to connect and look around.
-- **Autopilot needs care:** it can make changes according to your rules.
-overall: groas is a good option for a one-time Google Ads audit with an AI assistant. If you audit frequently, compare the credit cost with a fixed subscription.
-:::
-
-::: tool notfair
-best: Checking whether an approved change improved results
-NotFair is a connector for managing ads and search data in AI assistants. It covers Google, Microsoft, Meta, LinkedIn, Reddit, TikTok, X and ChatGPT Ads. It can diagnose accounts, prepare changes and work with analytics data.
-Its particular value comes after the audit. NotFair can review a change and compare the result, and supported Google Ads edits can be undone. Add a review date to each item in your fix list and ask about it then. The free plan includes every feature without a limit for seven days, followed by 300 operations a month and two ad accounts. That allowance is sufficient for many small, monthly audits.
-* **Search term and keyword reports:** provide evidence for negative keywords.
-* **Batch operations:** prepares several related edits together.
-* **Change history:** keeps a record for later evaluation.
-+ **Useful free plan:** no credit card is needed.
-+ **Approval before changes:** edits are previewed in the assistant.
-- **Large price step:** monthly billing for Growth is $99.
-- **Few accounts for free:** agencies will need the paid plan.
-overall: NotFair suits advertisers who want to document and review their decisions. It's less useful if you want a standard audit report without asking questions.
-:::
-
-::: tool mango
-best: Finding errors in Google and other ad accounts with one request
-Punchy Mango works inside ChatGPT, Claude and Cursor (now Grok Build). It manages paid ads on ten platforms and also creates images and videos. Its account check covers rejected ads, broken links, tracking problems and spend without results.
-For Google Ads, it can support steps 2, 5 and 6. It explains what it finds, prepares a correction and waits for your approval. It reads up to 90 days of campaign, ad group and ad results. The important gap is step 3: search term reports, negative keywords and bid strategies aren't available. Combine it with TrueClicks or the Google Ads interface for those parts.
-* **Error check:** covers ads, links and tracking in one review.
-* **Correction proposals:** show the change before it's sent.
-* **Several platforms:** applies the same process to Meta, Microsoft and others.
-+ **Mandatory confirmation:** the assistant can't apply a fix by itself.
-+ **Free access:** covers one ad account and 15 tasks a month.
-- **No search term data:** an important source of wasted Google spend is missing.
-- **No edits to live Google ad text:** you have to make those changes elsewhere.
-- **No scheduled checks:** the audit begins when you ask for it.
-overall: Punchy Mango is helpful for businesses that need a simple check across several channels. It isn't sufficient as the only tool for a full Google Ads audit.
-:::
-
-::: tool googlemcp
-best: Technical users who want detailed data directly from Google
-The Google Ads MCP server is an open source connection between AI assistants and the Google Ads API. It can retrieve and analyze account data, manage labels and negative keywords, create assets and upload videos. You host it yourself.
-It gives you access to details that are useful in steps 2 to 4, such as conversion settings and search terms. There are no prepared audit rules, so the assistant needs precise prompts. You can configure read-only mode, which is appropriate here. Setup requires Python, authentication and a Google Cloud project. The server can't change campaign budgets or structure, and supported edits use a propose-and-confirm process.
-* **Account queries:** retrieve specific fields and date ranges.
-* **Read-only configuration:** removes write access during the audit.
-* **Negative keyword tools:** support approved search term changes.
-+ **Direct connection:** no third-party ad platform processes the data.
-+ **No subscription:** the software is free.
-- **Developer setup:** authentication is the difficult part.
-- **No recommendations:** you have to define what counts as a problem.
-overall: Google's MCP server suits developers and experienced analysts. Other users will complete the audit faster with a hosted tool.
-:::
-
-::: tool optmyzr
-best: Investigating changes in accounts managed by a team
-Optmyzr is a PPC management platform for Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo Ads. It includes audits, reports, budget tools, rules and AI assistance.
-It's particularly relevant for step 4. Its AI connection compares periods, breaks down a metric and reads the account's change history. If several people edit campaigns, you can check what happened before a decline. Suggested corrections become change requests that a person reviews. Pricing depends on monthly ad spend, and yearly billing reduces it by 30%. The 14-day trial doesn't require a credit card.
-* **PPC Investigator:** shows which factors influenced a metric.
-* **Account audits:** apply reusable checks and templates.
-* **Change requests:** separate a recommendation from its approval.
-+ **Strong explanation of changes:** connects results with account history.
-+ **Suitable for teams:** proposals can be reviewed before use.
-- **No simple starting price:** you need to select an ad spend level.
-- **Large feature set:** occasional users may find it difficult to learn.
-overall: Optmyzr is a strong choice when multiple people manage a complex account. Small businesses usually need fewer features and a clearer entry price.
 :::
 
 ## Tools for verification and implementation

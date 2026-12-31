@@ -48,8 +48,8 @@ A safe working rule follows from this: use AI for the light, the table and the b
 | MenuPhotoAI | Accurate menu photos | 5 free photos, then $39 a month | Photos |
 | FoodShot | One style across the menu | $15 a month | Photos and posters |
 | Edits | Short kitchen videos | Free | Video |
-| Meta Ads Manager | Local offers on slow days | Free, plus ad spend | Social ads |
 | Punchy Mango | Ads made and set up in a chat | Free, then $29 a month | Social and search ads |
+| Meta Ads Manager | Local offers on slow days | Free, plus ad spend | Social ads |
 | Yelp Ads | Guests who are choosing now | About $5 a day | Search on Yelp |
 | Marqii | Correct menus and hours everywhere | $90 a month per location | Listings |
 | DoorDash ads | Paying per order | No monthly fee | Delivery ads |
@@ -110,20 +110,6 @@ overall: Edits is enough for most restaurants that can film a few clips a week. 
 
 These four products help potential guests find you, through social ads, search results or accurate listings.
 
-::: tool metaads
-best: Promoting a specific offer in a small area
-Meta Ads Manager is the free tool for running ads on Facebook, Instagram, Messenger and the Audience Network. There's no subscription, and you pay Meta for the ads.
-It lets you target a radius around your address, which matters more to a restaurant than detailed interests. A simple setup is one campaign per offer, with a start and end date that match the days you want to fill, for example a Tuesday menu advertised from Sunday to Tuesday. Meta's Advantage+ creative options can brighten images, extend backgrounds, add music or write text variations. Review that list for each ad and switch off anything that changes the food. The mobile app is enough to pause an ad when bookings are full.
-* **Local targeting:** limits delivery to an area around the restaurant.
-* **Scheduling:** sets the dates on which a campaign runs.
-* **Advantage+ creative:** generates text options and adapts images to placements.
-+ **No software cost:** the whole budget goes to advertising.
-+ **Precise area:** you can avoid paying for people who live too far away.
-- **Many settings:** the interface is built for advertisers of every size.
-- **No visit data by default:** you have to compare with your own covers and orders.
-overall: Meta Ads Manager should be the first paid channel for most restaurants with a clear offer. If you dislike working in the interface, Punchy Mango can prepare campaigns from a chat.
-:::
-
 ::: tool mango
 best: Owners who want to create an ad and its campaign from a chat
 Punchy Mango is an AI agent for paid ads that you add to ChatGPT, Claude or Cursor (now Grok Build). It can create images and short videos, write the ad and set up campaigns on ten platforms, among them Facebook, Instagram, TikTok and Google.
@@ -138,6 +124,20 @@ You describe the offer, supply your own dish photo and state the daily budget. T
 - **No local targeting:** the area must be set by hand in the ad platform.
 - **No booking or register data:** it can't tell you how many people came.
 overall: Punchy Mango is useful for an owner who needs help creating ads and is willing to set the area manually. Restaurants that want all local settings in one place should use Ads Manager directly.
+:::
+
+::: tool metaads
+best: Promoting a specific offer in a small area
+Meta Ads Manager is the free tool for running ads on Facebook, Instagram, Messenger and the Audience Network. There's no subscription, and you pay Meta for the ads.
+It lets you target a radius around your address, which matters more to a restaurant than detailed interests. A simple setup is one campaign per offer, with a start and end date that match the days you want to fill, for example a Tuesday menu advertised from Sunday to Tuesday. Meta's Advantage+ creative options can brighten images, extend backgrounds, add music or write text variations. Review that list for each ad and switch off anything that changes the food. The mobile app is enough to pause an ad when bookings are full.
+* **Local targeting:** limits delivery to an area around the restaurant.
+* **Scheduling:** sets the dates on which a campaign runs.
+* **Advantage+ creative:** generates text options and adapts images to placements.
++ **No software cost:** the whole budget goes to advertising.
++ **Precise area:** you can avoid paying for people who live too far away.
+- **Many settings:** the interface is built for advertisers of every size.
+- **No visit data by default:** you have to compare with your own covers and orders.
+overall: Meta Ads Manager should be the first paid channel for most restaurants with a clear offer. If you dislike working in the interface, Punchy Mango can prepare campaigns from a chat.
 :::
 
 ::: tool yelpads

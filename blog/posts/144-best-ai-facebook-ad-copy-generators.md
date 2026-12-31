@@ -52,9 +52,9 @@ These lines appeal to different buyers, so a test between them tells you somethi
 | Meta Ads Manager | Free text variations | Free | Rewrites your text in the ad form |
 | Holo | Hands-off drafting | $20.33 a month | Writes ads, posts and emails |
 | Buffer | Testing lines as organic posts | Free, then $5 a channel, billed yearly | Rewrites and schedules posts |
+| Punchy Mango | Turning lines into live ads | Free, then $29 a month | Builds paused ads from your copy |
 | AdMakeAI | Copy and image together | 30 free credits, then $39 a month | Writes and designs image ads |
 | Sivi | Editable text on images | Free, then $16 a month, billed yearly | Designs ads with text layers |
-| Punchy Mango | Turning lines into live ads | Free, then $29 a month | Builds paused ads from your copy |
 | GetHookd | Researching hooks | $29 a month | Searches running Meta ads |
 | Atria | Analyzing and rewriting ads | $39 a month, billed yearly | Produces concepts, scripts and copy |
 | CommentGuard | Customer language | $29 a month | Collects comments from your ads |
@@ -116,6 +116,23 @@ overall: Buffer is a good choice if you already publish on Facebook and want to 
 
 A line that works in a text field may not work on an image. These tools show you both together or take the copy into an actual campaign.
 
+::: tool mango
+best: Turning finished lines into paused Facebook ads
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to your ad accounts. It works with Meta and nine other ad platforms and can make images, videos and voiceovers.
+Your AI assistant writes the copy, and Punchy Mango handles what follows. You can choose five first lines in the chat, have an image made and create a paused Meta campaign. It begins with one ad set and one ad, and further versions are added one at a time. The full text is shown for approval before anything is sent. Later, you can compare spend, results and cost per result for each ad, or replace the text of an existing Meta ad. It doesn't predict which line will win.
+* **Ad creation from the chat:** combines text, image, link and budget in a paused draft.
+* **Text changes:** updates existing Meta ads after your approval.
+* **Results by ad:** shows which version led to sales or leads.
+* **Creative production:** offers 29 AI models and shows each price first.
++ **No copying between tools:** approved text goes from the chat to the ad account.
++ **Every word is reviewed:** nothing changes without your confirmation.
++ **Free to start:** 15 monthly tasks are enough to publish and review a few ads.
+- **No A/B tests:** it reports results but doesn't split audiences.
+- **Limited metrics:** click rate and frequency aren't shown.
+- **One ad at a time:** large batches take longer than in a bulk launcher.
+overall: Punchy Mango suits small teams that already write with an AI assistant and want to publish from the same chat. Teams testing dozens of texts a week need a bulk tool.
+:::
+
 ::: tool admakeai
 best: Complete image ads from a website
 AdMakeAI turns a website into finished Meta ads. It uses your product photos and offers, writes the copy and designs the image. It also makes short videos with AI actors and offers a separate ad copy generator.
@@ -147,23 +164,6 @@ For ad copy, the main benefit is control. You can enter your own words, a brief 
 - **Primary text isn't the focus:** you'll need another tool for longer copy.
 - **Few free credits:** 12 a month run out quickly.
 overall: Sivi is a strong option when the message sits on the image and has to be exact. For copy ideas, combine it with a research tool.
-:::
-
-::: tool mango
-best: Turning finished lines into paused Facebook ads
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) to your ad accounts. It works with Meta and nine other ad platforms and can make images, videos and voiceovers.
-Your AI assistant writes the copy, and Punchy Mango handles what follows. You can choose five first lines in the chat, have an image made and create a paused Meta campaign. It begins with one ad set and one ad, and further versions are added one at a time. The full text is shown for approval before anything is sent. Later, you can compare spend, results and cost per result for each ad, or replace the text of an existing Meta ad. It doesn't predict which line will win.
-* **Ad creation from the chat:** combines text, image, link and budget in a paused draft.
-* **Text changes:** updates existing Meta ads after your approval.
-* **Results by ad:** shows which version led to sales or leads.
-* **Creative production:** offers 29 AI models and shows each price first.
-+ **No copying between tools:** approved text goes from the chat to the ad account.
-+ **Every word is reviewed:** nothing changes without your confirmation.
-+ **Free to start:** 15 monthly tasks are enough to publish and review a few ads.
-- **No A/B tests:** it reports results but doesn't split audiences.
-- **Limited metrics:** click rate and frequency aren't shown.
-- **One ad at a time:** large batches take longer than in a bulk launcher.
-overall: Punchy Mango suits small teams that already write with an AI assistant and want to publish from the same chat. Teams testing dozens of texts a week need a bulk tool.
 :::
 
 ## Tools for finding better angles

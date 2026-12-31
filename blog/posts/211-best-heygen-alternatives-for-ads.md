@@ -69,6 +69,7 @@ Always obtain written permission before you copy a real person's face or voice. 
 | AI Studios | Presenters | Free test, $29 a month | Extensive interface |
 | Vidnoz | Presenters | Free, $26.99 a month | Watermark on free videos |
 | Zeely | Video ads and Meta setup | $59 a month | Next plan costs $375 |
+| Punchy Mango | Path from video to campaign | Free, $29 a month | No avatar library |
 | Descript | Personal avatar and editing | Free, $24 a month | Works best with real footage |
 | VEED | Video editing | Free, $13 a month billed yearly | Avatars aren't the main focus |
 | D-ID | Talking photos | Trial, commercial plan $16 a month billed yearly | Few minutes |
@@ -77,7 +78,6 @@ Always obtain written permission before you copy a real person's face or voice. 
 | Akool | Several avatar functions | Free, $21 a month for Pro billed yearly | Personal license on lower plans |
 | sync. | Lip sync | $5 a month plus usage | One specialized function |
 | ElevenLabs | Voices | Free, $6 a month | No presenter |
-| Punchy Mango | Path from video to campaign | Free, $29 a month | No avatar library |
 
 ## Alternatives for AI presenters
 
@@ -124,6 +124,23 @@ The difference from HeyGen is the advertising focus. Its scenes include intervie
 - **Higher entry price:** it costs twice as much as HeyGen's Creator plan.
 - **Limited campaign platforms:** the direct launch is focused on Meta.
 overall: Zeely suits owners who need a finished Meta ad more than a flexible video studio. It isn't a replacement for long presentations or translation projects.
+:::
+
+## An alternative for launching the ad
+
+::: tool mango
+best: Moving from a video idea to a paused campaign
+Punchy Mango is an advertising app for ChatGPT, Claude and Cursor (now Grok Build). It works with ten ad platforms and creates images, videos and voiceovers with different AI models.
+It replaces the steps around a HeyGen video more than the avatar itself. You can create a product clip, prepare a campaign for Instagram or TikTok and review the results in the same conversation. The price of each generation appears first. It can animate a portrait photo with a script, but saved personal avatars and a presenter library aren't available. If you prefer HeyGen's people, export the video there and use Punchy Mango for the campaign.
+* **Video generation:** turns a brief or product photo into a short scene.
+* **Campaign setup:** adds the approved ad to a paused campaign.
+* **Performance review:** shows spend and results for up to 90 days.
++ **Covers the work after export:** a finished clip can become an ad directly.
++ **Consent before changes:** campaigns and budgets don't change without approval.
++ **Free entry:** one account and 15 tasks a month are included.
+- **No digital presenter:** it can't replace a personal HeyGen avatar.
+- **Separate media credit:** many videos increase the cost beyond the plan.
+overall: Punchy Mango makes sense if campaign setup takes more time than video production. For presentations, translation or avatars, keep HeyGen or choose a specialist from this list.
 :::
 
 ## Alternatives for your own videos
@@ -252,23 +269,6 @@ Many ads don't need a presenter. Product footage, short captions and a voiceover
 - **Audio is the core product:** additional visual work is necessary.
 - **Selection takes time:** many voices sound suitable at first.
 overall: ElevenLabs is the most economical alternative if the product can be explained through images. Choose HeyGen when a visible speaker is part of the concept.
-:::
-
-## An alternative for launching the ad
-
-::: tool mango
-best: Moving from a video idea to a paused campaign
-Punchy Mango is an advertising app for ChatGPT, Claude and Cursor (now Grok Build). It works with ten ad platforms and creates images, videos and voiceovers with different AI models.
-It replaces the steps around a HeyGen video more than the avatar itself. You can create a product clip, prepare a campaign for Instagram or TikTok and review the results in the same conversation. The price of each generation appears first. It can animate a portrait photo with a script, but saved personal avatars and a presenter library aren't available. If you prefer HeyGen's people, export the video there and use Punchy Mango for the campaign.
-* **Video generation:** turns a brief or product photo into a short scene.
-* **Campaign setup:** adds the approved ad to a paused campaign.
-* **Performance review:** shows spend and results for up to 90 days.
-+ **Covers the work after export:** a finished clip can become an ad directly.
-+ **Consent before changes:** campaigns and budgets don't change without approval.
-+ **Free entry:** one account and 15 tasks a month are included.
-- **No digital presenter:** it can't replace a personal HeyGen avatar.
-- **Separate media credit:** many videos increase the cost beyond the plan.
-overall: Punchy Mango makes sense if campaign setup takes more time than video production. For presentations, translation or avatars, keep HeyGen or choose a specialist from this list.
 :::
 
 ## Which HeyGen alternative should you choose?

@@ -62,6 +62,7 @@ For example, a furniture store that makes four sales a week shouldn't trigger an
 | Meta automated rules | Budget and results | Meta | Free |
 | Birch | Budget and performance rules | Meta, Google, TikTok, Snapchat | $99 a month for rules |
 | Adpulse | Budget pacing and account alerts | 9 ad platforms | $33 a month |
+| Punchy Mango | Account problems on request | 10 ad platforms | Free |
 | TrueClicks | Account quality and errors | Google Ads and others | Free up to $50,000 in monthly spend |
 | Adalysis | Audits and custom alerts | Google, Microsoft | $149 a month |
 | Opteo | Account improvements | 5 ad platforms | $129 a month |
@@ -72,7 +73,6 @@ For example, a furniture store that makes four sales a week shouldn't trigger an
 | Little Warden | Pages, domains and certificates | Websites | £34.99 a month |
 | Visualping | Visible page changes | Websites | Free |
 | Trackingplan | Conversion and analytics events | Websites, apps, ad pixels | €89 a month |
-| Punchy Mango | Account problems on request | 10 ad platforms | Free |
 
 ## Tools for budgets and campaign rules
 
@@ -119,6 +119,23 @@ Set a monthly target for a client or group of campaigns and check whether curren
 - **Spend-based price:** costs increase with campaign volume.
 - **Budget automation needs supervision:** test it before broad use.
 overall: Adpulse is a good choice if the monthly budget is your main concern. For immediate individual rules, compare Birch.
+:::
+
+## A tool for account checks on request
+
+::: tool mango
+best: Running a manual check across several ad platforms
+Punchy Mango is an advertising agent used through ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and can review several accounts in one conversation. Agencies, freelancers and small businesses can use the same basic functions.
+Ask it to look for rejected ads, broken links, tracking problems and campaigns with cost but no results. It can suggest or prepare a correction, which you have to approve. There are no background checks or automatic warnings, however. The free plan includes one ad account and 15 tasks a month, while Plus costs $29 for three accounts. It's a review tool and not a replacement for UptimeRobot or Birch.
+* **Combined account review:** checks delivery, links and spend on request.
+* **Prepared changes:** can pause a campaign or adjust a budget.
+* **Spending limit:** restricts approved daily budget increases.
++ **Several problem types:** more than one area is covered in a review.
++ **Direct correction possible:** no change of tool for supported actions.
++ **Clear approval:** the user decides whether to apply a change.
+- **No continuous monitoring:** overnight problems aren't reported.
+- **Limited metrics:** it doesn't provide keywords, frequency or a change log.
+overall: Punchy Mango is an option for a scheduled personal review. Use separate alerts for urgent budget, website and tracking problems.
 :::
 
 ## Tools for auditing account quality
@@ -275,23 +292,6 @@ This is relevant when campaign costs appear to increase although actual sales ar
 - **High price for small sites:** manual tests may be enough at low volume.
 - **No budget protection:** campaign spend needs another alert.
 overall: Trackingplan is worth considering when incorrect conversion data would be expensive. Smaller companies should at least test their purchase or lead event regularly.
-:::
-
-## A tool for account checks on request
-
-::: tool mango
-best: Running a manual check across several ad platforms
-Punchy Mango is an advertising agent used through ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and can review several accounts in one conversation. Agencies, freelancers and small businesses can use the same basic functions.
-Ask it to look for rejected ads, broken links, tracking problems and campaigns with cost but no results. It can suggest or prepare a correction, which you have to approve. There are no background checks or automatic warnings, however. The free plan includes one ad account and 15 tasks a month, while Plus costs $29 for three accounts. It's a review tool and not a replacement for UptimeRobot or Birch.
-* **Combined account review:** checks delivery, links and spend on request.
-* **Prepared changes:** can pause a campaign or adjust a budget.
-* **Spending limit:** restricts approved daily budget increases.
-+ **Several problem types:** more than one area is covered in a review.
-+ **Direct correction possible:** no change of tool for supported actions.
-+ **Clear approval:** the user decides whether to apply a change.
-- **No continuous monitoring:** overnight problems aren't reported.
-- **Limited metrics:** it doesn't provide keywords, frequency or a change log.
-overall: Punchy Mango is an option for a scheduled personal review. Use separate alerts for urgent budget, website and tracking problems.
 :::
 
 ## Recommended monitoring setups

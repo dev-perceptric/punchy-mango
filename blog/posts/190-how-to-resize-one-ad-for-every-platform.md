@@ -159,12 +159,12 @@ The tools solve different parts of the task. Layout tools move text and products
 
 | Tool | Best for | Starting price | Main method |
 |---|---|---|---|
+| Punchy Mango | Image versions and ad setup in chat | Free, then $29 a month | AI generation |
 | Figma | Manual control over every layout | Free, with limits | Layers and frames |
 | The Brief | Regular multi-format ad production | $39 a month | AI layout resize |
 | Predis.ai | New versions from a product link | $45 a month, often discounted | AI generation |
 | Photoroom | Resizing product photos | $12.99 a month | Background extension |
 | Claid | Enlarging small product images | $9 a month | Extend and upscale |
-| Punchy Mango | Image versions and ad setup in chat | Free, then $29 a month | AI generation |
 | Meta Ads | Separate images by Meta placement | Ad spend only | Placement customization |
 | Asset Studio | Images for Google campaigns | Included in Google Ads | AI editing |
 | Kapwing | Video ratios in the browser | Free, then $24 a month | Video canvas |
@@ -172,6 +172,53 @@ The tools solve different parts of the task. Layout tools move text and products
 | Templated | Templates connected to an AI chat | $39 a month | Data-based templates |
 | Bannerbear | Automatic images from product data | $49 a month | API and templates |
 | Celtra | Enterprise campaigns across markets | Quote | Creative automation |
+
+## Tools for extending and preparing images
+
+::: tool mango
+best: Creating common formats and adding them to a paused campaign
+Punchy Mango is an AI agent that creates ads and manages campaigns on ten platforms. It works in ChatGPT, Claude and Cursor (now Grok Build). It can use an existing image as a reference for new versions.
+For the bicycle ad, request 1:1, 4:5 and 9:16 versions and describe which details must remain unchanged. You see the generation price before approval. After your review, the selected image can be added to a paused campaign. The tool doesn't offer exact 2:3 or 1.91:1 output, so create those versions elsewhere. Since each image is generated again, text position and small product details can vary.
+* **Reference images:** use the approved ad as a visual basis.
+* **Several standard ratios:** cover square, vertical and wide images.
+* **Campaign preparation:** adds selected creatives to supported platforms.
++ **Images from $0.02:** simple variations have a low individual cost.
++ **One chat for creation and setup:** fewer files need to be transferred.
++ **Review before publishing:** campaigns remain paused.
+- **No layered editor:** exact spacing requires a design tool.
+- **Two missing ratios:** Pinterest and standard wide formats need another solution.
+overall: Punchy Mango works well for simple images with little text. For fixed layouts and complete format sets, Figma or The Brief is more reliable.
+:::
+
+::: tool photoroom
+best: Adapting product photos to several ratios
+Photoroom is a product image editor for the web and mobile devices. It includes background removal, AI expansion, retouching and batch editing. Its resize function can keep the product intact while adding background around it.
+This is helpful before you add ad text. A bike photographed against a workshop wall can be extended to the left for a wide layout and downward for a Story. Preset sizes and batches make the method useful for a catalog. Check spokes, cables and shadows near the extended area. Pro costs $12.99 a month and includes AI resizing, while 4K output requires a higher plan.
+* **AI Expand:** adds matching background around the original.
+* **Instant Resize:** applies common sizes to product images.
+* **Brand library:** repeats the approved visual style.
++ **Keeps the main product visible:** less important details aren't cropped first.
++ **Works for several products:** batches reduce repeated editing.
++ **Mobile editing:** useful for store photos taken on a phone.
+- **Not a full layout tool:** text still needs separate placement.
+- **Generated areas need review:** patterns and reflections can be inconsistent.
+overall: Photoroom is a good first step for stores with product images. For a finished ad with several text elements, combine it with Figma.
+:::
+
+::: tool claid
+best: Preparing a small product image for larger formats
+Claid improves and extends product images with AI. It can increase resolution, correct light, remove backgrounds and create product scenes. A web studio and an API are available.
+If your original photo is only 800 pixels wide, begin by upscaling it. Then extend the background for the required ratio and check whether labels or materials changed. Claid is designed for real products, so its enhancement functions focus on preserving their appearance. It doesn't arrange headlines or buttons. Essentials costs $9 a month for 500 credits, and extending one image can use several credits.
+* **AI upscaling:** creates a larger source file.
+* **Image extension:** adds space for a new ratio.
+* **Light correction:** improves dark or uneven photos.
++ **Useful for old product images:** several quality problems can be corrected together.
++ **Low entry price:** suited to small catalogs.
++ **API access:** larger stores can automate preparation.
+- **No finished ad design:** text and brand elements must be added later.
+- **Cost depends on operations:** complex edits use more credits.
+overall: Claid is useful when image quality is the main obstacle. If the original is already sharp, use a layout or expansion tool directly.
+:::
 
 ## Tools for resizing complete layouts
 
@@ -218,53 +265,6 @@ It's useful if the original ad can't be separated into layers. Provide the produ
 - **Not a precise resize:** the composition may change significantly.
 - **Short test:** three days leave little time for a full comparison.
 overall: Predis.ai fits small teams that prefer new variations over exact copies. For fixed brand layouts, choose Figma or The Brief.
-:::
-
-## Tools for extending and preparing images
-
-::: tool photoroom
-best: Adapting product photos to several ratios
-Photoroom is a product image editor for the web and mobile devices. It includes background removal, AI expansion, retouching and batch editing. Its resize function can keep the product intact while adding background around it.
-This is helpful before you add ad text. A bike photographed against a workshop wall can be extended to the left for a wide layout and downward for a Story. Preset sizes and batches make the method useful for a catalog. Check spokes, cables and shadows near the extended area. Pro costs $12.99 a month and includes AI resizing, while 4K output requires a higher plan.
-* **AI Expand:** adds matching background around the original.
-* **Instant Resize:** applies common sizes to product images.
-* **Brand library:** repeats the approved visual style.
-+ **Keeps the main product visible:** less important details aren't cropped first.
-+ **Works for several products:** batches reduce repeated editing.
-+ **Mobile editing:** useful for store photos taken on a phone.
-- **Not a full layout tool:** text still needs separate placement.
-- **Generated areas need review:** patterns and reflections can be inconsistent.
-overall: Photoroom is a good first step for stores with product images. For a finished ad with several text elements, combine it with Figma.
-:::
-
-::: tool claid
-best: Preparing a small product image for larger formats
-Claid improves and extends product images with AI. It can increase resolution, correct light, remove backgrounds and create product scenes. A web studio and an API are available.
-If your original photo is only 800 pixels wide, begin by upscaling it. Then extend the background for the required ratio and check whether labels or materials changed. Claid is designed for real products, so its enhancement functions focus on preserving their appearance. It doesn't arrange headlines or buttons. Essentials costs $9 a month for 500 credits, and extending one image can use several credits.
-* **AI upscaling:** creates a larger source file.
-* **Image extension:** adds space for a new ratio.
-* **Light correction:** improves dark or uneven photos.
-+ **Useful for old product images:** several quality problems can be corrected together.
-+ **Low entry price:** suited to small catalogs.
-+ **API access:** larger stores can automate preparation.
-- **No finished ad design:** text and brand elements must be added later.
-- **Cost depends on operations:** complex edits use more credits.
-overall: Claid is useful when image quality is the main obstacle. If the original is already sharp, use a layout or expansion tool directly.
-:::
-
-::: tool mango
-best: Creating common formats and adding them to a paused campaign
-Punchy Mango is an AI agent that creates ads and manages campaigns on ten platforms. It works in ChatGPT, Claude and Cursor (now Grok Build). It can use an existing image as a reference for new versions.
-For the bicycle ad, request 1:1, 4:5 and 9:16 versions and describe which details must remain unchanged. You see the generation price before approval. After your review, the selected image can be added to a paused campaign. The tool doesn't offer exact 2:3 or 1.91:1 output, so create those versions elsewhere. Since each image is generated again, text position and small product details can vary.
-* **Reference images:** use the approved ad as a visual basis.
-* **Several standard ratios:** cover square, vertical and wide images.
-* **Campaign preparation:** adds selected creatives to supported platforms.
-+ **Images from $0.02:** simple variations have a low individual cost.
-+ **One chat for creation and setup:** fewer files need to be transferred.
-+ **Review before publishing:** campaigns remain paused.
-- **No layered editor:** exact spacing requires a design tool.
-- **Two missing ratios:** Pinterest and standard wide formats need another solution.
-overall: Punchy Mango works well for simple images with little text. For fixed layouts and complete format sets, Figma or The Brief is more reliable.
 :::
 
 ## Tools within the ad platforms

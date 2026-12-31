@@ -169,51 +169,22 @@ It becomes useful when you add Pinterest, a blog or a newsletter to your marketi
 overall: Google Analytics is helpful for sellers with several outside sources. It isn't required for a first Etsy campaign.
 :::
 
-## Tools for photos and listing text
-
-::: tool photoroom
-best: Clean and consistent product photos
-Photoroom edits product pictures on a phone or computer. It removes backgrounds, adds shadows, changes sizes and can process many images together.
-For an Etsy shop, use it to make a series of listings look consistent or to remove a messy workspace from the background. Keep the product itself unchanged, since buyers expect the item in the picture. A real photo in use is often better as the first image, with cut-out pictures as additional views. Pro costs $12.99 a month, or $7.50 on yearly billing, and includes 1,000 exports.
-* **Background remover:** separates the product from its surroundings.
-* **Batch editing:** applies the same style to several photos.
-* **Resize:** prepares images for listings and pins.
-+ **Fast on a phone:** useful if you photograph products at home.
-+ **Consistent shop design:** all listings can use the same background.
-- **Subscription after the trial:** check how many new photos you really need.
-- **AI edits need checking:** texture and color must match the real item.
-overall: Photoroom is useful for shops that add products often. With only a few listings, natural light and a phone may be sufficient.
-:::
-
-::: tool claude
-best: Writing and checking listing text
-Claude is an AI assistant that can write, edit and analyze text, photos and data. The free plan is enough for a small number of listings.
-Give it your product details, the terms from Etsy or eRank and the prompt from step 3. Then ask which questions a buyer would still have, for example about washing instructions or exact dimensions. It can also calculate the cost per sale from your weekly figures. It doesn't know current Etsy demand by itself, so provide the keywords and correct any statement that isn't true for your product.
-* **Listing drafts:** create titles, tags and descriptions.
-* **Photo feedback:** point out missing views or unclear details.
-* **Result analysis:** compares the weekly data you paste in.
-+ **Flexible:** one tool for text and calculations.
-+ **Free entry:** suitable for testing with one listing.
-- **Needs accurate input:** missing product facts can lead to wrong claims.
-- **Manual transfer:** you copy the result into Etsy.
-overall: Claude is a good choice for sellers who find writing difficult. Use a keyword tool alongside it.
-:::
-
-::: tool pickfu
-best: Comparing two main photos before a larger campaign
-PickFu runs short surveys with real people. You upload two or more options, choose the audience and receive votes with written reasons.
-The first listing photo strongly affects whether someone clicks. A survey can show whether people prefer the item on a windowsill or in someone's hands, and why. Pricing starts at $1 per answer, so 50 responses cost about $50 before any special targeting. That's a third of a $150 monthly ad budget, which only makes sense for a product with many sales or a high price.
-* **Preference tests:** compare photos, names or packaging.
-* **Audience filters:** select people by age, country or habits.
-* **AI summary:** groups the most common comments.
-+ **Reasons as well as votes:** the comments help you improve the picture.
-+ **No subscription needed:** pay for one test.
-- **Expensive for low-priced goods:** the margin has to justify the survey.
-- **Opinions aren't purchases:** the final test takes place in your shop.
-overall: Use PickFu for a bestseller or before an expensive season. Otherwise, change one photo at a time and watch the click rate.
-:::
-
 ## Tools for Pinterest and other outside traffic
+
+::: tool mango
+best: Preparing a pin and traffic campaign from a chat
+Punchy Mango is an advertising agent for ChatGPT, Claude or Cursor (now Grok Build). It can create ad material and set up campaigns on Pinterest, Meta and eight other platforms.
+For the Pinterest test in step 6, you can provide a product photo and ask for a picture, pin text and a paused traffic campaign. You then approve the launch. Images are available in 1:1, 4:5, 9:16 and 16:9, but not in Pinterest's recommended 2:3 format. It has no connection to Etsy, so you still manage Etsy Ads and count orders in your shop.
+* **Image creation:** shows the price before it generates a picture.
+* **Campaign setup:** creates traffic campaigns for confirmation.
+* **Results:** reports spend, clicks and cost per result.
++ **Fewer menus:** useful if you've never used Pinterest's ad manager.
++ **Creative and campaign together:** no transfer between two programs.
++ **Free plan:** covers one ad account with 15 monthly tasks.
+- **No Etsy integration:** it can't see listings, orders or Etsy Ads.
+- **More than you need for one pin:** a simple promotion can be done on Pinterest itself.
+overall: Consider Punchy Mango if you want to advertise outside Etsy and need help with setup. Leave it out if you only use Etsy Ads.
+:::
 
 ::: tool pinteresttrends
 best: Planning products and pins for a season
@@ -257,21 +228,6 @@ Decorations, crafts, wedding items and gifts are good candidates. Choose a traff
 overall: Pinterest is usually the best outside platform for attractive, giftable products. Sellers of simple replacement parts should stay with search.
 :::
 
-::: tool mango
-best: Preparing a pin and traffic campaign from a chat
-Punchy Mango is an advertising agent for ChatGPT, Claude or Cursor (now Grok Build). It can create ad material and set up campaigns on Pinterest, Meta and eight other platforms.
-For the Pinterest test in step 6, you can provide a product photo and ask for a picture, pin text and a paused traffic campaign. You then approve the launch. Images are available in 1:1, 4:5, 9:16 and 16:9, but not in Pinterest's recommended 2:3 format. It has no connection to Etsy, so you still manage Etsy Ads and count orders in your shop.
-* **Image creation:** shows the price before it generates a picture.
-* **Campaign setup:** creates traffic campaigns for confirmation.
-* **Results:** reports spend, clicks and cost per result.
-+ **Fewer menus:** useful if you've never used Pinterest's ad manager.
-+ **Creative and campaign together:** no transfer between two programs.
-+ **Free plan:** covers one ad account with 15 monthly tasks.
-- **No Etsy integration:** it can't see listings, orders or Etsy Ads.
-- **More than you need for one pin:** a simple promotion can be done on Pinterest itself.
-overall: Consider Punchy Mango if you want to advertise outside Etsy and need help with setup. Leave it out if you only use Etsy Ads.
-:::
-
 ::: tool metaads
 best: Presenting unusual products to people who aren't searching
 Meta Ads Manager runs ads on Facebook and Instagram. It can reach people through interests and behavior, even if they don't yet know your type of product.
@@ -284,6 +240,50 @@ A short video of the item being made or used can work better than a studio photo
 - **No purchase data:** optimization stops at the visit.
 - **Risk of low-quality clicks:** curiosity can be mistaken for demand.
 overall: Meta is an optional short test for an Etsy shop. It becomes more useful once you sell through your own website.
+:::
+
+## Tools for photos and listing text
+
+::: tool photoroom
+best: Clean and consistent product photos
+Photoroom edits product pictures on a phone or computer. It removes backgrounds, adds shadows, changes sizes and can process many images together.
+For an Etsy shop, use it to make a series of listings look consistent or to remove a messy workspace from the background. Keep the product itself unchanged, since buyers expect the item in the picture. A real photo in use is often better as the first image, with cut-out pictures as additional views. Pro costs $12.99 a month, or $7.50 on yearly billing, and includes 1,000 exports.
+* **Background remover:** separates the product from its surroundings.
+* **Batch editing:** applies the same style to several photos.
+* **Resize:** prepares images for listings and pins.
++ **Fast on a phone:** useful if you photograph products at home.
++ **Consistent shop design:** all listings can use the same background.
+- **Subscription after the trial:** check how many new photos you really need.
+- **AI edits need checking:** texture and color must match the real item.
+overall: Photoroom is useful for shops that add products often. With only a few listings, natural light and a phone may be sufficient.
+:::
+
+::: tool claude
+best: Writing and checking listing text
+Claude is an AI assistant that can write, edit and analyze text, photos and data. The free plan is enough for a small number of listings.
+Give it your product details, the terms from Etsy or eRank and the prompt from step 3. Then ask which questions a buyer would still have, for example about washing instructions or exact dimensions. It can also calculate the cost per sale from your weekly figures. It doesn't know current Etsy demand by itself, so provide the keywords and correct any statement that isn't true for your product.
+* **Listing drafts:** create titles, tags and descriptions.
+* **Photo feedback:** point out missing views or unclear details.
+* **Result analysis:** compares the weekly data you paste in.
++ **Flexible:** one tool for text and calculations.
++ **Free entry:** suitable for testing with one listing.
+- **Needs accurate input:** missing product facts can lead to wrong claims.
+- **Manual transfer:** you copy the result into Etsy.
+overall: Claude is a good choice for sellers who find writing difficult. Use a keyword tool alongside it.
+:::
+
+::: tool pickfu
+best: Comparing two main photos before a larger campaign
+PickFu runs short surveys with real people. You upload two or more options, choose the audience and receive votes with written reasons.
+The first listing photo strongly affects whether someone clicks. A survey can show whether people prefer the item on a windowsill or in someone's hands, and why. Pricing starts at $1 per answer, so 50 responses cost about $50 before any special targeting. That's a third of a $150 monthly ad budget, which only makes sense for a product with many sales or a high price.
+* **Preference tests:** compare photos, names or packaging.
+* **Audience filters:** select people by age, country or habits.
+* **AI summary:** groups the most common comments.
++ **Reasons as well as votes:** the comments help you improve the picture.
++ **No subscription needed:** pay for one test.
+- **Expensive for low-priced goods:** the margin has to justify the survey.
+- **Opinions aren't purchases:** the final test takes place in your shop.
+overall: Use PickFu for a bestseller or before an expensive season. Otherwise, change one photo at a time and watch the click rate.
 :::
 
 ## Tools for records and growth

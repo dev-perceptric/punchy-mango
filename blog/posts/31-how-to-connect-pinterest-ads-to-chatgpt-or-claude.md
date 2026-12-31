@@ -121,10 +121,10 @@ We reviewed each company's Pinterest pages, product documentation and plans in D
 
 | Tool | Creates new Pins | Uses existing Pins in ads | Main purpose |
 |---|---|---|---|
+| Punchy Mango | Yes, as part of an ad | Not listed | Creatives and simple campaigns |
 | Porter Metrics | Yes | Yes | Reporting and campaign creation |
 | Pipeboard | Yes | Yes | Detailed management and catalogs |
 | Markifact | Image Pin ads | Yes | Approved ads and workflows |
-| Punchy Mango | Yes, as part of an ad | Not listed | Creatives and simple campaigns |
 | Opus Growth | No | Yes | Trends, keywords and search |
 | Composio | No | Yes | Batch ad creation and experiments |
 | AdKit | No | Already advertised Pins | Drafts and campaign copies |
@@ -135,6 +135,22 @@ We reviewed each company's Pinterest pages, product documentation and plans in D
 | Swydo | No | No | Agency reporting |
 
 ## Tools that can create Pinterest ads
+
+::: tool mango
+best: Small brands without finished Pinterest images
+Punchy Mango combines ad management on ten platforms with AI image and video generation. It works in ChatGPT, Claude and Cursor (now Grok Build), so you can prepare the creative and campaign in one conversation.
+For Pinterest, you can turn a product photo into a lifestyle image, for example a chair in a furnished room. The cost is shown before generation. After approval, the image can be used in a paused campaign for traffic, awareness or engagement. Campaigns optimized for sales or leads aren't available, nor are catalogs and negative keywords. Reports go back up to 90 days, which limits seasonal comparisons.
+* **Lifestyle creatives:** produces images in 1:1, 4:5, 9:16 and 16:9.
+* **Link checks:** finds ads with unavailable destination pages.
+* **Account spending limit:** restricts the daily amount the AI can use.
++ **Creative and campaign in one process:** no separate design tool is required.
++ **Mandatory approval:** new Pins and ads aren't created without consent.
++ **No cost for a first check:** the free version covers a single ad account and 15 tasks each month.
+- **No 2:3 image format:** Pinterest's common vertical ratio has to be prepared separately.
+- **No shopping campaigns:** product feeds can't be used.
+- **Basic metrics:** saves and device data aren't included.
+overall: Punchy Mango is useful for a small product range and simple traffic campaigns. Established stores should select a tool with catalog and conversion support.
+:::
 
 ::: tool porter
 best: Publishing Pins and reporting in one affordable tool
@@ -179,22 +195,6 @@ The assistant prepares the title, image and destination link and requests approv
 - **Restricted formats:** not suitable for a video-focused strategy.
 - **High cost for one platform:** Pro is $79 a month.
 overall: Markifact is appropriate for agencies with several channels and recurring processes. A company that only uses Pinterest will find better value elsewhere.
-:::
-
-::: tool mango
-best: Small brands without finished Pinterest images
-Punchy Mango combines ad management on ten platforms with AI image and video generation. It works in ChatGPT, Claude and Cursor (now Grok Build), so you can prepare the creative and campaign in one conversation.
-For Pinterest, you can turn a product photo into a lifestyle image, for example a chair in a furnished room. The cost is shown before generation. After approval, the image can be used in a paused campaign for traffic, awareness or engagement. Campaigns optimized for sales or leads aren't available, nor are catalogs and negative keywords. Reports go back up to 90 days, which limits seasonal comparisons.
-* **Lifestyle creatives:** produces images in 1:1, 4:5, 9:16 and 16:9.
-* **Link checks:** finds ads with unavailable destination pages.
-* **Account spending limit:** restricts the daily amount the AI can use.
-+ **Creative and campaign in one process:** no separate design tool is required.
-+ **Mandatory approval:** new Pins and ads aren't created without consent.
-+ **No cost for a first check:** the free version covers a single ad account and 15 tasks each month.
-- **No 2:3 image format:** Pinterest's common vertical ratio has to be prepared separately.
-- **No shopping campaigns:** product feeds can't be used.
-- **Basic metrics:** saves and device data aren't included.
-overall: Punchy Mango is useful for a small product range and simple traffic campaigns. Established stores should select a tool with catalog and conversion support.
 :::
 
 ## Tools that work with existing Pins and campaigns

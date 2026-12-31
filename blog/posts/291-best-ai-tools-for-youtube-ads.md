@@ -44,6 +44,7 @@ No single tool covers every step equally well. A small team can start with one v
 |---|---|---|---|
 | Google Ads Transparency Center | Competitor research | Free | All, viewing only |
 | vidIQ | Topics, titles and thumbnails | Free, then $19 a month | In-feed |
+| Punchy Mango | Clips and audio from a chat | Free, then $29 a month | Horizontal and vertical clips |
 | Google Ads Asset Studio | Simple ads from photos | Free | Horizontal and vertical |
 | Google Flow | Realistic scenes | Free, then $4.99 a month | Horizontal and vertical |
 | Creatify | Versions from a product page | $15 a month | Mainly Shorts |
@@ -54,7 +55,6 @@ No single tool covers every step equally well. A small team can start with one v
 | CapCut | Short edits | Free, then $19.99 a month | Shorts and bumpers |
 | Google Ads | Campaigns and results | No platform fee | All |
 | Motion | Creative analysis | Custom price | Analysis only |
-| Punchy Mango | Clips and audio from a chat | Free, then $29 a month | Horizontal and vertical clips |
 
 ## Research
 
@@ -86,6 +86,53 @@ It isn't an ad platform, but in-feed ads compete with normal videos for a click.
 - **No ad management:** campaigns and conversions aren't included.
 - **Organic views aren't sales:** popular topics may attract the wrong audience.
 overall: vidIQ is most useful for brands that run a channel and in-feed ads. If you only buy skippable ads, the Transparency Center is more relevant.
+:::
+
+## Campaigns and results
+
+::: tool mango
+best: Creating reusable clips and sound for several platforms
+Punchy Mango combines an ads agent with a creative studio and works in ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms and gives access to 29 AI models for images, video, speech, music and sound effects.
+For YouTube, it supplies parts of the ad. You can animate a product photo, generate a horizontal scene and create a voice-over, with the cost displayed before each step. The same idea can also be produced in 9:16 and added to a paused campaign on Meta, TikTok or Snapchat. YouTube itself isn't supported as a campaign type, because the Google connection is limited to search ads. Editing, captions and the upload to Google Ads need other tools.
+* **Image to video:** uses your product photo as the starting point.
+* **Audio production:** covers speech, music and effects.
+* **Cost preview:** lets you reject an expensive generation.
++ **Several models in one account:** no separate subscription for each provider.
++ **Useful for cross-channel tests:** vertical clips can go directly to social campaigns.
++ **Free account:** includes $1 of credit once.
+- **No YouTube campaigns or results:** Google Ads remains necessary.
+- **Clips only:** there's no editor for a complete video.
+overall: Punchy Mango is worth considering if YouTube is one of several channels and you want to create material in a chat. If YouTube is your main channel, start with Pencil or Google's own tools.
+:::
+
+::: tool googleads
+best: Buying YouTube placements and measuring retention
+Google Ads is required to buy most YouTube ads directly. Its AI supports bidding, targeting, asset creation and placement. For sales, leads and traffic, Demand Gen campaigns can cover in-stream, in-feed and Shorts, as well as Discover and Gmail.
+Provide horizontal and vertical videos so that Google doesn't have to rely on automatic adjustments. If you only want YouTube, review the channel settings, because Demand Gen can include other Google surfaces. After launch, compare 25%, 50%, 75% and 100% completion with conversions. A weak first quarter points to the opening, while many views without visits point to the offer. You pay for advertising, not for the software.
+* **Demand Gen:** combines several visual placements.
+* **Automated bidding:** adjusts bids to your goal and data.
+* **Video metrics:** report views, retention and conversions.
++ **Direct access to YouTube:** no additional buying platform is needed.
++ **Detailed reporting:** separates problems with the video from problems on the site.
++ **Works with small budgets:** you decide the daily amount.
+- **Broad placements:** default settings can extend beyond YouTube.
+- **Time to learn:** conversion campaigns need tracking and patience.
+overall: Google Ads is a necessary part of every setup on this list. Begin with one clear conversion goal and two videos that differ in one element.
+:::
+
+::: tool motion
+best: Comparing creative patterns across many video ads
+Motion is a creative analytics platform for brands and agencies. It connects YouTube, Meta, TikTok and LinkedIn and displays ads next to their results. AI tags identify hooks, formats, messages and other features.
+It becomes useful when Google Ads can tell you which video performed better but not what the better ones have in common. You could compare product demonstrations with customer statements or group all videos by their opening. The insights can then be used for the next brief. Pricing for the Professional plan is available on request, and the free Community plan is still a waitlist. With fewer than about ten new videos a month, manual comparison is usually enough.
+* **AI tagging:** groups ads by hook, angle and visual format.
+* **Frame analysis:** shows where viewers lose interest.
+* **Shared reports:** give creative and media teams the same view.
++ **Several platforms:** compares YouTube with social channels.
++ **Visual presentation:** designers don't have to work with ad names.
++ **Unlimited seats:** included in the Professional plan.
+- **Price on request:** a quote is needed before you can compare costs.
+- **Needs volume:** a few videos don't reveal reliable patterns.
+overall: Motion is suitable for teams with regular creative production and significant spend. New advertisers should first use the retention data in Google Ads.
 :::
 
 ## Video production
@@ -210,53 +257,6 @@ After you've finished the main ad, CapCut can create a vertical cut and a bumper
 - **Music rights vary:** library tracks aren't automatically cleared for all ads.
 - **Popular templates look familiar:** adapt text, pace and colors.
 overall: CapCut is a practical addition for Shorts and bumpers. For detailed brand control or licensed music, combine it with other sources.
-:::
-
-## Campaigns and results
-
-::: tool googleads
-best: Buying YouTube placements and measuring retention
-Google Ads is required to buy most YouTube ads directly. Its AI supports bidding, targeting, asset creation and placement. For sales, leads and traffic, Demand Gen campaigns can cover in-stream, in-feed and Shorts, as well as Discover and Gmail.
-Provide horizontal and vertical videos so that Google doesn't have to rely on automatic adjustments. If you only want YouTube, review the channel settings, because Demand Gen can include other Google surfaces. After launch, compare 25%, 50%, 75% and 100% completion with conversions. A weak first quarter points to the opening, while many views without visits point to the offer. You pay for advertising, not for the software.
-* **Demand Gen:** combines several visual placements.
-* **Automated bidding:** adjusts bids to your goal and data.
-* **Video metrics:** report views, retention and conversions.
-+ **Direct access to YouTube:** no additional buying platform is needed.
-+ **Detailed reporting:** separates problems with the video from problems on the site.
-+ **Works with small budgets:** you decide the daily amount.
-- **Broad placements:** default settings can extend beyond YouTube.
-- **Time to learn:** conversion campaigns need tracking and patience.
-overall: Google Ads is a necessary part of every setup on this list. Begin with one clear conversion goal and two videos that differ in one element.
-:::
-
-::: tool motion
-best: Comparing creative patterns across many video ads
-Motion is a creative analytics platform for brands and agencies. It connects YouTube, Meta, TikTok and LinkedIn and displays ads next to their results. AI tags identify hooks, formats, messages and other features.
-It becomes useful when Google Ads can tell you which video performed better but not what the better ones have in common. You could compare product demonstrations with customer statements or group all videos by their opening. The insights can then be used for the next brief. Pricing for the Professional plan is available on request, and the free Community plan is still a waitlist. With fewer than about ten new videos a month, manual comparison is usually enough.
-* **AI tagging:** groups ads by hook, angle and visual format.
-* **Frame analysis:** shows where viewers lose interest.
-* **Shared reports:** give creative and media teams the same view.
-+ **Several platforms:** compares YouTube with social channels.
-+ **Visual presentation:** designers don't have to work with ad names.
-+ **Unlimited seats:** included in the Professional plan.
-- **Price on request:** a quote is needed before you can compare costs.
-- **Needs volume:** a few videos don't reveal reliable patterns.
-overall: Motion is suitable for teams with regular creative production and significant spend. New advertisers should first use the retention data in Google Ads.
-:::
-
-::: tool mango
-best: Creating reusable clips and sound for several platforms
-Punchy Mango combines an ads agent with a creative studio and works in ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms and gives access to 29 AI models for images, video, speech, music and sound effects.
-For YouTube, it supplies parts of the ad. You can animate a product photo, generate a horizontal scene and create a voice-over, with the cost displayed before each step. The same idea can also be produced in 9:16 and added to a paused campaign on Meta, TikTok or Snapchat. YouTube itself isn't supported as a campaign type, because the Google connection is limited to search ads. Editing, captions and the upload to Google Ads need other tools.
-* **Image to video:** uses your product photo as the starting point.
-* **Audio production:** covers speech, music and effects.
-* **Cost preview:** lets you reject an expensive generation.
-+ **Several models in one account:** no separate subscription for each provider.
-+ **Useful for cross-channel tests:** vertical clips can go directly to social campaigns.
-+ **Free account:** includes $1 of credit once.
-- **No YouTube campaigns or results:** Google Ads remains necessary.
-- **Clips only:** there's no editor for a complete video.
-overall: Punchy Mango is worth considering if YouTube is one of several channels and you want to create material in a chat. If YouTube is your main channel, start with Pencil or Google's own tools.
 :::
 
 ## How to choose

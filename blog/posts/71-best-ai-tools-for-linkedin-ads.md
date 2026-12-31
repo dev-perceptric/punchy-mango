@@ -28,19 +28,102 @@ For an example, consider a provider of software for dental laboratories. The tar
 
 | Tool | Best for | Starting price | Main function |
 |---|---|---|---|
+| Punchy Mango | Campaigns and forms by chat | Free, paid from $29 a month | Campaign management |
 | LinkedIn Ad Library | Competitor research | Free | Ad search |
 | Clay | Specific company lists | Free, paid from $50 a month | Data research |
 | Primer | Better audience matching | Free exploration, paid on request | Audiences |
 | LinkedIn Campaign Manager | Creating campaigns | Free, plus ad spend | Campaign management |
 | Taplio | Posts for thought leader ads | $39 a month | Content |
 | HeyGen | Product explanation videos | Free, paid from $29 a month | Video |
-| Punchy Mango | Campaigns and forms by chat | Free, paid from $29 a month | Campaign management |
 | DemandSense | Schedules and frequency limits | $89 a month | Optimization |
 | ZenABM | Company engagement | Free, paid from $59 a month yearly | Account insights |
 | Fibbler | Connecting ads with deals | $89 a month | Attribution |
 | HockeyStack | Complex customer journeys | Custom | Attribution |
 | HubSpot | Lead follow-up | Free for two users | CRM |
 | Metadata | Multi-channel B2B campaigns | Custom | Automation |
+
+## Tools for ads and campaigns
+
+The following products create content or manage campaigns on LinkedIn.
+
+::: tool mango
+best: Creating a LinkedIn lead campaign and reviewing sign-ups in a chat
+Punchy Mango is an ad tool for Claude, ChatGPT and Cursor (now Grok Build). In addition to LinkedIn, it manages campaigns on nine networks and generates images, videos and voiceovers.
+You provide the offer, country, budget and landing page or request an instant form. After approval, the campaign is created paused. Leads collected through the form can be displayed in the chat. However, forms created this way don't prefill information from the LinkedIn profile, which may reduce completion rates. Create the form in Campaign Manager if this is important. Customer lists also have to be uploaded there. The initial limit is $50 a day per account, so the $3,000 example budget requires an increase by a person.
+* **Campaign goals:** cover leads, sales, traffic and video views.
+* **Lead review:** displays new form submissions.
+* **Performance analysis:** compares spend and cost per lead.
++ **Little setup knowledge required:** the agent explains missing details.
++ **Protection against unwanted spend:** approval and limit work independently.
++ **Affordable test:** the free plan includes one account.
+- **No list upload:** account-based campaigns need additional work.
+- **Forms aren't prefilled:** this is a disadvantage compared with Campaign Manager.
+overall: Punchy Mango is suitable for small teams with simple LinkedIn campaigns. If company lists are central to your strategy, use Campaign Manager with Clay or Primer.
+:::
+
+::: tool linkedinads
+best: Creating a first campaign with LinkedIn's own AI
+LinkedIn Campaign Manager is the official platform for ads on LinkedIn. It includes all goals, formats, targeting options, lead forms and conversion tracking. Businesses of every size need it at least for account administration and billing.
+"Draft with AI" creates headline, introduction and image from your information, and further functions rewrite or vary existing ads. Predictive audiences use a list, form or conversion with at least 300 people to find similar members. For the dental software provider, this can extend a small customer list. Check audience expansion and the LinkedIn Audience Network, because both can broaden delivery. The AI texts should be made more specific by adding the customer's problem, figures from your own data and a clear offer.
+* **Draft with AI:** creates text and image proposals.
+* **Predictive audiences:** find people with similar characteristics.
+* **Lead Gen Forms:** prefill contact information from a profile.
+* **Conversion tracking:** measures actions on your website.
++ **Complete range of functions:** new formats and options appear here.
++ **No subscription:** you only pay for ads.
++ **Direct forms:** reduce the effort for potential customers.
+- **Generic AI text:** drafts need substantial editing.
+- **Broad standard settings:** additional delivery should be checked.
+overall: Every advertiser should begin with Campaign Manager. Additional tools become useful when lists, scheduling or attribution are insufficient.
+:::
+
+::: tool taplio
+best: Developing posts for thought leader ads
+Taplio is a writing, scheduling and analysis tool for personal LinkedIn profiles. It's used by founders, consultants and sales employees who want to publish regularly.
+Thought leader ads allow a company to promote a post by a person with their permission. Taplio can help develop three posts a week, analyze response and identify a suitable post for advertising. AI writing begins with Growth at $69 a month. The Starter plan at $39 focuses on scheduling and analytics. Use the AI draft as a structure and add an experience, number or decision from your company. Otherwise, the post may resemble many general LinkedIn texts. The ad itself is created in Campaign Manager.
+* **AI writing:** develops posts from topics and earlier texts.
+* **Content calendar:** plans publication.
+* **Post analytics:** compares reach and interaction.
+* **Team functions:** support several authors from the Growth plan.
++ **Supports regular publishing:** useful for busy founders.
++ **Test before advertising:** organic response helps with selection.
++ **Personal communication:** posts can appear more credible than brand ads.
+- **AI costs extra:** the first plan doesn't include all writing functions.
+- **Personal input is necessary:** generic drafts provide little value.
+overall: Taplio is suitable if a person in your company wants to be visible on LinkedIn. For pure brand ads, Campaign Manager is sufficient.
+:::
+
+::: tool heygen
+best: Creating product explanations without a film production
+HeyGen generates videos with digital presenters, voices and translations. Marketing, training and product teams use it for content that needs frequent updates. It can also be controlled from ChatGPT and Claude.
+A 40-second video can explain a complex B2B product more clearly than a general image. Record the software screen, write one benefit per scene and add a presenter in HeyGen. If the interface changes, only the relevant sentence and scene need an update. Translations are available in more than 175 languages. Use an actual customer for testimonials, because a digital presenter can't provide a real opinion. The free version includes three watermarked videos a month. Creator costs $29 and removes HeyGen's branding.
+* **Presenter library:** provides digital people for different target groups.
+* **Own avatar:** reproduces a person with permission.
+* **Video translation:** adapts speech and lip movement.
+* **Templates:** support product and training videos.
++ **Easy updates:** no additional recording day is needed.
++ **Consistent presentation:** several videos can use the same person.
++ **International use:** language versions are created quickly.
+- **Limited emotional effect:** real customers remain more credible.
+- **Separate upload:** LinkedIn campaigns aren't managed in HeyGen.
+overall: HeyGen is a good choice for software and services that require an explanation. For customer stories, invest in a real recording.
+:::
+
+::: tool demandsense
+best: Controlling delivery times and ad frequency
+DemandSense is an optimization and analysis platform for LinkedIn Ads. It's intended for B2B marketers and agencies that run campaigns continuously and want additional control over delivery, audience and budget.
+You can limit ads to working hours, define a maximum frequency and exclude unsuitable industries or locations. For the dental software provider, delivery could be restricted to weekdays from 7 a.m. to 6 p.m. DemandSense also identifies visiting companies and connects LinkedIn campaigns with CRM deals. Both plans include all modules, while the price depends on contact credits. Base costs $89 a month with 200 credits, and the 30-day trial requires no card. The improvement calculation on the homepage is a model based on benchmarks and not the result of one customer.
+* **Ad schedule:** activates campaigns at defined times.
+* **Frequency cap:** limits repeated impressions.
+* **Audience tuning:** excludes unsuitable segments.
+* **MCP access:** answers questions in an AI assistant.
++ **Useful additional controls:** functions that are limited in Campaign Manager.
++ **Complete lower plan:** no optimization module is withheld.
++ **Long trial:** a month allows an initial comparison.
+- **Requires regular spend:** occasional campaigns gain little.
+- **Focus on LinkedIn:** other channels are mainly included for analysis.
+overall: DemandSense is recommended for companies with continuous LinkedIn campaigns. With a budget of a few hundred dollars, use the settings in Campaign Manager first.
+:::
 
 ## Tools for research and audiences
 
@@ -91,89 +174,6 @@ Many contacts use a private email on LinkedIn, while your CRM contains a work ad
 - **Price on request:** costs are difficult to compare.
 - **Requires sufficient data:** very small lists don't reach LinkedIn's minimum.
 overall: Primer is useful if your target list is good but its match rate is low. If the list itself is missing, begin with Clay.
-:::
-
-## Tools for ads and campaigns
-
-The following products create content or manage campaigns on LinkedIn.
-
-::: tool linkedinads
-best: Creating a first campaign with LinkedIn's own AI
-LinkedIn Campaign Manager is the official platform for ads on LinkedIn. It includes all goals, formats, targeting options, lead forms and conversion tracking. Businesses of every size need it at least for account administration and billing.
-"Draft with AI" creates headline, introduction and image from your information, and further functions rewrite or vary existing ads. Predictive audiences use a list, form or conversion with at least 300 people to find similar members. For the dental software provider, this can extend a small customer list. Check audience expansion and the LinkedIn Audience Network, because both can broaden delivery. The AI texts should be made more specific by adding the customer's problem, figures from your own data and a clear offer.
-* **Draft with AI:** creates text and image proposals.
-* **Predictive audiences:** find people with similar characteristics.
-* **Lead Gen Forms:** prefill contact information from a profile.
-* **Conversion tracking:** measures actions on your website.
-+ **Complete range of functions:** new formats and options appear here.
-+ **No subscription:** you only pay for ads.
-+ **Direct forms:** reduce the effort for potential customers.
-- **Generic AI text:** drafts need substantial editing.
-- **Broad standard settings:** additional delivery should be checked.
-overall: Every advertiser should begin with Campaign Manager. Additional tools become useful when lists, scheduling or attribution are insufficient.
-:::
-
-::: tool taplio
-best: Developing posts for thought leader ads
-Taplio is a writing, scheduling and analysis tool for personal LinkedIn profiles. It's used by founders, consultants and sales employees who want to publish regularly.
-Thought leader ads allow a company to promote a post by a person with their permission. Taplio can help develop three posts a week, analyze response and identify a suitable post for advertising. AI writing begins with Growth at $69 a month. The Starter plan at $39 focuses on scheduling and analytics. Use the AI draft as a structure and add an experience, number or decision from your company. Otherwise, the post may resemble many general LinkedIn texts. The ad itself is created in Campaign Manager.
-* **AI writing:** develops posts from topics and earlier texts.
-* **Content calendar:** plans publication.
-* **Post analytics:** compares reach and interaction.
-* **Team functions:** support several authors from the Growth plan.
-+ **Supports regular publishing:** useful for busy founders.
-+ **Test before advertising:** organic response helps with selection.
-+ **Personal communication:** posts can appear more credible than brand ads.
-- **AI costs extra:** the first plan doesn't include all writing functions.
-- **Personal input is necessary:** generic drafts provide little value.
-overall: Taplio is suitable if a person in your company wants to be visible on LinkedIn. For pure brand ads, Campaign Manager is sufficient.
-:::
-
-::: tool heygen
-best: Creating product explanations without a film production
-HeyGen generates videos with digital presenters, voices and translations. Marketing, training and product teams use it for content that needs frequent updates. It can also be controlled from ChatGPT and Claude.
-A 40-second video can explain a complex B2B product more clearly than a general image. Record the software screen, write one benefit per scene and add a presenter in HeyGen. If the interface changes, only the relevant sentence and scene need an update. Translations are available in more than 175 languages. Use an actual customer for testimonials, because a digital presenter can't provide a real opinion. The free version includes three watermarked videos a month. Creator costs $29 and removes HeyGen's branding.
-* **Presenter library:** provides digital people for different target groups.
-* **Own avatar:** reproduces a person with permission.
-* **Video translation:** adapts speech and lip movement.
-* **Templates:** support product and training videos.
-+ **Easy updates:** no additional recording day is needed.
-+ **Consistent presentation:** several videos can use the same person.
-+ **International use:** language versions are created quickly.
-- **Limited emotional effect:** real customers remain more credible.
-- **Separate upload:** LinkedIn campaigns aren't managed in HeyGen.
-overall: HeyGen is a good choice for software and services that require an explanation. For customer stories, invest in a real recording.
-:::
-
-::: tool mango
-best: Creating a LinkedIn lead campaign and reviewing sign-ups in a chat
-Punchy Mango is an ad tool for Claude, ChatGPT and Cursor (now Grok Build). In addition to LinkedIn, it manages campaigns on nine networks and generates images, videos and voiceovers.
-You provide the offer, country, budget and landing page or request an instant form. After approval, the campaign is created paused. Leads collected through the form can be displayed in the chat. However, forms created this way don't prefill information from the LinkedIn profile, which may reduce completion rates. Create the form in Campaign Manager if this is important. Customer lists also have to be uploaded there. The initial limit is $50 a day per account, so the $3,000 example budget requires an increase by a person.
-* **Campaign goals:** cover leads, sales, traffic and video views.
-* **Lead review:** displays new form submissions.
-* **Performance analysis:** compares spend and cost per lead.
-+ **Little setup knowledge required:** the agent explains missing details.
-+ **Protection against unwanted spend:** approval and limit work independently.
-+ **Affordable test:** the free plan includes one account.
-- **No list upload:** account-based campaigns need additional work.
-- **Forms aren't prefilled:** this is a disadvantage compared with Campaign Manager.
-overall: Punchy Mango is suitable for small teams with simple LinkedIn campaigns. If company lists are central to your strategy, use Campaign Manager with Clay or Primer.
-:::
-
-::: tool demandsense
-best: Controlling delivery times and ad frequency
-DemandSense is an optimization and analysis platform for LinkedIn Ads. It's intended for B2B marketers and agencies that run campaigns continuously and want additional control over delivery, audience and budget.
-You can limit ads to working hours, define a maximum frequency and exclude unsuitable industries or locations. For the dental software provider, delivery could be restricted to weekdays from 7 a.m. to 6 p.m. DemandSense also identifies visiting companies and connects LinkedIn campaigns with CRM deals. Both plans include all modules, while the price depends on contact credits. Base costs $89 a month with 200 credits, and the 30-day trial requires no card. The improvement calculation on the homepage is a model based on benchmarks and not the result of one customer.
-* **Ad schedule:** activates campaigns at defined times.
-* **Frequency cap:** limits repeated impressions.
-* **Audience tuning:** excludes unsuitable segments.
-* **MCP access:** answers questions in an AI assistant.
-+ **Useful additional controls:** functions that are limited in Campaign Manager.
-+ **Complete lower plan:** no optimization module is withheld.
-+ **Long trial:** a month allows an initial comparison.
-- **Requires regular spend:** occasional campaigns gain little.
-- **Focus on LinkedIn:** other channels are mainly included for analysis.
-overall: DemandSense is recommended for companies with continuous LinkedIn campaigns. With a budget of a few hundred dollars, use the settings in Campaign Manager first.
 :::
 
 ## Tools for account insights and attribution

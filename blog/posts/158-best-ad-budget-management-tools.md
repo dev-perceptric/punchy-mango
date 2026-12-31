@@ -47,10 +47,10 @@ The retailer is $800 ahead of plan and would overspend by about $2,670 without a
 
 | Tool | Best for | Starting price | Changes budgets |
 |---|---|---|---|
+| Punchy Mango | Budget changes from a chat | Free, then $29 a month | After approval |
 | Google Sheets | First budget plan | Free | No |
 | Supermetrics | Automatic spend data in a sheet | $44 a month, billed yearly | On request in an AI chat |
 | PPC Ad Editor | Simple pacing for search ads | Free, then $49 a month | No |
-| Punchy Mango | Budget changes from a chat | Free, then $29 a month | After approval |
 | GoMarble | Forecasts and alerts | $139 a month | From $399 a month |
 | Optmyzr | Automated pacing | $209 a month, billed yearly | Yes, by rule |
 | NinjaCat | Agencies with many clients | On request | Yes |
@@ -60,6 +60,22 @@ The retailer is $800 ahead of plan and would overspend by about $2,670 without a
 | Camphouse | Approvals in global teams | On request | Through approved plans |
 
 ## Tools for small teams
+
+::: tool mango
+best: Checking spend and moving budget between platforms in a chat
+Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms, including Google, Meta, Pinterest and Amazon.
+You can ask how much each platform has spent this month and have your assistant do the pacing calculation. A request such as "Move $15 a day from Meta to Google" is prepared as a change and sent after you approve it. The same chat can explain a slow campaign, for example if an ad was rejected. It isn't a planning system, however. There's no calendar, no stored monthly target and no automatic monitoring, so pacing is only checked when you ask. A daily limit per ad account, $50 at first, applies to what it sets up.
+* **Cross-platform spend:** reads results from the last 90 days at most.
+* **Budget changes:** adjusts campaigns after approval.
+* **Problem check:** finds rejected ads, broken links and spend without results.
++ **Question and correction in one place:** you don't have to open each platform.
++ **Low cost:** Plus is $29 a month for three ad accounts and unlimited tasks.
++ **Controlled changes:** no budget is moved without a yes.
+- **No pacing alerts:** it won't notify you when spend is off plan.
+- **No dashboard:** managers can't open a shared budget overview.
+- **No comparison with last year:** older data isn't available.
+overall: Punchy Mango suits small teams that know their targets and want to adjust budgets quickly. Keep the plan itself in a spreadsheet.
+:::
 
 ::: tool googlesheets
 best: Planning a first budget without buying software
@@ -104,22 +120,6 @@ You enter a budget for each account or group, and the tool compares it with the 
 - **Search platforms only:** Meta has been announced but isn't included.
 - **No long-term planning:** it doesn't help divide next quarter's budget.
 overall: Budget Pacer suits search specialists who want a precise daily figure and prefer to edit budgets themselves. Advertisers with a large share on Meta need another tool.
-:::
-
-::: tool mango
-best: Checking spend and moving budget between platforms in a chat
-Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It connects to ten ad platforms, including Google, Meta, Pinterest and Amazon.
-You can ask how much each platform has spent this month and have your assistant do the pacing calculation. A request such as "Move $15 a day from Meta to Google" is prepared as a change and sent after you approve it. The same chat can explain a slow campaign, for example if an ad was rejected. It isn't a planning system, however. There's no calendar, no stored monthly target and no automatic monitoring, so pacing is only checked when you ask. A daily limit per ad account, $50 at first, applies to what it sets up.
-* **Cross-platform spend:** reads results from the last 90 days at most.
-* **Budget changes:** adjusts campaigns after approval.
-* **Problem check:** finds rejected ads, broken links and spend without results.
-+ **Question and correction in one place:** you don't have to open each platform.
-+ **Low cost:** Plus is $29 a month for three ad accounts and unlimited tasks.
-+ **Controlled changes:** no budget is moved without a yes.
-- **No pacing alerts:** it won't notify you when spend is off plan.
-- **No dashboard:** managers can't open a shared budget overview.
-- **No comparison with last year:** older data isn't available.
-overall: Punchy Mango suits small teams that know their targets and want to adjust budgets quickly. Keep the plan itself in a spreadsheet.
 :::
 
 ## Tools for automated pacing and alerts

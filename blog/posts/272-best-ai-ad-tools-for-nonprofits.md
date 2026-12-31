@@ -48,12 +48,12 @@ Few people search for a small charity by name. Take an organization that repairs
 | Google Analytics | Measuring conversions | Free | Any |
 | Dead Link Checker | Website maintenance | Free for manual checks | Any |
 | TrueClicks | Account review | Free up to $50,000 monthly spend | Any with Google Ads |
+| Punchy Mango | Paid ads with a small team | Free, then $29 a month | Small |
 | Givebutter | Free fundraising software | Free with optional tips | Small to medium |
 | Donorbox | Forms on your own website | Fees from 2.95% | Small to medium |
 | Fundraise Up | Optimized checkout | Share of donations | Large |
 | Meta Ads Manager | Stories and events | Pay for ads | Any |
 | Pomelli | Simple graphics | Free | Small |
-| Punchy Mango | Paid ads with a small team | Free, then $29 a month | Small |
 | Feathr | Ads and email together | Custom | Large |
 
 ## Tools for Google Ad Grants
@@ -129,6 +129,67 @@ Nonprofits can use it when a volunteer takes over an account or performance drop
 overall: Use TrueClicks as an additional check a few times a year. It can't confirm that you meet all grant conditions.
 :::
 
+## Tools for paid ads and creative work
+
+::: tool mango
+best: Small teams that run a few paid campaigns
+Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). Its agent reads results, prepares campaigns and creates images or videos after you approve the work.
+A nonprofit could use it to build a volunteer lead campaign on Meta, find broken links or compare the cost per registration for the last 30 days. It isn't suitable for managing Ad Grants. The program requires conversion-based bidding, sitelinks and careful keyword work, while Punchy Mango can't change bid strategies or add negative keywords. New campaigns also target a whole country, so set your town or region on the platform before activation.
+* **Meta lead campaigns:** include the ad, picture and form.
+* **Plain-language reports:** explain spend and results to colleagues.
+* **Confirmation step:** every change is shown before it's made.
++ **Easy for new staff:** fewer platform menus to learn.
++ **Free plan available:** suits one account with occasional changes.
++ **Independent of ad spend:** the subscription price stays the same.
+- **Not for Ad Grants maintenance:** important functions are missing.
+- **No team logins:** one person needs to be responsible for access.
+overall: Consider Punchy Mango for small paid campaigns outside the grant. Large teams that need shared access and donor records should choose another system.
+:::
+
+::: tool metaads
+best: Sharing stories and promoting events
+Meta Ads Manager reaches people on Facebook and Instagram through images and video. Unlike Ad Grants, these ads are paid for from your own budget.
+Use the platform for topics that people don't search for, such as an individual story, a fundraising event or a local appeal. Begin with a post that has already received a good response and set a small daily budget. Check whether your subject is a social issue under Meta's policy. Those ads require identity confirmation and a "Paid for by" disclaimer, and Meta doesn't allow them in the EU. General volunteer recruitment is often less affected than campaigns on legislation.
+* **Local audiences:** reach people near your organization.
+* **Lead and traffic goals:** collect registrations or send people to a page.
+* **Event promotion:** supports ticket sales and attendance.
++ **Visual format:** suitable for real projects and people.
++ **Flexible budget:** test with a small fixed amount.
+- **Uses unrestricted funds:** document the purpose and results.
+- **Additional rules for social topics:** approval can take time.
+overall: Meta complements search ads for awareness and events. Use the grant first for people who are already looking for your services.
+:::
+
+::: tool pomelli
+best: Creating posts and graphics in your organization's style
+Pomelli is an experimental marketing tool from Google Labs. It analyzes your website and creates suggestions that use your colors, fonts and tone.
+It can help a volunteer produce event announcements, social posts or a simple ad without a designer. Insert real photos of your work and use the generated part for layout and text. Avoid AI-generated beneficiaries in fundraising ads, because people may believe that they're seeing someone you support. Meta also requires a disclosure when social issue ads contain realistic people or events created with AI. Availability depends on the country.
+* **Brand profile:** collects the visual style from your website.
+* **Campaign ideas:** suggests several posts for a topic.
+* **Editable graphics:** adjust text and images before you download them.
++ **Free experiment:** no design subscription is needed.
++ **Consistent appearance:** useful when several volunteers create posts.
+- **Limited availability:** some countries aren't supported.
+- **May change:** it's still a Google Labs product.
+overall: Pomelli is useful for small teams with few design skills. Keep an alternative for important campaigns, since an experiment can be changed or discontinued.
+:::
+
+::: tool feathr
+best: Associations and larger nonprofits that combine ads and email
+Feathr is a marketing platform for nonprofits, associations and event teams. It connects digital ads, email, donation forms and website data in one contact record.
+A typical use is to remind people who began a donation or registration and didn't finish. Feathr can also find new audiences, target people around a location and show which campaign led to a gift, membership or ticket. It synchronizes with common CRM and association systems. Prices are quoted individually, so ask for the yearly software cost and the ad spend separately before you compare offers.
+* **Retargeting:** reaches people who visited your website.
+* **Email campaigns:** use the same audience data as ads.
+* **Attribution:** connects results to donations, members and attendees.
+* **Donation forms:** include recovery of unfinished gifts.
++ **Designed for the sector:** the reports use donations and memberships.
++ **Combined contact history:** less separate analysis is needed.
++ **Works for events and renewals:** not limited to fundraising.
+- **No public prices:** budget planning requires a demo.
+- **Needs dedicated staff:** occasional volunteer use won't justify it.
+overall: Feathr fits organizations with several thousand contacts and a marketing employee. Small groups should begin with free tools.
+:::
+
 ## Donation and fundraising tools
 
 ::: tool givebutter
@@ -177,67 +238,6 @@ The system can suggest donation amounts based on data and remind visitors who ha
 - **Limited benefit with low traffic:** there's little data for optimization.
 - **Sales process required:** you begin with a demo.
 overall: Fundraise Up is suitable for established organizations with a high number of online donors. Smaller teams can start faster with Givebutter or Donorbox.
-:::
-
-## Tools for paid ads and creative work
-
-::: tool metaads
-best: Sharing stories and promoting events
-Meta Ads Manager reaches people on Facebook and Instagram through images and video. Unlike Ad Grants, these ads are paid for from your own budget.
-Use the platform for topics that people don't search for, such as an individual story, a fundraising event or a local appeal. Begin with a post that has already received a good response and set a small daily budget. Check whether your subject is a social issue under Meta's policy. Those ads require identity confirmation and a "Paid for by" disclaimer, and Meta doesn't allow them in the EU. General volunteer recruitment is often less affected than campaigns on legislation.
-* **Local audiences:** reach people near your organization.
-* **Lead and traffic goals:** collect registrations or send people to a page.
-* **Event promotion:** supports ticket sales and attendance.
-+ **Visual format:** suitable for real projects and people.
-+ **Flexible budget:** test with a small fixed amount.
-- **Uses unrestricted funds:** document the purpose and results.
-- **Additional rules for social topics:** approval can take time.
-overall: Meta complements search ads for awareness and events. Use the grant first for people who are already looking for your services.
-:::
-
-::: tool pomelli
-best: Creating posts and graphics in your organization's style
-Pomelli is an experimental marketing tool from Google Labs. It analyzes your website and creates suggestions that use your colors, fonts and tone.
-It can help a volunteer produce event announcements, social posts or a simple ad without a designer. Insert real photos of your work and use the generated part for layout and text. Avoid AI-generated beneficiaries in fundraising ads, because people may believe that they're seeing someone you support. Meta also requires a disclosure when social issue ads contain realistic people or events created with AI. Availability depends on the country.
-* **Brand profile:** collects the visual style from your website.
-* **Campaign ideas:** suggests several posts for a topic.
-* **Editable graphics:** adjust text and images before you download them.
-+ **Free experiment:** no design subscription is needed.
-+ **Consistent appearance:** useful when several volunteers create posts.
-- **Limited availability:** some countries aren't supported.
-- **May change:** it's still a Google Labs product.
-overall: Pomelli is useful for small teams with few design skills. Keep an alternative for important campaigns, since an experiment can be changed or discontinued.
-:::
-
-::: tool mango
-best: Small teams that run a few paid campaigns
-Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). Its agent reads results, prepares campaigns and creates images or videos after you approve the work.
-A nonprofit could use it to build a volunteer lead campaign on Meta, find broken links or compare the cost per registration for the last 30 days. It isn't suitable for managing Ad Grants. The program requires conversion-based bidding, sitelinks and careful keyword work, while Punchy Mango can't change bid strategies or add negative keywords. New campaigns also target a whole country, so set your town or region on the platform before activation.
-* **Meta lead campaigns:** include the ad, picture and form.
-* **Plain-language reports:** explain spend and results to colleagues.
-* **Confirmation step:** every change is shown before it's made.
-+ **Easy for new staff:** fewer platform menus to learn.
-+ **Free plan available:** suits one account with occasional changes.
-+ **Independent of ad spend:** the subscription price stays the same.
-- **Not for Ad Grants maintenance:** important functions are missing.
-- **No team logins:** one person needs to be responsible for access.
-overall: Consider Punchy Mango for small paid campaigns outside the grant. Large teams that need shared access and donor records should choose another system.
-:::
-
-::: tool feathr
-best: Associations and larger nonprofits that combine ads and email
-Feathr is a marketing platform for nonprofits, associations and event teams. It connects digital ads, email, donation forms and website data in one contact record.
-A typical use is to remind people who began a donation or registration and didn't finish. Feathr can also find new audiences, target people around a location and show which campaign led to a gift, membership or ticket. It synchronizes with common CRM and association systems. Prices are quoted individually, so ask for the yearly software cost and the ad spend separately before you compare offers.
-* **Retargeting:** reaches people who visited your website.
-* **Email campaigns:** use the same audience data as ads.
-* **Attribution:** connects results to donations, members and attendees.
-* **Donation forms:** include recovery of unfinished gifts.
-+ **Designed for the sector:** the reports use donations and memberships.
-+ **Combined contact history:** less separate analysis is needed.
-+ **Works for events and renewals:** not limited to fundraising.
-- **No public prices:** budget planning requires a demo.
-- **Needs dedicated staff:** occasional volunteer use won't justify it.
-overall: Feathr fits organizations with several thousand contacts and a marketing employee. Small groups should begin with free tools.
 :::
 
 ## How to choose

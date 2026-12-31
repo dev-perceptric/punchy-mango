@@ -206,6 +206,21 @@ For example, a symptom-related page receives 60 clicks at $5.40 and generates 11
 
 ## Tools for finding account problems
 
+::: tool mango
+best: Asking for costly problems and preparing new search campaigns
+Punchy Mango is an app for managing ads through ChatGPT, Claude or Cursor (now Grok Build). It connects Google Ads and nine other ad platforms, analyzes campaigns and prepares changes for approval.
+You can ask which campaigns have the highest cost per lead and whether broken links or tracking errors could explain it. The app can also create a separate paused search campaign for a new customer need. Several tasks in this guide remain outside its scope. It doesn't show search terms, add negative keywords, change bid strategies or edit the text of a live Google ad.
+* **Cost comparison:** displays campaigns, ad sets and ads for up to 90 days.
+* **Technical checks:** find broken destinations, rejected ads and tracking problems.
+* **Search campaign creation:** prepares keywords, ads and budget from a description.
++ **Simple entry:** useful for people who don't work in Google Ads every day.
++ **Controlled execution:** no change is made without your consent.
++ **Free option:** you can review one account with 15 monthly tasks.
+- **Important Google functions are missing:** search terms and bids need another tool.
+- **Country-level targeting only:** set a city or service radius in Google Ads before launch.
+overall: Punchy Mango is suitable for diagnosis and new campaigns in smaller accounts. Use Google Ads or Opteo for detailed search optimization.
+:::
+
 ::: tool googleads
 best: Diagnosing searches, ads and bids at the source
 Google Ads is the platform where you create campaigns and analyze keywords, search terms, conversions and bids. Its reports are available to every advertiser without a software fee.
@@ -234,21 +249,6 @@ It's helpful if you don't know where to begin. The audit can reveal conflicting 
 - **Limited page analysis:** it can't judge whether your offer is persuasive.
 - **PPC knowledge is useful:** not every recommendation has equal value for a local service.
 overall: TrueClicks is the first external tool to add when you want a complete account check. It won't replace improvements to forms, prices or landing pages.
-:::
-
-::: tool mango
-best: Asking for costly problems and preparing new search campaigns
-Punchy Mango is an app for managing ads through ChatGPT, Claude or Cursor (now Grok Build). It connects Google Ads and nine other ad platforms, analyzes campaigns and prepares changes for approval.
-You can ask which campaigns have the highest cost per lead and whether broken links or tracking errors could explain it. The app can also create a separate paused search campaign for a new customer need. Several tasks in this guide remain outside its scope. It doesn't show search terms, add negative keywords, change bid strategies or edit the text of a live Google ad.
-* **Cost comparison:** displays campaigns, ad sets and ads for up to 90 days.
-* **Technical checks:** find broken destinations, rejected ads and tracking problems.
-* **Search campaign creation:** prepares keywords, ads and budget from a description.
-+ **Simple entry:** useful for people who don't work in Google Ads every day.
-+ **Controlled execution:** no change is made without your consent.
-+ **Free option:** you can review one account with 15 monthly tasks.
-- **Important Google functions are missing:** search terms and bids need another tool.
-- **Country-level targeting only:** set a city or service radius in Google Ads before launch.
-overall: Punchy Mango is suitable for diagnosis and new campaigns in smaller accounts. Use Google Ads or Opteo for detailed search optimization.
 :::
 
 ## Tools for keywords and ads

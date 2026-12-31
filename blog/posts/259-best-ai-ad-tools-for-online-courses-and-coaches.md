@@ -51,9 +51,9 @@ Describe a skill the course teaches and avoid a guaranteed outcome. "Practice a 
 
 | Tool | Best for | Starting price | Step |
 |---|---|---|---|
+| Punchy Mango | Managing ads in a chat | Free, then $29 a month | Attention |
 | OpusClip | Clips from recorded lessons | Free, then $15 a month | Attention |
 | Meta Ads Manager | Reaching new students | Free to use | Attention |
-| Punchy Mango | Managing ads in a chat | Free, then $29 a month | Attention |
 | LinkedIn Campaign Manager | Professional training | Free to use | Attention |
 | Descript | Editing longer videos | Free, then $24 a month | Trust |
 | Claude | Messages and scripts | Free, then $20 a month | Trust |
@@ -65,6 +65,21 @@ Describe a skill the course teaches and avoid a guaranteed outcome. "Practice a 
 | Kajabi | An all-in-one business platform | $143 a month, billed yearly | Sale |
 
 ## For creating and running ads
+
+::: tool mango
+best: Coaches who want to manage ads without learning several dashboards
+Punchy Mango is an AI agent that manages paid ads through ChatGPT, Claude or Cursor (now Grok Build). It supports Meta, Google, TikTok, LinkedIn and six other platforms and can generate images, videos and voiceovers.
+You can ask it to prepare a campaign for free class registrations with a lead form on Meta or LinkedIn. It shows the audience, budget and text before you approve them and creates the campaign paused. Later, it can list who signed up and compare the cost per sign-up of your ads. It doesn't know who attended or bought unless that's tracked by the ad platform. It also can't create audiences from a customer list.
+* **Lead campaigns:** include form creation and sign-up lists.
+* **Results in plain language:** compare ads over up to 90 days.
+* **Creative production:** makes additional images and clips.
++ **Little platform knowledge needed:** you describe the task in words.
++ **Spending protection:** each account starts with a $50 daily limit.
++ **Free entry:** 15 tasks a month for one ad account.
+- **No customer list audiences:** existing students can't be uploaded.
+- **No attendance data:** compare it with your webinar tool.
+overall: Punchy Mango suits solo coaches who prefer guided steps and want to approve each change. Experienced advertisers have more options in Ads Manager.
+:::
 
 ::: tool opusclip
 best: Turning recorded classes into short video ads
@@ -95,21 +110,6 @@ Its main advantage for courses is the option to create audiences from video view
 - **Setup takes time:** beginners need to learn campaign goals and tracking.
 - **Policy reviews:** claims about money, health or personal problems can be rejected.
 overall: Meta is the first channel to test for most consumer courses. It needs a useful free class or video behind the ad.
-:::
-
-::: tool mango
-best: Coaches who want to manage ads without learning several dashboards
-Punchy Mango is an AI agent that manages paid ads through ChatGPT, Claude or Cursor (now Grok Build). It supports Meta, Google, TikTok, LinkedIn and six other platforms and can generate images, videos and voiceovers.
-You can ask it to prepare a campaign for free class registrations with a lead form on Meta or LinkedIn. It shows the audience, budget and text before you approve them and creates the campaign paused. Later, it can list who signed up and compare the cost per sign-up of your ads. It doesn't know who attended or bought unless that's tracked by the ad platform. It also can't create audiences from a customer list.
-* **Lead campaigns:** include form creation and sign-up lists.
-* **Results in plain language:** compare ads over up to 90 days.
-* **Creative production:** makes additional images and clips.
-+ **Little platform knowledge needed:** you describe the task in words.
-+ **Spending protection:** each account starts with a $50 daily limit.
-+ **Free entry:** 15 tasks a month for one ad account.
-- **No customer list audiences:** existing students can't be uploaded.
-- **No attendance data:** compare it with your webinar tool.
-overall: Punchy Mango suits solo coaches who prefer guided steps and want to approve each change. Experienced advertisers have more options in Ads Manager.
 :::
 
 ::: tool linkedinads

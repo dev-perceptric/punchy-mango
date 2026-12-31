@@ -167,6 +167,7 @@ The tools use different methods. Some work with references, some train a model o
 | GPT Image | References and marked corrections | About 2 cents an image |
 | FLUX | References with positions | From $0.015 an image |
 | Ideogram | Named references | $10 in credits |
+| Punchy Mango | References and ad campaign | Free, then $29 a month |
 | Krea | Training on your photos | Free, then $9 a month |
 | OpenArt | Saved characters | $14 a month, $34 for commercial use |
 | Comfy | Masked product in a workflow | Free on your computer |
@@ -175,7 +176,6 @@ The tools use different methods. Some work with references, some train a model o
 | Photoroom | Cut-outs and batches | $12.99 a month |
 | Figma Weave | Saved workflow | Free, then $17 a month, billed yearly |
 | Runway | Image to video | Free, then $15 a month |
-| Punchy Mango | References and ad campaign | Free, then $29 a month |
 
 ## Tools that work with reference images
 
@@ -233,6 +233,50 @@ In a prompt, you can name each reference and say whether it defines the product,
 - **Fewer references:** complex products may need more than five views.
 - **Privacy depends on the plan:** private generation is included with paid subscriptions.
 overall: Ideogram is a good option for a small set of ads with text and color variants. For detailed products, compare its results with a cut-out method.
+:::
+
+## Tools for repeated work, video and ads
+
+::: tool mango
+best: Creating a small ad set and preparing the campaign
+Punchy Mango combines image production with ad management in ChatGPT, Claude and Cursor (now Grok Build). It includes 29 AI models for images, video and voice and connects to ten ad platforms.
+You can provide up to ten product photos, use a model intended for product consistency and request a few scenes. The product description can stay in the same conversation, where you can also compare the results. The price is shown before each generation, and pictures start at about $0.02. An approved image can then be used in a paused campaign. The tool doesn't train a product model or save a product library, so you have to provide the kit again in a new chat.
+* **Reference photos:** support up to ten views for selected models.
+* **Image correction:** changes a described part and can remove backgrounds.
+* **Ad campaigns:** use the finished image after your approval.
++ **Production to campaign:** no download and upload between tools is necessary.
++ **Clear generation cost:** you decide before credits are used.
+- **No manual mask:** exact corrections are harder than in Comfy or GPT Image.
+- **Four aspect ratios:** images are available in 1:1, 4:5, 9:16 and 16:9 only.
+overall: Punchy Mango suits small ad sets that go directly into a campaign. For a large catalog, use a tool with templates and batch editing.
+:::
+
+::: tool figmaweave
+best: Reusing the same image process for new campaigns
+Figma Weave connects AI models and editing functions in a visual workflow. References, prompts, masks and output steps are arranged as nodes on a canvas.
+It implements step 6 of this guide. The original photos and description remain connected to the workflow, while you replace only the background or format. A team member can use a simplified interface without changing the underlying steps. Masks, relighting and compositing also support real cut-outs. The free plan offers 150 credits a month, five workflows and a commercial license. Starter includes 1,500 credits for $17 a month on yearly billing.
+* **Saved workflows:** keep references, prompts and settings together.
+* **Several image models:** can be compared with identical input.
+* **Compositing tools:** combine generated scenes with original photos.
++ **Repeatable results:** the process doesn't depend on a single person's notes.
++ **Commercial license on Free:** small tests can be used in ads.
+- **Initial setup:** a workflow takes longer than a single prompt.
+- **Different credit costs:** expensive models reduce the number of images.
+overall: Figma Weave is suitable for design teams with recurring formats. For one campaign, a simpler photo tool saves time.
+:::
+
+::: tool runway
+best: Turning an approved product image into a video
+Runway is a platform for AI video, images and creative workflows. It offers its own Gen models as well as models from other providers and can connect to ad accounts.
+For consistency, first complete the image and then use it as the starting frame. Choose a small camera movement and avoid turns that reveal parts not visible in the photo. Runway supports saved references for images, but its training material describes them mainly for people and places. Review the video frame by frame, especially at the end, where changes accumulate. Standard costs $15 a month and includes 625 credits, equal to 52 seconds with Gen-4.5.
+* **Image to video:** starts from your approved product image.
+* **References:** reuse people, locations and styles.
+* **Runway Ads:** connects creative work with ad results.
++ **Defined first frame:** the video begins with the correct product.
++ **Commercial use:** outputs can be used in commercial projects.
+- **More potential changes:** each frame can alter the product.
+- **Limited seconds on Standard:** several tests use the monthly credits quickly.
+overall: Use Runway after the still image is approved. For consistent photos alone, one of the product-focused tools is a better choice.
 :::
 
 ## Tools that learn or lock the product
@@ -321,50 +365,6 @@ Consistency also concerns the size, position and background across a store. With
 - **AI scenes can alter details:** staged images aren't exact copies.
 - **4K only on Ultra:** the plan costs $99 a month.
 overall: Photoroom is ideal for consistent catalog and marketplace photos. For complex scenes with a strict composition, compare Flair or Claid.
-:::
-
-## Tools for repeated work, video and ads
-
-::: tool figmaweave
-best: Reusing the same image process for new campaigns
-Figma Weave connects AI models and editing functions in a visual workflow. References, prompts, masks and output steps are arranged as nodes on a canvas.
-It implements step 6 of this guide. The original photos and description remain connected to the workflow, while you replace only the background or format. A team member can use a simplified interface without changing the underlying steps. Masks, relighting and compositing also support real cut-outs. The free plan offers 150 credits a month, five workflows and a commercial license. Starter includes 1,500 credits for $17 a month on yearly billing.
-* **Saved workflows:** keep references, prompts and settings together.
-* **Several image models:** can be compared with identical input.
-* **Compositing tools:** combine generated scenes with original photos.
-+ **Repeatable results:** the process doesn't depend on a single person's notes.
-+ **Commercial license on Free:** small tests can be used in ads.
-- **Initial setup:** a workflow takes longer than a single prompt.
-- **Different credit costs:** expensive models reduce the number of images.
-overall: Figma Weave is suitable for design teams with recurring formats. For one campaign, a simpler photo tool saves time.
-:::
-
-::: tool runway
-best: Turning an approved product image into a video
-Runway is a platform for AI video, images and creative workflows. It offers its own Gen models as well as models from other providers and can connect to ad accounts.
-For consistency, first complete the image and then use it as the starting frame. Choose a small camera movement and avoid turns that reveal parts not visible in the photo. Runway supports saved references for images, but its training material describes them mainly for people and places. Review the video frame by frame, especially at the end, where changes accumulate. Standard costs $15 a month and includes 625 credits, equal to 52 seconds with Gen-4.5.
-* **Image to video:** starts from your approved product image.
-* **References:** reuse people, locations and styles.
-* **Runway Ads:** connects creative work with ad results.
-+ **Defined first frame:** the video begins with the correct product.
-+ **Commercial use:** outputs can be used in commercial projects.
-- **More potential changes:** each frame can alter the product.
-- **Limited seconds on Standard:** several tests use the monthly credits quickly.
-overall: Use Runway after the still image is approved. For consistent photos alone, one of the product-focused tools is a better choice.
-:::
-
-::: tool mango
-best: Creating a small ad set and preparing the campaign
-Punchy Mango combines image production with ad management in ChatGPT, Claude and Cursor (now Grok Build). It includes 29 AI models for images, video and voice and connects to ten ad platforms.
-You can provide up to ten product photos, use a model intended for product consistency and request a few scenes. The product description can stay in the same conversation, where you can also compare the results. The price is shown before each generation, and pictures start at about $0.02. An approved image can then be used in a paused campaign. The tool doesn't train a product model or save a product library, so you have to provide the kit again in a new chat.
-* **Reference photos:** support up to ten views for selected models.
-* **Image correction:** changes a described part and can remove backgrounds.
-* **Ad campaigns:** use the finished image after your approval.
-+ **Production to campaign:** no download and upload between tools is necessary.
-+ **Clear generation cost:** you decide before credits are used.
-- **No manual mask:** exact corrections are harder than in Comfy or GPT Image.
-- **Four aspect ratios:** images are available in 1:1, 4:5, 9:16 and 16:9 only.
-overall: Punchy Mango suits small ad sets that go directly into a campaign. For a large catalog, use a tool with templates and batch editing.
 :::
 
 ## Which tool should you choose?

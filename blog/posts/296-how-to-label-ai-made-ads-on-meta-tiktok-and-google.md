@@ -244,6 +244,68 @@ The practical task isn't only setting a label. Review each suggested enhancement
 overall: Meta Ads Manager is necessary for the final check. Add your own visible notice where legal requirements apply.
 :::
 
+### Tools for visible labels and documentation
+
+::: tool mango
+best: Reviewing generated media before a paused campaign goes live
+Punchy Mango is an AI agent for creating and managing ads in ChatGPT, Claude and Cursor (now Grok Build). It produces images, videos and audio and prepares campaigns on several platforms. New campaigns are paused until a person approves the launch.
+You can ask the assistant to record which parts were generated and suggest a disclosure text. The pause gives you time to add a notice and check Ads Manager. It doesn't set TikTok's AI switch or Google's AI status, so you have to complete these settings directly on the platform.
+* **Media creation:** shows the available model and generation price.
+* **Paused campaigns:** allow a final content review.
+* **Conversation record:** can contain prompts and AI changes.
++ **Review before launch:** an ad doesn't start automatically.
++ **Creation details in one place:** useful for preparing a log.
++ **Several media types:** covers images, voices and videos.
+- **No label control:** platform settings remain manual.
+- **No legal assessment:** regional rules need a separate check.
+overall: Punchy Mango can support documentation during creation, but isn't a dedicated labeling solution. Use the official ad managers for the actual settings.
+:::
+
+::: tool figma
+best: Adding a consistent label to image ads
+Figma is a browser-based design tool for individuals and teams. You can create ad layouts, reuse elements and collaborate on corrections. The Starter plan is free.
+Download the EU icon, combine it with your approved wording and save it as a component. Place this component in every relevant size. If the wording changes, you can update its instances in one process. Keep the label inside the safe area and check a reduced preview. This prepares a consistent visual disclosure, but it doesn't set the platform status.
+* **Reusable components:** apply the same notice across a series.
+* **Frames for each format:** check the position in different sizes.
+* **Comments:** let legal or marketing colleagues approve the text.
++ **Consistent appearance:** labels don't have to be designed again.
++ **Platform-independent:** the visible notice is part of the exported image.
++ **Easy collaboration:** several people can review the design.
+- **Limited for video editing:** moving content is easier in CapCut.
+- **No automatic metadata:** additional platform settings remain necessary.
+overall: Figma is a good tool for companies with many static ads. Occasional users can add a simple text in another image editor.
+:::
+
+::: tool capcut
+best: Placing a disclosure in a video
+CapCut is a video editor for desktop, browser and mobile devices. It includes text, captions, templates and AI functions. The basic editor has a free plan.
+Add a text layer at the beginning, enter the disclosure and extend it across the relevant section. For a fully generated video, this can mean the complete duration. Use good contrast and leave space for platform buttons and captions. Because the text becomes part of the video, viewers see it regardless of the platform. You still need to use the TikTok or Google setting where required.
+* **Text layers:** place and time a visible notice.
+* **Format templates:** prepare vertical and square versions.
+* **Audio tracks:** add a spoken disclosure.
++ **Simple editing:** suitable without professional video experience.
++ **Works across channels:** the notice remains in the exported file.
++ **Mobile version:** quick corrections are possible.
+- **No legal check:** the wording must come from your process.
+- **Placement errors possible:** platform elements can cover the text.
+overall: CapCut is practical for adding visible information to video ads. Use it together with the settings in the relevant ad account.
+:::
+
+::: tool googlesheets
+best: Documenting AI use and approvals
+Google Sheets is an online spreadsheet that can be shared with a team. It isn't a labeling tool, but it can store the decisions behind a campaign. A normal Google account is enough to begin.
+Create one row per ad and add columns for original material, AI edits, tools, consent, countries, platform setting and visible wording. Link the final file and name the person who approved it. A filter can then show assets without a decision. This is particularly useful if an ad is reused later or questions arise after publication.
+* **Shared log:** gives all responsible people access.
+* **Filters:** find missing labels or consent forms.
+* **Version history:** shows changes to entries.
++ **Works for every platform:** information isn't limited to one ad account.
++ **Easy to adapt:** add fields for new regulations.
++ **No separate software cost:** suitable for small teams.
+- **Manual maintenance:** incomplete entries reduce its value.
+- **No connection to the label setting:** the platform must be updated separately.
+overall: A shared sheet is sufficient documentation for many small companies. Larger organizations may prefer a digital asset management system with approvals.
+:::
+
 ### Tools that create or identify AI media
 
 ::: tool tiktoksymphony
@@ -304,68 +366,6 @@ This is useful before you upload third-party images to Meta or another platform.
 - **Incomplete coverage:** many files have no credentials.
 - **No rule assessment:** it doesn't decide whether an ad needs a label.
 overall: Use this tool as an additional check for files from other people. Don't treat missing metadata as confirmation of a real recording.
-:::
-
-### Tools for visible labels and documentation
-
-::: tool figma
-best: Adding a consistent label to image ads
-Figma is a browser-based design tool for individuals and teams. You can create ad layouts, reuse elements and collaborate on corrections. The Starter plan is free.
-Download the EU icon, combine it with your approved wording and save it as a component. Place this component in every relevant size. If the wording changes, you can update its instances in one process. Keep the label inside the safe area and check a reduced preview. This prepares a consistent visual disclosure, but it doesn't set the platform status.
-* **Reusable components:** apply the same notice across a series.
-* **Frames for each format:** check the position in different sizes.
-* **Comments:** let legal or marketing colleagues approve the text.
-+ **Consistent appearance:** labels don't have to be designed again.
-+ **Platform-independent:** the visible notice is part of the exported image.
-+ **Easy collaboration:** several people can review the design.
-- **Limited for video editing:** moving content is easier in CapCut.
-- **No automatic metadata:** additional platform settings remain necessary.
-overall: Figma is a good tool for companies with many static ads. Occasional users can add a simple text in another image editor.
-:::
-
-::: tool capcut
-best: Placing a disclosure in a video
-CapCut is a video editor for desktop, browser and mobile devices. It includes text, captions, templates and AI functions. The basic editor has a free plan.
-Add a text layer at the beginning, enter the disclosure and extend it across the relevant section. For a fully generated video, this can mean the complete duration. Use good contrast and leave space for platform buttons and captions. Because the text becomes part of the video, viewers see it regardless of the platform. You still need to use the TikTok or Google setting where required.
-* **Text layers:** place and time a visible notice.
-* **Format templates:** prepare vertical and square versions.
-* **Audio tracks:** add a spoken disclosure.
-+ **Simple editing:** suitable without professional video experience.
-+ **Works across channels:** the notice remains in the exported file.
-+ **Mobile version:** quick corrections are possible.
-- **No legal check:** the wording must come from your process.
-- **Placement errors possible:** platform elements can cover the text.
-overall: CapCut is practical for adding visible information to video ads. Use it together with the settings in the relevant ad account.
-:::
-
-::: tool googlesheets
-best: Documenting AI use and approvals
-Google Sheets is an online spreadsheet that can be shared with a team. It isn't a labeling tool, but it can store the decisions behind a campaign. A normal Google account is enough to begin.
-Create one row per ad and add columns for original material, AI edits, tools, consent, countries, platform setting and visible wording. Link the final file and name the person who approved it. A filter can then show assets without a decision. This is particularly useful if an ad is reused later or questions arise after publication.
-* **Shared log:** gives all responsible people access.
-* **Filters:** find missing labels or consent forms.
-* **Version history:** shows changes to entries.
-+ **Works for every platform:** information isn't limited to one ad account.
-+ **Easy to adapt:** add fields for new regulations.
-+ **No separate software cost:** suitable for small teams.
-- **Manual maintenance:** incomplete entries reduce its value.
-- **No connection to the label setting:** the platform must be updated separately.
-overall: A shared sheet is sufficient documentation for many small companies. Larger organizations may prefer a digital asset management system with approvals.
-:::
-
-::: tool mango
-best: Reviewing generated media before a paused campaign goes live
-Punchy Mango is an AI agent for creating and managing ads in ChatGPT, Claude and Cursor (now Grok Build). It produces images, videos and audio and prepares campaigns on several platforms. New campaigns are paused until a person approves the launch.
-You can ask the assistant to record which parts were generated and suggest a disclosure text. The pause gives you time to add a notice and check Ads Manager. It doesn't set TikTok's AI switch or Google's AI status, so you have to complete these settings directly on the platform.
-* **Media creation:** shows the available model and generation price.
-* **Paused campaigns:** allow a final content review.
-* **Conversation record:** can contain prompts and AI changes.
-+ **Review before launch:** an ad doesn't start automatically.
-+ **Creation details in one place:** useful for preparing a log.
-+ **Several media types:** covers images, voices and videos.
-- **No label control:** platform settings remain manual.
-- **No legal assessment:** regional rules need a separate check.
-overall: Punchy Mango can support documentation during creation, but isn't a dedicated labeling solution. Use the official ad managers for the actual settings.
 :::
 
 ## Checklist before launch

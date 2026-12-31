@@ -39,6 +39,7 @@ This leads to a clear order. First reach people who are already shopping in a st
 
 | Tool | Best for | Starting price | Where it helps |
 |---|---|---|---|
+| Punchy Mango | Social campaigns from a chat | Free, Plus $29 a month | Ads outside the retailer |
 | Instacart Ads | Grocery app search | Cost per click | Online grocery |
 | Walmart Connect | Products sold at Walmart | Cost per click | Walmart site, app and stores |
 | Pacvue | Several retailers | On request | Retail media |
@@ -50,7 +51,53 @@ This leads to a clear order. First reach people who are already shopping in a st
 | Billo | Taste reactions | $1,000 pack | Content |
 | Spotify Ads Manager | Regional audio ads | $250 budget | Awareness |
 | Vibe.co | Regional streaming TV | $15 to $35 per 1,000 views | Awareness |
-| Punchy Mango | Social campaigns from a chat | Free, Plus $29 a month | Ads outside the retailer |
+
+## Awareness in selected regions
+
+::: tool mango
+best: Social and search campaigns that lead to a store finder or offer
+Punchy Mango connects ad platforms to ChatGPT, Claude and Cursor (now Grok Build). You can review results, create campaigns and make ad visuals in the chat on Meta, Google, TikTok, Pinterest and six other platforms.
+For a food brand, it can prepare traffic campaigns that lead to a cashback page, a recipe or a list of stores. Each campaign is created paused and needs your approval. Location is an important limitation: Punchy Mango can target countries but not cities, regions or a radius. If you're sold only in certain areas, set the location in the ad platform before you switch the campaign on. It doesn't manage Instacart or Walmart ads.
+* **Campaign drafts:** contain text, creative, budget and destination for your review.
+* **Spending limit:** starts at $50 a day per ad account.
+* **Creative tools:** make packaging scenes, short videos and voiceovers.
++ **Several platforms:** one conversation covers your social and search ads.
++ **Approval before publishing:** useful for checking health and ingredient claims.
++ **Free plan:** 15 tasks a month are enough for a first campaign.
+- **Country targeting only:** regional brands need an extra step in the ad platform.
+- **No retail sales data:** it can't show how many cans a store sold.
+overall: Punchy Mango can support small brands with ads outside the retailer. Use a retail media tool for grocery sales and set local areas yourself.
+:::
+
+::: tool spotifyads
+best: Audio campaigns in cities where stores carry the product
+Spotify Ads Manager lets companies create audio, video and display campaigns. Budgets start at $250, and AI can write a script and produce a voiceover at no extra charge in the countries Spotify lists.
+Audio reaches people while they cook, commute or shop. Name the product, one reason to try it and the store where it's available. Limit the campaign to cities with good distribution, and compare store sales there with similar cities that didn't receive ads. Clicks aren't a suitable main measure, because many listeners don't look at the screen. If the product isn't known yet, add a display or video format that shows the package.
+* **AI script and voice:** creates a first audio version without a studio.
+* **Location targeting:** supports regional tests.
+* **Several formats:** combines audio, video and display in a campaign.
++ **Low entry budget:** $250 allows a small regional trial.
++ **No production fee for AI audio:** in supported countries.
++ **Good situation for food:** ads can reach people during daily routines.
+- **Indirect results:** store sales have to be compared separately.
+- **Limited visual impact:** the package may not be noticed in an audio ad.
+overall: Spotify is a sensible first awareness channel for brands with strong distribution in certain cities. It isn't a substitute for ads near the purchase.
+:::
+
+::: tool vibeco
+best: Streaming TV in areas with many participating stores
+Vibe.co is a self-service platform for connected TV advertising. Campaigns can run in more than 500 streaming apps, and Vibe is part of Walmart Connect, Walmart's advertising business.
+You select audiences and areas, upload or create a video and set a budget. Prices range from $15 to $35 per 1,000 impressions, with no platform fee or contract. For a food brand, limit the campaign to zip codes near stores that carry the product. Walmart audiences are another option if you're sold there. Run the test long enough to compare regions, and don't expect direct clicks as in a social campaign.
+* **Area targeting:** selects cities and zip codes.
+* **Walmart audiences:** use shopping data for targeting.
+* **App reports:** show where the ad ran.
++ **No minimum contract:** you can stop after a test.
++ **Clear media pricing:** there's no separate software fee.
++ **Measurement options:** supports comparisons with a group that didn't see the ad.
+- **Video quality matters:** a simple phone clip may look weak on a large screen.
+- **Too broad for new brands:** limited distribution leads to wasted views.
+overall: Vibe.co is appropriate once a region has enough stores with stock. With 20 or 30 locations, local offers are usually a better use of money.
+:::
 
 ## Ads where people buy groceries
 
@@ -191,53 +238,6 @@ Taste is difficult to prove with an image. A person who opens the package, tries
 - **High first purchase:** $1,000 is the smallest pack.
 - **Shipping required:** product and delivery are extra costs.
 overall: Billo is worthwhile when taste is the main selling point and you have budget for several videos. Test your message with your own footage first.
-:::
-
-## Awareness in selected regions
-
-::: tool spotifyads
-best: Audio campaigns in cities where stores carry the product
-Spotify Ads Manager lets companies create audio, video and display campaigns. Budgets start at $250, and AI can write a script and produce a voiceover at no extra charge in the countries Spotify lists.
-Audio reaches people while they cook, commute or shop. Name the product, one reason to try it and the store where it's available. Limit the campaign to cities with good distribution, and compare store sales there with similar cities that didn't receive ads. Clicks aren't a suitable main measure, because many listeners don't look at the screen. If the product isn't known yet, add a display or video format that shows the package.
-* **AI script and voice:** creates a first audio version without a studio.
-* **Location targeting:** supports regional tests.
-* **Several formats:** combines audio, video and display in a campaign.
-+ **Low entry budget:** $250 allows a small regional trial.
-+ **No production fee for AI audio:** in supported countries.
-+ **Good situation for food:** ads can reach people during daily routines.
-- **Indirect results:** store sales have to be compared separately.
-- **Limited visual impact:** the package may not be noticed in an audio ad.
-overall: Spotify is a sensible first awareness channel for brands with strong distribution in certain cities. It isn't a substitute for ads near the purchase.
-:::
-
-::: tool vibeco
-best: Streaming TV in areas with many participating stores
-Vibe.co is a self-service platform for connected TV advertising. Campaigns can run in more than 500 streaming apps, and Vibe is part of Walmart Connect, Walmart's advertising business.
-You select audiences and areas, upload or create a video and set a budget. Prices range from $15 to $35 per 1,000 impressions, with no platform fee or contract. For a food brand, limit the campaign to zip codes near stores that carry the product. Walmart audiences are another option if you're sold there. Run the test long enough to compare regions, and don't expect direct clicks as in a social campaign.
-* **Area targeting:** selects cities and zip codes.
-* **Walmart audiences:** use shopping data for targeting.
-* **App reports:** show where the ad ran.
-+ **No minimum contract:** you can stop after a test.
-+ **Clear media pricing:** there's no separate software fee.
-+ **Measurement options:** supports comparisons with a group that didn't see the ad.
-- **Video quality matters:** a simple phone clip may look weak on a large screen.
-- **Too broad for new brands:** limited distribution leads to wasted views.
-overall: Vibe.co is appropriate once a region has enough stores with stock. With 20 or 30 locations, local offers are usually a better use of money.
-:::
-
-::: tool mango
-best: Social and search campaigns that lead to a store finder or offer
-Punchy Mango connects ad platforms to ChatGPT, Claude and Cursor (now Grok Build). You can review results, create campaigns and make ad visuals in the chat on Meta, Google, TikTok, Pinterest and six other platforms.
-For a food brand, it can prepare traffic campaigns that lead to a cashback page, a recipe or a list of stores. Each campaign is created paused and needs your approval. Location is an important limitation: Punchy Mango can target countries but not cities, regions or a radius. If you're sold only in certain areas, set the location in the ad platform before you switch the campaign on. It doesn't manage Instacart or Walmart ads.
-* **Campaign drafts:** contain text, creative, budget and destination for your review.
-* **Spending limit:** starts at $50 a day per ad account.
-* **Creative tools:** make packaging scenes, short videos and voiceovers.
-+ **Several platforms:** one conversation covers your social and search ads.
-+ **Approval before publishing:** useful for checking health and ingredient claims.
-+ **Free plan:** 15 tasks a month are enough for a first campaign.
-- **Country targeting only:** regional brands need an extra step in the ad platform.
-- **No retail sales data:** it can't show how many cans a store sold.
-overall: Punchy Mango can support small brands with ads outside the retailer. Use a retail media tool for grocery sales and set local areas yourself.
 :::
 
 ## Which tools fit your stage?

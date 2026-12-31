@@ -74,6 +74,22 @@ Limit scheduled automations to reading as well. A weekly task that saves campaig
 
 These tools connect live ad accounts. Our guide on [how to manage ad campaigns from Cursor](/blog/how-to-manage-ad-campaigns-from-cursor) describes the setup step by step.
 
+::: tool mango
+best: Managing several ad platforms through one address
+Punchy Mango is an MCP server with an AI agent for Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple. The same account can be used in ChatGPT and Claude.
+Add `https://punchymango.com/mcp` to `mcp.json`, sign in and connect an ad account. The agent can then compare platforms and save the result as a table in your project. Before each change, you see what will be sent and approve it. The daily limit of each ad account starts at $50 and can only be raised on the website, so the agent can't change it through a prompt or script. It can't help with tasks such as search term cleaning. Use NotFair or AdLoop for those.
+* **Cross-platform check:** looks for waste, broken links, rejected ads and tracking faults.
+* **Paused campaigns:** creates one ad set with one ad and adds more later.
+* **Creative generation:** makes images, video and audio with 29 models.
++ **One connection for ten platforms:** fewer servers and sign-ins to maintain.
++ **Limit outside the editor:** protects the budget from mistakes in agent instructions.
++ **Works in other AI apps:** you aren't tied to the editor.
+- **No negative keywords or search terms:** Google Ads work remains basic.
+- **Short history:** reports go back no more than 90 days.
+- **No team roles:** everyone would share one login.
+overall: Punchy Mango is suitable for one person who looks after ads on several platforms. Search specialists and larger teams need more detailed controls.
+:::
+
 ::: tool adloop
 best: Checking ads, analytics and tracking code together
 AdLoop is an MCP server for Google Ads, Microsoft Advertising and Reddit Ads. It also reads LinkedIn Ads and Google Analytics data and is available as a hosted service or as open source software that you run yourself.
@@ -118,22 +134,6 @@ The agent proposes an exact change with the account, item and new value, and it 
 - **High step to paid:** Growth costs $99 a month, or $950 a year.
 - **Extra accounts cost more:** $10 a month each beyond the five in Growth.
 overall: NotFair suits advertisers who make frequent Google Ads changes and want a reliable history. For occasional reports, its paid plan is more than you need.
-:::
-
-::: tool mango
-best: Managing several ad platforms through one address
-Punchy Mango is an MCP server with an AI agent for Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple. The same account can be used in ChatGPT and Claude.
-Add `https://punchymango.com/mcp` to `mcp.json`, sign in and connect an ad account. The agent can then compare platforms and save the result as a table in your project. Before each change, you see what will be sent and approve it. The daily limit of each ad account starts at $50 and can only be raised on the website, so the agent can't change it through a prompt or script. It can't help with tasks such as search term cleaning. Use NotFair or AdLoop for those.
-* **Cross-platform check:** looks for waste, broken links, rejected ads and tracking faults.
-* **Paused campaigns:** creates one ad set with one ad and adds more later.
-* **Creative generation:** makes images, video and audio with 29 models.
-+ **One connection for ten platforms:** fewer servers and sign-ins to maintain.
-+ **Limit outside the editor:** protects the budget from mistakes in agent instructions.
-+ **Works in other AI apps:** you aren't tied to the editor.
-- **No negative keywords or search terms:** Google Ads work remains basic.
-- **Short history:** reports go back no more than 90 days.
-- **No team roles:** everyone would share one login.
-overall: Punchy Mango is suitable for one person who looks after ads on several platforms. Search specialists and larger teams need more detailed controls.
 :::
 
 ::: tool insightfulpipe

@@ -228,6 +228,53 @@ Use it for a recognizable brand ending or a simple promo of up to 30 seconds. Th
 overall: AI Jingle Maker is a good addition for a memorable ending. Use another studio when the ad needs several scenes or speakers.
 :::
 
+### Platforms for digital audio advertising
+
+::: tool mango
+best: Preparing individual voice, music or sound elements in a chat
+Punchy Mango connects ad creation and campaign work with ChatGPT, Claude and Cursor (now Grok Build). Its creative models can produce voice lines, songs and sound effects. The price appears before each generation.
+You can develop a script and request a voice sample in the same conversation. Voice starts at one cent, music at 15 cents and sound effects at one cent. The elements must then be mixed in another program. Check the rights of the selected model for radio, since the platform doesn't provide a general broadcast clearance. It also can't book radio or Spotify campaigns.
+* **Voice generation:** creates samples for different scripts.
+* **Sound effects:** produces short clips of 1 to 30 seconds.
+* **Music generation:** supplies an idea or short track.
++ **Low cost for drafts:** compare several elements before production.
++ **Direct script changes:** text and audio stay in one conversation.
++ **Price control:** no generation starts with an unknown cost.
+- **No audio mixing:** a separate editor is required.
+- **No booking for radio:** the finished file has to be delivered manually.
+overall: Punchy Mango is suitable for drafts and individual sounds. Wondercraft or Adthos is a better choice for the complete spot.
+:::
+
+::: tool audiogo
+best: Booking streaming radio and podcast ads directly
+AudioGo is a self-service advertising platform for the United States and Canada. Campaigns can appear on services such as Pandora, SoundCloud and iHeartRadio, as well as podcasts and digital radio stations. Targeting includes regions and ZIP codes.
+You can upload your finished spot or have one produced. An ad with a synthetic voice is free, while a recording with a human voice costs $10. The minimum campaign budget is $250 in the US and $300 CAD in Canada. This offers a comparatively simple test before you book airtime with a station. AudioGo reaches digital listeners and not all people who receive a station over the air.
+* **ZIP code targeting:** limits campaigns to a service area.
+* **Ad creation:** offers synthetic and human voices.
+* **Reporting:** shows delivery and responses during the campaign.
++ **Low production costs:** useful for a first audio test.
++ **Self-service booking:** no negotiation with each publisher.
++ **Wide range of publishers:** covers music, podcasts and digital radio.
+- **Limited countries:** only the US and Canada are available.
+- **Not traditional airtime:** station campaigns are still booked elsewhere.
+overall: AudioGo is a good option for testing a regional message in North America. For broadcast radio, contact your local station.
+:::
+
+::: tool spotifyads
+best: Testing an audio ad with music and podcast listeners
+Spotify Ads Manager lets companies create campaigns for audio, video and podcasts. Targeting covers factors such as location, age, interests and listening context. The minimum budget is $250.
+In supported countries, including the US and Canada, the platform can help create a script and voiceover without an extra charge. Upload your own version if you want the same ad on radio and Spotify. The recommended 65-word limit helps keep the message concise. Unlike radio, the ad can display a company name, image and button, so clicks are available as an additional signal.
+* **AI production:** creates script and voice in supported markets.
+* **Audience settings:** select location and listening context.
+* **Campaign reports:** measure reach, completion and clicks.
++ **Clear file requirements:** technical preparation is documented.
++ **Additional visual contact:** a click can lead to the website.
++ **Moderate minimum:** suitable for a limited test.
+- **Different audience from local radio:** results aren't directly transferable.
+- **Regional availability:** ad formats and AI functions vary.
+overall: Spotify is useful for testing audio with a defined audience. Don't treat its results as an exact forecast for radio.
+:::
+
 ### Tools for scripts and voices
 
 ::: tool claude
@@ -320,53 +367,6 @@ It's especially useful if an owner or customer speaks in the ad. Record several 
 - **Less focused on radio:** technical settings require attention.
 - **AI limits:** advanced functions use credits.
 overall: Descript is a good choice for authentic voices and interviews. Adthos offers a more complete workflow for generated radio ads.
-:::
-
-### Platforms for digital audio advertising
-
-::: tool audiogo
-best: Booking streaming radio and podcast ads directly
-AudioGo is a self-service advertising platform for the United States and Canada. Campaigns can appear on services such as Pandora, SoundCloud and iHeartRadio, as well as podcasts and digital radio stations. Targeting includes regions and ZIP codes.
-You can upload your finished spot or have one produced. An ad with a synthetic voice is free, while a recording with a human voice costs $10. The minimum campaign budget is $250 in the US and $300 CAD in Canada. This offers a comparatively simple test before you book airtime with a station. AudioGo reaches digital listeners and not all people who receive a station over the air.
-* **ZIP code targeting:** limits campaigns to a service area.
-* **Ad creation:** offers synthetic and human voices.
-* **Reporting:** shows delivery and responses during the campaign.
-+ **Low production costs:** useful for a first audio test.
-+ **Self-service booking:** no negotiation with each publisher.
-+ **Wide range of publishers:** covers music, podcasts and digital radio.
-- **Limited countries:** only the US and Canada are available.
-- **Not traditional airtime:** station campaigns are still booked elsewhere.
-overall: AudioGo is a good option for testing a regional message in North America. For broadcast radio, contact your local station.
-:::
-
-::: tool spotifyads
-best: Testing an audio ad with music and podcast listeners
-Spotify Ads Manager lets companies create campaigns for audio, video and podcasts. Targeting covers factors such as location, age, interests and listening context. The minimum budget is $250.
-In supported countries, including the US and Canada, the platform can help create a script and voiceover without an extra charge. Upload your own version if you want the same ad on radio and Spotify. The recommended 65-word limit helps keep the message concise. Unlike radio, the ad can display a company name, image and button, so clicks are available as an additional signal.
-* **AI production:** creates script and voice in supported markets.
-* **Audience settings:** select location and listening context.
-* **Campaign reports:** measure reach, completion and clicks.
-+ **Clear file requirements:** technical preparation is documented.
-+ **Additional visual contact:** a click can lead to the website.
-+ **Moderate minimum:** suitable for a limited test.
-- **Different audience from local radio:** results aren't directly transferable.
-- **Regional availability:** ad formats and AI functions vary.
-overall: Spotify is useful for testing audio with a defined audience. Don't treat its results as an exact forecast for radio.
-:::
-
-::: tool mango
-best: Preparing individual voice, music or sound elements in a chat
-Punchy Mango connects ad creation and campaign work with ChatGPT, Claude and Cursor (now Grok Build). Its creative models can produce voice lines, songs and sound effects. The price appears before each generation.
-You can develop a script and request a voice sample in the same conversation. Voice starts at one cent, music at 15 cents and sound effects at one cent. The elements must then be mixed in another program. Check the rights of the selected model for radio, since the platform doesn't provide a general broadcast clearance. It also can't book radio or Spotify campaigns.
-* **Voice generation:** creates samples for different scripts.
-* **Sound effects:** produces short clips of 1 to 30 seconds.
-* **Music generation:** supplies an idea or short track.
-+ **Low cost for drafts:** compare several elements before production.
-+ **Direct script changes:** text and audio stay in one conversation.
-+ **Price control:** no generation starts with an unknown cost.
-- **No audio mixing:** a separate editor is required.
-- **No booking for radio:** the finished file has to be delivered manually.
-overall: Punchy Mango is suitable for drafts and individual sounds. Wondercraft or Adthos is a better choice for the complete spot.
 :::
 
 ## Which tools should you use?

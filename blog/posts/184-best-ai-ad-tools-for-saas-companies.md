@@ -45,10 +45,10 @@ Campaign A looks better in the ad account, but campaign B is profitable in this 
 
 | Tool | Best for | Starting price | Suitable SaaS model |
 |---|---|---|---|
+| Punchy Mango | Testing new channels | Free, then $29 a month | Self-service |
 | ChartMogul | Revenue and trial metrics | Free up to $10,000 MRR | All subscription models |
 | Customer.io | Activating trial users | Free for 250 active people | Self-service |
 | Opus Growth | Search ads and SEO | $49 a month | Self-service |
-| Punchy Mango | Testing new channels | Free, then $29 a month | Self-service |
 | Navattic | Interactive demos | Free, then $500 a month, billed yearly | Self-service and sales-assisted |
 | Synthesia | Explainer videos | Free, then $19 a month | Self-service and sales-assisted |
 | Semrush | Competitor searches | $99 a month | Established categories |
@@ -57,26 +57,25 @@ Campaign A looks better in the ad account, but campaign B is profitable in this 
 | Fibbler | LinkedIn attribution | $89 a month | Sales-led B2B |
 | Dreamdata | Multi-channel B2B attribution | Free | Sales-led B2B |
 
-## For every subscription business
-
-::: tool chartmogul
-best: Establishing customer value before you set an ad budget
-ChartMogul is a subscription analytics platform for software companies. It connects to billing systems and calculates recurring revenue, churn, retention and customer lifetime value. An AI assistant answers questions about the data, and simple CRM functions are included.
-It provides the figures for the calculation above. You can see how many trials become customers and how long different groups stay. If you also pass on the campaign source, you can compare the value of customers by channel. ChartMogul doesn't manage ads or automatically know which campaign produced each account. The free plan covers up to $10,000 in monthly recurring revenue. After that, the price rises with your revenue.
-* **Trial tracking:** shows converted, active and expired trials.
-* **Cohort analysis:** compares retention by signup month or customer group.
-* **Customer segments:** filter revenue by plan, country or another attribute.
-+ **Free at an early stage:** reliable metrics don't require an immediate budget.
-+ **Handles complex billing:** upgrades, refunds and discounts are included.
-+ **Useful beyond advertising:** the same data supports pricing and planning.
-- **Campaign data needs setup:** the source must be sent to ChartMogul.
-- **Limited seats on Starter:** the plan covers three people and starts at $69 a month.
-overall: ChartMogul should come before larger ad budgets if you don't know your trial conversion or churn. With only a few customers, a spreadsheet is sufficient.
-:::
-
 ## For self-service products
 
 These tools suit products that customers can buy without a sales call, often for less than $50 a month.
+
+::: tool mango
+best: Testing an additional ad channel with a small team
+Punchy Mango is an AI agent for managing ads on ten platforms through ChatGPT, Claude or Cursor (now Grok Build). It covers Google, Meta, LinkedIn, Reddit, TikTok and Microsoft, among others. You can also create images, video and voiceovers in the chat.
+A SaaS company can use it to test Reddit or LinkedIn after its first Google campaigns are running. It prepares a paused campaign, checks the setup and waits for approval before every change. The results come from the ad platform, so a signup isn't the same as a paying customer. Add your trial data to the conversation before you compare campaigns. The Free plan covers one ad account, and Plus costs $29 a month for three.
+* **Lead and sales goals:** available on LinkedIn, Meta, TikTok, Reddit and Google Search.
+* **Creative studio:** generates visuals for each channel and shows the price first.
+* **Problem check:** detects rejected ads, broken links and tracking errors.
++ **Several channels from one chat:** a small test needs less preparation.
++ **No percentage of ad spend:** the monthly price stays the same.
++ **Controlled launches:** campaigns start paused and have a daily limit.
+- **No customer data connection:** it can't distinguish free and paid users itself.
+- **No search term management:** use Opus Growth for detailed Google work.
+- **90-day history:** long sales processes can't be analyzed fully.
+overall: Punchy Mango is suitable for early tests across several platforms. SaaS teams that need revenue attribution or advanced search functions should add another tool.
+:::
 
 ::: tool customerio
 best: Turning paid signups into active users
@@ -108,20 +107,21 @@ You can review which queries caused spend and exclude terms with clear free inte
 overall: Opus Growth fits SaaS companies with one or two marketers and active search demand. It's less useful if nobody searches for your category yet.
 :::
 
-::: tool mango
-best: Testing an additional ad channel with a small team
-Punchy Mango is an AI agent for managing ads on ten platforms through ChatGPT, Claude or Cursor (now Grok Build). It covers Google, Meta, LinkedIn, Reddit, TikTok and Microsoft, among others. You can also create images, video and voiceovers in the chat.
-A SaaS company can use it to test Reddit or LinkedIn after its first Google campaigns are running. It prepares a paused campaign, checks the setup and waits for approval before every change. The results come from the ad platform, so a signup isn't the same as a paying customer. Add your trial data to the conversation before you compare campaigns. The Free plan covers one ad account, and Plus costs $29 a month for three.
-* **Lead and sales goals:** available on LinkedIn, Meta, TikTok, Reddit and Google Search.
-* **Creative studio:** generates visuals for each channel and shows the price first.
-* **Problem check:** detects rejected ads, broken links and tracking errors.
-+ **Several channels from one chat:** a small test needs less preparation.
-+ **No percentage of ad spend:** the monthly price stays the same.
-+ **Controlled launches:** campaigns start paused and have a daily limit.
-- **No customer data connection:** it can't distinguish free and paid users itself.
-- **No search term management:** use Opus Growth for detailed Google work.
-- **90-day history:** long sales processes can't be analyzed fully.
-overall: Punchy Mango is suitable for early tests across several platforms. SaaS teams that need revenue attribution or advanced search functions should add another tool.
+## For every subscription business
+
+::: tool chartmogul
+best: Establishing customer value before you set an ad budget
+ChartMogul is a subscription analytics platform for software companies. It connects to billing systems and calculates recurring revenue, churn, retention and customer lifetime value. An AI assistant answers questions about the data, and simple CRM functions are included.
+It provides the figures for the calculation above. You can see how many trials become customers and how long different groups stay. If you also pass on the campaign source, you can compare the value of customers by channel. ChartMogul doesn't manage ads or automatically know which campaign produced each account. The free plan covers up to $10,000 in monthly recurring revenue. After that, the price rises with your revenue.
+* **Trial tracking:** shows converted, active and expired trials.
+* **Cohort analysis:** compares retention by signup month or customer group.
+* **Customer segments:** filter revenue by plan, country or another attribute.
++ **Free at an early stage:** reliable metrics don't require an immediate budget.
++ **Handles complex billing:** upgrades, refunds and discounts are included.
++ **Useful beyond advertising:** the same data supports pricing and planning.
+- **Campaign data needs setup:** the source must be sent to ChartMogul.
+- **Limited seats on Starter:** the plan covers three people and starts at $69 a month.
+overall: ChartMogul should come before larger ad budgets if you don't know your trial conversion or churn. With only a few customers, a spreadsheet is sufficient.
 :::
 
 ## For products that need more explanation

@@ -261,6 +261,21 @@ overall: Keyword Planner is worthwhile before a first Google campaign. It takes 
 
 ### For running campaigns
 
+::: tool mango
+best: Restaurant owners who want help with campaign setup
+Punchy Mango is an AI agent that you use through ChatGPT, Claude or Cursor (now Grok Build). It prepares ads and campaigns for ten platforms, including Google and Meta, and creates images and videos.
+Describe the offer, provide a real food photo and set a budget. It shows the text and campaign settings, and creates the campaign paused after you approve it. One limit is important for restaurants: it targets whole countries only. Set the radius and schedule in Google Ads or Meta Ads Manager before you turn the campaign on. Negative keywords also have to be added in Google Ads.
+* **Campaign preparation:** creates Google Search and Meta campaigns.
+* **Image and video creation:** adapts food photos to ad formats.
+* **Problem checks:** find broken links and rejected ads.
++ **Instructions in plain language:** reduces the work in ad menus.
++ **You approve changes:** nothing starts without a yes.
++ **Free plan:** includes 15 tasks a month and one ad account.
+- **No local targeting:** you have to complete this step yourself.
+- **No table or reservation data:** success is calculated separately.
+overall: Punchy Mango helps with texts, creatives and the first setup. If you mainly need local settings, working directly in Google Ads is simpler.
+:::
+
 ::: tool googleads
 best: Reaching guests who are looking for a place now
 Google Ads manages advertising on Search, Maps, YouTube and other Google services. For a small restaurant, a Search campaign with a limited area and schedule offers the clearest starting point.
@@ -304,21 +319,6 @@ Restaurants can use it to present a dish or event to local people several times 
 - **No immediate search need:** results often take longer.
 - **Automatic changes:** creative settings need checking.
 overall: Use Meta as the second channel or for events. A strong photo or video is more important than detailed interest targeting.
-:::
-
-::: tool mango
-best: Restaurant owners who want help with campaign setup
-Punchy Mango is an AI agent that you use through ChatGPT, Claude or Cursor (now Grok Build). It prepares ads and campaigns for ten platforms, including Google and Meta, and creates images and videos.
-Describe the offer, provide a real food photo and set a budget. It shows the text and campaign settings, and creates the campaign paused after you approve it. One limit is important for restaurants: it targets whole countries only. Set the radius and schedule in Google Ads or Meta Ads Manager before you turn the campaign on. Negative keywords also have to be added in Google Ads.
-* **Campaign preparation:** creates Google Search and Meta campaigns.
-* **Image and video creation:** adapts food photos to ad formats.
-* **Problem checks:** find broken links and rejected ads.
-+ **Instructions in plain language:** reduces the work in ad menus.
-+ **You approve changes:** nothing starts without a yes.
-+ **Free plan:** includes 15 tasks a month and one ad account.
-- **No local targeting:** you have to complete this step yourself.
-- **No table or reservation data:** success is calculated separately.
-overall: Punchy Mango helps with texts, creatives and the first setup. If you mainly need local settings, working directly in Google Ads is simpler.
 :::
 
 ::: tool yelpads

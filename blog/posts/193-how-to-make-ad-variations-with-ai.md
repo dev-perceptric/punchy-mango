@@ -154,6 +154,50 @@ Here are the results by ad name: [paste spend, results and cost per result].
 ::: names
 :::
 
+## Launching and comparing
+
+::: tool mango
+best: Making a small batch and placing it in a campaign
+Punchy Mango is an agent you add to ChatGPT, Claude or Cursor (now Grok Build). It combines 29 AI models for images, video and voice with campaign management on ten ad platforms.
+You can give it the grid, see the cost of each asset and have the finished ads added to a paused campaign. A new campaign starts with one ad set and one ad. The others are added one at a time, and each needs your approval, which is thorough but slow for large batches. Results can be compared by ad for up to 90 days. It has no A/B tests, so set those up in Ads Manager.
+* **Cost preview:** shows the price before an asset is generated.
+* **Four image ratios:** 1:1, 4:5, 9:16 and 16:9.
+* **Results per ad:** reports spend, results and cost per result by name.
++ **Production and setup together:** files don't have to be moved between tools.
++ **Approval for each step:** new campaigns start paused.
+- **No split tests:** it can't divide an audience between versions.
+- **Slow for large sets:** ads are added individually.
+overall: Punchy Mango suits small teams that test a handful of ads at a time. For bulk uploads or controlled experiments, use other tools.
+:::
+
+::: tool marpipe
+best: Testing designs across a product catalog
+Marpipe improves catalog ads, the dynamic ads that platforms build from a product feed. It adds designs, prices and other product data to the plain images in the feed.
+For a store with hundreds of products, the variation isn't a single ad but the design applied to every product. You can compare two designs, or use different ones for separate product groups, and prices update from the feed. A free plan lets you explore designs. Startup costs $199 a month and covers up to 500 products, one channel and three live designs. Seats are unlimited on all plans.
+* **Catalog designs:** place feed data in a branded layout.
+* **Product sets:** apply different designs to selected products.
+* **Feed management:** edits fields and shows a feed score per channel.
++ **Large effect per change:** one new design updates the whole catalog.
++ **Unlimited users:** the team size doesn't affect the price.
+- **High price for small stores:** live designs start at $199.
+- **Catalog ads only:** it doesn't help with a single-product campaign.
+overall: Marpipe is a specialist tool for stores with a large feed and steady catalog spending. The other tools here cover individual ads.
+:::
+
+::: tool metaads
+best: Running a fair test on Facebook and Instagram
+Meta Ads Manager is the free tool for creating, publishing and measuring Meta campaigns. It includes A/B tests, multiple text options and the Advantage+ creative features.
+An A/B test splits the audience and compares one variable, such as reason C against reason F, with the same budget. Use it for the decision that affects your next month of production, and let normal delivery handle smaller wording differences. Before you publish, open the creative options for each ad and disable changes that would blur the comparison, for example automatic backgrounds or music.
+* **A/B testing:** compares creative, audience or placement in separate groups.
+* **Text options:** adds several primary texts and headlines to one ad.
+* **Breakdowns:** separates results by placement, age and other factors.
++ **Proper audience split:** the same person doesn't see both versions.
++ **No additional fee:** you only pay for the ads.
+- **Needs enough conversions:** low budgets often produce no clear winner.
+- **Automatic changes:** some must be turned off for each ad.
+overall: Every Meta advertiser should use Ads Manager for important tests, whichever tool produced the ads. It doesn't cover other platforms.
+:::
+
 ## Planning and text
 
 ::: tool claude
@@ -298,50 +342,6 @@ Music is a larger creative change than a new caption, so test it as its own vari
 - **Songs are long:** you have to trim them to ad length.
 - **Many viewers watch without sound:** captions must carry the message.
 overall: Suno is an optional tool for brands that want to test music. Vary the reason to buy and the opening first.
-:::
-
-## Launching and comparing
-
-::: tool mango
-best: Making a small batch and placing it in a campaign
-Punchy Mango is an agent you add to ChatGPT, Claude or Cursor (now Grok Build). It combines 29 AI models for images, video and voice with campaign management on ten ad platforms.
-You can give it the grid, see the cost of each asset and have the finished ads added to a paused campaign. A new campaign starts with one ad set and one ad. The others are added one at a time, and each needs your approval, which is thorough but slow for large batches. Results can be compared by ad for up to 90 days. It has no A/B tests, so set those up in Ads Manager.
-* **Cost preview:** shows the price before an asset is generated.
-* **Four image ratios:** 1:1, 4:5, 9:16 and 16:9.
-* **Results per ad:** reports spend, results and cost per result by name.
-+ **Production and setup together:** files don't have to be moved between tools.
-+ **Approval for each step:** new campaigns start paused.
-- **No split tests:** it can't divide an audience between versions.
-- **Slow for large sets:** ads are added individually.
-overall: Punchy Mango suits small teams that test a handful of ads at a time. For bulk uploads or controlled experiments, use other tools.
-:::
-
-::: tool marpipe
-best: Testing designs across a product catalog
-Marpipe improves catalog ads, the dynamic ads that platforms build from a product feed. It adds designs, prices and other product data to the plain images in the feed.
-For a store with hundreds of products, the variation isn't a single ad but the design applied to every product. You can compare two designs, or use different ones for separate product groups, and prices update from the feed. A free plan lets you explore designs. Startup costs $199 a month and covers up to 500 products, one channel and three live designs. Seats are unlimited on all plans.
-* **Catalog designs:** place feed data in a branded layout.
-* **Product sets:** apply different designs to selected products.
-* **Feed management:** edits fields and shows a feed score per channel.
-+ **Large effect per change:** one new design updates the whole catalog.
-+ **Unlimited users:** the team size doesn't affect the price.
-- **High price for small stores:** live designs start at $199.
-- **Catalog ads only:** it doesn't help with a single-product campaign.
-overall: Marpipe is a specialist tool for stores with a large feed and steady catalog spending. The other tools here cover individual ads.
-:::
-
-::: tool metaads
-best: Running a fair test on Facebook and Instagram
-Meta Ads Manager is the free tool for creating, publishing and measuring Meta campaigns. It includes A/B tests, multiple text options and the Advantage+ creative features.
-An A/B test splits the audience and compares one variable, such as reason C against reason F, with the same budget. Use it for the decision that affects your next month of production, and let normal delivery handle smaller wording differences. Before you publish, open the creative options for each ad and disable changes that would blur the comparison, for example automatic backgrounds or music.
-* **A/B testing:** compares creative, audience or placement in separate groups.
-* **Text options:** adds several primary texts and headlines to one ad.
-* **Breakdowns:** separates results by placement, age and other factors.
-+ **Proper audience split:** the same person doesn't see both versions.
-+ **No additional fee:** you only pay for the ads.
-- **Needs enough conversions:** low budgets often produce no clear winner.
-- **Automatic changes:** some must be turned off for each ad.
-overall: Every Meta advertiser should use Ads Manager for important tests, whichever tool produced the ads. It doesn't cover other platforms.
 :::
 
 ## How to choose your tools

@@ -159,50 +159,35 @@ After two weeks, compare the cost per lead and the quality of leads for each ad 
 
 | Tool | Best for | Starting price | Can it build campaigns? |
 |---|---|---|---|
+| Punchy Mango | Small teams on several platforms | Free, then $29 a month | Yes, paused |
 | LinkedIn Campaign Manager | Forms and all settings | No fee, you pay for ads | Yes |
 | LinkedIn Ads plugin | Results in ChatGPT | No price listed | No, read-only |
 | AdPlug | Competitor research and drafts | Free to view, $29 a month to edit | Yes, as drafts |
 | Adspirer | Forecasts before launch | Free, then $49 a month | Yes, paused |
 | PaidSync | Careful default settings | Free, then $25 a month | Yes |
 | Opus Growth | Audience sizes and bids | $49 a month | Yes, but no forms |
-| Punchy Mango | Small teams on several platforms | Free, then $29 a month | Yes, paused |
 | Markifact | Finding targeting options | $79 a month | Yes, after approval |
 | Pipeboard | Analyzing form answers | Free, then $29.90 a month | Yes, as drafts |
 | Adwarp | Company lists | Free, open source | Yes, as drafts |
 | AdKit | Reviewing and publishing drafts | $49 a month | Yes, as drafts |
 | Synter | Company-level engagement | Free to read, $20 a month to build | Yes, paused |
 
-## LinkedIn's own tools
-
-::: tool linkedinads
-best: Creating lead forms and checking every setting
-LinkedIn Campaign Manager is the platform's own ad tool. It covers every objective, format and targeting option and includes AI features for audiences, ad text and images. An automated campaign type called Accelerate is also available. You pay only for the ads.
-For the process above, Campaign Manager is the best place to create the lead form and check the audience size. You can also build the whole campaign there, which is reasonable for one or two ad sets. AI suggestions for text are a starting point and need editing to avoid generic wording. If you have to create many combinations of audiences and ads, a connected tool saves time.
-* **Lead Gen Forms:** open inside LinkedIn and use profile data to fill in fields.
-* **Audience forecast:** shows the estimated size and results while you edit.
-* **Accelerate:** creates a largely automated campaign from your page.
-+ **Complete feature set:** external tools support only part of it.
-+ **Reliable final check:** you see the settings as LinkedIn saved them.
-- **Costly defaults:** you have to turn off audience expansion and the Audience Network yourself.
-- **Slow for many variations:** ads are largely created one at a time.
-overall: Many small advertisers need nothing else. Consider an additional tool once you test several audiences each month.
-:::
-
-::: tool linkedinplugin
-best: Reading campaign results in ChatGPT
-The LinkedIn Ads plugin is an official connection between LinkedIn and ChatGPT. It's still in beta and offers read-only access to ad accounts, ad sets and results by date. It's intended for advertisers who want to ask questions about their performance without exporting reports.
-It can't create or change campaigns, so it's relevant after the launch. You can build the campaign by hand and then ask each week which ad set has the lowest cost per lead. According to the listing, breakdowns by job title aren't included. You'll find those in the demographics report in Campaign Manager. There's no equivalent for Claude.
-* **Performance questions:** summarizes results by ad set, ad and period.
-* **Read-only access:** excludes any change to campaigns or bids.
-* **Direct connection:** transfers data from LinkedIn to ChatGPT without a third provider.
-+ **Safe for beginners:** nothing can be changed by mistake.
-+ **Official source:** useful for companies with strict rules on data access.
-- **No campaign creation:** you need another tool for steps 2 to 6.
-- **ChatGPT only:** other assistants aren't supported.
-overall: Use the plugin as a reporting addition to manual campaign management. It doesn't help you create ads.
-:::
-
 ## Tools for building campaigns
+
+::: tool mango
+best: Small companies that use LinkedIn alongside other platforms
+Punchy Mango is an ad agent that runs inside ChatGPT, Claude or Cursor (now Grok Build). It covers LinkedIn and nine more platforms and can also create images, videos and voiceovers. It's intended for owners and small teams that want to approve each step.
+It creates LinkedIn campaigns for leads, sales, traffic or video views. A new campaign starts paused with one ad set and one ad, and you add the others one by one. For the example above, you'd request the second audience separately. It can create a lead form and show who signed up, but its forms don't fill in profile data. Create the form in Campaign Manager if that's important to you.
+* **Approval step:** shows every change and waits for your confirmation.
+* **Lead list:** displays the people who submitted a form.
+* **Creative tools:** produce images and videos, with the price shown first.
++ **One chat for several platforms:** convenient for comparing LinkedIn with Google or Meta.
++ **Spending protection:** a daily limit per ad account that the AI can't change.
++ **Free plan:** enough to set up and check one ad account.
+- **No company or customer lists:** account-based campaigns aren't possible.
+- **Low initial limit:** $50 a day covers only a small LinkedIn test until you raise it.
+overall: Punchy Mango is practical if LinkedIn is one of several channels and you want ads and approvals in one place. B2B teams with target account lists should choose Adwarp or AdPlug.
+:::
 
 ::: tool adplug
 best: Researching competitors before you draft a campaign
@@ -264,21 +249,6 @@ Before it creates an ad set, it can show the size of the LinkedIn audience and t
 overall: Opus Growth is suitable for teams that launch LinkedIn campaigns regularly and also look after their website. For a single campaign, the subscription is hard to justify.
 :::
 
-::: tool mango
-best: Small companies that use LinkedIn alongside other platforms
-Punchy Mango is an ad agent that runs inside ChatGPT, Claude or Cursor (now Grok Build). It covers LinkedIn and nine more platforms and can also create images, videos and voiceovers. It's intended for owners and small teams that want to approve each step.
-It creates LinkedIn campaigns for leads, sales, traffic or video views. A new campaign starts paused with one ad set and one ad, and you add the others one by one. For the example above, you'd request the second audience separately. It can create a lead form and show who signed up, but its forms don't fill in profile data. Create the form in Campaign Manager if that's important to you.
-* **Approval step:** shows every change and waits for your confirmation.
-* **Lead list:** displays the people who submitted a form.
-* **Creative tools:** produce images and videos, with the price shown first.
-+ **One chat for several platforms:** convenient for comparing LinkedIn with Google or Meta.
-+ **Spending protection:** a daily limit per ad account that the AI can't change.
-+ **Free plan:** enough to set up and check one ad account.
-- **No company or customer lists:** account-based campaigns aren't possible.
-- **Low initial limit:** $50 a day covers only a small LinkedIn test until you raise it.
-overall: Punchy Mango is practical if LinkedIn is one of several channels and you want ads and approvals in one place. B2B teams with target account lists should choose Adwarp or AdPlug.
-:::
-
 ::: tool markifact
 best: Translating a customer description into LinkedIn targeting
 Markifact offers AI agents, workflows and an MCP connection for more than 50 marketing platforms. It's used by agencies and marketing teams that want to combine campaign work with recurring reports.
@@ -307,6 +277,36 @@ For LinkedIn, it can create drafts and simulate a change before it's executed. I
 - **Requires experience:** it doesn't guide you through campaign planning.
 - **Personal data in the chat:** needs a clear internal policy.
 overall: Pipeboard is a good option for experienced users who want to analyze leads in depth. Beginners will get more guidance from Adspirer or PaidSync.
+:::
+
+## LinkedIn's own tools
+
+::: tool linkedinads
+best: Creating lead forms and checking every setting
+LinkedIn Campaign Manager is the platform's own ad tool. It covers every objective, format and targeting option and includes AI features for audiences, ad text and images. An automated campaign type called Accelerate is also available. You pay only for the ads.
+For the process above, Campaign Manager is the best place to create the lead form and check the audience size. You can also build the whole campaign there, which is reasonable for one or two ad sets. AI suggestions for text are a starting point and need editing to avoid generic wording. If you have to create many combinations of audiences and ads, a connected tool saves time.
+* **Lead Gen Forms:** open inside LinkedIn and use profile data to fill in fields.
+* **Audience forecast:** shows the estimated size and results while you edit.
+* **Accelerate:** creates a largely automated campaign from your page.
++ **Complete feature set:** external tools support only part of it.
++ **Reliable final check:** you see the settings as LinkedIn saved them.
+- **Costly defaults:** you have to turn off audience expansion and the Audience Network yourself.
+- **Slow for many variations:** ads are largely created one at a time.
+overall: Many small advertisers need nothing else. Consider an additional tool once you test several audiences each month.
+:::
+
+::: tool linkedinplugin
+best: Reading campaign results in ChatGPT
+The LinkedIn Ads plugin is an official connection between LinkedIn and ChatGPT. It's still in beta and offers read-only access to ad accounts, ad sets and results by date. It's intended for advertisers who want to ask questions about their performance without exporting reports.
+It can't create or change campaigns, so it's relevant after the launch. You can build the campaign by hand and then ask each week which ad set has the lowest cost per lead. According to the listing, breakdowns by job title aren't included. You'll find those in the demographics report in Campaign Manager. There's no equivalent for Claude.
+* **Performance questions:** summarizes results by ad set, ad and period.
+* **Read-only access:** excludes any change to campaigns or bids.
+* **Direct connection:** transfers data from LinkedIn to ChatGPT without a third provider.
++ **Safe for beginners:** nothing can be changed by mistake.
++ **Official source:** useful for companies with strict rules on data access.
+- **No campaign creation:** you need another tool for steps 2 to 6.
+- **ChatGPT only:** other assistants aren't supported.
+overall: Use the plugin as a reporting addition to manual campaign management. It doesn't help you create ads.
 :::
 
 ## Tools for advanced campaigns

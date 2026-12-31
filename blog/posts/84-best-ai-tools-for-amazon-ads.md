@@ -37,6 +37,7 @@ Two metrics appear in every product. ACOS is ad spend divided by ad sales. TACOS
 | Tool | Best for | Starting price | Who sets the bids |
 |---|---|---|---|
 | Amazon Ads | New advertisers | No fee | You, with Amazon's automation |
+| Punchy Mango | Amazon as one of several channels | Free, then $29 a month | You |
 | Scale Insights | Custom rules | $78 a month | Your rules |
 | Ad Badger | A flat monthly bill | $275 a month at $5,000 in spend | Software, toward a target ACOS |
 | SellerApp | Reviewing suggested fixes | Free, automation from $149 a month | You or your limits |
@@ -48,7 +49,6 @@ Two metrics appear in every product. ACOS is ad spend divided by ad sales. TACOS
 | Trellis | Ads and pricing together | Custom | Software within your limits |
 | Xnurta | Larger retail media teams | $1,000 a month | Software within your limits |
 | Quartile | Managed service | Custom | Software and a team |
-| Punchy Mango | Amazon as one of several channels | Free, then $29 a month | You |
 
 ## Start with Amazon's own tools
 
@@ -66,6 +66,24 @@ Automatic targeting lets Amazon match a product to searches and competing listin
 - **Manual harvesting:** moving search terms and adding negatives takes regular time.
 - **No view of your margins:** suggested bids don't take your profit into account.
 overall: Learn the console first and stay with it while ad spend is under about $1,000 a month. Add software when routine bid and search term work no longer fits into your week.
+:::
+
+## For sellers with several ad channels
+
+::: tool mango
+best: Small brands that run Amazon next to Meta, Google or TikTok
+Punchy Mango is a chat-based advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It covers ten platforms: Amazon, Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft and Apple.
+For Amazon, it reads up to 90 days of campaign results and creates new Sponsored Products campaigns with products, keywords or automatic targeting and one bid. Campaigns are created paused, and every change needs your approval. It isn't a replacement for the specialists above, because it has no search term harvesting, negative keywords or automated bidding. Its purpose is to compare Amazon spend with other channels and to produce creatives for them in the same chat.
+* **Cross-platform overview:** reports spend and results for each connected platform.
+* **Sponsored Products setup:** prepares a campaign from a written request.
+* **Creative tools:** make images, videos and voiceovers for ads outside Amazon.
++ **Low cost across channels:** $29 a month covers three ad accounts.
++ **Nothing changes unapproved:** useful for less experienced advertisers.
++ **Free plan:** 15 tasks a month with one ad account.
+- **No negatives or search term reports:** both are essential for active Amazon management.
+- **One ad type:** it can't create Sponsored Brands or Display campaigns.
+- **No continuous optimization:** bids stay as they are until you request a change.
+overall: Punchy Mango is suitable when Amazon is a small part of a wider ad budget. For an account where Amazon drives most sales, choose a dedicated tool.
 :::
 
 ## Tools that follow your rules
@@ -254,24 +272,6 @@ Every customer receives a team that plans strategy and looks for improvements, w
 - **No public prices:** comparison requires a sales call.
 - **No self-service trial:** you can't evaluate the platform on your own.
 overall: Compare Quartile with an agency proposal, not with a software subscription. Teams that want to manage the account themselves should choose another tool.
-:::
-
-## For sellers with several ad channels
-
-::: tool mango
-best: Small brands that run Amazon next to Meta, Google or TikTok
-Punchy Mango is a chat-based advertising agent for ChatGPT, Claude and Cursor (now Grok Build). It covers ten platforms: Amazon, Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft and Apple.
-For Amazon, it reads up to 90 days of campaign results and creates new Sponsored Products campaigns with products, keywords or automatic targeting and one bid. Campaigns are created paused, and every change needs your approval. It isn't a replacement for the specialists above, because it has no search term harvesting, negative keywords or automated bidding. Its purpose is to compare Amazon spend with other channels and to produce creatives for them in the same chat.
-* **Cross-platform overview:** reports spend and results for each connected platform.
-* **Sponsored Products setup:** prepares a campaign from a written request.
-* **Creative tools:** make images, videos and voiceovers for ads outside Amazon.
-+ **Low cost across channels:** $29 a month covers three ad accounts.
-+ **Nothing changes unapproved:** useful for less experienced advertisers.
-+ **Free plan:** 15 tasks a month with one ad account.
-- **No negatives or search term reports:** both are essential for active Amazon management.
-- **One ad type:** it can't create Sponsored Brands or Display campaigns.
-- **No continuous optimization:** bids stay as they are until you request a change.
-overall: Punchy Mango is suitable when Amazon is a small part of a wider ad budget. For an account where Amazon drives most sales, choose a dedicated tool.
 :::
 
 ## How to choose an Amazon Ads tool

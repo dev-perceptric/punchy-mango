@@ -56,6 +56,7 @@ Record the results with the date so you can compare them after the next website 
 | TikTok Pixel Helper | Browser helper | TikTok | Free |
 | Pinterest Tag Helper | Browser helper | Pinterest | Free |
 | UET Tag Helper | Browser helper | Microsoft Ads | Free |
+| Punchy Mango | Ad account checker | Ten ad platforms | Free plan |
 | Omnibug | Browser helper | Dozens of tags | Free |
 | Google Analytics | Event check | Google Analytics | Free |
 | Stape | Website scan | Web and server tracking | Free checker |
@@ -63,7 +64,6 @@ Record the results with the date so you can compare them after the next website 
 | ObservePoint | Monitoring | Whole websites | On request |
 | Elevar | Server-side tracking | 50+ destinations | Free up to 100 orders |
 | TrueClicks | Ad account checker | Google and Microsoft | Free up to $50,000 in spend |
-| Punchy Mango | Ad account checker | Ten ad platforms | Free plan |
 
 ## Official helpers for each ad platform
 
@@ -139,6 +139,40 @@ Many advertisers copy campaigns from Google Ads and forget that Microsoft uses i
 - **Microsoft only:** it adds another extension to your browser.
 - **Manual check:** you won't be notified of later errors.
 overall: Every company that imports campaigns into Microsoft Advertising should run this check once. Repeat it after a website update.
+:::
+
+## Tools that find problems in ad accounts
+
+These tools don't inspect the code on your site. They look for signs of a tracking problem in your campaigns.
+
+::: tool mango
+best: Looking for tracking problems on ten ad platforms from a chat
+Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) access to your ad accounts. It connects to Meta, Google, TikTok, Pinterest, Microsoft and five other platforms and can also edit campaigns and create ads.
+Ask which campaigns spent money without a result, and it checks for tracking problems, rejected ads and broken links. That helps you distinguish a weak ad from a measurement error. It doesn't open your website to list pixel events, so you still need the helper for the affected platform. It also only checks when you ask and doesn't send alerts. A fixed weekly check is therefore advisable.
+* **Account check:** looks for tracking faults, broken links and wasted spend.
+* **Cross-platform comparison:** shows if the problem affects one channel or several.
+* **Follow-up changes:** pauses or corrects an ad after your approval.
++ **Broad coverage:** ten platforms can be checked in one conversation.
++ **Context included:** link, ad status and tracking are considered together.
++ **No cost to try:** one ad account can be checked on the free plan.
+- **No event-level test:** value, currency and order ID aren't inspected on the page.
+- **No automatic monitoring:** a failure goes unnoticed until the next check.
+overall: Punchy Mango is useful for deciding where to investigate first. For technical diagnosis and alerts, combine it with a helper and a monitoring tool.
+:::
+
+::: tool trueclicks
+best: Alerts for Google and Microsoft Ads accounts
+TrueClicks audits and monitors PPC accounts. It's aimed at agencies and in-house teams and is free for up to $50,000 in monthly ad spend.
+It checks tracking settings as part of its audit and reports unusual developments, for example if conversions suddenly stop. You can receive urgent messages by email, Slack or Teams. A warning shows that something changed, but not which website tag caused it. You then need Tag Assistant or UET Tag Helper to locate the error. Meta is only covered by simpler alerts.
+* **Conversion alerts:** report a sudden drop in results.
+* **Account audit:** evaluates tracking together with other best practices.
+* **Landing page checks:** find pages that no longer load.
++ **Monitoring at no cost:** covers most small and medium-sized advertisers.
++ **Several message channels:** the responsible person is informed quickly.
++ **Broader account review:** settings and links are checked too.
+- **No tag diagnosis:** the technical cause remains open.
+- **Limited Meta support:** it isn't a full audit there.
+overall: TrueClicks is the best free alert system for search advertisers. Combine it with an official browser helper for troubleshooting.
 :::
 
 ## Checkers for several tags or the whole website
@@ -233,40 +267,6 @@ It's more than a checker, because it takes over data delivery. You can monitor w
 - **Expensive at higher volume:** the price depends on orders.
 - **Strongest on Shopify:** other systems use the API and need more setup.
 overall: Elevar suits growing Shopify stores with recurring tracking problems. If your current tags pass the test, a monitoring tool is enough.
-:::
-
-## Tools that find problems in ad accounts
-
-These tools don't inspect the code on your site. They look for signs of a tracking problem in your campaigns.
-
-::: tool trueclicks
-best: Alerts for Google and Microsoft Ads accounts
-TrueClicks audits and monitors PPC accounts. It's aimed at agencies and in-house teams and is free for up to $50,000 in monthly ad spend.
-It checks tracking settings as part of its audit and reports unusual developments, for example if conversions suddenly stop. You can receive urgent messages by email, Slack or Teams. A warning shows that something changed, but not which website tag caused it. You then need Tag Assistant or UET Tag Helper to locate the error. Meta is only covered by simpler alerts.
-* **Conversion alerts:** report a sudden drop in results.
-* **Account audit:** evaluates tracking together with other best practices.
-* **Landing page checks:** find pages that no longer load.
-+ **Monitoring at no cost:** covers most small and medium-sized advertisers.
-+ **Several message channels:** the responsible person is informed quickly.
-+ **Broader account review:** settings and links are checked too.
-- **No tag diagnosis:** the technical cause remains open.
-- **Limited Meta support:** it isn't a full audit there.
-overall: TrueClicks is the best free alert system for search advertisers. Combine it with an official browser helper for troubleshooting.
-:::
-
-::: tool mango
-best: Looking for tracking problems on ten ad platforms from a chat
-Punchy Mango gives ChatGPT, Claude and Cursor (now Grok Build) access to your ad accounts. It connects to Meta, Google, TikTok, Pinterest, Microsoft and five other platforms and can also edit campaigns and create ads.
-Ask which campaigns spent money without a result, and it checks for tracking problems, rejected ads and broken links. That helps you distinguish a weak ad from a measurement error. It doesn't open your website to list pixel events, so you still need the helper for the affected platform. It also only checks when you ask and doesn't send alerts. A fixed weekly check is therefore advisable.
-* **Account check:** looks for tracking faults, broken links and wasted spend.
-* **Cross-platform comparison:** shows if the problem affects one channel or several.
-* **Follow-up changes:** pauses or corrects an ad after your approval.
-+ **Broad coverage:** ten platforms can be checked in one conversation.
-+ **Context included:** link, ad status and tracking are considered together.
-+ **No cost to try:** one ad account can be checked on the free plan.
-- **No event-level test:** value, currency and order ID aren't inspected on the page.
-- **No automatic monitoring:** a failure goes unnoticed until the next check.
-overall: Punchy Mango is useful for deciding where to investigate first. For technical diagnosis and alerts, combine it with a helper and a monitoring tool.
 :::
 
 ## Common tracking errors and their causes

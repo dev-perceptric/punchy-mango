@@ -158,18 +158,63 @@ TikTok suggests using five to seven videos in a performance campaign and adding 
 
 | Tool | Production step | Best for | Starting price |
 |---|---|---|---|
+| Punchy Mango | AI shots and campaign | Work in a chat | Free, then $29 a month |
 | Exolyt | Research | Topics and comments | Free, then $400 a month |
 | TikTok Symphony | First draft | Free TikTok videos | Free |
 | Creatify | Complete ad | Product pages | $15 a month |
 | invideo | Complete ad | Editing by instruction | $20 a month |
 | Google Flow | AI shots | Short scenes | Free daily credits |
 | Pika | AI shots | Effects and extensions | $10 a month for ads |
-| Punchy Mango | AI shots and campaign | Work in a chat | Free, then $29 a month |
 | CapCut | Editing | Real and AI footage | Free |
 | Submagic | Captions | Spoken videos | $19 a month |
 | OpusClip | Reuse | Long recordings | Free, then $15 a month |
 | AdsTurbo | Variations | A successful ad | $8.90 in credits |
 | ElevenLabs | Sound | Voice and effects | $6 a month for ads |
+
+## For generating supporting shots
+
+::: tool mango
+best: Generating clips and preparing a TikTok campaign in the same chat
+Punchy Mango is an advertising agent that can be used in ChatGPT, Claude or Cursor (now Grok Build). It creates video, voice and music with several AI models and manages TikTok among ten ad platforms.
+You can generate the supporting shots from a product photo and see the price of each clip first. The clips then have to be combined with real footage in an editor. Once the finished video is ready, the agent can prepare a paused TikTok campaign for traffic, views, leads or sales. Sales and lead campaigns are created as Smart+, and sales campaigns need TikTok's tag on your website.
+* **Model choice:** offers several video styles and price levels.
+* **Voice and sound effects:** creates audio for the final edit.
+* **Campaign preparation:** sets up one ad set and one ad for review.
++ **Cost control:** every generation has a stated price.
++ **Continues after production:** covers the setup in TikTok Ads.
++ **Approval required:** campaigns aren't published automatically.
+- **No video editor:** scenes and captions must be combined elsewhere.
+- **Small free credit:** $1 covers only about three short clips.
+overall: Punchy Mango is useful before and after the edit. If you only need to assemble footage, it doesn't replace CapCut.
+:::
+
+::: tool flow
+best: Producing a few short scenes with free daily credits
+Google Flow is a creative studio for AI images and videos. It uses Google models to create or edit clips from text, images and other references, and some models generate sound.
+You receive 50 free credits a day. A fast 720p clip costs about 3 credits per second, so one ten-second clip or several short attempts can fit into the daily amount. Use a product photo as the starting frame if the item is visible. Paid access starts at $4.99 a month with Google AI Plus. Availability depends on age, country and model.
+* **Text and image to video:** creates scenes from a description or first frame.
+* **Conversational editing:** changes an existing result through instructions.
+* **Integrated audio:** adds sound with supported models.
++ **Regular free allowance:** useful for a small number of supporting shots.
++ **Clear use of credits:** costs can be estimated by clip length.
+- **No ad structure:** captions, offer and call to action are added elsewhere.
+- **Regional and age limits:** not every function is available to every user.
+overall: Google Flow is the most economical starting point for short AI scenes. It should be combined with an editor such as CapCut.
+:::
+
+::: tool pika
+best: Adding visual effects to a short product clip
+Pika is a video and image platform made up of separate creative tools. It can generate clips, extend footage, change objects or lighting and create matching sound.
+It's useful if an otherwise ordinary shot needs a visible transition or a different atmosphere. Extend a filmed clip by a moment or change its background, but don't alter the part that demonstrates the product. Free access has no commercial license. Starter costs $10 a month and includes 600 credits and commercial rights. Credit use varies considerably by model.
+* **Video extension:** adds frames to an existing clip.
+* **Relighting:** changes color and mood.
+* **Soundtrack generation:** creates effects and ambience for the action.
++ **Clearly separated tools:** each function has a specific purpose.
++ **Commercial use at a low price:** included from Starter.
+- **Free clips aren't for ads:** upgrade before producing final material.
+- **Limited precision:** detailed products can change in the process.
+overall: Pika fits ads that use one deliberate visual effect. For realistic scenes with a tight budget, start with Google Flow.
+:::
 
 ## For research and complete drafts
 
@@ -227,51 +272,6 @@ Upload the filmed proof, paste the shot list from step 3 and ask for a 15-second
 - **Not specific to TikTok ads:** you need to provide format, timing and structure.
 - **Generated scenes cost credits:** premium models use them quickly.
 overall: invideo suits teams with a clear plan and limited editing experience. For a simple phone edit, CapCut is less expensive.
-:::
-
-## For generating supporting shots
-
-::: tool flow
-best: Producing a few short scenes with free daily credits
-Google Flow is a creative studio for AI images and videos. It uses Google models to create or edit clips from text, images and other references, and some models generate sound.
-You receive 50 free credits a day. A fast 720p clip costs about 3 credits per second, so one ten-second clip or several short attempts can fit into the daily amount. Use a product photo as the starting frame if the item is visible. Paid access starts at $4.99 a month with Google AI Plus. Availability depends on age, country and model.
-* **Text and image to video:** creates scenes from a description or first frame.
-* **Conversational editing:** changes an existing result through instructions.
-* **Integrated audio:** adds sound with supported models.
-+ **Regular free allowance:** useful for a small number of supporting shots.
-+ **Clear use of credits:** costs can be estimated by clip length.
-- **No ad structure:** captions, offer and call to action are added elsewhere.
-- **Regional and age limits:** not every function is available to every user.
-overall: Google Flow is the most economical starting point for short AI scenes. It should be combined with an editor such as CapCut.
-:::
-
-::: tool pika
-best: Adding visual effects to a short product clip
-Pika is a video and image platform made up of separate creative tools. It can generate clips, extend footage, change objects or lighting and create matching sound.
-It's useful if an otherwise ordinary shot needs a visible transition or a different atmosphere. Extend a filmed clip by a moment or change its background, but don't alter the part that demonstrates the product. Free access has no commercial license. Starter costs $10 a month and includes 600 credits and commercial rights. Credit use varies considerably by model.
-* **Video extension:** adds frames to an existing clip.
-* **Relighting:** changes color and mood.
-* **Soundtrack generation:** creates effects and ambience for the action.
-+ **Clearly separated tools:** each function has a specific purpose.
-+ **Commercial use at a low price:** included from Starter.
-- **Free clips aren't for ads:** upgrade before producing final material.
-- **Limited precision:** detailed products can change in the process.
-overall: Pika fits ads that use one deliberate visual effect. For realistic scenes with a tight budget, start with Google Flow.
-:::
-
-::: tool mango
-best: Generating clips and preparing a TikTok campaign in the same chat
-Punchy Mango is an advertising agent that can be used in ChatGPT, Claude or Cursor (now Grok Build). It creates video, voice and music with several AI models and manages TikTok among ten ad platforms.
-You can generate the supporting shots from a product photo and see the price of each clip first. The clips then have to be combined with real footage in an editor. Once the finished video is ready, the agent can prepare a paused TikTok campaign for traffic, views, leads or sales. Sales and lead campaigns are created as Smart+, and sales campaigns need TikTok's tag on your website.
-* **Model choice:** offers several video styles and price levels.
-* **Voice and sound effects:** creates audio for the final edit.
-* **Campaign preparation:** sets up one ad set and one ad for review.
-+ **Cost control:** every generation has a stated price.
-+ **Continues after production:** covers the setup in TikTok Ads.
-+ **Approval required:** campaigns aren't published automatically.
-- **No video editor:** scenes and captions must be combined elsewhere.
-- **Small free credit:** $1 covers only about three short clips.
-overall: Punchy Mango is useful before and after the edit. If you only need to assemble footage, it doesn't replace CapCut.
 :::
 
 ## For editing, captions and reuse

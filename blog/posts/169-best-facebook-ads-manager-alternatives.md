@@ -48,10 +48,10 @@ Stay with Ads Manager if you run a few campaigns, know the interface and don't f
 
 | Tool | Best for | Starting price | Replaces mainly |
 |---|---|---|---|
+| Punchy Mango | Approvals plus creatives | Free, then $29 a month | Checks and simple campaigns |
 | Meta's ads MCP server | Managing Meta from an AI app | No price listed | Navigation and reporting |
 | Pipeboard | Detailed changes in a chat | Free, then $29.90 a month | Campaign editing |
 | HYPD | Read-only questions first | Free, then $19.99 a month | Analysis |
-| Punchy Mango | Approvals plus creatives | Free, then $29 a month | Checks and simple campaigns |
 | Ads Uploader | Large Meta batches | $59 a month | Uploads |
 | AdManage | Launches on 15 platforms | $249.99 a month | Uploads |
 | Kitchn.io | Quality checks before launch | $529 a month | Uploads and review |
@@ -65,6 +65,20 @@ Stay with Ads Manager if you run a few campaigns, know the interface and don't f
 ## Managing Meta ads from an AI assistant
 
 These products connect your ad account to an app such as Claude or ChatGPT. You write a request and don't need to find the right screen.
+
+::: tool mango
+best: Owners who want problems found and changes explained
+Punchy Mango is an AI agent for Meta and nine other ad platforms, used from ChatGPT, Claude or Cursor (now Grok Build). It looks for problems, prepares changes and makes ad images, videos and voiceovers.
+For a small account, it replaces the regular tour through Ads Manager. You can ask whether an ad was rejected, a link is broken or a campaign has spent money without results. If a change is needed, it shows the proposal and waits for your approval. New Meta campaigns start paused with one ad, and you can add more ads individually. You can also have it create a Meta lead form and show who signed up. For frequency, click rate or age groups, you still need Ads Manager.
+* **Account check:** covers rejected ads, links, tracking and wasted spend.
+* **Spending limit:** starts at $50 a day per account and can only be raised by you.
+* **Replacement ads:** creates images or videos in the same conversation.
++ **Suited to occasional use:** you don't need to know Meta's menus.
++ **Explicit approval:** every change needs a yes.
+- **Basic campaigns only:** catalogs, customer lists and A/B tests aren't supported.
+- **No dashboard or team logins:** results appear in the chat for one user.
+overall: Punchy Mango fits a business owner with one or a few accounts. Teams that depend on Meta's detailed settings should choose Pipeboard or stay in Ads Manager.
+:::
 
 ::: tool metamcp
 best: Direct access to Meta without another company in between
@@ -106,20 +120,6 @@ Every account starts as read-only, which suits people who avoid Ads Manager beca
 - **Credit limits:** daily and monthly caps apply to paid plans.
 - **Little for creative teams:** it analyzes ads and doesn't produce them.
 overall: HYPD is a good choice if you mainly want to understand your account. It's less suitable if launching new ads takes up most of your time.
-:::
-
-::: tool mango
-best: Owners who want problems found and changes explained
-Punchy Mango is an AI agent for Meta and nine other ad platforms, used from ChatGPT, Claude or Cursor (now Grok Build). It looks for problems, prepares changes and makes ad images, videos and voiceovers.
-For a small account, it replaces the regular tour through Ads Manager. You can ask whether an ad was rejected, a link is broken or a campaign has spent money without results. If a change is needed, it shows the proposal and waits for your approval. New Meta campaigns start paused with one ad, and you can add more ads individually. You can also have it create a Meta lead form and show who signed up. For frequency, click rate or age groups, you still need Ads Manager.
-* **Account check:** covers rejected ads, links, tracking and wasted spend.
-* **Spending limit:** starts at $50 a day per account and can only be raised by you.
-* **Replacement ads:** creates images or videos in the same conversation.
-+ **Suited to occasional use:** you don't need to know Meta's menus.
-+ **Explicit approval:** every change needs a yes.
-- **Basic campaigns only:** catalogs, customer lists and A/B tests aren't supported.
-- **No dashboard or team logins:** results appear in the chat for one user.
-overall: Punchy Mango fits a business owner with one or a few accounts. Teams that depend on Meta's detailed settings should choose Pipeboard or stay in Ads Manager.
 :::
 
 ## Launching many ads at once

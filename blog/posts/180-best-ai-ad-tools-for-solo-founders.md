@@ -37,10 +37,10 @@ Avoid judging results from a single day. With a small budget, daily numbers move
 
 | Tool | Best for | Starting price | Time it needs |
 |---|---|---|---|
+| Punchy Mango | Checks, ads and campaigns in one chat | Free, then $29 a month | Weekly |
 | Carrd | A landing page | Free, then $9 a year | One afternoon |
 | Pomelli | First brand visuals | Free experiment | One session, then as needed |
 | CapCut | Editing phone videos | Free, then $19.99 a month | 15 minutes per ad |
-| Punchy Mango | Checks, ads and campaigns in one chat | Free, then $29 a month | Weekly |
 | NotFair | Reviewing the effect of changes | Free, then $99 a month | Weekly |
 | AdPlug | B2B ads on LinkedIn and Google | Free, then $29 a month | Weekly |
 | Shown | Handing over campaign work | $29 a month | Setup, then short reviews |
@@ -48,60 +48,6 @@ Avoid judging results from a single day. With a small budget, daily numbers move
 | Privacy | A hard spending limit | Free | Setup once |
 | Plausible | Simple website statistics | $9 a month | A few minutes a week |
 | F5Bot | Finding customer conversations | Free for personal use | When an alert arrives |
-
-## Landing page and creatives
-
-These three cover what you need before a campaign starts: somewhere to send visitors and something to show them.
-
-::: tool carrd
-best: Publishing a one-page site for an offer or a product test
-Carrd is a builder for responsive one-page websites. You start from a template or a blank page and add text, images, buttons and other elements. It's designed for profiles, landing pages and simple product pages, and the free plan allows three sites per account.
-For ads, the Pro Standard plan at $19 a year is the relevant one. It adds your own domain, embeds and up to 10 sites, so you can build a separate page for each offer. You can connect Google Analytics or Plausible to see where visitors come from. Forms can pass signups to services such as Mailchimp, Kit or Klaviyo, and widgets can add a Stripe or PayPal checkout for a single product.
-* **Templates:** dozens of starting points that adapt to phones, tablets and desktops.
-* **Custom domains:** published with an SSL certificate on Pro Standard and above.
-* **Signup and payment forms:** connect to common email and payment services.
-* **Built-in statistics:** a cookie-free counter, or a link to an outside analytics service.
-+ **Very low cost:** a full year costs less than one month of most landing page builders.
-+ **Fast to publish:** a single page leaves few decisions to make.
-+ **Risk-free test:** Pro can be tried for 7 days without a payment card.
-- **One page per site:** a blog or a larger catalog needs another platform.
-- **No store management:** there's no inventory, cart or order system.
-- **Branding on free sites:** the footer shows Carrd's name until you upgrade.
-overall: Carrd is a sensible first purchase for founders testing an idea or a single offer. If you already sell through a store platform, use its product pages instead.
-:::
-
-::: tool pomelli
-best: Creating a consistent look when you don't have a designer
-Pomelli, an experiment from Google Labs, reads your website and builds a profile called Business DNA, which records your colors, fonts, style and tone. From there, it suggests campaign ideas with matching images, and it can also create product photos and short videos.
-You need a website first, because the profile is based on it. That makes it a logical step after publishing a page. Use the suggestions to choose a message and a visual direction, then download the versions you want to test. It doesn't connect to an ad account, so you upload the files yourself. Compare each product image with the real item, because details can change during generation.
-* **Business DNA:** stores your visual style and tone for later creatives.
-* **Campaign suggestions:** proposes themes, so you don't start with a blank prompt.
-* **Product photos:** places an item in scenes that fit your brand.
-+ **No cost:** it's free while it remains an experiment.
-+ **Little design knowledge needed:** fonts and colors come from your site.
-+ **Helps with ideas:** useful when you haven't settled on a message.
-- **Uncertain future:** Google can change or end an experiment, so save your files.
-- **Limited availability:** it's only open in the countries Google lists.
-- **No publishing to ads:** campaign setup happens elsewhere.
-overall: Pomelli is worth trying before you pay for a design tool. Founders with an established visual style will gain less from it.
-:::
-
-::: tool capcut
-best: Turning a phone recording into a short video ad
-CapCut is a photo and video editor for phones, desktops and the web. The free plan includes basic editing and free templates. Paid plans add premium effects, templates and monthly credits for AI images and video.
-A solo founder has one asset that larger companies have to pay for: the person who built the product. Record a two-minute explanation, keep the strongest 15 seconds, add captions and export the file in vertical format. You can then copy the project and replace only the opening to create a second version. The free plan is enough for this. Consider Pro, at $19.99 a month with 1,200 AI credits, only if you use its generation tools regularly.
-* **Auto captions:** transcribes speech and lets you translate and style the text.
-* **Background removal:** cuts out a speaker or product with one click.
-* **Text to speech:** reads a script in more than 40 languages.
-* **Video generation:** creates clips from text or images with several AI models.
-+ **Usable for free:** trimming and exporting don't require a subscription.
-+ **Works on several devices:** you can edit where the footage was recorded.
-+ **Quick variations:** one project can produce several openings.
-- **Mixed free and paid features:** some effects only turn out to be paid at export.
-- **Usage rights need checking:** library music isn't automatically cleared for ads.
-- **Final price after sign-in:** the public price list is for reference only.
-overall: CapCut covers the video editing most solo founders need. If you don't want to appear on camera, film the product and add a voiceover.
-:::
 
 ## Weekly campaign work
 
@@ -161,7 +107,7 @@ overall: AdPlug fits founders whose customers can be described by job title or c
 ::: tool shown
 best: Delegating most campaign work to software
 Shown is ad software made for small companies without a marketing team. It writes ads, creates banners, sets targeting and optimizes campaigns on Google, Microsoft, Meta, TikTok and X. You work in Shown's dashboard, so there's no need to learn each platform's own interface.
-It asks for less weekly time than the tools above, because it makes many of the decisions itself. You describe the business, review the proposed campaign and then check the results. Starter costs $29 a month for three campaigns and 30 creatives. Pay attention to the account setting: with your own ad accounts there's no additional fee, while Shown's accounts add a 20% commission on the ad budget. At $500 a month, that would be $100.
+It asks for less weekly time than most tools in this guide, because it makes many of the decisions itself. You describe the business, review the proposed campaign and then check the results. Starter costs $29 a month for three campaigns and 30 creatives. Pay attention to the account setting: with your own ad accounts there's no additional fee, while Shown's accounts add a 20% commission on the ad budget. At $500 a month, that would be $100.
 * **Automatic campaign creation:** covers copy, banners and targeting.
 * **Continuous optimization:** pauses keywords, tests new ads and suggests audiences.
 * **Campaign import:** brings existing campaigns into the same dashboard.
@@ -172,6 +118,60 @@ It asks for less weekly time than the tools above, because it makes many of the 
 - **Three campaigns on Starter:** the next plan costs $120 a month.
 - **Commission trap:** using Shown's ad accounts raises the total cost.
 overall: Shown is a reasonable option for a simple product and a founder without time for ads. If you want to understand your customers better, choose a more hands-on tool.
+:::
+
+## Landing page and creatives
+
+These three cover what you need before a campaign starts: somewhere to send visitors and something to show them.
+
+::: tool carrd
+best: Publishing a one-page site for an offer or a product test
+Carrd is a builder for responsive one-page websites. You start from a template or a blank page and add text, images, buttons and other elements. It's designed for profiles, landing pages and simple product pages, and the free plan allows three sites per account.
+For ads, the Pro Standard plan at $19 a year is the relevant one. It adds your own domain, embeds and up to 10 sites, so you can build a separate page for each offer. You can connect Google Analytics or Plausible to see where visitors come from. Forms can pass signups to services such as Mailchimp, Kit or Klaviyo, and widgets can add a Stripe or PayPal checkout for a single product.
+* **Templates:** dozens of starting points that adapt to phones, tablets and desktops.
+* **Custom domains:** published with an SSL certificate on Pro Standard and above.
+* **Signup and payment forms:** connect to common email and payment services.
+* **Built-in statistics:** a cookie-free counter, or a link to an outside analytics service.
++ **Very low cost:** a full year costs less than one month of most landing page builders.
++ **Fast to publish:** a single page leaves few decisions to make.
++ **Risk-free test:** Pro can be tried for 7 days without a payment card.
+- **One page per site:** a blog or a larger catalog needs another platform.
+- **No store management:** there's no inventory, cart or order system.
+- **Branding on free sites:** the footer shows Carrd's name until you upgrade.
+overall: Carrd is a sensible first purchase for founders testing an idea or a single offer. If you already sell through a store platform, use its product pages instead.
+:::
+
+::: tool pomelli
+best: Creating a consistent look when you don't have a designer
+Pomelli, an experiment from Google Labs, reads your website and builds a profile called Business DNA, which records your colors, fonts, style and tone. From there, it suggests campaign ideas with matching images, and it can also create product photos and short videos.
+You need a website first, because the profile is based on it. That makes it a logical step after publishing a page. Use the suggestions to choose a message and a visual direction, then download the versions you want to test. It doesn't connect to an ad account, so you upload the files yourself. Compare each product image with the real item, because details can change during generation.
+* **Business DNA:** stores your visual style and tone for later creatives.
+* **Campaign suggestions:** proposes themes, so you don't start with a blank prompt.
+* **Product photos:** places an item in scenes that fit your brand.
++ **No cost:** it's free while it remains an experiment.
++ **Little design knowledge needed:** fonts and colors come from your site.
++ **Helps with ideas:** useful when you haven't settled on a message.
+- **Uncertain future:** Google can change or end an experiment, so save your files.
+- **Limited availability:** it's only open in the countries Google lists.
+- **No publishing to ads:** campaign setup happens elsewhere.
+overall: Pomelli is worth trying before you pay for a design tool. Founders with an established visual style will gain less from it.
+:::
+
+::: tool capcut
+best: Turning a phone recording into a short video ad
+CapCut is a photo and video editor for phones, desktops and the web. The free plan includes basic editing and free templates. Paid plans add premium effects, templates and monthly credits for AI images and video.
+A solo founder has one asset that larger companies have to pay for: the person who built the product. Record a two-minute explanation, keep the strongest 15 seconds, add captions and export the file in vertical format. You can then copy the project and replace only the opening to create a second version. The free plan is enough for this. Consider Pro, at $19.99 a month with 1,200 AI credits, only if you use its generation tools regularly.
+* **Auto captions:** transcribes speech and lets you translate and style the text.
+* **Background removal:** cuts out a speaker or product with one click.
+* **Text to speech:** reads a script in more than 40 languages.
+* **Video generation:** creates clips from text or images with several AI models.
++ **Usable for free:** trimming and exporting don't require a subscription.
++ **Works on several devices:** you can edit where the footage was recorded.
++ **Quick variations:** one project can produce several openings.
+- **Mixed free and paid features:** some effects only turn out to be paid at export.
+- **Usage rights need checking:** library music isn't automatically cleared for ads.
+- **Final price after sign-in:** the public price list is for reference only.
+overall: CapCut covers the video editing most solo founders need. If you don't want to appear on camera, film the product and add a voiceover.
 :::
 
 ## Protection and measurement

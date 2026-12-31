@@ -46,6 +46,7 @@ Use AI images responsibly. Photograph at least one real person in each important
 |---|---|---|---|
 | Pinterest Trends | Season planning | Free | Shows search interest over time |
 | The New Black | Design concepts | $15 a month | Visuals before production |
+| Punchy Mango | Small product launches | Free, Plus $29 a month | Campaigns from a chat |
 | FASHN AI | Small collections | $19 a month | Consistent model images |
 | Uwear | Complete ranges | $19 a month, or per credit | Uniform production |
 | OnModel | Supplier photos | No public price | Different models |
@@ -55,7 +56,6 @@ Use AI images responsibly. Photograph at least one real person in each important
 | DataFeedWatch | Product feeds | $64 a month | Correct sizes and stock |
 | Cropink | Catalog design | Free for 25 products | Branded catalog ads |
 | Nosto | Store personalization | On request | Relevant products after a click |
-| Punchy Mango | Small product launches | Free, Plus $29 a month | Campaigns from a chat |
 
 ## Planning a collection
 
@@ -87,6 +87,23 @@ Before you order production, you can create two versions of a jacket and ask cus
 - **Technical limits:** an attractive image may be difficult to sew.
 - **Little value for resellers:** existing products need fewer design functions.
 overall: The New Black is a good choice for brands that develop their own collections. Stores that only sell other labels should invest in product photos and data.
+:::
+
+## Launching campaigns
+
+::: tool mango
+best: Product launches with a few important styles
+Punchy Mango prepares ads and campaigns in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms, including Meta, Pinterest, TikTok, Snapchat and Google, and creates images, videos and voiceovers.
+For a launch with three or four products, you can describe the audience, budget, date and approved photos in one conversation. Punchy Mango creates paused campaigns, and you approve them before they start. It also reports spend and results across platforms. It doesn't support product catalogs or customer lists, so it isn't suitable for dynamic ads with hundreds of garments. Return data isn't available either. Compare its cost per sale with your store before you raise a budget.
+* **Launch preparation:** builds one campaign after another from a brief.
+* **Image and video creation:** produces extra visuals and states the price first.
+* **Approval process:** requires your consent for every ad change.
++ **Several platforms in one chat:** useful for a coordinated release.
++ **Price independent of ad spend:** seasonal budgets don't change the $29 fee.
++ **Clear budget control:** a daily limit applies to each ad account.
+- **No catalog campaigns:** large stores need the ad platforms or a feed tool.
+- **No return analysis:** kept orders have to be calculated separately.
+overall: Punchy Mango is an option for small labels that release individual products or limited collections. Retailers with large catalogs should prioritize DataFeedWatch and Cropink.
 :::
 
 ## Creating model images
@@ -228,23 +245,6 @@ It improves the visit that follows an ad. If a person clicks on linen dresses, t
 - **No self-service trial:** evaluation starts with a sales conversation.
 - **Needs sufficient traffic:** small stores have too little behavior data and budget.
 overall: Nosto is suited to established retailers with a large assortment. A small brand can create manual collections by size or occasion.
-:::
-
-## Launching campaigns
-
-::: tool mango
-best: Product launches with a few important styles
-Punchy Mango prepares ads and campaigns in ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms, including Meta, Pinterest, TikTok, Snapchat and Google, and creates images, videos and voiceovers.
-For a launch with three or four products, you can describe the audience, budget, date and approved photos in one conversation. Punchy Mango creates paused campaigns, and you approve them before they start. It also reports spend and results across platforms. It doesn't support product catalogs or customer lists, so it isn't suitable for dynamic ads with hundreds of garments. Return data isn't available either. Compare its cost per sale with your store before you raise a budget.
-* **Launch preparation:** builds one campaign after another from a brief.
-* **Image and video creation:** produces extra visuals and states the price first.
-* **Approval process:** requires your consent for every ad change.
-+ **Several platforms in one chat:** useful for a coordinated release.
-+ **Price independent of ad spend:** seasonal budgets don't change the $29 fee.
-+ **Clear budget control:** a daily limit applies to each ad account.
-- **No catalog campaigns:** large stores need the ad platforms or a feed tool.
-- **No return analysis:** kept orders have to be calculated separately.
-overall: Punchy Mango is an option for small labels that release individual products or limited collections. Retailers with large catalogs should prioritize DataFeedWatch and Cropink.
 :::
 
 ## Which tools fit your catalog size?

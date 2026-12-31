@@ -38,6 +38,7 @@ Most servers report results by company, job title, industry and seniority. The m
 
 | Server | Best for | Starting price | Individual leads |
 |---|---|---|---|
+| Punchy Mango | Small teams on several platforms | Free, then $29 a month | Yes |
 | AdPlug | B2B reporting with safe drafts | Free, then $29 a month | Check with the provider |
 | Adspirer | Planning and forecasts | Free, then $49 a month | Check with the provider |
 | Adwarp | Account-based marketing | Free | No lead form functions listed |
@@ -50,7 +51,75 @@ Most servers report results by company, job title, industry and seniority. The m
 | AdKit | Optimizing job titles | $29 a month, billed yearly | Check with the provider |
 | Synter | Company engagement data | Free, then $20 a month | Check with the provider |
 | NotFair | A free account review | Free, then $99 a month | Check with the provider |
-| Punchy Mango | Small teams on several platforms | Free, then $29 a month | Yes |
+
+## Servers for campaigns and lead generation
+
+These hosted tools cover several ad platforms and can create LinkedIn campaigns.
+
+::: tool mango
+best: Small teams that use LinkedIn alongside other platforms
+Punchy Mango supports LinkedIn and nine other ad platforms from ChatGPT, Claude or Cursor (now Grok Build). In addition to managing campaigns, the AI agent can generate images, videos and voiceovers.
+It isn't a B2B specialist. For LinkedIn, it creates campaigns for sales, leads, traffic and video views, always paused, and shows basic results for the last 90 days. It can create a lead form and list the people who submitted it, but LinkedIn doesn't allow outside tools to prefill those forms. Its account check is useful for a small team without daily monitoring. It finds rejected ads, broken landing page links and tracking problems. Note the daily limit of $50 at the start, which may be low for LinkedIn. The owner can raise it on the website.
+* **Account check:** examines ads, links and tracking.
+* **Lead forms:** creates forms and displays submissions.
+* **Image generation:** produces ad visuals in the chat.
++ **Approval for every change:** prevents unreviewed spending.
++ **One tool for ten platforms:** useful with limited time.
++ **Free entry:** 15 tasks a month are enough to check one account.
+- **No company or customer lists:** it isn't suitable for account-based marketing.
+- **No demographic reports:** results aren't split by job title or company.
+- **No A/B tests or team logins:** larger teams need another tool.
+overall: Punchy Mango is suitable for small businesses that test LinkedIn next to other channels. Teams with a serious B2B program should choose a specialist.
+:::
+
+::: tool pipeboard
+best: Analyzing lead form responses in the chat
+Pipeboard connects AI assistants to 11 ad platforms and provides more than 50 tools for LinkedIn. It's aimed at experienced advertisers and agencies that want extensive control.
+In addition to lead numbers, it can retrieve the answers from LinkedIn lead forms. The assistant could, for example, sort 80 leads by company type or show which industry provides the most suitable contacts. Because the responses contain personal data, define who may use this function. Pipeboard supports single image, carousel and dynamic ads, retargeting and conversions. Ads are created as drafts, and a dry run shows a change before it's sent.
+* **Lead retrieval:** reads the submitted form answers.
+* **Audience management:** includes retargeting and matched audiences.
+* **Conversion tools:** connect campaigns with tracked actions.
+* **Read-only tokens:** limit access for reporting, from the Pro plan.
++ **Lead quality analysis:** goes beyond the cost per lead.
++ **Unlimited runs:** included from $29.90 a month.
++ **Many other platforms:** the same account works for Google, Meta and Reddit.
+- **Personal data in the chat:** requires an internal rule.
+- **Three account slots on Pro:** each additional one costs $10.
+- **No strategic recommendations:** you decide what to analyze.
+overall: Pipeboard is a strong option for lead generation teams with LinkedIn experience. Choose PaidSync if individual contact details shouldn't reach the AI.
+:::
+
+::: tool opusg
+best: Turning successful Page posts into ads
+Opus Growth is a hosted MCP server for ten ad platforms, analytics tools and websites. It's used by businesses and agencies in ChatGPT, Claude, Grok and other AI apps.
+Its LinkedIn functions include organic Page data for the past 12 months. You can identify the posts with the best engagement and sponsor one of them. It also creates text ads, counts the audience and displays LinkedIn's suggested bid range. New items are saved as drafts and activated individually. If you have the required Page role, you can download leads with their contact details. Audiences and lead forms have to be created in Campaign Manager.
+* **Organic post analysis:** finds content that has already received attention.
+* **Bid guidance:** shows the range LinkedIn recommends.
+* **Lead download:** exports submissions from existing forms.
++ **Uses existing content:** reduces the need for new creatives.
++ **Unlimited requests:** suitable for frequent analysis.
++ **Team permissions:** included on all paid plans.
+- **No new audiences or forms:** part of the setup remains manual.
+- **Three activation steps:** campaign, ad set and ad are launched separately.
+- **Subscription required:** there's a 7-day trial but no free version.
+overall: Opus Growth is a good fit for companies that publish regularly on LinkedIn. For complex targeting, use AdPlug, Adwarp or Markifact.
+:::
+
+::: tool markifact
+best: Agencies that compare several B2B clients
+Markifact is a platform for AI agents and automated marketing workflows. It supports 14 ad platforms and connects to CRMs, analytics, spreadsheets and Slack.
+You can compare LinkedIn accounts in one request, for example to find the client whose cost per lead increased most during the last week. It creates single image, video, carousel, text and Spotlight ads and can attach an existing lead form. Changes wait for your approval in the chat or in Slack. Workflows can repeat the comparison every Monday and save the result to a spreadsheet or presentation. The Pro plan includes 3,000 credits, and each report or change uses one.
+* **Multi-account reports:** show several clients in one answer.
+* **Five ad formats:** cover the most common campaign types.
+* **Client agents:** store separate instructions and account access.
+* **Google Slides reports:** create a presentation from current data.
++ **Automation included:** recurring work doesn't depend on a prompt.
++ **Approval by a manager:** requests can be answered in Slack.
++ **Unlimited ad accounts:** costs don't rise with each client.
+- **Lead forms must already exist:** we found no function for creating them.
+- **One seat on Pro:** the plan with ten seats costs $249 a month.
+overall: Markifact is a good investment for agencies with recurring LinkedIn work. A company with one account rarely needs this scope.
+:::
 
 ## Servers with a B2B focus
 
@@ -118,75 +187,6 @@ The server runs on your computer with Node.js 18 or higher. Before you can use i
 - **Limited project activity:** updates depend on one maintainer.
 - **Restricted editing at first:** new LinkedIn apps can change five accounts.
 overall: This project suits developers with a test account and a clear reason to self-host. Everyone else will reach the same goal faster with AdPlug.
-:::
-
-## Servers for campaigns and lead generation
-
-These hosted tools cover several ad platforms and can create LinkedIn campaigns.
-
-::: tool pipeboard
-best: Analyzing lead form responses in the chat
-Pipeboard connects AI assistants to 11 ad platforms and provides more than 50 tools for LinkedIn. It's aimed at experienced advertisers and agencies that want extensive control.
-In addition to lead numbers, it can retrieve the answers from LinkedIn lead forms. The assistant could, for example, sort 80 leads by company type or show which industry provides the most suitable contacts. Because the responses contain personal data, define who may use this function. Pipeboard supports single image, carousel and dynamic ads, retargeting and conversions. Ads are created as drafts, and a dry run shows a change before it's sent.
-* **Lead retrieval:** reads the submitted form answers.
-* **Audience management:** includes retargeting and matched audiences.
-* **Conversion tools:** connect campaigns with tracked actions.
-* **Read-only tokens:** limit access for reporting, from the Pro plan.
-+ **Lead quality analysis:** goes beyond the cost per lead.
-+ **Unlimited runs:** included from $29.90 a month.
-+ **Many other platforms:** the same account works for Google, Meta and Reddit.
-- **Personal data in the chat:** requires an internal rule.
-- **Three account slots on Pro:** each additional one costs $10.
-- **No strategic recommendations:** you decide what to analyze.
-overall: Pipeboard is a strong option for lead generation teams with LinkedIn experience. Choose PaidSync if individual contact details shouldn't reach the AI.
-:::
-
-::: tool opusg
-best: Turning successful Page posts into ads
-Opus Growth is a hosted MCP server for ten ad platforms, analytics tools and websites. It's used by businesses and agencies in ChatGPT, Claude, Grok and other AI apps.
-Its LinkedIn functions include organic Page data for the past 12 months. You can identify the posts with the best engagement and sponsor one of them. It also creates text ads, counts the audience and displays LinkedIn's suggested bid range. New items are saved as drafts and activated individually. If you have the required Page role, you can download leads with their contact details. Audiences and lead forms have to be created in Campaign Manager.
-* **Organic post analysis:** finds content that has already received attention.
-* **Bid guidance:** shows the range LinkedIn recommends.
-* **Lead download:** exports submissions from existing forms.
-+ **Uses existing content:** reduces the need for new creatives.
-+ **Unlimited requests:** suitable for frequent analysis.
-+ **Team permissions:** included on all paid plans.
-- **No new audiences or forms:** part of the setup remains manual.
-- **Three activation steps:** campaign, ad set and ad are launched separately.
-- **Subscription required:** there's a 7-day trial but no free version.
-overall: Opus Growth is a good fit for companies that publish regularly on LinkedIn. For complex targeting, use AdPlug, Adwarp or Markifact.
-:::
-
-::: tool markifact
-best: Agencies that compare several B2B clients
-Markifact is a platform for AI agents and automated marketing workflows. It supports 14 ad platforms and connects to CRMs, analytics, spreadsheets and Slack.
-You can compare LinkedIn accounts in one request, for example to find the client whose cost per lead increased most during the last week. It creates single image, video, carousel, text and Spotlight ads and can attach an existing lead form. Changes wait for your approval in the chat or in Slack. Workflows can repeat the comparison every Monday and save the result to a spreadsheet or presentation. The Pro plan includes 3,000 credits, and each report or change uses one.
-* **Multi-account reports:** show several clients in one answer.
-* **Five ad formats:** cover the most common campaign types.
-* **Client agents:** store separate instructions and account access.
-* **Google Slides reports:** create a presentation from current data.
-+ **Automation included:** recurring work doesn't depend on a prompt.
-+ **Approval by a manager:** requests can be answered in Slack.
-+ **Unlimited ad accounts:** costs don't rise with each client.
-- **Lead forms must already exist:** we found no function for creating them.
-- **One seat on Pro:** the plan with ten seats costs $249 a month.
-overall: Markifact is a good investment for agencies with recurring LinkedIn work. A company with one account rarely needs this scope.
-:::
-
-::: tool mango
-best: Small teams that use LinkedIn alongside other platforms
-Punchy Mango supports LinkedIn and nine other ad platforms from ChatGPT, Claude or Cursor (now Grok Build). In addition to managing campaigns, the AI agent can generate images, videos and voiceovers.
-It isn't a B2B specialist. For LinkedIn, it creates campaigns for sales, leads, traffic and video views, always paused, and shows basic results for the last 90 days. It can create a lead form and list the people who submitted it, but LinkedIn doesn't allow outside tools to prefill those forms. Its account check is useful for a small team without daily monitoring. It finds rejected ads, broken landing page links and tracking problems. Note the daily limit of $50 at the start, which may be low for LinkedIn. The owner can raise it on the website.
-* **Account check:** examines ads, links and tracking.
-* **Lead forms:** creates forms and displays submissions.
-* **Image generation:** produces ad visuals in the chat.
-+ **Approval for every change:** prevents unreviewed spending.
-+ **One tool for ten platforms:** useful with limited time.
-+ **Free entry:** 15 tasks a month are enough to check one account.
-- **No company or customer lists:** it isn't suitable for account-based marketing.
-- **No demographic reports:** results aren't split by job title or company.
-- **No A/B tests or team logins:** larger teams need another tool.
-overall: Punchy Mango is suitable for small businesses that test LinkedIn next to other channels. Teams with a serious B2B program should choose a specialist.
 :::
 
 ## Servers for reporting and optimization

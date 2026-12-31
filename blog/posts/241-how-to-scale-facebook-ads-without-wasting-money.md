@@ -157,6 +157,92 @@ Make one correction at a time. If you change the budget, audience and ads on the
 
 Most stores need at most one product from each of these three groups.
 
+## Tools for managing the budget
+
+::: tool mango
+best: Reviewing results, changing budgets and adding ads in one chat
+Punchy Mango adds ad account tools to ChatGPT, Claude and Cursor (now Grok Build). It works with Meta and nine other platforms, reads up to 90 days of results and creates images and videos.
+You can run the weekly prompt from Step 6 and then ask for the budget change. Nothing is applied until you approve it. A daily spending limit of $50 per ad account is active at the start, so you have to raise it on the website before a larger budget is possible. New ads are added to an ad set one at a time, which means the last ad in a batch defines the date of the latest change.
+* **Campaign results:** shows spend, results, cost per result and return by campaign, ad set or ad.
+* **Budget changes:** prepared in the chat and sent after a yes.
+* **Creative tools:** produce images and video with the price shown first.
++ **Protected spending limit:** the AI can't raise it.
++ **Weekly review in one place:** analysis and action happen in the same conversation.
+- **No automation:** it doesn't monitor costs or send alerts between chats.
+- **Limited breakdowns:** frequency, age and placement data stay in Ads Manager.
+overall: Punchy Mango suits small stores that take one controlled step a week. Accounts that need tests or continuous rules require another tool.
+:::
+
+::: tool metaads
+best: Budget changes and delivery information at no extra cost
+Meta Ads Manager is the standard interface for Facebook and Instagram campaigns. It includes budgets, audiences, ads and reporting, and every other tool in this guide works with the campaigns created there.
+For Steps 4 and 6, it contains everything a small store needs. The Delivery column shows whether an ad set is active, learning or limited, and the date comparison helps with the weekly review. Record each budget change with the date and amount in a separate note. Recommendations in the interface can propose a higher budget, but they don't know your product margin.
+* **Delivery status:** shows learning, limited delivery and creative fatigue.
+* **Date comparison:** compares two periods for each campaign or ad.
+* **Budget scheduling:** plans increases for specific days.
++ **No extra subscription:** advertisers pay for delivery only.
++ **Complete Meta settings:** no function depends on an outside connection.
+- **No profit view:** it reports purchases and revenue but not your margin.
+- **Manual decisions:** you have to interpret the data and keep a change log.
+overall: Ads Manager is enough for one or two campaigns and weekly budget steps. Add another product only when a specific task takes too much time.
+:::
+
+::: tool metarules
+best: Simple cost limits without another subscription
+Automated rules are built into Ads Manager. Each one checks conditions such as spend or cost per result and then sends a notification, pauses an ad or changes a budget.
+Create a notification rule for the limit from Step 1, for example "cost per purchase above $25 over the last 7 days". Observe for two weeks how often it reacts before you let it change anything. If a rule may raise a budget, set a maximum. One ad account can have up to 250 rules, but overlapping rules can counteract each other.
+* **Notifications:** report when a cost limit is exceeded.
+* **Automatic actions:** pause ads or adjust budgets and bids.
+* **Time windows:** evaluate results over a selected period.
++ **Included in Ads Manager:** setup takes no extra connection.
++ **Same threshold every day:** the check doesn't depend on who opens the account.
+- **No margin data:** it can only use the figures available to Meta.
+- **Simple logic:** either/or conditions need separate rules.
+overall: Automated rules are a sensible safeguard for every scaling campaign. Use Birch if your decision depends on several nested conditions.
+:::
+
+::: tool birch
+best: Budget steps that depend on several conditions
+Birch, formerly Revealbot, automates paid social campaigns on Meta, Google, TikTok and Snapchat. Performance teams define rules with metrics, time frames and actions, and Birch checks them as often as every 15 minutes.
+You can translate the schedule from Step 4 into a rule: raise the budget by 15% if the cost per sale was below $22 for seven days and there were more than 15 sales, up to $200 a day. Birch AI can write it from this sentence, and you check it before activation. Rules require the Pro plan, which costs $99 a month for up to $10,000 in ad spend.
+* **Nested conditions:** combine cost, volume and time in one rule.
+* **Custom metrics:** use your own calculations as triggers.
+* **Rule history:** documents each check and action.
++ **Follows the plan exactly:** increases don't depend on daily impressions.
++ **Several platforms:** the same logic is available for Google, TikTok and Snapchat.
+- **Essential excludes rules:** the $49 plan isn't enough for this purpose.
+- **High cost for small budgets:** $99 is more than a day and a half of spend at $60.
+overall: Birch is suitable from roughly $200 a day or several campaigns. It carries out a scaling plan but doesn't check whether the plan is profitable.
+:::
+
+::: tool adamigo
+best: Daily suggestions for Meta and Google accounts
+AdAmigo.ai is an AI agent that audits Meta and Google accounts, proposes changes, designs ads and launches campaigns. It's aimed at founders, media buyers and agencies. TikTok was listed as coming soon in December 2026.
+Autopilot reviews an account every day and explains each proposal with the reason and expected effect. Enter your goal and budget limits first, then approve changes individually. Automatic application is available, but it's better to wait until you've seen several weeks of recommendations. Daily suggestions can lead to more changes than an ad set tolerates, so reject budget changes that come too soon after the last one.
+* **Autopilot:** proposes budget, ad and campaign changes.
+* **Ad design:** creates new versions based on your best ads.
+* **Custom agents:** send alerts or pause ads when stock runs low.
++ **Explains its reasoning:** each proposal includes the expected impact.
++ **Creative and budget covered:** both parts of scaling are in one product.
+- **Price per brand:** Entry costs $99 a month and is meant for smaller accounts.
+- **Large step to Unlimited:** the next plan costs $349 a month.
+overall: AdAmigo.ai helps owners who want regular suggestions and still want to decide. The subscription is hard to justify below about $100 a day in ad spend.
+:::
+
+::: tool madgicx
+best: Larger Meta accounts with overlapping campaigns
+Madgicx is a management platform for Facebook and Instagram ads with AI recommendations, creative tools and reporting.
+It's helpful if earlier scaling attempts left many duplicated campaigns. Madgicx identifies wasted spend and possible areas for growth and explains the suggested change. You approve it and can then produce replacement ads from concepts in the Ad Library. The price depends on ad spend: $45 a month applies below $1,000 in monthly spend, so include the next price levels in your plan if you intend to double the budget.
+* **Account optimization:** finds campaigns to reduce, pause or scale.
+* **Creative generation:** adapts proven concepts to your brand.
+* **Combined reporting:** adds Shopify, Klaviyo, Google and TikTok data.
++ **Specific to Meta:** suggestions reflect how its campaigns work.
++ **Approval before changes:** you can compare each suggestion with your own limit.
+- **Cost rises as you scale:** the subscription follows ad spend.
+- **Extra fee for tracking:** Tracking Pro costs $49 a month per account.
+overall: Madgicx is a good option for reorganizing an established Meta account. New advertisers with one campaign don't need it yet.
+:::
+
 ## Tools for tracking profit
 
 ::: tool shopify
@@ -272,92 +358,6 @@ Batches support the advice in Step 3. You upload all new ads at once, copy the s
 - **Publishing is allowed by default:** change the permission if you want to approve launches.
 - **Meta only:** other platforms aren't supported.
 overall: Ads Uploader is useful from about ten new ads at a time. With two or three, the normal upload in Ads Manager is sufficient.
-:::
-
-## Tools for managing the budget
-
-::: tool metaads
-best: Budget changes and delivery information at no extra cost
-Meta Ads Manager is the standard interface for Facebook and Instagram campaigns. It includes budgets, audiences, ads and reporting, and every other tool in this guide works with the campaigns created there.
-For Steps 4 and 6, it contains everything a small store needs. The Delivery column shows whether an ad set is active, learning or limited, and the date comparison helps with the weekly review. Record each budget change with the date and amount in a separate note. Recommendations in the interface can propose a higher budget, but they don't know your product margin.
-* **Delivery status:** shows learning, limited delivery and creative fatigue.
-* **Date comparison:** compares two periods for each campaign or ad.
-* **Budget scheduling:** plans increases for specific days.
-+ **No extra subscription:** advertisers pay for delivery only.
-+ **Complete Meta settings:** no function depends on an outside connection.
-- **No profit view:** it reports purchases and revenue but not your margin.
-- **Manual decisions:** you have to interpret the data and keep a change log.
-overall: Ads Manager is enough for one or two campaigns and weekly budget steps. Add another product only when a specific task takes too much time.
-:::
-
-::: tool metarules
-best: Simple cost limits without another subscription
-Automated rules are built into Ads Manager. Each one checks conditions such as spend or cost per result and then sends a notification, pauses an ad or changes a budget.
-Create a notification rule for the limit from Step 1, for example "cost per purchase above $25 over the last 7 days". Observe for two weeks how often it reacts before you let it change anything. If a rule may raise a budget, set a maximum. One ad account can have up to 250 rules, but overlapping rules can counteract each other.
-* **Notifications:** report when a cost limit is exceeded.
-* **Automatic actions:** pause ads or adjust budgets and bids.
-* **Time windows:** evaluate results over a selected period.
-+ **Included in Ads Manager:** setup takes no extra connection.
-+ **Same threshold every day:** the check doesn't depend on who opens the account.
-- **No margin data:** it can only use the figures available to Meta.
-- **Simple logic:** either/or conditions need separate rules.
-overall: Automated rules are a sensible safeguard for every scaling campaign. Use Birch if your decision depends on several nested conditions.
-:::
-
-::: tool birch
-best: Budget steps that depend on several conditions
-Birch, formerly Revealbot, automates paid social campaigns on Meta, Google, TikTok and Snapchat. Performance teams define rules with metrics, time frames and actions, and Birch checks them as often as every 15 minutes.
-You can translate the schedule from Step 4 into a rule: raise the budget by 15% if the cost per sale was below $22 for seven days and there were more than 15 sales, up to $200 a day. Birch AI can write it from this sentence, and you check it before activation. Rules require the Pro plan, which costs $99 a month for up to $10,000 in ad spend.
-* **Nested conditions:** combine cost, volume and time in one rule.
-* **Custom metrics:** use your own calculations as triggers.
-* **Rule history:** documents each check and action.
-+ **Follows the plan exactly:** increases don't depend on daily impressions.
-+ **Several platforms:** the same logic is available for Google, TikTok and Snapchat.
-- **Essential excludes rules:** the $49 plan isn't enough for this purpose.
-- **High cost for small budgets:** $99 is more than a day and a half of spend at $60.
-overall: Birch is suitable from roughly $200 a day or several campaigns. It carries out a scaling plan but doesn't check whether the plan is profitable.
-:::
-
-::: tool adamigo
-best: Daily suggestions for Meta and Google accounts
-AdAmigo.ai is an AI agent that audits Meta and Google accounts, proposes changes, designs ads and launches campaigns. It's aimed at founders, media buyers and agencies. TikTok was listed as coming soon in December 2026.
-Autopilot reviews an account every day and explains each proposal with the reason and expected effect. Enter your goal and budget limits first, then approve changes individually. Automatic application is available, but it's better to wait until you've seen several weeks of recommendations. Daily suggestions can lead to more changes than an ad set tolerates, so reject budget changes that come too soon after the last one.
-* **Autopilot:** proposes budget, ad and campaign changes.
-* **Ad design:** creates new versions based on your best ads.
-* **Custom agents:** send alerts or pause ads when stock runs low.
-+ **Explains its reasoning:** each proposal includes the expected impact.
-+ **Creative and budget covered:** both parts of scaling are in one product.
-- **Price per brand:** Entry costs $99 a month and is meant for smaller accounts.
-- **Large step to Unlimited:** the next plan costs $349 a month.
-overall: AdAmigo.ai helps owners who want regular suggestions and still want to decide. The subscription is hard to justify below about $100 a day in ad spend.
-:::
-
-::: tool mango
-best: Reviewing results, changing budgets and adding ads in one chat
-Punchy Mango adds ad account tools to ChatGPT, Claude and Cursor (now Grok Build). It works with Meta and nine other platforms, reads up to 90 days of results and creates images and videos.
-You can run the weekly prompt from Step 6 and then ask for the budget change. Nothing is applied until you approve it. A daily spending limit of $50 per ad account is active at the start, so you have to raise it on the website before a larger budget is possible. New ads are added to an ad set one at a time, which means the last ad in a batch defines the date of the latest change.
-* **Campaign results:** shows spend, results, cost per result and return by campaign, ad set or ad.
-* **Budget changes:** prepared in the chat and sent after a yes.
-* **Creative tools:** produce images and video with the price shown first.
-+ **Protected spending limit:** the AI can't raise it.
-+ **Weekly review in one place:** analysis and action happen in the same conversation.
-- **No automation:** it doesn't monitor costs or send alerts between chats.
-- **Limited breakdowns:** frequency, age and placement data stay in Ads Manager.
-overall: Punchy Mango suits small stores that take one controlled step a week. Accounts that need tests or continuous rules require another tool.
-:::
-
-::: tool madgicx
-best: Larger Meta accounts with overlapping campaigns
-Madgicx is a management platform for Facebook and Instagram ads with AI recommendations, creative tools and reporting.
-It's helpful if earlier scaling attempts left many duplicated campaigns. Madgicx identifies wasted spend and possible areas for growth and explains the suggested change. You approve it and can then produce replacement ads from concepts in the Ad Library. The price depends on ad spend: $45 a month applies below $1,000 in monthly spend, so include the next price levels in your plan if you intend to double the budget.
-* **Account optimization:** finds campaigns to reduce, pause or scale.
-* **Creative generation:** adapts proven concepts to your brand.
-* **Combined reporting:** adds Shopify, Klaviyo, Google and TikTok data.
-+ **Specific to Meta:** suggestions reflect how its campaigns work.
-+ **Approval before changes:** you can compare each suggestion with your own limit.
-- **Cost rises as you scale:** the subscription follows ad spend.
-- **Extra fee for tracking:** Tracking Pro costs $49 a month per account.
-overall: Madgicx is a good option for reorganizing an established Meta account. New advertisers with one campaign don't need it yet.
 :::
 
 ## Which tools should you use?

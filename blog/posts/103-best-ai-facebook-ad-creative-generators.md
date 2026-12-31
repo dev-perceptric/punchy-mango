@@ -29,6 +29,7 @@ For the main feed, Meta recommends 50 to 150 characters of primary text and a he
 
 | Tool | Best for | Starting price | Main source of ideas |
 |---|---|---|---|
+| Punchy Mango | Analysis and creation in a chat | Free, then $29 a month | Results and instructions |
 | AdMakeAI | A first batch of image ads | 30 free credits, then $39 a month | Website |
 | Meta Ads Manager | Free variations | Free | Existing ad |
 | Zeely | Small stores needing images and videos | $59 a month | Product page |
@@ -37,9 +38,55 @@ For the main feed, Meta recommends 50 to 150 characters of primary text and a he
 | Foreplay | Briefs for designers | $49 a month | Saved ads |
 | Motion | Creative analysis | Custom price | Account results |
 | Madgicx | Creative and campaign management | $45 a month | Ads and account data |
-| Punchy Mango | Analysis and creation in a chat | Free, then $29 a month | Results and instructions |
 | Marpipe | Catalog ads for up to 500 products | $199 a month | Product feed |
 | Confect | Larger catalogs and seasonal designs | $299 a month | Product feed |
+
+## Tools that use your own results
+
+These options become more useful as an account collects data and has several ads to compare.
+
+::: tool mango
+best: Reviewing Facebook results and preparing new ads in an AI assistant
+Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It covers Meta and nine other platforms and can generate images, videos and voice with several AI models.
+You can ask which Facebook ad has a rising cost per result, review it and request alternatives in the same chat. The agent shows the generation price in advance. Many images cost between 2 and 10 cents. After approval, the new ad is added to the account and starts paused. The product doesn't include a library of competitor ads, so GetHookd is better for finding external examples.
+* **Account review:** compares spend, results and cost per result for up to 90 days.
+* **Image and video generation:** offers different models for each task.
+* **Ad setup:** adds an approved version to the campaign.
++ **Results and production connected:** no separate export is needed.
++ **Approval for each change:** nothing is published without your consent.
++ **Free entry:** includes one ad account and $1 of creative credit.
+- **No visual editor:** precise text and layout corrections need a design tool.
+- **Limited analysis:** frequency and click-through rate aren't available.
+overall: Punchy Mango is suitable for small teams that prefer to work through a conversation. Choose Motion for detailed creative reporting or AdMakeAI for large image batches.
+:::
+
+::: tool motion
+best: Finding creative patterns in a large advertising account
+Motion is a creative analysis platform for performance teams and agencies. It displays visuals together with results from Meta, TikTok, YouTube and LinkedIn. AI classifies ads by elements such as hook, format and message.
+For Facebook ads, you can compare whether product demonstrations, reviews or offer-based images lead to better results. The AI agent turns those findings into briefs and new concepts. Motion doesn't publish standard prices, and the free Community version was listed as coming soon. Atria is more accessible for small teams, whereas Motion is better suited to extensive reporting.
+* **Visual reports:** place the creative directly next to its metrics.
+* **Automatic tagging:** groups ads by content and structure.
+* **AI recommendations:** suggest new tests from account results.
++ **Clear explanations for creative teams:** visual comparisons are easier to use than a table of ad names.
++ **Several platforms:** results can be compared beyond Facebook.
+- **No public price:** you have to contact sales.
+- **Needs sufficient data:** a small number of ads rarely reveals a reliable pattern.
+overall: Motion fits brands and agencies that test many ads. New advertisers should first build enough data with a less expensive tool.
+:::
+
+::: tool madgicx
+best: Generating ads and managing their performance on Meta
+Madgicx is an AI platform for Facebook and Instagram advertising. It combines creative production, campaign recommendations, automation and reporting. The software mainly serves online stores and agencies focused on Meta.
+Its AI generator can use a competitor ad or one of your own as a reference. After editing the image, you can send it to Meta and monitor the campaign in the same platform. Pro Complete starts at $45 a month for monthly ad spend below $1,000. The Creative Insights add-on costs $79 and provides deeper analysis of hooks and styles. Motion offers wider creative reporting but doesn't have public pricing.
+* **Reference-based generator:** creates new images from a selected ad concept.
+* **Ad Launcher:** prepares several ads for Meta.
+* **Budget recommendations:** identify changes that need your approval.
++ **Creative and media buying together:** the full Meta process is covered.
++ **Low initial price:** accessible for accounts with limited spend.
+- **Price increases with ad spend:** check the next level before committing.
+- **Important analysis is separate:** the add-on costs more than the first plan.
+overall: Madgicx is useful if campaign management matters as much as creative production. If you only need images, its additional functions aren't necessary.
+:::
 
 ## Tools that start with your website or an existing ad
 
@@ -132,53 +179,6 @@ It isn't an image generator. Instead, it improves the instructions given to a de
 - **No finished image generation:** production takes place in another tool.
 - **Analysis costs extra:** Basic doesn't evaluate your own account.
 overall: Foreplay is best if people produce the final Facebook ads. If you don't work with designers or creators, choose a generator.
-:::
-
-## Tools that use your own results
-
-These options become more useful as an account collects data and has several ads to compare.
-
-::: tool motion
-best: Finding creative patterns in a large advertising account
-Motion is a creative analysis platform for performance teams and agencies. It displays visuals together with results from Meta, TikTok, YouTube and LinkedIn. AI classifies ads by elements such as hook, format and message.
-For Facebook ads, you can compare whether product demonstrations, reviews or offer-based images lead to better results. The AI agent turns those findings into briefs and new concepts. Motion doesn't publish standard prices, and the free Community version was listed as coming soon. Atria is more accessible for small teams, whereas Motion is better suited to extensive reporting.
-* **Visual reports:** place the creative directly next to its metrics.
-* **Automatic tagging:** groups ads by content and structure.
-* **AI recommendations:** suggest new tests from account results.
-+ **Clear explanations for creative teams:** visual comparisons are easier to use than a table of ad names.
-+ **Several platforms:** results can be compared beyond Facebook.
-- **No public price:** you have to contact sales.
-- **Needs sufficient data:** a small number of ads rarely reveals a reliable pattern.
-overall: Motion fits brands and agencies that test many ads. New advertisers should first build enough data with a less expensive tool.
-:::
-
-::: tool madgicx
-best: Generating ads and managing their performance on Meta
-Madgicx is an AI platform for Facebook and Instagram advertising. It combines creative production, campaign recommendations, automation and reporting. The software mainly serves online stores and agencies focused on Meta.
-Its AI generator can use a competitor ad or one of your own as a reference. After editing the image, you can send it to Meta and monitor the campaign in the same platform. Pro Complete starts at $45 a month for monthly ad spend below $1,000. The Creative Insights add-on costs $79 and provides deeper analysis of hooks and styles. Motion offers wider creative reporting but doesn't have public pricing.
-* **Reference-based generator:** creates new images from a selected ad concept.
-* **Ad Launcher:** prepares several ads for Meta.
-* **Budget recommendations:** identify changes that need your approval.
-+ **Creative and media buying together:** the full Meta process is covered.
-+ **Low initial price:** accessible for accounts with limited spend.
-- **Price increases with ad spend:** check the next level before committing.
-- **Important analysis is separate:** the add-on costs more than the first plan.
-overall: Madgicx is useful if campaign management matters as much as creative production. If you only need images, its additional functions aren't necessary.
-:::
-
-::: tool mango
-best: Reviewing Facebook results and preparing new ads in an AI assistant
-Punchy Mango connects ad accounts to ChatGPT, Claude or Cursor (now Grok Build). It covers Meta and nine other platforms and can generate images, videos and voice with several AI models.
-You can ask which Facebook ad has a rising cost per result, review it and request alternatives in the same chat. The agent shows the generation price in advance. Many images cost between 2 and 10 cents. After approval, the new ad is added to the account and starts paused. The product doesn't include a library of competitor ads, so GetHookd is better for finding external examples.
-* **Account review:** compares spend, results and cost per result for up to 90 days.
-* **Image and video generation:** offers different models for each task.
-* **Ad setup:** adds an approved version to the campaign.
-+ **Results and production connected:** no separate export is needed.
-+ **Approval for each change:** nothing is published without your consent.
-+ **Free entry:** includes one ad account and $1 of creative credit.
-- **No visual editor:** precise text and layout corrections need a design tool.
-- **Limited analysis:** frequency and click-through rate aren't available.
-overall: Punchy Mango is suitable for small teams that prefer to work through a conversation. Choose Motion for detailed creative reporting or AdMakeAI for large image batches.
 :::
 
 ## Tools that use a product catalog

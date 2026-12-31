@@ -169,6 +169,65 @@ You won't need all of these. Ads Manager and your store's own reports answer mos
 ::: names
 :::
 
+## Tools for the ad
+
+::: tool mango
+best: Checking ads and tracking, then approving a fix in the same chat
+Punchy Mango is an AI agent for paid ads that you use inside ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, among them Meta, Google and TikTok, and can both manage campaigns and produce new creatives.
+For this problem, ask it to show clicks and results per ad and to check the account for rejected ads, broken links and tracking faults. If you decide to pause an ad or lower a budget, it prepares the change and waits for your approval. It can't see your store, so carts, shipping costs and failed payments remain invisible to it. Combine it with your store's reports when people drop off after the click.
+* **Account check:** looks for tracking faults, broken links, rejected ads and spend without results.
+* **Results by ad:** shows spend, results, cost per result and clicks for up to 90 days.
+* **Creative tools:** makes replacement images and videos and shows the price first.
++ **Tracking comes first:** it can rule out a technical cause before you replace the ad.
++ **Controlled changes:** nothing is sent to Meta without your yes.
++ **Free entry:** one ad account and 15 tasks a month cost nothing.
+- **No store data:** it can't diagnose the page or the checkout.
+- **Basic metrics:** impressions, frequency and ad rankings aren't available.
+overall: Punchy Mango suits owners who want the ad side checked in plain language. It covers the first half of the funnel only, so it can't replace store reports or Clarity.
+:::
+
+::: tool metaadlibrary
+best: Checking how competitors present a similar product
+Meta's Ad Library is a public database of the ads currently running on Facebook, Instagram and Meta's other services. Anyone can search it by advertiser or keyword, without an ad account and free of charge.
+It helps when your ad gets impressions but few clicks. Search for your product category, sort out 20 ads from comparable stores, and note the opening line, the offer and the format of each. The start date is a useful hint: an ad that has been running for months is probably worth its cost to the advertiser, although the library doesn't confirm it. Use the findings to choose a message that others have missed, and avoid copying their creative.
+* **Keyword and advertiser search:** finds active ads by brand or topic.
+* **Start dates:** show how long an ad has been running.
+* **Filters:** narrow results by country, media type and platform.
++ **Real examples:** you see ads that companies pay for today.
++ **No sign-up:** the research takes only a few minutes.
+- **No performance data:** clicks, sales and costs aren't shown for ordinary ads.
+- **Risk of similar ads:** close imitation makes your ad harder to notice.
+overall: Use the Ad Library before you make a new ad, not to diagnose the old one. It won't help if the problem lies after the click.
+:::
+
+::: tool makeugc
+best: Testing several video openings without filming
+MakeUGC creates video ads with AI actors. You choose an actor, provide a script or let the tool write one from your product page, and add a product photo that the actor can hold.
+If people don't click, the opening seconds are a sensible first test. You can keep the actor and product the same and produce several versions of the first line, which makes the comparison clear. The Starter plan costs $59 a month and includes 1,500 credits, enough for about 15 ten-second videos with the Seedance 2.5 model at $3.93 each. Its terms don't allow fake testimonials, so write the script as a presentation and not as a customer's experience.
+* **AI actors:** more than 300 on Starter and over 1,000 on Pro.
+* **Product in hand:** places your item with an actor from one photo.
+* **Built-in editor:** adjusts captions, music, extra footage and cuts.
++ **Clear cost per video:** the pricing page lists it for each plan.
++ **Commercial use included:** videos have no watermark.
+- **Visible AI look:** check hands and movements before you publish.
+- **Limited Starter quality:** exports stop at 720p.
+overall: MakeUGC is a good choice if low click rates are your confirmed problem and video suits your product. Don't buy it to solve a page or checkout problem.
+:::
+
+::: tool commentguard
+best: Finding objections in the comments under your ads
+CommentGuard collects comments from Facebook and Instagram ads and posts in one inbox. It hides or deletes spam and unwanted topics automatically, drafts replies with AI and also manages direct messages.
+Comments can reveal why people click and don't buy, for example high shipping costs, slow delivery or doubts about quality. Go through all comments from the last month, group them by topic and compare the result with your weakest step. Answer honest complaints instead of hiding them. Starter costs $29 a month for up to 5,000 comments.
+* **Unified inbox:** shows comments from ads and posts together.
+* **Automatic moderation:** detects spam, insults and custom topics in any language.
+* **AI replies:** suggests answers or sends them automatically.
++ **Qualitative insight:** customers name problems in their own words.
++ **All features on each plan:** only the comment volume changes.
+- **No funnel data:** comments suggest a cause but don't prove it.
+- **Volume-based price:** a popular ad can push you into a higher plan.
+overall: CommentGuard makes sense when your ads attract more comments than you can read. For one or two small ads, open the comments directly.
+:::
+
 ## Tools for diagnosis
 
 ::: tool metaads
@@ -225,65 +284,6 @@ Its value here is comparison. Look at one product page over one period and compa
 - **Learning curve:** the relevant reports are hard to find for new users.
 - **Different totals:** its numbers rarely match Meta's exactly, because they count differently.
 overall: Google Analytics is worth using if you have several traffic sources to compare. If Facebook is your only channel, Clarity gives you more insight for less effort.
-:::
-
-## Tools for the ad
-
-::: tool metaadlibrary
-best: Checking how competitors present a similar product
-Meta's Ad Library is a public database of the ads currently running on Facebook, Instagram and Meta's other services. Anyone can search it by advertiser or keyword, without an ad account and free of charge.
-It helps when your ad gets impressions but few clicks. Search for your product category, sort out 20 ads from comparable stores, and note the opening line, the offer and the format of each. The start date is a useful hint: an ad that has been running for months is probably worth its cost to the advertiser, although the library doesn't confirm it. Use the findings to choose a message that others have missed, and avoid copying their creative.
-* **Keyword and advertiser search:** finds active ads by brand or topic.
-* **Start dates:** show how long an ad has been running.
-* **Filters:** narrow results by country, media type and platform.
-+ **Real examples:** you see ads that companies pay for today.
-+ **No sign-up:** the research takes only a few minutes.
-- **No performance data:** clicks, sales and costs aren't shown for ordinary ads.
-- **Risk of similar ads:** close imitation makes your ad harder to notice.
-overall: Use the Ad Library before you make a new ad, not to diagnose the old one. It won't help if the problem lies after the click.
-:::
-
-::: tool makeugc
-best: Testing several video openings without filming
-MakeUGC creates video ads with AI actors. You choose an actor, provide a script or let the tool write one from your product page, and add a product photo that the actor can hold.
-If people don't click, the opening seconds are a sensible first test. You can keep the actor and product the same and produce several versions of the first line, which makes the comparison clear. The Starter plan costs $59 a month and includes 1,500 credits, enough for about 15 ten-second videos with the Seedance 2.5 model at $3.93 each. Its terms don't allow fake testimonials, so write the script as a presentation and not as a customer's experience.
-* **AI actors:** more than 300 on Starter and over 1,000 on Pro.
-* **Product in hand:** places your item with an actor from one photo.
-* **Built-in editor:** adjusts captions, music, extra footage and cuts.
-+ **Clear cost per video:** the pricing page lists it for each plan.
-+ **Commercial use included:** videos have no watermark.
-- **Visible AI look:** check hands and movements before you publish.
-- **Limited Starter quality:** exports stop at 720p.
-overall: MakeUGC is a good choice if low click rates are your confirmed problem and video suits your product. Don't buy it to solve a page or checkout problem.
-:::
-
-::: tool mango
-best: Checking ads and tracking, then approving a fix in the same chat
-Punchy Mango is an AI agent for paid ads that you use inside ChatGPT, Claude or Cursor (now Grok Build). It works with ten ad platforms, among them Meta, Google and TikTok, and can both manage campaigns and produce new creatives.
-For this problem, ask it to show clicks and results per ad and to check the account for rejected ads, broken links and tracking faults. If you decide to pause an ad or lower a budget, it prepares the change and waits for your approval. It can't see your store, so carts, shipping costs and failed payments remain invisible to it. Combine it with your store's reports when people drop off after the click.
-* **Account check:** looks for tracking faults, broken links, rejected ads and spend without results.
-* **Results by ad:** shows spend, results, cost per result and clicks for up to 90 days.
-* **Creative tools:** makes replacement images and videos and shows the price first.
-+ **Tracking comes first:** it can rule out a technical cause before you replace the ad.
-+ **Controlled changes:** nothing is sent to Meta without your yes.
-+ **Free entry:** one ad account and 15 tasks a month cost nothing.
-- **No store data:** it can't diagnose the page or the checkout.
-- **Basic metrics:** impressions, frequency and ad rankings aren't available.
-overall: Punchy Mango suits owners who want the ad side checked in plain language. It covers the first half of the funnel only, so it can't replace store reports or Clarity.
-:::
-
-::: tool commentguard
-best: Finding objections in the comments under your ads
-CommentGuard collects comments from Facebook and Instagram ads and posts in one inbox. It hides or deletes spam and unwanted topics automatically, drafts replies with AI and also manages direct messages.
-Comments can reveal why people click and don't buy, for example high shipping costs, slow delivery or doubts about quality. Go through all comments from the last month, group them by topic and compare the result with your weakest step. Answer honest complaints instead of hiding them. Starter costs $29 a month for up to 5,000 comments.
-* **Unified inbox:** shows comments from ads and posts together.
-* **Automatic moderation:** detects spam, insults and custom topics in any language.
-* **AI replies:** suggests answers or sends them automatically.
-+ **Qualitative insight:** customers name problems in their own words.
-+ **All features on each plan:** only the comment volume changes.
-- **No funnel data:** comments suggest a cause but don't prove it.
-- **Volume-based price:** a popular ad can push you into a higher plan.
-overall: CommentGuard makes sense when your ads attract more comments than you can read. For one or two small ads, open the comments directly.
 :::
 
 ## Tools for the page and product

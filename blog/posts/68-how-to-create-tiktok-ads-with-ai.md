@@ -161,84 +161,7 @@ For a creator's video, the creator activates ad authorization, selects a period 
 
 Four tools produce videos and eight support the campaign. For campaign tools, the comparison focuses on Smart+, approvals and controls.
 
-## Tools for video production
-
-::: tool capcut
-best: Creating several versions from one recording
-CapCut is a video editor for phones, desktop computers and browsers. It offers automatic captions, voiceovers, background removal, AI video generation and templates for vertical formats. It's suitable for beginners as well as regular content teams.
-The software supports the modular script from step 2. Edit one complete video, duplicate the project and exchange the opening scene. Then check captions and export five versions. EditPilot can suggest cuts and timing according to your description. For commercial use, select suitable music separately, because access in the editor doesn't confirm that a song can be used in an ad. The free plan covers basic editing, while Pro costs $19.99 a month and includes 1,200 AI credits.
-* **Caption generation:** creates and translates subtitles.
-* **EditPilot:** arranges scenes on the timeline.
-* **Sound tools:** reduce noise and add voiceovers.
-+ **Fast versions:** repeated sections don't have to be edited again.
-+ **Phone and desktop:** projects can be continued on another device.
-+ **Low entry cost:** the free version is sufficient for a first test.
-- **No ad publishing:** the campaign requires another tool.
-- **Common templates:** ads can look similar to many other videos.
-overall: CapCut is the best choice for businesses that film their own demonstrations. For a digital presenter, HeyGen or Creatify is more suitable.
-:::
-
-::: tool heygen
-best: Explaining a product with a digital presenter
-HeyGen is an AI video platform with digital presenters, voices, translations and image-to-video models. Companies use it for marketing, training and international communication. It supports more than 175 languages and dialects.
-You enter a script, select a presenter and create a vertical video. This is useful for software, finance or education, where a spoken explanation matters more than a physical demonstration. The same script can then be translated for another market. Because the person is generated, activate TikTok's AI disclosure. The free plan allows three watermarked videos a month and is intended for personal tests. For ads, Creator costs $29 a month and includes 600 credits. HeyGen can also be operated from ChatGPT and Claude.
-* **AI avatars:** use ready-made presenters or your own likeness.
-* **Video translation:** adapts voice and lip movement.
-* **Video Agent:** develops a complete video from a request.
-+ **No filming required:** suitable for teams without a presenter.
-+ **International versions:** one message can be used in several countries.
-+ **High output quality:** paid plans remove the watermark and export in 1080p.
-- **Less convincing for physical results:** real tests should be filmed.
-- **No campaign management:** videos must be uploaded elsewhere.
-overall: HeyGen is useful for explanations and translations. Products with a visible effect should be presented with real recordings.
-:::
-
-::: tool creatify
-best: Developing video drafts from a product page
-Creatify creates video ads from links, images and scripts. It offers AI actors, voiceovers, product scenes and editable templates. The platform is mainly aimed at ecommerce, app and agency teams that need many versions.
-Paste the product page, review the generated script and select a vertical format. The first results can serve as drafts to identify an effective opening before you film it yourself. Creatify's agent Max can also publish to TikTok after approval. Its public pages don't clearly explain how Smart+ is handled, so ask support before you plan a sales campaign. Standard is available for $15 a month with 55 credits. Generated actors require TikTok's AI label.
-* **URL to video:** uses information from a product page.
-* **AI actors:** present scripts in different styles.
-* **Competitor tracking:** follows ads on higher plans.
-+ **Quick visual drafts:** ideas are easier to evaluate as videos.
-+ **Creative variety:** openings and presenters can be changed.
-+ **Affordable entry:** suitable for a small creative test.
-- **Uncertain Smart+ support:** the documentation should be clearer.
-- **Generic scripts possible:** claims and wording need editing.
-overall: Creatify is a good tool for drafts and presenter ads. Use another campaign tool if Smart+ support can't be confirmed.
-:::
-
-::: tool pencil
-best: Producing TikTok versions with different AI models
-Pencil is a generative advertising platform with models from Google, OpenAI, Runway and other providers. It creates text, images and videos and provides scores for ads. Large marketing teams are its main audience, but Core is also available to individuals.
-Upload product material and generate several openings or scenes with different models. The predicted score can help you sort drafts, although it's based on existing patterns and can't predict the reaction to a new idea reliably. TikTok is one of the supported publishing and reporting channels. The $14 plan contains 50 generations, and each request to a model normally uses one. Plan the versions before you start so that small corrections don't use the entire allowance.
-* **Model comparison:** creates the same idea with several systems.
-* **Predictive score:** supports the first selection.
-* **Asset library:** stores brand and product material.
-+ **Flexible production:** images and videos are available in one plan.
-+ **Adaptable to other channels:** the concept can also be used on YouTube.
-+ **Performance tracking:** results are displayed after publication.
-- **Scores aren't tests:** only real users show which opening works.
-- **Small allowance:** Core isn't designed for extensive video production.
-overall: Pencil is suitable for teams that compare models and produce for several platforms. CapCut is simpler for a store with its own footage.
-:::
-
 ## Tools for launching TikTok campaigns
-
-::: tool tiktokmcp
-best: Creating Smart+ campaigns with TikTok's own server
-TikTok Ads MCP is TikTok's official connection for AI assistants. It provides around 400 functions for campaigns, creatives, audiences, reports and account management. No additional software provider is involved.
-After you sign in, an assistant such as Claude can prepare traffic, reach and Smart+ campaigns. As the official source, it reflects TikTok's API rules directly. Use the version with fewer tools if your assistant has difficulty selecting the correct function. The server doesn't document its own spending limit or approval step. Set your AI app to ask before every write action and use the prompt from step 7. The sign-in has to be renewed after 30 days.
-* **Smart+ functions:** support the current campaign structure.
-* **Creative management:** uploads and organizes videos.
-* **Reporting:** retrieves results for campaigns and ads.
-+ **Official data access:** no intermediary receives the account data.
-+ **Extensive settings:** almost every campaign area is covered.
-+ **Quick adaptation:** API changes come from the platform itself.
-- **Little protection:** approvals depend on your AI application.
-- **No creative advice:** hooks and videos have to be developed elsewhere.
-overall: The official server is the best basis for experienced Claude users. Beginners should choose TikTok Ads Manager or a tool with a clear approval process.
-:::
 
 ::: tool mango
 best: Creating a video and small test campaign in one chat
@@ -253,6 +176,21 @@ For the first test, upload a video or have one created, approve the price and re
 - **One video at a time:** large creative tests require more work.
 - **No watch time report:** opening analysis has to take place in TikTok.
 overall: Punchy Mango suits small stores that need help with a first video and campaign. Teams with 20 versions a week need a bulk launch tool.
+:::
+
+::: tool tiktokmcp
+best: Creating Smart+ campaigns with TikTok's own server
+TikTok Ads MCP is TikTok's official connection for AI assistants. It provides around 400 functions for campaigns, creatives, audiences, reports and account management. No additional software provider is involved.
+After you sign in, an assistant such as Claude can prepare traffic, reach and Smart+ campaigns. As the official source, it reflects TikTok's API rules directly. Use the version with fewer tools if your assistant has difficulty selecting the correct function. The server doesn't document its own spending limit or approval step. Set your AI app to ask before every write action and use the prompt from step 7. The sign-in has to be renewed after 30 days.
+* **Smart+ functions:** support the current campaign structure.
+* **Creative management:** uploads and organizes videos.
+* **Reporting:** retrieves results for campaigns and ads.
++ **Official data access:** no intermediary receives the account data.
++ **Extensive settings:** almost every campaign area is covered.
++ **Quick adaptation:** API changes come from the platform itself.
+- **Little protection:** approvals depend on your AI application.
+- **No creative advice:** hooks and videos have to be developed elsewhere.
+overall: The official server is the best basis for experienced Claude users. Beginners should choose TikTok Ads Manager or a tool with a clear approval process.
 :::
 
 ::: tool adsmcp
@@ -343,6 +281,68 @@ Its TikTok actions include functions that many ad agents don't list, such as app
 - **No advertising guidance:** it only carries out defined actions.
 - **Technical setup:** instructions and connections require care.
 overall: Composio is helpful for teams that frequently use Spark Ads and automate several apps. It isn't the easiest way to create a first campaign.
+:::
+
+## Tools for video production
+
+::: tool capcut
+best: Creating several versions from one recording
+CapCut is a video editor for phones, desktop computers and browsers. It offers automatic captions, voiceovers, background removal, AI video generation and templates for vertical formats. It's suitable for beginners as well as regular content teams.
+The software supports the modular script from step 2. Edit one complete video, duplicate the project and exchange the opening scene. Then check captions and export five versions. EditPilot can suggest cuts and timing according to your description. For commercial use, select suitable music separately, because access in the editor doesn't confirm that a song can be used in an ad. The free plan covers basic editing, while Pro costs $19.99 a month and includes 1,200 AI credits.
+* **Caption generation:** creates and translates subtitles.
+* **EditPilot:** arranges scenes on the timeline.
+* **Sound tools:** reduce noise and add voiceovers.
++ **Fast versions:** repeated sections don't have to be edited again.
++ **Phone and desktop:** projects can be continued on another device.
++ **Low entry cost:** the free version is sufficient for a first test.
+- **No ad publishing:** the campaign requires another tool.
+- **Common templates:** ads can look similar to many other videos.
+overall: CapCut is the best choice for businesses that film their own demonstrations. For a digital presenter, HeyGen or Creatify is more suitable.
+:::
+
+::: tool heygen
+best: Explaining a product with a digital presenter
+HeyGen is an AI video platform with digital presenters, voices, translations and image-to-video models. Companies use it for marketing, training and international communication. It supports more than 175 languages and dialects.
+You enter a script, select a presenter and create a vertical video. This is useful for software, finance or education, where a spoken explanation matters more than a physical demonstration. The same script can then be translated for another market. Because the person is generated, activate TikTok's AI disclosure. The free plan allows three watermarked videos a month and is intended for personal tests. For ads, Creator costs $29 a month and includes 600 credits. HeyGen can also be operated from ChatGPT and Claude.
+* **AI avatars:** use ready-made presenters or your own likeness.
+* **Video translation:** adapts voice and lip movement.
+* **Video Agent:** develops a complete video from a request.
++ **No filming required:** suitable for teams without a presenter.
++ **International versions:** one message can be used in several countries.
++ **High output quality:** paid plans remove the watermark and export in 1080p.
+- **Less convincing for physical results:** real tests should be filmed.
+- **No campaign management:** videos must be uploaded elsewhere.
+overall: HeyGen is useful for explanations and translations. Products with a visible effect should be presented with real recordings.
+:::
+
+::: tool creatify
+best: Developing video drafts from a product page
+Creatify creates video ads from links, images and scripts. It offers AI actors, voiceovers, product scenes and editable templates. The platform is mainly aimed at ecommerce, app and agency teams that need many versions.
+Paste the product page, review the generated script and select a vertical format. The first results can serve as drafts to identify an effective opening before you film it yourself. Creatify's agent Max can also publish to TikTok after approval. Its public pages don't clearly explain how Smart+ is handled, so ask support before you plan a sales campaign. Standard is available for $15 a month with 55 credits. Generated actors require TikTok's AI label.
+* **URL to video:** uses information from a product page.
+* **AI actors:** present scripts in different styles.
+* **Competitor tracking:** follows ads on higher plans.
++ **Quick visual drafts:** ideas are easier to evaluate as videos.
++ **Creative variety:** openings and presenters can be changed.
++ **Affordable entry:** suitable for a small creative test.
+- **Uncertain Smart+ support:** the documentation should be clearer.
+- **Generic scripts possible:** claims and wording need editing.
+overall: Creatify is a good tool for drafts and presenter ads. Use another campaign tool if Smart+ support can't be confirmed.
+:::
+
+::: tool pencil
+best: Producing TikTok versions with different AI models
+Pencil is a generative advertising platform with models from Google, OpenAI, Runway and other providers. It creates text, images and videos and provides scores for ads. Large marketing teams are its main audience, but Core is also available to individuals.
+Upload product material and generate several openings or scenes with different models. The predicted score can help you sort drafts, although it's based on existing patterns and can't predict the reaction to a new idea reliably. TikTok is one of the supported publishing and reporting channels. The $14 plan contains 50 generations, and each request to a model normally uses one. Plan the versions before you start so that small corrections don't use the entire allowance.
+* **Model comparison:** creates the same idea with several systems.
+* **Predictive score:** supports the first selection.
+* **Asset library:** stores brand and product material.
++ **Flexible production:** images and videos are available in one plan.
++ **Adaptable to other channels:** the concept can also be used on YouTube.
++ **Performance tracking:** results are displayed after publication.
+- **Scores aren't tests:** only real users show which opening works.
+- **Small allowance:** Core isn't designed for extensive video production.
+overall: Pencil is suitable for teams that compare models and produce for several platforms. CapCut is simpler for a store with its own footage.
 :::
 
 ## Which combination should you choose?

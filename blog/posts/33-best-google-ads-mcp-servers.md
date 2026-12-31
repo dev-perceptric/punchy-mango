@@ -37,6 +37,7 @@ Some older tutorials still ask for a developer token. Google discontinued these 
 
 | Server | Campaign creation | Main strength | Free option |
 |---|---|---|---|
+| Punchy Mango | Search only | Simple management for beginners | 15 tasks a month |
 | Google Ads MCP server | No | Flexible official reports | Open source |
 | mcp-google-ads by cohnen | No | Simple read-only code | Open source |
 | TrueClicks | No | Automated audits | Up to $50,000 monthly spend |
@@ -49,7 +50,39 @@ Some older tutorials still ask for a developer token. Google discontinued these 
 | groas | Yes | Prepaid use and undo | No |
 | Opus Growth | Yes | Search term reviews | 7-day trial |
 | Superscale | Not a focus | Google and Meta for stores | 3 credits a day |
-| Punchy Mango | Search only | Simple management for beginners | 15 tasks a month |
+
+## Servers for small businesses and online stores
+
+::: tool mango
+best: Beginners with one or two simple search campaigns
+Punchy Mango connects Google Ads and nine other ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It uses plain requests and a limited set of actions for owners of small businesses.
+On Google, it can create paused search campaigns, compare spend and results for up to 90 days, and check for rejected ads, broken links and tracking problems. All changes need approval, and the daily limit for an account starts at $50. The main limitation is keyword optimization: search term reports, negative keywords and bid strategies aren't available. The words in an existing live Google ad can't be edited either.
+* **Search campaign setup:** prepares keywords, ads and a daily budget.
+* **Problem detection:** highlights issues that stop ads from running.
+* **Cross-channel comparison:** adds results from Meta, TikTok and other platforms.
++ **Simple for beginners:** no knowledge of Google Ads Query Language is needed.
++ **Protected budget:** only the owner can increase the daily limit on the website.
++ **Free account available:** useful for checking one small campaign.
+- **No search term management:** irrelevant traffic must be handled in Google Ads.
+- **Search only:** Shopping, Performance Max and Display campaigns can't be created.
+- **Personal login only:** a colleague can't approve changes separately.
+overall: Punchy Mango can cover the basics for a small advertiser with several channels. If Google Search is your main source of customers, choose Opus Growth or NotFair.
+:::
+
+::: tool superscale
+best: Ecommerce teams that advertise on Google and Meta
+Superscale is an ecommerce advertising platform with creative production, analytics and campaign actions. It connects with Claude, ChatGPT and Grok.
+For Google Ads, it reads keywords, search terms and impression share and suggests changes to bids, budgets, keywords or negatives. Each suggestion appears as a card and is published only after confirmation. You can also compare Google and Meta results with store revenue. Superscale isn't as specialized in Google Ads as PaidSync or Optmyzr. Its value is greatest when the same team also produces ads for Meta.
+* **Search performance:** checks keywords, terms and lost impression share.
+* **Publishing cards:** displays a proposed edit for confirmation.
+* **Creative production:** develops static and video ads.
++ **Two key channels for stores:** compares search demand and paid social.
++ **Free drafts:** preparing an account change doesn't use credits.
++ **Unlimited people:** team size doesn't affect the price.
+- **Less detailed Google controls:** complex accounts need a specialist.
+- **Credits for creative work:** generation uses the monthly allowance.
+overall: Superscale is practical for stores with Google and Meta campaigns. A business that only uses Google Search should choose a dedicated PPC tool.
+:::
 
 ## Official and open source servers
 
@@ -227,39 +260,6 @@ For search campaigns, it separates clearly irrelevant terms from terms that requ
 - **One account on Pro:** additional Google Ads accounts require Agency.
 - **No free plan:** you have seven days to evaluate it.
 overall: Opus Growth is recommended for marketers who want to improve existing search campaigns with guidance. For detailed control of every setting, choose PaidSync.
-:::
-
-## Servers for small businesses and online stores
-
-::: tool superscale
-best: Ecommerce teams that advertise on Google and Meta
-Superscale is an ecommerce advertising platform with creative production, analytics and campaign actions. It connects with Claude, ChatGPT and Grok.
-For Google Ads, it reads keywords, search terms and impression share and suggests changes to bids, budgets, keywords or negatives. Each suggestion appears as a card and is published only after confirmation. You can also compare Google and Meta results with store revenue. Superscale isn't as specialized in Google Ads as PaidSync or Optmyzr. Its value is greatest when the same team also produces ads for Meta.
-* **Search performance:** checks keywords, terms and lost impression share.
-* **Publishing cards:** displays a proposed edit for confirmation.
-* **Creative production:** develops static and video ads.
-+ **Two key channels for stores:** compares search demand and paid social.
-+ **Free drafts:** preparing an account change doesn't use credits.
-+ **Unlimited people:** team size doesn't affect the price.
-- **Less detailed Google controls:** complex accounts need a specialist.
-- **Credits for creative work:** generation uses the monthly allowance.
-overall: Superscale is practical for stores with Google and Meta campaigns. A business that only uses Google Search should choose a dedicated PPC tool.
-:::
-
-::: tool mango
-best: Beginners with one or two simple search campaigns
-Punchy Mango connects Google Ads and nine other ad platforms to ChatGPT, Claude and Cursor (now Grok Build). It uses plain requests and a limited set of actions for owners of small businesses.
-On Google, it can create paused search campaigns, compare spend and results for up to 90 days, and check for rejected ads, broken links and tracking problems. All changes need approval, and the daily limit for an account starts at $50. The main limitation is keyword optimization: search term reports, negative keywords and bid strategies aren't available. The words in an existing live Google ad can't be edited either.
-* **Search campaign setup:** prepares keywords, ads and a daily budget.
-* **Problem detection:** highlights issues that stop ads from running.
-* **Cross-channel comparison:** adds results from Meta, TikTok and other platforms.
-+ **Simple for beginners:** no knowledge of Google Ads Query Language is needed.
-+ **Protected budget:** only the owner can increase the daily limit on the website.
-+ **Free account available:** useful for checking one small campaign.
-- **No search term management:** irrelevant traffic must be handled in Google Ads.
-- **Search only:** Shopping, Performance Max and Display campaigns can't be created.
-- **Personal login only:** a colleague can't approve changes separately.
-overall: Punchy Mango can cover the basics for a small advertiser with several channels. If Google Search is your main source of customers, choose Opus Growth or NotFair.
 :::
 
 ## How to choose a Google Ads MCP server

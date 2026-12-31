@@ -40,6 +40,7 @@ In this example, unbilled time costs three times as much as software. A tool tha
 
 | Tool | Best for | Starting price | Stage |
 |---|---|---|---|
+| Punchy Mango | Small clients on many platforms | Free, then $29 a month | Management and creative |
 | TrueClicks | Account audits | Free up to $50,000 in monthly spend | Pitch and quality control |
 | Proposify | Proposals with tracking | $49 per user a month | Pitch |
 | Leadsie | Access to client accounts | $59 a month | Onboarding |
@@ -48,10 +49,72 @@ In this example, unbilled time costs three times as much as software. A tool tha
 | Ziflow | Client approvals | Free, then $199 a month, billed yearly | Approval |
 | Ryze AI | Daily recommendations | $89 a month | Management |
 | Pipeboard | AI access for specialists | Free, then $29.90 a month | Management |
-| Punchy Mango | Small clients on many platforms | Free, then $29 a month | Management and creative |
 | Fluency | Clients with many locations | Custom | Management |
 | AgencyAnalytics | Branded reports | $20 per client a month, billed yearly | Reporting |
 | Productive | Profit per client | $10 per user a month, billed yearly | Operations |
+
+## Managing campaigns
+
+::: tool mango
+best: A very small team serving clients on less common platforms
+Punchy Mango lets one person manage ad accounts and produce creatives from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, among them Pinterest, Snapchat, Reddit and Apple. It has its own approval step and spending limits.
+This is practical for small clients who need both an account check and a replacement creative. The specialist reviews each change, and new campaigns stay paused. Pro includes 10 accounts for $99 a month, and Agency 25 for $199, with unlimited tasks. However, there are no teammate logins, roles or client reports. A larger agency therefore can't use it as its main operating system.
+* **Account checks:** find rejected ads, broken links and spend without results.
+* **Creative generation:** provides images, videos and voiceovers from the chat.
+* **Spending limit:** starts at $50 a day and is raised on the website.
++ **Ten channels in one plan:** smaller platforms don't need separate software.
++ **Price based on accounts:** client ad spend has no effect.
++ **Approval for each change:** protects accounts from unconfirmed edits.
+- **Single login:** it isn't designed for shared agency work.
+- **No white-label report:** you need another tool for client updates.
+- **Basic search functions:** negative keywords and search terms are missing.
+overall: Punchy Mango suits a one-person or two-person agency with several small accounts. Teams that need permissions should choose Pipeboard or Ryze AI.
+:::
+
+::: tool ryze
+best: Finding daily improvements across a growing client list
+Ryze AI is an AI marketing platform for Google, Meta, TikTok and LinkedIn Ads. It audits accounts, identifies waste and proposes or applies changes. SEO and website products are sold separately.
+For an agency, it can do the first review of each account and leave decisions to a specialist. Every proposal includes a reason, and work can be checked before it's applied. The $89 Paid Ads plan has unlimited ad accounts but only three workspaces. Agency costs $279 with ten client workspaces and $25 for each additional one. Fourteen clients would cost $379, or about $27 each. Credits also limit how much work the agent completes.
+* **Continuous audits:** review spend, search terms, pacing and tracking.
+* **Client workspaces:** keep accounts and context separate.
+* **AI creatives:** generate new versions for existing campaigns.
++ **Prioritized work:** specialists can begin with the largest problems.
++ **Independent of ad spend:** larger client budgets don't raise the plan price.
++ **Claude connection:** selected workspaces can also be used in a chat.
+- **Workspace costs:** the entry plan is too small for most agencies.
+- **Client context still needed:** a specialist must check proposals against agreements.
+overall: Ryze AI is a good base for agencies with 10 to 30 mid-sized clients. Teams that already have a strict optimization process may prefer Pipeboard.
+:::
+
+::: tool pipeboard
+best: Specialists who want to manage client accounts through AI
+Pipeboard connects Claude, ChatGPT and other AI agents to 11 ad platforms. It provides more than 700 tools for reports and changes, with particular depth for Meta. It also connects Google Analytics and Search Console.
+The specialist decides what to do, and Pipeboard carries out the request. An example is copying a tested campaign structure to three accounts with reduced budgets. The Agency plan costs $199 a month for 25 ad accounts and unlimited users. It also includes the detailed access controls needed to limit an AI connection to certain accounts. A client on three platforms uses three slots, so count accounts and not clients.
+* **Bulk editing:** updates up to 200 items in a request.
+* **One-step copies:** duplicates Meta campaigns with ads and creatives.
+* **Limited tokens:** restrict an agent by function or account.
++ **Extensive control:** supports detailed and unusual tasks.
++ **No cost per employee:** the agency plan includes unlimited people.
++ **Read-only access:** suitable for analysis and junior staff.
+- **No built-in review queue:** define your own approval process.
+- **Requires expertise:** it doesn't provide a finished strategy.
+overall: Pipeboard is best for agencies with experienced media buyers. Teams that expect the software to identify the next task should compare Ryze AI.
+:::
+
+::: tool fluency
+best: Managing hundreds of local campaigns for one client
+Fluency is an advertising automation platform for agencies, dealer groups, franchises and other organizations with many locations. It covers search, social, display and programmatic campaigns and says it handles over $3 billion in annual media spend.
+Teams define templates and rules, connect data such as inventory, locations and budgets, and generate campaigns from it. If a local offer changes, the related ads can be updated. Budget tools monitor pacing across the portfolio. This reduces manual work for a client with 300 locations, but it only works well with clean source data. Pricing requires a demo, so include the cost in the client's fee before signing.
+* **Campaign automation:** builds and updates accounts from approved rules.
+* **Budget management:** controls pacing by location and channel.
+* **Data connections:** use CRM, inventory and asset data.
++ **Built for scale:** new locations don't require a completely manual setup.
++ **Central rules:** campaigns follow the same standards.
++ **Several channels:** local plans can include search and programmatic ads.
+- **No public price:** early cost planning is difficult.
+- **Demanding setup:** data and templates must be prepared.
+overall: Consider Fluency when a multi-location client makes manual campaign work impractical. It's too extensive for an ordinary client portfolio.
+:::
 
 ## Winning and onboarding clients
 
@@ -145,69 +208,6 @@ It's useful when an account manager, brand team and legal department must approv
 - **Large jump from Free:** a two-stage workflow requires Standard.
 - **More structure than small clients need:** simple approvals may take longer.
 overall: Ziflow suits agencies with corporate or regulated clients. For one contact and a few ads, comments in a shared file are enough.
-:::
-
-## Managing campaigns
-
-::: tool ryze
-best: Finding daily improvements across a growing client list
-Ryze AI is an AI marketing platform for Google, Meta, TikTok and LinkedIn Ads. It audits accounts, identifies waste and proposes or applies changes. SEO and website products are sold separately.
-For an agency, it can do the first review of each account and leave decisions to a specialist. Every proposal includes a reason, and work can be checked before it's applied. The $89 Paid Ads plan has unlimited ad accounts but only three workspaces. Agency costs $279 with ten client workspaces and $25 for each additional one. Fourteen clients would cost $379, or about $27 each. Credits also limit how much work the agent completes.
-* **Continuous audits:** review spend, search terms, pacing and tracking.
-* **Client workspaces:** keep accounts and context separate.
-* **AI creatives:** generate new versions for existing campaigns.
-+ **Prioritized work:** specialists can begin with the largest problems.
-+ **Independent of ad spend:** larger client budgets don't raise the plan price.
-+ **Claude connection:** selected workspaces can also be used in a chat.
-- **Workspace costs:** the entry plan is too small for most agencies.
-- **Client context still needed:** a specialist must check proposals against agreements.
-overall: Ryze AI is a good base for agencies with 10 to 30 mid-sized clients. Teams that already have a strict optimization process may prefer Pipeboard.
-:::
-
-::: tool pipeboard
-best: Specialists who want to manage client accounts through AI
-Pipeboard connects Claude, ChatGPT and other AI agents to 11 ad platforms. It provides more than 700 tools for reports and changes, with particular depth for Meta. It also connects Google Analytics and Search Console.
-The specialist decides what to do, and Pipeboard carries out the request. An example is copying a tested campaign structure to three accounts with reduced budgets. The Agency plan costs $199 a month for 25 ad accounts and unlimited users. It also includes the detailed access controls needed to limit an AI connection to certain accounts. A client on three platforms uses three slots, so count accounts and not clients.
-* **Bulk editing:** updates up to 200 items in a request.
-* **One-step copies:** duplicates Meta campaigns with ads and creatives.
-* **Limited tokens:** restrict an agent by function or account.
-+ **Extensive control:** supports detailed and unusual tasks.
-+ **No cost per employee:** the agency plan includes unlimited people.
-+ **Read-only access:** suitable for analysis and junior staff.
-- **No built-in review queue:** define your own approval process.
-- **Requires expertise:** it doesn't provide a finished strategy.
-overall: Pipeboard is best for agencies with experienced media buyers. Teams that expect the software to identify the next task should compare Ryze AI.
-:::
-
-::: tool mango
-best: A very small team serving clients on less common platforms
-Punchy Mango lets one person manage ad accounts and produce creatives from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, among them Pinterest, Snapchat, Reddit and Apple. It has its own approval step and spending limits.
-This is practical for small clients who need both an account check and a replacement creative. The specialist reviews each change, and new campaigns stay paused. Pro includes 10 accounts for $99 a month, and Agency 25 for $199, with unlimited tasks. However, there are no teammate logins, roles or client reports. A larger agency therefore can't use it as its main operating system.
-* **Account checks:** find rejected ads, broken links and spend without results.
-* **Creative generation:** provides images, videos and voiceovers from the chat.
-* **Spending limit:** starts at $50 a day and is raised on the website.
-+ **Ten channels in one plan:** smaller platforms don't need separate software.
-+ **Price based on accounts:** client ad spend has no effect.
-+ **Approval for each change:** protects accounts from unconfirmed edits.
-- **Single login:** it isn't designed for shared agency work.
-- **No white-label report:** you need another tool for client updates.
-- **Basic search functions:** negative keywords and search terms are missing.
-overall: Punchy Mango suits a one-person or two-person agency with several small accounts. Teams that need permissions should choose Pipeboard or Ryze AI.
-:::
-
-::: tool fluency
-best: Managing hundreds of local campaigns for one client
-Fluency is an advertising automation platform for agencies, dealer groups, franchises and other organizations with many locations. It covers search, social, display and programmatic campaigns and says it handles over $3 billion in annual media spend.
-Teams define templates and rules, connect data such as inventory, locations and budgets, and generate campaigns from it. If a local offer changes, the related ads can be updated. Budget tools monitor pacing across the portfolio. This reduces manual work for a client with 300 locations, but it only works well with clean source data. Pricing requires a demo, so include the cost in the client's fee before signing.
-* **Campaign automation:** builds and updates accounts from approved rules.
-* **Budget management:** controls pacing by location and channel.
-* **Data connections:** use CRM, inventory and asset data.
-+ **Built for scale:** new locations don't require a completely manual setup.
-+ **Central rules:** campaigns follow the same standards.
-+ **Several channels:** local plans can include search and programmatic ads.
-- **No public price:** early cost planning is difficult.
-- **Demanding setup:** data and templates must be prepared.
-overall: Consider Fluency when a multi-location client makes manual campaign work impractical. It's too extensive for an ordinary client portfolio.
 :::
 
 ## Reporting and profitability

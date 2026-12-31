@@ -60,6 +60,7 @@ Quartile remains a sound choice if you sell on several marketplaces, have no med
 | AiHello | Amazon specialist plus software | $199 a month per marketplace plus 2% of spend | You or an AiHello expert |
 | SellerMetrics | Full Amazon account management | Custom | Agency |
 | WebFX | Google, social and Amazon together | From $750 a month for PPC | Agency |
+| Punchy Mango | Small campaigns outside marketplaces | Free, then $29 a month | You approve each change |
 | Trellis | Ads and prices under your own rules | Custom, based on sales | Your team with automation |
 | Feedvisor | Competitive pricing on Amazon | Custom | Your team with automation |
 | Perpetua | Goal-based campaigns | $695 a month | Your team with automation |
@@ -69,7 +70,6 @@ Quartile remains a sound choice if you sell on several marketplaces, have no med
 | groas | Pay-as-you-go search and ChatGPT ads | $10 for 100 credits | AI agent, or a managed team |
 | AMALYTIX | Listing and stock monitoring | Custom, 14-day trial | Doesn't run ads |
 | DataDoe | Amazon data in an AI assistant | $97 a month | Your team through AI |
-| Punchy Mango | Small campaigns outside marketplaces | Free, then $29 a month | You approve each change |
 
 ## Managed services
 
@@ -119,6 +119,24 @@ It matches Quartile on search and social channels, but it isn't a marketplace pl
 - **Less marketplace depth:** retail media isn't its main specialization.
 - **Costly for small accounts:** the minimum fee is high for a budget under $5,000.
 overall: WebFX is worth a quote if Google and social ads matter as much as Amazon. Marketplace-first brands should compare AiHello or SellerMetrics.
+:::
+
+## Small campaigns on other platforms
+
+::: tool mango
+best: Small tests on channels that a managed provider doesn't cover
+With Punchy Mango, you manage ads from a chat in ChatGPT, Claude or Cursor (now Grok Build). The agent supports Amazon, Google, Meta, Microsoft, TikTok, LinkedIn, Pinterest, Snapchat, Reddit and Apple. It also creates images, videos and voiceovers.
+Its Amazon functions are basic compared with Quartile's. It reads results and creates new Sponsored Products campaigns with products, keywords or automatic targeting and a single bid. There's no DSP, hourly bidding or Walmart support. The better use is a small campaign outside the marketplaces, for example $10 a day on Pinterest or Reddit. You approve the setup, it's created paused, and a daily limit of $50 per ad account applies until you raise it.
+* **Campaign creation:** prepares paused campaigns from a written request.
+* **Ad production:** makes creatives and shows the cost beforehand.
+* **Account checks:** identify rejected ads, broken links and wasted spend.
++ **Channels beyond Quartile's list:** includes Pinterest, Snapchat, Reddit and Apple.
++ **Flat price:** paid plans start at $29 a month, regardless of ad spend.
++ **Approval for every change:** nothing runs without your decision.
+- **Not a marketplace solution:** larger Amazon accounts need dedicated software.
+- **No team logins:** colleagues can't have separate access.
+- **No negative keywords:** search campaigns need extra work elsewhere.
+overall: Punchy Mango can supplement a marketplace tool for low-budget tests. It isn't a direct Quartile replacement.
 :::
 
 ## Marketplace software for in-house teams
@@ -266,24 +284,6 @@ A Quartile team answers questions about profit and performance for you. With Dat
 - **You have to ask:** it doesn't replace proactive advice from a specialist.
 - **One seat included:** larger teams should clarify access first.
 overall: DataDoe is a practical choice for sellers who are comfortable analyzing data with AI. Brands that want someone else to run the ads need a managed service.
-:::
-
-## Small campaigns on other platforms
-
-::: tool mango
-best: Small tests on channels that a managed provider doesn't cover
-With Punchy Mango, you manage ads from a chat in ChatGPT, Claude or Cursor (now Grok Build). The agent supports Amazon, Google, Meta, Microsoft, TikTok, LinkedIn, Pinterest, Snapchat, Reddit and Apple. It also creates images, videos and voiceovers.
-Its Amazon functions are basic compared with Quartile's. It reads results and creates new Sponsored Products campaigns with products, keywords or automatic targeting and a single bid. There's no DSP, hourly bidding or Walmart support. The better use is a small campaign outside the marketplaces, for example $10 a day on Pinterest or Reddit. You approve the setup, it's created paused, and a daily limit of $50 per ad account applies until you raise it.
-* **Campaign creation:** prepares paused campaigns from a written request.
-* **Ad production:** makes creatives and shows the cost beforehand.
-* **Account checks:** identify rejected ads, broken links and wasted spend.
-+ **Channels beyond Quartile's list:** includes Pinterest, Snapchat, Reddit and Apple.
-+ **Flat price:** paid plans start at $29 a month, regardless of ad spend.
-+ **Approval for every change:** nothing runs without your decision.
-- **Not a marketplace solution:** larger Amazon accounts need dedicated software.
-- **No team logins:** colleagues can't have separate access.
-- **No negative keywords:** search campaigns need extra work elsewhere.
-overall: Punchy Mango can supplement a marketplace tool for low-budget tests. It isn't a direct Quartile replacement.
 :::
 
 ## Which Quartile alternative should you choose?

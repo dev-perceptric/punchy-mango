@@ -160,8 +160,8 @@ After four weeks, move budget gradually from the weakest platform to the stronge
 
 | Tool | Role | Starting price | Builds on the four example platforms |
 |---|---|---|---|
-| Pipeboard | Detailed campaign building | Free, then $29.90 a month | All four |
 | Punchy Mango | Creatives and simple campaigns | Free, then $29 a month | All four |
+| Pipeboard | Detailed campaign building | Free, then $29.90 a month | All four |
 | Adspirer | Research and campaign building | Free, then $49 a month | Google, Meta, TikTok |
 | Synter | Broad platform coverage | $20 a month | Check actions per platform |
 | Markifact | Repeatable launch workflows | $79 a month | Check actions per platform |
@@ -174,21 +174,6 @@ After four weeks, move budget gradually from the weakest platform to the stronge
 | CapCut | Video adaptation | Free | Creatives only |
 
 ## Campaign builders that work in an AI chat
-
-::: tool pipeboard
-best: Experienced advertisers who want detailed control on every platform
-Pipeboard connects AI assistants to 11 ad platforms, including Google, Meta, Pinterest, TikTok, LinkedIn and Amazon. It offers more than 700 tools for reports and campaign changes through one connection.
-For a launch across platforms, you provide the finished plan and ask the assistant to create each campaign with specific settings. Pipeboard is well suited to accounts with several ad sets or unusual targeting, because its functions are detailed. It doesn't make creative decisions or produce images. Each ad account needs a slot. The four platforms in the example exceed the three slots on Pro, so you'd pay for an additional slot at $10 a month.
-* **Cross-platform connection:** gives the assistant access to all accounts in one conversation.
-* **Meta campaign copies:** duplicates a complete structure on paid plans.
-* **Creative Library:** organizes Meta images and videos next to results.
-+ **Detailed settings:** suitable for advanced campaign structures.
-+ **Unlimited runs on paid plans:** repeated checks don't increase the price.
-+ **Full example coverage:** no second campaign tool is needed.
-- **Slots per account:** several platforms and brands raise the cost.
-- **No planning or creative production:** you need to supply both.
-overall: Pipeboard is the best option here for advertisers who already know which settings they need. Beginners will find Punchy Mango or Shown easier to use.
-:::
 
 ::: tool mango
 best: One-person businesses that need creatives and campaigns
@@ -203,6 +188,21 @@ For the example, it could create a vertical video, adapt images and set up Meta,
 - **No 2:3 images:** the standard Pinterest format needs another tool.
 - **No negative keywords:** add them manually in Google Ads.
 overall: Punchy Mango fits a single operator with simple campaigns and a need for new visuals. Teams and complex accounts should compare AdKit and Pipeboard.
+:::
+
+::: tool pipeboard
+best: Experienced advertisers who want detailed control on every platform
+Pipeboard connects AI assistants to 11 ad platforms, including Google, Meta, Pinterest, TikTok, LinkedIn and Amazon. It offers more than 700 tools for reports and campaign changes through one connection.
+For a launch across platforms, you provide the finished plan and ask the assistant to create each campaign with specific settings. Pipeboard is well suited to accounts with several ad sets or unusual targeting, because its functions are detailed. It doesn't make creative decisions or produce images. Each ad account needs a slot. The four platforms in the example exceed the three slots on Pro, so you'd pay for an additional slot at $10 a month.
+* **Cross-platform connection:** gives the assistant access to all accounts in one conversation.
+* **Meta campaign copies:** duplicates a complete structure on paid plans.
+* **Creative Library:** organizes Meta images and videos next to results.
++ **Detailed settings:** suitable for advanced campaign structures.
++ **Unlimited runs on paid plans:** repeated checks don't increase the price.
++ **Full example coverage:** no second campaign tool is needed.
+- **Slots per account:** several platforms and brands raise the cost.
+- **No planning or creative production:** you need to supply both.
+overall: Pipeboard is the best option here for advertisers who already know which settings they need. Beginners will find Punchy Mango or Shown easier to use.
 :::
 
 ::: tool adspirer

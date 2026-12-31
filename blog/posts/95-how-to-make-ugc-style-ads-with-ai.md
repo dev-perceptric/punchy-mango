@@ -194,52 +194,35 @@ For a $34 product with $14 gross profit, an ad with a $20 cost per sale isn't pr
 
 | Tool | Best use | Starting price | People in the video |
 |---|---|---|---|
+| Punchy Mango | Clips and ad campaigns | Free, then $29 a month | Your authorized photo |
 | Billo | Individual creator orders | $1,000 pack | Real creators |
 | Insense | Continuous creator production | $650 trial month | Real creators |
 | MakeUGC | Many AI presenter versions | $59 a month | AI actors |
 | Tagshop AI | Low-cost presenter tests | $14 a month, billed yearly | AI avatars |
 | Creatify | Ads from product pages | $15 a month | AI actors |
 | TikTok Symphony | AI videos for TikTok | Free | AI avatars |
-| Punchy Mango | Clips and ad campaigns | Free, then $29 a month | Your authorized photo |
 | Captions | Self-recorded videos | $29.99 a month | You |
 | Submagic | Captions and short edits | $19 a month | Existing footage |
 | Descript | Interviews and testimonials | Free, then $24 a month | Existing footage |
 | CapCut | Several ad versions | Free | Existing footage |
 | Foreplay | Research and briefs | $49 a month | No production |
 
-## Tools for working with real creators
-
-::: tool billo
-best: Small brands that need their first creator videos without a subscription
-Billo is a creator marketplace and video ad platform with more than 5,000 vetted creators. Brands can order product demonstrations, testimonials and content for paid social campaigns.
-You browse creators, publish a brief, ship the product and receive the finished videos. Ads can also run from a creator's profile. The Essential pack costs $1,000 and covers up to ten videos, so the average is about $100 per video. The balance is valid for 12 months. Ask creators to use the product before filming and require a visible disclosure of the paid relationship.
-* **Creator profiles:** show previous work and suitable categories.
-* **Direct chat:** clarifies questions before and during production.
-* **Partnership ads:** run through the creator's account.
-+ **Real demonstrations:** the product is shown by a person who can use it.
-+ **No automatic renewal:** you buy a pack instead of a subscription.
-+ **Refund option:** unused funds can be returned within 30 days.
-- **High initial payment:** a single inexpensive test isn't available.
-- **Production takes longer than AI:** shipping and filming require time.
-overall: Billo is the best first step for a brand that needs credible creator footage. If you order content every month, compare Insense.
-:::
-
-::: tool insense
-best: Brands with a continuous need for creators and usage rights
-Insense connects brands with more than 140,000 creators in over 57 countries. It supports UGC production, influencer campaigns, partnership ads, communication and payments.
-You define the person and content you need and receive applications, usually within 48 hours according to the company. Content is delivered in about 14 days, and lifetime usage rights are included. A trial month starts at $650 for one campaign and up to ten creators. Later plans begin at $500 a month with quarterly billing. Creator payments and a marketplace fee are additional.
-* **Creator search:** filters by country, language, audience and category.
-* **Contract and payment process:** documents delivery and rights.
-* **Meta partnership ads:** connect creators with campaigns.
-+ **Large creator selection:** suitable for international target groups.
-+ **Permanent usage rights:** successful videos can remain active longer.
-+ **Repeatable process:** briefs and contacts stay in one system.
-- **Several cost components:** calculate subscription, fee and creator payment together.
-- **Too extensive for one ad:** the trial month still requires a larger budget.
-overall: Insense is suitable for established brands that publish new creator ads regularly. Billo is easier to calculate for a first project.
-:::
-
 ## Tools for AI presenters
+
+::: tool mango
+best: Producing a small number of clips and launching them as ads
+Punchy Mango works in ChatGPT, Claude and Cursor (now Grok Build) and combines AI media generation with campaign management for ten ad platforms.
+For a presenter video, you supply a script and a photo of a person who has given permission, or create a fictional face. A speaking clip of nine seconds costs about $0.92, and the price is displayed before generation. You can add the approved video to a paused TikTok or Meta campaign. Punchy Mango doesn't contain an actor library or creator marketplace. Captions, cuts and longer demonstrations need a separate editor.
+* **Speaking photo:** synchronizes a face with a script.
+* **Voice generation:** creates voiceovers without a presenter.
+* **Product images and clips:** provide additional scenes.
++ **Cost per clip:** useful for a low monthly volume.
++ **Connected launch:** no file transfer to another campaign tool is needed.
++ **Several ad platforms:** one video can be used in different campaigns.
+- **No actor selection:** you must provide or create a suitable face.
+- **No timeline or captions:** use CapCut or Submagic for the final edit.
+overall: Punchy Mango is suitable for a small business that wants a few AI clips and support with campaigns. For a large number of presenter variants, use MakeUGC.
+:::
 
 ::: tool makeugc
 best: Testing one script with many AI actors
@@ -301,19 +284,36 @@ You can enter a product link or upload material, select an avatar and generate s
 overall: Symphony should be the first tool for TikTok advertisers who want an AI presenter. Use Creatify or Tagshop AI if you need videos for several channels.
 :::
 
-::: tool mango
-best: Producing a small number of clips and launching them as ads
-Punchy Mango works in ChatGPT, Claude and Cursor (now Grok Build) and combines AI media generation with campaign management for ten ad platforms.
-For a presenter video, you supply a script and a photo of a person who has given permission, or create a fictional face. A speaking clip of nine seconds costs about $0.92, and the price is displayed before generation. You can add the approved video to a paused TikTok or Meta campaign. Punchy Mango doesn't contain an actor library or creator marketplace. Captions, cuts and longer demonstrations need a separate editor.
-* **Speaking photo:** synchronizes a face with a script.
-* **Voice generation:** creates voiceovers without a presenter.
-* **Product images and clips:** provide additional scenes.
-+ **Cost per clip:** useful for a low monthly volume.
-+ **Connected launch:** no file transfer to another campaign tool is needed.
-+ **Several ad platforms:** one video can be used in different campaigns.
-- **No actor selection:** you must provide or create a suitable face.
-- **No timeline or captions:** use CapCut or Submagic for the final edit.
-overall: Punchy Mango is suitable for a small business that wants a few AI clips and support with campaigns. For a large number of presenter variants, use MakeUGC.
+## Tools for working with real creators
+
+::: tool billo
+best: Small brands that need their first creator videos without a subscription
+Billo is a creator marketplace and video ad platform with more than 5,000 vetted creators. Brands can order product demonstrations, testimonials and content for paid social campaigns.
+You browse creators, publish a brief, ship the product and receive the finished videos. Ads can also run from a creator's profile. The Essential pack costs $1,000 and covers up to ten videos, so the average is about $100 per video. The balance is valid for 12 months. Ask creators to use the product before filming and require a visible disclosure of the paid relationship.
+* **Creator profiles:** show previous work and suitable categories.
+* **Direct chat:** clarifies questions before and during production.
+* **Partnership ads:** run through the creator's account.
++ **Real demonstrations:** the product is shown by a person who can use it.
++ **No automatic renewal:** you buy a pack instead of a subscription.
++ **Refund option:** unused funds can be returned within 30 days.
+- **High initial payment:** a single inexpensive test isn't available.
+- **Production takes longer than AI:** shipping and filming require time.
+overall: Billo is the best first step for a brand that needs credible creator footage. If you order content every month, compare Insense.
+:::
+
+::: tool insense
+best: Brands with a continuous need for creators and usage rights
+Insense connects brands with more than 140,000 creators in over 57 countries. It supports UGC production, influencer campaigns, partnership ads, communication and payments.
+You define the person and content you need and receive applications, usually within 48 hours according to the company. Content is delivered in about 14 days, and lifetime usage rights are included. A trial month starts at $650 for one campaign and up to ten creators. Later plans begin at $500 a month with quarterly billing. Creator payments and a marketplace fee are additional.
+* **Creator search:** filters by country, language, audience and category.
+* **Contract and payment process:** documents delivery and rights.
+* **Meta partnership ads:** connect creators with campaigns.
++ **Large creator selection:** suitable for international target groups.
++ **Permanent usage rights:** successful videos can remain active longer.
++ **Repeatable process:** briefs and contacts stay in one system.
+- **Several cost components:** calculate subscription, fee and creator payment together.
+- **Too extensive for one ad:** the trial month still requires a larger budget.
+overall: Insense is suitable for established brands that publish new creator ads regularly. Billo is easier to calculate for a first project.
 :::
 
 ## Tools for editing and research

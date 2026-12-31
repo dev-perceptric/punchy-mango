@@ -157,83 +157,6 @@ The most important differences are client separation, permissions and the price 
 ::: names
 :::
 
-## Client files and account access
-
-::: tool notion
-best: Keeping client files in one format
-Notion is a workspace for documents, databases and tasks. AI apps can read and update its content through a connection.
-For client work, create a database with one page per client and the headings from Step 2. You can also store approvals, meeting notes and a history of tests there. The structure helps an assistant find the same information for every account. Notion has no access to ad campaigns itself, so it complements the other tools in this list. A shared folder can do the same job if you prefer simple documents.
-* **Page templates:** create the same structure for new clients.
-* **Databases:** sort clients by owner, platform or renewal date.
-* **AI connections:** make files available to ChatGPT or Claude.
-* **Sharing:** controls access to individual pages.
-+ **Free for one person:** enough for a small client list.
-+ **Clear documentation:** goals, approvals and history stay together.
-- **Manual maintenance:** outdated information leads to wrong answers.
-- **Team cost:** Plus is $10 a month per seat.
-overall: Notion is a good base for client knowledge. Use another tool for the connection to ad accounts.
-:::
-
-::: tool adkit
-best: Different permissions for each client
-AdKit connects ChatGPT, Claude and other AI apps to nine ad platforms. It organizes accounts, drafts, research and reports in separate projects.
-You can create one project per client and choose read-only, draft-only or full access for each account. That suits freelancers whose clients have different approval rules. Drafts are collected for review before they go live. Check the settings of every new project, because publishing may be allowed at the beginning. Compared with InsightfulPipe, the permissions are simpler and easier to set up. Multiple Projects costs $97 a month, or $49 billed yearly, without a limit on ad accounts.
-* **Client projects:** keep accounts and materials together.
-* **Draft approval:** shows several changes in one queue.
-* **Bulk ad creation:** prepares many ads across platforms.
-* **Competitor tracking:** follows ads in public libraries.
-+ **Practical separation:** suitable for solo work and small teams.
-+ **Fixed price:** more accounts don't increase the fee.
-- **Missing channels:** Amazon and Snapchat aren't supported.
-- **Short trial:** seven days may not cover a complete client cycle.
-overall: AdKit is the best general choice for freelancers with several clients on different platforms. Set permissions before you connect an AI app.
-:::
-
-::: tool opusg
-best: Reviewing many Google Ads accounts at once
-Opus Growth connects ad, analytics and SEO data to AI apps through an MCP server. A Google Ads manager account gives access to all linked clients.
-That makes it useful for the Monday review in Step 4. You can compare budgets, results and search terms across accounts and then continue with one client. The Agency plan costs $99 a month and doesn't limit the number of client accounts. It can also create PDF reports with your branding. The accounts aren't organized in separate workspaces like in AdKit, so clear names and account IDs are especially important.
-* **Manager account support:** includes linked Google clients.
-* **Search term management:** prepares negative keywords for approval.
-* **Client reports:** creates documents from current data.
-* **Analytics and SEO data:** adds information beyond ads.
-+ **Price doesn't rise per client:** useful for growing agencies.
-+ **Strong for Google work:** covers the most frequent maintenance tasks.
-- **Less separation:** one connection can contain all clients.
-- **No creative production:** images and videos need another app.
-overall: Opus Growth is a good choice for freelancers with mainly Google clients. Use strict session rules to avoid mistakes.
-:::
-
-::: tool insightfulpipe
-best: Giving team members access to selected clients
-InsightfulPipe connects advertising, analytics, shop and social accounts to AI apps. Administrators decide which actions are available for each account.
-An assistant could read reports for two clients but not change budgets, while a senior manager can create paused ads. Actions such as deleting a campaign can be blocked completely. The detailed setup takes time but offers better protection than instructions in a chat. Starter costs $29.99 a month for one person and eight accounts. Growth costs $89.99 for six people and 35 accounts, so a freelancer with ten accounts already needs the larger plan.
-* **Action controls:** allow or block single functions.
-* **Team roles:** assign people to brands and accounts.
-* **Many data sources:** include shop, email and social tools.
-* **Central connections:** clients don't have to reconnect for every user.
-+ **Very precise permissions:** good for teams with junior staff.
-+ **Works with several AI apps:** the rules stay the same.
-- **Setup effort:** many actions have to be reviewed.
-- **Account limits:** calculate all platforms, not only clients.
-overall: InsightfulPipe is best for small agencies in which several people work with AI. Solo freelancers may prefer AdKit's simpler structure.
-:::
-
-::: tool hypd
-best: Clients with strict privacy or documentation rules
-HYPD connects ad and analytics accounts to AI apps with permissions, client context and activity logs. Data is hosted in the EU, and each client is kept in a separate data area.
-Accounts are read-only by default. Write access has to be activated for each account, and changes are recorded with their approval. You can also save goals, account structure and performance targets for every client. That reduces the need for a separate file, although a copy outside the tool is still sensible. Pro costs $119.99 a month for 50 accounts and three additional team members.
-* **Read-only default:** prevents accidental changes after connection.
-* **Client strategies:** give the AI goals and context.
-* **Activity log:** documents actions and approvals.
-* **Expert workflows:** provide prompts for common audits.
-+ **Clear data separation:** useful for contracts and privacy reviews.
-+ **Traceable changes:** clients can see who approved what.
-- **Paid team access:** the number of users depends on the plan.
-- **Not equally deep on all platforms:** check functions for TikTok or Amazon first.
-overall: HYPD is a strong choice for clients who ask detailed questions about data and responsibility. For small, informal accounts, it may be more than you need.
-:::
-
 ## Campaign management and audits
 
 ::: tool mango
@@ -310,6 +233,83 @@ Agencies can define rules and use them for many clients, such as an action when 
 - **High entry price:** often too expensive for freelancers.
 - **Training required:** rules need careful testing.
 overall: Optmyzr is the right choice for established PPC agencies. With fewer than ten small clients, simpler tools are more economical.
+:::
+
+## Client files and account access
+
+::: tool notion
+best: Keeping client files in one format
+Notion is a workspace for documents, databases and tasks. AI apps can read and update its content through a connection.
+For client work, create a database with one page per client and the headings from Step 2. You can also store approvals, meeting notes and a history of tests there. The structure helps an assistant find the same information for every account. Notion has no access to ad campaigns itself, so it complements the other tools in this list. A shared folder can do the same job if you prefer simple documents.
+* **Page templates:** create the same structure for new clients.
+* **Databases:** sort clients by owner, platform or renewal date.
+* **AI connections:** make files available to ChatGPT or Claude.
+* **Sharing:** controls access to individual pages.
++ **Free for one person:** enough for a small client list.
++ **Clear documentation:** goals, approvals and history stay together.
+- **Manual maintenance:** outdated information leads to wrong answers.
+- **Team cost:** Plus is $10 a month per seat.
+overall: Notion is a good base for client knowledge. Use another tool for the connection to ad accounts.
+:::
+
+::: tool adkit
+best: Different permissions for each client
+AdKit connects ChatGPT, Claude and other AI apps to nine ad platforms. It organizes accounts, drafts, research and reports in separate projects.
+You can create one project per client and choose read-only, draft-only or full access for each account. That suits freelancers whose clients have different approval rules. Drafts are collected for review before they go live. Check the settings of every new project, because publishing may be allowed at the beginning. Compared with InsightfulPipe, the permissions are simpler and easier to set up. Multiple Projects costs $97 a month, or $49 billed yearly, without a limit on ad accounts.
+* **Client projects:** keep accounts and materials together.
+* **Draft approval:** shows several changes in one queue.
+* **Bulk ad creation:** prepares many ads across platforms.
+* **Competitor tracking:** follows ads in public libraries.
++ **Practical separation:** suitable for solo work and small teams.
++ **Fixed price:** more accounts don't increase the fee.
+- **Missing channels:** Amazon and Snapchat aren't supported.
+- **Short trial:** seven days may not cover a complete client cycle.
+overall: AdKit is the best general choice for freelancers with several clients on different platforms. Set permissions before you connect an AI app.
+:::
+
+::: tool opusg
+best: Reviewing many Google Ads accounts at once
+Opus Growth connects ad, analytics and SEO data to AI apps through an MCP server. A Google Ads manager account gives access to all linked clients.
+That makes it useful for the Monday review in Step 4. You can compare budgets, results and search terms across accounts and then continue with one client. The Agency plan costs $99 a month and doesn't limit the number of client accounts. It can also create PDF reports with your branding. The accounts aren't organized in separate workspaces like in AdKit, so clear names and account IDs are especially important.
+* **Manager account support:** includes linked Google clients.
+* **Search term management:** prepares negative keywords for approval.
+* **Client reports:** creates documents from current data.
+* **Analytics and SEO data:** adds information beyond ads.
++ **Price doesn't rise per client:** useful for growing agencies.
++ **Strong for Google work:** covers the most frequent maintenance tasks.
+- **Less separation:** one connection can contain all clients.
+- **No creative production:** images and videos need another app.
+overall: Opus Growth is a good choice for freelancers with mainly Google clients. Use strict session rules to avoid mistakes.
+:::
+
+::: tool insightfulpipe
+best: Giving team members access to selected clients
+InsightfulPipe connects advertising, analytics, shop and social accounts to AI apps. Administrators decide which actions are available for each account.
+An assistant could read reports for two clients but not change budgets, while a senior manager can create paused ads. Actions such as deleting a campaign can be blocked completely. The detailed setup takes time but offers better protection than instructions in a chat. Starter costs $29.99 a month for one person and eight accounts. Growth costs $89.99 for six people and 35 accounts, so a freelancer with ten accounts already needs the larger plan.
+* **Action controls:** allow or block single functions.
+* **Team roles:** assign people to brands and accounts.
+* **Many data sources:** include shop, email and social tools.
+* **Central connections:** clients don't have to reconnect for every user.
++ **Very precise permissions:** good for teams with junior staff.
++ **Works with several AI apps:** the rules stay the same.
+- **Setup effort:** many actions have to be reviewed.
+- **Account limits:** calculate all platforms, not only clients.
+overall: InsightfulPipe is best for small agencies in which several people work with AI. Solo freelancers may prefer AdKit's simpler structure.
+:::
+
+::: tool hypd
+best: Clients with strict privacy or documentation rules
+HYPD connects ad and analytics accounts to AI apps with permissions, client context and activity logs. Data is hosted in the EU, and each client is kept in a separate data area.
+Accounts are read-only by default. Write access has to be activated for each account, and changes are recorded with their approval. You can also save goals, account structure and performance targets for every client. That reduces the need for a separate file, although a copy outside the tool is still sensible. Pro costs $119.99 a month for 50 accounts and three additional team members.
+* **Read-only default:** prevents accidental changes after connection.
+* **Client strategies:** give the AI goals and context.
+* **Activity log:** documents actions and approvals.
+* **Expert workflows:** provide prompts for common audits.
++ **Clear data separation:** useful for contracts and privacy reviews.
++ **Traceable changes:** clients can see who approved what.
+- **Paid team access:** the number of users depends on the plan.
+- **Not equally deep on all platforms:** check functions for TikTok or Amazon first.
+overall: HYPD is a strong choice for clients who ask detailed questions about data and responsibility. For small, informal accounts, it may be more than you need.
 :::
 
 ## Client reporting

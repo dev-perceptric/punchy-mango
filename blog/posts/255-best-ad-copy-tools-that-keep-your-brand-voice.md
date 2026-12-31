@@ -64,6 +64,7 @@ Asking for quotes and rules is important. Without that instruction, an AI tends 
 | Jasper | Marketing departments | $59 a month, billed yearly | Brand Voice and style guide |
 | Copy.ai | Small teams | $29 a month | Brand Voice |
 | HyperWrite | Individual writers | $16 a month, billed yearly | Personas |
+| Punchy Mango | Publishing approved text | Free, then $29 a month | Your AI app |
 | Pomelli | A first brand profile | Free | Business DNA |
 | Omneky | Visual and written identity | $29 a month | Brand system |
 | Superscale | Many Meta ads | Free, then €49 a month | Brand profile |
@@ -72,7 +73,6 @@ Asking for quotes and rules is important. Without that instruction, an AI tends 
 | Notion | A central voice document | Free | Page |
 | Grammarly | Checking text in every app | Free, then $12 a month | Style guide and brand tones |
 | Anyword | Comparing versions | $49 a month | Brand voice and personas |
-| Punchy Mango | Publishing approved text | Free, then $29 a month | Your AI app |
 
 ## Tools with a saved brand voice
 
@@ -120,6 +120,23 @@ Voice settings are stored as personas. You could create one for ads and another 
 - **Not made for teams:** there's no central style guide.
 - **No ad formats:** you need to monitor character limits.
 overall: HyperWrite suits business owners and freelancers who want help with their own writing. Teams should choose Copy.ai or Jasper.
+:::
+
+## For publishing approved text
+
+::: tool mango
+best: Transferring approved copy into a campaign without changes
+Punchy Mango connects AI assistants with ten ad platforms, including Meta, Google, TikTok and LinkedIn. It creates and edits campaigns from ChatGPT, Claude or Cursor (now Grok Build) and can also generate images, video and voice.
+It doesn't have a brand voice feature. The rules stay in your AI app, for example in a Claude project, where the text is written. You then tell Punchy Mango to use the approved wording exactly. It shows the complete ad before anything is sent, and the new campaign is paused, so you can read the text again in the ad platform. Note that it can't edit the wording of a Google ad that's already live.
+* **Preview before sending:** displays the text and settings for approval.
+* **Paused campaigns:** leave time for a final review.
+* **Creatives in the same chat:** combine approved text with an image.
++ **Fewer manual steps:** reduces copying errors.
++ **Works with your guidelines:** any document your AI app can read.
++ **Free entry:** one ad account and 15 tasks a month.
+- **No style check:** it won't notice a banned word unless your assistant does.
+- **One ad at a time:** larger sets take several steps.
+overall: Punchy Mango is suitable for the last step, after the wording is final. For storing and enforcing a voice, choose one of the other tools in this guide.
 :::
 
 ## Tools that learn your brand from your website
@@ -246,23 +263,6 @@ Use it when several versions follow your rules and you need to choose between th
 - **May favor common wording:** distinctive phrases can lose points.
 - **One brand voice on Starter:** agencies need a higher plan.
 overall: Anyword is helpful if performance data should influence your choice of wording. Brand rules should remain the first filter.
-:::
-
-## For publishing approved text
-
-::: tool mango
-best: Transferring approved copy into a campaign without changes
-Punchy Mango connects AI assistants with ten ad platforms, including Meta, Google, TikTok and LinkedIn. It creates and edits campaigns from ChatGPT, Claude or Cursor (now Grok Build) and can also generate images, video and voice.
-It doesn't have a brand voice feature. The rules stay in your AI app, for example in a Claude project, where the text is written. You then tell Punchy Mango to use the approved wording exactly. It shows the complete ad before anything is sent, and the new campaign is paused, so you can read the text again in the ad platform. Note that it can't edit the wording of a Google ad that's already live.
-* **Preview before sending:** displays the text and settings for approval.
-* **Paused campaigns:** leave time for a final review.
-* **Creatives in the same chat:** combine approved text with an image.
-+ **Fewer manual steps:** reduces copying errors.
-+ **Works with your guidelines:** any document your AI app can read.
-+ **Free entry:** one ad account and 15 tasks a month.
-- **No style check:** it won't notice a banned word unless your assistant does.
-- **One ad at a time:** larger sets take several steps.
-overall: Punchy Mango is suitable for the last step, after the wording is final. For storing and enforcing a voice, choose one of the tools above.
 :::
 
 ## How to choose

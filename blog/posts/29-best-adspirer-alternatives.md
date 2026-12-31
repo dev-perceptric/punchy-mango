@@ -52,9 +52,9 @@ Yearly billing lowers these prices. Before you upgrade, review how many tasks we
 
 | Tool | Best for | How usage is limited | Amazon Ads |
 |---|---|---|---|
+| Punchy Mango | Campaigns and creatives | Ad accounts | Sponsored Products |
 | Pipeboard | Frequent questions and edits | Account slots | Yes |
 | Opus Growth | Unlimited use with previews | Accounts per platform | No |
-| Punchy Mango | Campaigns and creatives | Ad accounts | Sponsored Products |
 | PaidSync | Broad tool coverage | Tasks | No |
 | Google Ads MCP server | Technical Google Ads reporting | API access | No |
 | Synter | Amazon DSP and retail media | Credits and seats | Yes |
@@ -68,6 +68,22 @@ Yearly billing lowers these prices. Before you upgrade, review how many tasks we
 ## Alternatives without task limits
 
 These products don't charge for each question, which removes the most common restriction of Adspirer.
+
+::: tool mango
+best: Businesses that need creatives along with paused campaigns
+Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms and is designed mainly for small businesses without a separate design team.
+Its creative studio is the clearest difference from Adspirer. You can generate images, videos and voiceovers from 29 AI models, see the cost in advance and use the approved asset in a new campaign. The campaign starts paused, and all changes need confirmation. Google functionality is much narrower than in Adspirer: only search campaigns can be created, and keyword research, search terms, negatives and bid strategies aren't covered.
+* **Image and video generation:** creates assets without a separate subscription.
+* **Problem checks:** identifies rejected ads and broken links.
+* **Daily spending limits:** the account owner sets a maximum for each ad account.
++ **Unlimited tasks on paid plans:** Plus costs $29 and includes three ad accounts.
++ **Pinterest, Reddit and Snapchat:** extends the platform selection.
++ **Mandatory confirmation:** changes can't bypass the approval step.
+- **Basic Google Ads management:** not suitable for detailed keyword work.
+- **No scheduled agents:** you have to request each review.
+- **Single-user account:** teammates can't receive their own login.
+overall: Punchy Mango is an option when missing creatives delay your campaigns. Teams that chose Adspirer for its Google tools should keep it or use a search specialist.
+:::
 
 ::: tool pipeboard
 best: Daily reporting and editing with unlimited runs
@@ -112,22 +128,6 @@ Compared with Adspirer, AdKit puts more emphasis on teamwork. An AI assistant or
 - **Seven-day trial:** there's no permanent free plan.
 - **Default permissions need attention:** new projects allow publishing until you change the setting.
 overall: AdKit suits agencies and teams that need a clear review step. For keyword research and automatic monitoring, Adspirer remains stronger.
-:::
-
-::: tool mango
-best: Businesses that need creatives along with paused campaigns
-Punchy Mango is an AI ad agent for ChatGPT, Claude and Cursor (now Grok Build). It supports ten ad platforms and is designed mainly for small businesses without a separate design team.
-Its creative studio is the clearest difference from Adspirer. You can generate images, videos and voiceovers from 29 AI models, see the cost in advance and use the approved asset in a new campaign. The campaign starts paused, and all changes need confirmation. Google functionality is much narrower than in Adspirer: only search campaigns can be created, and keyword research, search terms, negatives and bid strategies aren't covered.
-* **Image and video generation:** creates assets without a separate subscription.
-* **Problem checks:** identifies rejected ads and broken links.
-* **Daily spending limits:** the account owner sets a maximum for each ad account.
-+ **Unlimited tasks on paid plans:** Plus costs $29 and includes three ad accounts.
-+ **Pinterest, Reddit and Snapchat:** extends the platform selection.
-+ **Mandatory confirmation:** changes can't bypass the approval step.
-- **Basic Google Ads management:** not suitable for detailed keyword work.
-- **No scheduled agents:** you have to request each review.
-- **Single-user account:** teammates can't receive their own login.
-overall: Punchy Mango is an option when missing creatives delay your campaigns. Teams that chose Adspirer for its Google tools should keep it or use a search specialist.
 :::
 
 ## Alternatives for campaign management and automation

@@ -146,6 +146,50 @@ For example, an ad with 212 form opens and 31 leads has a completion rate of 15%
 ::: names
 :::
 
+## Launch and reporting
+
+::: tool mango
+best: Creating a LinkedIn campaign from approved text
+Punchy Mango is an AI agent for managing ads from ChatGPT, Claude or Cursor (now Grok Build). It covers LinkedIn and nine other platforms and can create images and videos.
+After you finalize the text, it can set up a lead campaign, add your ads and show who signed up. Each action needs approval, and campaigns are created paused. There's a significant limitation for this topic: forms created through Punchy Mango can't be filled in automatically from LinkedIn profiles. Build the form in Campaign Manager if completion rate is important. Reports also don't include a breakdown by job title.
+* **Lead campaigns:** set up text, creative and daily budget.
+* **Lead list:** displays people who submitted a LinkedIn form.
+* **Cost overview:** compares spend and results by ad.
++ **Writing and setup in one chat:** approved text doesn't have to be copied.
++ **Paused launch:** the account owner can review everything first.
+- **No autofill on its LinkedIn forms:** more typing can reduce submissions.
+- **No company list upload:** account-based campaigns need Campaign Manager.
+overall: Punchy Mango is suitable for smaller campaigns that lead to a website or use several platforms. For native lead forms, use LinkedIn's own editor.
+:::
+
+::: tool linkedinads
+best: Building campaigns and native lead forms
+LinkedIn Campaign Manager is the official platform for creating, targeting and measuring LinkedIn ads. There's no software fee in addition to ad spend.
+It's the best place to build the lead form, because its fields can use profile information. You can target by job title, seniority, industry, company and skills, and then review form opens and leads for each ad. AI suggestions help with alternative text, but they can remove the specific situation that makes an ad relevant. Check default settings such as Audience Expansion before publishing.
+* **Lead gen forms:** fill in available profile details.
+* **Professional targeting:** combines role, company and industry.
+* **Demographic reports:** show which job groups respond.
++ **Complete form options:** including hidden fields and custom questions.
++ **Direct data:** no additional provider is involved.
+- **Defaults need attention:** automatic expansion can weaken a small test.
+- **Leads require a process:** you have to connect a CRM or download them.
+overall: Every LinkedIn advertiser needs Campaign Manager, at least for forms and demographic reports. Other tools can shorten the work around it.
+:::
+
+::: tool linkedinplugin
+best: Asking questions about results in ChatGPT
+LinkedIn Ads is LinkedIn's official plugin for ChatGPT. It's in beta and gives read-only access to advertising data.
+Use it for step 7 to ask which ads produced leads, how costs changed or which campaign needs attention. Because it can't make changes, there's little risk in giving it to someone who only needs reports. It's limited to ChatGPT and doesn't assess whether a lead became a customer. Compare its answers with the qualified leads in your CRM before you decide which ad gets more budget.
+* **Campaign questions:** retrieves results in plain language.
+* **Period comparisons:** identifies changes in cost and leads.
+* **Read-only access:** prevents edits to the account.
++ **Official connection:** no additional reporting company is needed.
++ **Simple access to data:** useful for people who don't work in Campaign Manager.
+- **ChatGPT only:** other assistants aren't supported.
+- **No campaign management:** changes have to be made elsewhere.
+overall: The LinkedIn plugin is a safe reporting addition for ChatGPT users. It won't help with creating the ad or form.
+:::
+
 ## Research
 
 ::: tool linkedinadlibrary
@@ -232,50 +276,6 @@ Use the image to show the item a person will receive, such as the checklist or a
 - **Requires layout skills:** there's little guidance on ad design.
 - **No LinkedIn publishing:** you upload the file separately.
 overall: Figma suits teams that want a consistent set of images. If nobody designs regularly, use a simpler template tool.
-:::
-
-## Launch and reporting
-
-::: tool linkedinads
-best: Building campaigns and native lead forms
-LinkedIn Campaign Manager is the official platform for creating, targeting and measuring LinkedIn ads. There's no software fee in addition to ad spend.
-It's the best place to build the lead form, because its fields can use profile information. You can target by job title, seniority, industry, company and skills, and then review form opens and leads for each ad. AI suggestions help with alternative text, but they can remove the specific situation that makes an ad relevant. Check default settings such as Audience Expansion before publishing.
-* **Lead gen forms:** fill in available profile details.
-* **Professional targeting:** combines role, company and industry.
-* **Demographic reports:** show which job groups respond.
-+ **Complete form options:** including hidden fields and custom questions.
-+ **Direct data:** no additional provider is involved.
-- **Defaults need attention:** automatic expansion can weaken a small test.
-- **Leads require a process:** you have to connect a CRM or download them.
-overall: Every LinkedIn advertiser needs Campaign Manager, at least for forms and demographic reports. Other tools can shorten the work around it.
-:::
-
-::: tool mango
-best: Creating a LinkedIn campaign from approved text
-Punchy Mango is an AI agent for managing ads from ChatGPT, Claude or Cursor (now Grok Build). It covers LinkedIn and nine other platforms and can create images and videos.
-After you finalize the text, it can set up a lead campaign, add your ads and show who signed up. Each action needs approval, and campaigns are created paused. There's a significant limitation for this topic: forms created through Punchy Mango can't be filled in automatically from LinkedIn profiles. Build the form in Campaign Manager if completion rate is important. Reports also don't include a breakdown by job title.
-* **Lead campaigns:** set up text, creative and daily budget.
-* **Lead list:** displays people who submitted a LinkedIn form.
-* **Cost overview:** compares spend and results by ad.
-+ **Writing and setup in one chat:** approved text doesn't have to be copied.
-+ **Paused launch:** the account owner can review everything first.
-- **No autofill on its LinkedIn forms:** more typing can reduce submissions.
-- **No company list upload:** account-based campaigns need Campaign Manager.
-overall: Punchy Mango is suitable for smaller campaigns that lead to a website or use several platforms. For native lead forms, use LinkedIn's own editor.
-:::
-
-::: tool linkedinplugin
-best: Asking questions about results in ChatGPT
-LinkedIn Ads is LinkedIn's official plugin for ChatGPT. It's in beta and gives read-only access to advertising data.
-Use it for step 7 to ask which ads produced leads, how costs changed or which campaign needs attention. Because it can't make changes, there's little risk in giving it to someone who only needs reports. It's limited to ChatGPT and doesn't assess whether a lead became a customer. Compare its answers with the qualified leads in your CRM before you decide which ad gets more budget.
-* **Campaign questions:** retrieves results in plain language.
-* **Period comparisons:** identifies changes in cost and leads.
-* **Read-only access:** prevents edits to the account.
-+ **Official connection:** no additional reporting company is needed.
-+ **Simple access to data:** useful for people who don't work in Campaign Manager.
-- **ChatGPT only:** other assistants aren't supported.
-- **No campaign management:** changes have to be made elsewhere.
-overall: The LinkedIn plugin is a safe reporting addition for ChatGPT users. It won't help with creating the ad or form.
 :::
 
 ## Follow-up and qualification

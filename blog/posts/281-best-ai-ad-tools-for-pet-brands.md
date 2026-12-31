@@ -45,6 +45,7 @@ State rules for labels and ingredients apply as well. Ask a specialist to check 
 
 | Tool | Best for | Starting price | Part of the customer cycle |
 |---|---|---|---|
+| Punchy Mango | Managing several ad platforms | Free, then $29 a month | First order |
 | Claude | Review analysis and copy | Free, then $20 a month | Message |
 | PickFu | Testing packaging and images | $1 per response | Message |
 | Collabstr | Videos with real pets | 10% fee per hire | Creative |
@@ -52,11 +53,75 @@ State rules for labels and ingredients apply as well. Ask a specialist to check 
 | Meta Ads Manager | Reaching owners by interest and behavior | Ad spend only | First order |
 | TikTok Ads Manager | Products in action | Ad spend only | First order |
 | Amazon Ads | Shoppers who search for supplies | Ad spend only | First and repeat order |
-| Punchy Mango | Managing several ad platforms | Free, then $29 a month | First order |
 | KnoCommerce | Customer surveys | Free, then $19 a month | Feedback |
 | Yotpo | Photo reviews | $89 a month | Feedback |
 | Klaviyo | Refill reminders | Free, then $20 a month | Repeat order |
 | Recharge | Subscriptions | $149 a month plus fees | Repeat order |
+
+## Winning the first order
+
+The best platform depends on whether the product needs demonstration, discovery or an existing search.
+
+::: tool mango
+best: Small teams with ads on several platforms
+Punchy Mango connects Meta, TikTok, Amazon and seven other ad platforms to ChatGPT, Claude or Cursor (now Grok Build). It can check accounts, prepare changes and create ad images or videos.
+A pet brand can compare cost per purchase for different videos over the past 90 days and ask which ads spend without results. New Meta or TikTok campaigns can use your own creator clips. On Amazon, it can prepare a paused Sponsored Products campaign with keywords. All changes require approval. The important gap is repeat business: Punchy Mango doesn't read later store orders and can't upload a customer list to exclude or reach existing buyers.
+* **Account overview:** shows spend, results and cost per result in a chat.
+* **Campaign drafts:** prepares paused ads for several platforms.
+* **Creative production:** makes product images, short videos and voiceovers.
++ **One process for different platforms:** useful without a full-time media buyer.
++ **Free plan to begin with:** it includes one ad account and 15 monthly tasks.
++ **Spending protection:** daily limits can only be raised by you.
+- **No repeat order data:** combine it with Klaviyo or store reports.
+- **No product catalogs:** individual ads have to be created.
+- **AI animals need care:** use real clips to show a product in use.
+overall: Punchy Mango is practical for founders who run a few campaigns themselves. Larger brands with catalogs and customer audiences will need more advanced tools.
+:::
+
+::: tool metaads
+best: Reaching owners with a clear everyday problem
+Meta Ads Manager places ads on Facebook, Instagram, Messenger and Audience Network. It's suitable for pet food, accessories and services, and supports videos, images, catalogs and lead forms.
+Let the creative describe the target group. A video with an older small dog communicates more than a long list of interests, and it helps the right owners recognize themselves. Test three situations, such as the first reaction, everyday use and product size. Meta reports the purchase but doesn't show whether the pet accepted the product. Compare campaigns later by second order rate in your store.
+* **Video and image tests:** compares several situations in one campaign.
+* **Catalog ads:** promotes products according to interest and visits.
+* **Retargeting:** reaches people who viewed a product.
++ **Large audience:** includes owners of many types of animals.
++ **Suitable for modest tests:** daily budgets can be controlled.
++ **Strong use of customer content:** real videos fit the feed.
+- **Cheap clicks can mislead:** many people enjoy animal videos without needing the product.
+- **No repeat view by default:** later orders require store analysis.
+overall: Meta is a good first channel for pet brands selling through their own store. Judge it by customers who come back, not only by the first purchase.
+:::
+
+::: tool tiktokads
+best: Toys and products with an immediate visual effect
+TikTok Ads Manager promotes videos and existing posts on TikTok. It's most useful when the product creates a visible action, such as a cat playing with a toy or a dog using a feeding mat.
+Start with unpaid posts and record which scenes keep viewers interested. You can then promote a successful post as a Spark Ad. The minimum is $20 a day for an ad group and $50 for a campaign, so low-margin products need a short, focused test. Set the age limits for delivery and make sure the video explains who should buy the product. New sales campaigns created through outside tools use the automated Smart+ type from January 2027.
+* **Spark Ads:** promotes a post from your account or a creator.
+* **Smart+ campaigns:** automates audience and budget distribution.
+* **Comments:** reveals questions about use, age and size.
++ **Good demonstrations:** movement and reaction are easy to understand.
++ **Organic evidence:** posts can be tested before you pay.
+- **Frequent production:** new clips are needed regularly.
+- **Minimum budget:** it can be high compared with a $22 product.
+- **Weak fit for static products:** bags and supplies need another idea.
+overall: TikTok fits toys, grooming tools and training products. For standard food or litter, Meta or Amazon is often easier to test.
+:::
+
+::: tool amazonads
+best: Owners who are already shopping for food or supplies
+Amazon Ads lets sellers promote products in search results and on product pages. Sponsored Products use keywords, categories or competing products, and sellers pay when someone clicks.
+Pet supplies are often bought out of routine, so exact searches such as "soft treats for senior dogs" can be valuable. Include Amazon's selling and fulfillment fees in the calculation before you set a bid. A product that leaves $9 in your own store may leave much less on Amazon. Repeat orders can happen there, but you receive less customer information and can't build the same email relationship.
+* **Sponsored Products:** promotes individual listings.
+* **Search term reports:** shows which phrases lead to orders.
+* **Product targeting:** displays ads next to similar items.
++ **High purchase intent:** people are ready to buy a product.
++ **Existing trust:** delivery and returns are familiar.
++ **Clear keyword data:** useful for product titles and other ads.
+- **Lower margin:** fees and clicks apply to the same order.
+- **Limited customer relationship:** direct follow-up is restricted.
+overall: Amazon Ads suits established supplies with good reviews and enough margin. Use your own store if subscriptions and customer data are the main goal.
+:::
 
 ## Finding the right message
 
@@ -125,71 +190,6 @@ Use it for bags, bowls, beds and accessories. Create a plain main image, then sh
 - **Fur is difficult:** fine edges need manual correction.
 - **No proof of use:** real animal photos are still necessary.
 overall: Photoroom covers standard product images well. Combine it with creator videos to show how pets respond.
-:::
-
-## Winning the first order
-
-The best platform depends on whether the product needs demonstration, discovery or an existing search.
-
-::: tool metaads
-best: Reaching owners with a clear everyday problem
-Meta Ads Manager places ads on Facebook, Instagram, Messenger and Audience Network. It's suitable for pet food, accessories and services, and supports videos, images, catalogs and lead forms.
-Let the creative describe the target group. A video with an older small dog communicates more than a long list of interests, and it helps the right owners recognize themselves. Test three situations, such as the first reaction, everyday use and product size. Meta reports the purchase but doesn't show whether the pet accepted the product. Compare campaigns later by second order rate in your store.
-* **Video and image tests:** compares several situations in one campaign.
-* **Catalog ads:** promotes products according to interest and visits.
-* **Retargeting:** reaches people who viewed a product.
-+ **Large audience:** includes owners of many types of animals.
-+ **Suitable for modest tests:** daily budgets can be controlled.
-+ **Strong use of customer content:** real videos fit the feed.
-- **Cheap clicks can mislead:** many people enjoy animal videos without needing the product.
-- **No repeat view by default:** later orders require store analysis.
-overall: Meta is a good first channel for pet brands selling through their own store. Judge it by customers who come back, not only by the first purchase.
-:::
-
-::: tool tiktokads
-best: Toys and products with an immediate visual effect
-TikTok Ads Manager promotes videos and existing posts on TikTok. It's most useful when the product creates a visible action, such as a cat playing with a toy or a dog using a feeding mat.
-Start with unpaid posts and record which scenes keep viewers interested. You can then promote a successful post as a Spark Ad. The minimum is $20 a day for an ad group and $50 for a campaign, so low-margin products need a short, focused test. Set the age limits for delivery and make sure the video explains who should buy the product. New sales campaigns created through outside tools use the automated Smart+ type from January 2027.
-* **Spark Ads:** promotes a post from your account or a creator.
-* **Smart+ campaigns:** automates audience and budget distribution.
-* **Comments:** reveals questions about use, age and size.
-+ **Good demonstrations:** movement and reaction are easy to understand.
-+ **Organic evidence:** posts can be tested before you pay.
-- **Frequent production:** new clips are needed regularly.
-- **Minimum budget:** it can be high compared with a $22 product.
-- **Weak fit for static products:** bags and supplies need another idea.
-overall: TikTok fits toys, grooming tools and training products. For standard food or litter, Meta or Amazon is often easier to test.
-:::
-
-::: tool amazonads
-best: Owners who are already shopping for food or supplies
-Amazon Ads lets sellers promote products in search results and on product pages. Sponsored Products use keywords, categories or competing products, and sellers pay when someone clicks.
-Pet supplies are often bought out of routine, so exact searches such as "soft treats for senior dogs" can be valuable. Include Amazon's selling and fulfillment fees in the calculation before you set a bid. A product that leaves $9 in your own store may leave much less on Amazon. Repeat orders can happen there, but you receive less customer information and can't build the same email relationship.
-* **Sponsored Products:** promotes individual listings.
-* **Search term reports:** shows which phrases lead to orders.
-* **Product targeting:** displays ads next to similar items.
-+ **High purchase intent:** people are ready to buy a product.
-+ **Existing trust:** delivery and returns are familiar.
-+ **Clear keyword data:** useful for product titles and other ads.
-- **Lower margin:** fees and clicks apply to the same order.
-- **Limited customer relationship:** direct follow-up is restricted.
-overall: Amazon Ads suits established supplies with good reviews and enough margin. Use your own store if subscriptions and customer data are the main goal.
-:::
-
-::: tool mango
-best: Small teams with ads on several platforms
-Punchy Mango connects Meta, TikTok, Amazon and seven other ad platforms to ChatGPT, Claude or Cursor (now Grok Build). It can check accounts, prepare changes and create ad images or videos.
-A pet brand can compare cost per purchase for different videos over the past 90 days and ask which ads spend without results. New Meta or TikTok campaigns can use your own creator clips. On Amazon, it can prepare a paused Sponsored Products campaign with keywords. All changes require approval. The important gap is repeat business: Punchy Mango doesn't read later store orders and can't upload a customer list to exclude or reach existing buyers.
-* **Account overview:** shows spend, results and cost per result in a chat.
-* **Campaign drafts:** prepares paused ads for several platforms.
-* **Creative production:** makes product images, short videos and voiceovers.
-+ **One process for different platforms:** useful without a full-time media buyer.
-+ **Free plan to begin with:** it includes one ad account and 15 monthly tasks.
-+ **Spending protection:** daily limits can only be raised by you.
-- **No repeat order data:** combine it with Klaviyo or store reports.
-- **No product catalogs:** individual ads have to be created.
-- **AI animals need care:** use real clips to show a product in use.
-overall: Punchy Mango is practical for founders who run a few campaigns themselves. Larger brands with catalogs and customer audiences will need more advanced tools.
 :::
 
 ## Learning from the first use

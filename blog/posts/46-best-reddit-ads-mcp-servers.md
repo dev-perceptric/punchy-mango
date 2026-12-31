@@ -36,6 +36,7 @@ Reddit may introduce its own option. In a November 2026 interview, Reddit's chie
 
 | Server | Best for | Starting price | Creates campaigns | Suggests communities |
 |---|---|---|---|---|
+| Punchy Mango | Small tests on several platforms | Free, then $29 a month | Yes | No |
 | AdLoop | First Reddit campaigns | Free, then $39 a month | Yes | Yes |
 | Markifact | Audiences and campaign creation | $79 a month | Yes | Yes |
 | Pipeboard | Detailed account control | Free, then $29.90 a month | Yes | No |
@@ -43,13 +44,27 @@ Reddit may introduce its own option. In a November 2026 interview, Reddit's chie
 | AdKit | Writing and reviewing ads | $29 a month, billed yearly | Yes | Not specified |
 | Synter | Structured targeting tests | Free reads, then $20 a month | Yes | Not specified |
 | Ryze AI | Several client accounts | $89 a month | Yes | Not specified |
-| Punchy Mango | Small tests on several platforms | Free, then $29 a month | Yes | No |
 | PaidSync | Managing existing campaigns | Free, then $25 a month | No | No |
 | Porter Metrics | Free performance reports | Free, then $15 an account | No | No |
 | Two Minute Reports | Video and client reports | $97 a month | No | No |
 | MCP Server for Reddit Ads | Self-hosted access levels | Free | Yes | Not specified |
 
 ## Servers for planning and creating Reddit campaigns
+
+::: tool mango
+best: Testing Reddit with a small, controlled budget
+Punchy Mango is an AI ad agent for Reddit and nine other platforms. It works in ChatGPT, Claude and Cursor (now Grok Build) and is designed for small businesses and individual marketers.
+You can create a paused campaign for sales, leads, traffic or video views and generate an image or video in the same chat. Each campaign starts with one ad set and one ad. A daily limit applies to the whole ad account, beginning at $50, and only you can increase it on the website. Punchy Mango doesn't suggest communities, promote an existing post or show results by subreddit. Research your target communities first and use Reddit Ads Manager for detailed evaluation.
+* **Ad creation:** generates visuals and voice tracks at a price shown in advance.
+* **Campaign goals:** cover the most common business objectives.
+* **Tracking check:** identifies missing or inactive measurement.
++ **Controlled first test:** campaign creation doesn't start spending.
++ **Comparison with other channels:** useful for businesses already using Meta or TikTok.
++ **Free plan:** one ad account and 15 tasks are included.
+- **No community report:** an important Reddit function is missing.
+- **No customer lists or A/B tests:** advanced campaigns need another service.
+overall: Punchy Mango is an option for a simple Reddit test next to other ad platforms. If Reddit is a main channel, choose AdLoop, Markifact or Pipeboard.
+:::
 
 ::: tool adloop
 best: Choosing communities and checking tracking before launch
@@ -157,21 +172,6 @@ Reddit reports can be separated by community, placement, interest and country. A
 - **No new Reddit posts:** requires an existing post for an ad.
 - **Short trial:** you have seven days to evaluate it.
 overall: Ryze AI is suitable for agencies with several Reddit clients. One brand can receive similar reports from a free service.
-:::
-
-::: tool mango
-best: Testing Reddit with a small, controlled budget
-Punchy Mango is an AI ad agent for Reddit and nine other platforms. It works in ChatGPT, Claude and Cursor (now Grok Build) and is designed for small businesses and individual marketers.
-You can create a paused campaign for sales, leads, traffic or video views and generate an image or video in the same chat. Each campaign starts with one ad set and one ad. A daily limit applies to the whole ad account, beginning at $50, and only you can increase it on the website. Punchy Mango doesn't suggest communities, promote an existing post or show results by subreddit. Research your target communities first and use Reddit Ads Manager for detailed evaluation.
-* **Ad creation:** generates visuals and voice tracks at a price shown in advance.
-* **Campaign goals:** cover the most common business objectives.
-* **Tracking check:** identifies missing or inactive measurement.
-+ **Controlled first test:** campaign creation doesn't start spending.
-+ **Comparison with other channels:** useful for businesses already using Meta or TikTok.
-+ **Free plan:** one ad account and 15 tasks are included.
-- **No community report:** an important Reddit function is missing.
-- **No customer lists or A/B tests:** advanced campaigns need another service.
-overall: Punchy Mango is an option for a simple Reddit test next to other ad platforms. If Reddit is a main channel, choose AdLoop, Markifact or Pipeboard.
 :::
 
 ## Servers for account management and reports

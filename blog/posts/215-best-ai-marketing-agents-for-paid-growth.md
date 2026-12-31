@@ -49,11 +49,11 @@ This is an example calculation. In your own account, include cancellations and c
 
 | Agent | Main task | Starting price | Changes to campaigns |
 |---|---|---|---|
+| Punchy Mango | Campaign creation | Free, Plus $29 a month | With approval |
 | Okara | Strategy and research | $1 trial, then $129 a month | Launches with approval |
 | HYPD | Market and account analysis | Free, $19.99 a month | Read-only by default |
 | Sprites | Planning and execution | $1 trial, then $29 to $99 a month | With approval |
 | Opus Growth | Search and channel planning | $49 a month | After a preview |
-| Punchy Mango | Campaign creation | Free, Plus $29 a month | With approval |
 | Synter | Expansion to more channels | Free reading, $20 a month | On paid plans |
 | Lindy | General daily monitoring | $50 credit, then $49.99 per user | By permission |
 | n8n | Custom workflows | $20 a month billed yearly | You define it |
@@ -61,6 +61,38 @@ This is an example calculation. In your own account, include cancellations and c
 | NotFair | Evaluation of changes | Free, $99 a month | With approval |
 | GoMarble | Performance explanations | $139 a month | From $399 a month |
 | Hawky | Creative analysis | On request | On the highest level |
+
+## Agents for creating campaigns
+
+::: tool mango
+best: Turning one test plan into campaigns on several platforms
+Punchy Mango is an app for ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and combines campaign creation with images, video, voiceovers and performance checks.
+In the growth process, it is strongest between the plan and launch. You can define two messages, budgets and channels in one request. The app prepares the ads and creates paused campaigns after approval. A formal A/B test isn't available, so you need separate campaigns with comparable budgets. Reports cover 90 days and don't include age or region breakdowns. The subscription remains at the selected price when ad spend increases.
+* **Multi-platform setup:** transfers one brief to different channels.
+* **AI creative models:** produce visuals and audio with costs shown beforehand.
+* **Budget protection:** applies a daily limit that the AI can't raise.
++ **Short path from idea to draft:** campaign and creative are prepared together.
++ **Clear responsibility:** a person approves publication and later changes.
++ **Free access for one account:** a first test doesn't require a plan.
+- **No split-test function:** comparisons need manual planning.
+- **Limited historical analysis:** older learning must be documented elsewhere.
+overall: Punchy Mango is a good fit for small teams that take too long to launch tests. Combine it with a separate learning log or NotFair for long-term evaluation.
+:::
+
+::: tool synter
+best: Testing channels beyond the largest ad platforms
+Synter is an AI media buying platform for marketers and technical teams. It connects with more than 30 advertising platforms, including connected TV and retail media.
+It becomes useful when additional spend on Google and Meta brings diminishing returns. Teams can compare other channels, draft a media plan and track results through one connection. The open-source server reads reports and prepares drafts for free. Solo costs $20 a month for one person, and additional usage is charged separately. Check the supported functions for each platform, because a connection doesn't always include full campaign creation.
+* **Large platform range:** covers search, social, TV and specialized networks.
+* **Media planning:** proposes budgets for different channels.
+* **CRM connections:** relate campaigns to deals and customers.
++ **Good for expansion:** new channels can be compared in the same system.
++ **Free reading functions:** teams can inspect data before they subscribe.
++ **Technical flexibility:** app, API and command line are available.
+- **Usage costs in addition to the plan:** estimate a normal month before you commit.
+- **More complex for beginners:** installation and platform functions require understanding.
+overall: Synter fits growth teams that have reached the limits of their main channels. A company with one small Meta campaign should choose a simpler product.
+:::
 
 ## Agents for research and strategy
 
@@ -124,38 +156,6 @@ This combination helps you decide whether a search term should receive more ad b
 - **No creative production:** social campaigns need another tool.
 - **No permanent free plan:** occasional use requires a subscription.
 overall: Opus Growth is the best option in this list for connecting Google Ads and search optimization. It has less value for brands that grow mainly through video ads.
-:::
-
-## Agents for creating campaigns
-
-::: tool mango
-best: Turning one test plan into campaigns on several platforms
-Punchy Mango is an app for ChatGPT, Claude and Cursor (now Grok Build). It connects ten ad platforms and combines campaign creation with images, video, voiceovers and performance checks.
-In the growth process, it is strongest between the plan and launch. You can define two messages, budgets and channels in one request. The app prepares the ads and creates paused campaigns after approval. A formal A/B test isn't available, so you need separate campaigns with comparable budgets. Reports cover 90 days and don't include age or region breakdowns. The subscription remains at the selected price when ad spend increases.
-* **Multi-platform setup:** transfers one brief to different channels.
-* **AI creative models:** produce visuals and audio with costs shown beforehand.
-* **Budget protection:** applies a daily limit that the AI can't raise.
-+ **Short path from idea to draft:** campaign and creative are prepared together.
-+ **Clear responsibility:** a person approves publication and later changes.
-+ **Free access for one account:** a first test doesn't require a plan.
-- **No split-test function:** comparisons need manual planning.
-- **Limited historical analysis:** older learning must be documented elsewhere.
-overall: Punchy Mango is a good fit for small teams that take too long to launch tests. Combine it with a separate learning log or NotFair for long-term evaluation.
-:::
-
-::: tool synter
-best: Testing channels beyond the largest ad platforms
-Synter is an AI media buying platform for marketers and technical teams. It connects with more than 30 advertising platforms, including connected TV and retail media.
-It becomes useful when additional spend on Google and Meta brings diminishing returns. Teams can compare other channels, draft a media plan and track results through one connection. The open-source server reads reports and prepares drafts for free. Solo costs $20 a month for one person, and additional usage is charged separately. Check the supported functions for each platform, because a connection doesn't always include full campaign creation.
-* **Large platform range:** covers search, social, TV and specialized networks.
-* **Media planning:** proposes budgets for different channels.
-* **CRM connections:** relate campaigns to deals and customers.
-+ **Good for expansion:** new channels can be compared in the same system.
-+ **Free reading functions:** teams can inspect data before they subscribe.
-+ **Technical flexibility:** app, API and command line are available.
-- **Usage costs in addition to the plan:** estimate a normal month before you commit.
-- **More complex for beginners:** installation and platform functions require understanding.
-overall: Synter fits growth teams that have reached the limits of their main channels. A company with one small Meta campaign should choose a simpler product.
 :::
 
 ## Agents for monitoring

@@ -39,11 +39,11 @@ Before you use a tool, check your own bar's rules on testimonials, past results,
 |---|---|---|---|
 | Claude | Drafting and reviewing copy | Free plan, Pro $20/month | No |
 | LinkedIn Ads | Business law | No platform fee | Through ads and forms |
+| Punchy Mango | Campaign questions and drafts | Free plan, paid from $29/month | Through approved ads |
 | Local Services Ads | Local inquiries | Pay per lead | Through profile and calls |
 | Google Ads | Specific legal problems | No platform fee | Through ads |
 | Karooya | Excluding unsuitable searches | $300 for 6 months | No |
 | ClickCease | Checking invalid clicks | $149/month | No |
-| Punchy Mango | Campaign questions and drafts | Free plan, paid from $29/month | Through approved ads |
 | CallRail | Call sources | $55/month | Optional AI answering |
 | Lead Docket | High inquiry volume | Custom | Intake forms and messages |
 | Lawmatics | Automated client intake | Custom | Messages and booking |
@@ -81,6 +81,21 @@ overall: LinkedIn is worth considering when one business client has a high long-
 :::
 
 ## Paid search and campaign control
+
+::: tool mango
+best: Reviewing campaigns without learning several ad managers
+Punchy Mango lets you ask questions about ad accounts and prepare changes through ChatGPT, Claude or Cursor (now Grok Build). It covers Google, Meta, LinkedIn, Microsoft and six other platforms.
+An office manager could ask for rejected ads, broken links or cost per lead for the past 30 days. The firm can review a new draft before anything is published. For local legal services, note an important limit: the tool targets whole countries, so set your city, county or state in Google or Meta before activating a paused campaign. Punchy Mango also has no search term reports or negative keywords. Use it together with Google Ads for these tasks.
+* **Results on request:** compares spend and leads for up to 90 days.
+* **Ad drafts:** prepares text and images for review.
+* **Error checks:** identifies rejected ads, links and tracking problems.
++ **Clear approval process:** each change requires confirmation.
++ **Fixed price:** Plus costs $29 a month for three ad accounts.
+- **No local targeting:** the location has to be corrected in the ad platform.
+- **No search term management:** a weakness for expensive legal keywords.
+- **No bar compliance check:** state rules must be reviewed separately.
+overall: Punchy Mango can help small firms understand results and prepare drafts. It isn't suitable as the only tool for local search campaigns.
+:::
 
 ::: tool localservices
 best: Local legal inquiries with little ad copy
@@ -136,21 +151,6 @@ Legal advertising is a possible use because individual clicks can be costly. Goo
 - **Savings are estimates:** a blocked visit doesn't prove a prevented charge.
 - **Less useful for pay-per-lead ads:** Local Services Ads follow another model.
 overall: ClickCease is an option for firms with high click prices and signs of invalid traffic. Correct keywords and locations before you add it.
-:::
-
-::: tool mango
-best: Reviewing campaigns without learning several ad managers
-Punchy Mango lets you ask questions about ad accounts and prepare changes through ChatGPT, Claude or Cursor (now Grok Build). It covers Google, Meta, LinkedIn, Microsoft and six other platforms.
-An office manager could ask for rejected ads, broken links or cost per lead for the past 30 days. The firm can review a new draft before anything is published. For local legal services, note an important limit: the tool targets whole countries, so set your city, county or state in Google or Meta before activating a paused campaign. Punchy Mango also has no search term reports or negative keywords. Use it together with Google Ads for these tasks.
-* **Results on request:** compares spend and leads for up to 90 days.
-* **Ad drafts:** prepares text and images for review.
-* **Error checks:** identifies rejected ads, links and tracking problems.
-+ **Clear approval process:** each change requires confirmation.
-+ **Fixed price:** Plus costs $29 a month for three ad accounts.
-- **No local targeting:** the location has to be corrected in the ad platform.
-- **No search term management:** a weakness for expensive legal keywords.
-- **No bar compliance check:** state rules must be reviewed separately.
-overall: Punchy Mango can help small firms understand results and prepare drafts. It isn't suitable as the only tool for local search campaigns.
 :::
 
 ## Connecting inquiries with new clients

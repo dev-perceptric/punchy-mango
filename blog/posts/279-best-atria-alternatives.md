@@ -60,6 +60,7 @@ The unlimited ad library starts with Core. If research is your reason for choosi
 
 | Tool | Best for | Starting price | Step it replaces |
 |---|---|---|---|
+| Punchy Mango | Creatives and campaigns through a chat | Free, then $29 a month | Production and launch |
 | Meta Ad Library | Checking current ads | Free | Research |
 | LinkedIn Ad Library | B2B research | Free | Research |
 | GetHookd | Affordable Meta research | $29 a month | Research and image ads |
@@ -70,9 +71,60 @@ The unlimited ad library starts with Core. If research is your reason for choosi
 | AdMakeAI | Ads based on proven formats | Free, then $39 a month | Production |
 | AdCreative.ai | Many product creatives | $39 a month | Production |
 | Pencil | Low-cost production and publishing | $14 a month | Production and launch |
-| Punchy Mango | Creatives and campaigns through a chat | Free, then $29 a month | Production and launch |
 | AdStellar | Automated Meta campaigns | $500 a month | Production, analysis and launch |
 | AdManage | High-volume launches | $249.99 a month | Launch |
+
+## For launching and managing campaigns
+
+These alternatives take finished creative into an ad account. They differ mainly in volume and automation.
+
+::: tool mango
+best: Small teams that want to create and launch through a chat
+Punchy Mango is an AI agent for ads inside ChatGPT, Claude and Cursor (now Grok Build). It can generate images, video and voice, prepare campaigns on ten platforms and check the results.
+It replaces the last steps of Atria, not the research. You describe or upload an idea, approve the cost of an image or video and ask for a campaign. The campaign is created paused, with one ad set and one ad, and waits for your approval. That works for a few carefully chosen ads but is slow for a weekly batch of 100. Unlike Atria, it can also launch to platforms such as Pinterest, Reddit, LinkedIn and Google Search.
+* **29 AI models:** covers images, video, voice, music and sound.
+* **Campaign preparation:** creates paused ads with copy, link and budget.
+* **Account check:** finds rejected ads, broken links and wasted spend.
++ **Creative and launch together:** no export between two products.
++ **Free plan:** includes one ad account and 15 tasks a month.
++ **Spending control:** each account has a daily limit that only you can raise.
+- **No ad library:** competitor research has to be done elsewhere.
+- **No creative analytics:** hook rates and video drop-off aren't available.
+- **Not made for bulk launches:** ads are added one at a time.
+overall: Punchy Mango fits small teams that already have an idea and need to turn it into a campaign. Use a library alongside it, or stay with Atria for research.
+:::
+
+::: tool adstellar
+best: Meta advertisers that want an agent to run the process
+AdStellar analyzes a Meta account, creates images, videos and avatar ads, builds campaigns and manages budgets. It can be used in its app or through Slack.
+Where Atria supports a creative team, AdStellar takes over more of the work. It ranks past creatives, headlines and audiences, combines strong elements and explains the proposed campaign. After launch, the agent can pause weak ads and increase budgets for better ones. Define how much it may change and review its choices, particularly at the beginning. The price starts at $500 a month and includes 250,000 AI credits, unlimited seats and ad accounts.
+* **Campaign builder:** uses historical results to assemble a Meta campaign.
+* **UGC-style videos:** offers more than 50 AI avatars.
+* **Ongoing optimization:** monitors performance and moves budget.
++ **Complete process:** covers analysis, production, launch and management.
++ **Transparent choices:** shows the reason for each recommendation.
++ **No seat fees:** suitable for a larger team.
+- **High fixed cost:** small ad budgets can't absorb it easily.
+- **Needs history:** a new account offers little data to learn from.
+- **Meta launches:** it isn't a general multi-platform campaign tool.
+overall: AdStellar suits established Meta advertisers that want to delegate routine work. Atria offers more control over research and creative direction at a lower price.
+:::
+
+::: tool admanage
+best: Launching large batches across many ad platforms
+AdManage is a bulk launching platform for performance teams and agencies. It supports 15 ad platforms and imports assets from Google Drive, Dropbox, Canva, Figma and other sources.
+It addresses the 25-ad limit on Atria Core and the restriction to Meta. You load a folder, apply names, links and copy, preview the ads and publish them together. The plans include reports, a comment inbox, AI image credits and AdScan.ai, a library with more than 15 million competitor ads. Essential costs $249.99 a month for one ad account and two seats, with unlimited launches. Extra accounts cost $129.99 each.
+* **Bulk launch:** creates many ads from files or a spreadsheet.
+* **Naming rules:** keeps campaigns and creative reports consistent.
+* **Ad library:** gives access to competitor ads through AdScan.ai.
++ **Unlimited launches:** testing volume doesn't change the price.
++ **Broad platform support:** covers Meta, TikTok, Google, Snapchat and more.
++ **Files from existing tools:** no manual download is needed.
+- **Expensive for low volume:** a few ads can be uploaded by hand.
+- **Price per account:** agencies need to calculate additional costs.
+- **Less guidance on ideas:** production is the main focus.
+overall: AdManage is the best option when launch work limits how many ads you can test. It isn't necessary for a business that publishes a handful each month.
+:::
 
 ## For researching ads
 
@@ -246,58 +298,6 @@ Core costs $14 a month and includes 50 generations and one workspace. Growth pro
 - **Output ownership:** the license may not suit logos or packaging.
 - **No large ad library:** bring your own idea or brief.
 overall: Pencil offers good value if you know what you want to create. Read the terms first if your company or client requires full ownership.
-:::
-
-## For launching and managing campaigns
-
-These alternatives take finished creative into an ad account. They differ mainly in volume and automation.
-
-::: tool mango
-best: Small teams that want to create and launch through a chat
-Punchy Mango is an AI agent for ads inside ChatGPT, Claude and Cursor (now Grok Build). It can generate images, video and voice, prepare campaigns on ten platforms and check the results.
-It replaces the last steps of Atria, not the research. You describe or upload an idea, approve the cost of an image or video and ask for a campaign. The campaign is created paused, with one ad set and one ad, and waits for your approval. That works for a few carefully chosen ads but is slow for a weekly batch of 100. Unlike Atria, it can also launch to platforms such as Pinterest, Reddit, LinkedIn and Google Search.
-* **29 AI models:** covers images, video, voice, music and sound.
-* **Campaign preparation:** creates paused ads with copy, link and budget.
-* **Account check:** finds rejected ads, broken links and wasted spend.
-+ **Creative and launch together:** no export between two products.
-+ **Free plan:** includes one ad account and 15 tasks a month.
-+ **Spending control:** each account has a daily limit that only you can raise.
-- **No ad library:** competitor research has to be done elsewhere.
-- **No creative analytics:** hook rates and video drop-off aren't available.
-- **Not made for bulk launches:** ads are added one at a time.
-overall: Punchy Mango fits small teams that already have an idea and need to turn it into a campaign. Use a library alongside it, or stay with Atria for research.
-:::
-
-::: tool adstellar
-best: Meta advertisers that want an agent to run the process
-AdStellar analyzes a Meta account, creates images, videos and avatar ads, builds campaigns and manages budgets. It can be used in its app or through Slack.
-Where Atria supports a creative team, AdStellar takes over more of the work. It ranks past creatives, headlines and audiences, combines strong elements and explains the proposed campaign. After launch, the agent can pause weak ads and increase budgets for better ones. Define how much it may change and review its choices, particularly at the beginning. The price starts at $500 a month and includes 250,000 AI credits, unlimited seats and ad accounts.
-* **Campaign builder:** uses historical results to assemble a Meta campaign.
-* **UGC-style videos:** offers more than 50 AI avatars.
-* **Ongoing optimization:** monitors performance and moves budget.
-+ **Complete process:** covers analysis, production, launch and management.
-+ **Transparent choices:** shows the reason for each recommendation.
-+ **No seat fees:** suitable for a larger team.
-- **High fixed cost:** small ad budgets can't absorb it easily.
-- **Needs history:** a new account offers little data to learn from.
-- **Meta launches:** it isn't a general multi-platform campaign tool.
-overall: AdStellar suits established Meta advertisers that want to delegate routine work. Atria offers more control over research and creative direction at a lower price.
-:::
-
-::: tool admanage
-best: Launching large batches across many ad platforms
-AdManage is a bulk launching platform for performance teams and agencies. It supports 15 ad platforms and imports assets from Google Drive, Dropbox, Canva, Figma and other sources.
-It addresses the 25-ad limit on Atria Core and the restriction to Meta. You load a folder, apply names, links and copy, preview the ads and publish them together. The plans include reports, a comment inbox, AI image credits and AdScan.ai, a library with more than 15 million competitor ads. Essential costs $249.99 a month for one ad account and two seats, with unlimited launches. Extra accounts cost $129.99 each.
-* **Bulk launch:** creates many ads from files or a spreadsheet.
-* **Naming rules:** keeps campaigns and creative reports consistent.
-* **Ad library:** gives access to competitor ads through AdScan.ai.
-+ **Unlimited launches:** testing volume doesn't change the price.
-+ **Broad platform support:** covers Meta, TikTok, Google, Snapchat and more.
-+ **Files from existing tools:** no manual download is needed.
-- **Expensive for low volume:** a few ads can be uploaded by hand.
-- **Price per account:** agencies need to calculate additional costs.
-- **Less guidance on ideas:** production is the main focus.
-overall: AdManage is the best option when launch work limits how many ads you can test. It isn't necessary for a business that publishes a handful each month.
 :::
 
 ## Which Atria alternative should you choose?

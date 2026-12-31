@@ -145,6 +145,7 @@ The reviews are based on what each company publishes about its LinkedIn features
 
 | Tool | Best for on LinkedIn | Creates campaigns | Shows individual leads |
 |---|---|---|---|
+| Punchy Mango | Small teams that need ads made | Yes, paused | Yes |
 | Ryze AI | Reviewing form responses | Yes | Yes |
 | Opus Growth | Planning audiences and bids | Yes, as drafts | Yes |
 | PaidSync | Conservative campaign settings | Yes, as drafts | No, totals only |
@@ -156,7 +157,24 @@ The reviews are based on what each company publishes about its LinkedIn features
 | AdKit | Reviewing exclusions | Yes, as drafts | Not stated |
 | Supermetrics | Linking spend to deals | If enabled | Through your CRM |
 | Swydo | Client reporting | No | Not stated |
-| Punchy Mango | Small teams that need ads made | Yes, paused | Yes |
+
+## A tool for LinkedIn alongside other channels
+
+::: tool mango
+best: Small companies testing LinkedIn next to Google or Meta
+Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It connects LinkedIn and nine other ad platforms and can also produce images, videos and voiceovers for ads.
+For LinkedIn, it creates campaigns for leads, sales, traffic or video views with one ad set and one ad. They're always paused, and further ads are added one at a time. It can build a lead form and show who submitted it, but members have to type their details because these forms don't prefill them. Daily spending is limited to $50 per ad account until you raise the limit on the website, which is worth doing in advance given LinkedIn's costs.
+* **Campaign and lead form setup:** creates both from one conversation.
+* **Account check:** finds rejected ads, broken links and tracking problems.
+* **Cross-platform results:** compares cost per result with your other channels.
++ **Approval for every change:** nothing is sent to LinkedIn without your confirmation.
++ **Creative included:** useful for teams without a designer.
++ **Free plan:** one ad account and 15 tasks a month.
+- **No company or customer lists:** this excludes most account-based marketing.
+- **No job title reports:** demographic analysis stays in Campaign Manager.
+- **Forms without prefill:** completion rates may be lower than with LinkedIn's standard forms.
+overall: Punchy Mango is suitable for a first LinkedIn test by a small team that also advertises elsewhere. It isn't the right tool for account-based campaigns or detailed audience analysis.
+:::
 
 ## Tools for lead generation
 
@@ -330,24 +348,6 @@ You can ask which job functions produced the lowest cost per lead or how many pe
 - **Read-only:** campaigns can't be created or paused.
 - **Reports cost extra:** Connect alone doesn't include branded reports.
 overall: Swydo is a sensible choice for account managers whose main task is reporting. Teams that want to act on the results need a second tool.
-:::
-
-## A tool for LinkedIn alongside other channels
-
-::: tool mango
-best: Small companies testing LinkedIn next to Google or Meta
-Punchy Mango is an AI agent for paid ads that works in ChatGPT, Claude and Cursor (now Grok Build). It connects LinkedIn and nine other ad platforms and can also produce images, videos and voiceovers for ads.
-For LinkedIn, it creates campaigns for leads, sales, traffic or video views with one ad set and one ad. They're always paused, and further ads are added one at a time. It can build a lead form and show who submitted it, but members have to type their details because these forms don't prefill them. Daily spending is limited to $50 per ad account until you raise the limit on the website, which is worth doing in advance given LinkedIn's costs.
-* **Campaign and lead form setup:** creates both from one conversation.
-* **Account check:** finds rejected ads, broken links and tracking problems.
-* **Cross-platform results:** compares cost per result with your other channels.
-+ **Approval for every change:** nothing is sent to LinkedIn without your confirmation.
-+ **Creative included:** useful for teams without a designer.
-+ **Free plan:** one ad account and 15 tasks a month.
-- **No company or customer lists:** this excludes most account-based marketing.
-- **No job title reports:** demographic analysis stays in Campaign Manager.
-- **Forms without prefill:** completion rates may be lower than with LinkedIn's standard forms.
-overall: Punchy Mango is suitable for a first LinkedIn test by a small team that also advertises elsewhere. It isn't the right tool for account-based campaigns or detailed audience analysis.
 :::
 
 ## How to choose a LinkedIn Ads connection

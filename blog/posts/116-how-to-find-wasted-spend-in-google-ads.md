@@ -158,18 +158,68 @@ No tool can identify waste without a correct target. Use the same review limit w
 
 | Tool | Main task | Starting price | Applies changes |
 |---|---|---|---|
+| Punchy Mango | Campaign waste across platforms | Free, then $29 a month | With approval |
 | Karooya | Search term patterns | $300 for 6 months | Yes |
 | AdLoop | Safe negatives and tracking | Free, then $39 a month | With approval |
 | groas | Individual cleanup tasks | $10 for 100 credits | Yes |
 | TrueClicks | Full account checks | Free up to $50,000 in spend | Selected fixes |
 | SEISO | Annual audit report | Free | No |
 | Opteo | Continuous recommendations | $129 a month | Yes |
-| Punchy Mango | Campaign waste across platforms | Free, then $29 a month | With approval |
 | NotFair | Changes and later comparison | Free, then $99 a month | With approval |
 | PaidSync | Weekly account questions | Free, then $25 a month | With approval |
 | Google Ads | Complete manual review | Free | Yes |
 | Google Ads Editor | Publishing long negative lists | Free | Yes |
 | ClickCease | Bots and repeated clicks | $149 a month | Blocks visitors |
+
+## Tools for analysis and corrections in an AI assistant
+
+These options combine account data with questions in normal language. Always include the target and review limit.
+
+::: tool mango
+best: Comparing unproductive campaigns across advertising platforms
+Punchy Mango brings campaign results from Google, Meta and eight other platforms into an AI conversation. It works in ChatGPT, Claude and Cursor (now Grok Build) and is designed for small teams without a separate reporting system.
+It finds campaigns and ads that spend without results, broken links, rejected ads and conversion problems over up to 90 days. It can prepare a correction and waits for approval. For this guide, its scope is limited: search terms, matched locations and negative keywords aren't available. It's more useful for deciding whether Google or another platform requires attention first.
+* **Cross-platform review:** compares spend and results by campaign.
+* **Technical checks:** cover links, ad status and tracking.
+* **Confirmed corrections:** display the proposed change first.
++ **Ten ad networks:** shows waste outside Google as well.
++ **Free entry plan:** includes one account and 15 tasks a month.
++ **Simple questions:** no report configuration is needed.
+- **No search term analysis:** steps 2 and 5 require another tool.
+- **No location or network breakdown:** use Google Ads for these reports.
+- **No automatic monitoring:** you must request each check.
+overall: Punchy Mango is suitable for a quick overview of several ad platforms. For a detailed Google Search review, choose AdLoop, Karooya or TrueClicks.
+:::
+
+::: tool notfair
+best: Measuring whether removed waste improved the account
+NotFair connects AI agents to Google Ads and other ad platforms. It can read search terms and keyword data, prepare edits and execute approved changes. The product is particularly detailed for Google.
+Its most relevant function here is the comparison after a correction. It records the original performance and can show how results developed later. This prevents you from assuming that every added negative was beneficial. New users have seven unlimited days, followed by 300 free operations a month for two accounts. A first cleanup can therefore be completed during the introductory period.
+* **Query analysis:** finds loose matches and unproductive terms.
+* **Impact tracking:** compares the periods before and after a change.
+* **Undo:** restores supported Google Ads settings.
++ **Measurement after cleanup:** shows whether efficiency improved.
++ **Useful introductory period:** no payment card is required.
++ **Direct implementation:** negatives and keyword edits are supported.
+- **Results need context:** season and demand can affect the comparison.
+- **Expensive next plan:** Growth costs $99 a month.
+overall: NotFair is a strong option for Google advertisers who want to evaluate their changes. Beginners may prefer the predefined checks in TrueClicks.
+:::
+
+::: tool paidsync
+best: Small weekly reviews across ads and website data
+PaidSync connects AI assistants with ad platforms, Google Analytics, Search Console and Tag Manager. It can audit an account, estimate the financial effect of issues and prepare changes for confirmation.
+The website data is useful for unclear findings in step 5. You can compare paid traffic with page behavior and check whether the problem occurs before or after the click. The free plan includes 30 tasks each month and one brand, which is enough for short weekly questions. Plus includes 150 tasks for $25. A complete audit with many separate queries may exceed the free limit.
+* **Cost ranking:** orders problems by estimated effect.
+* **Analytics connection:** adds website behavior.
+* **Undo:** reverses supported account changes.
++ **Analysis beyond Google Ads:** helps evaluate landing pages.
++ **Affordable paid level:** suitable for one advertiser.
++ **Clear confirmations:** each proposed change is displayed.
+- **Limited free tasks:** detailed investigations need planning.
+- **More connections:** useful results require access to analytics.
+overall: PaidSync fits advertisers who want to examine ads and website results together. If you only need search term patterns, Karooya is more specialized.
+:::
 
 ## Tools for search terms and negative keywords
 
@@ -269,56 +319,6 @@ The recommendations include irrelevant searches, inefficient locations, devices 
 - **High cost for small accounts:** no permanent free plan is available.
 - **Context is limited:** you must check promotions and business exceptions.
 overall: Opteo is worthwhile for active accounts with frequent changes. It isn't economical for a campaign with a few hundred dollars in monthly spend.
-:::
-
-## Tools for analysis and corrections in an AI assistant
-
-These options combine account data with questions in normal language. Always include the target and review limit.
-
-::: tool mango
-best: Comparing unproductive campaigns across advertising platforms
-Punchy Mango brings campaign results from Google, Meta and eight other platforms into an AI conversation. It works in ChatGPT, Claude and Cursor (now Grok Build) and is designed for small teams without a separate reporting system.
-It finds campaigns and ads that spend without results, broken links, rejected ads and conversion problems over up to 90 days. It can prepare a correction and waits for approval. For this guide, its scope is limited: search terms, matched locations and negative keywords aren't available. It's more useful for deciding whether Google or another platform requires attention first.
-* **Cross-platform review:** compares spend and results by campaign.
-* **Technical checks:** cover links, ad status and tracking.
-* **Confirmed corrections:** display the proposed change first.
-+ **Ten ad networks:** shows waste outside Google as well.
-+ **Free entry plan:** includes one account and 15 tasks a month.
-+ **Simple questions:** no report configuration is needed.
-- **No search term analysis:** steps 2 and 5 require another tool.
-- **No location or network breakdown:** use Google Ads for these reports.
-- **No automatic monitoring:** you must request each check.
-overall: Punchy Mango is suitable for a quick overview of several ad platforms. For a detailed Google Search review, choose AdLoop, Karooya or TrueClicks.
-:::
-
-::: tool notfair
-best: Measuring whether removed waste improved the account
-NotFair connects AI agents to Google Ads and other ad platforms. It can read search terms and keyword data, prepare edits and execute approved changes. The product is particularly detailed for Google.
-Its most relevant function here is the comparison after a correction. It records the original performance and can show how results developed later. This prevents you from assuming that every added negative was beneficial. New users have seven unlimited days, followed by 300 free operations a month for two accounts. A first cleanup can therefore be completed during the introductory period.
-* **Query analysis:** finds loose matches and unproductive terms.
-* **Impact tracking:** compares the periods before and after a change.
-* **Undo:** restores supported Google Ads settings.
-+ **Measurement after cleanup:** shows whether efficiency improved.
-+ **Useful introductory period:** no payment card is required.
-+ **Direct implementation:** negatives and keyword edits are supported.
-- **Results need context:** season and demand can affect the comparison.
-- **Expensive next plan:** Growth costs $99 a month.
-overall: NotFair is a strong option for Google advertisers who want to evaluate their changes. Beginners may prefer the predefined checks in TrueClicks.
-:::
-
-::: tool paidsync
-best: Small weekly reviews across ads and website data
-PaidSync connects AI assistants with ad platforms, Google Analytics, Search Console and Tag Manager. It can audit an account, estimate the financial effect of issues and prepare changes for confirmation.
-The website data is useful for unclear findings in step 5. You can compare paid traffic with page behavior and check whether the problem occurs before or after the click. The free plan includes 30 tasks each month and one brand, which is enough for short weekly questions. Plus includes 150 tasks for $25. A complete audit with many separate queries may exceed the free limit.
-* **Cost ranking:** orders problems by estimated effect.
-* **Analytics connection:** adds website behavior.
-* **Undo:** reverses supported account changes.
-+ **Analysis beyond Google Ads:** helps evaluate landing pages.
-+ **Affordable paid level:** suitable for one advertiser.
-+ **Clear confirmations:** each proposed change is displayed.
-- **Limited free tasks:** detailed investigations need planning.
-- **More connections:** useful results require access to analytics.
-overall: PaidSync fits advertisers who want to examine ads and website results together. If you only need search term patterns, Karooya is more specialized.
 :::
 
 ## Tools for manual work and invalid clicks

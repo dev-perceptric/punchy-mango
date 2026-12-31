@@ -156,8 +156,8 @@ Don't treat a difference of one or two purchases as proof.
 
 | Tool | Best for | Starting price | Used for |
 |---|---|---|---|
-| Ideogram | Images with words | $10 in credits | Generation |
 | Punchy Mango | Image and Meta campaign | Free, then $29 a month | Generation and setup |
+| Ideogram | Images with words | $10 in credits | Generation |
 | Superscale | Messages from reviews | Free, then €49 a month | Ideas and generation |
 | Sivi | Editable layouts | Free, then $16 a month | Layout |
 | Figma | Exact brand templates | Free, then $16 a month | Layout |
@@ -168,6 +168,51 @@ Don't treat a difference of one or two purchases as proof.
 | Pomelli | Brand-based first drafts | Free | Ideas |
 | Meta Ad Library | Competitor research | Free | Ideas |
 | Meta Ads Manager | Placement adjustments | Free | Publishing |
+
+## For generating images
+
+::: tool mango
+best: Creating images and preparing the Meta campaign in one chat
+Punchy Mango brings image generation and campaign management into ChatGPT, Claude and Cursor (now Grok Build). It gives access to several image models and can manage Meta campaigns and nine other ad platforms.
+You can use the prompts from step 2, attach reference photos and select a model for text or product consistency. Images start at $0.02, and the cost is shown before generation. It supports the 4:5 and 9:16 formats needed for Meta. After approval, it creates a paused campaign with the first image and can add the other four individually. Corrections are made through written instructions.
+* **Choice of image models:** compares different results for one prompt.
+* **Up to ten references:** available with selected models.
+* **Meta campaign setup:** prepares targeting, budget and ad for review.
++ **Few manual steps:** images don't need to be moved between programs.
++ **Known unit cost:** each generation is priced individually.
++ **Protected launch:** new campaigns stay paused.
+- **No layout editor:** exact text positioning is difficult.
+- **No A/B test setup:** results are compared as separate ads.
+overall: Punchy Mango suits small advertisers who want help with images and publication. If you need a detailed branded layout, finish it in Figma or Sivi first.
+:::
+
+::: tool ideogram
+best: Text-only images and products with important labels
+Ideogram creates and edits images and focuses on accurate text. It suits image 3 in this guide, as well as signs, packaging and simple headlines.
+Enter the exact words in quotation marks and describe their position and style. If the result contains a mistake, change only the affected area or turn the words into an editable layer. An ad resizer can adapt the finished motif. You can start with $10 in credits, which remain valid for a year. For unpublished products, check whether your plan keeps generated images private.
+* **Text layers:** allow later corrections to generated words.
+* **Reference images:** guide product and style.
+* **Ad resizing:** creates versions for other placements.
++ **Good fit for short copy:** readable text is a core function.
++ **No monthly commitment:** credits suit a small number of ads.
+- **Private generation costs extra:** it's included from Plus.
+- **No campaign setup:** images have to be uploaded to Meta.
+overall: Ideogram is the best option in this list for images that depend on words. For exact fonts and a repeatable layout, use Figma.
+:::
+
+::: tool pencil
+best: Testing the same idea with several AI models
+Pencil is a marketing creative platform with models from providers such as OpenAI, Google, Adobe and Runway. The Core plan covers images, video and text for one workspace.
+You can generate the five messages quickly, compare scores and publish to Facebook and Instagram. Core includes 50 generations for $14 a month. Text requests and revisions count as well, so write a precise prompt before you begin. On Core and Growth, Pencil grants a permanent license while retaining ownership of the output. That's sufficient for running ads, but less so for packaging or a logo.
+* **Several image models:** available through one subscription.
+* **Creative score:** estimates performance from existing data.
+* **Publishing:** sends finished ads to major social platforms.
++ **Inexpensive experiments:** suitable for a first series.
++ **Images and video:** a strong motif can be developed further.
+- **Limited revisions:** each attempt reduces the allowance.
+- **Restricted ownership:** don't use the image as a permanent brand asset.
+overall: Pencil is practical for quick comparisons on a small budget. For unlimited revisions before download, AdCreative.ai has the better pricing model.
+:::
 
 ## For research and ideas
 
@@ -212,51 +257,6 @@ It covers the first two steps of this guide. The tool analyzes reviews, website 
 - **Dependent on source quality:** few reviews provide limited insight.
 - **Credits for research:** detailed questions reduce image volume.
 overall: Superscale is a strong choice if you don't know what to say in your ads. With five clear messages already prepared, a simpler image tool is enough.
-:::
-
-## For generating images
-
-::: tool ideogram
-best: Text-only images and products with important labels
-Ideogram creates and edits images and focuses on accurate text. It suits image 3 in this guide, as well as signs, packaging and simple headlines.
-Enter the exact words in quotation marks and describe their position and style. If the result contains a mistake, change only the affected area or turn the words into an editable layer. An ad resizer can adapt the finished motif. You can start with $10 in credits, which remain valid for a year. For unpublished products, check whether your plan keeps generated images private.
-* **Text layers:** allow later corrections to generated words.
-* **Reference images:** guide product and style.
-* **Ad resizing:** creates versions for other placements.
-+ **Good fit for short copy:** readable text is a core function.
-+ **No monthly commitment:** credits suit a small number of ads.
-- **Private generation costs extra:** it's included from Plus.
-- **No campaign setup:** images have to be uploaded to Meta.
-overall: Ideogram is the best option in this list for images that depend on words. For exact fonts and a repeatable layout, use Figma.
-:::
-
-::: tool mango
-best: Creating images and preparing the Meta campaign in one chat
-Punchy Mango brings image generation and campaign management into ChatGPT, Claude and Cursor (now Grok Build). It gives access to several image models and can manage Meta campaigns and nine other ad platforms.
-You can use the prompts from step 2, attach reference photos and select a model for text or product consistency. Images start at $0.02, and the cost is shown before generation. It supports the 4:5 and 9:16 formats needed for Meta. After approval, it creates a paused campaign with the first image and can add the other four individually. Corrections are made through written instructions.
-* **Choice of image models:** compares different results for one prompt.
-* **Up to ten references:** available with selected models.
-* **Meta campaign setup:** prepares targeting, budget and ad for review.
-+ **Few manual steps:** images don't need to be moved between programs.
-+ **Known unit cost:** each generation is priced individually.
-+ **Protected launch:** new campaigns stay paused.
-- **No layout editor:** exact text positioning is difficult.
-- **No A/B test setup:** results are compared as separate ads.
-overall: Punchy Mango suits small advertisers who want help with images and publication. If you need a detailed branded layout, finish it in Figma or Sivi first.
-:::
-
-::: tool pencil
-best: Testing the same idea with several AI models
-Pencil is a marketing creative platform with models from providers such as OpenAI, Google, Adobe and Runway. The Core plan covers images, video and text for one workspace.
-You can generate the five messages quickly, compare scores and publish to Facebook and Instagram. Core includes 50 generations for $14 a month. Text requests and revisions count as well, so write a precise prompt before you begin. On Core and Growth, Pencil grants a permanent license while retaining ownership of the output. That's sufficient for running ads, but less so for packaging or a logo.
-* **Several image models:** available through one subscription.
-* **Creative score:** estimates performance from existing data.
-* **Publishing:** sends finished ads to major social platforms.
-+ **Inexpensive experiments:** suitable for a first series.
-+ **Images and video:** a strong motif can be developed further.
-- **Limited revisions:** each attempt reduces the allowance.
-- **Restricted ownership:** don't use the image as a permanent brand asset.
-overall: Pencil is practical for quick comparisons on a small budget. For unlimited revisions before download, AdCreative.ai has the better pricing model.
 :::
 
 ## For layout and product editing

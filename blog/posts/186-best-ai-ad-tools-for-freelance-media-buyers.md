@@ -41,10 +41,10 @@ Saved time only improves your income if you use it for billable work or reduce y
 
 | Tool | Best for | Starting price | Work it reduces |
 |---|---|---|---|
+| Punchy Mango | Clients on several platforms | Free, then $29 a month | Checks and creatives |
 | Google Ads Editor | Bulk Google Ads changes | Free | Campaign editing |
 | Ads Uploader | Meta launches from files | $59 a month | Uploading and naming |
 | AdLoop | Search account checks | Free, then $39 a month | Audits and setup |
-| Punchy Mango | Clients on several platforms | Free, then $29 a month | Checks and creatives |
 | AdKit | Draft-based campaign work | $49 a month for one brand | Launch and approval |
 | Claude | Analysis and client messages | Free, then $20 a month | Writing |
 | Loom | Recorded explanations | Free, then $18 a month | Calls |
@@ -54,6 +54,22 @@ Saved time only improves your income if you use it for billable work or reduce y
 | Bonsai | Contracts and invoices | $19 a month, billed yearly, for invoicing | Administration |
 
 ## Campaign work
+
+::: tool mango
+best: Checking mixed client accounts and producing missing creatives
+Punchy Mango is an AI agent for paid ads on ten platforms, including Meta, Google, TikTok, LinkedIn, Reddit and Microsoft. You use it from ChatGPT, Claude or Cursor (now Grok Build), both to manage campaigns and to create images, videos and voiceovers.
+A weekly review can cover rejected ads, broken destination pages, tracking errors and spend without results. You approve any correction before it's sent. If a client hasn't supplied enough material, you can generate a new creative and see its cost first. Three ad accounts cost $29 a month and ten cost $99. Count accounts carefully, because one client on Meta and Google uses two.
+* **Cross-platform review:** checks connected accounts from one conversation.
+* **Paused campaign drafts:** allow a final review in the ad platform.
+* **Daily limit:** restricts spending in each client account.
++ **Works with less common channels:** Pinterest, Snapchat and Apple are included.
++ **Predictable subscription:** client ad spend doesn't affect it.
++ **Built-in creative tools:** useful when a designer isn't available.
+- **Not a full Google Ads tool:** search terms, negatives and bid strategies aren't covered.
+- **No client login or report:** you need to share results separately.
+- **Only works on request:** it doesn't monitor accounts between chats.
+overall: Punchy Mango fits freelancers with smaller clients on several platforms. Google specialists should prefer AdLoop and Google Ads Editor.
+:::
 
 ::: tool googleadseditor
 best: Making large Google Ads changes with a final check
@@ -98,22 +114,6 @@ When you take over an account, you can review conversion goals, location setting
 - **No Meta Ads:** paid social freelancers need another product.
 - **Multiple clients cost more:** the $39 Pro plan isn't meant for a client portfolio.
 overall: AdLoop is a strong choice for search freelancers who inherit accounts. It isn't suitable as the main tool for Meta specialists.
-:::
-
-::: tool mango
-best: Checking mixed client accounts and producing missing creatives
-Punchy Mango is an AI agent for paid ads on ten platforms, including Meta, Google, TikTok, LinkedIn, Reddit and Microsoft. You use it from ChatGPT, Claude or Cursor (now Grok Build), both to manage campaigns and to create images, videos and voiceovers.
-A weekly review can cover rejected ads, broken destination pages, tracking errors and spend without results. You approve any correction before it's sent. If a client hasn't supplied enough material, you can generate a new creative and see its cost first. Three ad accounts cost $29 a month and ten cost $99. Count accounts carefully, because one client on Meta and Google uses two.
-* **Cross-platform review:** checks connected accounts from one conversation.
-* **Paused campaign drafts:** allow a final review in the ad platform.
-* **Daily limit:** restricts spending in each client account.
-+ **Works with less common channels:** Pinterest, Snapchat and Apple are included.
-+ **Predictable subscription:** client ad spend doesn't affect it.
-+ **Built-in creative tools:** useful when a designer isn't available.
-- **Not a full Google Ads tool:** search terms, negatives and bid strategies aren't covered.
-- **No client login or report:** you need to share results separately.
-- **Only works on request:** it doesn't monitor accounts between chats.
-overall: Punchy Mango fits freelancers with smaller clients on several platforms. Google specialists should prefer AdLoop and Google Ads Editor.
 :::
 
 ::: tool adkit

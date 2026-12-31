@@ -174,95 +174,18 @@ The tools are grouped by the type of control. A tool that pauses a campaign offe
 
 | Tool | Best for | Starting price | Budget control |
 |---|---|---|---|
+| Punchy Mango | Fixed limit in an AI chat | Free, then $29 a month | Refuses changes above the daily limit |
 | Meta Ads Manager | Meta account limit | Free | Pauses all ads |
 | Adpulse | Monthly budgets across platforms | $33 a month | Adjusts budgets and protects a threshold |
 | Birch | Custom stop rules | $99 a month for rules | Pauses or changes campaigns |
 | Adalysis | Daily limits in search campaigns | $149 a month | Pauses and restarts campaigns |
 | Optmyzr | Agency billing cycles | From $209 a month, billed yearly | Pauses at a monthly amount |
-| Punchy Mango | Fixed limit in an AI chat | Free, then $29 a month | Refuses changes above the daily limit |
 | Opus Growth | Limiting budget increases | $49 a month | Restricts the size of each change |
 | Synter | Team spending caps | Free, then $20 a month | Checks changes before sending |
 | PaidSync | Extra approval for large changes | Free, then $25 a month | Dry run and second confirmation |
 | Pipeboard | Optional cap for technical users | Free, then $29.90 a month | Blocks changes over the cap |
 | TrueClicks | Monthly forecasts | Free up to $50,000 in spend | Suggests corrections |
 | Adzooma | Basic alerts | Free, then $69 a month | Sends notifications |
-
-## Tools that can pause or adjust campaigns
-
-::: tool metaads
-best: A free account limit for all Facebook and Instagram ads
-Meta Ads Manager is the native tool for creating, managing and reporting on ads across Facebook, Instagram, Messenger and partner placements. Every advertiser can use it without a separate subscription.
-Its account spending limit covers campaigns created by employees, agencies and AI tools. When the total is reached, Meta pauses the whole account. Campaign spending limits and lifetime budgets add protection at a lower level. For a business that plans $600 a month, an account limit of $900 could allow some flexibility while preventing a much higher bill. Review it regularly, because it may not reset.
-* **Account limit:** apply one maximum to all Meta campaigns.
-* **Campaign limit:** stop an individual campaign after a defined amount.
-* **Lifetime budget:** combine a total with start and end dates.
-+ **Independent of the AI tool:** changes from every source are covered.
-+ **No subscription:** the control is part of the ad account.
-+ **Administrator permission:** a normal editor can't change the account limit.
-- **Can stop successful ads:** reaching the total affects the full account.
-- **Meta spend only:** other platforms need their own controls.
-overall: Every Meta advertiser should review this limit before connecting an agent. It doesn't replace a cross-platform budget plan.
-:::
-
-::: tool adpulse
-best: Managing monthly budgets for several ad platforms
-Adpulse is a paid media platform for agencies and in-house teams. It supports Google, Meta, Microsoft, TikTok, LinkedIn, Pinterest, Reddit, Amazon and ChatGPT ads and combines budget work with audits and optimization.
-You define a monthly amount, and AutoPacing adjusts daily budgets toward it. AutoProtect adds a threshold to prevent higher spending. Data is updated every hour, so keep a small reserve instead of setting the threshold exactly at your maximum. This is more suitable for a cross-channel plan than separate account limits, because Google can receive less when Meta has already used more.
-* **AutoPacing:** changes budgets during the month.
-* **AutoProtect:** monitors a selected spend threshold.
-* **Budget dashboard:** compares platforms, accounts and clients.
-+ **Broad platform support:** one plan can cover nine channels.
-+ **Unlimited users:** managers and specialists see the same budget.
-+ **Affordable entry:** $33 a month covers up to $3,000 in ad spend.
-- **Automatic changes:** review its rules before activation.
-- **Spend-based price:** the subscription grows with your ads.
-overall: Adpulse is the best dedicated option for teams with one monthly budget across several channels. A single Meta account can start with Meta's free limit.
-:::
-
-::: tool birch
-best: Pausing ads when they meet specific cost conditions
-Birch, formerly Revealbot, automates campaign management on Meta, Google, TikTok and Snapchat. Teams can create detailed rules or use AI to turn a written condition into a draft rule.
-A rule can pause an ad after it spends $60 without a purchase or reduce a budget when costs exceed a target. Rules run as often as every 15 minutes, including at night. Use the preview to see which campaigns match before you enable an action. The Essential plan costs $49 but doesn't include automated rules. You need Pro at $99 a month for up to $10,000 in ad spend.
-* **Nested conditions:** combine spend, results and time periods.
-* **Rule preview:** test the current effect without a change.
-* **Execution log:** see when a rule ran and what it changed.
-+ **Responds without an open chat:** rules continue in the background.
-+ **Precise decisions:** the same condition produces the same action.
-+ **MCP connection:** create or review rules through Claude.
-- **Pro plan required:** the lowest price doesn't cover this use.
-- **Conditions need care:** a short data window may pause a useful ad.
-overall: Birch is a strong choice when you know the exact condition for a stop. Use an account limit as well, because a cost rule isn't a total spending cap.
-:::
-
-::: tool adalysis
-best: Creating a firmer daily stop for Google or Microsoft campaigns
-Adalysis is PPC software for audits, ad tests, bid management and budgets. It's mainly used for Google and Microsoft Ads by agencies and in-house search teams.
-Its budget automation can pause a campaign when a set daily amount is reached and enable it again the next day. This helps if Google's normal daily variation is unsuitable for your business. Start with a threshold slightly above the average budget, because pausing at exactly 100% may stop ads during valuable hours. Projections and rollovers can also distribute an unused amount over later days.
-* **Automatic pause:** apply rules at campaign or account level.
-* **Budget groups:** manage several campaigns against one total.
-* **Forecasts:** consider previous spend, seasonality and ad schedules.
-+ **Designed for search accounts:** checks and budgets are combined.
-+ **All functions included:** no higher feature plan is necessary.
-+ **Long trial:** 30 days covers a large part of a monthly cycle.
-- **High price for small budgets:** plans begin at $149 a month.
-- **Possible loss of evening traffic:** daily stops need testing.
-overall: Adalysis is suitable when a firm daily stop is worth more than uninterrupted delivery. Small accounts may only need campaign total budgets.
-:::
-
-::: tool optmyzr
-best: Monthly client budgets with different billing dates
-Optmyzr provides budget control, automation, optimization and reports for Google, Microsoft, Amazon, Meta and other ad platforms. It's aimed at agencies and experienced advertisers with several accounts.
-Campaigns can be paused when a monthly target is reached and enabled in the next period. The cycle doesn't have to match the calendar month, which is useful for client contracts that begin on another date. Automations can have a maximum percentage change for each run. If you use AI through its MCP server, proposed changes go through policy checks and review.
-* **Custom billing cycles:** set the start and end of each budget period.
-* **Spend projection:** estimate the result at the end of the cycle.
-* **Rule limits:** restrict how much an automation can change.
-+ **Good agency control:** separate targets for every client.
-+ **Actions and warnings:** choose notification or automatic pause.
-+ **Change review:** AI proposals don't have to go live directly.
-- **Costs more than simple monitoring:** Essentials is $209 a month with yearly billing.
-- **Requires configuration:** rules and access need regular maintenance.
-overall: Optmyzr is appropriate for agencies with contractual budgets and many campaigns. For one straightforward monthly target, Adpulse is easier to justify.
-:::
 
 ## AI tools that restrict or approve changes
 
@@ -341,6 +264,83 @@ An optional spending cap can restrict budgets that an agent sets. You need to co
 - **Cap needs activation:** installation alone doesn't provide it.
 - **Confirmation depends on the AI app:** check that setting too.
 overall: Pipeboard is effective when an experienced user configures its restrictions. Beginners should use a product with a limit that is active by default.
+:::
+
+## Tools that can pause or adjust campaigns
+
+::: tool metaads
+best: A free account limit for all Facebook and Instagram ads
+Meta Ads Manager is the native tool for creating, managing and reporting on ads across Facebook, Instagram, Messenger and partner placements. Every advertiser can use it without a separate subscription.
+Its account spending limit covers campaigns created by employees, agencies and AI tools. When the total is reached, Meta pauses the whole account. Campaign spending limits and lifetime budgets add protection at a lower level. For a business that plans $600 a month, an account limit of $900 could allow some flexibility while preventing a much higher bill. Review it regularly, because it may not reset.
+* **Account limit:** apply one maximum to all Meta campaigns.
+* **Campaign limit:** stop an individual campaign after a defined amount.
+* **Lifetime budget:** combine a total with start and end dates.
++ **Independent of the AI tool:** changes from every source are covered.
++ **No subscription:** the control is part of the ad account.
++ **Administrator permission:** a normal editor can't change the account limit.
+- **Can stop successful ads:** reaching the total affects the full account.
+- **Meta spend only:** other platforms need their own controls.
+overall: Every Meta advertiser should review this limit before connecting an agent. It doesn't replace a cross-platform budget plan.
+:::
+
+::: tool adpulse
+best: Managing monthly budgets for several ad platforms
+Adpulse is a paid media platform for agencies and in-house teams. It supports Google, Meta, Microsoft, TikTok, LinkedIn, Pinterest, Reddit, Amazon and ChatGPT ads and combines budget work with audits and optimization.
+You define a monthly amount, and AutoPacing adjusts daily budgets toward it. AutoProtect adds a threshold to prevent higher spending. Data is updated every hour, so keep a small reserve instead of setting the threshold exactly at your maximum. This is more suitable for a cross-channel plan than separate account limits, because Google can receive less when Meta has already used more.
+* **AutoPacing:** changes budgets during the month.
+* **AutoProtect:** monitors a selected spend threshold.
+* **Budget dashboard:** compares platforms, accounts and clients.
++ **Broad platform support:** one plan can cover nine channels.
++ **Unlimited users:** managers and specialists see the same budget.
++ **Affordable entry:** $33 a month covers up to $3,000 in ad spend.
+- **Automatic changes:** review its rules before activation.
+- **Spend-based price:** the subscription grows with your ads.
+overall: Adpulse is the best dedicated option for teams with one monthly budget across several channels. A single Meta account can start with Meta's free limit.
+:::
+
+::: tool birch
+best: Pausing ads when they meet specific cost conditions
+Birch, formerly Revealbot, automates campaign management on Meta, Google, TikTok and Snapchat. Teams can create detailed rules or use AI to turn a written condition into a draft rule.
+A rule can pause an ad after it spends $60 without a purchase or reduce a budget when costs exceed a target. Rules run as often as every 15 minutes, including at night. Use the preview to see which campaigns match before you enable an action. The Essential plan costs $49 but doesn't include automated rules. You need Pro at $99 a month for up to $10,000 in ad spend.
+* **Nested conditions:** combine spend, results and time periods.
+* **Rule preview:** test the current effect without a change.
+* **Execution log:** see when a rule ran and what it changed.
++ **Responds without an open chat:** rules continue in the background.
++ **Precise decisions:** the same condition produces the same action.
++ **MCP connection:** create or review rules through Claude.
+- **Pro plan required:** the lowest price doesn't cover this use.
+- **Conditions need care:** a short data window may pause a useful ad.
+overall: Birch is a strong choice when you know the exact condition for a stop. Use an account limit as well, because a cost rule isn't a total spending cap.
+:::
+
+::: tool adalysis
+best: Creating a firmer daily stop for Google or Microsoft campaigns
+Adalysis is PPC software for audits, ad tests, bid management and budgets. It's mainly used for Google and Microsoft Ads by agencies and in-house search teams.
+Its budget automation can pause a campaign when a set daily amount is reached and enable it again the next day. This helps if Google's normal daily variation is unsuitable for your business. Start with a threshold slightly above the average budget, because pausing at exactly 100% may stop ads during valuable hours. Projections and rollovers can also distribute an unused amount over later days.
+* **Automatic pause:** apply rules at campaign or account level.
+* **Budget groups:** manage several campaigns against one total.
+* **Forecasts:** consider previous spend, seasonality and ad schedules.
++ **Designed for search accounts:** checks and budgets are combined.
++ **All functions included:** no higher feature plan is necessary.
++ **Long trial:** 30 days covers a large part of a monthly cycle.
+- **High price for small budgets:** plans begin at $149 a month.
+- **Possible loss of evening traffic:** daily stops need testing.
+overall: Adalysis is suitable when a firm daily stop is worth more than uninterrupted delivery. Small accounts may only need campaign total budgets.
+:::
+
+::: tool optmyzr
+best: Monthly client budgets with different billing dates
+Optmyzr provides budget control, automation, optimization and reports for Google, Microsoft, Amazon, Meta and other ad platforms. It's aimed at agencies and experienced advertisers with several accounts.
+Campaigns can be paused when a monthly target is reached and enabled in the next period. The cycle doesn't have to match the calendar month, which is useful for client contracts that begin on another date. Automations can have a maximum percentage change for each run. If you use AI through its MCP server, proposed changes go through policy checks and review.
+* **Custom billing cycles:** set the start and end of each budget period.
+* **Spend projection:** estimate the result at the end of the cycle.
+* **Rule limits:** restrict how much an automation can change.
++ **Good agency control:** separate targets for every client.
++ **Actions and warnings:** choose notification or automatic pause.
++ **Change review:** AI proposals don't have to go live directly.
+- **Costs more than simple monitoring:** Essentials is $209 a month with yearly billing.
+- **Requires configuration:** rules and access need regular maintenance.
+overall: Optmyzr is appropriate for agencies with contractual budgets and many campaigns. For one straightforward monthly target, Adpulse is easier to justify.
 :::
 
 ## Tools that monitor and warn

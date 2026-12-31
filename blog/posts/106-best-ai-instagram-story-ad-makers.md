@@ -37,6 +37,7 @@ Backgrounds and photos can extend across the whole screen. Place the headline, p
 
 | Tool | Best for | Starting price | Output |
 |---|---|---|---|
+| Punchy Mango | Creative and paused campaign | Free, then $29 a month | Images and video |
 | Edits | Filming on a phone | Free | Video |
 | Mojo | Animated text templates | Free, then $14.99 a month | Video and images |
 | CapCut | Detailed video editing | Free, then $19.99 a month | Video |
@@ -47,8 +48,39 @@ Backgrounds and photos can extend across the whole screen. Place the headline, p
 | Kapwing | Converting horizontal video | Free, then $24 a month | Video |
 | VEED | Videos with a speaker | Free, then $13 a month, billed yearly | Video |
 | FlexClip | Browser templates | Free, then $19.99 a month | Video |
-| Punchy Mango | Creative and paused campaign | Free, then $29 a month | Images and video |
 | Meta Ads Manager | Final checks and publishing | Free | Ad placement |
+
+## For creating and launching the campaign
+
+A finished Story file still has to be connected with an audience, destination, budget and ad account.
+
+::: tool mango
+best: Generating a Story creative and preparing the Instagram campaign
+Punchy Mango brings AI creative tools and ad account management into ChatGPT, Claude and Cursor (now Grok Build). It works with Meta and nine other advertising platforms.
+Request a 9:16 image or video, specify the free areas and review the generation price. The approved file can then be added to an Instagram campaign, which starts paused. Many images cost less than 10 cents, and a five-second video with sound starts at about 30 cents. The tool doesn't display safe-zone guides or edit text on a canvas, so check the result in Meta Ads Manager.
+* **Vertical generation:** creates images and video directly in 9:16.
+* **Model selection:** offers different prices and visual styles.
+* **Campaign setup:** adds audience, budget and destination after approval.
++ **Creative and campaign in one process:** no separate upload is necessary.
++ **Visible costs:** you approve the generation price first.
+- **No Story templates:** the design depends on your instructions.
+- **Limited text correction:** a new image may be needed for a wording change.
+overall: Punchy Mango is appropriate if you also need help with the ad setup. If you only want to edit a Story file, Snappa or Mojo is simpler.
+:::
+
+::: tool metaads
+best: Checking safe zones and publishing the finished Story ad
+Meta Ads Manager is the platform used to create and manage ads on Instagram and Facebook. It includes placement previews, text variations and AI adjustments for images.
+Upload a separate file for Stories instead of using a square feed image. The safe-zone guide shows which areas can be covered, and the preview helps you check text, button and account name. Meta can expand an image or suggest variations, but review each enhancement before activation. It isn't a full replacement for a design or video editor.
+* **Placement assets:** assign different files to Stories and feeds.
+* **Safe-zone guide:** marks areas covered by the interface.
+* **Creative enhancements:** adjust backgrounds, text and format.
++ **Reliable preview:** shows the creative in the selected placement.
++ **No additional fee:** you pay only for ad delivery.
+- **Limited design functions:** complex layouts need another tool.
+- **Automatic enhancements:** some may change the ad unless you disable them.
+overall: Every Story ad should be checked here before publication. Use another tool from this list for the original image or video.
+:::
 
 ## For creating Story ads on a phone
 
@@ -201,38 +233,6 @@ The software is easy to use for a template-based ad on a computer. Choose a vert
 - **Low free resolution:** a paid plan is advisable for ads.
 - **Generic material:** stock clips may not show your actual service.
 overall: FlexClip suits small teams that prefer templates on a computer. For distinctive video ads, use your own footage in CapCut.
-:::
-
-## For creating and launching the campaign
-
-A finished Story file still has to be connected with an audience, destination, budget and ad account.
-
-::: tool mango
-best: Generating a Story creative and preparing the Instagram campaign
-Punchy Mango brings AI creative tools and ad account management into ChatGPT, Claude and Cursor (now Grok Build). It works with Meta and nine other advertising platforms.
-Request a 9:16 image or video, specify the free areas and review the generation price. The approved file can then be added to an Instagram campaign, which starts paused. Many images cost less than 10 cents, and a five-second video with sound starts at about 30 cents. The tool doesn't display safe-zone guides or edit text on a canvas, so check the result in Meta Ads Manager.
-* **Vertical generation:** creates images and video directly in 9:16.
-* **Model selection:** offers different prices and visual styles.
-* **Campaign setup:** adds audience, budget and destination after approval.
-+ **Creative and campaign in one process:** no separate upload is necessary.
-+ **Visible costs:** you approve the generation price first.
-- **No Story templates:** the design depends on your instructions.
-- **Limited text correction:** a new image may be needed for a wording change.
-overall: Punchy Mango is appropriate if you also need help with the ad setup. If you only want to edit a Story file, Snappa or Mojo is simpler.
-:::
-
-::: tool metaads
-best: Checking safe zones and publishing the finished Story ad
-Meta Ads Manager is the platform used to create and manage ads on Instagram and Facebook. It includes placement previews, text variations and AI adjustments for images.
-Upload a separate file for Stories instead of using a square feed image. The safe-zone guide shows which areas can be covered, and the preview helps you check text, button and account name. Meta can expand an image or suggest variations, but review each enhancement before activation. It isn't a full replacement for a design or video editor.
-* **Placement assets:** assign different files to Stories and feeds.
-* **Safe-zone guide:** marks areas covered by the interface.
-* **Creative enhancements:** adjust backgrounds, text and format.
-+ **Reliable preview:** shows the creative in the selected placement.
-+ **No additional fee:** you pay only for ad delivery.
-- **Limited design functions:** complex layouts need another tool.
-- **Automatic enhancements:** some may change the ad unless you disable them.
-overall: Every Story ad should be checked here before publication. Use another tool from this list for the original image or video.
 :::
 
 ## How to choose an Instagram Story ad maker

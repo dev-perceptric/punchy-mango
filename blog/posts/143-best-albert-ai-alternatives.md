@@ -52,6 +52,7 @@ Albert remains suitable if you have a large, steady budget, reliable conversion 
 
 | Tool | Best for | Autonomy | Starting price |
 |---|---|---|---|
+| Punchy Mango | Small teams using AI apps | Approval for every change | Free, then $29 a month |
 | Pixis | Consumer brands with creative and media needs | Acts within guardrails | On request |
 | Trapica | Many ad platforms | Acts within guardrails | On request |
 | groas | A small test of autopilot | Selected by campaign | $10 for 100 credits |
@@ -64,7 +65,58 @@ Albert remains suitable if you have a large, steady budget, reliable conversion 
 | Fluency | Many locations or accounts | Follows defined rules | On request |
 | Synter | Many channels with approval | Drafts, Autopilot on Scale | $20 a month |
 | GoMarble | Explained recommendations | Selected by agent | $139 a month |
-| Punchy Mango | Small teams using AI apps | Approval for every change | Free, then $29 a month |
+
+## Tools that ask for approval
+
+These tools give you more control. They're also more accessible for smaller companies.
+
+::: tool mango
+best: Small companies that want to decide on every change
+Punchy Mango is an AI agent for ads that runs inside ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms, including Google, Meta, TikTok, LinkedIn and Amazon.
+It supports the same broad tasks as larger systems, such as account checks, campaign creation and ad production, but works only when you ask. New campaigns are paused, and each change requires approval. A daily limit applies to every ad account. There's no continuous optimization, bid strategy management, A/B testing or access for several team members. It therefore can't replace Albert for a company with a large media budget.
+* **Account check:** finds waste, rejected ads and tracking problems.
+* **Campaign creation:** prepares paused campaigns from a chat.
+* **Creative models:** generate images, video, voice and music.
+* **Spending limit:** can only be raised by the account owner.
++ **Full control:** the AI can't publish or increase spend without consent.
++ **Simple pricing:** free for one ad account, then a fixed monthly plan.
++ **Ad production included:** no separate image or video tool is necessary.
+- **No autopilot:** regular checks remain your task.
+- **Not made for large teams:** roles and separate logins are missing.
+overall: Punchy Mango is an option for founders and small teams who consider Albert too large and too independent. Bigger advertisers should compare Pixis, Trapica or Skai.
+:::
+
+::: tool synter
+best: Planning and launching campaigns on unusual channels
+Synter is an AI media buyer for more than 30 platforms, including search, social, connected TV and programmatic networks. It works in its own Campaign IDE and in AI apps such as Claude and Grok.
+You describe a goal, receive a media plan and approve it. Campaigns are then created as paused drafts. This makes Synter an interesting smaller alternative to Albert's DSP. Reports and drafts are available free of charge, and Solo costs $20 a month for changes. Autopilot, which can work more independently, is reserved for Scale at $500 a month. The young company has fewer long-term references than Albert or Skai.
+* **Media planning:** turns a brief into channels and budgets.
+* **Paused drafts:** separate creation and launch.
+* **CRM connections:** include sales data and customer lists.
+* **Free read-only tools:** audit spend and tracking.
++ **Many channels at a low price:** includes TV and programmatic options.
++ **Step-by-step autonomy:** start with approval and expand later.
++ **Public plans:** easy to compare with other tools.
+- **Few included seats:** five on Scale.
+- **Product maturity:** test important platforms individually.
+overall: Synter suits smaller teams that want to try several channels with prior approval. For a large company-wide rollout, request detailed references.
+:::
+
+::: tool gomarble
+best: Understanding problems before changing campaigns
+GoMarble provides AI agents for analysis, reporting and campaign management. The agents monitor accounts, explain changes in performance and prepare recommendations.
+You decide for each agent whether an action needs approval. That's helpful for managers who have to explain why a budget was changed. The Copilot plan at $139 a month is read-only. Making changes requires Operator at $399, which includes 15 ad accounts, five seats and up to $500,000 in monthly ad spend. Compared with Albert, GoMarble focuses more on reasons and approval and less on uninterrupted autonomous optimization.
+* **Root cause analysis:** connects a result with likely factors.
+* **Action queue:** collects proposed changes.
+* **Scheduled reports:** send results to Slack or email.
+* **Competitor monitoring:** reports new ads.
++ **Good explanations:** useful for teams and agencies.
++ **Flexible approval:** set autonomy by agent.
++ **Transparent pricing:** limits are visible on the website.
+- **Changes cost more:** the entry plan only reads.
+- **Several limits:** accounts, seats and ad spend affect the plan.
+overall: GoMarble is a balanced choice between a reporting tool and an automatic system. Start with Copilot to check the quality of its analysis.
+:::
 
 ## Platforms that can act independently
 
@@ -232,58 +284,6 @@ The approach is the opposite of independent experimentation. Your team defines r
 - **Extensive setup:** data and processes have to be prepared.
 - **Price on request:** no small self-service version.
 overall: Choose Fluency for hundreds of similar campaigns. For one brand that wants the system to find new strategies, Albert is closer.
-:::
-
-## Tools that ask for approval
-
-These tools give you more control. They're also more accessible for smaller companies.
-
-::: tool synter
-best: Planning and launching campaigns on unusual channels
-Synter is an AI media buyer for more than 30 platforms, including search, social, connected TV and programmatic networks. It works in its own Campaign IDE and in AI apps such as Claude and Grok.
-You describe a goal, receive a media plan and approve it. Campaigns are then created as paused drafts. This makes Synter an interesting smaller alternative to Albert's DSP. Reports and drafts are available free of charge, and Solo costs $20 a month for changes. Autopilot, which can work more independently, is reserved for Scale at $500 a month. The young company has fewer long-term references than Albert or Skai.
-* **Media planning:** turns a brief into channels and budgets.
-* **Paused drafts:** separate creation and launch.
-* **CRM connections:** include sales data and customer lists.
-* **Free read-only tools:** audit spend and tracking.
-+ **Many channels at a low price:** includes TV and programmatic options.
-+ **Step-by-step autonomy:** start with approval and expand later.
-+ **Public plans:** easy to compare with other tools.
-- **Few included seats:** five on Scale.
-- **Product maturity:** test important platforms individually.
-overall: Synter suits smaller teams that want to try several channels with prior approval. For a large company-wide rollout, request detailed references.
-:::
-
-::: tool gomarble
-best: Understanding problems before changing campaigns
-GoMarble provides AI agents for analysis, reporting and campaign management. The agents monitor accounts, explain changes in performance and prepare recommendations.
-You decide for each agent whether an action needs approval. That's helpful for managers who have to explain why a budget was changed. The Copilot plan at $139 a month is read-only. Making changes requires Operator at $399, which includes 15 ad accounts, five seats and up to $500,000 in monthly ad spend. Compared with Albert, GoMarble focuses more on reasons and approval and less on uninterrupted autonomous optimization.
-* **Root cause analysis:** connects a result with likely factors.
-* **Action queue:** collects proposed changes.
-* **Scheduled reports:** send results to Slack or email.
-* **Competitor monitoring:** reports new ads.
-+ **Good explanations:** useful for teams and agencies.
-+ **Flexible approval:** set autonomy by agent.
-+ **Transparent pricing:** limits are visible on the website.
-- **Changes cost more:** the entry plan only reads.
-- **Several limits:** accounts, seats and ad spend affect the plan.
-overall: GoMarble is a balanced choice between a reporting tool and an automatic system. Start with Copilot to check the quality of its analysis.
-:::
-
-::: tool mango
-best: Small companies that want to decide on every change
-Punchy Mango is an AI agent for ads that runs inside ChatGPT, Claude or Cursor (now Grok Build). It connects to ten platforms, including Google, Meta, TikTok, LinkedIn and Amazon.
-It supports the same broad tasks as larger systems, such as account checks, campaign creation and ad production, but works only when you ask. New campaigns are paused, and each change requires approval. A daily limit applies to every ad account. There's no continuous optimization, bid strategy management, A/B testing or access for several team members. It therefore can't replace Albert for a company with a large media budget.
-* **Account check:** finds waste, rejected ads and tracking problems.
-* **Campaign creation:** prepares paused campaigns from a chat.
-* **Creative models:** generate images, video, voice and music.
-* **Spending limit:** can only be raised by the account owner.
-+ **Full control:** the AI can't publish or increase spend without consent.
-+ **Simple pricing:** free for one ad account, then a fixed monthly plan.
-+ **Ad production included:** no separate image or video tool is necessary.
-- **No autopilot:** regular checks remain your task.
-- **Not made for large teams:** roles and separate logins are missing.
-overall: Punchy Mango is an option for founders and small teams who consider Albert too large and too independent. Bigger advertisers should compare Pixis, Trapica or Skai.
 :::
 
 ## How to test an autonomous ad platform

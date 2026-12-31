@@ -208,11 +208,11 @@ You don't need special software for the document itself. The following tools can
 | Google Keyword Planner | Finding customer search terms | Free |
 | Foreplay | Collecting examples and creating briefs | $49 a month |
 | Atria | Analyzing ad concepts | $59 a month, $39 billed yearly |
+| Punchy Mango | Turning a brief into a paused campaign | Free, then $29 a month |
 | Claude | Interviews, testing and copy | Free, then $20 a month |
 | Notion | Storing briefs and results | Free |
 | Jasper | Shared brand rules | $69 a month |
 | Pomelli | Creating a brand profile from a website | Free |
-| Punchy Mango | Turning a brief into a paused campaign | Free, then $29 a month |
 | Superscale | Customer research and ad creation | Free, then €49 a month |
 | AdKit | Draft and approval process | $49 a month, $29 billed yearly |
 
@@ -293,6 +293,68 @@ Select an ad and analyze its hook, structure and message. You can then describe 
 overall: Atria is helpful for teams that need new concepts continuously. For a single brief, Meta Ad Library and Claude cost less.
 :::
 
+## Tools for creating ads and campaigns
+
+::: tool mango
+best: Turning the finished brief into a campaign for review
+Punchy Mango is an advertising agent that connects ChatGPT, Claude or Cursor (now Grok Build) with ten ad platforms. It creates ads, sets up campaigns and analyzes results.
+Paste the brief into the chat and add the account, budget and country. The agent can write the text, generate an image or video after showing the price and prepare the campaign. New campaigns are paused and contain one ad set and one ad, so you can compare every detail with the brief before launch. Further ads have to be added afterward. The product has no separate area for storing briefs.
+* **Campaign setup:** implements an approved plan on the ad platform.
+* **Creative generation:** offers 29 AI models with prices before use.
+* **Performance data:** shows results from up to the last 90 days.
++ **No copying between tools:** text and image go directly into the campaign.
++ **Clear approval process:** every change requires your confirmation.
++ **Several platforms:** one brief can be adapted for different channels.
+- **No brief management:** templates and versions have to be stored elsewhere.
+- **One ad at the beginning:** a test with three versions needs additional steps.
+overall: Punchy Mango is suitable for implementing a finished brief without working in several ad managers. Use Claude or Notion to develop and store it.
+:::
+
+::: tool pomelli
+best: Getting a first brand description from your website
+Pomelli is an experiment from Google Labs that creates marketing content for small businesses. It analyzes a website and develops a profile with colors, fonts, images and tone.
+Use this profile as raw material for the brief. Check whether the description matches how you want to present your company and replace general words with specific examples. Pomelli can also suggest campaigns and create images based on the profile. It only knows the information on your website, so customer problems, margins and unsupported claims have to be added by you.
+* **Brand profile:** summarizes the visual and written style.
+* **Campaign ideas:** suggests subjects based on your website.
+* **Image creation:** produces matching content for different channels.
++ **Fast first draft:** only a website address is needed.
++ **Free experiment:** no paid plan is currently required.
++ **Shows unclear positioning:** general website texts become noticeable.
+- **Limited knowledge:** information outside the website is missing.
+- **Restricted availability:** the experiment isn't offered in every country.
+overall: Pomelli is a useful first step if you don't have brand guidelines. It doesn't replace the customer and evidence sections of the brief.
+:::
+
+::: tool superscale
+best: Generating messages from reviews, searches and competitors
+You can use Superscale through Claude, ChatGPT or Grok. It researches customers and competitors, creates images and videos and manages campaigns on Meta and Google.
+It can help if you don't know which message to choose. The tool evaluates reviews, searches and questions and suggests what an ad should say. Compare its proposal with your own brief and check every claim before you use it. The free plan includes three credits a day, while Pro costs €49 a month plus VAT and covers two brands.
+* **Customer research:** summarizes reviews and questions.
+* **Creative strategy:** suggests messages and concepts.
+* **Image and video ads:** develops the selected idea further.
++ **Begins with customer information:** useful for the first three steps.
++ **Research and production together:** the context is retained.
++ **Free test possible:** no credit card is required at the start.
+- **Needs public information:** few reviews provide a weak foundation.
+- **Two campaign platforms:** media buying covers Meta and Google.
+overall: Superscale is a good option for stores with many reviews and little time for research. If your brief is already complete, a simpler ad tool may be enough.
+:::
+
+::: tool adkit
+best: Preparing drafts that another person approves
+AdKit connects AI assistants with nine ad platforms. It's intended for companies and agencies that want to create, edit and analyze campaigns through a chat.
+Access can be limited to drafts for each ad account. One person can prepare the ads from the brief, and another compares them with the document and publishes them. Check the permission setting first, because new projects may also allow the agent to publish on request. Single Project costs $49 a month, or $29 billed yearly, with one ad account per platform and a seven-day trial.
+* **Draft-only access:** separates creation from publication.
+* **Permissions by account:** set different rules for each client.
+* **Multi-platform campaigns:** adapt a brief for nine networks.
++ **Good for two-person approval:** responsibilities are clearly divided.
++ **Changes are visible:** drafts can be compared with the brief.
++ **Competitor tracking:** adds examples for future briefs.
+- **Short trial:** you have seven days to test the approval process.
+- **Setting must be checked:** draft-only mode may need activation.
+overall: AdKit is a strong choice if someone else has to approve every ad. Individuals who want a free start can use Punchy Mango.
+:::
+
 ## Tools for writing and managing briefs
 
 ::: tool claude
@@ -338,68 +400,6 @@ This is useful if many people write briefs and ads. Product facts and prohibited
 - **High price per person:** too expensive for occasional ads.
 - **Preparation required:** brand information has to be complete and current.
 overall: Jasper is suitable for marketing teams with established brand guidelines. Small businesses can keep the same information in a Claude project.
-:::
-
-## Tools for creating ads and campaigns
-
-::: tool pomelli
-best: Getting a first brand description from your website
-Pomelli is an experiment from Google Labs that creates marketing content for small businesses. It analyzes a website and develops a profile with colors, fonts, images and tone.
-Use this profile as raw material for the brief. Check whether the description matches how you want to present your company and replace general words with specific examples. Pomelli can also suggest campaigns and create images based on the profile. It only knows the information on your website, so customer problems, margins and unsupported claims have to be added by you.
-* **Brand profile:** summarizes the visual and written style.
-* **Campaign ideas:** suggests subjects based on your website.
-* **Image creation:** produces matching content for different channels.
-+ **Fast first draft:** only a website address is needed.
-+ **Free experiment:** no paid plan is currently required.
-+ **Shows unclear positioning:** general website texts become noticeable.
-- **Limited knowledge:** information outside the website is missing.
-- **Restricted availability:** the experiment isn't offered in every country.
-overall: Pomelli is a useful first step if you don't have brand guidelines. It doesn't replace the customer and evidence sections of the brief.
-:::
-
-::: tool mango
-best: Turning the finished brief into a campaign for review
-Punchy Mango is an advertising agent that connects ChatGPT, Claude or Cursor (now Grok Build) with ten ad platforms. It creates ads, sets up campaigns and analyzes results.
-Paste the brief into the chat and add the account, budget and country. The agent can write the text, generate an image or video after showing the price and prepare the campaign. New campaigns are paused and contain one ad set and one ad, so you can compare every detail with the brief before launch. Further ads have to be added afterward. The product has no separate area for storing briefs.
-* **Campaign setup:** implements an approved plan on the ad platform.
-* **Creative generation:** offers 29 AI models with prices before use.
-* **Performance data:** shows results from up to the last 90 days.
-+ **No copying between tools:** text and image go directly into the campaign.
-+ **Clear approval process:** every change requires your confirmation.
-+ **Several platforms:** one brief can be adapted for different channels.
-- **No brief management:** templates and versions have to be stored elsewhere.
-- **One ad at the beginning:** a test with three versions needs additional steps.
-overall: Punchy Mango is suitable for implementing a finished brief without working in several ad managers. Use Claude or Notion to develop and store it.
-:::
-
-::: tool superscale
-best: Generating messages from reviews, searches and competitors
-You can use Superscale through Claude, ChatGPT or Grok. It researches customers and competitors, creates images and videos and manages campaigns on Meta and Google.
-It can help if you don't know which message to choose. The tool evaluates reviews, searches and questions and suggests what an ad should say. Compare its proposal with your own brief and check every claim before you use it. The free plan includes three credits a day, while Pro costs €49 a month plus VAT and covers two brands.
-* **Customer research:** summarizes reviews and questions.
-* **Creative strategy:** suggests messages and concepts.
-* **Image and video ads:** develops the selected idea further.
-+ **Begins with customer information:** useful for the first three steps.
-+ **Research and production together:** the context is retained.
-+ **Free test possible:** no credit card is required at the start.
-- **Needs public information:** few reviews provide a weak foundation.
-- **Two campaign platforms:** media buying covers Meta and Google.
-overall: Superscale is a good option for stores with many reviews and little time for research. If your brief is already complete, a simpler ad tool may be enough.
-:::
-
-::: tool adkit
-best: Preparing drafts that another person approves
-AdKit connects AI assistants with nine ad platforms. It's intended for companies and agencies that want to create, edit and analyze campaigns through a chat.
-Access can be limited to drafts for each ad account. One person can prepare the ads from the brief, and another compares them with the document and publishes them. Check the permission setting first, because new projects may also allow the agent to publish on request. Single Project costs $49 a month, or $29 billed yearly, with one ad account per platform and a seven-day trial.
-* **Draft-only access:** separates creation from publication.
-* **Permissions by account:** set different rules for each client.
-* **Multi-platform campaigns:** adapt a brief for nine networks.
-+ **Good for two-person approval:** responsibilities are clearly divided.
-+ **Changes are visible:** drafts can be compared with the brief.
-+ **Competitor tracking:** adds examples for future briefs.
-- **Short trial:** you have seven days to test the approval process.
-- **Setting must be checked:** draft-only mode may need activation.
-overall: AdKit is a strong choice if someone else has to approve every ad. Individuals who want a free start can use Punchy Mango.
 :::
 
 ## Which tools do you need?

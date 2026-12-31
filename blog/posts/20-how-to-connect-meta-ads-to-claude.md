@@ -126,6 +126,7 @@ The connectors are grouped by the type of account they suit best.
 
 | Connector | Best for | Starting price | How access is limited |
 |---|---|---|---|
+| Punchy Mango | One account with a spending cap | Free, then $29 a month | Approval and daily limit |
 | Meta's ads MCP server | Direct access | No price listed | Actions per ad account in Meta |
 | Ryze AI | Client workspaces | $89 a month | Workspaces you select |
 | Ads Uploader | Bulk launches for clients | $59 a month | Four settings per account |
@@ -133,11 +134,73 @@ The connectors are grouped by the type of account they suit best.
 | Pipeboard | Several Facebook logins | Free, then $29.90 a month | Tokens, depending on plan |
 | PaidSync | Agency system users | Free, then $25 a month | Accounts you select |
 | Superscale | One brand with new creative | Free, then €49 a month | Confirmation cards |
-| Punchy Mango | One account with a spending cap | Free, then $29 a month | Approval and daily limit |
 | AdKit | Drafts without publishing | $49 a month | Four access levels |
 | Opus Growth | One account with an activity log | $49 a month | Accounts and Pages you select |
 | Birch | Automated rules | $99 a month for rules | Birch workspaces |
 | Omneky | Branded creative | $29 a month | One brand at sign-in |
+
+## Connectors for one business
+
+::: tool mango
+best: Owners who want a fixed limit on daily spending
+Punchy Mango is an AI agent for ads on Meta and nine other platforms. It checks accounts, edits and creates campaigns, and produces images and videos from Claude, ChatGPT or Cursor (now Grok Build).
+You select the ad account through a link in the chat. The free plan includes exactly one account, so there's little risk of sharing the wrong one. The account has a daily limit of $50 at the beginning. Claude can't raise it, because only you can change it on the website. Every edit needs your approval, and new Meta campaigns start paused with one ad set and one ad. It works on Claude Free.
+* **Problem check:** finds rejected ads, broken links and tracking faults.
+* **Replacement creative:** makes a new image or video when an ad needs one.
+* **Meta lead forms:** creates forms and lists the people who signed up.
++ **Limit outside Claude:** a wrong instruction can't exceed it.
++ **Suitable for a single owner:** setup needs only an email code and Facebook.
++ **Free entry:** 15 tasks a month and $1 of creative credit once.
+- **No team access:** colleagues can't have separate logins.
+- **No catalog or customer list campaigns:** larger stores need Meta's server or Pipeboard.
+- **Simple results view:** no frequency, click rate or breakdown by age.
+overall: Punchy Mango suits owners who manage one account and want firm spending limits. Agencies and catalog advertisers should choose another connector.
+:::
+
+::: tool superscale
+best: One brand that needs new Meta ads and clear approvals
+Superscale researches customers and competitors, creates static and video ads and manages campaigns on Meta and Google. It works in Claude, ChatGPT and Grok.
+In Claude, a proposed change appears as a card with options to publish or skip it. It remains a suggestion until you press the button, so a vague reply in the chat can't approve it by mistake. The tool also reads your website and product information and uses them in new ads. The free plan has three credits a day and two brands. On Pro, extra brands cost €29 a month each, which makes it expensive for a long client list.
+* **Confirmation cards:** separate approval from the conversation.
+* **Competitor ad research:** reviews messages and formats on Meta.
+* **Static and video ads:** follow your brand's look and tone.
++ **Clear decisions:** each change can be accepted or skipped.
++ **Research and production together:** new ads are based on customer language.
++ **Daily free use:** enough to evaluate the workflow.
+- **Cost per brand:** agencies pay for each additional client.
+- **Prices exclude VAT:** Pro costs €49 a month before tax.
+overall: Superscale is a good fit for one brand that needs a regular supply of Meta ads. Agencies should choose a tool that doesn't charge per brand.
+:::
+
+::: tool adkit
+best: Letting Claude prepare ads that a person publishes
+AdKit connects Claude and other agents to nine ad platforms and adds competitor tracking, an ad library and creative tools. It's listed in Claude's directory.
+It has four access levels: off, read-only, drafts only, and drafts with publishing. With drafts only, Claude can prepare a complete ad, and a person publishes it in AdKit. New projects start with publishing allowed, so change this first. If Claude shows outdated tools after an update, the documentation recommends removing AdKit, closing the app and adding it again. The same documentation says you need a paid Claude plan, while Anthropic's page says connectors work on Free. Test this before you upgrade.
+* **Draft review screen:** displays all pending changes for a project.
+* **Access per account:** combines different levels in one project.
+* **Competitor alerts:** reports new Meta ads from followed brands.
++ **Separate publishing step:** useful when two people share the work.
++ **Unlimited use:** reports and drafts aren't counted.
++ **Automatic sign-out:** unused connections expire after 90 days.
+- **Default allows publishing:** restrict it during setup.
+- **Unclear Claude requirement:** support for Free accounts isn't certain.
+overall: AdKit is the right choice if Claude should prepare the work and a person should publish it. There's no free plan, so use the 7-day trial to test the process.
+:::
+
+::: tool opusg
+best: Reviewing a record of Claude's changes
+Opus Growth links Claude to ten ad platforms, analytics and website tools. It provides reports, audits and campaign changes and is hosted in the EU.
+You sign in with Facebook and select the ad accounts and Pages to share. The company states that the AI can't change accounts you didn't select. An activity page lists what the AI did, which helps when a campaign shows an unexpected change. The connection also works for client accounts that are assigned to you. On Pro, you can use one Meta account at a time.
+* **Activity page:** records actions and can be downloaded as CSV.
+* **Edit previews:** show the change in Claude before you confirm it.
+* **Tracking checks:** include Tag Manager and Google Analytics.
++ **Transparent history:** easier to trace a problem.
++ **Read or write rights by service:** can be set for each teammate.
++ **Complete trial:** all ad functions for 7 days without a card.
+- **One Meta account on Pro:** several clients need the $99 plan.
+- **No creative tools:** you supply images and videos.
+overall: Opus Growth is a practical choice for one business that values previews and a change history. Teams that need new ads should combine it with a creative tool.
+:::
 
 ## Official connection
 
@@ -154,7 +217,7 @@ You can add it to Claude without creating your own Meta developer app. The contr
 - **Broad initial access:** you need to turn off actions manually.
 - **Limited availability:** some ad accounts aren't enabled.
 - **Little help for beginners:** the documentation is written for developers.
-overall: Choose Meta's server if your account is enabled and you're comfortable with Business Settings. For guided approvals, use one of the connectors below.
+overall: Choose Meta's server if your account is enabled and you're comfortable with Business Settings. For guided approvals, use one of the other connectors in this guide.
 :::
 
 ## Connectors for agencies and several clients
@@ -232,69 +295,6 @@ Agencies can connect Meta through a system user. This is a login that belongs to
 - **Advanced setup:** system users need administrator rights.
 - **Agency plan required for teams:** 20 seats start at $249 a month.
 overall: PaidSync fits agencies that want a permanent business connection and ranked recommendations. Freelancers can use the simpler sign-in on a smaller plan.
-:::
-
-## Connectors for one business
-
-::: tool superscale
-best: One brand that needs new Meta ads and clear approvals
-Superscale researches customers and competitors, creates static and video ads and manages campaigns on Meta and Google. It works in Claude, ChatGPT and Grok.
-In Claude, a proposed change appears as a card with options to publish or skip it. It remains a suggestion until you press the button, so a vague reply in the chat can't approve it by mistake. The tool also reads your website and product information and uses them in new ads. The free plan has three credits a day and two brands. On Pro, extra brands cost €29 a month each, which makes it expensive for a long client list.
-* **Confirmation cards:** separate approval from the conversation.
-* **Competitor ad research:** reviews messages and formats on Meta.
-* **Static and video ads:** follow your brand's look and tone.
-+ **Clear decisions:** each change can be accepted or skipped.
-+ **Research and production together:** new ads are based on customer language.
-+ **Daily free use:** enough to evaluate the workflow.
-- **Cost per brand:** agencies pay for each additional client.
-- **Prices exclude VAT:** Pro costs €49 a month before tax.
-overall: Superscale is a good fit for one brand that needs a regular supply of Meta ads. Agencies should choose a tool that doesn't charge per brand.
-:::
-
-::: tool mango
-best: Owners who want a fixed limit on daily spending
-Punchy Mango is an AI agent for ads on Meta and nine other platforms. It checks accounts, edits and creates campaigns, and produces images and videos from Claude, ChatGPT or Cursor (now Grok Build).
-You select the ad account through a link in the chat. The free plan includes exactly one account, so there's little risk of sharing the wrong one. The account has a daily limit of $50 at the beginning. Claude can't raise it, because only you can change it on the website. Every edit needs your approval, and new Meta campaigns start paused with one ad set and one ad. It works on Claude Free.
-* **Problem check:** finds rejected ads, broken links and tracking faults.
-* **Replacement creative:** makes a new image or video when an ad needs one.
-* **Meta lead forms:** creates forms and lists the people who signed up.
-+ **Limit outside Claude:** a wrong instruction can't exceed it.
-+ **Suitable for a single owner:** setup needs only an email code and Facebook.
-+ **Free entry:** 15 tasks a month and $1 of creative credit once.
-- **No team access:** colleagues can't have separate logins.
-- **No catalog or customer list campaigns:** larger stores need Meta's server or Pipeboard.
-- **Simple results view:** no frequency, click rate or breakdown by age.
-overall: Punchy Mango suits owners who manage one account and want firm spending limits. Agencies and catalog advertisers should choose another connector.
-:::
-
-::: tool adkit
-best: Letting Claude prepare ads that a person publishes
-AdKit connects Claude and other agents to nine ad platforms and adds competitor tracking, an ad library and creative tools. It's listed in Claude's directory.
-It has four access levels: off, read-only, drafts only, and drafts with publishing. With drafts only, Claude can prepare a complete ad, and a person publishes it in AdKit. New projects start with publishing allowed, so change this first. If Claude shows outdated tools after an update, the documentation recommends removing AdKit, closing the app and adding it again. The same documentation says you need a paid Claude plan, while Anthropic's page says connectors work on Free. Test this before you upgrade.
-* **Draft review screen:** displays all pending changes for a project.
-* **Access per account:** combines different levels in one project.
-* **Competitor alerts:** reports new Meta ads from followed brands.
-+ **Separate publishing step:** useful when two people share the work.
-+ **Unlimited use:** reports and drafts aren't counted.
-+ **Automatic sign-out:** unused connections expire after 90 days.
-- **Default allows publishing:** restrict it during setup.
-- **Unclear Claude requirement:** support for Free accounts isn't certain.
-overall: AdKit is the right choice if Claude should prepare the work and a person should publish it. There's no free plan, so use the 7-day trial to test the process.
-:::
-
-::: tool opusg
-best: Reviewing a record of Claude's changes
-Opus Growth links Claude to ten ad platforms, analytics and website tools. It provides reports, audits and campaign changes and is hosted in the EU.
-You sign in with Facebook and select the ad accounts and Pages to share. The company states that the AI can't change accounts you didn't select. An activity page lists what the AI did, which helps when a campaign shows an unexpected change. The connection also works for client accounts that are assigned to you. On Pro, you can use one Meta account at a time.
-* **Activity page:** records actions and can be downloaded as CSV.
-* **Edit previews:** show the change in Claude before you confirm it.
-* **Tracking checks:** include Tag Manager and Google Analytics.
-+ **Transparent history:** easier to trace a problem.
-+ **Read or write rights by service:** can be set for each teammate.
-+ **Complete trial:** all ad functions for 7 days without a card.
-- **One Meta account on Pro:** several clients need the $99 plan.
-- **No creative tools:** you supply images and videos.
-overall: Opus Growth is a practical choice for one business that values previews and a change history. Teams that need new ads should combine it with a creative tool.
 :::
 
 ## Connectors for specific tasks

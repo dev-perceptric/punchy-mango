@@ -55,11 +55,11 @@ If you have two or three accounts, work comfortably with prompts and don't need 
 
 | Tool | Best for | Starting price | How changes are approved |
 |---|---|---|---|
+| Punchy Mango | Small teams that also need ads made | Free, then $29 a month | Every change needs a yes |
 | AdKit | Agencies that want drafts | $49 a month, billed yearly, for unlimited accounts | Draft queue |
 | Blend MCP | Unlimited client accounts | $79 a month for unlimited accounts | Settings in your AI app |
 | Synter | Broad channel coverage | $20 a month | Paused drafts |
 | Adspirer | Building campaigns | Free, then $49 a month | Approvals inbox |
-| Punchy Mango | Small teams that also need ads made | Free, then $29 a month | Every change needs a yes |
 | Opus Growth | Ads plus tracking | $49 a month | Preview in the chat |
 | Meta's ads MCP server | Meta-only advertisers | No price listed | Settings in your AI app |
 | Windsor.ai | Cross-channel analysis | $19 a month, billed yearly | Settings in your AI app |
@@ -67,6 +67,61 @@ If you have two or three accounts, work comfortably with prompts and don't need 
 | Markifact | Scheduled workflows | $79 a month | Slack, WhatsApp or email |
 | Birch | Automated rules | $99 a month for rules | Conditions you set |
 | Ryze AI | Proactive recommendations | $89 a month | Proposal inbox |
+
+## For building campaigns and ads
+
+These tools add planning, campaign building or creative production to the connection itself.
+
+::: tool mango
+best: Small teams that want ads made and changes approved in one place
+Punchy Mango is an AI agent for paid ads that works inside ChatGPT, Claude and Cursor (now Grok Build). It covers ten platforms: Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple. It combines account management with creative production.
+Every change is prepared first and only sent after you approve it, and new campaigns are created paused. Each ad account also has a daily spending limit that starts at $50 and that only the account owner can raise, on the website. In Pipeboard, spend limits are optional and still experimental. Punchy Mango can also generate images, videos and voiceovers with 29 AI models and shows the cost before it starts. It's much less detailed than Pipeboard as a campaign editor, with a small set of actions in place of hundreds of tools.
+* **Mandatory approval:** nothing is sent to an ad platform without a yes.
+* **Account checks:** finds rejected ads, broken links, tracking problems and spend without results.
+* **Creative studio:** produces images, video, voice, music and sound effects from the chat.
+* **Daily spending limit:** set per ad account and protected from the AI.
++ **Strong safeguards by default:** approvals and limits can't be switched off in the chat.
++ **Creative and campaign together:** an approved image can go straight into a paused ad.
++ **Apple Ads support:** a platform Pipeboard doesn't list.
+- **Limited search management:** no negative keywords, search term reports or bid strategies.
+- **No catalogs or A/B tests:** larger online stores will need another tool.
+- **Single login:** there are no separate accounts for teammates, and results go back 90 days at most.
+overall: Punchy Mango suits small teams that value approval steps and need creatives as well as campaigns. Experienced media buyers who rely on detailed settings should stay with Pipeboard.
+:::
+
+::: tool adspirer
+best: Building campaigns, starting with keyword research
+Adspirer plans, builds and monitors campaigns on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. You brief it from ChatGPT, Claude, Slack or email, and it's listed in the app directories of the main assistants, which keeps the installation short.
+Where Pipeboard provides individual tools, Adspirer provides a workflow. It turns a brief into a campaign with ad groups, keywords and copy, and leaves it paused for review. Agents can also check accounts on a schedule and send recommendations to an approvals inbox. Plans count tasks: Plus costs $49 a month for 150, and building one Google or Meta campaign uses 8 to 12. A team that mostly asks questions will reach that limit sooner than on Pipeboard Pro, which has unlimited runs.
+* **Campaign builder:** researches keywords, writes ads and creates the structure from a short brief.
+* **Scheduled checks:** reviews pacing, tracking and performance without a prompt.
+* **Shareable dashboards:** clients can open branded reports without a login.
+* **Memory:** keeps targets, brand rules and past decisions for later tasks.
++ **Faster launches:** research and structure are handled in one request.
++ **Approvals inbox:** recommendations from scheduled checks wait for your decision.
++ **Free plan on every platform:** 15 tasks a month, no card required.
+- **Task limits:** frequent reporting uses up the allowance.
+- **Six ad platforms:** Pinterest, Snapchat and Reddit aren't covered.
+- **One account per platform:** this applies to the monthly Plus and Pro plans.
+overall: Choose Adspirer if you launch campaigns regularly and want the preparation done for you. For heavy reporting or several clients, Pipeboard or Blend MCP gives more room.
+:::
+
+::: tool opusg
+best: Teams that manage ads, tracking and a website together
+Opus Growth is an MCP server that connects ad accounts and marketing tools to ChatGPT, Claude, Grok, Cursor, Codex and Gemini CLI. In addition to ten ad platforms, it can work with Google Tag Manager, Google Analytics, Google Business Profile and WordPress.
+This wider scope is useful when poor results come from tracking and not from the ads. You can check a conversion tag, correct it and review the affected campaign in the same conversation. Changes appear as a preview in the chat and are applied only after you confirm, and budgets can't rise by more than 50% in one step. The Pro plan at $49 a month includes unlimited use and teammates but only one account per platform. Agencies need the $99 plan.
+* **Search term management:** finds irrelevant searches and prepares negative keywords.
+* **Tag and analytics editing:** works in Tag Manager and Google Analytics.
+* **Budget protection:** caps the size of each increase.
+* **Period comparisons:** compares date ranges by campaign, ad group, keyword and product.
++ **Covers the full path:** ads, tracking and landing page changes in one tool.
++ **Unlimited use and teammates:** included in every paid plan.
++ **European hosting:** servers are in Germany, which helps with data requirements.
+- **No Amazon Ads:** this rules it out for many marketplace sellers.
+- **No free plan:** you can test it for 7 days.
+- **One account per platform on Pro:** several clients require the Agency plan.
+overall: Opus Growth is a good replacement when tracking and website changes are part of the job. It's less suitable for Amazon sellers.
+:::
 
 ## Closest replacements for Pipeboard
 
@@ -138,61 +193,6 @@ The server covers reporting, campaign creation and editing, catalogs, signal qua
 - **Developer documentation:** there's little guidance for non-technical users.
 - **Gradual rollout:** some controls aren't available in every account.
 overall: Try Meta's own server first if Facebook and Instagram are your only channels. It doesn't replace Pipeboard for teams working across platforms.
-:::
-
-## For building campaigns and ads
-
-These tools add planning, campaign building or creative production to the connection itself.
-
-::: tool adspirer
-best: Building campaigns, starting with keyword research
-Adspirer plans, builds and monitors campaigns on Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. You brief it from ChatGPT, Claude, Slack or email, and it's listed in the app directories of the main assistants, which keeps the installation short.
-Where Pipeboard provides individual tools, Adspirer provides a workflow. It turns a brief into a campaign with ad groups, keywords and copy, and leaves it paused for review. Agents can also check accounts on a schedule and send recommendations to an approvals inbox. Plans count tasks: Plus costs $49 a month for 150, and building one Google or Meta campaign uses 8 to 12. A team that mostly asks questions will reach that limit sooner than on Pipeboard Pro, which has unlimited runs.
-* **Campaign builder:** researches keywords, writes ads and creates the structure from a short brief.
-* **Scheduled checks:** reviews pacing, tracking and performance without a prompt.
-* **Shareable dashboards:** clients can open branded reports without a login.
-* **Memory:** keeps targets, brand rules and past decisions for later tasks.
-+ **Faster launches:** research and structure are handled in one request.
-+ **Approvals inbox:** recommendations from scheduled checks wait for your decision.
-+ **Free plan on every platform:** 15 tasks a month, no card required.
-- **Task limits:** frequent reporting uses up the allowance.
-- **Six ad platforms:** Pinterest, Snapchat and Reddit aren't covered.
-- **One account per platform:** this applies to the monthly Plus and Pro plans.
-overall: Choose Adspirer if you launch campaigns regularly and want the preparation done for you. For heavy reporting or several clients, Pipeboard or Blend MCP gives more room.
-:::
-
-::: tool mango
-best: Small teams that want ads made and changes approved in one place
-Punchy Mango is an AI agent for paid ads that works inside ChatGPT, Claude and Cursor (now Grok Build). It covers ten platforms: Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple. It combines account management with creative production.
-Every change is prepared first and only sent after you approve it, and new campaigns are created paused. Each ad account also has a daily spending limit that starts at $50 and that only the account owner can raise, on the website. In Pipeboard, spend limits are optional and still experimental. Punchy Mango can also generate images, videos and voiceovers with 29 AI models and shows the cost before it starts. It's much less detailed than Pipeboard as a campaign editor, with a small set of actions in place of hundreds of tools.
-* **Mandatory approval:** nothing is sent to an ad platform without a yes.
-* **Account checks:** finds rejected ads, broken links, tracking problems and spend without results.
-* **Creative studio:** produces images, video, voice, music and sound effects from the chat.
-* **Daily spending limit:** set per ad account and protected from the AI.
-+ **Strong safeguards by default:** approvals and limits can't be switched off in the chat.
-+ **Creative and campaign together:** an approved image can go straight into a paused ad.
-+ **Apple Ads support:** a platform Pipeboard doesn't list.
-- **Limited search management:** no negative keywords, search term reports or bid strategies.
-- **No catalogs or A/B tests:** larger online stores will need another tool.
-- **Single login:** there are no separate accounts for teammates, and results go back 90 days at most.
-overall: Punchy Mango suits small teams that value approval steps and need creatives as well as campaigns. Experienced media buyers who rely on detailed settings should stay with Pipeboard.
-:::
-
-::: tool opusg
-best: Teams that manage ads, tracking and a website together
-Opus Growth is an MCP server that connects ad accounts and marketing tools to ChatGPT, Claude, Grok, Cursor, Codex and Gemini CLI. In addition to ten ad platforms, it can work with Google Tag Manager, Google Analytics, Google Business Profile and WordPress.
-This wider scope is useful when poor results come from tracking and not from the ads. You can check a conversion tag, correct it and review the affected campaign in the same conversation. Changes appear as a preview in the chat and are applied only after you confirm, and budgets can't rise by more than 50% in one step. The Pro plan at $49 a month includes unlimited use and teammates but only one account per platform. Agencies need the $99 plan.
-* **Search term management:** finds irrelevant searches and prepares negative keywords.
-* **Tag and analytics editing:** works in Tag Manager and Google Analytics.
-* **Budget protection:** caps the size of each increase.
-* **Period comparisons:** compares date ranges by campaign, ad group, keyword and product.
-+ **Covers the full path:** ads, tracking and landing page changes in one tool.
-+ **Unlimited use and teammates:** included in every paid plan.
-+ **European hosting:** servers are in Germany, which helps with data requirements.
-- **No Amazon Ads:** this rules it out for many marketplace sellers.
-- **No free plan:** you can test it for 7 days.
-- **One account per platform on Pro:** several clients require the Agency plan.
-overall: Opus Growth is a good replacement when tracking and website changes are part of the job. It's less suitable for Amazon sellers.
 :::
 
 ## For reporting and governance

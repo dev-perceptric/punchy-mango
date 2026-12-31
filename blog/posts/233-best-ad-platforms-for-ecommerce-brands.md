@@ -46,6 +46,7 @@ A product feed contains titles, prices, images, links and stock levels. The prod
 | Amazon Ads | Products sold on Amazon | $1 a day | Uses your listings |
 | Walmart Connect | Competitive everyday products | $10 a day and $50 in total | Uses your listings |
 | Instacart Ads | Grocery and household brands | $20 a day suggested | Uses retailer listings |
+| Punchy Mango | Managing several channels | Free, then $29 a month | No |
 | Meta Ads Manager | Visual and giftable products | Depends on goal | Yes |
 | TikTok Ads | Products that work in video | $20 a day per ad group | Yes |
 | Pinterest Ads | Home, fashion and event products | No fixed minimum | Yes |
@@ -53,7 +54,6 @@ A product feed contains titles, prices, images, links and stock levels. The prod
 | AppLovin Ads | Scaling beyond social media | $10 to $15 a day | Yes |
 | Shop Campaigns | Shopify stores | No upfront cost | Yes |
 | Criteo | Retargeting with large catalogs | No published minimum | Yes |
-| Punchy Mango | Managing several channels | Free, then $29 a month | No |
 
 ## For products people search for
 
@@ -134,6 +134,24 @@ Sponsored products appear in searches and categories, and shoppers can add them 
 - **Requires retail distribution:** pure online brands can't use it.
 - **Clicks can exceed the margin:** calculate carefully for inexpensive items.
 overall: Instacart is useful for brands with broad grocery distribution. It isn't relevant for a store that ships its products directly.
+:::
+
+## For managing several channels
+
+::: tool mango
+best: Small stores that promote selected products on several platforms
+Punchy Mango lets you manage ad accounts and produce creatives in ChatGPT, Claude and Cursor (now Grok Build). It connects ten platforms, including Meta, Google, TikTok, Pinterest, Snapchat, Reddit, Microsoft and Amazon.
+It's most useful for individual products and account checks. You can create a video or image, see the generation price first and prepare a paused campaign. Sales campaigns are available on Meta, TikTok, Snapchat and Reddit with the platform's tracking tag, and on Google Search. Pinterest and Microsoft campaigns can't aim for sales. On Amazon, it creates Sponsored Products campaigns. Catalog ads, Google Shopping and Performance Max aren't available, so stores with many products still need the original ad managers.
+* **Creative production:** makes product images, video and voiceovers.
+* **Account review:** finds broken links, rejected ads and wasted spend.
+* **Cross-channel results:** compares spend and return for up to 90 days.
+* **Approval and limits:** every change needs a yes, with a daily limit per account.
++ **Creative and campaigns connected:** suitable for a single product launch.
++ **Protected budget:** the assistant can't raise the daily limit.
+- **No catalog support:** an important gap for larger stores.
+- **One ad per new campaign:** additional ads are added separately.
+- **Missing retail platforms:** Walmart, Instacart, AppLovin and Criteo aren't connected.
+overall: Punchy Mango helps small teams with creatives, checks and simple campaigns. It can't replace a feed or catalog management tool.
 :::
 
 ## For products people discover
@@ -246,24 +264,6 @@ For smaller advertisers, Criteo GO offers self-service in the US and UK. You con
 - **No clear entry price:** we found no published minimum budget.
 - **Self-service in two countries:** other markets may require sales contact.
 overall: Criteo is suitable for stores with established traffic. Smaller stores can use retargeting within Meta or Google first.
-:::
-
-## For managing several channels
-
-::: tool mango
-best: Small stores that promote selected products on several platforms
-Punchy Mango lets you manage ad accounts and produce creatives in ChatGPT, Claude and Cursor (now Grok Build). It connects ten platforms, including Meta, Google, TikTok, Pinterest, Snapchat, Reddit, Microsoft and Amazon.
-It's most useful for individual products and account checks. You can create a video or image, see the generation price first and prepare a paused campaign. Sales campaigns are available on Meta, TikTok, Snapchat and Reddit with the platform's tracking tag, and on Google Search. Pinterest and Microsoft campaigns can't aim for sales. On Amazon, it creates Sponsored Products campaigns. Catalog ads, Google Shopping and Performance Max aren't available, so stores with many products still need the original ad managers.
-* **Creative production:** makes product images, video and voiceovers.
-* **Account review:** finds broken links, rejected ads and wasted spend.
-* **Cross-channel results:** compares spend and return for up to 90 days.
-* **Approval and limits:** every change needs a yes, with a daily limit per account.
-+ **Creative and campaigns connected:** suitable for a single product launch.
-+ **Protected budget:** the assistant can't raise the daily limit.
-- **No catalog support:** an important gap for larger stores.
-- **One ad per new campaign:** additional ads are added separately.
-- **Missing retail platforms:** Walmart, Instacart, AppLovin and Criteo aren't connected.
-overall: Punchy Mango helps small teams with creatives, checks and simple campaigns. It can't replace a feed or catalog management tool.
 :::
 
 ## How to choose your channels

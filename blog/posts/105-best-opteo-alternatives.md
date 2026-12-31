@@ -48,6 +48,7 @@ Finally, calculate the cost for all accounts. Vendors charge by ad spend, brand,
 
 | Tool | Best for | Starting price | How changes are made |
 |---|---|---|---|
+| Punchy Mango | Small accounts on several platforms | Free, then $29 a month | Approval in an AI chat |
 | Google Ads | Basic recommendations | Free | Manual or auto-apply |
 | Adsby | One small Google account | $29 a month | Approval |
 | Adzooma | Simple account checks | Free, then $69 a month | Recommendations and alerts |
@@ -60,7 +61,52 @@ Finally, calculate the cost for all accounts. Vendors charge by ad spend, brand,
 | BrightBid | Software and specialists | Custom price | Software or managed service |
 | Markifact | Custom AI workflows | $79 a month | Approval in chat or Slack |
 | Plai | New campaigns | $97 a month | Guided setup and optimization |
-| Punchy Mango | Small accounts on several platforms | Free, then $29 a month | Approval in an AI chat |
+
+## Alternatives based on instructions and campaign creation
+
+These tools begin with a request from the user. They're less suitable as direct replacements for a daily Opteo queue, but they cover other processes and platforms.
+
+::: tool mango
+best: Managing a small account across several platforms by chat
+Punchy Mango adds advertising tools to ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms, including Google, Microsoft, Amazon, Pinterest and Reddit, and can create campaigns and ads.
+Ask for a weekly account review and it looks for rejected ads, broken links, tracking problems and wasted spend. It then proposes corrections, and each change needs your approval. This resembles Opteo's review process but starts only when you ask. Plus costs $29 a month for three accounts at any ad spend. It can't manage search terms, negative keywords or bid strategies, so it can't replace Opteo for detailed search work.
+* **Account check:** summarizes problems and suggested corrections.
+* **Creative production:** generates new images and videos for ads.
+* **Paused campaign setup:** prepares a campaign for final review.
++ **More channels:** covers Amazon, Pinterest and Reddit as well.
++ **Low fixed price:** advertising spend doesn't affect the fee.
+- **No continuous alerts:** problems are found only during a requested check.
+- **No search term management:** this is a significant limit for PPC specialists.
+overall: Punchy Mango suits owners with small accounts on several platforms. Choose Adsby or Opteo if Google Search is your main channel.
+:::
+
+::: tool markifact
+best: Building your own checks and approval process
+Markifact is an AI workflow platform for marketing teams. It connects more than 50 platforms and allows users to create agents for reports, campaign changes and recurring account checks.
+You can set up a weekly review of search terms, compare it with store or analytics data and send proposed changes to Slack for approval. This is more flexible than Opteo but requires you to define the process. Pro costs $79 a month for one user with 3,000 credits. Team costs $249 for ten seats. There's no charge per ad account.
+* **Workflow builder:** combines data sources, conditions and actions.
+* **Slack approval:** lets team members review edits outside the app.
+* **Reusable templates:** cover common reports and account tasks.
++ **Connects ads with business data:** useful for more complete decisions.
++ **Unlimited account logic:** cost depends on activity, not account count.
+- **Setup required:** there's no complete PPC strategy on the first day.
+- **Credits need monitoring:** larger workflows can use several per run.
+overall: Markifact suits teams with defined processes and some technical confidence. For ready-made recommendations, Opteo is the better product.
+:::
+
+::: tool plai
+best: Creating campaigns without specialist advertising knowledge
+Plai is a campaign and marketing platform for small businesses and agencies. It supports Meta, Google, TikTok, LinkedIn and other channels, along with social posts, landing pages and ad creation.
+It's most useful before Opteo becomes relevant. Plai guides you through goals, audience and creative and launches the campaign. Its Optimize for Me function can then improve ads and budgets. Brand costs $97 a month for one workspace and includes up to $20,000 in managed ad spend before a 2.5 percent fee applies. Detailed search optimization isn't its main strength.
+* **Guided campaign setup:** creates ads from business information.
+* **Creative Hub:** generates images, videos and social content.
+* **Optimize for Me:** adjusts active ads automatically.
++ **Several channels in one process:** useful for a new marketing program.
++ **Agency branding:** higher plans support customized client access.
+- **Less detailed PPC control:** Opteo offers stronger tools for established accounts.
+- **Restricted trial:** campaigns can't be published during the test.
+overall: Plai is appropriate for beginners who need to launch campaigns. Experienced teams looking for optimization should select another alternative.
+:::
 
 ## Alternatives with recommendations and account checks
 
@@ -208,52 +254,6 @@ The managed option addresses a limit of Opteo: someone in your team still has to
 - **No public pricing:** quick budget comparisons aren't possible.
 - **May exceed a small account's needs:** service requires sufficient ad spend.
 overall: BrightBid is relevant for companies without a dedicated PPC manager. If you already have the expertise, Opteo or Adalysis is easier to purchase and test.
-:::
-
-## Alternatives based on instructions and campaign creation
-
-These tools begin with a request from the user. They're less suitable as direct replacements for a daily Opteo queue, but they cover other processes and platforms.
-
-::: tool markifact
-best: Building your own checks and approval process
-Markifact is an AI workflow platform for marketing teams. It connects more than 50 platforms and allows users to create agents for reports, campaign changes and recurring account checks.
-You can set up a weekly review of search terms, compare it with store or analytics data and send proposed changes to Slack for approval. This is more flexible than Opteo but requires you to define the process. Pro costs $79 a month for one user with 3,000 credits. Team costs $249 for ten seats. There's no charge per ad account.
-* **Workflow builder:** combines data sources, conditions and actions.
-* **Slack approval:** lets team members review edits outside the app.
-* **Reusable templates:** cover common reports and account tasks.
-+ **Connects ads with business data:** useful for more complete decisions.
-+ **Unlimited account logic:** cost depends on activity, not account count.
-- **Setup required:** there's no complete PPC strategy on the first day.
-- **Credits need monitoring:** larger workflows can use several per run.
-overall: Markifact suits teams with defined processes and some technical confidence. For ready-made recommendations, Opteo is the better product.
-:::
-
-::: tool plai
-best: Creating campaigns without specialist advertising knowledge
-Plai is a campaign and marketing platform for small businesses and agencies. It supports Meta, Google, TikTok, LinkedIn and other channels, along with social posts, landing pages and ad creation.
-It's most useful before Opteo becomes relevant. Plai guides you through goals, audience and creative and launches the campaign. Its Optimize for Me function can then improve ads and budgets. Brand costs $97 a month for one workspace and includes up to $20,000 in managed ad spend before a 2.5 percent fee applies. Detailed search optimization isn't its main strength.
-* **Guided campaign setup:** creates ads from business information.
-* **Creative Hub:** generates images, videos and social content.
-* **Optimize for Me:** adjusts active ads automatically.
-+ **Several channels in one process:** useful for a new marketing program.
-+ **Agency branding:** higher plans support customized client access.
-- **Less detailed PPC control:** Opteo offers stronger tools for established accounts.
-- **Restricted trial:** campaigns can't be published during the test.
-overall: Plai is appropriate for beginners who need to launch campaigns. Experienced teams looking for optimization should select another alternative.
-:::
-
-::: tool mango
-best: Managing a small account across several platforms by chat
-Punchy Mango adds advertising tools to ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms, including Google, Microsoft, Amazon, Pinterest and Reddit, and can create campaigns and ads.
-Ask for a weekly account review and it looks for rejected ads, broken links, tracking problems and wasted spend. It then proposes corrections, and each change needs your approval. This resembles Opteo's review process but starts only when you ask. Plus costs $29 a month for three accounts at any ad spend. It can't manage search terms, negative keywords or bid strategies, so it can't replace Opteo for detailed search work.
-* **Account check:** summarizes problems and suggested corrections.
-* **Creative production:** generates new images and videos for ads.
-* **Paused campaign setup:** prepares a campaign for final review.
-+ **More channels:** covers Amazon, Pinterest and Reddit as well.
-+ **Low fixed price:** advertising spend doesn't affect the fee.
-- **No continuous alerts:** problems are found only during a requested check.
-- **No search term management:** this is a significant limit for PPC specialists.
-overall: Punchy Mango suits owners with small accounts on several platforms. Choose Adsby or Opteo if Google Search is your main channel.
 :::
 
 ## Which Opteo alternative should you choose?

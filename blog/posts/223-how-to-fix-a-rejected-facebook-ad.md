@@ -160,20 +160,6 @@ No external tool can approve an ad on Meta's behalf. The following products help
 
 ## Tools for finding and tracking rejections
 
-::: tool metaads
-best: Checking the official status and correcting the ad
-Meta Ads Manager is the main platform for ads on Facebook, Instagram, Messenger and Audience Network. It shows the delivery status and lets you edit ads, audiences and campaign settings.
-Start here and filter the account by rejected ads. Open the affected ad, compare its creative and destination, and follow the link to Business Support Home for the policy. When you publish an edit, the ad returns to review automatically. Check the filter once a week, because notification emails are easy to miss. Ads Manager shows the official status but doesn't always identify the exact phrase that caused the problem.
-* **Delivery status:** shows active, limited and rejected ads.
-* **Ad editing:** changes text, creative, link and audience.
-* **Review access:** connects to the official support process.
-+ **Official information:** no interpretation by another provider.
-+ **Free to use:** you only pay for the ads you run.
-- **Limited explanation:** the policy may leave room for interpretation.
-- **Several interfaces:** ad editing and review requests aren't always in the same place.
-overall: Every advertiser needs Ads Manager for this process. Use additional tools only for monitoring, writing or team approval.
-:::
-
 ::: tool mango
 best: Finding rejected ads and preparing replacements in a chat
 Punchy Mango lets you check and change ads from ChatGPT, Claude or Cursor (now Grok Build). It connects to Meta and nine other ad platforms and can also create images and video.
@@ -186,6 +172,20 @@ Ask it to list rejected Meta ads and explain which element needs attention. It c
 - **No alerts:** you need to remember to run the check.
 - **No guaranteed approval:** Meta reviews the new ad under the same rules.
 overall: Punchy Mango suits advertisers who want help with the correction inside their account. If you need automatic notifications, choose Adpulse.
+:::
+
+::: tool metaads
+best: Checking the official status and correcting the ad
+Meta Ads Manager is the main platform for ads on Facebook, Instagram, Messenger and Audience Network. It shows the delivery status and lets you edit ads, audiences and campaign settings.
+Start here and filter the account by rejected ads. Open the affected ad, compare its creative and destination, and follow the link to Business Support Home for the policy. When you publish an edit, the ad returns to review automatically. Check the filter once a week, because notification emails are easy to miss. Ads Manager shows the official status but doesn't always identify the exact phrase that caused the problem.
+* **Delivery status:** shows active, limited and rejected ads.
+* **Ad editing:** changes text, creative, link and audience.
+* **Review access:** connects to the official support process.
++ **Official information:** no interpretation by another provider.
++ **Free to use:** you only pay for the ads you run.
+- **Limited explanation:** the policy may leave room for interpretation.
+- **Several interfaces:** ad editing and review requests aren't always in the same place.
+overall: Every advertiser needs Ads Manager for this process. Use additional tools only for monitoring, writing or team approval.
 :::
 
 ::: tool metamcp

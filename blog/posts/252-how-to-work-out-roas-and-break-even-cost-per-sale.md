@@ -181,6 +181,54 @@ Use the prompt from step 4, and Claude asks for each figure and shows every line
 overall: Claude is a good choice if you want guidance or a second check. Keep the final numbers in a spreadsheet, so everyone uses the same version.
 :::
 
+## For applying the goal to your ads
+
+::: tool mango
+best: Finding ads above your limit on several platforms
+Punchy Mango is an AI agent that you use from ChatGPT, Claude or Cursor (now Grok Build) to manage paid ads. It reads results and prepares changes on ten platforms, including Meta, Google, TikTok, Pinterest and Amazon, and can also produce new ad creatives.
+Give it your break-even cost per sale and your goal, and ask it to sort all ads from the last 30 days into the three zones from step 4. It shows spend, results, cost per result and return for campaigns, ad sets and ads, up to 90 days back. If you decide to pause an ad or change a budget, it prepares the change and waits for your approval. It doesn't store product costs, so you need to include your limits in the request. It also can't set a Target ROAS bid strategy in Google.
+* **Custom limits:** applies the figure you provide to every ad.
+* **Several platforms:** checks connected accounts in one conversation.
+* **Prepared changes:** pauses and budget edits need a yes.
++ **From result to action:** you can act on an ad without opening each platform.
++ **Spending limit:** a daily cap per ad account starts at $50.
++ **Free to start:** 15 tasks a month with one ad account.
+- **Not a profit tool:** returns, fees and product costs aren't tracked.
+- **Platform-reported sales:** it uses the ad platforms' own counts.
+- **No bid strategies:** Target ROAS has to be set in Google Ads.
+overall: Punchy Mango is useful once you know your limits and want to check many ads against them. To find those limits, use a spreadsheet or a profit app first.
+:::
+
+::: tool googleads
+best: Automatic bidding toward a ROAS goal
+Google Ads is Google's platform for ads on Search, Shopping, YouTube, Display and other placements. The account is free, and you pay for the ads. It can use your goal directly through the Target ROAS bid strategy.
+With enough conversions, Google adjusts bids to reach the average return you set. Enter the ROAS goal from step 4 and not the break-even figure, or the campaign will aim for zero profit. The conversion value is normally revenue, so Google doesn't know your costs. Products with different margins therefore need separate campaigns with separate targets. Change the target before a sale starts, because the platform won't adjust it for a lower price.
+* **Target ROAS:** sets a percentage goal for each campaign.
+* **Conversion value columns:** compare revenue and cost by campaign.
+* **Shared budgets:** move money between campaigns with similar goals.
++ **Uses your number:** bids follow the goal you calculated.
++ **Works at auction level:** adjusts more often than a person can.
++ **No software fee:** bidding strategies are included.
+- **Needs data:** at least 15 conversions in 30 days for Search and Shopping.
+- **Unaware of margin:** revenue looks the same for every product.
+overall: Use Target ROAS once your tracking and conversion volume are reliable. Until then, compare cost per conversion with your limit manually.
+:::
+
+::: tool metaads
+best: Comparing each ad with your break-even point
+Meta Ads Manager is the free tool for creating and measuring ads on Facebook, Instagram, Messenger and Audience Network. It reports cost per purchase and purchase ROAS for every campaign, ad set and ad.
+Add both columns to a saved view and sort by spend. Compare each line with your two limits, starting with the ads that cost the most. Meta's default attribution also counts people who saw an ad and bought within a day without clicking, so its ROAS can be higher than the effect you see in the store. Leave a margin between the reported result and your break-even point. If you use a ROAS goal, Meta tries to reach it on average and may spend less than your budget.
+* **Custom columns:** save cost per purchase and ROAS in one view.
+* **ROAS goal:** asks Meta to aim for a minimum average return.
+* **Attribution settings:** compare results with and without view-through sales.
++ **Quick to check:** a saved view needs a few minutes a week.
++ **Detail by ad:** shows which creative exceeds the limit.
++ **Included in the account:** there's no separate reporting cost.
+- **Generous counting:** reported sales can exceed store orders.
+- **No cost data:** it can't show profit.
+overall: Ads Manager is sufficient for applying your limit to one platform. Check the total against store revenue before you raise budgets.
+:::
+
 ## For actual costs and profit
 
 ::: tool shopify
@@ -259,54 +307,6 @@ The free plan includes product costs, custom costs, discounts, taxes and shippin
 overall: Lebesgue is a good first profit tool for a small store. Check its suggestions against your own break-even point before you change budgets.
 :::
 
-## For applying the goal to your ads
-
-::: tool googleads
-best: Automatic bidding toward a ROAS goal
-Google Ads is Google's platform for ads on Search, Shopping, YouTube, Display and other placements. The account is free, and you pay for the ads. It can use your goal directly through the Target ROAS bid strategy.
-With enough conversions, Google adjusts bids to reach the average return you set. Enter the ROAS goal from step 4 and not the break-even figure, or the campaign will aim for zero profit. The conversion value is normally revenue, so Google doesn't know your costs. Products with different margins therefore need separate campaigns with separate targets. Change the target before a sale starts, because the platform won't adjust it for a lower price.
-* **Target ROAS:** sets a percentage goal for each campaign.
-* **Conversion value columns:** compare revenue and cost by campaign.
-* **Shared budgets:** move money between campaigns with similar goals.
-+ **Uses your number:** bids follow the goal you calculated.
-+ **Works at auction level:** adjusts more often than a person can.
-+ **No software fee:** bidding strategies are included.
-- **Needs data:** at least 15 conversions in 30 days for Search and Shopping.
-- **Unaware of margin:** revenue looks the same for every product.
-overall: Use Target ROAS once your tracking and conversion volume are reliable. Until then, compare cost per conversion with your limit manually.
-:::
-
-::: tool metaads
-best: Comparing each ad with your break-even point
-Meta Ads Manager is the free tool for creating and measuring ads on Facebook, Instagram, Messenger and Audience Network. It reports cost per purchase and purchase ROAS for every campaign, ad set and ad.
-Add both columns to a saved view and sort by spend. Compare each line with your two limits, starting with the ads that cost the most. Meta's default attribution also counts people who saw an ad and bought within a day without clicking, so its ROAS can be higher than the effect you see in the store. Leave a margin between the reported result and your break-even point. If you use a ROAS goal, Meta tries to reach it on average and may spend less than your budget.
-* **Custom columns:** save cost per purchase and ROAS in one view.
-* **ROAS goal:** asks Meta to aim for a minimum average return.
-* **Attribution settings:** compare results with and without view-through sales.
-+ **Quick to check:** a saved view needs a few minutes a week.
-+ **Detail by ad:** shows which creative exceeds the limit.
-+ **Included in the account:** there's no separate reporting cost.
-- **Generous counting:** reported sales can exceed store orders.
-- **No cost data:** it can't show profit.
-overall: Ads Manager is sufficient for applying your limit to one platform. Check the total against store revenue before you raise budgets.
-:::
-
-::: tool mango
-best: Finding ads above your limit on several platforms
-Punchy Mango is an AI agent that you use from ChatGPT, Claude or Cursor (now Grok Build) to manage paid ads. It reads results and prepares changes on ten platforms, including Meta, Google, TikTok, Pinterest and Amazon, and can also produce new ad creatives.
-Give it your break-even cost per sale and your goal, and ask it to sort all ads from the last 30 days into the three zones from step 4. It shows spend, results, cost per result and return for campaigns, ad sets and ads, up to 90 days back. If you decide to pause an ad or change a budget, it prepares the change and waits for your approval. It doesn't store product costs, so you need to include your limits in the request. It also can't set a Target ROAS bid strategy in Google.
-* **Custom limits:** applies the figure you provide to every ad.
-* **Several platforms:** checks connected accounts in one conversation.
-* **Prepared changes:** pauses and budget edits need a yes.
-+ **From result to action:** you can act on an ad without opening each platform.
-+ **Spending limit:** a daily cap per ad account starts at $50.
-+ **Free to start:** 15 tasks a month with one ad account.
-- **Not a profit tool:** returns, fees and product costs aren't tracked.
-- **Platform-reported sales:** it uses the ad platforms' own counts.
-- **No bid strategies:** Target ROAS has to be set in Google Ads.
-overall: Punchy Mango is useful once you know your limits and want to check many ads against them. To find those limits, use a spreadsheet or a profit app first.
-:::
-
 ## For raising your break-even point
 
 ::: tool klaviyo
@@ -338,7 +338,6 @@ The example in this guide uses one order value for all ads. In practice, visitor
 - **Different totals:** its orders won't fully match the store.
 overall: Use Google Analytics to refine your limit once the basic calculation is in place. It doesn't replace the cost data from your store.
 :::
-
 
 ## FAQ
 

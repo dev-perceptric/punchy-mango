@@ -44,11 +44,11 @@ Opus Growth, Markifact and the two open source projects in this guide state that
 | Adapty | Keyword revenue | Free under $5,000 in monthly app revenue | Reports, changes and rules |
 | Sprites | Approving individual changes | $1 trial, then $29 to $99 a month | Reports and changes |
 | Hermoso | Large keyword lists | Free, then $29 a month | Reports and changes |
+| Punchy Mango | Advertising beyond the App Store | Free, then $29 a month | Results, budgets and simple campaigns |
 | Porter Metrics | Free search term reports | Free, then $15 per account a month | Reports and changes |
 | Markifact | Comparing ad channels | $79 a month | Reports only |
 | Supermetrics | Existing dashboards | $44 a month, billed yearly | Reports only |
 | Two Minute Reports | Scheduled client reports | $97 a month | Reports only |
-| Punchy Mango | Advertising beyond the App Store | Free, then $29 a month | Results, budgets and simple campaigns |
 | AI Shopping Feeds | Broad open source access | Free | Reports and changes |
 | zelentsov-dev | Cautious local use | Free | Read-only by default |
 
@@ -131,6 +131,23 @@ For Apple Ads, it lists 44 functions, including bulk keyword creation, negatives
 overall: Hermoso is a good value option for large keyword lists. If you want the easiest sign-in, choose Opus Growth.
 :::
 
+## For extending campaigns beyond Apple
+
+::: tool mango
+best: Combining basic Apple campaigns with ads on other platforms
+Punchy Mango is an MCP connection for ChatGPT, Claude and Cursor (now Grok Build). It works with ten ad platforms and also creates images, videos and voiceovers for ads.
+On Apple Ads, it shows campaign results for up to 90 days, changes budgets and status and creates a paused search campaign with an app, keywords and one bid. It can't read search terms or manage negative keywords. The product becomes more useful when you want to reach people outside App Store search, for example with a traffic campaign on Meta or TikTok. It doesn't create app install campaigns on those platforms.
+* **Basic Apple campaign:** set the app, keywords, bid and daily budget.
+* **Creative production:** generate ads for visual channels after a price preview.
+* **Change approval:** confirm budgets and status updates first.
++ **One tool for ten channels:** useful for small marketing teams.
++ **Spending limit:** begins at $50 a day for each ad account.
++ **Free entry:** connect one account and use 15 monthly tasks.
+- **No search term data:** ongoing keyword optimization needs another tool.
+- **No app promotion elsewhere:** other channels can only send traffic or support general goals.
+overall: Punchy Mango fits app owners who need simple campaigns and new ad creative. It isn't suitable as the only tool for a keyword-heavy Apple account.
+:::
+
 ## For reports and channel comparisons
 
 These products are more suitable when Apple Ads is part of a regular marketing report. Porter is the only one of the four that also changes Apple campaigns.
@@ -193,23 +210,6 @@ The Apple source has over 82 fields and includes search terms. An agency can cre
 - **Read-only:** optimization happens elsewhere.
 - **Few entry-level accounts:** larger agencies need a higher plan.
 overall: Two Minute Reports suits agencies whose main task is recurring reporting. If you want to act on search terms, choose Porter or Hermoso.
-:::
-
-## For extending campaigns beyond Apple
-
-::: tool mango
-best: Combining basic Apple campaigns with ads on other platforms
-Punchy Mango is an MCP connection for ChatGPT, Claude and Cursor (now Grok Build). It works with ten ad platforms and also creates images, videos and voiceovers for ads.
-On Apple Ads, it shows campaign results for up to 90 days, changes budgets and status and creates a paused search campaign with an app, keywords and one bid. It can't read search terms or manage negative keywords. The product becomes more useful when you want to reach people outside App Store search, for example with a traffic campaign on Meta or TikTok. It doesn't create app install campaigns on those platforms.
-* **Basic Apple campaign:** set the app, keywords, bid and daily budget.
-* **Creative production:** generate ads for visual channels after a price preview.
-* **Change approval:** confirm budgets and status updates first.
-+ **One tool for ten channels:** useful for small marketing teams.
-+ **Spending limit:** begins at $50 a day for each ad account.
-+ **Free entry:** connect one account and use 15 monthly tasks.
-- **No search term data:** ongoing keyword optimization needs another tool.
-- **No app promotion elsewhere:** other channels can only send traffic or support general goals.
-overall: Punchy Mango fits app owners who need simple campaigns and new ad creative. It isn't suitable as the only tool for a keyword-heavy Apple account.
 :::
 
 ## Open source servers

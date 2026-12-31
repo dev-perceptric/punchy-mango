@@ -138,11 +138,11 @@ Most of these tools are free or offer a trial. You don't need more than three or
 
 | Tool | Purpose | Starting price |
 |---|---|---|
+| Punchy Mango | Paused campaigns from a chat | Free, then $29 a month |
 | Claude | Questions and planning | Free |
 | Google Keyword Planner | Search demand | Free |
 | Hemingway Editor | Clear page text | Free |
 | Pomelli | Images for social ads | Free |
-| Punchy Mango | Paused campaigns from a chat | Free, then $29 a month |
 | Adsby | Guided Google campaigns | $29 a month |
 | AdKit | Drafts that you publish | $49 month to month |
 | Google Ads | Search campaigns | Ad spend only |
@@ -151,64 +151,6 @@ Most of these tools are free or offer a trial. You don't need more than three or
 | Google Analytics | Website behavior | Free |
 | Adzooma | Account check and alerts | Free |
 | goLance | Review by a freelancer | Hourly rates |
-
-## Tools for preparation
-
-::: tool claude
-best: Explaining terms, settings and screenshots
-Claude is an AI assistant for writing, analysis and research. It isn't an ad platform, but it can guide you through the whole process and connect to ad tools through its connectors.
-For a beginner, explanations are its most useful function. You can upload a screenshot of a Google Ads page and ask what a setting does, or have it question your plan before you spend money. It also writes headlines and reviews your landing page. The free plan is enough for a small campaign, with usage limits. Compare its instructions with the current interface, because menu names may have changed.
-* **Screenshot analysis:** explains what you see in the ad account.
-* **Campaign planning:** drafts keywords, exclusions and ad copy.
-* **Page review:** points out missing prices or unclear wording.
-+ **Adapts to your level:** you can ask for simpler explanations at any time.
-+ **Free to start:** no subscription is needed for occasional questions.
-- **Can be wrong:** incorrect statements often sound convincing.
-- **No account access by itself:** you need a connected tool for real data.
-overall: Claude is a good companion for every step. Confirm costs, policies and settings in the ad platform before you rely on an answer.
-:::
-
-::: tool keywordplanner
-best: Finding out whether people search for your service
-Google Keyword Planner is a free research tool inside Google Ads. It suggests keywords, shows approximate search volume and estimates the cost of a click.
-Use it in Step 2 before you choose a platform. Enter two or three terms and limit the location to your area. If there's hardly any demand, Facebook and Instagram may be a better place to start. The forecast can also show how many clicks your budget might buy. Without ad spend, you'll see broad ranges and not exact numbers. Google also asks for billing details before you can use the tool, although research itself is free.
-* **Keyword ideas:** finds related searches.
-* **Location filter:** limits demand to your town or region.
-* **Budget forecast:** estimates clicks and costs.
-+ **Data from Google:** the source is the platform you'll advertise on.
-+ **Prevents unsuitable tests:** missing demand becomes visible before you spend.
-- **Billing setup required:** you can't use it with only an email address.
-- **Imprecise for small towns:** low volumes are difficult to estimate.
-overall: Spend 20 minutes with Keyword Planner before your first search campaign. It isn't needed if you've already decided on a visual campaign for Instagram.
-:::
-
-::: tool hemingway
-best: Making a landing page easier to understand
-Hemingway Editor is a writing tool that highlights long and complicated sentences. The basic version works in the browser without a subscription.
-An ad only brings visitors to your page. If they don't understand the offer quickly, you've paid for the click without a result. Paste in your main text and simplify the marked passages. For example, "a comprehensive introduction to garment construction techniques" could become "Learn to sew a tote bag in one afternoon." The tool judges readability and not content, so check separately that price, date and location are included.
-* **Color highlights:** mark sentences that are hard to read.
-* **Readability grade:** shows how demanding the text is.
-* **Browser editor:** no installation is necessary.
-+ **Immediate feedback:** suitable for people without writing experience.
-+ **Free for this task:** a landing page can be checked in minutes.
-- **Doesn't check facts:** a simple sentence can still be incorrect.
-- **Can make text uniform:** you don't have to follow every suggestion.
-overall: Hemingway is a helpful final check for pages and ads. An AI assistant is more useful if the text still has to be written.
-:::
-
-::: tool pomelli
-best: Creating first images for Facebook or Instagram
-Pomelli is a Google Labs experiment that creates marketing content from a website. It recognizes colors, style and tone and suggests images and campaign ideas.
-It's relevant if you choose Meta in Step 2 and have no designer. Enter your website's address, select one of the suggested concepts and edit the result. Compare each image with the real product, because AI can change details. Authentic photos of your work are often a good alternative, particularly for local services. For a Google Search campaign, you can skip this tool.
-* **Brand profile:** derives colors and style from your website.
-* **Campaign ideas:** suggests several concepts for one offer.
-* **Product images:** creates scenes for social media and ads.
-+ **No design knowledge required:** the website provides the starting point.
-+ **Currently free:** you can produce several versions without a subscription.
-- **Not available everywhere:** access depends on your country.
-- **No campaign setup:** images have to be uploaded to the ad platform.
-overall: Pomelli is a convenient source of first image ideas for social ads. Use your own photos if accuracy matters more than style.
-:::
 
 ## Tools for building the campaign
 
@@ -296,6 +238,64 @@ You describe your business, and Shown prepares targeting, text and images. You d
 - **Limited learning:** many decisions are made in the background.
 - **Fee for Shown's ad accounts:** 20% is added to the ad budget.
 overall: Shown is right for people who want results without learning campaign settings. If you want to understand the process, build the first campaign yourself.
+:::
+
+## Tools for preparation
+
+::: tool claude
+best: Explaining terms, settings and screenshots
+Claude is an AI assistant for writing, analysis and research. It isn't an ad platform, but it can guide you through the whole process and connect to ad tools through its connectors.
+For a beginner, explanations are its most useful function. You can upload a screenshot of a Google Ads page and ask what a setting does, or have it question your plan before you spend money. It also writes headlines and reviews your landing page. The free plan is enough for a small campaign, with usage limits. Compare its instructions with the current interface, because menu names may have changed.
+* **Screenshot analysis:** explains what you see in the ad account.
+* **Campaign planning:** drafts keywords, exclusions and ad copy.
+* **Page review:** points out missing prices or unclear wording.
++ **Adapts to your level:** you can ask for simpler explanations at any time.
++ **Free to start:** no subscription is needed for occasional questions.
+- **Can be wrong:** incorrect statements often sound convincing.
+- **No account access by itself:** you need a connected tool for real data.
+overall: Claude is a good companion for every step. Confirm costs, policies and settings in the ad platform before you rely on an answer.
+:::
+
+::: tool keywordplanner
+best: Finding out whether people search for your service
+Google Keyword Planner is a free research tool inside Google Ads. It suggests keywords, shows approximate search volume and estimates the cost of a click.
+Use it in Step 2 before you choose a platform. Enter two or three terms and limit the location to your area. If there's hardly any demand, Facebook and Instagram may be a better place to start. The forecast can also show how many clicks your budget might buy. Without ad spend, you'll see broad ranges and not exact numbers. Google also asks for billing details before you can use the tool, although research itself is free.
+* **Keyword ideas:** finds related searches.
+* **Location filter:** limits demand to your town or region.
+* **Budget forecast:** estimates clicks and costs.
++ **Data from Google:** the source is the platform you'll advertise on.
++ **Prevents unsuitable tests:** missing demand becomes visible before you spend.
+- **Billing setup required:** you can't use it with only an email address.
+- **Imprecise for small towns:** low volumes are difficult to estimate.
+overall: Spend 20 minutes with Keyword Planner before your first search campaign. It isn't needed if you've already decided on a visual campaign for Instagram.
+:::
+
+::: tool hemingway
+best: Making a landing page easier to understand
+Hemingway Editor is a writing tool that highlights long and complicated sentences. The basic version works in the browser without a subscription.
+An ad only brings visitors to your page. If they don't understand the offer quickly, you've paid for the click without a result. Paste in your main text and simplify the marked passages. For example, "a comprehensive introduction to garment construction techniques" could become "Learn to sew a tote bag in one afternoon." The tool judges readability and not content, so check separately that price, date and location are included.
+* **Color highlights:** mark sentences that are hard to read.
+* **Readability grade:** shows how demanding the text is.
+* **Browser editor:** no installation is necessary.
++ **Immediate feedback:** suitable for people without writing experience.
++ **Free for this task:** a landing page can be checked in minutes.
+- **Doesn't check facts:** a simple sentence can still be incorrect.
+- **Can make text uniform:** you don't have to follow every suggestion.
+overall: Hemingway is a helpful final check for pages and ads. An AI assistant is more useful if the text still has to be written.
+:::
+
+::: tool pomelli
+best: Creating first images for Facebook or Instagram
+Pomelli is a Google Labs experiment that creates marketing content from a website. It recognizes colors, style and tone and suggests images and campaign ideas.
+It's relevant if you choose Meta in Step 2 and have no designer. Enter your website's address, select one of the suggested concepts and edit the result. Compare each image with the real product, because AI can change details. Authentic photos of your work are often a good alternative, particularly for local services. For a Google Search campaign, you can skip this tool.
+* **Brand profile:** derives colors and style from your website.
+* **Campaign ideas:** suggests several concepts for one offer.
+* **Product images:** creates scenes for social media and ads.
++ **No design knowledge required:** the website provides the starting point.
++ **Currently free:** you can produce several versions without a subscription.
+- **Not available everywhere:** access depends on your country.
+- **No campaign setup:** images have to be uploaded to the ad platform.
+overall: Pomelli is a convenient source of first image ideas for social ads. Use your own photos if accuracy matters more than style.
 :::
 
 ## Tools for review and support

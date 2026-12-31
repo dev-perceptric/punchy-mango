@@ -145,10 +145,10 @@ You don't need all of these products. Choose one tool for the task that takes yo
 
 | Tool | Agency task | Starting price | Main limit |
 |---|---|---|---|
+| Punchy Mango | Checks, creative and changes | Free, then $29 a month | No search term data |
 | Adspirer | Keyword research and setup | Free, then $49 a month | Tasks per month |
 | Shown | Automated management | $29 a month | 3 campaigns on Starter |
 | Plai | Campaign setup and creative | $97 a month | High fee for small budgets |
-| Punchy Mango | Checks, creative and changes | Free, then $29 a month | No search term data |
 | TrueClicks | Google Ads audit | Free up to $50,000 in spend | Professional terminology |
 | Opus Growth | Controlled account changes | $49 a month | No creative production |
 | AdKit | Drafts and approval | $49 a month | Draft mode must be selected |
@@ -157,53 +157,6 @@ You don't need all of these products. Choose one tool for the task that takes yo
 | CapCut | Video editing | Free | Manual upload |
 | Porter Metrics | Reporting | Free for 3 accounts | 30 days of history when free |
 | Meta Ads Manager | Direct campaign control | Free | Meta only |
-
-## Tools for campaign setup
-
-::: tool adspirer
-best: Search campaigns that begin with keyword research
-Adspirer connects ChatGPT, Claude and other AI tools to Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It plans campaigns, creates them in the account and helps monitor results.
-It replaces a large part of the setup work an agency performs. Google Keyword Planner data provides search volumes and bid ranges before you spend money. For a local service, you can compare the expected click price with your maximum cost per lead and exclude keywords that are too expensive. The free plan contains 15 tasks a month. A complete campaign may use most of them, so plan it in detail before you ask Adspirer to build it.
-* **Keyword data:** includes demand, competition and estimated bids.
-* **Campaign creation:** builds ad groups, ads and extensions.
-* **Account analysis:** identifies weak keywords and spend.
-+ **Useful before launch:** cost estimates support the budget decision.
-+ **Paused campaigns:** you can review the result in Google Ads.
-+ **Several platforms:** the same tool also supports Meta.
-- **Limited free tasks:** regular management needs a paid plan.
-- **Requires judgment:** keyword data doesn't show how well a lead converts.
-overall: Adspirer is a strong choice for companies whose customers search on Google. It requires more involvement than Shown but also gives you more information.
-:::
-
-::: tool shown
-best: Businesses that want to delegate most routine decisions
-Shown is an automated advertising platform for Google, Microsoft, Meta, TikTok and X. It creates ads and banners, selects targeting and adjusts campaigns after launch.
-Of the products here, it comes closest to a managed service. You provide business information and review the campaigns, while the software tests ads and pauses weak keywords. Starter costs $29 a month and includes three campaigns, 30 creatives and three team members. Use your own ad accounts. This preserves access to your data and avoids the 20% commission charged for Shown's managed accounts.
-* **Automatic setup:** prepares targeting, copy and banners.
-* **Ongoing optimization:** tests ads and updates keywords.
-* **Dashboard:** shows campaigns from several platforms together.
-+ **Low time requirement:** suitable for owners without a marketing team.
-+ **Clear entry price:** much lower than a typical management fee.
-+ **Trial without a card:** campaigns can be prepared before you subscribe.
-- **Limited insight into decisions:** you learn less about account structure.
-- **Three campaigns on Starter:** larger accounts need the $120 plan.
-overall: Shown fits owners who want automation instead of daily control. Choose Adspirer or Punchy Mango if you want to approve individual changes.
-:::
-
-::: tool plai
-best: Small teams that want campaigns, creatives and leads in one web app
-Plai provides guided setup for Google, Meta, TikTok, LinkedIn and other channels. It also includes creative generation, social scheduling and lead management.
-The software analyzes your website and proposes audiences, copy and visuals. You edit the draft in a form, which is easier than building the structure separately in each ads manager. The Brand plan costs $97 a month. Compare this with your previous fee and expected number of campaigns. It can replace several subscriptions if you also use social scheduling and creative generation, but it's expensive if you run only one simple campaign.
-* **Guided builder:** covers audience, budget, copy and creative.
-* **Creative Hub:** generates images, video and voiceovers.
-* **Optimize for Me:** applies ongoing campaign improvements.
-+ **No specialist interface:** the process uses plain descriptions.
-+ **Several tasks included:** social posts and leads are part of the product.
-+ **Monthly contract:** easier to end than a long agency agreement.
-- **No publishing during the trial:** real delivery can't be evaluated first.
-- **Fixed cost:** $97 is significant for a budget below $1,000.
-overall: Plai is suitable for businesses that regularly use several marketing functions. For occasional search campaigns, Adspirer is more focused.
-:::
 
 ## Tools for monitoring and controlled changes
 
@@ -265,6 +218,53 @@ You can use drafts to replace the approval process you previously had with an ag
 - **Permission settings matter:** check them before connecting an AI agent.
 - **Less useful for one person:** the separate approval adds a step.
 overall: AdKit is the right choice when several people share responsibility for ads. A single owner may prefer approval directly in a chat.
+:::
+
+## Tools for campaign setup
+
+::: tool adspirer
+best: Search campaigns that begin with keyword research
+Adspirer connects ChatGPT, Claude and other AI tools to Google, Meta, TikTok, LinkedIn, Amazon and ChatGPT Ads. It plans campaigns, creates them in the account and helps monitor results.
+It replaces a large part of the setup work an agency performs. Google Keyword Planner data provides search volumes and bid ranges before you spend money. For a local service, you can compare the expected click price with your maximum cost per lead and exclude keywords that are too expensive. The free plan contains 15 tasks a month. A complete campaign may use most of them, so plan it in detail before you ask Adspirer to build it.
+* **Keyword data:** includes demand, competition and estimated bids.
+* **Campaign creation:** builds ad groups, ads and extensions.
+* **Account analysis:** identifies weak keywords and spend.
++ **Useful before launch:** cost estimates support the budget decision.
++ **Paused campaigns:** you can review the result in Google Ads.
++ **Several platforms:** the same tool also supports Meta.
+- **Limited free tasks:** regular management needs a paid plan.
+- **Requires judgment:** keyword data doesn't show how well a lead converts.
+overall: Adspirer is a strong choice for companies whose customers search on Google. It requires more involvement than Shown but also gives you more information.
+:::
+
+::: tool shown
+best: Businesses that want to delegate most routine decisions
+Shown is an automated advertising platform for Google, Microsoft, Meta, TikTok and X. It creates ads and banners, selects targeting and adjusts campaigns after launch.
+Of the products here, it comes closest to a managed service. You provide business information and review the campaigns, while the software tests ads and pauses weak keywords. Starter costs $29 a month and includes three campaigns, 30 creatives and three team members. Use your own ad accounts. This preserves access to your data and avoids the 20% commission charged for Shown's managed accounts.
+* **Automatic setup:** prepares targeting, copy and banners.
+* **Ongoing optimization:** tests ads and updates keywords.
+* **Dashboard:** shows campaigns from several platforms together.
++ **Low time requirement:** suitable for owners without a marketing team.
++ **Clear entry price:** much lower than a typical management fee.
++ **Trial without a card:** campaigns can be prepared before you subscribe.
+- **Limited insight into decisions:** you learn less about account structure.
+- **Three campaigns on Starter:** larger accounts need the $120 plan.
+overall: Shown fits owners who want automation instead of daily control. Choose Adspirer or Punchy Mango if you want to approve individual changes.
+:::
+
+::: tool plai
+best: Small teams that want campaigns, creatives and leads in one web app
+Plai provides guided setup for Google, Meta, TikTok, LinkedIn and other channels. It also includes creative generation, social scheduling and lead management.
+The software analyzes your website and proposes audiences, copy and visuals. You edit the draft in a form, which is easier than building the structure separately in each ads manager. The Brand plan costs $97 a month. Compare this with your previous fee and expected number of campaigns. It can replace several subscriptions if you also use social scheduling and creative generation, but it's expensive if you run only one simple campaign.
+* **Guided builder:** covers audience, budget, copy and creative.
+* **Creative Hub:** generates images, video and voiceovers.
+* **Optimize for Me:** applies ongoing campaign improvements.
++ **No specialist interface:** the process uses plain descriptions.
++ **Several tasks included:** social posts and leads are part of the product.
++ **Monthly contract:** easier to end than a long agency agreement.
+- **No publishing during the trial:** real delivery can't be evaluated first.
+- **Fixed cost:** $97 is significant for a budget below $1,000.
+overall: Plai is suitable for businesses that regularly use several marketing functions. For occasional search campaigns, Adspirer is more focused.
 :::
 
 ## Tools for creative work

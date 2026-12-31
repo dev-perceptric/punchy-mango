@@ -36,6 +36,7 @@ Start with the placement that suits your product. If its benefit is visible in u
 
 | Tool | Best for | Starting price | Main Instagram format |
 |---|---|---|---|
+| Punchy Mango | Creative and campaign in a chat | Free, then $29 a month | Feed, Reels, Stories |
 | Edits | Free video editing | Free | Reels |
 | Submagic | Videos with a speaker | $19 a month | Reels, Stories |
 | Captions | Delegating the edit | $29.99 a month to export | Reels, Stories |
@@ -47,7 +48,53 @@ Start with the placement that suits your product. If its benefit is visible in u
 | Modash | Managing creators | $199 a month, billed yearly | Partnership ads |
 | Later | Testing organic posts | $18.75 a month, billed yearly | Organic Reels and posts |
 | Ads Uploader | Launching many ads | $59 a month | All |
-| Punchy Mango | Creative and campaign in a chat | Free, then $29 a month | Feed, Reels, Stories |
+
+## For testing, launching and managing ads
+
+::: tool mango
+best: Creating an ad and setting up the campaign in one chat
+With Punchy Mango, you create and manage ads from ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, which includes Instagram, and nine other ad platforms. Images, videos, music and voiceovers are generated with 29 AI models, and the price is displayed before production starts.
+You can upload your own photo or video or have one created in 1:1, 4:5 or 9:16. The agent then prepares a Meta campaign with goal, budget, text and link, and creates it paused after you approve. Sales campaigns require a working Meta pixel on your website. Additional ads are added individually, so Ads Uploader is much faster for large batches. After launch, you can ask which ads were rejected or spent money without results, based on up to 90 days of data.
+* **Creative generation:** produces images, video and audio in Instagram formats.
+* **Campaign setup:** builds paused campaigns for sales, leads, traffic or views.
+* **Problem search:** checks for rejections, faulty links and tracking errors.
++ **Fewer tools:** production and setup happen in the same place.
++ **Known cost:** every image or video has a price before you confirm.
++ **Approval required:** changes are never sent automatically.
+- **No catalog ads or A/B tests:** larger stores need additional software.
+- **Small creative allowance:** the free plan includes $1 of credit once.
+overall: Punchy Mango is practical for small businesses that want a simple path from idea to campaign. Dedicated tools offer more control over video editing and bulk launches.
+:::
+
+::: tool later
+best: Finding strong posts before you promote them
+Later is a social media management tool for Instagram, TikTok, Facebook, Pinterest and other networks. It schedules posts, recommends publishing times and provides a link page for your profile. The company also offers separate influencer marketing products.
+Organic posts can serve as an inexpensive test. Publish several Reels over two weeks, compare reach, saves and shares, and use the strongest one as an ad. Followers already know your brand, so the result is an indication and not a guarantee. Starter covers one user and 30 posts per profile a month. Approval by colleagues or clients begins with Growth at $37.50, and analytics for Meta ads are only included in Scale at $82.50. All prices apply to yearly billing.
+* **Visual planner:** displays upcoming Instagram posts in a calendar.
+* **Best time to post:** uses the activity of your audience.
+* **Post analytics:** compares content over several months.
++ **Low-cost testing:** weak ideas are identified before you spend on ads.
++ **Several networks:** the same Reel can be scheduled elsewhere.
++ **Consistent publishing:** posts are prepared in advance.
+- **Not an ad manager:** campaigns have to be built in Meta.
+- **Ad data only on Scale:** lower plans show organic results.
+overall: Later is useful for brands that combine organic content with paid ads. If you only run ads and rarely post, you won't need it.
+:::
+
+::: tool adsuploader
+best: Publishing dozens of creatives in a few steps
+Ads Uploader launches Facebook and Instagram ads in large batches. It imports files from your computer, Google Drive, Dropbox or Frame.io and creates ads with the settings of an existing one. It also works with AI agents such as Claude and ChatGPT.
+Suppose you receive 12 creator videos with three openings each. Creating 36 ads manually takes hours. In Ads Uploader, you upload the folder, select a reference ad and check the previews. Files in 1:1, 4:5 and 9:16 are assigned to the correct placements, which prevents square images in Reels. Carousels and partnership ads are supported. The Solo plan costs $59 a month and includes unlimited ads and ad accounts.
+* **Copied settings:** transfers links, buttons and tracking from a proven ad.
+* **Format matching:** assigns each size to suitable placements.
+* **Partnership ads:** launches ads with creator content.
++ **Large time saving:** a batch replaces repeated manual steps.
++ **Flat price:** neither the number of ads nor the ad spend matters.
++ **Preview before launch:** wrong combinations can be corrected.
+- **Meta only:** TikTok and other channels aren't supported.
+- **No creative production:** finished files are required.
+overall: Ads Uploader pays off when you launch new Instagram ads every week. For three or four ads a month, Ads Manager is sufficient.
+:::
 
 ## For Reels and video ads
 
@@ -191,53 +238,6 @@ You describe the creator you're looking for and refine the results by location, 
 - **Yearly commitment:** the cost is high for a single campaign.
 - **Own time required:** you negotiate and coordinate with creators yourself.
 overall: Modash fits brands that work with dozens of creators throughout the year. For ten videos, a Billo pack involves less effort.
-:::
-
-## For testing, launching and managing ads
-
-::: tool later
-best: Finding strong posts before you promote them
-Later is a social media management tool for Instagram, TikTok, Facebook, Pinterest and other networks. It schedules posts, recommends publishing times and provides a link page for your profile. The company also offers separate influencer marketing products.
-Organic posts can serve as an inexpensive test. Publish several Reels over two weeks, compare reach, saves and shares, and use the strongest one as an ad. Followers already know your brand, so the result is an indication and not a guarantee. Starter covers one user and 30 posts per profile a month. Approval by colleagues or clients begins with Growth at $37.50, and analytics for Meta ads are only included in Scale at $82.50. All prices apply to yearly billing.
-* **Visual planner:** displays upcoming Instagram posts in a calendar.
-* **Best time to post:** uses the activity of your audience.
-* **Post analytics:** compares content over several months.
-+ **Low-cost testing:** weak ideas are identified before you spend on ads.
-+ **Several networks:** the same Reel can be scheduled elsewhere.
-+ **Consistent publishing:** posts are prepared in advance.
-- **Not an ad manager:** campaigns have to be built in Meta.
-- **Ad data only on Scale:** lower plans show organic results.
-overall: Later is useful for brands that combine organic content with paid ads. If you only run ads and rarely post, you won't need it.
-:::
-
-::: tool adsuploader
-best: Publishing dozens of creatives in a few steps
-Ads Uploader launches Facebook and Instagram ads in large batches. It imports files from your computer, Google Drive, Dropbox or Frame.io and creates ads with the settings of an existing one. It also works with AI agents such as Claude and ChatGPT.
-Suppose you receive 12 creator videos with three openings each. Creating 36 ads manually takes hours. In Ads Uploader, you upload the folder, select a reference ad and check the previews. Files in 1:1, 4:5 and 9:16 are assigned to the correct placements, which prevents square images in Reels. Carousels and partnership ads are supported. The Solo plan costs $59 a month and includes unlimited ads and ad accounts.
-* **Copied settings:** transfers links, buttons and tracking from a proven ad.
-* **Format matching:** assigns each size to suitable placements.
-* **Partnership ads:** launches ads with creator content.
-+ **Large time saving:** a batch replaces repeated manual steps.
-+ **Flat price:** neither the number of ads nor the ad spend matters.
-+ **Preview before launch:** wrong combinations can be corrected.
-- **Meta only:** TikTok and other channels aren't supported.
-- **No creative production:** finished files are required.
-overall: Ads Uploader pays off when you launch new Instagram ads every week. For three or four ads a month, Ads Manager is sufficient.
-:::
-
-::: tool mango
-best: Creating an ad and setting up the campaign in one chat
-With Punchy Mango, you create and manage ads from ChatGPT, Claude or Cursor (now Grok Build). It works with Meta, which includes Instagram, and nine other ad platforms. Images, videos, music and voiceovers are generated with 29 AI models, and the price is displayed before production starts.
-You can upload your own photo or video or have one created in 1:1, 4:5 or 9:16. The agent then prepares a Meta campaign with goal, budget, text and link, and creates it paused after you approve. Sales campaigns require a working Meta pixel on your website. Additional ads are added individually, so Ads Uploader is much faster for large batches. After launch, you can ask which ads were rejected or spent money without results, based on up to 90 days of data.
-* **Creative generation:** produces images, video and audio in Instagram formats.
-* **Campaign setup:** builds paused campaigns for sales, leads, traffic or views.
-* **Problem search:** checks for rejections, faulty links and tracking errors.
-+ **Fewer tools:** production and setup happen in the same place.
-+ **Known cost:** every image or video has a price before you confirm.
-+ **Approval required:** changes are never sent automatically.
-- **No catalog ads or A/B tests:** larger stores need additional software.
-- **Small creative allowance:** the free plan includes $1 of credit once.
-overall: Punchy Mango is practical for small businesses that want a simple path from idea to campaign. Dedicated tools offer more control over video editing and bulk launches.
 :::
 
 ## How to choose

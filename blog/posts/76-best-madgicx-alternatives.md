@@ -56,6 +56,7 @@ If you advertise only on Meta and use the recommendations, automations and ad ge
 
 | Tool | Replaces mainly | Platforms managed | Starting price |
 |---|---|---|---|
+| Punchy Mango | Checks and ad creation by chat | Ten platforms | Free, then $29 a month |
 | AdAmigo | Recommendations and ad creation | Meta, Google | $99 a month per brand |
 | WASK | The all-in-one approach | Meta, Google | $25 a month at $2,500 ad spend |
 | Trapica | Automated optimization | More than 30 | Custom |
@@ -67,7 +68,38 @@ If you advertise only on Meta and use the recommendations, automations and ad ge
 | Superscale | Research and ad creation | Meta, Google | Free, then €49 a month |
 | Zeely | Ad creation for beginners | Meta | $59 a month |
 | AdEspresso | Simple tests | Facebook, Instagram | $49 a month |
-| Punchy Mango | Checks and ad creation by chat | Ten platforms | Free, then $29 a month |
+
+## Simpler tools
+
+::: tool mango
+best: Small businesses with several ad platforms
+Punchy Mango is an AI agent for ads that works in ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms, including Meta, Google, TikTok and LinkedIn, and is designed for owners and small teams without a separate ad department.
+Instead of a dashboard, you ask questions in the chat. It finds rejected ads, broken links, tracking errors and campaigns that spend without results, then prepares a fix for approval. It can also generate images, videos and voiceovers, with the price shown beforehand. New campaigns are simple: they begin paused with one ad set and one ad. The Plus plan costs $29 a month for three ad accounts, regardless of ad spend. Creative generation is charged separately through credit.
+* **Cross-platform checks:** reviews up to 90 days of results.
+* **Creative models:** offers 29 for image, video and audio.
+* **Daily limit:** protects each account from excessive budgets.
++ **Wide platform choice:** ten channels at a fixed subscription price.
++ **Approval required:** no change is applied automatically.
++ **Video production included:** broader than Madgicx's image focus.
+- **No background automation:** it works only when you ask.
+- **Less depth on Meta:** no catalogs, A/B tests, customer lists or visual dashboards.
+overall: Punchy Mango is an option for small businesses that found Madgicx too extensive and use several channels. Professional Meta buyers would lose important functions.
+:::
+
+::: tool adespresso
+best: Straightforward split tests on Facebook and Instagram
+AdEspresso is a long-established campaign tool for Facebook and Instagram. It helps small businesses and agencies create several ad combinations, compare them and prepare reports.
+You enter different headlines, texts and images, and AdEspresso builds the combinations. Afterwards, it shows which elements performed best. This is less advanced than the AI recommendations in Madgicx but easy to understand. Starter costs $49 a month and is limited to $1,000 in monthly ad spend. Plus costs $99 for unlimited spend, which can be attractive for growing accounts. Several articles on the website are a few years old, so check the current development during the trial.
+* **Ad combinations:** generates variations from your inputs.
+* **Test analysis:** compares images, texts and audiences.
+* **Client access:** offers view-only and approval options depending on the plan.
++ **Fixed price on Plus:** higher ad spend doesn't add cost.
++ **Up to 15 seats:** included in Plus.
++ **Clear focus:** suitable for people who don't need many functions.
+- **Few AI features:** it doesn't offer a comparable adviser.
+- **Facebook and Instagram only:** the platform limit stays the same.
+overall: AdEspresso is reasonable for simple tests with a larger, stable budget. Teams looking for modern AI analysis should choose another option.
+:::
 
 ## Closest all-in-one replacements
 
@@ -237,38 +269,6 @@ The process is simpler than in Madgicx and requires little experience with Ads M
 - **Little optimization:** experienced advertisers will miss detailed controls.
 - **Large plan difference:** there's no option between $59 and $375.
 overall: Zeely is suitable for a small store creating its first ads. Advertisers who already analyze campaigns will soon need a more advanced product.
-:::
-
-## Simpler tools
-
-::: tool adespresso
-best: Straightforward split tests on Facebook and Instagram
-AdEspresso is a long-established campaign tool for Facebook and Instagram. It helps small businesses and agencies create several ad combinations, compare them and prepare reports.
-You enter different headlines, texts and images, and AdEspresso builds the combinations. Afterwards, it shows which elements performed best. This is less advanced than the AI recommendations in Madgicx but easy to understand. Starter costs $49 a month and is limited to $1,000 in monthly ad spend. Plus costs $99 for unlimited spend, which can be attractive for growing accounts. Several articles on the website are a few years old, so check the current development during the trial.
-* **Ad combinations:** generates variations from your inputs.
-* **Test analysis:** compares images, texts and audiences.
-* **Client access:** offers view-only and approval options depending on the plan.
-+ **Fixed price on Plus:** higher ad spend doesn't add cost.
-+ **Up to 15 seats:** included in Plus.
-+ **Clear focus:** suitable for people who don't need many functions.
-- **Few AI features:** it doesn't offer a comparable adviser.
-- **Facebook and Instagram only:** the platform limit stays the same.
-overall: AdEspresso is reasonable for simple tests with a larger, stable budget. Teams looking for modern AI analysis should choose another option.
-:::
-
-::: tool mango
-best: Small businesses with several ad platforms
-Punchy Mango is an AI agent for ads that works in ChatGPT, Claude and Cursor (now Grok Build). It supports ten platforms, including Meta, Google, TikTok and LinkedIn, and is designed for owners and small teams without a separate ad department.
-Instead of a dashboard, you ask questions in the chat. It finds rejected ads, broken links, tracking errors and campaigns that spend without results, then prepares a fix for approval. It can also generate images, videos and voiceovers, with the price shown beforehand. New campaigns are simple: they begin paused with one ad set and one ad. The Plus plan costs $29 a month for three ad accounts, regardless of ad spend. Creative generation is charged separately through credit.
-* **Cross-platform checks:** reviews up to 90 days of results.
-* **Creative models:** offers 29 for image, video and audio.
-* **Daily limit:** protects each account from excessive budgets.
-+ **Wide platform choice:** ten channels at a fixed subscription price.
-+ **Approval required:** no change is applied automatically.
-+ **Video production included:** broader than Madgicx's image focus.
-- **No background automation:** it works only when you ask.
-- **Less depth on Meta:** no catalogs, A/B tests, customer lists or visual dashboards.
-overall: Punchy Mango is an option for small businesses that found Madgicx too extensive and use several channels. Professional Meta buyers would lose important functions.
 :::
 
 ## Which Madgicx alternative should you choose?

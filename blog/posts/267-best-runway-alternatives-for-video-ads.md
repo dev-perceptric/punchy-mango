@@ -54,10 +54,10 @@ Stay with Runway if you regularly edit clips, use Runway Ads or want several lea
 
 | Tool | Best for | Starting price | Control |
 |---|---|---|---|
+| Punchy Mango | Video and campaign in a chat | Free, then $29 a month | Text instructions |
 | Pika | Short clips and effects | $10 a month | Simple |
 | Hailuo AI | Many attempts at low cost | $14.99 a month | Simple |
 | Higgsfield | Ready-made camera moves | $19 a month | Presets |
-| Punchy Mango | Video and campaign in a chat | Free, then $29 a month | Text instructions |
 | Luma | Defined start and end frames | $30 a month | Medium |
 | Google Flow | Free daily generation | Free, then $4.99 a month | Medium |
 | Martini | Multi-shot team productions | $10 of credits | High |
@@ -69,6 +69,22 @@ Stay with Runway if you regularly edit clips, use Runway Ads or want several lea
 | Comfy | Custom, repeatable workflows | Free on your own computer | Full |
 
 ## Simpler alternatives for short clips
+
+::: tool mango
+best: Creating a simple video and preparing its campaign
+Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) with ten ad platforms. It's an AI agent for paid ads that also creates video, images, music and voiceovers with 29 models.
+You describe the clip, see its price and confirm before it's generated. The video can then go into a new, paused campaign, which you review and approve. Compared with Runway Ads, it covers more platforms, including Pinterest, Reddit, Microsoft, Amazon and Apple. Runway is considerably stronger in producing and editing variations. Punchy Mango has no timeline and can't change a detail inside a finished clip.
+* **Video generation:** charged per clip, with the price shown first.
+* **Voice, music and sound:** created in the same conversation.
+* **Paused campaigns:** set up with one ad, and more can be added.
+* **Performance check:** shows spend, results and clicks for up to 90 days.
++ **No separate upload:** the finished video goes directly into the ad.
++ **Approval and spending limit:** the daily limit starts at $50 per ad account.
++ **Free plan available:** with $1 of credit for creative work.
+- **No video editing:** corrections require a new generation or another editor.
+- **No A/B tests:** you compare ads manually.
+overall: Punchy Mango suits small teams that care more about getting ads live than about film production. For visual quality control, use Runway.
+:::
 
 ::: tool pika
 best: Short clips and effects without a complex interface
@@ -115,22 +131,6 @@ In Runway, you describe or edit a shot. In Higgsfield, you can select a named ca
 - **Restricted Starter plan:** some models require Plus.
 - **Narrow refund terms:** seven days and only with unused credits.
 overall: Higgsfield is the better option for striking short clips from presets. Runway offers more detailed editing and a way to publish ads.
-:::
-
-::: tool mango
-best: Creating a simple video and preparing its campaign
-Punchy Mango connects ChatGPT, Claude or Cursor (now Grok Build) with ten ad platforms. It's an AI agent for paid ads that also creates video, images, music and voiceovers with 29 models.
-You describe the clip, see its price and confirm before it's generated. The video can then go into a new, paused campaign, which you review and approve. Compared with Runway Ads, it covers more platforms, including Pinterest, Reddit, Microsoft, Amazon and Apple. Runway is considerably stronger in producing and editing variations. Punchy Mango has no timeline and can't change a detail inside a finished clip.
-* **Video generation:** charged per clip, with the price shown first.
-* **Voice, music and sound:** created in the same conversation.
-* **Paused campaigns:** set up with one ad, and more can be added.
-* **Performance check:** shows spend, results and clicks for up to 90 days.
-+ **No separate upload:** the finished video goes directly into the ad.
-+ **Approval and spending limit:** the daily limit starts at $50 per ad account.
-+ **Free plan available:** with $1 of credit for creative work.
-- **No video editing:** corrections require a new generation or another editor.
-- **No A/B tests:** you compare ads manually.
-overall: Punchy Mango suits small teams that care more about getting ads live than about film production. For visual quality control, use Runway.
 :::
 
 ## Alternatives with more control over the shot

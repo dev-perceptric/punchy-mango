@@ -54,18 +54,36 @@ If you manage several clients, already have creatives and want a reliable review
 
 | Tool | Best for | Starting price | Creates ads |
 |---|---|---|---|
+| Punchy Mango | One person who creates and manages | Free, then $29 a month | Images, videos and voice |
 | Superscale | Research and new creatives | Free, then €49 a month | Images and videos |
 | Creatify | Video ads in volume | Free, then $15 a month | Videos and images |
 | Omneky | Branded ads on many channels | $29 a month | Images, videos and avatars |
 | Atria | Creative research teams | $39 a month, billed yearly | Images and videos |
 | AdStellar | Large Meta launches | $500 a month | Images, videos and avatars |
-| Punchy Mango | One person who creates and manages | Free, then $29 a month | Images, videos and voice |
 | Pipeboard | Detailed control of accounts | Free, then $29.90 a month | No |
 | Adspirer | Planning and building campaigns | Free, then $49 a month | Text only |
 | Opus Growth | Ads and tracking | $49 a month | No |
 | Meta's ads MCP server | Technical Meta advertisers | No price listed | No |
 | Madgicx | Meta optimization | From $45 a month | Images |
 | AdAmigo.ai | Daily proposals on Meta and Google | $99 a month | Images and videos |
+
+## Alternatives for creating and managing in one tool
+
+::: tool mango
+best: One person who needs creatives and campaigns on several platforms
+Punchy Mango is an AI ad agent that you use through ChatGPT, Claude or Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it generates images, video and voice.
+The way of working is similar to AdKit's: you describe a task in the chat and review the proposed change. There are two differences. Creative production is built in, with 29 AI models and a price shown before each job, so you don't need your own API keys. Approval also can't be switched off, whereas AdKit lets you grant publishing rights to the agent. In return, AdKit offers more for teams. Punchy Mango has a single login, no ad library and no competitor tracking.
+* **Creative studio:** makes product images, short videos and voiceovers.
+* **Account check:** looks for rejected ads, broken links and spend without results.
+* **Daily limit per account:** begins at $50 and is changed only by the owner.
++ **Three additional platforms:** Snapchat, Amazon and Apple aren't available in AdKit.
++ **Free plan:** includes 15 tasks a month, one ad account and $1 of creative credit.
++ **New campaigns start paused:** you activate them separately.
+- **No team functions:** colleagues can't have their own roles.
+- **Basic Google management:** search campaigns only, without negative keywords or bid strategies.
+- **No X or ChatGPT Ads:** AdKit covers both.
+overall: Punchy Mango is a suitable alternative for owners who do everything themselves. Agencies and larger teams are better served by AdKit.
+:::
 
 ## Alternatives for creating more ads
 
@@ -149,24 +167,6 @@ It's designed for a much larger volume than AdKit. The agent ranks your previous
 - **High minimum price:** five times the cost of AdKit's most expensive monthly option.
 - **Built around Meta:** other ad platforms play a minor role.
 overall: AdStellar makes sense for companies with large Meta budgets and constant creative testing. Smaller advertisers should choose Superscale or Creatify.
-:::
-
-## Alternatives for creating and managing in one tool
-
-::: tool mango
-best: One person who needs creatives and campaigns on several platforms
-Punchy Mango is an AI ad agent that you use through ChatGPT, Claude or Cursor (now Grok Build). It covers Meta, Google, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, Microsoft, Amazon and Apple, and it generates images, video and voice.
-The way of working is similar to AdKit's: you describe a task in the chat and review the proposed change. There are two differences. Creative production is built in, with 29 AI models and a price shown before each job, so you don't need your own API keys. Approval also can't be switched off, whereas AdKit lets you grant publishing rights to the agent. In return, AdKit offers more for teams. Punchy Mango has a single login, no ad library and no competitor tracking.
-* **Creative studio:** makes product images, short videos and voiceovers.
-* **Account check:** looks for rejected ads, broken links and spend without results.
-* **Daily limit per account:** begins at $50 and is changed only by the owner.
-+ **Three additional platforms:** Snapchat, Amazon and Apple aren't available in AdKit.
-+ **Free plan:** includes 15 tasks a month, one ad account and $1 of creative credit.
-+ **New campaigns start paused:** you activate them separately.
-- **No team functions:** colleagues can't have their own roles.
-- **Basic Google management:** search campaigns only, without negative keywords or bid strategies.
-- **No X or ChatGPT Ads:** AdKit covers both.
-overall: Punchy Mango is a suitable alternative for owners who do everything themselves. Agencies and larger teams are better served by AdKit.
 :::
 
 ## Alternatives for managing campaigns

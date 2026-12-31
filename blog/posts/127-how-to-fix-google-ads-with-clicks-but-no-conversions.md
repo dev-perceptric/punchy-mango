@@ -145,6 +145,7 @@ After each larger change, wait for about the same number of relevant clicks as b
 | Google Ads | Direct checks | Free | Tracking, searches, page |
 | AdLoop | Comparing ads with Analytics | Free, then $39 a month | Tracking |
 | CallRail | Phone inquiries | $55 a month | Tracking, offer |
+| Punchy Mango | First check in a chat | Free, then $29 a month | Links and tracking |
 | TrueClicks | Account audit | Free up to $50,000 in ad spend | Settings, broken pages |
 | Keyword Planner | Better keywords | Free | Searches |
 | groas | One-time analysis | $10 credit | Searches |
@@ -152,7 +153,6 @@ After each larger change, wait for about the same number of relevant clicks as b
 | Microsoft Clarity | Visitor recordings | Free | Page |
 | Google Analytics | Comparing channels | Free | Page or searches |
 | Webflow | New landing pages | $15 a month, billed yearly | Page |
-| Punchy Mango | First check in a chat | Free, then $29 a month | Links and tracking |
 | ClickCease | Suspicious traffic | $149 a month | Invalid clicks |
 
 ## Tools for conversion tracking
@@ -200,6 +200,38 @@ For a company such as the awning installer, this closes a large gap in Step 2. Y
 - **Limited minutes:** higher call volume increases the cost.
 - **Little use for online stores:** purchases are measured in other ways.
 overall: CallRail is a sensible investment if a phone call is your most important conversion. Businesses with only a few calls a month can start with a manual list.
+:::
+
+## Tools for quick checks and invalid clicks
+
+::: tool mango
+best: Checking links, tracking and ad status in plain language
+Punchy Mango brings paid ads into ChatGPT, Claude and Cursor (now Grok Build). It connects to Google Ads and nine other ad platforms, analyzes results and prepares changes for approval.
+For a campaign without conversions, it can look for tracking problems, faulty links, rejected ads and spend without results. After you've created a better page, it can also prepare a new, paused search campaign for it. It covers only part of this guide, however. It doesn't show search terms, add negative keywords or change bid strategies, and it can't edit the text of a live Google ad. You'll need Google Ads, groas or AdLoop for Step 3.
+* **Account check:** combines several basic causes in one request.
+* **Campaign creation:** sets up a new Google search campaign.
+* **Results overview:** compares spend, clicks and cost per result.
++ **Easy for beginners:** findings are explained in the chat.
++ **No changes without approval:** suitable for a first review.
++ **Several platforms:** the same check works outside Google.
+- **No search term analysis:** a frequent main cause remains unanswered.
+- **Few Google functions:** detailed optimization isn't possible.
+overall: Punchy Mango is suitable for a quick first check across accounts. For a detailed Google search diagnosis, choose a specialized tool.
+:::
+
+::: tool clickcease
+best: Advertisers with evidence of repeated fake clicks
+ClickCease checks website visits and blocks suspicious sources from seeing or clicking ads again. It supports Google, Meta and Microsoft Ads and also marks fake leads in forms.
+It's only relevant after Step 6 has shown a pattern. The software evaluates each visit with numerous tests and creates a separate overview of bots and AI agents. The price is $149 a month for up to 10,000 website visits. At $9.40 per click, it would have to prevent about 16 paid invalid clicks a month to cover its cost. Use the seven-day trial to compare its findings with the invalid clicks that Google already filters.
+* **Automatic blocking:** excludes sources that appear fraudulent.
+* **Lead check:** identifies suspicious form entries.
+* **Traffic analysis:** separates people, bots and AI agents.
++ **Continuous protection:** reacts without manual IP lists.
++ **Several ad platforms:** included in the same product.
++ **Evidence for decisions:** reports show the type of traffic.
+- **High cost for small campaigns:** savings must justify the fee.
+- **Doesn't convince real visitors:** page and offer remain unchanged.
+overall: ClickCease can be worthwhile with expensive clicks and proven abuse. Without a clear pattern, check tracking and search terms first.
 :::
 
 ## Tools for searches and account settings
@@ -309,38 +341,6 @@ For Step 4, you can duplicate an existing service page and adapt the headline, c
 - **Learning effort:** the editor offers many technical options.
 - **No solution for a weak offer:** price, service and proof must come from you.
 overall: Webflow is suitable if your website is already there or a new site is planned. Otherwise, build the landing page in your existing system.
-:::
-
-## Tools for quick checks and invalid clicks
-
-::: tool mango
-best: Checking links, tracking and ad status in plain language
-Punchy Mango brings paid ads into ChatGPT, Claude and Cursor (now Grok Build). It connects to Google Ads and nine other ad platforms, analyzes results and prepares changes for approval.
-For a campaign without conversions, it can look for tracking problems, faulty links, rejected ads and spend without results. After you've created a better page, it can also prepare a new, paused search campaign for it. It covers only part of this guide, however. It doesn't show search terms, add negative keywords or change bid strategies, and it can't edit the text of a live Google ad. You'll need Google Ads, groas or AdLoop for Step 3.
-* **Account check:** combines several basic causes in one request.
-* **Campaign creation:** sets up a new Google search campaign.
-* **Results overview:** compares spend, clicks and cost per result.
-+ **Easy for beginners:** findings are explained in the chat.
-+ **No changes without approval:** suitable for a first review.
-+ **Several platforms:** the same check works outside Google.
-- **No search term analysis:** a frequent main cause remains unanswered.
-- **Few Google functions:** detailed optimization isn't possible.
-overall: Punchy Mango is suitable for a quick first check across accounts. For a detailed Google search diagnosis, choose a specialized tool.
-:::
-
-::: tool clickcease
-best: Advertisers with evidence of repeated fake clicks
-ClickCease checks website visits and blocks suspicious sources from seeing or clicking ads again. It supports Google, Meta and Microsoft Ads and also marks fake leads in forms.
-It's only relevant after Step 6 has shown a pattern. The software evaluates each visit with numerous tests and creates a separate overview of bots and AI agents. The price is $149 a month for up to 10,000 website visits. At $9.40 per click, it would have to prevent about 16 paid invalid clicks a month to cover its cost. Use the seven-day trial to compare its findings with the invalid clicks that Google already filters.
-* **Automatic blocking:** excludes sources that appear fraudulent.
-* **Lead check:** identifies suspicious form entries.
-* **Traffic analysis:** separates people, bots and AI agents.
-+ **Continuous protection:** reacts without manual IP lists.
-+ **Several ad platforms:** included in the same product.
-+ **Evidence for decisions:** reports show the type of traffic.
-- **High cost for small campaigns:** savings must justify the fee.
-- **Doesn't convince real visitors:** page and offer remain unchanged.
-overall: ClickCease can be worthwhile with expensive clicks and proven abuse. Without a clear pattern, check tracking and search terms first.
 :::
 
 ## Which tool should you use first?

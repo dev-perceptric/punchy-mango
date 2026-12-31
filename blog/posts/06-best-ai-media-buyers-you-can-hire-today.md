@@ -51,74 +51,6 @@ The amounts don't buy the same service. A good freelancer also questions the off
 ::: names
 :::
 
-## Media buyers that propose actions
-
-These products monitor accounts and prepare decisions, so you don't have to know what to ask.
-
-::: tool adamigo
-best: Stores that want a media buyer for Meta and Google with adjustable autonomy
-AdAmigo.ai is an AI media buyer for Meta and Google Ads. It covers audits, campaign setup, creatives, tests and daily optimization. It's intended for online stores, app companies and agencies that want continuous account management.
-The working relationship can develop in steps. You start with a list of proposed actions, each with a reason and expected impact, and approve them individually. After several weeks, the Unlimited plan allows you to apply suitable types automatically. Decisions you reject influence future suggestions. For an account that spends more than $2,000 a month, Unlimited at $349 is the relevant plan, because Entry is restricted to smaller budgets. A dedicated media buyer can be added for $899.
-* **Daily recommendations:** cover budgets, bids, audiences and creatives.
-* **Auto-apply:** carries out approved categories without a separate click.
-* **Creative testing:** produces variations and compares their results.
-* **Custom agents:** follow your own instructions for recurring tasks.
-+ **Control can grow gradually:** you decide when automation begins.
-+ **Creatives are part of the service:** about 40 a month on Unlimited.
-+ **Human support option:** expert management is available as an upgrade.
-- **Limited first plan:** two recommendations a day and a spend cap.
-- **Two platforms:** TikTok is announced but not available yet.
-- **Priced per workspace:** each contains one Meta and one Google account.
-overall: AdAmigo.ai comes closest to the idea of a dedicated media buyer for a store. It's less attractive for accounts that spend under $1,000 a month or rely on other platforms.
-:::
-
-::: tool ryze
-best: Freelancers and agencies that oversee several client accounts
-Ryze AI analyzes and optimizes Google, Meta, TikTok, LinkedIn and Microsoft campaigns. The agent works in its own app and connects to Claude and ChatGPT. The first paid plan includes unlimited ad accounts at a price that doesn't depend on spend.
-In the role of a media buyer, it handles inspection and preparation. It finds inefficient placements, weak hours, duplicate conversions and missing negatives, then presents each fix with an estimated value. You accept, reject or comment on it. It doesn't offer the broad autopilot of groas or Albert, which is an advantage if clients expect human approval. Credits determine how much analysis and creative work it completes each month.
-* **24/7 account audits:** look for new issues throughout the day.
-* **Approval queue:** contains the reason, old value and new value.
-* **Creative production:** develops ads from account and competitor data.
-+ **Predictable subscription:** higher ad spend doesn't change the price.
-+ **Broad platform mix:** includes B2B and search channels.
-+ **Rollback:** applied changes can be reversed.
-- **750 credits on Paid Ads:** intensive use may need a larger plan.
-- **Client separation costs more:** ten workspaces require Agency for $279.
-- **Needs an active reviewer:** proposals have no effect until someone approves them.
-overall: Ryze AI is a good assistant for a person who already manages accounts. An owner who wants to delegate everything should consider a more autonomous product.
-:::
-
-::: tool madgicx
-best: Meta advertisers who want analysis and automation in one platform
-Madgicx is an advertising platform with an AI media buyer for Facebook and Instagram. It includes audits, automation, creative generation, reporting and optional server-side tracking. Online stores and performance agencies are its main customers.
-The AI Marketer checks an account daily and recommends where to reduce, increase or replace spend. You can accept its actions one by one or automate them. Its insight into audiences, placements and creative fatigue is more detailed than that of a general agent. Google and TikTok data appears in reports, but another person or tool has to manage those campaigns. The subscription rises with ad spend, so include future growth in your calculation.
-* **Daily Meta audit:** provides actions for budgets and audiences.
-* **Automation tactics:** apply common scaling and stop rules.
-* **Creative generator:** produces images from products and references.
-+ **Specialized in one platform:** recommendations reflect how Meta campaigns work.
-+ **Store connection:** Shopify data supports profitability checks.
-+ **Assistant access:** results and basic edits are available in Claude and ChatGPT.
-- **Doesn't buy on other platforms:** Google and TikTok are for reporting only.
-- **Add-ons increase the total:** tracking and creative insights are charged separately.
-overall: Madgicx is a strong AI media buyer for Meta-only accounts. If Google contributes a significant share of sales, look at AdAmigo.ai or Ryze AI.
-:::
-
-::: tool opteo
-best: PPC managers who want small, evidence-based improvements
-Opteo reviews Google, Meta, Microsoft and LinkedIn accounts and suggests specific improvements. TikTok is included in the platform as well, though without the full set of suggestions. It's used by freelancers, agencies and in-house teams with search experience.
-Suggestions are concrete: exclude a search term, pause an ad, adjust a bid or correct a budget. Each includes the supporting data and can be applied from Opteo. An AI agent can also create campaigns, which remain paused, and shows a preview before a change. This is closer to a specialist's work queue than to a self-directed buyer. Plans limit accounts and ad spend, with Basic covering 10 accounts and $25,000 a month.
-* **Improvements:** ready-to-apply changes based on account data.
-* **N-gram analysis:** identifies recurring words in poor search terms.
-* **Alerts and scorecards:** report performance changes and account quality.
-+ **Evidence for each action:** makes review quick and transparent.
-+ **Ten accounts from the first plan:** suitable for freelancers.
-+ **Preview in the agent:** you can check a change before applying it.
-- **Assumes PPC knowledge:** beginners may not recognize an unsuitable suggestion.
-- **No creative production:** images and videos have to come from another source.
-- **Usage allowance for AI:** intensive agent sessions count against a token limit.
-overall: Opteo supports an experienced media buyer rather than replacing one. For owners without PPC knowledge, AdAmigo.ai explains more of the context.
-:::
-
 ## Media buyers that work on request
 
 You give these products a task in a chat. They're suitable if you want to stay involved in every decision.
@@ -197,6 +129,74 @@ The process resembles that of an agency planner. You provide a website or brief,
 - **Large step to autonomy:** the first plan with Autopilot costs $500.
 - **Usage-based credits:** creatives and intensive work add to the cost.
 overall: Synter fits advertisers who want to test channels an ordinary freelancer may not cover. For Meta and Google alone, more specialized products are easier to use.
+:::
+
+## Media buyers that propose actions
+
+These products monitor accounts and prepare decisions, so you don't have to know what to ask.
+
+::: tool adamigo
+best: Stores that want a media buyer for Meta and Google with adjustable autonomy
+AdAmigo.ai is an AI media buyer for Meta and Google Ads. It covers audits, campaign setup, creatives, tests and daily optimization. It's intended for online stores, app companies and agencies that want continuous account management.
+The working relationship can develop in steps. You start with a list of proposed actions, each with a reason and expected impact, and approve them individually. After several weeks, the Unlimited plan allows you to apply suitable types automatically. Decisions you reject influence future suggestions. For an account that spends more than $2,000 a month, Unlimited at $349 is the relevant plan, because Entry is restricted to smaller budgets. A dedicated media buyer can be added for $899.
+* **Daily recommendations:** cover budgets, bids, audiences and creatives.
+* **Auto-apply:** carries out approved categories without a separate click.
+* **Creative testing:** produces variations and compares their results.
+* **Custom agents:** follow your own instructions for recurring tasks.
++ **Control can grow gradually:** you decide when automation begins.
++ **Creatives are part of the service:** about 40 a month on Unlimited.
++ **Human support option:** expert management is available as an upgrade.
+- **Limited first plan:** two recommendations a day and a spend cap.
+- **Two platforms:** TikTok is announced but not available yet.
+- **Priced per workspace:** each contains one Meta and one Google account.
+overall: AdAmigo.ai comes closest to the idea of a dedicated media buyer for a store. It's less attractive for accounts that spend under $1,000 a month or rely on other platforms.
+:::
+
+::: tool ryze
+best: Freelancers and agencies that oversee several client accounts
+Ryze AI analyzes and optimizes Google, Meta, TikTok, LinkedIn and Microsoft campaigns. The agent works in its own app and connects to Claude and ChatGPT. The first paid plan includes unlimited ad accounts at a price that doesn't depend on spend.
+In the role of a media buyer, it handles inspection and preparation. It finds inefficient placements, weak hours, duplicate conversions and missing negatives, then presents each fix with an estimated value. You accept, reject or comment on it. It doesn't offer the broad autopilot of groas or Albert, which is an advantage if clients expect human approval. Credits determine how much analysis and creative work it completes each month.
+* **24/7 account audits:** look for new issues throughout the day.
+* **Approval queue:** contains the reason, old value and new value.
+* **Creative production:** develops ads from account and competitor data.
++ **Predictable subscription:** higher ad spend doesn't change the price.
++ **Broad platform mix:** includes B2B and search channels.
++ **Rollback:** applied changes can be reversed.
+- **750 credits on Paid Ads:** intensive use may need a larger plan.
+- **Client separation costs more:** ten workspaces require Agency for $279.
+- **Needs an active reviewer:** proposals have no effect until someone approves them.
+overall: Ryze AI is a good assistant for a person who already manages accounts. An owner who wants to delegate everything should consider a more autonomous product.
+:::
+
+::: tool madgicx
+best: Meta advertisers who want analysis and automation in one platform
+Madgicx is an advertising platform with an AI media buyer for Facebook and Instagram. It includes audits, automation, creative generation, reporting and optional server-side tracking. Online stores and performance agencies are its main customers.
+The AI Marketer checks an account daily and recommends where to reduce, increase or replace spend. You can accept its actions one by one or automate them. Its insight into audiences, placements and creative fatigue is more detailed than that of a general agent. Google and TikTok data appears in reports, but another person or tool has to manage those campaigns. The subscription rises with ad spend, so include future growth in your calculation.
+* **Daily Meta audit:** provides actions for budgets and audiences.
+* **Automation tactics:** apply common scaling and stop rules.
+* **Creative generator:** produces images from products and references.
++ **Specialized in one platform:** recommendations reflect how Meta campaigns work.
++ **Store connection:** Shopify data supports profitability checks.
++ **Assistant access:** results and basic edits are available in Claude and ChatGPT.
+- **Doesn't buy on other platforms:** Google and TikTok are for reporting only.
+- **Add-ons increase the total:** tracking and creative insights are charged separately.
+overall: Madgicx is a strong AI media buyer for Meta-only accounts. If Google contributes a significant share of sales, look at AdAmigo.ai or Ryze AI.
+:::
+
+::: tool opteo
+best: PPC managers who want small, evidence-based improvements
+Opteo reviews Google, Meta, Microsoft and LinkedIn accounts and suggests specific improvements. TikTok is included in the platform as well, though without the full set of suggestions. It's used by freelancers, agencies and in-house teams with search experience.
+Suggestions are concrete: exclude a search term, pause an ad, adjust a bid or correct a budget. Each includes the supporting data and can be applied from Opteo. An AI agent can also create campaigns, which remain paused, and shows a preview before a change. This is closer to a specialist's work queue than to a self-directed buyer. Plans limit accounts and ad spend, with Basic covering 10 accounts and $25,000 a month.
+* **Improvements:** ready-to-apply changes based on account data.
+* **N-gram analysis:** identifies recurring words in poor search terms.
+* **Alerts and scorecards:** report performance changes and account quality.
++ **Evidence for each action:** makes review quick and transparent.
++ **Ten accounts from the first plan:** suitable for freelancers.
++ **Preview in the agent:** you can check a change before applying it.
+- **Assumes PPC knowledge:** beginners may not recognize an unsuitable suggestion.
+- **No creative production:** images and videos have to come from another source.
+- **Usage allowance for AI:** intensive agent sessions count against a token limit.
+overall: Opteo supports an experienced media buyer rather than replacing one. For owners without PPC knowledge, AdAmigo.ai explains more of the context.
 :::
 
 ## Media buyers with more autonomy

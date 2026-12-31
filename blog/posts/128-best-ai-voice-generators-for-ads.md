@@ -46,10 +46,10 @@ Presets are quick. Speech to speech gives you more control over pauses and empha
 | Speechify Studio | Yearly production | $100 a year | Emotions, pitch, pauses |
 | Murf | API and product videos | From $0.01 per 1,000 characters | Pitch, speed, emphasis |
 | WellSaid | Teams with approvals | On request | Line-by-line direction |
+| Punchy Mango | Voice and ad campaign together | From $0.01 per line | Description in a chat |
 | Altered | Your own timing | $90 a month, billed yearly | Speech to speech |
 | Respeecher | High-end productions | Price after registration | Speech to speech |
 | Wondercraft | Complete audio ads | $21 a month, billed yearly | Timeline |
-| Punchy Mango | Voice and ad campaign together | From $0.01 per line | Description in a chat |
 | Bunny Studio | Human voice actors | From $25 per project | Briefing |
 
 ## Text-to-speech tools
@@ -160,6 +160,38 @@ Teams can set pace, emphasis and emotion for each line, add comments and approve
 overall: WellSaid is suitable for organizations with several editors and formal approvals. Small advertisers should choose a tool with public pricing.
 :::
 
+## Tools for complete audio or video ads
+
+::: tool mango
+best: Creating a voice-over and the related campaign in a chat
+Punchy Mango is an ad management tool with image, video and audio generation. You use it in ChatGPT, Claude or Cursor (now Grok Build). It offers voices from ElevenLabs, HeyGen and Google and suits small businesses that also need the rest of the ad.
+With the Google voices, you can describe the style in normal language, for example "calm, friendly and slightly faster at the end". The price appears before production: a voice line starts at $0.01, a sound effect at $0.01 and music at $0.15. You can then create a video and prepare a paused campaign. There's no timeline for precise audio editing, and you can't clone your own voice. The free plan includes a one-time credit of $1.
+* **Several voice providers:** choose a model for each project.
+* **Video and talking avatars:** use the voice in a complete ad.
+* **Campaign setup:** adds the finished ad to supported platforms.
++ **Payment per line:** useful for short tests.
++ **No change of software:** script, voice and ad remain in one chat.
++ **Cost shown in advance:** you approve each production.
+- **No detailed audio editing:** pauses can't be moved on a timeline.
+- **No personal voice clone:** a brand voice needs another product.
+overall: Punchy Mango is useful if the voice-over is one part of a video ad that you also want to publish. For audio-only campaigns, choose Wondercraft or ElevenLabs.
+:::
+
+::: tool wondercraft
+best: Audio ads with voice, music and effects
+Wondercraft is an online studio for audio and video. It combines AI voices, music, sound effects, images and avatars with an editor. Although the company now emphasizes business videos, the audio functions remain useful for podcast and radio ads.
+You can arrange a voice, a soundtrack and effects on one timeline instead of exporting separate files. This makes it easier to lower the music during speech or repeat a sound logo at the end. The free version contains 150 credits, enough for up to 15 minutes of voice-over. Creator costs $21 a month with yearly billing and includes 1,000 credits, full commercial rights and exports without a watermark.
+* **Audio timeline:** arranges speakers, music and effects.
+* **Script support:** creates a draft from a brief or document.
+* **Video functions:** add presenters, images and captions.
++ **Finished result in one tool:** no separate audio editor is required.
++ **Commercial rights included:** clearly listed from Creator.
++ **Useful free allowance:** enough to evaluate several voices.
+- **Yearly payment for the low price:** calculate the total amount.
+- **More functions than a single line needs:** the setup takes longer.
+overall: Wondercraft is a good solution for complete audio ads with several elements. If you already edit in another program, you only need a voice generator.
+:::
+
 ## Tools that change your own recording
 
 ::: tool altered
@@ -190,38 +222,6 @@ An actor performs the text, and the technology transfers the performance to an a
 - **Prices aren't directly visible:** comparison requires an account or quote.
 - **Too much effort for tests:** simple social ads can be produced faster elsewhere.
 overall: Respeecher is right for high-value productions with a specific, authorized voice. For everyday ad versions, a self-service tool is sufficient.
-:::
-
-## Tools for complete audio or video ads
-
-::: tool wondercraft
-best: Audio ads with voice, music and effects
-Wondercraft is an online studio for audio and video. It combines AI voices, music, sound effects, images and avatars with an editor. Although the company now emphasizes business videos, the audio functions remain useful for podcast and radio ads.
-You can arrange a voice, a soundtrack and effects on one timeline instead of exporting separate files. This makes it easier to lower the music during speech or repeat a sound logo at the end. The free version contains 150 credits, enough for up to 15 minutes of voice-over. Creator costs $21 a month with yearly billing and includes 1,000 credits, full commercial rights and exports without a watermark.
-* **Audio timeline:** arranges speakers, music and effects.
-* **Script support:** creates a draft from a brief or document.
-* **Video functions:** add presenters, images and captions.
-+ **Finished result in one tool:** no separate audio editor is required.
-+ **Commercial rights included:** clearly listed from Creator.
-+ **Useful free allowance:** enough to evaluate several voices.
-- **Yearly payment for the low price:** calculate the total amount.
-- **More functions than a single line needs:** the setup takes longer.
-overall: Wondercraft is a good solution for complete audio ads with several elements. If you already edit in another program, you only need a voice generator.
-:::
-
-::: tool mango
-best: Creating a voice-over and the related campaign in a chat
-Punchy Mango is an ad management tool with image, video and audio generation. You use it in ChatGPT, Claude or Cursor (now Grok Build). It offers voices from ElevenLabs, HeyGen and Google and suits small businesses that also need the rest of the ad.
-With the Google voices, you can describe the style in normal language, for example "calm, friendly and slightly faster at the end". The price appears before production: a voice line starts at $0.01, a sound effect at $0.01 and music at $0.15. You can then create a video and prepare a paused campaign. There's no timeline for precise audio editing, and you can't clone your own voice. The free plan includes a one-time credit of $1.
-* **Several voice providers:** choose a model for each project.
-* **Video and talking avatars:** use the voice in a complete ad.
-* **Campaign setup:** adds the finished ad to supported platforms.
-+ **Payment per line:** useful for short tests.
-+ **No change of software:** script, voice and ad remain in one chat.
-+ **Cost shown in advance:** you approve each production.
-- **No detailed audio editing:** pauses can't be moved on a timeline.
-- **No personal voice clone:** a brand voice needs another product.
-overall: Punchy Mango is useful if the voice-over is one part of a video ad that you also want to publish. For audio-only campaigns, choose Wondercraft or ElevenLabs.
 :::
 
 ## A service with human voice actors

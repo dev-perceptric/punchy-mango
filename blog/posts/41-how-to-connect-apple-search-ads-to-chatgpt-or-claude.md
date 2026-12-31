@@ -142,11 +142,11 @@ The table shows what we found about the new API. "Ask first" means that the publ
 |---|---|---|---|---|
 | Adapty | Subscription revenue | Free under $5,000 app revenue | Yes | Ask first |
 | AdPilot | Independent developers | Free, then $29 a month | Yes, on paid plans | Yes |
+| Punchy Mango | Apple with social campaigns | Free, then $29 a month | Yes | Ask first |
 | Opus Growth | Easy sign-in | $49 a month | Yes | Yes |
 | Porter Metrics | Free access with editing | Free, then $15 an account | Yes | Not yet, as of December 24 |
 | Hermoso | Reports in Google Sheets | Free for 30 days, then $29 | Yes | Ask first |
 | Synter | Apps on several ad platforms | Free reads, then $20 a month | Yes | Ask first |
-| Punchy Mango | Apple with social campaigns | Free, then $29 a month | Yes | Ask first |
 | Supermetrics | Company-wide reports | $44 a month, billed yearly | No | Ask first |
 | Windsor.ai | A simple free report | Free, then $23 a month | No | Ask first |
 | Coupler.io | Reports by country | Free, then $32 a month | No | Ask first |
@@ -189,6 +189,21 @@ overall: AdPilot is the strongest specialist for one to three apps, especially w
 :::
 
 ## Tools that can manage Apple campaigns
+
+::: tool mango
+best: App teams that combine App Store search with social ads
+Punchy Mango is an AI ad agent for ten platforms, including Apple Ads, Meta, TikTok and Snapchat. It works in Claude, ChatGPT and Cursor (now Grok Build).
+It can compare spend, installs and cost per result across channels for up to 90 days. For Apple, it creates paused App Store search campaigns with your app, a list of keywords and one maximum bid. It can also pause campaigns and change budgets after your approval. The same conversation can produce images, videos and voiceovers for your social ads. It isn't suitable for the weekly keyword process in step 7, because it can't read search terms or add negatives. It also has no connection to subscription revenue.
+* **Cross-channel results:** compare Apple with TikTok, Meta and Snapchat.
+* **Basic campaign setup:** needs only an app, keywords and a bid.
+* **Creative production:** offers 29 models and shows the price first.
++ **Approval for each change:** no edit is made automatically.
++ **Daily spending limit:** only you can raise it.
++ **Free plan:** 15 monthly tasks are enough for a regular check.
+- **No search term work:** detailed optimization requires another tool.
+- **No impression share or revenue:** Apple reports are limited to basic results.
+overall: Punchy Mango is useful for small app teams that manage several channels. For Apple Ads alone, Opus Growth and AdPilot offer much more depth.
+:::
 
 ::: tool opusg
 best: Complete campaign management with a simple login
@@ -247,21 +262,6 @@ For an app business, the benefit is a comparison of Apple Ads with installs from
 - **Unclear API status:** check it before January 26.
 - **Not specialized in apps:** subscriptions and paywalls aren't part of the product.
 overall: Synter is a good option if Apple is one part of a larger media plan. Confirm the API support first.
-:::
-
-::: tool mango
-best: App teams that combine App Store search with social ads
-Punchy Mango is an AI ad agent for ten platforms, including Apple Ads, Meta, TikTok and Snapchat. It works in Claude, ChatGPT and Cursor (now Grok Build).
-It can compare spend, installs and cost per result across channels for up to 90 days. For Apple, it creates paused App Store search campaigns with your app, a list of keywords and one maximum bid. It can also pause campaigns and change budgets after your approval. The same conversation can produce images, videos and voiceovers for your social ads. It isn't suitable for the weekly keyword process in step 7, because it can't read search terms or add negatives. It also has no connection to subscription revenue.
-* **Cross-channel results:** compare Apple with TikTok, Meta and Snapchat.
-* **Basic campaign setup:** needs only an app, keywords and a bid.
-* **Creative production:** offers 29 models and shows the price first.
-+ **Approval for each change:** no edit is made automatically.
-+ **Daily spending limit:** only you can raise it.
-+ **Free plan:** 15 monthly tasks are enough for a regular check.
-- **No search term work:** detailed optimization requires another tool.
-- **No impression share or revenue:** Apple reports are limited to basic results.
-overall: Punchy Mango is useful for small app teams that manage several channels. For Apple Ads alone, Opus Growth and AdPilot offer much more depth.
 :::
 
 ## Tools for reports only

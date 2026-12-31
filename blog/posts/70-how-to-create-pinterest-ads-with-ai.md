@@ -159,41 +159,24 @@ If one Pin receives many saves but few outbound clicks, make the product or next
 ::: names
 :::
 
-The first group creates images or videos. The second builds campaigns, while the third consists of direct and technical options.
-
-## Tools for Pin design
-
-::: tool pomelli
-best: Developing a consistent style from an existing website
-Pomelli is a free Google Labs experiment that analyzes a website and creates marketing visuals in a matching style. It's suitable for small stores without a designer that need several related images.
-Enter the store address, check the identified brand colors and request vertical scenes for different uses. The hallway and kitchen Pins can then share the same visual style. Google notes that product details may differ in generated images, which is particularly important for patterns, fabrics and furniture. Use a real product photo as a comparison and reject inaccurate results. Pomelli doesn't connect with Pinterest, so you need to download the images. It's available in selected countries only.
-* **Brand profile:** derives colors, fonts and tone from a website.
-* **Campaign themes:** suggest several visual directions.
-* **Text and image editing:** allows changes before export.
-+ **Free starting point:** useful for first Pin concepts.
-+ **Consistent series:** images belong to the same visual identity.
-+ **No prompt knowledge:** suggestions are based on the website.
-- **Product accuracy varies:** each image requires a careful check.
-- **No Pinterest keywords:** search-related text must be created separately.
-overall: Pomelli is suitable for stores that need a visual direction before the campaign. Products with precise patterns should be shown mainly in real photos.
-:::
-
-::: tool capcut
-best: Producing short instructional and demonstration Pins
-CapCut is an editor for videos and images on mobile devices, computers and in the browser. It offers captions, voiceovers, AI effects and simple design functions, and is suitable for users without editing experience.
-For Pinterest, short instructions often work better than fast entertainment. The wallpaper store can show how a strip is removed, add a clear text in the first scene and export the vertical video. Keep it between 6 and 15 seconds and ensure that it can be understood without sound. Avoid templates with many effects, because the product should remain visible. The free plan is sufficient for this task. Pro costs $19.99 a month and mainly adds premium material and AI credits.
-* **Text overlays:** explain individual steps.
-* **Vertical formats:** adapt footage for mobile viewing.
-* **Image resolution tool:** improves small product photos.
-+ **Easy tutorial production:** clips can be arranged quickly.
-+ **Works with phone footage:** no professional equipment is required.
-+ **Free basic version:** suitable for occasional Pins.
-- **Templates often follow TikTok trends:** they may not match Pinterest.
-- **Separate campaign tool required:** CapCut doesn't manage Pinterest ads.
-overall: CapCut is the best addition in this list for video Pins. If you only need product images, Pomelli or an integrated AI tool is more direct.
-:::
+The first group builds campaigns. The second creates images or videos, while the third consists of direct and technical options.
 
 ## Tools for creating Pinterest campaigns with AI
+
+::: tool mango
+best: Generating a Pin image and traffic campaign together
+Punchy Mango combines image, video and campaign functions in ChatGPT, Claude or Cursor (now Grok Build). It supports Pinterest and nine other ad platforms and is aimed at small businesses.
+You can upload a product photo, request a room scene, approve the displayed cost and use the result in a paused traffic campaign. The $15 budget is below the standard daily limit of $50. Awareness and engagement are also available on Pinterest, but sales and lead campaigns aren't. Generated images use fixed ratios such as 4:5 or 9:16, so crop a vertical version to 2:3 before publishing. A campaign starts with one ad, and further Pins can be added. Exclude unsuitable keywords manually in Pinterest.
+* **Image generation:** develops scenes from product photos.
+* **Traffic campaign:** sets country, budget, link and creative.
+* **Results by campaign and ad:** available for up to 90 days.
++ **Few steps:** image and campaign are created in one process.
++ **Approval required:** cost and settings are shown beforehand.
++ **Free plan available:** 15 tasks a month support a first test.
+- **No sales objective:** unsuitable for established stores with many conversions.
+- **No catalog or negative keywords:** important ecommerce functions are missing.
+overall: Punchy Mango suits small brands that need images and a first traffic campaign. Stores with a large catalog should choose Pipeboard or Pinterest Ads Manager.
+:::
 
 ::: tool porter
 best: Publishing Pins and campaigns with a free plan
@@ -240,21 +223,6 @@ Its access to Pinterest trends is especially useful. You can ask when searches f
 overall: Opus Growth is recommended for products with seasonal demand. For a single campaign without trend analysis, a free tool is sufficient.
 :::
 
-::: tool mango
-best: Generating a Pin image and traffic campaign together
-Punchy Mango combines image, video and campaign functions in ChatGPT, Claude or Cursor (now Grok Build). It supports Pinterest and nine other ad platforms and is aimed at small businesses.
-You can upload a product photo, request a room scene, approve the displayed cost and use the result in a paused traffic campaign. The $15 budget is below the standard daily limit of $50. Awareness and engagement are also available on Pinterest, but sales and lead campaigns aren't. Generated images use fixed ratios such as 4:5 or 9:16, so crop a vertical version to 2:3 before publishing. A campaign starts with one ad, and further Pins can be added. Exclude unsuitable keywords manually in Pinterest.
-* **Image generation:** develops scenes from product photos.
-* **Traffic campaign:** sets country, budget, link and creative.
-* **Results by campaign and ad:** available for up to 90 days.
-+ **Few steps:** image and campaign are created in one process.
-+ **Approval required:** cost and settings are shown beforehand.
-+ **Free plan available:** 15 tasks a month support a first test.
-- **No sales objective:** unsuitable for established stores with many conversions.
-- **No catalog or negative keywords:** important ecommerce functions are missing.
-overall: Punchy Mango suits small brands that need images and a first traffic campaign. Stores with a large catalog should choose Pipeboard or Pinterest Ads Manager.
-:::
-
 ::: tool markifact
 best: Approving image Pin campaigns within a team
 Markifact is an AI marketing agent for advertising, analytics and workflow automation. It connects with Pinterest and other marketing platforms and is mainly used by agencies and teams that need documented approvals.
@@ -298,6 +266,38 @@ For Pinterest, you can analyze trends and audiences, compare keyword ideas and a
 - **Separate Pin connection:** setup takes additional time.
 - **No free version:** only a trial is available.
 overall: InsightfulPipe is suitable for users who want to research keywords themselves and define exact permissions. Beginners may prefer Porter Metrics.
+:::
+
+## Tools for Pin design
+
+::: tool pomelli
+best: Developing a consistent style from an existing website
+Pomelli is a free Google Labs experiment that analyzes a website and creates marketing visuals in a matching style. It's suitable for small stores without a designer that need several related images.
+Enter the store address, check the identified brand colors and request vertical scenes for different uses. The hallway and kitchen Pins can then share the same visual style. Google notes that product details may differ in generated images, which is particularly important for patterns, fabrics and furniture. Use a real product photo as a comparison and reject inaccurate results. Pomelli doesn't connect with Pinterest, so you need to download the images. It's available in selected countries only.
+* **Brand profile:** derives colors, fonts and tone from a website.
+* **Campaign themes:** suggest several visual directions.
+* **Text and image editing:** allows changes before export.
++ **Free starting point:** useful for first Pin concepts.
++ **Consistent series:** images belong to the same visual identity.
++ **No prompt knowledge:** suggestions are based on the website.
+- **Product accuracy varies:** each image requires a careful check.
+- **No Pinterest keywords:** search-related text must be created separately.
+overall: Pomelli is suitable for stores that need a visual direction before the campaign. Products with precise patterns should be shown mainly in real photos.
+:::
+
+::: tool capcut
+best: Producing short instructional and demonstration Pins
+CapCut is an editor for videos and images on mobile devices, computers and in the browser. It offers captions, voiceovers, AI effects and simple design functions, and is suitable for users without editing experience.
+For Pinterest, short instructions often work better than fast entertainment. The wallpaper store can show how a strip is removed, add a clear text in the first scene and export the vertical video. Keep it between 6 and 15 seconds and ensure that it can be understood without sound. Avoid templates with many effects, because the product should remain visible. The free plan is sufficient for this task. Pro costs $19.99 a month and mainly adds premium material and AI credits.
+* **Text overlays:** explain individual steps.
+* **Vertical formats:** adapt footage for mobile viewing.
+* **Image resolution tool:** improves small product photos.
++ **Easy tutorial production:** clips can be arranged quickly.
++ **Works with phone footage:** no professional equipment is required.
++ **Free basic version:** suitable for occasional Pins.
+- **Templates often follow TikTok trends:** they may not match Pinterest.
+- **Separate campaign tool required:** CapCut doesn't manage Pinterest ads.
+overall: CapCut is the best addition in this list for video Pins. If you only need product images, Pomelli or an integrated AI tool is more direct.
 :::
 
 ## Direct and technical options

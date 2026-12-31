@@ -57,11 +57,11 @@ Stay with Shown if three campaigns are enough, you use your own ad accounts and 
 
 | Tool | Best for | Starting price | Campaign limit |
 |---|---|---|---|
+| Punchy Mango | Ads managed from an AI chat | Free, then $29 a month | Price depends on accounts |
 | WASK | Several Google and Meta campaigns | $25 a month at $2,500 in ad spend | Price depends on spend |
 | Plai | Ads, landing pages and leads | $97 a month | Price depends on brands |
 | Sprites | Reviewing changes before launch | $29 to $99 a month | No campaign count listed |
 | AdAmigo.ai | Daily proposals for Google and Meta | $99 a month | One account per platform |
-| Punchy Mango | Ads managed from an AI chat | Free, then $29 a month | Price depends on accounts |
 | Opus Growth | Ads and search data together | $49 a month | One account per platform |
 | Ryze AI | Owners of several businesses | $89 a month | Unlimited ad accounts |
 | Zeely | Product videos for Meta | $59 a month | Depends on credits |
@@ -70,6 +70,56 @@ Stay with Shown if three campaigns are enough, you use your own ad accounts and 
 | Semrush | Competitor research | $99 a month | Depends on toolkit limits |
 | Google Ads | Search campaigns without a tool fee | Free to use | High platform limits |
 | Meta Ads Manager | Facebook and Instagram | Free to use | High platform limits |
+
+## AI assistants for hands-on owners
+
+With these tools, you work in a chat. You have more influence, but you also need to start the work yourself.
+
+::: tool mango
+best: Running more campaigns without a campaign-based fee
+Punchy Mango lets you manage ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, among them Meta, Google, TikTok and Microsoft, and also creates images and videos.
+You could ask for a $10-a-day Meta campaign with a new product image. The tool prepares it, shows the details and creates it paused after your approval. Plus costs $29 a month for three ad accounts and doesn't limit tasks or campaigns. In contrast to Shown, Punchy Mango doesn't monitor or optimize by itself. You have to ask for a review each week. It always uses your own ad accounts.
+* **Campaign preparation:** includes text, image, targeting and budget.
+* **Problem check:** looks for rejected ads, broken links and spend without results.
+* **Creative generation:** offers images, video and voice, with a price before each job.
++ **No campaign counter:** the plan depends on connected ad accounts.
++ **Spending protection:** the daily limit can only be changed by you.
++ **Free plan:** enough to try one account with 15 tasks a month.
+- **No automatic optimization:** campaigns aren't improved while you're away.
+- **Limited Google support:** only search campaigns can be created.
+- **No A/B tests:** Shown handles ad testing for you.
+overall: Punchy Mango is a good alternative for owners who want to make decisions and use an AI app anyway. Businesses that chose Shown to save time should stay with automation.
+:::
+
+::: tool opusg
+best: Combining paid ads with website and search data
+Opus Growth connects ChatGPT, Claude and other AI apps to ten ad platforms and tools such as Google Analytics, Search Console, Business Profile and WordPress. It's published in the ChatGPT plugin directory and Claude's connector directory.
+Small businesses can use it to compare paid keywords with searches where the website already ranks. If a service page gets free clicks, you may decide to spend the budget elsewhere. The tool can also find irrelevant search terms and prepare negative keywords. Changes are shown as a preview. Shown requires less knowledge, while Opus Growth offers more analysis if you ask specific questions.
+* **Search term analysis:** identifies queries that cost money without conversions.
+* **Google Business Profile access:** useful for businesses with a local presence.
+* **Budget safeguard:** prevents an increase of more than 50% in one step.
++ **Wider view of performance:** ads, website and search data are connected.
++ **Unlimited use:** paid plans don't count questions.
++ **Easy to try:** the seven-day trial doesn't ask for a card.
+- **One account per platform:** the $49 plan isn't suitable for several businesses.
+- **More knowledge required:** it doesn't guide beginners through every decision.
+overall: Opus Growth suits owners who want to understand their marketing data. For a simple campaign setup, choose Shown, Plai or Adsby.
+:::
+
+::: tool ryze
+best: Owners who advertise more than one business
+Ryze AI analyzes and manages ads on Google, Meta, TikTok, LinkedIn and Microsoft. It works in its own app, Claude and ChatGPT and offers additional products for SEO and websites.
+The Paid Ads plan includes unlimited ad accounts for $89 a month. Three businesses would therefore pay about $30 each, while a separate Shown subscription adds campaign and creative limits. Ryze reviews accounts, estimates the cost of problems and prepares corrections. Approval remains with you. The included credits are shared across accounts, so three active businesses will use them faster than one.
+* **Account audits:** find wasted placements, unprofitable hours and duplicate conversions.
+* **Ad creation:** prepares creatives and campaigns.
+* **Revert function:** reverses approved changes.
++ **Unlimited accounts:** adding a second business doesn't change the plan.
++ **Regular monitoring:** the agent checks without a new request.
++ **Clear priorities:** findings show their estimated cost.
+- **Expensive for one small shop:** it costs three times as much as Shown Starter.
+- **Credit limit:** heavy use can exceed the monthly allowance.
+overall: Ryze AI offers good value when several businesses share one plan. For a single account with a small budget, WASK or Adsby is more economical.
+:::
 
 ## Tools with a similar level of automation
 
@@ -133,56 +183,6 @@ Autopilot reviews the account daily and explains each recommendation. The Entry 
 - **Higher price:** Entry costs more than three times Shown Starter.
 - **One account per platform:** another brand needs its own workspace.
 overall: AdAmigo.ai fits businesses that earn enough from ads to justify closer analysis. It's not the right step for someone who only wants a cheaper Shown plan.
-:::
-
-## AI assistants for hands-on owners
-
-With these tools, you work in a chat. You have more influence, but you also need to start the work yourself.
-
-::: tool mango
-best: Running more campaigns without a campaign-based fee
-Punchy Mango lets you manage ads from ChatGPT, Claude or Cursor (now Grok Build). It supports ten platforms, among them Meta, Google, TikTok and Microsoft, and also creates images and videos.
-You could ask for a $10-a-day Meta campaign with a new product image. The tool prepares it, shows the details and creates it paused after your approval. Plus costs $29 a month for three ad accounts and doesn't limit tasks or campaigns. In contrast to Shown, Punchy Mango doesn't monitor or optimize by itself. You have to ask for a review each week. It always uses your own ad accounts.
-* **Campaign preparation:** includes text, image, targeting and budget.
-* **Problem check:** looks for rejected ads, broken links and spend without results.
-* **Creative generation:** offers images, video and voice, with a price before each job.
-+ **No campaign counter:** the plan depends on connected ad accounts.
-+ **Spending protection:** the daily limit can only be changed by you.
-+ **Free plan:** enough to try one account with 15 tasks a month.
-- **No automatic optimization:** campaigns aren't improved while you're away.
-- **Limited Google support:** only search campaigns can be created.
-- **No A/B tests:** Shown handles ad testing for you.
-overall: Punchy Mango is a good alternative for owners who want to make decisions and use an AI app anyway. Businesses that chose Shown to save time should stay with automation.
-:::
-
-::: tool opusg
-best: Combining paid ads with website and search data
-Opus Growth connects ChatGPT, Claude and other AI apps to ten ad platforms and tools such as Google Analytics, Search Console, Business Profile and WordPress. It's published in the ChatGPT plugin directory and Claude's connector directory.
-Small businesses can use it to compare paid keywords with searches where the website already ranks. If a service page gets free clicks, you may decide to spend the budget elsewhere. The tool can also find irrelevant search terms and prepare negative keywords. Changes are shown as a preview. Shown requires less knowledge, while Opus Growth offers more analysis if you ask specific questions.
-* **Search term analysis:** identifies queries that cost money without conversions.
-* **Google Business Profile access:** useful for businesses with a local presence.
-* **Budget safeguard:** prevents an increase of more than 50% in one step.
-+ **Wider view of performance:** ads, website and search data are connected.
-+ **Unlimited use:** paid plans don't count questions.
-+ **Easy to try:** the seven-day trial doesn't ask for a card.
-- **One account per platform:** the $49 plan isn't suitable for several businesses.
-- **More knowledge required:** it doesn't guide beginners through every decision.
-overall: Opus Growth suits owners who want to understand their marketing data. For a simple campaign setup, choose Shown, Plai or Adsby.
-:::
-
-::: tool ryze
-best: Owners who advertise more than one business
-Ryze AI analyzes and manages ads on Google, Meta, TikTok, LinkedIn and Microsoft. It works in its own app, Claude and ChatGPT and offers additional products for SEO and websites.
-The Paid Ads plan includes unlimited ad accounts for $89 a month. Three businesses would therefore pay about $30 each, while a separate Shown subscription adds campaign and creative limits. Ryze reviews accounts, estimates the cost of problems and prepares corrections. Approval remains with you. The included credits are shared across accounts, so three active businesses will use them faster than one.
-* **Account audits:** find wasted placements, unprofitable hours and duplicate conversions.
-* **Ad creation:** prepares creatives and campaigns.
-* **Revert function:** reverses approved changes.
-+ **Unlimited accounts:** adding a second business doesn't change the plan.
-+ **Regular monitoring:** the agent checks without a new request.
-+ **Clear priorities:** findings show their estimated cost.
-- **Expensive for one small shop:** it costs three times as much as Shown Starter.
-- **Credit limit:** heavy use can exceed the monthly allowance.
-overall: Ryze AI offers good value when several businesses share one plan. For a single account with a small budget, WASK or Adsby is more economical.
 :::
 
 ## Tools with stronger creative features

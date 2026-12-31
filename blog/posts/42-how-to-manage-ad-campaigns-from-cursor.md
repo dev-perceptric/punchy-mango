@@ -149,12 +149,12 @@ To remove a connection, disable the server in **Customize** or delete its block 
 
 | Tool | Best for | Setup | Starting price |
 |---|---|---|---|
+| Punchy Mango | Ads and landing page checks | Settings file | Free, then $29 a month |
 | Adspirer | A complete ad plugin | Marketplace | Free, then $49 a month |
 | AdKit | Drafts for websites and ads | Marketplace | $29 a month, billed yearly |
 | Ads Uploader | Local Meta creatives | Install link or local server | $44 a month, billed yearly |
 | Synter | Detailed permissions | Install link | Free reads, then $20 a month |
 | Coupler.io | Reports as project files | Marketplace | Free, then $32 a month |
-| Punchy Mango | Ads and landing page checks | Settings file | Free, then $29 a month |
 | Windsor.ai | Data from many sources | Settings file | Free, then $23 a month |
 | Pipeboard | Separate read-only access | Settings file | Free, then $29.90 a month |
 | PaidSync | Previews on many platforms | Settings file | Free, then $25 a month |
@@ -162,85 +162,6 @@ To remove a connection, disable the server in **Customize** or delete its block 
 | groas | Occasional changes | Command or settings file | $10 for 100 credits |
 | Superscale | Creatives | Agent setup | Free, then €49 a month |
 | Google Ads MCP Server | Google Ads analysis | Local server | Free |
-
-## Tools with a plugin or install link
-
-::: tool adspirer
-best: A complete setup for campaign work in the editor
-Adspirer is an AI agent for campaign planning, creation and monitoring. It supports Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads and offers a plugin for Cursor in addition to its ChatGPT and Claude apps.
-The plugin contains 14 skills, two rules and a separate marketing agent. The editor's main agent can transfer advertising tasks to this specialist, which follows prepared processes for research, setup and review. Adspirer can also create a folder with brand information. There are smaller plugins, including a read-only version for reports. Install either the main plugin or one of the smaller ones to avoid duplicate tools. The free plan's 15 tasks can be used quickly, because an agent often makes several requests for one assignment.
-* **Marketing agent:** handles campaign tasks separately from code.
-* **Prepared skills:** provide steps for planning, launches and audits.
-* **Brand folder:** stores relevant context in the project.
-* **Read-only plugin:** limits the connection to performance data.
-+ **Extensive editor support:** little manual configuration is needed.
-+ **Transparent instructions:** you can read the plugin files.
-+ **Six ad platforms:** covers search, social and retail media.
-- **Limited free tasks:** regular agent work requires a paid plan.
-- **Large installation:** new users have to understand many functions.
-overall: Adspirer is the best choice for people who want the editor to support the full campaign process. For reports alone, use its smaller plugin or another read-only tool.
-:::
-
-::: tool adkit
-best: Founders who manage their product and ads together
-AdKit is a workspace for creating, reviewing and publishing ads on nine platforms. Its MCP server and plugin give coding agents access to campaigns, drafts and creative research.
-After you update a feature or landing page, the agent can use the project files to prepare suitable ad copy. The draft appears in AdKit, where you or a colleague can review the visual result. Installation takes one command, `/add-plugin adkit`, followed by a login and a test request. Change the publishing setting to drafts before you begin, because publishing is allowed by default. AdKit also has a help page for common Cursor installation problems.
-* **Draft workspace:** displays ads outside the agent chat.
-* **Competitor tracking:** collects examples for new creative ideas.
-* **Bulk ad creation:** prepares several variations for review.
-+ **Good fit for product teams:** connects website changes with campaigns.
-+ **Unlimited members:** colleagues can review drafts without extra seats.
-+ **Simple installation:** a test prompt confirms the connection.
-- **Trial instead of a free plan:** you have seven days to test it.
-- **One account per platform on the lower plan:** agencies need the higher plan.
-overall: AdKit is well suited to founders and small product teams. If you mainly analyze large accounts, Pipeboard offers more detailed controls.
-:::
-
-::: tool adsuploader
-best: Launching Meta ads from local image and video folders
-Ads Uploader is a bulk launch tool for Meta ads. It offers a web app, an MCP server, a command-line tool and an API, so marketers and AI agents can use the same process.
-An editor is practical here because creative files are often stored on the same computer. With the local version, the agent can read a folder, match different aspect ratios to placements and create ads from an existing template. You can review the launch before it's published. The hosted server is easier to install, while the local version requires Node.js. The Solo plan includes unlimited ad accounts and launches but only one user.
-* **Local file upload:** uses images and videos from your computer.
-* **Ad templates:** copy settings from a successful ad.
-* **Format matching:** assigns square, portrait and vertical files.
-* **Agent Inbox:** collects changes for approval.
-+ **Fast bulk launches:** saves repeated work in Ads Manager.
-+ **No fee based on ad spend:** costs are fixed per user.
-+ **Preview before publication:** mistakes can be corrected in advance.
-- **Meta only:** Google, TikTok and LinkedIn aren't supported.
-- **Extra setup for local files:** requires Node.js and a terminal command.
-overall: Ads Uploader is the right tool for teams that regularly launch many Meta creatives. It offers little benefit if you publish only a few ads a month.
-:::
-
-::: tool synter
-best: Developers who want precise permission controls
-Synter gives AI agents access to more than 30 advertising platforms. It provides an install link for Cursor, a hosted server and an open source version for reading account data.
-You can assign separate permissions for reports, campaign edits and spending. A dry run displays the planned request before it's sent, and new campaigns remain paused. Actions that increase spend require approval, while pausing or reducing a budget can take effect immediately. This distinction is useful for automated tasks, but you should review it if every change needs a person's consent. The documentation uses technical terms and is intended for people who understand API permissions.
-* **Permission scopes:** restrict what each agent can do.
-* **Dry run:** validates a change without applying it.
-* **Open source server:** can be reviewed before installation.
-+ **Free for your own account data:** suitable for reports and tests.
-+ **Affordable write access:** Solo costs $20 a month.
-+ **Broad platform support:** includes programmatic and connected TV channels.
-- **Technical documentation:** beginners need more time.
-- **Some changes run without a second approval:** check the default rules.
-overall: Synter is a strong option for developers who want to define permissions in detail. Marketers will usually find AdKit or Punchy Mango easier.
-:::
-
-::: tool coupler
-best: Creating reports from advertising and sales data
-Coupler.io connects more than 400 business sources with spreadsheets, dashboards, databases and AI tools. It's available in the editor's directory and works with a stored copy of your data.
-You define the sources, fields and refresh schedule in Coupler.io. The agent can then answer questions, create charts or save a weekly CSV and summary in the project. Coupler.io performs the calculations before it sends the result to the AI, which reduces errors in large reports. It can't change ad campaigns, so the risk for the account is low. The free plan has a manual refresh and a limit of 100 rows per run. It's intended for tests instead of regular reports.
-* **Combined data sets:** join ad spend with store or CRM revenue.
-* **Business definitions:** explain terms such as net sales to the AI.
-* **SQL queries:** support detailed analysis for technical users.
-+ **No campaign access:** the agent can't change ads.
-+ **Reusable data:** dashboards and AI use the same values.
-+ **Automatic refresh:** available on paid plans.
-- **Preparation required:** you need to create data flows first.
-- **Data can be outdated:** results reflect the last refresh.
-overall: Coupler.io is a good choice for recurring reports in a project folder. Use another server for live campaign management.
-:::
 
 ## Tools you add through the settings file
 
@@ -348,6 +269,85 @@ The provider supplies a setup instruction for AI agents. Copy it into the editor
 - **Visual work is limited in an editor:** compare final assets in the web app.
 - **Few credits for regular video:** Pro includes 100 a month.
 overall: Superscale is suitable if creative production is your main need. Choose another tool for daily budget and keyword management.
+:::
+
+## Tools with a plugin or install link
+
+::: tool adspirer
+best: A complete setup for campaign work in the editor
+Adspirer is an AI agent for campaign planning, creation and monitoring. It supports Google, Meta, LinkedIn, TikTok, Amazon and ChatGPT Ads and offers a plugin for Cursor in addition to its ChatGPT and Claude apps.
+The plugin contains 14 skills, two rules and a separate marketing agent. The editor's main agent can transfer advertising tasks to this specialist, which follows prepared processes for research, setup and review. Adspirer can also create a folder with brand information. There are smaller plugins, including a read-only version for reports. Install either the main plugin or one of the smaller ones to avoid duplicate tools. The free plan's 15 tasks can be used quickly, because an agent often makes several requests for one assignment.
+* **Marketing agent:** handles campaign tasks separately from code.
+* **Prepared skills:** provide steps for planning, launches and audits.
+* **Brand folder:** stores relevant context in the project.
+* **Read-only plugin:** limits the connection to performance data.
++ **Extensive editor support:** little manual configuration is needed.
++ **Transparent instructions:** you can read the plugin files.
++ **Six ad platforms:** covers search, social and retail media.
+- **Limited free tasks:** regular agent work requires a paid plan.
+- **Large installation:** new users have to understand many functions.
+overall: Adspirer is the best choice for people who want the editor to support the full campaign process. For reports alone, use its smaller plugin or another read-only tool.
+:::
+
+::: tool adkit
+best: Founders who manage their product and ads together
+AdKit is a workspace for creating, reviewing and publishing ads on nine platforms. Its MCP server and plugin give coding agents access to campaigns, drafts and creative research.
+After you update a feature or landing page, the agent can use the project files to prepare suitable ad copy. The draft appears in AdKit, where you or a colleague can review the visual result. Installation takes one command, `/add-plugin adkit`, followed by a login and a test request. Change the publishing setting to drafts before you begin, because publishing is allowed by default. AdKit also has a help page for common Cursor installation problems.
+* **Draft workspace:** displays ads outside the agent chat.
+* **Competitor tracking:** collects examples for new creative ideas.
+* **Bulk ad creation:** prepares several variations for review.
++ **Good fit for product teams:** connects website changes with campaigns.
++ **Unlimited members:** colleagues can review drafts without extra seats.
++ **Simple installation:** a test prompt confirms the connection.
+- **Trial instead of a free plan:** you have seven days to test it.
+- **One account per platform on the lower plan:** agencies need the higher plan.
+overall: AdKit is well suited to founders and small product teams. If you mainly analyze large accounts, Pipeboard offers more detailed controls.
+:::
+
+::: tool adsuploader
+best: Launching Meta ads from local image and video folders
+Ads Uploader is a bulk launch tool for Meta ads. It offers a web app, an MCP server, a command-line tool and an API, so marketers and AI agents can use the same process.
+An editor is practical here because creative files are often stored on the same computer. With the local version, the agent can read a folder, match different aspect ratios to placements and create ads from an existing template. You can review the launch before it's published. The hosted server is easier to install, while the local version requires Node.js. The Solo plan includes unlimited ad accounts and launches but only one user.
+* **Local file upload:** uses images and videos from your computer.
+* **Ad templates:** copy settings from a successful ad.
+* **Format matching:** assigns square, portrait and vertical files.
+* **Agent Inbox:** collects changes for approval.
++ **Fast bulk launches:** saves repeated work in Ads Manager.
++ **No fee based on ad spend:** costs are fixed per user.
++ **Preview before publication:** mistakes can be corrected in advance.
+- **Meta only:** Google, TikTok and LinkedIn aren't supported.
+- **Extra setup for local files:** requires Node.js and a terminal command.
+overall: Ads Uploader is the right tool for teams that regularly launch many Meta creatives. It offers little benefit if you publish only a few ads a month.
+:::
+
+::: tool synter
+best: Developers who want precise permission controls
+Synter gives AI agents access to more than 30 advertising platforms. It provides an install link for Cursor, a hosted server and an open source version for reading account data.
+You can assign separate permissions for reports, campaign edits and spending. A dry run displays the planned request before it's sent, and new campaigns remain paused. Actions that increase spend require approval, while pausing or reducing a budget can take effect immediately. This distinction is useful for automated tasks, but you should review it if every change needs a person's consent. The documentation uses technical terms and is intended for people who understand API permissions.
+* **Permission scopes:** restrict what each agent can do.
+* **Dry run:** validates a change without applying it.
+* **Open source server:** can be reviewed before installation.
++ **Free for your own account data:** suitable for reports and tests.
++ **Affordable write access:** Solo costs $20 a month.
++ **Broad platform support:** includes programmatic and connected TV channels.
+- **Technical documentation:** beginners need more time.
+- **Some changes run without a second approval:** check the default rules.
+overall: Synter is a strong option for developers who want to define permissions in detail. Marketers will usually find AdKit or Punchy Mango easier.
+:::
+
+::: tool coupler
+best: Creating reports from advertising and sales data
+Coupler.io connects more than 400 business sources with spreadsheets, dashboards, databases and AI tools. It's available in the editor's directory and works with a stored copy of your data.
+You define the sources, fields and refresh schedule in Coupler.io. The agent can then answer questions, create charts or save a weekly CSV and summary in the project. Coupler.io performs the calculations before it sends the result to the AI, which reduces errors in large reports. It can't change ad campaigns, so the risk for the account is low. The free plan has a manual refresh and a limit of 100 rows per run. It's intended for tests instead of regular reports.
+* **Combined data sets:** join ad spend with store or CRM revenue.
+* **Business definitions:** explain terms such as net sales to the AI.
+* **SQL queries:** support detailed analysis for technical users.
++ **No campaign access:** the agent can't change ads.
++ **Reusable data:** dashboards and AI use the same values.
++ **Automatic refresh:** available on paid plans.
+- **Preparation required:** you need to create data flows first.
+- **Data can be outdated:** results reflect the last refresh.
+overall: Coupler.io is a good choice for recurring reports in a project folder. Use another server for live campaign management.
 :::
 
 ## Local server for developers

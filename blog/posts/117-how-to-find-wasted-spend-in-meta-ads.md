@@ -158,10 +158,10 @@ Some tools identify the problem, while others explain creative results or stop s
 
 | Tool | Main task | Starting price | Best suited to |
 |---|---|---|---|
+| Punchy Mango | Links, errors and unproductive ads | Free, then $29 a month | Business owners |
 | Madgicx | Meta account optimization | $45 a month | Online stores |
 | AdAmigo.ai | Daily recommendations | $99 a month | Small teams |
 | Ryze AI | Estimated cost of problems | $89 a month | Agencies |
-| Punchy Mango | Links, errors and unproductive ads | Free, then $29 a month | Business owners |
 | Meta automated rules | Simple alerts and pauses | Free | Every account |
 | Birch | Detailed automation | $99 a month with rules | Frequent testing |
 | TheOptimizer | Rules with tracker data | $159 a month | Media buyers |
@@ -174,6 +174,22 @@ Some tools identify the problem, while others explain creative results or stop s
 ## Tools that find waste and suggest corrections
 
 These products help with the first review and provide a specific next action.
+
+::: tool mango
+best: Finding broken destinations and ads without results
+Punchy Mango reviews ad accounts in ChatGPT, Claude or Cursor (now Grok Build). It connects to Meta and nine other platforms and helps business owners correct problems or prepare a new campaign.
+The review can find rejected ads, links that don't work, tracking errors and ads that spent without results during the last 90 days. This is useful for steps 1, 2 and 7. You can also ask for a replacement image or video in the same conversation. The tool doesn't know whether a product size is available. It also has no location, age, placement or frequency breakdowns, so use Ads Manager for steps 5 and 6.
+* **Ad check:** ranks technical and performance problems.
+* **Prepared corrections:** describe each change before it happens.
+* **New ad assets:** replace an unsuccessful picture or clip.
++ **One conversation:** covers analysis, creative and campaign changes.
++ **Approval required:** ads aren't paused without confirmation.
++ **Free monthly review:** 15 tasks are available for one account.
+- **Manual start:** it doesn't monitor spend in the background.
+- **Missing breakdowns:** segment analysis remains in Ads Manager.
+- **No stock information:** product availability must be checked separately.
+overall: Punchy Mango is practical for small advertisers who want help with common errors. Add Meta's rules if you also need automatic alerts.
+:::
 
 ::: tool madgicx
 best: Online stores that want continuous Meta optimization
@@ -220,22 +236,6 @@ For wasted spend, it analyzes fatigue, duplicate purchase events, audience overl
 - **Estimates aren't guaranteed savings:** calculations need review.
 - **Less suitable for one simple account:** many functions remain unused.
 overall: Ryze AI is a good choice for agencies that need to prioritize several accounts. A single store can begin with a less extensive tool.
-:::
-
-::: tool mango
-best: Finding broken destinations and ads without results
-Punchy Mango reviews ad accounts in ChatGPT, Claude or Cursor (now Grok Build). It connects to Meta and nine other platforms and helps business owners correct problems or prepare a new campaign.
-The review can find rejected ads, links that don't work, tracking errors and ads that spent without results during the last 90 days. This is useful for steps 1, 2 and 7. You can also ask for a replacement image or video in the same conversation. The tool doesn't know whether a product size is available. It also has no location, age, placement or frequency breakdowns, so use Ads Manager for steps 5 and 6.
-* **Ad check:** ranks technical and performance problems.
-* **Prepared corrections:** describe each change before it happens.
-* **New ad assets:** replace an unsuccessful picture or clip.
-+ **One conversation:** covers analysis, creative and campaign changes.
-+ **Approval required:** ads aren't paused without confirmation.
-+ **Free monthly review:** 15 tasks are available for one account.
-- **Manual start:** it doesn't monitor spend in the background.
-- **Missing breakdowns:** segment analysis remains in Ads Manager.
-- **No stock information:** product availability must be checked separately.
-overall: Punchy Mango is practical for small advertisers who want help with common errors. Add Meta's rules if you also need automatic alerts.
 :::
 
 ## Tools that stop waste automatically

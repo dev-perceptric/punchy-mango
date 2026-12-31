@@ -152,21 +152,6 @@ If you've never rejected a certain type of change, you can move it to a lower ri
 
 These products hold changes from an AI agent until a person decides.
 
-::: tool notfair
-best: Teams that want to know who approved a change and whether it worked
-NotFair connects Claude, ChatGPT and other AI apps to Google, Microsoft, Meta, X, LinkedIn, Reddit, TikTok and ChatGPT Ads. It analyzes accounts, drafts changes and applies them after approval. Its functions for Google Ads are the most extensive.
-Each proposed edit is displayed with the current and the new value, which covers the first two checks in this guide. For Google Ads, NotFair compares performance before and after, and supported changes can be undone. The free plan offers seven days of unlimited use and then 300 operations a month for two ad accounts, while Growth removes the operation limit.
-* **Edit preview:** covers bids, budgets, keywords, audiences and ads.
-* **Impact comparison:** shows results before and after a Google Ads change.
-* **Undo:** restores previous values for supported Google changes.
-+ **Learning effect:** reviewers can see which decisions improved results.
-+ **Usable free plan:** 300 operations a month cover a small account.
-+ **Eight platforms:** the approval process stays the same.
-- **Growth plan for history and undo:** both cover supported Google Ads changes only.
-- **Batches need care:** one approval can cover many keyword edits, so open the details.
-overall: NotFair is the best option for Google advertisers who want to evaluate their approval decisions. Teams that need a separate approval screen for colleagues should look at AdKit or GoMarble.
-:::
-
 ::: tool mango
 best: One person who reviews and approves everything in a chat
 Punchy Mango is an AI agent for paid ads on ten platforms, including Meta, Google, TikTok and LinkedIn. It runs in ChatGPT, Claude or Cursor (now Grok Build) and handles account checks, campaigns and creative production.
@@ -180,6 +165,21 @@ Approval is part of every change and can't be turned off. Because the request ap
 - **No individual approvers:** without teammate logins, it can't show which person agreed.
 - **No client view:** there isn't an approval page to share.
 overall: Punchy Mango works well for owners and freelancers who make the decision themselves. Teams with separate requesters and approvers need a tool with user roles.
+:::
+
+::: tool notfair
+best: Teams that want to know who approved a change and whether it worked
+NotFair connects Claude, ChatGPT and other AI apps to Google, Microsoft, Meta, X, LinkedIn, Reddit, TikTok and ChatGPT Ads. It analyzes accounts, drafts changes and applies them after approval. Its functions for Google Ads are the most extensive.
+Each proposed edit is displayed with the current and the new value, which covers the first two checks in this guide. For Google Ads, NotFair compares performance before and after, and supported changes can be undone. The free plan offers seven days of unlimited use and then 300 operations a month for two ad accounts, while Growth removes the operation limit.
+* **Edit preview:** covers bids, budgets, keywords, audiences and ads.
+* **Impact comparison:** shows results before and after a Google Ads change.
+* **Undo:** restores previous values for supported Google changes.
++ **Learning effect:** reviewers can see which decisions improved results.
++ **Usable free plan:** 300 operations a month cover a small account.
++ **Eight platforms:** the approval process stays the same.
+- **Growth plan for history and undo:** both cover supported Google Ads changes only.
+- **Batches need care:** one approval can cover many keyword edits, so open the details.
+overall: NotFair is the best option for Google advertisers who want to evaluate their approval decisions. Teams that need a separate approval screen for colleagues should look at AdKit or GoMarble.
 :::
 
 ::: tool adkit

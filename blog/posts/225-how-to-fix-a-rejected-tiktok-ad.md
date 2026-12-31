@@ -171,20 +171,6 @@ Use these tools for the element that caused the problem. A new video editor won'
 
 ## Tools for finding rejected ads
 
-::: tool tiktokmcp
-best: Checking the status of many ads through an AI assistant
-TikTok for Business provides an official MCP server for campaign management, reports, audiences and creative functions. It connects a TikTok advertising account to a compatible AI application.
-Ask for every ad that isn't delivering and request its status, ad group and available reason. This is faster than opening each item in a large account. Compare the answer with Ads Manager before you act, because the full rejection message may contain more detail. The connection has to be renewed every 30 days. It can also change campaigns, so instruct the assistant to use read functions only during the analysis.
-* **Account overview:** retrieves campaigns, ad groups and ads.
-* **Status check:** finds ads with delivery problems.
-* **Creative access:** connects ads with their videos and text.
-+ **Official connection:** data comes directly from TikTok.
-+ **Useful for large accounts:** checks many ads with one request.
-- **Can make changes:** approve functions individually in your AI app.
-- **No replacement for policy review:** the assistant can miss visual details.
-overall: TikTok's server suits advertisers who already use an AI assistant. For one rejected ad, Ads Manager is sufficient.
-:::
-
 ::: tool mango
 best: Finding a rejected ad and adding a corrected video
 Punchy Mango is an ad management agent inside ChatGPT, Claude and Cursor (now Grok Build). It works with TikTok and nine other platforms and has functions for creative production and account checks.
@@ -197,6 +183,20 @@ Ask it to list rejected TikTok ads and test their links. You can then upload a c
 - **No automatic alert:** it doesn't notify you about a new rejection.
 - **No appeal function:** official review steps remain in TikTok.
 overall: Punchy Mango suits small advertisers who need a replacement ad as well as a diagnosis. Use a separate editor for precise changes to existing footage.
+:::
+
+::: tool tiktokmcp
+best: Checking the status of many ads through an AI assistant
+TikTok for Business provides an official MCP server for campaign management, reports, audiences and creative functions. It connects a TikTok advertising account to a compatible AI application.
+Ask for every ad that isn't delivering and request its status, ad group and available reason. This is faster than opening each item in a large account. Compare the answer with Ads Manager before you act, because the full rejection message may contain more detail. The connection has to be renewed every 30 days. It can also change campaigns, so instruct the assistant to use read functions only during the analysis.
+* **Account overview:** retrieves campaigns, ad groups and ads.
+* **Status check:** finds ads with delivery problems.
+* **Creative access:** connects ads with their videos and text.
++ **Official connection:** data comes directly from TikTok.
++ **Useful for large accounts:** checks many ads with one request.
+- **Can make changes:** approve functions individually in your AI app.
+- **No replacement for policy review:** the assistant can miss visual details.
+overall: TikTok's server suits advertisers who already use an AI assistant. For one rejected ad, Ads Manager is sufficient.
 :::
 
 ## Tools for correcting the video
