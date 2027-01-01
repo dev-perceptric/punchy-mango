@@ -1,0 +1,45 @@
+// How each feature looks on a card: its icon, one short line, and an icon for each of the four things it makes.
+// Icons are files in features/icons. Names in LOGOS are brand logos and sit on white, the rest are line icons and sit on yellow.
+// Line icons are from Lucide (ISC), the Facebook, Instagram, YouTube and Shopify logos from Simple Icons (CC0), and the others from our homepage.
+export const LOGOS = ['openai', 'claude', 'cursor', 'meta', 'google', 'bytedance', 'kling', 'minimax', 'alibaba', 'xai', 'ideogram', 'flux', 'krea', 'elevenlabs', 'pixverse', 'googleads', 'tiktok', 'linkedin', 'pinterest', 'snapchat', 'reddit', 'microsoft', 'amazon', 'apple', 'facebook', 'instagram', 'youtube', 'youtubeshorts', 'shopify', 'heygen', 'recraft', 'bria'];
+export const MAKER = { ByteDance: 'bytedance', Google: 'google', OpenAI: 'openai', Ideogram: 'ideogram', 'Black Forest Labs': 'flux', Meta: 'meta', xAI: 'xai', Krea: 'krea', Recraft: 'recraft', MiniMax: 'minimax', Kling: 'kling', Alibaba: 'alibaba', PixVerse: 'pixverse', HeyGen: 'heygen', ElevenLabs: 'elevenlabs', Bria: 'bria' };
+export const LOOKS = {
+  'ai-ad-generator': ['sparkles', 'Picture, video, words and campaign.', ['image', 'video', 'type', 'megaphone']],
+  'ai-static-ads': ['image', 'Finished ads from one product photo.', ['package', 'type', 'zap', 'scissors']],
+  'ai-display-ads': ['panels-top-left', 'Wide and square pictures for display.', ['monitor', 'image', 'shapes', 'lightbulb']],
+  'carousel-maker': ['gallery-horizontal-end', 'Matching cards that tell one story.', ['layers', 'maximize', 'type', 'text-cursor-input']],
+  'seedance-2-6': ['bytedance', 'For the ad you put money behind.', ['volume-2', 'clock', 'monitor', 'image']],
+  'seedance-2-6-flash': ['bytedance', 'Busy scenes on a budget.', ['droplet', 'users', 'volume-2', 'maximize']],
+  'kling-4': ['kling', 'People who move like people.', ['camera', 'user-round', 'play', 'clock']],
+  'gpt-image': ['openai', 'Ads with a lot to say.', ['tag', 'list', 'image', 'pencil']],
+  'nano-banana': ['google', 'Edits and fussy instructions.', ['pencil', 'layers', 'maximize', 'shapes']],
+  'ai-video-ads': ['video', 'Clips without a shoot.', ['film', 'message-circle', 'music', 'maximize']],
+  'ugc-video-ads': ['smartphone', 'The selfie look, from one photo.', ['message-circle', 'mic', 'file-text', 'smartphone']],
+  'ai-commercial-ads': ['clapperboard', 'Scenes, voice and a jingle.', ['film', 'mic', 'music', 'volume-2']],
+  'image-to-video-maker': ['play', 'Make a picture ad move.', ['play', 'rotate-cw', 'repeat', 'heart']],
+  'ai-product-video-maker': ['package', 'Your product, pouring or spinning.', ['rotate-cw', 'hand', 'volume-2', 'shopping-bag']],
+  'ai-marketing-video': ['presentation', 'A video for every launch and sale.', ['rocket', 'tag', 'lightbulb', 'megaphone']],
+  'ai-viral-video-generator': ['flame', 'More good tries, no promises.', ['zap', 'repeat', 'wand-sparkles', 'volume-2']],
+  'ai-avatar-generator': ['user-round', 'A face for your ads.', ['user-round', 'camera', 'hand', 'repeat']],
+  'ai-talking-head': ['message-circle', 'One photo, one script, one take.', ['quote', 'lightbulb', 'package', 'zap']],
+  'ai-reels-maker': ['film', 'Tall clips that start fast.', ['smartphone', 'volume-2', 'message-circle', 'megaphone']],
+  'ai-stories-ads': ['circle-dashed', 'Full screen, one thing to say.', ['smartphone', 'film', 'type', 'layers']],
+  'url-to-video-ad': ['link', 'From a product page to a clip.', ['file-text', 'lightbulb', 'video', 'type']],
+  'facebook-ads': ['facebook', 'From idea to paused campaign.', ['megaphone', 'copy', 'contact', 'activity']],
+  'instagram-ads': ['instagram', 'Ads that look like they belong.', ['image', 'film', 'type', 'chart-column']],
+  'tiktok-ads': ['tiktok', 'The video and the campaign.', ['video', 'megaphone', 'contact', 'activity']],
+  'youtube-ads': ['youtube', 'Wide video, voice and music.', ['monitor', 'mic', 'music', 'timer']],
+  'youtube-shorts-ads': ['youtubeshorts', 'Tall clips people don’t swipe away.', ['smartphone', 'repeat', 'message-circle', 'type']],
+  'linkedin-ads': ['linkedin', 'Ads and lead forms for B2B.', ['contact', 'users', 'megaphone', 'chart-column']],
+  'snapchat-ads': ['snapchat', 'Full screen, 34 letters.', ['smartphone', 'type', 'megaphone', 'chart-column']],
+  'social-media-ads': ['share-2', 'One idea on six platforms.', ['share-2', 'ruler', 'message-circle', 'gauge']],
+  'dropshipping-ads': ['truck', 'Test products, not your luck.', ['zap', 'package', 'hand-coins', 'pause']],
+  'shopify-ads': ['shopify', 'Ads from your product photos.', ['image', 'video', 'megaphone', 'hand-coins']],
+  'clothing-ads': ['shirt', 'On a model, true to the cut.', ['user-round', 'shirt', 'shopping-bag', 'film']],
+  'beauty-ads': ['droplet', 'Textures without tall claims.', ['droplet', 'sun', 'film', 'scale']],
+  'real-estate-ads': ['house', 'Listing clips, done by the rules.', ['video', 'message-circle', 'contact', 'badge-check']],
+  'competitor-ads': ['search', 'Learn what works, then make your own.', ['list', 'lightbulb', 'image', 'scale']],
+  'ai-ad-script-generator': ['file-text', 'Hear the script before you film it.', ['quote', 'timer', 'mic', 'clapperboard']],
+  'automated-ad-creation': ['zap', 'One request, a whole set of ads.', ['hand', 'layers', 'git-merge', 'list']],
+};
+export const GROUP_ICON = { static: 'image', models: 'layout-grid', video: 'video', social: 'share-2', niche: 'shopping-bag', tools: 'wand-sparkles' };

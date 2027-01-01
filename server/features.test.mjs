@@ -22,5 +22,5 @@ test('every feature page is on the web, in the menu and the sitemap, with workin
   }
   assert.equal(new Set(PAGES.map((p) => p.slug)).size, PAGES.length);
   await Promise.all([...seen].map(async (to) => assert.equal((await fetch(at + to, { method: 'HEAD' })).status, 200, to)));
-  for (const path of ['/features/pages.mjs', '/features/build.mjs', '/features/menu.mjs', '/features/nothing-here']) assert.equal((await fetch(at + path)).status, 404, path);
+  for (const path of ['/features/pages.mjs', '/features/looks.mjs', '/features/build.mjs', '/features/menu.mjs', '/features/nothing-here']) assert.equal((await fetch(at + path)).status, 404, path);
 });
