@@ -1,0 +1,16 @@
+/* The Features menu. Used by the homepage too, so it sets everything it needs itself. */
+.mega summary{display:flex;align-items:center;gap:6px;padding:10px 0;color:#130f0c;cursor:pointer;list-style:none;white-space:nowrap}
+.mega summary::-webkit-details-marker{display:none}
+.mega summary svg{flex:none;width:12px;height:12px;transition:transform .15s}.mega[open] summary svg{transform:rotate(180deg)}
+.mega .mp{position:absolute;z-index:30;top:100%;left:0;right:0;max-height:calc(100dvh - 150px);overflow-y:auto;overscroll-behavior:contain;background:#fffefb;border:1px solid #f0e7cd;border-top:0;border-radius:0 0 20px 20px;box-shadow:0 30px 50px -24px #130f0c40}
+.mega .mc{display:grid;grid-template-columns:1fr 1.9fr 1fr 1.15fr;gap:28px;padding:28px 32px}
+.mega section,.mega .mc{background:none}.mega section{display:grid;gap:24px;align-content:start;margin:0;padding:0;border:0}
+.mega b{display:block;margin-bottom:6px;color:#6b6253;font-size:14px;font-weight:500}
+.mega ul{margin:0;padding:0;list-style:none}.mega .wide ul{columns:2;column-gap:20px}.mega li{break-inside:avoid;margin:0;padding:0}
+.mega .mp a{display:block;margin:0 -10px;padding:7px 10px;border-radius:8px;color:#130f0c;font-size:15.5px;line-height:1.35;text-decoration:none;white-space:normal}
+.mega .mp a:hover,.mega .mp a[aria-current]{background:#fff0b8;color:#130f0c;text-decoration:none}
+.mega .mp p{display:flex;gap:24px;margin:0;padding:12px 32px;max-width:none;background:#fff9e4;border-top:1px solid #f0e7cd}.mega .mp p a{font-weight:500}
+@media(max-width:960px){
+ .mega .mc{display:block;columns:2;column-gap:20px;padding:22px 20px 0}.mega section{display:block}.mega section div{break-inside:avoid;padding-bottom:22px}.mega .wide ul{columns:1}.mega .mp{left:0;right:0;border-radius:0 0 16px 16px;max-height:calc(100dvh - 76px)}
+ .mega .mp a{padding-block:9px}.mega .mp p{padding-inline:20px}
+}

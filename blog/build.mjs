@@ -2,11 +2,12 @@
 // A post with `live: 2026-12-30T14:23:00Z` instead of a date stays hidden until then: server/app.mjs reads the marks this leaves.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { PAGES } from '../features/pages.mjs';
+import { SITE, esc, page } from './page.mjs';
 import { TOOLS } from './tools.mjs';
 
-const HERE = import.meta.dirname; const SITE = 'https://punchymango.com';
+const HERE = import.meta.dirname;
 const curly = (s) => s.replace(/(?<![\w’])'(?=\w)/g, '‘').replace(/'/g, '’').replace(/(^\**|[\s(\[]\**)"/g, '$1“').replace(/"/g, '”');
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*+|`/g, '');
 const idOf = (s) => plain(s).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const inline = (s) => esc(curly(s))
@@ -74,38 +75,6 @@ for (const p of posts) for (const [, slug] of p.html.matchAll(/href="\/blog\/([\
 }
 const later = (p, html) => (p.timed ? `<!--live ${p.live}-->${html}<!--/live-->` : html);
 
-const page = ({ title, desc, path, image, type = 'website', live, data = [], main }) => `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${SITE}${path}">
-<meta property="og:type" content="${type}">${live ? `\n<meta property="article:published_time" content="${live}">` : ''}
-<meta property="og:site_name" content="Punchy Mango">
-<meta property="og:url" content="${SITE}${path}">
-<meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${SITE}${image}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fffefb">
-<link rel="icon" href="/logo/favicon.svg">
-<link rel="preload" href="/fonts/commissioner-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/blog/blog.css">
-${data.map((d) => `<script type="application/ld+json">${JSON.stringify(d).replace(/</g, '\\u003c')}</script>`).join('\n')}
-</head>
-<body>
-<a class="skip" href="#main">Skip to the text</a>
-<header><div class="r"><a class="logo" href="/"><img src="/logo/wordmark.svg" alt="Punchy Mango" width="265" height="32"></a><nav aria-label="Main"><a href="/#connect">Product</a><a href="/#jobs">What it does</a><a href="/#pricing">Pricing</a><a href="/blog"${path === '/blog' ? ' aria-current="page"' : ''}>Blog</a></nav><a class="btn" href="/start">Get Started</a></div></header>
-<main id="main">
-${main}
-</main>
-<footer><div class="r"><img src="/logo/wordmark.svg" alt="Punchy Mango" width="199" height="24"><p>The friendly agent that runs your paid ads. Other names and logos belong to their owners.</p><nav aria-label="Footer"><a href="/">Home</a><a href="/blog">Blog</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refunds">Refunds</a><a href="mailto:support@punchymango.com">Contact</a></nav></div></footer>
-<script src="/blog/blog.js" defer></script>
-</body>
-</html>
-`;
 const cover = (p, lazy = true) => `<img src="/blog/img/covers/${p.slug}.webp" width="1600" height="840" alt=""${lazy ? ' loading="lazy" decoding="async"' : ' fetchpriority="high"'}>`;
 const card = (p, front) => `<li><a href="${p.url}">${cover(p)}<div><small>${front ? '<b class="new">Latest</b>' : ''}<time datetime="${p.date}">${dayOf(p.date, 'short')}</time> · ${p.minutes} min read</small><h2>${esc(p.title)}</h2><p>${esc(p.desc)}</p><span class="tag">${p.tools.length} tools</span></div></a></li>`;
 
@@ -136,5 +105,5 @@ writeFileSync(join(HERE, 'index.html'), page({
   main: `<section class="hero index"><div class="r"><div class="lead"><div><span class="chip">Blog</span><h1>The Punchy Mango blog.<br>Better ads, less fuss.</h1></div><p>How to run ads with AI, which tools are worth your money, and what they can’t do.</p></div></div></section>
 <div class="r list"><div class="tools"><span id="count" aria-live="polite">${posts.length} guides</span><label><span class="sr">Search guides</span><input type="search" id="find" placeholder="Search guides"></label></div><ul class="cards" id="cards">${newest.map((p) => later(p, card(p, true))).join('')}</ul><p id="none" hidden>Nothing here with those words. Try “Google” or “Claude”.</p></div>`,
 }));
-writeFileSync(join(HERE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', '/terms', '/privacy', '/refunds'].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n<url><loc>${SITE}/blog</loc></url>\n${posts.map((p) => later(p, `<url><loc>${SITE}${p.url}</loc><lastmod>${p.date}</lastmod></url>`)).join('\n')}\n</urlset>\n`);
+writeFileSync(join(HERE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', '/terms', '/privacy', '/refunds'].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n${['/features', ...PAGES.map((p) => `/features/${p.slug}`), '/blog'].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n${posts.map((p) => later(p, `<url><loc>${SITE}${p.url}</loc><lastmod>${p.date}</lastmod></url>`)).join('\n')}\n</urlset>\n`);
 for (const p of posts) console.log(`${p.slug}: ${p.tools.length} tools, ${p.minutes} min`);

@@ -7,6 +7,7 @@
     "start": "node --env-file-if-exists=.env server/index.mjs",
     "account": "node server/account.mjs",
     "blog": "node blog/build.mjs",
+    "features": "node features/build.mjs && node blog/build.mjs",
     "test": "node --test \"server/*.test.mjs\""
   }
 }
