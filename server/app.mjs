@@ -2,6 +2,7 @@
 import { createReadStream } from 'node:fs';
 import { readFile, stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
+import { isIP } from 'node:net';
 import { extname, join, normalize } from 'node:path';
 import { isPublic } from './links.mjs';
 import { createMcp } from './mcp.mjs';
@@ -46,8 +47,15 @@ const read = async (req, most = BIGGEST) => {
   try { return Object(JSON.parse(raw.toString() || '{}')); } catch { throw Object.assign(new Error('json'), { problem: 'That didn’t come through right.', status: 400 }); }
 };
 
+// One home or server often has 2^64 IPv6 addresses, which all start the same. So they count as one place.
+const placeOf = (address) => {
+  const [plain] = address.split('%'); if (isIP(plain) !== 6) return address;
+  const old = /^::ffff:([\d.]+)$/i.exec(plain)?.[1]; if (old) return old;
+  const [front, back = []] = new URL(`http://[${plain}]`).hostname.slice(1, -1).split('::').map((part) => part.split(':').filter(Boolean));
+  return `${[...front, ...Array(8 - front.length - back.length).fill('0'), ...back].slice(0, 4).join(':')}::/64`;
+};
 // Where a request came from. The host's own server passes it on, and adds the real address last.
-const fromOf = (req) => { const near = req.socket.remoteAddress ?? ''; const told = String(req.headers['x-forwarded-for'] ?? '').split(',').at(-1).trim(); return told && !isPublic(near.replace(/^::ffff:/, '')) ? told : near; };
+const fromOf = (req) => { const near = req.socket.remoteAddress ?? ''; const told = String(req.headers['x-forwarded-for'] ?? '').split(',').at(-1).trim(); return told && !isPublic(near.replace(/^::ffff:/, '')) ? placeOf(told) : placeOf(near); };
 const cookieOf = (req) => new RegExp(`(?:^|; )${COOKIE}=([\\w-]+)`).exec(req.headers.cookie ?? '')?.[1];
 
 // A blog post can be on the server before its time. Until then its own page isn't there, and the list and the sitemap leave it out.

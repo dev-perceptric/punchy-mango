@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { createApp } from './app.mjs';
-import { createEntry } from './entry.mjs';
+import { createCounter, createEntry } from './entry.mjs';
 import { addressOf, createMail } from './mail.mjs';
 import { openStore } from './store.mjs';
 
@@ -44,6 +44,30 @@ test('codes can’t be used to flood someone, and only real addresses get one', 
   for (let i = 0; i < 9; i += 1) { s.at.now += 30_000; await s.ask('/api/code', { email }); } assert.equal(s.sent.length, 6);
   for (const bad of ['maya', 'a@b', 'a@b.c\r\nBcc: x@y.example', 'a b@c.example', '<a@b.example>', null, 7]) { assert.equal(addressOf(bad), null); assert.equal((await s.ask('/api/code', { email: bad })).status, 400); }
   const shut = await setUp(t, { mail: false }); assert.equal((await shut.ask('/api/entry')).body.open, false); assert.equal((await shut.ask('/api/code', { email })).status, 503); const down = await setUp(t, { fails: true }); assert.equal((await down.ask('/api/code', { email })).status, 502);
+});
+
+test('someone who asks for a lot of codes doesn’t lift the limits', async (t) => {
+  const s = await setUp(t); const email = 'maya@shop.example'; const asks = (to, from) => s.entry.sendCode(to, from).then(() => 'sent', (error) => error.problem); await asks(email, 'maya');
+  for (let i = 0; i < 50_100; i += 1) await asks(`a${i}@b.example`, 'one'); assert.equal(s.sent.length, 41); assert.match(await asks('new@b.example', 'one'), /a lot of codes/); assert.match(await asks(email, 'maya'), /just sent one/); assert.equal(await asks('sam@shop.example', 'sam'), 'sent');
+  for (let i = 0; i < 1100; i += 1) await asks(`c${i}@b.example`, `from${i}`); assert.equal(s.sent.length, 1000); assert.match(await asks('last@shop.example', 'last'), /a lot of codes/);
+});
+
+test('many places that sign up apps don’t stop anyone from getting a code', async (t) => {
+  const s = await setUp(t); for (let i = 0; i < 50_100; i += 1) s.entry.register({}, `from${i}`);
+  assert.equal(s.entry.register({}, 'new').status, 429); await s.entry.sendCode('maya@shop.example', 'maya'); assert.equal(s.sent.length, 1); await assert.rejects(s.entry.sendCode('maya@shop.example', 'maya'), /just sent one/);
+});
+
+test('a full counter keeps what still counts, takes nothing new and makes room once something ran out', () => {
+  const at = { now: 1_000_000 }; const count = createCounter(() => at.now); assert.equal(count('long', 1, 9_000_000), true); assert.equal(count('only asked', 1, 9_000_000, false), true);
+  for (let i = 1; i < 50_000; i += 1) count(`k${i}`, 1, 60_000); const began = performance.now();
+  for (let i = 0; i < 50_000; i += 1) assert.equal(count(`new${i}`, 1, 60_000), false); assert.ok(performance.now() - began < 2000); assert.equal(count('k7', 1, 60_000), false); assert.equal(count('k7', 2, 60_000), true); assert.equal(count('long', 1, 9_000_000), false);
+  at.now += 60_001; assert.equal(count('new', 1, 60_000), true); assert.equal(count('long', 1, 9_000_000), false);
+});
+
+test('one home with many IPv6 addresses counts as one place', async (t) => {
+  const s = await setUp(t); let n = 0; const from = async (address) => { n += 1; return (await s.ask('/api/code', { email: `a${n}@b.example` }, { 'X-Forwarded-For': address })).status; };
+  for (let i = 1; i <= 40; i += 1) assert.equal(await from(i % 2 ? `2001:db8:0:2::${i}` : `2001:DB8:0:2:${i}:0:0:1`), 200); assert.equal(await from('2001:db8::2:9:9:9:9'), 429);
+  for (const other of ['2001:db8:0:3::1', '2001:db8::1', '203.0.113.7', '::ffff:203.0.113.8', 'fe80::1%eth0']) assert.equal(await from(other), 200, other);
 });
 
 test('other websites can’t act for someone who’s signed in', async (t) => {

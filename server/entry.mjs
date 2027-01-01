@@ -15,14 +15,21 @@ const TWICE_MS = MINUTE_MS;
 const no = (problem, code = 'bad', status = 400) => Object.assign(new Error(problem), { problem, code, status });
 const word = (bytes = 32) => randomBytes(bytes).toString('base64url');
 
-// Counts how often something happened lately, in memory. A restart forgets, which is fine for slowing people down.
+// Counts how often something happened lately, in memory. A restart forgets, which is fine for slowing people down. Without `adds` it only
+// looks. When it's full, what ran out makes room. If nothing did, new keys are refused for now, so the ones it has keep their limits.
+const MOST_KEYS = 50_000;
+const SWEEP_MS = 1000;
 export const createCounter = (now = Date.now) => {
-  const seen = new Map();
-  return (key, most, ms) => {
-    const at = now(); const list = (seen.get(key) ?? []).filter((t) => t > at - ms);
-    if (seen.size > 50_000) seen.clear();
-    if (list.length >= most) { seen.set(key, list); return false; }
-    seen.set(key, [...list, at]); return true;
+  const seen = new Map(); let swept = -Infinity;
+  // Going through all of them takes a moment, so not for every request.
+  const sweep = (at) => { if (at < swept + SWEEP_MS) return; swept = at; for (const [key, { until }] of seen) if (until <= at) seen.delete(key); };
+  return (key, most, ms, adds = true) => {
+    const at = now(); const held = seen.get(key);
+    if (!held && seen.size >= MOST_KEYS) { sweep(at); if (seen.size >= MOST_KEYS) return false; }
+    const times = held?.times.filter((t) => t > at - ms) ?? [];
+    if (times.length >= most) return false;
+    if (adds) seen.set(key, { times: [...times, at], until: at + ms });
+    return true;
   };
 };
 
@@ -55,7 +62,8 @@ const appFrom = (id, about) => {
 };
 
 export const createEntry = ({ store, publicUrl, mail = null, read = readJson, now = Date.now }) => {
-  const count = createCounter(now);
+  // Apps sign up without an email, so they're counted apart and can't take the room of the codes.
+  const count = createCounter(now); const countApps = createCounter(now);
   const resource = `${publicUrl}/mcp`;
   const met = new Map();
   // An app is either one that signed itself up here, or a web address that describes it.
@@ -93,8 +101,11 @@ export const createEntry = ({ store, publicUrl, mail = null, read = readJson, no
       if (!mail) throw no('Sign-up isn’t open yet. Come back soon.', 'closed', 503);
       const email = addressOf(value);
       if (!email) throw no('That doesn’t look like an email address.');
-      if (!count(`soon:${email}`, 1, 25_000)) throw no('We just sent one. Give it a moment, then check your spam folder too.', 'slow', 429);
-      if (!count(`email:${email}`, 6, HOUR_MS) || !count(`from:${from}`, 40, HOUR_MS) || !count('all', 1000, DAY_MS)) throw no('That’s a lot of codes. Try again in an hour.', 'slow', 429);
+      // All limits are looked at first, and only a code that's sent counts. So asking in vain fills nothing up.
+      const limits = [[`email:${email}`, 6, HOUR_MS], [`from:${from}`, 40, HOUR_MS], ['all', 1000, DAY_MS]];
+      if (!count(`soon:${email}`, 1, 25_000, false)) throw no('We just sent one. Give it a moment, then check your spam folder too.', 'slow', 429);
+      if (!limits.every((limit) => count(...limit, false))) throw no('That’s a lot of codes. Try again in an hour.', 'slow', 429);
+      for (const limit of [[`soon:${email}`, 1, 25_000], ...limits]) count(...limit);
       const code = String(randomInt(1_000_000)).padStart(6, '0');
       store.setCode(email, code, now() + CODE_MS);
       try { await mail({ to: email, ...letter(code) }); } catch (error) { console.error('A code wasn’t sent:', error.message); if (error.blocked) throw no('Emails to that address came back before, so we can’t send one. Use another address, or write to support@punchymango.com.', 'blocked', 422); throw no('We couldn’t send the email. Try again in a minute.', 'mail', 502); }
@@ -113,7 +124,7 @@ export const createEntry = ({ store, publicUrl, mail = null, read = readJson, no
       server: { issuer: publicUrl, authorization_endpoint: `${publicUrl}/connect`, token_endpoint: `${publicUrl}/oauth/token`, registration_endpoint: `${publicUrl}/oauth/register`, response_types_supported: ['code'], grant_types_supported: ['authorization_code', 'refresh_token'], code_challenge_methods_supported: ['S256'], token_endpoint_auth_methods_supported: ['none'], client_id_metadata_document_supported: true, authorization_response_iss_parameter_supported: true },
     },
     register(about, from) {
-      if (!count(`app:${from}`, 200, HOUR_MS)) return { status: 429, body: { error: 'temporarily_unavailable' } };
+      if (!countApps(from, 200, HOUR_MS)) return { status: 429, body: { error: 'temporarily_unavailable' } };
       const app = appFrom(word(16), about);
       if (!app) return wrong('invalid_redirect_uri', 'Every redirect_uri has to be https, on this computer, or the app’s own.');
       store.addApp(app);
