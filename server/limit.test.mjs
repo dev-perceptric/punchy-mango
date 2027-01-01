@@ -147,6 +147,8 @@ const createWorld = (seed) => {
     if (path === '/ad-accounts') return answer({ data: [{ id: 'home1', platform: 'facebook', platformAdAccountId: 'act_1', name: 'Hot sauce', currency: 'USD' }], pagination: { nextCursor: null } });
     if (kind === 'jobs') return answer({ id, status: world.jobs.get(id) });
     if (method === 'GET' && id === 'changes') { const c = world.held.get(what); return answer({ id: what, status: 'staged', stale: true, ...diffOf(c) }); }
+    // An edit reads the budget on the platform again, and the next confirm compares with that.
+    if (method === 'PATCH' && id === 'changes') { const c = world.held.get(what); if (c.base) c.base = structuredClone(things.get(c.path.split('/')[2]).budget); return answer({ id: what, status: 'staged', stale: false, ...(c.base ? diffOf(c) : {}) }); }
     if (path.endsWith('/confirm')) return confirm(path.split('/')[3]);
     if (q.stage === 'true') { const key = `ch${world.held.size}`; const c = { path, body, base: live && body.budget ? structuredClone(things.get(id).budget) : null }; world.held.set(key, c); return answer({ id: key, status: 'staged', ...(c.base ? diffOf(c) : {}) }, 202); }
     if (path.endsWith('/validations')) return answer({});
@@ -228,3 +230,6 @@ test('R2: whatever happens, our changes never pass the limit, and no true cut or
   // It only means something when each kind was really sent, and raises were really refused.
   for (const how of ['budget done', 'budget waiting', 'budget unknown', 'resume done', 'resume waiting', 'resume unknown', 'pause done', 'launch done', 'slow', 'edit', 'excused', 'moved on']) assert.ok(totals[how] > 3, `${how}: ${totals[how]}`);
 });
+
+// Seeds that went wrong once.
+test('R2: a budget that’s put back on the platform while a raise waits doesn’t get past the limit', async () => { await play(80058, {}); });
