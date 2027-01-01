@@ -73,7 +73,7 @@ const setUp = (t, { confirm, ad = {}, plan = 'pro', more = [], logins: signedIn 
     if (change?.[2]) { const c = held.get(change[1]); if (confirm) { const said = confirm(c); if (said) return answer(...said); } sent.push(c); if (c.path.startsWith('/campaigns/')) { const row = mainCampaigns[c.path.split('/')[2]] ?? {}; if (c.body.status) row.status = c.body.status; } return answer({ id: change[1], status: 'confirmed', job: null }); }
     if (change && init.method === 'GET') { const said = seen(change[1]); return said ? answer({ id: change[1], status: 'staged', stale: true, ...said }) : answer({ error: { code: 'platform_unavailable', message: 'x' } }, 503); }
     // `edit` is what Zernio reads on the platform when a held change gets its body again.
-    if (change && init.method === 'PATCH') { const said = edit(change[1]); held.get(change[1]).body = body.body; return said ? answer({ id: change[1], status: 'staged', stale: false, ...said }) : answer({ error: { code: 'platform_unavailable', message: 'x' } }, 503); }
+    if (change && init.method === 'PATCH') { const said = edit(change[1]); held.get(change[1]).body = body.body; if (said === 'not json') return new Response('<html>'); return said ? answer({ id: change[1], status: 'staged', stale: false, ...said }) : answer({ error: { code: 'platform_unavailable', message: 'x' } }, 503); }
     if (change && init.method === 'DELETE') return answer(null, 204);
     if (q.stage === 'true') { const id = `ch${++n}`; held.set(id, { path, body }); return answer({ id, status: 'staged', diff: diff({ path, body }) }, 202); }
     // A campaign or an ad set also goes by the platform's own id.
@@ -600,7 +600,7 @@ test('R2: a cut that’s a raise on the platform is added up, though Zernio’s 
   const first = await yes(s, held); assert.match(first.text, /from \$5\.00 to \$20\.00$/); say = null;
   const refused = await yes(s, held); assert.match(refused.problem, /\$65\.00/); assert.equal(s.sent.length, 0);
   // Once it's really higher again, a cut is a cut again.
-  found = live(30); s.campaigns.c1.syncedAt = new Date(at.now + 10 * 60_000).toISOString(); assert.equal((await yes(s, held)).status, 'done');
+  found = live(30); s.campaigns.c1.syncedAt = new Date(at.now + 10 * 60_000).toISOString(); const lower = await yes(s, held); assert.deepEqual([lower.status, s.sent.length], ['waiting', 0]); assert.match(lower.text, /from \$30\.00 to \$20\.00$/); assert.equal((await yes(s, held)).status, 'done');
   // When we couldn't read what it is now, it may be anything.
   say = [{ error: { code: 'change_target_changed', message: 'x' } }, 409]; found = null; t.mock.method(console, 'error', () => {}); const lost = await open({ confirm: () => say, seen: () => found }); const other = await budget(lost.s, 'c1', 20); await yes(lost.s, other); say = null; assert.match((await yes(lost.s, other)).problem, /\$65\.00/);
   // It's read again with the next yes, and then a cut is a cut.
@@ -661,7 +661,7 @@ test('R2: a raise is still one when Zernio’s page shows a budget that isn’t 
   const open = async () => {
     const at = { now: Date.now() }; const world = { real: { amount: 10, type: 'daily' }, base: null, edits: true }; const before = () => { const { amount, type } = world.base; return { diff: [{ field: 'budget.amount', before: amount, after: 15, beforeAvailable: true }, { field: 'budget.type', before: type, after: 'daily', beforeAvailable: true }] }; };
     const same = () => world.base.amount === world.real.amount && world.base.type === world.real.type;
-    const s = setUp(t, { at, diff: () => { world.base = { ...world.real }; return before().diff; }, edit: () => { if (!world.edits) return null; world.base = { ...world.real }; return before(); }, confirm: () => (same() ? null : (world.base = { ...world.real }, [{ error: { code: 'change_target_changed', message: 'x' } }, 409])), seen: () => before() });
+    const s = setUp(t, { at, diff: () => { world.base = { ...world.real }; return before().diff; }, edit: () => { if (world.edits !== true) return world.edits || null; world.base = { ...world.real }; return before(); }, confirm: () => (same() ? null : (world.base = { ...world.real }, [{ error: { code: 'change_target_changed', message: 'x' } }, 409])), seen: () => before() });
     await s.both(); const page = (amount) => Object.assign(s.campaigns.c1, { budget: { amount, type: 'daily' }, syncedAt: new Date(at.now + 10 * 60_000).toISOString() });
     page(10); const held = await budget(s, 'c1', 15); page(40); await s.ads.setLimit(s.maya.id, 12); return { s, held, world };
   };
@@ -669,11 +669,17 @@ test('R2: a raise is still one when Zernio’s page shows a budget that isn’t 
   let { s, held, world } = await open(); assert.match(held.text, /from \$10\.00 to \$15\.00$/); let c = await yes(s, held); assert.equal(c.status, 'waiting'); assert.match(c.problem, /\$15\.00 a day .* your limit is \$12\.00/); assert.equal(s.sent.length, 0);
   // Within the limit it goes.
   await s.ads.setLimit(s.maya.id, 15); assert.equal((await yes(s, held)).status, 'done');
-  // Really $40 now, so it’s a cut and goes out past any limit, with words that say so.
-  ({ s, held, world } = await open()); world.real.amount = 40; c = await yes(s, held); assert.equal(c.status, 'done'); assert.match(c.text, /from \$40\.00 to \$15\.00$/); assert.equal(s.sent.length, 1);
+  // Really $40 now, so it’s a cut. That’s not what the yes was for, so it’s shown first, and the next yes sends it past any limit.
+  ({ s, held, world } = await open()); world.real.amount = 40; const [now, twice] = await Promise.all([yes(s, held), yes(s, held)]);
+  for (const one of [now, twice]) { assert.equal(one.status, 'waiting'); assert.match(one.text, /from \$40\.00 to \$15\.00$/); assert.equal(one.problem, 'This changed on the ad platform since it was suggested. Look again, then approve it.'); } assert.equal(s.sent.length, 0);
+  assert.equal((await yes(s, held)).status, 'done'); assert.equal(s.sent.length, 1);
+  // Put back between the two: Zernio notices, and it’s a raise again.
+  ({ s, held, world } = await open()); world.real.amount = 40; await yes(s, held); world.real.amount = 10; c = await yes(s, held); assert.match(c.text, /from \$10\.00 to \$15\.00$/); assert.match((await yes(s, held)).problem, /your limit is \$12\.00/); assert.equal(s.sent.length, 0);
   // A budget for the whole run can’t be compared, and neither can one that Zernio doesn’t tell.
   ({ s, held, world } = await open()); world.real = { amount: 400, type: 'lifetime' }; assert.match((await yes(s, held)).problem, /your limit is \$12\.00/);
   ({ s, held, world } = await open()); world.real.amount = 40; world.edits = false; assert.match((await yes(s, held)).problem, /your limit is \$12\.00/); assert.equal(s.sent.length, 0);
+  // An answer that can’t be read doesn’t hold up the pause behind it.
+  ({ s, held, world } = await open()); world.edits = 'not json'; const [stop] = await s.ads.change(s.maya.id, { action: 'pause', type: 'campaign', id: 'c1' }); const both = await s.ads.approve(s.maya.id, [held.id, stop.id]); assert.match(both[0].problem, /your limit is \$12\.00/); assert.equal(both[1].status, 'done');
   // The other way round: a cut that the page calls a raise is added up.
   ({ s, held, world } = await open()); Object.assign(world, { real: { amount: 40, type: 'daily' } }); held = await budget(s, 'c1', 15); s.campaigns.c1.budget.amount = 10; assert.match((await yes(s, held)).problem, /your limit is \$12\.00/);
   // And pausing goes out whatever the limit is.
