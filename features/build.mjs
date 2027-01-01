@@ -22,9 +22,9 @@ const t = (s) => esc(fill(s)); const plain = (s) => fill(s);
 const what = (m) => ({ picture: `One picture, ${m.size}`, video: `${m.second} seconds, ${m.size}`, talking: 'About 14 seconds of script', voice: 'A 150-letter line', music: m.second ? 'Up to a minute' : 'One song or jingle', sound: `${m.second} seconds`, fix: 'One picture' })[m.kind];
 
 for (const p of PAGES) {
-  for (const key of ['menu', 'title', 'h1', 'lede', 'desc', 'me', 'ai', 'note', 'ask', 'steps', 'gets', 'limits', 'faq', 'next']) if (!p[key]?.length) throw new Error(`${p.slug} has no ${key}`);
+  for (const key of ['menu', 'h1', 'lede', 'desc', 'me', 'ai', 'note', 'ask', 'steps', 'gets', 'limits', 'faq', 'next']) if (!p[key]?.length) throw new Error(`${p.slug} has no ${key}`);
   for (const n of p.next) if (n === p.slug || !PAGES.some((x) => x.slug === n)) throw new Error(`${p.slug} leads to ${n}`);
-  if (plain(p.desc).length > 160 || p.title.length > 62) throw new Error(`${p.slug}: the title or description is too long for a search page`);
+  if (plain(p.desc).length > 160 || p.h1.length > 60) throw new Error(`${p.slug}: the title or description is too long for a search page`);
   if (!LOOKS[p.slug] || LOOKS[p.slug][2].length !== p.gets.length || !p.gets.length) throw new Error(`${p.slug} needs an icon for each thing in looks.mjs`);
   if (p.shot && !SHOT[p.shot]) throw new Error(`${p.slug} has no picture ${p.shot}`);
 }
@@ -47,7 +47,7 @@ for (const f of readdirSync(HERE)) if (f.endsWith('.html') && !keep.has(f)) rmSy
 for (const p of PAGES) {
   const group = GROUPS.find((g) => g.id === p.group); const path = `/features/${p.slug}`;
   writeFileSync(join(HERE, `${p.slug}.html`), page({
-    title: `${p.title} | Punchy Mango`, desc: plain(p.desc), path, image: SHARE, css: '/features/features.css',
+    title: `${p.h1} | Punchy Mango`, desc: plain(p.desc), path, image: SHARE, css: '/features/features.css',
     data: [crumbs([['Features', '/features'], [p.menu, path]]), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: plain(q), acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) }],
     main: `<section class="hero feat"><div class="r"><div class="two"><div><nav class="crumb" aria-label="Breadcrumb"><a href="/features">Features</a> / <span>${group.name}</span></nav>${icon(LOOKS[p.slug][0], 34)}<h1>${t(p.h1)}</h1><p class="lede">${t(p.lede)}</p><p class="act"><a class="btn" href="/start">Start free</a><a class="btn soft" href="#prompt">Copy a prompt</a></p><p class="small">Works in ChatGPT, Claude and Cursor. No card needed.</p></div>${talk(p)}</div></div></section>
 <section class="r band" id="prompt"><h2>Ask for it like this</h2><div class="prompt"><div><b>Change the parts in brackets</b><button type="button" data-copy>Copy text</button></div><pre>${t(p.ask)}</pre></div></section>
@@ -59,8 +59,8 @@ for (const p of PAGES) {
   }));
 }
 writeFileSync(join(HERE, 'index.html'), page({
-  title: 'Features: AI ads, video, models and campaigns | Punchy Mango', desc: 'Everything Punchy Mango can do from ChatGPT or Claude: picture ads, video ads, the newest AI models and campaigns on ten ad platforms.', path: '/features', image: SHARE, css: '/features/features.css',
-  main: `<section class="hero index feat"><div class="r"><div class="lead"><div><h1>Everything Punchy Mango<br>can do for your ads</h1></div><p>Make the picture or the video, set up the campaign and see what sells. All in ChatGPT or Claude, and nothing goes live without your yes.</p></div><ul class="wall">${wall}</ul><p class="small">All made with Punchy Mango, for a made-up hot sauce.</p></div></section>
+  title: 'AI for Paid Ads Management: All Features | Punchy Mango', desc: 'Everything Punchy Mango can do from ChatGPT or Claude: picture ads, video ads, the newest AI models and campaigns on ten ad platforms.', path: '/features', image: SHARE, css: '/features/features.css',
+  main: `<section class="hero index feat"><div class="r"><div class="lead"><div><h1>AI for Paid Ads Management</h1></div><p>Make the picture or the video, set up the campaign and see what sells. All in ChatGPT or Claude, and nothing goes live without your yes.</p></div><ul class="wall">${wall}</ul><p class="small">All made with Punchy Mango, for a made-up hot sauce.</p></div></section>
 ${GROUPS.map((g) => `<section class="r band" id="${g.id}"><div class="gh"><h2>${icon(GROUP_ICON[g.id])}${g.name}</h2><p>${g.line}</p></div><ul class="tiles n${PAGES.filter((p) => p.group === g.id).length}">${PAGES.filter((p) => p.group === g.id).map(big).join('')}</ul></section>`).join('\n')}`,
 }));
 

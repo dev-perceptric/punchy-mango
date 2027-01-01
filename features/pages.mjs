@@ -1,5 +1,6 @@
 // The words on every page under /features. build.mjs turns them into pages.
 // Only say what the product really does: server/mcp.mjs and server/campaigns.mjs decide that, not this file.
+// `h1` is the page's heading and its title in search: what people search for, such as “AI for Facebook Ads Management”. No slogans.
 // Prices are never typed here. {p:model}, {p:model:size} and {p:model:size:seconds} are filled in from server/models.mjs.
 const HOT = 'Sunny’s is a made-up hot sauce. The pictures and videos were really made this way.';
 const IDEA = 'An example chat with a made-up shop.';
@@ -41,8 +42,7 @@ const PHOTO = 'In a chat, give it a link to your photo. To use a file from your 
 
 export const PAGES = [
   // ---------- AI Static Ads
-  { slug: 'ai-ad-generator', group: 'static', menu: 'AI Ad Generator', title: 'AI ad generator: pictures, video and the campaign',
-    h1: 'AI ad generator that also runs the ad', lede: 'Describe what you sell. Punchy Mango makes the picture or video, helps write the words and sets up the campaign, all in ChatGPT or Claude.',
+  { slug: 'ai-ad-generator', group: 'static', menu: 'AI Ad Generator', h1: 'AI Ad Generator for Images, Videos and Campaigns', lede: 'Describe what you sell. Punchy Mango makes the picture or video, helps write the words and sets up the campaign, all in ChatGPT or Claude.',
     desc: 'Make ad pictures, videos and copy in ChatGPT or Claude, then set up the campaign in the same chat. See the price before anything is made.',
     me: 'Make a square ad for my mango hot sauce. Big headline: Sweet. Then heat.', shot: 'headline', ai: 'Here it is. Want a tall version for Stories, or should I set up a Meta campaign with this one?', note: HOT,
     ask: 'Make a square ad for [product]. Headline: “[your words]”. Use this product photo: [link]. Then suggest a Meta campaign with it at $20 a day, sending people to [your page].',
@@ -53,8 +53,7 @@ export const PAGES = [
     faq: [['What makes this different from other ad generators?', 'Most stop at the picture. Here the same chat can put the ad in a campaign, show what it spent and sold, and suggest what to pause.'], ['Who owns the ads?', 'They’re yours to use in your ads. Each AI company’s own rules apply too, and you should only use photos and logos you have the right to use.'], PAID, FREE],
     next: ['ai-static-ads', 'ai-video-ads', 'automated-ad-creation'] },
 
-  { slug: 'ai-static-ads', group: 'static', menu: 'AI Static Ads', title: 'AI static ads from one product photo',
-    h1: 'AI static ads from one product photo', lede: 'Turn a plain product photo into finished picture ads. Try ten ideas for the price of a coffee, and put money behind the one that looks right.',
+  { slug: 'ai-static-ads', group: 'static', menu: 'AI Static Ads', h1: 'AI Static Ad Generator', lede: 'Turn a plain product photo into finished picture ads. Try ten ideas for the price of a coffee, and put money behind the one that looks right.',
     desc: 'Make static picture ads from a product photo in ChatGPT or Claude. Nine picture models, four ad shapes, and prices from two cents.',
     me: 'Put our bottle on a sunny taco table. Warm light, real people’s hands, no text.', shot: 'table', ai: 'Made from your product photo. Shall I try a version with a headline too?', note: HOT,
     ask: 'Using this product photo [link], make three picture ads in 4:5: one plain studio shot, one in real use, and one with the headline “[your words]”. Tell me the price before you start.',
@@ -65,8 +64,7 @@ export const PAGES = [
     faq: [['Which model is best for product photos?', 'Start with Seedream 5.5. It takes up to 10 reference pictures and is good at keeping a product the same. Nano Banana 3 is better when you have a long list of instructions.'], ['How big are the pictures?', 'Most models make 1K or 2K, and some go up to 4K. Sharpen can double the size afterwards for {p:sharpen}.'], FAIL],
     next: ['ai-display-ads', 'carousel-maker', 'nano-banana'] },
 
-  { slug: 'ai-display-ads', group: 'static', menu: 'AI Display Ads', title: 'AI display ads: make the pictures in minutes',
-    h1: 'Pictures for your display ads, made in minutes', lede: 'Make the wide and square pictures display ads need, with space for your message. You upload them to Google Ads yourself.',
+  { slug: 'ai-display-ads', group: 'static', menu: 'AI Display Ads', h1: 'AI Image Generator for Display Ads', lede: 'Make the wide and square pictures display ads need, with space for your message. You upload them to Google Ads yourself.',
     desc: 'Make wide and square pictures for display ads with AI. Honest about the limits: Punchy Mango makes the pictures, you upload them to Google.',
     me: 'I need a wide picture for Google display ads. Bottle on the right, calm space on the left, no text.', shot: 'seedream', ai: 'Here’s the square one to check the look first. Like it? I’ll make the wide version next.', note: HOT,
     ask: 'Make two pictures for display ads for [product], one 16:9 and one 1:1. Product on the right, calm empty space on the left, no text or buttons. Use this photo: [link].',
@@ -77,8 +75,7 @@ export const PAGES = [
     faq: [['Can it launch the display campaign for me?', 'Not today. It can build Google Search campaigns, and picture or video campaigns on Meta, Pinterest, Reddit, LinkedIn and Snapchat.'], ['Can it make a 300 x 250 banner?', 'Not at that exact size. Make a square or wide picture and resize it in any design tool.'], FREE],
     next: ['ai-static-ads', 'ai-ad-generator', 'social-media-ads'] },
 
-  { slug: 'carousel-maker', group: 'static', menu: 'Carousel Maker', title: 'AI carousel maker for Instagram and Facebook',
-    h1: 'Make every card of your carousel in one chat', lede: 'Plan the story, then make the cards one after another in the same style. Good for product ranges, steps and before-you-buy answers.',
+  { slug: 'carousel-maker', group: 'static', menu: 'Carousel Maker', h1: 'AI Carousel Maker for Instagram and Facebook', lede: 'Plan the story, then make the cards one after another in the same style. Good for product ranges, steps and before-you-buy answers.',
     desc: 'Plan and make carousel cards with AI in ChatGPT or Claude. Same style on every card, in square or 4:5, with the price shown first.',
     me: 'Make card 1 of 4 for our hot sauce carousel. Yellow background, big black words.', shot: 'ideogram', ai: 'Card 1 is done. Next up: “Made with real mango”. Same yellow, same lettering?', note: HOT,
     ask: 'Plan a 5-card Instagram carousel for [product]. Card 1 stops the scroll, cards 2 to 4 give one reason each, card 5 says what to do next. Show me the plan, then make the cards in 4:5 in one style.',
@@ -90,8 +87,7 @@ export const PAGES = [
     next: ['instagram-ads', 'ai-static-ads', 'gpt-image'] },
 
   // ---------- AI Models
-  { slug: 'seedance-2-6', group: 'models', menu: 'Seedance 2.6', model: 'seedance-2.6', title: 'Seedance 2.6: make video ads and see the price first',
-    h1: 'Seedance 2.6, for the ad you put money behind', lede: 'ByteDance’s top video model, inside ChatGPT or Claude. Detailed scenes with sound, from 4 to 30 seconds.',
+  { slug: 'seedance-2-6', group: 'models', menu: 'Seedance 2.6', model: 'seedance-2.6', h1: 'Seedance 2.6 AI Video Generator for Ads', lede: 'ByteDance’s top video model, inside ChatGPT or Claude. Detailed scenes with sound, from 4 to 30 seconds.',
     desc: 'Use Seedance 2.6 in ChatGPT or Claude. Video with sound, 4 to 30 seconds, in 720p or 1080p, with the price shown before you make it.',
     me: 'Use Seedance 2.6 for the final version. 5 seconds, 720p.', ai: 'That’s {p:seedance-2.6}. The Flash version of the same idea would be {p:seedance-2.6-flash}, if you want to test it first. Go ahead?', note: 'An example chat. The prices are real.',
     ask: 'Make a 5-second, 9:16 video with Seedance 2.6: [product] on a kitchen table in morning light, a hand picks it up, slow push in, natural sounds. Start from this photo: [link]. Tell me the price first.',
@@ -102,8 +98,7 @@ export const PAGES = [
     faq: [['Is this newer than Seedance 2.5?', 'Yes. We offer 2.6 and 2.6 Flash, and no longer list 2.5.'], ['When should I use Flash instead?', 'For tests and for most everyday ads. Use the full version when there are many moving parts, or when the ad has real budget behind it.'], FAIL],
     next: ['seedance-2-6-flash', 'kling-4', 'ai-commercial-ads'] },
 
-  { slug: 'seedance-2-6-flash', group: 'models', menu: 'Seedance 2.6 Flash', model: 'seedance-2.6-flash', title: 'Seedance 2.6 Flash: AI video ads with sound',
-    h1: 'Seedance 2.6 Flash, for busy scenes on a budget', lede: 'Much of what Seedance 2.6 does, for well under half the price. Clips of 4 to 30 seconds, with sound.',
+  { slug: 'seedance-2-6-flash', group: 'models', menu: 'Seedance 2.6 Flash', model: 'seedance-2.6-flash', h1: 'Seedance 2.6 Flash AI Video Generator for Ads', lede: 'Much of what Seedance 2.6 does, for well under half the price. Clips of 4 to 30 seconds, with sound.',
     desc: 'Use Seedance 2.6 Flash in ChatGPT or Claude. Video with sound, 4 to 30 seconds, for well under half the price of the full model.',
     me: 'Pour it on a taco, slowly. 4 seconds, close up.', shot: 'pour', ai: 'Done. Want it tall for TikTok, or a second version with a hand reaching in?', note: HOT,
     ask: 'Make a 4-second video with Seedance 2.6 Flash: a slow close-up of [what your product does], warm light, natural sound, no text. Start from this photo: [link].',
@@ -114,8 +109,7 @@ export const PAGES = [
     faq: [['What does a 10-second ad cost?', '{p:seedance-2.6-flash:720p:10} at 720p. You see the price before it’s made.'], ['Is it good enough for a real ad?', 'For most phone ads, yes. Make one, watch it on your own phone, then decide if the full version is worth it.'], FAIL],
     next: ['seedance-2-6', 'ai-product-video-maker', 'tiktok-ads'] },
 
-  { slug: 'kling-4', group: 'models', menu: 'Kling 4', model: 'kling-4', title: 'Kling 4.0 and 4.5 for video ads',
-    h1: 'Kling 4, for people who move like people', lede: 'Smooth camera moves and natural movement, from 3 to 30 seconds. The newer Kling 4.5 Preview is here too, for clips of up to 45 seconds.',
+  { slug: 'kling-4', group: 'models', menu: 'Kling 4', model: 'kling-4', h1: 'Kling 4 AI Video Generator for Ads', lede: 'Smooth camera moves and natural movement, from 3 to 30 seconds. The newer Kling 4.5 Preview is here too, for clips of up to 45 seconds.',
     desc: 'Make video ads with Kling 4.0 or Kling 4.5 Preview in ChatGPT or Claude. 3 to 45 seconds, with the price shown before you make it.',
     me: 'Make the headline ad move. 3 seconds, keep the words still.', shot: 'move', ai: 'The words stay put and the sauce does the work. Shall I make a tall one?', note: HOT,
     ask: 'Make a 5-second video with Kling 4 at 720p from this picture: [link]. Keep the headline still. Slow camera move to the left, and only the [product] moves.',
@@ -126,8 +120,7 @@ export const PAGES = [
     faq: [['Kling 4.0 or 4.5?', 'Use 4.5 at 480p to try ideas cheaply, and 4.0 when you want a steady result at 720p.'], ['Can I start from my own photo?', 'Yes, one photo. It becomes the first picture of the video.'], FAIL],
     next: ['image-to-video-maker', 'seedance-2-6', 'ai-video-ads'] },
 
-  { slug: 'gpt-image', group: 'models', menu: 'GPT Image 2.6', model: 'gpt-image-2.6', title: 'GPT Image 2.6 for ads with words on them',
-    h1: 'GPT Image 2.6, for ads with a lot to say', lede: 'OpenAI’s picture model is good at long headlines and busy layouts. Use it for offers, lists and price ads, from ChatGPT or Claude.',
+  { slug: 'gpt-image', group: 'models', menu: 'GPT Image 2.6', model: 'gpt-image-2.6', h1: 'GPT Image 2.6 AI Image Generator for Ads', lede: 'OpenAI’s picture model is good at long headlines and busy layouts. Use it for offers, lists and price ads, from ChatGPT or Claude.',
     desc: 'Make ads with GPT Image 2.6 in ChatGPT or Claude. Good at long headlines and busy layouts, takes up to 10 pictures, price shown first.',
     me: 'Square ad, bright yellow. Sweet. Then heat. Make HEAT red.', shot: 'gpt', ai: 'Done, with the last word in red. Shall I add a price badge?', note: HOT,
     ask: 'Use GPT Image 2.6 to make a 4:5 ad for [product]. Headline: “[words]”. Under it, three short lines: “[one]”, “[two]”, “[three]”. Use this photo: [link]. Spell every word exactly as I wrote it.',
@@ -138,8 +131,7 @@ export const PAGES = [
     faq: [['ChatGPT already makes pictures. Why use this?', 'You pay for each picture, pick the ad shape, and can send the result straight into a campaign. It also works from Claude.'], ['GPT Image or Ideogram?', 'GPT Image for busy layouts and when you have a product photo. Ideogram for one big, good-looking headline, made from words only.'], FAIL],
     next: ['nano-banana', 'ai-static-ads', 'carousel-maker'] },
 
-  { slug: 'nano-banana', group: 'models', menu: 'Nano Banana 3', model: 'nano-banana-3', title: 'Nano Banana 3 for ad pictures',
-    h1: 'Nano Banana 3, for fussy instructions', lede: 'Google’s picture model follows long requests and edits the pictures you give it. Handy when the brief has ten rules.',
+  { slug: 'nano-banana', group: 'models', menu: 'Nano Banana 3', model: 'nano-banana-3', h1: 'Nano Banana 3 AI Image Generator for Ads', lede: 'Google’s picture model follows long requests and edits the pictures you give it. Handy when the brief has ten rules.',
     desc: 'Make and edit ad pictures with Nano Banana 3 in ChatGPT or Claude. Up to 10 reference pictures, up to 4K, with the price shown first.',
     me: 'Bottle in the middle, blank label, four slices of mango, three peppers, yellow table, hard sunlight.', shot: 'nano', ai: 'All in. Should I put your real label on it? Send me a link to a photo.', note: HOT,
     ask: 'Use Nano Banana 3 to edit this picture: [link]. Keep the product exactly as it is. Change the background to [place], add [thing] on the left, and make the light warmer. 4:5.',
@@ -151,8 +143,7 @@ export const PAGES = [
     next: ['gpt-image', 'ai-static-ads', 'ai-ad-generator'] },
 
   // ---------- AI Video Ads
-  { slug: 'ai-video-ads', group: 'video', menu: 'AI Video Ads', title: 'AI video ads, made and launched in one chat',
-    h1: 'AI video ads without a shoot', lede: 'Ask for a product clip, a talking person or a moving poster. Add a voice and music, then put the video in a campaign.',
+  { slug: 'ai-video-ads', group: 'video', menu: 'AI Video Ads', h1: 'AI Video Ad Generator', lede: 'Ask for a product clip, a talking person or a moving poster. Add a voice and music, then put the video in a campaign.',
     desc: 'Make AI video ads in ChatGPT or Claude: product clips, talking people, voices and music. Nine video models, with the price shown first.',
     me: 'Spin the bottle through a splash of sauce. 5 seconds.', shot: 'splash', ai: 'Done for $0.30. Want to see the same idea on a dearer model?', note: HOT,
     ask: 'I want a video ad for [product]. Suggest three ideas that fit in 6 seconds, with the cheapest model for each and the price. I’ll pick one, then make it in 9:16.',
@@ -163,8 +154,7 @@ export const PAGES = [
     faq: [['How long can a video be?', 'It depends on the model. Most make up to 15 or 30 seconds, and PixVerse goes up to a minute from one picture.'], ['How long does it take?', 'Usually a few minutes. Longer clips and bigger sizes take longer, and you can keep chatting while you wait.'], PAID, FREE],
     next: ['ugc-video-ads', 'ai-product-video-maker', 'image-to-video-maker'] },
 
-  { slug: 'ugc-video-ads', group: 'video', menu: 'UGC Video Ads', title: 'UGC-style video ads from one photo',
-    h1: 'UGC-style video ads from one photo', lede: 'The selfie look that fits right into TikTok and Reels. Give it a photo and a script, and get a person talking about your product.',
+  { slug: 'ugc-video-ads', group: 'video', menu: 'UGC Video Ads', h1: 'AI UGC Video Ad Generator', lede: 'The selfie look that fits right into TikTok and Reels. Give it a photo and a script, and get a person talking about your product.',
     desc: 'Make UGC-style talking video ads from one photo and a script, in ChatGPT or Claude. 22 voices, and about $0.92 for 9 seconds.',
     me: 'Make her talk about it like she’s telling a friend.', shot: 'talk', ai: 'Here she is. Want me to write two more openings to test?', note: 'Sunny’s is a made-up hot sauce, and the woman is made with AI.',
     ask: 'Write three 15-second UGC-style scripts for [product], each with a different first line. Say only things that are true: [facts]. When I pick one, make a talking video from this photo: [link].',
@@ -175,8 +165,7 @@ export const PAGES = [
     faq: [['Is it real UGC?', 'No. It has the look, but no real customer made it. Real clips from real buyers are still worth asking for.'], ['Can I use a photo of a real person?', 'Only when they agreed to be in an AI video for your ad. Get that in writing.'], ['Can I use my own voice?', 'Not for talking videos. You pick one of the ready voices.'], FREE],
     next: ['ai-talking-head', 'ai-avatar-generator', 'ai-ad-script-generator'] },
 
-  { slug: 'ai-commercial-ads', group: 'video', menu: 'AI Commercial Ads', title: 'AI commercial maker: scenes, voice and music',
-    h1: 'A small commercial, without the film crew', lede: 'Plan the scenes, make each one, then add a voice and a jingle. You get every part, ready to put together.',
+  { slug: 'ai-commercial-ads', group: 'video', menu: 'AI Commercial Ads', h1: 'AI Commercial Maker for Online Ads', lede: 'Plan the scenes, make each one, then add a voice and a jingle. You get every part, ready to put together.',
     desc: 'Make an AI commercial in ChatGPT or Claude: a plan for each scene, video clips, a voiceover and music, with the price shown before each part.',
     me: 'Plan a 15-second commercial for the hot sauce. Three scenes.', shot: 'muse', ai: 'Scene 1 is mango falling in slow motion. Scene 2 is the pour. Scene 3 is the bottle and your headline. This is a first try of scene 1.', note: HOT,
     ask: 'Plan a 15-second commercial for [product] in three scenes of 5 seconds. For each, give me the picture, the camera move, the sound and the voice line, with the price on two models. Wait for my OK before making anything.',
@@ -187,8 +176,7 @@ export const PAGES = [
     faq: [['What does a 15-second commercial cost?', 'Three 5-second scenes on Seedance 2.6 Flash, with a voice and a jingle, come to about $5. With H3 Max Turbo it’s closer to $1.10.'], ['Can one clip have several scenes?', 'You can ask for a cut inside a longer clip, but you have less control. One clip for each scene is safer.'], FAIL],
     next: ['seedance-2-6', 'ai-marketing-video', 'youtube-ads'] },
 
-  { slug: 'image-to-video-maker', group: 'video', menu: 'Image To Video Maker', title: 'Image to video: make your ad picture move',
-    h1: 'Turn a picture into a video ad', lede: 'Already have a good photo or a picture ad that works? Make it move, and keep what people liked about it.',
+  { slug: 'image-to-video-maker', group: 'video', menu: 'Image To Video Maker', h1: 'AI Image to Video Maker for Ads', lede: 'Already have a good photo or a picture ad that works? Make it move, and keep what people liked about it.',
     desc: 'Turn one picture into a video ad in ChatGPT or Claude. Nine models, from 2 seconds to a minute, with the price shown before you make it.',
     me: 'Bring this picture ad to life. Keep the headline readable.', shot: 'pix', ai: 'The splash moves, the words stay. Shall I add a 6-second version with sound?', note: HOT,
     ask: 'Turn this picture into a 5-second video: [link]. Keep the headline and logo still and readable. Only [the steam, the fabric, the liquid] moves. Show me the price on the two cheapest models.',
@@ -199,8 +187,7 @@ export const PAGES = [
     faq: [['Which model keeps my picture most the same?', 'Try PixVerse V7 and Kling 4.0 first. Ask for less movement if things start to bend.'], ['Can I use a picture I made here?', 'Yes. Just say “make that one move”. You don’t need to download it first.'], FAIL],
     next: ['kling-4', 'ai-product-video-maker', 'ai-static-ads'] },
 
-  { slug: 'ai-product-video-maker', group: 'video', menu: 'AI Product Video Maker', title: 'AI product video maker',
-    h1: 'Product videos from the photo you already have', lede: 'Show it pouring, spinning or in someone’s hands. Start from your real product photo, so people see what they’ll get.',
+  { slug: 'ai-product-video-maker', group: 'video', menu: 'AI Product Video Maker', h1: 'AI Product Video Maker', lede: 'Show it pouring, spinning or in someone’s hands. Start from your real product photo, so people see what they’ll get.',
     desc: 'Make product videos from a product photo in ChatGPT or Claude. Close-ups, spins and real use, from {p:h3-max-turbo} for 5 seconds.',
     me: 'Close-up of the bottle with mango around it. Tall, 5 seconds.', shot: 'kling45', ai: 'Made in 480p as a cheap test. If you like it, I’ll start the real one from your product photo.', note: HOT,
     ask: 'Make a 5-second product video in 9:16 from this photo: [link]. Plain background in [color], the product turns slowly, soft light from the left, no text. Keep the label exactly as it is.',
@@ -211,8 +198,7 @@ export const PAGES = [
     faq: [['Do I need a professional photo?', 'No. A sharp phone photo in daylight works. Avoid shadows and busy backgrounds.'], ['Can it make one for every product I have?', 'One at a time, or a few in one chat. It doesn’t read your whole catalog.'], FREE],
     next: ['shopify-ads', 'image-to-video-maker', 'url-to-video-ad'] },
 
-  { slug: 'ai-marketing-video', group: 'video', menu: 'AI Marketing Video', title: 'AI marketing video maker for small teams',
-    h1: 'Marketing videos for everything you launch', lede: 'A new product, a sale, an opening or an event. Get a short video for each, without booking anyone.',
+  { slug: 'ai-marketing-video', group: 'video', menu: 'AI Marketing Video', h1: 'AI Marketing Video Maker', lede: 'A new product, a sale, an opening or an event. Get a short video for each, without booking anyone.',
     desc: 'Make short marketing videos for launches, sales and events in ChatGPT or Claude, with script, voice and music in the same chat.',
     me: 'Summer sale starts Friday. Make something with mango and sunshine, 5 seconds.', shot: 'wan', ai: 'Here’s a bright one. I’d say “20% off until Sunday” in the ad text, so the video still works next month.', note: HOT,
     ask: 'We’re launching [thing] on [date] for [who]. Write a 15-second video plan, a voice line, and ad text for Meta and TikTok. Then give me the price to make it on a cheap model and a good one.',
@@ -223,8 +209,7 @@ export const PAGES = [
     faq: [['How do I keep my videos on brand?', 'Write one paragraph with your colors, tone and things to avoid, and paste it at the start. ChatGPT and Claude can also keep it in a project.'], ['Can my team use it?', 'Each account is for one person right now. Team logins are planned.'], FREE],
     next: ['ai-commercial-ads', 'ai-video-ads', 'social-media-ads'] },
 
-  { slug: 'ai-viral-video-generator', group: 'video', menu: 'AI Viral Video Generator', title: 'AI viral video generator, minus the promises',
-    h1: 'Videos people stop for', lede: 'Nobody can promise you a viral video. You can make more good tries, and that’s what this is for.',
+  { slug: 'ai-viral-video-generator', group: 'video', menu: 'AI Viral Video Generator', h1: 'AI Viral Video Generator for Ads', lede: 'Nobody can promise you a viral video. You can make more good tries, and that’s what this is for.',
     desc: 'Make more scroll-stopping video ideas with AI, from {p:h3-max-turbo} each. No promise to go viral, just more good tries for your money.',
     me: 'Something strange that makes people stop. The bottle flies through a ring of sauce.', shot: 'splash', ai: 'This one cost $0.30. Want four more odd ideas for the first two seconds?', note: HOT,
     ask: 'Give me 10 strange, funny or satisfying first-2-second ideas for [product]. No clichés. Mark the three that are easiest to make with AI, then make those on the cheapest video model in 9:16.',
@@ -235,8 +220,7 @@ export const PAGES = [
     faq: [['How many should I make?', 'Start with five. If none of them gets more views than your usual posts, change the idea, not the colors.'], ['Can it post them for me?', 'No. It can put a video in a paid campaign, but it doesn’t post to your profile.'], FAIL],
     next: ['tiktok-ads', 'ai-reels-maker', 'ugc-video-ads'] },
 
-  { slug: 'ai-avatar-generator', group: 'video', menu: 'AI Avatar Generator', title: 'AI avatar generator for ads',
-    h1: 'Make a face for your ads', lede: 'Create a person who doesn’t exist, or start from a photo of someone who agreed. Then give them a script and a voice.',
+  { slug: 'ai-avatar-generator', group: 'video', menu: 'AI Avatar Generator', h1: 'AI Avatar Generator for Video Ads', lede: 'Create a person who doesn’t exist, or start from a photo of someone who agreed. Then give them a script and a voice.',
     desc: 'Create an AI avatar for your ads: make the person with a picture model, then have them talk with Avatar 6 Turbo, in ChatGPT or Claude.',
     me: 'Make a woman in her 30s, yellow T-shirt, real kitchen, holding our bottle. Like a selfie.', shot: 'selfie', ai: 'Here she is. Shall I have her say your first line?', note: 'Sunny’s is a made-up hot sauce, and the woman is made with AI.',
     ask: 'Make a 9:16 picture of a made-up person for my ads: [age, look, clothes, place], holding this product [link], looking at the camera, natural light, like a phone photo. Then make them say: “[script]”.',
@@ -247,8 +231,7 @@ export const PAGES = [
     faq: [['How much does one cost?', 'The picture costs {p:seedream-5.5} with Seedream. A 9-second talking video is about $0.92.'], ['Can it clone my voice?', 'No. You choose from the ready voices.'], ['Can the avatar speak other languages?', 'The ElevenLabs voices can read many languages. Have someone who speaks it listen before you run it.']],
     next: ['ai-talking-head', 'ugc-video-ads', 'nano-banana'] },
 
-  { slug: 'ai-talking-head', group: 'video', menu: 'AI Talking Head', title: 'AI talking head videos from a photo',
-    h1: 'A talking head from one photo and a script', lede: 'No camera, no lights, no fifth take. Paste the words, pick a voice and get a person saying them.',
+  { slug: 'ai-talking-head', group: 'video', menu: 'AI Talking Head', h1: 'AI Talking Head Video Generator', lede: 'No camera, no lights, no fifth take. Paste the words, pick a voice and get a person saying them.',
     desc: 'Turn one photo and a script into a talking head video in ChatGPT or Claude. 22 voices, and the price is shown before you make it.',
     me: 'Have her say: this one starts sweet, then it gets you.', shot: 'talk', ai: 'Done. 9 seconds, $0.92. Want a calmer voice to compare?', note: 'Sunny’s is a made-up hot sauce, and the woman is made with AI.',
     ask: 'Make a talking video from this photo: [link]. Voice: warm and calm. Movement: small nods, looks at the camera. Script: “[your words]”.',
@@ -259,8 +242,7 @@ export const PAGES = [
     faq: [['How long can it be?', 'Up to 5,000 letters of script. For ads, 10 to 20 seconds is plenty.'], ['Can two people talk to each other?', 'Not in one talking video. Make two and cut between them in a video app.'], ['What are the voice cues?', 'With Eleven v4 you can write [whispering] or [laughs] in the script, and the voice does it.']],
     next: ['ai-avatar-generator', 'ugc-video-ads', 'linkedin-ads'] },
 
-  { slug: 'ai-reels-maker', group: 'video', menu: 'AI Reels Maker', title: 'AI Reels maker for ads',
-    h1: 'Tall videos made for Reels', lede: 'Full-screen 9:16 clips that start fast. Use them as posts, or run them as ads on Instagram and Facebook.',
+  { slug: 'ai-reels-maker', group: 'video', menu: 'AI Reels Maker', h1: 'AI Reels Maker for Instagram and Facebook Ads', lede: 'Full-screen 9:16 clips that start fast. Use them as posts, or run them as ads on Instagram and Facebook.',
     desc: 'Make 9:16 videos for Instagram and Facebook Reels in ChatGPT or Claude, then run one as an ad you approve. Price shown before each clip.',
     me: 'Make her say it for Reels. Tall, under 10 seconds.', shot: 'talk', ai: 'Done, 9 seconds. Want a second one that opens with the pour instead?', note: 'Sunny’s is a made-up hot sauce, and the woman is made with AI.',
     ask: 'Make a 9:16 picture ad for [product] with the headline “[words]” in the middle, away from the edges. When I like it, turn it into a 6-second Reel with sound.',
@@ -271,8 +253,7 @@ export const PAGES = [
     faq: [['How long should a Reel ad be?', 'Try 6 to 15 seconds. Say the main thing in the first three.'], ['Can I use the same video on TikTok?', 'Yes, it’s the same shape. Just keep words away from the edges.'], PAID],
     next: ['ai-stories-ads', 'instagram-ads', 'tiktok-ads'] },
 
-  { slug: 'ai-stories-ads', group: 'video', menu: 'AI Stories Ads', title: 'AI Stories ads for Instagram and Facebook',
-    h1: 'Stories ads that fill the screen', lede: 'People tap through Stories in seconds. Make one tall picture or a short clip with one thing to say.',
+  { slug: 'ai-stories-ads', group: 'video', menu: 'AI Stories Ads', h1: 'AI Stories Ad Maker for Instagram and Facebook', lede: 'People tap through Stories in seconds. Make one tall picture or a short clip with one thing to say.',
     desc: 'Make 9:16 Stories ads with AI in ChatGPT or Claude. One picture or a short clip, with room for buttons at the top and bottom.',
     me: 'Tall picture for Stories. Kitchen, selfie, our bottle up front.', shot: 'selfie', ai: 'Done. I left the top and bottom calm, so the profile name and button don’t cover anything.', note: 'Sunny’s is a made-up hot sauce, and the woman is made with AI.',
     ask: 'Make a 9:16 Stories ad for [product]. One short headline in the middle third: “[words]”. Keep the top and bottom fifth of the picture calm. Use this photo: [link].',
@@ -283,8 +264,7 @@ export const PAGES = [
     faq: [['Picture or video for Stories?', 'Test both. A picture is quicker to make, and a little movement can hold people longer.'], ['Does it work for Snapchat too?', 'Yes. Snapchat also uses tall pictures and video, and you can set up that campaign here as well.'], PAID],
     next: ['ai-reels-maker', 'snapchat-ads', 'instagram-ads'] },
 
-  { slug: 'url-to-video-ad', group: 'video', menu: 'URL To Video Ad', title: 'URL to video ad: from a product page to a clip',
-    h1: 'From a product page to a video ad', lede: 'Give ChatGPT or Claude the link. It reads the page and writes the idea, and Punchy Mango makes the video from your product photo.',
+  { slug: 'url-to-video-ad', group: 'video', menu: 'URL To Video Ad', h1: 'AI URL to Video Ad Maker', lede: 'Give ChatGPT or Claude the link. It reads the page and writes the idea, and Punchy Mango makes the video from your product photo.',
     desc: 'Turn a product page into a video ad with ChatGPT or Claude. Your AI app reads the page, Punchy Mango makes the video. You approve each step.',
     me: 'Read sunnys.example/mango and make a video ad from it.', shot: 'pour', ai: 'From the page: mango first, heat second, made in small batches. I went with a slow pour. Want a version with a voice?', note: HOT,
     ask: 'Read this page: [product link]. List the facts you can use in an ad and nothing else. Then suggest two 5-second video ideas, and make the one I pick from this product photo: [link to the picture].',
@@ -296,8 +276,7 @@ export const PAGES = [
     next: ['ai-product-video-maker', 'shopify-ads', 'ai-ad-script-generator'] },
 
   // ---------- Social Media Ads
-  { slug: 'facebook-ads', group: 'social', menu: 'Facebook Ads', platform: 'Meta', title: 'Facebook ads with AI: make them and run them',
-    h1: 'Facebook ads, from idea to paused campaign', lede: 'Make the picture, write the text and set up the campaign in ChatGPT or Claude. Then ask it what’s working.',
+  { slug: 'facebook-ads', group: 'social', menu: 'Facebook Ads', platform: 'Meta', h1: 'AI for Facebook Ads Management', lede: 'Make the picture, write the text and set up the campaign in ChatGPT or Claude. Then ask it what’s working.',
     desc: 'Make Facebook ads with AI and set up the campaign in ChatGPT or Claude. New campaigns are made paused, and every change needs your yes.',
     me: 'Launch this on Facebook at $20 a day, for people into cooking.', shot: 'taco', ai: 'Ready: visits to sunnys.example, US, people into cooking, $20 a day, made paused. Shall I send it?', note: HOT,
     ask: 'Set up a Facebook campaign for [product] at $20 a day in [country], for people into [interest]. Goal: sales. Write three texts, let me pick one, use this picture: [link], and send people to [page].',
@@ -308,8 +287,7 @@ export const PAGES = [
     faq: [PAID, ['What can it tell me about my ads?', 'What each campaign, ad set and ad spent, what it sold, the cost for each sale and the clicks, for up to 90 days. It doesn’t show impressions, click rate or how often people saw an ad.'], ['Can it change ads I already run?', 'Yes. It can suggest a pause, a restart, a new budget, a new link or new words. You approve each one.'], FREE],
     next: ['instagram-ads', 'social-media-ads', 'ai-static-ads'] },
 
-  { slug: 'instagram-ads', group: 'social', menu: 'Instagram Ads', platform: 'Meta', title: 'Instagram ads with AI, in ChatGPT or Claude',
-    h1: 'Instagram ads that look like they belong', lede: 'Make feed pictures and tall videos that look good between posts. Then run them through Meta without opening Ads Manager.',
+  { slug: 'instagram-ads', group: 'social', menu: 'Instagram Ads', platform: 'Meta', h1: 'AI for Instagram Ads Management', lede: 'Make feed pictures and tall videos that look good between posts. Then run them through Meta without opening Ads Manager.',
     desc: 'Make Instagram ads with AI: feed pictures, Reels and Stories. Set up the Meta campaign in the same chat and approve it yourself.',
     me: 'Something for the Instagram feed. Summer, friends, tacos, not too staged.', shot: 'table', ai: 'No text on it, so it looks like a post. Suggested text: “One drop and it’s July again.”', note: HOT,
     ask: 'Make two Instagram ads for [product]: one 4:5 picture that looks like a normal post, and one 9:16 video for Stories and Reels. Then suggest a Meta campaign for [country], ages [x to y], at $20 a day.',
@@ -320,8 +298,7 @@ export const PAGES = [
     faq: [['Do I need a Facebook page?', 'Yes. Meta wants a page behind every ad, for Instagram too.'], PAID, ['Can it reply to comments or post for me?', 'No. It works on paid ads only.']],
     next: ['ai-reels-maker', 'ai-stories-ads', 'carousel-maker'] },
 
-  { slug: 'tiktok-ads', group: 'social', menu: 'TikTok Ads', platform: 'TikTok', title: 'TikTok ads with AI: video and campaign',
-    h1: 'TikTok ads, video included', lede: 'TikTok needs video, and a lot of it. Make the clips here, then set up the campaign in the same chat.',
+  { slug: 'tiktok-ads', group: 'social', menu: 'TikTok Ads', platform: 'TikTok', h1: 'AI for TikTok Ads Management', lede: 'TikTok needs video, and a lot of it. Make the clips here, then set up the campaign in the same chat.',
     desc: 'Make TikTok video ads with AI and set up the campaign in ChatGPT or Claude. Sales and lead campaigns run as Smart+. You approve everything.',
     me: 'A TikTok where she tells it like a secret.', shot: 'talk', ai: 'Here’s the clip. Text idea: “POV: your taco finally has a personality”. Shall I set up a campaign at $20 a day?', note: 'Sunny’s is a made-up hot sauce, and the woman is made with AI.',
     ask: 'Write three TikTok openings for [product] that don’t sound like ads. Make the one I pick as a 9:16 video under 10 seconds, then suggest a TikTok campaign for visits at $20 a day in [country].',
@@ -332,8 +309,7 @@ export const PAGES = [
     faq: [['How long should the video be?', '9 to 15 seconds is a good start. The first two decide if people stay.'], PAID, ['Can it use trending sounds?', 'No. It can make its own music, which you can use in the ad without asking a label.'], FREE],
     next: ['ugc-video-ads', 'ai-viral-video-generator', 'social-media-ads'] },
 
-  { slug: 'youtube-ads', group: 'social', menu: 'YouTube Ads', title: 'AI video for YouTube ads',
-    h1: 'The video for your YouTube ad', lede: 'Make wide clips, a voice and music for YouTube. You upload the video and start the campaign in Google Ads.',
+  { slug: 'youtube-ads', group: 'social', menu: 'YouTube Ads', h1: 'AI Video Maker for YouTube Ads', lede: 'Make wide clips, a voice and music for YouTube. You upload the video and start the campaign in Google Ads.',
     desc: 'Make wide AI videos, voiceovers and music for YouTube ads in ChatGPT or Claude. You upload them and run the campaign in Google Ads.',
     me: 'Plan a 15-second YouTube ad. People can skip after 5.', ai: 'Then the first 5 seconds have to work alone. Scene 1: the pour, with your name said out loud. Scene 2: the first bite. Scene 3: the bottle and the link. In 16:9 on H3 Max Turbo, that’s three clips at {p:h3-max-turbo} each.', note: 'An example chat. Sunny’s is a made-up hot sauce, and the prices are real.',
     ask: 'Plan a 15-second skippable YouTube ad for [product]. The first 5 seconds must name the product and the reason to care. Give me three 16:9 scenes, the voice line and the price, then wait for my OK.',
@@ -344,8 +320,7 @@ export const PAGES = [
     faq: [['Will you add YouTube campaigns?', 'We can’t promise a date. Until then, the video is made here and the campaign in Google Ads.'], ['Is 720p good enough?', 'On phones, yes. People also watch YouTube on TV, so 1080p is worth it for the final one.'], FAIL],
     next: ['youtube-shorts-ads', 'ai-commercial-ads', 'ai-ad-script-generator'] },
 
-  { slug: 'youtube-shorts-ads', group: 'social', menu: 'YouTube Shorts Ads', title: 'AI video for YouTube Shorts ads',
-    h1: 'Tall clips for YouTube Shorts', lede: 'Shorts are quick, tall and easy to swipe away. Make a few 9:16 clips, then run the best one from Google Ads.',
+  { slug: 'youtube-shorts-ads', group: 'social', menu: 'YouTube Shorts Ads', h1: 'AI Video Maker for YouTube Shorts Ads', lede: 'Shorts are quick, tall and easy to swipe away. Make a few 9:16 clips, then run the best one from Google Ads.',
     desc: 'Make 9:16 AI videos for YouTube Shorts ads in ChatGPT or Claude. Upload them and run them from Google Ads. Price shown before each clip.',
     me: 'Three seconds of something good for Shorts.', shot: 'kling45', ai: 'A quick test in 480p. Happy with it? I’ll make the real one in 1080p.', note: HOT,
     ask: 'Make a 9:16 video for YouTube Shorts for [product], 6 seconds, with the product in the first second and natural sound. Suggest two ideas with prices first.',
@@ -356,8 +331,7 @@ export const PAGES = [
     faq: [['How is this different from the YouTube ads page?', 'That one is about wide videos that play before others. Shorts are tall and sit in a feed people swipe through.'], ['Can I use the same clip everywhere?', 'Yes. TikTok, Reels, Stories and Shorts all use 9:16.'], FREE],
     next: ['youtube-ads', 'ai-reels-maker', 'tiktok-ads'] },
 
-  { slug: 'linkedin-ads', group: 'social', menu: 'LinkedIn Ads', platform: 'LinkedIn', title: 'LinkedIn ads with AI, lead forms included',
-    h1: 'LinkedIn ads for people who sell to businesses', lede: 'LinkedIn clicks are expensive, so the offer has to be clear. Make the ad and the lead form in one chat, and approve both.',
+  { slug: 'linkedin-ads', group: 'social', menu: 'LinkedIn Ads', platform: 'LinkedIn', h1: 'AI for LinkedIn Ads Management', lede: 'LinkedIn clicks are expensive, so the offer has to be clear. Make the ad and the lead form in one chat, and approve both.',
     desc: 'Make LinkedIn ads and lead forms with AI in ChatGPT or Claude. See who signed up in the same chat. Nothing runs until you say yes.',
     me: 'We sell scheduling software to clinics. Get me demo requests on LinkedIn, $50 a day.', ai: 'I’d use a lead form with name, work email and company. Headline: “Your front desk spends 9 hours a week on the phone.” Is that number yours? If not, I’ll leave it out.', note: IDEA,
     ask: 'Plan a LinkedIn lead campaign for [what you sell] to [who] in [country] at $50 a day. Write a lead form with three questions and two headlines. Use only these facts: [facts]. Show me everything before you send it.',
@@ -368,8 +342,7 @@ export const PAGES = [
     faq: [['Does it send leads to my CRM?', 'No. It shows them in the chat. Use LinkedIn’s own connection or a tool such as Zapier for that.'], ['Is the cost for each click high?', 'Usually higher than on Meta. It makes sense when one customer is worth a lot to you.'], PAID],
     next: ['ai-talking-head', 'ai-ad-script-generator', 'social-media-ads'] },
 
-  { slug: 'snapchat-ads', group: 'social', menu: 'Snapchat Ads', platform: 'Snapchat', title: 'Snapchat ads with AI',
-    h1: 'Snapchat ads, tall and to the point', lede: 'Snapchat gives you a full screen and 34 letters for the headline. Make both here, along with the campaign.',
+  { slug: 'snapchat-ads', group: 'social', menu: 'Snapchat Ads', platform: 'Snapchat', h1: 'AI for Snapchat Ads Management', lede: 'Snapchat gives you a full screen and 34 letters for the headline. Make both here, along with the campaign.',
     desc: 'Make full-screen Snapchat ads with AI and set up the campaign in ChatGPT or Claude. Headlines that fit, paused until you say yes.',
     me: 'Snapchat ad for the hot sauce. Full screen, like a friend sent it.', shot: 'selfie', ai: 'Here’s the picture. Headline: “Mango first. Regret later.” That’s 26 letters, so it fits.', note: 'Sunny’s is a made-up hot sauce, and the woman is made with AI.',
     ask: 'Make a 9:16 Snapchat ad for [product] with the product in the middle. Write five headlines of up to 34 letters. Then suggest a campaign for ages 18 to 34 in [country] at $20 a day.',
@@ -380,8 +353,7 @@ export const PAGES = [
     faq: [['Is Snapchat right for my shop?', 'It reaches mostly younger people. If your buyers are over 45, start with Meta.'], ['Can I reuse my Stories ad?', 'Yes. Check that no words sit near the top or bottom.'], PAID],
     next: ['ai-stories-ads', 'tiktok-ads', 'social-media-ads'] },
 
-  { slug: 'social-media-ads', group: 'social', menu: 'Social Media Ads', title: 'Social media ads with AI, on six platforms',
-    h1: 'One idea, every social platform', lede: 'Start from one message. Get the right shape, the right length of text and a campaign for each platform you use.',
+  { slug: 'social-media-ads', group: 'social', menu: 'Social Media Ads', h1: 'AI for Social Media Ads Management', lede: 'Start from one message. Get the right shape, the right length of text and a campaign for each platform you use.',
     desc: 'Make and run social media ads on Meta, TikTok, LinkedIn, Pinterest, Snapchat and Reddit from ChatGPT or Claude. You approve every change.',
     me: 'Same hot sauce ad for Meta, Pinterest and Reddit, please.', shot: 'headline', ai: 'One picture works for all three. I wrote a different text for each, because Reddit people don’t like being sold to. Want to read them?', note: HOT,
     ask: 'Take this message: “[your message]”. Write it for Meta, TikTok, Pinterest and Reddit within each one’s letter limits, tell me which picture or video each needs, and the price to make them.',
@@ -393,8 +365,7 @@ export const PAGES = [
     next: ['facebook-ads', 'tiktok-ads', 'linkedin-ads'] },
 
   // ---------- Niche Ads
-  { slug: 'dropshipping-ads', group: 'niche', menu: 'Dropshipping Ads', title: 'Dropshipping ads with AI',
-    h1: 'Test products without burning your budget', lede: 'Make a few cheap ads for each product, run them small, and let the cost for each sale decide what stays.',
+  { slug: 'dropshipping-ads', group: 'niche', menu: 'Dropshipping Ads', h1: 'AI for Dropshipping Ads Management', lede: 'Make a few cheap ads for each product, run them small, and let the cost for each sale decide what stays.',
     desc: 'Make dropshipping ads with AI and test products with small budgets, in ChatGPT or Claude. See cost per sale and stop the ones that don’t sell.',
     me: 'I’m testing a desk lamp. It sells for $39 and costs me $14. What can I pay for a sale?', ai: '$39 minus $14 is $25, before shipping, card fees and refunds. If those take about $7, you break even at $18 a sale. I’d stop an ad after $36 with no sale. Shall I make three ads?', note: IDEA,
     ask: 'I’m testing [product]. It sells for [price] and costs me [cost] with shipping. Work out what I can pay for a sale. Then plan three cheap ads from this photo [link] and a Meta campaign at $20 a day.',
@@ -405,8 +376,7 @@ export const PAGES = [
     faq: [['Can I use my supplier’s photos and videos?', 'Ask first. Many are taken from other shops. Your own photo of a sample is safer, and better to start from.'], ['How much do I need for a test?', 'Enough for two or three times what you can pay for a sale. At $18 a sale, that’s about $36 to $54 for each ad.'], PAID],
     next: ['shopify-ads', 'facebook-ads', 'ai-product-video-maker'] },
 
-  { slug: 'shopify-ads', group: 'niche', menu: 'Shopify Ads', title: 'Ads for your Shopify store with AI',
-    h1: 'Ads for your Shopify store', lede: 'Use your product photos and product pages to make ads, then run them on the platforms your buyers use.',
+  { slug: 'shopify-ads', group: 'niche', menu: 'Shopify Ads', h1: 'AI for Shopify Ads Management', lede: 'Use your product photos and product pages to make ads, then run them on the platforms your buyers use.',
     desc: 'Make picture and video ads for your Shopify products in ChatGPT or Claude, and run them on ten ad platforms. No store connection needed.',
     me: 'Make an ad for our linen tote. Here’s the photo from our Shopify page.', ai: 'I’d do three: the tote on a plain wall, on a market table, and a 5-second clip where someone packs it. On Seedream and H3 Max Turbo, that’s about 50 cents together. Start?', note: IDEA,
     ask: 'Here’s my product page: [link], and the photo: [picture link]. Make one 4:5 picture ad and one 9:16 video for it. Then suggest a Meta sales campaign at $20 a day that sends people to that page.',
@@ -417,8 +387,7 @@ export const PAGES = [
     faq: [['Do I have to install anything in Shopify?', 'No. You connect your ad accounts to Punchy Mango and work from the chat.'], ['Can it change my store?', 'No. It only works on your ads.'], PAID, FREE],
     next: ['ai-product-video-maker', 'dropshipping-ads', 'url-to-video-ad'] },
 
-  { slug: 'clothing-ads', group: 'niche', menu: 'Clothing Ads', title: 'AI clothing ads, on a model or flat',
-    h1: 'Clothing ads that stay true to the fit', lede: 'Put a piece on a made-up model, in a real-looking street or on a plain wall. Then check it against the real thing before you run it.',
+  { slug: 'clothing-ads', group: 'niche', menu: 'Clothing Ads', h1: 'AI for Clothing Ads Management', lede: 'Put a piece on a made-up model, in a real-looking street or on a plain wall. Then check it against the real thing before you run it.',
     desc: 'Make clothing ads with AI in ChatGPT or Claude: on a made-up model, flat or moving. With honest notes on fit, color and returns.',
     me: 'Our green linen shirt on a man in his 40s, morning street, relaxed.', ai: 'I’ll use your flat photo and one close-up of the fabric. Seedream holds the color best, at about 12 cents a picture. Front view first, so you can check the collar and buttons?', note: IDEA,
     ask: 'Put this [item] on a made-up model: [age, build, place]. Flat photo: [link]. Close-up of the fabric: [link]. Keep the color, cut, buttons and length exactly the same. 4:5, natural light.',
@@ -429,8 +398,7 @@ export const PAGES = [
     faq: [['Will it lower my returns?', 'Only if the picture is right. An ad that flatters the fit too much can do the opposite.'], ['Do I have to say it’s an AI model?', 'Rules differ by country and platform, and some places now ask for it in ads. Check where you sell. Saying so is the safe choice.'], FAIL],
     next: ['instagram-ads', 'ai-static-ads', 'shopify-ads'] },
 
-  { slug: 'beauty-ads', group: 'niche', menu: 'Beauty Ads', title: 'AI beauty ads for skincare and makeup',
-    h1: 'Beauty ads that don’t overpromise', lede: 'Textures, bottles and bathroom light are easy to make with AI. Results aren’t, so show those with real people.',
+  { slug: 'beauty-ads', group: 'niche', menu: 'Beauty Ads', h1: 'AI for Beauty Ads Management', lede: 'Textures, bottles and bathroom light are easy to make with AI. Results aren’t, so show those with real people.',
     desc: 'Make skincare and makeup ads with AI in ChatGPT or Claude: textures, bottles and scenes, with honest notes on claims and before-and-afters.',
     me: 'Picture ad for our vitamin C serum. Fresh, morning, water drops.', ai: 'I’d put the bottle on wet stone with soft window light. For the text, “Helps skin look brighter” is safer than “removes dark spots”. Shall I make it?', note: IDEA,
     ask: 'Make a 4:5 ad for our [product] from this photo: [link]. Close-up, [texture] next to the bottle, soft morning light, no people. Then write three texts without medical claims, using only these facts: [facts].',
@@ -441,8 +409,7 @@ export const PAGES = [
     faq: [['Can I show an AI model wearing my makeup?', 'For mood, yes, but not as proof of the shade. Colors shift, so show real swatches too.'], ['Why do beauty ads get rejected?', 'Often because of before-and-after pictures, medical claims or text about how someone looks. If an ad is rejected, ask Punchy Mango to find it, and fix the words.'], PAID],
     next: ['instagram-ads', 'ai-product-video-maker', 'ugc-video-ads'] },
 
-  { slug: 'real-estate-ads', group: 'niche', menu: 'Real Estate Ads', title: 'Real estate ads with AI, done by the rules',
-    h1: 'Real estate ads, done by the rules', lede: 'Turn listing photos into short videos and ads, with the housing label Meta asks for. Real rooms, no invented views.',
+  { slug: 'real-estate-ads', group: 'niche', menu: 'Real Estate Ads', h1: 'AI for Real Estate Ads Management', lede: 'Turn listing photos into short videos and ads, with the housing label Meta asks for. Real rooms, no invented views.',
     desc: 'Make real estate ads from listing photos in ChatGPT or Claude, with Meta’s housing label set for you. You approve every change.',
     me: 'Two-bed apartment, $420,000, open house on Saturday. Run something on Facebook.', ai: 'I’ll mark it as housing, so there’s no picking people by age. Let’s use your real living room photo with a slow push in. Here ads go to a whole country, so you’ll need to set your city in Ads Manager before you switch it on.', note: IDEA,
     ask: 'Make a 5-second video from this listing photo: [link]. Slow push in, and don’t change or add anything in the room. Then suggest a Facebook campaign marked as housing, with a lead form asking for name, email and phone.',
@@ -454,8 +421,7 @@ export const PAGES = [
     next: ['facebook-ads', 'image-to-video-maker', 'ai-talking-head'] },
 
   // ---------- AI Marketing Tools
-  { slug: 'competitor-ads', group: 'tools', menu: 'Competitor Ads', title: 'Learn from competitor ads, then make your own',
-    h1: 'Learn from competitor ads, then make your own', lede: 'The big platforms show you every ad a brand is running, for free. Bring one you like, and turn what’s good about it into an ad of your own.',
+  { slug: 'competitor-ads', group: 'tools', menu: 'Competitor Ads', h1: 'AI for Competitor Ad Analysis', lede: 'The big platforms show you every ad a brand is running, for free. Bring one you like, and turn what’s good about it into an ad of your own.',
     desc: 'Find competitor ads in the free ad libraries, work out why they work with ChatGPT or Claude, and make your own version with Punchy Mango.',
     me: 'This competitor ad has been running for four months. Why does it work? [screenshot]', ai: 'It names one problem, shows the product in the first second and leaves the price out. For your sauce: “Tacos boring? Fix it in one drop.” Same idea, your words and your photo. Shall I make it?', note: 'An example chat. Punchy Mango doesn’t find the ads for you.',
     ask: 'Here’s a screenshot of a competitor’s ad. Tell me who it’s for, what it promises and why someone would stop. Then give me three ideas for [my product] that use the same thinking but none of their words, pictures or claims.',
@@ -466,8 +432,7 @@ export const PAGES = [
     faq: [['Where are the free libraries?', 'Search for “Meta Ad Library”, “Google Ads Transparency Center” and “TikTok Ad Library”. TikTok’s covers fewer countries than the others.'], ['Is looking at competitor ads allowed?', 'Yes. The platforms publish them so people can look. Copying them is a different matter.'], FREE],
     next: ['ai-ad-script-generator', 'ai-ad-generator', 'facebook-ads'] },
 
-  { slug: 'ai-ad-script-generator', group: 'tools', menu: 'AI Ad Script Generator', title: 'AI ad script generator that reads it out loud',
-    h1: 'Ad scripts you can hear before you film', lede: 'Write the script with ChatGPT or Claude, hear it in a real-sounding voice for a cent or two, then turn it into a video.',
+  { slug: 'ai-ad-script-generator', group: 'tools', menu: 'AI Ad Script Generator', h1: 'AI Ad Script Generator', lede: 'Write the script with ChatGPT or Claude, hear it in a real-sounding voice for a cent or two, then turn it into a video.',
     desc: 'Write ad scripts in ChatGPT or Claude, hear them read aloud for a cent or two, and turn the best one into a talking video.',
     me: 'Write a 15-second script for the hot sauce. Talk like a person.', ai: '“Okay, this one’s called Sunny’s. First you get mango. You think, oh, that’s nice. Then it finds you. Put it on a taco. Trust me.” About 130 letters, so near 12 seconds. Want to hear it for {p:eleven-v4}?', note: HOT.replace('The pictures and videos were really made this way.', 'The price is real.'),
     ask: 'Write three 15-second ad scripts for [product] with different openings: a question, a surprise and a small story. Short spoken sentences. Use only these facts: [facts]. Then read my favorite aloud in a warm voice.',
@@ -478,8 +443,7 @@ export const PAGES = [
     faq: [['How many words fit in 15 seconds?', 'Around 30 to 35 in English. Fewer is better, because people need a moment to look.'], ['Can the voice laugh or whisper?', 'Yes, with Eleven v4. Write [laughs] or [whispering] where you want it.'], ['Is writing scripts free?', 'The writing happens in your AI app, so it uses no AI credit here. Voices and videos do.']],
     next: ['ugc-video-ads', 'ai-talking-head', 'ai-commercial-ads'] },
 
-  { slug: 'automated-ad-creation', group: 'tools', menu: 'Automated Ad Creation', title: 'Automated ad creation with you in charge',
-    h1: 'Automate the work, keep the decisions', lede: 'One request can become several pictures, the texts and a paused campaign. You read the plan once and say yes or no.',
+  { slug: 'automated-ad-creation', group: 'tools', menu: 'Automated Ad Creation', h1: 'AI for Automated Ad Creation', lede: 'One request can become several pictures, the texts and a paused campaign. You read the plan once and say yes or no.',
     desc: 'Let ChatGPT or Claude make the ads, texts and campaign setup in one go with Punchy Mango. Nothing is sent before you approve it.',
     me: 'The taco ad is getting expensive. Replace it.', shot: 'taco', ai: 'It spent $58 a sale this week. I made two new versions, and I suggest pausing the old ad and adding both to the same ad set. That’s three changes. Say yes to all, or pick.', note: 'Sunny’s is a made-up hot sauce, and so are its numbers. The picture was really made this way.',
     ask: 'Check my ads from the last 14 days. Find the one with the worst cost for each sale that spent over [amount]. Make two new picture ads for the same product and suggest the swap. Show me each change before you send it.',
