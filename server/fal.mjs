@@ -7,7 +7,8 @@ const DOWNLOAD_MS = 5 * 60_000;
 
 export class FalError extends Error {
   // `refused` means the model turned the request down. Asking again the same way won't help.
-  constructor(refused, why) { super(why); this.refused = refused; }
+  // `blocked` means a safety check did.
+  constructor(refused, why, blocked = false) { super(why); this.refused = refused; this.blocked = blocked; }
 }
 
 const isQueue = (address) => URL.canParse(address) && new URL(address).origin === QUEUE;
@@ -21,7 +22,12 @@ export const createFal = (key, fetchImpl = fetch) => {
     try {
       response = await fetchImpl(url, { method: body ? 'POST' : 'GET', headers: { ...headers, ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body && JSON.stringify(body), signal: AbortSignal.timeout(ASK_MS) });
     } catch { throw new FalError(false, 'fal did not answer'); }
-    if (!response.ok) { await response.body?.cancel().catch(() => {}); throw new FalError([400, 422].includes(response.status), `fal answered ${response.status}`); }
+    if (!response.ok) {
+      const refused = [400, 422].includes(response.status);
+      // The body can repeat what was asked for, so only the kind of problem is taken from it: https://fal.ai/docs/documentation/model-apis/errors
+      const detail = refused ? (await response.json().catch(() => null))?.detail : await response.body?.cancel().catch(() => {});
+      throw new FalError(refused, `fal answered ${response.status}`, Array.isArray(detail) && detail.some((one) => one?.type === 'content_policy_violation'));
+    }
     return response.json();
   };
   return {
@@ -37,6 +43,8 @@ export const createFal = (key, fetchImpl = fetch) => {
       if (state?.status !== 'COMPLETED') return null;
       // A job that failed is "completed" too, and says why only here.
       const answer = await send(job);
+      // Some models answer with a blacked-out picture and say so here.
+      if ([answer?.has_nsfw_concepts].flat().includes(true)) throw new FalError(true, 'blocked', true);
       const file = answer?.images?.[0] ?? answer?.image ?? answer?.video ?? answer?.audio;
       const url = Array.isArray(file) ? file[0]?.url : file?.url;
       if (!isFile(url)) throw new FalError(false, 'no file in the answer');

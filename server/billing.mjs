@@ -2,6 +2,7 @@
 // What someone pays for is always read back from Stripe, never taken from a page or from what a message says, so a message
 // that comes twice, late or in the wrong order can't give anyone too much.
 import { PLANS } from './plans.mjs';
+import { SUSPENDED } from './store.mjs';
 import { readEvent, StripeError, VERSION } from './stripe.mjs';
 
 const DAY_MS = 24 * 60 * 60_000;
@@ -15,6 +16,7 @@ export const LEAST_CREDIT = 10; const MOST_CREDIT = 500; const MOST_EXTRA = 100;
 const PAID = Object.keys(PLANS).filter((p) => PLANS[p].month > 0);
 const HEARS = ['checkout.session.completed', 'checkout.session.async_payment_succeeded', 'customer.subscription.created', 'customer.subscription.updated', 'customer.subscription.deleted', 'invoice.paid', 'invoice.payment_failed', 'charge.refunded', 'charge.dispute.created'];
 const UNPAID = 'Your last bill isn’t paid yet. Update your card under “Card and bills” first.';
+const AT_APPLE = 'You pay for your plan through Apple. To change or cancel it, open your iPhone’s settings and go to Subscriptions.';
 const TAG = 'punchy_mango_qhwkzrtv';
 
 const no = (problem, code = 'bad', status = 400) => Object.assign(new Error(problem), { problem, code, status });
@@ -56,7 +58,8 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
     try { return await work(); } catch (error) {
       if (!(error instanceof StripeError)) throw error;
       if (error.type === 'card_error' || error.status === 402) throw no('The card was turned down, so nothing changed. Try another card under “Card and bills”.', 'card', 402);
-      console.error('Stripe refused:', error.status, error.code ?? error.type, error.message);
+      // Stripe's own words can name a customer or an address, so they aren't logged. They're at Stripe, under the number of the request.
+      console.error('Stripe refused:', error.status, error.type ?? '-', error.code ?? '-', error.request ?? '-');
       throw no('Stripe didn’t go along with that, so nothing changed. Try again in a minute.', 'stripe', 502);
     }
   };
@@ -64,6 +67,9 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
   // One thing at a time for each person, so two clicks can't open two payments.
   const lines = new Map();
   const inTurn = (account, work) => { const mine = (lines.get(account) ?? Promise.resolve()).then(() => ask(work)); const line = mine.catch(() => {}).then(() => { if (lines.get(account) === line) lines.delete(account); }); lines.set(account, line); return mine; };
+  // The same for what a person asks for, which ends when their account is being deleted or is suspended. What Stripe and Apple tell us goes on. A request can wait in line for longer than that.
+  const locked = (account) => (store.isDeleting(account) ? no('This account is being deleted.', 'deleting', 409) : store.isSuspended(account) ? no(SUSPENDED, 'suspended', 403) : null);
+  const forPerson = (account, work) => inTurn(account, async () => { const why = locked(account); if (why) throw why; return work(); });
   const customerOf = async (account) => {
     const { customer, email } = store.billingOf(account);
     if (customer) { const held = await stripe.get(`/customers/${customer}`).catch((error) => { if (error.status === 404) return null; throw error; }); if (held && !held.deleted) return customer; }
@@ -78,11 +84,14 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
     return { plan, base, more, others: items.filter((i) => i !== base && i !== more), extra: more?.quantity ?? 0, yearly: base.price.recurring.interval === 'year', ends: base.current_period_end * 1000, from: sub.billing_cycle_anchor * 1000 };
   };
   const getSub = (id) => stripe.get(`/subscriptions/${part(id)}`, { expand: ['latest_invoice'] });
+  // What we know about someone's plan at Stripe, also while a bigger one from Apple counts.
+  const ourSide = (account) => { const b = store.billingOf(account); return b.biller === 'apple' ? { ...b, plan: 'free', extra: 0, yearly: false, leaving: false, paidUntil: null, later: null, ...b.stripe } : b; };
+  const notAtApple = (account) => { if (store.billingOf(account).biller === 'apple') throw no(AT_APPLE, 'apple_plan'); };
   // Makes our side match a subscription at Stripe.
   const sync = async (id) => {
     const sub = await getSub(id); const account = store.accountOfCustomer(idOf(sub.customer)); const has = readSub(sub);
     if (!account || !has || sub.status.startsWith('incomplete')) return;
-    const b = store.billingOf(account);
+    const b = ourSide(account);
     if (['canceled', 'unpaid'].includes(sub.status)) { store.endBilling(account, sub.id); return; }
     // The bill for a new month is open for about an hour, and longer when the card is turned down. Only paid time counts.
     const paidUntil = sub.latest_invoice?.status === 'paid' ? has.ends : b.sub === sub.id ? b.paidUntil : null;
@@ -93,11 +102,13 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
     store.setBilling(account, { sub: sub.id, plan: waits ? b.plan : has.plan, extra: waits ? b.extra : has.extra, yearly: has.yearly, leaving, from: has.from, paidUntil, until: leaving ? paidUntil : paidUntil + GRACE_MS, later: waits ? b.later : null });
   };
   // Adds bought credit, once for each payment.
+  const addCredit = (account, session) => { if (session.mode === 'payment' && session.payment_intent && session.currency === 'usd') store.topUp(account, idOf(session.payment_intent), session.amount_subtotal); };
+  const isPaid = (account, session) => session.client_reference_id === account && session.payment_status !== 'unpaid' && session.status === 'complete';
   const settle = async (id) => {
     const session = await stripe.get(`/checkout/sessions/${part(id)}`); const account = store.accountOfCustomer(idOf(session.customer));
-    if (!account || session.client_reference_id !== account || session.payment_status === 'unpaid' || session.status !== 'complete') return account;
+    if (!account || !isPaid(account, session)) return account;
     if (session.mode === 'subscription' && session.subscription) await sync(idOf(session.subscription));
-    if (session.mode === 'payment' && session.payment_intent && session.currency === 'usd') store.topUp(account, idOf(session.payment_intent), session.amount_subtotal);
+    addCredit(account, session);
     return account;
   };
   // The plan a payment was for, or null. Until the key may read that, it's the plan they have now.
@@ -127,7 +138,20 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
     if (values.mode === 'subscription' && store.billingOf(account).sub) throw no('You already have a plan. Change it on your account page.', 'has_plan');
     const session = await stripe.post('/checkout/sessions', { customer, client_reference_id: account, success_url: `${publicUrl}/account?paid={CHECKOUT_SESSION_ID}`, cancel_url: `${publicUrl}/account`, integration_identifier: TAG, customer_update: { name: 'auto', address: 'auto' }, ...values });
     store.setCheckout(account, session.id);
+    // `npm run suspend` is another program. It may have looked for open pages just before this one was made, so this one is closed here.
+    // The same when the account is being deleted by now.
+    const why = locked(account); if (why) { await stripe.post(`/checkout/sessions/${part(session.id)}/expire`).catch(() => {}); throw why; }
     return { url: session.url };
+  };
+  // Closes every payment page that's still open. Stripe only closes an open one. When it says no, the page has to be over, because someone
+  // could still pay on it.
+  const gone = (error) => { if (error.status !== 404 && error.code !== 'resource_missing') throw error; };
+  const pagesOf = async (customer, status) => (customer ? (await stripe.get('/checkout/sessions', { customer, limit: 100, status }).catch(gone))?.data ?? [] : []);
+  const closePages = async (customer) => {
+    for (const { id } of await pagesOf(customer, 'open')) await stripe.post(`/checkout/sessions/${part(id)}/expire`).catch(async (error) => {
+      if (error.status !== 400) return gone(error);
+      const page = await stripe.get(`/checkout/sessions/${part(id)}`).catch(gone); if (page && !['complete', 'expired'].includes(page.status)) throw error;
+    });
   };
   // What a change means: `now` costs money today, `later` starts after the paid time, `keep` takes a later one back.
   const sort = (b, w) => {
@@ -148,22 +172,22 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
 
   return {
     ready: prices,
-    show(account) { const b = store.billingOf(account); return { paying: Boolean(b.sub), yearly: b.yearly, extra: b.extra, leaving: b.leaving, late: Boolean(b.sub) && (b.paidUntil ?? 0) < now() - LATE_MS, paidUntil: b.paidUntil, later: b.later }; },
-    start: (account, asked) => inTurn(account, async () => {
-      const w = wantedOf(asked); const known = await prices();
+    show(account) { const b = ourSide(account); return { paying: Boolean(b.sub), yearly: b.yearly, extra: b.extra, leaving: b.leaving, late: Boolean(b.sub) && (b.paidUntil ?? 0) < now() - LATE_MS, paidUntil: b.paidUntil, later: b.later }; },
+    start: (account, asked) => forPerson(account, async () => {
+      const w = wantedOf(asked); notAtApple(account); const known = await prices();
       return checkout(account, { mode: 'subscription', line_items: [{ price: known.get(keyOf(w.plan, false, w.yearly)), quantity: 1 }, ...(w.extra ? [{ price: known.get(keyOf(w.plan, true, w.yearly)), quantity: w.extra }] : [])] });
     }),
-    credit: (account, dollars) => inTurn(account, async () => {
+    credit: (account, dollars) => forPerson(account, async () => {
       if (!Number.isInteger(dollars) || dollars < LEAST_CREDIT || dollars > MOST_CREDIT) throw no(`Pick a whole amount from $${LEAST_CREDIT} to $${MOST_CREDIT}.`);
       await prices();
       return checkout(account, { mode: 'payment', line_items: [{ quantity: 1, price_data: { currency: 'usd', unit_amount: dollars * 100, product_data: { name: 'Punchy Mango AI credit', tax_code: 'txcd_10103001' } } }], invoice_creation: { enabled: true } });
     }),
-    manage: (account) => ask(async () => { await prices(); const customer = await customerOf(account); return { url: (await stripe.post('/billing_portal/sessions', { customer, configuration: store.setting('stripe.portal'), return_url: `${publicUrl}/account` })).url }; }),
+    manage: (account) => forPerson(account, async () => { await prices(); const customer = await customerOf(account); return { url: (await stripe.post('/billing_portal/sessions', { customer, configuration: store.setting('stripe.portal'), return_url: `${publicUrl}/account` })).url }; }),
     // Called when someone comes back from paying, in case Stripe's message is slower than they are.
     check: (account, session) => ask(async () => { if (typeof session !== 'string' || !/^cs_\w+$/.test(session)) throw no('That isn’t a payment.'); await settle(session); }),
     // First called without `at`: says what the change costs. Called again with the `at` it gave: does it, for that same price.
-    change: (account, asked) => inTurn(account, async () => {
-      const w = wantedOf(asked); const known = await prices(); const b = store.billingOf(account);
+    change: (account, asked) => forPerson(account, async () => {
+      const w = wantedOf(asked); notAtApple(account); const known = await prices(); const b = store.billingOf(account);
       if (!b.sub) throw no('You don’t have a paid plan yet.');
       if (b.plan === 'free') throw no(UNPAID, 'card', 402);
       const how = sort(b, w); const plan = PLANS[w.plan].name;
@@ -189,6 +213,16 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
       }
       await sync(sub.id);
       return { how, plan, done: true };
+    }),
+    // For an account that was just suspended. Plans go on.
+    closePages: (account) => inTurn(account, () => closePages(store.billingOf(account).customer)),
+    // For an account that's being deleted: closes a payment page that's still open, then ends every plan at once, without a refund.
+    // Stripe is asked what there is, as its message about a new plan may not be here yet. What's already gone there counts as ended.
+    stop: (account) => inTurn(account, async () => {
+      const { customer, sub } = store.billingOf(account); await closePages(customer);
+      // Credit that was just paid still gets its line, as the message about it can come too late. The last 100 are more than enough for that.
+      for (const page of await pagesOf(customer, 'complete')) if (isPaid(account, page)) addCredit(account, page);
+      for (const id of new Set([...(customer ? (await stripe.get('/subscriptions', { customer, limit: 100 }).catch(gone))?.data ?? [] : []).map((s) => s.id), ...(sub ? [sub] : [])])) await stripe.remove(`/subscriptions/${part(id)}`).catch(gone);
     }),
     // Answers false when a message isn't really from Stripe.
     async hear(raw, signature) {

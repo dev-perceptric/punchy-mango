@@ -68,13 +68,15 @@ dialog{margin:auto;border:0;border-radius:22px;padding:28px;width:min(440px,calc
 <header><a href="/" aria-label="Punchy Mango home" style="margin-right:auto"><img src="/logo/wordmark.svg" alt="Punchy Mango"></a><nav aria-label="Main"><a href="/studio">Studio</a><a href="/ads">Ads</a><a href="/account" aria-current="page">Account</a></nav></header>
 <main id="in" hidden>
 <p class="note" id="note" role="status" hidden></p>
+<p class="note bad" id="tw" hidden></p>
 <section><div class="top"><div><h1 id="pn"></h1><p class="mute" id="ps" style="margin-top:8px"></p></div><button class="btn q" id="bills" hidden>Card and bills</button></div>
 <dl class="facts" style="margin:0"><div><dt>AI credit</dt><dd id="cr"></dd><span id="crs"></span></div><div><dt>Ad accounts</dt><dd id="aa"></dd><span><a href="/ads">See your ad accounts</a></span></div><div><dt>Tasks</dt><dd id="tk"></dd><span id="tks"></span></div></dl>
 <div class="top" id="buy"><div><h3>Add AI credit</h3><p class="mute" style="margin-top:4px">It stays until you use it. Your plan’s credit goes first.</p></div><div class="add" id="add"></div></div></section>
+<section id="ap" hidden><div><h2>Change your plan</h2><p class="mute" style="margin-top:8px;max-width:52ch">You look after this plan on your iPhone. Open Settings, tap your name, then Subscriptions. You can change or cancel it there.</p></div></section>
 <section id="pick"><div class="top"><h2 id="ph"></h2><div class="sw" id="sw" role="group" aria-label="Billing"><button aria-pressed="false">Monthly</button><button aria-pressed="true">Yearly, about 17% off</button></div></div><ul class="plans" id="plans"></ul>
 <div class="ex" id="ex"><div><h3>Extra ad accounts</h3><p class="mute" id="exs" style="margin-top:4px"></p></div><div class="add"><div class="st"><button id="less" aria-label="One fewer">−</button><output id="n"></output><button id="plus" aria-label="One more">+</button></div><button class="btn" id="exb">Change</button></div></div></section>
 <section><div><h2>Connect your AI app</h2><p class="mute" style="margin-top:8px;max-width:52ch">Paste this link into ChatGPT, Claude or any app that takes MCP links, then sign in when it asks. <a href="/#connect">See the steps for each app</a></p></div><div class="cd"><code id="link"></code><button class="btn" id="copy">Copy</button></div><ul class="list" id="apps"></ul></section>
-<section class="top" style="border-top:1px solid var(--line);padding-top:24px"><p class="mute">Signed in as <b id="em" style="font-weight:600;color:var(--ink)"></b><br><span style="font-size:15px"><a href="/terms">Terms</a>, <a href="/privacy">Privacy</a> and <a href="/refunds">Refunds</a></span></p><button class="btn q" id="out">Sign out</button></section>
+<section class="top" style="border-top:1px solid var(--line);padding-top:24px"><p class="mute">Signed in as <b id="em" style="font-weight:600;color:var(--ink)"></b><br><span style="font-size:15px"><a href="/terms">Terms</a>, <a href="/privacy">Privacy</a> and <a href="/refunds">Refunds</a></span></p><div class="add"><button class="btn q" id="outall">Sign out everywhere</button><button class="btn q" id="out">Sign out</button></div></section>
 </main>
 <dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><p id="dx"></p><p class="say" id="dsay" role="alert" style="margin:0 0 8px"></p><div class="btns"><button class="btn" id="dy"></button><button class="btn q" id="dn">Not now</button></div></dialog>
 <script>
@@ -86,9 +88,9 @@ let S,yearly=true,extra=0,first=true;
 const note=(t,bad)=>{$('note').hidden=!t;$('note').textContent=t;$('note').classList.toggle('bad',!!bad);if(t)$('note').scrollIntoView({block:'center'})};
 const load=async()=>{try{S=await call('/api/account')}catch(e){if(e.status===401){location.replace('/start?next=/account');await new Promise(()=>{})}throw e}if(first||S.billing?.paying)yearly=S.billing?.paying?S.billing.yearly:true;first=false;extra=S.billing?.extra??0;show()};
 const busy=async work=>{const bs=[...document.querySelectorAll('main .btn')].map(b=>[b,b.disabled]);bs.forEach(([b])=>b.disabled=true);note('');try{await work()}catch(e){note(e.message,true)}bs.forEach(([b,d])=>b.disabled=d);if(S)show()};
-function show(){const p=S.plan,b=S.billing,pay=b?.paying;$('in').hidden=false;$('em').textContent=S.email;$('link').textContent=S.link;
+function show(){const p=S.plan,b=S.billing,pay=b?.paying,ap=S.biller==='apple';$('tw').hidden=!S.twice;$('tw').textContent=S.twice??'';$('ap').hidden=!ap;$('pick').hidden=ap;$('in').hidden=false;$('em').textContent=S.email;$('link').textContent=S.link;
  $('pn').textContent='You’re on '+p.name+'.';
- $('ps').textContent=b?.late?'Your last bill isn’t paid. Update your card to keep your plan.':b?.leaving?`Cancelled. You keep it until ${day(b.paidUntil)}.`:b?.later?`Changes to ${P[b.later.plan].name}${b.later.extra?' with '+b.later.extra+' extra ad account'+s(b.later.extra):''} on ${day(b.later.at)}.`:pay?`Paid ${b.yearly?'yearly':'monthly'}. The next bill is on ${day(b.paidUntil)}.`:p.until?`Yours until ${day(p.until)}.`:'It’s free, for as long as you like.';
+ $('ps').textContent=ap?'You pay for it through Apple.':b?.late?'Your last bill isn’t paid. Update your card to keep your plan.':b?.leaving?`Cancelled. You keep it until ${day(b.paidUntil)}.`:b?.later?`Changes to ${P[b.later.plan].name}${b.later.extra?' with '+b.later.extra+' extra ad account'+s(b.later.extra):''} on ${day(b.later.at)}.`:pay?`Paid ${b.yearly?'yearly':'monthly'}. The next bill is on ${day(b.paidUntil)}.`:p.until?`Yours until ${day(p.until)}.`:'It’s free, for as long as you like.';
  $('bills').hidden=!b||(!pay&&!p.own);$('cr').textContent=money(p.monthlyLeft+p.own);$('crs').textContent=p.monthly?`${money(p.monthlyLeft)} left from your plan, new on ${day(p.next)}`:p.own?'':'Connect your first ad account to get $1';
  $('aa').textContent=p.adAccounts;$('tk').textContent=p.tasks===null?'No limit':Math.max(0,p.tasks-p.tasksUsed)+' left';$('tks').textContent=p.tasks===null?'':`of ${p.tasks} this month, new on ${day(p.next)}`;
  $('buy').hidden=!b;$('ph').textContent=pay?'Change your plan':'Get more room';[...$('sw').children].forEach((x,i)=>x.setAttribute('aria-pressed',yearly===(i===1)));$('sw').hidden=!!pay&&b.yearly;
@@ -111,12 +113,14 @@ $('bills').onclick=()=>busy(()=>go('/api/billing/manage',{}));
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(S.link);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy',1500)}catch{getSelection().selectAllChildren($('link'))}};
 $('apps').onclick=e=>{const b=e.target.closest('[data-c]');if(b)busy(async()=>{await call('/api/account/unlink',{id:b.dataset.c});await load()})};
 $('out').onclick=()=>busy(async()=>{await call('/api/leave',{});location.assign('/')});
+$('outall').onclick=()=>{$('dt').textContent='Sign out everywhere?';$('dsay').textContent='';$('dx').textContent='This signs you out here, on your phone and on any other computer. AI apps you connected stay connected.';$('dy').textContent='Sign out everywhere';
+ $('dy').onclick=async()=>{$('dy').disabled=$('dn').disabled=true;try{await call('/api/leave/all',{});location.assign('/')}catch(e){$('dsay').textContent=e.message;$('dy').disabled=$('dn').disabled=false}};$('dlg').showModal()};
 addEventListener('pageshow',e=>{if(e.persisted)load().catch(()=>{})});
 const q=new URLSearchParams(location.search);if(location.search)history.replaceState(null,'','/account');
 (async()=>{const paid=q.get('paid'),plan=q.get('plan');let slow='';
  if(paid)try{await call('/api/billing/check',{session:paid})}catch(e){if(e.status!==401)slow='We’re still waiting to hear about your payment. Reload this page in a minute.'}
  await load();if(paid)note(slow||'Thank you! Your payment is in.');
- if(IDS.includes(plan)){yearly=q.get('yearly')==='1';show();$('pick').scrollIntoView({block:'start'});if(!S.billing)note('Paid plans open soon. You’re on Free for now.');else if(!S.billing.paying)busy(()=>go('/api/billing/start',{plan,yearly}))}})().catch(e=>{$('in').hidden=false;note(e.message,true)});
+ if(IDS.includes(plan)&&S.biller==='apple')$('ap').scrollIntoView({block:'center'});else if(IDS.includes(plan)){yearly=q.get('yearly')==='1';show();$('pick').scrollIntoView({block:'start'});if(!S.billing)note('Paid plans open soon. You’re on Free for now.');else if(!S.billing.paying)busy(()=>go('/api/billing/start',{plan,yearly}))}})().catch(e=>{$('in').hidden=false;note(e.message,true)});
 </script>
 </body>
 </html>

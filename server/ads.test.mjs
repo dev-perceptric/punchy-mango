@@ -8,7 +8,7 @@ import { costAfter, createAds, daily, dailyTotal, linksIn } from './ads.mjs';
 import { createApp } from './app.mjs';
 import { checkLink, isPublic } from './links.mjs';
 import { openStore } from './store.mjs';
-import { createZernio } from './zernio.mjs';
+import { createZernio, ZernioError } from './zernio.mjs';
 
 // What Zernio turns down when an ad is made, from its docs. Without this the stand-in said yes to requests the real one refuses.
 const refusal = (platform, b) => {
@@ -26,10 +26,10 @@ const refusal = (platform, b) => {
 };
 
 // A stand-in for Zernio with two customers' ad accounts in it. `sent` is what reached an ad platform.
-const setUp = (t, { confirm, ad = {}, plan = 'pro', more = [], logins: signedIn = ['metaads'], at = {}, tags = [{ id: 'px1', name: 'Shop tag', status: 'active' }], leads = {}, runs = {}, sets = {}, hides = () => false, job = 'running', moreAds = {}, down = () => false, diff = () => undefined, seen = () => null, edit = () => null } = {}) => {
+const setUp = (t, { confirm, ad = {}, plan = 'pro', more = [], logins: signedIn = ['metaads'], at = {}, tags = [{ id: 'px1', name: 'Shop tag', status: 'active' }], leads = {}, runs = {}, synced = () => undefined, aged = () => ({}), sets = {}, see = null, hides = () => false, job = 'running', moreAds = {}, alerts = {}, down = () => false, diff = () => undefined, seen = () => null, edit = () => null, daysRefused = null, onlyFrom = 0, check = async (l) => (l.includes('gone') ? { ok: false, why: 'the page answers 404' } : { ok: true }) } = {}) => {
   const asked = []; const sent = []; const held = new Map(); const profiles = []; let n = 0;
   const homes = [{ id: 'home1', platform: 'facebook', platformAdAccountId: 'act_1', name: 'Hot sauce', currency: 'USD', owner: 0 }, { id: 'home2', platform: 'facebook', platformAdAccountId: 'act_2', name: 'Not yours', currency: 'USD', owner: 1 }, ...more];
-  const signs = new Map(); const signsOf = (profile) => { if (!signs.has(profile)) signs.set(profile, signedIn.map((platform) => ({ id: `login-${platform}-${profile}`, platform, username: 'sunny', status: 'connected', needsReconnection: false }))); return signs.get(profile); };
+  const blind = new Set(); const signs = new Map(); const signsOf = (profile) => { if (!signs.has(profile)) signs.set(profile, signedIn.map((platform) => ({ id: `login-${platform}-${profile}`, platform, username: 'sunny', status: 'connected', needsReconnection: false }))); return signs.get(profile); };
   const mainCampaigns = {
     c1: { id: 'c1', name: 'Taco night', platform: 'facebook', platformCampaignId: '101', platformAdAccountId: 'act_1', status: 'active', budget: { amount: 30, type: 'daily' } },
     c2: { id: 'c2', name: 'Summer', platform: 'facebook', platformCampaignId: '102', platformAdAccountId: 'act_1', status: 'paused', budget: { amount: 15, type: 'daily' } },
@@ -37,29 +37,34 @@ const setUp = (t, { confirm, ad = {}, plan = 'pro', more = [], logins: signedIn 
     x1: { id: 'x1', name: 'Theirs', platform: 'facebook', platformCampaignId: '901', platformAdAccountId: 'act_2', status: 'active', budget: { amount: 5, type: 'daily' } },
     ...runs,
   };
+  // `see` gives what Zernio's list shows when it's behind the platform.
+  const shows = () => see?.() ?? { campaigns: mainCampaigns, sets };
   const ads = { a1: { id: 'a1', name: 'Old banner', platform: 'facebook', platformAdAccountId: 'act_1', platformCampaignId: '102', status: 'paused', details: { creative: { linkUrl: 'https://shop.example/gone' } }, ...ad }, ...moreAds };
-  const answer = (body, status = 200) => new Response(status === 204 ? null : JSON.stringify(body), { status });
+  const answer = (body, status = 200, headers = {}) => new Response(status === 204 ? null : JSON.stringify(body), { status, headers });
   const fetchImpl = async (address, init = {}) => {
     const url = new URL(address); const path = url.pathname.replace('/v2', ''); const body = init.body && typeof init.body === 'string' ? JSON.parse(init.body) : init.body; const q = Object.fromEntries(url.searchParams);
     asked.push({ method: init.method, path, q, body, headers: init.headers });
     // As Zernio does it: `limit` rows a page, and the next page by its cursor.
-    const paged = (rows, usual) => { const from = Number(q.cursor ?? 0); const to = from + Number(q.limit ?? usual); const more = to < rows.length; return answer({ data: rows.slice(from, to), pagination: { nextCursor: more ? String(to) : null, hasMore: more } }); };
+    const paged = (rows, usual, meta) => { const from = Number(q.cursor ?? 0); const to = from + Number(q.limit ?? usual); const more = to < rows.length; return answer({ data: rows.slice(from, to), pagination: { nextCursor: more ? String(to) : null, hasMore: more }, ...(meta ? { meta } : {}) }); };
     const list = (data) => answer({ data, pagination: { nextCursor: null, hasMore: false } });
     if (url.host === 'up.example') return answer({});
     if (down(path)) return answer({ error: { code: 'platform_unavailable', message: 'secret details' } }, 503);
+    if (path.endsWith('/alerts')) return 'limit' in q ? answer({ error: { code: 'unknown_field', message: 'limit' } }, 400) : paged(alerts[path.split('/')[2]] ?? [], 50);
     if (/^\/ad-accounts\/[^/]+\/ads$/.test(path) && init.method === 'GET') return paged(Object.values(ads).filter((a) => a.platformAdAccountId === homes.find((h) => h.id === path.split('/')[2]).platformAdAccountId && (q.status !== 'active' || a.status === 'active')), 50);
     if (path === '/profiles' && init.method === 'GET') return list(profiles.filter((p) => p.externalId === q.externalId));
     if (path === '/profiles') { profiles.push({ id: `p${profiles.length}`, ...body }); return answer(profiles.at(-1), 201); }
     if (path === '/connections') return answer({ id: 'k', authUrl: 'https://login.example' }, 201);
     if (path === '/accounts') return list(signsOf(q.profileId));
     if (path.startsWith('/accounts/') && init.method === 'DELETE') { const id = path.split('/')[2]; for (const [k, v] of signs) signs.set(k, v.filter((l) => l.id !== id)); return answer(null, 204); }
-    if (path === '/ad-accounts') return list(homes.filter((h) => `p${h.owner}` === q.profileId && signsOf(q.profileId).some((l) => l.platform === (h.platform === 'facebook' ? 'metaads' : `${h.platform}ads`) && (!q.connectionId || q.connectionId === l.id))));
+    if (path === '/ad-accounts') return list(homes.filter((h) => `p${h.owner}` === q.profileId && signsOf(q.profileId).some((l) => l.platform === (h.platform === 'facebook' ? 'metaads' : `${h.platform}ads`) && (!q.connectionId || (q.connectionId === l.id && !blind.has(l.id))))));
     if (path.endsWith('/campaigns')) {
-      const rows = Object.values(mainCampaigns).filter((c) => c.platformAdAccountId === homes.find((h) => path.includes(h.id)).platformAdAccountId && (!q.status || (q.status === 'not_deleted' ? c.status !== 'cancelled' : c.status === q.status)) && !hides(c.id) && (!q.campaignId || q.campaignId.split(',').includes(c.platformCampaignId))).map((c) => ({ ...c, campaignName: c.name, metrics: { spend: 20, conversions: 2, clicks: 9 }, ...runs[c.id] }));
-      return paged(rows, 50);
+      // What Zernio says to a request with the days in it, from this page on. 0 is no answer at all.
+      if (daysRefused !== null && q.granularity && Number(q.cursor ?? 0) >= onlyFrom) { if (daysRefused === 0) return new Promise((_, fail) => { const awake = setInterval(() => {}, 1000); init.signal.addEventListener('abort', () => { clearInterval(awake); fail(new Error('no answer')); }); }); return answer({ error: { code: 'no_days', message: 'granularity', details: { scope: 'minute' } } }, daysRefused, { 'Retry-After': '99' }); }
+      const rows = Object.values(shows().campaigns).filter((c) => c.platformAdAccountId === homes.find((h) => path.includes(h.id)).platformAdAccountId && (!q.status || (q.status === 'not_deleted' ? c.status !== 'cancelled' : c.status === q.status)) && !hides(c.id) && (!q.campaignId || q.campaignId.split(',').includes(c.platformCampaignId))).map((c) => ({ ...c, campaignName: c.name, metrics: { spend: 20, conversions: 2, clicks: 9 }, ...runs[c.id] }));
+      const syncedAt = synced(path.split('/')[2]); return paged(rows, 50, syncedAt === undefined ? null : { syncedAt, ...aged(path.split('/')[2]) });
     }
     // `hides` says what's missing from the lists, though it has a page of its own.
-    if (path.endsWith('/ad-sets')) return paged(Object.values(sets).filter((x) => !hides(x.id) && x.platformAdAccountId === homes.find((h) => path.includes(h.id)).platformAdAccountId && (!q.status || (q.status === 'not_deleted' ? x.status !== 'cancelled' : x.status === q.status)) && (!q.campaignId || q.campaignId === x.platformCampaignId) && (!q.adSetId || q.adSetId.split(',').includes(x.platformAdSetId))), 50);
+    if (path.endsWith('/ad-sets')) return paged(Object.values(shows().sets).filter((x) => !hides(x.id) && x.platformAdAccountId === homes.find((h) => path.includes(h.id)).platformAdAccountId && (!q.status || (q.status === 'not_deleted' ? x.status !== 'cancelled' : x.status === q.status)) && (!q.campaignId || q.campaignId === x.platformCampaignId) && (!q.adSetId || q.adSetId.split(',').includes(x.platformAdSetId))), 50);
     if (path.startsWith('/jobs/')) return answer({ id: 'j1', status: job });
     if (path.endsWith('/targeting/search')) return answer({ results: q.q === 'tacos' ? [{ id: '6003', name: 'Tacos (food)', type: 'interest' }] : [] });
     if (path === '/tracking/tags') return list(tags);
@@ -78,13 +83,13 @@ const setUp = (t, { confirm, ad = {}, plan = 'pro', more = [], logins: signedIn 
     if (q.stage === 'true') { const id = `ch${++n}`; held.set(id, { path, body }); return answer({ id, status: 'staged', diff: diff({ path, body }) }, 202); }
     // A campaign or an ad set also goes by the platform's own id.
     const [, kind, key] = path.split('/'); const find = (rows, own) => rows[key] ?? Object.values(rows).find((x) => x[own] === key);
-    const row = kind === 'campaigns' ? find(mainCampaigns, 'platformCampaignId') : kind === 'ad-sets' ? find(sets, 'platformAdSetId') : kind === 'ads' ? ads[key] : null;
+    const row = kind === 'campaigns' ? find(shows().campaigns, 'platformCampaignId') : kind === 'ad-sets' ? find(shows().sets, 'platformAdSetId') : kind === 'ads' ? ads[key] : null;
     return row ? answer(row) : answer({ error: { code: 'not_found', message: 'Not found.' } }, 404);
   };
   const file = join(mkdtempSync(join(tmpdir(), 'punchy-')), 'p.db'); const store = openStore(file, { now: () => at.now ?? Date.now() }); const db = new DatabaseSync(file); t.after(() => { db.close(); store.close(); });
   const maya = store.addAccount('Maya'); const sam = store.addAccount('Sam'); for (const { id } of [maya, sam]) store.setPlan(id, plan);
-  const service = createAds({ store, zernio: createZernio('sk_secret', fetchImpl), publicUrl: 'https://p.example', pollMs: 1, jobMs: 0, now: () => at.now ?? Date.now(), fileFor: async (_a, id) => (id === 'pic' ? { name: 'ad.png', type: 'image/png', bytes: Buffer.from('x') } : null), check: async (l) => (l.includes('gone') ? { ok: false, why: 'the page answers 404' } : { ok: true }) });
-  return { asked, sent, store, db, campaigns: mainCampaigns, ads: service, maya, sam, both: async () => { await service.connect(maya.id, 'Meta'); await service.connect(sam.id, 'metaads'); } };
+  const service = createAds({ store, zernio: createZernio('sk_secret', fetchImpl), publicUrl: 'https://p.example', pollMs: 1, jobMs: 0, againMs: 0, daysMs: 20, now: () => at.now ?? Date.now(), fileFor: async (_a, id) => (id === 'pic' ? { name: 'ad.png', type: 'image/png', bytes: Buffer.from('x') } : null), check });
+  return { asked, sent, store, db, logins: signsOf, campaigns: mainCampaigns, blind, signIn: (profile, platform, id = `login-${platform}-${profile}`) => signsOf(profile).push({ id, platform, username: 'sunny', status: 'connected', needsReconnection: false }), ads: service, maya, sam, both: async () => { await service.connect(maya.id, 'Meta'); await service.connect(sam.id, 'metaads'); } };
 };
 
 test('each person gets their own profile, and only once', async (t) => {
@@ -288,23 +293,186 @@ test('logins are disconnected when a Free account goes quiet, or when a smaller 
   assert.deepEqual((await small.ads.overview(small.maya.id)).platforms.flatMap((p) => p.logins).map((l) => l.id), ['login-metaads-p0']);
 });
 
-// The daily limit. Everything that can spend counts, also what we sent ourselves and the platform’s list doesn’t show yet.
 const running = (id, link, home = 'act_1') => ({ id, name: `Ad ${id}`, platform: 'facebook', platformAdAccountId: home, status: 'active', details: { creative: { linkUrl: link } } });
 const TIKTOK = { id: 'tt', platform: 'tiktok', platformAdAccountId: 'act_tt', name: 'Sauce clips', currency: 'USD', owner: 0 };
-const run = (id, home, more = {}) => ({ id, name: id, platform: 'facebook', platformCampaignId: id, platformAdAccountId: home, status: 'active', ...more });
-const adSet = (id, parent, status, amount, more = {}) => ({ id, name: id, platform: 'facebook', platformAdAccountId: 'act_1', platformAdSetId: `n${id}`, platformCampaignId: parent, status, budget: amount === null ? null : { amount, type: 'daily' }, ...more });
-const byId = (rows) => Object.fromEntries(rows.map((x) => [x.id, x]));
-const over = (total) => (e) => e.code === 'over_limit' && e.problem.includes(total);
-// A campaign without a budget of its own, whose ad sets have them.
-const SPLIT = { c5: run('c5', 'act_1', { platformCampaignId: '105', budget: null }) };
-// A campaign that’s off and has its budgets on its ad sets.
-const OFF = { c5: { ...SPLIT.c5, status: 'paused', createdAt: '2026-01-01T00:00:00Z' } };
-const HOUR = 60 * 60_000;
-const holdOne = (s, id) => s.store.addChange({ id, account: s.maya.id, adAccount: 'home1', text: id, plan: { costs: true, on: {}, budget: { 'c:101': 45 } } });
-const resume = (s) => s.ads.change(s.maya.id, { action: 'resume', type: 'campaign', id: 'c2' });
-const budget = (s, id, daily_budget, type = 'campaign') => s.ads.change(s.maya.id, { action: 'budget', type, id, daily_budget }).then(([held]) => held);
-const wake = (s, id, type = 'campaign') => s.ads.change(s.maya.id, { action: 'resume', type, id }).then(([held]) => held);
-const yes = async (s, held) => (await s.ads.approve(s.maya.id, held.id))[0];
+const run = (id, home, spend, conversions, more = {}) => ({ id, name: id, platform: 'facebook', platformCampaignId: id, platformAdAccountId: home, status: 'active', metrics: { spend, conversions }, ...more });
+const campaignAsks = (s) => s.asked.filter((r) => r.path.endsWith('/campaigns'));
+// Our server with these ads in it. `as` asks it with somebody's key.
+const online = async (t, s) => {
+  const app = createApp({ ads: s.ads, store: s.store, studio: { models: () => [] }, site: join(import.meta.dirname, '..'), folder: tmpdir(), publicUrl: 'https://p.example' });
+  await new Promise((up) => { app.listen(0, '127.0.0.1', up); }); t.after(() => app.close());
+  return (path, { as, body } = {}) => fetch(`http://127.0.0.1:${app.address().port}${path}`, { redirect: 'manual', method: body ? 'POST' : 'GET', headers: as ? { Authorization: `Bearer ${as}` } : {}, body: body && JSON.stringify(body) });
+};
+const holdOne = (s, id, status, { adAccount = 'home1', account = s.maya.id } = {}) => { s.store.addChange({ id, account, adAccount, text: id, plan: { costs: true, on: {}, budget: { 'c:101': 45 } } }); if (status) s.store.endChange(id, status); };
+
+test('looking in the background uses no task and holds no place', async (t) => {
+  const s = setUp(t, { plan: 'free', more: [own(1)], alerts: { home1: [{ title: 'Ad turned down', message: 'Too spicy', entity: { id: '9', name: 'Banner' } }, { title: 'Card declined', message: 'Pay', entity: { name: 'Billing' } }] } }); s.store.startAds(s.maya.id, 'p0', 50);
+  assert.deepEqual(await s.ads.look(s.maya.id).then((all) => all.map((l) => [l.home.id, l.problems])), [['home1', [{ key: 'alert:Ad turned down:9', title: 'Ad turned down', text: 'Too spicy' }, { key: 'alert:Card declined:Billing', title: 'Card declined', text: 'Pay' }]]]);
+  assert.equal(s.store.planOf(s.maya.id).tasksUsed, 0); assert.ok(s.store.picks(s.maya.id).length > 0); assert.ok(s.store.picks(s.maya.id).every((p) => p.workedAt === null));
+  assert.deepEqual(await s.ads.look(s.sam.id), []);
+});
+
+test('what a platform says is a problem stays plain and short, and comes once', async (t) => {
+  const long = { title: 'a'.repeat(400), message: 'b'.repeat(4000) };
+  const s = setUp(t, { alerts: { home1: [long, long, { title: null, message: { html: 'x' } }] } }); s.store.startAds(s.maya.id, 'p0', 50);
+  const [{ problems }] = await s.ads.look(s.maya.id);
+  assert.deepEqual(problems.map((p) => [p.title.length, p.text.length]), [[120, 500], [18, 0]]); assert.ok(problems.every((p) => typeof p.title === 'string' && typeof p.text === 'string'));
+});
+
+test('E62, E63: a link is only broken after two tries', async (t) => {
+  const says = { 'https://a.example/blip': [false, true], 'https://a.example/broken': [false, false], 'https://a.example/shy': [null, null], 'https://a.example/fine': [true, true], 'https://a.example/unsure': [false, null] }; const tries = {};
+  const check = async (link) => { tries[link] = (tries[link] ?? 0) + 1; return { ok: says[link][tries[link] - 1], why: 'the page answers 404' }; };
+  const s = setUp(t, { check, moreAds: Object.fromEntries(Object.keys(says).map((link, i) => [`l${i}`, running(`l${i}`, link)])) }); s.store.startAds(s.maya.id, 'p0', 50);
+  const [{ problems, unchecked }] = await s.ads.look(s.maya.id);
+  assert.deepEqual(unchecked, ['link:https://a.example/shy', 'link:https://a.example/unsure']);
+  assert.deepEqual(problems.map((p) => [p.key, p.title]), [['link:https://a.example/broken', 'Broken link']]); assert.match(problems[0].text, /the page answers 404.*Ad l1/);
+  assert.deepEqual(Object.values(tries), [2, 2, 1, 1, 2]);
+});
+
+test('a look knows when nothing runs any more, and only says so when it’s sure', async (t) => {
+  t.mock.method(console, 'error', () => {}); const WARN = [{ title: 'Card declined', message: 'Pay', entity: { name: 'Billing' } }]; const LINK = 'link:https://shop.example/gone'; const PAID = 'alert:Card declined:Billing';
+  const look = async ({ status = 'paused', c1 = {}, ads = {}, read = -DAY, login = {}, passed = DAY, prepare = () => {}, ...more } = {}) => {
+    const at = { now: Date.now() }; const s = setUp(t, { at, runs: { c1: run('c1', 'act_1', 0, 0, { status, ...c1 }) }, moreAds: ads, alerts: { home1: WARN }, synced: () => (typeof read === 'number' ? new Date(at.now + read).toISOString() : read), ...more }); s.store.startAds(s.maya.id, 'p0', 50);
+    await s.ads.overview(s.maya.id); at.now += passed; Object.assign(s.logins('p0')[0], login); prepare(s); const [l] = await s.ads.look(s.maya.id); return [l.idle, l.problems.map((p) => p.key), l.unchecked];
+  };
+  const sure = [true, [PAID], []]; const unsure = [false, [PAID], []]; const broken = running('r1', 'https://shop.example/gone');
+  // The platform's own problem stays, also when nothing runs. An old date is fine then, because Zernio only reads running ads often.
+  assert.deepEqual(await look(), sure); assert.deepEqual(await look({ read: -30 * DAY }), sure); assert.deepEqual(await look({ status: 'rejected' }), sure); assert.deepEqual(await look({ status: 'active', c1: { adCount: 0 } }), sure);
+  // A campaign that was switched off can still have ads that are on.
+  assert.deepEqual(await look({ ads: { r1: broken } }), sure); assert.deepEqual(await look({ ads: { r1: broken }, check: async () => ({ ok: null }) }), sure);
+  assert.deepEqual(await look({ status: 'active', ads: { r1: broken } }), [false, [PAID, LINK], []]); assert.deepEqual(await look({ status: 'active', ads: { r1: broken }, check: async () => ({ ok: null }) }), [false, [PAID], [LINK]]);
+  for (const c1 of [{ status: 'active' }, { status: 'pending_review' }, { status: 'something new' }, { reviewStatus: 'in_review' }]) assert.deepEqual(await look({ c1 }), unsure);
+  // Never read, a stored copy, nothing in it, a login that ended or is new, and no answer.
+  for (const more of [{ read: null }, { read: undefined, synced: () => undefined }, { aged: () => ({ stale: true, staleSince: null }) }, { see: () => ({ campaigns: {}, sets: {} }) }, { login: { status: 'disconnected' } }, { login: { createdAt: new Date(Date.now() + DAY - HOUR).toISOString() } }, { passed: HOUR }, { down: (path) => path.endsWith('/campaigns') }]) assert.deepEqual(await look(more), unsure, JSON.stringify(more));
+  // With no ads there's never a date of a reading, so an empty list counts when the login is known to be there for longer.
+  const long = { createdAt: new Date(Date.now() - DAY).toISOString() }; const empty = { see: () => ({ campaigns: {}, sets: {} }), read: null, login: long }; assert.deepEqual(await look(empty), sure);
+  for (const more of [{ login: {} }, { login: { createdAt: 'soon' } }, { login: { ...long, status: 'disconnected' } }, { login: { createdAt: new Date(Date.now() + DAY - HOUR).toISOString() } }, { passed: HOUR }, { aged: () => ({ stale: true, staleSince: null }) }, { synced: () => undefined }, { down: (path) => path.endsWith('/campaigns') }]) assert.deepEqual(await look({ ...empty, ...more }), unsure, JSON.stringify(more));
+  // Ads that are on can't be in an empty ad account, whatever the list of campaigns says.
+  assert.deepEqual(await look({ ...empty, ads: { r1: broken } }), [false, [PAID, LINK], []]);
+  const capped = Object.fromEntries(Array.from({ length: 501 }, (_, i) => [`r${i}`, running(`r${i}`, 'https://shop.example/')])); assert.equal((await look({ ads: capped }))[0], false);
+});
+
+test('a platform that’s down gives null, not an empty list', async (t) => {
+  const logged = t.mock.method(console, 'error', () => {});
+  const s = setUp(t, { more: [TIKTOK], logins: ['metaads', 'tiktokads'], down: (path) => path === '/ad-accounts/tt/alerts' }); s.store.startAds(s.maya.id, 'p0', 50);
+  assert.deepEqual((await s.ads.look(s.maya.id)).map((l) => [l.home.id, l.problems]), [['home1', []], ['tt', null]]); assert.deepEqual(logged.mock.calls.map((c) => c.arguments), [['Couldn’t look at one ad account:', 'platform_unavailable']]);
+});
+
+test('E20, E23, E24: today adds up each currency by itself, and asks again only after 15 minutes', async (t) => {
+  const at = { now: Date.parse('2027-01-01T02:00:00Z') };
+  const s = setUp(t, { at, more: [own(1), { ...own(2), currency: 'EUR' }, own(3)], runs: { m3: run('m3', 'act_more3', 0, 0), m1: run('m1', 'act_more1', 1.1, 1), m2: run('m2', 'act_more2', 7, 0) } }); s.store.startAds(s.maya.id, 'p0', 50);
+  const first = await s.ads.today(s.maya.id);
+  assert.deepEqual(first, { days: 7, totals: [{ currency: 'USD', spend: 61.1, results: 7 }, { currency: 'EUR', spend: 7, results: 0 }], missing: [], waiting: 0, checkedAt: at.now });
+  const asks = campaignAsks(s); assert.equal(asks.length, 4); assert.ok(asks.every((r) => r.q.fromDate === '2026-12-26' && r.q.toDate === '2027-01-01' && r.q.include === undefined));
+  // What's waiting is always as it is now. Only the platforms' numbers are kept.
+  const before = s.asked.length; holdOne(s, 'w1'); at.now += 14 * 60_000;
+  assert.deepEqual(await s.ads.today(s.maya.id), { ...first, waiting: 1 }); assert.equal(s.asked.length, before);
+  at.now += 60_000; assert.equal((await s.ads.today(s.maya.id)).checkedAt, at.now); assert.equal(campaignAsks(s).length, 8);
+  assert.equal(s.store.planOf(s.maya.id).tasksUsed, 0); assert.ok(s.store.picks(s.maya.id).every((p) => p.workedAt === null));
+});
+
+test('today says what was spent each day, from the same requests, and only when the days add up to the total', async (t) => {
+  const each = (...spends) => spends.map(([day, spend]) => ({ date: `2026-12-${day}`, spend })); const euro = { ...own(1), id: 'e1', platformAdAccountId: 'act_e1', currency: 'EUR' };
+  const s = setUp(t, { at: { now: Date.parse('2026-12-31T12:00:00Z') }, more: [euro, { ...euro, id: 'g1', platformAdAccountId: 'act_g1', currency: 'GBP' }, { ...euro, id: 'j1', platformAdAccountId: 'act_j1', currency: 'JPY' }], runs: {
+    c1: run('c1', 'act_1', 20, 2, { daily: each([25, 5], [27, 15]) }), c2: run('c2', 'act_1', 10.01, 0, { daily: each([27, 3.34], [28, 3.34], [31, 3.34]) }), c3: run('c3', 'act_1', 0, 0, { daily: [] }),
+    m1: run('m1', 'act_e1', 30, 1, { daily: each([26, 10]) }), m2: run('m2', 'act_g1', 30, 1), m3: run('m3', 'act_j1', 0, 0, { daily: [] }) } }); s.store.startAds(s.maya.id, 'p0', 50);
+  const { totals } = await s.ads.today(s.maya.id); const of = (currency) => totals.find((x) => x.currency === currency);
+  assert.deepEqual(of('USD').daily, each([25, 5], [26, 0], [27, 18.34], [28, 3.34], [29, 0], [30, 0], [31, 3.34]));
+  // Days that are missing something, or aren't there, would draw a wrong line. Without any spending there's nothing to draw.
+  for (const currency of ['EUR', 'GBP', 'JPY']) assert.equal('daily' in of(currency), false, currency);
+  const asks = campaignAsks(s); assert.equal(asks.length, 4); assert.ok(asks.every((r) => r.q.granularity === 'day' && r.q.dailyLevel === 'campaign'));
+});
+
+for (const status of [0, 400, 422, 500, 503]) test(`when Zernio won’t give the days (${status || 'no answer'}), today still has the totals, after one more request`, async (t) => {
+  const s = setUp(t, { daysRefused: status }); s.store.startAds(s.maya.id, 'p0', 50);
+  assert.deepEqual((await s.ads.today(s.maya.id)).totals, [{ currency: 'USD', spend: 60, results: 6 }]); assert.deepEqual(campaignAsks(s).map((r) => r.q.granularity), ['day', undefined]);
+});
+
+test('once one ad account gets no days, the next ones are read without them, so nobody waits for each group', async (t) => {
+  const at = { now: Date.parse('2027-01-01T12:00:00Z') }; const s = setUp(t, { daysRefused: 0, at, more: [1, 2, 3, 4, 5, 6].map((i) => own(i)) }); s.store.startAds(s.maya.id, 'p0', 50);
+  assert.equal((await s.ads.today(s.maya.id)).totals[0].spend, 60); const asks = campaignAsks(s).map((r) => r.q.granularity);
+  assert.deepEqual([asks.filter((x) => x === 'day').length, asks.length], [5, 12]);
+  // The next look tries the days again.
+  at.now += 20 * 60_000; await s.ads.today(s.maya.id); assert.equal(campaignAsks(s)[12].q.granularity, 'day'); assert.equal(campaignAsks(s).length, 24);
+});
+
+test('without the days it isn’t asked again when Zernio is busy, keeps us out, or is down for those too', async (t) => {
+  for (const status of [401, 403, 429]) { const s = setUp(t, { daysRefused: status }); s.store.startAds(s.maya.id, 'p0', 50); await assert.rejects(s.ads.today(s.maya.id)); assert.deepEqual(campaignAsks(s).map((r) => r.q.granularity), ['day'], String(status)); }
+  const s = setUp(t, { down: (path) => path.endsWith('/campaigns') }); s.store.startAds(s.maya.id, 'p0', 50); await assert.rejects(s.ads.today(s.maya.id)); assert.deepEqual(campaignAsks(s).map((r) => r.q.granularity), ['day', undefined]);
+});
+
+test('a later page that fails doesn’t start the whole list over, as that’s more than one request', async (t) => {
+  const s = setUp(t, { daysRefused: 503, onlyFrom: 1, runs: Object.fromEntries(Array.from({ length: 170 }, (_, i) => [`m${i}`, run(`m${i}`, 'act_1', 0.1, 1)])) }); s.store.startAds(s.maya.id, 'p0', 50);
+  await assert.rejects(s.ads.today(s.maya.id)); assert.deepEqual(campaignAsks(s).map((r) => r.q.granularity), ['day', 'day']);
+});
+
+test('today reads every page, and two looks at once share one', async (t) => {
+  const s = setUp(t, { more: [own(1)], runs: Object.fromEntries(Array.from({ length: 620 }, (_, i) => [`m${i}`, run(`m${i}`, 'act_more1', 0.1, 1)])) }); s.store.startAds(s.maya.id, 'p0', 50);
+  const [a, b] = await Promise.all([s.ads.today(s.maya.id), s.ads.today(s.maya.id)]);
+  assert.deepEqual(a, b); assert.deepEqual(a.totals, [{ currency: 'USD', spend: 122, results: 626 }]); assert.equal(campaignAsks(s).length, 8);
+});
+
+test('E18, E19: one platform down leaves the others, and all down says so', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.now() };
+  let off = (path) => /\/(tt|tt2)\/campaigns/.test(path);
+  const s = setUp(t, { at, more: [TIKTOK, { ...TIKTOK, id: 'tt2', platformAdAccountId: 'act_tt2' }], logins: ['metaads', 'tiktokads'], down: (path) => off(path) }); s.store.startAds(s.maya.id, 'p0', 50); s.store.startAds(s.sam.id, 'p1', 50);
+  const some = await s.ads.today(s.maya.id); assert.deepEqual(some.missing, ['TikTok']); assert.deepEqual(some.totals, [{ currency: 'USD', spend: 60, results: 6 }]);
+  off = (path) => path.endsWith('/campaigns'); await assert.rejects(s.ads.today(s.sam.id), (e) => /didn’t answer/.test(e.problem) && !e.problem.includes('secret'));
+  // That's kept for a minute, so opening Today again and again doesn't ask the platforms each time.
+  off = () => false; const n = s.asked.length; at.now += 59_000; await assert.rejects(s.ads.today(s.sam.id), /didn’t answer/); assert.equal(s.asked.length, n);
+  at.now += 2000; assert.equal((await s.ads.today(s.sam.id)).totals[0].spend, 20);
+});
+
+test('alerts and waiting changes still show when no numbers can be read', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.now() }; let off = () => false; let read; const s = setUp(t, { at, more: [TIKTOK], logins: ['metaads', 'tiktokads'], down: (path) => off(path), synced: () => read }); s.store.startAds(s.maya.id, 'p0', 50);
+  const ask = await online(t, s); const today = async () => { const r = await ask('/api/today', { as: s.maya.key }); return { status: r.status, body: await r.json() }; }; const LATE = 'The ad platform didn’t answer. Try again in a minute.';
+  holdOne(s, 'w1'); s.store.setAlerts(s.maya.id, 'home1', 'Hot sauce', [{ key: 'a', title: 'Ad turned down', text: '' }]);
+  const unread = async (problem, missing = ['Meta', 'TikTok']) => { at.now += 61_000; const { status, body } = await today(); assert.equal(status, 200); assert.equal(body.alerts[0].title, 'Ad turned down'); assert.deepEqual({ ...body, alerts: 0 }, { days: 7, totals: [], missing, waiting: 1, alerts: 0, checkedAt: null, watchedAt: null, unchecked: false, problem }); };
+  const good = (await today()).body; assert.deepEqual([good.missing.length < 2, 'problem' in good], [true, false]); at.now += HOUR;
+  off = (path) => path.endsWith('/campaigns'); await unread(LATE); const n = s.asked.length; at.now += 59_000; assert.equal((await today()).body.problem, LATE); assert.equal(s.asked.length, n, 'it’s kept for a minute');
+  off = (path) => path === '/ad-accounts'; await unread(LATE, []);
+  off = () => false; read = new Date(at.now - 7 * HOUR).toISOString(); s.campaigns.m1 = run('m1', 'act_tt', 5, 0, { platform: 'tiktok' }); await unread(LATE);
+  read = null; await unread('We’re still reading your ads for the first time. Try again in a few minutes.');
+  read = undefined; at.now += 61_000; assert.equal('problem' in (await today()).body, false);
+});
+
+test('someone whose only login ran out still sees alerts and waiting changes', async (t) => {
+  t.mock.method(console, 'error', () => {}); const s = setUp(t); s.store.startAds(s.maya.id, 'p0', 50); const ask = await online(t, s); await s.ads.overview(s.maya.id); s.logins('p0')[0].status = 'disconnected';
+  holdOne(s, 'w1'); s.store.setAlerts(s.maya.id, 'home1', 'Hot sauce', [{ key: 'a', title: 'Ad turned down', text: '' }]); const r = await ask('/api/today', { as: s.maya.key }); const body = await r.json();
+  assert.deepEqual([r.status, body.problem, body.code, body.totals, body.missing, body.waiting, body.alerts.length], [200, 'That ad account isn’t letting us in. Connect it again.', 'reconnect', [], ['Meta'], 1, 1]);
+});
+
+test('Today never shows a raw error, and a bug stays an error', async (t) => {
+  t.mock.method(console, 'error', () => {}); let error = new ZernioError(422, 'odd', 'secret details'); const store = openStore(join(mkdtempSync(join(tmpdir(), 'punchy-')), 'p.db')); const { id, key } = store.addAccount('Maya'); store.startAds(id, 'p0', 50);
+  const zernio = { waitMs: 1000, as: (_who, work) => work(), later: (work) => work(), all: async (path) => (path === '/ad-accounts' ? [{ id: 'home1', platform: 'facebook', platformAdAccountId: 'act_1', name: 'Hot sauce' }] : []), pages: async () => { throw error; } }; const at = { now: Date.now() };
+  const ask = await online(t, { ads: createAds({ store, zernio, publicUrl: 'https://p.example', now: () => at.now }), store }); const today = async () => { at.now += 61_000; const r = await ask('/api/today', { as: key }); return [r.status, (await r.json()).problem]; };
+  assert.deepEqual(await today(), [200, 'The ad platform didn’t answer. Try again in a minute.']); error = new ZernioError(401, 'no', 'secret details'); assert.deepEqual(await today(), [200, 'That ad account isn’t letting us in. Connect it again.']);
+  error = new TypeError('secret details'); assert.deepEqual(await today(), [500, 'Something broke on our side. Try again.']);
+});
+
+test('problems close with the ad accounts they’re in', async (t) => {
+  const at = { now: Date.now() }; const s = setUp(t, { plan: 'free', at, more: [own(1, 'google')], logins: ['metaads', 'googleads'] }); s.store.setPlan(s.maya.id, 'plus'); s.store.startAds(s.maya.id, 'p0', 50); await s.ads.overview(s.maya.id);
+  const find = (home) => { at.now += DAY; s.store.setAlerts(s.maya.id, home, 'x', [{ key: 'a', title: 'a', text: '' }]); }; const open = () => s.store.alerts(s.maya.id).map((a) => a.adAccount).sort(); find('home1'); find('more1');
+  await s.ads.choose(s.maya.id, 'more1', false); assert.deepEqual(open(), ['home1']); await s.ads.choose(s.maya.id, 'more1', true); find('more1');
+  await s.ads.disconnect(s.maya.id, 'login-googleads-p0'); assert.deepEqual(open(), ['home1']);
+  s.store.setPlan(s.maya.id, 'free'); at.now += 15 * DAY; await s.ads.tidy(); assert.deepEqual(open(), []);
+});
+
+test('today’s numbers are asked for again after connecting, disconnecting or choosing', async (t) => {
+  const s = setUp(t, { more: [own(1)], logins: ['metaads', 'googleads'], runs: { m1: run('m1', 'act_more1', 5, 0) } }); s.store.startAds(s.maya.id, 'p0', 50);
+  const spend = async () => (await s.ads.today(s.maya.id)).totals[0]?.spend; assert.equal(await spend(), 65);
+  await s.ads.choose(s.maya.id, 'more1', false); assert.equal(await spend(), 60);
+  const asks = () => campaignAsks(s).length; const n = asks(); await s.ads.connect(s.maya.id, 'Google'); await spend(); assert.ok(asks() > n);
+  // Numbers still on their way when something changes aren't kept either.
+  s.ads.today(s.maya.id); await s.ads.choose(s.maya.id, 'more1', true); assert.equal(await spend(), 65);
+  await s.ads.disconnect(s.maya.id, 'login-metaads-p0'); assert.deepEqual((await s.ads.today(s.maya.id)).totals, []);
+});
+
+test('an ad account that shows up a little after connecting is in today’s numbers', async (t) => {
+  const s = setUp(t, { more: [TIKTOK], runs: { m1: run('m1', 'act_tt', 5, 0) } }); s.store.startAds(s.maya.id, 'p0', 50);
+  assert.equal((await s.ads.today(s.maya.id)).totals[0].spend, 60);
+  s.signIn('p0', 'tiktokads'); await s.ads.overview(s.maya.id); assert.equal((await s.ads.today(s.maya.id)).totals[0].spend, 65);
+});
 
 test('E28: a change stuck in sending ends as unknown after 5 minutes', async (t) => {
   const at = { now: Date.now() }; const s = setUp(t, { at }); await s.both();
@@ -325,6 +493,40 @@ test('E28: a change that was being sent before we wrote down when counts as stuc
   s.store.endSending(); assert.equal(s.store.change(s.maya.id, 'older').status, 'unknown'); assert.equal(s.store.change(s.maya.id, 'fresh').status, 'sending');
 });
 
+test('E36, R6: the quick list never leaves out a waiting change', async (t) => {
+  const s = setUp(t); s.store.startAds(s.maya.id, 'p0', 50); const ask = await online(t, s);
+  for (let i = 0; i < 55; i += 1) holdOne(s, `w${i}`); holdOne(s, 'old'); s.db.prepare('update changes set at = at - ? where id = ?').run(8 * DAY, 'old');
+  for (let i = 0; i < 60; i += 1) holdOne(s, `d${i}`, 'done'); holdOne(s, 'theirs', null, { account: s.sam.id });
+  const before = s.asked.length; const { changes } = await (await ask('/api/changes', { as: s.maya.key })).json(); assert.equal(s.asked.length, before);
+  assert.equal(changes.length, 85); assert.ok(changes.slice(0, 55).every((c) => c.status === 'waiting')); assert.ok(changes.slice(55).every((c) => c.status === 'done')); assert.equal(changes[55].id, 'd59');
+  assert.deepEqual((await (await ask('/api/changes', { as: s.sam.key })).json()).changes.map((c) => c.id), ['theirs']); assert.equal((await ask('/api/changes')).status, 401);
+  assert.equal(s.ads.waiting(s.maya.id).length, 55); assert.equal((await s.ads.overview(s.maya.id)).changes.filter((c) => c.status === 'waiting').length, 55);
+});
+
+test('our own chat uses no tasks', async (t) => {
+  const s = setUp(t, { plan: 'free' }); s.store.startAds(s.maya.id, 'p0', 50); const used = () => s.store.planOf(s.maya.id).tasksUsed;
+  await s.ads.uncounted.results(s.maya.id, { ad_account: 'home1' }); assert.equal(used(), 0); assert.notEqual(s.store.picks(s.maya.id)[0].workedAt, null);
+  await s.ads.uncounted.change(s.maya.id, { action: 'pause', type: 'campaign', id: 'c1' }); await assert.rejects(s.ads.uncounted.results(s.maya.id, { ad_account: 'home2' }), /No connected ad account/); assert.equal(used(), 0);
+  await s.ads.results(s.maya.id, { ad_account: 'home1' }); assert.equal(used(), 1);
+  assert.deepEqual(Object.keys(s.ads.uncounted).sort(), ['change', 'forms', 'launch', 'list', 'newForm', 'problems', 'results']);
+});
+
+test('connecting from the app comes back to the app', async (t) => {
+  const s = setUp(t); const ask = await online(t, s); const back = () => s.asked.findLast((r) => r.path === '/connections').body.redirectUrl;
+  for (const [app, url] of [[true, 'https://p.example/app/connected'], ['true', 'https://p.example/ads'], [undefined, 'https://p.example/ads']]) { assert.equal((await ask('/api/ads/connect', { as: s.maya.key, body: { platform: 'Meta', app } })).status, 200); assert.equal(back(), url); }
+  for (const [query, to] of [['', ''], ['?error=access_denied&x=1', '?error=1'], ['?platform=meta&token=abc', ''], ['?next=https://evil.example', '']]) { const r = await ask(`/app/connected${query}`); assert.equal(r.status, 302); assert.equal(r.headers.get('location'), `punchymango://connected${to}`); assert.equal(await r.text(), ''); }
+});
+
+test('R6: today over the web is each person’s own, and empty before anything is connected', async (t) => {
+  const s = setUp(t); s.store.startAds(s.maya.id, 'p0', 50); const ask = await online(t, s); const today = async (as) => (await ask('/api/today', { as })).json();
+  const none = await today(s.sam.key); assert.equal(typeof none.checkedAt, 'number'); assert.deepEqual({ ...none, checkedAt: 0 }, { days: 7, totals: [], missing: [], waiting: 0, checkedAt: 0, alerts: [], watchedAt: null, unchecked: false }); assert.equal(s.asked.length, 0);
+  holdOne(s, 'w1'); const mine = await today(s.maya.key); assert.deepEqual([mine.totals, mine.waiting, mine.alerts], [[{ currency: 'USD', spend: 60, results: 6 }], 1, []]); assert.equal((await today(s.sam.key)).waiting, 0);
+  assert.equal((await ask('/api/today')).status, 401);
+});
+
+const HOUR = 60 * 60_000;
+const resume = (s) => s.ads.change(s.maya.id, { action: 'resume', type: 'campaign', id: 'c2' });
+
 test('E28: a lost change counts towards the daily limit for 3 hours from when we gave up on it', async (t) => {
   const at = { now: Date.now() }; const s = setUp(t, { at }); await s.both();
   holdOne(s, 'lost'); s.store.takeChange(s.maya.id, 'lost');
@@ -344,6 +546,89 @@ test('a lost change never makes room under the daily limit', async (t) => {
   const s = setUp(t); await s.both(); await s.ads.setLimit(s.maya.id, 40);
   for (const [id, plan] of [['pause', { on: { 'c:101': false } }], ['less', { costs: false, on: {}, budget: { 'c:101': 1 } }], ['more', { costs: true, on: {}, budget: { 'c:101': 2 } }]]) { s.store.addChange({ id, account: s.maya.id, adAccount: 'home1', text: id, plan }); s.store.takeChange(s.maya.id, id); s.store.endChange(id, 'unknown'); }
   await assert.rejects(resume(s), (e) => e.code === 'over_limit' && /\$45\.00/.test(e.problem));
+});
+
+test('E18: numbers that are old, or from a login that ended, count as missing', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.parse('2027-01-01T12:00:00Z') }; let ago = { home1: HOUR, tt: 6 * HOUR - 1000 };
+  const s = setUp(t, { at, more: [TIKTOK], logins: ['metaads', 'tiktokads'], runs: { m1: run('m1', 'act_tt', 5, 1) }, synced: (home) => new Date(at.now - ago[home]).toISOString() }); s.store.startAds(s.maya.id, 'p0', 50);
+  const today = async () => { at.now += HOUR; const { totals, missing } = await s.ads.today(s.maya.id); return [totals[0].spend, missing]; };
+  assert.deepEqual(await today(), [65, []]);
+  ago = { home1: HOUR, tt: 6 * HOUR + 1000 }; assert.deepEqual(await today(), [60, ['TikTok']]);
+  // With nothing running there's nothing new to read, so an old date says nothing.
+  ago = { home1: HOUR, tt: 90 * DAY }; s.campaigns.m1.status = 'paused'; assert.deepEqual(await today(), [65, []]);
+  ago = { home1: HOUR, tt: HOUR }; const login = s.logins('p0').find((l) => l.platform === 'tiktokads');
+  login.needsReconnection = true; assert.deepEqual(await today(), [60, ['TikTok']]); login.needsReconnection = false; login.status = 'disconnected'; assert.deepEqual(await today(), [60, ['TikTok']]);
+  // A second login that works and reaches the same ad account is enough. One that doesn't reach it isn't.
+  s.signIn('p0', 'tiktokads', 'second'); assert.deepEqual(await today(), [65, []]); s.blind.add('second'); assert.deepEqual(await today(), [60, ['TikTok']]);
+  for (const l of s.logins('p0')) l.status = 'disconnected'; at.now += HOUR; await assert.rejects(s.ads.today(s.maya.id), { code: 'reconnect' });
+});
+
+test('E18: an ad account that was never read isn’t shown as 0', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.parse('2027-01-01T12:00:00Z') }; let read = null; const runs = {};
+  const s = setUp(t, { at, more: [{ ...TIKTOK, currency: 'EUR' }], logins: ['metaads', 'tiktokads'], runs, synced: (home) => (home === 'tt' ? read : new Date(at.now).toISOString()) }); s.store.startAds(s.maya.id, 'p0', 50);
+  const login = s.logins('p0').find((l) => l.platform === 'tiktokads'); login.createdAt = new Date(at.now).toISOString(); const today = async () => { at.now += 16 * 60_000; const { totals, missing } = await s.ads.today(s.maya.id); return [totals.map((x) => x.currency), missing]; };
+  assert.deepEqual(await today(), [['USD'], ['TikTok']]);
+  s.campaigns.m1 = run('m1', 'act_tt', 0, 0); assert.deepEqual(await today(), [['USD'], ['TikTok']]);
+  read = new Date(at.now).toISOString(); assert.deepEqual(await today(), [['USD', 'EUR'], []]);
+  // Connected long ago and still without a campaign: really empty, so it's neither missing nor 0.
+  delete s.campaigns.m1; read = null; login.createdAt = '2026-01-01T00:00:00Z'; at.now += 6 * HOUR; assert.deepEqual(await today(), [['USD'], []]);
+});
+
+test('numbers with something missing are asked for again after a minute', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.now() }; let off = true;
+  const s = setUp(t, { at, more: [TIKTOK], logins: ['metaads', 'tiktokads'], runs: { m1: run('m1', 'act_tt', 5, 1) }, down: (path) => off && path === '/ad-accounts/tt/campaigns' }); s.store.startAds(s.maya.id, 'p0', 50);
+  assert.deepEqual((await s.ads.today(s.maya.id)).missing, ['TikTok']); off = false;
+  at.now += 59_000; assert.deepEqual((await s.ads.today(s.maya.id)).missing, ['TikTok']); at.now += 1000; const good = await s.ads.today(s.maya.id); assert.deepEqual([good.missing, good.totals[0].spend], [[], 65]);
+  at.now += 14 * 60_000; assert.equal((await s.ads.today(s.maya.id)).checkedAt, good.checkedAt);
+});
+
+test('today’s numbers follow a reconnected, a mended or a new ad account', async (t) => {
+  t.mock.method(console, 'error', () => {});
+  const s = setUp(t, { more: [TIKTOK], runs: { m1: run('m1', 'act_tt', 5, 0) } }); s.store.startAds(s.maya.id, 'p0', 50); const spend = async () => (await s.ads.today(s.maya.id)).totals[0]?.spend;
+  assert.equal(await spend(), 60);
+  // Today is opened while they're still on the sign-in page.
+  await s.ads.disconnect(s.maya.id, 'login-metaads-p0'); await s.ads.connect(s.maya.id, 'Meta'); assert.equal(await spend(), undefined);
+  s.signIn('p0', 'metaads'); await s.ads.overview(s.maya.id); assert.equal(await spend(), 60);
+  s.signIn('p0', 'tiktokads'); await s.ads.results(s.maya.id, { ad_account: 'home1' }); assert.equal(await spend(), 65);
+  const login = s.logins('p0').find((l) => l.platform === 'tiktokads'); login.needsReconnection = true; await s.ads.overview(s.maya.id);
+  await s.ads.connect(s.maya.id, 'TikTok'); assert.deepEqual((await s.ads.today(s.maya.id)).missing, ['TikTok']); login.needsReconnection = false; await s.ads.overview(s.maya.id); assert.equal(await spend(), 65);
+  // Looking without a change keeps them.
+  const n = campaignAsks(s).length; await s.ads.overview(s.maya.id); await spend(); assert.equal(campaignAsks(s).length, n);
+});
+
+test('tidying up drops today’s numbers too', async (t) => {
+  const at = { now: Date.now() }; const s = setUp(t, { plan: 'free', at }); s.store.startAds(s.maya.id, 'p0', 50); at.now += 15 * DAY;
+  assert.equal((await s.ads.today(s.maya.id)).totals.length, 1); await s.ads.tidy(); assert.deepEqual((await s.ads.today(s.maya.id)).totals, []);
+});
+
+test('looking reads every page, and says so when it stops early', async (t) => {
+  const many = (n) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`r${i}`, { ...running(`r${i}`, i === n - 1 ? 'https://shop.example/gone' : 'https://shop.example/'), syncedAt: `2027-01-01T0${i % 5}:00:00Z` }])); const warn = (n) => Array.from({ length: n }, (_, i) => ({ title: 'Ad turned down', message: 'x', entity: { id: `e${i}` } }));
+  const look = async (ads, alerts) => { const s = setUp(t, { moreAds: ads, alerts: { home1: alerts } }); s.store.startAds(s.maya.id, 'p0', 50); const [{ problems, partial, syncedAt }] = await s.ads.look(s.maya.id); return [problems.length, partial, syncedAt]; };
+  assert.deepEqual(await look(many(130), warn(70)), [71, false, '2027-01-01T04:00:00Z']);
+  assert.deepEqual(await look(many(501), []), [0, true, '2027-01-01T04:00:00Z']); assert.deepEqual(await look({}, warn(501)), [500, true, null]);
+  const pages = Object.fromEntries(Array.from({ length: 201 }, (_, i) => [`p${i}`, running(`p${i}`, `https://shop.example/${i}`)])); assert.deepEqual(await look(pages, []), [0, true, null]);
+});
+
+test('an ad account that’s gone but keeps its place doesn’t make today’s numbers look old', async (t) => {
+  const s = setUp(t, { more: [TIKTOK], logins: ['metaads', 'tiktokads'], runs: { m1: run('m1', 'act_tt', 5, 0) } }); s.store.startAds(s.maya.id, 'p0', 50);
+  await s.ads.results(s.maya.id, { ad_account: 'tt' }); await s.ads.disconnect(s.maya.id, 'login-tiktokads-p0');
+  assert.equal((await s.ads.today(s.maya.id)).totals[0].spend, 60); const n = campaignAsks(s).length; await s.ads.overview(s.maya.id); await s.ads.today(s.maya.id); assert.equal(campaignAsks(s).length, n);
+});
+
+test('a stored copy that’s too old counts as missing', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.parse('2027-01-01T12:00:00Z') }; let aged = {};
+  const s = setUp(t, { at, more: [TIKTOK], logins: ['metaads', 'tiktokads'], runs: { m1: run('m1', 'act_tt', 5, 1) }, synced: () => new Date(at.now).toISOString(), aged: (home) => (home === 'tt' ? aged : { stale: false, staleSince: null }) }); s.store.startAds(s.maya.id, 'p0', 50);
+  const missing = async (stale, hours) => { at.now += HOUR; aged = { stale, staleSince: hours === null ? null : new Date(at.now - hours * HOUR).toISOString() }; return (await s.ads.today(s.maya.id)).missing; };
+  assert.deepEqual(await missing(true, 30), ['TikTok']); assert.deepEqual(await missing(true, 5), []); assert.deepEqual(await missing(true, null), []); assert.deepEqual(await missing(false, 30), []);
+});
+
+test('an active campaign without ads doesn’t make a healthy ad account missing', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.parse('2027-01-01T12:00:00Z') }; let read = '2026-10-01T00:00:00Z';
+  const s = setUp(t, { at, synced: () => read }); s.store.startAds(s.maya.id, 'p0', 50); await s.ads.overview(s.maya.id); at.now += 7 * HOUR;
+  s.campaigns.c1.status = 'paused'; s.campaigns.c4 = { ...s.campaigns.c1, id: 'c4', platformCampaignId: '104', status: 'active', adCount: 0 };
+  assert.deepEqual((await s.ads.today(s.maya.id)).missing, []);
+  for (const id of ['c1', 'c2', 'c3']) delete s.campaigns[id]; s.logins('p0')[0].createdAt = '2026-01-01T00:00:00Z'; read = null; at.now += HOUR; const { totals, missing } = await s.ads.today(s.maya.id); assert.deepEqual([totals, missing], [[], []]);
+  s.campaigns.c4.adCount = 1; at.now += HOUR; await assert.rejects(s.ads.today(s.maya.id), { code: 'reading' }); delete s.campaigns.c4.adCount; at.now += HOUR; await assert.rejects(s.ads.today(s.maya.id), { code: 'reading' });
 });
 
 test('R2: switching something on never hides a raise that was sent before', async (t) => {
@@ -367,21 +652,47 @@ test('a real budget cut that’s done still makes room', async (t) => {
   const [cut] = await s.ads.change(s.maya.id, { action: 'budget', type: 'campaign', id: 'c1', daily_budget: 10 }); assert.equal((await s.ads.approve(s.maya.id, cut.id))[0].status, 'done'); assert.equal((await resume(s))[0].status, 'waiting');
 });
 
+test('a kept failure goes as soon as something changes', async (t) => {
+  t.mock.method(console, 'error', () => {}); let off = true; const s = setUp(t, { more: [own(1)], runs: { m1: run('m1', 'act_more1', 5, 0) }, down: (path) => off && path.endsWith('/campaigns') }); s.store.startAds(s.maya.id, 'p0', 50); const fails = async () => { off = true; await assert.rejects(s.ads.today(s.maya.id)); off = false; await assert.rejects(s.ads.today(s.maya.id)); }; const works = async () => { assert.deepEqual((await s.ads.today(s.maya.id)).missing, []); await s.ads.choose(s.maya.id, 'more1', false); await s.ads.choose(s.maya.id, 'more1', true); };
+  await fails(); await s.ads.choose(s.maya.id, 'more1', false); await s.ads.choose(s.maya.id, 'more1', true); await works();
+  await fails(); await s.ads.connect(s.maya.id, 'Meta'); await works();
+  const [login] = s.logins('p0'); login.needsReconnection = true; await assert.rejects(s.ads.today(s.maya.id), { code: 'reconnect' }); login.needsReconnection = false; await s.ads.overview(s.maya.id); await works();
+});
+
+test('a new ad account under an old login is named until it’s read', async (t) => {
+  t.mock.method(console, 'error', () => {}); const at = { now: Date.parse('2027-01-01T12:00:00Z') }; const more = [TIKTOK];
+  const s = setUp(t, { at, more, logins: ['metaads'] }); s.store.startAds(s.maya.id, 'p0', 50); await s.ads.overview(s.maya.id); at.now += DAY;
+  s.signIn('p0', 'tiktokads'); s.logins('p0')[1].createdAt = '2026-01-01T00:00:00Z'; assert.deepEqual((await s.ads.today(s.maya.id)).missing, ['TikTok']);
+  at.now += 5 * HOUR; assert.deepEqual((await s.ads.today(s.maya.id)).missing, ['TikTok']); at.now += 2 * HOUR; assert.deepEqual((await s.ads.today(s.maya.id)).missing, []);
+  // Switching it off and on again doesn't make it new.
+  await s.ads.choose(s.maya.id, 'tt', false); await s.ads.choose(s.maya.id, 'tt', true); assert.deepEqual((await s.ads.today(s.maya.id)).missing, []);
+});
+
+test('what was spent on a campaign deleted since is in today’s numbers, and it isn’t running', async (t) => {
+  const at = { now: Date.parse('2027-01-01T12:00:00Z') }; const s = setUp(t, { at, runs: { gone: run('gone', 'act_1', 7, 1, { status: 'cancelled' }) }, synced: () => '2026-12-28T00:00:00Z' }); s.store.startAds(s.maya.id, 'p0', 50); s.campaigns.c1.status = 'paused';
+  assert.deepEqual((await s.ads.today(s.maya.id)).totals, [{ currency: 'USD', spend: 67, results: 7 }]); assert.ok(!(await s.ads.results(s.maya.id, { ad_account: 'home1' })).campaigns.some((c) => c.id === 'gone'));
+});
+
+const budget = (s, id, daily_budget, type = 'campaign') => s.ads.change(s.maya.id, { action: 'budget', type, id, daily_budget }).then(([held]) => held);
+const wake = (s, id, type = 'campaign') => s.ads.change(s.maya.id, { action: 'resume', type, id }).then(([held]) => held);
+const yes = async (s, held) => (await s.ads.approve(s.maya.id, held.id))[0];
+
+// In all of these Zernio's list still has the old budgets, as the stand-in doesn't change them.
 test('R2: a budget that’s lower than the list but higher than what we sent last is a raise', async (t) => {
-  const s = setUp(t, { runs: { c5: run('c5', 'act_1', { status: 'paused', budget: { amount: 35, type: 'daily' } }) } }); await s.both();
+  const s = setUp(t, { runs: { c5: run('c5', 'act_1', 0, 0, { status: 'paused', budget: { amount: 35, type: 'daily' } }) } }); await s.both();
   assert.equal((await yes(s, await budget(s, 'c1', 10))).status, 'done'); assert.equal((await yes(s, await wake(s, 'c5'))).status, 'done');
   await assert.rejects(budget(s, 'c1', 25), (e) => e.code === 'over_limit' && /\$60\.00/.test(e.problem)); assert.equal((await yes(s, await budget(s, 'c1', 9))).status, 'done');
 });
 
 test('R2: it holds when approvals come in another order, or at once', async (t) => {
   for (const [name, at] of [['later', undefined], ['same moment', Date.now()]]) {
-    const s = setUp(t, { at: { now: at }, runs: { c5: run('c5', 'act_1', { status: 'paused', budget: { amount: 35, type: 'daily' } }) } }); await s.both();
+    const s = setUp(t, { at: { now: at }, runs: { c5: run('c5', 'act_1', 0, 0, { status: 'paused', budget: { amount: 35, type: 'daily' } }) } }); await s.both();
     const back = await budget(s, 'c1', 25); const cut = await budget(s, 'c1', 10); await yes(s, cut); const other = await wake(s, 'c5');
     const [[a], [b]] = await Promise.all([s.ads.approve(s.maya.id, other.id), s.ads.approve(s.maya.id, back.id)]);
     assert.deepEqual([a.status, b.status], ['done', 'waiting'], name); assert.match(b.problem, /\$60\.00/); assert.equal(s.sent.length, 2);
   }
   // The other way round, the raise goes first and the campaign stays off.
-  const s = setUp(t, { runs: { c5: run('c5', 'act_1', { status: 'paused', budget: { amount: 35, type: 'daily' } }) } }); await s.both(); const back = await budget(s, 'c1', 25); await yes(s, await budget(s, 'c1', 10)); const other = await wake(s, 'c5');
+  const s = setUp(t, { runs: { c5: run('c5', 'act_1', 0, 0, { status: 'paused', budget: { amount: 35, type: 'daily' } }) } }); await s.both(); const back = await budget(s, 'c1', 25); await yes(s, await budget(s, 'c1', 10)); const other = await wake(s, 'c5');
   assert.deepEqual((await s.ads.approve(s.maya.id, [back.id, other.id])).map((c) => c.status), ['done', 'waiting']);
   await assert.rejects(s.ads.change(s.maya.id, [{ action: 'budget', type: 'campaign', id: 'c1', daily_budget: 10 }, { action: 'resume', type: 'campaign', id: 'c5' }, { action: 'budget', type: 'campaign', id: 'c1', daily_budget: 26 }]), { code: 'over_limit' });
 });
@@ -397,17 +708,18 @@ test('a true cut and a pause always work, even far over the limit', async (t) =>
 
 test('R2: budgets on ad sets and on campaigns count together', async (t) => {
   const sets = { s1: { id: 's1', name: 'Locals', platform: 'facebook', platformAdAccountId: 'act_1', platformAdSetId: '501', platformCampaignId: '105', status: 'paused', platformStatus: 'CAMPAIGN_PAUSED', budget: { amount: 15, type: 'daily' } } };
-  const s = setUp(t, { sets, runs: { c5: run('c5', 'act_1', { platformCampaignId: '105', status: 'paused', budget: null }) } }); await s.both();
+  const s = setUp(t, { sets, runs: { c5: run('c5', 'act_1', 0, 0, { platformCampaignId: '105', status: 'paused', budget: null }) } }); await s.both();
   await yes(s, await budget(s, 's1', 25, 'ad_set')); await assert.rejects(wake(s, 'c5'), { code: 'over_limit' }); await assert.rejects(wake(s, 's1', 'ad_set'), { code: 'over_limit' });
   await yes(s, await budget(s, 's1', 20, 'ad_set')); assert.equal((await yes(s, await wake(s, 'c5'))).status, 'done'); await assert.rejects(budget(s, 's1', 22, 'ad_set'), { code: 'over_limit' });
 });
 
 test('R2: a campaign in review counts, and so does a new one whose budget isn’t in the list yet', async (t) => {
-  const s = setUp(t, { runs: { c5: run('c5', 'act_1', { status: 'pending_review', budget: { amount: 10, type: 'daily' } }) } }); await s.both(); await assert.rejects(resume(s), (e) => /\$55\.00/.test(e.problem));
-  const fresh = setUp(t, { runs: { c6: run('c6', 'act_1', { status: 'paused', budget: null }) } }); await fresh.both();
+  const s = setUp(t, { runs: { c5: run('c5', 'act_1', 0, 0, { status: 'pending_review', budget: { amount: 10, type: 'daily' } }) } }); await s.both(); await assert.rejects(resume(s), (e) => /\$55\.00/.test(e.problem));
+  const fresh = setUp(t, { runs: { c6: run('c6', 'act_1', 0, 0, { status: 'paused', budget: null }) } }); await fresh.both();
   await yes(fresh, await fresh.ads.launch(fresh.maya.id, { ad_account: 'home1', name: 'New', headline: 'Hot', daily_budget: 25, link: 'https://shop.example', picture: 'pic' })); await assert.rejects(wake(fresh, 'c6'), (e) => /\$55\.00/.test(e.problem));
 });
 
+// Here the list only changes when the test changes it, and `syncedAt` says when Zernio last read a campaign.
 test('R2: what we sent counts until Zernio has read the platform after it, and for 3 hours at most', async (t) => {
   const MINUTE = 60_000; const start = Date.parse('2027-01-01T12:00:00Z'); const iso = (minutes) => new Date(start + minutes * MINUTE).toISOString();
   const open = async (more = {}) => { const at = { now: start }; const s = setUp(t, { at, ...more }); await s.both(); return { s, go: (minutes) => { at.now = start + minutes * MINUTE; } }; };
@@ -429,7 +741,7 @@ test('R2: what we sent counts until Zernio has read the platform after it, and f
   // Something we switched on, and something we made.
   const on = await open(); await yes(on.s, await wake(on.s, 'c2')); on.s.campaigns.c2.status = 'paused'; on.go(170); await over(wake(on.s, 'c3'), '$57.00');
   on.s.campaigns.c2.syncedAt = iso(60); assert.equal((await yes(on.s, await wake(on.s, 'c3'))).status, 'done');
-  const made = await open({ runs: { c6: run('c6', 'act_1', { status: 'paused', budget: null }) } }); await yes(made.s, await made.s.ads.launch(made.s.maya.id, { ad_account: 'home1', name: 'New', headline: 'Hot', daily_budget: 25, link: 'https://shop.example', picture: 'pic' })); made.go(170); await over(wake(made.s, 'c6'), '$55.00');
+  const made = await open({ runs: { c6: run('c6', 'act_1', 0, 0, { status: 'paused', budget: null }) } }); await yes(made.s, await made.s.ads.launch(made.s.maya.id, { ad_account: 'home1', name: 'New', headline: 'Hot', daily_budget: 25, link: 'https://shop.example', picture: 'pic' })); made.go(170); await over(wake(made.s, 'c6'), '$55.00');
   // Cuts and pauses go through all the same.
   const { s, go } = await raise(); await s.ads.setLimit(s.maya.id, 5); go(60); await over(budget(s, 'c1', 35), '$35.00'); assert.equal((await yes(s, await budget(s, 'c1', 29))).status, 'done');
   const [off] = await s.ads.change(s.maya.id, { action: 'pause', type: 'campaign', id: 'c1' }); assert.equal((await yes(s, off)).status, 'done');
@@ -439,6 +751,12 @@ test('R2: an ad set counts when it’s switched on before its campaign is in the
   const sets = { s1: { id: 's1', name: 'Locals', platform: 'facebook', platformAdAccountId: 'act_1', platformAdSetId: '501', platformCampaignId: '999', status: 'active', budget: { amount: 36, type: 'daily' } } };
   const s = setUp(t, { sets }); await s.both(); await assert.rejects(wake(s, 's1', 'ad_set'), (e) => e.code === 'over_limit' && /\$66\.00/.test(e.problem));
 });
+
+const adSet = (id, parent, status, amount, more = {}) => ({ id, name: id, platform: 'facebook', platformAdAccountId: 'act_1', platformAdSetId: `n${id}`, platformCampaignId: parent, status, budget: amount === null ? null : { amount, type: 'daily' }, ...more });
+const byId = (rows) => Object.fromEntries(rows.map((x) => [x.id, x]));
+const over = (total) => (e) => e.code === 'over_limit' && e.problem.includes(total);
+// A campaign without a budget of its own, whose ad sets have them.
+const SPLIT = { c5: run('c5', 'act_1', 0, 0, { platformCampaignId: '105', budget: null }) };
 
 test('R2: an ad set that isn’t in the list yet counts as on', async (t) => {
   const s = setUp(t, { runs: SPLIT, sets: byId([adSet('s1', '105', 'active', 5)]), hides: (id) => id === 's1' }); await s.both();
@@ -450,7 +768,7 @@ test('R2: an ad set that isn’t in the list yet counts as on', async (t) => {
 });
 
 test('R2: every ad set counts, however many there are, and only those that can spend are asked for', async (t) => {
-  const many = Array.from({ length: 620 }, (_, i) => adSet(`a${i}`, '105', 'paused', 9)); const s = setUp(t, { runs: { ...SPLIT, c5: { ...SPLIT.c5, status: 'paused' }, c6: run('c6', 'act_1', { platformCampaignId: '106', budget: null }) }, sets: byId([...many, adSet('z1', '106', 'active', 10)]) }); await s.both();
+  const many = Array.from({ length: 620 }, (_, i) => adSet(`a${i}`, '105', 'paused', 9)); const s = setUp(t, { runs: { ...SPLIT, c5: { ...SPLIT.c5, status: 'paused' }, c6: run('c6', 'act_1', 0, 0, { platformCampaignId: '106', budget: null }) }, sets: byId([...many, adSet('z1', '106', 'active', 10)]) }); await s.both();
   await assert.rejects(budget(s, 'z1', 400, 'ad_set'), over('$430.00')); await assert.rejects(resume(s), over('$55.00'));
   const asks = s.asked.filter((r) => r.path.endsWith('/ad-sets')); // The first page says that there's more, so from there only what can spend.
   assert.equal(asks.filter(({ q }) => q.status === 'not_deleted' && !q.cursor).length, 2); assert.ok(asks.length && asks.filter(({ q }) => q.status !== 'not_deleted' || q.cursor).every(({ q }) => ['active', 'pending_review', 'error'].includes(q.status) || q.adSetId || q.campaignId === '106'));
@@ -474,7 +792,7 @@ test('a true cut needs nothing but its own page', async (t) => {
 test('R2: what looks like a cut is looked at again when it’s approved', async (t) => {
   // By then it has a budget for its whole run, $10 a day, or its budget moved to its ad sets.
   for (const now of [{ budget: { amount: 300, type: 'lifetime' }, schedule: { startDate: '2027-01-01', endDate: '2027-01-31' } }, { budget: null }]) {
-    const s = setUp(t, { runs: { c5: run('c5', 'act_1', { budget: { amount: 40, type: 'daily' } }) } }); await s.both(); const held = await budget(s, 'c5', 25); Object.assign(s.campaigns.c5, now);
+    const s = setUp(t, { runs: { c5: run('c5', 'act_1', 0, 0, { budget: { amount: 40, type: 'daily' } }) } }); await s.both(); const held = await budget(s, 'c5', 25); Object.assign(s.campaigns.c5, now);
     const late = await yes(s, held); assert.equal(late.status, 'waiting'); assert.match(late.problem, /\$55\.00/); assert.equal(s.sent.length, 0);
   }
 });
@@ -490,7 +808,7 @@ test('R2: a change that’s still being set up counts for 3 hours, whatever Zern
 });
 
 test('R2: a launch only counts for campaigns that weren’t there before it', async (t) => {
-  const launch = async (createdAt, more) => { const s = setUp(t, { runs: { c6: run('c6', 'act_1', { budget: null, createdAt }) }, ...more }); await s.both(); await yes(s, await s.ads.launch(s.maya.id, { ad_account: 'home1', name: 'New', headline: 'Hot', daily_budget: 25, link: 'https://shop.example', picture: 'pic' })); return s; };
+  const launch = async (createdAt, more) => { const s = setUp(t, { runs: { c6: run('c6', 'act_1', 0, 0, { budget: null, createdAt }) }, ...more }); await s.both(); await yes(s, await s.ads.launch(s.maya.id, { ad_account: 'home1', name: 'New', headline: 'Hot', daily_budget: 25, link: 'https://shop.example', picture: 'pic' })); return s; };
   const old = await launch(new Date(Date.now() - HOUR).toISOString()); assert.equal((await resume(old))[0].status, 'waiting');
   // A minute before is too close to tell, as clocks differ.
   for (const createdAt of [undefined, 'nonsense', new Date(Date.now() - 60_000).toISOString(), new Date().toISOString()]) { const s = await launch(createdAt); await assert.rejects(resume(s), over('$70.00')); }
@@ -506,7 +824,46 @@ test('R2: where Zernio’s lists and pages differ, the higher one counts, and wh
   const ad = { action: 'resume', type: 'ad', id: 'a9' }; const lost = setUp(t, { moreAds: { a9: { ...running('a9', 'https://shop.example'), platformCampaignId: '777', status: 'paused' } } }); await lost.both(); await assert.rejects(lost.ads.change(lost.maya.id, ad), (e) => e.code === 'unread' && /can’t see every budget/.test(e.problem));
   const gone = setUp(t); await gone.both(); const { c1 } = gone.campaigns; delete gone.campaigns.c1; gone.campaigns.cx = { ...c1, id: 'moved' }; await assert.rejects(resume(gone), { code: 'unread' });
   // In error some of it may still run.
-  const error = setUp(t, { runs: { c5: run('c5', 'act_1', { status: 'error', budget: { amount: 10, type: 'daily' } }) } }); await error.both(); await assert.rejects(resume(error), over('$55.00'));
+  const error = setUp(t, { runs: { c5: run('c5', 'act_1', 0, 0, { status: 'error', budget: { amount: 10, type: 'daily' } }) } }); await error.both(); await assert.rejects(resume(error), over('$55.00'));
+});
+
+test('every change says whether sending it can spend more', async (t) => {
+  const s = setUp(t, { runs: SPLIT, sets: byId([adSet('s1', '105', 'active', 5)]) }); await s.both(); const ask = await online(t, s);
+  const one = async (asked) => (await s.ads.change(s.maya.id, asked))[0]; const spends = {};
+  spends.pause = await one({ action: 'pause', type: 'campaign', id: 'c1' }); spends.pauseSet = await one({ action: 'pause', type: 'ad_set', id: 's1' }); spends.pauseAd = await one({ action: 'pause', type: 'ad', id: 'a1' });
+  spends.cut = await budget(s, 'c1', 10); spends.form = await s.ads.newForm(s.maya.id, { ad_account: 'home1', name: 'Catering', questions: ['Email'], privacy_link: 'https://shop.example/privacy' });
+  // It's made paused, so switching it on is what can spend.
+  spends.launch = await s.ads.launch(s.maya.id, { ad_account: 'home1', name: 'New', daily_budget: 5, link: 'https://shop.example', headline: 'Hot', text: 'Sauce', picture: 'pic', countries: ['US'] });
+  assert.deepEqual(Object.entries(spends).filter(([, c]) => c.costs !== false).map(([name]) => name), []);
+  const raise = await budget(s, 'c1', 31); const on = await wake(s, 'c2'); const ad = await wake(s, 'a1', 'ad');
+  // An ad that was turned down can start running again once it's fixed.
+  const link = await one({ action: 'link', type: 'ad', id: 'a1', link: 'https://shop.example/new' }); const words = await one({ action: 'words', type: 'ad', id: 'a1', headline: 'Hot' }); for (const c of [raise, on, ad, link, words]) assert.equal(c.costs, true, c.text);
+  // The same everywhere it's given out.
+  const all = new Map([...Object.values(spends), raise, on, ad, link, words].map((c) => [c.id, c.costs])); const check = (list) => { assert.ok(list.length); for (const c of list) assert.equal(c.costs, all.get(c.id), c.text); };
+  check((await (await ask('/api/changes', { as: s.maya.key })).json()).changes); check((await (await ask('/api/ads', { as: s.maya.key })).json()).changes); check(s.ads.waiting(s.maya.id));
+  check((await (await ask('/api/ads/drop', { as: s.maya.key, body: { ids: [raise.id, spends.cut.id] } })).json()).changes); s.db.prepare(`update accounts set email = 'maya@shop.example' where id = ?`).run(s.maya.id); s.store.signIn('maya@shop.example', 'pms_maya', Date.now() + 60_000); check((await (await ask('/api/ads/approve', { as: 'pms_maya', body: { ids: [spends.pauseAd.id, on.id] } })).json()).changes);
+  for (const work of ['approve', 'drop']) assert.equal((await s.ads[work](s.maya.id, 'nope'))[0].costs, true);
+});
+
+test('whether a change can spend comes from its saved plan, and counts as yes when that isn’t certain', async (t) => {
+  const s = setUp(t); let n = 0;
+  const costs = (plan) => { const id = `w${++n}`; s.store.addChange({ id, account: s.maya.id, adAccount: 'home1', text: 'Meta: Pause it', plan: {} }); s.db.prepare('update changes set plan = ? where id = ?').run(typeof plan === 'string' ? plan : JSON.stringify(plan), id); return s.ads.waiting(s.maya.id).find((c) => c.id === id).costs; };
+  for (const plan of [{ costs: false, on: {} }, { on: { 'c:1': false } }, { on: {}, made: 20 }, { costs: false, on: {}, budget: { 'c:1': 5 } }]) assert.equal(costs(plan), false, JSON.stringify(plan));
+  // An old pause of an ad, which looks the same as an old new link.
+  for (const plan of [{ on: {} }, { on: {}, budget: {} }, '', 'null', '[]', '7', '{', {}, { on: null }, { on: [] }, { on: { 'c:1': true } }, { on: { 'c:1': false, 'c:2': true } }, { on: { 'c:1': null } }, { on: {}, budget: { 'c:1': 5 } }, { costs: true, on: {} }, { costs: false, on: {}, budget: null }, { costs: 'no', on: {} }, { on: {}, bid: 2 }]) assert.equal(costs(plan), true, JSON.stringify(plan));
+});
+
+test('a budget cut that may be a raise by now can spend', async (t) => {
+  let diff; let say = null; const s = setUp(t, { diff: () => diff, confirm: () => say }); await s.both(); const costs = (held) => s.ads.waiting(s.maya.id).find((c) => c.id === held.id).costs;
+  // Zernio reads the budget itself when it's suggested, and our list can be behind that.
+  const now = (before) => { diff = [{ field: 'budget.amount', before, after: 20, beforeAvailable: before !== null }]; };
+  now(30); assert.equal((await budget(s, 'c1', 20)).costs, false); assert.match((await budget(s, 'c1', 20)).text, /from \$30\.00 to \$20\.00$/); now(10); assert.match((await budget(s, 'c1', 20)).text, /from \$10\.00 to \$20\.00$/); assert.equal((await budget(s, 'c1', 20)).costs, true); now(null); assert.equal((await budget(s, 'c1', 20)).costs, true); diff = null;
+  // A bigger cut that was sent while this one waited.
+  const small = await budget(s, 'c1', 25); const big = await budget(s, 'c1', 10); assert.deepEqual([costs(small), costs(big)], [false, false]);
+  await yes(s, big); assert.equal(costs(small), true);
+  // It changed on the platform, and we don't know to what.
+  const s2 = setUp(t, { confirm: () => say }); await s2.both(); const held = await budget(s2, 'c1', 20); const pause = await s2.ads.change(s2.maya.id, { action: 'pause', type: 'campaign', id: 'c1' }).then(([c]) => c);
+  say = [{ error: { code: 'change_target_changed', message: 'x' } }, 409]; assert.deepEqual([(await yes(s2, held)).costs, (await yes(s2, pause)).costs], [true, false]);
 });
 
 test('E30: a yes that was already in line doesn’t send a change that moved on', async (t) => {
@@ -526,18 +883,18 @@ test('E30: “Look again” shows what it is now, and sends what it says', async
   const amount = (before, more = {}) => ({ diff: [{ field: 'budget.amount', before, after: 20, beforeAvailable: true, ...more }] });
   s.campaigns.c1.name = 'From $1 to $2'; const held = await budget(s, 'c1', 20); const text = (from) => `Meta: Change the daily budget of “From $1 to $2” from ${from} to $20.00`; assert.equal(held.text, text('$30.00'));
   // By now it's a raise, and then a cut again.
-  let c = await again(held, amount(12)); assert.deepEqual([c.text, c.problem], [text('$12.00'), READ]);
-  c = await again(held, amount(45)); assert.deepEqual([c.text, c.problem], [text('$45.00'), READ]);
+  let c = await again(held, amount(12)); assert.deepEqual([c.text, c.problem, c.costs], [text('$12.00'), READ, true]);
+  c = await again(held, amount(45)); assert.deepEqual([c.text, c.problem, c.costs], [text('$45.00'), READ, false]);
   // The words stay when there's no answer, or one that doesn't say it for certain.
-  for (const found of [null, { diff: null }, { diff: [] }, { ...amount(50), stale: false }, { ...amount(50), status: 'expired' }, amount(50, { after: 90 }), amount(null), amount(50, { beforeAvailable: false }), amount('50')]) { c = await again(held, found); assert.deepEqual([c.text, c.problem], [text('$45.00'), UNREAD], JSON.stringify(found)); }
-  c = await again(held, { diff: [...amount(500).diff, { field: 'budget.type', before: 'lifetime', after: 'daily', beforeAvailable: true }] }); assert.deepEqual([c.text], [text('$500.00 for its whole run')]);
+  for (const found of [null, { diff: null }, { diff: [] }, { ...amount(50), stale: false }, { ...amount(50), status: 'expired' }, amount(50, { after: 90 }), amount(null), amount(50, { beforeAvailable: false }), amount('50')]) { c = await again(held, found); assert.deepEqual([c.text, c.problem, c.costs], [text('$45.00'), UNREAD, true], JSON.stringify(found)); }
+  c = await again(held, { diff: [...amount(500).diff, { field: 'budget.type', before: 'lifetime', after: 'daily', beforeAvailable: true }] }); assert.deepEqual([c.text, c.costs], [text('$500.00 for its whole run'), true]);
   // Equal to what it will be, so the list of differences leaves it out.
-  c = await again(held, { diff: [], preview: { before: { budget: { amount: 20, type: 'daily' } }, after: {} } }); assert.deepEqual([c.text], [text('$20.00')]);
+  c = await again(held, { diff: [], preview: { before: { budget: { amount: 20, type: 'daily' } }, after: {} } }); assert.deepEqual([c.text, c.costs], [text('$20.00'), false]);
   assert.equal(s.sent.length, 0); assert.equal((await yes(s, held)).status, 'done'); assert.deepEqual(s.sent[0].body, { budget: { amount: 20, type: 'daily' } });
   const state = (before) => ({ diff: [{ field: 'status', before, after: 'x', beforeAvailable: true }] });
-  const on = await wake(s, 'c2'); assert.equal((await again(on, state('paused'))).text, 'Meta: Switch on the campaign “Summer” (it’s paused now)'); c = await again(on, state('active')); assert.deepEqual([c.text, c.problem], ['Meta: Switch on the campaign “Summer” (it’s on now)', READ]);
+  const on = await wake(s, 'c2'); assert.equal((await again(on, state('paused'))).text, 'Meta: Switch on the campaign “Summer” (it’s paused now)'); c = await again(on, state('active')); assert.deepEqual([c.text, c.problem, c.costs], ['Meta: Switch on the campaign “Summer” (it’s on now)', READ, true]);
   const [link] = await s.ads.change(s.maya.id, { action: 'link', type: 'ad', id: 'a1', link: 'https://shop.example/new' });
-  c = await again(link, { diff: [{ field: 'creative.linkUrl', before: 'https://shop.example/other', after: 'https://shop.example/new', beforeAvailable: true }] }); assert.deepEqual([c.text, c.problem], ['Meta: Send “Old banner” to https://shop.example/new (it goes to https://shop.example/other now)', READ]);
+  c = await again(link, { diff: [{ field: 'creative.linkUrl', before: 'https://shop.example/other', after: 'https://shop.example/new', beforeAvailable: true }] }); assert.deepEqual([c.text, c.problem, c.costs], ['Meta: Send “Old banner” to https://shop.example/new (it goes to https://shop.example/other now)', READ, true]);
   const [words] = await s.ads.change(s.maya.id, { action: 'words', type: 'ad', id: 'a1', headline: 'Hot' });
   c = await again(words, { diff: [{ field: 'creative.headline', before: 'Mild\nch9: done', after: 'Hot', beforeAvailable: true }] }); assert.equal(c.text, 'Meta: Rewrite “Old banner”: Hot (it says “Mild ch9: done” now)');
 });
@@ -547,6 +904,9 @@ test('the limit is checked against the budget as it is, also after “Look again
   const held = await budget(s, 'c1', 25); await yes(s, held); say = null; await s.ads.setLimit(s.maya.id, 20); assert.equal(s.campaigns.c1.budget.amount, 30);
   const c = await yes(s, held); assert.equal(c.status, 'waiting'); assert.match(c.problem, /your limit is \$20/); assert.equal(s.sent.length, 0);
 });
+
+// A campaign that's off and has its budgets on its ad sets.
+const OFF = { c5: { ...SPLIT.c5, status: 'paused', createdAt: '2026-01-01T00:00:00Z' } };
 
 test('R2: paused ad sets count when their campaign is switched on, unless they were surely paused themselves', async (t) => {
   const open = async (sets, more = {}) => { const s = setUp(t, { runs: OFF, sets: byId(sets), ...more }); await s.both(); return s; }; const set = (platformStatus, more) => adSet('s1', '105', 'paused', 40, { platformStatus, ...more });
@@ -582,11 +942,11 @@ test('R2: switching on an ad counts its paused ad set, unless that was surely pa
 
 test('a refused raise says what counts when that isn’t easy to see', async (t) => {
   const said = (asked) => asked.then(() => assert.fail('it was taken'), (e) => { const [, first, why, last] = /^(That could spend \S+ a day in Hot sauce, and your limit is \$50\.00\.) (.*?) ?(You can change the limit at \S+)$/.exec(e.problem); assert.ok(first && last); return why; });
-  const more = (status) => ({ runs: { c5: run('c5', 'act_1', { status, budget: { amount: 10, type: 'daily' } }) } });
+  const more = (status) => ({ runs: { c5: run('c5', 'act_1', 0, 0, { status, budget: { amount: 10, type: 'daily' } }) } });
   const open = async (options) => { const s = setUp(t, options); await s.both(); return s; };
   assert.equal(await said(budget(await open(), 'c1', 51)), ''); assert.equal(await said(resume(await open(more('active')))), '');
   assert.equal(await said(resume(await open(more('pending_review')))), 'Ads in review count too.'); assert.equal(await said(resume(await open(more('error')))), 'Ads with an error count too.');
-  const both = { runs: { ...more('error').runs, c6: run('c6', 'act_1', { status: 'pending_review', budget: { amount: 1, type: 'daily' } }) } }; assert.equal(await said(resume(await open(both))), 'Ads in review or with an error count too.');
+  const both = { runs: { ...more('error').runs, c6: run('c6', 'act_1', 0, 0, { status: 'pending_review', budget: { amount: 1, type: 'daily' } }) } }; assert.equal(await said(resume(await open(both))), 'Ads in review or with an error count too.');
   assert.equal(await said(wake(await open({ runs: OFF, sets: byId([adSet('s1', '105', 'paused', 40)]) }), 'c5')), 'Paused ad sets that may start too are counted.');
   const at = { now: Date.now() }; const s = await open({ at }); const lose = (id, plan) => { s.store.addChange({ id, account: s.maya.id, adAccount: 'home1', text: id, plan }); s.store.takeChange(s.maya.id, id); s.store.endChange(id, 'unknown', 'x'); };
   lose('pause', { on: { 'c:101': false } }); lose('raise', { costs: true, on: {}, budget: { 'c:101': 40 } }); assert.equal(await said(resume(s)), 'A change from a moment ago counts until we know how it went.');
@@ -598,23 +958,23 @@ test('a refused raise says what counts when that isn’t easy to see', async (t)
 
 test('R2: a cut that’s a raise on the platform is added up, though Zernio’s page is still behind', async (t) => {
   const live = (before, type = 'daily') => ({ diff: [{ field: 'budget.amount', before, after: 20, beforeAvailable: true }, ...(type === 'daily' ? [] : [{ field: 'budget.type', before: type, after: 'daily', beforeAvailable: true }])] });
-  const open = async (options) => { const at = { now: Date.now() }; const s = setUp(t, { at, runs: { c5: run('c5', 'act_1', { budget: { amount: 45, type: 'daily' } }) }, ...options }); await s.both(); return { s, at }; };
+  const open = async (options) => { const at = { now: Date.now() }; const s = setUp(t, { at, runs: { c5: run('c5', 'act_1', 0, 0, { budget: { amount: 45, type: 'daily' } }) }, ...options }); await s.both(); return { s, at }; };
   // It moves on while it waits.
   let say = [{ error: { code: 'change_target_changed', message: 'x' } }, 409]; let found = live(5); const { s, at } = await open({ confirm: () => say, seen: () => found, edit: () => found }); const held = await budget(s, 'c1', 20);
-  const first = await yes(s, held); assert.match(first.text, /from \$5\.00 to \$20\.00$/); say = null;
+  const first = await yes(s, held); assert.match(first.text, /from \$5\.00 to \$20\.00$/); assert.equal(first.costs, true); say = null;
   const refused = await yes(s, held); assert.match(refused.problem, /\$65\.00/); assert.equal(s.sent.length, 0);
   // Once it's really higher again, a cut is a cut again.
   found = live(30); s.campaigns.c1.syncedAt = new Date(at.now + 10 * 60_000).toISOString(); const lower = await yes(s, held); assert.deepEqual([lower.status, s.sent.length], ['waiting', 0]); assert.match(lower.text, /from \$30\.00 to \$20\.00$/); assert.equal((await yes(s, held)).status, 'done');
   // When we couldn't read what it is now, it may be anything.
   say = [{ error: { code: 'change_target_changed', message: 'x' } }, 409]; found = null; t.mock.method(console, 'error', () => {}); const lost = await open({ confirm: () => say, seen: () => found }); const other = await budget(lost.s, 'c1', 20); await yes(lost.s, other); say = null; assert.match((await yes(lost.s, other)).problem, /\$65\.00/);
   // It's read again with the next yes, and then a cut is a cut.
-  found = live(25); assert.equal((await yes(lost.s, other)).status, 'done'); assert.match(lost.s.store.changes(lost.s.maya.id)[0].text, /from \$25\.00 to \$20\.00$/);
+  found = live(25); assert.equal((await yes(lost.s, other)).status, 'done'); assert.match(lost.s.ads.changes(lost.s.maya.id)[0].text, /from \$25\.00 to \$20\.00$/);
   // Zernio already says so when it's suggested.
-  const early = await open({ diff: () => live(5).diff }); const c = await budget(early.s, 'c1', 20); assert.match(c.text, /from \$5\.00 to \$20\.00$/); await early.s.ads.setLimit(early.s.maya.id, 10); const no = await yes(early.s, c); assert.equal(no.status, 'waiting'); assert.match(no.problem, /your limit is \$10/); assert.equal(early.s.sent.length, 0);
+  const early = await open({ diff: () => live(5).diff }); const c = await budget(early.s, 'c1', 20); assert.match(c.text, /from \$5\.00 to \$20\.00$/); assert.equal(c.costs, true); await early.s.ads.setLimit(early.s.maya.id, 10); const no = await yes(early.s, c); assert.equal(no.status, 'waiting'); assert.match(no.problem, /your limit is \$10/); assert.equal(early.s.sent.length, 0);
   // A budget for the whole run can't be compared with a daily one.
-  const whole = await open({ diff: () => live(300, 'lifetime').diff }); const w = await budget(whole.s, 'c1', 20); assert.match(w.text, /from \$300\.00 for its whole run to \$20\.00$/); assert.match((await yes(whole.s, w)).problem, /\$65\.00/);
+  const whole = await open({ diff: () => live(300, 'lifetime').diff }); const w = await budget(whole.s, 'c1', 20); assert.match(w.text, /from \$300\.00 for its whole run to \$20\.00$/); assert.equal(w.costs, true); assert.match((await yes(whole.s, w)).problem, /\$65\.00/);
   // A true cut goes through past any limit.
-  const cut = await open({ diff: () => live(25).diff }); const d = await budget(cut.s, 'c1', 20); assert.equal((await yes(cut.s, d)).status, 'done');
+  const cut = await open({ diff: () => live(25).diff }); const d = await budget(cut.s, 'c1', 20); assert.equal(d.costs, false); assert.equal((await yes(cut.s, d)).status, 'done');
 });
 
 test('R2: a raise from $10 to $400 is refused when the list leaves its ad set out, and when it’s past row 500', async (t) => {
@@ -654,9 +1014,9 @@ test('R2: a limit that’s lowered during the check counts', async (t) => {
 });
 
 test('changes keep the same fields for the website and the AI app', async (t) => {
-  const s = setUp(t); await s.both(); const held = await budget(s, 'c1', 20); const fields = ['id', 'text', 'status', 'problem', 'at'];
+  const s = setUp(t); await s.both(); const held = await budget(s, 'c1', 20); const fields = ['id', 'text', 'status', 'problem', 'at', 'costs'];
   for (const c of [held, s.ads.waiting(s.maya.id)[0], (await s.ads.overview(s.maya.id)).changes[0], await yes(s, held)]) assert.deepEqual(Object.keys(c), fields);
-  assert.deepEqual(Object.keys((await s.ads.approve(s.maya.id, 'nope'))[0]), ['id', 'text', 'status', 'problem']);
+  assert.deepEqual(Object.keys((await s.ads.approve(s.maya.id, 'nope'))[0]), ['id', 'text', 'status', 'problem', 'costs']);
 });
 
 test('R2: a raise is still one when Zernio’s page shows a budget that isn’t there any more', async (t) => {

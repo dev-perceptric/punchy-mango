@@ -49,3 +49,28 @@ test('the version before still works on the database after the update, and the u
   assert.equal(db.prepare(OLD.since).all(me, 'home1', at.now - 15 * MINUTE).length, 3);
   store = old.open(); t.after(() => store.close()); assert.equal(columns(db).length, BEFORE.length + 2); assert.equal(store.change(me, 'later').status, 'waiting'); assert.ok(store.sentSince(me, 'home1', at.now - HOUR).some((c) => c.sure && c.plan.budget?.['c:1'] === 12));
 });
+
+// The tables the website's version has, which the app's version adds to. Going back means its queries on a database the app opened.
+const WEBSITE = {
+  accounts: ['id', 'name', 'key_hash', 'cents', 'created_at', 'plan', 'plan_from', 'plan_until', 'extra', 'plan_cents', 'month', 'tasks', 'seen_at', 'email', 'month_credit', 'paid_until', 'customer', 'sub', 'checkout', 'yearly', 'leaving', 'later'],
+  creations: ['id', 'account', 'kind', 'model', 'status', 'cents', 'usd', 'refunded', 'job', 'file', 'mime', 'problem', 'created_at', 'plan_cents'],
+  ads: ['account', 'profile', 'daily_limit', 'asleep'], changes: [...BEFORE, 'sent_at', 'open'], picks: ['account', 'ad_account', 'used', 'worked_at', 'at'],
+};
+
+test('a database of the website’s version gets every column of the app once, and the website still works on it afterwards', (t) => {
+  const file = join(mkdtempSync(join(tmpdir(), 'punchy-')), 'p.db'); const at = { now: Date.now() }; const open = () => openStore(file, { now: () => at.now }); let store = open(); const { id: me } = store.addAccount('Maya'); store.startAds(me, 'p0', 50); store.pick(me, 'home1', true);
+  store.addChange({ id: 'sent', account: me, adAccount: 'home1', text: 'Meta: sent', plan: { on: {}, budget: { 'c:1': 9 } } }); store.takeChange(me, 'sent'); store.endChange('sent', 'done'); store.close();
+  const db = new DatabaseSync(file); t.after(() => db.close()); const names = (table) => db.prepare(`pragma table_info(${table})`).all().map((c) => c.name); const all = Object.fromEntries(Object.keys(WEBSITE).map((table) => [table, names(table)]));
+  // Take away what only the app has, so it's as the website leaves it.
+  for (const { name } of db.prepare(`select name from sqlite_master where type = 'trigger'`).all()) db.exec(`drop trigger ${name}`);
+  for (const { name, sql } of db.prepare(`select name, sql from sqlite_master where type = 'index' and sql is not null`).all()) if (/deletion|found_at|deleting|biller|creations_by_key/.test(sql)) db.exec(`drop index ${name}`);
+  for (const [table, own] of Object.entries(WEBSITE)) for (const name of all[table]) if (!own.includes(name)) db.exec(`alter table ${table} drop column ${name}`);
+  for (const [table, own] of Object.entries(WEBSITE)) assert.deepEqual(names(table).sort(), [...own].sort(), table);
+  const rows = (table, own) => db.prepare(`select ${own.join(', ')} from ${table}`).all().map((r) => ({ ...r })); const before = Object.entries(WEBSITE).map(([table, own]) => rows(table, own));
+  for (const pass of ['update', 'again']) { store = open(); store.close(); for (const table of Object.keys(WEBSITE)) { assert.deepEqual(names(table).sort(), [...all[table]].sort(), `${pass}: ${table}`); assert.equal(new Set(names(table)).size, names(table).length); } }
+  assert.deepEqual(Object.entries(WEBSITE).map(([table, own]) => rows(table, own)), before);
+  // The website's own queries again, then the app.
+  db.prepare(OLD.add).run('later', me, 'home1', 'Meta: later', '{"on":{},"budget":{"c:1":12}}', at.now); assert.equal(db.prepare(`update changes set status = 'sending', sent_at = max(?, coalesce((select max(sent_at) from changes where account = ?), 0) + 1) where id = ? and account = ? and status = 'waiting'`).run(at.now, me, 'later', me).changes, 1);
+  db.prepare(`update changes set status = ?, problem = ?, open = ?, at = case ? when 'waiting' then at else ? end where id = ?`).run('done', null, 0, 'done', at.now, 'later'); db.prepare('insert or ignore into ads (account, profile, daily_limit) values (?, ?, ?)').run(me, 'p0', 50);
+  store = open(); t.after(() => store.close()); assert.deepEqual(store.sentSince(me, 'home1', at.now - HOUR).map((c) => [c.sure, c.plan.budget['c:1']]), [[true, 9], [true, 12]]); assert.equal(store.adsOf(me).dailyLimit, 50); assert.equal(store.changes(me).length, 2);
+});

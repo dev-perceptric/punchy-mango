@@ -2,6 +2,7 @@
 import { createHash, randomBytes, randomInt } from 'node:crypto';
 import { readJson } from './links.mjs';
 import { addressOf } from './mail.mjs';
+import { SUSPENDED } from './store.mjs';
 
 const MINUTE_MS = 60_000; const HOUR_MS = 60 * MINUTE_MS; const DAY_MS = 24 * HOUR_MS;
 const CODE_MS = 10 * MINUTE_MS;
@@ -9,25 +10,29 @@ const CODE_MS = 10 * MINUTE_MS;
 const PLACE_HOUR = 40; const PLACE_DAY = 60; const ALL_DAY = 5000; const NEARLY = 4000;
 const MOST_TRIES = 5;
 const SESSION_MS = 60 * DAY_MS;
+const APP_MS = 365 * DAY_MS;
 const GRANT_MS = MINUTE_MS;
 const ACCESS_MS = HOUR_MS;
 const REFRESH_MS = 90 * DAY_MS;
 const TWICE_MS = MINUTE_MS;
 
 const no = (problem, code = 'bad', status = 400) => Object.assign(new Error(problem), { problem, code, status });
+const pause = (ms) => new Promise((done) => { setTimeout(done, ms); });
 const word = (bytes = 32) => randomBytes(bytes).toString('base64url');
 
 // Counts how often something happened lately, in memory. A restart forgets, which is fine for slowing people down. Without `adds` it only
-// looks. When it's full, what ran out makes room. If nothing did, new keys are refused for now, so the ones it has keep their limits.
+// looks. What ran out goes with `tidyCounters`, or earlier to make room when it's full. If nothing did, new keys are refused for now, so the ones it has keep their limits.
 const MOST_KEYS = 50_000;
 const SWEEP_MS = 1000;
+const sweeps = new Set();
 export const createCounter = (now = Date.now) => {
   const seen = new Map(); let swept = -Infinity;
   // Going through all of them takes a moment, so not for every request.
-  const sweep = (at) => { if (at < swept + SWEEP_MS) return; swept = at; for (const [key, { until }] of seen) if (until <= at) seen.delete(key); };
+  const sweep = (at) => { swept = at; const had = seen.size; for (const [key, { until }] of seen) if (until <= at) seen.delete(key); return had - seen.size; };
+  sweeps.add(() => sweep(now()));
   return (key, most, ms, adds = true) => {
     const at = now(); const held = seen.get(key);
-    if (!held && seen.size >= MOST_KEYS) { sweep(at); if (seen.size >= MOST_KEYS) return false; }
+    if (!held && seen.size >= MOST_KEYS) { if (at >= swept + SWEEP_MS) sweep(at); if (seen.size >= MOST_KEYS) return false; }
     const times = held?.times.filter((t) => t > at - ms) ?? [];
     if (times.length >= most) return false;
     if (adds) seen.set(key, { times: [...times, at], until: at + ms });
@@ -35,10 +40,15 @@ export const createCounter = (now = Date.now) => {
   };
 };
 
-const letter = (code) => ({
-  subject: `${code} is your Punchy Mango code`,
-  text: `Your code is ${code}\n\nType it on the page where you signed in. It works for 10 minutes.\n\nDidn't ask for this? You can ignore it. Nobody gets in without the code.`,
-  html: `<div style="background:#fffefb;padding:32px 20px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:#130f0c"><div style="max-width:440px;margin:0 auto"><p style="font-size:20px;font-weight:700;margin:0 0 24px">Punchy Mango</p><p style="font-size:16px;margin:0 0 12px">Your code is</p><p style="background:#fff0b8;border-radius:14px;padding:18px 20px;font-size:34px;font-weight:700;letter-spacing:6px;margin:0 0 20px">${code}</p><p style="font-size:16px;line-height:1.5;margin:0 0 12px">Type it on the page where you signed in. It works for 10 minutes.</p><p style="font-size:14px;line-height:1.5;color:#6b6253;margin:0">Didn’t ask for this? You can ignore it. Nobody gets in without the code.</p></div></div>`,
+// Every counter forgets what no longer counts, such as the address of someone who asked for a code. Answers how many went.
+export const tidyCounters = () => [...sweeps].reduce((gone, sweep) => gone + sweep(), 0);
+
+const SIGN_IN = { subject: 'is your Punchy Mango code', about: 'Your code is', how: 'Type it on the page where you signed in. It works for 10 minutes.', not: 'Didn’t ask for this? You can ignore it. Nobody gets in without the code.' };
+const DELETE = { subject: 'is your code to delete your Punchy Mango account', about: 'Your code to delete your account is', how: 'Type it where you asked to delete your account. It works for 10 minutes, and deleting can’t be undone.', not: 'Didn’t ask for this? Don’t share the code. Someone may be signed in as you, so use “Sign out everywhere” on your account page.' };
+const letter = (code, { subject, about, how, not }) => ({
+  subject: `${code} ${subject}`,
+  text: `${about} ${code}\n\n${how}\n\n${not.replaceAll('’', "'")}`,
+  html: `<div style="background:#fffefb;padding:32px 20px;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:#130f0c"><div style="max-width:440px;margin:0 auto"><p style="font-size:20px;font-weight:700;margin:0 0 24px">Punchy Mango</p><p style="font-size:16px;margin:0 0 12px">${about}</p><p style="background:#fff0b8;border-radius:14px;padding:18px 20px;font-size:34px;font-weight:700;letter-spacing:6px;margin:0 0 20px">${code}</p><p style="font-size:16px;line-height:1.5;margin:0 0 12px">${how}</p><p style="font-size:14px;line-height:1.5;color:#6b6253;margin:0">${not}</p></div></div>`,
 });
 
 // Where an app may send people back to: a secure page, their own computer, or the app itself through its own kind of link.
@@ -63,7 +73,20 @@ const appFrom = (id, about) => {
   return { id, name: nameOf(about.client_name) ?? 'An AI app', returns };
 };
 
-export const createEntry = ({ store, publicUrl, mail = null, read = readJson, now = Date.now }) => {
+// Apple's reviewer can't read our email, so one address gets in with one fixed code. This reads that from the settings, and answers null
+// unless both are set. What goes wrong never names the address or the code, as it ends up in the log.
+export const reviewOf = ({ email, code }) => {
+  if (code && !/^[0-9]{6}$/.test(code)) throw new Error('REVIEW_CODE has to be 6 digits, such as the ones our emails bring.');
+  // Few different digits, or a row such as 345678 or 987654.
+  const steps = new Set([...(code ?? '')].slice(1).map((digit, i) => (digit - code[i] + 10) % 10));
+  if (code && (new Set(code).size < 4 || steps.size === 1)) throw new Error('REVIEW_CODE is too easy to guess. Pick 6 random digits.');
+  if (!email || !code) return null;
+  if (!addressOf(email)) throw new Error('REVIEW_EMAIL has to be one email address.');
+  return { email: addressOf(email), code };
+};
+
+// `review` is what `reviewOf` gives.
+export const createEntry = ({ store, publicUrl, mail = null, read = readJson, now = Date.now, review = null, wait = pause }) => {
   // Apps sign up without an email, so they're counted apart and can't take the room of the codes.
   const count = createCounter(now); const countApps = createCounter(now);
   const resource = `${publicUrl}/mcp`;
@@ -95,6 +118,34 @@ export const createEntry = ({ store, publicUrl, mail = null, read = readJson, no
     store.addPass({ pass: refresh, kind: 'refresh', account, app, appName, connection, until: now() + REFRESH_MS });
     return { access_token: access, token_type: 'Bearer', expires_in: ACCESS_MS / 1000, refresh_token: refresh };
   };
+  // How long the last emails took to send. The reviewer's address gets none, so its answer waits as long as one of those. Otherwise a
+  // quick answer would show which address it is.
+  const took = [];
+  const asLong = () => wait(took.length ? took[randomInt(took.length)] : randomInt(300, 800));
+  // Sends a code, with the same limits for every kind. `who` is whose limits count, and `keep` saves the code. A `fixed` one isn't sent.
+  // Someone `known` is signed in and only writes to themselves, so a busy place doesn't keep them waiting for a day.
+  const mailCode = async ({ email, who, from, words, keep, fixed = null, known = false }) => {
+    // All limits are looked at first, and only a code that's sent counts. So asking in vain fills nothing up.
+    const limits = [[`email:${who}`, 6, HOUR_MS], [`from:${from}`, PLACE_HOUR, HOUR_MS], ['all', ALL_DAY, DAY_MS]]; const today = [`day:${from}`, PLACE_DAY, DAY_MS];
+    if (!count(`soon:${who}`, 1, 25_000, false)) throw no('We just sent one. Give it a moment, then check your spam folder too.', 'slow', 429);
+    if (!limits.every((limit) => count(...limit, false))) throw no('That’s a lot of codes. Try again in an hour.', 'often', 429);
+    if (!known && !count(...today, false)) throw no('That’s a lot of codes from your network today. Try again tomorrow, or from another network.', 'often', 429);
+    for (const limit of [[`soon:${who}`, 1, 25_000], ...limits, ...(known ? [] : [today])]) count(...limit);
+    if (!count('all', NEARLY, DAY_MS, false) && count('told', 1, DAY_MS)) console.error(`${NEARLY} of ${ALL_DAY} codes for one day are used. After that nobody gets one for a while.`);
+    const code = fixed ?? String(randomInt(1_000_000)).padStart(6, '0');
+    keep(code, now() + CODE_MS);
+    if (fixed) return asLong();
+    const began = now();
+    try { await mail({ to: email, ...letter(code, words) }); took.push(now() - began); if (took.length > 20) took.shift(); } catch (error) { console.error('A code wasn’t sent:', error.message); if (error.blocked) throw no('Emails to that address came back before, so we can’t send one. Use another address, or write to support@punchymango.com.', 'blocked', 422); throw no('We couldn’t send the email. Try again in a minute.', 'mail', 502); }
+  };
+  const isReview = (email) => email === review?.email;
+  // What the store keeps and compares for a sign-in code. For the reviewer the setting is part of it, so a code that was asked for stops
+  // working as soon as the settings change or go.
+  const signInCode = (email, code) => (isReview(email) ? `${review.code}:${code}` : code);
+  // Says which settings opened an account, without the code itself.
+  const reviewMark = () => createHash('sha256').update(`${review.email}:${review.code}`).digest('hex');
+  const digits = (code) => code.replace(/\D/g, '');
+  const badCode = () => no('That code isn’t right, or it’s too old. Ask for a new one if it keeps happening.');
   const wrong = (error, about) => ({ status: 400, body: { error, error_description: about } });
 
   return {
@@ -103,25 +154,35 @@ export const createEntry = ({ store, publicUrl, mail = null, read = readJson, no
       if (!mail) throw no('Sign-up isn’t open yet. Come back soon.', 'closed', 503);
       const email = addressOf(value);
       if (!email) throw no('That doesn’t look like an email address.');
-      // All limits are looked at first, and only a code that's sent counts. So asking in vain fills nothing up.
-      const limits = [[`email:${email}`, 6, HOUR_MS], [`from:${from}`, PLACE_HOUR, HOUR_MS], ['all', ALL_DAY, DAY_MS]]; const today = [`day:${from}`, PLACE_DAY, DAY_MS];
-      if (!count(`soon:${email}`, 1, 25_000, false)) throw no('We just sent one. Give it a moment, then check your spam folder too.', 'slow', 429);
-      if (!limits.every((limit) => count(...limit, false))) throw no('That’s a lot of codes. Try again in an hour.', 'slow', 429);
-      if (!count(...today, false)) throw no('That’s a lot of codes from your network today. Try again tomorrow, or from another network.', 'slow', 429);
-      for (const limit of [[`soon:${email}`, 1, 25_000], ...limits, today]) count(...limit);
-      if (!count('all', NEARLY, DAY_MS, false) && count('told', 1, DAY_MS)) console.error(`${NEARLY} of ${ALL_DAY} codes for one day are used. After that nobody gets one for a while.`);
-      const code = String(randomInt(1_000_000)).padStart(6, '0');
-      store.setCode(email, code, now() + CODE_MS);
-      try { await mail({ to: email, ...letter(code) }); } catch (error) { console.error('A code wasn’t sent:', error.message); if (error.blocked) throw no('Emails to that address came back before, so we can’t send one. Use another address, or write to support@punchymango.com.', 'blocked', 422); throw no('We couldn’t send the email. Try again in a minute.', 'mail', 502); }
+      await mailCode({ email, who: email, from, words: SIGN_IN, fixed: isReview(email) ? review.code : null, keep: (code, until) => store.setCode(email, signInCode(email, code), until) });
       return { email };
     },
-    // Answers the word that keeps this browser signed in.
-    checkCode(value, code) {
+    // Answers the word that keeps this browser signed in, or the pass that keeps the iPhone app signed in.
+    checkCode(value, code, { app = false } = {}) {
       const email = addressOf(value);
-      if (!email || typeof code !== 'string' || !store.useCode(email, code.replace(/\D/g, ''), MOST_TRIES)) throw no('That code isn’t right, or it’s too old. Ask for a new one if it keeps happening.');
-      const session = word(); store.signIn(email, session, now() + SESSION_MS);
-      return { session, seconds: SESSION_MS / 1000 };
+      if (!email || typeof code !== 'string' || !store.useCode(email, signInCode(email, digits(code)), MOST_TRIES)) throw badCode();
+      // The start tells the two apart, so a website session never begins like an app's pass.
+      const session = app ? `pms_${word()}` : word().replace(/^pms_/, 'pms-'); const ms = app ? APP_MS : SESSION_MS;
+      const account = store.signIn(email, session, now() + ms); if (!account && store.accountWith(email)?.suspendedAt && !store.accountWith(email).isDeleting) throw no(SUSPENDED, 'suspended', 403);
+      if (!account) throw no('This account is being deleted. When that’s done, you can start a new one with the same email.', 'deleting', 409);
+      if (isReview(email)) store.setSetting('review', `${account} ${reviewMark()}`);
+      return { account, session, seconds: ms / 1000 };
     },
+    // For each start. Once the reviewer's settings are changed or gone, whoever got in with the fixed code is signed out, and so are the
+    // AI apps they connected. Otherwise a pass would go on working for a year.
+    endOldReview() {
+      const [account, mark] = (store.setting('review') || '').split(' ');
+      if (!account || (review && mark === reviewMark())) return;
+      store.signOutAll(account); store.endPasses(account);
+      store.setSetting('review', '');
+    },
+    // The code for deleting an account goes to its own email, and only works for that.
+    async sendDeleteCode(account, from) {
+      const { email } = store.billingOf(account);
+      if (!mail || !email) throw no('We can’t email you a code. Write to support@punchymango.com and we’ll delete your account.', 'closed', 503);
+      await mailCode({ email, who: `delete:${account}`, from, words: DELETE, known: true, keep: (code, until) => store.setDeleteCode(account, code, until) });
+    },
+    checkDeleteCode(account, code) { if (typeof code !== 'string' || !store.useDeleteCode(account, digits(code), MOST_TRIES)) throw badCode(); },
 
     about: {
       resource: { resource, authorization_servers: [publicUrl], bearer_methods_supported: ['header'], resource_name: 'Punchy Mango' },

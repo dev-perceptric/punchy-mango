@@ -12,9 +12,9 @@ const refused = (scope, after) => answer({ error: { code: 'rate_limited', messag
 const isList = (method, path) => method === 'GET' && !/^\/(campaigns|ad-sets|ads|jobs)\/[^/]+$|^\/ads\/changes\//.test(path);
 
 // A stand-in for Zernio that counts. Every customer has one ad account with five running campaigns of $1, two of them with the budget
-// on an ad set, and a paused one. `say` can answer instead. `perMinute` is what's left of the minute, and `refill` puts some back.
+// on an ad set, and a paused one. `say` can answer instead. `left` is what's left of the minute, and with a `limit` every answer says so.
 const setUp = (t, { say = () => null, customers = 1, slow = 3, options = { waitMs: 3000 } } = {}) => {
-  const seen = { asked: [], most: 0, lists: 0, left: Infinity, sent: [] }; const held = new Map();
+  const seen = { asked: [], most: 0, lists: 0, left: Infinity, limit: 0, sent: [], gone: [] }; const held = new Map();
   const at = (home) => ({ platform: 'facebook', platformAdAccountId: `act_${home}` });
   const campaigns = (home) => [0, 1, 2, 3, 4, 5].map((i) => ({ ...at(home), id: `c${home}x${i}`, name: `C${i}`, platformCampaignId: `k${home}x${i}`, status: i === 5 ? 'paused' : 'active', budget: i === 3 || i === 4 ? null : { amount: 1, type: 'daily' } }));
   const sets = (home) => [3, 4].map((i) => ({ ...at(home), id: `s${home}x${i}`, name: `S${i}`, platformAdSetId: `a${home}x${i}`, platformCampaignId: `k${home}x${i}`, status: 'active', budget: { amount: 1, type: 'daily' } }));
@@ -23,9 +23,12 @@ const setUp = (t, { say = () => null, customers = 1, slow = 3, options = { waitM
     seen.asked.push({ method, path, q, key: headers['Idempotency-Key'] }); const said = say({ method, path, q, seen }); if (said) return said;
     if (list && seen.lists >= 20) return refused('in_flight', 1); if (seen.left <= 0) return refused('minute', 1); seen.left -= 1;
     if (list) { seen.lists += 1; seen.most = Math.max(seen.most, seen.lists); } await pause(slow); if (list) seen.lists -= 1;
-    const rows = (all) => answer({ data: all.filter((x) => (!q.status || q.status === 'not_deleted' || x.status === q.status) && (!q.campaignId || q.campaignId.split(',').includes(x.platformCampaignId)) && (!q.adSetId || q.adSetId.split(',').includes(x.platformAdSetId))), pagination: { nextCursor: null } });
+    const told = seen.limit ? { 'RateLimit-Limit': String(seen.limit), 'RateLimit-Remaining': String(seen.left), 'RateLimit-Reset': String(Math.ceil((Date.now() + 200) / 1000)) } : {};
+    const rows = (all) => answer({ data: all.filter((x) => (!q.status || q.status === 'not_deleted' || x.status === q.status) && (!q.campaignId || q.campaignId.split(',').includes(x.platformCampaignId)) && (!q.adSetId || q.adSetId.split(',').includes(x.platformAdSetId))), pagination: { nextCursor: null } }, 200, told);
     const [, kind, id, what] = path.split('/');
-    if (path === '/ad-accounts') return answer({ data: [{ id: `h${q.profileId}`, ...at(q.profileId), name: 'Shop', currency: 'USD' }], pagination: {} });
+    if (path === '/ad-accounts') return answer({ data: [{ id: `h${q.profileId}`, ...at(q.profileId), name: 'Shop', currency: 'USD' }], pagination: {} }, 200, told);
+    if (method === 'DELETE') { seen.gone.push(path); return answer({ id: 'job', status: 'succeeded' }); } if (path === '/accounts') return answer({ data: seen.gone.includes(`/accounts/l${q.profileId}`) || q.status ? [] : [{ id: `l${q.profileId}`, platform: 'metaads', status: 'connected', profileId: q.profileId }], pagination: {} }, 200, told);
+    if (path === '/profiles') return answer({ data: seen.gone.includes(`/profiles/p${q.externalId}`) ? [] : [{ id: `p${q.externalId}`, externalId: q.externalId, isDefault: false }] }, 200, told); if (['alerts', 'ads'].includes(what)) return answer({ data: [], pagination: {} }, 200, told);
     if (what === 'campaigns') return rows(campaigns(id.slice(1))); if (what === 'ad-sets') return rows(sets(id.slice(1)));
     if (path.endsWith('/confirm')) { seen.sent.push(what); return answer({ status: 'confirmed', job: null }); }
     if (q.stage) { const key = `ch${held.size}`; held.set(key, path); return answer({ id: key, status: 'staged' }, 202); }
@@ -111,4 +114,96 @@ test('a slow job is asked about less and less, and a busy moment doesn’t lose 
     return method === 'PATCH' ? answer({ id: 'ch0' }, 202) : answer({ id: 'c1', name: 'C', platform: 'facebook', platformAdAccountId: 'act_0', platformCampaignId: 'k1', status: 'active', budget: { amount: 9, type: 'daily' } });
   }); const ads = createAds({ store, zernio, publicUrl: 'https://p.example', pollMs: 1, jobMs: 2000, fileFor: async () => null }); const error = console.error; console.error = () => {};
   try { const [held] = await ads.change(id, { action: 'pause', type: 'campaign', id: 'c1' }); const [c] = await ads.approve(id, held.id); assert.deepEqual([c.status, c.problem, asked.length], ['done', null, 9]); } finally { console.error = error; store.close(); }
+});
+
+// The checks of everyone's ads and the yes of one person go through the same line.
+test('checks in the background never hold up a yes, however many there are', async (t) => {
+  const s = setUp(t, { customers: 21, slow: 20 }); const held = await s.budget(0, 5); s.seen.most = 0; let over = 0; const checks = Promise.all(s.people.slice(1).map((id) => s.ads.look(id).then((all) => { over += 1; return all; })));
+  await pause(50); assert.ok(s.seen.most <= 4, `${s.seen.most} at once`); assert.equal((await s.approve(0, held)).status, 'done'); assert.ok(over < 20, 'after every check');
+  assert.ok((await checks).every(([l]) => l.problems), 'and every check still gets its answer');
+});
+
+test('checks in the background leave half of the minute to people, and wait when it’s used up', async (t) => {
+  const s = setUp(t, { customers: 31, slow: 1, options: { waitMs: 300 } }); const held = await s.budget(0, 5); s.seen.limit = 60; s.seen.left = 60; let least = 60; const watching = setInterval(() => { least = Math.min(least, s.seen.left); }, 1); t.after(() => clearInterval(watching));
+  const checks = Promise.all(s.people.slice(1).map((id) => s.ads.look(id))); await pause(300); assert.ok(least >= 25, `${least} left`);
+  const from = Date.now(); assert.equal((await s.approve(0, held)).status, 'done'); assert.ok(Date.now() - from < 250, `${Date.now() - from} ms`); clearInterval(watching);
+  // Used up by something else. A person hears that it's busy, and a check waits for the next minute.
+  s.seen.left = 0; await pause(1100); await assert.rejects(s.ads.overview(s.people[0]), { problem: BUSY }); s.seen.left = 1000; s.seen.limit = 1000; await pause(1100); await s.ads.overview(s.people[0]); assert.ok((await checks).every(([l]) => l.problems));
+});
+
+test('tidying up waits for each account, and goes after people', async (t) => {
+  let n = 0; const s = setUp(t, { customers: 3, say: ({ path }) => (path === '/accounts' && (n += 1) === 1 ? refused('second', 0.3) : null), options: { waitMs: 50 } });
+  for (const id of s.people) s.store.setPlan(id, 'free'); const later = createAds({ store: s.store, zernio: s.zernio, publicUrl: 'https://p.example', now: () => Date.now() + 15 * 24 * 60 * 60_000 });
+  await later.tidy(); assert.deepEqual(s.seen.gone.sort(), ['/accounts/l0', '/accounts/l1', '/accounts/l2']);
+});
+
+test('disconnecting at a deletion gets through a busy minute', async (t) => {
+  let until = 0; const s = setUp(t, { say: () => (Date.now() < until ? refused('minute', 0.2) : null), options: { waitMs: 50 } }); const [id] = s.people; const held = await s.budget(0, 0.5);
+  until = Date.now() + 300; await s.ads.disconnectAll(id); assert.deepEqual(s.seen.gone, [`/ads/changes/${held.id}`, '/accounts/l0']);
+  s.seen.gone.length = 0; until = Date.now() + 300; await s.ads.removeProfile(id); assert.equal(s.seen.gone.at(-1), `/profiles/p${id}`);
+});
+
+test('a yes that waits for a busy Zernio isn’t sent any more once the account is locked', async (t) => {
+  let tries = 0; const s = setUp(t, { say: ({ path }) => (path.endsWith('/confirm') ? (tries += 1, refused('in_flight', 0.1)) : null) }); const [id] = s.people; const held = [await s.budget(0, 0.5), await s.budget(0, 0.4)];
+  const yes = s.ads.approve(id, held.map((c) => c.id)); while (!tries) await pause(1); s.store.startDeleting(id); const asked = s.seen.asked.length;
+  assert.deepEqual((await yes).map((c) => c.status), ['waiting', 'waiting']); assert.equal(tries, 1); assert.equal(s.store.isSending(id), false); assert.equal(s.seen.asked.length, asked, 'and nothing more is read for it');
+});
+
+test('an account that’s gone while its yes or its look waits in line leaves nothing behind', async (t) => {
+  let go; const s = setUp(t, { customers: 2 }); const [id] = s.people; const held = await s.budget(0, 5); const gone = new Promise((done) => { go = done; }); const real = s.zernio.get; let stop = false;
+  s.zernio.get = async (path, query) => { if (stop && path.endsWith('/campaigns')) { stop = false; go(); } return real(path, query); };
+  stop = true; const yes = s.ads.approve(id, [held.id]); await gone; s.store.startDeleting(id); s.store.clearAccount(id); const [c] = await yes; assert.deepEqual([c.status, c.text], ['failed', '']); assert.deepEqual(s.seen.sent, []);
+  // The list of ad accounts comes in after the account was cleared.
+  const [, other] = s.people; const look = s.ads.overview(other); s.store.startDeleting(other); s.store.clearAccount(other); await look.catch(() => {}); assert.deepEqual(s.store.picks(other), []);
+  const made = s.seen.asked.length; await assert.rejects(s.ads.setLimit(other, 5), { code: 'deleting' }); assert.equal(s.store.adsOf(other), null); assert.equal(s.seen.asked.length, made);
+});
+
+test('a cut that Zernio was too busy for is still a cut', async (t) => {
+  const s = setUp(t, { say: ({ path }) => (path.endsWith('/confirm') ? refused('in_flight', 60) : null) }); const cut = await s.budget(0, 0.5); const raise = await s.budget(0, 5);
+  assert.deepEqual([await s.approve(0, cut), await s.approve(0, raise)].map((c) => [c.status, c.problem, c.costs]), [['waiting', BUSY, false], ['waiting', BUSY, true]]);
+  // Unless it moved on and we couldn't read to what.
+  const { id, text } = cut; s.store.movedOn(id, { text, plan: { ...JSON.parse(s.store.change(s.people[0], id).plan), read: false } }, 'x'); s.store.endChange(id, 'waiting', BUSY); assert.equal(s.ads.waiting(s.people[0]).find((c) => c.id === id).costs, true);
+});
+
+test('what our own chat reads has the person’s name on it too', async (t) => {
+  const s = setUp(t); const who = []; const real = s.zernio.as; s.zernio.as = (...all) => { who.push(all[0]); return real(...all); }; await s.ads.uncounted.results(s.people[0], { ad_account: 'h0' }); assert.deepEqual(who, s.people);
+});
+
+test('a check of someone’s own ads doesn’t put their yes behind everyone else’s', async (t) => {
+  const s = setUp(t, { slow: 30, say: ({ q }) => (q.long ? pause(300).then(() => answer({ data: [] })) : null) }); const order = []; const read = (who, options) => s.zernio.as(who, () => s.zernio.get('/ad-accounts', { profileId: '0', long: options?.last }), options).then(() => order.push(who));
+  const all = [...Array.from({ length: 4 }, () => read('x', { last: true })), ...Array.from({ length: 8 }, (_, i) => read(`y${i}`))]; await pause(5); const yes = read('x').then(() => order.length); const rest = Array.from({ length: 24 }, (_, i) => read(`z${i}`));
+  const place = await yes; assert.ok(place <= 16, `${place}th`); await Promise.all([...all, ...rest]);
+});
+
+test('with few requests a minute, checks leave nearly all of them to people, and then try one at a time', async (t) => {
+  const s = setUp(t, { customers: 31, slow: 5 }); await s.budget(0, 5); s.seen.limit = 60; s.seen.left = 60; const small = Promise.all(s.people.slice(1).map((id) => s.ads.look(id)));
+  await pause(300); const left = s.seen.left; assert.ok(left >= 48 && left < 55, `${left} left`);
+  // Room comes back one request at a time, and each answer says it's still scarce. The checks don't take it all.
+  await pause(2500); assert.ok(left - s.seen.left <= 1, `${left - s.seen.left} more`);
+  // Once any answer says there's room again, they go on.
+  s.seen.limit = s.seen.left = 1000; await s.ads.overview(s.people[0]); assert.ok((await small).every(([l]) => l.problems));
+  // With 600 a minute it's tried again after a second, by one, and goes on as soon as there's room.
+  const big = setUp(t, { customers: 31, slow: 5 }); await big.budget(0, 5); big.seen.limit = 600; big.seen.left = 299; const checks = Promise.all(big.people.slice(1).map((id) => big.ads.look(id)));
+  await pause(300); const few = big.seen.left; assert.ok(few >= 295, `${few} left`); big.seen.most = 0; await pause(1300); assert.ok(few - big.seen.left >= 1 && big.seen.most === 1, `${few - big.seen.left} more, ${big.seen.most} at once`);
+  big.seen.left = 600; assert.ok((await checks).every(([l]) => l.problems)); assert.equal(big.seen.most, 4);
+});
+
+test('a suggestion that’s still being prepared when its account goes ends in the usual answer', async (t) => {
+  let go = null; const s = setUp(t, { say: ({ method }) => { if (method === 'PATCH') go?.(); return null; } }); const [id] = s.people;
+  go = () => { s.store.startDeleting(id); s.store.clearAccount(id); }; await assert.rejects(s.budget(0, 5), { code: 'deleting', problem: 'This account is being deleted.' }); assert.deepEqual(s.store.changes(id), []);
+});
+
+test('a yes whose account goes while its budget is read again ends in the usual answer', async (t) => {
+  for (const read of [false, undefined]) {
+    let go = null; const s = setUp(t, { say: ({ method, path }) => { if (!path.startsWith('/ads/changes/') || path.endsWith('/confirm')) return null; go?.(); return answer({ id: 'w', status: 'staged', stale: method === 'GET', diff: [{ field: 'budget.amount', before: 60, after: 55, beforeAvailable: true }] }); } }); const [id] = s.people;
+    s.store.addChange({ id: 'w', account: id, adAccount: 'h0', text: 'Meta: Change it from $10.00 to $55.00', plan: { costs: true, on: {}, budget: { 'c:k0x0': 55 }, ids: { 'c:k0x0': 'c0x0' }, live: { 'c:k0x0': 10 }, liveAt: 0, read } });
+    go = () => { s.store.startDeleting(id); s.store.clearAccount(id); }; const [c] = await s.ads.approve(id, ['w']); assert.deepEqual([c.status, c.text], ['failed', '']); assert.deepEqual(s.seen.sent, []);
+  }
+});
+
+test('a list can get less time for each request, and time that runs out halfway through an answer is no answer', async (t) => {
+  const halfway = (_url, { signal }) => new Response(new ReadableStream({ start(line) { line.enqueue(new TextEncoder().encode('{"data":[')); signal.addEventListener('abort', () => line.error(new Error('stopped'))); } }));
+  const never = (_url, { signal }) => new Promise((_, fail) => { signal.addEventListener('abort', () => fail(new Error('stopped'))); });
+  const awake = setInterval(() => {}, 1000); t.after(() => clearInterval(awake));
+  for (const fetchImpl of [halfway, never]) { const start = Date.now(); await assert.rejects(createZernio('k', fetchImpl).pages('/campaigns', {}, 500, { askMs: 20 }), (e) => e instanceof ZernioError && e.status === 0 && e.later === false); assert.ok(Date.now() - start < 2000); }
 });

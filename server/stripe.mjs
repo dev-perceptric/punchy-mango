@@ -6,7 +6,7 @@ const WAIT_MS = 30_000;
 const OLD_S = 300;
 
 export class StripeError extends Error {
-  constructor(status, { message = 'Stripe didn’t answer.', code = null, type = null } = {}) { super(message); this.name = 'StripeError'; this.status = status; this.code = code; this.type = type; }
+  constructor(status, { message = 'Stripe didn’t answer.', code = null, type = null } = {}, request = null) { super(message); this.name = 'StripeError'; this.status = status; this.code = code; this.type = type; this.request = request; }
 }
 
 // Stripe takes forms: { a: { b: [1] } } becomes a[b][0]=1.
@@ -28,7 +28,7 @@ export const createStripe = (key, fetchImpl = fetch) => {
       });
     } catch { throw new StripeError(0); }
     const body = await response.json().catch(() => ({}));
-    if (!response.ok) throw new StripeError(response.status, body.error);
+    if (!response.ok) throw new StripeError(response.status, body.error, response.headers?.get('request-id'));
     return body;
   };
   return { get: (path, values) => ask('GET', path, values), post: (path, values, once) => ask('POST', path, values, once), remove: (path) => ask('DELETE', path) };
