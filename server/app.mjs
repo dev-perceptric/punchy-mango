@@ -4,6 +4,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { isIP } from 'node:net';
 import { extname, join, normalize } from 'node:path';
+import { pipeline } from 'node:stream';
 import { isPublic } from './links.mjs';
 import { createMcp } from './mcp.mjs';
 
@@ -20,6 +21,8 @@ const COOKIE = 'pm_session';
 // Nobody can put our pages inside theirs and trick people into clicking.
 const PAGE = { 'Cache-Control': 'no-cache', 'X-Frame-Options': 'DENY', 'Content-Security-Policy': `frame-ancestors 'none'`, 'Referrer-Policy': 'strict-origin-when-cross-origin' };
 
+// Closes the file when the visitor leaves, and only ends this answer when the file can't be read.
+const send = (file, res) => pipeline(file, res, () => {});
 const sendFile = async (req, res, path, extra = {}) => {
   const info = await stat(path).catch(() => null);
   if (!info?.isFile()) return json(res, 404, { problem: 'Not found.' });
@@ -31,10 +34,10 @@ const sendFile = async (req, res, path, extra = {}) => {
     const to = part[1] && part[2] ? Math.min(Number(part[2]), info.size - 1) : info.size - 1;
     if (from > to) { res.writeHead(416, { 'Content-Range': `bytes */${info.size}` }); return res.end(); }
     res.writeHead(206, { ...headers, 'Content-Range': `bytes ${from}-${to}/${info.size}`, 'Content-Length': to - from + 1 });
-    return req.method === 'HEAD' ? res.end() : createReadStream(path, { start: from, end: to }).pipe(res);
+    return req.method === 'HEAD' ? res.end() : send(createReadStream(path, { start: from, end: to }), res);
   }
   res.writeHead(200, { ...headers, 'Content-Length': info.size });
-  return req.method === 'HEAD' ? res.end() : createReadStream(path).pipe(res);
+  return req.method === 'HEAD' ? res.end() : send(createReadStream(path), res);
 };
 const json = (res, status, body) => { res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }); res.end(body === null ? '' : JSON.stringify(body)); };
 const readRaw = async (req, most) => {
