@@ -33,7 +33,7 @@ const unform = (text) => { const out = {}; for (const [k, v] of new URLSearchPar
 // A stand-in for Stripe that keeps customers, prices, subscriptions and payments.
 const setUp = (t) => {
   const at = { now: Date.UTC(2027, 0, 5, 12) }; const secs = () => Math.floor(at.now / 1000); let n = 0; const state = { declines: false }; const asked = [];
-  const db = { products: {}, prices: {}, customers: {}, sessions: {}, subs: {}, charges: {}, portals: {}, hooks: {} };
+  const db = { products: {}, prices: {}, customers: {}, sessions: {}, subs: {}, charges: {}, portals: {}, hooks: {}, bills: {} };
   const id = (kind) => `${kind}_${++n}`; const answer = (body, status = 200) => new Response(JSON.stringify(body), { status }); const lost = () => answer({ error: { type: 'invalid_request_error', code: 'resource_missing', message: 'No such thing' } }, 404);
   const ends = (sub) => { const { recurring } = db.prices[sub.items.data[0].price.id]; let k = 1; while (addMonths(sub.billing_cycle_anchor * 1000, k * (recurring.interval === 'year' ? 12 : 1)) <= at.now) k += 1; return addMonths(sub.billing_cycle_anchor * 1000, k * (recurring.interval === 'year' ? 12 : 1)) / 1000; };
   const item = (price, quantity) => ({ id: id('si'), price: db.prices[price], quantity });
@@ -49,6 +49,8 @@ const setUp = (t) => {
     if (path === '/billing_portal/configurations') { const c = { id: id('bpc') }; db.portals[c.id] = c; return answer(c); }
     if (kind === 'billing_portal' && one === 'configurations') return db.portals[act] ? answer(db.portals[act]) : lost();
     if (path === '/billing_portal/sessions') return answer({ url: `https://billing.stripe.example/${v.customer}` });
+    if (path === '/checkout/sessions' && method === 'GET') return answer({ data: Object.values(db.sessions).filter((x) => v.payment_intent && x.payment_intent === v.payment_intent) });
+    if (path === '/invoice_payments') return state.shut ? answer({ error: { type: 'invalid_request_error' } }, 403) : answer({ data: v.payment.payment_intent in db.bills ? [{ invoice: { parent: { subscription_details: { subscription: db.bills[v.payment.payment_intent] } } } }] : [] });
     if (path === '/checkout/sessions') { const s = { id: id('cs'), object: 'checkout.session', status: 'open', payment_status: 'unpaid', currency: 'usd', url: 'https://checkout.stripe.example', ...v }; db.sessions[s.id] = s; return answer(s); }
     if (kind === 'checkout') { const s = db.sessions[path.split('/')[3]]; if (!s) return lost(); if (path.endsWith('/expire')) s.status = 'expired'; return answer(s); }
     if (path === '/invoices/create_preview') return answer({ amount_due: 5300 });
@@ -151,8 +153,26 @@ test('bought credit comes once, stays, and goes again when the payment is given 
   s.store.start({ account: s.maya, kind: 'picture', model: 'm', cents: 1000, usd: 1 }, { mostWorking: 9, dailyUsd: 99 }); await s.tell('charge.dispute.created', { charge: charge.id }); assert.equal(s.plan().own, 0);
 });
 
-test('a disputed plan stops at once', async (t) => {
-  const s = setUp(t); await s.buy('pro'); s.db.charges.ch_x = { id: 'ch_x', customer: s.sub().customer, payment_intent: 'pi_x', amount: 9900, amount_refunded: 0 }; await s.tell('charge.dispute.created', { charge: 'ch_x' }); assert.equal(s.plan().id, 'free'); assert.equal(s.plan().monthlyLeft, 0);
+test('a disputed plan stops at once, and only when the payment was for it', async (t) => {
+  const s = setUp(t); await s.buy('pro'); const sub = s.sub(); const charge = (pi, more = {}) => { s.db.charges[`ch_${pi}`] = { id: `ch_${pi}`, customer: sub.customer, payment_intent: pi, amount: 9900, amount_refunded: 0, ...more }; return { charge: `ch_${pi}` }; };
+  s.db.subs.sub_old = { ...sub, id: 'sub_old' }; s.db.bills = { pi_x: sub.id, pi_old: 'sub_old' };
+  for (const pi of ['pi_old', 'pi_none', null]) { assert.equal(await s.tell('charge.dispute.created', charge(pi)), true); assert.equal(s.plan().id, 'pro', String(pi)); } assert.equal(s.db.subs.sub_old.status, 'canceled'); assert.equal(sub.status, 'active');
+  charge('pi_x', { amount_refunded: 9900 }); await s.tell('charge.refunded', { id: 'ch_pi_x' }); assert.equal(s.plan().id, 'pro');
+  await s.tell('charge.dispute.created', charge('pi_x')); assert.equal(s.plan().id, 'free'); assert.equal(s.plan().monthlyLeft, 0); assert.equal(sub.status, 'canceled');
+});
+
+test('a key that can’t look up bills still stops a disputed plan', async (t) => {
+  const s = setUp(t); t.mock.method(console, 'error', () => {}); await s.buy('pro'); s.state.shut = true; s.db.charges.ch_x = { id: 'ch_x', customer: s.sub().customer, payment_intent: 'pi_x', amount: 9900, amount_refunded: 0 };
+  await s.tell('charge.dispute.created', { charge: 'ch_x' }); assert.equal(s.plan().id, 'free'); assert.match(console.error.mock.calls[0].arguments[0], /bills/);
+});
+
+test('credit that was given back or disputed stays away when the message that it was paid comes later', async (t) => {
+  for (const [type, part, left] of [['charge.refunded', 2000, 0], ['charge.refunded', 500, 1500], ['charge.dispute.created', 0, 0]]) {
+    const s = setUp(t); await s.buy('pro'); await s.billing.credit(s.maya, 20); const { tell } = s; const page = s.last(); page.status = 'complete'; page.payment_status = 'paid'; page.payment_intent = 'pi_late'; page.amount_subtotal = 2000;
+    const charge = s.db.charges.ch_late = { id: 'ch_late', customer: page.customer, payment_intent: 'pi_late', amount: 2000, amount_refunded: part }; const about = type === 'charge.refunded' ? charge : { charge: 'ch_late' };
+    for (const again of [1, 2]) { await tell(type, about); assert.equal(s.plan().own, left, `${type} ${again}`); await tell('checkout.session.completed', page); assert.equal(s.plan().own, left, `${type} ${again}`); }
+    assert.equal(s.plan().id, 'pro'); assert.equal(s.sub().status, 'active');
+  }
 });
 
 test('two clicks can’t open two payments, and other people’s payments do nothing here', async (t) => {

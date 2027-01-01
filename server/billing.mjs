@@ -100,6 +100,13 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
     if (session.mode === 'payment' && session.payment_intent && session.currency === 'usd') store.topUp(account, idOf(session.payment_intent), session.amount_subtotal);
     return account;
   };
+  // The plan a payment was for, or null. Until the key may read that, it's the plan they have now.
+  const subOfPayment = async (account, payment) => {
+    try { const [bill] = (await stripe.get('/invoice_payments', { payment: { type: 'payment_intent', payment_intent: payment }, limit: 1, expand: ['data.invoice'] })).data; return idOf(bill?.invoice?.parent?.subscription_details?.subscription); } catch (error) {
+      if (error.status !== 403) throw error;
+      console.error('The Stripe key can’t read which bills a payment was for. Give it read access to Invoices.'); return store.billingOf(account).sub;
+    }
+  };
 
   const wantedOf = ({ plan, yearly, extra = 0 }) => {
     if (!PAID.includes(plan)) throw no('Pick Plus, Pro or Agency.');
@@ -191,9 +198,13 @@ export const createBilling = ({ store, stripe, publicUrl, now = Date.now }) => {
       if (event.type.startsWith('checkout.session.')) { if (store.accountOfCustomer(idOf(thing.customer))) await settle(thing.id); } else if (event.type.startsWith('customer.subscription.')) await sync(thing.id);
       else if (event.type.startsWith('invoice.')) { const id = idOf(thing.parent?.subscription_details?.subscription); if (id) await sync(id); } else if (event.type.startsWith('charge.')) {
         const charge = await stripe.get(`/charges/${part(event.type === 'charge.refunded' ? thing.id : idOf(thing.charge))}`); const account = store.accountOfCustomer(idOf(charge.customer));
-        const disputed = event.type === 'charge.dispute.created'; const { sub } = account ? store.billingOf(account) : {};
+        const disputed = event.type === 'charge.dispute.created'; const payment = idOf(charge.payment_intent);
         // Refunded or disputed credit goes away. A disputed plan stops. A refunded plan is up to whoever refunded it.
-        if (account && !store.takeBack(account, idOf(charge.payment_intent), disputed ? charge.amount : charge.amount_refunded) && disputed && sub) { await stripe.remove(`/subscriptions/${sub}`).catch((error) => { if (error.status !== 404) throw error; }); store.endBilling(account, sub); }
+        const back = () => store.takeBack(account, payment, disputed ? charge.amount : charge.amount_refunded);
+        if (!account || !payment || back()) return true;
+        // The message that it was paid can come after this one. So credit we don't know yet is added first, as no payment adds it twice.
+        const [page] = (await stripe.get('/checkout/sessions', { payment_intent: payment, limit: 1 })).data;
+        if (page?.mode === 'payment') { await settle(page.id); back(); } else if (disputed) { const sub = await subOfPayment(account, payment); if (sub) { await stripe.remove(`/subscriptions/${part(sub)}`).catch((error) => { if (error.status !== 404) throw error; }); store.endBilling(account, sub); } }
       }
       return true;
     },

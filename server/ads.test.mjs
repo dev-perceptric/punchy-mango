@@ -222,7 +222,11 @@ test('over the web and in the AI app: the tools work, and the limit can only be 
   assert.match((await tell('approve_changes', { ids: [/ch\d+/.exec(said)[0]] })).content[0].text, /\(done\)/); assert.equal(s.sent.length, 1);
   assert.equal((await tell('suggest_changes', { changes: [{ action: 'pause', type: 'campaign', id: 'x1' }] })).isError, true);
   assert.match((await tell('lead_forms', { ad_account: 'home1' })).content[0].text, /form 77: Form 77, active/); assert.match((await tell('leads', { ad_account: 'home1' })).content[0].text, /1 sign-up from 1 lead form\n2026-12-28 10:00, Form 77: email: robin@example.com/);
-  assert.equal((await (await ask('/api/ads/limit', { amount: 80 })).json()).dailyLimit, 80); assert.equal((await ask('/api/ads/limit', { amount: -1 })).status, 400);
+  // A key may be in an AI app, so what a person has to do themselves takes a sign-in.
+  for (const path of ['ads/limit', 'ads/use', 'ads/approve', 'billing/start', 'billing/credit', 'billing/change', 'billing/manage', 'connect/answer']) assert.equal((await ask(`/api/${path}`, { amount: 90, ids: [] })).status, 403, path);
+  s.db.prepare(`update accounts set email = 'maya@shop.example' where id = ?`).run(s.maya.id); s.store.signIn('maya@shop.example', 'web', Date.now() + 60_000);
+  const limit = (amount) => fetch(`http://127.0.0.1:${app.address().port}/api/ads/limit`, { method: 'POST', headers: { Cookie: 'pm_session=web', Origin: 'https://p.example' }, body: JSON.stringify({ amount }) });
+  assert.equal((await (await limit(80)).json()).dailyLimit, 80); assert.equal((await limit(-1)).status, 400);
   const page = await (await ask('/api/ads')).json(); assert.equal(page.platforms.length, 10); assert.equal(page.platforms[0].logins[0].name, 'sunny'); assert.ok(!JSON.stringify(page).includes('sk_secret'));
 });
 

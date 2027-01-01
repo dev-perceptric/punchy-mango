@@ -5,6 +5,8 @@ import { addressOf } from './mail.mjs';
 
 const MINUTE_MS = 60_000; const HOUR_MS = 60 * MINUTE_MS; const DAY_MS = 24 * HOUR_MS;
 const CODE_MS = 10 * MINUTE_MS;
+// Codes one place can get, and everyone together. An office or a mobile network can be one place, and people stay signed in for weeks.
+const PLACE_HOUR = 40; const PLACE_DAY = 60; const ALL_DAY = 5000; const NEARLY = 4000;
 const MOST_TRIES = 5;
 const SESSION_MS = 60 * DAY_MS;
 const GRANT_MS = MINUTE_MS;
@@ -102,10 +104,12 @@ export const createEntry = ({ store, publicUrl, mail = null, read = readJson, no
       const email = addressOf(value);
       if (!email) throw no('That doesn’t look like an email address.');
       // All limits are looked at first, and only a code that's sent counts. So asking in vain fills nothing up.
-      const limits = [[`email:${email}`, 6, HOUR_MS], [`from:${from}`, 40, HOUR_MS], ['all', 1000, DAY_MS]];
+      const limits = [[`email:${email}`, 6, HOUR_MS], [`from:${from}`, PLACE_HOUR, HOUR_MS], ['all', ALL_DAY, DAY_MS]]; const today = [`day:${from}`, PLACE_DAY, DAY_MS];
       if (!count(`soon:${email}`, 1, 25_000, false)) throw no('We just sent one. Give it a moment, then check your spam folder too.', 'slow', 429);
       if (!limits.every((limit) => count(...limit, false))) throw no('That’s a lot of codes. Try again in an hour.', 'slow', 429);
-      for (const limit of [[`soon:${email}`, 1, 25_000], ...limits]) count(...limit);
+      if (!count(...today, false)) throw no('That’s a lot of codes from your network today. Try again tomorrow, or from another network.', 'slow', 429);
+      for (const limit of [[`soon:${email}`, 1, 25_000], ...limits, today]) count(...limit);
+      if (!count('all', NEARLY, DAY_MS, false) && count('told', 1, DAY_MS)) console.error(`${NEARLY} of ${ALL_DAY} codes for one day are used. After that nobody gets one for a while.`);
       const code = String(randomInt(1_000_000)).padStart(6, '0');
       store.setCode(email, code, now() + CODE_MS);
       try { await mail({ to: email, ...letter(code) }); } catch (error) { console.error('A code wasn’t sent:', error.message); if (error.blocked) throw no('Emails to that address came back before, so we can’t send one. Use another address, or write to support@punchymango.com.', 'blocked', 422); throw no('We couldn’t send the email. Try again in a minute.', 'mail', 502); }
