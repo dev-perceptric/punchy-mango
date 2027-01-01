@@ -414,7 +414,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   // the next confirm is compared with that. Null when it's no cut, or when Zernio doesn't tell.
   const cutByNow = async (row, currency) => {
     const plan = JSON.parse(row.plan); if (!changesBudget(plan) || !plan.live || !(plan.costs || plan.read === false)) return null; const [amount] = Object.values(plan.budget); const said = plan.said ?? row.text;
-    const live = liveBudget(await zernio.patch(`/ads/changes/${part(row.id)}`, { body: { budget: { amount, type: 'daily' } } }).catch((error) => { if (error instanceof ZernioError) return {}; throw error; }), amount);
+    const live = liveBudget(await zernio.patch(`/ads/changes/${part(row.id)}`, { body: { budget: { amount, type: 'daily' } } }).catch((error) => { if (error instanceof ZernioError) return null; throw error; }) ?? {}, amount);
     const fresh = live && withLive(live, said, plan, currency); return fresh && !fresh.plan.costs ? { text: fresh.text, plan: { ...fresh.plan, said, read: true } } : null;
   };
   // When a change went back to waiting because it had changed on the platform. Counted in steps, not time, so nothing is ever at the same moment.
@@ -431,11 +431,13 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       home = await ask(() => adAccount(account, row.ad_account));
       // We couldn't read its budget the last time. Another try, as a cut would count as a raise without it.
       const fresh = plan.read === false && changesBudget(plan) ? await readAgain(row, home.currency) : null; if (fresh) { store.setWords(id, fresh, lookAgain(true)); row = store.change(account, id); plan = JSON.parse(row.plan); }
-      raises = await ask(() => checkLimit(account, home, [plan])).catch(async (error) => {
-        const cut = error.problem && error.problem !== BUSY ? await cutByNow(row, home.currency) : null; if (!cut) throw error;
-        store.setWords(id, cut, null); row = store.change(account, id); plan = JSON.parse(row.plan); return ask(() => checkLimit(account, home, [plan]));
-      });
-    } catch (error) { if (error.problem) return { ...shown(row), problem: error.problem }; throw error; }
+      raises = await ask(() => checkLimit(account, home, [plan]));
+    } catch (error) {
+      if (!error.problem) throw error;
+      // The yes was for a raise. When it's a cut by now, that's shown first, and only the next yes sends it.
+      const cut = home && error.problem !== BUSY ? await cutByNow(row, home.currency) : null; if (!cut) return { ...shown(row), problem: error.problem };
+      store.setWords(id, cut, lookAgain(true)); movedOn.set(id, ++step); return shown(store.change(account, id));
+    }
     if (!store.takeChange(account, id)) return shown(store.change(account, id));
     movedOn.delete(id);
     try {
