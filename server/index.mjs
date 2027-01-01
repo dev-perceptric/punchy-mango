@@ -22,6 +22,9 @@ const site = join(import.meta.dirname, '..');
 const data = process.env.DATA_DIR ?? join(site, 'data');
 mkdirSync(data, { recursive: true });
 const store = openStore(join(data, 'punchy.db'));
+// A change that was being sent when the server stopped would say so forever.
+const endSending = () => { try { store.endSending(); } catch (error) { console.error('Ending lost changes failed:', error.name); } };
+endSending(); setInterval(endSending, 60_000).unref();
 const folder = join(data, 'files');
 const studio = createStudio({ store, folder, fal: FAL_KEY ? createFal(FAL_KEY) : null, markup: Number(process.env.MARKUP ?? MARKUP), dailyUsd: Number(process.env.DAILY_LIMIT_USD ?? 50) });
 if (FAL_KEY) studio.resume();

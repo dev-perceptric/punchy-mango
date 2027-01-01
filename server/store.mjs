@@ -30,11 +30,14 @@ const LATER = {
     email: 'text', month_credit: 'integer not null default 0', paid_until: 'integer', customer: 'text', sub: 'text', checkout: 'text', yearly: 'integer not null default 0', leaving: 'integer not null default 0', later: 'text' },
   creations: { plan_cents: 'integer not null default 0' },
   ads: { asleep: 'integer not null default 0' },
+  changes: { sent_at: 'integer', open: 'integer not null default 0' },
 };
 
 const hash = (key) => createHash('sha256').update(key).digest('hex');
 const DAY_MS = 24 * 60 * 60_000;
 const HOUR_MS = 60 * 60_000;
+// A change that's still being sent after this long was lost, for example to a restart.
+const STUCK_MS = 5 * 60_000;
 
 export const openStore = (path, { now = Date.now } = {}) => {
   const db = new DatabaseSync(path);
@@ -223,13 +226,22 @@ export const openStore = (path, { now = Date.now } = {}) => {
     pick: (account, adAccount, used) => run('insert into picks (account, ad_account, used, at) values (?, ?, ?, ?) on conflict do update set used = excluded.used, at = excluded.at, worked_at = null', account, adAccount, used ? 1 : 0, now()),
     workedOn: (account, adAccount) => run('update picks set worked_at = ? where account = ? and ad_account = ? and used = 1 and worked_at is null', now(), account, adAccount),
     setDailyLimit: (account, dailyLimit) => run('update ads set daily_limit = ? where account = ?', dailyLimit, account),
-    addChange: ({ id, account, adAccount, text, plan }) => run('insert into changes (id, account, ad_account, text, plan, at) values (?, ?, ?, ?, ?, ?)', id, account, adAccount, text, JSON.stringify(plan), Date.now()),
+    addChange: ({ id, account, adAccount, text, plan }) => run('insert into changes (id, account, ad_account, text, plan, at) values (?, ?, ?, ?, ?, ?)', id, account, adAccount, text, JSON.stringify(plan), now()),
     change: (account, id) => one('select * from changes where id = ? and account = ?', id, account) ?? null,
     changes: (account, limit = 50) => db.prepare('select * from changes where account = ? order by at desc, rowid desc limit ?').all(account, limit),
-    // Takes a waiting change for sending. Only one caller gets it.
-    takeChange: (account, id) => run(`update changes set status = 'sending' where id = ? and account = ? and status = 'waiting'`, id, account) === 1,
-    endChange: (id, status, problem = null) => run('update changes set status = ?, problem = ?, at = case ? when \'waiting\' then at else ? end where id = ?', status, problem, status, Date.now(), id),
-    doneSince: (account, adAccount, since) => db.prepare(`select plan from changes where account = ? and ad_account = ? and status in ('done', 'sending', 'unknown') and at > ? order by at, rowid`).all(account, adAccount, since).map((row) => JSON.parse(row.plan)),
+    // Takes a waiting change for sending. Only one caller gets it. Each is sent later than the one before, even in the same millisecond.
+    takeChange: (account, id) => run(`update changes set status = 'sending', sent_at = max(?, coalesce((select max(sent_at) from changes where account = ?), 0) + 1) where id = ? and account = ? and status = 'waiting'`, now(), account, id, account) === 1,
+    // One still being sent after 5 minutes was lost. The real answer may still come and replace this.
+    endSending: () => run(`update changes set status = 'unknown', problem = ?, at = ?, open = 1 where status = 'sending' and coalesce(sent_at, at) < ?`, 'We lost track of this one. Check it on the ad platform.', now(), now() - STUCK_MS),
+    // New words and plan for a change that still waits.
+    setWords: (id, { text, plan }, problem) => run(`update changes set text = ?, plan = ?, problem = ? where id = ? and status = 'waiting'`, text, JSON.stringify(plan), problem, id),
+    // Back to waiting, with the words and the plan as they are after another look at the platform.
+    movedOn: (id, { text, plan }, problem) => run(`update changes set status = 'waiting', problem = ?, text = ?, plan = ?, open = 0 where id = ?`, problem, text, JSON.stringify(plan), id),
+    // `open` says it was still under way when we stopped following it, so it can land later.
+    endChange: (id, status, problem = null, open = false) => run('update changes set status = ?, problem = ?, open = ?, at = case ? when \'waiting\' then at else ? end where id = ?', status, problem, open ? 1 : 0, status, now(), id),
+    // What was sent to an ad account and ended after `since`, in the order it was sent, and whatever is still being sent. `from` is
+    // when it was sent, `at` when it ended, and `sure` is false for one that was lost or isn't finished.
+    sentSince: (account, adAccount, since) => db.prepare(`select plan, status, at, sent_at, open from changes where account = ? and ad_account = ? and (status = 'sending' or (status in ('done', 'unknown') and at > ?)) order by coalesce(sent_at, at), rowid`).all(account, adAccount, since).map((row) => ({ plan: JSON.parse(row.plan), sure: row.status === 'done' && !row.open, open: row.open === 1 || row.status === 'sending', at: row.at, from: row.sent_at })),
     close: () => db.close(),
   };
 };
