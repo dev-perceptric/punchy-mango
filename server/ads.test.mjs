@@ -446,7 +446,8 @@ test('R2: an ad set that isn’t in the list yet counts as on', async (t) => {
 test('R2: every ad set counts, however many there are, and only those that can spend are asked for', async (t) => {
   const many = Array.from({ length: 620 }, (_, i) => adSet(`a${i}`, '105', 'paused', 9)); const s = setUp(t, { runs: { ...SPLIT, c5: { ...SPLIT.c5, status: 'paused' }, c6: run('c6', 'act_1', { platformCampaignId: '106', budget: null }) }, sets: byId([...many, adSet('z1', '106', 'active', 10)]) }); await s.both();
   await assert.rejects(budget(s, 'z1', 400, 'ad_set'), over('$430.00')); await assert.rejects(resume(s), over('$55.00'));
-  const asks = s.asked.filter((r) => r.path.endsWith('/ad-sets')); assert.ok(asks.length && asks.every(({ q }) => ['active', 'pending_review', 'error'].includes(q.status) || q.adSetId || q.campaignId === '106'));
+  const asks = s.asked.filter((r) => r.path.endsWith('/ad-sets')); // The first page says that there's more, so from there only what can spend.
+  assert.equal(asks.filter(({ q }) => q.status === 'not_deleted' && !q.cursor).length, 2); assert.ok(asks.length && asks.filter(({ q }) => q.status !== 'not_deleted' || q.cursor).every(({ q }) => ['active', 'pending_review', 'error'].includes(q.status) || q.adSetId || q.campaignId === '106'));
   const running = setUp(t, { runs: { ...SPLIT }, sets: byId([...many.map((x) => ({ ...x, status: 'active', budget: null })), adSet('z1', '105', 'active', 10)]) }); await running.both(); await assert.rejects(resume(running), over('$55.00'));
 });
 

@@ -5,7 +5,7 @@
 import { aimOf, campaignBody, formBody } from './campaigns.mjs';
 import { checkLink } from './links.mjs';
 import { QUIET_MS, STAYS_MS } from './plans.mjs';
-import { ZernioError } from './zernio.mjs';
+import { BUSY, ZernioError } from './zernio.mjs';
 
 // `login` is what Zernio needs to know for each one. Pinterest and Amazon share every ad account of the login.
 export const PLATFORMS = [
@@ -36,6 +36,8 @@ const MAY_SPEND = ['active', 'pending_review', 'error'];
 const LOST_MS = 3 * 60 * 60_000;
 // How much our clock and Zernio's may differ.
 const CLOCK_MS = 2 * 60_000;
+// A raise that Zernio is too busy for isn't sent again after a longer wait than this, as what was added up gets old.
+const SOON_MS = 2000;
 // Budgets have to be added up whole, so a list that's longer than this isn't added up at all.
 const MOST_COUNTED = 5000;
 
@@ -199,9 +201,9 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
 
   // Reads one campaign, ad set or ad, and makes sure it's in this person's own ad account.
   const PLACES = { campaign: 'campaigns', ad_set: 'ad-sets', ad: 'ads' };
-  const target = async (account, type, id) => {
+  const target = async (account, type, id, homes = () => adAccountsOf(account)) => {
     if (!PLACES[type] || typeof id !== 'string' || !id) throw no('Say which campaign, ad set or ad.');
-    const [row, own] = await Promise.all([zernio.get(`/${PLACES[type]}/${part(id)}`, type === 'ad' ? { include: 'details' } : {}).catch((error) => { if ([400, 404].includes(error.status)) return null; throw error; }), adAccountsOf(account)]);
+    const [row, own] = await Promise.all([zernio.get(`/${PLACES[type]}/${part(id)}`, type === 'ad' ? { include: 'details' } : {}).catch((error) => { if ([400, 404].includes(error.status)) return null; throw error; }), homes()]);
     const home = row && own.find((a) => a.platformAdAccountId === row.platformAdAccountId && nameOf(a.platform) === nameOf(row.platform));
     if (!home) throw no(`No ${type.replace('_', ' ')} of yours has that id.`);
     return { row, home: placed(account, home) };
@@ -214,7 +216,8 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   const pageOf = (type, id) => zernio.get(`/${PLACES[type]}/${part(id)}`).catch((error) => { if ([400, 404].includes(error.status)) return null; throw error; });
   // Everything that can spend in an ad account, and what `plans` name. Zernio is only asked for what runs, will run after its review
   // or may run. Other ad sets are only read for campaigns that run without a budget of their own, because on Meta an ad set can say
-  // it's off only because its campaign is. Where a list and a page differ, the higher budget counts, and the older reading.
+  // it's off only because its campaign is. When everything fits on one page, that page is read once instead. Where a list and a page
+  // differ, the higher budget counts, and the older reading.
   // `why` on a row is what makes it count when that isn't easy to see.
   const spending = async (profile, home, sent, asked) => {
     const plans = [...sent.map((c) => c.plan), ...asked]; const ids = Object.assign({}, ...plans.map((p) => p.ids)); const keys = plans.flatMap((p) => [...Object.keys(p.on ?? {}), ...Object.keys(p.budget ?? {}), ...(p.under ? [p.under] : [])]);
@@ -224,15 +227,20 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       if (rows.length > MOST_COUNTED) throw no('There’s more in this ad account than we can add up, so we can’t tell if this fits your limit. Change it on the ad platform. Lower budgets and pausing still work here.', 'too_many');
       return rows;
     };
+    // Everything but what's deleted, or null when that's more than a page.
+    const whole = async (what) => { const { data, pagination } = await zernio.get(`/ad-accounts/${part(home.id)}/${what}`, { ...(what === 'campaigns' ? { profileId: profile, includeMetrics: false } : {}), status: 'not_deleted', limit: 100 }); return pagination?.nextCursor ? null : data; };
     const byId = async (what, field, list) => (await Promise.all(Array.from({ length: Math.ceil(list.length / 100) }, (_, i) => read(what, { [field]: list.slice(i * 100, i * 100 + 100).join(',') })))).flat();
-    const running = async (what) => (await Promise.all(MAY_SPEND.map((status) => read(what, { status })))).flat();
+    const running = async (what, page) => page?.filter((row) => MAY_SPEND.includes(row.status)) ?? (await Promise.all(MAY_SPEND.map((status) => read(what, { status })))).flat();
+    // What's deleted isn't on the page, so these are still asked for when they aren't there.
+    const these = async (what, page, field, own, list) => { const there = (page ?? []).filter((row) => list.includes(row[own])); return [...there, ...await byId(what, field, list.filter((id) => !there.some((row) => row[own] === id)))]; };
     const grouped = (rows, field, into = new Map()) => { for (const row of rows) into.set(row[field], [...(into.get(row[field]) ?? []), row]); return into; };
 
-    const rows = await Promise.all([running('campaigns'), byId('campaigns', 'campaignId', named('c:')), running('ad-sets'), byId('ad-sets', 'adSetId', named('s:'))]);
+    const [allCampaigns, allSets] = await Promise.all([whole('campaigns'), whole('ad-sets')]); const campaignsOf = (list) => these('campaigns', allCampaigns, 'campaignId', 'platformCampaignId', list);
+    const rows = await Promise.all([running('campaigns', allCampaigns), campaignsOf(named('c:')), running('ad-sets', allSets), these('ad-sets', allSets, 'adSetId', 'platformAdSetId', named('s:'))]);
     const inList = grouped(rows.slice(0, 2).flat(), 'platformCampaignId'); const sets = grouped(rows.slice(2).flat(), 'platformAdSetId');
     const pages = await inGroups(named('s:'), 8, async (id) => { const page = await pageOf('ad_set', sets.get(id)?.[0].id ?? ids[`s:${id}`] ?? id); return page?.platformAdSetId === id ? [page] : []; });
     grouped(pages.flat(), 'platformAdSetId', sets);
-    grouped(await byId('campaigns', 'campaignId', [...new Set([...sets.values()].flat().map((x) => x.platformCampaignId))].filter((id) => id && !inList.has(id))), 'platformCampaignId', inList);
+    grouped(await campaignsOf([...new Set([...sets.values()].flat().map((x) => x.platformCampaignId))].filter((id) => id && !inList.has(id))), 'platformCampaignId', inList);
 
     const campaigns = (await inGroups([...new Set([...inList.keys(), ...named('c:')])], 8, async (id) => {
       const rows = inList.get(id) ?? [];
@@ -242,7 +250,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       return full.length || rows.length ? { id, on: [...rows, ...full].some(spends), steady: [...rows, ...full].every(spends), why: whyOf([...rows, ...full]), daily: Math.max(0, ...full.map((c) => daily(c.budget, c.schedule))), syncedAt: oldest(full.map((c) => c.syncedAt)), createdAt: oldest(full.map((c) => c.createdAt)) } : null;
     })).filter(Boolean);
     const split = new Set([...campaigns.filter((c) => (c.on || woken.has(`c:${c.id}`)) && !c.daily).map((c) => c.id), ...named('c:').filter((id) => woken.has(`c:${id}`) && !campaigns.some((c) => c.id === id))]);
-    grouped((await inGroups([...split], 8, (campaignId) => read('ad-sets', { campaignId }))).flat(), 'platformAdSetId', sets);
+    grouped((await inGroups([...split], 8, (campaignId) => allSets?.filter((x) => x.platformCampaignId === campaignId) ?? read('ad-sets', { campaignId }))).flat(), 'platformAdSetId', sets);
     const known = new Map(campaigns.map((c) => [c.id, c])); const isMeta = nameOf(home.platform) === 'Meta';
     // Only Meta surely says when an ad set was paused itself. Elsewhere paused can also mean that its campaign or its ads are off.
     const mayStart = (row) => row.status === 'paused' && !(isMeta && row.platformStatus === 'PAUSED');
@@ -278,23 +286,24 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   // both the one it has now and what we sent for it. That only takes a look at the thing itself, so nothing else can get in its way.
   // `pages` has the campaigns and ad sets that were just read, by key. A budget for the whole run can't be compared with a daily one.
   // That page is Zernio's copy. What it read on the platform itself for this change is in the plan, and the lower of the two counts,
-  // unless the page was surely read later.
+  // unless the page was surely read later. Answers whether everything had to be added up, as for a raise.
   const checkLimit = async (account, home, plans, pages = {}) => {
     const wakes = plans.some((p) => Object.values(p.on ?? {}).some(Boolean)); const keys = [...new Set(plans.flatMap((p) => Object.keys(p.budget ?? {})))];
-    if (!wakes && !keys.length) return;
+    if (!wakes && !keys.length) return false;
     const { profile, dailyLimit } = await mine(account); const sent = store.sentSince(account, home.id, now() - LOST_MS); const soon = now() - BEHIND_MS;
     if (!wakes) {
       const ids = Object.assign({}, ...plans.map((p) => p.ids)); const own = { 'c:': [], 's:': [] };
       await Promise.all(keys.map(async (key) => {
-        const row = pages[key] ?? await pageOf(key.startsWith('c:') ? 'campaign' : 'ad_set', ids[key] ?? key.slice(2)).catch((error) => { if (error instanceof ZernioError) return null; throw error; });
+        const row = pages[key] ?? await pageOf(key.startsWith('c:') ? 'campaign' : 'ad_set', ids[key] ?? key.slice(2)).catch((error) => { if (error instanceof ZernioError && error.status !== 429) return null; throw error; });
         const live = plans.filter((p) => Number.isFinite(p.live?.[key]) && !(Date.parse(row?.syncedAt) > p.liveAt + CLOCK_MS)).map((p) => p.live[key]);
         if (row) own[key.slice(0, 2)].push({ id: key.slice(2), on: true, daily: daily(row.budget, row.schedule), least: Math.min(row.budget?.type === 'lifetime' ? 0 : daily(row.budget), ...live), syncedAt: row.syncedAt });
       }));
-      if (!costAfter({ campaigns: own['c:'], sets: own['s:'] }, sent, plans, soon).raises) return;
+      if (!costAfter({ campaigns: own['c:'], sets: own['s:'] }, sent, plans, soon).raises) return false;
     }
-    const found = await spending(profile, home, sent, plans); const { total, unseen } = costAfter(found, sent, plans, soon);
+    const found = await zernio.later(() => spending(profile, home, sent, plans)); const { total, unseen } = costAfter(found, sent, plans, soon);
     if (total > dailyLimit) throw no(`That could spend ${money(total, home.currency)} a day in ${home.name ?? 'this ad account'}, and your limit is ${money(dailyLimit, home.currency)}.${hidden(found, sent, plans, soon, total)} You can change the limit at ${publicUrl}/ads.`, 'over_limit');
     if (unseen) throw unread();
+    return true;
   };
 
   const shown = (row) => ({ id: row.id, text: row.text, status: row.status === 'waiting' && row.at < now() - WAITS_MS ? 'old' : row.status, problem: row.problem, at: row.at });
@@ -326,8 +335,8 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   // Turns one asked-for change into the write it needs, the words people see, and what it does to spend.
   // `costs` isn't read here any more. It's for the version before this one, which only checks the limit for plans that have it, should
   // the website ever go back to that, and for the app's version.
-  const prepare = async (account, asked) => {
-    const type = asked?.type; const { row, home } = await target(account, type, asked?.id);
+  const prepare = async (account, asked, homes) => {
+    const type = asked?.type; const { row, home } = await target(account, type, asked?.id, homes);
     const kind = type.replace('_', ' '); const name = `“${row.name ?? 'No name'}”`; const path = `/${PLACES[type]}/${part(row.id)}`;
     const key = type === 'campaign' ? `c:${row.platformCampaignId}` : type === 'ad_set' ? `s:${row.platformAdSetId}` : null;
     if (asked.action === 'pause') return { home, method: 'PATCH', path, body: { status: 'paused' }, text: `Pause the ${kind} ${name}`, plan: { on: key ? { [key]: false } : {} } };
@@ -368,8 +377,9 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   };
 
   const settle = async (jobId) => {
-    for (const until = Date.now() + jobMs; ; await wait(pollMs)) {
-      const job = await zernio.get(`/jobs/${part(jobId)}`);
+    for (let until = Date.now() + jobMs, gap = pollMs; ; await wait(Math.min(gap, until - Date.now())), gap *= 1.5) {
+      // A busy moment says nothing about the job, so it's asked again.
+      const job = await zernio.get(`/jobs/${part(jobId)}`).catch((error) => { if (error.status === 429) return {}; throw error; });
       if (job.status === 'succeeded') return { status: 'done' };
       if (job.status === 'failed') return { status: 'failed', problem: job.errors?.[0]?.message ?? 'The ad platform turned it down.' };
       if (Date.now() >= until) return { status: 'done', problem: 'It was sent and is still being set up.', open: true };
@@ -406,17 +416,17 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     if (row.status !== 'waiting' || shown(row).status === 'old') return shown(row);
     // This yes came before the person could look again, so it isn't one for the change as it is now.
     if (movedOn.get(id) > asked) return shown(row);
-    let plan = JSON.parse(row.plan); let home;
+    let plan = JSON.parse(row.plan); let home; let raises;
     try {
       home = await ask(() => adAccount(account, row.ad_account));
       // We couldn't read its budget the last time. Another try, as a cut would count as a raise without it.
       const fresh = plan.read === false && changesBudget(plan) ? await readAgain(row, home.currency) : null; if (fresh) { store.setWords(id, fresh, lookAgain(true)); row = store.change(account, id); plan = JSON.parse(row.plan); }
-      await ask(() => checkLimit(account, home, [plan]));
+      raises = await ask(() => checkLimit(account, home, [plan]));
     } catch (error) { if (error.problem) return { ...shown(row), problem: error.problem }; throw error; }
     if (!store.takeChange(account, id)) return shown(store.change(account, id));
     movedOn.delete(id);
     try {
-      const answer = await zernio.post(`/ads/changes/${part(id)}/confirm`);
+      const answer = await zernio.post(`/ads/changes/${part(id)}/confirm`, undefined, raises ? { patience: SOON_MS } : {});
       const job = answer?.job?.id ?? (answer?.progress ? answer.id : null);
       const end = job ? await settle(job).catch(() => ({ status: 'unknown', problem: 'It was sent, but we lost track of it. Check it on the ad platform.', open: true })) : ended(answer);
       store.endChange(id, end.status, end.problem, end.open);
@@ -428,6 +438,8 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
         // A budget we couldn't read can be anything, so the change counts as a raise until Zernio's page is newer.
         const fresh = await readAgain(row, home.currency); store.movedOn(id, fresh ?? { text: row.text, plan: { ...plan, read: false, ...(changesBudget(plan) ? { live: Object.fromEntries(Object.keys(plan.budget).map((key) => [key, 0])), liveAt: now() } : {}) } }, lookAgain(fresh)); movedOn.set(id, ++step);
       }
+      // Zernio's own limit, so nothing was done. Without a scope it's the platform that was busy, and part of it may have been done.
+      else if (error.status === 429) { if (error.scope) store.endChange(id, 'waiting', error.message); else store.endChange(id, 'unknown', 'The ad platform was too busy. Check it there.'); }
       else if (error.status === 0 || error.status >= 500 || error.code === 'change_outcome_unknown') store.endChange(id, 'unknown', LOST, error.status === 0);
       else store.endChange(id, 'failed', error.message);
     }
@@ -437,7 +449,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   const lines = new Map();
   const several = (ids) => { const list = [...new Set([ids].flat().filter((id) => typeof id === 'string' && id))]; if (!list.length) throw no('Say which changes.'); if (list.length > MOST_CHANGES) throw no(`${MOST_CHANGES} at a time at most.`); return list; };
 
-  return {
+  const service = {
     async overview(account) {
       const held = store.adsOf(account);
       const [logins, adAccounts] = held ? await ask(() => Promise.all([loginsOf(held.profile), adAccountsOf(account)])) : [[], []];
@@ -523,15 +535,14 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       return { home, alerts: alerts.data, tags: tags.data, health, links: checked };
     }),
     // Every change is checked and held together, so a list that would break the limit holds nothing.
-    change: (account, asked) => task(account, async () => {
-      const list = [asked].flat().filter(Boolean);
+    change: (account, asked) => { const list = [asked].flat().filter(Boolean); return zernio.as(account, () => task(account, async () => {
       if (!list.length) throw no('Say what to change.'); if (list.length > MOST_CHANGES) throw no(`${MOST_CHANGES} changes at a time at most.`);
-      const ready = await inGroups(list, 5, (one) => prepare(account, one));
+      let own; const once = () => (own ??= adAccountsOf(account)); const ready = await inGroups(list, 5, (one) => prepare(account, one, once));
       const homes = new Map(); for (const r of ready) homes.set(r.home.id, [...(homes.get(r.home.id) ?? []), r]);
       for (const group of homes.values()) await checkLimit(account, group[0].home, group.map((r) => r.plan), Object.assign({}, ...group.filter((r) => r.row).map((r) => ({ [Object.keys(r.plan.budget)[0]]: r.row }))));
       const held = []; for (const r of ready) held.push(await hold(account, r.home, r));
       return held;
-    }),
+    }), { first: list.every((one) => ['pause', 'budget'].includes(one.action)) }); },
     // A new campaign with one ad. It's always made paused, so it needs a second yes before it spends anything.
     launch: (account, asked) => task(account, async () => {
       const home = await adAccount(account, asked.ad_account); const { dailyLimit } = await mine(account); const aim = aimOf(home, nameOf(home.platform), asked);
@@ -589,7 +600,13 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     // One after the other, so each is checked against the limit with the ones before it already counted.
     approve(account, ids) {
       const list = several(ids); const asked = ++step;
-      const work = (lines.get(account) ?? Promise.resolve()).then(async () => { const out = []; for (const id of list) out.push(await sendOne(account, id, asked)); return out; });
+      const work = (lines.get(account) ?? Promise.resolve()).then(async () => {
+        // Lower budgets and pausing go ahead of what's read for other things. Once Zernio stays too busy for one, the others don't
+        // wait for it too.
+        const out = []; let wait;
+        for (const id of list) { const row = store.change(account, id); const first = Boolean(row) && !Object.values(JSON.parse(row.plan).on ?? {}).some(Boolean); out.push(await zernio.as(account, () => sendOne(account, id, asked), { first, wait })); if (out.at(-1).problem === BUSY) wait = 0; }
+        return out;
+      });
       const line = work.catch(() => {}).then(() => { if (lines.get(account) === line) lines.delete(account); }); lines.set(account, line);
       return work;
     },
@@ -602,4 +619,6 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       return out;
     },
   };
+  // Zernio's limits are for all our customers together, so it knows who asks and everyone gets a turn.
+  return Object.fromEntries(Object.entries(service).map(([name, work]) => [name, (account, ...rest) => zernio.as(account, () => work(account, ...rest))]));
 };
