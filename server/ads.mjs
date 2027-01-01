@@ -286,7 +286,8 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   // both the one it has now and what we sent for it. That only takes a look at the thing itself, so nothing else can get in its way.
   // `pages` has the campaigns and ad sets that were just read, by key. A budget for the whole run can't be compared with a daily one.
   // That page is Zernio's copy. What it read on the platform itself for this change is in the plan, and the lower of the two counts,
-  // unless the page was surely read later. Answers whether everything had to be added up, as for a raise.
+  // also when the page is newer, as Zernio only sends the change while the platform still has what it read for it. Answers whether
+  // everything had to be added up, as for a raise.
   const checkLimit = async (account, home, plans, pages = {}) => {
     const wakes = plans.some((p) => Object.values(p.on ?? {}).some(Boolean)); const keys = [...new Set(plans.flatMap((p) => Object.keys(p.budget ?? {})))];
     if (!wakes && !keys.length) return false;
@@ -295,7 +296,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       const ids = Object.assign({}, ...plans.map((p) => p.ids)); const own = { 'c:': [], 's:': [] };
       await Promise.all(keys.map(async (key) => {
         const row = pages[key] ?? await pageOf(key.startsWith('c:') ? 'campaign' : 'ad_set', ids[key] ?? key.slice(2)).catch((error) => { if (error instanceof ZernioError && error.status !== 429) return null; throw error; });
-        const live = plans.filter((p) => Number.isFinite(p.live?.[key]) && !(Date.parse(row?.syncedAt) > p.liveAt + CLOCK_MS)).map((p) => p.live[key]);
+        const live = plans.filter((p) => Number.isFinite(p.live?.[key])).map((p) => p.live[key]);
         if (row) own[key.slice(0, 2)].push({ id: key.slice(2), on: true, daily: daily(row.budget, row.schedule), least: Math.min(row.budget?.type === 'lifetime' ? 0 : daily(row.budget), ...live), syncedAt: row.syncedAt });
       }));
       if (!costAfter({ campaigns: own['c:'], sets: own['s:'] }, sent, plans, soon).raises) return false;
@@ -409,6 +410,13 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       const old = ['headline', 'body'].map((f) => one(entry(new RegExp(`(^|\\.)${f}$`))?.before)).filter(Boolean).join(' / '); return old ? shows(`it says “${old}”`) : null;
     } catch (error) { console.error('Couldn’t read a change again:', error.code ?? error.name); return null; }
   };
+  // A raise that's refused can be a cut by now. Giving Zernio the same body again sends nothing and makes it read the platform again, and
+  // the next confirm is compared with that. Null when it's no cut, or when Zernio doesn't tell.
+  const cutByNow = async (row, currency) => {
+    const plan = JSON.parse(row.plan); if (!changesBudget(plan) || !plan.live || !(plan.costs || plan.read === false)) return null; const [amount] = Object.values(plan.budget); const said = plan.said ?? row.text;
+    const live = liveBudget(await zernio.patch(`/ads/changes/${part(row.id)}`, { body: { budget: { amount, type: 'daily' } } }).catch((error) => { if (error instanceof ZernioError) return {}; throw error; }), amount);
+    const fresh = live && withLive(live, said, plan, currency); return fresh && !fresh.plan.costs ? { text: fresh.text, plan: { ...fresh.plan, said, read: true } } : null;
+  };
   // When a change went back to waiting because it had changed on the platform. Counted in steps, not time, so nothing is ever at the same moment.
   const movedOn = new Map(); let step = 0;
   // `asked` is the step when the person said yes.
@@ -423,7 +431,10 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       home = await ask(() => adAccount(account, row.ad_account));
       // We couldn't read its budget the last time. Another try, as a cut would count as a raise without it.
       const fresh = plan.read === false && changesBudget(plan) ? await readAgain(row, home.currency) : null; if (fresh) { store.setWords(id, fresh, lookAgain(true)); row = store.change(account, id); plan = JSON.parse(row.plan); }
-      raises = await ask(() => checkLimit(account, home, [plan]));
+      raises = await ask(() => checkLimit(account, home, [plan])).catch(async (error) => {
+        const cut = error.problem && error.problem !== BUSY ? await cutByNow(row, home.currency) : null; if (!cut) throw error;
+        store.setWords(id, cut, null); row = store.change(account, id); plan = JSON.parse(row.plan); return ask(() => checkLimit(account, home, [plan]));
+      });
     } catch (error) { if (error.problem) return { ...shown(row), problem: error.problem }; throw error; }
     if (!store.takeChange(account, id)) return shown(store.change(account, id));
     movedOn.delete(id);
