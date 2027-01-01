@@ -290,7 +290,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
   const checkLimit = async (account, home, plans, pages = {}) => {
     const wakes = plans.some((p) => Object.values(p.on ?? {}).some(Boolean)); const keys = [...new Set(plans.flatMap((p) => Object.keys(p.budget ?? {})))];
     if (!wakes && !keys.length) return false;
-    const { profile, dailyLimit } = await mine(account); const sent = store.sentSince(account, home.id, now() - LOST_MS); const soon = now() - BEHIND_MS;
+    const { profile } = await mine(account); const sent = store.sentSince(account, home.id, now() - LOST_MS); const soon = now() - BEHIND_MS;
     if (!wakes) {
       const ids = Object.assign({}, ...plans.map((p) => p.ids)); const own = { 'c:': [], 's:': [] };
       await Promise.all(keys.map(async (key) => {
@@ -301,6 +301,8 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       if (!costAfter({ campaigns: own['c:'], sets: own['s:'] }, sent, plans, soon).raises) return false;
     }
     const found = await zernio.later(() => spending(profile, home, sent, plans)); const { total, unseen } = costAfter(found, sent, plans, soon);
+    // It may have been changed while all of that was read.
+    const { dailyLimit } = store.adsOf(account);
     if (total > dailyLimit) throw no(`That could spend ${money(total, home.currency)} a day in ${home.name ?? 'this ad account'}, and your limit is ${money(dailyLimit, home.currency)}.${hidden(found, sent, plans, soon, total)} You can change the limit at ${publicUrl}/ads.`, 'over_limit');
     if (unseen) throw unread();
     return true;
@@ -601,10 +603,14 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
     approve(account, ids) {
       const list = several(ids); const asked = ++step;
       const work = (lines.get(account) ?? Promise.resolve()).then(async () => {
-        // Lower budgets and pausing go ahead of what's read for other things. Once Zernio stays too busy for one, the others don't
-        // wait for it too.
-        const out = []; let wait;
-        for (const id of list) { const row = store.change(account, id); const first = Boolean(row) && !Object.values(JSON.parse(row.plan).on ?? {}).some(Boolean); out.push(await zernio.as(account, () => sendOne(account, id, asked), { first, wait })); if (out.at(-1).problem === BUSY) wait = 0; }
+        // Lower budgets and pausing go ahead of what's read for other things. Once Zernio stays too busy for one change, the raises don't
+        // wait for it any more, and the rest share one more wait.
+        const out = []; let until;
+        for (const id of list) {
+          const plan = JSON.parse(store.change(account, id)?.plan ?? '{"costs":true}'); const first = !plan.costs && !Object.values(plan.on ?? {}).some(Boolean);
+          const wait = until && (first ? Math.max(0, until - Date.now()) : 0);
+          out.push(await zernio.as(account, () => sendOne(account, id, asked), { first, wait })); if (out.at(-1).problem === BUSY) until ??= Date.now() + zernio.waitMs;
+        }
         return out;
       });
       const line = work.catch(() => {}).then(() => { if (lines.get(account) === line) lines.delete(account); }); lines.set(account, line);

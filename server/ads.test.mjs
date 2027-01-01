@@ -642,6 +642,11 @@ test('changes that waited during the update are checked by the new rules when th
   ({ s, held: [c] } = await open([[{ action: 'pause', type: 'campaign', id: 'c1' }, { on: { 'c:101': false } }]])); await s.ads.setLimit(s.maya.id, 0); assert.equal((await yes(s, c)).status, 'done');
 });
 
+test('R2: a limit that’s lowered during the check counts', async (t) => {
+  let lower = null; const s = setUp(t, { down: (path) => { if (path.endsWith('/ad-sets')) lower?.(); return false; } }); await s.both(); await s.ads.setLimit(s.maya.id, 60); const held = await budget(s, 'c1', 55);
+  lower = () => s.store.setDailyLimit(s.maya.id, 40); const c = await yes(s, held); assert.equal(c.status, 'waiting'); assert.match(c.problem, /\$55\.00 a day .* your limit is \$40\.00/); assert.equal(s.sent.length, 0);
+});
+
 test('changes keep the same fields for the website and the AI app', async (t) => {
   const s = setUp(t); await s.both(); const held = await budget(s, 'c1', 20); const fields = ['id', 'text', 'status', 'problem', 'at'];
   for (const c of [held, s.ads.waiting(s.maya.id)[0], (await s.ads.overview(s.maya.id)).changes[0], await yes(s, held)]) assert.deepEqual(Object.keys(c), fields);

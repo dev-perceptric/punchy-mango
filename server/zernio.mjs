@@ -59,6 +59,7 @@ export const createZernio = (key, fetchImpl = fetch, { waitMs = WAIT_MS } = {}) 
     }
   };
   return {
+    waitMs,
     // Everything `work` asks is for `who`, and together it waits no longer than `wait`.
     as: (who, work, { first = false, wait = waitMs } = {}) => caller.run({ who, first, until: Date.now() + wait }, work),
     // The part of it that can let others go first.
