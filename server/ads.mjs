@@ -2,7 +2,7 @@
 // Three rules hold everywhere here: people only reach their own ad accounts, no change is sent before someone says yes to it,
 // and nothing is sent that would take an ad account past its daily limit.
 // Their plan says how many ad accounts it works on and, on Free, how many tasks it does in a month.
-import { aimOf, campaignBody, formBody } from './campaigns.mjs';
+import { aimOf, campaignBody, formBody, inSentences } from './campaigns.mjs';
 import { checkLink } from './links.mjs';
 import { QUIET_MS, STAYS_MS } from './plans.mjs';
 import { BUSY, ZernioError } from './zernio.mjs';
@@ -589,7 +589,7 @@ export const createAds = ({ store, zernio, publicUrl, fileFor, check = checkLink
       // Google and Meta say what they think of it without making anything. Meta can't look at a new video this way.
       if (home.platform === 'google' || (nameOf(home.platform) === 'Meta' && !video)) await zernio.post(`${path}/validations`, body).catch((error) => { if ([400, 422].includes(error.status) && !['feature_not_available', 'platform_not_supported'].includes(error.code) && !/image|picture/i.test(error.message)) throw error; });
       const does = joins ? `Add the ad “${name}”, paused, to “${set.name}”` : `Make the campaign “${name}”, paused, at ${money(budget, home.currency)} a day${countries ? ` in ${countries.join(', ')}` : ''}${people ? `, for ${people}` : ''}`;
-      return hold(account, home, { method: 'POST', path, body, plan: { on: {}, ...(joins ? {} : { made: budget }) }, text: [`${does}${body.linkUrl ? `, sending people to ${link}` : ''}`, ...extra].join('. ') });
+      return hold(account, home, { method: 'POST', path, body, plan: { on: {}, ...(joins ? {} : { made: budget }) }, text: inSentences([`${does}${body.linkUrl ? `, sending people to ${link}` : ''}`, ...extra]) });
     }),
     // The forms people fill in without leaving the platform.
     forms: (account, { ad_account: id, page }) => task(account, async () => {

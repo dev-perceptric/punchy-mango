@@ -49,7 +49,22 @@ test('codes can’t be used to flood someone, and only real addresses get one', 
 test('someone who asks for a lot of codes doesn’t lift the limits', async (t) => {
   const s = await setUp(t); const email = 'maya@shop.example'; const asks = (to, from) => s.entry.sendCode(to, from).then(() => 'sent', (error) => error.problem); await asks(email, 'maya');
   for (let i = 0; i < 50_100; i += 1) await asks(`a${i}@b.example`, 'one'); assert.equal(s.sent.length, 41); assert.match(await asks('new@b.example', 'one'), /a lot of codes/); assert.match(await asks(email, 'maya'), /just sent one/); assert.equal(await asks('sam@shop.example', 'sam'), 'sent');
-  for (let i = 0; i < 1100; i += 1) await asks(`c${i}@b.example`, `from${i}`); assert.equal(s.sent.length, 1000); assert.match(await asks('last@shop.example', 'last'), /a lot of codes/);
+  for (let i = 0; i < 5100; i += 1) await asks(`c${i}@b.example`, `from${i}`); assert.equal(s.sent.length, 5000); assert.match(await asks('last@shop.example', 'last'), /a lot of codes/);
+});
+
+test('a few busy places leave codes for everyone else', async (t) => {
+  const s = await setUp(t); let n = 0; const asks = (from) => s.entry.sendCode(`a${n += 1}@b.example`, from).then(() => 'sent', (error) => error.problem); const said = [];
+  for (let hour = 0; hour < 13; hour += 1) { for (const from of ['one', 'two']) for (let i = 0; i < 45; i += 1) said.push(await asks(from)); s.at.now += 60 * 60_000 + 1; }
+  assert.equal(s.sent.length, 120); assert.equal(await asks('home'), 'sent'); assert.match(said.at(-1), /from your network today.*tomorrow/); assert.match(said[44], /in an hour/);
+  // The next day it all starts again.
+  s.at.now += 24 * 60 * 60_000; assert.equal(await asks('one'), 'sent');
+});
+
+test('one line in the log says when the codes for today are nearly used up, without an address', async (t) => {
+  const s = await setUp(t); const lines = []; t.mock.method(console, 'error', (...words) => lines.push(words.join(' ')));
+  const send = async (most) => { for (let i = 0; i < most; i += 1) await s.entry.sendCode(`c${s.sent.length}@b.example`, `from${i}`); };
+  await send(3999); assert.deepEqual(lines, []); await send(500); assert.equal(lines.length, 1); assert.match(lines[0], /4000 of 5000 codes/); assert.ok(!/@|from\d/.test(lines[0]));
+  s.at.now += 25 * 60 * 60_000; await send(4000); assert.equal(lines.length, 2);
 });
 
 test('many places that sign up apps don’t stop anyone from getting a code', async (t) => {

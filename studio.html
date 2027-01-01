@@ -26,7 +26,8 @@ header a:first-child{margin-right:auto}
 nav{display:flex;gap:4px}
 nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
 nav a[aria-current]{background:var(--panel)}
-@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important}header img{height:22px!important}}
+/* On a small phone or with big text, the menu goes on a second line. */
+@media(max-width:480px){nav a{padding:10px 8px}header{height:auto;min-height:64px;flex-wrap:wrap;gap:6px!important}nav{flex-wrap:wrap}header img{height:22px!important}}
 .credit{font-weight:500;font-variant-numeric:tabular-nums;background:var(--off);border-radius:99px;padding:8px 14px}
 main{display:grid;grid-template-columns:minmax(340px,420px) minmax(0,1fr);align-items:start}
 #desk{border-right:1px solid var(--line);min-height:calc(100dvh - 64px);padding:24px;display:grid;gap:20px;align-content:start}
@@ -110,7 +111,7 @@ select{width:100%;height:46px;border:1px solid #e2d6b4;border-radius:12px;backgr
 @media(hover:hover){.kinds button:hover:not([aria-pressed=true]),.ib:hover,.pick li button:hover:not([aria-pressed=true]){background:var(--off)}.c .ib:hover{background:var(--panel)}.seg button:hover:not([aria-pressed=true]),.add:hover{background:var(--panel)}.btn:hover:not([aria-disabled=true]),.next button:hover{background:var(--deep)}.start button:hover{background:var(--panel)}}
 @media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}#desk{border:0;border-bottom:1px solid var(--line);min-height:0;padding:16px}#wall{padding:20px 16px}header{padding:0 16px}.go{margin-bottom:-16px}.wall{columns:2 150px;column-gap:10px}.c{margin-bottom:10px}.wall:has(.c.au){columns:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media(max-width:480px){nav a{padding:10px 8px!important}header{gap:6px!important;padding:0 14px!important}header img{height:20px!important}}
+@media(max-width:480px){nav a{padding:10px 8px!important}header{gap:6px!important;padding:6px 14px!important}nav{gap:0}header img{height:20px!important}}
 </style>
 </head>
 <body>

@@ -26,6 +26,7 @@ test('it tries again with the same key when Claritia is busy or silent, and stop
   const busy = answering([503], new TypeError('no'), [202]); await busy.mail(LETTER); assert.equal(busy.asked.length, 3); assert.equal(new Set(busy.asked.map((a) => a.body.idempotency_key)).size, 1);
   const down = answering([500]); await assert.rejects(down.mail(LETTER), /answered 500/); assert.equal(down.asked.length, 3);
   const refused = answering([401, `{"error":"no ${LETTER.to}"}`]); await assert.rejects(refused.mail(LETTER), (e) => /answered 401/.test(e.message) && !e.message.includes(LETTER.to)); assert.equal(refused.asked.length, 1);
+  await assert.rejects(answering([422, JSON.stringify({ error: 'no', sent: LETTER })]).mail(LETTER), { message: 'Claritia answered 422' });
   const blocked = answering([202, '{"status":"suppressed"}']); await assert.rejects(blocked.mail(LETTER), { blocked: true }); assert.equal(blocked.asked.length, 1);
   await assert.rejects(answering([202]).mail({ ...LETTER, to: 'a@b.example\r\nBcc: c@d.example' }), /bad address/);
 });

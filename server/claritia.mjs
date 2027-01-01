@@ -19,7 +19,8 @@ export const createClaritia = ({ key, url = 'https://app.tryclaritia.com', name 
       if (res.ok && !/"status"\s*:\s*"suppressed"/.test(said)) return;
       // An address that bounced or reported us before. Trying again wouldn't change it.
       if (res.ok) throw Object.assign(new Error('mail blocked'), { blocked: true });
-      problem = `Claritia answered ${res.status} ${said.slice(0, 200).replaceAll(to, '…')}`;
+      // Only the number, as the words can repeat the email with the code in it. They're in Claritia's Logs.
+      problem = `Claritia answered ${res.status}`;
       final = res.status < 500 && ![408, 409, 429].includes(res.status);
     } catch (error) {
       if (error.blocked) throw error;

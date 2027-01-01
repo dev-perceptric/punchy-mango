@@ -26,7 +26,8 @@ header a:first-child{margin-right:auto}
 nav{display:flex;gap:4px}
 nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
 nav a[aria-current]{background:var(--panel)}
-@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important}header img{height:22px!important}}
+/* On a small phone or with big text, the menu goes on a second line. */
+@media(max-width:480px){nav a{padding:10px 8px}header{height:auto;min-height:64px;flex-wrap:wrap;gap:6px!important}nav{flex-wrap:wrap}header img{height:22px!important}}
 .credit{font-weight:500;font-variant-numeric:tabular-nums;background:var(--off);border-radius:99px;padding:8px 14px}
 nav{display:flex;gap:4px}
 nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
@@ -40,7 +41,7 @@ nav a[aria-current]{background:var(--panel)}
 .say{min-height:1.4em;color:var(--bad);font-size:15px}
 input[type=email],input.code{width:100%;height:54px;border:1px solid #e2d6b4;border-radius:14px;background:#fff;padding:0 16px;font-size:17px}
 @media(hover:hover){.btn:hover:not(:disabled){background:var(--deep)}.btn.q:hover:not(:disabled){background:var(--panel)}nav a:hover:not([aria-current]){background:var(--off)}}
-@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important;padding:0 14px!important}header img{height:20px!important}}
+@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important;padding:6px 14px!important}nav{gap:0}header img{height:20px!important}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 main{max-width:880px;margin:0 auto;padding:48px 24px 96px;display:grid;gap:60px}
 main>section{display:grid;gap:20px}

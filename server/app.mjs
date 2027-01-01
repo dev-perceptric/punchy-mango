@@ -18,6 +18,7 @@ const MADE = /^\/files\/([0-9a-f]{36}\.(png|jpg|webp|svg|mp4|mp3|wav))$/;
 const BIGGEST = 30 * 1024 * 1024;
 const SMALL = 64 * 1024;
 const COOKIE = 'pm_session';
+const ONLY_PEOPLE = /^\/api\/(ads\/(use|limit|approve)$|billing\/|connect\/answer$)/;
 // Nobody can put our pages inside theirs and trick people into clicking.
 const PAGE = { 'Cache-Control': 'no-cache', 'X-Frame-Options': 'DENY', 'Content-Security-Policy': `frame-ancestors 'none'`, 'Referrer-Policy': 'strict-origin-when-cross-origin' };
 
@@ -118,6 +119,8 @@ export const createApp = ({ studio, ads = null, entry = null, billing = null, re
     }
     // An AI app may only use /mcp, so it can't pay, raise a limit or sign other apps in.
     if (path !== '/mcp' && /^Bearer pma_/i.test(req.headers.authorization ?? '')) return json(res, 403, { problem: 'That only works on our own pages.' });
+    // An access key is made for AI apps too, so paying, limits, ad accounts, a yes on our pages and signing in other apps take a person.
+    if (ONLY_PEOPLE.test(path) && /^Bearer pm_/i.test(req.headers.authorization ?? '')) return json(res, 403, { problem: 'That only works on our own pages.' });
     const one = /^\/api\/creations\/([0-9a-f-]{36})$/.exec(path)?.[1];
     if (path === '/mcp') { if (req.method !== 'POST') return json(res, 405, { problem: 'Post only.' }); const answer = await mcp(account.id, await read(req)); return answer ? json(res, 200, answer) : json(res, 202, null); }
     if (req.method === 'GET' && path === '/api/studio') return json(res, 200, { name: account.name, cents: account.cents, models: studio.models(), creations: studio.list(account.id) });

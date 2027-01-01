@@ -54,6 +54,14 @@ export const aimOf = (home, name, asked) => {
   return { platform, goal, form, joins, event, code: counts ? EVENTS[event][platform] : undefined, picks: counts && ['facebook', 'tiktok'].includes(platform) };
 };
 
+// The person says yes to what the card says, so every field of a body that someone chose has to be in its words. `campaigns.test.mjs` checks that.
+const keywordSaid = (word) => (word.matchType ? `${word.text} (${word.matchType.toLowerCase()})` : word.text ?? word);
+// A picture or video as the card shows it: its whole address, or the code of one made here.
+const fileSaid = (given, url) => (given === url ? url : `one made here (${words(given).slice(0, 8)})`);
+
+// One after the other, with a full stop in between where there isn't one yet.
+export const inSentences = (parts) => parts.filter(Boolean).reduce((all, next) => `${all}${/[.!?…]$/.test(all) ? '' : '.'} ${next}`);
+
 const keywordOf = (platform) => (word) => {
   const match = /^\[.+\]$/.test(word) ? 'exact' : /^".+"$/.test(word) ? 'phrase' : null; const text = match ? word.slice(1, -1).trim() : word;
   if (text.length > 80) throw no(`The keyword “${text}” is too long. 80 letters at most.`);
@@ -104,7 +112,7 @@ export const campaignBody = ({ platformName, aim, asked, name, link, budget, pic
       Object.assign(body, { headline: heads[0], body: texts[0], additionalHeadlines: heads.slice(1), additionalDescriptions: texts.slice(1), ...(joins ? {} : { keywords }), ...(platform === 'google' ? { campaignType: 'search', ...(joins ? {} : { goal: ['conversions', 'lead_generation'].includes(goal) ? 'engagement' : goal }) } : {}) });
     } else if (platform === 'tiktok') {
       // TikTok takes the video where the others take a picture. From 2027 it only makes sales and lead campaigns as Smart+.
-      Object.assign(body, { imageUrl: video, ...(!joins && ['conversions', 'lead_generation'].includes(goal) ? { smartPlus: true } : {}), identityId: words(asked.profile), brandIdentity: words(asked.brand) && picture && !words(asked.profile) ? { displayName: words(asked.brand).slice(0, 40), imageUrl: picture } : undefined });
+      Object.assign(body, { imageUrl: video, ...(!joins && ['conversions', 'lead_generation'].includes(goal) ? { smartPlus: true } : {}), identityId: words(asked.profile), brandIdentity: words(asked.brand) && picture && !words(asked.profile) ? { displayName: fits(words(asked.brand), 40, 'a brand name'), imageUrl: picture } : undefined });
     } else Object.assign(body, video ? { video: { url: video, thumbnailUrl: picture } } : { imageUrl: picture });
     if (platform === 'snapchat') Object.assign(body, { identityId: words(asked.profile), businessName: fits(words(asked.brand), 32, 'a brand name') });
     if (platform === 'linkedin') body.organizationId = words(asked.page);
@@ -113,10 +121,14 @@ export const campaignBody = ({ platformName, aim, asked, name, link, budget, pic
     if (joins && form && platform === 'tiktok') throw no('An ad added to a TikTok ad set uses the form that ad set already has. Leave the form out.');
     if (code) body.promotedObject = { pixelId: pixel?.id, customEventType: code };
   }
+  const sends = (url) => url && [body.imageUrl, body.video?.url, body.video?.thumbnailUrl, body.brandIdentity?.imageUrl].includes(url); const page = body.pageId ?? body.organizationId; const brand = body.businessName ?? body.brandIdentity?.displayName;
+  // What people see and where it comes from goes first, as a phone folds a long card.
   const extra = [
-    !joins && `Goal: ${CALLED[goal]}${code ? `, counting “${event.replaceAll('_', ' ')}”${pixel?.name ? ` with the tag “${pixel.name}”` : ''}` : ''}${platform === 'google' && body.goal === 'engagement' && goal !== 'engagement' ? ', so Google goes for the most results it can count' : ''}${body.smartPlus ? ', as Smart+, where TikTok picks who sees it' : ''}`,
+    sends(picture) && `Picture: ${fileSaid(asked.picture, picture)}`, sends(video) && `Video: ${fileSaid(asked.video, video)}`, page && `Runs as the ${platform === 'linkedin' ? 'LinkedIn' : 'Facebook'} page ${page}`, body.identityId && `Runs as the ${platformName} profile ${body.identityId}`, brand && `Brand name: ${brand}`,
+    body.dsaBeneficiary && `Says the ad is for ${body.dsaBeneficiary}, who also pays for it`, body.callToAction && `Button: ${said([body.callToAction])}`,
+    !joins && `Goal: ${CALLED[goal]}${code ? `, counting “${event.replaceAll('_', ' ')}”${pixel?.id ? ` with the tag “${pixel.name ?? pixel.id}”` : ''}` : ''}${platform === 'google' && body.goal === 'engagement' && goal !== 'engagement' ? ', so Google goes for the most results it can count' : ''}${body.smartPlus ? ', as Smart+, where TikTok picks who sees it' : ''}`,
     form && `Opens the lead form ${form}`, app && platform === 'apple' && `App ${app}`, (asins.length || skus.length) && platform === 'amazon' && `Products: ${[...asins, ...skus].join(', ')}`,
-    body.keywords && `Keywords: ${body.keywords.map((k) => k.text ?? k).join(', ')}`, bid > 0 && ['amazon', 'apple'].includes(platform) && !joins && `At most ${bid} for one ${platform === 'apple' ? 'tap' : 'click'}`,
+    body.keywords && `Keywords: ${body.keywords.map(keywordSaid).join(', ')}`, bid > 0 && ['amazon', 'apple'].includes(platform) && !joins && `At most ${bid} for one ${platform === 'apple' ? 'tap' : 'click'}`,
     body.headline && `Headline: ${[body.headline, ...(body.additionalHeadlines ?? [])].join(' / ')}`, body.body && `Text: ${[body.body, ...(body.additionalDescriptions ?? [])].join(' / ')}`, special && `Marked as ${special}`,
   ].filter(Boolean);
   return { body: clean(body), countries: body.countries, extra };
@@ -125,18 +137,21 @@ export const campaignBody = ({ platformName, aim, asked, name, link, budget, pic
 // Questions the platform can fill in for people by itself. LinkedIn only lets us ask in our own words.
 const READY = { email: 'EMAIL', 'work email': 'WORK_EMAIL', phone: 'PHONE', 'phone number': 'PHONE', name: 'FULL_NAME', 'full name': 'FULL_NAME', 'first name': 'FIRST_NAME', 'last name': 'LAST_NAME', company: 'COMPANY_NAME', 'company name': 'COMPANY_NAME', 'job title': 'JOB_TITLE' };
 export const formBody = ({ home, asked }) => {
-  const name = words(asked.name)?.slice(0, 200); const privacy = words(asked.privacy_link); const headline = words(asked.headline); const intro = words(asked.intro);
+  const name = words(asked.name); const privacy = words(asked.privacy_link); const headline = words(asked.headline); const intro = words(asked.intro);
   if (!['facebook', 'instagram', 'linkedin'].includes(home.platform)) throw no('New lead forms can be made on Meta and LinkedIn.');
   if (!name) throw no('Give the form a name.');
   if (!privacy || !URL.canParse(privacy) || new URL(privacy).protocol !== 'https:') throw no('A lead form has to link to your privacy policy. Give its https page.');
   const questions = (Array.isArray(asked.questions) ? asked.questions : []).map((q) => ({ ask: words(q?.question ?? q), choices: list(q?.choices) })).filter((q) => q.ask);
   if (!questions.length || questions.length > 15) throw no('Give 1 to 15 questions, such as email and full name.');
-  const shown = `Make the lead form “${name}”, asking ${questions.map((q) => `${q.ask}${q.choices.length ? ` (${q.choices.join(', ')})` : ''}`).join('; ')}. It links to ${privacy}`;
+  const fits = (value, most, what) => { if (value?.length > most) throw no(`A lead form takes ${what} of up to ${most} letters. This one has ${value.length}.`); return value; }; fits(name, 200, 'a name');
+  const page = words(asked.page); const link = words(asked.link); const thanks = words(asked.thanks);
+  const first = `Make the lead form “${name}”, asking ${questions.map((q) => `${q.ask}${q.choices.length ? ` (${q.choices.join(', ')})` : ''}`).join('; ')}. It links to ${privacy}`; const top = [headline && `Headline: ${headline}`, intro && `Intro: ${intro}`];
+  const shown = (...more) => inSentences([first, ...more]);
   if (home.platform === 'linkedin') {
     if (!headline || !intro) throw no('LinkedIn needs a headline and an intro on the form.');
-    return { shown, body: { platform: 'linkedin', name, privacyPolicyUrl: privacy, adAccountId: home.platformAdAccountId, headline: headline.slice(0, 255), description: intro.slice(0, 1500), state: 'PUBLISHED',
+    return { shown: shown(...top), body: { platform: 'linkedin', name, privacyPolicyUrl: privacy, adAccountId: home.platformAdAccountId, headline: fits(headline, 255, 'a headline'), description: fits(intro, 1500, 'an intro'), state: 'PUBLISHED',
       questions: questions.map((q, i) => ({ ...(q.choices.length ? { kind: 'multipleChoice', choices: q.choices.map((text, n) => ({ id: n + 1, text })) } : { kind: 'text' }), name: `q${i + 1}_${q.ask.toLowerCase().replace(/[^a-z0-9]+/g, '_').slice(0, 30)}`, question: q.ask, required: true })) } };
   }
-  return { shown, body: clean({ platform: 'meta', name, privacyPolicyUrl: privacy, pageId: words(asked.page), followUpActionUrl: words(asked.link), thankYouTitle: words(asked.thanks) && 'Thank you', thankYouBody: words(asked.thanks), contextCard: headline || intro ? { title: headline, content: intro ? [intro] : undefined, style: 'PARAGRAPH_STYLE' } : undefined,
+  return { shown: shown(link && `Afterwards people can go on to ${link}`, page && `Runs as the Facebook page ${page}`, ...top, thanks && `Once it’s sent, it says “Thank you” and “${thanks}”`), body: clean({ platform: 'meta', name, privacyPolicyUrl: privacy, pageId: page, followUpActionUrl: link, thankYouTitle: thanks && 'Thank you', thankYouBody: thanks, contextCard: headline || intro ? { title: headline, content: intro ? [intro] : undefined, style: 'PARAGRAPH_STYLE' } : undefined,
     questions: questions.map((q, i) => { const type = !q.choices.length && READY[q.ask.toLowerCase().replaceAll('_', ' ')]; return type ? { type } : { type: 'CUSTOM', key: `q${i + 1}`, label: q.ask, ...(q.choices.length ? { options: q.choices.map((value, n) => ({ key: `a${n + 1}`, value })) } : {}) }; }) }) };
 };

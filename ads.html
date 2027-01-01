@@ -26,7 +26,8 @@ header a:first-child{margin-right:auto}
 nav{display:flex;gap:4px}
 nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
 nav a[aria-current]{background:var(--panel)}
-@media(max-width:480px){nav a{padding:10px 8px}header{gap:6px!important}header img{height:22px!important}}
+/* On a small phone or with big text, the menu goes on a second line. */
+@media(max-width:480px){nav a{padding:10px 8px}header{height:auto;min-height:64px;flex-wrap:wrap;gap:6px!important}nav{flex-wrap:wrap}header img{height:22px!important}}
 .credit{font-weight:500;font-variant-numeric:tabular-nums;background:var(--off);border-radius:99px;padding:8px 14px}
 nav{display:flex;gap:4px}
 nav a{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:500;font-size:14px}
@@ -54,7 +55,7 @@ h1{font-size:clamp(38px,5vw,56px)}h2{font-size:32px}
 @media(hover:hover){.btn:hover:not(:disabled){background:var(--deep)}.btn.q:hover:not(:disabled){background:var(--panel)}nav a:hover:not([aria-current]){background:var(--off)}}
 @media(max-width:620px){header{padding:0 16px}main{padding:32px 16px 72px;gap:44px}header img{height:24px}nav a{padding:10px}.wait>li{flex-wrap:wrap}.wait .t{flex-basis:100%}.wait .ax{width:100%}.wait .btn{flex:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media(max-width:480px){nav a{padding:10px 8px!important}header{gap:6px!important;padding:0 14px!important}header img{height:20px!important}}
+@media(max-width:480px){nav a{padding:10px 8px!important}header{gap:6px!important;padding:6px 14px!important}nav{gap:0}header img{height:20px!important}}
 </style>
 </head>
 <body>
