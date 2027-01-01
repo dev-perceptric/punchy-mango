@@ -88,6 +88,15 @@ test('when Zernio is always busy it ends in time, with our own words', async (t)
   const s = setUp(t, { slow: 300, options: { waitMs: 50 } }); const many = await Promise.allSettled(Array.from({ length: 20 }, () => s.zernio.get('/ad-accounts', { profileId: '0' }))); assert.equal(many.filter((x) => x.status === 'fulfilled').length, 12); assert.ok(many.filter((x) => x.reason).every(({ reason }) => reason instanceof ZernioError && reason.status === 429 && reason.message === BUSY));
 });
 
+test('after a raise that Zernio was too busy for, the cut and the pause behind it still come through', async (t) => {
+  let until = 0; const s = setUp(t, { say: () => (Date.now() < until ? refused('second', 0.1) : null), options: { waitMs: 2000 } });
+  const held = [await s.budget(0, 5), await s.budget(0, 0.5), (await s.ads.change(s.people[0], { action: 'pause', type: 'campaign', id: 'c0x1' }))[0], (await s.ads.change(s.people[0], { action: 'resume', type: 'campaign', id: 'c0x5' }))[0]];
+  // Busy for longer than one change keeps trying.
+  until = Date.now() + 500; const out = await s.ads.approve(s.people[0], [held[0], held[3], held[1], held[2]].map((c) => c.id)); assert.deepEqual(out.map((c) => c.status), ['waiting', 'waiting', 'done', 'done']); assert.deepEqual(s.seen.sent, [held[1].id, held[2].id]);
+  // Twenty of them don't each wait for the whole time.
+  const more = []; for (let i = 0; i < 20; i += 1) more.push(await s.budget(0, 0.5)); until = Infinity; const from = Date.now(); assert.ok((await s.ads.approve(s.people[0], more.map((c) => c.id))).every((c) => c.status === 'waiting')); assert.ok(Date.now() - from < 4500, `${Date.now() - from} ms`);
+});
+
 test('one check reads the lists of a small ad account once, and a long list still by what can spend', async (t) => {
   const s = setUp(t); await s.budget(0, 5); const lists = s.seen.asked.filter((r) => /\/(campaigns|ad-sets)$/.test(r.path)); assert.deepEqual(lists.map((r) => [r.path, r.q.status]).sort(), [['/ad-accounts/h0/ad-sets', 'not_deleted'], ['/ad-accounts/h0/campaigns', 'not_deleted']]);
   // Several changes at once ask for the ad accounts once.
