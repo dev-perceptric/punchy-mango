@@ -77,7 +77,7 @@ studio.resume();
 const ads = ZERNIO_API_KEY ? createAds({ store, zernio: createZernio(ZERNIO_API_KEY), publicUrl, fileFor: studio.fileOf }) : null;
 if (ads) for (const [wait, again] of [[60_000, setTimeout], [6 * 60 * 60_000, setInterval]]) again(() => ads.tidy().catch((error) => console.error('Tidying up failed:', error.name)), wait);
 // GET /api/wake asks for it too, as these stop together with the server.
-const hours = numberFrom('WATCH_HOURS', 0);
+const hours = numberFrom('WATCH_HOURS', 6);
 const watch = ads ? createWatch({ store, ads, push, hours }) : null;
 if (watch) for (const [wait, again] of [[60_000, setTimeout], [30 * 60_000, setInterval]]) again(() => watch.wake(), wait);
 if (!ads) console.log('Ad accounts are off. Set ZERNIO_API_KEY to switch them on.');

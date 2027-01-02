@@ -56,7 +56,7 @@ test('PUBLIC_URL needs its https://', async (t) => {
 
 test('half of the reviewer’s settings, and numbers that are none, each get one line with what happens now', async (t) => {
   const s = await start(t, { REVIEW_EMAIL: 'r@shop.example', WATCH_HOURS: 'often', CHAT_DAILY_USD: '$20', ZERNIO_API_KEY: 'test', ANTHROPIC_API_KEY: 'test' }); assert.equal(s.code, null, s.said());
-  assert.equal(lines(s.said, /REVIEW_CODE/).length, 1); assert.deepEqual(lines(s.said, /WATCH_HOURS/), ['WATCH_HOURS isn’t a number from 0 up, so it’s 0 now.']); assert.deepEqual(lines(s.said, /CHAT_DAILY_USD/), ['CHAT_DAILY_USD isn’t a number from 0 up, so it’s 50 now.']); assert.doesNotMatch(s.said(), /shop\.example|\$20/);
+  assert.equal(lines(s.said, /REVIEW_CODE/).length, 1); assert.deepEqual(lines(s.said, /WATCH_HOURS/), ['WATCH_HOURS isn’t a number from 0 up, so it’s 6 now.']); assert.deepEqual(lines(s.said, /CHAT_DAILY_USD/), ['CHAT_DAILY_USD isn’t a number from 0 up, so it’s 50 now.']); assert.doesNotMatch(s.said(), /shop\.example|\$20/);
   const code = await start(t, { REVIEW_CODE: '482913', WATCH_HOURS: '-1' }); assert.equal(lines(code.said, /REVIEW_EMAIL/).length, 1); assert.match(code.said(), /WATCH_HOURS isn’t/); assert.doesNotMatch(code.said(), /482913/);
   const fine = await start(t, { WATCH_HOURS: '0', CHAT_DAILY_USD: '', DAILY_LIMIT_USD: '12.5' }); assert.doesNotMatch(fine.said(), /isn’t a number|REVIEW_/);
 });
