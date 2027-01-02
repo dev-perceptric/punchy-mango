@@ -1,0 +1,14 @@
+node_modules
+.expo/
+dist/
+ios/
+android/
+expo-env.d.ts
+*.tsbuildinfo
+.env*
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+credentials.json

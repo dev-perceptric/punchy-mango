@@ -196,3 +196,18 @@ test('only Stripe’s own fresh messages count', async (t) => {
   assert.ok(readEvent(raw, sign('whsec_test', at), 'whsec_test', now)); for (const bad of [sign('other', at), sign('whsec_test', at - 900), '', undefined, `t=${at},v1=zz`]) assert.equal(await s.billing.hear(raw, bad), false);
   assert.equal(readEvent(raw, sign('', at), null, now), null); assert.equal(formOf({ a: { b: [1, { c: true }] }, d: undefined }).toString(), 'a%5Bb%5D%5B0%5D=1&a%5Bb%5D%5B1%5D%5Bc%5D=true');
 });
+
+test('our log has what Stripe needs to find a fault, and none of its words', async (t) => {
+  const logged = []; t.mock.method(console, 'error', (...line) => logged.push(line.join(' ')));
+  const answer = () => new Response(JSON.stringify({ error: { type: 'invalid_request_error', code: 'email_invalid', message: 'Invalid email address: maya@shop.example' } }), { status: 400, headers: { 'request-id': 'req_123' } });
+  const store = openStore(':memory:'); t.after(() => store.close()); const id = store.signIn('maya@shop.example', 'web', Date.now() + 1000);
+  await assert.rejects(createBilling({ store, stripe: createStripe('rk_secret', async () => answer()), publicUrl: 'https://p.example' }).manage(id), (error) => error.code === 'stripe');
+  assert.deepEqual(logged, ['Stripe refused: 400 invalid_request_error email_invalid req_123']);
+});
+
+test('a suspended account’s renewals, refunds and endings at Stripe still count', async (t) => {
+  const s = setUp(t); await s.buy('plus'); await s.billing.credit(s.maya, 10); const bought = await s.pay(); s.store.suspend(s.maya); await assert.rejects(s.billing.manage(s.maya), { code: 'suspended' });
+  s.at.now += 31 * DAY; await s.renew(true); assert.equal(s.plan().id, 'plus'); assert.equal(s.plan().monthlyLeft, 500);
+  const had = s.store.balance(s.maya); const charge = s.db.charges[`ch_${bought.payment_intent}`]; charge.amount_refunded = charge.amount; await s.tell('charge.refunded', charge); assert.equal(s.store.balance(s.maya), had - 1000);
+  const sub = s.sub(); sub.status = 'canceled'; await s.tell('customer.subscription.deleted', sub); assert.equal(s.plan().id, 'free'); assert.equal(s.store.isSuspended(s.maya), true);
+});

@@ -83,40 +83,46 @@ const adText = {
 
 const line = (m) => [`${m.id}: ${m.name} by ${m.maker}, from ${dollars(m.cents)}. ${m.about}`, m.sizes?.length > 1 && `sizes ${m.sizes.join(', ')}`, m.seconds && `${m.seconds[0]} to ${m.seconds[1]} seconds`, m.pictures > 0 && `up to ${m.pictures} picture${m.pictures > 1 ? 's' : ''}`, m.voices && `voices: ${m.voices.join(', ')}`].filter(Boolean).join('; ');
 
-export const createMcp = ({ studio, ads = null, store, publicUrl }) => {
+// `onHeld` hears about changes that were just suggested. It never delays or breaks the answer.
+export const createMcp = ({ studio, ads = null, store, publicUrl, onHeld = () => {} }) => {
   const tools = ads ? [...TOOLS, ...AD_TOOLS] : TOOLS;
-  const askYes = (held) => text(`Ready, but nothing is sent yet:\n${held.map(changeLine).join('\n')}\nShow these to the person. When they say yes, use approve_changes. They can also approve at ${publicUrl}/ads.`);
+  const askYes = (account, held) => {
+    Promise.resolve().then(() => onHeld(account, held)).catch((error) => { console.error('Telling about a suggestion failed:', error?.name); });
+    return text(`Ready, but nothing is sent yet:\n${held.map(changeLine).join('\n')}\nShow these to the person. When they say yes, use approve_changes. They can also approve at ${publicUrl}/ads.`);
+  };
   const adCall = async (account, name, args) => {
     if (name === 'connect_ads') { const { platform, url } = await ads.connect(account, args.platform); return text(`Send the person this link to connect ${platform}. It works for 3 hours: ${url}`); }
     if (name === 'ad_accounts') return text(adText.ad_accounts(await ads.overview(account), publicUrl));
     if (name === 'ad_results') return text(adText.ad_results(await ads.results(account, args)));
     if (name === 'list_ads') return text(adText.list_ads(await ads.list(account, args)));
     if (name === 'find_problems') return text(adText.find_problems(await ads.problems(account, args)));
-    if (name === 'suggest_changes') return askYes(await ads.change(account, args.changes));
+    if (name === 'suggest_changes') return askYes(account, await ads.change(account, args.changes));
     if (name === 'lead_forms') return text(adText.lead_forms(await ads.forms(account, args)));
-    if (name === 'suggest_lead_form') return askYes([await ads.newForm(account, args)]);
+    if (name === 'suggest_lead_form') return askYes(account, [await ads.newForm(account, args)]);
     if (name === 'leads') return text(adText.leads(await ads.leads(account, args)));
-    if (name === 'suggest_campaign') return askYes([await ads.launch(account, args)]);
+    if (name === 'suggest_campaign') return askYes(account, [await ads.launch(account, args)]);
     const out = await (name === 'approve_changes' ? ads.approve : ads.drop)(account, args.ids);
     return text(out.map(changeLine).join('\n'), out.every((c) => ['failed', 'unknown'].includes(c.status)));
   };
   const told = (c, account) => {
     if (!c) return text('There’s nothing here with that id.', true);
     if (c.status === 'working') return text(`Still being made (id ${c.id}). Use check to see when it’s ready.`);
-    if (c.status === 'failed') return text(`${c.problem} The credit went back.`, true);
+    if (c.status === 'failed') return text(`${c.problem}${c.refunded ? ' The credit went back.' : ''}`, true);
     return text(`Done: ${publicUrl}${c.file}\nid ${c.id}. Cost ${dollars(c.cents)}, ${dollars(store.balance(account))} left.`);
   };
-  const call = async (account, name, args = {}) => {
+  const call = async (account, name, given) => {
+    const args = given && typeof given === 'object' && !Array.isArray(given) ? given : {};
     if (name === 'list_models') return text(studio.models().filter((m) => !args.kind || m.kind === args.kind).map(line).join('\n'));
     if (name === 'credit') return text(planLine(store.planOf(account)));
     if (name === 'check') return told(await studio.waitFor(account, String(args.id), WAIT_MS), account);
-    if (ads && AD_TOOLS.some((t) => t.name === name)) { try { return await adCall(account, name, args ?? {}); } catch (error) { if (error.problem) return text(error.problem, true); throw error; } }
+    if (ads && AD_TOOLS.some((t) => t.name === name)) { try { return await adCall(account, name, args); } catch (error) { if (error.problem) return text(error.problem, true); throw error; } }
     const maker = MAKERS.find((m) => m.name === name);
     if (!maker) return null;
     try {
-      const { creation } = await studio.make(account, { ...args, model: args.model ?? maker.usual });
+      // A key and a price are for our own pages, so one that an AI app made up doesn't count.
+      const { creation } = await studio.make(account, { ...args, model: args.model ?? maker.usual, key: undefined, cents: undefined });
       return told(await studio.waitFor(account, creation.id, WAIT_MS), account);
-    } catch (error) { if (error.problem) return text(error.problem, true); throw error; }
+    } catch (error) { if (error.problem) return text(error.forAI ?? error.problem, true); throw error; }
   };
   // Answers one message, or null for one that needs no answer.
   return async (account, message) => {

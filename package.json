@@ -2,12 +2,21 @@
   "name": "punchy-mango",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.13" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "start": "node --env-file-if-exists=.env server/index.mjs",
-    "account": "node server/account.mjs",
+    "account": "node --env-file-if-exists=.env server/account.mjs",
+    "delete-account": "node --env-file-if-exists=.env server/delete.mjs",
+    "suspend": "node --env-file-if-exists=.env server/suspend.mjs",
+    "find": "node --env-file-if-exists=.env server/find.mjs",
     "blog": "node blog/build.mjs",
     "features": "node features/build.mjs && node blog/build.mjs",
-    "test": "node --test \"server/*.test.mjs\""
+    "test": "node --import ./server/test-temp.mjs --test \"server/*.test.mjs\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@apple/app-store-server-library": "^4.0.0"
   }
 }
