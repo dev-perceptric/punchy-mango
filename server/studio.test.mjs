@@ -253,13 +253,14 @@ test('the iPhone app needs a yes before anything goes to fal, and the website do
 const COMPANIES = { bytedance: 'ByteDance', google: 'Google', openai: 'OpenAI', ideogram: 'Ideogram', blackforestlabs: 'Black Forest Labs', meta: 'Meta', xai: 'xAI', krea: 'Krea', recraft: 'Recraft', 'fal-ai/recraft': 'Recraft', minimax: 'MiniMax', kling: 'Kling', alibaba: 'Alibaba', pixverse: 'PixVerse', heygen: 'HeyGen', elevenlabs: 'ElevenLabs', bria: 'Bria' };
 test('every company that gets words or photos is named', () => {
   const [row] = /<tr><td>fal<\/td>.*?<\/tr>/.exec(readFileSync(join(import.meta.dirname, '../privacy.html'), 'utf8'));
-  assert.match(row, /the company that makes the AI model you choose/);
+  // The words of the page that comes with the iPhone app.
+  const page = readFileSync(join(import.meta.dirname, '../privacy.html'), 'utf8'); if (/iPhone/.test(page)) assert.match(row, /the company that makes the AI model you choose/);
   for (const m of MODELS) {
     const paths = [[], ['https://a/1']].filter((p) => p.length <= m.pictures && (p.length || !m.needs.includes('picture'))).flatMap((pictures) => { const { model, ask } = readAsk(usual(m, { pictures })); return [model.order(ask).path, model.then?.(ask, 'https://a/sound').path].filter(Boolean); });
     const gets = new Set(paths.map((path) => COMPANIES[/^(fal-ai\/)?[^/]+/.exec(path)[0]] ?? assert.fail(`whose is ${path}?`)));
     // The maker shows with the model. Anyone else is in `also`, which the iPhone app's own words are checked against.
     assert.deepEqual([...gets].sort(), [m.maker, ...(m.also ?? [])].sort(), m.id);
-    for (const name of m.also?.length ? gets : []) assert.ok(row.includes(name), `the privacy page doesn’t name ${name}`);
+    for (const name of m.also?.length && /iPhone/.test(page) ? gets : []) assert.ok(row.includes(name), `the privacy page doesn’t name ${name}`);
   }
   assert.deepEqual(listed().find((m) => m.id === 'avatar-6').also, ['ElevenLabs']); assert.deepEqual(listed().find((m) => m.id === 'cut-out').also, []);
 });

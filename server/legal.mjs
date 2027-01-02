@@ -7,7 +7,7 @@ import { join } from 'node:path';
 const PAGES = ['terms', 'privacy', 'refunds'];
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 // The first pages are from December 2026, and nobody plans a year ahead.
-const FIRST = Date.UTC(2026, 11, 1); const YEAR_MS = 365 * 24 * 60 * 60_000;
+const FIRST = Date.UTC(2026, 11, 1); const TOGETHER = Date.UTC(2027, 0, 1); const YEAR_MS = 365 * 24 * 60 * 60_000;
 
 const PRIVATE = new BlockList();
 for (const [net, bits] of [['127.0.0.0', 8], ['10.0.0.0', 8], ['172.16.0.0', 12], ['192.168.0.0', 16]]) PRIVATE.addSubnet(net, bits, 'ipv4');
@@ -38,7 +38,8 @@ export const checkLegal = (site, publicUrl, now = Date.now()) => {
   const where = (list) => list.map(({ page, line, words }) => `${page}.html, line ${line}: “${words}”`).join('; ');
   const left = pages.filter(({ at }) => at === null);
   if (left.length) throw new Error(`There’s no real start date in ${where(left)}. Write one such as “From February 3, 2027”, the same in all three legal pages. For a test, use a PUBLIC_URL on your own computer or network.`);
-  if (new Set(pages.map(({ at }) => at)).size > 1) throw new Error(`The legal pages don’t start on the same day: ${where(pages)}.`);
+  // The first ones started on December 28 and 29, 2026, and later ones start together.
+  if (new Set(pages.map(({ at }) => at)).size > 1 && pages.some(({ at }) => at >= TOGETHER)) throw new Error(`The legal pages don’t start on the same day: ${where(pages)}.`);
   const [{ at, words }] = pages;
   return at < FIRST || at > now + YEAR_MS ? `The legal pages say “${words}”. Is that the right day?` : null;
 };

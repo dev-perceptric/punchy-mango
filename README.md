@@ -64,7 +64,7 @@ Buying goes through `expo-iap`, and `app/src/store.ts` is the only file that tal
 | `CHAT_DAILY_USD` | `50` | The most the chat may cost in a day, over all accounts. After that it takes no new messages until the day’s total drops. Answers under way may still finish, which can add up to $1 |
 | `APP_OLDEST` | `1.0.0` | The oldest version of the iPhone app that still works. Older ones ask for an update |
 | `EXPO_ACCESS_TOKEN` | none | Goes with each notification to the iPhone app. Only needed once “Enhanced push security” is switched on at Expo |
-| `WATCH_HOURS` | `6` | How many hours between two checks of everyone’s ads, which tell phones about new problems. `0` switches them off |
+| `WATCH_HOURS` | `0` | How many hours between two checks of everyone’s ads, which tell phones about new problems. `0` switches them off. Keep it off until the privacy page tells about it, and set `6` after that |
 | `CLARITIA_API_KEY` | none | Opens sign-up: sends the codes through Claritia |
 | `CLARITIA_URL` | `https://app.tryclaritia.com` | Another address for Claritia, such as one for testing |
 | `CLARITIA_WEBHOOK_SECRET` | none | Checks Claritia's reports at `/claritia` about emails that bounced |
@@ -96,7 +96,7 @@ Three rules hold in `server/ads.mjs`, and `server/ads.test.mjs` checks them:
 - No ad account changes before a yes, on `/ads`, in the iPhone app or in the AI app. Google and Meta may check the details of a new campaign or ad before that, without making anything. New campaigns are made paused.
 - Nothing is sent that would take an ad account past its daily limit, $50 at first. Only the person can change it, on `/ads` or in the iPhone app.
 
-The server looks for problems in everyone's ads every 6 hours. A host that stops a quiet server stops these checks too, so let something outside open `/api/wake` every hour. It needs no sign-in, shows nothing, and only starts a check when it's time.
+With `WATCH_HOURS=6`, the server looks for problems in everyone's ads every 6 hours. A host that stops a quiet server stops these checks too, so let something outside open `/api/wake` every hour. It needs no sign-in, shows nothing, and only starts a check when it's time.
 
 The iPhone app's Ads tab draws a line of what was spent each day. `/api/today` sends that as `daily` with each total, from the same request at Zernio as the totals. It's left out when Zernio gives no days or they don't add up, and then the app shows no line.
 
@@ -246,7 +246,9 @@ The [privacy page](privacy.html) tells people all this. When you change what's k
 
 ## The start date of the legal pages
 
-`privacy.html`, `terms.html` and `refunds.html` say "From [start date]" until you pick a day. Until then the server only starts with a `PUBLIC_URL` on your own computer or network, and it says which file and line to change.
+The legal pages and help pages that are here don't tell about the iPhone app yet. The ones that do are on the branch `claude/app-legal-pages`, and go live together on one start date. **Until then, leave `ANTHROPIC_API_KEY`, the `APPLE_` settings and `WATCH_HOURS` off on the live server**, and give the app to nobody outside the team.
+
+On that branch `privacy.html`, `terms.html` and `refunds.html` say "From [start date]" until you pick a day. Until then the server only starts with a `PUBLIC_URL` on your own computer or network, and it says which file and line to change.
 
 1. Have the pages checked by someone who knows the law.
 2. Pick a day before you send the app to Apple, as its reviewer needs this server and these pages. The terms promise customers an email at least 14 days before a change, so the day has to be at least 14 days after that email.
