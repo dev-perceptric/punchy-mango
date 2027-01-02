@@ -1,9 +1,7 @@
 import type { ExpoConfig } from 'expo/config';
 
-// Expo's own number for this app, for builds and notifications. Set EAS_PROJECT_ID once there is an Expo account, both at Expo
-// and on the computer that starts a build.
-// Without it the app works, and says that notifications can't be turned on yet.
-const projectId = process.env.EAS_PROJECT_ID;
+// Expo's own number for this app, for builds and notifications. It isn't a secret. EAS_PROJECT_ID uses another one.
+const projectId = process.env.EAS_PROJECT_ID || 'a27cc6c1-ddeb-42df-bbd1-5faa4c02b9d0';
 
 const HOME = 'https://punchymango.com';
 const NEAR = /^(localhost|127\.0\.0\.1|10(\.\d+){3}|192\.168(\.\d+){2}|172\.(1[6-9]|2\d|3[01])(\.\d+){2}|[\w-]+\.local)$/;
@@ -23,6 +21,7 @@ const CAMERA = 'Punchy Mango doesn’t use your camera. You can say no.';
 const config: ExpoConfig = {
   name: 'Punchy Mango',
   slug: 'punchy-mango',
+  owner: 'sayhallelujah',
   version: '1.0.0',
   // The web is only there to look at screens while building. The app itself is for iPhone.
   platforms: ['ios', 'web'],
@@ -51,7 +50,7 @@ const config: ExpoConfig = {
     server: serverAddress(process.env.PUNCHY_SERVER, Boolean(process.env.EAS_BUILD)),
     // The app's number in the App Store, once it's there. “Please update” opens its page.
     appStoreId: process.env.APP_STORE_ID,
-    ...(projectId ? { eas: { projectId } } : {}),
+    eas: { projectId },
   },
 };
 

@@ -556,7 +556,7 @@ test('opening the app while signed in goes to Today, also with nothing connected
 test('the same screen opens from Account, with a way back', async () => {
   serveAds(nothing);
   await open('/account');
-  await press('Ad platforms');
+  await press('Ad platforms, None yet');
   await at('/connect');
   await find('Connect Meta');
   expect(screen.queryByRole('button', { name: LATER })).toBeNull();
